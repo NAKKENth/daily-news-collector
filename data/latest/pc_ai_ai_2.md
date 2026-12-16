@@ -1,5 +1,6 @@
 # ai / 2026-12-16 / 候補 51–100
 
+- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks) — TechCrunch｜要確認｜2026-12-15T23:48:41+00:00 UTC｜feed_published
 - [Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays](https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays) — TechCrunch｜要確認｜2026-12-15T15:02:42+00:00 UTC｜feed_published
 - [Apple TV lands two spots on the 2027 Oscars shortlists](https://9to5mac.com/2026/12/15/apple-tv-lands-two-spots-on-the-2027-oscars-shortlists) — 9to5Mac｜要確認｜2026-12-15T19:31:53+00:00 UTC｜feed_published
 - [Apple Watch’s ‘Ring in the New Year’ challenge turns 10 in 2027](https://9to5mac.com/2026/12/15/apple-watch-new-year-challenge-2027) — 9to5Mac｜要確認｜2026-12-15T19:43:42+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Tesla gets green light to sell its assisted driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu) — TechCrunch｜要確認｜2026-12-15T17:25:56+00:00 UTC｜feed_published
 - [Testers say Anthropic is routing Fable 5.2 to Fable Next](https://www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next) — TestingCatalog｜要確認｜2026-12-16T10:16:32+00:00 UTC｜feed_published
 - [Texas lawmakers beg Trump for "Operation Warp Speed approach" to screwworm surge](https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge) — Ars Technica｜要確認｜2026-12-15T19:44:38+00:00 UTC｜feed_published
-- [The judgement bubble](https://openai.com/index/the-judgement-bubble) — OpenAI｜要確認｜2026-12-15T18:00:00+00:00 UTC｜feed_published

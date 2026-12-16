@@ -252,9 +252,47 @@
       ]
     },
     {
+      "id": "2fa92da98a4e29bdabddf5ad",
+      "topic": "tws",
+      "title": "Dell Alienware AW3226Q Monitor Review",
+      "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
+      "source": "RTINGS Headphones",
+      "publisher": "RTINGS Headphones",
+      "description": "The Dell Alienware AW3226Q is an upper mid-range 4k, 32-inch OLED gaming monitor. It's lower-end in the Alienware gaming lineup than the Dell Alienware AW3926QW,...",
+      "published_utc": "2026-12-15T20:49:16+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-15T20:49:16+00:00",
+          "title": "Dell Alienware AW3226Q Monitor Review"
+        },
+        {
+          "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-15T20:49:16+00:00",
+          "title": "Dell Alienware AW3226Q Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-15T15:49:16-05:00",
+      "enrichment": "url_only"
+    },
+    {
       "id": "d8eb80019498491a2f5cccab",
       "topic": "tws",
-      "title": "HP Smart Tank 6003 Review",
+      "title": "HP Smart Tank 6003 Printer Review",
       "url": "https://www.rtings.com/printer/reviews/hp/smart-tank-6003",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -273,7 +311,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T19:58:50+00:00",
-          "title": "HP Smart Tank 6003 Review"
+          "title": "HP Smart Tank 6003 Printer Review"
         },
         {
           "url": "https://www.rtings.com/printer/reviews/hp/smart-tank-6003",

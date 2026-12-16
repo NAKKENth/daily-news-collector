@@ -1,5 +1,6 @@
 # ai / 2026-12-16 / 候補 151–200
 
+- [Morning Bid: Santa rally? Don't think he got the memo - Reuters](https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRTE3bU1HeEFjTThHLXdCZVR1SzgxUC1HUEJLallLTWVpTllyd1R6Q20ySjlUUU5zX19wUDZFZVFJUkM1cWFsQzR1eGRUc1BRTjhnT1VlQVZSNms5OUJYQll0cXhBckJvN2hYbEFQbXhRdV9qSUgwWGRvRm1nTU0?oc=5) — Reuters AI｜要確認｜2026-12-16T05:36:24+00:00 UTC｜discovery_index
 - [Nemotron 3.5 Decision: 출시, Decision Index 점수, 성능 및 가격 - Artificial Analysis](https://news.google.com/rss/articles/CBMiekFVX3lxTE82MmFOQW14U1FkaXdibHVSMXVtZUQ0QzFjX29tX05Ma1JCMUNBa21TQ3gxdERSQWJZc3FyalBCMHNYOEpJODlWWVZTWm9DV2RVejA2ZmtfN1ZGOGVlRHhVWUlWMloxMlFUWGsyUHRsNFhhZUxlM25lR1ZR?oc=5) — Artificial Analysis｜要確認｜2026-12-16T00:48:51+00:00 UTC｜discovery_index
 - [Oracle jumps but US stocks close down as energy shares weigh - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5) — Reuters AI｜要確認｜2026-12-16T00:55:21+00:00 UTC｜discovery_index
 - [Oracle shares jump as cloud growth, funding plans calm AI payoff concerns - Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzFvTXhPb0UzUUZhcDJodFo1clhROUthbkFYM1pxSnRrVDlpMENsb2ZIMGoyazhBOUtHNGxqdnpBLVIzZUFUY2xFc2NyLUhEblFXclFXS3F3ajJEVWhkSy02dkdBNWJHU3hSdHh0Z0ltTTQtUUFiblVDc1lmRWc1RGdYWEJlSlUzTXQ2b0hBdzh1b0FuRVBoSkV6M0ZIbEF6Q2VGOGEwbnZxaHZw?oc=5) — Reuters AI｜要確認｜2026-12-15T18:35:19+00:00 UTC｜discovery_index
@@ -41,6 +42,7 @@
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
@@ -48,5 +50,3 @@
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
-- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
-- [Gemini Apps limits & feature availability：ページ変更を観測（要差分確認）](https://support.google.com/gemini/answer/16275805?hl=en) — Google AI｜要確認｜日時不明 UTC｜observed_change

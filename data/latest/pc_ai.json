@@ -1036,7 +1036,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows. more…",
-      "published_utc": "2026-12-15T17:36:59+00:00",
+      "published_utc": "2026-12-15T17:36:19+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -1049,7 +1049,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-15T17:36:59+00:00",
+          "published_utc": "2026-12-15T17:36:19+00:00",
           "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free"
         }
       ],
@@ -1454,11 +1454,11 @@
     {
       "id": "326511e6849d4820933e5ebe",
       "topic": "pc",
-      "title": "(PR) STORMCRAFT PC Introduces AETHER Gaming PCs With Floating Glass Architecture",
+      "title": "STORMCRAFT PC Introduces AETHER Gaming PCs With Floating Glass Architecture",
       "url": "https://www.techpowerup.com/355842/stormcraft-pc-introduces-aether-gaming-pcs-with-floating-glass-architecture",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "STORMCRAFT PC, a California gaming PC brand founded by gamers and engineers, today introduced its AETHER Series prebuilt gaming desktops, featuring a distinctive floating glass architecture that combines gaming hardware, chassis engineering and personal expression. The lineup includes seven channel-specific models across Intel and AMD platforms, av",
+      "description": "STORMCRAFT PC, a California gaming PC brand founded by gamers and engineers, today introduced its AETHER Series prebuilt gaming desktops, featuring a distinctive floating glass architecture that combines gaming hardware, chassis engineering and personal expression. The lineup includes seven...",
       "published_utc": "2026-12-15T18:31:16+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
@@ -1473,9 +1473,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T18:31:16+00:00",
-          "title": "(PR) STORMCRAFT PC Introduces AETHER Gaming PCs With Floating Glass Architecture"
+          "title": "STORMCRAFT PC Introduces AETHER Gaming PCs With Floating Glass Architecture"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "3790285dcd0bd70f64a0d072",
@@ -1506,11 +1510,11 @@
     {
       "id": "17295412bb6e1e7dbf5099c7",
       "topic": "pc",
-      "title": "(PR) Philips Unveils Evnia 32M4N6801Z 4K UHD QD-OLED Penta Tandem 32-inch Gaming Monitor",
+      "title": "Philips Unveils Evnia 32M4N6801Z 4K UHD QD-OLED Penta Tandem 32-inch Gaming Monitor",
       "url": "https://www.techpowerup.com/355840/philips-unveils-evnia-32m4n6801z-4k-uhd-qd-oled-penta-tandem-32-inch-gaming-monitor",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Philips Evnia expands its new M4 gaming lineup with the 32M4N6801Z, the brand's latest gaming display that packs an array of premium features into a 32-inch screen: 4K resolution, QD-OLED Penta Tandem technology and a 180 Hz refresh rate. Tailored for gamers upgrading their setups for a well-rounded premium gaming experience, this 32-inch form fact",
+      "description": "Philips Evnia expands its new M4 gaming lineup with the 32M4N6801Z, the brand's latest gaming display that packs an array of premium features into a 32-inch screen: 4K resolution, QD-OLED Penta Tandem technology and a 180 Hz refresh rate. Tailored for gamers upgrading their setups for a...",
       "published_utc": "2026-12-15T16:53:31+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
@@ -1525,18 +1529,22 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T16:53:31+00:00",
-          "title": "(PR) Philips Unveils Evnia 32M4N6801Z 4K UHD QD-OLED Penta Tandem 32-inch Gaming Monitor"
+          "title": "Philips Unveils Evnia 32M4N6801Z 4K UHD QD-OLED Penta Tandem 32-inch Gaming Monitor"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "7471aacd60fb93a6d3c5ea24",
       "topic": "pc",
-      "title": "(PR) Huion Officially Released Its Kamvas 12 (Gen 3) Pen Display",
+      "title": "Huion Officially Released Its Kamvas 12 (Gen 3) Pen Display",
       "url": "https://www.techpowerup.com/355839/huion-officially-released-its-kamvas-12-gen-3-pen-display",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Today, Huion officially released its Kamvas 12 (Gen 3) pen display across all platforms. For art lovers, art students, and traditional artists looking to move into digital drawing, this is the perfect go-to option. It brings an intuitive creative experience without a steep learning curve. It is also a thoughtful gift choice for the upcoming holiday",
+      "description": "Today, Huion officially released its Kamvas 12 (Gen 3) pen display across all platforms. For art lovers, art students, and traditional artists looking to move into digital drawing, this is the perfect go-to option. It brings an intuitive creative experience without a steep learning curve. It is...",
       "published_utc": "2026-12-15T16:43:20+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
@@ -1551,9 +1559,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T16:43:20+00:00",
-          "title": "(PR) Huion Officially Released Its Kamvas 12 (Gen 3) Pen Display"
+          "title": "Huion Officially Released Its Kamvas 12 (Gen 3) Pen Display"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "c94939f23a5c304e0f8a270e",
@@ -1588,7 +1600,7 @@
       "url": "https://www.techpowerup.com/355837/nvidia-shield-tv-refresh-might-be-around-the-corner-with-new-hardware-and-os",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "After more than seven years, NVIDIA's legendary SHIELD TV might be due for a hardware and software upgrade. According to code changes in the \"Cobalt\" application container that powers the YouTube application on modern smart TVs, it seems that NVIDIA is preparing a SHIELD 2 TV console after the original has been relatively quiet in the market for th",
+      "description": "After more than seven years, NVIDIA's legendary SHIELD TV might be due for a hardware and software upgrade. According to code changes in the \"Cobalt\" application container that powers the YouTube application on modern smart TVs, it seems that NVIDIA is preparing a SHIELD 2 TV console after the...",
       "published_utc": "2026-12-15T15:55:54+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
@@ -1605,7 +1617,11 @@
           "published_utc": "2026-12-15T15:55:54+00:00",
           "title": "NVIDIA SHIELD TV Refresh Might Be Around the Corner with New Hardware and OS"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "6e4910dd9469040965da4b4e",
@@ -1692,16 +1708,16 @@
     {
       "id": "4ff09b7c190d55cee62699ff",
       "topic": "ai",
-      "title": "AI agents at Anthropic now outnumber employees 8 to 1",
+      "title": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Improvements in AI performance and a new understanding of how AI agents work in groups have greatly improved the speed and accuracy of Anthropic's internal agent workforce, which now dominates the company's 5,300-person team by a factor of 8 to 1. It puts the progress of 2026 into perspective, but it also raises questions about what corporate emplo",
+      "description": "Agent teams now dominate the ranks at Anthropic, accelerating work and providing new insight into how the corporate world may adopt agentic workflows in the coming years.",
       "published_utc": "2026-12-15T17:05:00+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -1709,11 +1725,15 @@
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T17:05:00+00:00",
-          "title": "AI agents at Anthropic now outnumber employees 8 to 1"
+          "title": "AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T17:05:00+00:00",
+      "article_modified_raw": "2026-12-15T17:05:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "36cf5b6f59d8651b42b36b11",
@@ -2592,24 +2612,28 @@
       "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+      "description": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store.",
       "published_utc": "2026-12-15T18:46:25+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T18:46:25+00:00",
           "title": "Muse AI now has a Windows app"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T18:46:25+00:00",
+      "article_modified_raw": "2026-12-15T18:46:25+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4ed9a2dde54897d619acff0a",
@@ -3587,7 +3611,7 @@
       "url": "https://www.techpowerup.com/355843/windows-11-26h2-could-be-the-last-version-to-run-in-legacy-bios-mode",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Microsoft might be moving on from legacy BIOS mode, and Windows 11 26H2 could be the last version that runs on PCs still using it. In a support notice dated December 12, Microsoft says it's taking the legacy boot components out of the next Windows 11 release as well as the next Windows Server, which we touched on last month . Both will need UEFI to",
+      "description": "Microsoft might be moving on from legacy BIOS mode, and Windows 11 26H2 could be the last version that runs on PCs still using it. In a support notice dated December 12, Microsoft says it's taking the legacy boot components out of the next Windows 11 release as well as the next Windows Server,...",
       "published_utc": "2026-12-15T20:09:50+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
@@ -3604,7 +3628,11 @@
           "published_utc": "2026-12-15T20:09:50+00:00",
           "title": "Windows 11 26H2 Could Be the Last Version to Run in Legacy BIOS Mode"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "cff44932c92a2b1b3ea2b528",
@@ -3919,40 +3947,6 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T18:50:16+00:00",
           "title": "Smartphones com memória reciclada devem superar os 50 milhões em 2027 para travar preços"
-        }
-      ]
-    },
-    {
-      "id": "615a88a8e4b7a43c73488346",
-      "topic": "pc",
-      "title": "Dell Alienware AW3226Q Monitor Review",
-      "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
-      "source": "RTINGS Monitor",
-      "publisher": "RTINGS Monitor",
-      "description": "The Dell Alienware AW3226Q is an upper mid-range 4k, 32-inch OLED gaming monitor. It's lower-end in the Alienware gaming lineup than the Dell Alienware AW3926QW,...",
-      "published_utc": "2026-12-15T20:49:16+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-15T20:49:16+00:00",
-          "title": "Dell Alienware AW3226Q Review"
-        },
-        {
-          "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-15T20:49:16+00:00",
-          "title": "Dell Alienware AW3226Q Monitor Review"
         }
       ]
     },
@@ -4475,7 +4469,9 @@
           "published_utc": "2026-12-15T22:26:40+00:00",
           "title": "MINIX Launches ER949-AI Ultra Mini Workstation with Integrated Hardware Monitoring Display"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355849/minix-launches-er949-ai-ultra-mini-workstation-with-integrated-hardware-monitoring-displ"
     },
     {
       "id": "58d825e30611d1069c95166c",
@@ -6168,12 +6164,12 @@
       "url": "https://www.testingcatalog.com/google-releases-gemini-decision-2-with-faster-scoring",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Google released Gemini Decision 2, a faster decision model that scores text, images, audio, video and PDFs, now in Google AI Studio.",
+      "description": "Google launched Gemini Decision 2, its latest decision model, with higher accuracy, lower latency and the same $0.10 per 1M input tokens as Gemini Decision 1.",
       "published_utc": "2026-12-16T10:31:29+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -6181,11 +6177,15 @@
           "url": "https://www.testingcatalog.com/google-releases-gemini-decision-2-with-faster-scoring",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T10:31:29+00:00",
           "title": "Google releases Gemini Decision 2 with faster scoring"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T10:31:29.000+00:00",
+      "article_modified_raw": "2026-12-16T10:31:29.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "52bdb7916aed986ca3cc8b27",
@@ -6242,16 +6242,16 @@
     {
       "id": "7d6c1f602dbf8d5aa4e837c4",
       "topic": "pc",
-      "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case",
+      "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case — Intel and AMD variants available with Nvidia or Radeon GPUs",
       "url": "https://www.tomshardware.com/desktops/gaming-pcs/stormcraft-pc-releases-its-latest-aether-range-of-gaming-pcs-with-a-floating-glass-panoramic-case-intel-and-amd-variants-available-with-nvidia-or-radeon-gpus",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Stormcraft PC's latest range of Aether PCs features a panoramic floating glass case.",
+      "description": "A room with a view",
       "published_utc": "2026-12-16T13:09:07+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -6259,11 +6259,15 @@
           "url": "https://www.tomshardware.com/desktops/gaming-pcs/stormcraft-pc-releases-its-latest-aether-range-of-gaming-pcs-with-a-floating-glass-panoramic-case-intel-and-amd-variants-available-with-nvidia-or-radeon-gpus",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T13:09:07+00:00",
-          "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case"
+          "title": "Stormcraft PC releases its latest Aether range of gaming PCs with a floating glass panoramic case — Intel and AMD variants available with Nvidia or Radeon GPUs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T13:09:07+00:00",
+      "article_modified_raw": "2026-12-16T13:09:07+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "23597340b932b3fe500cdbb8",
@@ -6372,16 +6376,16 @@
     {
       "id": "21b01c8e60ab48b641a2ce54",
       "topic": "smartphones",
-      "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027",
+      "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027 — reballed memory surges 150% to cover 4.9% of global shipments",
       "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Some OEM manufacturers are putting used memory chips on new phones to save on costs, with more considering engaging in the practice for the first time.",
+      "description": "Reduce, reuse, recycle.",
       "published_utc": "2026-12-16T11:55:00+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -6389,11 +6393,15 @@
           "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T11:55:00+00:00",
-          "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027"
+          "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027 — reballed memory surges 150% to cover 4.9% of global shipments"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T11:55:00+00:00",
+      "article_modified_raw": "2026-12-16T11:55:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7f154bee9c90919a331fa733",
@@ -7178,16 +7186,16 @@
     {
       "id": "dc9141daf7d4ef834623423f",
       "topic": "ai",
-      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+      "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch. Viral videos from researchers and hobbyists have raised concerns about 6.3 Astra's improved vision and audio capabilities, which appear to have unlocked use cases that were previously impossible for a general-purpose AI model.",
+      "description": "It's been just one week since the launch of GPT-6.3 Astra, yet the model's improved vision capabilities are already raising concerns about personal privacy and security.",
       "published_utc": "2026-12-16T14:15:56+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -7195,11 +7203,15 @@
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T14:15:56+00:00",
-          "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input"
+          "title": "OpenAI’s GPT-6.3 Astra model can guess a smartphone password by watching secret video input — successful guess achieved in four out of five tests filmed from a MacBook webcam"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T14:15:56+00:00",
+      "article_modified_raw": "2026-12-16T14:15:56+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c02a321dc8be5b4bb3d78d60",
@@ -7290,11 +7302,11 @@
     {
       "id": "2571e6601c0d0a8d12d1980e",
       "topic": "pc",
-      "title": "Windows 11 27H2 ou Windows 12 prepara exigência de UEFI puro e Secure Boot de 2023 | TugaTech",
+      "title": "Windows 11 27H2 ou Windows 12 prepara exigência de UEFI puro e Secure Boot de 2023",
       "url": "https://tugatech.com.pt/t96057-windows-11-27h2-ou-windows-12-prepara-exigencia-de-uefi-puro-e-secure-boot-de-2023",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A grande atualização do Windows prevista para 2027, seja como Windows 11 27H2 ou Windows 12, deverá exigir firmware UEFI puro e certificados Secure Boot de 2023",
+      "description": "A grande atualização do Windows prevista para 2027, seja como Windows 11 27H2 ou Windows 12, deverá exigir firmware UEFI puro e certificados Secure Boot de 2023 para permitir novas instalações. A nova mensagem de bloqueio no instalador foi revelada pelo informante XenoPanther no X e soma-se ao fim do suporte para BIOS legada.",
       "published_utc": "2026-12-16T14:03:07+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
@@ -7309,7 +7321,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-16T14:03:07+00:00",
-          "title": "Windows 11 27H2 ou Windows 12 prepara exigência de UEFI puro e Secure Boot de 2023 | TugaTech"
+          "title": "Windows 11 27H2 ou Windows 12 prepara exigência de UEFI puro e Secure Boot de 2023"
         }
       ],
       "discovery_url": null,
@@ -8482,16 +8494,16 @@
     {
       "id": "5c20cd956f10415229c722d1",
       "topic": "ai",
-      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。",
-      "published_utc": "2026-12-16T03:29:00+00:00",
+      "published_utc": "2026-12-16T03:29:50+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -8499,11 +8511,15 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-16T03:29:00+00:00",
-          "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善"
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-16T03:29:50+00:00",
+          "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T12:29:50+09:00",
+      "article_modified_raw": "2026-12-16T12:29:50+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9ac43699fa7b49e319476b02",
@@ -8539,11 +8555,11 @@
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。",
-      "published_utc": "2026-12-16T02:22:00+00:00",
+      "published_utc": "2026-12-16T02:22:44+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -8551,11 +8567,15 @@
           "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-16T02:22:00+00:00",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-16T02:22:44+00:00",
           "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T11:22:44+09:00",
+      "article_modified_raw": "2026-12-16T11:22:44+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6f308865d34d630e6e28e17f",
@@ -13219,13 +13239,95 @@
           "title": "Claude Release Notes：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "c7a797193f2679630fd17ea5",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-16T19:01:39+00:00 → 今回観測 2026-12-16T21:00:31+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "cc549109ab6905c428d22837",
+      "topic": "ai",
+      "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-16T19:01:39+00:00 → 今回観測 2026-12-16T21:00:31+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "b1569d09984b",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "dc8afbb8f8529f225b2c2735",
+      "topic": "ai",
+      "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-16T19:01:39+00:00 → 今回観測 2026-12-16T21:00:31+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "b0982c6aa970",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 36,
-    "deferred": 3,
-    "partial": 3,
-    "empty": 1,
+    "ok": 11,
+    "deferred": 5,
+    "partial": 2,
+    "failed": 1,
+    "skipped": 24,
     "manual": 3
   }
 }

@@ -1,6 +1,9 @@
-# motorsport | 2026-12-16 JST | 2026-12-16T19:01:39+00:00 | 候補のみ
+# motorsport | 2026-12-16 JST | 2026-12-16T21:00:31+00:00 | 候補のみ
 ## discovery (198)
 ### F1
+C0083 Formel 1: Mögliche Vasseur-Nachfolger: Welche Optionen bleiben Ferrari? | Auto Motor und Sport | 12/16 00:48 discovery_index | 見出し検索・詳細JSON参照
+C0400 Formel 1: Plötzliches RTL-Aus: Drei TV-Legenden müssen gehen - wer folgt? | Auto Motor und Sport | 12/16 08:55 discovery_index | 見出し検索・詳細JSON参照
+C0029 Formula 1 Singapore Grand Prix: what makes the race special and why you should see it | Formula 1 | 12/16 08:44 discovery_index | 見出し検索・詳細JSON参照
 C0031 Fred Vasseur: The potential candidates for Ferrari's next team principal including Christian Horner, Andrea Stella, Massimo Rivola | Sky Sports | 12/16 08:40 discovery_index | 見出し検索・詳細JSON参照
 C0004 From a Qualifying dead heat to the lowest-ever finish – 13 of F1's weirdest and most amazing records | Formula 1 | 12/16 10:51 discovery_index | 見出し検索・詳細JSON参照
 C0198 Gebrauchtwagen als Weihnachtsgeschenk: Diese 7 sorgen für Freude unterm Baum | Auto Motor und Sport | 12/16 16:05 discovery_index | 見出し検索・詳細JSON参照

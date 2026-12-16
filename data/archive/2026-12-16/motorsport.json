@@ -929,12 +929,12 @@
       "url": "https://autoracer.it/ferrari-ultimo-giorno-per-vasseur-a-maranello-hamilton-e-leclerc-lo-salutano",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Oggi è stato l’ultimo giorno di Frédéric Vasseur a Maranello. All’indomani dell’annuncio delle dimissioni del team principal, Lewis Hamilton e Charles Leclerc sono in fabbrica per lavorare al simulatore. Entrambi hanno salutato pubblicamente il francese, che ha avuto un ruolo importante nelle loro carriere ben prima di ritrovarli in Ferrari.«La mia",
+      "description": "Ultimo giorno a Maranello per Vasseur, i piloti lo hanno salutato, ognuno a suo modo. Dopo il Qatar la sua sensazione è stata sempre peggiore fino alla decisione di lasciare",
       "published_utc": "2026-12-15T19:06:55+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -942,25 +942,29 @@
           "url": "https://autoracer.it/ferrari-ultimo-giorno-per-vasseur-a-maranello-hamilton-e-leclerc-lo-salutano",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T19:06:55+00:00",
           "title": "Ferrari, ultimo giorno per Vasseur a Maranello. Hamilton e Leclerc lo salutano"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T19:06:55+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "52023ecca0072f2a179c2cbb",
       "topic": "F1",
-      "title": "Red Bull, Lambiase subito in gardening, si unirà a Luglio a McLaren. Tom Hart sarà l’ingegnere di pista di Verstappen.",
+      "title": "Red Bull, Lambiase subito in gardening, si unirà a Luglio a McLaren. Tom Hart sarà l&#8217;ingegnere di pista di Verstappen.",
       "url": "https://autoracer.it/ufficiale-lambiase-red-bull-gardening-mclaren-hart-verstappen",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Oracle Red Bull Racing ha ufficializzato un nuovo assetto per la propria struttura tecnica in vista della stagione 2027. Tom Hart diventerà l’ingegnere di pista di Max Verstappen a partire da gennaio, mentre Tom McCullough assumerà il ruolo di Head of Racing, già annunciato lo scorso settembre. La comunicazione conferma inoltre l’uscita di Gianpier",
+      "description": "Giampiero Lambiase inizia subito il suo periodo di gardening, lasciando Milton Keynes, in attesa di unirsi a McLaren. Ufficiale la nuova struttura Red Bull.",
       "published_utc": "2026-12-15T16:16:49+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -968,25 +972,29 @@
           "url": "https://autoracer.it/ufficiale-lambiase-red-bull-gardening-mclaren-hart-verstappen",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T16:16:49+00:00",
-          "title": "Red Bull, Lambiase subito in gardening, si unirà a Luglio a McLaren. Tom Hart sarà l’ingegnere di pista di Verstappen."
+          "title": "Red Bull, Lambiase subito in gardening, si unirà a Luglio a McLaren. Tom Hart sarà l&#8217;ingegnere di pista di Verstappen."
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T16:16:49+00:00",
+      "article_modified_raw": "2026-12-15T16:19:14+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b963b048d2f4886e6e5c0a5b",
       "topic": "F1",
-      "title": "Williams, alla celebrazione dei 50 anni del team, l’8 Febbraio, sarà svelata la livrea della FW50",
+      "title": "Williams, alla celebrazione dei 50 anni del team, l&#8217;8 Febbraio, sarà svelata la livrea della FW50",
       "url": "https://autoracer.it/williams-livrea-f1-2027-fw50-celebrazione-50-anni-team-8-febbraio",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Williams ha annunciato che presenterà la livrea della FW50 l’8 febbraio, una data speciale che coinciderà con le celebrazioni per il cinquantesimo anniversario della scuderia. A comunicarlo è stato James Vowels, direttamente dalla sede di Grove, dove la squadra è già al lavoro da tempo in vista della stagione 2027. Nel video pubblicato sui canali [",
+      "description": "La Williams ha ufficializzato il nome della monoposto 2027 e alla celebrazione dei 50 anni del team sarà svelata la livrea-",
       "published_utc": "2026-12-15T15:28:07+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -994,11 +1002,15 @@
           "url": "https://autoracer.it/williams-livrea-f1-2027-fw50-celebrazione-50-anni-team-8-febbraio",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T15:28:07+00:00",
-          "title": "Williams, alla celebrazione dei 50 anni del team, l’8 Febbraio, sarà svelata la livrea della FW50"
+          "title": "Williams, alla celebrazione dei 50 anni del team, l&#8217;8 Febbraio, sarà svelata la livrea della FW50"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T15:28:07+00:00",
+      "article_modified_raw": "2026-12-15T15:36:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b459695ea49dc82f5b88b11c",
@@ -1222,9 +1234,9 @@
       "description": "Cadillac has split with two senior figures who were among the major signings it made before starting its fledgling F1 season",
       "published_utc": "2026-12-15T15:55:09+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1232,11 +1244,15 @@
           "url": "https://www.the-race.com/formula-1/two-more-key-cadillac-f1-leaders-depart-hynes-symonds",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T15:55:09+00:00",
           "title": "Two more key Cadillac F1 leaders depart"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T15:55:09.000Z",
+      "article_modified_raw": "2026-12-15T15:57:25.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "12e1fea4fa46dc6fb15e9505",
@@ -6284,12 +6300,12 @@
       "url": "https://autoracer.it/domenicali-il-bilancio-della-stagione-di-f1-2026-gli-auguri-verso-il-2027-e-la-promessa-ai-tifosi-per-il-futuro-della-formula-1",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "Stefano Domenicali ripercorre la stagione 2026 di Formula 1 attraverso una lettera indirizzata ai tifosi di tutto il mondo. Il presidente e CEO del Circus ha scelto di guardare oltre i risultati sportivi, le emozioni e i momenti più importanti del campionato, concentrandosi soprattutto sul valore dello sport come elemento capace di unire persone, c",
+      "description": "Stefano Domenicali ripercorre la stagione appena conclusa, fa una promessa ai tifosi e guarda alle sfide che la F1 dovrà affrontare nel 2027.",
       "published_utc": "2026-12-16T09:21:41+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6297,25 +6313,29 @@
           "url": "https://autoracer.it/domenicali-il-bilancio-della-stagione-di-f1-2026-gli-auguri-verso-il-2027-e-la-promessa-ai-tifosi-per-il-futuro-della-formula-1",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T09:21:41+00:00",
           "title": "Domenicali: il bilancio della stagione di F1 2026, gli auguri verso il 2027 e la promessa ai tifosi per il futuro della Formula 1"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T09:21:41+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cd082094ee0b4fd7e6933550",
       "topic": "WRC",
-      "title": "Who is Armstrong’s new co-driver?",
+      "title": "Who is Armstrong&#8217;s new co-driver?",
       "url": "https://dirtfish.com/rally/wrc/who-is-armstrongs-new-co-driver",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "Jon Armstrong will be co-driven by Conor Mohan for his second full season in the World Rally Championship. Armstrong was confirmed alongside Josh McErlean, Robert... Read more The post Who is Armstrong’s new co-driver? appeared first on DirtFish .",
+      "description": "WRC – Jon Armstrong will be co-driven by Conor Mohan at Ford Racing M-Sport for the 2027 World Rally Championship",
       "published_utc": "2026-12-16T13:07:57+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6323,11 +6343,15 @@
           "url": "https://dirtfish.com/rally/wrc/who-is-armstrongs-new-co-driver",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T13:07:57+00:00",
-          "title": "Who is Armstrong’s new co-driver?"
+          "title": "Who is Armstrong&#8217;s new co-driver?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T13:07:57+00:00",
+      "article_modified_raw": "2026-12-16T13:07:57+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bc602009048d32a9ec6b60b1",
@@ -6336,12 +6360,12 @@
       "url": "https://dirtfish.com/rally/wrc/why-ford-m-sport-signed-virves",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "Ford Racing M-Sport team principal Richard Millener has explained why the team signed Robert Virves for both the 2027 and 2028 World Rally Championship seasons.... Read more The post Why Ford M-Sport signed Virves appeared first on DirtFish .",
+      "description": "WRC – Robert Virves is one of five drivers to compete for Ford M-Sport in 2027, but the only new addition to the team",
       "published_utc": "2026-12-16T13:06:57+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6349,11 +6373,15 @@
           "url": "https://dirtfish.com/rally/wrc/why-ford-m-sport-signed-virves",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T13:06:57+00:00",
           "title": "Why Ford M-Sport signed Virves"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T13:06:57+00:00",
+      "article_modified_raw": "2026-12-16T13:06:57+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5b441fd16232fa6086dda034",
@@ -6681,7 +6709,7 @@
       "source": "Sportscar365",
       "publisher": "Sportscar365",
       "description": "Former Nielsen Racing squad is latest to commit to continuing with ORECA for next generation of LMP2...",
-      "published_utc": "2026-12-16T12:29:17+00:00",
+      "published_utc": "2026-12-16T10:29:17+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -6694,7 +6722,7 @@
           "source": "Sportscar365",
           "publisher": "Sportscar365",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-16T12:29:17+00:00",
+          "published_utc": "2026-12-16T10:29:17+00:00",
           "title": "Unconventional Racing to Continue With ORECA for 2028"
         }
       ]
@@ -7509,7 +7537,9 @@
           "published_utc": "2026-12-16T13:04:47+00:00",
           "title": "M-Sport Ford bolsters driver line-up for WRC 2027"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/wrc/news/m-sport-ford-bolsters-driver-line-up-for-wrc-2027/10883211"
     },
     {
       "id": "20148cc0b0889d9fa8513679",
@@ -8176,12 +8206,12 @@
       "url": "https://www.gpblog.com/en/opinion/horner-stella-rivola-our-writers-weigh-in-on-vasseurs-ferrari-successor",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Following Ferrari’s announcement on Monday that team principal Fred Vasseur had resigned with immediate effect, attention has naturally turned to who could replace the Frenchman at Maranello. The Scuderia have said they will consider both internal and external candidates, with an appointment to be m...",
+      "description": "Following Ferrari’s announcement on Monday that team principal Fred Vasseur had resigned with immediate effect, attention has naturally turned to who could replace the Frenchman at Maranello. The Scud...",
       "published_utc": "2026-12-15T21:30:00+00:00",
       "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8189,11 +8219,15 @@
           "url": "https://www.gpblog.com/en/opinion/horner-stella-rivola-our-writers-weigh-in-on-vasseurs-ferrari-successor",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T21:30:00+00:00",
           "title": "Horner, Stella, Rivola: Our writers weigh in on Vasseur’s Ferrari successor"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T21:30:00.000Z",
+      "article_modified_raw": "2026-12-15T21:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cebb297b9e7a4c9c4d05f6c9",
@@ -8245,7 +8279,9 @@
           "published_utc": "2026-12-16T10:40:47+00:00",
           "title": "ノリス、2025年のF1王者獲得で自信が向上「自分を疑うことが以前より少なくなった」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c9121533136ba0026f976cbf",
@@ -8325,7 +8361,9 @@
           "published_utc": "2026-12-16T08:33:01+00:00",
           "title": "バスール代表の電撃辞任で、”旧知”の世界王者ハミルトンの立場はどうなるのか？"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "043da64d98bb8534256c4afb",
@@ -8351,7 +8389,9 @@
           "published_utc": "2026-12-16T07:15:55+00:00",
           "title": "キャデラックF1、幹部のマーク・ハインズとパット・シモンズが離脱。ブコウスキー代表の指揮下でチーム改革進む"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-marc-hynes-and-pat-symonds-leave/10883091"
     },
     {
       "id": "d93807550df8a2e256d6ecc8",
@@ -8377,7 +8417,9 @@
           "published_utc": "2026-12-16T03:18:24+00:00",
           "title": "ウイリアムズ、新車FW50のカラーリングを50周年記念日に発表。シャシー発表は後日に"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "eff1992f7aac8ef862531886",
@@ -8429,7 +8471,9 @@
           "published_utc": "2026-12-16T02:41:56+00:00",
           "title": "ハミルトン＆ルクレール、辞任バスール代表に感謝の言葉「彼ぬきでは違うキャリアになっていた」「僕を信じ、導いてくれる存在だった」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "88e951628ef52793c32cc500",
@@ -8481,7 +8525,9 @@
           "published_utc": "2026-12-15T23:15:51+00:00",
           "title": "マクラーレン移籍のジャンピエロ・ランビアーゼ、2027年7月からチーフ・レーシング・オフィサーとして職務スタート"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "1431dc8cf923c2f0629a6f8d",

@@ -1,15 +1,14 @@
 # ai | 2026-12-16 JST | 対象日と日時不明
-生成 2026-12-16T19:01:39+00:00 / 候補 205件
+生成 2026-12-16T21:00:31+00:00 / 候補 208件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-openai:partial, pc_ai-reuters-ai:deferred, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:failed, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
+ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
-ページ監視の補完候補 changed https://support.claude.com/en/articles/12138966-release-notes
 
-## priority (110)
+## priority (113)
 ### services
 C0130 Adobe will let Photoshop and Lightroom users turn off generative AI | TechCrunch | 12/16 23:00 article_metadata | https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai
 C0103 Ads Manager overview | OpenAI Help Center | OpenAI Help Center | 12/16 06:17 discovery_index | 見出し検索・詳細JSON参照
@@ -33,6 +32,7 @@ C0193 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0195 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0199 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0202 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0206 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0081 ChatGPT에서 하나로 통합되는 Chat과 Work | OpenAI Help Center | 12/16 14:28 discovery_index | 見出し検索・詳細JSON参照
 C0124 Chrome 159、Critical 22 件含む 236 件の脆弱性を修正 (159.0.8154.107 / .108) | HelenTech | 12/16 17:33 feed_published | https://helentech.jp/news-chrome-159-minor-update-236-security-fixes-94866
 C0005 Claude Enterprise consumption guide | Claude Help Center | Claude Help Center | 12/16 01:33 discovery_index | 見出し検索・詳細JSON参照
@@ -59,8 +59,8 @@ C0025 Gemini for Mac gets Messages, Mail, & other Apple integrations as computer
 C0011 Get started with Claude Compliance API integrations | Claude Help Center | Claude Help Center | 12/16 03:06 discovery_index | 見出し検索・詳細JSON参照
 C0136 Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation | TechCrunch | 12/16 08:35 article_metadata | https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation
 C0066 Google brings Gemini feature tour to Android phones and renames Wear OS tiles to widgets | Android Authority | 12/16 03:06 discovery_index | 見出し検索・詳細JSON参照
-C0099 Google releases Gemini Decision 2 with faster scoring | TestingCatalog | 12/16 19:31 feed_published | https://www.testingcatalog.com/google-releases-gemini-decision-2-with-faster-scoring
-C0128 Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 | ITmedia Mobile | 12/16 11:22 feed_published | https://www.itmedia.co.jp/news/article/2612/16/2000004070
+C0099 Google releases Gemini Decision 2 with faster scoring | TestingCatalog | 12/16 19:31 article_metadata | https://www.testingcatalog.com/google-releases-gemini-decision-2-with-faster-scoring
+C0128 Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 | ITmedia Mobile | 12/16 11:22 article_metadata | https://www.itmedia.co.jp/news/article/2612/16/2000004070
 C0129 Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に | ITmedia Mobile | 12/16 08:22 article_metadata | https://www.itmedia.co.jp/news/article/2612/16/2000004064
 C0027 How Gemini 4 is helping scientists accelerate their research | Google DeepMind | 12/16 02:53 feed_published | https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research | 調査束 v03:06acc5c8166e
 C0064 How Gemini 4 is helping scientists accelerate their research | blog.google | 12/16 02:35 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:06acc5c8166e
@@ -92,8 +92,8 @@ C0182 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0203 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0137 Nvidia is latest to challenge Jev with its first open weight decision model | TechCrunch | 12/16 06:34 article_metadata | https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model
 ### agents
-C0031 AI agents at Anthropic now outnumber employees 8 to 1 | Tom’s Hardware | 12/16 02:05 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
-C0127 ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善 | ITmedia Mobile | 12/16 12:29 feed_published | https://www.itmedia.co.jp/news/article/2612/16/2000004074
+C0031 AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent workforce finishes multi-year projects in months and generates 99% of internal messages | Tom’s Hardware | 12/16 02:05 article_metadata | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+C0127 ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に 読み上げ音声も改善 | ITmedia Mobile | 12/16 12:29 article_metadata | https://www.itmedia.co.jp/news/article/2612/16/2000004074
 C0105 Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp | Reuters | 12/16 15:30 discovery_index | 見出し検索・詳細JSON参照
 C0003 Prism to Codex migration guide | OpenAI Help Center | 12/16 04:49 discovery_index | 見出し検索・詳細JSON参照
 C0021 Support for ChatGPT Work and Codex usage on personal plans | OpenAI Help Center | 12/16 03:25 discovery_index | 見出し検索・詳細JSON参照
@@ -113,6 +113,7 @@ C0194 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確
 C0197 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0200 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0204 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0208 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0149 ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center | OpenAI Help Center | 12/16 19:44 discovery_index | 見出し検索・詳細JSON参照
 C0160 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0165 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
@@ -122,6 +123,7 @@ C0175 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）
 C0179 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0183 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0196 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0207 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0163 Gemini Apps limits & feature availability：ページ変更を観測（要差分確認） | Google AI | 日時不明 observed_change | https://support.google.com/gemini/answer/16275805?hl=en
 C0008 Token-based billing for ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/16 19:25 discovery_index | 見出し検索・詳細JSON参照
 

@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-16 JST | 2026-12-16T19:01:39+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-16 JST | 2026-12-16T21:00:31+00:00 | 候補のみ
 ## discovery (460)
 ### racing_games
 R0055 "Cesar" update McLaren F1 GTR Skinpack Wa | overtake.gg | 12/13 11:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13

@@ -1,9 +1,10 @@
-# tws / 2026-12-16 / 候補 1–37
+# tws / 2026-12-16 / 候補 1–38
 
 - [AirPods Max 3: Everything to Expect](https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect) — MacRumors｜優先｜2026-12-16T09:00:00+00:00 UTC｜article_metadata
+- [Dell Alienware AW3226Q Monitor Review](https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q) — RTINGS Headphones｜要確認｜2026-12-15T20:49:16+00:00 UTC｜feed_published
 - [Don&#8217;t buy the Nothing Ear (note); buy these 3 note-taking earbuds instead](https://www.soundguys.com/nothing-ear-note-alternatives-167620) — SoundGuys｜要確認｜2026-12-16T10:00:13+00:00 UTC｜article_metadata
 - [Get clearer dialogue and deeper bass with $150 off the TCL S60K soundbar](https://www.soundguys.com/tcl-s60k-deal-167599) — SoundGuys｜要確認｜2026-12-15T15:21:44+00:00 UTC｜article_metadata
-- [HP Smart Tank 6003 Review](https://www.rtings.com/printer/reviews/hp/smart-tank-6003) — RTINGS Headphones｜要確認｜2026-12-15T19:58:50+00:00 UTC｜feed_published
+- [HP Smart Tank 6003 Printer Review](https://www.rtings.com/printer/reviews/hp/smart-tank-6003) — RTINGS Headphones｜要確認｜2026-12-15T19:58:50+00:00 UTC｜feed_published
 - [Soundcore P31i translation earbuds drop under $35 on Amazon](https://www.soundguys.com/soundcore-p31i-deal-167606) — SoundGuys｜要確認｜2026-12-15T16:23:29+00:00 UTC｜article_metadata
 - [多面体デザインを採用したAULUMUのAirPodsケースが入荷、AirPods Pro 3対応モデルなど計5種類](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164559.html) — AKIBA PC Hotline｜要確認｜2026-12-16T05:05:00+00:00 UTC｜article_metadata
 - [Android Canary 2612 factory images start appearing on Google's servers (Updated) - Android Authority](https://news.google.com/rss/articles/CBMibkFVX3lxTE9IbzdNRHd0OEdmWjdzY1dNRFJFVVBha2t3azlfcVpidlNYWkRabVJYNXVBNE16MHlDM25Yc1hHVTkxSElBRGlQdFBxbkVCRFVIUUhZU2dQaUhlaE5GM19oQy1MX0xubXZCSEFnd0Z3?oc=5) — Android Authority TWS｜要確認｜2026-12-15T22:19:00+00:00 UTC｜discovery_index

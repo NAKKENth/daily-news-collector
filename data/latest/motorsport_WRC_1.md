@@ -15,8 +15,8 @@
 - [Rally champion puts retirement on hold – 45th season awaits](https://rallyjournal.com/rally-champion-puts-retirement-on-hold-45th-season-awaits) — RallyJournal｜要確認｜2026-12-16T10:55:00+00:00 UTC｜feed_published
 - [Toyotan rallitähti paljastaa henkisen taakkansa – ”Tiedän sen, mutta se ei ole helppoa”](https://www.rallit.fi/toyotan-rallitahti-paljastaa-henkisen-taakkansa-tiedan-sen-mutta-se-ei-ole-helppoa) — Rallit｜要確認｜2026-12-16T06:56:00+00:00 UTC｜feed_published
 - [Uudelta WRC-tallilta vihjaileva julkaisu – isoja uutisia luvassa?](https://www.rallit.fi/uudelta-wrc-tallilta-vihjaileva-julkaisu-isoja-uutisia-luvassa) — Rallit｜要確認｜2026-12-16T09:15:00+00:00 UTC｜feed_published
-- [Who is Armstrong’s new co-driver?](https://dirtfish.com/rally/wrc/who-is-armstrongs-new-co-driver) — DirtFish｜要確認｜2026-12-16T13:07:57+00:00 UTC｜feed_published
-- [Why Ford M-Sport signed Virves](https://dirtfish.com/rally/wrc/why-ford-m-sport-signed-virves) — DirtFish｜要確認｜2026-12-16T13:06:57+00:00 UTC｜feed_published
+- [Who is Armstrong&#8217;s new co-driver?](https://dirtfish.com/rally/wrc/who-is-armstrongs-new-co-driver) — DirtFish｜要確認｜2026-12-16T13:07:57+00:00 UTC｜article_metadata
+- [Why Ford M-Sport signed Virves](https://dirtfish.com/rally/wrc/why-ford-m-sport-signed-virves) — DirtFish｜要確認｜2026-12-16T13:06:57+00:00 UTC｜article_metadata
 - [ステランティス・モータースポーツがWRC1チームズ選手権へのエントリーを表明。ドライバーはヨアン・ロッセルとニコライ・グリアジン](https://www.rallyplus.net/130226) — RALLY PLUS｜要確認｜2026-12-16T08:51:02+00:00 UTC｜feed_published
 - [フォード・レーシングMスポーツが2027年WRCに4台で参戦。マシンはフィエスタ・ラリー2キット](https://www.rallyplus.net/130231) — RALLY PLUS｜要確認｜2026-12-16T13:10:41+00:00 UTC｜feed_published
 - [18 Africa Eco Race - Cars 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHRQMDhDWFE4aUZhM1lTQjRfWkZhYnJmVk56cUtUMVR1b0FmekJxS055VkctdzlFUXF4T182S2xWR0JWZU1DWEQ5QW83Rk4zblFSWmo0TE9MZVh5dElWWmZXamI1bkkwOVdMbFNOaUJ3YkNtRTNKcFEtbUFaX3Rpamxxaw?oc=5) — eWRC results｜要確認｜2026-12-16T00:19:42+00:00 UTC｜discovery_index

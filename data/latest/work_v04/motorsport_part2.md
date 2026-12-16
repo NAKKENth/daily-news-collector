@@ -1,6 +1,10 @@
-# motorsport | 2026-12-16 JST | 2026-12-16T19:01:39+00:00 | 候補のみ
+# motorsport | 2026-12-16 JST | 2026-12-16T21:00:31+00:00 | 候補のみ
 ## discovery (189)
 ### F1
+C0198 Gebrauchtwagen als Weihnachtsgeschenk: Diese 7 sorgen für Freude unterm Baum | Auto Motor und Sport | 12/16 16:05 discovery_index | 見出し検索
+C0073 GianPiero Lambiase McLaren start date revealed after Red Bull announcement | PlanetF1 | 12/16 01:46 discovery_index | 見出し検索
+C0018 Haas News, Results, Standings, Schedule & History | PlanetF1 | 12/16 01:56 discovery_index | 見出し検索
+C0093 Haas put majority of UK staff on furlough as drivers agree to pay cut | Formula 1 | 12/16 01:07 discovery_index | 見出し検索
 C0173 Hadjar set for major grid penalty at Belgian GP | Formula 1 | 12/16 08:17 discovery_index | 見出し検索
 C0131 Hamilton gives take on Ferrari's Friday in Belgium | Formula 1 | 12/16 03:04 discovery_index | 見出し検索
 C0175 Hamilton identifies 'main focus' for Chinese GP | Formula 1 | 12/16 05:01 discovery_index | 見出し検索

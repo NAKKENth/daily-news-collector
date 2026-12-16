@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-16 JST | 2026-12-16T19:01:39+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-16 JST | 2026-12-16T21:00:31+00:00 | 候補のみ
 ## discovery (329)
 ### pc_technology
 R0092 My Word and excel is not working | Microsoft Learn | 12/13 23:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13

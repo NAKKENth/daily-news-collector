@@ -1,9 +1,9 @@
 # motorsport | 2026-12-16 JST | 対象日と日時不明
-生成 2026-12-16T19:01:39+00:00 / 候補 406件
+生成 2026-12-16T21:00:31+00:00 / 候補 406件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:partial, motorsport-autosport-web:partial, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia-wec:partial, motorsport-planetf1:deferred, motorsport-racefans:partial, motorsport-racer:partial, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrcwings:empty
+収集補完対象（最新回） motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:empty, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
 ## priority (81)
 ### F1
@@ -31,7 +31,7 @@ C0074 Fred Vasseur Ferrari exit reasons debated in Martin Brundle theory | Plane
 C0129 From an emotional comeback to a dramatic final lap – Hamilton's best Silverstone wins ranked by you | Formula 1 | 12/16 03:04 discovery_index | 見出し検索・詳細JSON参照
 C0164 Hamilton's engineer Bonnington commits future to Mercedes | Formula 1 | 12/16 06:13 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:2d3246473fa1
 C0350 Hamilton's engineer Bonnington commits future to Mercedes | Formula 1 | 12/16 17:05 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:2d3246473fa1
-C0312 Horner, Stella, Rivola: Our writers weigh in on Vasseur’s Ferrari successor | GPblog | 12/16 06:30 feed_published | https://www.gpblog.com/en/opinion/horner-stella-rivola-our-writers-weigh-in-on-vasseurs-ferrari-successor
+C0312 Horner, Stella, Rivola: Our writers weigh in on Vasseur’s Ferrari successor | GPblog | 12/16 06:30 article_metadata | https://www.gpblog.com/en/opinion/horner-stella-rivola-our-writers-weigh-in-on-vasseurs-ferrari-successor
 C0012 How long do the drivers’ current contracts last? | Formula 1 | 12/16 10:34 discovery_index | 見出し検索・詳細JSON参照
 C0137 Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes | Motorsport EN F1 | 12/16 09:40 feed_published | https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942
 C0034 Lambiase to officially join McLaren in July during 2027 F1 season | Autosport F1 | 12/16 01:42 feed_published | https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024
@@ -51,7 +51,7 @@ C0116 Social Media: Williams to hold “season launch” before F1’s official 
 C0106 The top 10 F1 drivers with the longest gap between their first and last wins | Formula 1 | 12/16 02:32 discovery_index | 見出し検索・詳細JSON参照
 C0245 Toto Wolff dislikes team orders: “That shines a shadow onto a championship” | Motorsport EN F1 | 12/16 20:04 feed_published | https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152
 C0099 Tsunoda admits feeling ‘like a rookie’ in Zandvoort return | Formula 1 | 12/16 03:16 discovery_index | 見出し検索・詳細JSON参照
-C0047 Two more key Cadillac F1 leaders depart | The Race | 12/16 00:55 feed_published | https://www.the-race.com/formula-1/two-more-key-cadillac-f1-leaders-depart-hynes-symonds
+C0047 Two more key Cadillac F1 leaders depart | The Race | 12/16 00:55 article_metadata | https://www.the-race.com/formula-1/two-more-key-cadillac-f1-leaders-depart-hynes-symonds
 C0171 Vasseur responds to Wolff's Ferrari upgrade remarks | Formula 1 | 12/16 08:17 discovery_index | 見出し検索・詳細JSON参照
 C0305 Verstappen takes an unusual Mercedes DTM car onto the track sparking rumours | GPblog | 12/16 22:00 article_metadata | https://www.gpblog.com/en/news/verstappen-takes-an-unusual-mercedes-dtm-car-onto-the-track-sparking-rumours
 C0058 Verstappen was once told off by Lambiase: 'I took him outside' | GPblog | 12/16 02:53 article_metadata | https://www.gpblog.com/en/news/lambiase-reveals-how-he-had-to-tell-a-young-verstappen-off
@@ -105,7 +105,7 @@ C0331 Cadillac cuts ties with two more senior figures after debut F1 season | Ra
 C0063 Cadillac parts ways with F1 legend ahead of the 2027 F1 season | GPblog | 12/16 00:12 article_metadata | https://www.gpblog.com/en/news/cadillac-parts-ways-with-two-experienced-figures-ahead-of-the-2027-season
 C0067 Charles Leclerc releases heartfelt statement after Fred Vasseur exit | RacingNews365 | 12/16 01:51 feed_published | https://racingnews365.com/charles-leclerc-releases-heartfelt-statement-after-fred-vasseur-exit
 C0333 David Coulthard puts forward striking option to replace Fred Vasseur | RacingNews365 | 12/16 18:10 feed_published | https://racingnews365.com/david-coulthard-puts-forward-striking-option-to-replace-fred-vasseur
-C0240 Domenicali: il bilancio della stagione di F1 2026, gli auguri verso il 2027 e la promessa ai tifosi per il futuro della Formula 1 | AutoRacer | 12/16 18:21 feed_published | https://autoracer.it/domenicali-il-bilancio-della-stagione-di-f1-2026-gli-auguri-verso-il-2027-e-la-promessa-ai-tifosi-per-il-futuro-della-formula-1
+C0240 Domenicali: il bilancio della stagione di F1 2026, gli auguri verso il 2027 e la promessa ai tifosi per il futuro della Formula 1 | AutoRacer | 12/16 18:21 article_metadata | https://autoracer.it/domenicali-il-bilancio-della-stagione-di-f1-2026-gli-auguri-verso-il-2027-e-la-promessa-ai-tifosi-per-il-futuro-della-formula-1
 C0292 Dopo Mirafiori, tocca a Melfi: stop di quasi due mesi | FormulaPassion | 12/16 21:45 feed_published | https://www.formulapassion.it/auto/auto-news/stellantis-stop-produzione-mirafiori-melfi-jeep
 C0263 Every 2026 F1 driver ranked from worst to best | The Race | 12/16 17:46 feed_published | https://www.the-race.com/formula-1/every-2026-f1-driver-ranked-worst-best
 C0336 Exclusive: Ferrari priority for new leader declared after Fred Vasseur lost important trait | RacingNews365 | 12/16 16:20 feed_published | https://racingnews365.com/exclusive-ferrari-priority-for-new-leader-declared-after-fred-vasseur-lost-important-trait
@@ -114,7 +114,7 @@ C0309 F1 chief Domenicali delivers promise to fans in rare address | GPblog | 12
 C0295 F1, Stefano Domenicali scrive ai tifosi: “Proteggerò ciò che rende il nostro sport così speciale” | FormulaPassion | 12/16 19:50 feed_published | https://www.formulapassion.it/f1/f1-news/f1-stefano-domenicali-scrive-tifosi-proteggero-cio-rende-nostro-sport-speciale
 C0251 F1-pomolta yllättävä julistus kohukauden päätteeksi | Rallit | 12/16 19:20 feed_published | https://www.rallit.fi/f1-pomolta-yllattava-julistus-kohukauden-paatteeksi
 C0338 Ferrari told how best to utilise Christian Horner as crucial decision awaits | RacingNews365 | 12/16 14:30 feed_published | https://racingnews365.com/ferrari-told-how-best-to-utilise-christian-horner-as-crucial-decision-awaits
-C0036 Ferrari, ultimo giorno per Vasseur a Maranello. Hamilton e Leclerc lo salutano | AutoRacer | 12/16 04:06 feed_published | https://autoracer.it/ferrari-ultimo-giorno-per-vasseur-a-maranello-hamilton-e-leclerc-lo-salutano
+C0036 Ferrari, ultimo giorno per Vasseur a Maranello. Hamilton e Leclerc lo salutano | AutoRacer | 12/16 04:06 article_metadata | https://autoracer.it/ferrari-ultimo-giorno-per-vasseur-a-maranello-hamilton-e-leclerc-lo-salutano
 C0289 Geronimo La Russa: “Non ho caldeggiato io l’invio del video di Antonelli ad Atreju” | FormulaPassion | 12/16 23:24 feed_published | https://www.formulapassion.it/f1/f1-news/geronimo-la-russa-non-ho-caldeggiato-io-linvio-del-video-di-antonelli-ad-atreju
 C0337 Gianpiero Lambiase reveals the only Max Verstappen relationship regret | RacingNews365 | 12/16 15:25 feed_published | https://racingnews365.com/gianpiero-lambiase-reveals-the-only-max-verstappen-relationship-regret
 C0296 Hyundai accoglie i Supercharger Tesla | FormulaPassion | 12/16 19:37 feed_published | https://www.formulapassion.it/auto/auto-elettriche/hyundai-ricarica-rapida-auto-elettriche-supercharger-tesla
@@ -137,7 +137,7 @@ C0069 Red Bull confirm when Gianpiero Lambiase will be free to join McLaren | Ra
 C0061 Red Bull confirms new structure for 2027 after Lambiase's move to McLaren | GPblog | 12/16 01:22 feed_published | https://www.gpblog.com/en/news/red-bull-confirms-new-structure-for-2027-after-lambiases-move-to-mclaren
 C0045 Red Bull finally reveals Lambiase exit plans | The Race | 12/16 01:32 feed_published | https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans
 C0053 Red Bull ufficializza la rivoluzione: Tom McCullough nuovo Head of Racing, Hart al posto di Lambiase con Verstappen | FormulaPassion | 12/16 01:21 feed_published | https://www.formulapassion.it/f1/f1-news/red-bull-ufficializza-la-rivoluzione-tom-mccullough-nuovo-head-of-racing-hart-al-posto-di-lambiase-con-verstappen
-C0037 Red Bull, Lambiase subito in gardening, si unirà a Luglio a McLaren. Tom Hart sarà l’ingegnere di pista di Verstappen. | AutoRacer | 12/16 01:16 feed_published | https://autoracer.it/ufficiale-lambiase-red-bull-gardening-mclaren-hart-verstappen
+C0037 Red Bull, Lambiase subito in gardening, si unirà a Luglio a McLaren. Tom Hart sarà l’ingegnere di pista di Verstappen. | AutoRacer | 12/16 01:16 article_metadata | https://autoracer.it/ufficiale-lambiase-red-bull-gardening-mclaren-hart-verstappen
 C0298 Renault Twingo elettrica, il tema della sicurezza | FormulaPassion | 12/16 17:45 feed_published | https://www.formulapassion.it/auto/auto-elettriche/renault-twingo-elettrica-autonomia-sicurezza-adas
 C0291 Rivola: “In Ferrari c’è tanta pressione interna ed esterna. Difficile portare tecnici stranieri” | FormulaPassion | 12/16 22:26 feed_published | https://www.formulapassion.it/f1/f1-news/rivola-in-ferrari-ce-tanta-pressione-interna-ed-esterna-difficile-portare-tecnici-stranieri
 C0290 Rivola: “Montezemolo mi fece uno shampoo perché difendevo Alonso dopo un mondiale perso” | FormulaPassion | 12/16 23:00 feed_published | https://www.formulapassion.it/f1/f1-news/rivola-montezemolo-mi-fece-uno-shampoo-perche-difendevo-alonso-dopo-un-mondiale-perso
@@ -153,7 +153,7 @@ C0284 US government ends investigation into Cadillac F1 owner's firms | The Race
 C0293 Vacanze invernali, gli italiani puntano su GPL e auto di gruppo | FormulaPassion | 12/16 20:33 feed_published | https://www.formulapassion.it/auto/auto-news/vacanze-invernali-gli-italiani-puntano-su-gpl-e-auto-di-gruppo
 C0046 Why the leaked F1 Barbie doll is so contentious | The Race | 12/16 01:02 feed_published | https://www.the-race.com/extra/why-the-leaked-f1-barbie-doll-is-so-contentious
 C0041 Williams chooses 50th anniversary for 2027 season launch date | Motorsport EN F1 | 12/16 00:28 feed_published | https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001
-C0038 Williams, alla celebrazione dei 50 anni del team, l’8 Febbraio, sarà svelata la livrea della FW50 | AutoRacer | 12/16 00:28 feed_published | https://autoracer.it/williams-livrea-f1-2027-fw50-celebrazione-50-anni-team-8-febbraio
+C0038 Williams, alla celebrazione dei 50 anni del team, l’8 Febbraio, sarà svelata la livrea della FW50 | AutoRacer | 12/16 00:28 article_metadata | https://autoracer.it/williams-livrea-f1-2027-fw50-celebrazione-50-anni-team-8-febbraio
 C0319 ウイリアムズ、新車FW50のカラーリングを50周年記念日に発表。シャシー発表は後日に | Motorsport JP | 12/16 12:18 feed_published | https://jp.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883088
 C0318 キャデラックF1、幹部のマーク・ハインズとパット・シモンズが離脱。ブコウスキー代表の指揮下でチーム改革進む | Motorsport JP | 12/16 16:15 feed_published | https://jp.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-marc-hynes-and-pat-symonds-leave/10883091
 C0314 ノリス、2025年のF1王者獲得で自信が向上「自分を疑うことが以前より少なくなった」 | Motorsport JP | 12/16 19:40 feed_published | https://jp.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-eased-his-self-doubt-my-lows-are-not-as-low-/10883101
@@ -168,8 +168,8 @@ C0262 New WRC team drops intriguing teaser – big news on the way? | RallyJourn
 C0250 Rallimestari ei maltakaan lopettaa – edessä jo 45. kausi | Rallit | 12/16 19:55 feed_published | https://www.rallit.fi/rallimestari-ei-maltakaan-lopettaa-edessa-jo-45-kausi
 C0190 Toyotan rallitähti paljastaa henkisen taakkansa – ”Tiedän sen, mutta se ei ole helppoa” | Rallit | 12/16 15:56 feed_published | https://www.rallit.fi/toyotan-rallitahti-paljastaa-henkisen-taakkansa-tiedan-sen-mutta-se-ei-ole-helppoa
 C0253 Uudelta WRC-tallilta vihjaileva julkaisu – isoja uutisia luvassa? | Rallit | 12/16 18:15 feed_published | https://www.rallit.fi/uudelta-wrc-tallilta-vihjaileva-julkaisu-isoja-uutisia-luvassa
-C0241 Who is Armstrong’s new co-driver? | DirtFish | 12/16 22:07 feed_published | https://dirtfish.com/rally/wrc/who-is-armstrongs-new-co-driver
-C0242 Why Ford M-Sport signed Virves | DirtFish | 12/16 22:06 feed_published | https://dirtfish.com/rally/wrc/why-ford-m-sport-signed-virves
+C0241 Who is Armstrong’s new co-driver? | DirtFish | 12/16 22:07 article_metadata | https://dirtfish.com/rally/wrc/who-is-armstrongs-new-co-driver
+C0242 Why Ford M-Sport signed Virves | DirtFish | 12/16 22:06 article_metadata | https://dirtfish.com/rally/wrc/why-ford-m-sport-signed-virves
 C0326 ステランティス・モータースポーツがWRC1チームズ選手権へのエントリーを表明。ドライバーはヨアン・ロッセルとニコライ・グリアジン | RALLY PLUS | 12/16 17:51 feed_published | https://www.rallyplus.net/130226
 ### WEC
 C0299 2026 DSC Awards: Amateur Driver Of The Year | DailySportscar | 12/16 22:42 feed_published | https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html
@@ -186,7 +186,7 @@ C0303 Le Mans Classic Reverts To Biennial Format | DailySportscar | 12/16 17:28 
 C0258 Martins Felt Valkyrie’s “Big Potential” in First Aston Test | Sportscar365 | 12/16 16:59 feed_published | https://sportscar365.com/lemans/wec/martins-felt-valkyries-big-potential-in-first-aston-test
 C0254 Quinn “Gutted” by Peugeot Exit; “Turning the Page” in IMSA | Sportscar365 | 12/16 22:00 feed_published | https://sportscar365.com/lemans/wec/quinn-absolutely-gutted-by-peugeot-exit-turning-page-in-imsa
 C0300 Unconventional Racing Remains With ORECA For 2028 LMP2 | DailySportscar | 12/16 21:02 feed_published | https://www.dailysportscar.com/2026/12/16/unconventional-racing-remains-with-oreca-for-2028-lmp2.html
-C0255 Unconventional Racing to Continue With ORECA for 2028 | Sportscar365 | 12/16 21:29 feed_published | https://sportscar365.com/lemans/elms/unconventional-racing-to-continue-with-oreca-for-2028
+C0255 Unconventional Racing to Continue With ORECA for 2028 | Sportscar365 | 12/16 19:29 feed_published | https://sportscar365.com/lemans/elms/unconventional-racing-to-continue-with-oreca-for-2028
 C0189 Watch ‘Beyond the Machine: A Desder Motorsport Film’ | Sportscar365 | 12/16 14:01 feed_published | https://sportscar365.com/sro/world-challenge-america/watch-beyond-the-machine-a-desder-motorsport-film
 ### Super GT
 C0320 「なるべく早く4台体制に」 スーパーGT、日産GT500の将来をNMC社長にズバリ聞く。台数増実現の可能性は？ ベース車両は？ | Motorsport JP | 12/16 12:10 feed_published | https://jp.motorsport.com/supergt/news/2026-nismo-fes-sanada-ceo-interview/10883090
