@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "25f781dfbcbf6cee17987c7d",
-      "topic": "NASCAR",
-      "title": "William Byron Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "William Byron Archives NASCAR.com",
-      "published_utc": "2026-12-14T05:38:57+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T05:38:57+00:00",
-          "title": "William Byron Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "5f15ebf2eb66f46222118892",
       "topic": "NASCAR",
       "title": "Chase Briscoe Archives - NASCAR.com",
@@ -184,6 +158,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T03:34:45+00:00",
           "title": "Kyle Larson Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "5c578c4d40771b711dcea5e6",
+      "topic": "NASCAR",
+      "title": "NASCAR Cup Series Chase Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR Cup Series Chase Archives NASCAR.com",
+      "published_utc": "2026-12-14T09:42:45+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:42:45+00:00",
+          "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
         }
       ]
     },
@@ -292,32 +292,6 @@
       ]
     },
     {
-      "id": "24e5c15450489845f20dee73",
-      "topic": "F1",
-      "title": "Max Verstappen News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zdTdkeHBDclpQUTJycHZxeE1lbEYtZ3p1TElEUWlxVFlkNV80UXlVaC1hYlNHazJKdmVQZ0NaTVZvT0IzSi1MODdSbkM0UEljNUVUU1hUOXY0UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-14T14:29:09+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zdTdkeHBDclpQUTJycHZxeE1lbEYtZ3p1TElEUWlxVFlkNV80UXlVaC1hYlNHazJKdmVQZ0NaTVZvT0IzSi1MODdSbkM0UEljNUVUU1hUOXY0UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T14:29:09+00:00",
-          "title": "Max Verstappen News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "bb4be59c9ec86070b6dc23fd",
       "topic": "F1",
       "title": "How long do the drivers’ current contracts last? - Formula 1",
@@ -340,32 +314,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T21:08:42+00:00",
           "title": "How long do the drivers’ current contracts last? - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "6fe9e490e8f281d89c0755c7",
-      "topic": "F1",
-      "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break Formula 1",
-      "published_utc": "2026-12-14T12:52:58+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T12:52:58+00:00",
-          "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1"
         }
       ]
     },
@@ -2693,6 +2641,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T04:44:00+00:00",
           "title": "最高峰『レンジローバー』に継承の美を表現した日本限定2台の“BESPOKE SV PATINA EDITION”が登場 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "9719bd9efe7c965bd01ea04d",
+      "topic": "other_motorsport",
+      "title": "20kgで最大0.5秒差？ IMSAが全ドライバーの体重を計測、性能調整への反映を検討中 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWaElWQXRPaEJIZC1sZFcyNVBKR29QZ08zY28yY1RjZ205NTVwOGZFd0kzVExsVVdxOTJuYVdGX1pMNzdzbEpxWUVlVWg0WmZRbGc?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "20kgで最大0.5秒差？ IMSAが全ドライバーの体重を計測、性能調整への反映を検討中 autosport web",
+      "published_utc": "2026-12-13T22:30:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWaElWQXRPaEJIZC1sZFcyNVBKR29QZ08zY28yY1RjZ205NTVwOGZFd0kzVExsVVdxOTJuYVdGX1pMNzdzbEpxWUVlVWg0WmZRbGc?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T22:30:00+00:00",
+          "title": "20kgで最大0.5秒差？ IMSAが全ドライバーの体重を計測、性能調整への反映を検討中 - autosport web"
         }
       ]
     },
@@ -7178,12 +7152,12 @@
     {
       "id": "4f0b61543dd1f1c0e21e6303",
       "topic": "F1",
-      "title": "The statistics from Vasseur’s four-season reign at Ferrari - Formula 1",
+      "title": "The statistics from Vasseur's four-season reign at Ferrari - F1 - Formula 1",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY2dKWVlLU1pjQXNncndvTk1NNmlIcEdDejJUNWRSd2JuMlZhRkdwTWxYY3R0a2o4OWlwXzlnOVBRazhvOURoQkl3RndaSVliWGhhMXRZb1dodUUtd205VnpvN2hWSm96UzZhVmpkeTROTjRHRDBvY0hTWWs4ZTNqWHdNM2tlWHJPVy1acERTT3l2R01SVUVwMU5UOU83U0VveFF3dEZYSjBnbkM2cUZXT0Nxb0s1UUFXbUc3X0pBaXRsU2NpdnBKQm9lZmhfOElyUDExbXVMYnQ1U1Y4TXp4ZEZ3OA?oc=5",
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
-      "description": "The statistics from Vasseur’s four-season reign at Ferrari Formula 1",
-      "published_utc": "2026-12-14T12:59:00+00:00",
+      "description": "The statistics from Vasseur's four-season reign at Ferrari - F1 Formula 1",
+      "published_utc": "2026-12-14T13:04:54+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7196,8 +7170,8 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T12:59:00+00:00",
-          "title": "The statistics from Vasseur’s four-season reign at Ferrari - Formula 1"
+          "published_utc": "2026-12-14T13:04:54+00:00",
+          "title": "The statistics from Vasseur's four-season reign at Ferrari - F1 - Formula 1"
         }
       ]
     },
@@ -9870,6 +9844,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "1e119edf80d5",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95ck1NdHllTTNTMkliZ3YwYWYxTmpFT092N1hZbnVReU0ydHJiWDQtN3M3Tm0zb3o4R1lVdkhIbVpCTlFnenZSMlVCVG1nd2xreEMyX3pqTDRPTmswZld2ck9UemVfVVdwSU9RS09R?oc=5",
@@ -10008,6 +9983,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T09:20:00+00:00",
           "title": "【写真11】現場写真日記（2） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "78041af4cfa44754ba9a7f38",
+      "topic": "WRC",
+      "title": "Khoury Saeed / Saad Jihad | 1 Marlboro Rallye de Montagne 1968 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTVBsc3Fnc2d5akZNRm5DUWg4d3BvQk95a09rUTI1d0Q1Z25oY09uZHd2bDVhbFl1ZjJBTUVHV0w4TEpGM0s5NzVsZ01jTlYxZ1JpWmhzUzFsYmRLSndCUDViaHZVUW5WaEVUWld0SXlhdHFlVzFrb2piZXNzTjNEWkFLbHVDVURuRnc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Khoury Saeed / Saad Jihad | 1 Marlboro Rallye de Montagne 1968 eWRC-results.com",
+      "published_utc": "2026-12-14T03:05:29+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTVBsc3Fnc2d5akZNRm5DUWg4d3BvQk95a09rUTI1d0Q1Z25oY09uZHd2bDVhbFl1ZjJBTUVHV0w4TEpGM0s5NzVsZ01jTlYxZ1JpWmhzUzFsYmRLSndCUDViaHZVUW5WaEVUWld0SXlhdHFlVzFrb2piZXNzTjNEWkFLbHVDVURuRnc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T03:05:29+00:00",
+          "title": "Khoury Saeed / Saad Jihad | 1 Marlboro Rallye de Montagne 1968 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "87c39ec0bcb88a26810d56ae",
+      "topic": "WRC",
+      "title": "FIA Season RRWC - Stock 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OY3RTM3UwZllYTlFxX2VHaTZIdmVDSTRmd2JlRU1NWU9yMWhIU29JVk12eGwxQVBEVHROdW1la190SVV0OFZvMFVQcmZobWx5dWNYOUM4YTlmZjROTFQ3bVFpb2FNLVk?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "FIA Season RRWC - Stock 2027 eWRC-results.com",
+      "published_utc": "2026-12-14T02:03:05+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "1e119edf80d5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OY3RTM3UwZllYTlFxX2VHaTZIdmVDSTRmd2JlRU1NWU9yMWhIU29JVk12eGwxQVBEVHROdW1la190SVV0OFZvMFVQcmZobWx5dWNYOUM4YTlmZjROTFQ3bVFpb2FNLVk?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T02:03:05+00:00",
+          "title": "FIA Season RRWC - Stock 2027 - eWRC-results.com"
         }
       ]
     }

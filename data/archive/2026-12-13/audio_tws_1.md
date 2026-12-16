@@ -1,4 +1,4 @@
-# tws / 2026-12-13 / 候補 1–26
+# tws / 2026-12-13 / 候補 1–27
 
 - [AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon \[Update: Gone\]](https://www.macrumors.com/2026/12/12/airpods-5-wireless-104-low-price) — MacRumors｜優先｜2026-12-12T16:58:00+00:00 UTC｜article_metadata
 - [Noble FoKus Prestige Encore - New in Box TWS - Head-Fi.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHl2TjVJM3h3MWx6N2RXLTJ2RHUwNjdiYmFnSG53RG1peXRIbmtwckNHd3B2Z2s2d2xVLVhZZUVlWGZFWV8wMHB1MlpfRi1GaHNYdi1YLWRnMUdhRkFNemtQWkhZVFU0em9lLVNTRVpuUHpQMEZYLXFiV0VSV3lmeTV5aFRjeGQzdWFqTzA3bw?oc=5) — Head-Fi｜優先｜2026-12-13T08:40:58+00:00 UTC｜discovery_index
@@ -8,6 +8,7 @@
 - [Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website](https://news.google.com/rss/articles/CBMicEFVX3lxTE15dmx0QTZOcjJyX0ltcEl6OEpkUnN0cnUzYVhMbHN3dGpleVNxNmxPTXBOeWdteF9xbWRtSS10N3V0aW04akZ0dWQyMlhtaTkwYjh1T2dRUFhWYnJ1MWRwc1Uta253aXB5RWZPQzd2Rmo?oc=5) — Bluetooth SIG｜要確認｜2026-12-13T14:45:39+00:00 UTC｜discovery_index
 - [How do I return an order? - JBL](https://news.google.com/rss/articles/CBMihwFBVV95cUxPZDhxc0Y0QWgzSVg2R0plQU1QaTZwQk03Q3BibHJtU2dMZXNqYzMwSl9JUHMzVl9Yc2pHUDN2MnJydVhkcFF4dkJKR0pXcDJVSnowTUlBVDl5UGN3VGw5YVNTZWZxRUNoaEsxdUhkRzU5RWVTdVRHcGl0NlNVMnl0dEVtM3lwaWc?oc=5) — JBL｜要確認｜2026-12-12T17:55:22+00:00 UTC｜discovery_index
 - [JBL Charge 6 - JBL](https://news.google.com/rss/articles/CBMiakFVX3lxTE84eVFmWm83WmtqbUZia0QwTWgtWW5QTFlORFc0T2FlWVNGZm5Fei1BbWZTWkxpSlA4OURNeFJBXzJPdUxJWFBWa0FkejFEdXhmQXBzbDFxMjdxTzNyVS1HNFRTOVJHaVpZcFE?oc=5) — JBL｜要確認｜2026-12-13T00:45:40+00:00 UTC｜discovery_index
+- [JBL Endurance Pace - JBL UK](https://news.google.com/rss/articles/CBMiowFBVV95cUxQcmxGQVFzekNETUpQeXo0V3FpeVhrOUQ1cjFmdUlfcFhZQWlKcWpZaC1rYzZMeENtZTc0YkFPX3FMWURVemE5SDY5SEJvaEZZTXdJd0FFVlhMRC1qYVZVNmw1RElUb0dod2hRV3NTVTltN05NeGR4cE1UOHFpa0tHRS0yQmMtOE9aYVpkRWNFYS1lNEVhdV9qM2gxaUU2X3drQXFV?oc=5) — JBL｜要確認｜2026-12-12T17:59:17+00:00 UTC｜discovery_index
 - [JBL Endurance Race 2 - JBL](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGQzdHbG9ydTREWTlNbHZaWGxmWVN5aE54dERDN2NfTmhLcnNiSnloR1Y2dzFhbURXNkN4VzB1TjM2ZGFGOFNCV3ZtYmQyNE9oNFZn?oc=5) — JBL｜要確認｜2026-12-12T16:49:47+00:00 UTC｜discovery_index
 - [JBL Tour One M3 - JBL](https://news.google.com/rss/articles/CBMickFVX3lxTE5oSml4NVlFNWVQVkJkRURRR2YtSnhBdTdnb1FQLXBkdk1DN01iRjlOSmczcDRicTBQZjRZQkRyMl9wSTZTX3lDdk5lMlRvWURFbUtPNXBqdk5ZaTd0MVNtOElkS0RxYmZJRE1nVnB6TlNOQQ?oc=5) — JBL｜要確認｜2026-12-13T13:12:06+00:00 UTC｜discovery_index
 - [Legendary JBL sound that hits harder with AI Sound Boost - JBL UK](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jUUFZS2RIb2FjRzFjSk5mSDNQNllsTTZRaGlQekUycF9idEdaejgzSTlyX0dsNjRZeTdmSGJaci1RanFmWGRxVDBzbw?oc=5) — JBL｜要確認｜2026-12-12T23:22:57+00:00 UTC｜discovery_index

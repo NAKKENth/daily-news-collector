@@ -2974,6 +2974,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "09cd1edd7a73",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZWVMYjBaSFBZQkxIaG9ERDFSek5QUkc5VjRBMjU2WkhoZ05rNERuZEFkY1RpRUZ6ZnNDbDlQVTYxb0drMk9fVHg3alF0bnkwU0ZyVzMyUmFQdy1oMHBiUHBpLXZ0V3c?oc=5",
@@ -3557,6 +3558,137 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T18:17:38+00:00",
           "title": "I am changing to PC and a miniDSP but which one ? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "8384921cfcbdebd4418a6717",
+      "topic": "tws",
+      "title": "JBL Cove M1 - JBL",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcDVmTWpHMlZtQnN3UUVVdU9za2NnU3I1Q1dMc1plaDctLXZlSmxvZ0M2MXNtRFJ2ZVJ2aGM1djRnQUlWckFtUk9Ha2tCY1hkQTBrVnAzSGhYU2prY3NkM3lyY3kwNGg3TE9uMXJaemNjY0dCZ0F3VEh6N1k5M1cwNGViTkFjaDd5QXVhLV9tRi1XWXJkSmJJ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Cove M1 JBL",
+      "published_utc": "2026-12-15T14:59:07+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcDVmTWpHMlZtQnN3UUVVdU9za2NnU3I1Q1dMc1plaDctLXZlSmxvZ0M2MXNtRFJ2ZVJ2aGM1djRnQUlWckFtUk9Ha2tCY1hkQTBrVnAzSGhYU2prY3NkM3lyY3kwNGg3TE9uMXJaemNjY0dCZ0F3VEh6N1k5M1cwNGViTkFjaDd5QXVhLV9tRi1XWXJkSmJJ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T14:59:07+00:00",
+          "title": "JBL Cove M1 - JBL"
+        }
+      ]
+    },
+    {
+      "id": "73ccb4f3a1a0415f8ebcfb73",
+      "topic": "tws",
+      "title": "JBL Club 194T - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenhiMFg4Y19UZlFHTm83dGJvSW16VGJYekxfZm1YdGVnQUJfelpoNk56a05jYWVoeW8tVEpIS2JLZEN5X3drU0k1VFloRHNPMXdZTDZhZDVGRHVDX1pkR250WWpmcUhSZGljOHVkMzcxMUJ4eV91dW1OcDBSS0lOel95YTJCSW02WjhrajIzV0JNc1BiSU9DaHRDbm9naWRPUm5ibDF1alg?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Club 194T JBL",
+      "published_utc": "2026-12-14T19:02:50+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenhiMFg4Y19UZlFHTm83dGJvSW16VGJYekxfZm1YdGVnQUJfelpoNk56a05jYWVoeW8tVEpIS2JLZEN5X3drU0k1VFloRHNPMXdZTDZhZDVGRHVDX1pkR250WWpmcUhSZGljOHVkMzcxMUJ4eV91dW1OcDBSS0lOel95YTJCSW02WjhrajIzV0JNc1BiSU9DaHRDbm9naWRPUm5ibDF1alg?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T19:02:50+00:00",
+          "title": "JBL Club 194T - JBL"
+        }
+      ]
+    },
+    {
+      "id": "d48d994670e087658251d55a",
+      "topic": "tws",
+      "title": "How does the One touch playlist selection work on JBL Playlist? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSUpqQlhzbUx3RkhtbFA1UFF3TmVNcE5zd05KeU5DSE9oWEZvYU5RQWlfLWZkZGtHN0lVX21HTXBfcmpxLVlESlBTR1VCbmVLTl8yOXctTm1NdmQwanNOZkVwT3NYSmxpdDRIT2tWd0taVG5OdGF0NFY0aEpQaHhOVy05Q1NOdXVwVUc4bWZMUjRtTUU5bGxiV0lXMWZnZ0RRU2sySTVLcnRpRV9aZXk0UnVmaUp5N05xdUE?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "How does the One touch playlist selection work on JBL Playlist? JBL",
+      "published_utc": "2026-12-15T05:26:48+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSUpqQlhzbUx3RkhtbFA1UFF3TmVNcE5zd05KeU5DSE9oWEZvYU5RQWlfLWZkZGtHN0lVX21HTXBfcmpxLVlESlBTR1VCbmVLTl8yOXctTm1NdmQwanNOZkVwT3NYSmxpdDRIT2tWd0taVG5OdGF0NFY0aEpQaHhOVy05Q1NOdXVwVUc4bWZMUjRtTUU5bGxiV0lXMWZnZ0RRU2sySTVLcnRpRV9aZXk0UnVmaUp5N05xdUE?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:26:48+00:00",
+          "title": "How does the One touch playlist selection work on JBL Playlist? - JBL"
+        }
+      ]
+    },
+    {
+      "id": "e744bd8a06c5d2ba591541f7",
+      "topic": "wired",
+      "title": "Campfire Audio Andromeda 5 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYVUwT3Q3MkNMUW9YRkllVzRUT2xhRUU2bU5mWDNwUDBOZDQ5UUVVVjhXeEVDQ18yazlHOEpHMHM2ODJWYTFGb0JxbWdDcnFzOFV3b21zeGQ1QlE1WFJGb0JMTXJtcXJGMUV5ZGVTNnU0clJM?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Campfire Audio Andromeda 5 Head-Fi.org",
+      "published_utc": "2026-12-14T18:07:41+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "09cd1edd7a73",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrYVUwT3Q3MkNMUW9YRkllVzRUT2xhRUU2bU5mWDNwUDBOZDQ5UUVVVjhXeEVDQ18yazlHOEpHMHM2ODJWYTFGb0JxbWdDcnFzOFV3b21zeGQ1QlE1WFJGb0JMTXJtcXJGMUV5ZGVTNnU0clJM?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:07:41+00:00",
+          "title": "Campfire Audio Andromeda 5 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "b47ec6e5ba3bb28a01c9227f",
+      "topic": "wired",
+      "title": "Michell TecnoDec Turntable - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94ajJIZnhjQUxoREduZ3c2QUtXdE9maU56T1lLNFBQbUpmRWFFTnAzdktkZ1NpbnhxY1ZXdGVQV3FYTU5EXzdmYUdJZFJhQ3RGQmxIelBNckdCRHRjRGhvNER5WExOYS1xSHhPLXZZTGZnbXNrRHh0X29R?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Michell TecnoDec Turntable Head-Fi.org",
+      "published_utc": "2026-12-15T01:38:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94ajJIZnhjQUxoREduZ3c2QUtXdE9maU56T1lLNFBQbUpmRWFFTnAzdktkZ1NpbnhxY1ZXdGVQV3FYTU5EXzdmYUdJZFJhQ3RGQmxIelBNckdCRHRjRGhvNER5WExOYS1xSHhPLXZZTGZnbXNrRHh0X29R?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T01:38:00+00:00",
+          "title": "Michell TecnoDec Turntable - Head-Fi.org"
         }
       ]
     }

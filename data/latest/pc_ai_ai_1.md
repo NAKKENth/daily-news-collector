@@ -33,6 +33,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -42,11 +43,10 @@
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
-- ["Zombie Planets" appear to harbor life, but that may be an illusion](https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion) — Ars Technica｜要確認｜2026-12-14T15:38:29+00:00 UTC｜feed_published
+- [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
+- ["Zombie Planets" appear to harbor life, but that may be an illusion](https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion) — Ars Technica｜要確認｜2026-12-14T15:38:29+00:00 UTC｜article_metadata
 - [9to5Mac Daily: December 14, 2026 – iOS 28 and watchOS 28 rumors](https://9to5mac.com/2026/12/14/daily-december-14-2026) — 9to5Mac｜要確認｜2026-12-15T00:28:43+00:00 UTC｜feed_published
 - [A fresh wave of AI-led hacks hit dozens of US government websites](https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites) — TechCrunch｜要確認｜2026-12-14T16:38:52+00:00 UTC｜feed_published
 - [A majestic Aslan is front and center in new Magician's Nephew trailer](https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer) — Ars Technica｜要確認｜2026-12-15T14:32:10+00:00 UTC｜article_metadata
 - [A month after declaring "Code Red," Microsoft suffers another outage](https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage) — Ars Technica｜要確認｜2026-12-14T19:47:27+00:00 UTC｜article_metadata
 - [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) — OpenAI｜要確認｜2026-12-15T06:00:00+00:00 UTC｜feed_published
-- [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise) — TechCrunch｜要確認｜2026-12-14T19:13:47+00:00 UTC｜feed_published
-- [Apple @ Work: Tusker’s Kush Patel on why IT teams are building AI clusters out of Macs](https://9to5mac.com/2026/12/15/tuskers-kush-patel-on-why-it-teams-are-building-ai-clusters-out-of-macs) — 9to5Mac｜要確認｜2026-12-15T11:00:00+00:00 UTC｜feed_published

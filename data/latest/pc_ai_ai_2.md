@@ -1,5 +1,7 @@
 # ai / 2026-12-15 / 候補 51–100
 
+- [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise) — TechCrunch｜要確認｜2026-12-14T19:13:47+00:00 UTC｜feed_published
+- [Apple @ Work: Tusker’s Kush Patel on why IT teams are building AI clusters out of Macs](https://9to5mac.com/2026/12/15/tuskers-kush-patel-on-why-it-teams-are-building-ai-clusters-out-of-macs) — 9to5Mac｜要確認｜2026-12-15T11:00:00+00:00 UTC｜feed_published
 - [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview) — The Verge｜要確認｜2026-12-14T17:37:01+00:00 UTC｜feed_published
 - [Apple Home Collection: First impressions of LG’s thermostat and indoor camera](https://9to5mac.com/2026/12/15/apple-home-collection-first-impressions-of-lgs-thermostat-and-indoor-camera) — 9to5Mac｜要確認｜2026-12-15T14:00:14+00:00 UTC｜feed_published
 - [Apple Intelligence to get more powerful servers in 2027, per report](https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report) — 9to5Mac｜要確認｜2026-12-15T02:09:36+00:00 UTC｜feed_published
@@ -40,7 +42,7 @@
 - [Meet Skydive](https://openai.com/index/meet-skydive) — OpenAI｜要確認｜2026-12-14T18:00:00+00:00 UTC｜feed_published
 - [MetLife confirms data breach after November cyberattack](https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack) — TechCrunch｜要確認｜2026-12-15T14:28:43+00:00 UTC｜feed_published
 - [Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams](https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams) — TechCrunch｜要確認｜2026-12-14T17:49:03+00:00 UTC｜feed_published
-- [Monkeys solve the "knapsack problem" using approaches like algorithms](https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms) — Ars Technica｜要確認｜2026-12-14T17:10:12+00:00 UTC｜feed_published
+- [Monkeys solve the "knapsack problem" using approaches like algorithms](https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms) — Ars Technica｜要確認｜2026-12-14T17:10:12+00:00 UTC｜article_metadata
 - [Neuralwatt says it can double inference capacity without new power plants — here’s how](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how) — TechCrunch｜要確認｜2026-12-15T12:00:00+00:00 UTC｜feed_published
 - [New study reveals how active Apple Watch users really are](https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are) — 9to5Mac｜要確認｜2026-12-14T20:41:29+00:00 UTC｜feed_published
 - [One label is about to change how you shop online](https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok) — The Verge｜要確認｜2026-12-14T19:41:50+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) — OpenAI｜要確認｜2026-12-14T20:00:00+00:00 UTC｜feed_published
 - [OpenAI apresenta ChatGPT Skydive para controlar o macOS por voz ou texto](https://tugatech.com.pt/t95978-openai-apresenta-chatgpt-skydive-para-controlar-o-macos-por-voz-ou-texto) — VideoCardz｜要確認｜2026-12-15T11:45:34+00:00 UTC｜feed_published
 - [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use) — TechCrunch｜要確認｜2026-12-14T19:38:11+00:00 UTC｜feed_published
-- [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus) — TechCrunch｜要確認｜2026-12-15T01:06:42+00:00 UTC｜feed_published
-- [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out) — TechCrunch｜要確認｜2026-12-15T00:46:47+00:00 UTC｜feed_published

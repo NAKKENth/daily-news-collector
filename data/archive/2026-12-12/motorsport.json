@@ -216,32 +216,6 @@
       ]
     },
     {
-      "id": "1e08d61646208d622add0e74",
-      "topic": "F1",
-      "title": "McLaren News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "McLaren News & Rumours PlanetF1",
-      "published_utc": "2026-12-12T09:07:40+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T09:07:40+00:00",
-          "title": "McLaren News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "e508a4782fde051ef4817ec3",
       "topic": "F1",
       "title": "Charles Leclerc News & Rumours - PlanetF1",
@@ -290,58 +264,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T09:30:41+00:00",
           "title": "Williams: News, Results, Standings, Schedule - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "15702bf2cb7b060df188239e",
-      "topic": "F1",
-      "title": "Red Bull News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Red Bull News & Rumours PlanetF1",
-      "published_utc": "2026-12-12T02:24:26+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMU9taFZIWEtNOHJ5TnZXZ0tmY0sxTkx0U0tRYll1eGdpbEctd0dtZGdaNnhibmtLUHNIVURpVHpUS3VaeEhJQlZKY0FSbWNIeU5jZS1n?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T02:24:26+00:00",
-          "title": "Red Bull News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "7140d6a7637a97b084c15b61",
-      "topic": "F1",
-      "title": "Racing Bulls News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wN0JjRTEzS0tvNF9Qa01PZ19fbko5U1BxVEZSRmRlRFg5aGxhejkwYmtUbDVEa2hFTEdDQnUxQjh4SE0wUlNkbFlQREd2MXMtT203Vw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Racing Bulls News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-12T11:34:38+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wN0JjRTEzS0tvNF9Qa01PZ19fbko5U1BxVEZSRmRlRFg5aGxhejkwYmtUbDVEa2hFTEdDQnUxQjh4SE0wUlNkbFlQREd2MXMtT203Vw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T11:34:38+00:00",
-          "title": "Racing Bulls News, Results, Standings, Schedule & History - PlanetF1"
         }
       ]
     },
@@ -9395,7 +9317,6 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "f3654d396ce9",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tUldQWkRJaEZrT3JKYkNVT0hVRTRydUFBaVRPVlZiWEs5UHoyWDVOQUNuZ0FTMlRvYTJLV3NLWmV1YVFaZTNCTWZKeG5IOS1PSUE4Y0lCenE3M3ZOWTQ3VmJJYmVzeU44?oc=5",
@@ -9723,29 +9644,28 @@
       ]
     },
     {
-      "id": "589669dedc31ffcbc39a6697",
-      "topic": "IndyCar",
-      "title": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPYUt6Qi1pcEJOaGNYUlQ5TVFsTG1MNXN2R3VvQXFjVkNGWERvblJsVGFjNExmTDNyeW5RczBOOVRxWjRyVU1BSklPcWpjeDZQZGE1X2JjSC1LWDE2cG84d0VyemlKV3M?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 INDYCAR.com",
-      "published_utc": "2026-12-12T05:19:04+00:00",
+      "id": "4a7245823fdf0bc77819af9c",
+      "topic": "WRC",
+      "title": "Bartosz Szymczak – Avia Unimot Rajd Barbórka 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1JuQThWSm1tN0NjenNtcWR2a1hzTVlIZWhRLWhrdXNhbDR3Z1ZXSTNuX2RCY1VkUW13V3FSRmJHbXBYY1FzUkJQd1F3dDBvWXJiZW9nak5GUUZSUmN2MjdEVGlneWJnUll6M2ZzQi0ydF9pTV9oc3FPaWRvZkczVmU2bUc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bartosz Szymczak – Avia Unimot Rajd Barbórka 2026 eWRC-results.com",
+      "published_utc": "2026-12-12T08:00:00+00:00",
       "date_jst": "2026-12-12",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "f3654d396ce9",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPYUt6Qi1pcEJOaGNYUlQ5TVFsTG1MNXN2R3VvQXFjVkNGWERvblJsVGFjNExmTDNyeW5RczBOOVRxWjRyVU1BSklPcWpjeDZQZGE1X2JjSC1LWDE2cG84d0VyemlKV3M?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1JuQThWSm1tN0NjenNtcWR2a1hzTVlIZWhRLWhrdXNhbDR3Z1ZXSTNuX2RCY1VkUW13V3FSRmJHbXBYY1FzUkJQd1F3dDBvWXJiZW9nak5GUUZSUmN2MjdEVGlneWJnUll6M2ZzQi0ydF9pTV9oc3FPaWRvZkczVmU2bUc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T05:19:04+00:00",
-          "title": "Three Takeaways From Takuma Sato Joining DRR for Indy 500 - INDYCAR.com"
+          "published_utc": "2026-12-12T08:00:00+00:00",
+          "title": "Bartosz Szymczak – Avia Unimot Rajd Barbórka 2026 - eWRC-results.com"
         }
       ]
     }

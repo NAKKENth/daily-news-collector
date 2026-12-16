@@ -1,5 +1,7 @@
-# WRC / 2026-12-14 / 候補 101–113
+# WRC / 2026-12-14 / 候補 101–115
 
+- [SS12 Super Especial Potrero de los Funes 2 results – Rally de San Luis 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdWx1anpfb0dQYk1MdDlmLTY4d1pjOXJ0bmVLVmpoZ2JvWFh3Z3pIWTdzRzFTWXFwb2JfWDl0bWI5SXY2Z241VXBWdlRqb0p3Z0J1d2lENHRXNnhuRlRSd3pUY0ZsM3c4NjlkNWxwVjI5ZnpTYnc5VUNBRzQ4d1VBbA?oc=5) — eWRC results｜要確認｜2026-12-13T21:48:49+00:00 UTC｜discovery_index
+- [Schaub Manfred - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxRmNFNUtzQzRUX3IzbzRWbHN1V0lCMkhQV0ZSN2pNNFg3MW9ZSUtkVEs0MzZfaUpwV0dxSWMxWU9QUE84bFZjWTZPNTF3R2pQTHRFdzlLeF9kYXR5MC1vWUhyZm1SNEE?oc=5) — eWRC results｜要確認｜2026-12-14T02:15:52+00:00 UTC｜discovery_index
 - [Schleichert Horst - eWRC-results.com](https://news.google.com/rss/articles/CBMia0FVX3lxTE5iMElSUEdUd2dzZ1BGYUN0N0VLSE5qbFpjdE9veXlNWXdGMHNDZ1hsV0I5bjZieVp2Mkc1UXZVOXRublkxT3RjY0QxYjNUWWYtUWhrb1N4SFRsa1ZsaWhLYnVhZXFlVENrZVY0?oc=5) — eWRC results｜要確認｜2026-12-14T10:22:13+00:00 UTC｜discovery_index
 - [Seear J. - eWRC-results.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwX2pCaFNoQ2lkeGZ0U1dzYWs3aTk4b0M3RlB1TU8zM3lmQ09zZVE3V0E1Yl9uNVpoVHNxdF9WRV90a2pUNTRwT3dGVm5hVGpwaGZ2eWRYT1pNS0dfMkE?oc=5) — eWRC results｜要確認｜2026-12-14T02:14:13+00:00 UTC｜discovery_index
 - [South African Safari Rally - Bikes 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdklkMnJqYjM3b3ROWjVBRXE4Uy13Rk5sd3ZBb2FwekJtNFRfZkRKUGRyUS1UQnhsWE1KTmgyU1FobEJjQ1NDc2NSVlBEcnI3Y3ZPbXVlUXN4VHBFQWd2X0xFTENrdElQOWcyYm1FSEVMTmhueVFmdW1xMWVNdU9YczNlXzdqNy1MR3BoT0xlamN4OHc?oc=5) — eWRC results｜要確認｜2026-12-14T02:43:57+00:00 UTC｜discovery_index

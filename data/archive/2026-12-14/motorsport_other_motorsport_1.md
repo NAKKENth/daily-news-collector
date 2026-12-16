@@ -1,5 +1,6 @@
-# other_motorsport / 2026-12-14 / 候補 1–49
+# other_motorsport / 2026-12-14 / 候補 1–50
 
+- [20kgで最大0.5秒差？ IMSAが全ドライバーの体重を計測、性能調整への反映を検討中 - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWaElWQXRPaEJIZC1sZFcyNVBKR29QZ08zY28yY1RjZ205NTVwOGZFd0kzVExsVVdxOTJuYVdGX1pMNzdzbEpxWUVlVWg0WmZRbGc?oc=5) — AUTOSPORT web｜要確認｜2026-12-13T22:30:00+00:00 UTC｜discovery_index
 - [FIA F2とFIA F3、2027年よりオレカがエンジン供給開始と突如発表。メカクロームに別れ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DLVJqRm4yN3ZfeFAybHMtRWxIMVVTVmJqNDBjdHlzdGJCaG1qUGp5V2VtN3JaNGZUQ1g3dUdRSzRRbDUwR1NIa19ZNnlxc1E?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T14:53:46+00:00 UTC｜discovery_index
 - [SFルーキーテスト2番手の卜部和久が抱くWEC／耐久レースへの関心「自分なりに準備はしている」 - autosport web](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lcDY2N1M0QkRTTDVqMU42ZktYN0J0S3VlR1pweVdTb1VVOWR4czZLV0p0U21YVHh1NmtYbkYySmE5bEYwMHE2cUNKMDBzcW1JWDJ2MXRB?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T00:25:00+00:00 UTC｜discovery_index
 - [「ホンダの懐の深さを感じる」情熱を武器に突き進んできた40年間への感謝と心残り／ホンダHRC渡辺社長インタビュー（1） - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1nOURSWXdrWExRZnJrZ1dVNXh5S0kxUHpYT0tFQnZhTFN6LVphVC1sV3RfYTRpZUdad2U5cmMtckMzVzJXeGFB?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T08:00:00+00:00 UTC｜discovery_index

@@ -1,11 +1,11 @@
 # ai | 2026-12-15 JST | 見逃し回収
-生成 2026-12-16T01:27:36+00:00 / 候補 215件
+生成 2026-12-16T07:15:58+00:00 / 候補 215件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
 元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。
 
-## priority (87)
+## priority (86)
 ### services
 R0209 Assign tasks from anywhere in Claude Cowork | Claude Help Center | Claude Help Center | 12/08 08:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0213 Claude in Chrome admin controls | Claude Help Center | Claude Help Center | 12/08 08:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
@@ -54,55 +54,54 @@ R0114 Using ChatGPT for real estate work | OpenAI Help Center | OpenAI Help Cent
 R0085 Verifying your domain for OpenAI identity | OpenAI Help Center | OpenAI Help Center | 12/11 22:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0100 View usage analytics for Team and Enterprise plans | Claude Help Center | Claude Help Center | 12/11 07:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0063 Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21 | Reuters | 12/12 13:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0049 ChatGPT - Free download and install on Windows | Microsoft Store | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0048 ChatGPT Ads FAQ for advertisers | OpenAI Help Center | OpenAI Help Center | 12/12 00:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0046 Claude’s response to my prompt is too brief. | Claude Help Center | Claude Help Center | 12/12 09:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0054 Export your organization's data | Claude Help Center | Claude Help Center | 12/12 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0059 How am I billed for my Enterprise plan? | Claude Help Center | Claude Help Center | 12/12 08:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0047 OpenAI Daybreak Trusted Access requirements | OpenAI Help Center | 12/12 03:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0060 Political campaigning restrictions | OpenAI Help Center | OpenAI Help Center | 12/12 09:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0056 Rosalind Academic Plan | OpenAI Help Center | OpenAI Help Center | 12/12 20:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0061 Run your endpoint detection and response (EDR) sensor in Claude Cowork on Claude Desktop | Claude Help Center | Claude Help Center | 12/12 08:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0045 Schema checklist for bulk campaign uploads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 12/12 00:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0034 Setting up and using ChatGPT for Financial Services | OpenAI Help Center | 12/12 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0033 Troubleshooting conversion tracking for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/12 12:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0031 Troubleshooting Prism | OpenAI Help Center | OpenAI Help Center | 12/12 22:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0017 Buying and redeeming OpenAI gift cards | OpenAI Help Center | 12/13 07:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0025 ChatGPT for Academic Researchers | OpenAI Help Center | OpenAI Help Center | 12/13 08:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0026 OpenAI Academy courses | OpenAI Help Center | OpenAI Help Center | 12/13 05:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0011 Salesforce plugin in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/13 07:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0010 Understanding card and device limits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/13 05:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0018 Why was my credit card declined? | OpenAI Help Center | OpenAI Help Center | 12/13 02:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0008 Plugins in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/14 07:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0050 ChatGPT - Free download and install on Windows | Microsoft Store | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0049 ChatGPT Ads FAQ for advertisers | OpenAI Help Center | OpenAI Help Center | 12/12 00:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0047 Claude’s response to my prompt is too brief. | Claude Help Center | Claude Help Center | 12/12 09:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0055 Export your organization's data | Claude Help Center | Claude Help Center | 12/12 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0060 How am I billed for my Enterprise plan? | Claude Help Center | Claude Help Center | 12/12 08:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0048 OpenAI Daybreak Trusted Access requirements | OpenAI Help Center | 12/12 03:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0061 Political campaigning restrictions | OpenAI Help Center | OpenAI Help Center | 12/12 09:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0057 Rosalind Academic Plan | OpenAI Help Center | OpenAI Help Center | 12/12 20:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0046 Schema checklist for bulk campaign uploads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 12/12 00:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0035 Setting up and using ChatGPT for Financial Services | OpenAI Help Center | 12/12 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0034 Troubleshooting conversion tracking for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/12 12:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0032 Troubleshooting Prism | OpenAI Help Center | OpenAI Help Center | 12/12 22:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0018 Buying and redeeming OpenAI gift cards | OpenAI Help Center | 12/13 07:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0026 ChatGPT for Academic Researchers | OpenAI Help Center | OpenAI Help Center | 12/13 08:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0027 OpenAI Academy courses | OpenAI Help Center | OpenAI Help Center | 12/13 05:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0012 Salesforce plugin in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/13 07:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0011 Understanding card and device limits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/13 05:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0019 Why was my credit card declined? | OpenAI Help Center | OpenAI Help Center | 12/13 02:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0009 Plugins in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/14 07:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 ### models
 R0195 Claude models from Anthropic in Microsoft Online Services | Microsoft Learn | 12/08 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0196 Enable Claude models only for Copilot experiences in Microsoft 365 apps | Microsoft Learn | 12/08 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0166 Ling 3.2 Flash vs NVIDIA Nemotron 3 Nano 30B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/09 18:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
 R0167 Ling 3.2 Flash vs NVIDIA Nemotron Nano 9B V2 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/09 18:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
 R0116 Covered Models | Claude Help Center | Claude Help Center | 12/11 04:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0037 ChatGPT Enterprise and Edu models and limits | OpenAI Help Center | OpenAI Help Center | 12/12 13:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0035 GPT-6.3 Astra vs. Gemini 4 Neon: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/12 12:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0038 OpenAI launches GPT-6.3 Astra with new ways to understand sound and video | Android Authority | 12/12 08:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0038 ChatGPT Enterprise and Edu models and limits | OpenAI Help Center | OpenAI Help Center | 12/12 13:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0036 GPT-6.3 Astra vs. Gemini 4 Neon: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/12 12:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0039 OpenAI launches GPT-6.3 Astra with new ways to understand sound and video | Android Authority | 12/12 08:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 ### agents
 R0200 How resets work in Codex | OpenAI Help Center | OpenAI Help Center | 12/08 03:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0128 Claude Code usage analytics | Claude Help Center | Claude Help Center | 12/10 07:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
 R0093 Claude Code communications kit | Claude Help Center | Claude Help Center | 12/11 07:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0015 Why was my prompt blocked in ChatGPT or Codex? | OpenAI Help Center | OpenAI Help Center | 12/13 03:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0016 Why was my prompt blocked in ChatGPT or Codex? | OpenAI Help Center | OpenAI Help Center | 12/13 03:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 ### plans_limits
 R0210 Cancel your Pro, Max, or Ultra subscription | Claude Help Center | Claude Help Center | 12/08 06:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0215 Paid plan billing FAQs | Claude Help Center | Claude Help Center | 12/08 06:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0173 Ling 3.2 Flash vs. Gemma 4 31B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/09 04:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
 R0097 Nex N3-Flash-Previewの知能、性能、料金の分析 | Artificial Analysis | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0013 API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center | OpenAI Help Center | 12/13 05:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0023 ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center | OpenAI Help Center | 12/13 06:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0014 Using your ChatGPT plan in other apps and sites | OpenAI Help Center | OpenAI Help Center | 12/13 01:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0002 DeepSeek V4.1 Flash 1214の知能、性能、料金の分析 | Artificial Analysis | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0014 API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center | OpenAI Help Center | 12/13 05:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0024 ChatGPT Rate Card (Enterprise token-based pricing) | OpenAI Help Center | OpenAI Help Center | 12/13 06:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0015 Using your ChatGPT plan in other apps and sites | OpenAI Help Center | OpenAI Help Center | 12/13 01:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0003 DeepSeek V4.1 Flash 1214の知能、性能、料金の分析 | Artificial Analysis | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 
 ## direct (1)
 ### services
 R0135 Updating the alignment and AI R&D risk assessments from our August Risk Report | Anthropic | 12/10 09:00 article_metadata | https://www.anthropic.com/news/risk-report-updates | 元の日付 2026-12-10
 
-## discovery (127)
+## discovery (128)
 ### services
 R0201 Bitcoin steadies above near-3-year low, but worries over AI risks persist | Reuters | 12/08 17:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0194 Fundraising by Israel cybersecurity startups totals $5.1 billion in 2026 | Reuters | 12/08 20:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
@@ -183,35 +182,36 @@ R0074 Thai opposition leader targeted by Paragon spyware, watchdog says | Reuter
 R0078 Trump says US will extend trade truce with China | Reuters | 12/11 03:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0086 UK economy stalls in October but AI-linked sectors race ahead | Reuters | 12/11 19:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0065 Czech ministry pulls services after serious cyberattack, but retains control of systems | Reuters | 12/12 03:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0036 DeSantis bucks Republicans on AI, carving out a potential 2028 advantage | Reuters | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0043 Fed may need to get more aggressive if inflation worsens, Goolsbee says | Reuters | 12/12 02:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0040 Fed policymakers express concerns about inflation path | Reuters | 12/12 05:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0044 Fed's Waller says he read email on rate demands from Trump, and "deleted it" | Reuters | 12/12 05:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0039 Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead | Reuters | 12/12 11:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0041 How to manage costs for Copilot Studio agents | Microsoft Community Hub | 12/12 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0037 DeSantis bucks Republicans on AI, carving out a potential 2028 advantage | Reuters | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0044 Fed may need to get more aggressive if inflation worsens, Goolsbee says | Reuters | 12/12 02:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0041 Fed policymakers express concerns about inflation path | Reuters | 12/12 05:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0045 Fed's Waller says he read email on rate demands from Trump, and "deleted it" | Reuters | 12/12 05:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0040 Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead | Reuters | 12/12 11:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0042 How to manage costs for Copilot Studio agents | Microsoft Community Hub | 12/12 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0071 Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning | Claude Help Center | 12/12 08:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0032 Lista ta’ kontroll tal-iskemi għat-tlugħ ta’ kampanji bil-massa fil-Maniġer tar-Reklami | OpenAI Help Center | 12/12 05:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0052 Microsoft Copilot Studio & Power Platform community call - December 2026 | Microsoft Community Hub | 12/12 04:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0027 Naomi Klein and Astra Taylor on the politics of the apocalypse | Reuters | 12/12 20:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0050 No system left behind: bring your on-premises knowledge into Microsoft Copilot | Microsoft Community Hub | 12/12 01:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0055 Public vulnerability reporting | Claude Help Center | 12/12 08:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0033 Lista ta’ kontroll tal-iskemi għat-tlugħ ta’ kampanji bil-massa fil-Maniġer tar-Reklami | OpenAI Help Center | 12/12 05:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0053 Microsoft Copilot Studio & Power Platform community call - December 2026 | Microsoft Community Hub | 12/12 04:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0028 Naomi Klein and Astra Taylor on the politics of the apocalypse | Reuters | 12/12 20:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0051 No system left behind: bring your on-premises knowledge into Microsoft Copilot | Microsoft Community Hub | 12/12 01:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0056 Public vulnerability reporting | Claude Help Center | 12/12 08:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0064 UK Atomic Energy Authority hit by cyber incident | Reuters | 12/12 23:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0057 UK's Prince Harry and Meghan meet wounded veterans to promote Invictus Games | Reuters | 12/12 04:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0058 UK's Prince Harry and Meghan meet wounded veterans to promote Invictus Games | Reuters | 12/12 04:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0062 US to require export licenses for quantum-related tech amid encryption fears | Reuters | 12/12 07:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0042 Virgin Atlantic says around 100 customers affected by payment data breach, FT reports | Reuters | 12/12 23:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0058 איך להגיש מועמדות ל-OpenWorks ולעקוב אחר הטיפול בה | OpenAI Help Center | 12/12 23:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0020 PODCAST: Serbia blasts, Louisiana Republicans and AI mathematics | Reuters | 12/13 23:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0016 Requesting an additional API organization | OpenAI Help Center | 12/13 03:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0022 Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly US shooting | Reuters | 12/13 12:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0024 Ukraine hits back on battlefield while suffering under Russian strikes | Reuters | 12/13 18:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0019 Wall St Week Ahead: Investors seek balm in tech earnings after bruising week | Reuters | 12/13 00:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0005 Análisis de inteligencia, rendimiento y precio de DeepSeek V4.1 Flash 1214 | Artificial Analysis | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0009 DeepSeek V4.1 Flash 1214 - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0004 DeepSeek V4.1 Flash 1214：智能、性能与价格分析 | Artificial Analysis | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0007 EU countries politically agree on 22nd package of Russia sanctions, diplomats say | Reuters | 12/14 17:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0006 Family of Chinese immigrant killed on New York subway has arrived in US, Trump says | Reuters | 12/14 06:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0003 Russia summons EU envoy over plans to pass frozen assets to Ukraine | Reuters | 12/14 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0001 US Supreme Court leaves intact rulings allowing Ten Commandments in schools | Reuters | 12/14 23:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0043 Virgin Atlantic says around 100 customers affected by payment data breach, FT reports | Reuters | 12/12 23:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0059 איך להגיש מועמדות ל-OpenWorks ולעקוב אחר הטיפול בה | OpenAI Help Center | 12/12 23:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0021 PODCAST: Serbia blasts, Louisiana Republicans and AI mathematics | Reuters | 12/13 23:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0017 Requesting an additional API organization | OpenAI Help Center | 12/13 03:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0023 Right-wing firebrand Lang detained after 'fleeing a riot' at site of deadly US shooting | Reuters | 12/13 12:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0025 Ukraine hits back on battlefield while suffering under Russian strikes | Reuters | 12/13 18:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0020 Wall St Week Ahead: Investors seek balm in tech earnings after bruising week | Reuters | 12/13 00:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0006 Análisis de inteligencia, rendimiento y precio de DeepSeek V4.1 Flash 1214 | Artificial Analysis | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0010 DeepSeek V4.1 Flash 1214 - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0005 DeepSeek V4.1 Flash 1214：智能、性能与价格分析 | Artificial Analysis | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0001 Earthquake in northwest China kills at least 62, damages thousands of houses | Reuters | 12/14 10:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0008 EU countries politically agree on 22nd package of Russia sanctions, diplomats say | Reuters | 12/14 17:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0007 Family of Chinese immigrant killed on New York subway has arrived in US, Trump says | Reuters | 12/14 06:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0004 Russia summons EU envoy over plans to pass frozen assets to Ukraine | Reuters | 12/14 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0002 US Supreme Court leaves intact rulings allowing Ten Commandments in schools | Reuters | 12/14 23:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 ### models
 R0190 Amazon Ergo vs. Nemotron 3.5 Super VL: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/08 07:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0193 Amazon Ergo vs. Qwen3.5 0.8B: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/08 07:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
@@ -219,21 +219,21 @@ R0197 NVIDIA-Nemotron-3.5-Super-VL-120B-A12B Vera Rubin Overview | NVIDIA | 12/0
 R0189 Step 5 vs. NVIDIA Nemotron Nano 12B v2 VL: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/08 07:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
 R0176 Ling 3.2 Flash vs Amazon Ergo - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/09 18:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
 R0186 Ling 3.2 Flash vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/09 18:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
-R0030 Deploy | nemotron-3.5-embed-1b Model by NVIDIA | NVIDIA NIM | NVIDIA | 12/12 21:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0029 Deploy | nemotron-3.5-rerank-8b Model by NVIDIA | NVIDIA NIM | NVIDIA | 12/12 21:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0031 Deploy | nemotron-3.5-embed-1b Model by NVIDIA | NVIDIA NIM | NVIDIA | 12/12 21:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0030 Deploy | nemotron-3.5-rerank-8b Model by NVIDIA | NVIDIA NIM | NVIDIA | 12/12 21:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0066 GPT-6.3 Astra vs. DeepSeek V4 Pro 0813：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0069 GPT-6.3 Astra vs. GPT-6.2 Sol：发布智能、性能与价格对比 | Artificial Analysis | 12/12 11:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0068 GPT-6.3 Astra vs. gpt-oss-120b: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/12 14:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0067 GPT-6.3 Astra vs. Kimi K3.1 Pro: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/12 12:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0070 GPT-6.3 Astra vs. Qwen4 Max: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/12 13:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0053 Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron | NVIDIA Technical Blog | NVIDIA Developer | 12/12 07:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0021 GPT-6.3 Astra vs. GPT-6.2 Sol – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/13 00:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0054 Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron | NVIDIA Technical Blog | NVIDIA Developer | 12/12 07:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0022 GPT-6.3 Astra vs. GPT-6.2 Sol – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/13 00:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 ### agents
 R0206 RBI needs to adapt supervision for agentic AI, deputy governor says | Reuters | 12/08 00:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-08
-R0028 Agentic AI | Page 5 of 15 | Microsoft Copilot Blog | Microsoft | 12/12 22:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0029 Agentic AI | Page 5 of 15 | Microsoft Copilot Blog | Microsoft | 12/12 22:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 ### image_video
-R0012 My copilot image generator is not working - has been not functional since last night | Microsoft Learn | 12/13 02:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0013 My copilot image generator is not working - has been not functional since last night | Microsoft Learn | 12/13 02:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 ### plans_limits
-R0051 Medtronic may exit lower-growth China segments amid pricing pressure | Reuters | 12/12 02:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0052 Medtronic may exit lower-growth China segments amid pricing pressure | Reuters | 12/12 02:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 
 ## audit (0)

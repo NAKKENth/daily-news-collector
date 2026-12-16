@@ -1,10 +1,9 @@
-# other_motorsport / 2026-12-15 / 候補 1–31
+# other_motorsport / 2026-12-15 / 候補 1–30
 
 - [Ducati selects Fernandez to replace retired Marquez](https://www.autosport.com/motogp/news/ducati-selects-fernandez-to-replace-retired-marquez/10882757) — Autosport all｜要確認｜2026-12-14T15:00:02+00:00 UTC｜feed_published
 - [Reynolds makes shock switch to Dick Johnson Racing for Supercars 2027](https://www.autosport.com/supercars/news/reynolds-makes-shock-switch-to-dick-johnson-for-supercars-2027/10882933) — Autosport all｜要確認｜2026-12-15T11:34:07+00:00 UTC｜feed_published
 - [2027 インディ500 ニュース - autosport web](https://news.google.com/rss/articles/CBMiekFVX3lxTFBmMk5oLTJ0bjBtWUJ1ekI1SkxCbUhNeG1sa3pWRGZZRW9SdVpFek1iWFVpSktHUVNVQ243U2dnMUFPYVpJME9iQ1g2d29WWEFMS202NGZZckwtVC01RGpXOFY3aktNelBhckYybjhzMS1XZE1hYzliMXVR?oc=5) — AUTOSPORT web｜要確認｜2026-12-14T18:53:09+00:00 UTC｜discovery_index
 - [2027年も琢磨のF1デモラン実施決定！ 東京オートサロン、公式インフルエンサー発表などイベント情報更新 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5teGRKOWpOcm1fOU8tN3BIMndIcXhfV0Rlb3hvMHQ4cV9qVzNkX3pIVlRCTXpXOC1jUHBEZkpUNXRyMEVSS1hJ?oc=5) — AUTOSPORT web｜要確認｜2026-12-15T07:29:00+00:00 UTC｜discovery_index
-- [20kgで最大0.5秒差？ IMSAが全ドライバーの体重を計測、性能調整への反映を検討中 - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWaElWQXRPaEJIZC1sZFcyNVBKR29QZ08zY28yY1RjZ205NTVwOGZFd0kzVExsVVdxOTJuYVdGX1pMNzdzbEpxWUVlVWg0WmZRbGc?oc=5) — AUTOSPORT web｜要確認｜2026-12-15T02:03:04+00:00 UTC｜discovery_index
 - [BMW元主力のフィリップ・エングがアストンマーティン入り。2027年は古巣からスパ4勝目を狙う - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mMWhLaURpcGpCUFo1bERtaXVPOUN2YkdqZjY0SndhTkFRMHJrWGNkMFIyblViR1lQaUVaSEI2OVhINEt4RzMyWjJNNGpfUDdjbUE?oc=5) — AUTOSPORT web｜要確認｜2026-12-15T02:21:00+00:00 UTC｜discovery_index
 - [DSオートモビル、新名称ルール採用の『N°4』に上質ナッパレザー内装の“シャンゼリゼ”を導入 - autosport web](https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxajVoU2s5R2dUZnYyX0xBQlA3YWNNMHhrLUZpQmRpcEY2SlNnOGZqNTNKYXZXNUpRdzhZWjIzVzBOYlJPc2VnTg?oc=5) — AUTOSPORT web｜要確認｜2026-12-15T07:19:00+00:00 UTC｜discovery_index
 - [SFライツ鈴鹿合同テストがスタート。初日はロッコ・コロネルが初走行ながらトップタイム - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dUZnZ015clVLbnV4dlpVc1ZsdktJdjJqTnVwNmltS1dhU2FmRHFMblpPNTlPUmRLSGVXVjhzZHI1RnF0WTR3eXk1SWZRbVk?oc=5) — AUTOSPORT web｜要確認｜2026-12-15T11:40:00+00:00 UTC｜discovery_index

@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-15 JST | 対象日と日時不明
-生成 2026-12-16T01:27:36+00:00 / 候補 282件
+生成 2026-12-16T07:15:58+00:00 / 候補 282件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -90,7 +90,7 @@ C0140 Azure Storage Went Down for 11 Hours After a Crashing Host Agent Took Out 
 C0057 BCE escolhe rios e aves para novas notas de euro previstas para a década de 2030 | VideoCardz | 12/15 04:19 feed_published | https://tugatech.com.pt/t95953-bce-escolhe-rios-e-aves-para-novas-notas-de-euro-previstas-para-a-decada-de-2030
 C0023 Bipartisan SAFE and TRACE bills target AI with strict developer liability | Tom’s Hardware | 12/15 03:23 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface
 C0111 Ciberataque à rede Redsys em Espanha afeta 500.000 cartões de crédito | VideoCardz | 12/15 19:54 feed_published | https://tugatech.com.pt/t95974-ciberataque-a-rede-redsys-em-espanha-afeta-500-000-cartoes-de-credito
-C0126 CORSAIRの水冷クーラー「NAUTILUS II RS」シリーズに不具合、原因のマウントブラケットを無償で交換対応 | AKIBA PC Hotline | 12/15 19:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165027.html
+C0126 CORSAIRの水冷クーラー「NAUTILUS II RS」シリーズに不具合、原因のマウントブラケットを無償で交換対応 | AKIBA PC Hotline | 12/15 19:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165027.html
 C0089 CORSAIR製水冷クーラー「NAUTILUS II RS」に液漏れのおそれ | PC Watch | 12/15 18:05 feed_published | https://pc.watch.impress.co.jp/docs/news/2165028.html
 C0156 DeepSeek’s Latest V4.1 Flash AI Model Can Already Run On A Single RTX 3090, Hits 27 Tokens Per Second On An RTX 5090 Thanks To Open-Source Tool | Wccftech | 12/15 21:17 feed_published | https://wccftech.com/deepseeks-latest-v4-1-flash-ai-model-can-already-run-on-a-single-rtx-3090-hits-27-tokens-per-second-on-an-rtx-5090-thanks-to-open-source-tool
 C0154 Developer Runs Amazon’s Massive 1.1-Trillion-Parameter AI On A $499 Laptop With Just 16 GB Of RAM, But A 473-Word Answer Takes 93 Minutes | Wccftech | 12/15 21:51 feed_published | https://wccftech.com/developer-runs-amazons-massive-1-1-trillion-parameter-ai-on-a-499-laptop-with-just-16-gb-of-ram-but-a-473-word-answer-takes-93-minutes
@@ -123,9 +123,9 @@ C0121 Nvidia posts ‘en-VID-ee-uh’ pronunciation lesson after brutal grilling
 C0149 NVIDIA Shield TV 2 Code Points To 4 GB RAM, Native AV1 Decoding For Newer YouTube And Netflix Formats That The Current Tegra X1+ Model Lacks | Wccftech | 12/15 23:46 article_metadata | https://wccftech.com/nvidia-expected-to-launch-shield-tv-2-soon-featuring-4-gb-ram
 C0109 Nvidia suspende envio de chips de IA para a China e cancela entregas da RTX Pro 5500 | VideoCardz | 12/15 20:48 feed_published | https://tugatech.com.pt/t95977-nvidia-suspende-envio-de-chips-de-ia-para-a-china-e-cancela-entregas-da-rtx-pro-5500
 C0141 Ocypus Sigma C50 Launches at $69.90: A Vertical Micro-ATX Case With One U-Shaped Glass Panel | Hardware Busters | 12/15 17:30 feed_published | https://hwbusters.com/news/ocypus-sigma-c50-vertical-micro-atx-case
-C0138 One of the most critical Windows vulnerabilities ever keeps getting hammered | Ars Technica | 12/15 06:38 feed_published | https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered
+C0138 One of the most critical Windows vulnerabilities ever keeps getting hammered | Ars Technica | 12/15 06:38 article_metadata | https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered
 C0142 Oracle VirtualBox Goes Quiet as Commits Collapse and Its Architect of 24 Years Leaves | Hardware Busters | 12/15 16:07 feed_published | https://hwbusters.com/news/oracle-virtualbox-goes-quiet-as-commits-collapse-and-its-architect-of-24-years-leaves
-C0132 PCのスペックやメンテナンス履歴などを記録できる「パソコン手帳」がツクモパソコン本店で配布中 | AKIBA PC Hotline | 12/15 13:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164330.html
+C0132 PCのスペックやメンテナンス履歴などを記録できる「パソコン手帳」がツクモパソコン本店で配布中 | AKIBA PC Hotline | 12/15 13:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164330.html
 C0064 PC操作も得意になった「DeepSeek-V4.1-Flash-1214」無償公開 | PC Watch | 12/15 10:19 feed_published | https://pc.watch.impress.co.jp/docs/news/2164768.html
 C0148 Perplexity raises at $35B valuation with participation from Nvidia | TechCrunch | 12/15 05:41 feed_published | https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia
 C0029 Realme 17 Ultra revela design com pinos pogo e fugas apontam para 9.000 mAh | VideoCardz | 12/15 02:50 feed_published | https://tugatech.com.pt/t95947-realme-17-ultra-revela-design-com-pinos-pogo-e-fugas-apontam-para-9-000-mah
@@ -173,7 +173,7 @@ C0118 [News] U.S. Backside Power Delivery Export Curbs Take Effect Dec. 15, Rais
 C0216 Wafer Process/ Product Engineer in Hsinchu, Taiwan | Advanced Micro Devices, Inc | AMD | 12/15 01:59 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
 C0119 [News] NVIDIA Reportedly Halts Shipments of Export-Compliant AI Chips to China, Including RTX Pro 5000 | TrendForce | 12/15 19:32 discovery_index | 見出し検索・詳細JSON参照
-C0081 EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say | Reuters | 12/15 22:57 discovery_index | 見出し検索・詳細JSON参照
+C0081 EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say | Reuters | 12/15 14:09 discovery_index | 見出し検索・詳細JSON参照
 C0082 Nvidia offers Amazon up to a year to pay for AI chips, FT reports | Reuters | 12/15 14:49 discovery_index | 見出し検索・詳細JSON参照
 ### windows
 C0266 Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs | Microsoft | 12/15 02:43 discovery_index | 見出し検索・詳細JSON参照

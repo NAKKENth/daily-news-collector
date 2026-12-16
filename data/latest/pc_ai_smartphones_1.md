@@ -1,4 +1,4 @@
-# smartphones / 2026-12-15 / 候補 1–49
+# smartphones / 2026-12-15 / 候補 1–50
 
 - [Apple 27.3 Releases: Updates bringen neue Funktionen auf iPhone, Mac und mehr](https://www.computerbase.de/news/betriebssysteme/apple-27-3-releases-updates-bringen-neue-funktionen-auf-iphone-mac-und-mehr.100825) — ComputerBase｜優先｜2026-12-15T08:51:00+00:00 UTC｜article_metadata
 - [Here are Apple’s full iOS 27.3 release notes for iPhone](https://9to5mac.com/2026/12/14/ios-27-3-release-notes) — 9to5Mac｜優先｜2026-12-14T18:25:43+00:00 UTC｜feed_published
@@ -42,6 +42,7 @@
 - [血圧測定できるスマートウォッチ「HUAWEI WATCH D3」登場 薄型軽量化し、運動前後の測定にも対応](https://www.itmedia.co.jp/mobile/articles/2612/15/news064.html) — ITmedia Mobile｜要確認｜2026-12-15T04:15:00+00:00 UTC｜feed_published
 - [重力に逆らう3Dプリント製「宇宙ドミノ」](https://monoist.itmedia.co.jp/mn/articles/2612/15/news021.html) — ITmedia Mobile｜要確認｜2026-12-15T07:00:00+00:00 UTC｜feed_published
 - [**Device:** OnePlus 15 **Build:** CPH2747_17.0.1.201 with audio problem - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BSXRESU9RWjJUeUhESm1FNDJvNnJVcVpCN1FwdTdPdDU5OVBXUzVvbTBUTEJSQzY2eThwSlV2ak9oeHRidkNvTF9COHdrMXdkbTducjFEMUlOam5Pa05iS1FsYTc5TFE?oc=5) — OnePlus Audio｜要確認｜2026-12-15T07:14:22+00:00 UTC｜discovery_index
+- [ColorOS 17.0.2.300 for the OnePlus 15R \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kaVpNenNLMmVfcnNSaUVBM1Awelo5VUFkQjFPS2pkeE4xeHZiaXl2bUlGb3lyMFZ4UE4xaTlRMHY0Q0tWY0hVN3pJbG05SGUweWVCSGV5V1NXUW9SSExWTTlLWi14LXM?oc=5) — OnePlus Audio｜要確認｜2026-12-15T12:59:42+00:00 UTC｜discovery_index
 - [EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.1.1 - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm5pVnVWX015ZVdLQ1RTdWE2MGhRTUdXREpDbTZvY0RtWU9hSnJCdkJ4WXdJaDRCMEhZckd2Ykh2Q2x6X3doRC05aU9YYnYzZ0ZMQjhBVDhhNnN3bDFEb3lzY0hfTGZEVWVhWUZfUzFuYmlCOTM4dnVaWUVwLTRKTkJsSGRrRWIwVzJxSnF6dXJKeFR4blpzbDI2SEtWeGZxMDFLVnkwS20?oc=5) — OverTake｜要確認｜2026-12-15T01:17:30+00:00 UTC｜discovery_index
 - [Motorola's Razr Flex 2027 goes head-to-head with the iPhone Duo in leaked photos - Android Authority](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbXE3V1p2QUszYjdqcWRaalhLM19CWFN2MnNMSWtCRkZ2cWd0dS12MENnUVdoQlBqVmhDYTRxNmplN2UyaHdkMHFRVTdHYkw1dEE3U3NSMkZFbjhEU0dHSm90Qno0ejRfZDloVlJjdzB1cnNhSkZBM0FlREZRMWxUMU9CZmFEUGhabW5xYWhlMA?oc=5) — Android Authority TWS｜要確認｜2026-12-15T03:12:00+00:00 UTC｜discovery_index
 - [OnePlus 13 found unlocked - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2VXBlSVdMOW1JTXBfU0lDZkxfdGtUbXVXNzlzOU1jOWFvWmNNRjVoVVcwQnAwRl83a19KNWVrZkpCcjJWbXAxa0lHTm1yNGlUaXB3SmN0b2txOGVuOXJLUFVTSlZ3U2s?oc=5) — OnePlus Audio｜要確認｜2026-12-15T01:19:08+00:00 UTC｜discovery_index
