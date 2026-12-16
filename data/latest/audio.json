@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "47a8c94ee57cb97eee86410d",
+      "topic": "wired",
+      "title": "Digital audio players - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcU5oSjV0QWdNeGFRVFliTHp0T1dkQ2RIUC00VnpLU1pJMlV6RXMxbDYySFJsREw4dTZXVkZtc2dRMzl0cGhXYTJINEY4QjA4SENiYmZrc3BBeDM3ZFBORmxyclNIck5Zbmw5dHd3SVVEb1Q2dUJtVkZra1VES3dfOXFndzRDcG91N3ZucQ?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Digital audio players Linsoul Audio",
+      "published_utc": "2026-12-16T08:31:35+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcU5oSjV0QWdNeGFRVFliTHp0T1dkQ2RIUC00VnpLU1pJMlV6RXMxbDYySFJsREw4dTZXVkZtc2dRMzl0cGhXYTJINEY4QjA4SENiYmZrc3BBeDM3ZFBORmxyclNIck5Zbmw5dHd3SVVEb1Q2dUJtVkZra1VES3dfOXFndzRDcG91N3ZucQ?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T08:31:35+00:00",
+          "title": "Digital audio players - Linsoul Audio"
+        }
+      ]
+    },
+    {
       "id": "2bce45f67a35ac0b48432102",
       "topic": "wired",
       "title": "DACs & amps - Linsoul Audio - Linsoul Audio",
@@ -484,6 +510,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "556f73053bd1",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWZOMjJiSDlwN3Z1UWg1TXhuZW4wNUZES29KV29weE9mSVQ1RmUxWlNJcy1Ed1JIVnh3MEJaalR5eEJxOXNQd1g2dGxxLXFSNEV2VzduVnJMektqblF1R1AwejZoOW1XRnVYMXM1a3kxSHZrVl9yQl9xSURyWjBpTTBROGNlWGpya0Jmd1ZTc0hHeERDaU9nNC1ULTY1UzJZbFQwUXY0Z0Y5dFZwWTZjcU5hZS1wWXQ3X2NWdF9YLV9Rdw?oc=5",
@@ -2423,6 +2450,319 @@
           "title": "Sennheiser HD600. Plus Custom Cans 4.4mm Cable. - Head-Fi.org"
         }
       ]
+    },
+    {
+      "id": "37199dbec1bb7785f2a547cc",
+      "topic": "wired",
+      "title": "Wi-Fiが遅くて困る！…それ、意外なものが原因かも？",
+      "url": "http://www.phileweb.com/review/column/202612/17/3273.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "最近、自宅のWi-Fiが遅い……ネット動画は途切れがちだし、ファイルのアップロードにも時間がかかる、なにより突然接続が切れてスマートフォンがモバイル回線に切り替わるのは我慢できない！ そんな場合には、ネットワーク回りを確認しましょう。ルータの再起動と動作確認はその基本ですが、LANケーブルにも要注意ですよ。",
+      "published_utc": "2026-12-16T08:01:39+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/17/3273.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-16T08:01:39+00:00",
+          "title": "Wi-Fiが遅くて困る！…それ、意外なものが原因かも？"
+        }
+      ]
+    },
+    {
+      "id": "5b29e34e19f4b1369dfd6dff",
+      "topic": "wired",
+      "title": "カラオケの“音”はここまで進化した！アーティストに“なりきれる”、驚きの技術をエンジニア目線で深掘り",
+      "url": "http://www.phileweb.com/review/column/202612/17/3251.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "カラオケの機能というと、何を思い浮かべるだろうか。キー変更、採点といった昔からの機能はもちろん、今のカラオケは時代に合わせて多くの機能を実装している。本稿ではカラオケの老舗DAMを手掛ける第一興商に突撃取材を敢行。最新機種であるLIVE DAM WAO!の新機能「ボイスマジック」について、その面白さと開発裏話までガッツリと伺ってきた。",
+      "published_utc": "2026-12-16T09:53:50+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/17/3251.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-16T09:53:50+00:00",
+          "title": "カラオケの“音”はここまで進化した！アーティストに“なりきれる”、驚きの技術をエンジニア目線で深掘り"
+        }
+      ]
+    },
+    {
+      "id": "847bf0e7ea2899c9f2e3837e",
+      "topic": "wired",
+      "title": "＜大阪セッション＞B&W「D5シリーズ」をマランツと組み合わせ！ 気鋭の日本ブランドSymmetrical Connectionも初出展",
+      "url": "http://www.phileweb.com/news/audio/202612/17/28533.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "大阪・心斎橋にて、関西恒例のオーディオイベント「オーディオセッション in OSAKA 2026」が11月28日（土）、29日（日）の2日間にわたって開催された。ここではハートンホテル心斎橋・別館の模様をお伝えしていきたい。",
+      "published_utc": "2026-12-16T10:14:35+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/17/28533.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-16T10:14:35+00:00",
+          "title": "＜大阪セッション＞B&W「D5シリーズ」をマランツと組み合わせ！ 気鋭の日本ブランドSymmetrical Connectionも初出展"
+        }
+      ]
+    },
+    {
+      "id": "63bdbffa5030b33c738c5d4c",
+      "topic": "wired",
+      "title": "Our 2026 Bang For Buck Awards - Headfonics",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82Q1JnRmZiU2dMWjVHcE9TN0htNnJJaGJucWk3b1lfa1JNVU9JY1RwUld0T1A3MEVydmdmdVVhRDQ4dzhGNUJuTEE1VjVId0hfNFBrdkp6Wmd1YlJTQ19UZGxodw?oc=5",
+      "source": "Headfonics",
+      "publisher": "Headfonics",
+      "description": "Our 2026 Bang For Buck Awards Headfonics",
+      "published_utc": "2026-12-16T10:44:41+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82Q1JnRmZiU2dMWjVHcE9TN0htNnJJaGJucWk3b1lfa1JNVU9JY1RwUld0T1A3MEVydmdmdVVhRDQ4dzhGNUJuTEE1VjVId0hfNFBrdkp6Wmd1YlJTQ19UZGxodw?oc=5",
+          "source": "Headfonics",
+          "publisher": "Headfonics",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T10:44:41+00:00",
+          "title": "Our 2026 Bang For Buck Awards - Headfonics"
+        }
+      ]
+    },
+    {
+      "id": "c7e94a4f204c2326317cf495",
+      "topic": "tws",
+      "title": "Shot on Galaxy: Auracast... The Bluetooth Feature Nobody Talks About! - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT2pfbWVYLW9Vb3hiaE02akd6YWhzcWZpek9RVDdLMkpxVjhnZXBZMmN4VHpLZ1VQTGhqanEzUTExMEhWcjRiX2trcHctTElaRXBhXy1iLVIyMF8walQzaXY3TjlBNUg3R2pkTDNlRVd4WEdzQ1BVOXVXU0l1OVhBaXdpY21paHhGaHlOcEJ6bXF3WkZpelRUcEZlNXQyNzdxWURwU3BObUJsSk1XaGNsOGlYTGN3enRnS0FIWks3d21JVDc0U1BaZHlFZVZnckVEOHk4c2h2SGdicHdpNUJCZXFyTFQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Shot on Galaxy: Auracast... The Bluetooth Feature Nobody Talks About! samsung.com",
+      "published_utc": "2026-12-16T11:06:07+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT2pfbWVYLW9Vb3hiaE02akd6YWhzcWZpek9RVDdLMkpxVjhnZXBZMmN4VHpLZ1VQTGhqanEzUTExMEhWcjRiX2trcHctTElaRXBhXy1iLVIyMF8walQzaXY3TjlBNUg3R2pkTDNlRVd4WEdzQ1BVOXVXU0l1OVhBaXdpY21paHhGaHlOcEJ6bXF3WkZpelRUcEZlNXQyNzdxWURwU3BObUJsSk1XaGNsOGlYTGN3enRnS0FIWks3d21JVDc0U1BaZHlFZVZnckVEOHk4c2h2SGdicHdpNUJCZXFyTFQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T11:06:07+00:00",
+          "title": "Shot on Galaxy: Auracast... The Bluetooth Feature Nobody Talks About! - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "3a60846182767e9fb6cddf85",
+      "topic": "wired",
+      "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSbmR3NVA1RkdGa1d6Q29ubmNQNHpxVVUwM2NXZUpjQ2pTWmtmWTBBVExsYndiMWkxN3p1LUdEQ0xiZ21QeVV0dnd5Z040RkNsNWFnc3l2QTRVUl9ST1JnR3FTamtGeGI5U28wX0k3TWUzOGlS?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound samsung.com",
+      "published_utc": "2026-12-16T14:17:26+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSbmR3NVA1RkdGa1d6Q29ubmNQNHpxVVUwM2NXZUpjQ2pTWmtmWTBBVExsYndiMWkxN3p1LUdEQ0xiZ21QeVV0dnd5Z040RkNsNWFnc3l2QTRVUl9ST1JnR3FTamtGeGI5U28wX0k3TWUzOGlS?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:17:26+00:00",
+          "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "89c929a5f948fc7471416d7c",
+      "topic": "wired",
+      "title": "Google Find Hub could soon warn you when you leave even a single earbud behind - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2FvM1dvOUVTVnBxaWRGQmpYblhzRGd6ZW9VbDlKdlQyeU16UXhsZG5PcFVfa1gtd0hfb3F1b2xnMk92Q09zbktUOHpQTURmdkwzbzBXNTN2M2l0MHRMZUJmZ3RCS3JwUzFlUW96QnBkTjBIX2lwdjNrOU96TnlNY2dieXpnc0FZenlkclgyWWJ1SXVrUFJTd2tBRm4ybG9vSG91OUVncw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google Find Hub could soon warn you when you leave even a single earbud behind Android Authority",
+      "published_utc": "2026-12-16T13:39:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2FvM1dvOUVTVnBxaWRGQmpYblhzRGd6ZW9VbDlKdlQyeU16UXhsZG5PcFVfa1gtd0hfb3F1b2xnMk92Q09zbktUOHpQTURmdkwzbzBXNTN2M2l0MHRMZUJmZ3RCS3JwUzFlUW96QnBkTjBIX2lwdjNrOU96TnlNY2dieXpnc0FZenlkclgyWWJ1SXVrUFJTd2tBRm4ybG9vSG91OUVncw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:39:00+00:00",
+          "title": "Google Find Hub could soon warn you when you leave even a single earbud behind - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "d9dbad69243859ae1264cb76",
+      "topic": "tws",
+      "title": "LineageOS 24 turned my old Intel PC into an Android desktop, but is it any good? - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNczByNk1vUWtEOENtcm5sZndUZDZjX1B3clVDSVZ4YXRTNGVzOUJULVBlMUZtbk5jT0N1UW8tOEc2dGRnOHZORlJJOEprNGRmVzJ4b21zV1c5ZU9ER1A5V09qYjQwaUl6eDU3VWd1aFhzT0hLUlh3OEo3X2F2NkswYw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "LineageOS 24 turned my old Intel PC into an Android desktop, but is it any good? Android Authority",
+      "published_utc": "2026-12-16T10:30:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNczByNk1vUWtEOENtcm5sZndUZDZjX1B3clVDSVZ4YXRTNGVzOUJULVBlMUZtbk5jT0N1UW8tOEc2dGRnOHZORlJJOEprNGRmVzJ4b21zV1c5ZU9ER1A5V09qYjQwaUl6eDU3VWd1aFhzT0hLUlh3OEo3X2F2NkswYw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T10:30:00+00:00",
+          "title": "LineageOS 24 turned my old Intel PC into an Android desktop, but is it any good? - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "1c6c5ba2b14f9a047d12b890",
+      "topic": "tws",
+      "title": "I ran iOS on my Android phone, but I can't see why anyone else should - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40WGZXYWM3OWU1bElaUFgzejJhWFZWTmxSMC1wdkwyTVh3RzZIbm1VNGF4WHM1UFA1WjNhUTFfZjl2aDhERktabXQ0RkFfTEx4V200NmowQ0otTWVBMkRaZndWbUFnUDVHT2lHNEZ3?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "I ran iOS on my Android phone, but I can't see why anyone else should Android Authority",
+      "published_utc": "2026-12-16T11:30:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40WGZXYWM3OWU1bElaUFgzejJhWFZWTmxSMC1wdkwyTVh3RzZIbm1VNGF4WHM1UFA1WjNhUTFfZjl2aDhERktabXQ0RkFfTEx4V200NmowQ0otTWVBMkRaZndWbUFnUDVHT2lHNEZ3?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T11:30:00+00:00",
+          "title": "I ran iOS on my Android phone, but I can't see why anyone else should - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "be8ff410b078892039624a46",
+      "topic": "tws",
+      "title": "Nothing's latest OS update is making some phones lag, but a fix is rolling out - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclBzZGlvUy1yZGdMTC1iZER3SGlXQWVPRDU5XzhuQV82QnBZVEZGT1UtY0s2TVdJSEV1RmJQczN2aURGUGJUeGN4WU1WMGh4Zmw3bEp2anFoSTA2Y1RzdG0weG5jQmZ6Z2oxX1YyYS1XdVNidWdSMVJLX2JvUDlfdjZYT2s2RzRucVh2OU02bm1SQQ?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Nothing's latest OS update is making some phones lag, but a fix is rolling out Android Authority",
+      "published_utc": "2026-12-16T08:56:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclBzZGlvUy1yZGdMTC1iZER3SGlXQWVPRDU5XzhuQV82QnBZVEZGT1UtY0s2TVdJSEV1RmJQczN2aURGUGJUeGN4WU1WMGh4Zmw3bEp2anFoSTA2Y1RzdG0weG5jQmZ6Z2oxX1YyYS1XdVNidWdSMVJLX2JvUDlfdjZYT2s2RzRucVh2OU02bm1SQQ?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T08:56:00+00:00",
+          "title": "Nothing's latest OS update is making some phones lag, but a fix is rolling out - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "d87d143461bd615bf6ae828c",
+      "topic": "portable_dac",
+      "title": "recomendation Amp and DAC for Susvara Unveiled - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOakdaSDNVcklIMGJVR0VkdlVYMG9xNWVzdnZxSFdJOHNaaF9WcTdwOUk3cGhWQlR6b25LUTFLU1Vpb1E3aFpjOEQ2UXBIOGtHQVNWMUQ3M2owZEM1SGZLdzdEcjRHOXM0NmJaMGFsODNVTUhra3pCdUJpNTFseU9nOW5ueENSbDNieHJEbFM1WldTaFhpX0x3cXM4VW5ZS1lNTUVkR3dENDI2X01Zc0FNU3pR?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "recomendation Amp and DAC for Susvara Unveiled Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-15T19:55:03+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "556f73053bd1",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOakdaSDNVcklIMGJVR0VkdlVYMG9xNWVzdnZxSFdJOHNaaF9WcTdwOUk3cGhWQlR6b25LUTFLU1Vpb1E3aFpjOEQ2UXBIOGtHQVNWMUQ3M2owZEM1SGZLdzdEcjRHOXM0NmJaMGFsODNVTUhra3pCdUJpNTFseU9nOW5ueENSbDNieHJEbFM1WldTaFhpX0x3cXM4VW5ZS1lNTUVkR3dENDI2X01Zc0FNU3pR?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T19:55:03+00:00",
+          "title": "recomendation Amp and DAC for Susvara Unveiled - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "0ccdb8ae9a4b08bfe5b66a6c",
+      "topic": "portable_dac",
+      "title": "NHT Xd modernization - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVFjc0NJOWgtc0RZS3U5MUhVWmFjNUR1NkhQeFR3dVpDUTJCa2RmRXkydGRiZ0xrVm5pbm1ENW1vNFY5MXJVdjZ3WEhKT3dnYVpPUm02LWlrVWw1bVVURFJmNnNOWHFQYThPWkJRSHdMTGZFQ0l6ZVM2Mm9rd3hDZFRWNm1BRXZxOUFBdDFHWQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "NHT Xd modernization Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-15T18:40:54+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVFjc0NJOWgtc0RZS3U5MUhVWmFjNUR1NkhQeFR3dVpDUTJCa2RmRXkydGRiZ0xrVm5pbm1ENW1vNFY5MXJVdjZ3WEhKT3dnYVpPUm02LWlrVWw1bVVURFJmNnNOWHFQYThPWkJRSHdMTGZFQ0l6ZVM2Mm9rd3hDZFRWNm1BRXZxOUFBdDFHWQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T18:40:54+00:00",
+          "title": "NHT Xd modernization - Audio Science Review (ASR) Forum"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2692,10 +3032,10 @@
     }
   ],
   "health": {
-    "ok": 7,
-    "partial": 14,
-    "deferred": 16,
-    "empty": 1,
+    "partial": 20,
+    "ok": 9,
+    "deferred": 7,
+    "empty": 2,
     "skipped": 4,
     "manual": 2
   }

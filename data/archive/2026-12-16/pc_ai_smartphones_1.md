@@ -1,4 +1,4 @@
-# smartphones / 2026-12-16 / 候補 1–36
+# smartphones / 2026-12-16 / 候補 1–37
 
 - [Amazon’s iPhone app adds dark mode, here’s how to enable it](https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it) — 9to5Mac｜優先｜2026-12-16T14:53:00+00:00 UTC｜feed_published
 - [Apple Music’s latest feature in iOS 27.3 requires newer iPhone model](https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model) — 9to5Mac｜優先｜2026-12-15T16:02:24+00:00 UTC｜feed_published
@@ -27,12 +27,13 @@
 - [The Motorola Signature 27 is now available in India](https://www.gsmarena.com/the_motorola_signature_27_is_now_available_in_india-news-75928.php) — GSMArena｜要確認｜2026-12-16T10:11:02+00:00 UTC｜feed_published
 - [The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供](https://www.itmedia.co.jp/news/article/2612/16/2000004068) — ITmedia Mobile｜要確認｜2026-12-16T01:39:00+00:00 UTC｜feed_published
 - [Xiaomi 18T is headed to India, certification reveals](https://www.gsmarena.com/xiaomi_18t_is_headed_to_india_certification_reveals-news-75924.php) — GSMArena｜要確認｜2026-12-16T00:11:02+00:00 UTC｜feed_published
-- [「SUS304物語」――ステンレス鋼の磁性と腐食を考える](https://monoist.itmedia.co.jp/mn/articles/2612/16/news008.html) — ITmedia Mobile｜要確認｜2026-12-15T23:00:00+00:00 UTC｜feed_published
+- [「SUS304物語」――ステンレス鋼の磁性と腐食を考える：冴えない機械の救いかた（18）（1/3 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/16/news008.html) — ITmedia Mobile｜要確認｜2026-12-15T23:00:00+00:00 UTC｜article_metadata
 - [なぜAudibleは渋谷に「本のない書店」をつくったのか？ 「2桁成長」の裏にある体験設計](https://www.itmedia.co.jp/business/articles/2612/16/news036.html) — ITmedia Mobile｜要確認｜2026-12-15T22:00:00+00:00 UTC｜feed_published
 - [なぜauは「つながりやすさ」で5連覇できたのか？ 2.6GHz帯の5G転用と“ビッグデータ実測”の成果](https://www.itmedia.co.jp/mobile/articles/2612/16/news106.html) — ITmedia Mobile｜要確認｜2026-12-16T13:00:00+00:00 UTC｜feed_published
 - [クレディセゾン「推し活課」創設 100億円を投じて100万人のファンを狙う理由](https://www.itmedia.co.jp/business/articles/2612/16/news051.html) — ITmedia Mobile｜要確認｜2026-12-16T02:00:00+00:00 UTC｜feed_published
-- [ダイワハウスの4カ年GX新戦略 「つくる・つかう・再生する」で2055年環境負荷ゼロへ](https://built.itmedia.co.jp/bt/articles/2612/16/news090.html) — ITmedia Mobile｜要確認｜2026-12-16T06:35:00+00:00 UTC｜feed_published
+- [ダイワハウスの4カ年GX新戦略　「つくる・つかう・再生する」で2055年環境負荷ゼロへ：建設GX（1/3 ページ）](https://built.itmedia.co.jp/bt/articles/2612/16/news090.html) — ITmedia Mobile｜要確認｜2026-12-16T06:35:00+00:00 UTC｜article_metadata
 - [交通系ICカードで上高地／乗鞍高原の玄関口へ――アルピコ交通が上高地線に「Suica」導入 Suica／モバイルSuica定期券にも対応（注意点あり）](https://www.itmedia.co.jp/mobile/articles/2612/16/news072.html) — ITmedia Mobile｜要確認｜2026-12-16T02:15:00+00:00 UTC｜feed_published
 - [実売2万円弱でトラックパッド搭載！ iPadにつないだままWindowsやAndroidも操作できるエレコムのケース一体型キーボードの使い勝手を検証](https://www.itmedia.co.jp/pcuser/articles/2612/16/news070.html) — ITmedia Mobile｜要確認｜2026-12-16T03:00:00+00:00 UTC｜feed_published
+- [Android fans won't switch to iPhone, but they're itching to try iOS - Android Authority](https://news.google.com/rss/articles/CBMifkFVX3lxTFA4XzI2VkVBblRtWHpCZ0x4Q0ZXYjBnRzl5Y2lQTDNlb2YxbGNwTVJTTTYyeW55b0JkSUNyT1pmdmZCUVliUXNuQkZaRmdKUUhuUVZzMkVMNjdFaV8tZnZlR1dJX1hOTVBva0JqS0ZJcUZabXlwQnU1OWMtWi1jUQ?oc=5) — Android Authority TWS｜要確認｜2026-12-16T08:47:00+00:00 UTC｜discovery_index
 - [Samsung Galaxy S25 Ultra: Price, Pros & Cons, and Is It Worth It? - Android Authority](https://news.google.com/rss/articles/CBMidEFVX3lxTE9fWjktOW16LVZLbnBoUDh6VFRQX3VxcTNISDJZMXhyQWVDZ2ttbU1aUjlHYWluRkxrbjVlX3QxcFpJOWlvUG5kMVhfeDZiZVhNNU8wZndhMG50NXJtdEVWSzJmYmNoZk91SEpiMGFEUWstMGx2?oc=5) — Android Authority TWS｜要確認｜2026-12-15T21:24:34+00:00 UTC｜discovery_index
 - [\[News\] Samsung’s Z Flex Could Debut as Early as 2027, Paving the Way for World’s First Commercial Slidable Smartphone - TrendForce](https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSkdlZklxVm9zZjlPeGJHa1V4VUZsbzJ6SjhvSW1UeE1PVkY2R2VtOXVnVUVoMWI5c3lOazREdFlhekJpbndrVnFWcDdPZTBJVUEzVnpoUXpITnJQb2pkRjNaMWsyRjBod2dpRnRoZGEyaGM3aUUtTl9yck8zb2FTcXpXeTBnV1BGTmhrZ0Uzaks1bkFTNDBXc0RVeE1MOU5IY0pIaEZPV3JSQ2hxS3VSdTZXMjBScG1tZ3g3d3B1eG9RMHV2ZEZVWGxENnpqSmtTYUNvTkF4WjdfM1oyd1NHaFpLV003WXh0Q3hsRg?oc=5) — TrendForce｜要確認｜2026-12-16T01:43:34+00:00 UTC｜discovery_index

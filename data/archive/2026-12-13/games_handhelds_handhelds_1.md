@@ -1,4 +1,4 @@
-# handhelds / 2026-12-13 / 候補 1–41
+# handhelds / 2026-12-13 / 候補 1–40
 
 - [nightly-20261213](https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261213) — ROCKNIX nightly｜優先｜2026-12-13T09:36:34+00:00 UTC｜github_event
 - [AYANEO Just Put a microSD Slot in a Telescopic Controller](https://retrohandhelds.gg/ayaneo-just-put-a-microsd-slot-in-a-telescopic-controller) — Retro Handhelds｜要確認｜2026-12-12T17:00:11+00:00 UTC｜article_metadata
@@ -21,7 +21,6 @@
 - [Homicidy - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpTHBDbk8yRUtMVlB2LVpRSGxvU0lOM21tZk1CeEplVUJGZzB2UjV4cHN5UjN3ckNvaC1kazk1U2RyRWRLaVc1VUpqNmlVU0haeGFFU0NMZ2ZLSFpmdzZLUzhB?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T08:00:00+00:00 UTC｜discovery_index
 - [It Takes Two - Steam](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hN0oyV05rUVVKUVlsX2ZETURJNWJTSE1KNjRKSV85bHVtcFVTSENWcl9BbFQ0bndnODVoLTdOYlBJY3FQZ3FwcnpJZUpXc1owaTRwZTNhY1U4djVOcUI3ZDA4NDEyWHc?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T16:40:54+00:00 UTC｜discovery_index
 - [Lossless Scaling - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE5BeDlNZkFBejVqQ1lDNmg0ekJuemt2WTk0ckkzdVpSYnJua1FISU5GSW9qcFZjT0w3UzBBMVdUN09mUzVBM1JvbkRBOEdSQ21KVzEzSWItUFdnMW1rQzFvalJtODVvSVI5MHZ3?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T17:26:59+00:00 UTC｜discovery_index
-- [OMSI 2: Steam Edition on Steam - Steam](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBZlY0OG92VEU5UlBFUDM3Nlh1Wi1Za214V042UmE4cFI1TGJKUWtxYW1JY3ZQUUw5SDNPYVg5SXlFeUNFU2c4QUNubjYwOFZLWFEzOHh4TjhwRTk0NUtkM2tMNWNnOTBlQ3pkcUtCZUk?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T16:54:56+00:00 UTC｜discovery_index
 - [Pawn Shop Tycoon - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE1CLThYMUVYM0w0WkNLaEE1enRjT2lIZTlsN0Rxb0ZvOG9Jd1ZrZlRfVHg1dUp2MlFlYmZQZXFxZjB3d2pySG1WQ2xCbi1hM0JLbWU0SW8zNGpRVWx1alpZYkdXcXc0UHk2eUVFdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T14:09:01+00:00 UTC｜discovery_index
 - [Pawns of War II - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTFAyeEwtUVUwUVg3WkNLbDcwa0RRZXE2TjgzZ212U2xuazJYR2tfMVQ5RlFzbUFmQUYxUy04Yi1DcXNwb0E5TVQ4UlZqVjdkbUtqZ3hBUEJHZXNlMjZkbVRfT2JhVFdYM1lPemE4?oc=5) — Valve Steam Deck｜要確認｜2026-12-12T18:37:40+00:00 UTC｜discovery_index
 - [Persona 4 Golden - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE9IZWxFZ2t5T1ZZcndrNVh3aXJPeE5YSWt0ODAyRmxubzl2bG1TLTh3T29BZDlFc1o1VnV5YW83N1pXekU5b1JKUFdmalkzWTcxTWhJNk1SbldoY2R4NnFWY2FiSXBCR21FWjg5bg?oc=5) — Valve Steam Deck｜要確認｜2026-12-13T14:22:00+00:00 UTC｜discovery_index

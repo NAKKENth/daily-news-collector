@@ -1,6 +1,7 @@
-# pc_hardware_recovery | 2026-12-16 JST | 2026-12-16T21:00:31+00:00 | 候補のみ
-## discovery (329)
+# pc_hardware_recovery | 2026-12-16 JST | 2026-12-16T21:50:22+00:00 | 候補のみ
+## discovery (330)
 ### pc_technology
+R0094 MS Office Not working | Microsoft Learn | 12/13 15:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0092 My Word and excel is not working | Microsoft Learn | 12/13 23:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0109 New apps | Microsoft | 12/13 17:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0083 NVIDIA Build Account Verification – SMS Code Not Received (+976 Mongolia) | NVIDIA Developer Forums | 12/13 21:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13

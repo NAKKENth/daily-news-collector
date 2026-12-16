@@ -336,7 +336,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "AI候補",
-      "possible_event_id": "e632c8feeea9",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXlabXh1MWFtTlJjbmJNZmZ1MlRfczh2RFIyT3ZOdDQxNDNtQUtfOF9keFdXMmtTZDFIN0xvenVELXNNYVdsQzZnT3Jud3phMTcxTVEtanVsRmJZeXJZYlI4RVRySkpwQmUxT3JjVGJUTlNQNDF0LXJiSkF2aDdBRzczbVhyVXlHNzNpZlp6UWpyQTg?oc=5",
@@ -460,7 +459,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T17:02:10+00:00",
+      "published_utc": "2026-12-14T20:04:07+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -473,7 +472,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T17:02:10+00:00",
+          "published_utc": "2026-12-14T20:04:07+00:00",
           "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -553,6 +552,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T01:34:22+00:00",
           "title": "Move from standalone Claude Design to Claude | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "662da95a8140ee9e81006a06",
+      "topic": "ai",
+      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-14T18:06:07+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:06:07+00:00",
+          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -943,6 +968,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T15:59:34+00:00",
           "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "8faa1290fa9093b947f79dec",
+      "topic": "ai",
+      "title": "Billing and payments for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1FlMDF6NUNac1dNbl9CaV9NdERhNERkbUNxeVk5eW9rOTBFcWlaZUtfV3FVZ0o4X3ZJRFJOdFVTdkpxUXRUZWxkNXp6dE1hRVJqcnV3c0ZJRklNeVVZeFVWSnl1TFh2enVodVdFeE85Q0JwT1A2c25Na2QydHJYMzJHV3QzN3g4?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Billing and payments for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-14T20:27:03+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1FlMDF6NUNac1dNbl9CaV9NdERhNERkbUNxeVk5eW9rOTBFcWlaZUtfV3FVZ0o4X3ZJRFJOdFVTdkpxUXRUZWxkNXp6dE1hRVJqcnV3c0ZJRklNeVVZeFVWSnl1TFh2enVodVdFeE85Q0JwT1A2c25Na2QydHJYMzJHV3QzN3g4?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T20:27:03+00:00",
+          "title": "Billing and payments for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -4299,7 +4350,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp Reuters",
-      "published_utc": "2026-12-15T07:45:13+00:00",
+      "published_utc": "2026-12-14T18:29:00+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4312,7 +4363,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T07:45:13+00:00",
+          "published_utc": "2026-12-14T18:29:00+00:00",
           "title": "British competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp - Reuters"
         }
       ]
@@ -4559,7 +4610,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "New York becomes second US city to ban personalized pricing Reuters",
-      "published_utc": "2026-12-14T16:57:00+00:00",
+      "published_utc": "2026-12-14T17:07:53+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4572,7 +4623,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T16:57:00+00:00",
+          "published_utc": "2026-12-14T17:07:53+00:00",
           "title": "New York becomes second US city to ban personalized pricing - Reuters"
         }
       ]
@@ -4732,32 +4783,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T22:01:33+00:00",
           "title": "Make your own Home Screen widgets with Claude for iOS | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "fa10e2d4094ba9dce5b97943",
-      "topic": "ai",
-      "title": "The biggest upgrade to Gemini Live yet - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-      "source": "Google AI",
-      "publisher": "blog.google",
-      "description": "The biggest upgrade to Gemini Live yet blog.google",
-      "published_utc": "2026-12-14T17:00:00+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-          "source": "Google AI",
-          "publisher": "blog.google",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T17:00:00+00:00",
-          "title": "The biggest upgrade to Gemini Live yet - blog.google"
         }
       ]
     },
@@ -4992,33 +5017,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T22:35:02+00:00",
           "title": "ChatGPT Rate Card (Plus and Pro plans) - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "118e6065a7eee9c16cb5c32b",
-      "topic": "ai",
-      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T21:05:28+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "possible_event_id": "e632c8feeea9",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T21:05:28+00:00",
-          "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -6010,32 +6008,6 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T03:04:34+00:00",
           "title": "Geralt Will Return in The Witcher 4 As an NPC"
-        }
-      ]
-    },
-    {
-      "id": "16dea457bf53925fd27ef950",
-      "topic": "pc",
-      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say Reuters",
-      "published_utc": "2026-12-15T05:09:00+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:09:00+00:00",
-          "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters"
         }
       ]
     },

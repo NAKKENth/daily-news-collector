@@ -292,32 +292,6 @@
       ]
     },
     {
-      "id": "4ee6bc3b15ffd1821e9e5e75",
-      "topic": "ai",
-      "title": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY21hNjNoUDBDQ1VCLTJxRUxQQXFYREpKeWIydXhhSGQ0cWs5cUU0MnhmRHJjYmt3TGZBcFNyNElJZzZpRk13a01FNmRabzUxd3B5WG1wOXRvVGdTb25YQzh4dEtXODRNakFnVk95Q1JmU2psV2lyQUdkS253b0FvdDZ4bTYtX2R0VXUzRmkwNWtacWs?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-12T23:46:04+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY21hNjNoUDBDQ1VCLTJxRUxQQXFYREpKeWIydXhhSGQ0cWs5cUU0MnhmRHJjYmt3TGZBcFNyNElJZzZpRk13a01FNmRabzUxd3B5WG1wOXRvVGdTb25YQzh4dEtXODRNakFnVk95Q1JmU2psV2lyQUdkS253b0FvdDZ4bTYtX2R0VXUzRmkwNWtacWs?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T23:46:04+00:00",
-          "title": "Paid weekly Work and Codex rate limit resets | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "9b3c82864fe5e94bf59f2229",
       "topic": "ai",
       "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center",
@@ -2849,6 +2823,32 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "8efc28df0f534b9a6f3ebe6e",
+      "topic": "ai",
+      "title": "UK's Burnham arrives at G20 with AI aims, challenge to Putin - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "UK's Burnham arrives at G20 with AI aims, challenge to Putin Reuters",
+      "published_utc": "2026-12-13T00:08:41+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T00:08:41+00:00",
+          "title": "UK's Burnham arrives at G20 with AI aims, challenge to Putin - Reuters"
+        }
+      ]
     },
     {
       "id": "e983509050c6dda881fd3ca8",
@@ -6829,32 +6829,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T12:00:00+00:00",
           "title": "I tested the iPhone 18 Pro Max's 60W charging, and Google's Pixel looks embarrassingly slow - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "cf7cd25ebd03ba4682e04c84",
-      "topic": "ai",
-      "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent Reuters",
-      "published_utc": "2026-12-12T20:45:00+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T20:45:00+00:00",
-          "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters"
         }
       ]
     },

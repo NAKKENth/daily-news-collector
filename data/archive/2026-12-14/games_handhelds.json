@@ -370,32 +370,6 @@
       ]
     },
     {
-      "id": "bafb56bf781d2952599e3a65",
-      "topic": "racing_games",
-      "title": "Happy Wheels on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVUxjVW1BcGJLbWJZeTJBR2JVZTBzUmNnOUk4TVM1NEc5eXhzWHN0US1RVGQxS2NpVnFYcWVCS3IySEFsWm9zR09EUW5HSkJFRk50M2tBZ2pQUk9ka1p5Y2VnS01oTlE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Happy Wheels on Steam Steam",
-      "published_utc": "2026-12-13T23:42:14+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BVUxjVW1BcGJLbWJZeTJBR2JVZTBzUmNnOUk4TVM1NEc5eXhzWHN0US1RVGQxS2NpVnFYcWVCS3IySEFsWm9zR09EUW5HSkJFRk50M2tBZ2pQUk9ka1p5Y2VnS01oTlE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T23:42:14+00:00",
-          "title": "Happy Wheels on Steam - Steam"
-        }
-      ]
-    },
-    {
       "id": "bec8fbdde5e0ee0ba51b2fad",
       "topic": "racing_games",
       "title": "F1® 25: 2026 Season Pack - Steam",
@@ -1100,11 +1074,11 @@
     {
       "id": "fef86e1f6b124372f5771a33",
       "topic": "racing_games",
-      "title": "Quickdrive - Steam",
+      "title": "Save 30% on Quickdrive on Steam - Steam",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Quickdrive Steam",
+      "description": "Save 30% on Quickdrive on Steam Steam",
       "published_utc": "2026-12-14T08:00:00+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
@@ -1119,7 +1093,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T08:00:00+00:00",
-          "title": "Quickdrive - Steam"
+          "title": "Save 30% on Quickdrive on Steam - Steam"
         }
       ]
     },
@@ -1609,6 +1583,32 @@
       "article_published_raw": "2026-12-13T20:58:00+01:00",
       "article_modified_raw": "2026-12-13T21:22:40+01:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "f2d04734cee70543d65df5a4",
+      "topic": "racing_games",
+      "title": "Immersive Trophies 1.0.15 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtY0VtYkt4eVEtMXJNc2dqZG9SZHlBNWVQdDVmRHYyR1VlU2VMc1JJTVQ1ZlE0TjRNeTYzNFFRTnR1TDFUckNwcDFycElueUFCMldTTDdNQldTV3dHTHhVaDVseTNUeXlBanV3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Immersive Trophies 1.0.15 overtake.gg",
+      "published_utc": "2026-12-13T16:55:52+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtY0VtYkt4eVEtMXJNc2dqZG9SZHlBNWVQdDVmRHYyR1VlU2VMc1JJTVQ1ZlE0TjRNeTYzNFFRTnR1TDFUckNwcDFycElueUFCMldTTDdNQldTV3dHTHhVaDVseTNUeXlBanV3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T16:55:52+00:00",
+          "title": "Immersive Trophies 1.0.15 - overtake.gg"
+        }
+      ]
     },
     {
       "id": "b513d8f19cfec2d401972c0f",
@@ -2559,6 +2559,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "689f1327b664",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0hMaDhvNUVmVkRGLTVYYnVOMEstM1dNUnhDVHBUVFN5OGp3bTI2bFpFOVBfMFdDMDNBdHQzWFBkTzBpTE9OdkY1ZDZ3Nk5wOFlYRFVSbWlveUdFUWZtNTZLc1U0Z1pWUV9RdkhKSzFRbzdIYk9VS2pIYUsxU01WYXNSVzNoMm9tWjdsUw?oc=5",
@@ -3146,11 +3147,11 @@
     {
       "id": "8ded929b6a6b90dd358a64ba",
       "topic": "racing_games",
-      "title": "AeroWings 0.5 - overtake.gg",
+      "title": "AeroWings 0.6 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HVnFaV2ZBanZuZml4aUpjR3V5VTdVMGVLRGRkYjV0MWhWNjdPbUtmLW56bzRYQzkteHJEQi1VcE42UjYxZmViZjNBVWNuak9hNlM4bmhLblBRZUNxd3p3?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "AeroWings 0.5 overtake.gg",
+      "description": "AeroWings 0.6 overtake.gg",
       "published_utc": "2026-12-14T05:26:14+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
@@ -3165,7 +3166,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T05:26:14+00:00",
-          "title": "AeroWings 0.5 - overtake.gg"
+          "title": "AeroWings 0.6 - overtake.gg"
         }
       ]
     },
@@ -3999,6 +4000,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T08:00:00+00:00",
           "title": "Orbivore - Steam"
+        }
+      ]
+    },
+    {
+      "id": "65fd77da9f1f913866b1086e",
+      "topic": "racing_games",
+      "title": "1935 - Mercedes-Benz W25 A-B Grands prix - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUUFPa3lxLWw0Y2hyQmZSd0NKeGkwNFNUeWZoR21RQm0xQ3hWZll0ZmpzTFJlTE5XZUhwc19tLUVKdHNMa0FMeVBkU2lZUldidW43bHI5alRQMXZYMVZmRFBaRUZjRmQ4d3NscVpFZlNYYkcxODVRdFppT185XzFxMXFGU1hzVmdFWG9IMXM3Yw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "1935 - Mercedes-Benz W25 A-B Grands prix - Reviews overtake.gg",
+      "published_utc": "2026-12-13T20:16:23+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUUFPa3lxLWw0Y2hyQmZSd0NKeGkwNFNUeWZoR21RQm0xQ3hWZll0ZmpzTFJlTE5XZUhwc19tLUVKdHNMa0FMeVBkU2lZUldidW43bHI5alRQMXZYMVZmRFBaRUZjRmQ4d3NscVpFZlNYYkcxODVRdFppT185XzFxMXFGU1hzVmdFWG9IMXM3Yw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T20:16:23+00:00",
+          "title": "1935 - Mercedes-Benz W25 A-B Grands prix - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "88d3f2e7cddedc401829a134",
+      "topic": "racing_games",
+      "title": "Telemetry Unmasked - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EWDBIR0Vua2FCUHNaRFZuSy1jVzBCN2N1QW9oMnJ6ZVM3dG80djBJakFuTl9SR0FCY3RseUVyYlhEY0xyMjYzRURTa19vZExCdDRSOURMSWwxdEdfX1BhUVZaeWFlak0yekRJ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Telemetry Unmasked overtake.gg",
+      "published_utc": "2026-12-13T19:59:50+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EWDBIR0Vua2FCUHNaRFZuSy1jVzBCN2N1QW9oMnJ6ZVM3dG80djBJakFuTl9SR0FCY3RseUVyYlhEY0xyMjYzRURTa19vZExCdDRSOURMSWwxdEdfX1BhUVZaeWFlak0yekRJ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T19:59:50+00:00",
+          "title": "Telemetry Unmasked - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "c4b062777cfa91918763116c",
+      "topic": "racing_games",
+      "title": "RC Motorsport Experience Racing System (Beta) v0.9.430 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaVZYbzFVTTBsT1NIQjBHajM2aS1YaEh6c2tnY01mZFR6c3l6c2NDblJ0STcxY1p1N1FEd19Rb2RBNUx4R2JERl9mdGF4VDBrQmwtNTVlTnEzcEF6N01XM0t4RVNBaEtvcXZzZVdTbGFiZnJHNWNVLUpQaXlJNVJGSGpJRTBtVGlfUUZCY0pzQkhGOFRtcXc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RC Motorsport Experience Racing System (Beta) v0.9.430 overtake.gg",
+      "published_utc": "2026-12-14T09:20:06+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "689f1327b664",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaVZYbzFVTTBsT1NIQjBHajM2aS1YaEh6c2tnY01mZFR6c3l6c2NDblJ0STcxY1p1N1FEd19Rb2RBNUx4R2JERl9mdGF4VDBrQmwtNTVlTnEzcEF6N01XM0t4RVNBaEtvcXZzZVdTbGFiZnJHNWNVLUpQaXlJNVJGSGpJRTBtVGlfUUZCY0pzQkhGOFRtcXc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:20:06+00:00",
+          "title": "RC Motorsport Experience Racing System (Beta) v0.9.430 - overtake.gg"
         }
       ]
     }
