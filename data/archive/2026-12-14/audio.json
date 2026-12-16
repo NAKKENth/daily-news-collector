@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "da1390ad9f2dec4db1d12e44",
-      "topic": "tws",
-      "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51MlNTYUdTNFRxVEJpdUlzcVZucVpLZkZhYXBBa21oTmp1Vk9UQVgzdkpuSTlIZldQXy0zcEpFSVR5WTY1VHBNaVdESDVDaVpwVkJIQktwTEdsQldnYjhOLWNMMG9CS2hJOWhPTEthc3Y2SjZpamxISg?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Healthcare & wellness blueprint - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-13T23:03:40+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51MlNTYUdTNFRxVEJpdUlzcVZucVpLZkZhYXBBa21oTmp1Vk9UQVgzdkpuSTlIZldQXy0zcEpFSVR5WTY1VHBNaVdESDVDaVpwVkJIQktwTEdsQldnYjhOLWNMMG9CS2hJOWhPTEthc3Y2SjZpamxISg?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T23:03:40+00:00",
-          "title": "Healthcare & wellness blueprint - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "55c5ea6727917fd1378aebc8",
       "topic": "tws",
       "title": "SDO collaboration - Bluetooth - Bluetooth® Technology Website",
@@ -3317,6 +3291,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T22:35:10+00:00",
           "title": "Are any Beyerdynamic open back headphones recommended by this site/community? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "396178ed79718298da3feef3",
+      "topic": "wired",
+      "title": "Activo Scoop - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kd21DUjlSUExSZmRZU3lFX1NkTEVxMTNZNDhjTzNfd0xTSzNScUthRFZiSm1lRUJxZHpCbGI3OGlOZFMyTGFWVkZSWEhKRWNRWGZMRTNfWnJiR0w1Yld3YzZ3?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Activo Scoop Head-Fi.org",
+      "published_utc": "2026-12-14T06:21:43+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kd21DUjlSUExSZmRZU3lFX1NkTEVxMTNZNDhjTzNfd0xTSzNScUthRFZiSm1lRUJxZHpCbGI3OGlOZFMyTGFWVkZSWEhKRWNRWGZMRTNfWnJiR0w1Yld3YzZ3?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T06:21:43+00:00",
+          "title": "Activo Scoop - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6e58c78e63382137b1ed3457",
+      "topic": "wired",
+      "title": "MUSES 02 OPAMP Pair - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tejBDS1pHd1dPWWt6Vm9sd2JGVmtpOUk2SXJTWllLeWt1S1lXY1VhSGtqU1VpcDBKUjhpZTB3SVlZMWVDQXU0aXpuUnZHZTdaX0F1RlhTcFQ5UEx6WEhScDRGNlF1RUpPN0dWSkJoelA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "MUSES 02 OPAMP Pair Head-Fi.org",
+      "published_utc": "2026-12-13T21:54:04+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tejBDS1pHd1dPWWt6Vm9sd2JGVmtpOUk2SXJTWllLeWt1S1lXY1VhSGtqU1VpcDBKUjhpZTB3SVlZMWVDQXU0aXpuUnZHZTdaX0F1RlhTcFQ5UEx6WEhScDRGNlF1RUpPN0dWSkJoelA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T21:54:04+00:00",
+          "title": "MUSES 02 OPAMP Pair - Head-Fi.org"
         }
       ]
     }

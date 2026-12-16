@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "be8f50c23a6f753df132f1b0",
-      "topic": "pc",
-      "title": "NVIDIA Holiday - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTTVsWHU2cy16VlRZdXQyTUJocjd4MzgteVRiRlpLdkJvbmVPWXc3WmRGSExueUNqc292eXo2MW5OSWl1aWgzYTE5WVJXeGpzNFFSb0x3WjNqMExyOF9zbjJKVER6NnYtX3U4?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "NVIDIA Holiday NVIDIA",
-      "published_utc": "2026-12-11T15:46:44+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTTVsWHU2cy16VlRZdXQyTUJocjd4MzgteVRiRlpLdkJvbmVPWXc3WmRGSExueUNqc292eXo2MW5OSWl1aWgzYTE5WVJXeGpzNFFSb0x3WjNqMExyOF9zbjJKVER6NnYtX3U4?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T15:46:44+00:00",
-          "title": "NVIDIA Holiday - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "01b43d722cf3a3a402bf4c42",
       "topic": "ai",
       "title": "Managing dots in ChatGPT workspaces | OpenAI Help Center - OpenAI Help Center",
@@ -210,32 +184,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-11T22:07:44+00:00",
           "title": "Share artifacts | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "d154ce83f3b24efa03ba3f31",
-      "topic": "pc",
-      "title": "Hermes Agent - Microsoft Store",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2WUU4VlpGNmlkT1R2ZFlmM2RHS09EcnVZU3M3eXRocTUtSzVwU1UtVThCM1RxTzZ6T0lMMGRCR1YtZXVJc1dNYWRVeHFoa3dLTG14UTQ2VUk4Zw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Store",
-      "description": "Hermes Agent Microsoft Store",
-      "published_utc": "2026-12-12T08:00:00+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2WUU4VlpGNmlkT1R2ZFlmM2RHS09EcnVZU3M3eXRocTUtSzVwU1UtVThCM1RxTzZ6T0lMMGRCR1YtZXVJc1dNYWRVeHFoa3dLTG14UTQ2VUk4Zw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Store",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-12T08:00:00+00:00",
-          "title": "Hermes Agent - Microsoft Store"
         }
       ]
     },

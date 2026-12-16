@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "0de34794d384bee699d86283",
-      "topic": "pc",
-      "title": "NVIDIA Holiday - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "NVIDIA Holiday NVIDIA",
-      "published_utc": "2026-12-13T22:30:34+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T22:30:34+00:00",
-          "title": "NVIDIA Holiday - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "037ba0049933df66f5330cf0",
       "topic": "pc",
       "title": "Technical support contact - Micron Technology - Micron",
@@ -58,6 +32,32 @@
       ]
     },
     {
+      "id": "f18da00d20433d8cc9ac2cd3",
+      "topic": "pc",
+      "title": "Download Microsoft Power BI Desktop from Official Microsoft Download Center - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CTjlJQXFET29mWWNUR3h5WER2V0FTS2ZRS2YxREJ0QjhyaWdfbUE3ZUMyVmZVSGlINEx2MmhZRS1hM3hyVm80Z1k0c3RGMzRWS0xSVkhxRnA0Rjk1bFFzeVUxa2JQelVOaW9rMWRXcw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Download Microsoft Power BI Desktop from Official Microsoft Download Center Microsoft",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CTjlJQXFET29mWWNUR3h5WER2V0FTS2ZRS2YxREJ0QjhyaWdfbUE3ZUMyVmZVSGlINEx2MmhZRS1hM3hyVm80Z1k0c3RGMzRWS0xSVkhxRnA0Rjk1bFFzeVUxa2JQelVOaW9rMWRXcw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Download Microsoft Power BI Desktop from Official Microsoft Download Center - Microsoft"
+        }
+      ]
+    },
+    {
       "id": "77ea168110302a36986e6971",
       "topic": "pc",
       "title": "export-compliance-review - AMD - AMD",
@@ -80,62 +80,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T14:07:33+00:00",
           "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
-      "id": "cf3d2803cf1a2cfad345cae7",
-      "topic": "pc",
-      "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き",
-      "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、通常月額1,500円のところ、最初の3か月間は月額99円(3か月で297円)で『Audibleプレミアムプラン』を利用できるキャンペーンが開催されています。さらに、本キャンペーンに申し込むと、500円分 […]",
-      "published_utc": "2026-12-13T15:02:27+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134114.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-13T15:02:27+00:00",
-          "title": "Audible 3か月分4500円が297円！さらに500円分のアマギフ付き"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/12/07",
-      "article_modified_raw": "2026/12/07",
-      "enrichment": "url_only"
-    },
-    {
-      "id": "8a5317a0eb77f815bc13be5a",
-      "topic": "ai",
-      "title": "Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjIweXZaYVdYcFJXZUE1SHByTVF2NVNqNktxNkstTFRoelRrdFBheW1SY05lZEtOUDdvMVI4RF82TkQzQ2kzMEpzdXBkWmp4bk1FTWNKam0xejlicWJQNzZCTTh5enU4OGN6RnVldl8tTDRnUm5mSUhZNGh3RDhXMmtaNA?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using College Planner in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T09:44:50+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjIweXZaYVdYcFJXZUE1SHByTVF2NVNqNktxNkstTFRoelRrdFBheW1SY05lZEtOUDdvMVI4RF82TkQzQ2kzMEpzdXBkWmp4bk1FTWNKam0xejlicWJQNzZCTTh5enU4OGN6RnVldl8tTDRnUm5mSUhZNGh3RDhXMmtaNA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T09:44:50+00:00",
-          "title": "Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -192,54 +136,28 @@
       ]
     },
     {
-      "id": "f2aae80c0f1cb0bf764c688a",
-      "topic": "ai",
-      "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1hHNjVQSVlGN3FMWmI2bXRNX2Vvc3B0cGwyRUFwRExxemV5VUxWTFJQMlo3T0xRZTRNaTBLRXF4dHNLVUYtUTYxWmd2QTNrcjZicWt3a0lPRDQ2YW1uRGxJbWE5OGJtNEFWUFNKVEtyaEtRMEJSa2ZQejJqNnZDdkZMSGZsOWpDWEpCQQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T11:44:07+00:00",
+      "id": "d154ce83f3b24efa03ba3f31",
+      "topic": "pc",
+      "title": "Hermes Agent - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2WUU4VlpGNmlkT1R2ZFlmM2RHS09EcnVZU3M3eXRocTUtSzVwU1UtVThCM1RxTzZ6T0lMMGRCR1YtZXVJc1dNYWRVeHFoa3dLTG14UTQ2VUk4Zw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Hermes Agent Microsoft Store",
+      "published_utc": "2026-12-14T08:00:00+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "AI候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1hHNjVQSVlGN3FMWmI2bXRNX2Vvc3B0cGwyRUFwRExxemV5VUxWTFJQMlo3T0xRZTRNaTBLRXF4dHNLVUYtUTYxWmd2QTNrcjZicWt3a0lPRDQ2YW1uRGxJbWE5OGJtNEFWUFNKVEtyaEtRMEJSa2ZQejJqNnZDdkZMSGZsOWpDWEpCQQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2WUU4VlpGNmlkT1R2ZFlmM2RHS09EcnVZU3M3eXRocTUtSzVwU1UtVThCM1RxTzZ6T0lMMGRCR1YtZXVJc1dNYWRVeHFoa3dLTG14UTQ2VUk4Zw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T11:44:07+00:00",
-          "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "50ba6faabdade67805abbd22",
-      "topic": "ai",
-      "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T11:00:38+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T11:00:38+00:00",
-          "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Hermes Agent - Microsoft Store"
         }
       ]
     },
@@ -296,32 +214,6 @@
       ]
     },
     {
-      "id": "0f0fbad45c60e427b7bfa413",
-      "topic": "ai",
-      "title": "ChatGPT Enterprise admin quickstart | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXR1VUxxVmN1UVp1aGpIYm1zeTc3U0lSc2FnTy1VOVVpb2ZZTVNCZDFENDRrLWdtNkxCNjBySjRYNUdWYVlTUjVNSVlXai1aeDdqUFYxaFR6M1hKU2NwTnFYOEhneVc0MFRUS3BucjN2dzVRSk5paVBhNHVUMlNBZnRudnU3Sjg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Enterprise admin quickstart | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T00:52:10+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObXR1VUxxVmN1UVp1aGpIYm1zeTc3U0lSc2FnTy1VOVVpb2ZZTVNCZDFENDRrLWdtNkxCNjBySjRYNUdWYVlTUjVNSVlXai1aeDdqUFYxaFR6M1hKU2NwTnFYOEhneVc0MFRUS3BucjN2dzVRSk5paVBhNHVUMlNBZnRudnU3Sjg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T00:52:10+00:00",
-          "title": "ChatGPT Enterprise admin quickstart | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "0d31a0ae272254ca0e1d9391",
       "topic": "pc",
       "title": "Spotlight Sessions - NVIDIA - NVIDIA",
@@ -374,6 +266,32 @@
       ]
     },
     {
+      "id": "db71595a42a8630907690410",
+      "topic": "pc",
+      "title": "HP - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HVlFiNFZ6b2J1SWpDc2xKM3JjNVFyRU90QnZ0bTRLUW1mRTdBMUpLSlBVdnUyX2dqdjhYUmJRdFJVUnBiZ0VvSFFhM3BjbUFaNEZZZ0s1UEJjUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "HP - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HVlFiNFZ6b2J1SWpDc2xKM3JjNVFyRU90QnZ0bTRLUW1mRTdBMUpLSlBVdnUyX2dqdjhYUmJRdFJVUnBiZ0VvSFFhM3BjbUFaNEZZZ0s1UEJjUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "HP - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
       "id": "8faa1290fa9093b947f79dec",
       "topic": "ai",
       "title": "Billing and payments for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
@@ -381,7 +299,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Billing and payments for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T08:32:41+00:00",
+      "published_utc": "2026-12-14T14:21:53+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -394,7 +312,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T08:32:41+00:00",
+          "published_utc": "2026-12-14T14:21:53+00:00",
           "title": "Billing and payments for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -452,54 +370,28 @@
       ]
     },
     {
-      "id": "922b5fb581ed92f9e51d1767",
+      "id": "27f51e958ca4d893220ba93b",
       "topic": "ai",
-      "title": "Setting up a Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2c1OG11cVl5elN5V3g3eDJLTUFOSnRQcWZzOElBMHFFWHVHNU0xd3JudHRwc2dkSFhNbDIzckw0OWk4N1lkemlMaGpId1RhTXFKUFVTSVdDcFVCMWFKaFkxSlVnVzM0X25nWjJWbWtMZG5VSjBNTGJ3cXhLVFJrd3FUdHg5cENSU19aVVp5LS0?oc=5",
+      "title": "Analyze uploaded videos with Video Understanding - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Setting up a Business Agent in Ads Manager | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T12:08:02+00:00",
+      "description": "Analyze uploaded videos with Video Understanding OpenAI Help Center",
+      "published_utc": "2026-12-13T17:12:11+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2c1OG11cVl5elN5V3g3eDJLTUFOSnRQcWZzOElBMHFFWHVHNU0xd3JudHRwc2dkSFhNbDIzckw0OWk4N1lkemlMaGpId1RhTXFKUFVTSVdDcFVCMWFKaFkxSlVnVzM0X25nWjJWbWtMZG5VSjBNTGJ3cXhLVFJrd3FUdHg5cENSU19aVVp5LS0?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T12:08:02+00:00",
-          "title": "Setting up a Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "d3a867f187603c5ff034a352",
-      "topic": "pc",
-      "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元",
-      "url": "https://www.nichepcgamer.com/archives/post-134778.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、『Kindle本 まとめ買いキャンペーン』が行われています。Kindle本をまとめて買うと、最大15％のポイントがもらえるお得なキャンペーンとなっています。ポイント還元率は以下。 4～7冊: 5％還元 […]",
-      "published_utc": "2026-12-14T05:59:30+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://www.nichepcgamer.com/archives/post-134778.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-14T05:59:30+00:00",
-          "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元"
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T17:12:11+00:00",
+          "title": "Analyze uploaded videos with Video Understanding - OpenAI Help Center"
         }
       ]
     },
@@ -526,6 +418,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T16:25:56+00:00",
           "title": "Analyze uploaded audio with Audio Understanding | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "06561daaeb62795d1ac8d72d",
+      "topic": "pc",
+      "title": "December 11, 2026 — KB5143899 (OS Builds 26300.10253, 26200.10253 and 26100.10253) Out-of-band - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSE00QldhdDU3LV9VWTBRcFNjRlZjbDd3RXduMU5IRmxhQmJjS1BacklHX0d0a0tEbmJCb1BxdW5jWFctS3NJYlYyTWRkSm5sNHA1U1Y2NHZUVmhNdURYcUZ1cWVpWlR2cjJmaVNPV3VHb2VudmRDSklqUm4tTVRvanNIRDRxRnJxV2dxaHNhN3g1bnhYczlOZ0t1VWt2c1JvWjVybjlCUVRnVFV3Q2NN?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "December 11, 2026 — KB5143899 (OS Builds 26300.10253, 26200.10253 and 26100.10253) Out-of-band Microsoft Support",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSE00QldhdDU3LV9VWTBRcFNjRlZjbDd3RXduMU5IRmxhQmJjS1BacklHX0d0a0tEbmJCb1BxdW5jWFctS3NJYlYyTWRkSm5sNHA1U1Y2NHZUVmhNdURYcUZ1cWVpWlR2cjJmaVNPV3VHb2VudmRDSklqUm4tTVRvanNIRDRxRnJxV2dxaHNhN3g1bnhYczlOZ0t1VWt2c1JvWjVybjlCUVRnVFV3Q2NN?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "December 11, 2026 — KB5143899 (OS Builds 26300.10253, 26200.10253 and 26100.10253) Out-of-band - Microsoft Support"
         }
       ]
     },
@@ -7998,32 +7916,6 @@
       ]
     },
     {
-      "id": "d83428dd726263f541e82585",
-      "topic": "pc",
-      "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Community Hub",
-      "description": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks Microsoft Community Hub",
-      "published_utc": "2026-12-14T08:00:00+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbERHRUk5ZkxGTC1tN3dkZUgtTmNOUmdzYjNpQ05iYWs1TXFRcGlmbVFLdERqTHBkS19fa1NwT3RHUTZ0ckFLZzBDcWRrMHc5d1M0NHJLRzYzVFBvSzc0Nk9HaVRRQlJ3X01LbEhDMnhTNjdEc0tuMHI5cFdjc2MxakxrcFNZNHFDUzBJYjVaSHFpVzY3Vlg4V0szcktpSEk2a2xWck1aY3Q0OHVmbmZhaWJkX2hvaXFPRm41WEgtLUdINF9DWEhLVjhJTVBKMXNxUXBEcmxULWlyM08xZ3c?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Community Hub",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T08:00:00+00:00",
-          "title": "Ask Microsoft Security: Defending against ARTEX and AI-powered attacks - Microsoft Community Hub"
-        }
-      ]
-    },
-    {
       "id": "c85e726855f2d4c01de2e46a",
       "topic": "pc",
       "title": "Outlook Classic Gmail OAuth fails with localhost:8011 ERR_CONNECTION_REFUSED - Microsoft Community Hub",
@@ -8514,6 +8406,500 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T01:04:00+00:00",
           "title": "Earthquake in northwest China kills at least 62, damages thousands of houses - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "68813a7968d45ff43b00ae34",
+      "topic": "pc",
+      "title": "Intern, NAND PI Design Rule - Micron",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2hWQ2N4c1BBNkV3aWcxdEdkMlhPUHF5dWg0Z2NfZ1lVbExCd3NJTTVSeWFYa1JJejhBT3FwVW9VSmsyc19DRzhWRFlPaXc4ZThFRkU0bjZxSFZmZ1dEVkZMTXR5S3QzSXFyTnFrYjA4YkNEUDVTcTF3TkFSTnV4eHJodXhuQmVqYlI1TW9MSU40QzkyWHVSX1pGNUE5enNJVlRwUzgzeTV2VVE0djUyQm9n?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Intern, NAND PI Design Rule Micron",
+      "published_utc": "2026-12-14T14:22:56+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa2hWQ2N4c1BBNkV3aWcxdEdkMlhPUHF5dWg0Z2NfZ1lVbExCd3NJTTVSeWFYa1JJejhBT3FwVW9VSmsyc19DRzhWRFlPaXc4ZThFRkU0bjZxSFZmZ1dEVkZMTXR5S3QzSXFyTnFrYjA4YkNEUDVTcTF3TkFSTnV4eHJodXhuQmVqYlI1TW9MSU40QzkyWHVSX1pGNUE5enNJVlRwUzgzeTV2VVE0djUyQm9n?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T14:22:56+00:00",
+          "title": "Intern, NAND PI Design Rule - Micron"
+        }
+      ]
+    },
+    {
+      "id": "d20f6013463dbc1c9ebf7902",
+      "topic": "pc",
+      "title": "AMD Low-End SoCs - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16UU12UVNiejU3VnQ4NnJDSEgzcGk0YW5CUXBld1c1ZHhwS3hXWDA2akg5OVQ1NnhCN2pIal9VeU1MODVqX1owd21ZWnNVeXhHcGZMU0VDTkVpVUVlREZLUFRfU3YzdC1CV2xYdU9lMnBMUURPeXpzbUxsUDJGQQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "AMD Low-End SoCs AMD",
+      "published_utc": "2026-12-14T00:20:50+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16UU12UVNiejU3VnQ4NnJDSEgzcGk0YW5CUXBld1c1ZHhwS3hXWDA2akg5OVQ1NnhCN2pIal9VeU1MODVqX1owd21ZWnNVeXhHcGZMU0VDTkVpVUVlREZLUFRfU3YzdC1CV2xYdU9lMnBMUURPeXpzbUxsUDJGQQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T00:20:50+00:00",
+          "title": "AMD Low-End SoCs - AMD"
+        }
+      ]
+    },
+    {
+      "id": "88a0d3217cb52fd9148ecfde",
+      "topic": "pc",
+      "title": "Support Vivado on Apple Silicon - AMD",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTlDZlRESTdMcGlTbUlPMEc0RWdrNFo4RHdaTkg2UWdhN3RaM1c1Ni1sbTBPRTA2aUdyNDZEVVdSeC1Nck51c19EX0E2dklneEw5cGxSd0t2LW5tTXZaWUgzdlRPT1hVMVhIRjMyRUlXWGJSaHRoTVJZazhteGRQMjRNUUN1Z3VWREpLQWl3VHZ0NGFZOUg2VA?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Support Vivado on Apple Silicon AMD",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTTlDZlRESTdMcGlTbUlPMEc0RWdrNFo4RHdaTkg2UWdhN3RaM1c1Ni1sbTBPRTA2aUdyNDZEVVdSeC1Nck51c19EX0E2dklneEw5cGxSd0t2LW5tTXZaWUgzdlRPT1hVMVhIRjMyRUlXWGJSaHRoTVJZazhteGRQMjRNUUN1Z3VWREpLQWl3VHZ0NGFZOUg2VA?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Support Vivado on Apple Silicon - AMD"
+        }
+      ]
+    },
+    {
+      "id": "b47f2ce44679da046a11b3a8",
+      "topic": "pc",
+      "title": "Power BI December 2026 Feature Summary - Microsoft Fabric Community",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlZvQWFUekhZMnRoSGpCSFB1Znd2aVJnX0FaSF84TFlEaksyRGJHNUR5LWRDZnh4ZmpEWVZWaUVXMHRqQWxWVFI4Z3RUOVdoSi1aSzNxb1RqeGFOYlQyZ2JQaExWa2F4YzFpUUdnVGJuQjhjUUZKMTM4SVBzSElGZ0ZibnBWYjc1SnFkQVFoVXRNVEFDcjV4SmoxaXlYOGR3eUJSdGIySy1RQzd2Rmc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Fabric Community",
+      "description": "Power BI December 2026 Feature Summary Microsoft Fabric Community",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlZvQWFUekhZMnRoSGpCSFB1Znd2aVJnX0FaSF84TFlEaksyRGJHNUR5LWRDZnh4ZmpEWVZWaUVXMHRqQWxWVFI4Z3RUOVdoSi1aSzNxb1RqeGFOYlQyZ2JQaExWa2F4YzFpUUdnVGJuQjhjUUZKMTM4SVBzSElGZ0ZibnBWYjc1SnFkQVFoVXRNVEFDcjV4SmoxaXlYOGR3eUJSdGIySy1RQzd2Rmc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Fabric Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Power BI December 2026 Feature Summary - Microsoft Fabric Community"
+        }
+      ]
+    },
+    {
+      "id": "b84bc0e82098d3b48daa20d7",
+      "topic": "pc",
+      "title": "Apple Devices - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wZE8wVHBPSlRJckg4cThfMElVQkpuNEY1bGlveDBMMlBGMFpfY2x2alN5VG5fcWxjaUZJU3d2cVpMNWw3elhZM0x1YUNmVFJjb3pHYUJBM0p5QQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Apple Devices - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wZE8wVHBPSlRJckg4cThfMElVQkpuNEY1bGlveDBMMlBGMFpfY2x2alN5VG5fcWxjaUZJU3d2cVpMNWw3elhZM0x1YUNmVFJjb3pHYUJBM0p5QQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Apple Devices - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "706f9b29927a52573ebc0862",
+      "topic": "pc",
+      "title": "Apple Music - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhVl81OVNWVGRRcTJiX1NGQ1VfWHRqY25kNWhZa0lFTGdJR0I0c2s4TjhPMG9TNGhsTV96ZVBxSXdpS1dDZk11Z0lOWU83WmVid3JTNFF5YkxWUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Apple Music - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhVl81OVNWVGRRcTJiX1NGQ1VfWHRqY25kNWhZa0lFTGdJR0I0c2s4TjhPMG9TNGhsTV96ZVBxSXdpS1dDZk11Z0lOWU83WmVid3JTNFF5YkxWUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Apple Music - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "f66cf124a255b7850f48d7a2",
+      "topic": "pc",
+      "title": "ibis Paint - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tS1ZnSDQ1cXltZjEydWFXV0VhTm4wdkdhZjZfQnFmcW01ZnFnUzAwYXF6WFBCLXZObXZDcGQ5b3lCS1VtUXBURkhWQTB1MFloZTBwbEloUDc4dw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "ibis Paint - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tS1ZnSDQ1cXltZjEydWFXV0VhTm4wdkdhZjZfQnFmcW01ZnFnUzAwYXF6WFBCLXZObXZDcGQ5b3lCS1VtUXBURkhWQTB1MFloZTBwbEloUDc4dw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "ibis Paint - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "d42a174775838c36d80de3a5",
+      "topic": "pc",
+      "title": "Power Apps Developer Plan Guide: Features and Benefits - Power Platform - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HbWVJWkZySDdvWGM2ZVdyQVZZc2xjNnpiRDJqcWk2QWctT0pWSmgtdUw1RTVMbm5acUNLRzhrWU9XY2dacFZRNDhEZkw5REFUV1VTNlhhSkh3dEtITl9KM1ExcWo0dUtKT25YeUVwbVQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Power Apps Developer Plan Guide: Features and Benefits - Power Platform Microsoft Learn",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HbWVJWkZySDdvWGM2ZVdyQVZZc2xjNnpiRDJqcWk2QWctT0pWSmgtdUw1RTVMbm5acUNLRzhrWU9XY2dacFZRNDhEZkw5REFUV1VTNlhhSkh3dEtITl9KM1ExcWo0dUtKT25YeUVwbVQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Power Apps Developer Plan Guide: Features and Benefits - Power Platform - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "0b7197f7382dbd06cfd39c87",
+      "topic": "ai",
+      "title": "Copilot Code - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50RVVCTENpUXVpaC1YRUdDWWZFcHdERkc4RUt5NzVObGZ6d0dFZFY3Y2kzMjJ6Y29WT3pqbGk2a3pXa0lFUGZMVnJzYTMzQWhWT29wRllzbkRLejA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Copilot Code Microsoft Learn",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50RVVCTENpUXVpaC1YRUdDWWZFcHdERkc4RUt5NzVObGZ6d0dFZFY3Y2kzMjJ6Y29WT3pqbGk2a3pXa0lFUGZMVnJzYTMzQWhWT29wRllzbkRLejA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Copilot Code - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "4f71d45bec55c01da8a5ec44",
+      "topic": "pc",
+      "title": "115 PDF Suite - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51MmtleS1FTmFzUF9aUkFSajZSUTloTVlqMU80NS04aDNvTmUzM01mZlQteW0zYldpa0ZXVXJMajZXazVyNHJKYk5GZzQ0enFHZXItb1NaMnhOQUt4SV92bzFxcUg2ZEFnMGxLcmd3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "115 PDF Suite - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51MmtleS1FTmFzUF9aUkFSajZSUTloTVlqMU80NS04aDNvTmUzM01mZlQteW0zYldpa0ZXVXJMajZXazVyNHJKYk5GZzQ0enFHZXItb1NaMnhOQUt4SV92bzFxcUg2ZEFnMGxLcmd3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "115 PDF Suite - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "15b8a66724df7cb3705adccb",
+      "topic": "pc",
+      "title": "PhonePcSync - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03OWZOYl9UZngtbkRpXzN4cl9HQmtXT21YZUNxRUZENDZUQVFwdXRhbTU4aE1oTy1taURTcXNiLVh4NGhKM0RmcjBPTXBjTGFUbzE2UGIxSnQ4dw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "PhonePcSync Microsoft Store",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03OWZOYl9UZngtbkRpXzN4cl9HQmtXT21YZUNxRUZENDZUQVFwdXRhbTU4aE1oTy1taURTcXNiLVh4NGhKM0RmcjBPTXBjTGFUbzE2UGIxSnQ4dw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "PhonePcSync - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "13e2bbea702d390eb28e652b",
+      "topic": "pc",
+      "title": "Outlook.com keeps sending from my old alias (including via Microsoft Graph) - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNalNjRE91aGNaS1hfdDBGOEJLbzZCWVo0cWRNZzZXSkt6STNSOGZkR1RLcnUtWkJYcmctMHBqSS1fdk9VWUpFWWFBbTJOX3V0a0xLdUw4aV9TNVFRdjBnVm9rRkJTZnF2aE5WX3FYNW9JcDFhQzlqWWtPX2VuMWxzMnZmY2MzSXBlOHlxQW1nRlI1X0dxWEpVaDN3cXpZZWR4NXQ4R2xLMzN3dnhpQVdxUXh0TGtfWlFVYkVTVzFVdVRNS3dJWHRwZVlxVWhJZFVTS2VheGdoZ1pnVkg5?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Outlook.com keeps sending from my old alias (including via Microsoft Graph) Microsoft Community Hub",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNalNjRE91aGNaS1hfdDBGOEJLbzZCWVo0cWRNZzZXSkt6STNSOGZkR1RLcnUtWkJYcmctMHBqSS1fdk9VWUpFWWFBbTJOX3V0a0xLdUw4aV9TNVFRdjBnVm9rRkJTZnF2aE5WX3FYNW9JcDFhQzlqWWtPX2VuMWxzMnZmY2MzSXBlOHlxQW1nRlI1X0dxWEpVaDN3cXpZZWR4NXQ4R2xLMzN3dnhpQVdxUXh0TGtfWlFVYkVTVzFVdVRNS3dJWHRwZVlxVWhJZFVTS2VheGdoZ1pnVkg5?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Outlook.com keeps sending from my old alias (including via Microsoft Graph) - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "f7c9cdb9d0cb40fda946825b",
+      "topic": "pc",
+      "title": "ELARA IPTV Stream Analyzer - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zX3JZOE9STHJaeUFuUWlRaHRyeWZLbGZmd29OWEhsYnU5bHBJdHlGQ3k5LTdEVmZxNEhHbGRDY2lETS1SWE1SRXNpOW10LW0wZDlMa0tLNVJTdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "ELARA IPTV Stream Analyzer Microsoft Store",
+      "published_utc": "2026-12-14T09:11:40+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zX3JZOE9STHJaeUFuUWlRaHRyeWZLbGZmd29OWEhsYnU5bHBJdHlGQ3k5LTdEVmZxNEhHbGRDY2lETS1SWE1SRXNpOW10LW0wZDlMa0tLNVJTdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:11:40+00:00",
+          "title": "ELARA IPTV Stream Analyzer - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "6e12b8053237697cecec586f",
+      "topic": "pc",
+      "title": "PassHulk Password Manager - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0cHFxbm0yU0o4bWd5bUhyLVhfMjJXRDY5TzNvMW43WnpxNENJMHFjVEo3TzNzQ3hXUUoyYk50Z1RCeFBuUnhOVmNneDM2ZVFXTjBHMTVPYUJkdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "PassHulk Password Manager Microsoft Store",
+      "published_utc": "2026-12-14T10:05:42+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0cHFxbm0yU0o4bWd5bUhyLVhfMjJXRDY5TzNvMW43WnpxNENJMHFjVEo3TzNzQ3hXUUoyYk50Z1RCeFBuUnhOVmNneDM2ZVFXTjBHMTVPYUJkdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T10:05:42+00:00",
+          "title": "PassHulk Password Manager - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "bdb506af9ac92de4a5fd0fa3",
+      "topic": "pc",
+      "title": "Trending games - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHbWpiRS0zajFjc3RXQXFyTm0tRGVXRHZjOUlVanM0U3hCZ0tNdGVsclY4ZEExd01VSERmX0tycjNlNk5KanlyUnN0bTlSbXlldHhZTmFsOHpjWFZJY0NZc2VHeTNFQ3ZmUlh3Vjl2T1JNazJiSHE4Y1AxbHNqdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Trending games Microsoft",
+      "published_utc": "2026-12-13T17:55:43+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHbWpiRS0zajFjc3RXQXFyTm0tRGVXRHZjOUlVanM0U3hCZ0tNdGVsclY4ZEExd01VSERmX0tycjNlNk5KanlyUnN0bTlSbXlldHhZTmFsOHpjWFZJY0NZc2VHeTNFQ3ZmUlh3Vjl2T1JNazJiSHE4Y1AxbHNqdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T17:55:43+00:00",
+          "title": "Trending games - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "3b0f6a47430a48b04b930be3",
+      "topic": "pc",
+      "title": "Pulse Warden - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BbG1SUklvelBNQldna3c1UDdURnVJWk43cGNGeENKSVpjemtkelFYejYxeEtvV0x3VS13SmEwbDI2YklJOThtUzJaYkVYbFoxdWxObEtYcVg4QQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Pulse Warden Microsoft Store",
+      "published_utc": "2026-12-14T09:14:25+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BbG1SUklvelBNQldna3c1UDdURnVJWk43cGNGeENKSVpjemtkelFYejYxeEtvV0x3VS13SmEwbDI2YklJOThtUzJaYkVYbFoxdWxObEtYcVg4QQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T09:14:25+00:00",
+          "title": "Pulse Warden - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "3fa18aa3c4138489486aa599",
+      "topic": "pc",
+      "title": "Routix Way - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WXd4bmpSei1TV1VNcGNqU1ZUTENpZEpEYm1TOF9xN2dMSWRlbS1aZGlCVXgzODJQNldETzZySkVQS1BjMDFENkJNbENScGl6c2ZfV2hOTm5ldw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Routix Way Microsoft Store",
+      "published_utc": "2026-12-14T04:38:12+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15WXd4bmpSei1TV1VNcGNqU1ZUTENpZEpEYm1TOF9xN2dMSWRlbS1aZGlCVXgzODJQNldETzZySkVQS1BjMDFENkJNbENScGl6c2ZfV2hOTm5ldw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T04:38:12+00:00",
+          "title": "Routix Way - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "12dc436b27f59963d10b8a6d",
+      "topic": "pc",
+      "title": "Taskbar Idle: Hero's Story - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DTEJhQVBDYWVhTjdLOGpaX05Hb1NpcGEzQ3AtOUJFVjJRanVWVklDWl9PTVZZM2E0YXFYRVJoYlFyUDVDVzZtSzI4NmMzUm0zZ2x6dHd5V3htZ1pqaGVNNi1jS2R2R3hDNGxrTVBHM2xKY3cxTjE2UDBvYw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Taskbar Idle: Hero's Story - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-13T19:05:16+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DTEJhQVBDYWVhTjdLOGpaX05Hb1NpcGEzQ3AtOUJFVjJRanVWVklDWl9PTVZZM2E0YXFYRVJoYlFyUDVDVzZtSzI4NmMzUm0zZ2x6dHd5V3htZ1pqaGVNNi1jS2R2R3hDNGxrTVBHM2xKY3cxTjE2UDBvYw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T19:05:16+00:00",
+          "title": "Taskbar Idle: Hero's Story - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "7d9c178946e5966f17d9ddb6",
+      "topic": "pc",
+      "title": "How do you open a bitlocker encrypted USB drive on mac? - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcFctVGlQX1B2ai1XWGgwUXNRYUxlNGUzdzJhNGtyam50N2dKbXpmcmFjUmlfX1AwQ1V2djdZVjBYbFNwZ2FlelV0T3NHQ2UtdmRZOXZmZVRwR0lVS1BTTGF2OXJkdXF0R2tIUWhVeFFfcHNBUUd2Wm5aR21CNGFHbXN3U05yc2FiR2VnR0g3OFVnOUFWTTNFM294NUgxdHZiZ21WNDRHaTMyMmlIRGs1RU11NWlSbFVzUEtHX1hTZFBqVXZUQklOMnlWd05SZmJFaHpuelRzc2ZEVFVSRnlaMm93?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "How do you open a bitlocker encrypted USB drive on mac? Microsoft Community Hub",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcFctVGlQX1B2ai1XWGgwUXNRYUxlNGUzdzJhNGtyam50N2dKbXpmcmFjUmlfX1AwQ1V2djdZVjBYbFNwZ2FlelV0T3NHQ2UtdmRZOXZmZVRwR0lVS1BTTGF2OXJkdXF0R2tIUWhVeFFfcHNBUUd2Wm5aR21CNGFHbXN3U05yc2FiR2VnR0g3OFVnOUFWTTNFM294NUgxdHZiZ21WNDRHaTMyMmlIRGs1RU11NWlSbFVzUEtHX1hTZFBqVXZUQklOMnlWd05SZmJFaHpuelRzc2ZEVFVSRnlaMm93?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "How do you open a bitlocker encrypted USB drive on mac? - Microsoft Community Hub"
         }
       ]
     }

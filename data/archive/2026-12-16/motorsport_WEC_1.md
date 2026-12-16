@@ -1,0 +1,19 @@
+# WEC / 2026-12-16 / 候補 1–17
+
+- [2026 DSC Awards: Amateur Driver Of The Year](https://www.dailysportscar.com/2026/12/16/2026-dsc-awards-amateur-driver-of-the-year.html) — DailySportscar｜要確認｜2026-12-16T13:42:39+00:00 UTC｜feed_published
+- [CLX Motorsport To Support Forestier Racing By Panis In 2027](https://www.dailysportscar.com/2026/12/16/clx-motorsport-to-support-forestier-racing-by-panis-in-2027.html) — DailySportscar｜要確認｜2026-12-16T10:17:13+00:00 UTC｜feed_published
+- [Campbell, Barker Confirmed In Mustang GT3s For 2027 Bathurst 12 Hour](https://www.dailysportscar.com/2026/12/16/campbell-barker-confirmed-in-mustang-gt3s-for-2027-bathurst-12-hour.html) — DailySportscar｜要確認｜2026-12-15T23:46:10+00:00 UTC｜feed_published
+- [Campbell, Barker in Triple Eight, Grove Bathurst 12H Lineups](https://sportscar365.com/sro/igtc/campbell-barker-complete-triple-eight-grove-bathurst-lineups) — Sportscar365｜要確認｜2026-12-15T22:00:32+00:00 UTC｜feed_published
+- [Creventic to Revive Historic Coppa Florio Race in 2027](https://sportscar365.com/other-series/creventic/creventic-to-revive-historic-coppa-florio-race-in-2027) — Sportscar365｜要確認｜2026-12-16T11:19:30+00:00 UTC｜feed_published
+- [Forestier Racing by Panis Partners With CLX Motorsport](https://sportscar365.com/lemans/elms/forestier-racing-by-panis-partners-with-clx-motorsport) — Sportscar365｜要確認｜2026-12-16T10:56:11+00:00 UTC｜feed_published
+- [Gurney Among Latest Batch of Sebring “Class of 75” Inductees](https://sportscar365.com/imsa/gurney-among-latest-batch-of-sebring-class-of-75) — Sportscar365｜要確認｜2026-12-15T16:42:01+00:00 UTC｜feed_published
+- [JMR Confirms Unchanged Crew For Bathurst 12H](https://www.dailysportscar.com/2026/12/16/jmr-confirms-unchanged-crew-for-bathurst-12h.html) — DailySportscar｜要確認｜2026-12-16T09:57:22+00:00 UTC｜feed_published
+- [JMR Firms Up Two-Car Bathurst 12H Corvette Entry](https://sportscar365.com/sro/igtc/jmr-firms-up-two-car-bathurst-12h-corvette-entry) — Sportscar365｜要確認｜2026-12-16T08:00:10+00:00 UTC｜feed_published
+- [Kleck Returns to Topp Racing for Full-Time Campaign](https://sportscar365.com/imsa/porsche-carrera-cup-na/kleck-returns-to-topp-racing-for-full-time-campaign) — Sportscar365｜要確認｜2026-12-15T17:11:57+00:00 UTC｜feed_published
+- [Le Mans Classic Reverts To Biennial Format](https://www.dailysportscar.com/2026/12/16/le-mans-classic-reverts-to-biennial-format.html) — DailySportscar｜要確認｜2026-12-16T08:28:40+00:00 UTC｜feed_published
+- [Martins Felt Valkyrie’s “Big Potential” in First Aston Test](https://sportscar365.com/lemans/wec/martins-felt-valkyries-big-potential-in-first-aston-test) — Sportscar365｜要確認｜2026-12-16T07:59:20+00:00 UTC｜feed_published
+- [Quinn “Gutted” by Peugeot Exit; “Turning the Page” in IMSA](https://sportscar365.com/lemans/wec/quinn-absolutely-gutted-by-peugeot-exit-turning-page-in-imsa) — Sportscar365｜要確認｜2026-12-16T13:00:05+00:00 UTC｜feed_published
+- [Unconventional Racing Remains With ORECA For 2028 LMP2](https://www.dailysportscar.com/2026/12/16/unconventional-racing-remains-with-oreca-for-2028-lmp2.html) — DailySportscar｜要確認｜2026-12-16T12:02:14+00:00 UTC｜feed_published
+- [Unconventional Racing to Continue With ORECA for 2028](https://sportscar365.com/lemans/elms/unconventional-racing-to-continue-with-oreca-for-2028) — Sportscar365｜要確認｜2026-12-16T12:29:17+00:00 UTC｜feed_published
+- [Watch ‘Beyond the Machine: A Desder Motorsport Film’](https://sportscar365.com/sro/world-challenge-america/watch-beyond-the-machine-a-desder-motorsport-film) — Sportscar365｜要確認｜2026-12-16T05:01:53+00:00 UTC｜feed_published
+- [Porsche Cup winner Pera ‘incredibly proud’ of 2026 success - FIA WEC](https://news.google.com/rss/articles/CBMimAFBVV95cUxQMlZKVHBuc1hCTW90Y0c0SXdjMnVCeEtqOTQ5ZnFCZU0zWmtMc3B0cmF5c2xQQWFDUTZzNE10a0hoVzRWOXd6TDRTMFZuWkktSWdoUzNyWGdwek1DXzQtU1JjaWtUU2JHbDg3MTA0cm9vUGhtdlF2RnhzZy1oNms0bzFuV25sYmQ0NHFwUzNtUkVrZFg3MHRYSA?oc=5) — FIA WEC｜要確認｜2026-12-16T11:00:00+00:00 UTC｜discovery_index

@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "136a83da35b58ef2478b63e9",
+      "topic": "NASCAR",
+      "title": "Joey Logano Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano Archives NASCAR.com",
+      "published_utc": "2026-12-15T06:11:05+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T06:11:05+00:00",
+          "title": "Joey Logano Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "c7f34738962f5c26b6597e5e",
       "topic": "NASCAR",
       "title": "Ross Chastain Archives - NASCAR.com",
@@ -54,32 +80,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T07:11:52+00:00",
           "title": "Ty Gibbs Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "cd6f7939791830c4095104be",
-      "topic": "F1",
-      "title": "When is the earliest Antonelli could win the title? - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPclFMR1QwQXN2S044SDZUWkExN3h0ZkVWYXZ3YjhKeWxNUmNkLVFHc2RhY1NkQTdmaTJrNURLX0hPN0tUYlBGajNkY25uSURhal8wZHBjanVDQ3AtZ3Noa3c2cFNKR0tORXJvWDZZV0p6MFBSaUxxejk2UkJUdVZPQ0JfUk1jS055V3ViYzB4VkdFeWdvWW9JOHRxQjNzTVBBQk5pb2tpSDhjQllaWGJvMkU3dHpJWjkxYVZrQmlQVTJWNF9ORjVpUGR1WURYelF0Q0xyd1YyaHpFNWlhbHlTSFhFYw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "When is the earliest Antonelli could win the title? Formula 1",
-      "published_utc": "2026-12-15T07:08:28+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPclFMR1QwQXN2S044SDZUWkExN3h0ZkVWYXZ3YjhKeWxNUmNkLVFHc2RhY1NkQTdmaTJrNURLX0hPN0tUYlBGajNkY25uSURhal8wZHBjanVDQ3AtZ3Noa3c2cFNKR0tORXJvWDZZV0p6MFBSaUxxejk2UkJUdVZPQ0JfUk1jS055V3ViYzB4VkdFeWdvWW9JOHRxQjNzTVBBQk5pb2tpSDhjQllaWGJvMkU3dHpJWjkxYVZrQmlQVTJWNF9ORjVpUGR1WURYelF0Q0xyd1YyaHpFNWlhbHlTSFhFYw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T07:08:28+00:00",
-          "title": "When is the earliest Antonelli could win the title? - Formula 1"
         }
       ]
     },
@@ -214,32 +214,6 @@
       ]
     },
     {
-      "id": "c0b1f7152d2d96ac30c2fcdc",
-      "topic": "F1",
-      "title": "Why the Barcelona-Catalunya Grand Prix is special - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVpiRC1WMVl1UGg0SDdHQ3JrMkNOeWJrU2d0RENzWWtXOXpLLVpXUVo2OGh5Mmh4VmFwdWRnd2wwX0xjM1U2VnpnRzdBeHRVcmtWeDlDazVLNkxOcF9UZFNkUEM2dkprazA3YkNpX3RSU0FzSU81bGxhbFlwMEVzWE8xeDVKTkozNlpGZU41dUhPVmpQMEF1eHVmRjk0MGNobk1sTkxDLWItMFRmVXdJbmJSM3pCZDhqWm5OS1p6YV9pOUZOVGRYUTVMOGR4QU5JTExWYkt5NEpnUQ?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Why the Barcelona-Catalunya Grand Prix is special Formula 1",
-      "published_utc": "2026-12-15T00:22:13+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVpiRC1WMVl1UGg0SDdHQ3JrMkNOeWJrU2d0RENzWWtXOXpLLVpXUVo2OGh5Mmh4VmFwdWRnd2wwX0xjM1U2VnpnRzdBeHRVcmtWeDlDazVLNkxOcF9UZFNkUEM2dkprazA3YkNpX3RSU0FzSU81bGxhbFlwMEVzWE8xeDVKTkozNlpGZU41dUhPVmpQMEF1eHVmRjk0MGNobk1sTkxDLWItMFRmVXdJbmJSM3pCZDhqWm5OS1p6YV9pOUZOVGRYUTVMOGR4QU5JTExWYkt5NEpnUQ?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T00:22:13+00:00",
-          "title": "Why the Barcelona-Catalunya Grand Prix is special - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "13da19116ee19d54217389ab",
       "topic": "F1",
       "title": "Destination Monaco: An F1 fan’s guide - Formula 1",
@@ -366,32 +340,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T15:16:15+00:00",
           "title": "Aston Martin News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "c63e877a59d619337e59c74c",
-      "topic": "F1",
-      "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Verstappen reflects on ‘painful’ Monaco DNF Formula 1",
-      "published_utc": "2026-12-15T14:08:18+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T14:08:18+00:00",
-          "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
         }
       ]
     },
@@ -578,6 +526,32 @@
       ]
     },
     {
+      "id": "1fbd35627e78315aadaef4bf",
+      "topic": "NASCAR",
+      "title": "On the Move: Changes to know for the 2027 season - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IWlBjRWgtMEhCdXJiSWR3WmUwZGlhY0NUdUFfNlJRNXRDekZOODFnbXpnMUVSYVV1VDFGWm83X1FPOF90T29iVlNEVTFORi1wN0dnVTdwS09JenNoeXNZcWlmVC1OS0FFMXlBTGNib05DaHh6UXlz?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "On the Move: Changes to know for the 2027 season NASCAR.com",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IWlBjRWgtMEhCdXJiSWR3WmUwZGlhY0NUdUFfNlJRNXRDekZOODFnbXpnMUVSYVV1VDFGWm83X1FPOF90T29iVlNEVTFORi1wN0dnVTdwS09JenNoeXNZcWlmVC1OS0FFMXlBTGNib05DaHh6UXlz?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "On the Move: Changes to know for the 2027 season - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "a898e7726317d7b631aebde5",
       "topic": "F1",
       "title": "Destination Madrid: An F1 fan’s guide - Formula 1",
@@ -600,32 +574,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T22:05:08+00:00",
           "title": "Destination Madrid: An F1 fan’s guide - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "e7b971bc0993fe7b46b11105",
-      "topic": "F1",
-      "title": "Why the Monaco Grand Prix is special - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRkxGc3BMeFdiSWZvUEZITUZSTFhrV3BGTHJkWmR1b3ZSS2ZHWU9CMC1xLVk3N2taVFcyQ2U0el9PenIwOVZGdjhQNENmcnZQejUtbUFBNU52SUdrN29RRlpZVmlKcF84YmdwQzg1dG5oQU9fTk9qZTlZQU51Ukotb19CNm52R2VhcDNwWm9NLWhsTzRDeDRqZmg5MkZLVUt1WkxGTlM0S29XdHMyaERLWGs4bUx4aE81T2o2Ml80ZmwyWThuaGlTMDhha3c?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Why the Monaco Grand Prix is special Formula 1",
-      "published_utc": "2026-12-15T09:18:33+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRkxGc3BMeFdiSWZvUEZITUZSTFhrV3BGTHJkWmR1b3ZSS2ZHWU9CMC1xLVk3N2taVFcyQ2U0el9PenIwOVZGdjhQNENmcnZQejUtbUFBNU52SUdrN29RRlpZVmlKcF84YmdwQzg1dG5oQU9fTk9qZTlZQU51Ukotb19CNm52R2VhcDNwWm9NLWhsTzRDeDRqZmg5MkZLVUt1WkxGTlM0S29XdHMyaERLWGs4bUx4aE81T2o2Ml80ZmwyWThuaGlTMDhha3c?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T09:18:33+00:00",
-          "title": "Why the Monaco Grand Prix is special - Formula 1"
         }
       ]
     },
@@ -2060,32 +2008,6 @@
       ]
     },
     {
-      "id": "b9c7decb70edf02e1d903dea",
-      "topic": "NASCAR",
-      "title": "NASCAR to roll out horsepower increase, sporting rules updates for 2027 - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbE5seDdwclBIYTRQYjhPYjR2a0Qwa2d1alZGa3IydEdBRkdKcHNxUkVOVGFyQ2Z0N0tlbXRFQVltVWdTMTFURmF5TEU2RW5KM3BLWGo3LWVJUzhtNmVSTTJWUWNuQnNZcU8wNVdBS21UQWlxSW9ZVWlXbm1jaDZYOWdLR3FOcjFhQjh6WXFfUHpDSWZ0TVdJTVJQNWM4Uk9zRHplR3ZPQ1RxU2J6TGFDTjBWdlpHVnM?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "NASCAR to roll out horsepower increase, sporting rules updates for 2027 NASCAR.com",
-      "published_utc": "2026-12-14T18:43:22+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbE5seDdwclBIYTRQYjhPYjR2a0Qwa2d1alZGa3IydEdBRkdKcHNxUkVOVGFyQ2Z0N0tlbXRFQVltVWdTMTFURmF5TEU2RW5KM3BLWGo3LWVJUzhtNmVSTTJWUWNuQnNZcU8wNVdBS21UQWlxSW9ZVWlXbm1jaDZYOWdLR3FOcjFhQjh6WXFfUHpDSWZ0TVdJTVJQNWM4Uk9zRHplR3ZPQ1RxU2J6TGFDTjBWdlpHVnM?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T18:43:22+00:00",
-          "title": "NASCAR to roll out horsepower increase, sporting rules updates for 2027 - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "2edd1c9361b2b8fcca036543",
       "topic": "F1",
       "title": "Featured Comment: If Ferrari hires Horner, would Hamilton be happy? - RaceFans",
@@ -2309,7 +2231,7 @@
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
       "description": "Martin Brundle on next Ferrari team principal after Fred Vasseur resigns Sky Sports",
-      "published_utc": "2026-12-14T20:12:27+00:00",
+      "published_utc": "2026-12-14T20:12:01+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2322,7 +2244,7 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T20:12:27+00:00",
+          "published_utc": "2026-12-14T20:12:01+00:00",
           "title": "Martin Brundle on next Ferrari team principal after Fred Vasseur resigns - Sky Sports"
         }
       ]
@@ -5353,7 +5275,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Toyota/Lexus Airbag-Rückruf: Takata und kein Ende Auto Motor und Sport",
-      "published_utc": "2026-12-15T12:20:04+00:00",
+      "published_utc": "2026-12-15T06:19:52+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5366,7 +5288,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T12:20:04+00:00",
+          "published_utc": "2026-12-15T06:19:52+00:00",
           "title": "Toyota/Lexus Airbag-Rückruf: Takata und kein Ende - Auto Motor und Sport"
         }
       ]
@@ -11372,32 +11294,6 @@
       ]
     },
     {
-      "id": "01f35154e4f048cf00c935b4",
-      "topic": "IndyCar",
-      "title": "Five Key Takeaways From INDYCAR’s 2027 Broadcast Schedule - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40dnZfeTA5Z0E5MG9nR0IzcmRwOWtkUTB0bDIyXzlKWmF6QjMwVEZlZC1yNlNYUkZUdjlsYnl6dUE1c3lZNmJOSHZhVzBuaC1DUjlVOUNHcm9mNURWN2lqNmdjNDZCZFhkNnNVYzZIeFRLOFIwVTlLMnJnNWE?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "Five Key Takeaways From INDYCAR’s 2027 Broadcast Schedule INDYCAR.com",
-      "published_utc": "2026-12-15T06:04:04+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40dnZfeTA5Z0E5MG9nR0IzcmRwOWtkUTB0bDIyXzlKWmF6QjMwVEZlZC1yNlNYUkZUdjlsYnl6dUE1c3lZNmJOSHZhVzBuaC1DUjlVOUNHcm9mNURWN2lqNmdjNDZCZFhkNnNVYzZIeFRLOFIwVTlLMnJnNWE?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T06:04:04+00:00",
-          "title": "Five Key Takeaways From INDYCAR’s 2027 Broadcast Schedule - INDYCAR.com"
-        }
-      ]
-    },
-    {
       "id": "5493d241a8a4d961c8665696",
       "topic": "F1",
       "title": "How Antonelli’s season compares to other young champions' - Formula 1",
@@ -13762,6 +13658,162 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T05:31:04+00:00",
           "title": "Stats – Rally de Cordillera 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e9a8191e0c94ae69d857c2a0",
+      "topic": "F1",
+      "title": "PROTECTIVE CLOTHING FOR KARTING COMPETITORS HOMOLOGATED ACCORDING TO THE FIA STANDARD 8877-2022 TECHNICAL LIST N° 101 IF YOU CL - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wRXRsWkRRSl8zc2phZktFYnI5X0hERW5UMkNNbGYzVWR6UWxQZGs2bnJoZ3p0eGx0WFo5TmxVb1dXREVOYXdmTERJYWJSZjk4MklEMzhrcWZCV2hjblBDVlJyWnM?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "PROTECTIVE CLOTHING FOR KARTING COMPETITORS HOMOLOGATED ACCORDING TO THE FIA STANDARD 8877-2022 TECHNICAL LIST N° 101 IF YOU CL Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wRXRsWkRRSl8zc2phZktFYnI5X0hERW5UMkNNbGYzVWR6UWxQZGs2bnJoZ3p0eGx0WFo5TmxVb1dXREVOYXdmTERJYWJSZjk4MklEMzhrcWZCV2hjblBDVlJyWnM?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "PROTECTIVE CLOTHING FOR KARTING COMPETITORS HOMOLOGATED ACCORDING TO THE FIA STANDARD 8877-2022 TECHNICAL LIST N° 101 IF YOU CL - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "c0df96ac8f7d87256e903fb3",
+      "topic": "F1",
+      "title": "Gifting Season - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNzVuXzJtWkxqd19LRjA2aFZqRDFta2xQUWVXZTF6RGdUM2ZKbjBqTXN1ZU1jWUd4enFieGxWX3J4ZmNHTXY3ZzRFZHpsaFFpX25HelVpNU40RTRuOFE5MjBINjYzWDBsT2k0OXJLb0hCMl85Q040V1ZHbzNUVWFpS181SzMwY1lYNXA2LWJOVW9ZeHFsUU5jbHBrN0FmVHZYQnAxVWRhVm5DZFV0am5fNXg0ZGRnd3psVXlwVmRIXzZ1Y1hoSWtzMGlVS1pvdEloM0hIeTJTZEhEelZJcXdhb01B?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Gifting Season Formula 1",
+      "published_utc": "2026-12-15T04:32:53+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNzVuXzJtWkxqd19LRjA2aFZqRDFta2xQUWVXZTF6RGdUM2ZKbjBqTXN1ZU1jWUd4enFieGxWX3J4ZmNHTXY3ZzRFZHpsaFFpX25HelVpNU40RTRuOFE5MjBINjYzWDBsT2k0OXJLb0hCMl85Q040V1ZHbzNUVWFpS181SzMwY1lYNXA2LWJOVW9ZeHFsUU5jbHBrN0FmVHZYQnAxVWRhVm5DZFV0am5fNXg0ZGRnd3psVXlwVmRIXzZ1Y1hoSWtzMGlVS1pvdEloM0hIeTJTZEhEelZJcXdhb01B?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:32:53+00:00",
+          "title": "Gifting Season - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "316272a40161ada521170c8d",
+      "topic": "F1",
+      "title": "Mens Hats, Cap - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSjNZYUZ1WTVDQXdWWU1TME5xT3ViQUI2dkV1WGc5VEJTcFRXWExuMlR1Z1IxZGttdXlfTVAwUkRDb3Vlam8xR2gxWlN5ZDdLbm5IbjRFM0NrZnVwdXhWVHNNWHpCaEJFLUQ0SFVlMTVYeGVVdzd2TTM5dFBCOGRBcXN4VTl5Q29NR29VajFQeHBINDhwLTk1NFozRzFtVzdHbU1GWlBNeUxfMUg2Vm8yaVN2UXhOMmtxeGhuQ2RyMVpBNlVxSHBjR2tfNmtDOHFzV2gwd0dBX2otVDh3QUJYaHV3OVlOMklR?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Mens Hats, Cap F1 Store",
+      "published_utc": "2026-12-15T06:38:17+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSjNZYUZ1WTVDQXdWWU1TME5xT3ViQUI2dkV1WGc5VEJTcFRXWExuMlR1Z1IxZGttdXlfTVAwUkRDb3Vlam8xR2gxWlN5ZDdLbm5IbjRFM0NrZnVwdXhWVHNNWHpCaEJFLUQ0SFVlMTVYeGVVdzd2TTM5dFBCOGRBcXN4VTl5Q29NR29VajFQeHBINDhwLTk1NFozRzFtVzdHbU1GWlBNeUxfMUg2Vm8yaVN2UXhOMmtxeGhuQ2RyMVpBNlVxSHBjR2tfNmtDOHFzV2gwd0dBX2otVDh3QUJYaHV3OVlOMklR?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T06:38:17+00:00",
+          "title": "Mens Hats, Cap - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "3f92c8083f5cf73c6d6dce52",
+      "topic": "F1",
+      "title": "Formula 1 Drawstring Bag - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdEJpcGxPRWlWanRfSDdaY0ZENGVDWGtZbWxHTWRCY2JyWVBHWExUR2liM29iYm5kV2k1T29IZ2pvWnhHMEg4cHMzM0o4Z1RrVU9KSWQ0c3ZXc1RxSnhjNEpaYW1wUlpGZnpqdE1fZ3p6OXJES2lkZnNoM0prdXJweFNIX0kzV0VBekp0WDVheW4wZU5BMk5udDdLZHVseXZNb1BhTndtUEFGZ0FOcEhoX1R5TE9ST1dqenRhMTVNcmlNMVEzVjN6RVFMcmxTWDNCQ3BZNGN4ZC1Ca3lBRVZCdnAyZ0JHWlFUODRjX2VRcWZtcW1wTmVnbm1zc09LYm9XYmVqR0RmUGs0QTQ5Q1lveTh0T0Y?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Formula 1 Drawstring Bag Formula 1",
+      "published_utc": "2026-12-15T14:19:34+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdEJpcGxPRWlWanRfSDdaY0ZENGVDWGtZbWxHTWRCY2JyWVBHWExUR2liM29iYm5kV2k1T29IZ2pvWnhHMEg4cHMzM0o4Z1RrVU9KSWQ0c3ZXc1RxSnhjNEpaYW1wUlpGZnpqdE1fZ3p6OXJES2lkZnNoM0prdXJweFNIX0kzV0VBekp0WDVheW4wZU5BMk5udDdLZHVseXZNb1BhTndtUEFGZ0FOcEhoX1R5TE9ST1dqenRhMTVNcmlNMVEzVjN6RVFMcmxTWDNCQ3BZNGN4ZC1Ca3lBRVZCdnAyZ0JHWlFUODRjX2VRcWZtcW1wTmVnbm1zc09LYm9XYmVqR0RmUGs0QTQ5Q1lveTh0T0Y?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T14:19:34+00:00",
+          "title": "Formula 1 Drawstring Bag - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "4eacbe1b95ab567e0629af5c",
+      "topic": "F1",
+      "title": "Spark Models Max Verstappen 2027 24 Hours of Daytona #03 1:18 Scale Die-Cast Car Model - F1 US Store",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNb2NXMlJyZDVZdThzZXVrTjN2ZVlUd2twUDQ2NFpzS0xFZThIclYzVXJVendJTmxoNmNNd0RDWk5FUjl4VjVuTVJyckRsNnJwNW5Ea1kyOUktVDhJdUs4WFI2Z2JXdTRnRF9HNExhRWpPTXZuajZnYkw2NDVqYzF3SmdkTW1lQWJqekZMa1IwZjVIRWxSRG9zTmJSZVplcVNHWXNGd05DQ09qX1d0QVNGS0VMRjFrTVVhZjdaLW9pNGx1VEhFYkJIN3h2SVlSbGM4LVNMemdiYzhydUJUdDNrcTFhQkU5OUFLVklWcVBzNmUyYWNQdDFLM041c2RnLTBGVzVfSktfNlI0SkdOTGl5bFJYLTNGSkNrc3JPRnNQX2d0WS01N2FiUzJVUGVXa295UTB1d3hJT3duakVJUVE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 US Store",
+      "description": "Spark Models Max Verstappen 2027 24 Hours of Daytona #03 1:18 Scale Die-Cast Car Model F1 US Store",
+      "published_utc": "2026-12-15T01:44:35+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNb2NXMlJyZDVZdThzZXVrTjN2ZVlUd2twUDQ2NFpzS0xFZThIclYzVXJVendJTmxoNmNNd0RDWk5FUjl4VjVuTVJyckRsNnJwNW5Ea1kyOUktVDhJdUs4WFI2Z2JXdTRnRF9HNExhRWpPTXZuajZnYkw2NDVqYzF3SmdkTW1lQWJqekZMa1IwZjVIRWxSRG9zTmJSZVplcVNHWXNGd05DQ09qX1d0QVNGS0VMRjFrTVVhZjdaLW9pNGx1VEhFYkJIN3h2SVlSbGM4LVNMemdiYzhydUJUdDNrcTFhQkU5OUFLVklWcVBzNmUyYWNQdDFLM041c2RnLTBGVzVfSktfNlI0SkdOTGl5bFJYLTNGSkNrc3JPRnNQX2d0WS01N2FiUzJVUGVXa295UTB1d3hJT3duakVJUVE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 US Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T01:44:35+00:00",
+          "title": "Spark Models Max Verstappen 2027 24 Hours of Daytona #03 1:18 Scale Die-Cast Car Model - F1 US Store"
+        }
+      ]
+    },
+    {
+      "id": "0655616dbd39a40fe4d062cf",
+      "topic": "IndyCar",
+      "title": "Talladega jinx - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NSEhYWHFfbGh6ZUczR2d4bmxaZU9QRURTMnBPOTJfNUdPdmR0ZEJsT1JfWHh3bVU2WGwxdUZHem1ZZ0ZtdTRuZFRjQ2g1dDg?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Talladega jinx RACER - Racing News",
+      "published_utc": "2026-12-14T17:12:01+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NSEhYWHFfbGh6ZUczR2d4bmxaZU9QRURTMnBPOTJfNUdPdmR0ZEJsT1JfWHh3bVU2WGwxdUZHem1ZZ0ZtdTRuZFRjQ2g1dDg?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T17:12:01+00:00",
+          "title": "Talladega jinx - RACER - Racing News"
         }
       ]
     }

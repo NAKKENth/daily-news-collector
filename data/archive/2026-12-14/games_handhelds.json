@@ -6,14 +6,14 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "092e8cafa710faaed133500f",
+      "id": "c9fc5dc37fc391985f98bd0a",
       "topic": "handhelds",
-      "title": "HITMAN World of Assassination - Steam",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KdW53MjNoelVmd3RXU003dzZQQjlGUW1NWTg4SFJ0ZDVDemFybGF4RDg3TlZtRXpXRUY5Sk8tWUktclk0bG9ESzViakRMckoxOHVZUU1SMUxjaFBOeG9LTGltU1BVRHRnM2tiWTdBdVhwd3ZBY3RuQ1hrQWpvZw?oc=5",
+      "title": "Path of Exile 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82NjNYSUpyWU9uQjJLdHZySHRlNVM4U0c2aTgza1c2RVZld3dfQWN3bGpraHpmZGtTSHFfcVhiVC1fLWk4QmZhNWRoak1ibXJOZ2Y2d2VWaGxYLV9xWjVidlhBZGZwQnBNekJ3?oc=5",
       "source": "Valve Steam Deck",
       "publisher": "Steam",
-      "description": "HITMAN World of Assassination Steam",
-      "published_utc": "2026-12-13T16:50:41+00:00",
+      "description": "Path of Exile 2 Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -22,12 +22,12 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KdW53MjNoelVmd3RXU003dzZQQjlGUW1NWTg4SFJ0ZDVDemFybGF4RDg3TlZtRXpXRUY5Sk8tWUktclk0bG9ESzViakRMckoxOHVZUU1SMUxjaFBOeG9LTGltU1BVRHRnM2tiWTdBdVhwd3ZBY3RuQ1hrQWpvZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82NjNYSUpyWU9uQjJLdHZySHRlNVM4U0c2aTgza1c2RVZld3dfQWN3bGpraHpmZGtTSHFfcVhiVC1fLWk4QmZhNWRoak1ibXJOZ2Y2d2VWaGxYLV9xWjVidlhBZGZwQnBNekJ3?oc=5",
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T16:50:41+00:00",
-          "title": "HITMAN World of Assassination - Steam"
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Path of Exile 2 - Steam"
         }
       ]
     },
@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "eb732fab215e55ce10d20843",
-      "topic": "handhelds",
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Steam",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tSWpvN3lRZVN1VTFIRW9XdUxlbmM3VzVZTE1rNHZTbnRxMTFmZWEtOS05S3g3cThVRlZiWmZXbGVsNWdIclNUNG1aQVUwdXdkeUJ1bWJwNFd5bjJhXzVFNG1wVndWSjBvOFNvaU4yR2Vya2ZXM09BVUUzWV8?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "S.T.A.L.K.E.R. 2: Heart of Chornobyl Steam",
-      "published_utc": "2026-12-13T18:39:43+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tSWpvN3lRZVN1VTFIRW9XdUxlbmM3VzVZTE1rNHZTbnRxMTFmZWEtOS05S3g3cThVRlZiWmZXbGVsNWdIclNUNG1aQVUwdXdkeUJ1bWJwNFd5bjJhXzVFNG1wVndWSjBvOFNvaU4yR2Vya2ZXM09BVUUzWV8?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T18:39:43+00:00",
-          "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Steam"
-        }
-      ]
-    },
-    {
       "id": "0afc35095d4c9f6e541ce82a",
       "topic": "handhelds",
       "title": "Resident Evil Village - Steam",
@@ -158,32 +132,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T14:26:21+00:00",
           "title": "Resident Evil Village - Steam"
-        }
-      ]
-    },
-    {
-      "id": "2696b57b4ca4d91408920304",
-      "topic": "handhelds",
-      "title": "Vampire Survivors - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWhuV0w0UW9DUl9XZkdpdmFsaHhjMzRYbTVMWWRtMHI2VE1DY3F0YnY4MGw4Y0RBbWRKNXpYa2taWFdOTVE2OXNLcS1tSl9XdENBRzVOTGgzaXpfTElvdTBaRV8tT0ZkS29Mbk5R?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Vampire Survivors Steam",
-      "published_utc": "2026-12-13T19:13:36+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yZWhuV0w0UW9DUl9XZkdpdmFsaHhjMzRYbTVMWWRtMHI2VE1DY3F0YnY4MGw4Y0RBbWRKNXpYa2taWFdOTVE2OXNLcS1tSl9XdENBRzVOTGgzaXpfTElvdTBaRV8tT0ZkS29Mbk5R?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T19:13:36+00:00",
-          "title": "Vampire Survivors - Steam"
         }
       ]
     },
@@ -314,32 +262,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T20:12:43+00:00",
           "title": "DARK SOULS™ III - Steam"
-        }
-      ]
-    },
-    {
-      "id": "d39b004df378279f4ec69adc",
-      "topic": "handhelds",
-      "title": "V Rising - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qaHBka3E3Q2ZqT1I5N3dhelluV2k5RDhfQUN0Wi1WMTlMamstWC0yeW1iNFhvMUxjMEFtdnhyemVjLWx0TDFLWk5PRFRHaGd3T0dsTmNKS3VWYXBxOHJTb0tR?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "V Rising Steam",
-      "published_utc": "2026-12-13T18:39:43+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qaHBka3E3Q2ZqT1I5N3dhelluV2k5RDhfQUN0Wi1WMTlMamstWC0yeW1iNFhvMUxjMEFtdnhyemVjLWx0TDFLWk5PRFRHaGd3T0dsTmNKS3VWYXBxOHJTb0tR?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T18:39:43+00:00",
-          "title": "V Rising - Steam"
         }
       ]
     },
@@ -760,58 +682,6 @@
       ]
     },
     {
-      "id": "e2daece80a86b6d918b57f9b",
-      "topic": "handhelds",
-      "title": "Save 90% on Dying Light on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tTmJiUGg5OFEwb2lOaFhLWUFROWlTajA0a1hON01qbE93WjhSVkN6WGZhcnI3Zm0wdDl1UTllVEVGTTQzZDVoUmxxZmtJek9taU1NOERFbWlqYWtqOXNWclkyN0E?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Save 90% on Dying Light on Steam Steam",
-      "published_utc": "2026-12-13T17:50:31+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tTmJiUGg5OFEwb2lOaFhLWUFROWlTajA0a1hON01qbE93WjhSVkN6WGZhcnI3Zm0wdDl1UTllVEVGTTQzZDVoUmxxZmtJek9taU1NOERFbWlqYWtqOXNWclkyN0E?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T17:50:31+00:00",
-          "title": "Save 90% on Dying Light on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "cf9c195a915a1f045a21bc14",
-      "topic": "handhelds",
-      "title": "Mini Crime City - Steam",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83RGV3Y2dHbHVEZXNzQnlSV29LdjZBTkpxREVMYktoMzc3UVFpbEtrSjhpMFdzNy1kMG9yLWNxNDRDdllkdEgtdVJ0ZU9KN1BxTldIOVRfOGZQSG43VVJ2cGVOSUZwdTVUaVkw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Mini Crime City Steam",
-      "published_utc": "2026-12-13T16:31:02+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83RGV3Y2dHbHVEZXNzQnlSV29LdjZBTkpxREVMYktoMzc3UVFpbEtrSjhpMFdzNy1kMG9yLWNxNDRDdllkdEgtdVJ0ZU9KN1BxTldIOVRfOGZQSG43VVJ2cGVOSUZwdTVUaVkw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T16:31:02+00:00",
-          "title": "Mini Crime City - Steam"
-        }
-      ]
-    },
-    {
       "id": "2c0b2f299cbd70359f47c63f",
       "topic": "handhelds",
       "title": "God of War - Steam",
@@ -1098,32 +968,6 @@
       ]
     },
     {
-      "id": "73e8bb3bb5ccfc510c799634",
-      "topic": "handhelds",
-      "title": "Balatro - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00RlFodkpoZEVWNXBIVElDX09lVEhEejZKMjF0QmFIN245M240dXdMNjB5QnBQY0VEVHhrREhLYTJ4UG9YVXBJdDZybEw0WXNNS2xzbktNSTFDRUNsZTIzMA?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Balatro Steam",
-      "published_utc": "2026-12-13T19:58:30+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00RlFodkpoZEVWNXBIVElDX09lVEhEejZKMjF0QmFIN245M240dXdMNjB5QnBQY0VEVHhrREhLYTJ4UG9YVXBJdDZybEw0WXNNS2xzbktNSTFDRUNsZTIzMA?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T19:58:30+00:00",
-          "title": "Balatro - Steam"
-        }
-      ]
-    },
-    {
       "id": "44c8034df4943bb6e992aa26",
       "topic": "racing_games",
       "title": "Need for Speed™ Most Wanted - Steam",
@@ -1228,32 +1072,6 @@
       ]
     },
     {
-      "id": "bb0fea425a45cc1f378f8741",
-      "topic": "handhelds",
-      "title": "FINAL FANTASY XIV Online - Steam",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14WDRfcUxLb1ByQy1wWl9pbVVQc1Q2TEt5M2NLUm4yWHZTdEVCWkJYOVVOZllTUEhvZURrNTZkNVZkcm1uU1I2SU9vYjg3ZHdoZFNFT1ZmTm92RWRHaVlFNzVlOU8xTGhJOUdINER1Wl9DVXdm?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "FINAL FANTASY XIV Online Steam",
-      "published_utc": "2026-12-13T18:46:04+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14WDRfcUxLb1ByQy1wWl9pbVVQc1Q2TEt5M2NLUm4yWHZTdEVCWkJYOVVOZllTUEhvZURrNTZkNVZkcm1uU1I2SU9vYjg3ZHdoZFNFT1ZmTm92RWRHaVlFNzVlOU8xTGhJOUdINER1Wl9DVXdm?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T18:46:04+00:00",
-          "title": "FINAL FANTASY XIV Online - Steam"
-        }
-      ]
-    },
-    {
       "id": "d5f02077e0d055b65a6380bf",
       "topic": "racing_games",
       "title": "Save 80% on FlatOut: Ultimate Carnage Collector's Edition on Steam - Steam",
@@ -1280,6 +1098,32 @@
       ]
     },
     {
+      "id": "fef86e1f6b124372f5771a33",
+      "topic": "racing_games",
+      "title": "Quickdrive - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Quickdrive Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oMzZyUTRQRUZMNGwtWmhFQ2l2LWxDSE5mQ1BwYWRTQ3FMMWZVVlByRmVXYVZRTHBfZmtabjBlOWFMa3JtS2ZyTjE5U1hpTV9UTTNjdzBTdnBCdllCMk5wVHJsZ3A?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Quickdrive - Steam"
+        }
+      ]
+    },
+    {
       "id": "b85dc8143439f2c7b0fe39c3",
       "topic": "racing_games",
       "title": "Factory Seat - Career Mode for Le Mans Ultimate 1.5.3 - overtake.gg",
@@ -1302,58 +1146,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T16:20:59+00:00",
           "title": "Factory Seat - Career Mode for Le Mans Ultimate 1.5.3 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "4260a538568b110fb3ef267d",
-      "topic": "racing_games",
-      "title": "Liftoff®: Micro Drones - Steam",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKZm1IMDJua1U0a3ZOTjZFRnpyUDN0WGl2X0dHMFZtYWpiVlgtVjk3UzdsQm5GV1JCNXlDVmMtcXJTaTRiWXpPZkFGTm84RktEWnRuTC1XLU1XTmlEMkNaYkpsZkMzYkQ4TU03UFdnZWdCQQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Liftoff®: Micro Drones Steam",
-      "published_utc": "2026-12-14T05:30:28+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKZm1IMDJua1U0a3ZOTjZFRnpyUDN0WGl2X0dHMFZtYWpiVlgtVjk3UzdsQm5GV1JCNXlDVmMtcXJTaTRiWXpPZkFGTm84RktEWnRuTC1XLU1XTmlEMkNaYkpsZkMzYkQ4TU03UFdnZWdCQQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T05:30:28+00:00",
-          "title": "Liftoff®: Micro Drones - Steam"
-        }
-      ]
-    },
-    {
-      "id": "4d62acfa1969124f2a278853",
-      "topic": "handhelds",
-      "title": "Save 75% on Inscryption on Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xeDNXdHNvbWpZQ2Z3S3l0dDQ5R2dCcWNCaWM5Rjd0ZnpSOGc5cWxKRzY4dGMzMU9LN3BaS2gwN01oN0puOEx1SDNQZVdvOHM4RnJFWU12dGRZWmxLMDEzNDdJMi1mQQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Save 75% on Inscryption on Steam Steam",
-      "published_utc": "2026-12-13T20:50:55+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xeDNXdHNvbWpZQ2Z3S3l0dDQ5R2dCcWNCaWM5Rjd0ZnpSOGc5cWxKRzY4dGMzMU9LN3BaS2gwN01oN0puOEx1SDNQZVdvOHM4RnJFWU12dGRZWmxLMDEzNDdJMi1mQQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T20:50:55+00:00",
-          "title": "Save 75% on Inscryption on Steam - Steam"
         }
       ]
     },
@@ -1458,6 +1250,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T20:17:36+00:00",
           "title": "Takeover 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ae121a2b33349aa5419f01c8",
+      "topic": "handhelds",
+      "title": "HITLER BACKROOMS - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQzB2R1ZDS1VzVnZ1RHJMaDJ5YUFnblVuem9FZ2VlMl9vNzdSS0JsMW9RODkyLVRUS2JGXzM0aVJyQkZpTUFNNVE4YTlWZHFzX3I0N0VSSml2NkJVSjl5aXpiRnowSUIzQzBsTA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "HITLER BACKROOMS Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aQzB2R1ZDS1VzVnZ1RHJMaDJ5YUFnblVuem9FZ2VlMl9vNzdSS0JsMW9RODkyLVRUS2JGXzM0aVJyQkZpTUFNNVE4YTlWZHFzX3I0N0VSSml2NkJVSjl5aXpiRnowSUIzQzBsTA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "HITLER BACKROOMS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2301df34f6429c3da3b77026",
+      "topic": "handhelds",
+      "title": "Save 25% on SNOWBALLZ on Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vSkZSZkNBQ3Z5S1l2QTRwNjQ0YS1tNVNHNmpTWk1NaEtHeElMNEdTNG1SVjU2YktnMWhEZHQtSlV0WXBGNXZibkp2Wlh4Mzd4dGd3RWNTTkdmMFZ5eUVqdExOZw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Save 25% on SNOWBALLZ on Steam Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vSkZSZkNBQ3Z5S1l2QTRwNjQ0YS1tNVNHNmpTWk1NaEtHeElMNEdTNG1SVjU2YktnMWhEZHQtSlV0WXBGNXZibkp2Wlh4Mzd4dGd3RWNTTkdmMFZ5eUVqdExOZw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Save 25% on SNOWBALLZ on Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c6bf2f6b8e556267fea2e8dc",
+      "topic": "handhelds",
+      "title": "Stuck On Me - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BMDhaemFPc0pzOGEyd2pnNy1KRlRHbW4xZ0p4S0ZmNk0tdGlScEFyS0JoNWNvMnY3d1YwQjBFaEllTk1faDRJc09Td0JIcWhGalFFVXduTHhLckZYVmxCS2dGMGc5UQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Stuck On Me Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BMDhaemFPc0pzOGEyd2pnNy1KRlRHbW4xZ0p4S0ZmNk0tdGlScEFyS0JoNWNvMnY3d1YwQjBFaEllTk1faDRJc09Td0JIcWhGalFFVXduTHhLckZYVmxCS2dGMGc5UQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Stuck On Me - Steam"
         }
       ]
     },
@@ -1590,32 +1460,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T17:44:55+00:00",
           "title": "Driftworn - Steam"
-        }
-      ]
-    },
-    {
-      "id": "df7e675d910af3a0f3254039",
-      "topic": "handhelds",
-      "title": "Magic: The Gathering Arena - Steam",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tTzBCcWtHQXhhaEdhUk50MUdhMnAtSVQ5d0xiN2NDVnVlWnV0M2NkTlgzM2tPUUVKWWw1d24yRHpqLWwxa1JnZkR1RDFWYmw0TE9faU9vNV9yTS0yRXBQMmVvV1IwXzV3eGx5U1NKTWFlOUtYUUhHeg?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Magic: The Gathering Arena Steam",
-      "published_utc": "2026-12-14T03:56:57+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tTzBCcWtHQXhhaEdhUk50MUdhMnAtSVQ5d0xiN2NDVnVlWnV0M2NkTlgzM2tPUUVKWWw1d24yRHpqLWwxa1JnZkR1RDFWYmw0TE9faU9vNV9yTS0yRXBQMmVvV1IwXzV3eGx5U1NKTWFlOUtYUUhHeg?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T03:56:57+00:00",
-          "title": "Magic: The Gathering Arena - Steam"
         }
       ]
     },
@@ -2910,6 +2754,32 @@
       ]
     },
     {
+      "id": "ce8d6a912a0e99a834acca37",
+      "topic": "handhelds",
+      "title": "Long Cat - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwbFMxZU5MSk5ONV9XcHZnMDVESHJoOGxHUmV4XzNPSEZGaUxGQ3NQckdzT0czTzIwZ0xsM1hCTEpzMTZxOHN5cE1aZmE4S3NteU1kWlpwbVVKY214Y2QtSGpR?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Long Cat Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwbFMxZU5MSk5ONV9XcHZnMDVESHJoOGxHUmV4XzNPSEZGaUxGQ3NQckdzT0czTzIwZ0xsM1hCTEpzMTZxOHN5cE1aZmE4S3NteU1kWlpwbVVKY214Y2QtSGpR?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Long Cat - Steam"
+        }
+      ]
+    },
+    {
       "id": "8ea05df54d68fb0c1a9968e1",
       "topic": "handhelds",
       "title": "PixPipeline - Steam",
@@ -2932,6 +2802,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T13:33:10+00:00",
           "title": "PixPipeline - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d89ed6d5334bc44ba5db071e",
+      "topic": "handhelds",
+      "title": "Drink the Ocean - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ybTNNNnRHTVllQ1BHUmh0bkJ3UmVldXVpRlQzcHVIVEp2WU9sbU1TNy03ZEF5a3l3Um9pLXJVTUZ5R3dBN1RhV3lCVFFHU2EtYnJ6c2pBVGg5azZUdjN1Vi1aRjBBd29NUVBJ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Drink the Ocean Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ybTNNNnRHTVllQ1BHUmh0bkJ3UmVldXVpRlQzcHVIVEp2WU9sbU1TNy03ZEF5a3l3Um9pLXJVTUZ5R3dBN1RhV3lCVFFHU2EtYnJ6c2pBVGg5azZUdjN1Vi1aRjBBd29NUVBJ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Drink the Ocean - Steam"
         }
       ]
     },
@@ -4025,6 +3921,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T08:00:00+00:00",
           "title": "Gang of Frogs - Steam"
+        }
+      ]
+    },
+    {
+      "id": "57400b7d8c87f36c39ac9d27",
+      "topic": "handhelds",
+      "title": "Dungekon Online - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dzZsNTZ0Z0xuVjVjQmJEUm85U1l0RDI3cWxKSVd5THQ5NTF6OFpUenlCLTVxaTVJQm41RVd4TGJfUVBnbERCMlQ3YXc5TDduaDZ6LVhvNzIxU1NFRU9QaUdXdXdXRk9iWWxz?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Dungekon Online Steam",
+      "published_utc": "2026-12-14T01:38:01+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dzZsNTZ0Z0xuVjVjQmJEUm85U1l0RDI3cWxKSVd5THQ5NTF6OFpUenlCLTVxaTVJQm41RVd4TGJfUVBnbERCMlQ3YXc5TDduaDZ6LVhvNzIxU1NFRU9QaUdXdXdXRk9iWWxz?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T01:38:01+00:00",
+          "title": "Dungekon Online - Steam"
+        }
+      ]
+    },
+    {
+      "id": "581a3b7fec2372cacead2add",
+      "topic": "handhelds",
+      "title": "Dropnauts - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54alppaXZRUkQ5WXNvY0RldUFNUmI5aXpvT0RHV29mc21EaThDM3pNMUZXVmxkeUIyNXNWcFNfLTJ1c0xyOEUxU0pCOVRPVGlYZlBtRldIZWFqVjVXNkZVZ2ZyWQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Dropnauts Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54alppaXZRUkQ5WXNvY0RldUFNUmI5aXpvT0RHV29mc21EaThDM3pNMUZXVmxkeUIyNXNWcFNfLTJ1c0xyOEUxU0pCOVRPVGlYZlBtRldIZWFqVjVXNkZVZ2ZyWQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Dropnauts - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ec1be350946ac82a27058bd3",
+      "topic": "handhelds",
+      "title": "Orbivore - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yRmFkTTdFOGc1dk1FMnFRS3BTemFWVEptYWg1WXI0b2NONlpIMW9qcDFoN2ZiQ2JNSm5IczR3WXQwUlZNb1kwZDRzTGJEWlZ2ZVRDenBZS0FCSUhKMVBoamJB?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Orbivore Steam",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yRmFkTTdFOGc1dk1FMnFRS3BTemFWVEptYWg1WXI0b2NONlpIMW9qcDFoN2ZiQ2JNSm5IczR3WXQwUlZNb1kwZDRzTGJEWlZ2ZVRDenBZS0FCSUhKMVBoamJB?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Orbivore - Steam"
         }
       ]
     }

@@ -1,6 +1,5 @@
 # pc / 2026-12-14 / 候補 51–100
 
-- [GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も](https://pc.watch.impress.co.jp/docs/news/2164456.html) — PC Watch｜要確認｜2026-12-14T02:53:20+00:00 UTC｜article_metadata
 - [Gumtree sofre intrusão: dados de contas foram copiados e há alerta de phishing | TugaTech](https://tugatech.com.pt/t95903-gumtree-sofre-intrusao-dados-de-contas-foram-copiados-e-ha-alerta-de-phishing) — VideoCardz｜要確認｜2026-12-13T15:27:07+00:00 UTC｜feed_published
 - [Honor Tablet X10 Note to debut soon with a 7.5-inch display, pre-orders go live](https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php) — GSMArena｜要確認｜2026-12-14T10:16:02+00:00 UTC｜article_metadata
 - [Hörbert 3.0 Review: A Sustainable Labor of Love for Christmas and an Alternative to Throwaway Culture](https://www.igorslab.de/en/hoerbert-3-0-review-sustainable-christmas-gift) — Igor’sLAB｜要確認｜2026-12-14T04:30:42+00:00 UTC｜feed_published
@@ -10,7 +9,6 @@
 - [Intel Nova Lake-S 65W Desktop CPUs Natively Support DDR5-8000 CSODIMM Memory, Up From Arrow Lake&#8217;s 6400 MT/s On Mainstream Q970 Boards](https://wccftech.com/intel-nova-lake-s-desktop-cpus-natively-support-ddr5-8000-csodimm-memory) — Wccftech｜要確認｜2026-12-14T11:40:09+00:00 UTC｜article_metadata
 - [JPRSの一部サーバー証明書が12月19日から順次失効。セコムの番号生成に不備](https://pc.watch.impress.co.jp/docs/news/2164403.html) — PC Watch｜要確認｜2026-12-14T00:54:38+00:00 UTC｜article_metadata
 - [Kaspersky: abuso digital em Portugal altera a vida de 54% das vítimas e 41% não agem | TugaTech](https://tugatech.com.pt/t95926-kaspersky-abuso-digital-em-portugal-altera-a-vida-de-54-das-vitimas-e-41-nao-agem) — VideoCardz｜要確認｜2026-12-14T09:45:08+00:00 UTC｜feed_published
-- [Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元](https://www.nichepcgamer.com/archives/post-134778.html) — NichePCGamer｜要確認｜2026-12-14T05:59:30+00:00 UTC｜feed_published
 - [Logitech 攜手三麗鷗跨界聯名，四大人氣角色陪你打造療癒工作桌面](https://benchlife.info/logitech-sanrio-2026) — BenchLife｜要確認｜2026-12-14T03:55:18+00:00 UTC｜article_metadata
 - [Magenta AI Assistant: Telekom integriert KI-Dolmetscher direkt ins Netz](https://www.computerbase.de/news/apps/magenta-ai-assistant-telekom-integriert-ki-dolmetscher-direkt-ins-netz.100806) — ComputerBase｜要確認｜2026-12-14T10:33:00+00:00 UTC｜article_metadata
 - [Microsoft Azure recupera após falha global de 11 horas causada por corrupção de memória | TugaTech](https://tugatech.com.pt/t95912-microsoft-azure-recupera-apos-falha-global-de-11-horas-causada-por-corrupcao-de-memoria) — VideoCardz｜要確認｜2026-12-14T06:47:24+00:00 UTC｜feed_published
@@ -50,3 +48,5 @@
 - [USB電源で動く「USBポータブル冷蔵庫」があきばお～に入荷、保冷・保温対応](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164263.html) — AKIBA PC Hotline｜要確認｜2026-12-14T05:05:00+00:00 UTC｜article_metadata
 - [Uniformation S10 resin 3D printer review: Less mess with automated washing and drying](https://www.tomshardware.com/3d-printing/uniformation-s10-resin-3d-printer-review-less-mess-with-automated-washing-and-drying) — Tom’s Hardware｜要確認｜2026-12-13T16:30:00+00:00 UTC｜feed_published
 - [Vice City statt Büro: AOK zählte zum GTA-VI-Launch mehr Krankmeldungen](https://www.computerbase.de/news/gaming/vice-city-statt-buero-aok-zaehlte-zum-gta-vi-launch-mehr-krankmeldungen.100809) — ComputerBase｜要確認｜2026-12-14T13:39:00+00:00 UTC｜feed_published
+- [Wi-Fi público: 10 erros de segurança a evitar para proteger dados e contas | TugaTech](https://tugatech.com.pt/t95933-wi-fi-publico-10-erros-de-seguranca-a-evitar-para-proteger-dados-e-contas) — VideoCardz｜要確認｜2026-12-14T10:35:27+00:00 UTC｜feed_published
+- [Wikipedia owner says hardware costs have tripled in one year, pushing $13 million](https://www.tomshardware.com/pc-components/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-usd13-million-ai-bots-and-scrapers-are-putting-a-big-strain-on-its-servers) — Tom’s Hardware｜要確認｜2026-12-14T14:47:31+00:00 UTC｜feed_published
