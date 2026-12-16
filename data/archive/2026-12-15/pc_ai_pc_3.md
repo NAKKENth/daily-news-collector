@@ -35,7 +35,7 @@
 - [ケース内温度を表示できるビデオカードサポートステイ「Atlas Pillar」がTSUKUMOで展示中](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163400.html) — AKIBA PC Hotline｜要確認｜2026-12-15T05:30:00+00:00 UTC｜article_metadata
 - [ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった](https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html) — PC Watch｜要確認｜2026-12-14T21:04:00+00:00 UTC｜feed_published
 - [レノボ、4台連結も可能なRyzen AI Max+搭載のローカルAI向けミニPC](https://pc.watch.impress.co.jp/docs/news/2164873.html) — PC Watch｜要確認｜2026-12-15T04:08:08+00:00 UTC｜feed_published
-- [一部の Google Pixel で外付け SSD や USB メモリを認識しない問題が報告。複数機種で発生](https://helentech.jp/issue-pixel-usb-storage-not-detected-permission-loop-94814) — HelenTech｜要確認｜2026-12-15T10:43:23+00:00 UTC｜feed_published
+- [一部の Google Pixel で外付け SSD や USB メモリを認識しない問題が報告。複数機種で発生](https://helentech.jp/issue-pixel-usb-storage-not-detected-permission-loop-94814) — HelenTech｜要確認｜2026-12-15T10:43:23+00:00 UTC｜article_metadata
 - [全ポート2.5GbE対応の5ポートハブ「LSW-2G5」がバッファローから、実売7,680円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162968.html) — AKIBA PC Hotline｜要確認｜2026-12-15T00:30:00+00:00 UTC｜article_metadata
 - [厚さ8.7mmの薄型モバイルバッテリーがHIDISCから、ワイヤレス充電にも対応](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164322.html) — AKIBA PC Hotline｜要確認｜2026-12-15T04:30:00+00:00 UTC｜article_metadata
 - [旺文社『MICOMBOY(マイコンボーイ)』～想い出の“20世紀パソコン雑誌”たち～](https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2164283.html) — AKIBA PC Hotline｜要確認｜2026-12-14T23:05:00+00:00 UTC｜article_metadata

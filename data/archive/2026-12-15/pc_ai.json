@@ -58,6 +58,32 @@
       ]
     },
     {
+      "id": "b2d773cb9a256349201ed03f",
+      "topic": "ai",
+      "title": "Manage custom roles on Enterprise plans | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM1JzVWozRUkza0IzZVNES1BPWTRzQzhTYVJ3NkYtM0dIeFNaNEEyNzN4NzJhT1k4QlItanpQRHJmTENHLTZBeXN6SVBpSXhnTG9rQnFKY3VDOWhNNHJNLUdKOE51d3ZlTjhRV1ZQWWlkN0E3ZHRnUC1HOHFERXpJMWk2SHdaaUtrY1VuVktXWHA?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Manage custom roles on Enterprise plans | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-14T20:45:34+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM1JzVWozRUkza0IzZVNES1BPWTRzQzhTYVJ3NkYtM0dIeFNaNEEyNzN4NzJhT1k4QlItanpQRHJmTENHLTZBeXN6SVBpSXhnTG9rQnFKY3VDOWhNNHJNLUdKOE51d3ZlTjhRV1ZQWWlkN0E3ZHRnUC1HOHFERXpJMWk2SHdaaUtrY1VuVktXWHA?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T20:45:34+00:00",
+          "title": "Manage custom roles on Enterprise plans | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "5efa33fbe4d0013c97f6cc45",
       "topic": "ai",
       "title": "Get started with Claude Data | Claude Help Center - Claude Help Center",
@@ -210,32 +236,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T19:38:22+00:00",
           "title": "Community Forums - AMD"
-        }
-      ]
-    },
-    {
-      "id": "8a5317a0eb77f815bc13be5a",
-      "topic": "ai",
-      "title": "Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjIweXZaYVdYcFJXZUE1SHByTVF2NVNqNktxNkstTFRoelRrdFBheW1SY05lZEtOUDdvMVI4RF82TkQzQ2kzMEpzdXBkWmp4bk1FTWNKam0xejlicWJQNzZCTTh5enU4OGN6RnVldl8tTDRnUm5mSUhZNGh3RDhXMmtaNA?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using College Planner in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-15T07:32:33+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjIweXZaYVdYcFJXZUE1SHByTVF2NVNqNktxNkstTFRoelRrdFBheW1SY05lZEtOUDdvMVI4RF82TkQzQ2kzMEpzdXBkWmp4bk1FTWNKam0xejlicWJQNzZCTTh5enU4OGN6RnVldl8tTDRnUm5mSUhZNGh3RDhXMmtaNA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T07:32:33+00:00",
-          "title": "Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -404,7 +404,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Finances in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-15T05:36:00+00:00",
+      "published_utc": "2026-12-15T12:37:33+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -417,7 +417,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:36:00+00:00",
+          "published_utc": "2026-12-15T12:37:33+00:00",
           "title": "Finances in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -475,14 +475,14 @@
       ]
     },
     {
-      "id": "662da95a8140ee9e81006a06",
+      "id": "c5af620bdd030c883b0b69c3",
       "topic": "ai",
-      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-15T05:39:49+00:00",
+      "title": "Unified Claude Coverage for HIPAA customers - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlNZZ09jeTNCdXNaeDNSUGNZZkh1NjRZOVkyXzhaSEFlMDVGSVFQeFdxcmU2XzN0Q0c5Ym94WklDQzdWVVNSUXduVTdrSTVLUkNIMktpUk9tSHVMSElRVmtBclZRX3RQbzAxRzhrZC1sbUozV1pDajdzcVBiWDlKalA3eFEtVkJFb1JLS1FGZURCaW1EV3c?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Unified Claude Coverage for HIPAA customers Claude Help Center",
+      "published_utc": "2026-12-14T21:16:42+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -491,12 +491,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlNZZ09jeTNCdXNaeDNSUGNZZkh1NjRZOVkyXzhaSEFlMDVGSVFQeFdxcmU2XzN0Q0c5Ym94WklDQzdWVVNSUXduVTdrSTVLUkNIMktpUk9tSHVMSElRVmtBclZRX3RQbzAxRzhrZC1sbUozV1pDajdzcVBiWDlKalA3eFEtVkJFb1JLS1FGZURCaW1EV3c?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:39:49+00:00",
-          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-14T21:16:42+00:00",
+          "title": "Unified Claude Coverage for HIPAA customers - Claude Help Center"
         }
       ]
     },
@@ -523,6 +523,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T03:29:39+00:00",
           "title": "Respond to an Enterprise domain claim on your Claude account | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "ba027d60bc403517ba5a29c9",
+      "topic": "ai",
+      "title": "Get started with Centralized Management | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXBjTlNmTk9MdUZZN0pYSTZlZGQ3WXk1U3B4a2xyZkFmY19YWF9pVWIycWlDM3M2S2VpdFlRanFPcHFkQUIwQXRDMEhaSk1ZOWlOcTZIdXJBeEZTNzFSeFozbnlhOVBPbGFWZ0JGb09SSjljZWhfQkRwd0c4aHJFSmxTVWRXQmd3WVdEc3FrSUc?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Get started with Centralized Management | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-14T21:00:26+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXBjTlNmTk9MdUZZN0pYSTZlZGQ3WXk1U3B4a2xyZkFmY19YWF9pVWIycWlDM3M2S2VpdFlRanFPcHFkQUIwQXRDMEhaSk1ZOWlOcTZIdXJBeEZTNzFSeFozbnlhOVBPbGFWZ0JGb09SSjljZWhfQkRwd0c4aHJFSmxTVWRXQmd3WVdEc3FrSUc?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T21:00:26+00:00",
+          "title": "Get started with Centralized Management | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -839,32 +865,6 @@
       ]
     },
     {
-      "id": "0fedb07cd2abdf94be4a5943",
-      "topic": "ai",
-      "title": "Get started with Claude Compliance API integrations | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWdaZU1FSldOY0dXMXd4MzZNbnVxNzJYd2FEd3FxcE44R01ibzhybFlQSHl6UGJfd01SOE5pVEg1cmwzSXBlV0lhMm82amxjNmVtNk1mOENreHFvaENueHdrWF8yeEtHX0FTc3E4ck5aS2szOWdacnltVDhJeTVoaEVtNXJJTUxqNnBfNXhSVlFlWjhIUXg1eENweElyQU5R?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Get started with Claude Compliance API integrations | Claude Help Center Claude Help Center",
-      "published_utc": "2026-12-14T20:59:01+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWdaZU1FSldOY0dXMXd4MzZNbnVxNzJYd2FEd3FxcE44R01ibzhybFlQSHl6UGJfd01SOE5pVEg1cmwzSXBlV0lhMm82amxjNmVtNk1mOENreHFvaENueHdrWF8yeEtHX0FTc3E4ck5aS2szOWdacnltVDhJeTVoaEVtNXJJTUxqNnBfNXhSVlFlWjhIUXg1eENweElyQU5R?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T20:59:01+00:00",
-          "title": "Get started with Claude Compliance API integrations | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
       "id": "7b65d6572cb616c6cc2a3aa1",
       "topic": "pc",
       "title": "Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA",
@@ -887,32 +887,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T18:58:27+00:00",
           "title": "Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "0c57614c3cd682dbb3c23a30",
-      "topic": "ai",
-      "title": "Setting up your Ads Manager account | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU21RWWpXNHRGWEpXUWU2aW1lNnZ4VlVjU2JldW4wam56RmV3Qm1HWnpCUEt6QjdmNGFYLVRqc3BudEtmWXp1MjdxRTI4OFdIMjRJbDdnRFpwSWFQYnQzTkcwcE1CMUFHdm4yLW5SZGpNZGVHNDk2eGxDLXBwLVpKcXBCM25FZlE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Setting up your Ads Manager account | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-15T06:25:46+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU21RWWpXNHRGWEpXUWU2aW1lNnZ4VlVjU2JldW4wam56RmV3Qm1HWnpCUEt6QjdmNGFYLVRqc3BudEtmWXp1MjdxRTI4OFdIMjRJbDdnRFpwSWFQYnQzTkcwcE1CMUFHdm4yLW5SZGpNZGVHNDk2eGxDLXBwLVpKcXBCM25FZlE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T06:25:46+00:00",
-          "title": "Setting up your Ads Manager account | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -966,32 +940,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T00:12:03+00:00",
           "title": "NVIDIA: Reflex 2 en Frame Warp in The Finals - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "dcdd2add578da1b637ce3ca5",
-      "topic": "ai",
-      "title": "Allowing OpenAI web crawlers to access your ad landing pages | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkRfakJCZ3pfQm9LN19yZ01VeTRUeFFlM18ycldQSjJnVW1lU3RNQnhEVnp1SWlvU21MNWhpQ2Z4aklvcjJXSk9CazNZVjB0NmFieFpZdllKRXJtN01vRW1nQU1VZjJaS2lyMGRSNWE1eGpTaTRBVkJpME5ZZW9VSjlFakhiVzdMZ0lPR25yekxTZUJjNTZCTXVWaHJWc2ZvSjdJQVg2al8?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Allowing OpenAI web crawlers to access your ad landing pages | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-15T09:01:33+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSkRfakJCZ3pfQm9LN19yZ01VeTRUeFFlM18ycldQSjJnVW1lU3RNQnhEVnp1SWlvU21MNWhpQ2Z4aklvcjJXSk9CazNZVjB0NmFieFpZdllKRXJtN01vRW1nQU1VZjJaS2lyMGRSNWE1eGpTaTRBVkJpME5ZZW9VSjlFakhiVzdMZ0lPR25yekxTZUJjNTZCTXVWaHJWc2ZvSjdJQVg2al8?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T09:01:33+00:00",
-          "title": "Allowing OpenAI web crawlers to access your ad landing pages | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -4628,58 +4576,6 @@
       ]
     },
     {
-      "id": "fa10e2d4094ba9dce5b97943",
-      "topic": "ai",
-      "title": "The biggest upgrade to Gemini Live yet - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-      "source": "Google AI",
-      "publisher": "blog.google",
-      "description": "The biggest upgrade to Gemini Live yet blog.google",
-      "published_utc": "2026-12-14T17:07:13+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-          "source": "Google AI",
-          "publisher": "blog.google",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T17:07:13+00:00",
-          "title": "The biggest upgrade to Gemini Live yet - blog.google"
-        }
-      ]
-    },
-    {
-      "id": "e2db0455e839c8bfeb5ee4e5",
-      "topic": "ai",
-      "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "source": "Google AI",
-      "publisher": "blog.google",
-      "description": "Meet the new Gemini agent, built to stay steps ahead blog.google",
-      "published_utc": "2026-12-14T17:04:09+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-          "source": "Google AI",
-          "publisher": "blog.google",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T17:04:09+00:00",
-          "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google"
-        }
-      ]
-    },
-    {
       "id": "7dd619fef81de6c54dea4e1c",
       "topic": "ai",
       "title": "Is insurance the answer?",
@@ -6010,32 +5906,6 @@
       ]
     },
     {
-      "id": "9ea31807cc2c4e4dfb9343af",
-      "topic": "ai",
-      "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Stocks fall with energy shares, US Treasury yields dip Reuters",
-      "published_utc": "2026-12-15T02:00:00+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T02:00:00+00:00",
-          "title": "Stocks fall with energy shares, US Treasury yields dip - Reuters"
-        }
-      ]
-    },
-    {
       "id": "8c4b01d6adc78766121cdd18",
       "topic": "ai",
       "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns - Reuters",
@@ -6173,7 +6043,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam Reuters",
-      "published_utc": "2026-12-15T12:01:15+00:00",
+      "published_utc": "2026-12-15T06:29:00+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6186,7 +6056,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T12:01:15+00:00",
+          "published_utc": "2026-12-15T06:29:00+00:00",
           "title": "J.P.Morgan, Jefferies lower S&P 500 targets as market rally loses steam - Reuters"
         }
       ]
@@ -8225,7 +8095,9 @@
           "published_utc": "2026-12-15T14:00:14+00:00",
           "title": "Apple Home Collection: First impressions of LG’s thermostat and indoor camera"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "52f52f86e71184eada1fdd2e",
@@ -8251,7 +8123,9 @@
           "published_utc": "2026-12-15T13:30:35+00:00",
           "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f7a15519c4b51df95462ba97",
@@ -8277,7 +8151,9 @@
           "published_utc": "2026-12-15T12:48:57+00:00",
           "title": "Apple asked to explain White House ballroom donation in potential corruption investigation"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "feb13815da1b3cb02ae09bdf",
@@ -8303,7 +8179,9 @@
           "published_utc": "2026-12-15T12:18:56+00:00",
           "title": "iCloud Private Relay privacy failure is back in iOS 27.3"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6a7a36aaa3c99a83a37a93d9",
@@ -8329,7 +8207,9 @@
           "published_utc": "2026-12-15T11:00:00+00:00",
           "title": "Apple @ Work: Tusker’s Kush Patel on why IT teams are building AI clusters out of Macs"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "4ad25e45123e4f57db5b3dc4",
@@ -8579,7 +8459,9 @@
           "published_utc": "2026-12-14T20:06:02+00:00",
           "title": "WhatsApp is getting a useful new calendar integration on iOS"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios"
     },
     {
       "id": "d505c22c07d3444bccf95bfe",
@@ -9127,9 +9009,9 @@
       "description": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
       "published_utc": "2026-12-14T21:18:21+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9137,11 +9019,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T21:18:21+00:00",
           "title": "Apple’s messy compliance with Russia sanctions hits developers who left country"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T21:18:21+00:00",
+      "article_modified_raw": "2026-12-14T21:18:21+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "406a8cf86e08e523fda1ed70",
@@ -9183,9 +9069,9 @@
       "description": "Only Vast Space has secured transportation for its mission to the ISS.",
       "published_utc": "2026-12-14T20:12:41+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9193,11 +9079,15 @@
           "url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T20:12:41+00:00",
           "title": "The looming shortage of astronaut transportation is no longer theoretical"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T20:12:41+00:00",
+      "article_modified_raw": "2026-12-14T20:23:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "346cd63ab062d8ec254a534f",
@@ -9262,12 +9152,12 @@
       "url": "https://hwbusters.com/news/azure-storage-went-down-for-11-hours-after-a-crashing-host-agent-took-out-clusters-across-regions",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "A piece of software that manages the servers behind Azure Storage started crashing on Sunday, and for roughly 11 hours it dragged virtual machines, databases The post Azure Storage Went Down for 11 Hours After a Crashing Host Agent Took Out Clusters Across Regions appeared first on Hardware Busters .",
+      "description": "An Azure Storage outage left VMs, SQL, Cosmos DB and Key Vault failing for 11 hours after Microsoft's host agent kept crashing across many regions.",
       "published_utc": "2026-12-15T10:08:09+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9275,11 +9165,15 @@
           "url": "https://hwbusters.com/news/azure-storage-went-down-for-11-hours-after-a-crashing-host-agent-took-out-clusters-across-regions",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T10:08:09+00:00",
           "title": "Azure Storage Went Down for 11 Hours After a Crashing Host Agent Took Out Clusters Across Regions"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T10:08:09+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "de5ed99c0488ae0576d87f45",
@@ -9340,12 +9234,12 @@
       "url": "https://helentech.jp/issue-chromeos-gallery-app-loading-icon-stuck-94820",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "ChromeOS 標準の「ギャラリー」アプリで画像や動画を開いたとき、読み込み中のアイコンが表示されたまま消えない問題が一部の Chromebook Plus ユーザーから報告されました。 影響を受けているデバイスでは、 […]",
+      "description": "ChromeOS 標準のギャラリーアプリで画像や動画を開くと読み込み中のアイコンが消えない問題が、Lenovo Chromebook Plus Gen 10 などの一部ユーザーから報告されています。",
       "published_utc": "2026-12-15T13:15:44+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9353,11 +9247,15 @@
           "url": "https://helentech.jp/issue-chromeos-gallery-app-loading-icon-stuck-94820",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T13:15:44+00:00",
           "title": "一部の Chromebook でギャラリーアプリの画像表示中に読み込みアイコンが消えない問題が報告。一時的な回避策も"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T22:15:44+0900",
+      "article_modified_raw": "2026-12-15T22:15:45+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9bdee8d962b8f2276eca7774",
@@ -9366,12 +9264,12 @@
       "url": "https://helentech.jp/issue-pixel-11-pro-video-audio-cutoff-reported-94817",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google Pixel 11 Pro および Pixel 11 Pro XL の一部ユーザーから、通常の動画撮影で末尾の音声が欠落する問題が報告されています。 この問題が発生すると、映像自体は最後まで残るものの、終わり […]",
+      "description": "Google Pixel 11 Pro および Pixel 11 Pro XL の一部ユーザーから、通常の動画撮影で末尾の音声が欠落する問題が報告されています。 この問題が発生すると、映像自体は最後まで残るものの、終わりの約 2 秒間が無音",
       "published_utc": "2026-12-15T13:00:52+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -9379,11 +9277,15 @@
           "url": "https://helentech.jp/issue-pixel-11-pro-video-audio-cutoff-reported-94817",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T13:00:52+00:00",
           "title": "Pixel 11 Pro などで動画撮影時に末尾約 2 秒が無音になる不具合が報告。再生時の映像カクつきも発生"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T22:00:52+0900",
+      "article_modified_raw": "2026-12-15T22:00:55+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cab037d913cc02f555697568",
@@ -9392,12 +9294,12 @@
       "url": "https://helentech.jp/issue-pixel-usb-storage-not-detected-permission-loop-94814",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "2026 年 12 月のアップデート前後から、複数の Google Pixel デバイスで外付け SSD や USB メモリなどの外部 USB ストレージを認識しない、またはファイルを転送できない問題が発生していることが […]",
+      "description": "Google Pixel の複数機種で、12 月アップデート前後から外付け SSD や USB メモリを認識しない問題や Files by Google の権限ループが報告されています。発生状況の切り分けや、給電式ハブ・別アプリを使う回避策が共有されています。",
       "published_utc": "2026-12-15T10:43:23+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -9405,11 +9307,15 @@
           "url": "https://helentech.jp/issue-pixel-usb-storage-not-detected-permission-loop-94814",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T10:43:23+00:00",
           "title": "一部の Google Pixel で外付け SSD や USB メモリを認識しない問題が報告。複数機種で発生"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T19:43:23+0900",
+      "article_modified_raw": "2026-12-15T19:43:25+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e0ccc8debb920e02f27bfe21",
@@ -9418,12 +9324,12 @@
       "url": "https://helentech.jp/news-google-gemini-app-adds-voice-speed-slider-swipe-ui-94807",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は、Gemini アプリの音声設定画面を刷新し、Gemini が話す速度を手動で調整できるスライダーの展開を開始しました。 Gemini Live だけでなく、音声で読み上げられる通常の返答にも反映され、こ […]",
+      "description": "Google が Gemini アプリの音声設定を刷新し、話す速度を手動調整できるスライダーを展開開始しました。変更は Gemini Live と音声回答の両方に適用され、音声選択画面も縦リストから横スワイプ形式へ変わっています。",
       "published_utc": "2026-12-15T04:56:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -9431,11 +9337,15 @@
           "url": "https://helentech.jp/news-google-gemini-app-adds-voice-speed-slider-swipe-ui-94807",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T04:56:00+00:00",
           "title": "Google、Gemini アプリの音声設定に速度調整スライダーを追加。音声選択画面もスワイプ形式に変更"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T13:56:00+0900",
+      "article_modified_raw": "2026-12-15T13:56:03+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9f6bd2bcfce43200e0ea30bd",
@@ -9444,12 +9354,12 @@
       "url": "https://helentech.jp/news-google-photos-adds-photo-stacks-to-web-94803",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google は、モバイル版アプリで先行提供していた Google フォトの「フォトグルーピング」機能を Web 版でも提供を開始しました。 これにより、パソコンなどのブラウザから Google フォトを開く場合でも、同 […]",
+      "description": "Google は Web 版 Google フォトにも「フォトグルーピング」を導入しました。設定画面の「類似した写真をグルーピングする」をオンにすると、似た写真を自動で 1 つにまとめて整理できます。トップショットの変更や不要な写真の削除も可能です。",
       "published_utc": "2026-12-15T04:29:34+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9457,11 +9367,15 @@
           "url": "https://helentech.jp/news-google-photos-adds-photo-stacks-to-web-94803",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T04:29:34+00:00",
           "title": "Web 版 Google フォト、「フォトグルーピング」が利用可能に。似た写真の自動整理を有効にする設定方法"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T13:29:34+0900",
+      "article_modified_raw": "2026-12-15T13:29:36+0900",
+      "enrichment": "article_metadata"
     },
     {
       "id": "507721025b2116b0c6af1ee9",
@@ -14266,6 +14180,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T19:09:54+00:00",
           "title": "ATLAS-Finance-AA Benchmark - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "cc7511cb6a4fb6b83f4b1a39",
+      "topic": "ai",
+      "title": "Use Claude app intents, shortcuts, and widgets on iOS | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlVTekU1aVBhVVdibVcwV3JIXzhENDRrd0N4cFNTNmFCYldIVUZtYkVIM1F5Z24xbF9TVlZDUkNhWGNPMXY4SXlST2k3Tm13NkJCSkwwSk8wTDRVZXlsWjNOVzc5QXpOa2tWR0NHNFRQT3dUaWpXbURWVWJEdkY4Q3hQQVBIX0J1RW85Ny0zNGRDM1BJVjctaFNySG9yRkdk?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Use Claude app intents, shortcuts, and widgets on iOS | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-14T18:07:24+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlVTekU1aVBhVVdibVcwV3JIXzhENDRrd0N4cFNTNmFCYldIVUZtYkVIM1F5Z24xbF9TVlZDUkNhWGNPMXY4SXlST2k3Tm13NkJCSkwwSk8wTDRVZXlsWjNOVzc5QXpOa2tWR0NHNFRQT3dUaWpXbURWVWJEdkY4Q3hQQVBIX0J1RW85Ny0zNGRDM1BJVjctaFNySG9yRkdk?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:07:24+00:00",
+          "title": "Use Claude app intents, shortcuts, and widgets on iOS | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "a3e65806edd8cdb1c64ecd53",
+      "topic": "ai",
+      "title": "HRTG to buy energy-focused private equity group EIG - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFVlSXpSbTBjbE41eWo5b1Q3T2NvNmRyN3ltRkxrUGptM1pNQzF3UUxWNndBSHpBZExuMFBRdmRNWERlNVlIYU1LZjFKcVF3clBBWWpsQmpUdjJaRS1QVzMzazJhRmZxTGkxcUVVdWNJamFLWHlEX0h6RXVLY25SUl9oUGlPUXROOVZGcVpDTUU3Y3EtYXNDQlJnMnByMXJxUG94R052VQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "HRTG to buy energy-focused private equity group EIG Reuters",
+      "published_utc": "2026-12-14T18:12:24+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFVlSXpSbTBjbE41eWo5b1Q3T2NvNmRyN3ltRkxrUGptM1pNQzF3UUxWNndBSHpBZExuMFBRdmRNWERlNVlIYU1LZjFKcVF3clBBWWpsQmpUdjJaRS1QVzMzazJhRmZxTGkxcUVVdWNJamFLWHlEX0h6RXVLY25SUl9oUGlPUXROOVZGcVpDTUU3Y3EtYXNDQlJnMnByMXJxUG94R052VQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:12:24+00:00",
+          "title": "HRTG to buy energy-focused private equity group EIG - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2ee5ebaaf8307de477d21703",
+      "topic": "ai",
+      "title": "'Avengers: Doomsday' brings reunions and reinvention to Marvel - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "'Avengers: Doomsday' brings reunions and reinvention to Marvel Reuters",
+      "published_utc": "2026-12-15T05:42:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:42:00+00:00",
+          "title": "'Avengers: Doomsday' brings reunions and reinvention to Marvel - Reuters"
         }
       ]
     }

@@ -3,6 +3,7 @@
 - [JAPAEAR、ブランド初のUSB Type-Cイヤホン「JE-Strong Bass」。響き／音場／豊かな低音を最適化](https://www.phileweb.com/news/d-av/202612/15/66636.html) — PHILE WEB｜優先｜2026-12-15T04:25:12+00:00 UTC｜article_metadata
 - [HEDDphone D1 (brand new!) - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE5HUFpHWlNmV29qdkNwSlNROVh3Y1F6WUhXMzZEYUpxcURjdGFJSll4c3VQZE5pckpMN1BDZE83SnFsaHI4WjBDOE5lYWw1aDJ4NlZHWEd0UDNoY1BBSzEtUUh1WWQyV0tZVFNiMTZKUGk5RkVF?oc=5) — Head-Fi｜優先｜2026-12-14T19:00:54+00:00 UTC｜discovery_index
 - [IOAUDIO PITTORE 2DD+4BA In-Ear Headphone](https://shenzhenaudio.com/collections/new-arrivals/products/ioaudio-pittore-2dd-4ba-in-ear-headphone) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown｜同一話題候補 334e4bb7c677
+- [Kiwi Ears x B_Media: Terras V2 | Modular 4N Copper IEM Cable](https://www.linsoul.com/products/kiwi-ears-x-b_media-terras-v2) — Linsoul｜優先｜日時不明 UTC｜unknown
 - [JAPAEAR初のUSB-C有線イヤフォン「JE-Strong Bass」](https://av.watch.impress.co.jp/docs/news/2164998.html) — AV Watch Audio｜要確認｜2026-12-15T10:00:00+00:00 UTC｜article_metadata
 - [JEITA、社会と調和したAIのルールづくりを推進。2030年までの「デジタル経済調査レポート」も発表](https://www.phileweb.com/news/d-av/202612/15/66638.html) — PHILE WEB｜要確認｜2026-12-15T04:58:48+00:00 UTC｜article_metadata
 - [SOtM、「tX-USBultra」「sMS-200ultra Neo」新規購入でアップグレード費用が無料に。2027年3月末まで](https://www.phileweb.com/news/audio/202612/15/28529.html) — PHILE WEB｜要確認｜2026-12-15T03:49:12+00:00 UTC｜article_metadata
@@ -19,7 +20,7 @@
 - [ネットワークスイッチで音はどう変わる？トップウイング「OPT REF SW」を評論家が自宅で検証【前編】](http://www.phileweb.com/review/article/202612/16/6782.html) — PHILE WEB｜要確認｜2026-12-15T08:05:31+00:00 UTC｜feed_published
 - [ローム、小型DACに混載ワイヤーボンディングなど最上位の技術凝縮。「BD34353MWV」を聴いた](https://av.watch.impress.co.jp/docs/topic/2164342.html) — AV Watch Audio｜要確認｜2026-12-14T17:00:00+00:00 UTC｜article_metadata
 - [仕舞い込んだCDが復活！マランツの一体型オーディオ「MCR 60n」で、懐かしのアルバム再生や推し活が捗った](https://av.watch.impress.co.jp/docs/topic/special/2164350.html) — AV Watch Audio｜要確認｜2026-12-14T23:00:00+00:00 UTC｜article_metadata
-- [山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能 - PHILE WEB](https://www.phileweb.com/news/audio/202612/15/28531.html) — PHILE WEB｜要確認｜2026-12-15T08:40:19+00:00 UTC｜feed_published
+- [山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能](https://www.phileweb.com/news/audio/202612/15/28531.html) — PHILE WEB｜要確認｜2026-12-15T08:40:19+00:00 UTC｜article_metadata
 - [日本からはばたけ、フルレンジMEMSドライバー1発の有線イヤホン。em「NEXIEM Linear」を先行試聴](http://www.phileweb.com/review/article/202612/15/6775.html) — PHILE WEB｜要確認｜2026-12-14T17:26:44+00:00 UTC｜feed_published
 - [最高100万円の「超福耳袋」など、e☆イヤホン「福耳袋」が15日から順次抽選販売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164273.html) — AKIBA PC Hotline｜要確認｜2026-12-15T02:00:00+00:00 UTC｜article_metadata
 - [＜訃報＞オーディオ評論家の小林 貢氏が逝去](https://www.phileweb.com/news/audio/202612/15/28530.html) — PHILE WEB｜要確認｜2026-12-15T08:09:40+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [TANGZU Xuan Wu Gate II - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTFA0RW5femxHSDRkSjFUTGNmeWVKNkxNOEdDemVfazA4S3BwUXdkMTI1ZTI5N2ZkSE14SmRDQVFZQnZqZW8yb2l4RVhKZkJwcVcyb0s0ZXh3eDhHQjN1emx2Qlc0M1RYSHdVVkk5OWY4MVRCQzFy?oc=5) — Head-Fi｜要確認｜2026-12-15T01:37:58+00:00 UTC｜discovery_index
 - [TOPPING Groove Phono Preamplifier - shenzhenaudio](https://news.google.com/rss/articles/CBMimAFBVV95cUxNa1F0dGw3aC12NEpuSzloYk55eHh0RXI4ckFfbndsd2c0RWZHankwTk1ITGxkRDNMVXNEQkp6azdNb2pxdnNPRy1OQ29vMXAyalpuOWJ5NF9jZ3Jlb2JNZ3c4RG0xeXN0RzV5U0xOVEdWLXdVcjZ5QjZPSjZRRkY3S1YydXJKMElTOWFvZEFDOHQ0ZUJpcDhDTg?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-15T12:10:47+00:00 UTC｜discovery_index｜同一話題候補 b6a40873e4ce
 - [TRI LIMBO - Head-Fi.org](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jSXZWblZoMHR6aGVVcXFEZE9hb05Wbm42VzJKVWFQdVU2VnEzeXJpQ0VFa1k3X3E3TXB3TGZLdjFtZndoSVRwWFladVZGdlktR2pVYVQzQmlHdUFkdkE?oc=5) — Head-Fi｜要確認｜2026-12-15T08:47:03+00:00 UTC｜discovery_index
-- [ZMF Ori 3 for a Verite Closed - Head-Fi.org](https://news.google.com/rss/articles/CBMifkFVX3lxTE9wYW9odUxVeGlqdHU1c3YzeVZ6M1VkZlVzak5WajBEV05YWG1pTF9EZ1luWWt2QlRtU0lUenJuU2lNTWlhSkM4TUJxazFwY2lhUGhMbnhfMmp3cndfMlNueWVidV9ES0FVQ3hoQ1BYZ1dJemUyamM3VDVhMWJSdw?oc=5) — Head-Fi｜要確認｜2026-12-15T13:10:40+00:00 UTC｜discovery_index

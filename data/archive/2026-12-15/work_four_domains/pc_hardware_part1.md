@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-15 JST | 対象日と日時不明
-生成 2026-12-16T07:15:58+00:00 / 候補 282件
+生成 2026-12-16T13:14:05+00:00 / 候補 282件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -54,7 +54,7 @@ C0041 An NZXT Warranty Repair Allegedly Cost One Customer Their 96GB DDR5 Workst
 C0056 Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710 | Tom’s Hardware | 12/15 05:00 feed_published | https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu
 C0104 Save almost $400 on this 1440p gaming PC with an RTX 5060 Ti 16GB and 32GB DDR5 | Tom’s Hardware | 12/15 19:53 feed_published | https://www.tomshardware.com/desktops/gaming-pcs/save-almost-usd400-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-and-32gb-ddr5-liquid-cooled-abs-machine-ships-with-an-exclusive-intel-cpu-and-a-1tb-ssd-for-usd1-804
 C0164 Seagate Recycled A Customer’s Limited-Edition FireCuda 520 Cyberpunk 2077 SSD Despite Weeks Of Emails Promising Its Return; Company Offering Zero Compensation | Wccftech | 12/15 18:25 feed_published | https://wccftech.com/seagate-recycled-limited-edition-firecuda-520-cyberpunk-2077-ssd
-C0143 一部の Google Pixel で外付け SSD や USB メモリを認識しない問題が報告。複数機種で発生 | HelenTech | 12/15 19:43 feed_published | https://helentech.jp/issue-pixel-usb-storage-not-detected-permission-loop-94814
+C0143 一部の Google Pixel で外付け SSD や USB メモリを認識しない問題が報告。複数機種で発生 | HelenTech | 12/15 19:43 article_metadata | https://helentech.jp/issue-pixel-usb-storage-not-detected-permission-loop-94814
 ### semiconductors
 C0068 Leak: Intel Nova Lake's Compute Tiles Are Mostly TSMC N2P, Not 18A-P | TechPowerUp | 12/15 08:45 feed_published | https://www.techpowerup.com/355816/leak-intel-nova-lakes-compute-tiles-are-mostly-tsmc-n2p-not-18a-p
 C0097 Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays | Tom’s Hardware | 12/15 22:00 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins
@@ -86,7 +86,7 @@ C0012 50％ポイント還元！Kindle本Amazonマンガ年末7DAYS祭 開催中
 C0027 Apple rejeita papel passivo na IA e aposta na Siri AI e em modelos locais no Mac | VideoCardz | 12/15 03:03 feed_published | https://tugatech.com.pt/t95950-apple-rejeita-papel-passivo-na-ia-e-aposta-na-siri-ai-e-em-modelos-locais-no-mac
 C0069 ASRock Releases WS-T3000P Platinum 3000W Modular PSU | TechPowerUp | 12/15 08:29 feed_published | https://www.techpowerup.com/355814/asrock-releases-ws-t3000p-platinum-3000w-modular-psu
 C0055 ASUS Promises "Next-Generation Graphics Cards" for CES 2027 | TechPowerUp | 12/15 06:09 feed_published | https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027
-C0140 Azure Storage Went Down for 11 Hours After a Crashing Host Agent Took Out Clusters Across Regions | Hardware Busters | 12/15 19:08 feed_published | https://hwbusters.com/news/azure-storage-went-down-for-11-hours-after-a-crashing-host-agent-took-out-clusters-across-regions
+C0140 Azure Storage Went Down for 11 Hours After a Crashing Host Agent Took Out Clusters Across Regions | Hardware Busters | 12/15 19:08 article_metadata | https://hwbusters.com/news/azure-storage-went-down-for-11-hours-after-a-crashing-host-agent-took-out-clusters-across-regions
 C0057 BCE escolhe rios e aves para novas notas de euro previstas para a década de 2030 | VideoCardz | 12/15 04:19 feed_published | https://tugatech.com.pt/t95953-bce-escolhe-rios-e-aves-para-novas-notas-de-euro-previstas-para-a-decada-de-2030
 C0023 Bipartisan SAFE and TRACE bills target AI with strict developer liability | Tom’s Hardware | 12/15 03:23 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface
 C0111 Ciberataque à rede Redsys em Espanha afeta 500.000 cartões de crédito | VideoCardz | 12/15 19:54 feed_published | https://tugatech.com.pt/t95974-ciberataque-a-rede-redsys-em-espanha-afeta-500-000-cartoes-de-credito

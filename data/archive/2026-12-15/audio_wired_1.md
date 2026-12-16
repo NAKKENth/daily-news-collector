@@ -18,7 +18,7 @@
 - [ネットワークスイッチで音はどう変わる？トップウイング「OPT REF SW」を評論家が自宅で検証【前編】](http://www.phileweb.com/review/article/202612/16/6782.html) — PHILE WEB｜要確認｜2026-12-15T08:05:31+00:00 UTC｜feed_published
 - [ローム、小型DACに混載ワイヤーボンディングなど最上位の技術凝縮。「BD34353MWV」を聴いた](https://av.watch.impress.co.jp/docs/topic/2164342.html) — AV Watch Audio｜要確認｜2026-12-14T17:00:00+00:00 UTC｜article_metadata
 - [仕舞い込んだCDが復活！マランツの一体型オーディオ「MCR 60n」で、懐かしのアルバム再生や推し活が捗った](https://av.watch.impress.co.jp/docs/topic/special/2164350.html) — AV Watch Audio｜要確認｜2026-12-14T23:00:00+00:00 UTC｜article_metadata
-- [山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能 - PHILE WEB](https://www.phileweb.com/news/audio/202612/15/28531.html) — PHILE WEB｜要確認｜2026-12-15T08:40:19+00:00 UTC｜feed_published
+- [山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能](https://www.phileweb.com/news/audio/202612/15/28531.html) — PHILE WEB｜要確認｜2026-12-15T08:40:19+00:00 UTC｜article_metadata
 - [日本からはばたけ、フルレンジMEMSドライバー1発の有線イヤホン。em「NEXIEM Linear」を先行試聴](http://www.phileweb.com/review/article/202612/15/6775.html) — PHILE WEB｜要確認｜2026-12-14T17:26:44+00:00 UTC｜feed_published
 - [最高100万円の「超福耳袋」など、e☆イヤホン「福耳袋」が15日から順次抽選販売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164273.html) — AKIBA PC Hotline｜要確認｜2026-12-15T02:00:00+00:00 UTC｜article_metadata
 - [＜訃報＞オーディオ評論家の小林 貢氏が逝去](https://www.phileweb.com/news/audio/202612/15/28530.html) — PHILE WEB｜要確認｜2026-12-15T08:09:40+00:00 UTC｜article_metadata

@@ -785,7 +785,9 @@
           "published_utc": "2026-12-14T18:00:04+00:00",
           "title": "Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802"
     },
     {
       "id": "98a582f24adebe5470a89cbf",
@@ -850,12 +852,12 @@
       "url": "https://www.rallit.fi/max-verstappenin-tallikaverilta-pysayttava-paljastus-f1-unelman-hinnasta",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Red Bullin F1-kuljettaja Isack Hadjar avasi perheensä valtavia taloudellisia ja henkisiä uhrauksia matkallaan moottoriurheilun huipulle. Artikkeli Max Verstappenin tallikaverilta pysäyttävä paljastus F1-unelman hinnasta julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Red Bullin F1-kuljettaja Isack Hadjar avasi perheensä valtavia taloudellisia ja henkisiä uhrauksia matkallaan moottoriurheilun huipulle.",
       "published_utc": "2026-12-14T17:18:17+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -863,11 +865,15 @@
           "url": "https://www.rallit.fi/max-verstappenin-tallikaverilta-pysayttava-paljastus-f1-unelman-hinnasta",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T17:18:17+00:00",
           "title": "Max Verstappenin tallikaverilta pysäyttävä paljastus F1-unelman hinnasta"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T17:18:17+00:00",
+      "article_modified_raw": "2026-12-14T17:18:23+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2b45b232d9c8158e01cd3fff",
@@ -1550,16 +1556,16 @@
     {
       "id": "e4e3e8fd4f18be8750840716",
       "topic": "F1",
-      "title": "Sky Uk: “Ferrari, nessun contatto con Horner. In pole c’è Rivola”",
+      "title": "Sky Uk: &#8220;Ferrari, nessun contatto con Horner. In pole c&#8217;è Rivola&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/sky-uk-ferrari-nessun-contatto-con-horner-in-pole-ce-rivola",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Nessun approccio con il manager inglese ex Red Bull",
+      "description": "Craig Slater di Sky Sports Uk ha assicurato che la Ferrari non ha avuto alcun contatto con Christian Horner per il ruolo di team principal",
       "published_utc": "2026-12-14T15:00:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1567,11 +1573,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/sky-uk-ferrari-nessun-contatto-con-horner-in-pole-ce-rivola",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T15:00:00+00:00",
-          "title": "Sky Uk: “Ferrari, nessun contatto con Horner. In pole c’è Rivola”"
+          "title": "Sky Uk: &#8220;Ferrari, nessun contatto con Horner. In pole c&#8217;è Rivola&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T15:00:00+00:00",
+      "article_modified_raw": "2026-12-14T15:00:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7a574b6fd3fad73b46ac7b8e",
@@ -2292,32 +2302,6 @@
       ]
     },
     {
-      "id": "2caef59788e1a63ad3ff47ba",
-      "topic": "F1",
-      "title": "Fred Vasseur: The potential candidates for Ferrari's next team principal including Christian Horner, Andrea Stella, Massimo Rivola - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQd1drRllHejJieU81WnA3aUl3bEFiVHJ4Vnl5UzA5SU9rSl9RYXIyVjA1X1NDb3ZUY3FqUmtkaFFGbUlqNVRFd0hFRElQbXFCTzBMNDF3TVNrNTIxOFVwWEZWbXZjQ0ZZUHg2TlFGcjN6Y0JVU1NzbE5TSEZOVllKRktjNnBCRzMxSjZ3NDJpbkhSN3pucUFaZEtsU1FLV3ZDVENwVmJfTUU0TGxmUmljUC1iZ2tJejEwZ2h2UDBKOGVEWUJ2VVViNHo3emxmUlhqbk9HOURneXZpaWppUzl6WlBEU2VuUkJiTENnYWhKOVVHanJRbDZVUGxqSFgyZw?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "Fred Vasseur: The potential candidates for Ferrari's next team principal including Christian Horner, Andrea Stella, Massimo Rivola Sky Sports",
-      "published_utc": "2026-12-14T16:25:37+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQd1drRllHejJieU81WnA3aUl3bEFiVHJ4Vnl5UzA5SU9rSl9RYXIyVjA1X1NDb3ZUY3FqUmtkaFFGbUlqNVRFd0hFRElQbXFCTzBMNDF3TVNrNTIxOFVwWEZWbXZjQ0ZZUHg2TlFGcjN6Y0JVU1NzbE5TSEZOVllKRktjNnBCRzMxSjZ3NDJpbkhSN3pucUFaZEtsU1FLV3ZDVENwVmJfTUU0TGxmUmljUC1iZ2tJejEwZ2h2UDBKOGVEWUJ2VVViNHo3emxmUlhqbk9HOURneXZpaWppUzl6WlBEU2VuUkJiTENnYWhKOVVHanJRbDZVUGxqSFgyZw?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T16:25:37+00:00",
-          "title": "Fred Vasseur: The potential candidates for Ferrari's next team principal including Christian Horner, Andrea Stella, Massimo Rivola - Sky Sports"
-        }
-      ]
-    },
-    {
       "id": "5179c0e655218ed37e4fec60",
       "topic": "F1",
       "title": "Martin Brundle on next Ferrari team principal after Fred Vasseur resigns - Sky Sports",
@@ -2325,7 +2309,7 @@
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
       "description": "Martin Brundle on next Ferrari team principal after Fred Vasseur resigns Sky Sports",
-      "published_utc": "2026-12-14T20:12:01+00:00",
+      "published_utc": "2026-12-14T20:12:27+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2338,7 +2322,7 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T20:12:01+00:00",
+          "published_utc": "2026-12-14T20:12:27+00:00",
           "title": "Martin Brundle on next Ferrari team principal after Fred Vasseur resigns - Sky Sports"
         }
       ]
@@ -2403,7 +2387,7 @@
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
       "description": "F1 Fred Vasseur resigns: Were Lewis Hamilton and Charles Leclerc's driver tensions reason for Ferrari team principal exit? Sky Sports",
-      "published_utc": "2026-12-14T17:04:51+00:00",
+      "published_utc": "2026-12-14T17:26:18+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2416,7 +2400,7 @@
           "source": "Sky Sports F1",
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T17:04:51+00:00",
+          "published_utc": "2026-12-14T17:26:18+00:00",
           "title": "F1 Fred Vasseur resigns: Were Lewis Hamilton and Charles Leclerc's driver tensions reason for Ferrari team principal exit? - Sky Sports"
         }
       ]
@@ -3457,12 +3441,12 @@
       "url": "https://www.rallit.fi/vakavasti-loukkaantuneelta-rallilegendan-pojalta-pysayttava-tilannepaivitys",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Sardinian MM-rallissa vakavasti loukkaantunut Fabio Schwarz on kertonut toisesta selkäleikkauksestaan. Artikkeli Vakavasti loukkaantuneelta rallilegendan pojalta pysäyttävä tilannepäivitys julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Sardinian MM-rallissa vakavasti loukkaantunut Fabio Schwarz on kertonut toisesta selkäleikkauksestaan.",
       "published_utc": "2026-12-15T06:50:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3470,11 +3454,15 @@
           "url": "https://www.rallit.fi/vakavasti-loukkaantuneelta-rallilegendan-pojalta-pysayttava-tilannepaivitys",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T06:50:00+00:00",
           "title": "Vakavasti loukkaantuneelta rallilegendan pojalta pysäyttävä tilannepäivitys"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T06:50:00+00:00",
+      "article_modified_raw": "2026-12-15T09:30:05+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0ae13f131aec9d01b69078d6",
@@ -4137,11 +4125,11 @@
     {
       "id": "08a1a6c7becec5d927cde447",
       "topic": "WRC",
-      "title": "7 Delta Winter Rally Show 2027 - eWRC-results.com",
+      "title": "Final results – Delta Winter Rally Show 2027 - eWRC-results.com",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVh0cS1uN3laaUxZRmJzSEVITkZ4SVJyUlhxcnRIeVFuWUFFNlpFcW5LRTU3R0swXy1XMEp5RUkxcjZsak1JTzNqMDkyLV85MmVNaFJpYjJqOHhJWlFVOWdJTlBFTC1IcWpDY0hBVUxROWlXenc2aEtEUkY1NHAwTjNaVm1Sa0E?oc=5",
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
-      "description": "7 Delta Winter Rally Show 2027 eWRC-results.com",
+      "description": "Final results – Delta Winter Rally Show 2027 eWRC-results.com",
       "published_utc": "2026-12-15T00:05:26+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
@@ -4156,7 +4144,7 @@
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T00:05:26+00:00",
-          "title": "7 Delta Winter Rally Show 2027 - eWRC-results.com"
+          "title": "Final results – Delta Winter Rally Show 2027 - eWRC-results.com"
         }
       ]
     },
@@ -5959,7 +5947,9 @@
           "published_utc": "2026-12-15T10:50:52+00:00",
           "title": "Which top team lost the most laps to reliability in 2026?"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5416f2d4fea17745938d9476",
@@ -5968,12 +5958,12 @@
       "url": "https://www.rallit.fi/synkka-ralliviikonloppu-ranskassa-kolme-kilpailijaa-sairaalaan",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Ranskassa viikonloppuna ajetussa 43. Rallye Cigalois Moderne -rallissa tapahtui kaksi erillistä onnettomuutta, joiden seurauksena kolme kilpailijaa kuljetettiin sairaalaan. Artikkeli Synkkä ralliviikonloppu Ranskassa – kolme kilpailijaa sairaalaan julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Ranskassa viikonloppuna ajetussa 43. Rallye Cigalois Moderne -rallissa tapahtui kaksi erillistä onnettomuutta, joiden seurauksena kolme kilpailijaa kuljetettiin sairaalaan.",
       "published_utc": "2026-12-15T11:21:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5981,11 +5971,15 @@
           "url": "https://www.rallit.fi/synkka-ralliviikonloppu-ranskassa-kolme-kilpailijaa-sairaalaan",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T11:21:00+00:00",
           "title": "Synkkä ralliviikonloppu Ranskassa – kolme kilpailijaa sairaalaan"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T11:21:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c5d825bf955dd7e73249e848",
@@ -5994,12 +5988,12 @@
       "url": "https://www.rallit.fi/wrc-konkarin-karsivallisyytta-koetellaan-katse-kaantyy-muihin-vaihtoehtoihin",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Hayden Paddonin tulevaisuus rallin MM-sarjassa on edelleen avoinna. Artikkeli WRC-konkarin kärsivällisyyttä koetellaan – katse kääntyy muihin vaihtoehtoihin julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Hayden Paddonin tulevaisuus rallin MM-sarjassa on edelleen avoinna.",
       "published_utc": "2026-12-15T09:50:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6007,11 +6001,15 @@
           "url": "https://www.rallit.fi/wrc-konkarin-karsivallisyytta-koetellaan-katse-kaantyy-muihin-vaihtoehtoihin",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T09:50:00+00:00",
           "title": "WRC-konkarin kärsivällisyyttä koetellaan – katse kääntyy muihin vaihtoehtoihin"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T09:50:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a4d22a3edf841fd4a9eaa7ed",
@@ -8878,12 +8876,12 @@
       "url": "https://www.rallit.fi/nyt-se-on-virallista-lancia-nousee-rallin-mm-sarjan-paaluokkaan",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "MM-sarjan tulevia muutoksia silmällä pitäen Stellantis Motorsport kehittää WRC Kit -paketin, jonka avulla Lancian nykyinen Rally2-auto voidaan päivittää WRC1-autoksi kaudelle 2027. Artikkeli Nyt se on virallista – Lancia nousee rallin MM-sarjan pääluokkaan julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "MM-sarjan tulevia muutoksia silmällä pitäen Stellantis Motorsport kehittää WRC Kit -paketin, jonka avulla Lancian nykyinen Rally2-auto voidaan päivittää WRC1-autoksi kaudelle 2027.",
       "published_utc": "2026-12-15T13:53:13+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -8891,11 +8889,15 @@
           "url": "https://www.rallit.fi/nyt-se-on-virallista-lancia-nousee-rallin-mm-sarjan-paaluokkaan",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T13:53:13+00:00",
           "title": "Nyt se on virallista – Lancia nousee rallin MM-sarjan pääluokkaan"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T13:53:13+00:00",
+      "article_modified_raw": "2026-12-15T13:53:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "816c4a6c55a0be31048a2eb2",
@@ -9162,16 +9164,16 @@
     {
       "id": "0b6e6e280031426fc272a996",
       "topic": "F1",
-      "title": "Pirro battezza già il rivale di Ducati: “Honda aggressiva e Quartararo avrà il dente avvelenato”",
+      "title": "Pirro battezza già il rivale di Ducati: &#8220;Honda aggressiva e Quartararo avrà il dente avvelenato&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/pirro-battezza-gia-il-rivale-di-ducati-honda-aggressiva-e-quartararo-avra-il-dente-avvelenato",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il francese ha impressionato tutti a Valencia nel suo test d'esordio in sella alla Honda",
+      "description": "Il francese ha impressionato tutti a Valencia nel suo test d'esordio in sella alla Honda, facendo registrare il miglior tempo assoluto",
       "published_utc": "2026-12-15T12:05:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9179,25 +9181,29 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/pirro-battezza-gia-il-rivale-di-ducati-honda-aggressiva-e-quartararo-avra-il-dente-avvelenato",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T12:05:00+00:00",
-          "title": "Pirro battezza già il rivale di Ducati: “Honda aggressiva e Quartararo avrà il dente avvelenato”"
+          "title": "Pirro battezza già il rivale di Ducati: &#8220;Honda aggressiva e Quartararo avrà il dente avvelenato&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T12:05:00+00:00",
+      "article_modified_raw": "2026-12-15T12:05:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9f5da417a4fbcbcf55561d35",
       "topic": "F1",
-      "title": "La Ferrari e l’Italia che vincono – VIDEO",
+      "title": "La Ferrari e l&#8217;Italia che vincono &#8211; VIDEO",
       "url": "https://www.formulapassion.it/video/ferrari-italia-che-vincono-video",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Intervista: Antonello coletta riflette sui successi della Ferrari a Le Mans e sul grande momento dell’Italia, vincente anche in F1 con Antonelli",
       "published_utc": "2026-12-15T12:00:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -9205,11 +9211,15 @@
           "url": "https://www.formulapassion.it/video/ferrari-italia-che-vincono-video",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T12:00:00+00:00",
-          "title": "La Ferrari e l’Italia che vincono – VIDEO"
+          "title": "La Ferrari e l&#8217;Italia che vincono &#8211; VIDEO"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T12:00:00+00:00",
+      "article_modified_raw": "2026-12-15T12:00:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "31e6ae0c7922fdfefce4d3bf",
@@ -9218,12 +9228,12 @@
       "url": "https://www.formulapassion.it/f3/f3-news/ufficiale-prema-riconferma-alex-powell-per-2027",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Convinto dalle prestazioni dello statunitense a fine stagione, il team ha deciso di puntare su di lui per la prossima stagione",
+      "description": "Dopo le prestazioni convincenti al termine del 2026, lo statunitense disputerà il suo primo campionato di F3 completo il prossimo anno",
       "published_utc": "2026-12-15T10:57:36+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9231,11 +9241,15 @@
           "url": "https://www.formulapassion.it/f3/f3-news/ufficiale-prema-riconferma-alex-powell-per-2027",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T10:57:36+00:00",
           "title": "Ufficiale: Prema riconferma Alex Powell per il 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T10:57:36+00:00",
+      "article_modified_raw": "2026-12-15T10:57:40+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a541e4a9855fa7696da566f5",
@@ -9270,16 +9284,16 @@
     {
       "id": "05234d228677c35eaf413ec1",
       "topic": "F1",
-      "title": "Marquez risponde a Rossi: “Preferisco ricordarlo in pista, più che per quello che si vede ultimamente”",
+      "title": "Marquez risponde a Rossi: &#8220;Preferisco ricordarlo in pista, più che per quello che si vede ultimamente&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-risponde-a-rossi-preferisco-ricordarlo-in-pista-piu-che-per-quello-che-si-vede-ultimamente",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Altro capitolo nell'infinita diatriba su quanto accaduto nel 2015 in MotoGP",
+      "description": "Marc Marquez ha risposto alle tante accuse lanciate nelle ultime settimane da Valentino Rossi sui fatti del 2015",
       "published_utc": "2026-12-15T10:06:23+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9287,11 +9301,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-risponde-a-rossi-preferisco-ricordarlo-in-pista-piu-che-per-quello-che-si-vede-ultimamente",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T10:06:23+00:00",
-          "title": "Marquez risponde a Rossi: “Preferisco ricordarlo in pista, più che per quello che si vede ultimamente”"
+          "title": "Marquez risponde a Rossi: &#8220;Preferisco ricordarlo in pista, più che per quello che si vede ultimamente&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T10:06:23+00:00",
+      "article_modified_raw": "2026-12-15T10:06:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c695460374c03eb63467e03d",
@@ -9352,16 +9370,16 @@
     {
       "id": "b61eaeaf83ba0f2fd7c5f0b5",
       "topic": "F1",
-      "title": "Leclerc: “Vasseur ha messo l’anima per provare a portarci in cima”",
+      "title": "Leclerc: &#8220;Vasseur ha messo l&#8217;anima per provare a portarci in cima&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/leclerc-vasseur-messo-anima-provare-portare-cima-ferrari",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il monegasco ha salutato così l'ex team principal",
+      "description": "Toccanti parole di Charles Leclerc ad indirizzo di Frederic Vasseur nel discorso al team prima delle feste natalizie",
       "published_utc": "2026-12-15T09:30:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9369,11 +9387,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/leclerc-vasseur-messo-anima-provare-portare-cima-ferrari",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T09:30:00+00:00",
-          "title": "Leclerc: “Vasseur ha messo l’anima per provare a portarci in cima”"
+          "title": "Leclerc: &#8220;Vasseur ha messo l&#8217;anima per provare a portarci in cima&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T09:30:00+00:00",
+      "article_modified_raw": "2026-12-15T09:49:48+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ca54ad21ebbdf7c46590f273",
@@ -10072,16 +10094,16 @@
     {
       "id": "ccf6bf96fa98d54ed599d1ac",
       "topic": "WRC",
-      "title": "RALLY PLUS vol.51 2027WRC 動き出した新時代／トヨタは2チーム/2車種/6人体制へ",
+      "title": "RALLY PLUS vol.51　2027WRC 動き出した新時代／トヨタは2チーム/2車種/6人体制へ",
       "url": "https://www.rallyplus.net/130190",
       "source": "RALLY PLUS",
       "publisher": "RALLY PLUS",
-      "description": "RALLY PLUS vol.51は12月15日（火）発売！ 2027 WRC RIDE INTO A NEW ... The post RALLY PLUS vol.51 2027WRC 動き出した新時代／トヨタは2チーム/2車種/6人体制へ first appeared on RALLYPLUS.NET ラリープラス .",
+      "description": "RALLY PLUS vol.51は12月15日（火）発売！ 2027 WRC RIDE INTO A NEW",
       "published_utc": "2026-12-15T00:55:26+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10089,11 +10111,15 @@
           "url": "https://www.rallyplus.net/130190",
           "source": "RALLY PLUS",
           "publisher": "RALLY PLUS",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T00:55:26+00:00",
-          "title": "RALLY PLUS vol.51 2027WRC 動き出した新時代／トヨタは2チーム/2車種/6人体制へ"
+          "title": "RALLY PLUS vol.51　2027WRC 動き出した新時代／トヨタは2チーム/2車種/6人体制へ"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T09:55:26+09:00",
+      "article_modified_raw": "2026-12-15T09:55:26+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ab9ffd3fb791cab159f65d12",
@@ -10874,32 +10900,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T13:07:39+00:00",
           "title": "Who is Massimo Rivola? Ferrari team boss candidate with lengthy F1 history - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "6edefb745e59b5642ea90dec",
-      "topic": "F1",
-      "title": "David Coulthard issues Ferrari warning after ‘horrible’ situation - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDVFU2FXRmt3c1U0SnBrOVZGLVNKekxyc3RMOG1MckNfWDFBTWJrZDZOSVc3TWNFd2QybldtczZycW9MZ09STzM4VmpWalZ2VnAtZU1yYW81b2FTMmdJZFJUR2h3ZU5TdjVQRGd6QXI0dVFCUkNEZElhWkJ0LUQyRnJxdzI?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "David Coulthard issues Ferrari warning after ‘horrible’ situation PlanetF1",
-      "published_utc": "2026-12-15T09:37:58+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDVFU2FXRmt3c1U0SnBrOVZGLVNKekxyc3RMOG1MckNfWDFBTWJrZDZOSVc3TWNFd2QybldtczZycW9MZ09STzM4VmpWalZ2VnAtZU1yYW81b2FTMmdJZFJUR2h3ZU5TdjVQRGd6QXI0dVFCUkNEZElhWkJ0LUQyRnJxdzI?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T09:37:58+00:00",
-          "title": "David Coulthard issues Ferrari warning after ‘horrible’ situation - PlanetF1"
         }
       ]
     },
@@ -13632,6 +13632,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T14:48:14+00:00",
           "title": "Richmond Raceway Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "8b1f25617905d828a7cc0929",
+      "topic": "IndyCar",
+      "title": "Watch Schedule & Streaming Guide: Week of Dec 14-20 - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RNU5zV1p4ZWNJWUpwdVJpOUFHS1R1bEw3NG5Nc1ZnQUN2WXp3WnlUYm1XYVRPNUlXZ2VUWUFzNC1YWXhKMUo3c3pqSmZmT1ZGMXNsV3VpeXRFaFhj?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Watch Schedule & Streaming Guide: Week of Dec 14-20 RACER - Racing News",
+      "published_utc": "2026-12-14T21:26:40+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RNU5zV1p4ZWNJWUpwdVJpOUFHS1R1bEw3NG5Nc1ZnQUN2WXp3WnlUYm1XYVRPNUlXZ2VUWUFzNC1YWXhKMUo3c3pqSmZmT1ZGMXNsV3VpeXRFaFhj?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T21:26:40+00:00",
+          "title": "Watch Schedule & Streaming Guide: Week of Dec 14-20 - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "32245a614ebee799c7f502c2",
+      "topic": "WRC",
+      "title": "Dornier | 7 Rallye Automobile Monte-Carlo 1928 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa19USGFqQm1URkZVRE5MOVl4UURTT3FwQU5fYnpTUmxmRHFjWG9oLWc3b2lfeVlucDlGdUNrZEdSM2FpRndINTBMS0xMcVg3UjJqMVgtUkdhRFU2clFnTjl4eG5PMVVSQ2NWSjk3Z3RHWDl4dDVNSHRuSHplb0hVOURlcWE3U1N3bVdJQTFR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dornier | 7 Rallye Automobile Monte-Carlo 1928 eWRC-results.com",
+      "published_utc": "2026-12-15T04:08:04+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa19USGFqQm1URkZVRE5MOVl4UURTT3FwQU5fYnpTUmxmRHFjWG9oLWc3b2lfeVlucDlGdUNrZEdSM2FpRndINTBMS0xMcVg3UjJqMVgtUkdhRFU2clFnTjl4eG5PMVVSQ2NWSjk3Z3RHWDl4dDVNSHRuSHplb0hVOURlcWE3U1N3bVdJQTFR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:08:04+00:00",
+          "title": "Dornier | 7 Rallye Automobile Monte-Carlo 1928 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a9fd55eead9d7396cabcea9b",
+      "topic": "WRC",
+      "title": "Spain Season Galicia Rallymix A 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZTWEzck9HOHRDUFFWeW9LWUl6MXR5TS1GcEdNSlQ0RjE0M25PV2ZYS29jaDBUSUZuQjRRYVZkZUR0WUplSVZQU05DTjVoUDBzMlBKbzY3WEF3T2tydWNraFZkTTFRc2YxSC1uTy00VDRhUlhp?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Spain Season Galicia Rallymix A 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T12:26:01+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZTWEzck9HOHRDUFFWeW9LWUl6MXR5TS1GcEdNSlQ0RjE0M25PV2ZYS29jaDBUSUZuQjRRYVZkZUR0WUplSVZQU05DTjVoUDBzMlBKbzY3WEF3T2tydWNraFZkTTFRc2YxSC1uTy00VDRhUlhp?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T12:26:01+00:00",
+          "title": "Spain Season Galicia Rallymix A 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "bf8a33f1313fb2676027fc2a",
+      "topic": "WRC",
+      "title": "Stats – Rally de Paraguarí 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14ZFI5b1dJOGpYM003Vmd3dnBpUVVHTkpIR0lwOWF4VnlnWjYtQlNKNDk1cnlFZE1LZUhTYnJSU3BTSmtXVkl1dXAxcXJVRG1nVmM0ZFJjODZyR1h3clppZVJrZkdZaGcxNy1KM3AwdGt0Vkt5MWc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Stats – Rally de Paraguarí 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T06:51:10+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14ZFI5b1dJOGpYM003Vmd3dnBpUVVHTkpIR0lwOWF4VnlnWjYtQlNKNDk1cnlFZE1LZUhTYnJSU3BTSmtXVkl1dXAxcXJVRG1nVmM0ZFJjODZyR1h3clppZVJrZkdZaGcxNy1KM3AwdGt0Vkt5MWc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T06:51:10+00:00",
+          "title": "Stats – Rally de Paraguarí 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e9e29e1e8686035e44e6b47c",
+      "topic": "WRC",
+      "title": "Stats – Rally de Cordillera 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qUjdBMFRMZ0g3MDBKWE52N2xtSHhpUVRfenpQc1VPaXpjQmFJek93LXhQNTJNT093SXFaanpqMWtRTDZ1T3RzenY4anhuaDU4UENNMjdZWGVMeERGc3pFc1NOeC1kc0hOSXBRd0tSbHVsV19QM0Nv?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Stats – Rally de Cordillera 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T05:31:04+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qUjdBMFRMZ0g3MDBKWE52N2xtSHhpUVRfenpQc1VPaXpjQmFJek93LXhQNTJNT093SXFaanpqMWtRTDZ1T3RzenY4anhuaDU4UENNMjdZWGVMeERGc3pFc1NOeC1kc0hOSXBRd0tSbHVsV19QM0Nv?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:31:04+00:00",
+          "title": "Stats – Rally de Cordillera 2027 - eWRC-results.com"
         }
       ]
     }

@@ -22,7 +22,7 @@
 - [Infinix Note 70 Pro key specifications leak](https://www.gsmarena.com/infinix_note_70_pro_key_specifications_leak-news-75917.php) — GSMArena｜要確認｜2026-12-15T14:41:02+00:00 UTC｜feed_published
 - [Motorola Razr 27 has its name confirmed by a new certification](https://www.gsmarena.com/motorola_razr_27_has_its_name_confirmed_by_a_new_certification-news-75903.php) — GSMArena｜要確認｜2026-12-14T15:27:02+00:00 UTC｜feed_published
 - [NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？](https://www.itmedia.co.jp/business/articles/2612/15/news040.html) — ITmedia Mobile｜要確認｜2026-12-15T08:00:00+00:00 UTC｜feed_published
-- [Pixel 11 Pro などで動画撮影時に末尾約 2 秒が無音になる不具合が報告。再生時の映像カクつきも発生](https://helentech.jp/issue-pixel-11-pro-video-audio-cutoff-reported-94817) — HelenTech｜要確認｜2026-12-15T13:00:52+00:00 UTC｜feed_published
+- [Pixel 11 Pro などで動画撮影時に末尾約 2 秒が無音になる不具合が報告。再生時の映像カクつきも発生](https://helentech.jp/issue-pixel-11-pro-video-audio-cutoff-reported-94817) — HelenTech｜要確認｜2026-12-15T13:00:52+00:00 UTC｜article_metadata
 - [Samsung Galaxy Tab Active 6 emerges in listing](https://www.gsmarena.com/samsung_galaxy_tab_active_6_emerges_in_listing_-news-75914.php) — GSMArena｜要確認｜2026-12-15T11:52:02+00:00 UTC｜feed_published
 - [Samsung Galaxy Watch 7 começa a receber One UI 9 Watch estável com Wear OS 7](https://tugatech.com.pt/t95982-samsung-galaxy-watch-7-comeca-a-receber-one-ui-9-watch-estavel-com-wear-os-7) — VideoCardz｜要確認｜2026-12-15T13:54:39+00:00 UTC｜feed_published
 - [Samsung apaga módulo do Galaxy AI Premium na beta da One UI 9.5 e levanta limites](https://tugatech.com.pt/t95985-samsung-apaga-modulo-do-galaxy-ai-premium-na-beta-da-one-ui-9-5-e-levanta-limites) — VideoCardz｜要確認｜2026-12-15T14:04:11+00:00 UTC｜feed_published

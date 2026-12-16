@@ -1630,16 +1630,16 @@
     {
       "id": "cb68278b378675a1f4411ab8",
       "topic": "wired",
-      "title": "山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能 - PHILE WEB",
+      "title": "山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能",
       "url": "https://www.phileweb.com/news/audio/202612/15/28531.html",
       "source": "PHILE WEB",
       "publisher": "PHILE WEB",
       "description": "オーディオファン、ジャズファンから熱い視線を集める話題作『MOON haewon with 山本剛 ／ Fever』の予約受付が、PHILE WEB.shop（音元出版セレクトショップ）にてスタートした。 『ミッドナイト・サン』（2024年）、『魅惑』（2025年）の2作品で、ジャズ・オーディオ・ディスク大賞ヴォーカル部門史上初の2年連続受賞という快挙を達成した韓国のジャズシンガー・へウォンMoonと、日本が誇る名ピアニスト・山本剛。国内のみならずアジア全域でロングセラーを記録しているタッグの第3弾となる本作は、オーディオファイルの探究心を強く刺激する特別な録音・パッケージ仕様でリリースされる。",
       "published_utc": "2026-12-15T08:40:19+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1655,15 +1655,15 @@
           "url": "https://www.phileweb.com/news/audio/202612/15/28531.html",
           "source": "PHILE WEB",
           "publisher": "PHILE WEB",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T08:40:19+00:00",
-          "title": "山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能 - PHILE WEB"
+          "title": "山本 剛×歌姫Moonによる45回転ダイレクトカッティング盤発売。第3弾『Fever』は究極の「5形態」で聴き比べ可能"
         }
       ],
       "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
+      "article_published_raw": "2026-12-15T17:40:19+09:00",
+      "article_modified_raw": "2026-12-15T17:40:19+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fbfc20b2047ae8db384b67cc",
@@ -3693,6 +3693,110 @@
           "title": "Michell TecnoDec Turntable - Head-Fi.org"
         }
       ]
+    },
+    {
+      "id": "5de36e999dda9d04d857d216",
+      "topic": "tws",
+      "title": "HTC AI pendant hits FCC, revealing tons of real-world photos and even a user manual - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84a1JoREJMcVZTdnlBU01obC1ycmM1WFFTU3E4UlRER0xHNXp1NjdORXhRMmEzdklYWGlYd0RrVTZMbTBnTFQxSUxNby11MnpWam1LaGZ6cTJsRm9WeWZtVzdYNHBORVBSeDVSZw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "HTC AI pendant hits FCC, revealing tons of real-world photos and even a user manual Android Authority",
+      "published_utc": "2026-12-15T09:41:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84a1JoREJMcVZTdnlBU01obC1ycmM1WFFTU3E4UlRER0xHNXp1NjdORXhRMmEzdklYWGlYd0RrVTZMbTBnTFQxSUxNby11MnpWam1LaGZ6cTJsRm9WeWZtVzdYNHBORVBSeDVSZw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T09:41:00+00:00",
+          "title": "HTC AI pendant hits FCC, revealing tons of real-world photos and even a user manual - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "e7a0a7a8007b84cbefa771fd",
+      "topic": "tws",
+      "title": "T-Mobile is giving away free festive socks, here's how to get yours - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DcDJIR25SRGItbFpaZkd6YkNUVVJLXzdEalltWjI2dWxvZHNjb2RVbV85Q0JNenNGZ1VxN3VzUUZoVTBoUi0wVjhKeWNIVEhMT2U4bkJEcXVSQWVjd2Qzcl9pVVExNUVVcTVfU2RB?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "T-Mobile is giving away free festive socks, here's how to get yours Android Authority",
+      "published_utc": "2026-12-15T10:47:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DcDJIR25SRGItbFpaZkd6YkNUVVJLXzdEalltWjI2dWxvZHNjb2RVbV85Q0JNenNGZ1VxN3VzUUZoVTBoUi0wVjhKeWNIVEhMT2U4bkJEcXVSQWVjd2Qzcl9pVVExNUVVcTVfU2RB?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T10:47:00+00:00",
+          "title": "T-Mobile is giving away free festive socks, here's how to get yours - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "c9576fcf5bb7354662d4131f",
+      "topic": "portable_dac",
+      "title": "hiby w4 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJakM1X29qQUJobUpHVGxlX0s2QU1WUHZIbWVZbkp5MU1YTXBIQk5oWmdwNVB1VVlqVUxvOWRCamk2SGNPcm1oTU13WmZKcnIwLVZvVk9fSE9XQTlrbkdSQ1AyOUpDZTJyV21QSFhXLWFVQQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "hiby w4 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T15:01:02+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJakM1X29qQUJobUpHVGxlX0s2QU1WUHZIbWVZbkp5MU1YTXBIQk5oWmdwNVB1VVlqVUxvOWRCamk2SGNPcm1oTU13WmZKcnIwLVZvVk9fSE9XQTlrbkdSQ1AyOUpDZTJyV21QSFhXLWFVQQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T15:01:02+00:00",
+          "title": "hiby w4 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "fc40497208fc57b0e427acf3",
+      "topic": "portable_dac",
+      "title": "I am changing to PC and a miniDSP but which one ? | Page 2 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzJsSHgycEVDaU9JNEI3VnVxMHNKUjJNbHVRclN0Sk93X2hRLXNHb3YwUnRoSHdaZmk3dDdqQ0hiUFBtaTI4TjVxd2tUUUtaMmVSRGphQ2NIMFB5ODdiRXRfMTJjTTFxcVI3Y3c0RlJXTjBiWlFzNkRKYkMwSmtuT2pIYXJIQWpTUVIwUW5uVXN2RzRhUGtqcmxLSmlsYTh3ckVHTE52cjB4UkEyRkJrSjBJbmE3b0ZDWVpZ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "I am changing to PC and a miniDSP but which one ? | Page 2 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T18:17:38+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzJsSHgycEVDaU9JNEI3VnVxMHNKUjJNbHVRclN0Sk93X2hRLXNHb3YwUnRoSHdaZmk3dDdqQ0hiUFBtaTI4TjVxd2tUUUtaMmVSRGphQ2NIMFB5ODdiRXRfMTJjTTFxcVI3Y3c0RlJXTjBiWlFzNkRKYkMwSmtuT2pIYXJIQWpTUVIwUW5uVXN2RzRhUGtqcmxLSmlsYTh3ckVHTE52cjB4UkEyRkJrSjBJbmE3b0ZDWVpZ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:17:38+00:00",
+          "title": "I am changing to PC and a miniDSP but which one ? | Page 2 - Audio Science Review (ASR) Forum"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3841,13 +3945,73 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "8555e603bf71f33e3160e421",
+      "topic": "wired",
+      "title": "Kiwi Ears x B Media Terras V2 Headphone Cable | Modular Audio Cable",
+      "url": "https://www.linsoul.com/products/kiwi-ears-x-b-media-terras-v2-headphone-cable",
+      "source": "Linsoul",
+      "publisher": "Linsoul",
+      "description": "Kiwi Ears x B_Media Terras V2 modular headphone cable with 3.5mm, 4.4mm and USB-C source modules, 4N single-crystal copper, dual or single 3.5mm, 1.25m or 2m.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.linsoul.com/products/kiwi-ears-x-b-media-terras-v2-headphone-cable",
+          "source": "Linsoul",
+          "publisher": "Linsoul",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Kiwi Ears x B Media Terras V2 Headphone Cable | Modular Audio Cable"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "3e482b184dc05125c392d9e9",
+      "topic": "wired",
+      "title": "Kiwi Ears x B_Media: Terras V2 | Modular 4N Copper IEM Cable",
+      "url": "https://www.linsoul.com/products/kiwi-ears-x-b_media-terras-v2",
+      "source": "Linsoul",
+      "publisher": "Linsoul",
+      "description": "Kiwi Ears x B_Media Terras V2: a 4N single-crystal copper 2-pin IEM cable with swappable 3.5mm, 4.4mm and USB-C DAC plugs. Available in 1.25m or 2m.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.linsoul.com/products/kiwi-ears-x-b_media-terras-v2",
+          "source": "Linsoul",
+          "publisher": "Linsoul",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Kiwi Ears x B_Media: Terras V2 | Modular 4N Copper IEM Cable"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "partial": 19,
-    "ok": 9,
-    "empty": 2,
-    "deferred": 8,
+    "partial": 18,
+    "ok": 8,
+    "deferred": 11,
+    "empty": 1,
     "skipped": 4,
     "manual": 2
   }
