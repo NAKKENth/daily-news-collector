@@ -1,6 +1,5 @@
-# ai / 2026-12-10 / 候補 251–258
+# ai / 2026-12-10 / 候補 251–257
 
-- [What is Claude Tag? | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMidEFVX3lxTE1fWks1SmtHVjRfTmhKakR3cWR5dlVVZzMxdW42c0UxZlFjem4wSUtMZ0ltNVpCWUoyby14ak5SREpvQl9heTJ0RGZoUGE4TzBRbGJLTE1UMVFzSksyWk8ydk5mT3BWVnA4Q3FjQkp4TF9oa09H?oc=5) — Claude Help｜要確認｜2026-12-09T22:29:45+00:00 UTC｜discovery_index
 - [What is the Team plan? | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMid0FVX3lxTE0tMDN0QmtEODhEZ19xYURzUUhwUlFsZUpXRmlxdlN4Z3NKMV9FRTVfWGlYZV9RczJtalhhWkRMRmJpWHBnY3VrMXZPNjNsb2daQVhiak8yYjlwbHM3ZkhFeDBxZ0tNNzFkU2tSaXJELVdOTjNuQ3NR?oc=5) — Claude Help｜要確認｜2026-12-09T18:21:09+00:00 UTC｜discovery_index
 - [What is the Ultra plan? | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMiekFVX3lxTE41Tk5TbGYtQ0ZWT2VDd1NQekNSNklMNGYzNjBFbWFMc0UzeEd2ZGhuMmx6QlcxZk8ydEo5d05HVGNiWmstYTFBaXBORWFVRWtfTGZSWThnR2tURi1zZE9BWWlnVlhSQ0l2N2ZrVldaNHpsMHprZ3Y5OHNB?oc=5) — Claude Help｜要確認｜2026-12-09T18:50:41+00:00 UTC｜discovery_index
 - [Why Claude switched models in your conversation with Fable models | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMiswFBVV95cUxPYjFycDJvMnRaZncxUWIxOTlTUm9qcGxZb0owYnFJaGFKQjdoZnItTkJ1Ykt2QjRwVW1BWl9FSjdOVnlLcklYdGpnMURtd3FMNTlEcTJIcnB5bmFZU1hnS0ZXVXBuTWlCdER3amtfUFZsTjR3aWFtX0xRQ05TcXNJRms3cWV5OXEwcUhLTHF2d3ZPTl9CbThRemJybWgwVGZXb3hPd1gxckRpVFp5RkxLVTIycw?oc=5) — Claude Help｜要確認｜2026-12-09T20:40:18+00:00 UTC｜discovery_index

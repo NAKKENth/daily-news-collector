@@ -1,5 +1,6 @@
 # ai / 2026-12-15 / 候補 51–100
 
+- [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview) — The Verge｜要確認｜2026-12-14T17:37:01+00:00 UTC｜feed_published
 - [Apple Home Collection: First impressions of LG’s thermostat and indoor camera](https://9to5mac.com/2026/12/15/apple-home-collection-first-impressions-of-lgs-thermostat-and-indoor-camera) — 9to5Mac｜要確認｜2026-12-15T14:00:14+00:00 UTC｜feed_published
 - [Apple Intelligence to get more powerful servers in 2027, per report](https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report) — 9to5Mac｜要確認｜2026-12-15T02:09:36+00:00 UTC｜feed_published
 - [Apple TV announces new psychological thriller starring and directed by Idris Elba](https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba) — 9to5Mac｜要確認｜2026-12-14T22:49:57+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use) — TechCrunch｜要確認｜2026-12-14T19:38:11+00:00 UTC｜feed_published
 - [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus) — TechCrunch｜要確認｜2026-12-15T01:06:42+00:00 UTC｜feed_published
 - [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out) — TechCrunch｜要確認｜2026-12-15T00:46:47+00:00 UTC｜feed_published
-- [Publishers say Meta planned book-scanning operation to train AI on millions of titles](https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning) — The Verge｜要確認｜2026-12-14T15:27:04+00:00 UTC｜feed_published

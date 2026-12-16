@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-15 JST | 対象日と日時不明
-生成 2026-12-15T22:29:27+00:00 / 候補 282件
+生成 2026-12-16T01:27:36+00:00 / 候補 282件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (27)
 ### processors
@@ -72,7 +72,7 @@ C0102 Elgato's Stream Deck XL is a great holiday gift with $50 off | Tom’s Har
 C0044 Mouse Crams RTX 5070 Inside A 240 Hz 16-inch Laptop While Keeping Its Weight Under 1.70 Kg, Making It One Of The Lightest RTX 5070 Laptops | Wccftech | 12/15 01:06 feed_published | https://wccftech.com/mouse-crams-rtx-5070-inside-a-240-hz-16-inch-laptop
 C0032 Razer Huntsman V3 Pro Low-profile 8KHz Keyboard Review | RTINGS Monitor | 12/15 00:13 feed_published | https://www.rtings.com/keyboard/reviews/razer/huntsman-v3-pro-low-profile-8khz
 C0127 Yuki Aim x Pulsarコラボのガラスマウスパッドが店頭入荷 | AKIBA PC Hotline | 12/15 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163409.html
-C0130 カスタム可能なPwnage製マウス「Ultra Custom Pro Symm 3」の取り扱いショップが増加、半透明デザイン採用 | AKIBA PC Hotline | 12/15 14:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164325.html
+C0130 カスタム可能なPwnage製マウス「Ultra Custom Pro Symm 3」の取り扱いショップが増加、半透明デザイン採用 | AKIBA PC Hotline | 12/15 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164325.html
 ### pc_technology
 C0022 (PR) Formula V Line Launches Ice Jet Glow AIO Liquid Coolers and Ice Nova Air Coolers | TechPowerUp | 12/15 00:27 feed_published | https://www.techpowerup.com/355795/formula-v-line-launches-ice-jet-glow-aio-liquid-coolers-and-ice-nova-air-coolers
 C0093 (PR) In Win Launches W21 Panoramic microATX Chassis | TechPowerUp | 12/15 19:34 feed_published | https://www.techpowerup.com/355825/in-win-launches-w21-panoramic-microatx-chassis
@@ -141,7 +141,7 @@ C0163 Star Wars: Knights of the Old Republic Remake Uses No GenAI, Says Lead Dev
 C0160 The Elder Scrolls VI Reportedly Aims to Make Loading Screens Seamless With Creation Engine 3, Tackling the Problem That Held Starfield Back | Wccftech | 12/15 19:35 feed_published | https://wccftech.com/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield
 C0075 Thermal Master Thor 004 Review: How Much Thermal Imaging Do You Really Need? | Igor’sLAB | 12/15 13:30 feed_published | https://www.igorslab.de/en/thermal-master-thor004-review-how-much-thermal-imaging-do-you-need
 C0096 This Retro Games TheA1200 ships in nostalgic chassis with 25 games | Tom’s Hardware | 12/15 22:15 feed_published | https://www.tomshardware.com/video-games/retro-gaming/this-retro-games-thea1200-ships-in-nostalgic-chassis-with-25-games-usd189-commodore-amiga-emulator-is-available-now
-C0134 Thrustmasterのフライトスティック「HOTAS Warthog MKII」が登場、アメリカ空軍の公式ライセンスを取得 | AKIBA PC Hotline | 12/15 09:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164326.html
+C0134 Thrustmasterのフライトスティック「HOTAS Warthog MKII」が登場、アメリカ空軍の公式ライセンスを取得 | AKIBA PC Hotline | 12/15 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164326.html
 C0039 Upgrade Any Windows PC To Wi-Fi 7 Connectivity Without Opening The Case As TP-Link’s BE6200 USB Adapter Drops 36 Percent To Just $68.98 On Amazon | Wccftech | 12/15 03:57 feed_published | https://wccftech.com/tp-link-archer-tbe401uh-be6200-wifi-7-usb-adapter-deal
 C0030 WhatsApp beta para Android integra chamadas no Google Calendar e Microsoft Outlook | VideoCardz | 12/15 02:45 feed_published | https://tugatech.com.pt/t95945-whatsapp-beta-para-android-integra-chamadas-no-google-calendar-e-microsoft-outlook
 C0144 Windows11 27H2、UEFIモード必須か。Windows11非対応PCでCSM / Legacy環境は要注意 | NichePCGamer | 12/15 14:35 feed_published | https://www.nichepcgamer.com/archives/post-134921.html
@@ -153,7 +153,7 @@ C0052 【福田昭のセミコン業界最前線】SSDが足りないからHDD�
 C0129 ケース内温度を表示できるビデオカードサポートステイ「Atlas Pillar」がTSUKUMOで展示中 | AKIBA PC Hotline | 12/15 14:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2163400.html
 C0053 ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった | PC Watch | 12/15 06:04 feed_published | https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html
 C0133 全ポート2.5GbE対応の5ポートハブ「LSW-2G5」がバッファローから、実売7,680円 | AKIBA PC Hotline | 12/15 09:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2162968.html
-C0131 厚さ8.7mmの薄型モバイルバッテリーがHIDISCから、ワイヤレス充電にも対応 | AKIBA PC Hotline | 12/15 13:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164322.html
+C0131 厚さ8.7mmの薄型モバイルバッテリーがHIDISCから、ワイヤレス充電にも対応 | AKIBA PC Hotline | 12/15 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164322.html
 C0135 旺文社『MICOMBOY(マイコンボーイ)』～想い出の“20世紀パソコン雑誌”たち～ | AKIBA PC Hotline | 12/15 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2164283.html
 C0090 次期Windows Insider、レガシーBIOSで起動不可に。2027年1月から | PC Watch | 12/15 17:38 feed_published | https://pc.watch.impress.co.jp/docs/news/2165012.html
 C0077 触覚フィードバックや起動処理の軽量化など、PowerToys開発プレビュー版 | PC Watch | 12/15 12:18 feed_published | https://pc.watch.impress.co.jp/docs/news/2164815.html

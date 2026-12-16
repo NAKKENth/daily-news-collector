@@ -15,7 +15,7 @@
 - [The Elder Scrolls VI Reportedly Aims to Make Loading Screens Seamless With Creation Engine 3, Tackling the Problem That Held Starfield Back](https://wccftech.com/the-elder-scrolls-vi-creation-engine-3-seamless-loading-screens-starfield) — Wccftech｜要確認｜2026-12-15T10:35:43+00:00 UTC｜feed_published
 - [Thermal Master Thor 004 Review: How Much Thermal Imaging Do You Really Need?](https://www.igorslab.de/en/thermal-master-thor004-review-how-much-thermal-imaging-do-you-need) — Igor’sLAB｜要確認｜2026-12-15T04:30:36+00:00 UTC｜feed_published
 - [This Retro Games TheA1200 ships in nostalgic chassis with 25 games](https://www.tomshardware.com/video-games/retro-gaming/this-retro-games-thea1200-ships-in-nostalgic-chassis-with-25-games-usd189-commodore-amiga-emulator-is-available-now) — Tom’s Hardware｜要確認｜2026-12-15T13:15:41+00:00 UTC｜feed_published
-- [Thrustmasterのフライトスティック「HOTAS Warthog MKII」が登場、アメリカ空軍の公式ライセンスを取得](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164326.html) — AKIBA PC Hotline｜要確認｜2026-12-15T00:05:00+00:00 UTC｜feed_published
+- [Thrustmasterのフライトスティック「HOTAS Warthog MKII」が登場、アメリカ空軍の公式ライセンスを取得](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164326.html) — AKIBA PC Hotline｜要確認｜2026-12-15T00:05:00+00:00 UTC｜article_metadata
 - [Upgrade Any Windows PC To Wi-Fi 7 Connectivity Without Opening The Case As TP-Link’s BE6200 USB Adapter Drops 36 Percent To Just $68.98 On Amazon](https://wccftech.com/tp-link-archer-tbe401uh-be6200-wifi-7-usb-adapter-deal) — Wccftech｜要確認｜2026-12-14T18:57:37+00:00 UTC｜feed_published
 - [VRAMShare: Zehn Jahre alte Radeon wird zur VRAM-Erweiterung einer RTX 3080](https://www.computerbase.de/news/grafikkarten/vramshare-macht-es-moeglich-geforce-und-radeon-teilen-sich-ihren-grafikspeicher.100819) — ComputerBase｜要確認｜2026-12-15T05:00:00+00:00 UTC｜feed_published
 - [WhatsApp beta para Android integra chamadas no Google Calendar e Microsoft Outlook](https://tugatech.com.pt/t95945-whatsapp-beta-para-android-integra-chamadas-no-google-calendar-e-microsoft-outlook) — VideoCardz｜要確認｜2026-12-14T17:45:08+00:00 UTC｜feed_published
@@ -30,14 +30,14 @@
 - [【本日みつけたお買い得品】683円引きで1杯約16円！ドトールのインスタントコーヒー100杯分](https://pc.watch.impress.co.jp/docs/news/todays_sales/2164819.html) — PC Watch｜要確認｜2026-12-15T02:41:33+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】乾電池で最大280時間駆動のRazer製ゲーミングマウスが約1,500円オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2164792.html) — PC Watch｜要確認｜2026-12-15T01:58:04+00:00 UTC｜feed_published
 - [【福田昭のセミコン業界最前線】SSDが足りないからHDDが売れる、2026年はPC向け3.5インチも14.5%増](https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html) — PC Watch｜要確認｜2026-12-14T21:09:00+00:00 UTC｜feed_published
-- [カスタム可能なPwnage製マウス「Ultra Custom Pro Symm 3」の取り扱いショップが増加、半透明デザイン採用](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164325.html) — AKIBA PC Hotline｜要確認｜2026-12-15T05:05:00+00:00 UTC｜feed_published
+- [カスタム可能なPwnage製マウス「Ultra Custom Pro Symm 3」の取り扱いショップが増加、半透明デザイン採用](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164325.html) — AKIBA PC Hotline｜要確認｜2026-12-15T05:05:00+00:00 UTC｜article_metadata
 - [カーボン複合材採用の軽量ゲーミングマウス「UNIUS BLACK LOTUS WHITE CARBON」が入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164321.html) — AKIBA PC Hotline｜要確認｜2026-12-15T01:05:00+00:00 UTC｜article_metadata
 - [ケース内温度を表示できるビデオカードサポートステイ「Atlas Pillar」がTSUKUMOで展示中](https://akiba-pc.watch.impress.co.jp/docs/news/news/2163400.html) — AKIBA PC Hotline｜要確認｜2026-12-15T05:30:00+00:00 UTC｜article_metadata
 - [ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった](https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html) — PC Watch｜要確認｜2026-12-14T21:04:00+00:00 UTC｜feed_published
 - [レノボ、4台連結も可能なRyzen AI Max+搭載のローカルAI向けミニPC](https://pc.watch.impress.co.jp/docs/news/2164873.html) — PC Watch｜要確認｜2026-12-15T04:08:08+00:00 UTC｜feed_published
 - [一部の Google Pixel で外付け SSD や USB メモリを認識しない問題が報告。複数機種で発生](https://helentech.jp/issue-pixel-usb-storage-not-detected-permission-loop-94814) — HelenTech｜要確認｜2026-12-15T10:43:23+00:00 UTC｜feed_published
 - [全ポート2.5GbE対応の5ポートハブ「LSW-2G5」がバッファローから、実売7,680円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2162968.html) — AKIBA PC Hotline｜要確認｜2026-12-15T00:30:00+00:00 UTC｜article_metadata
-- [厚さ8.7mmの薄型モバイルバッテリーがHIDISCから、ワイヤレス充電にも対応](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164322.html) — AKIBA PC Hotline｜要確認｜2026-12-15T04:30:00+00:00 UTC｜feed_published
+- [厚さ8.7mmの薄型モバイルバッテリーがHIDISCから、ワイヤレス充電にも対応](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164322.html) — AKIBA PC Hotline｜要確認｜2026-12-15T04:30:00+00:00 UTC｜article_metadata
 - [旺文社『MICOMBOY(マイコンボーイ)』～想い出の“20世紀パソコン雑誌”たち～](https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2164283.html) — AKIBA PC Hotline｜要確認｜2026-12-14T23:05:00+00:00 UTC｜article_metadata
 - [次期Windows Insider、レガシーBIOSで起動不可に。2027年1月から](https://pc.watch.impress.co.jp/docs/news/2165012.html) — PC Watch｜要確認｜2026-12-15T08:38:05+00:00 UTC｜feed_published
 - [触覚フィードバックや起動処理の軽量化など、PowerToys開発プレビュー版](https://pc.watch.impress.co.jp/docs/news/2164815.html) — PC Watch｜要確認｜2026-12-15T03:18:22+00:00 UTC｜feed_published

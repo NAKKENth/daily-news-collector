@@ -1,4 +1,3 @@
-# F1 / 2026-12-12 / 候補 201–202
+# F1 / 2026-12-12 / 候補 201–201
 
-- [‘Time and distance is everything’ – Inside the huge operation to photograph an F1 season finale - Formula 1](https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU0wyOGhmLXlYdUN3cl81X3VVRGR6d0tvemduaG9pRWtqX2haUzV3Uml4Mks0SnVGNlVpTkpXRXhtdXljYUVaa1NCaWg0ZXpodkhPWXVFTmREZWJhS1kzQjlnT1l4bTZMM25TUmlIZVVzU1hwMnJEWXl4bmJSenFzWUZPeFkwSVgzQUIwTFVmM0NjT0hJeDZnUU0wSDZ0THNQTUxxbFc4VUJUbUtucWZ3WFNEeHBYb2RKQk5tdFBWMk5BV3R6bk41MUlFWURtTG5TTGVETmVXaUpneWNBUVo2T3ZNS0xZZUN4MlRz?oc=5) — Formula 1 Official｜要確認｜2026-12-11T15:03:00+00:00 UTC｜discovery_index
 - [“Enzo Ferrari – The Photographic Biography 1898-1988” by Doug Nye reviewed - RaceFans](https://news.google.com/rss/articles/CBMingFBVV95cUxNWWQxYW5Nb2J3dXJMb1lrVmhuSzlBS2lXbHM3UmQ2T0lZUFRkVUdSOVVRSERldkc1Q3RadUtGVGMxa0JnVEE4RXJvQzZWSzYxZG5DbXJGenpLaXVFWVEtTXR5VzJNbU1RSWJSUzNscUJ5ODlXeUczUE95Tk5DdTdiNERISHJQY2hIRzlKX09jWlhKOW9LQmdRRHloMEt3QQ?oc=5) — RaceFans｜要確認｜2026-12-12T07:15:42+00:00 UTC｜discovery_index

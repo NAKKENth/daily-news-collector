@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "77739e056d106c82c9e56856",
+      "topic": "NASCAR",
+      "title": "Ty Gibbs Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ty Gibbs Archives NASCAR.com",
+      "published_utc": "2026-12-15T07:11:52+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T07:11:52+00:00",
+          "title": "Ty Gibbs Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "a2a3c1f6b5e977d9ce519fdb",
       "topic": "IndyCar",
       "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
@@ -39,7 +65,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Kings of Leon complete star-studded line-up for Abu Dhabi GP Formula 1",
-      "published_utc": "2026-12-14T23:53:17+00:00",
+      "published_utc": "2026-12-15T07:16:08+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -52,7 +78,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T23:53:17+00:00",
+          "published_utc": "2026-12-15T07:16:08+00:00",
           "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1"
         }
       ]
@@ -214,6 +240,32 @@
       ]
     },
     {
+      "id": "861eeb29f88878d61ae01448",
+      "topic": "F1",
+      "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWkhfSE1tS0lZQ181dG5iRkUySHhwS01tSFRlQzZiZF83Q1BUXy1CaEN2dmVYRUNSRk84bGZtZGJOZnRKeWpEa0hCZldEQQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Mclaren News, Results, Standings, Schedule & History PlanetF1",
+      "published_utc": "2026-12-15T14:03:26+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWkhfSE1tS0lZQ181dG5iRkUySHhwS01tSFRlQzZiZF83Q1BUXy1CaEN2dmVYRUNSRk84bGZtZGJOZnRKeWpEa0hCZldEQQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T14:03:26+00:00",
+          "title": "Mclaren News, Results, Standings, Schedule & History - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "13da19116ee19d54217389ab",
       "topic": "F1",
       "title": "Destination Monaco: An F1 fan’s guide - Formula 1",
@@ -273,7 +325,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Aston Martin News & Rumours PlanetF1",
-      "published_utc": "2026-12-14T23:24:23+00:00",
+      "published_utc": "2026-12-14T15:16:15+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -286,7 +338,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T23:24:23+00:00",
+          "published_utc": "2026-12-14T15:16:15+00:00",
           "title": "Aston Martin News & Rumours - PlanetF1"
         }
       ]
@@ -585,7 +637,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Why the Monaco Grand Prix is special Formula 1",
-      "published_utc": "2026-12-14T21:04:14+00:00",
+      "published_utc": "2026-12-15T09:18:33+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -598,7 +650,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T21:04:14+00:00",
+          "published_utc": "2026-12-15T09:18:33+00:00",
           "title": "Why the Monaco Grand Prix is special - Formula 1"
         }
       ]
@@ -891,7 +943,9 @@
           "published_utc": "2026-12-14T16:54:45+00:00",
           "title": "Salikhov, Dienst Inherit Combined Bronze Cup Title"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7fb4f914497e89f6fb180cce",
@@ -917,7 +971,9 @@
           "published_utc": "2026-12-14T16:00:59+00:00",
           "title": "VPX Planning Expanded Aston Martin Vantage GT4 Entry"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/sro/gt4-america/vpx-plans-expanded-aston-martin-entry-for-2027"
     },
     {
       "id": "b900ada1d29d91642d929585",
@@ -1441,9 +1497,9 @@
       "description": "Arriva dalla Francia la Smarlinette: la “Berlinette” accessibile che ripropone lo stile dell’iconica supercar francese. Costa 18 mila euro, più una base da cannibalizzare",
       "published_utc": "2026-12-14T15:50:08+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1451,11 +1507,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/sorpresa-la-smart-roadster-diventa-una-replica-dellalpine-a110",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T15:50:08+00:00",
           "title": "Sorpresa, la Smart Roadster diventa una replica dell’Alpine A110"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T15:50:08+00:00",
+      "article_modified_raw": "2026-12-14T15:50:13+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cfd5db1ff0ef1ddfba249346",
@@ -1635,9 +1695,9 @@
       "description": "Isack Hadjar earned praise from Red Bull after his first season alongside Max Verstappen at the senior team.",
       "published_utc": "2026-12-14T16:30:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1645,11 +1705,15 @@
           "url": "https://racingnews365.com/red-bull-warn-of-biggest-mistake-with-isack-hadjar-after-debut-red-bull-season",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T16:30:00+00:00",
           "title": "Red Bull warn of 'biggest mistake' with Isack Hadjar after debut Red Bull season"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T17:30:00+01:00",
+      "article_modified_raw": "2026-12-14T18:24:09+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "90560320efbde880cc79fafa",
@@ -1661,9 +1725,9 @@
       "description": "All 12 liveries for the 2027 Formula E season have been unveiled.",
       "published_utc": "2026-12-14T16:00:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1671,11 +1735,15 @@
           "url": "https://racingnews365.com/porsche-unveil-striking-design-as-final-2027-formula-e-livery-revealed",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-14T16:00:00+00:00",
           "title": "Porsche unveil striking design as final 2027 Formula E livery revealed"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-14T17:00:00+01:00",
+      "article_modified_raw": "2026-12-14T16:32:18+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d95b8c2a7d1676b3e0e1d90d",
@@ -2159,7 +2227,9 @@
           "published_utc": "2026-12-14T21:00:40+00:00",
           "title": "13 Autosport Reveals Livery for Bathurst 12H Effort"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "423946ef07893757fc2d84db",
@@ -5444,32 +5514,6 @@
       ]
     },
     {
-      "id": "6dec3dc366b85125143b35ae",
-      "topic": "F1",
-      "title": "Maserati mit Exklusiv-GT, iX3 mit Heckantrieb und Sky/RTL bald ohne F1. - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalNOOXZmbUxaVnNEUGdMSXJJNnBXTjdtM1Q3OElRdnVlTU9fLWZ2ckNfRHY1VThLb0F0Z0w5X3hZdlhFTjhGV0RHeGdOQjlYLVNDcVo2Q0hMMDNMbTd3cUJRYVRxbk9NYjJyZDE5Rm1udU9vcHJQemNDeHVXQTNheHJrNDN5aHZPeGxtYTNKUFE4Q2tnM09RY3Fn?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Maserati mit Exklusiv-GT, iX3 mit Heckantrieb und Sky/RTL bald ohne F1. Auto Motor und Sport",
-      "published_utc": "2026-12-15T01:17:21+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalNOOXZmbUxaVnNEUGdMSXJJNnBXTjdtM1Q3OElRdnVlTU9fLWZ2ckNfRHY1VThLb0F0Z0w5X3hZdlhFTjhGV0RHeGdOQjlYLVNDcVo2Q0hMMDNMbTd3cUJRYVRxbk9NYjJyZDE5Rm1udU9vcHJQemNDeHVXQTNheHJrNDN5aHZPeGxtYTNKUFE4Q2tnM09RY3Fn?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T01:17:21+00:00",
-          "title": "Maserati mit Exklusiv-GT, iX3 mit Heckantrieb und Sky/RTL bald ohne F1. - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "51f677f46c6fe734619acd2a",
       "topic": "F1",
       "title": "Sternzeichen Steinbock: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
@@ -6013,7 +6057,9 @@
           "published_utc": "2026-12-15T13:30:16+00:00",
           "title": "Leinders: Optimum Keeping GT3 Car Options Open for 2028"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "fcc054dea2d486972737119d",
@@ -6067,7 +6113,9 @@
           "published_utc": "2026-12-15T12:08:41+00:00",
           "title": "Boutsen VDS Exits GTWC Europe After 15 Seasons"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "60666c002e512a4230bb85c9",
@@ -6121,7 +6169,11 @@
           "published_utc": "2026-12-15T08:30:33+00:00",
           "title": "Honda Reveals 2027 Drivers, More HRC Involvement in No. 8"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-15",
+      "enrichment": "url_only"
     },
     {
       "id": "a25be7846a829fa20acc3f8b",
@@ -6628,11 +6680,11 @@
     {
       "id": "1b2f0f5dd4b426aebbe5fe29",
       "topic": "other_motorsport",
-      "title": "SFライツ鈴鹿合同テストがスタート。初日はロッコ・コロネルが初走行ながらトップタイム | 国内レース他 - autosport web",
+      "title": "SFライツ鈴鹿合同テストがスタート。初日はロッコ・コロネルが初走行ながらトップタイム - autosport web",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dUZnZ015clVLbnV4dlpVc1ZsdktJdjJqTnVwNmltS1dhU2FmRHFMblpPNTlPUmRLSGVXVjhzZHI1RnF0WTR3eXk1SWZRbVk?oc=5",
       "source": "AUTOSPORT web",
       "publisher": "autosport web",
-      "description": "SFライツ鈴鹿合同テストがスタート。初日はロッコ・コロネルが初走行ながらトップタイム | 国内レース他 autosport web",
+      "description": "SFライツ鈴鹿合同テストがスタート。初日はロッコ・コロネルが初走行ながらトップタイム autosport web",
       "published_utc": "2026-12-15T11:40:00+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
@@ -6647,7 +6699,7 @@
           "publisher": "autosport web",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T11:40:00+00:00",
-          "title": "SFライツ鈴鹿合同テストがスタート。初日はロッコ・コロネルが初走行ながらトップタイム | 国内レース他 - autosport web"
+          "title": "SFライツ鈴鹿合同テストがスタート。初日はロッコ・コロネルが初走行ながらトップタイム - autosport web"
         }
       ]
     },
@@ -8687,7 +8739,7 @@
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
       "description": "Itinerary – MOTUL Rally Kumrovec 2027 eWRC-results.com",
-      "published_utc": "2026-12-15T00:04:05+00:00",
+      "published_utc": "2026-12-15T00:04:06+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8700,7 +8752,7 @@
           "source": "eWRC results",
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T00:04:05+00:00",
+          "published_utc": "2026-12-15T00:04:06+00:00",
           "title": "Itinerary – MOTUL Rally Kumrovec 2027 - eWRC-results.com"
         }
       ]
@@ -8739,7 +8791,7 @@
       "source": "eWRC results",
       "publisher": "eWRC-results.com",
       "description": "Entry list – Rally Lima 2027 eWRC-results.com",
-      "published_utc": "2026-12-15T05:51:13+00:00",
+      "published_utc": "2026-12-15T05:51:14+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8752,7 +8804,7 @@
           "source": "eWRC results",
           "publisher": "eWRC-results.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:51:13+00:00",
+          "published_utc": "2026-12-15T05:51:14+00:00",
           "title": "Entry list – Rally Lima 2027 - eWRC-results.com"
         }
       ]
@@ -9282,12 +9334,12 @@
       "url": "https://www.formulapassion.it/auto/auto-news/volkswagen-nuovo-round-trattative-sindacati-scioperi",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Difficile pensare ad un accordo finale prima di Natale, intanto sono previsti scioperi e proteste dei lavoratori",
+      "description": "Difficile pensare ad un accordo tra Volkswagen e i sindacati prima di Natale, intanto sono previsti scioperi e proteste",
       "published_utc": "2026-12-15T09:32:29+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -9295,11 +9347,15 @@
           "url": "https://www.formulapassion.it/auto/auto-news/volkswagen-nuovo-round-trattative-sindacati-scioperi",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T09:32:29+00:00",
           "title": "Volkswagen, nuovo round di trattative con i sindacati"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T09:32:29+00:00",
+      "article_modified_raw": "2026-12-15T09:32:33+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b61eaeaf83ba0f2fd7c5f0b5",
@@ -9669,7 +9725,9 @@
           "published_utc": "2026-12-15T11:10:56+00:00",
           "title": "ホンダGT500のTeam HRC ARTA MUGEN、来季はワークス体制に“さらに近付く”。その経緯と狙いは？"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d90c2bd33e90ff8df92ac52b",
@@ -9723,7 +9781,9 @@
           "published_utc": "2026-12-15T09:46:49+00:00",
           "title": "岩佐歩夢のトヨタ移籍についてホンダ／HRCに聞く。「彼が自分の夢に一番近付けるものは何なのか……彼がそれをどう考えるかが重要」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "1ef4a7e6d08ff98525029ff5",
@@ -9861,7 +9921,9 @@
           "published_utc": "2026-12-15T05:17:06+00:00",
           "title": "トヨタ肝入りのGRカート、A1市街地グランプリで”公道デビュー”。GRカンパニー高橋プレジデント「地域から声がかかれば、喜んで協力したい」"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/general/news/a1-street-grand-prix-toyota-gr-president-about-grkart/10882712"
     },
     {
       "id": "9b0dcacabedb2e374ef876bd",
@@ -9915,7 +9977,9 @@
           "published_utc": "2026-12-15T03:02:45+00:00",
           "title": "ドゥカティ、引退マルク・マルケスの後任にラウル・フェルナンデスを引き抜きか。契約はすでに最終合意？"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "67d90fddd128ab5ba0a486c4",
@@ -9969,7 +10033,9 @@
           "published_utc": "2026-12-14T23:45:12+00:00",
           "title": "佐藤琢磨、2027年もインディ500参戦！ 新天地で18度目の挑戦、3勝目を目指す「新たな挑戦が待ちきれない」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "ef73771b04020c56844c4aec",
@@ -10062,12 +10128,12 @@
       "url": "https://www.dailysportscar.com/2026/12/15/viessmann-sports-group-named-strategic-shareholder-of-united-autosports.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "United Autosports has announced that Viessmann Generations Group, through its Viesmann Sports Group, has become a minority shareholder in the two-time 24 Hours of Le Mans class winning operation. The group will bring financial investment and entrepreneurial expertise to the Anglo-American squad, which will enter the FIA World Endurance Championship",
+      "description": "Viessmann Sports Group Named Strategic Shareholder Of United Autosports",
       "published_utc": "2026-12-15T13:14:37+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10075,11 +10141,15 @@
           "url": "https://www.dailysportscar.com/2026/12/15/viessmann-sports-group-named-strategic-shareholder-of-united-autosports.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T13:14:37+00:00",
           "title": "Viessmann Sports Group Named Strategic Shareholder Of United Autosports"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T14:14:37+01:00",
+      "article_modified_raw": "2026-12-15T14:14:37+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "66fd456b785ec74210851364",
@@ -10148,12 +10218,12 @@
       "url": "https://www.dailysportscar.com/2026/12/15/ogaard-joins-selected-car-racing-for-spa-24h.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
-      "description": "Selected Car Racing has announced that Sebastian Øgaard will act as its fourth driver at the 2027 24 Hours of Spa, thereby formally confirming its return to the GT World Challenge Europe Endurance Cup next year. The Danish outfit enjoyed a successful debut campaign in 2026. Competing in the Gold Cup with technical support from […] The post Øgaard J",
+      "description": "Øgaard Joins Selected Car Racing For Spa 24H",
       "published_utc": "2026-12-15T08:24:57+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10161,11 +10231,15 @@
           "url": "https://www.dailysportscar.com/2026/12/15/ogaard-joins-selected-car-racing-for-spa-24h.html",
           "source": "DailySportscar",
           "publisher": "DailySportscar",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T08:24:57+00:00",
           "title": "Øgaard Joins Selected Car Racing For Spa 24H"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T09:24:57+01:00",
+      "article_modified_raw": "2026-12-15T13:25:12+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7de6bdac808e6a1e664cd019",
@@ -10267,9 +10341,9 @@
       "description": "Fred Vasseur has exited the role of Ferrari team boss, prompting a farewell note from his peer Zak Brown.",
       "published_utc": "2026-12-15T13:45:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10277,11 +10351,15 @@
           "url": "https://racingnews365.com/mclaren-join-mercedes-in-special-farewell-note-to-fred-vasseur",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T13:45:00+00:00",
           "title": "McLaren join Mercedes in special farewell note to Fred Vasseur"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T14:45:00+01:00",
+      "article_modified_raw": "2026-12-15T17:13:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a4783c10673f6f9146292db9",
@@ -10323,9 +10401,9 @@
       "description": "Massimo Rivola and Antonello Coletta have emerged as leading candidates as Ferrari looks for a replacement for recently departed F1 team principal Fred Vasseur. However, they might be names some Formula 1 fans are unfamiliar with.",
       "published_utc": "2026-12-15T11:55:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10333,11 +10411,15 @@
           "url": "https://racingnews365.com/who-are-massimo-rivola-and-antonello-coletta-the-other-ferrari-f1-team-boss-candidates",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T11:55:00+00:00",
           "title": "Who are Massimo Rivola and Antonello Coletta, the 'other' Ferrari F1 team boss candidates?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T12:55:00+01:00",
+      "article_modified_raw": "2026-12-15T17:13:52+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c092088146bc90e7b9e5dce5",
@@ -10499,9 +10581,9 @@
       "description": "The fastest man alive has a new job!",
       "published_utc": "2026-12-15T07:20:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -10509,11 +10591,15 @@
           "url": "https://racingnews365.com/usain-bolt-to-become-new-face-of-major-formula-e-partnership",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T07:20:00+00:00",
           "title": "Usain Bolt to become new face of major Formula E partnership"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T08:20:00+01:00",
+      "article_modified_raw": "2026-12-15T09:05:44+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "821f9a76df3cc5fa0cabbf62",
@@ -10555,9 +10641,9 @@
       "description": "Oscar Piastri had a poor 2026 F1 season, but there were shoots of recovery towards the end of the campaign.",
       "published_utc": "2026-12-15T05:30:00+00:00",
       "date_jst": "2026-12-15",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -10565,11 +10651,15 @@
           "url": "https://racingnews365.com/oscar-piastri-explains-why-he-will-not-suffer-lewis-hamilton-f1-fate",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-15T05:30:00+00:00",
           "title": "Oscar Piastri explains why he will not suffer 'Lewis Hamilton' F1 fate"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-15T06:30:00+01:00",
+      "article_modified_raw": "2026-12-15T10:30:35+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3272024f686b683f166bec1e",
@@ -10791,7 +10881,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "David Coulthard issues Ferrari warning after ‘horrible’ situation PlanetF1",
-      "published_utc": "2026-12-15T07:05:11+00:00",
+      "published_utc": "2026-12-15T09:37:58+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10804,34 +10894,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T07:05:11+00:00",
+          "published_utc": "2026-12-15T09:37:58+00:00",
           "title": "David Coulthard issues Ferrari warning after ‘horrible’ situation - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "48bedde3433513bb7485dbb5",
-      "topic": "Super Formula",
-      "title": "Jack Doohan issues Haas F1 2027 status update after Super Formula test - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EWFFVQVVXWDRWT1J2QnplWjM5YnVaaTJoMERHZ1A4N3d2ZDNKUFNmaVlob1JVOEpqeXZySTR0c3JHaUg3OGlYSGRfZGpQVUtWZ0prQkFBNkpqbHdaRERuU0t3OGdvYk1za2lsdFFBMnQyX0pFbGx2OA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Jack Doohan issues Haas F1 2027 status update after Super Formula test PlanetF1",
-      "published_utc": "2026-12-15T10:55:30+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EWFFVQVVXWDRWT1J2QnplWjM5YnVaaTJoMERHZ1A4N3d2ZDNKUFNmaVlob1JVOEpqeXZySTR0c3JHaUg3OGlYSGRfZGpQVUtWZ0prQkFBNkpqbHdaRERuU0t3OGdvYk1za2lsdFFBMnQyX0pFbGx2OA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T10:55:30+00:00",
-          "title": "Jack Doohan issues Haas F1 2027 status update after Super Formula test - PlanetF1"
         }
       ]
     },
@@ -10947,7 +11011,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Neuer Alfa Romeo Giulietta: Zurück in die Kompaktklasse Auto Motor und Sport",
-      "published_utc": "2026-12-15T06:18:00+00:00",
+      "published_utc": "2026-12-15T10:50:19+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10960,7 +11024,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T06:18:00+00:00",
+          "published_utc": "2026-12-15T10:50:19+00:00",
           "title": "Neuer Alfa Romeo Giulietta: Zurück in die Kompaktklasse - Auto Motor und Sport"
         }
       ]
@@ -10999,7 +11063,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Micro Microverdi: Dieser Mini-E-SUV ist 4 Autos Auto Motor und Sport",
-      "published_utc": "2026-12-15T14:10:16+00:00",
+      "published_utc": "2026-12-15T00:10:16+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11012,7 +11076,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T14:10:16+00:00",
+          "published_utc": "2026-12-15T00:10:16+00:00",
           "title": "Micro Microverdi: Dieser Mini-E-SUV ist 4 Autos - Auto Motor und Sport"
         }
       ]
@@ -11025,7 +11089,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Neuer Designchef bei BMW: Missoni löst van Hooydonk ab Auto Motor und Sport",
-      "published_utc": "2026-12-15T10:58:34+00:00",
+      "published_utc": "2026-12-15T12:55:11+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11038,20 +11102,20 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T10:58:34+00:00",
+          "published_utc": "2026-12-15T12:55:11+00:00",
           "title": "Neuer Designchef bei BMW: Missoni löst van Hooydonk ab - Auto Motor und Sport"
         }
       ]
     },
     {
-      "id": "a1539ea564dfbaa6b5a3eac6",
+      "id": "3f0425b0465c88c66339241a",
       "topic": "F1",
-      "title": "Mercedes-AMG GLC 53 hat 2 echte Gänge – wozu dann virtuelle Schaltungen? - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkJnM3plRWtDU0dDX1g5UDF4OVY0LXZyaEhGdHVOOW5EVUh0MGZBNmlSZDRCaldIZWc5b0ZqRTBDVFRDdUZnYUN3U01weGp5Y3l6cmVIUFQ3Y3BTLXJ5UTBHbFc3TWV2bHlvVVNlbC1qbmpWLTdLR3ZNa1hlS1BhYXE3eXRXbTV4eTk3ei1kY1BxVHhsV3lwUEFnaHk4TFRJRmFQT2tB?oc=5",
+      "title": "Tesla HW3 vs. HW4: Junges Model Y und trotzdem alte Hardware? - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGt4cGpZdFBQQW1PRHNXaURMTkpSOVd1bXNkMUpXd2g3WDhnT3h1YzAwT01ra0VFRThoaU1TVmdFWjg5ODRDMWYzajJyMDJGVTRwMTdlUjh3SVZzR041d1F3cGVKbU5oeGtHZ0R4TnZydS1sckhHNXBQS3BjbmR5ZzYzdjZIZHNxS29fcTJOZnNLdk5UMzM3VllXU0QxSktHUUpzM0VqMTVYcXU3?oc=5",
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
-      "description": "Mercedes-AMG GLC 53 hat 2 echte Gänge – wozu dann virtuelle Schaltungen? Auto Motor und Sport",
-      "published_utc": "2026-12-15T00:00:36+00:00",
+      "description": "Tesla HW3 vs. HW4: Junges Model Y und trotzdem alte Hardware? Auto Motor und Sport",
+      "published_utc": "2026-12-15T04:46:20+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11060,38 +11124,12 @@
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkJnM3plRWtDU0dDX1g5UDF4OVY0LXZyaEhGdHVOOW5EVUh0MGZBNmlSZDRCaldIZWc5b0ZqRTBDVFRDdUZnYUN3U01weGp5Y3l6cmVIUFQ3Y3BTLXJ5UTBHbFc3TWV2bHlvVVNlbC1qbmpWLTdLR3ZNa1hlS1BhYXE3eXRXbTV4eTk3ei1kY1BxVHhsV3lwUEFnaHk4TFRJRmFQT2tB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGt4cGpZdFBQQW1PRHNXaURMTkpSOVd1bXNkMUpXd2g3WDhnT3h1YzAwT01ra0VFRThoaU1TVmdFWjg5ODRDMWYzajJyMDJGVTRwMTdlUjh3SVZzR041d1F3cGVKbU5oeGtHZ0R4TnZydS1sckhHNXBQS3BjbmR5ZzYzdjZIZHNxS29fcTJOZnNLdk5UMzM3VllXU0QxSktHUUpzM0VqMTVYcXU3?oc=5",
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T00:00:36+00:00",
-          "title": "Mercedes-AMG GLC 53 hat 2 echte Gänge – wozu dann virtuelle Schaltungen? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "e907ed60eb83680f7c87f68c",
-      "topic": "F1",
-      "title": "Der Motor im Porsche 911 Carrera 3.2: Vom 3.0 SC zum wohl besten Boxer - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaTl2OVVmQWhYeFB4OGlzbko2UG1rV3ZxSUlwVjk3Qk9YcDlhN05HM1dfc1ltZy1mSHdDN2t5TkMwcUltalVuVG1nR3N2OE41R0xidEtmVG14ZXFyN2dVUkh3aXAxZ3I4MUxmU1Y0SXpxV1ZyQ1Rtc2dobHZ1V3FmM2xMTURfTUVfdU9XeHZmQkxmYjZfYlYtaXY1TlpJWWgyY0I3bm1jdVNwOFltY3B5cjhmdUs3amt2OENV?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Der Motor im Porsche 911 Carrera 3.2: Vom 3.0 SC zum wohl besten Boxer Auto Motor und Sport",
-      "published_utc": "2026-12-15T04:08:34+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaTl2OVVmQWhYeFB4OGlzbko2UG1rV3ZxSUlwVjk3Qk9YcDlhN05HM1dfc1ltZy1mSHdDN2t5TkMwcUltalVuVG1nR3N2OE41R0xidEtmVG14ZXFyN2dVUkh3aXAxZ3I4MUxmU1Y0SXpxV1ZyQ1Rtc2dobHZ1V3FmM2xMTURfTUVfdU9XeHZmQkxmYjZfYlYtaXY1TlpJWWgyY0I3bm1jdVNwOFltY3B5cjhmdUs3amt2OENV?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T04:08:34+00:00",
-          "title": "Der Motor im Porsche 911 Carrera 3.2: Vom 3.0 SC zum wohl besten Boxer - Auto Motor und Sport"
+          "published_utc": "2026-12-15T04:46:20+00:00",
+          "title": "Tesla HW3 vs. HW4: Junges Model Y und trotzdem alte Hardware? - Auto Motor und Sport"
         }
       ]
     },
@@ -11103,7 +11141,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Aus für M113 bei der Bundeswehr: Das kann der Nachfolger als 6x6 besser Auto Motor und Sport",
-      "published_utc": "2026-12-15T13:12:08+00:00",
+      "published_utc": "2026-12-15T08:30:11+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11116,7 +11154,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T13:12:08+00:00",
+          "published_utc": "2026-12-15T08:30:11+00:00",
           "title": "Aus für M113 bei der Bundeswehr: Das kann der Nachfolger als 6x6 besser - Auto Motor und Sport"
         }
       ]
@@ -11176,11 +11214,11 @@
     {
       "id": "e020499290042c2ec4e42a2a",
       "topic": "F1",
-      "title": "Mercedes-AMG GT 4-Türer im XX-Look: Rekord-Farbe zum Rekord-Preis - Auto Motor und Sport",
+      "title": "Mercedes-AMG GT 4-Türer im XX-Look: Diese Rekord-Farbe kostet heftig Aufpreis - Auto Motor und Sport",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLU0xTXJnTWtCQUJDOWRSdjVIel8zSmVrX181TEU4VE9PTC1JZmJTRzBVaGRfNUJ0U0s0VFpnUENzVGhPTTRheFdrNHNSYTU5RXFqNzU4YW1yR2EzRHpnZlk0YUZBZVlVTzVZcGJxNzcxaUhMZkJWb05kOGR2Zld6R01wQWRuUzEtRmF4QU9wTjJWT1NwemtIc0VKSHQ3TzBpcFd5U05jVGM0WnlIOUxkMnc3NVdibzYyQ1YyeVlWX2hrd2NO?oc=5",
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
-      "description": "Mercedes-AMG GT 4-Türer im XX-Look: Rekord-Farbe zum Rekord-Preis Auto Motor und Sport",
+      "description": "Mercedes-AMG GT 4-Türer im XX-Look: Diese Rekord-Farbe kostet heftig Aufpreis Auto Motor und Sport",
       "published_utc": "2026-12-15T13:03:21+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
@@ -11195,7 +11233,7 @@
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T13:03:21+00:00",
-          "title": "Mercedes-AMG GT 4-Türer im XX-Look: Rekord-Farbe zum Rekord-Preis - Auto Motor und Sport"
+          "title": "Mercedes-AMG GT 4-Türer im XX-Look: Diese Rekord-Farbe kostet heftig Aufpreis - Auto Motor und Sport"
         }
       ]
     },
@@ -11207,7 +11245,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Stauprognose für Weihnachten 2026: Meiden Sie diese Autobahnen Auto Motor und Sport",
-      "published_utc": "2026-12-15T11:08:34+00:00",
+      "published_utc": "2026-12-15T05:57:52+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11220,7 +11258,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T11:08:34+00:00",
+          "published_utc": "2026-12-15T05:57:52+00:00",
           "title": "Stauprognose für Weihnachten 2026: Meiden Sie diese Autobahnen - Auto Motor und Sport"
         }
       ]
@@ -11248,32 +11286,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T13:09:53+00:00",
           "title": "Chinesischer Defender-Klon kommt trotz EU-Verbot: BYD Ti7 startet in Großbritannien - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "1dc49f21036a37dec2139179",
-      "topic": "F1",
-      "title": "Formel 1: Mögliche Vasseur-Nachfolger: Welche Optionen bleiben Ferrari? - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemhWY0xtdlRYRlhQckFXY2t1UVdUZk1LeVY5eHdtSTNodXUyaGtWZDZUTkR6MzBMR1d1aE1YejR2YUwyZy11X3R2QTdtY2o3LVlEaDI4aVFIU2xpdGtlZzVIOXRkOHN5amM3QjFjUjhtcU1FZmVsbVYyOWxJVDY5QUZuSzhpWi1veHpyQXdXM3NKTHY2OFRoS1kydlF3U3c1akU2ck1FZDloMFNsM3Q4?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Formel 1: Mögliche Vasseur-Nachfolger: Welche Optionen bleiben Ferrari? Auto Motor und Sport",
-      "published_utc": "2026-12-15T12:45:25+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPemhWY0xtdlRYRlhQckFXY2t1UVdUZk1LeVY5eHdtSTNodXUyaGtWZDZUTkR6MzBMR1d1aE1YejR2YUwyZy11X3R2QTdtY2o3LVlEaDI4aVFIU2xpdGtlZzVIOXRkOHN5amM3QjFjUjhtcU1FZmVsbVYyOWxJVDY5QUZuSzhpWi1veHpyQXdXM3NKTHY2OFRoS1kydlF3U3c1akU2ck1FZDloMFNsM3Q4?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T12:45:25+00:00",
-          "title": "Formel 1: Mögliche Vasseur-Nachfolger: Welche Optionen bleiben Ferrari? - Auto Motor und Sport"
         }
       ]
     },
@@ -11337,7 +11349,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "VW droht Strafzahlung in Milliardenhöhe: Indien vermutet Zoll-Tricks Auto Motor und Sport",
-      "published_utc": "2026-12-15T06:48:31+00:00",
+      "published_utc": "2026-12-15T12:48:31+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11350,7 +11362,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T06:48:31+00:00",
+          "published_utc": "2026-12-15T12:48:31+00:00",
           "title": "VW droht Strafzahlung in Milliardenhöhe: Indien vermutet Zoll-Tricks - Auto Motor und Sport"
         }
       ]
@@ -11363,7 +11375,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Formel 1: Darum ist Antonelli ein günstiger Weltmeister für Mercedes Auto Motor und Sport",
-      "published_utc": "2026-12-15T10:38:26+00:00",
+      "published_utc": "2026-12-15T05:38:31+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -11376,7 +11388,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T10:38:26+00:00",
+          "published_utc": "2026-12-15T05:38:31+00:00",
           "title": "Formel 1: Darum ist Antonelli ein günstiger Weltmeister für Mercedes - Auto Motor und Sport"
         }
       ]
@@ -12784,15 +12796,92 @@
           "title": "Ferrari F1 Brand Unknown Merchandise, Scuderia Ferrari Brand Unknown Apparel, Clothing - F1 Store"
         }
       ]
+    },
+    {
+      "id": "88fc77daa9d76fb10383d86d",
+      "topic": "WRC",
+      "title": "Stats – Delta Winter Rally Show 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wc0NYUVZ4cUFKUXZPWlFNV0VRLTU0dDFGVkt5V1piT21meGhkaDIwUzRsVXg3bUNtS1NLcTBqVDh1enlvY1JRdmRmeGhpZWxSX3hndmNyOTh4cWdXWFBnaVhGSzh3bnNOVmF2NzluUXZGanNzd1NMTUtSRHY?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Stats – Delta Winter Rally Show 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T11:36:26+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wc0NYUVZ4cUFKUXZPWlFNV0VRLTU0dDFGVkt5V1piT21meGhkaDIwUzRsVXg3bUNtS1NLcTBqVDh1enlvY1JRdmRmeGhpZWxSX3hndmNyOTh4cWdXWFBnaVhGSzh3bnNOVmF2NzluUXZGanNzd1NMTUtSRHY?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T11:36:26+00:00",
+          "title": "Stats – Delta Winter Rally Show 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6c8ea5bbf3a4eb25f644b083",
+      "topic": "WRC",
+      "title": "Retirement – Rally de Cordillera 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GUEFIQTQ3MU1CajYtRzVpd0s1anBkbWt6akFoc2VvdFVhdEFXckxmRDBybkdnS0stUWF5X3FFSUpDeVI2N01GcGJ6VU96NjR1Ym9QOG8wcWxGRm9wSWhaWU9aMkhGZHZwR3Bid1ZaeEN5THlycHhvNzl3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Retirement – Rally de Cordillera 2027 eWRC-results.com",
+      "published_utc": "2026-12-15T05:27:02+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GUEFIQTQ3MU1CajYtRzVpd0s1anBkbWt6akFoc2VvdFVhdEFXckxmRDBybkdnS0stUWF5X3FFSUpDeVI2N01GcGJ6VU96NjR1Ym9QOG8wcWxGRm9wSWhaWU9aMkhGZHZwR3Bid1ZaeEN5THlycHhvNzl3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:27:02+00:00",
+          "title": "Retirement – Rally de Cordillera 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "1bd316f356b569b20b6207f5",
+      "topic": "F1",
+      "title": "Scuderia Ferrari 2027 Calendar - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGU5VUZOM0p6dzRLZFRkc1g2bUxVZkplS3FFUDZUTEd0aXo1ZXNDdjFlWV9ieTQtVjdVOWhWUkhuRFpaQ0ZjdG84RE9BRlJ0NWc3MHVDS242VzB0eVBRWkxST1I1bWNrdkFYUWREQWVBbFVyYzR6bWVyQTlvdzZiU3NyX0RpY21zX3NhZXlxeENsOHVTbDVpUmJVY2lZRWJTREplQ1AwXzlLaGJMREJiVVZGWTI4ZzB4SUZGemdUQ3pveU80ZHFwX2pvN2xJT1pqNmNySQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Scuderia Ferrari 2027 Calendar F1 Store",
+      "published_utc": "2026-12-15T09:39:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWGU5VUZOM0p6dzRLZFRkc1g2bUxVZkplS3FFUDZUTEd0aXo1ZXNDdjFlWV9ieTQtVjdVOWhWUkhuRFpaQ0ZjdG84RE9BRlJ0NWc3MHVDS242VzB0eVBRWkxST1I1bWNrdkFYUWREQWVBbFVyYzR6bWVyQTlvdzZiU3NyX0RpY21zX3NhZXlxeENsOHVTbDVpUmJVY2lZRWJTREplQ1AwXzlLaGJMREJiVVZGWTI4ZzB4SUZGemdUQ3pveU80ZHFwX2pvN2xJT1pqNmNySQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T09:39:00+00:00",
+          "title": "Scuderia Ferrari 2027 Calendar - F1 Store"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 8,
-    "deferred": 12,
-    "partial": 3,
-    "empty": 2,
-    "failed": 1,
+    "ok": 14,
+    "partial": 9,
+    "deferred": 2,
+    "empty": 1,
     "skipped": 7
   }
 }

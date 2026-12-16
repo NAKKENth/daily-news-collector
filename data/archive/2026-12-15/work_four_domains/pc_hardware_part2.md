@@ -1,4 +1,4 @@
-# pc_hardware | 2026-12-15 JST | 2026-12-15T22:29:27+00:00 | 候補のみ
+# pc_hardware | 2026-12-15 JST | 2026-12-16T01:27:36+00:00 | 候補のみ
 ## discovery (144)
 ### pc_technology
 C0248 Crash on blender 5.3 after updating addon | Intel Community | 12/15 14:28 discovery_index | 見出し検索・詳細JSON参照

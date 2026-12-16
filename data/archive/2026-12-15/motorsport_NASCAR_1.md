@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-15 / 候補 1–9
+# NASCAR / 2026-12-15 / 候補 1–10
 
 - [Chris Buescher - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydk1McndqLWN2WEliZ29NVUx4WGRQUTVMcll3R0d0ZTI0QU12LU9CVFNVUWhFNUNrUUNkQmItUkJuVlhYN0VGb25QNG9pTlRGeU5KbWQtb3JPZw?oc=5) — NASCAR Official｜要確認｜2026-12-15T03:05:41+00:00 UTC｜discovery_index
 - [Denny Hamlin 2026 season in review - NASCAR.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWTdXLXpHUmdDNHp5bndlTWNXLUNRbXNVR0V1NzdxZy1iYU8wRUxpNEZMcE5TbURhb0w5YWVnQV9TQmp6QndJc3h2ejh1RHNVWGNHa0tfRHF2ejVYbWVWUDIwMFpFOTVtSjlCUVVLTnByZmtOdGVVZ2MyUURIQzhTeThvZGREZkE?oc=5) — NASCAR Official｜要確認｜2026-12-15T14:08:50+00:00 UTC｜discovery_index
@@ -9,3 +9,4 @@
 - [Spencer Davis Archives - NASCAR.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2dqU2JHemR2anpUQnVJemxVX0hFUEtQamNIY005aG9Jb3JIQlZTMTNPd3NCWURhNV9LOGp0TlF3UzBLU3VoT25JallOWFBvTWNYUjIxUTJ4bW9TT2dKd3gxcDI0bmgyTUk5ZWM0bWdsRWE5aDlLS1pYVzFVZktaSzJlZmtkQQ?oc=5) — NASCAR Official｜要確認｜2026-12-15T04:27:32+00:00 UTC｜discovery_index
 - [Teams Archives - NASCAR.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybnV1T0VrYUgtYl81eFJtbzlXSjQ0OEgzbGptbzlUdGNpZENHLXZtc0hEMkcwcVNqVDNBN3VQZnNza2M1TG1VLVB1bjUxNHNnZTB0b1Jwcmc5SnUwclE?oc=5) — NASCAR Official｜要確認｜2026-12-14T20:14:00+00:00 UTC｜discovery_index
 - [The Talladega Jinx: The strange legends behind NASCAR's rowdiest racetrack - RACER - Racing News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMll4aDZvVjB4YVdDM3RCUEhIMnBaUFMzNzBrWmxoa0tOWkVFNWV2ZnVuSmZDOHhZeEJvaVRsSzc5TmZUQkRya3pZM2hESDdjazlaaEVEMnF1OThvdEplU3gyWkxKWlZrSmNMMHo0Mlc2Smw4VHJPelY3MXpnTHhXZExuTVNhd1NndFBDMVVvN21JZ082TEJXWUxXUFFSWjFSX2NaUQ?oc=5) — RACER｜要確認｜2026-12-14T15:05:00+00:00 UTC｜discovery_index
+- [Ty Gibbs Archives - NASCAR.com](https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5) — NASCAR Official｜要確認｜2026-12-15T07:11:52+00:00 UTC｜discovery_index
