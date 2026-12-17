@@ -12,7 +12,7 @@
 - [Apple Music lança Selfie Sing no iOS 27.3 para gravar vídeos de karaoke no iPhone](https://tugatech.com.pt/t95996-apple-music-lanca-selfie-sing-no-ios-27-3-para-gravar-videos-de-karaoke-no-iphone) — VideoCardz｜要確認｜2026-12-15T19:02:28+00:00 UTC｜feed_published
 - [Apple Savings account now pays more interest](https://www.gsmarena.com/apple_savings_account_now_pays_more_interest-news-75929.php) — GSMArena｜要確認｜2026-12-16T13:16:02+00:00 UTC｜feed_published
 - [Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March](https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php) — GSMArena｜要確認｜2026-12-15T15:47:02+00:00 UTC｜article_metadata
-- [BIMモデル作成時間を80％削減、JR東日本コンサルタンツの鉄道設計自動化の現在地とAI活用](https://monoist.itmedia.co.jp/mn/articles/2612/18/news002.html) — ITmedia Mobile｜要確認｜2026-12-15T22:00:00+00:00 UTC｜feed_published
+- [BIMモデル作成時間を80％削減、JR東日本コンサルタンツの鉄道設計自動化の現在地とAI活用：Autodesk Rail Summit 2026（1/3 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/18/news002.html) — ITmedia Mobile｜要確認｜2026-12-15T22:00:00+00:00 UTC｜article_metadata
 - [HMD Solo 2 renders reveal eerie design](https://www.gsmarena.com/hmd_solo_2_renders_reveal_eerie_design-news-75926.php) — GSMArena｜要確認｜2026-12-16T11:11:03+00:00 UTC｜feed_published
 - [HomePod mini 2 finally gets new Siri AI](https://www.gsmarena.com/homepod_mini_2_finally_gets_new_siri_ai-news-75923.php) — GSMArena｜要確認｜2026-12-15T22:01:02+00:00 UTC｜feed_published
 - [Motorola Signature 27 review](https://www.gsmarena.com/motorola_signature_27-review-3017.php) — GSMArena｜要確認｜2026-12-15T21:26:54+00:00 UTC｜feed_published

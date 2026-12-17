@@ -682,32 +682,6 @@
       ]
     },
     {
-      "id": "031d34d1dfb693d52fa23f72",
-      "topic": "handhelds",
-      "title": "Persona 3 Reload - Steam",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zTUQwdkNHLVhPY2RoT0U2bkEyQ09GdGZ3TzhTZmJlOFptb0VTYUszS3Q2SV92RWpORVlKaGtxdGROMm8wVkFfZi1CU0VkOGVHOHVpeGZ0S1p1STktNGs0REpaaG9MVXFjcVhydQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Persona 3 Reload Steam",
-      "published_utc": "2026-12-13T18:33:06+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zTUQwdkNHLVhPY2RoT0U2bkEyQ09GdGZ3TzhTZmJlOFptb0VTYUszS3Q2SV92RWpORVlKaGtxdGROMm8wVkFfZi1CU0VkOGVHOHVpeGZ0S1p1STktNGs0REpaaG9MVXFjcVhydQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T18:33:06+00:00",
-          "title": "Persona 3 Reload - Steam"
-        }
-      ]
-    },
-    {
       "id": "fbb3951adfee6eb91c12664e",
       "topic": "handhelds",
       "title": "Conan Exiles Enhanced - Steam",
@@ -4079,6 +4053,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T09:20:06+00:00",
           "title": "RC Motorsport Experience Racing System (Beta) v0.9.430 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "614ea32eee4529f1feee5da4",
+      "topic": "racing_games",
+      "title": "Paddock 1.0.4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UZExYMUpwWkowS3RQSGt4SjlsU0FjUzJkbVh2c0xUTjg1REc4M3pySGE3SU5TR1ZpbGdmckhrX2dxclVpRDYwMXZNOUtCZmdFYk9EcW9qdktWYWJ5?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Paddock 1.0.4 overtake.gg",
+      "published_utc": "2026-12-14T00:13:21+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UZExYMUpwWkowS3RQSGt4SjlsU0FjUzJkbVh2c0xUTjg1REc4M3pySGE3SU5TR1ZpbGdmckhrX2dxclVpRDYwMXZNOUtCZmdFYk9EcW9qdktWYWJ5?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T00:13:21+00:00",
+          "title": "Paddock 1.0.4 - overtake.gg"
         }
       ]
     }

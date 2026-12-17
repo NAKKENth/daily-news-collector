@@ -1,5 +1,6 @@
-# handhelds / 2026-12-16 / 候補 51–67
+# handhelds / 2026-12-16 / 候補 51–68
 
+- [Shroom and Gloom - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE1hRmFXLUVuNnpDcThkSXNLbmJ5ODRhUk9zREtUUldQMl9LSFBGd0UxN1VlNm9BcWNpS2w1bjVKZDBzbUNuNHRqX1llUTJURzFQdC00bl9PRWczQ0lmVjNuRUJtMGxybTZGMk1tVQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T18:25:11+00:00 UTC｜discovery_index
 - [Slay the Spire - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ISTlxWG5XbEN4eWxOb0NaRTdNNkJGZUxIODlGUkhZTXE5QmxxNEdtSi1ZclhBdlB5Rk1FY28tU0Z0SXhnVmZiYWFOUDJhbnB4c1JVV1ZyWXdTZmM5LTdrU29NMlRxT01w?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T16:18:19+00:00 UTC｜discovery_index
 - [Solo Leveling: ARISE OVERDRIVE - Steam](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeEhGQVljb0lBMWY4TUxfdmtSMV82bmowd0d0Zjl2c0lJR2RGSXR3ams1MlFWelR2NEVwMnZwdzJrT2w1cm81TEswbFFRRFNCRUVvdGVtOHc1OVZ6OHVLQ0Y2NUR4V2ZPcnJqOFAyYkh0X1RmcUdyVEF2X05Gdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T18:54:23+00:00 UTC｜discovery_index
 - [Stablemaster Demo - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGallMX0dxbnZfQnJkcUNLVl90WGg4WXA3czVnVHo5UlowcktOaGNPYWd3SzltQ1RSTGxMbDA1Sk1MRTJyb2RVTmdwaTFocVVYQS1fbS1FTFNjUDlMM2VCYlRfOV8xYTZpOWM3SXJ3?oc=5) — Valve Steam Deck｜要確認｜2026-12-16T14:03:02+00:00 UTC｜discovery_index

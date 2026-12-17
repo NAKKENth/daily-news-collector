@@ -1,5 +1,5 @@
 # motorsport | 2026-12-16 JST | 見逃し回収
-生成 2026-12-16T21:50:22+00:00 / 候補 331件
+生成 2026-12-17T01:17:00+00:00 / 候補 331件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -16,13 +16,13 @@ R0157 Max Verstappen 2026 Las Vegas GP Helmet - 1:2 Model - Winner | F1 Store | 
 R0104 Max Verstappen 2026 Las Vegas GP RB22 – 1:43 Model with Figure - Winner | F1 Store | 12/11 20:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0156 Pierre Gasly F1 Autumn-Winter Collection , Pierre Gasly Formula 1 Autumn-Winter Collection | F1 Store | 12/11 09:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0082 McLaren submit right of review over Lando Norris penalty that lost third in Constructors' Championship to Red Bull in Abu Dhabi GP | Sky Sports | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0043 McLaren fail to overturn Lando Norris' Abu Dhabi Grand Prix penalty as Red Bull retain third place in Constructors' Championship | Sky Sports | 12/13 00:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0044 McLaren fail to overturn Lando Norris' Abu Dhabi Grand Prix penalty as Red Bull retain third place in Constructors' Championship | Sky Sports | 12/13 00:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 ### WRC
 R0158 Project Rally One adds Jean-Joseph to WRC leadership team | DirtFish | 12/11 19:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:b3d6673b00b2
-R0023 FIM Season RRWC - Rally2 Bikes 2027 | eWRC-results.com | 12/14 13:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0024 FIM Season RRWC - Rally2 Bikes 2027 | eWRC-results.com | 12/14 13:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 ### IndyCar
 R0133 V8 power units | RACER - Racing News | 12/11 12:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0059 Three Takeaways From Takuma Sato Joining DRR for Indy 500 | INDYCAR.com | 12/12 14:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0060 Three Takeaways From Takuma Sato Joining DRR for Indy 500 | INDYCAR.com | 12/12 14:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 ### other_motorsport
 R0193 【写真1】岩佐歩夢（KCMG） | autosport web | 12/10 18:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
 R0170 【写真3】岩佐歩夢（KCMG） | autosport web | 12/10 18:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
@@ -139,21 +139,21 @@ R0079 Brand Unknown Beach Towels Swim & Beach | F1 Store | 12/12 06:07 discovery
 R0075 F1 Alex Albon Mens Button-Up Shirts, Formula 1 Sweaters, Shirts | F1 Store | 12/12 13:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0077 F1: Mercedes team-mates do donuts in the streets of Malaysia! | Sky Sports | 12/12 00:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0062 Haas F1 Racing Teamwear , Haas F1 Teamwear | F1 Store | 12/12 05:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0060 Keith Collantine | RaceFans | 12/12 20:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0070 Max Verstappen 24h Nürburgring, Mercedes-AMG GT3 2026 Race Version Model with Figure 1:18 | F1 Store | 12/12 00:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0076 Max Verstappen RB22 2026 Season Car – 1:18 Model | F1 Store | 12/12 02:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0064 McLaren risponde alla decisione FIA "Rimangono due questioni fondamentali senza risposta" | AutoRacer.it | 12/12 20:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:082ca55eb75f
 R0071 Oracle Red Bull Racing 2026 Team Set Up T-Shirt - Kids | F1 Store | 12/12 00:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0083 Oracle Red Bull Racing Pepe Jeans Crew Knit - Navy - Unisex | F1 Store | 12/12 20:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0063 UFFICIALE: Respinto il ricorso McLaren per la penalità di Norris, Red Bull mantiene la P3 nel Mondiale Costruttori | AutoRacer.it | 12/12 18:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:b4575b02dbf4
-R0045 Ferrari vs Mercedes: la Macarena compensava il FTM, il 2026 si chiude con 18 KW di distacco | AutoRacer.it | 12/13 18:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:38326ede0694
-R0046 Martin Brundle makes Fernando Alonso F1 2027 request with 'tear in my eye' | PlanetF1 | 12/13 18:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0054 Ondas Archivi | AutoRacer.it | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0055 Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year | RaceFans | 12/13 17:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0044 Russell terzo nel mondiale: "mai avuto una stagione così, la mia motivazione per l'anno prossimo è chiara" | AutoRacer.it | 12/13 00:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:c4e516b9cc4f
-R0040 Unisex NAHMIAS x Formula 1 Black Austin Capsule Waffle Thermal Long Sleeve T-Shirt | Formula 1 | 12/13 13:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0015 CENTRES D'ESSAI AGREES PAR LA FIA POUR SIEGES DE COMPETITION | Federation Internationale de l'Automobile | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0013 F1 team principals: How long has each team boss been in charge? | PlanetF1 | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0046 Ferrari vs Mercedes: la Macarena compensava il FTM, il 2026 si chiude con 18 KW di distacco | AutoRacer.it | 12/13 18:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:38326ede0694
+R0047 Martin Brundle makes Fernando Alonso F1 2027 request with 'tear in my eye' | PlanetF1 | 12/13 18:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0055 Ondas Archivi | AutoRacer.it | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0056 Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year | RaceFans | 12/13 17:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0045 Russell terzo nel mondiale: "mai avuto una stagione così, la mia motivazione per l'anno prossimo è chiara" | AutoRacer.it | 12/13 00:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:c4e516b9cc4f
+R0041 Unisex NAHMIAS x Formula 1 Black Austin Capsule Waffle Thermal Long Sleeve T-Shirt | Formula 1 | 12/13 13:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0016 CENTRES D'ESSAI AGREES PAR LA FIA POUR SIEGES DE COMPETITION | Federation Internationale de l'Automobile | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0014 F1 team principals: How long has each team boss been in charge? | PlanetF1 | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0013 Keith Collantine | RaceFans | 12/14 20:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0002 David Coulthard's warning to George Russell and Oscar Piastri after F1 2026 disappointments | PlanetF1 | 12/15 19:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 R0006 Formula 1 Drawstring Bag | Formula 1 | 12/15 23:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 R0012 Gifting Season | Formula 1 | 12/15 13:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
@@ -184,11 +184,11 @@ R0127 Panoz dp-01 | RACER - Racing News | 12/11 03:48 discovery_index | 見出�
 R0166 What makes the Indy 500 unique? | RACER - Racing News | 12/11 10:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0061 Back Like They Never Left | INDYCAR.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0069 Gm technical center | RACER - Racing News | 12/12 03:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0057 Inside Line: Biggest of the Big Moments in 2026? | INDYCAR.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0058 Inside Line: Biggest of the Big Moments in 2026? | INDYCAR.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0072 Notes: Sunoco Adds Lightning Bolt to Kyffin Simpson’s Livery | INDYCAR.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0058 Takuma Sato Joins DRR for 2027 Indianapolis 500 | INDYCAR.com | 12/12 11:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0039 Abel construction | RACER - Racing News | 12/13 05:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0017 Dane-cameron | RACER - Racing News | 12/14 21:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0059 Takuma Sato Joins DRR for 2027 Indianapolis 500 | INDYCAR.com | 12/12 11:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0040 Abel construction | RACER - Racing News | 12/13 05:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0018 Dane-cameron | RACER - Racing News | 12/14 21:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0010 Talladega jinx | RACER - Racing News | 12/15 02:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 ### NASCAR
 R0301 Active drivers: Consecutive years with a win | NASCAR.com | 12/09 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
@@ -203,12 +203,12 @@ R0168 NASCAR Cup Series Archives | NASCAR.com | 12/11 12:40 discovery_index | �
 R0167 Ricky Stenhouse Jr Archives | NASCAR.com | 12/11 13:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0169 Shane van Gisbergen | NASCAR.com | 12/11 21:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0078 AJ Allmendinger Archives | NASCAR.com | 12/12 06:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0038 Snowy NASCAR tracks from the 2026-27 offseason | NASCAR.com | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0016 Chase Briscoe through the years | NASCAR.com | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0028 Kyle Larson Archives | NASCAR.com | 12/14 12:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0018 NASCAR Cup Series Chase Archives | NASCAR.com | 12/14 18:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0014 NASCAR to roll out horsepower increase, sporting rules updates for 2027 | NASCAR.com | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0029 Zane Smith Archives | NASCAR.com | 12/14 17:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0039 Snowy NASCAR tracks from the 2026-27 offseason | NASCAR.com | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0017 Chase Briscoe through the years | NASCAR.com | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0029 Kyle Larson Archives | NASCAR.com | 12/14 12:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0019 NASCAR Cup Series Chase Archives | NASCAR.com | 12/14 18:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0015 NASCAR to roll out horsepower increase, sporting rules updates for 2027 | NASCAR.com | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0030 Zane Smith Archives | NASCAR.com | 12/14 17:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0004 Front Row Motorsports Archives | NASCAR.com | 12/15 18:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 R0008 Joey Logano Archives | NASCAR.com | 12/15 15:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 R0003 Josh Berry Archives | NASCAR.com | 12/15 20:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
@@ -233,9 +233,9 @@ R0117 【写真9】現場写真日記（1） | autosport web | 12/11 15:55 disco
 R0096 【写真1】マックス・フェルスタッペン | autosport web | 12/12 18:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0094 【写真2】アストンマーティン・ドレッドノート | autosport web | 12/12 18:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0073 【写真2】マックス・フェルスタッペン（レッドブル） | autosport web | 12/12 20:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0026 「ホンダの懐の深さを感じる」情熱を武器に突き進んできた40年間への感謝と心残り／ホンダHRC渡辺社長インタビュー（1） | autosport web | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0021 【写真11】現場写真日記（2） | autosport web | 12/14 18:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0027 【写真2】小山美姫（KCMG） | autosport web | 12/14 15:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0027 「ホンダの懐の深さを感じる」情熱を武器に突き進んできた40年間への感謝と心残り／ホンダHRC渡辺社長インタビュー（1） | autosport web | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0022 【写真11】現場写真日記（2） | autosport web | 12/14 18:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0028 【写真2】小山美姫（KCMG） | autosport web | 12/14 15:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 
 ## audit (115)
 ### WRC
@@ -301,7 +301,7 @@ R0105 Sprongl Frank / Sprongl Dan | 14 Ojibwe Forests Pro Rally 1999 | eWRC-resu
 R0074 Andersson Holger / Suensaari Paavo | 19 Rallye Automobile Monte-Carlo 1949 | eWRC-results.com | 12/12 14:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
 R0081 Argentina Season Argentina 2026 | eWRC-results.com | 12/12 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
 R0097 Bachelin Lucien | eWRC-results.com | 12/12 14:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0056 Bartosz Szymczak – Avia Unimot Rajd Barbórka 2026 | eWRC-results.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
+R0057 Bartosz Szymczak – Avia Unimot Rajd Barbórka 2026 | eWRC-results.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
 R0087 Bouttier Jean-Pierre / Peleyras Jean-Louis | 33 Rallye Automobile Monte-Carlo 1964 | eWRC-results.com | 12/12 01:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
 R0093 Bozalanlar Cagkan / Evrensel Hasan | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
 R0099 Catchpole P. | eWRC-results.com | 12/12 01:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
@@ -324,27 +324,27 @@ R0098 Starak Jerzy | eWRC-results.com | 12/12 14:49 discovery_index | 見出し�
 R0092 Turkmen Hasan Piro / Noroglu Baran Bozok | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
 R0091 Ucaner Erdas / Zeki Berke | 5 Mehmet Alptürk Anı Rallisi 2026 | eWRC-results.com | 12/12 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
 R0090 Wood James D. / Wilkinson Donald | 30 Rallye Automobile Monte-Carlo 1961 | eWRC-results.com | 12/12 02:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | legacy_motorsport_index
-R0048 Aguzzi Tony / Padovani René | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0036 FIA Season RRWC - Master 2027 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index | 調査束 v03:103bc1223679
-R0037 FIA Season RRWC 2027 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0047 Godard Ludovic / Bôle-Richard Matthieu | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0042 Hountas Sotiris | eWRC-results.com | 12/13 06:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0051 Info – Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/13 18:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0053 Jaahuu | eWRC-results.com | 12/13 16:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0031 Manresa Joaquim / Armero Espin Cristina Elia | 7 Rallysprint RACC - Circuit de Barcelona - Catalunya 2026 | eWRC-results.com | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0050 Monteiro Duarte / Monteiro Joana | 5 Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0032 Pawarski Bartosz / Kozdroń Marek | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 15:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0033 Sroka Adam / Kielar Patryk | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 11:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0041 SS6 Paso del Rey - La Arenilla 2 results – Rally de San Luis 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0035 SS8 Cros 2 results · Résultats ES8 – Rallye National Cigalois 2026 | eWRC-results.com | 12/13 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0034 Szepieniec Andrzej / Grzelka Adam | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 16:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0049 Teotónio Fernando / Morgadinho Luís | 5 Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0030 Zaldívar Fau / Der Ohannesian Marcelo | Rally de San Luis 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
-R0022 FIA Season RRWC - Challenger 2027 | eWRC-results.com | 12/14 10:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index
-R0020 FIA Season RRWC - Stock 2027 | eWRC-results.com | 12/14 11:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index | 調査束 v03:1e119edf80d5
-R0024 FIA Season RRWC - Stock 2027 | eWRC-results.com | 12/14 11:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index | 調査束 v03:1e119edf80d5
-R0025 FIM Season RRWC - Bikes 2027 | eWRC-results.com | 12/14 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index
-R0019 Khoury Saeed / Saad Jihad | 1 Marlboro Rallye de Montagne 1968 | eWRC-results.com | 12/14 12:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index
+R0049 Aguzzi Tony / Padovani René | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0037 FIA Season RRWC - Master 2027 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index | 調査束 v03:103bc1223679
+R0038 FIA Season RRWC 2027 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0048 Godard Ludovic / Bôle-Richard Matthieu | 29 Rallye National de Balagne 2026 | eWRC-results.com | 12/13 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0043 Hountas Sotiris | eWRC-results.com | 12/13 06:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0052 Info – Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/13 18:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0054 Jaahuu | eWRC-results.com | 12/13 16:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0032 Manresa Joaquim / Armero Espin Cristina Elia | 7 Rallysprint RACC - Circuit de Barcelona - Catalunya 2026 | eWRC-results.com | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0051 Monteiro Duarte / Monteiro Joana | 5 Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0033 Pawarski Bartosz / Kozdroń Marek | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 15:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0034 Sroka Adam / Kielar Patryk | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 11:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0042 SS6 Paso del Rey - La Arenilla 2 results – Rally de San Luis 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0036 SS8 Cros 2 results · Résultats ES8 – Rallye National Cigalois 2026 | eWRC-results.com | 12/13 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0035 Szepieniec Andrzej / Grzelka Adam | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 | eWRC-results.com | 12/13 16:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0050 Teotónio Fernando / Morgadinho Luís | 5 Rali de Tavira - Encivil 2026 | eWRC-results.com | 12/13 14:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0031 Zaldívar Fau / Der Ohannesian Marcelo | Rally de San Luis 2026 | eWRC-results.com | 12/13 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0023 FIA Season RRWC - Challenger 2027 | eWRC-results.com | 12/14 10:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index
+R0021 FIA Season RRWC - Stock 2027 | eWRC-results.com | 12/14 11:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index | 調査束 v03:1e119edf80d5
+R0025 FIA Season RRWC - Stock 2027 | eWRC-results.com | 12/14 11:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index | 調査束 v03:1e119edf80d5
+R0026 FIM Season RRWC - Bikes 2027 | eWRC-results.com | 12/14 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index
+R0020 Khoury Saeed / Saad Jihad | 1 Marlboro Rallye de Montagne 1968 | eWRC-results.com | 12/14 12:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index
 R0001 AVIN Rally Molon Lave - Cross Country 2026 | eWRC-results.com | 12/15 08:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15 | legacy_motorsport_index | 調査束 v03:24d641e40d4b
 ### Dakar
 R0222 48 Dakar - Trucks 2026 | eWRC-results.com | 12/10 22:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
@@ -354,4 +354,4 @@ R0188 Entry list · Inscritos – Dakar - SSV 2027 | eWRC-results.com | 12/10 22
 R0223 Entry list · Inscritos – Dakar - Trucks 2027 | eWRC-results.com | 12/10 22:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0242 Zhang Biaobiao / Ma Wenke | 48 Dakar - Ultimate 2026 | eWRC-results.com | 12/10 21:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | legacy_motorsport_index
 R0160 48 Dakar - Challenger 2026 | eWRC-results.com | 12/11 20:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | legacy_motorsport_index
-R0052 48 Dakar - Bikes 2026 | eWRC-results.com | 12/13 13:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index
+R0053 48 Dakar - Bikes 2026 | eWRC-results.com | 12/13 13:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | legacy_motorsport_index

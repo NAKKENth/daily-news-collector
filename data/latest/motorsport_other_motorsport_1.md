@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-16 / 候補 1–38
+# other_motorsport / 2026-12-16 / 候補 1–39
 
 - [Top five roles on Motorsport Jobs this week](https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10883151/10883151) — Autosport all｜要確認｜2026-12-16T10:09:26+00:00 UTC｜feed_published
 - [2027 ETRC ニュース - autosport web](https://news.google.com/rss/articles/CBMiS0FVX3lxTE43ZVlkOTRROTg2ZEZWcEpmQzlmSFY5SjdjaXZNSzY2ZG1zdVdxd1BtZzQxVWh4WEp5Qy1BUnN3UmgwWC02MnBKTGsyWQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T06:53:38+00:00 UTC｜discovery_index
@@ -12,6 +12,7 @@
 - [「発言には十分に責任を持たせる」HRC安田次期社長が語る“青天の霹靂”だった就任の舞台裏と、ホンダF1の展望 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yenh3VUFzTTh3RW9xUldMSV9mNmZsS3B3LVNRZ1g2M2JOX1VqSURRSXhxZ3c4d1JGbXp2Z1VvdGFHOUNqUWlj?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T12:18:00+00:00 UTC｜discovery_index
 - [『カストロールSFアンフィニRX7』ディーラー社員有志が仕立てたもう一台のFD3S【忘れがたき銘車たち】 - autosport web](https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tNGxOV1prMU1MZUlqRE82TXk0UTJsM194Vzl6aTdSOGFlb2NVemhYRTlQN3E3Vy1pUGdXVXdCRUpwbzR1ZVlTZlktZ0FpczJO?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T08:30:00+00:00 UTC｜discovery_index
 - [【WEEKLY ROUND UP】GAZOO Racing Swedenが2台体制で参戦／BTCCレギュラーが豪州でGRスープラをドライブ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TbE9MLW05NklWM3RCbmpBSWQ1cDBzejZLbUF5a2UxVVd1MzVVOEZ3eV9oRGpBMjR6Yk96WlBxd2hpcW1kN2QyRHZPZkMwU28?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T06:45:00+00:00 UTC｜discovery_index
+- [【写真1】アストンマーティンAMR26 - autosport web](https://news.google.com/rss/articles/CBMifkFVX3lxTE9JZ2JVVHlId3ROSFcyd0lGV0NWdG82ZkZCeUxUanhNdTV4MmxYbkxOTHI3YkJBR3NYNnJ4NlZ4Ny1HWWxUbHREbWxPTTJNaVpQQUdwVXFiTHkzRlgyeWRCSzFiRFhmUm5KWG9xb2NLQnlTOHpBNWF2NW9fZ2RaZw?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T09:20:11+00:00 UTC｜discovery_index
 - [【写真1】佐藤琢磨（スクーデリア・トロロッソ） - autosport web](https://news.google.com/rss/articles/CBMibEFVX3lxTE9yUER2TENEVGtSOVB4Sm9mU3dHODl0RllhTTdmMEM2RkNqcWJLS3lwY0p1MUlmM2JvVTFtUjlTNFUzNXowVm1Wc3FmWTBKYXJOQjgycmpMWXJQM1pHd1czMjVUNENzdVhwaEJvag?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T08:51:00+00:00 UTC｜discovery_index
 - [【写真2】佐藤琢磨（スクーデリア・トロロッソ） - autosport web](https://news.google.com/rss/articles/CBMibEFVX3lxTE05N3QyZy1WNkFuUmJXWFZkTGNaVTdCaTFBRVV6VjZXNWdVTTBYX3plWmdmZWZUb1lSZktQWlFzVkNpQkM0YVhzZlVxRTNiS0hDa2JTeUk0d1dqaEc1MnZ4R0s1eXV6Q3A3SHBGQQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T08:51:00+00:00 UTC｜discovery_index
 - [【写真2】大草りきとイゴール・オオムラ・フラガ - autosport web](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CdF9DN0RTeG1WYW5RYXl2eVlTdlhYb0NGdS1EQWxTQzFrNEx0Q1hoY0tmVHVCMlcyWVlWNnlheU0xTEdSYVAtQ3RCYWxQRTkyTV9JMlNMaXh2c3pYTi1fOG83Q1JyUGM?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T05:46:00+00:00 UTC｜discovery_index

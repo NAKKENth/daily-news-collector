@@ -1,6 +1,5 @@
 # ai / 2026-12-16 / 候補 51–100
 
-- [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks) — TechCrunch｜要確認｜2026-12-15T23:48:41+00:00 UTC｜feed_published
 - [Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays](https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays) — TechCrunch｜要確認｜2026-12-15T15:02:42+00:00 UTC｜feed_published
 - [Apple TV lands two spots on the 2027 Oscars shortlists](https://9to5mac.com/2026/12/15/apple-tv-lands-two-spots-on-the-2027-oscars-shortlists) — 9to5Mac｜要確認｜2026-12-15T19:31:53+00:00 UTC｜feed_published
 - [Apple Watch’s ‘Ring in the New Year’ challenge turns 10 in 2027](https://9to5mac.com/2026/12/15/apple-watch-new-year-challenge-2027) — 9to5Mac｜要確認｜2026-12-15T19:43:42+00:00 UTC｜feed_published
@@ -12,11 +11,11 @@
 - [Bluesky gets an edit button](https://www.theverge.com/tech/1056900/bluesky-post-edit-button) — The Verge｜要確認｜2026-12-15T19:15:36+00:00 UTC｜feed_published
 - [ByteDance announced Seedance 2.6, its new video generation model](https://www.testingcatalog.com/capcut-says-bytedances-seedance-2-6-is-coming-soon) — TestingCatalog｜要確認｜2026-12-16T14:39:35+00:00 UTC｜feed_published
 - [Cash cow? Halter’s smart collars now have it valued at $5.3B](https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b) — TechCrunch｜要確認｜2026-12-16T00:28:40+00:00 UTC｜feed_published
-- [ChatGPT helped a man fight Airbnb. But his use of AI could cost him.](https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence) — Ars Technica｜要確認｜2026-12-16T12:15:53+00:00 UTC｜feed_published
+- [ChatGPT helped a man fight Airbnb. But his use of AI could cost him.](https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence) — Ars Technica｜要確認｜2026-12-16T12:15:53+00:00 UTC｜article_metadata
 - [ChatGPT na escolha de emprego em 2027: só 25,8% das empresas avaliaram presença na IA](https://tugatech.com.pt/t96036-chatgpt-na-escolha-de-emprego-em-2027-so-258-das-empresas-avaliaram-presenca-na-ia) — VideoCardz｜要確認｜2026-12-16T11:34:07+00:00 UTC｜feed_published
 - [Chrome 159、Critical 22 件含む 236 件の脆弱性を修正 (159.0.8154.107 / .108)](https://helentech.jp/news-chrome-159-minor-update-236-security-fixes-94866) — HelenTech｜要確認｜2026-12-16T08:33:12+00:00 UTC｜article_metadata
 - [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI｜要確認｜2026-12-15T18:00:00+00:00 UTC｜feed_published
-- [Everyone's pivoting to military space—except this deep space startup](https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup) — Ars Technica｜要確認｜2026-12-16T14:43:16+00:00 UTC｜feed_published
+- [Everyone's pivoting to military space—except this deep space startup](https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup) — Ars Technica｜要確認｜2026-12-16T14:43:16+00:00 UTC｜article_metadata
 - [Everything new in iOS 27.4 beta 1 so far](https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far) — 9to5Mac｜要確認｜2026-12-15T20:16:31+00:00 UTC｜feed_published
 - [FDA approves unproven blood test for multiple cancers; experts wary](https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary) — Ars Technica｜要確認｜2026-12-15T23:33:33+00:00 UTC｜article_metadata
 - [First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out](https://9to5mac.com/2026/12/15/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out) — 9to5Mac｜要確認｜2026-12-15T18:20:49+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog](https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog) — TechCrunch｜要確認｜2026-12-15T18:55:14+00:00 UTC｜feed_published
 - [Tech engineer used an AI agent to complete an entire associate's degree 'without learning a single thing'](https://www.tomshardware.com/tech-industry/artificial-intelligence/tech-engineer-used-an-ai-agent-to-complete-an-entire-associates-degree-without-learning-a-single-thing-riley-walz-even-used-ai-assistance-to-dodge-one-on-one-instructor-meetings-meant-to-combat-cheating) — Tom’s Hardware｜要確認｜2026-12-16T12:20:00+00:00 UTC｜feed_published
 - [Tesla gets green light to sell its assisted driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu) — TechCrunch｜要確認｜2026-12-15T17:25:56+00:00 UTC｜feed_published
+- [Testers say Anthropic is routing Fable 5.2 to Fable Next](https://www.testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next) — TestingCatalog｜要確認｜2026-12-16T10:16:32+00:00 UTC｜feed_published

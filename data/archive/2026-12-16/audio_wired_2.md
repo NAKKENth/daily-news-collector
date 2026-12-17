@@ -1,0 +1,5 @@
+# wired / 2026-12-16 / 候補 51–53
+
+- [Violectric V222 - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE5WV0doazR3czcySHprMFpQRVhLNmI2OXY0WkgzRkpJZ1BncnJpb1oxUThLMHVIeURRZXotSGNKRXp5bERXNnUwWWNNdVExMzZqWmphd3dsUll6RG0yWDhNZjdIM3BmV1RHR29B?oc=5) — Head-Fi｜要確認｜2026-12-15T22:59:25+00:00 UTC｜discovery_index
+- [Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com](https://news.google.com/rss/articles/CBMidEFVX3lxTFBSbmR3NVA1RkdGa1d6Q29ubmNQNHpxVVUwM2NXZUpjQ2pTWmtmWTBBVExsYndiMWkxN3p1LUdEQ0xiZ21QeVV0dnd5Z040RkNsNWFnc3l2QTRVUl9ST1JnR3FTamtGeGI5U28wX0k3TWUzOGlS?oc=5) — Samsung Audio｜要確認｜2026-12-16T14:17:26+00:00 UTC｜discovery_index
+- [ZMF Atrium Open Stabilized Resin - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxPdjNMR3MtMnJaNVhrNTdQMVlxajlMaUlLc0xLSlM1Y3d5LXdLa01JMWstbEkySGktX2xXM3JpejdSMHJYWEc3UWMtb0NxZnVsQi16N2RyNUtaREJPMWY1TElwTG5UVVhXWmIwV0xMd2tSakdPay1XRVVCLWtfVmJUaVdR?oc=5) — Head-Fi｜要確認｜2026-12-16T04:16:31+00:00 UTC｜discovery_index

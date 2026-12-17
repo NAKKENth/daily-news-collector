@@ -240,6 +240,32 @@
       ]
     },
     {
+      "id": "cfa27e13aa118d733722357a",
+      "topic": "F1",
+      "title": "Keith Collantine - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Keith Collantine RaceFans",
+      "published_utc": "2026-12-14T11:50:46+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ta013ckd0dE1FczhZZFBPdUN4UGhVbFJnMGphRk42QnFLUmNzN2xkakVfelZ1VjRtcjQyVy1tZDVYSHpGdHFMMzU5NFF0cTFYblJibzl1di16MWNs?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T11:50:46+00:00",
+          "title": "Keith Collantine - RaceFans"
+        }
+      ]
+    },
+    {
       "id": "eee4232d7bde161abf22867f",
       "topic": "F1",
       "title": "Why the Las Vegas Grand Prix is special - Formula 1",
@@ -340,32 +366,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T04:51:24+00:00",
           "title": "NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "c520ce8deca82c968e3a5ec8",
-      "topic": "F1",
-      "title": "Destination Spielberg: An F1 fan’s guide - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElKbUUyZHpsZG1oZUlmc0NGS0FIYkdNQURrT0JQMVhDVWRnejhKdmdEVkdlMUdvY3RIendFYkc4bUViVnQyLVRNZnlBVDVHdTdjMDdZTlVIcmlYMDVzaVJ6a2c3MmFYaXBuM0s4enhLR2xqRmwybE9GMmhsaTJ0Q2ZzeG15WFAzTGVIY1J3VFUtVVJST3RYNmdKcC1Sd3ZPb1NYR3FrQQ?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Destination Spielberg: An F1 fan’s guide Formula 1",
-      "published_utc": "2026-12-14T08:08:29+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElKbUUyZHpsZG1oZUlmc0NGS0FIYkdNQURrT0JQMVhDVWRnejhKdmdEVkdlMUdvY3RIendFYkc4bUViVnQyLVRNZnlBVDVHdTdjMDdZTlVIcmlYMDVzaVJ6a2c3MmFYaXBuM0s4enhLR2xqRmwybE9GMmhsaTJ0Q2ZzeG15WFAzTGVIY1J3VFUtVVJST3RYNmdKcC1Sd3ZPb1NYR3FrQQ?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T08:08:29+00:00",
-          "title": "Destination Spielberg: An F1 fan’s guide - Formula 1"
         }
       ]
     },
@@ -1270,11 +1270,11 @@
     {
       "id": "ad44d4b70575eccdf5387fd2",
       "topic": "F1",
-      "title": "Jack Doohan accepts Toyota test invite after Haas F1 2027 decision - PlanetF1",
+      "title": "Jack Doohan accepts Toyota test invite after Haas F1 2027 driver decision - PlanetF1",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcS0xOWg2Rko1Y2lXRXhVbDhNOFE1bFcxejZjR19RWlhKT292aG5ybWNWUlVPbEFuaWpTQ01ITEpaaFlZYi1zOU11ZnJybjh6Q1puUnJIS0VET1F2UDV5dXVlTlBXdjVqak5UX1dnNkNOTGJ2RzU0UXZ4TDhsekVjdlh1Vzdrd1U?oc=5",
       "source": "PlanetF1",
       "publisher": "PlanetF1",
-      "description": "Jack Doohan accepts Toyota test invite after Haas F1 2027 decision PlanetF1",
+      "description": "Jack Doohan accepts Toyota test invite after Haas F1 2027 driver decision PlanetF1",
       "published_utc": "2026-12-13T19:09:32+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
@@ -1289,7 +1289,7 @@
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T19:09:32+00:00",
-          "title": "Jack Doohan accepts Toyota test invite after Haas F1 2027 decision - PlanetF1"
+          "title": "Jack Doohan accepts Toyota test invite after Haas F1 2027 driver decision - PlanetF1"
         }
       ]
     },

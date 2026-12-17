@@ -3,7 +3,7 @@
 日付付き候補 122件／日時不明 0件。全文はJSON・下記の分割ファイル。
 
 - [bluetooth_dac 1–1件](audio_bluetooth_dac_1.md)
-- [portable_dac 1–11件](audio_portable_dac_1.md)
+- [portable_dac 1–10件](audio_portable_dac_1.md)
 - [tws 1–30件](audio_tws_1.md)
 - [wired 1–50件](audio_wired_1.md)
-- [wired 51–80件](audio_wired_2.md)
+- [wired 51–81件](audio_wired_2.md)

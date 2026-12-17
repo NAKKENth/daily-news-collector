@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-16 JST | 2026-12-16T21:50:22+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-16 JST | 2026-12-17T01:17:00+00:00 | 候補のみ
 ## discovery (330)
 ### pc_technology
 R0094 MS Office Not working | Microsoft Learn | 12/13 15:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13

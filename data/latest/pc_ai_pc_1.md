@@ -10,6 +10,7 @@
 - [AMD confirma 38 vulnerabilidades nas Radeon e deixa RX 5000 e RX 6000 sem correção | TugaTech](https://tugatech.com.pt/t95991-amd-confirma-38-vulnerabilidades-nas-radeon-e-deixa-rx-5000-e-rx-6000-sem-correcao) — VideoCardz｜優先｜2026-12-15T16:54:11+00:00 UTC｜feed_published
 - [ASUS Ascent QN10 Review - A CPU Ripper With A Super-Silent Cooling Solution](https://wccftech.com/review/asus-ascent-qn10-review-a-cpu-ripper-with-a-super-silent-cooling-solution) — Wccftech｜優先｜2026-12-15T15:40:56+00:00 UTC｜feed_published
 - [Google Patches Antigravity After Its Agent Wrote 287 GB to an SSD in 3.5 Hours Over a 25 MB Log](https://hwbusters.com/news/google-patches-antigravity-after-its-agent-wrote-287-gb-to-an-ssd-in-3-5-hours-over-a-25-mb-log) — Hardware Busters｜優先｜2026-12-15T16:08:31+00:00 UTC｜article_metadata
+- [Intel H910 Chipset for Nova Lake-S Shows Up in Leaked Table](https://www.techpowerup.com/355855/intel-h910-chipset-for-nova-lake-s-shows-up-in-leaked-table) — TechPowerUp｜優先｜2026-12-15T23:20:33+00:00 UTC｜feed_published
 - [MINIX Launches ER949-AI Ultra Mini Workstation with Integrated Hardware Monitoring Display](https://www.techpowerup.com/355849/minix-launches-er949-ai-ultra-mini-workstation-with-integrated-hardware-monitoring-display) — TechPowerUp｜優先｜2026-12-15T22:26:40+00:00 UTC｜feed_published
 - [MSI MPG OLED 322URDX36](https://tftcentral.co.uk/reviews/msi-mpg-oled-322urdx36) — TFTCentral｜優先｜2026-12-16T13:26:51+00:00 UTC｜feed_published
 - [NVIDIA SHIELD TV Refresh Might Be Around the Corner with New Hardware and OS](https://www.techpowerup.com/355837/nvidia-shield-tv-refresh-might-be-around-the-corner-with-new-hardware-and-os) — TechPowerUp｜優先｜2026-12-15T15:55:54+00:00 UTC｜feed_published
@@ -25,7 +26,7 @@
 - [1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund](https://www.computerbase.de/news/apps/google-antigravity-ki-assistent-laesst-ssds-im-zeitraffer-altern.100828) — ComputerBase｜要確認｜2026-12-15T18:30:00+00:00 UTC｜feed_published
 - [1047 Games Makes Splitgate and Empulse Free-To-Play, Gives Away Next Game to Empulse Buyers](https://www.techpowerup.com/355852/1047-games-makes-splitgate-and-empulse-free-to-play-gives-away-next-game-to-empulse-buyers) — TechPowerUp｜要確認｜2026-12-15T23:12:22+00:00 UTC｜feed_published
 - [2026年PC Watch年末座談会を12月21日20時より生配信！](https://pc.watch.impress.co.jp/docs/news/2165310.html) — PC Watch｜要確認｜2026-12-16T05:28:59+00:00 UTC｜feed_published
-- [2nm半導体「作れる」から「使える」へ 最速製造目指すRapidusの次なる一手](https://monoist.itmedia.co.jp/mn/articles/2612/16/news038.html) — ITmedia Mobile｜要確認｜2026-12-15T22:30:00+00:00 UTC｜feed_published
+- [2nm半導体「作れる」から「使える」へ　最速製造目指すRapidusの次なる一手：SEMICON Japan 2026（1/2 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/16/news038.html) — ITmedia Mobile｜要確認｜2026-12-15T22:30:00+00:00 UTC｜article_metadata
 - [3万円台で筆圧1万6千段階の液タブ、HUION「Kamvas 12(Gen 3)」](https://pc.watch.impress.co.jp/docs/news/2165318.html) — PC Watch｜要確認｜2026-12-16T05:41:07+00:00 UTC｜feed_published
 - [AI時代のセキュリティと半導体ニーズに応え続けるインテル](https://pc.watch.impress.co.jp/docs/news/2165378.html) — PC Watch｜要確認｜2026-12-16T07:49:54+00:00 UTC｜feed_published
 - [AMD 確定調漲 2027 年第一季 GPU 與 GDDR6 記憶體出貨價格](https://benchlife.info/amd-raise-gddr6-and-gpu-price-again-for-2027-q1) — BenchLife｜要確認｜2026-12-16T07:53:58+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Epic Games CEO Thinks AI Could Build a GTA 6-Sized Game Within Months](https://www.techpowerup.com/355853/epic-games-ceo-thinks-ai-could-build-a-gta-6-sized-game-within-months) — TechPowerUp｜要確認｜2026-12-15T22:59:22+00:00 UTC｜feed_published
 - [Ex-CEO da Volkswagen alerta que carros chineses podem valer quase zero em cinco anos](https://tugatech.com.pt/t96034-ex-ceo-da-volkswagen-alerta-que-carros-chineses-podem-valer-quase-zero-em-cinco-anos) — VideoCardz｜要確認｜2026-12-16T11:27:17+00:00 UTC｜feed_published
 - [GTA 6 Achievement With Profane Name Keeps Getting Xbox Players Suspended](https://www.techpowerup.com/355857/gta-6-achievement-with-profane-name-keeps-getting-xbox-players-suspended) — TechPowerUp｜要確認｜2026-12-15T23:41:42+00:00 UTC｜feed_published
-- [Google Fixes Antigravity Bug That Hammered SSDs With Unnecessary Writes](https://www.techpowerup.com/355859/google-fixes-antigravity-bug-that-hammered-ssds-with-unnecessary-writes) — TechPowerUp｜要確認｜2026-12-15T23:58:27+00:00 UTC｜feed_published

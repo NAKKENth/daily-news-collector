@@ -1,5 +1,6 @@
-# WRC / 2026-12-16 / 候補 51–73
+# WRC / 2026-12-16 / 候補 51–74
 
+- [Itinerary · Itinerario – Special Rally Circuit by Vedovati Corse 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxQVDBzMGxUNGRxeGZsQlJqUmtfSGF1U21yZ2JCZjdJTFUtYXdqelUyeU9jYzcxMU1MVE1McTAzN04tdFB4VGpVUkdqZjkyZFY2VHpTQ2dYZ0s1RDVMUWJERmd0OVZDLXZyb2xITW1FTXZLQkRHME0wYnh0NlZrS1FyVUFoX0YzVkdTa0JJTXMxRU92ODh3cmRF?oc=5) — eWRC results｜要確認｜2026-12-16T00:19:42+00:00 UTC｜discovery_index
 - [Itinerary · Parcours – B-Short de Bercheux - Histo Démo 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMU9CdEZHUTFEWHM3aDNDTEg4TVNQbElKRlVzY3hkeTVKdTdjUl95d1VUMUZ5WGpaTHVaM3ByY1hEaHJCTHl6dnc0S2l4TTY2U2I4elZMNV9VaEo5bThoSV9YZi1JMTBBczVzNURldU5vY2ZwN25jZHJyemtTTy1XQU9LNEgxVFQtb0tV?oc=5) — eWRC results｜要確認｜2026-12-16T00:19:43+00:00 UTC｜discovery_index
 - [Itinerary · Parcours – B-Short de Bercheux 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMifEFVX3lxTFBOWXBHcDBZV1ZNaVJyVmdsaXU3MGt5Q1FaVHE0SnY5cThiNVp6THpvcHNaZUkyREhnMkZuWVJoVmtZbFpwZnNzZzFyTHJIbkpxMkVla0FEZG5qYUhBMDZiTFJ1NWk5TmE5ajU4RzVYaDJKLThWaU5TcVl0NnQ?oc=5) — eWRC results｜要確認｜2026-12-16T00:19:42+00:00 UTC｜discovery_index
 - [Itinerary – Africa Eco Race - Cars 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE92Z1NERENwZ0k1MXF3WUZCeEtlRkdpdzNyNEZCQjB2MmdtYktYYy1lRlk1eWdlMGJCQVM0WjFmQnR5djhoU1l1RVpFNm9FTFRSRFN3bEZWOTlFclFUeWcxMUNUNEVialVaRnQwUnJ1UHdKNE1BSVRMS3h6ekU2dw?oc=5) — eWRC results｜要確認｜2026-12-16T00:19:52+00:00 UTC｜discovery_index
