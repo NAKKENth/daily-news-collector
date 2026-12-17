@@ -45,5 +45,5 @@ class TestV03(unittest.TestCase):
     a=row('A &amp; B earbuds announced',url='http://example.org/a');b=row('A & B earbuds announced',url='https://example.org/a');xs,_=organize([a,b]);self.assertEqual(len(xs),1);self.assertEqual(xs[0]['url'],b['url']);self.assertEqual(len(xs[0]['sources']),2)
  def test_catalog_ids_unchanged(self):
     from catalog_v03 import upgrade
-    cfg=json.loads((Path(c.__file__).parent/'sources.json').read_text());ids=[s['id'] for s in cfg['sources']];upgrade(cfg);self.assertEqual(ids,[s['id'] for s in cfg['sources']]);self.assertEqual(len(ids),168);self.assertEqual(len(set(ids)),168)
+    cfg=json.loads((Path(c.__file__).parent/'sources.json').read_text());ids=[s['id'] for s in cfg['sources']];upgrade(cfg);self.assertEqual(ids,[s['id'] for s in cfg['sources']]);self.assertEqual(len(ids),170);self.assertEqual(len(set(ids)),170);self.assertIn("games_handhelds-xbased",ids);self.assertIn("games_handhelds-xbased-merged-pr",ids)
 if __name__=='__main__':unittest.main()

@@ -167,3 +167,5 @@ audio-android-authority-tws,audio,Android Authority TWS,tws,news,all,specialist,
 audio-9to5mac-airpods,audio,9to5Mac AirPods,tws,rss,all,specialist,9to5mac.com,https://9to5mac.com,https://9to5mac.com/feed/,,,,,,,"[""AirPods"", ""Beats"", ""earbud"", ""headphone"", ""Bluetooth audio""]",,,
 audio-tws-fcc-records,audio,TWS FCC records,tws,manual,manual,leak_sensor,www.fcc.gov,https://www.fcc.gov/oet/ea/fccid,,,,,,,,,Regulatory search is not scraped by default; needs model number search,,
 audio-manufacturer-weibo,audio,Manufacturer Weibo,wired,manual,manual,leak_sensor,weibo.com,https://weibo.com/,,,,,,,,,Chinese SNS may require login; not automated,,
+games_handhelds-xbased,games_handhelds,xbased,emulators,github_releases,core,developer,github.com,https://github.com/crazyriddler/xbased,,,,,,,,,,,crazyriddler/xbased
+games_handhelds-xbased-merged-pr,games_handhelds,xbased merged PR,emulators,github_merged_pr,all,developer,github.com,https://github.com/crazyriddler/xbased,,,,,,,,,,,crazyriddler/xbased

@@ -140,7 +140,8 @@ class PublicationTests(unittest.TestCase):
             ('games_mobile_audio', 'recovery'): [self.recovered],
         }
         for group, sections in index['groups'].items():
-            for name, section in sections.items():
+            for name in ('current', 'recovery'):
+                section = sections[name]
                 with self.subTest(group=group, section=name):
                     md = self.verify_file(section['markdown'])
                     parts = [self.verify_file(part) for part in section['parts']]
@@ -153,6 +154,34 @@ class PublicationTests(unittest.TestCase):
                         self.assertIn('元の日付 ' + OLDER, md)
         self.assertIn('ページ監視の補完候補', (self.out / 'ai.md').read_text(encoding='utf-8'))
         self.assertEqual(self.publish(), descriptor)
+
+    def test_daily_only_keeps_originals_and_groups_exact_article_copies(self):
+        one = candidate('xbased emulator version 1.2 release', 'emulators', id='a',
+                        url='https://example.org/release?utm_source=one', description='New features')
+        duplicate = dict(one, id='b', url='https://example.org/release?utm_source=two')
+        changed = dict(one, id='c', title='xbased emulator version 1.3 release')
+        different_time = dict(one, id='d', published_utc='2026-11-29T17:00:00+00:00')
+        different_facts = dict(one, id='e', description='Different features')
+        generic = dict(one, id='f', link_role='discovery_link', url='https://news.google.com/one')
+        generic_other = dict(generic, id='g', url='https://news.google.com/two')
+        rows = [one, duplicate, changed, different_time, different_facts, generic, generic_other]
+        self.write(self.report / 'games_handhelds.json', payload('games_handhelds', rows))
+        descriptor = self.publish()
+        index = json.loads(self.verify_file(descriptor['index'], self.out / 'index.json'))
+        section = index['groups']['games_mobile_audio']
+        daily = section['daily']
+        self.assertEqual(daily['policy'], 'current_only')
+        self.assertEqual(daily['candidate_count'], len(rows))
+        self.assertEqual(daily['confirmation_units'], len(rows) - 1)
+        self.assertEqual(sum(map(len, daily['aliases'].values())), 1)
+        markdown = self.verify_file(daily['markdown'])
+        self.assertNotIn('New OnePlus 16 phone launches', markdown)  # recovered only
+        self.assertIn('xbased emulator version 1.3 release', markdown)
+        lines = re.findall(r'^C\d+ .*$', markdown, re.M)
+        self.assertEqual(lines, re.findall(r'^C\d+ .*$', ''.join(self.verify_file(f) for f in daily['parts']), re.M))
+        self.assertEqual(len(lines), len(rows) - 1)
+        audit = json.loads(self.verify_file(section['current']['audit']))['candidates']
+        self.assertEqual([x['candidate'] for x in audit], rows)
 
     def test_mismatched_inputs_keep_last_completed_snapshot(self):
         self.publish()
@@ -179,6 +208,14 @@ class PublicationTests(unittest.TestCase):
             lines.extend(re.findall(r'^C\d+ .*$', self.verify_file(part), re.M))
         self.assertEqual(lines, re.findall(r'^C\d+ .*$', self.verify_file(section['markdown']), re.M))
         self.assertEqual(len(lines), len(rows))
+        daily = index['groups']['pc_hardware']['daily']
+        self.assertGreater(len(daily['parts']), 1)
+        for part in daily['parts']:
+            self.assertLessEqual(part['chars'], 40000)
+        self.assertEqual(
+            re.findall(r'^C\d+ .*$', self.verify_file(daily['markdown']), re.M),
+            re.findall(r'^C\d+ .*$', ''.join(self.verify_file(p) for p in daily['parts']), re.M),
+        )
 
 
 if __name__ == '__main__':

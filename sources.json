@@ -2395,6 +2395,30 @@
       "domain": "weibo.com",
       "homepage": "https://weibo.com/",
       "note": "Chinese SNS may require login; not automated"
+    },
+    {
+      "id": "games_handhelds-xbased",
+      "group": "games_handhelds",
+      "label": "xbased",
+      "topic": "emulators",
+      "kind": "github_releases",
+      "tier": "core",
+      "role": "developer",
+      "domain": "github.com",
+      "homepage": "https://github.com/crazyriddler/xbased",
+      "repository": "crazyriddler/xbased"
+    },
+    {
+      "id": "games_handhelds-xbased-merged-pr",
+      "group": "games_handhelds",
+      "label": "xbased merged PR",
+      "topic": "emulators",
+      "kind": "github_merged_pr",
+      "tier": "all",
+      "role": "developer",
+      "domain": "github.com",
+      "homepage": "https://github.com/crazyriddler/xbased",
+      "repository": "crazyriddler/xbased"
     }
   ]
 }

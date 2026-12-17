@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
 from work_four_domains import (
-    DOMAINS, READY, archive_path, build_section, file_info, json_text, read_json, write_atomic, write_file,
+    DOMAINS, READY, archive_path, build_section, daily_rows, file_info, json_text, read_json, write_atomic, write_file,
 )
 from work_v04 import canonical, clean, digest
 
@@ -179,11 +179,33 @@ def verify_snapshot(load, day, published):
                     raise ValueError('Duplicate candidate or invalid candidate date')
                 seen.add(row['id'])
             target[group] = rows
+        # Optional in old archived snapshots; new snapshots must validate the
+        # exact deterministic daily representation and every split digest.
+        if manifest.get('collector_version') == '0.5' and 'daily' not in sections:
+            raise ValueError('Missing daily candidate package')
+        if 'daily' in sections:
+            daily = sections['daily']
+            expected, aliases = daily_rows(
+                group, current[group], entry['generated_at_utc'], day_string, coverage,
+            )
+            rendered = file(daily['markdown'])
+            parts = [file(part) for part in daily['parts']]
+            if (
+                daily['policy'] != 'current_only'
+                or daily['candidate_count'] != len(current[group])
+                or daily['aliases'] != aliases
+                or daily['confirmation_units'] != len(current[group]) - sum(map(len, aliases.values()))
+                or rendered != expected
+                or not parts
+                or re.findall(r'^C\d+ .*$', rendered, re.M) != re.findall(r'^C\d+ .*$', ''.join(parts), re.M)
+            ):
+                raise ValueError('Daily candidate package mismatch')
     return {
         'scope': manifest['scope'], 'collection_status': manifest['overall_status'],
         'generated_at_utc': entry['generated_at_utc'],
         'manifest_sha256': digest(manifest_text), 'index': index_meta,
         'current': current, 'recovery': recovery,
+        'daily_available': all('daily' in sections for sections in index['groups'].values()),
     }
 
 
@@ -399,7 +421,13 @@ def publish(root, day, by_day, mode, now, run=None, clock=None, *, snapshots=Non
         if picked is None:
             return
         selected = next((x for x in snapshots if x['sha'] == picked['sha']), None)
-        picked['late_index'] = freeze_delta_input(root, day, selected, now)
+        # v0.5 regular consumption is current-only. Keep the original archive
+        # and delta ledger for explicitly requested historical reconstruction,
+        # but stop producing the rolling seven-day input for daily tasks.
+        if selected and selected.get('daily_available'):
+            picked['recovery_policy'] = 'manual_only'
+        else:
+            picked['late_index'] = freeze_delta_input(root, day, selected, now)
         pin_path.parent.mkdir(parents=True, exist_ok=True)
         write_atomic(pin_path, json_text(picked))
         print(json.dumps(picked, ensure_ascii=False))
