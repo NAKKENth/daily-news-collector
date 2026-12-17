@@ -1,4 +1,4 @@
-# smartphones / 2026-12-17 / 候補 1–37
+# smartphones / 2026-12-17 / 候補 1–38
 
 - [Critical Display Failure and System Lag After ColorOS 17.0.1.201 Update – OnePlus 13s - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LRkluaEJyaGVHMTh4Z2JHanlmNVY2eDU2NWRjbnZmNlJkTm9CSkZwcFpFUVRBV2NOYUdKMU5aR0R5QmdOVFdXY0x1d05HVnB5d3FSZjNudU5wRkNuNVdUcVhCSm14MmM?oc=5) — OnePlus Audio｜優先｜2026-12-17T01:15:32+00:00 UTC｜discovery_index
 - [Apple turns to Micron for American-made memory](https://www.gsmarena.com/apple_turns_to_micron_for_americanmade_memory-news-75943.php) — GSMArena｜要確認｜2026-12-17T06:04:02+00:00 UTC｜feed_published
@@ -30,10 +30,11 @@
 - [一度トップを降りて現場へ→再びトップに就任 元NY弁護士のAudible日本代表が語る「挫折からの復活劇」](https://www.itmedia.co.jp/business/articles/2612/17/news018.html) — ITmedia Mobile｜要確認｜2026-12-16T22:00:00+00:00 UTC｜feed_published
 - [単品で買い足すより1万3860円安い 充電ケースとドングル付き「Poly Voyager Legend 50 USB-C +BT700」は誰に向くか](https://www.itmedia.co.jp/pcuser/articles/2612/17/news055.html) — ITmedia Mobile｜要確認｜2026-12-17T03:30:00+00:00 UTC｜feed_published
 - [建物の安定稼働を支える、デジタルメンテナンスが拓く施設管理の未来](https://built.itmedia.co.jp/bt/articles/2612/18/news014.html) — ITmedia Mobile｜要確認｜2026-12-17T01:00:00+00:00 UTC｜feed_published
-- [照度測定の生産性が約10倍に パナソニックEWが公開したトンネル用治具と犬型ロボ](https://built.itmedia.co.jp/bt/articles/2612/17/news051.html) — ITmedia Mobile｜要確認｜2026-12-17T02:22:00+00:00 UTC｜feed_published
+- [照度測定の生産性が約10倍に　パナソニックEWが公開したトンネル用治具と犬型ロボ：ロボット（1/2 ページ）](https://built.itmedia.co.jp/bt/articles/2612/17/news051.html) — ITmedia Mobile｜要確認｜2026-12-17T02:22:00+00:00 UTC｜article_metadata
 - [薄型スマホのブームは終わった？ iPhone Airの後継が出ない中、Huaweiが「Mate 90 Air」を出せた理由](https://www.itmedia.co.jp/mobile/articles/2612/17/news006.html) — ITmedia Mobile｜要確認｜2026-12-16T21:00:00+00:00 UTC｜feed_published
 - [足の動きを知り、支援する――身体の理解から靴型歩行支援デバイスの開発へ](https://monoist.itmedia.co.jp/mn/articles/2612/17/news003.html) — ITmedia Mobile｜要確認｜2026-12-16T22:00:00+00:00 UTC｜feed_published
 - [鉄鋼材料の検査／試験方法](https://monoist.itmedia.co.jp/mn/articles/2612/17/news004.html) — ITmedia Mobile｜要確認｜2026-12-17T00:00:00+00:00 UTC｜feed_published
+- [Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTFBKNE1FNUtFY0dNNFpqMEFaREVnLUNUaUJOOXhGeEg0Ynh6X0dDUU1YdjJvcXdNNTR3cF9VOUZfMVNfTDZ5SmYzY2FmV0o5WnEtVTlXT3BydXgwbU0yUGJQTm91YXMxX01kRXlfdE1adzY?oc=5) — TrendForce｜要確認｜2026-12-17T06:08:06+00:00 UTC｜discovery_index
 - [Oneplus 15 cellular connectivity issue - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1UnJvZ2RNcVpuUDVhbEdEOF9lWi05Q1FmTFhIQUx5UmdlLWh4RnBmMUowenBNR1dEdGlxQVBZMk9LZUpvaW5HdjcyNDhTNTliaFN5ZUx3am5GS0lWVG1nZ2w3QzR3am8?oc=5) — OnePlus Audio｜要確認｜2026-12-16T15:12:04+00:00 UTC｜discovery_index
 - [Samsung starts testing One UI 9.5 for the Galaxy S24 series - Android Authority](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQURwNi14NDdVUFluU1h3aW5tejAzdUlSaENOYnM0MlFfRDhSbjlzN09VOGJyUmhWcjV1Vlk1alpFLU1HaXdTeWthVUhfbjVOeUVGUTluM3NCR3NQWW13T2JfNWt1RkFhWXNoN2RpS1hMd1ZLVFcwQ0s5NUlHbFVzS2V5bEZhT2JWSHc?oc=5) — Android Authority TWS｜要確認｜2026-12-17T06:51:00+00:00 UTC｜discovery_index
 - [\[Stable\] ColorOS 17 is rolling out for the OnePlus 11 \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85MTJuZGFxM3BXSm5CN2dod1U2eHVES0hsSVdnMU5LSTlxeTlzbVRxVFFRcnEySEpwTnpMU3FkTXBibWE3RnN0MlU0dDZBcEFES3UzR0hqX2dUTmc4cmNsY2psUkt3WVU?oc=5) — OnePlus Audio｜要確認｜2026-12-17T12:56:07+00:00 UTC｜discovery_index

@@ -6,58 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c7f34738962f5c26b6597e5e",
-      "topic": "NASCAR",
-      "title": "Ross Chastain Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BM1RSQzd1Q0p1Z0Q1Xy12UFhmLXhDVjFXek82Z3lQbExKZkJBcHNfVlZoNFhGTGh3T0JSemxMcFFVZ1FFZTFDTEhzOS0zRGp6US0yb1puZ2cxSHRGVWszS1doUndNOUt4ZXA2ZGk5T04wUWs?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Ross Chastain Archives NASCAR.com",
-      "published_utc": "2026-12-15T14:34:55+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BM1RSQzd1Q0p1Z0Q1Xy12UFhmLXhDVjFXek82Z3lQbExKZkJBcHNfVlZoNFhGTGh3T0JSemxMcFFVZ1FFZTFDTEhzOS0zRGp6US0yb1puZ2cxSHRGVWszS1doUndNOUt4ZXA2ZGk5T04wUWs?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T14:34:55+00:00",
-          "title": "Ross Chastain Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "77739e056d106c82c9e56856",
-      "topic": "NASCAR",
-      "title": "Ty Gibbs Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Ty Gibbs Archives NASCAR.com",
-      "published_utc": "2026-12-15T07:11:52+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T07:11:52+00:00",
-          "title": "Ty Gibbs Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "20d2388fb9d396c2c95e0a5c",
       "topic": "NASCAR",
       "title": "Front Row Motorsports Archives - NASCAR.com",
@@ -262,32 +210,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T08:16:38+00:00",
           "title": "Ryan Preece - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "8ba5440faf3b87f39311a59a",
-      "topic": "NASCAR",
-      "title": "Teams Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybnV1T0VrYUgtYl81eFJtbzlXSjQ0OEgzbGptbzlUdGNpZENHLXZtc0hEMkcwcVNqVDNBN3VQZnNza2M1TG1VLVB1bjUxNHNnZTB0b1Jwcmc5SnUwclE?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Teams Archives NASCAR.com",
-      "published_utc": "2026-12-14T20:14:00+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybnV1T0VrYUgtYl81eFJtbzlXSjQ0OEgzbGptbzlUdGNpZENHLXZtc0hEMkcwcVNqVDNBN3VQZnNza2M1TG1VLVB1bjUxNHNnZTB0b1Jwcmc5SnUwclE?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T20:14:00+00:00",
-          "title": "Teams Archives - NASCAR.com"
         }
       ]
     },
@@ -2861,6 +2783,32 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "0056fac47253c7c94dfedd9e",
+      "topic": "IndyCar",
+      "title": "Back Like They Never Left - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcnc1M0dIR3k4TFYwTThVNGNELVZxbGs5Uk1EYVhJd2lpRzFZWVhmY3Y2QUVjNkR6UEhEb3kyM0k0TXhDaG91Q2xrUkE0R05ZZzJNT0pFLU9zdWlDYWh2bENTMERGUHZTdndDVWFaQ1Q4ZjhqZWV6djB3?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Back Like They Never Left INDYCAR.com",
+      "published_utc": "2026-12-14T22:04:49+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jcnc1M0dIR3k4TFYwTThVNGNELVZxbGs5Uk1EYVhJd2lpRzFZWVhmY3Y2QUVjNkR6UEhEb3kyM0k0TXhDaG91Q2xrUkE0R05ZZzJNT0pFLU9zdWlDYWh2bENTMERGUHZTdndDVWFaQ1Q4ZjhqZWV6djB3?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T22:04:49+00:00",
+          "title": "Back Like They Never Left - INDYCAR.com"
+        }
+      ]
     },
     {
       "id": "7fb46208551f3d2cb4846273",
@@ -13867,6 +13815,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T13:11:06+00:00",
           "title": "Becaris - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d2baecd36157817e56e111d8",
+      "topic": "F1",
+      "title": "Lewis Hamilton News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yTUFvcC1Ud2NHeF9DMVhqbzVWcnljUjg2bnpOVVhrd25YdHVIeHhVRUpTMGlSSDdEMkE4S2QxMUhYT3pKUWhxV3dpQVFQdkdSVVh3R25OQTU1bks4M2p5c09PeFUwN2VmQm1F?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton News & Rumours PlanetF1",
+      "published_utc": "2026-12-15T04:04:56+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yTUFvcC1Ud2NHeF9DMVhqbzVWcnljUjg2bnpOVVhrd25YdHVIeHhVRUpTMGlSSDdEMkE4S2QxMUhYT3pKUWhxV3dpQVFQdkdSVVh3R25OQTU1bks4M2p5c09PeFUwN2VmQm1F?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:04:56+00:00",
+          "title": "Lewis Hamilton News & Rumours - PlanetF1"
         }
       ]
     }

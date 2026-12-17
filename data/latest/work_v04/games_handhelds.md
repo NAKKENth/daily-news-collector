@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-17 JST
-生成: 2026-12-17T20:59:50+00:00
-候補 122行 / 見出しグループ 120 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-17T21:48:33+00:00
+候補 126行 / 見出しグループ 124 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayn:deferred, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayaneo:partial, games_handhelds-ayn:partial, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
 
 ## priority (21)
 ### racing_games
@@ -27,9 +27,9 @@ C0095 Updated: Le Mans Ultimate complete track list 2026 | Traxion | 12/17 22:41
 C0100 Merged PR #20211: patches: use same logic for loading patches in the patch manager and during boot | RPCS3/rpcs3 | 12/17 23:49 github_event | https://github.com/RPCS3/rpcs3/pull/20211
 C0081 xbased 1.3.9 | crazyriddler/xbased | 12/17 03:59 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.3.9
 ### handhelds
-C0122 ANBERNIC RG 47G1（Coming Soon） | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg-47g1
-C0120 ANBERNIC RG353PS | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg353ps
-C0121 Choose Your Handheld Console | ANBERNIC | 日時不明 unknown | https://anbernic.com/pages/handheld-console-guide
+C0126 ANBERNIC RG 47G1（Coming Soon） | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg-47g1
+C0124 ANBERNIC RG353PS | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg353ps
+C0125 Choose Your Handheld Console | ANBERNIC | 日時不明 unknown | https://anbernic.com/pages/handheld-console-guide
 C0098 Merged PR #3759: azahar-sa: v2127.1.1 | ROCKNIX/distribution | 12/17 22:54 github_event | https://github.com/ROCKNIX/distribution/pull/3759
 
 ## direct (6)
@@ -42,12 +42,13 @@ C0062 Pokémon Burning Sky Brings A Survival Horror Feel In New Fan Game | Retro
 C0079 Taki’s SuperStation Memory Cards are Finally Shipping Alongside Plenty of Product Updates | Retro Handhelds | 12/17 12:53 article_metadata | https://retrohandhelds.gg/takis-superstation-memory-cards-are-finally-shipping-alongside-plenty-of-product-updates
 C0061 The First GameCube Emulator For The PS3 Is Coming Soon | Retro Dodo | 12/17 02:04 article_metadata | https://retrododo.com/the-first-gamecube-emulator-for-the-ps3-is-coming-soon
 
-## discovery (93)
+## discovery (97)
 ### racing_games
 C0083 [OUTDATED] Game Over App EVO 1.0.9 | overtake.gg | 12/17 12:25 discovery_index | 見出し検索
 C0115 AMS2 Cusom Event Hub 1.1.0 | overtake.gg | 12/17 17:55 discovery_index | 見出し検索
 C0070 Audi quattro Gr.4 – PX Rally Legends – Michèle Mouton Tribute 1 | overtake.gg | 12/17 00:32 discovery_index | 見出し検索
 C0116 Audi R8 GT4 — 20-Skin Staedtler Pack 1.0 | overtake.gg | 12/17 16:53 discovery_index | 見出し検索
+C0121 Autodromo Ciudad de Dolores 2026 1.0 | overtake.gg | 12/17 22:45 discovery_index | 見出し検索
 C0024 Automobilista 2 on Steam | Steam | 12/17 02:02 discovery_index | 見出し検索
 C0054 BeamNG.drive | Steam | 12/17 19:43 discovery_index | 見出し検索
 C0068 Browser Game | overtake.gg | 12/17 07:00 discovery_index | 見出し検索
@@ -58,11 +59,13 @@ C0078 DiRT Legends 2026-12-16 | overtake.gg | 12/17 00:23 discovery_index | 見�
 C0074 Formula-Z Apex V1.2 - Next-Gen F1/F2 Vector SimHub Dashboard - Reviews | overtake.gg | 12/17 02:14 discovery_index | 見出し検索
 C0071 Formula-Z Apex V1.2 - Next-Gen F1/F2 Vector SimHub Dashboard | overtake.gg | 12/17 01:59 discovery_index | 見出し検索
 C0033 Frostpunk | Steam | 12/17 02:36 discovery_index | 見出し検索
-C0057 Gas Station Simulator | Steam | 12/17 20:02 discovery_index | 見出し検索
+C0058 Gas Station Simulator | Steam | 12/17 20:02 discovery_index | 見出し検索
 C0073 Hauptstadt Racer 42 Pits Extension 1.0 | overtake.gg | 12/17 00:46 discovery_index | 見出し検索
+C0122 Hulkenberg 2026 Helmet Monaco 1.0 | overtake.gg | 12/17 20:40 discovery_index | 見出し検索
+C0057 Immersive Trophies 1.0.15 | overtake.gg | 12/17 00:01 discovery_index | 見出し検索
 C0036 Make Way | Steam | 12/17 00:06 discovery_index | 見出し検索
+C0120 Mazda MX-5 RallyGT V1.1b | overtake.gg | 12/17 22:18 discovery_index | 見出し検索
 C0039 METAL GEAR SOLID 3: Snake Eater - Master Collection Version | Steam | 12/17 18:54 discovery_index | 見出し検索
-C0058 Multi Function Display v0.1.2 | overtake.gg | 12/17 03:26 discovery_index | 見出し検索
 C0015 MXGP 26 - The Official Game | Steam | 12/17 17:36 discovery_index | 見出し検索
 C0034 My Winter Car | Steam | 12/17 01:42 discovery_index | 見出し検索
 C0031 Need for Speed™ Unbound | Steam | 12/17 00:12 discovery_index | 見出し検索
@@ -74,6 +77,7 @@ C0049 Quickdrive | Steam | 12/17 00:15 discovery_index | 見出し検索
 C0076 Racing Games Steam Player Numbers November 2026 | overtake.gg | 12/17 07:00 discovery_index | 見出し検索
 C0072 Red Bull Racing Austin GP 2026 Race Suit – F1 26 | overtake.gg | 12/17 00:42 discovery_index | 見出し検索
 C0077 RevZone Progressive Career 2014-2026 (MotoGP 24) 3.1 | overtake.gg | 12/17 06:23 discovery_index | 見出し検索
+C0123 rF2AIFuel.dll - Stop AI Ghost Qualifying 1.0 | overtake.gg | 12/17 22:50 discovery_index | 見出し検索
 C0018 Road Rash™: 30th Anniversary Edition | Steam | 12/17 17:40 discovery_index | 見出し検索
 C0044 Russian Fishing 4 | Steam | 12/17 18:17 discovery_index | 見出し検索
 C0059 Sid Meier’s Civilization® VI | Steam | 12/17 03:54 discovery_index | 見出し検索

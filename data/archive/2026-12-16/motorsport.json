@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "c0a773e7e0a6c13ef88e4418",
+      "topic": "NASCAR",
+      "title": "Ryan Preece Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ryan Preece Archives NASCAR.com",
+      "published_utc": "2026-12-16T08:13:46+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T08:13:46+00:00",
+          "title": "Ryan Preece Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "84c930ceb9e30305d9975b25",
       "topic": "NASCAR",
       "title": "Noah Gragson Archives - NASCAR.com",
@@ -91,7 +117,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Noah Gragson Archives NASCAR.com",
-      "published_utc": "2026-12-15T15:37:36+00:00",
+      "published_utc": "2026-12-16T08:42:17+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,7 +130,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T15:37:36+00:00",
+          "published_utc": "2026-12-16T08:42:17+00:00",
           "title": "Noah Gragson Archives - NASCAR.com"
         }
       ]
@@ -158,32 +184,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T01:51:09+00:00",
           "title": "From a Qualifying dead heat to the lowest-ever finish – 13 of F1's weirdest and most amazing records - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "8e46aa7a10618509d344a908",
-      "topic": "F1",
-      "title": "The 2026 Qualifying and race head-to-heads - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRmVrbV9IZ1dyWVVydWRiQnZ4LXBZbE5EMnJqc0QtOS1KTmxld0l1T3A0ZmR5TGtjbExhcXhoeTBNRXpWd3h4THZYM1lSZlNtdDJBQ0RnemU2Y1RWTThxcVlZQmtUeWNKWDFrTEJIcTlEbEFCQ0pqektKYzNiSGdMSkw4U3hVc1l4eXQ3YkNEdGpNdC04amVHMUEyQkFNYy00VlJNSUk4ZVNMQTRnSHVsSHFtZWFqOG50bEltc1YyUzBfZ2FETTE2NkJ3SWRKSlZUbFN6X08zLVFhOTF2QUQ1eA?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "The 2026 Qualifying and race head-to-heads Formula 1",
-      "published_utc": "2026-12-16T14:37:59+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRmVrbV9IZ1dyWVVydWRiQnZ4LXBZbE5EMnJqc0QtOS1KTmxld0l1T3A0ZmR5TGtjbExhcXhoeTBNRXpWd3h4THZYM1lSZlNtdDJBQ0RnemU2Y1RWTThxcVlZQmtUeWNKWDFrTEJIcTlEbEFCQ0pqektKYzNiSGdMSkw4U3hVc1l4eXQ3YkNEdGpNdC04amVHMUEyQkFNYy00VlJNSUk4ZVNMQTRnSHVsSHFtZWFqOG50bEltc1YyUzBfZ2FETTE2NkJ3SWRKSlZUbFN6X08zLVFhOTF2QUQ1eA?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T14:37:59+00:00",
-          "title": "The 2026 Qualifying and race head-to-heads - Formula 1"
         }
       ]
     },
@@ -344,85 +344,6 @@
       ]
     },
     {
-      "id": "6fe9e490e8f281d89c0755c7",
-      "topic": "F1",
-      "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break Formula 1",
-      "published_utc": "2026-12-16T08:24:57+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T08:24:57+00:00",
-          "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "0528051713f9f614a8f91698",
-      "topic": "F1",
-      "title": "Ferrari News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News & Rumours PlanetF1",
-      "published_utc": "2026-12-15T19:58:29+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T19:58:29+00:00",
-          "title": "Ferrari News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "c63e877a59d619337e59c74c",
-      "topic": "F1",
-      "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Verstappen reflects on ‘painful’ Monaco DNF Formula 1",
-      "published_utc": "2026-12-16T14:36:00+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "65914b754c12",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T14:36:00+00:00",
-          "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "27be7812eed06534f15101c2",
       "topic": "F1",
       "title": "Andrea Stella - F1 - Formula 1",
@@ -471,6 +392,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T17:59:44+00:00",
           "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "4c80d1db7c7f004ebc1829a2",
+      "topic": "F1",
+      "title": "Williams: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZeTJjeUZ3bzlobVFSMUlDYWVmTk5FRGZUREMyVkl3MXJhTTZiX2hWQmRod2NFaktsRnpzc05uV2pSMGY0LTE4bg?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Williams: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-16T14:10:05+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZeTJjeUZ3bzlobVFSMUlDYWVmTk5FRGZUREMyVkl3MXJhTTZiX2hWQmRod2NFaktsRnpzc05uV2pSMGY0LTE4bg?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:10:05+00:00",
+          "title": "Williams: News, Results, Standings, Schedule - PlanetF1"
         }
       ]
     },
@@ -2094,7 +2041,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "F1's senior staff reshuffle continues as familiar faces depart more teams PlanetF1",
-      "published_utc": "2026-12-16T13:23:39+00:00",
+      "published_utc": "2026-12-15T17:57:58+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2107,7 +2054,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T13:23:39+00:00",
+          "published_utc": "2026-12-15T17:57:58+00:00",
           "title": "F1's senior staff reshuffle continues as familiar faces depart more teams - PlanetF1"
         }
       ]
@@ -4557,7 +4504,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
-      "possible_event_id": "65914b754c12",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUlV4Y1hrSWJrbVFPYXpfZEpHUFJPTVBEZ3M3dnBBc2l6dU1nY1pOMU9acUtzVXI1VDJnSGNuVUFoeE1SalFPb1dvbE1Vam53a1FmcEkwY1FTYThqSE1mUGE2c3RVS3RKNFItMW1TSVpxejJwbFBZU0I0ZzIyZFdGZFJxbkdkLW1jYVE5Z2lIWjB0dW9Bd1YwSkZfUjFIOXdmdW5pRGRpS1A2NnlWbTNNaXBGUThnNExTcWtuNWVhQW9zcWVTcFkzdDZGQU1LbWlVbXp6Smk4QXBmajFqZG5VemN0dWwxbkVMLTZySk0wdFM2RlFaNFE?oc=5",
@@ -7671,6 +7617,32 @@
       ]
     },
     {
+      "id": "a8dbc7788847faf988f6abc0",
+      "topic": "F1",
+      "title": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’ - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzFvVVAxSTNQSmczQmtSNVZKbVBkZHdUbHRKd3VxcFdvN2liUUZrN2hFSmpQbG96NExCVzhnMmY3ZjhXUEl2MDlVeW1xS2xtWkhneXEtX2kxSmlxWXZwWVFLSGxQbWhKU1FIUkNJOGlLUXlaRTJEQkR3WkptUkxjdUJzQ3lkQXhIYmtzMXpzdlpLUDBl?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’ PlanetF1",
+      "published_utc": "2026-12-16T11:34:05+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzFvVVAxSTNQSmczQmtSNVZKbVBkZHdUbHRKd3VxcFdvN2liUUZrN2hFSmpQbG96NExCVzhnMmY3ZjhXUEl2MDlVeW1xS2xtWkhneXEtX2kxSmlxWXZwWVFLSGxQbWhKU1FIUkNJOGlLUXlaRTJEQkR3WkptUkxjdUJzQ3lkQXhIYmtzMXpzdlpLUDBl?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T11:34:05+00:00",
+          "title": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’ - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "f8ff59cc0adf50b88bed7253",
       "topic": "F1",
       "title": "US government ends investigation into Cadillac F1 owner's firms",
@@ -9303,32 +9275,6 @@
       "article_published_raw": "2026-12-15T22:00:00+01:00",
       "article_modified_raw": "2026-12-16T09:52:11+01:00",
       "enrichment": "article_metadata"
-    },
-    {
-      "id": "2c880aa638bf6061cd1aa736",
-      "topic": "IndyCar",
-      "title": "Alex Dunne Joins Dale Coyne Racing for 2027 Season - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjNmRSTjNfcERpWG4xN19HaVR2VXlBQmJRX0ZsRHNhdjNhMDZXV0dZNzExQl9NUDFuZ2p0d1JReGRORUJweVJ3aFAxZlFIU1d2VjZyZGxQV0NmSHpYaW1hZQ?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "Alex Dunne Joins Dale Coyne Racing for 2027 Season INDYCAR.com",
-      "published_utc": "2026-12-16T03:25:25+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjNmRSTjNfcERpWG4xN19HaVR2VXlBQmJRX0ZsRHNhdjNhMDZXV0dZNzExQl9NUDFuZ2p0d1JReGRORUJweVJ3aFAxZlFIU1d2VjZyZGxQV0NmSHpYaW1hZQ?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T03:25:25+00:00",
-          "title": "Alex Dunne Joins Dale Coyne Racing for 2027 Season - INDYCAR.com"
-        }
-      ]
     },
     {
       "id": "5b92a0767d2458e638b6348a",

@@ -3032,6 +3032,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1acfad0a1dbf",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSnVXR2ItRF9zanBTQ2VpNkdKWTUzdjNjNmIwMUFlWUN3TEtuTXpWLWJtamFwOUNDU1FNdTFXeUN1N3R6WUxlRlFHM0Vjbm40RWZ5SGlNXzNQU3g0R3o2X3BETnhVUUMxOWhMSHptLUJ2MFI5bUpBVEtiVzJCMnhadGl5SFo1cXlYUDA2eks5QTVDQQ?oc=5",
@@ -3222,6 +3223,189 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T12:34:23+00:00",
           "title": "How many Chromecast built-in devices, can I connect through the multi-room mode? - JBL"
+        }
+      ]
+    },
+    {
+      "id": "ff558c0f96bec47f78a8123d",
+      "topic": "wired",
+      "title": "Introducing YBA VIBE W1 - Compact Desktop Streamer - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVTdvcHEtR0N1Y1NuT2tJZjlxOUJFOGQwZGg3SmJhdVJZY1hDZG5KTDF0OXRoaGRUT1JvX3BocWgzUXBwVFpWZ19nSDVYd3lRNTl5NG8ySFFaSk5ucVdpaGxCekEyVGt3anNtSjlNMV8yT1JRQ2Z3NnlBVUtNcjlwUTc5el9GMDZvX2I3X2pTYWRIN0dOZmkyZmt2YXA5ZU5fbUE0?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Introducing YBA VIBE W1 - Compact Desktop Streamer Head-Fi.org",
+      "published_utc": "2026-12-16T06:20:53+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1acfad0a1dbf",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVTdvcHEtR0N1Y1NuT2tJZjlxOUJFOGQwZGg3SmJhdVJZY1hDZG5KTDF0OXRoaGRUT1JvX3BocWgzUXBwVFpWZ19nSDVYd3lRNTl5NG8ySFFaSk5ucVdpaGxCekEyVGt3anNtSjlNMV8yT1JRQ2Z3NnlBVUtNcjlwUTc5el9GMDZvX2I3X2pTYWRIN0dOZmkyZmt2YXA5ZU5fbUE0?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T06:20:53+00:00",
+          "title": "Introducing YBA VIBE W1 - Compact Desktop Streamer - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6f9ac9c993a8b993014b4423",
+      "topic": "wired",
+      "title": "(PD) Thieaudio Origin - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WS1BzNVdhUldWaFVFb2NqWnQ5LTQybkdCVmJxY3hMb081XzBtaXZRek9uTmhIXzdwYXJwVVYyY2pkN2s1RE5mYTNnRDRTNWZ2RWNNa2RvaTBPUTBpV2VKOFhrell3VFZxdm9fTks4Y1U?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "(PD) Thieaudio Origin Head-Fi.org",
+      "published_utc": "2026-12-15T16:10:57+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WS1BzNVdhUldWaFVFb2NqWnQ5LTQybkdCVmJxY3hMb081XzBtaXZRek9uTmhIXzdwYXJwVVYyY2pkN2s1RE5mYTNnRDRTNWZ2RWNNa2RvaTBPUTBpV2VKOFhrell3VFZxdm9fTks4Y1U?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T16:10:57+00:00",
+          "title": "(PD) Thieaudio Origin - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "88563d7d4bdda04bff81ee1b",
+      "topic": "wired",
+      "title": "Holiday Special for NOIRE and MsM headphones: Go Portable! - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVpEVDZzMjBLRVY2X0Yyb0JxaTgyakNjVms3VS1vUGJLazdCZy1mdmozMTZmTHFJRlNlc3Z2TFVBcHlYVFdJZS1uVFZzWHFFRG1lX2lGTGpaaER6bnpMODl0MGRKWTJycnlIRDdEUWFlS0lmVXNNSzY2NWFaMHlTOWVBV1hUQ21hSWduQnkxck5ZTXoweU04R1R5Rmc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Holiday Special for NOIRE and MsM headphones: Go Portable! Head-Fi.org",
+      "published_utc": "2026-12-15T22:39:40+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVpEVDZzMjBLRVY2X0Yyb0JxaTgyakNjVms3VS1vUGJLazdCZy1mdmozMTZmTHFJRlNlc3Z2TFVBcHlYVFdJZS1uVFZzWHFFRG1lX2lGTGpaaER6bnpMODl0MGRKWTJycnlIRDdEUWFlS0lmVXNNSzY2NWFaMHlTOWVBV1hUQ21hSWduQnkxck5ZTXoweU04R1R5Rmc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T22:39:40+00:00",
+          "title": "Holiday Special for NOIRE and MsM headphones: Go Portable! - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "83032c7cc6089f6d8f6946bb",
+      "topic": "wired",
+      "title": "Ken-Rad 6SN7GT VT-231 Black Glass Pair - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONFE4LWFxQ2NVVXdyX3VSa0lZVkhjMUlST0FSQi04NnNYVHBwcmEzNHVHLWxadmpKQV9JTnZGMnVXR1lkaUhxcmdERzM1QUpqX3F2X25QOHB3VXdzclV6R1BYZXFCMk9rRVBlazMydHBSOVphVFY2czF6NGR0eEhJSjRaRWdvdFhrdXc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Ken-Rad 6SN7GT VT-231 Black Glass Pair Head-Fi.org",
+      "published_utc": "2026-12-16T07:19:56+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONFE4LWFxQ2NVVXdyX3VSa0lZVkhjMUlST0FSQi04NnNYVHBwcmEzNHVHLWxadmpKQV9JTnZGMnVXR1lkaUhxcmdERzM1QUpqX3F2X25QOHB3VXdzclV6R1BYZXFCMk9rRVBlazMydHBSOVphVFY2czF6NGR0eEhJSjRaRWdvdFhrdXc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T07:19:56+00:00",
+          "title": "Ken-Rad 6SN7GT VT-231 Black Glass Pair - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d71f2012adacdecea88e86f7",
+      "topic": "wired",
+      "title": "Bass head, over ear recommendations for around €200 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb1l1OW1BZG5fVDM5aUFJT3dDeU85VDd0ZmVCS3I0ZEhQUTBucy1IUENMQnR6cWktdEtIOWZBVWVoYmdVU3MtajNNZm9qb1JiaFhRR2RZSEYxTjhIbUdrRHpxOUp6VkQxdlA5WUFjZkVoU0lhZHBBX19OVWtqZ0N0b2V3ei1NMnZoOXFKcm5zaWdTRnltWVFkTUdBb2lCVlNmSFFHVGNNclJKTmx4bjlwWg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Bass head, over ear recommendations for around €200 Head-Fi.org",
+      "published_utc": "2026-12-15T16:43:38+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb1l1OW1BZG5fVDM5aUFJT3dDeU85VDd0ZmVCS3I0ZEhQUTBucy1IUENMQnR6cWktdEtIOWZBVWVoYmdVU3MtajNNZm9qb1JiaFhRR2RZSEYxTjhIbUdrRHpxOUp6VkQxdlA5WUFjZkVoU0lhZHBBX19OVWtqZ0N0b2V3ei1NMnZoOXFKcm5zaWdTRnltWVFkTUdBb2lCVlNmSFFHVGNNclJKTmx4bjlwWg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T16:43:38+00:00",
+          "title": "Bass head, over ear recommendations for around €200 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "5a6aeef5a2848fb583d38849",
+      "topic": "wired",
+      "title": "Schiit Happened - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTG5pUjJoNzJsaDNPNGFJZGg4SmdJUzN4TFFCS2U2YmV4NHF6ajU2cGR4MHI4T2ZxcmlvQTc1MW9LZHhIcDRQQWtOSnZfVzlXckRkY1NWU1NQTTNZRXRDYVZLSXdLS0pockx3LXJtZ0tnd2dpaV8zMTY5bVpCVUc4SlB1MUx6dTExamlTYThVOFE3TnJoQnZhMGtWbFR5czNsR2pxUGlJY0gyVVJsSzAyU0NBY0pDRGRS?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Happened - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-15T16:43:37+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTG5pUjJoNzJsaDNPNGFJZGg4SmdJUzN4TFFCS2U2YmV4NHF6ajU2cGR4MHI4T2ZxcmlvQTc1MW9LZHhIcDRQQWtOSnZfVzlXckRkY1NWU1NQTTNZRXRDYVZLSXdLS0pockx3LXJtZ0tnd2dpaV8zMTY5bVpCVUc4SlB1MUx6dTExamlTYThVOFE3TnJoQnZhMGtWbFR5czNsR2pxUGlJY0gyVVJsSzAyU0NBY0pDRGRS?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T16:43:37+00:00",
+          "title": "Schiit Happened - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "490491b77a6fb9fce8943419",
+      "topic": "wired",
+      "title": "Band Name Game II - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EakRXdlgtWlVFNjRPRDJCbzJfNmc4SG9hNzBKSV9PTzh3UWpqendwWWswWGpIdW51aG5pUUlfZ1N2RC1xd1UwU3lmY1lmd1FQXzdIV0xwV3dfWkpCaENjQ1VpWDNoXzk5ZXBuSlF1d0Joa3ZIeUVZdGlB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Band Name Game II - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-15T17:06:06+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EakRXdlgtWlVFNjRPRDJCbzJfNmc4SG9hNzBKSV9PTzh3UWpqendwWWswWGpIdW51aG5pUUlfZ1N2RC1xd1UwU3lmY1lmd1FQXzdIV0xwV3dfWkpCaENjQ1VpWDNoXzk5ZXBuSlF1d0Joa3ZIeUVZdGlB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T17:06:06+00:00",
+          "title": "Band Name Game II - Head-Fi - Head-Fi.org"
         }
       ]
     }

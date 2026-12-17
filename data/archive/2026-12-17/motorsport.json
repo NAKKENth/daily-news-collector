@@ -6,6 +6,58 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "c7f34738962f5c26b6597e5e",
+      "topic": "NASCAR",
+      "title": "Ross Chastain Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BM1RSQzd1Q0p1Z0Q1Xy12UFhmLXhDVjFXek82Z3lQbExKZkJBcHNfVlZoNFhGTGh3T0JSemxMcFFVZ1FFZTFDTEhzOS0zRGp6US0yb1puZ2cxSHRGVWszS1doUndNOUt4ZXA2ZGk5T04wUWs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ross Chastain Archives NASCAR.com",
+      "published_utc": "2026-12-17T04:45:58+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BM1RSQzd1Q0p1Z0Q1Xy12UFhmLXhDVjFXek82Z3lQbExKZkJBcHNfVlZoNFhGTGh3T0JSemxMcFFVZ1FFZTFDTEhzOS0zRGp6US0yb1puZ2cxSHRGVWszS1doUndNOUt4ZXA2ZGk5T04wUWs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T04:45:58+00:00",
+          "title": "Ross Chastain Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "77739e056d106c82c9e56856",
+      "topic": "NASCAR",
+      "title": "Ty Gibbs Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ty Gibbs Archives NASCAR.com",
+      "published_utc": "2026-12-17T04:52:04+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GNmF6UmFHcl9tV0paeDlSNFhTZE9MTGhJY21NUHFSMHpMV1lZUEl2YWdzNThBZ2xZeHdCeTNnVHBnOG9ieE9UbHQ1aFhqTW9DeDA3MkM5MGR3MDVGR0FmRDI2NUdxSmo0SFJWbA?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T04:52:04+00:00",
+          "title": "Ty Gibbs Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "a2a3c1f6b5e977d9ce519fdb",
       "topic": "IndyCar",
       "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
@@ -13,7 +65,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
-      "published_utc": "2026-12-16T20:50:11+00:00",
+      "published_utc": "2026-12-16T19:33:49+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -26,7 +78,7 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T20:50:11+00:00",
+          "published_utc": "2026-12-16T19:33:49+00:00",
           "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
         }
       ]
@@ -80,6 +132,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T06:59:56+00:00",
           "title": "When is the earliest Antonelli could win the title? - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "8e46aa7a10618509d344a908",
+      "topic": "F1",
+      "title": "The 2026 Qualifying and race head-to-heads - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRmVrbV9IZ1dyWVVydWRiQnZ4LXBZbE5EMnJqc0QtOS1KTmxld0l1T3A0ZmR5TGtjbExhcXhoeTBNRXpWd3h4THZYM1lSZlNtdDJBQ0RnemU2Y1RWTThxcVlZQmtUeWNKWDFrTEJIcTlEbEFCQ0pqektKYzNiSGdMSkw4U3hVc1l4eXQ3YkNEdGpNdC04amVHMUEyQkFNYy00VlJNSUk4ZVNMQTRnSHVsSHFtZWFqOG50bEltc1YyUzBfZ2FETTE2NkJ3SWRKSlZUbFN6X08zLVFhOTF2QUQ1eA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "The 2026 Qualifying and race head-to-heads Formula 1",
+      "published_utc": "2026-12-17T12:32:54+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRmVrbV9IZ1dyWVVydWRiQnZ4LXBZbE5EMnJqc0QtOS1KTmxld0l1T3A0ZmR5TGtjbExhcXhoeTBNRXpWd3h4THZYM1lSZlNtdDJBQ0RnemU2Y1RWTThxcVlZQmtUeWNKWDFrTEJIcTlEbEFCQ0pqektKYzNiSGdMSkw4U3hVc1l4eXQ3YkNEdGpNdC04amVHMUEyQkFNYy00VlJNSUk4ZVNMQTRnSHVsSHFtZWFqOG50bEltc1YyUzBfZ2FETTE2NkJ3SWRKSlZUbFN6X08zLVFhOTF2QUQ1eA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T12:32:54+00:00",
+          "title": "The 2026 Qualifying and race head-to-heads - Formula 1"
         }
       ]
     },
@@ -502,6 +580,32 @@
       ]
     },
     {
+      "id": "6fe9e490e8f281d89c0755c7",
+      "topic": "F1",
+      "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break Formula 1",
+      "published_utc": "2026-12-17T09:59:53+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T09:59:53+00:00",
+          "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "250da5b210e95a9dae3fa924",
       "topic": "IndyCar",
       "title": "What is the difference between stickered and scrubbed/scuffed tires? - RACER - Racing News",
@@ -606,6 +710,32 @@
       ]
     },
     {
+      "id": "0528051713f9f614a8f91698",
+      "topic": "F1",
+      "title": "Ferrari News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari News & Rumours PlanetF1",
+      "published_utc": "2026-12-17T02:56:35+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pQlVIb0xZYkl2MG9lMkpJYUxpN3VEN0FvZnhtcUQ3MTdyUDl4dzZxakVWRmp6NE9wZ01laG9vVGgtYlF3ZXVPNm9ic0F0OWVURjZNZg?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T02:56:35+00:00",
+          "title": "Ferrari News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "7a5edd82100f263ca6c04b55",
       "topic": "F1",
       "title": "Ferrari – F1 Racing Team – Leclerc, Hamilton - Formula 1",
@@ -613,7 +743,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Ferrari – F1 Racing Team – Leclerc, Hamilton Formula 1",
-      "published_utc": "2026-12-17T06:58:48+00:00",
+      "published_utc": "2026-12-17T10:56:03+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -626,7 +756,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T06:58:48+00:00",
+          "published_utc": "2026-12-17T10:56:03+00:00",
           "title": "Ferrari – F1 Racing Team – Leclerc, Hamilton - Formula 1"
         }
       ]
@@ -658,6 +788,32 @@
       ]
     },
     {
+      "id": "c63e877a59d619337e59c74c",
+      "topic": "F1",
+      "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Verstappen reflects on ‘painful’ Monaco DNF Formula 1",
+      "published_utc": "2026-12-17T09:23:46+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T09:23:46+00:00",
+          "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "f20a07561423f88d07bcb922",
       "topic": "F1",
       "title": "Haas News, Results, Standings, Schedule & History - PlanetF1",
@@ -684,6 +840,32 @@
       ]
     },
     {
+      "id": "8ba5440faf3b87f39311a59a",
+      "topic": "NASCAR",
+      "title": "Teams Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybnV1T0VrYUgtYl81eFJtbzlXSjQ0OEgzbGptbzlUdGNpZENHLXZtc0hEMkcwcVNqVDNBN3VQZnNza2M1TG1VLVB1bjUxNHNnZTB0b1Jwcmc5SnUwclE?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Teams Archives NASCAR.com",
+      "published_utc": "2026-12-16T15:51:32+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybnV1T0VrYUgtYl81eFJtbzlXSjQ0OEgzbGptbzlUdGNpZENHLXZtc0hEMkcwcVNqVDNBN3VQZnNza2M1TG1VLVB1bjUxNHNnZTB0b1Jwcmc5SnUwclE?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T15:51:32+00:00",
+          "title": "Teams Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "d0e4d99463be687b34c219e9",
       "topic": "F1",
       "title": "Williams News, Results, Standings, Schedule & History - PlanetF1",
@@ -706,6 +888,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T19:03:09+00:00",
           "title": "Williams News, Results, Standings, Schedule & History - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "02bd333d58d80221523abd25",
+      "topic": "F1",
+      "title": "Alex Albon News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyWkExbkpZVEt0WE1ibklFYmZEZ2pGalp3dUxfeDJZY3RsUUE4ZGszZ1RwcmVvOG9mUlJuTkxxVUdPN1pCU2lGMmlidnR3b3kxbDJwUw?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Alex Albon News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-12-16T15:42:48+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyWkExbkpZVEt0WE1ibklFYmZEZ2pGalp3dUxfeDJZY3RsUUE4ZGszZ1RwcmVvOG9mUlJuTkxxVUdPN1pCU2lGMmlidnR3b3kxbDJwUw?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T15:42:48+00:00",
+          "title": "Alex Albon News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
     },
@@ -944,32 +1152,6 @@
       ]
     },
     {
-      "id": "a8dbc7788847faf988f6abc0",
-      "topic": "F1",
-      "title": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’ - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzFvVVAxSTNQSmczQmtSNVZKbVBkZHdUbHRKd3VxcFdvN2liUUZrN2hFSmpQbG96NExCVzhnMmY3ZjhXUEl2MDlVeW1xS2xtWkhneXEtX2kxSmlxWXZwWVFLSGxQbWhKU1FIUkNJOGlLUXlaRTJEQkR3WkptUkxjdUJzQ3lkQXhIYmtzMXpzdlpLUDBl?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’ PlanetF1",
-      "published_utc": "2026-12-17T07:08:03+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzFvVVAxSTNQSmczQmtSNVZKbVBkZHdUbHRKd3VxcFdvN2liUUZrN2hFSmpQbG96NExCVzhnMmY3ZjhXUEl2MDlVeW1xS2xtWkhneXEtX2kxSmlxWXZwWVFLSGxQbWhKU1FIUkNJOGlLUXlaRTJEQkR3WkptUkxjdUJzQ3lkQXhIYmtzMXpzdlpLUDBl?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T07:08:03+00:00",
-          "title": "Max Verstappen ‘telling off’ from Lambiase prompted Red Bull ‘turning point’ - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "c041c76b17ea8fd9e8a2e2e2",
       "topic": "F1",
       "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
@@ -993,7 +1175,9 @@
           "published_utc": "2026-12-16T17:03:19+00:00",
           "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\""
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10"
     },
     {
       "id": "e9ca0cb903d2ff5d227955ac",
@@ -1075,7 +1259,11 @@
           "published_utc": "2026-12-16T17:30:52+00:00",
           "title": "Ferrari, Vigna: «Ho parlato già con i piloti». Su Hamilton, il lavoro di squadra viene prima del singolo"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "ec09b342e93a6e13d68307e8",
@@ -1101,7 +1289,11 @@
           "published_utc": "2026-12-16T16:59:04+00:00",
           "title": "Ferrari SF-27: lo shakedown il 17 Febbraio a Fiorano"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "c0baa6c64c4a04a3d53c8597",
@@ -1373,7 +1565,9 @@
           "published_utc": "2026-12-16T17:58:42+00:00",
           "title": "Vanier Completes Gradient’s Mustang GT3 Lineup for Rolex 24"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6fb8e16bbfd9f40e70de2e28",
@@ -1897,9 +2091,9 @@
       "description": "Liam Lawson has yet to race an entire campaign for one team, despite racing in four different F1 seasons.",
       "published_utc": "2026-12-16T18:15:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1907,11 +2101,15 @@
           "url": "https://racingnews365.com/liam-lawson-reveals-f1-desire-after-unexpected-red-bull-interruption",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T18:15:00+00:00",
           "title": "Liam Lawson reveals F1 desire after unexpected Red Bull interruption"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T19:15:00+01:00",
+      "article_modified_raw": "2026-12-17T12:40:33+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "08fc899af96128fa4617ef13",
@@ -1923,9 +2121,9 @@
       "description": "Former Red Bull boss Christian Horner has been linked for many months with the Scuderia.",
       "published_utc": "2026-12-16T17:30:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1933,11 +2131,15 @@
           "url": "https://racingnews365.com/ferrari-refuse-to-rule-out-christian-horner-as-new-team-principal",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T17:30:00+00:00",
           "title": "Ferrari refuse to rule out Christian Horner as new team principal"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T18:30:00+01:00",
+      "article_modified_raw": "2026-12-17T08:02:09+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c1cc9775568b88a75ca16699",
@@ -2009,9 +2211,9 @@
       "description": "Alex Dunne will be racing full-time in 2027 after sealing the F2 title at the season finale in Abu Dhabi.",
       "published_utc": "2026-12-16T15:14:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2019,9 +2221,39 @@
           "url": "https://racingnews365.com/formula-2-champion-alex-dunne-lands-full-time-seat-for-2027-season",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T15:14:00+00:00",
           "title": "Formula 2 champion Alex Dunne lands full-time seat for 2027 season"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T16:14:00+01:00",
+      "article_modified_raw": "2026-12-16T16:14:44+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "2c880aa638bf6061cd1aa736",
+      "topic": "IndyCar",
+      "title": "Alex Dunne Joins Dale Coyne Racing for 2027 Season - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjNmRSTjNfcERpWG4xN19HaVR2VXlBQmJRX0ZsRHNhdjNhMDZXV0dZNzExQl9NUDFuZ2p0d1JReGRORUJweVJ3aFAxZlFIU1d2VjZyZGxQV0NmSHpYaW1hZQ?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Alex Dunne Joins Dale Coyne Racing for 2027 Season INDYCAR.com",
+      "published_utc": "2026-12-16T18:16:35+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjNmRSTjNfcERpWG4xN19HaVR2VXlBQmJRX0ZsRHNhdjNhMDZXV0dZNzExQl9NUDFuZ2p0d1JReGRORUJweVJ3aFAxZlFIU1d2VjZyZGxQV0NmSHpYaW1hZQ?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:16:35+00:00",
+          "title": "Alex Dunne Joins Dale Coyne Racing for 2027 Season - INDYCAR.com"
         }
       ]
     },
@@ -2625,7 +2857,9 @@
           "published_utc": "2026-12-16T19:49:10+00:00",
           "title": "Kraut, Burdon Set for Limited Season JDC-Miller LMP2 Effort"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "889567b67d81865a94a46c4a",
@@ -2921,7 +3155,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Alex Dunne confirms next career move away from F1 in historic announcement PlanetF1",
-      "published_utc": "2026-12-16T19:19:54+00:00",
+      "published_utc": "2026-12-16T23:48:58+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2934,7 +3168,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T19:19:54+00:00",
+          "published_utc": "2026-12-16T23:48:58+00:00",
           "title": "Alex Dunne confirms next career move away from F1 in historic announcement - PlanetF1"
         }
       ]
@@ -3457,7 +3691,9 @@
           "published_utc": "2026-12-17T05:01:49+00:00",
           "title": "IMSA Endurance Hour Podcast: Ep. 46: Gounon & Juncadella"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "922ce7edb44f281fe8c35547",
@@ -3466,12 +3702,12 @@
       "url": "https://rallyjournal.com/m-sports-irish-duo-handed-another-chance-but-a-big-change-awaits-one-of-them",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Josh McErlean and Jon Armstrong will continue as Ford Racing M-Sport drivers for the 2027 season. Artikkeli M-Sport’s Irish duo handed another chance – but a big change awaits one of them julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Josh McErlean and Jon Armstrong will continue as Ford Racing M-Sport drivers for the 2027 season.",
       "published_utc": "2026-12-17T06:25:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3479,11 +3715,15 @@
           "url": "https://rallyjournal.com/m-sports-irish-duo-handed-another-chance-but-a-big-change-awaits-one-of-them",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T06:25:00+00:00",
           "title": "M-Sport’s Irish duo handed another chance – but a big change awaits one of them"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T06:25:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "472f1e57f527126aba9f3f08",
@@ -4767,12 +5007,12 @@
       "url": "https://dirtfish.com/rally/wrc/why-sesks-and-jurgenson-are-sharing-a-seat",
       "source": "DirtFish",
       "publisher": "DirtFish",
-      "description": "Ford Racing M-Sport team principal Richard Millener has explained why Mãrtiņš Sesks and Romet Jürgenson will share a seat next season. Both drivers have been... Read more The post Why Sesks and Jürgenson are sharing a seat appeared first on DirtFish .",
+      "description": "WRC – Ford Racing M-Sport team principal Richard Millener explains the rationale in introducing its first seat share since 2021",
       "published_utc": "2026-12-17T08:35:24+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4780,11 +5020,15 @@
           "url": "https://dirtfish.com/rally/wrc/why-sesks-and-jurgenson-are-sharing-a-seat",
           "source": "DirtFish",
           "publisher": "DirtFish",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T08:35:24+00:00",
           "title": "Why Sesks and Jürgenson are sharing a seat"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T08:35:24+00:00",
+      "article_modified_raw": "2026-12-17T08:35:24+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bdd005f6a6277bbbed736ef2",
@@ -5056,7 +5300,9 @@
           "published_utc": "2026-12-17T13:00:54+00:00",
           "title": "TDS in Talks With Genesis for 2028 IMSA GTP Program"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c7a12cd8a85efb8cc3460ed1",
@@ -5113,16 +5359,16 @@
     {
       "id": "811d5b4f99182aee929013f3",
       "topic": "WRC",
-      "title": "Sébastien Loeb hails new team-mate – “Someone I always admired”",
+      "title": "Sébastien Loeb hails new team-mate – &#8220;Someone I always admired&#8221;",
       "url": "https://rallyjournal.com/sebastien-loeb-hails-new-team-mate-someone-i-always-admired",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Loeb is looking forward to teaming up with Fernando Alonso. Artikkeli Sébastien Loeb hails new team-mate – “Someone I always admired” julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Loeb is looking forward to teaming up with Fernando Alonso.",
       "published_utc": "2026-12-17T10:50:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5130,11 +5376,15 @@
           "url": "https://rallyjournal.com/sebastien-loeb-hails-new-team-mate-someone-i-always-admired",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T10:50:00+00:00",
-          "title": "Sébastien Loeb hails new team-mate – “Someone I always admired”"
+          "title": "Sébastien Loeb hails new team-mate – &#8220;Someone I always admired&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T10:50:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c83ce8793464f8c51d6521ad",
@@ -5143,12 +5393,12 @@
       "url": "https://rallyjournal.com/finnish-prospect-tuukka-kauppinen-finally-returns-to-the-rally-stages-but-not-as-a-competitor",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Having cut his season short, Tuukka Kauppinen will drive the zero car at the Kärkölä Rally in early January. Artikkeli Finnish prospect Tuukka Kauppinen finally returns to the rally stages – but not as a competitor julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Having cut his season short, Tuukka Kauppinen will drive the zero car at the Kärkölä Rally in early January.",
       "published_utc": "2026-12-17T08:45:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5156,11 +5406,15 @@
           "url": "https://rallyjournal.com/finnish-prospect-tuukka-kauppinen-finally-returns-to-the-rally-stages-but-not-as-a-competitor",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T08:45:00+00:00",
           "title": "Finnish prospect Tuukka Kauppinen finally returns to the rally stages – but not as a competitor"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T08:45:00+00:00",
+      "article_modified_raw": "2026-12-17T11:21:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7556de4d03512675218bee47",
@@ -6003,7 +6257,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "First Fred Vasseur reaction after Ferrari exit announcement PlanetF1",
-      "published_utc": "2026-12-17T10:05:27+00:00",
+      "published_utc": "2026-12-17T11:05:13+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6016,7 +6270,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T10:05:27+00:00",
+          "published_utc": "2026-12-17T11:05:13+00:00",
           "title": "First Fred Vasseur reaction after Ferrari exit announcement - PlanetF1"
         }
       ]
@@ -6024,11 +6278,11 @@
     {
       "id": "222dbf2033fdb3bfb7b32e24",
       "topic": "F1",
-      "title": "Ferrari CEO breaks silence as Christian Horner rumours swirl - PlanetF1",
+      "title": "Ferrari CEO drops ‘big names’ clue as Christian Horner rumours swirl - PlanetF1",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uck9GazMwLWJwTm1fLXZXWDdFRnFWMmtPWlhzUUcySU1RN3NRTFIwWXlydjg4TW9neFpac2lGOE1ITUxfbG5MODZuNkh0MUQ5OWs0YUs3NVVRaEFUZ2dxakl1R0dDUlFkTkxOQXZ3UzVEeGVGUFR3RFpwbw?oc=5",
       "source": "PlanetF1",
       "publisher": "PlanetF1",
-      "description": "Ferrari CEO breaks silence as Christian Horner rumours swirl PlanetF1",
+      "description": "Ferrari CEO drops ‘big names’ clue as Christian Horner rumours swirl PlanetF1",
       "published_utc": "2026-12-17T08:04:01+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
@@ -6043,7 +6297,7 @@
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T08:04:01+00:00",
-          "title": "Ferrari CEO breaks silence as Christian Horner rumours swirl - PlanetF1"
+          "title": "Ferrari CEO drops ‘big names’ clue as Christian Horner rumours swirl - PlanetF1"
         }
       ]
     },
@@ -6081,7 +6335,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "George Russell spots problem as Max Verstappen breaks rank over F1 2027 change PlanetF1",
-      "published_utc": "2026-12-17T06:55:13+00:00",
+      "published_utc": "2026-12-17T11:54:01+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6094,7 +6348,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T06:55:13+00:00",
+          "published_utc": "2026-12-17T11:54:01+00:00",
           "title": "George Russell spots problem as Max Verstappen breaks rank over F1 2027 change - PlanetF1"
         }
       ]
@@ -6159,7 +6413,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lance Stroll reveals why he knew certain F1 weekends would be a ‘write-off’ PlanetF1",
-      "published_utc": "2026-12-17T12:41:37+00:00",
+      "published_utc": "2026-12-17T03:17:37+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6172,7 +6426,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T12:41:37+00:00",
+          "published_utc": "2026-12-17T03:17:37+00:00",
           "title": "Lance Stroll reveals why he knew certain F1 weekends would be a ‘write-off’ - PlanetF1"
         }
       ]
@@ -6185,7 +6439,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "The Lewis Hamilton and Charles Leclerc Ferrari act that was 'very damaging' for Fred Vasseur PlanetF1",
-      "published_utc": "2026-12-17T13:05:27+00:00",
+      "published_utc": "2026-12-17T13:05:14+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6198,7 +6452,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T13:05:27+00:00",
+          "published_utc": "2026-12-17T13:05:14+00:00",
           "title": "The Lewis Hamilton and Charles Leclerc Ferrari act that was 'very damaging' for Fred Vasseur - PlanetF1"
         }
       ]
@@ -6279,7 +6533,9 @@
           "published_utc": "2026-12-17T13:32:57+00:00",
           "title": "IMSA Facing Oversubscribed Grids for Pilot Challenge"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/impc/imsa-facing-oversubscribed-grids-for-pilot-challenge"
     },
     {
       "id": "7aa2cfa6b455803e5e53979e",
@@ -6305,7 +6561,9 @@
           "published_utc": "2026-12-17T13:08:24+00:00",
           "title": "Rainey Homes Racing to Make Series Debut With Mustang GT4"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "88f78199200fc10e4fe0f18b",
@@ -6314,12 +6572,12 @@
       "url": "https://rallyjournal.com/wrc-event-of-the-year-crowned-fans-have-their-say-for-the-first-time",
       "source": "RallyJournal",
       "publisher": "RallyJournal",
-      "description": "Rally Estonia was named the WRC event of the year at the FIA Awards gala. Artikkeli WRC event of the year crowned – fans have their say for the first time julkaistiin ensimmäisen kerran RallyJournal.com .",
+      "description": "Rally Estonia was named the WRC event of the year at the FIA Awards gala.",
       "published_utc": "2026-12-17T13:10:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6327,11 +6585,15 @@
           "url": "https://rallyjournal.com/wrc-event-of-the-year-crowned-fans-have-their-say-for-the-first-time",
           "source": "RallyJournal",
           "publisher": "RallyJournal",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T13:10:00+00:00",
           "title": "WRC event of the year crowned – fans have their say for the first time"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T13:10:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5eb7d1d19b0f9b61bc58879b",
@@ -7869,7 +8131,9 @@
           "published_utc": "2026-12-17T11:11:26+00:00",
           "title": "佐藤琢磨、トヨタへ旅立つ岩佐歩夢にエール「寂しいけど……覚悟を決めての決断なので、応援しています」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "850be2b4661be8f54a71a470",
@@ -7895,7 +8159,9 @@
           "published_utc": "2026-12-17T09:58:53+00:00",
           "title": "日本人ドライバー初！ GAZOO Racing所属の佐藤こころ、ハースからF1アカデミーに参戦決定"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1-academy/news/Kokoro-Sato-2027-F1-Academy-TGR-Haas/10883417"
     },
     {
       "id": "7d02ecdc62645bb54135099f",
@@ -7921,7 +8187,9 @@
           "published_utc": "2026-12-17T09:24:06+00:00",
           "title": "読者投票で振り返る、2026年のモータースポーツ総決算。あなたの記憶に刻まれた瞬間は？"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "8072926ee02334567fdfa7b0",
@@ -7947,7 +8215,9 @@
           "published_utc": "2026-12-17T08:54:15+00:00",
           "title": "フェラーリの”バスール時代”は成功だったのか？ 4年間の実績を振り返る"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "0599aba7e763ede557430f0d",
@@ -8025,7 +8295,9 @@
           "published_utc": "2026-12-17T03:17:48+00:00",
           "title": "フェラーリCEO、バスール元代表の辞任に「詳しくは聞かなかったが、その決断を尊重し、受け止める」"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c53c9655a041ec85d2ddd2ae",
@@ -8077,7 +8349,9 @@
           "published_utc": "2026-12-17T02:31:11+00:00",
           "title": "キャデラックF1、ひとまず安泰？ 大株主が直面していた不正疑惑の捜査対象から外れる"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "02bf4c8f0bfc43c1cfb0d953",
@@ -8631,9 +8905,9 @@
       "description": "The interim team principal has outlined what he expects of whoever takes up the reins on a full-time basis when it comes to Lewis Hamilton and Charles Leclerc next season.",
       "published_utc": "2026-12-17T07:20:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8641,11 +8915,15 @@
           "url": "https://racingnews365.com/ferrari-set-clear-target-for-lewis-hamilton-and-charles-leclerc-for-f1-2027",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T07:20:00+00:00",
           "title": "Ferrari set clear target for Lewis Hamilton and Charles Leclerc for F1 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T08:20:00+01:00",
+      "article_modified_raw": "2026-12-17T15:54:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "656ef46345c4834bce57947c",
@@ -8713,9 +8991,9 @@
       "description": "Check out the biggest stories of the day with the latest edition of the RacingNews365 Review!",
       "published_utc": "2026-12-16T21:00:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8723,11 +9001,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-said-to-want-christian-horner-as-ferrari-carefully-avoids-ruling-him-out-racingnews365-review",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T21:00:00+00:00",
           "title": "Lewis Hamilton said to want Christian Horner as Ferrari carefully avoids ruling him out - RacingNews365 Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T22:00:00+01:00",
+      "article_modified_raw": "2026-12-17T08:02:04+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "37752b1f784b501ad7468c50",
@@ -8739,9 +9021,9 @@
       "description": "The FIA has received significant support following its final decision of the 2026 F1 season.",
       "published_utc": "2026-12-16T19:00:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -8749,11 +9031,15 @@
           "url": "https://racingnews365.com/fia-handed-strong-backing-after-decision-triggers-10-million-mclaren-loss",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T19:00:00+00:00",
           "title": "FIA handed strong backing after decision triggers $10 million McLaren loss"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T20:00:00+01:00",
+      "article_modified_raw": "2026-12-17T08:01:59+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "86f0e05da955289142499052",
@@ -9965,7 +10251,11 @@
           "published_utc": "2026-12-17T14:04:18+00:00",
           "title": "I tre fondamentali per il nuovo Team Principal indicati da Vigna: leadership, voglia di progresso e umiltà confidente."
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "64fd46c48b1f18b7391e6706",
@@ -9991,7 +10281,11 @@
           "published_utc": "2026-12-17T11:04:04+00:00",
           "title": "Ferrari, Togninalli verso l’addio alla guida degli ingegneri di pista"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "60737a669b050e2f0761f30c",
@@ -10302,6 +10596,189 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T05:45:54+00:00",
           "title": "Reisinger Jürgen - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "21920db559f150c197929860",
+      "topic": "F1",
+      "title": "Where Christian Horner could return to F1 and why it’s not so straightforward - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0dvSXd4aTVuM2dPT3RQbXNuLVBrWVgzSlkzeGY4aXZpMnU5T2JoNFJXdUJPc3RHN1JOZTBaYi1xLUd4X3BKbktCZF83dGRadkIwVE9yN2R4OUV3Wm02MERNQk91bjRvU0pyUy1JOGwzUTJFeUFSVU9aUHdoOVZHR1RBYVI?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Where Christian Horner could return to F1 and why it’s not so straightforward PlanetF1",
+      "published_utc": "2026-12-17T14:20:14+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0dvSXd4aTVuM2dPT3RQbXNuLVBrWVgzSlkzeGY4aXZpMnU5T2JoNFJXdUJPc3RHN1JOZTBaYi1xLUd4X3BKbktCZF83dGRadkIwVE9yN2R4OUV3Wm02MERNQk91bjRvU0pyUy1JOGwzUTJFeUFSVU9aUHdoOVZHR1RBYVI?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:20:14+00:00",
+          "title": "Where Christian Horner could return to F1 and why it’s not so straightforward - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "1dce8c7ca17c5b50e889837e",
+      "topic": "IndyCar",
+      "title": "Possible Contenders To Steal Alex Palou’s Crown in 2027 - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIQWxYS1A1dFdFV0tZaHcxS0ZOMnNvQTJhNk5qNXFSWUFwdjFDZ2ROSVJXZlVvU09HV0xySGliVmlHdDRPbjFpcWxZR21DSE1IczdLLVprNTFqLUNVNWNUQ0V3c3psLXpqcWVnRWp6UjJwcnJ5LXhRcw?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Possible Contenders To Steal Alex Palou’s Crown in 2027 INDYCAR.com",
+      "published_utc": "2026-12-17T13:33:11+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIQWxYS1A1dFdFV0tZaHcxS0ZOMnNvQTJhNk5qNXFSWUFwdjFDZ2ROSVJXZlVvU09HV0xySGliVmlHdDRPbjFpcWxZR21DSE1IczdLLVprNTFqLUNVNWNUQ0V3c3psLXpqcWVnRWp6UjJwcnJ5LXhRcw?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:33:11+00:00",
+          "title": "Possible Contenders To Steal Alex Palou’s Crown in 2027 - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "d5a480cb706a8c5c2e78883b",
+      "topic": "Dakar",
+      "title": "DEXT X HONDA EN - Dakar official website",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QRG9CZk5LUExqYUd1cVlndTNsNlpUMDM0d0hpZzZYcmJMbE9idXlWMEZiRjJmcWJueVFSTjMzTjQwQmhiem1aWFphaFl3aTRfbktoYg?oc=5",
+      "source": "Dakar Official",
+      "publisher": "Dakar official website",
+      "description": "DEXT X HONDA EN Dakar official website",
+      "published_utc": "2026-12-17T05:58:18+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QRG9CZk5LUExqYUd1cVlndTNsNlpUMDM0d0hpZzZYcmJMbE9idXlWMEZiRjJmcWJueVFSTjMzTjQwQmhiem1aWFphaFl3aTRfbktoYg?oc=5",
+          "source": "Dakar Official",
+          "publisher": "Dakar official website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T05:58:18+00:00",
+          "title": "DEXT X HONDA EN - Dakar official website"
+        }
+      ]
+    },
+    {
+      "id": "62f7325bdd1451b37346612c",
+      "topic": "Dakar",
+      "title": "Trousers DKR CARGO 266 - Dakar official website",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SOWZoSFNYa1NvcTBBMWZtUXczTEx3bXZpX3BtN2dqMlZtc0RvWXZDLUIzNDFYMXd1R0RmWDQ0MGhWdkZOY2J0WkJxZlpyZ2NsY0Njd2k1Q3JDS29VODV0anRzNXBZdw?oc=5",
+      "source": "Dakar Official",
+      "publisher": "Dakar official website",
+      "description": "Trousers DKR CARGO 266 Dakar official website",
+      "published_utc": "2026-12-17T08:19:18+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SOWZoSFNYa1NvcTBBMWZtUXczTEx3bXZpX3BtN2dqMlZtc0RvWXZDLUIzNDFYMXd1R0RmWDQ0MGhWdkZOY2J0WkJxZlpyZ2NsY0Njd2k1Q3JDS29VODV0anRzNXBZdw?oc=5",
+          "source": "Dakar Official",
+          "publisher": "Dakar official website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:19:18+00:00",
+          "title": "Trousers DKR CARGO 266 - Dakar official website"
+        }
+      ]
+    },
+    {
+      "id": "7b8076494026822b76daca53",
+      "topic": "WEC",
+      "title": "Genesis Magma Racing premieres ‘Hyperspeed’ documentary - FIA WEC",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOODVTT0tMeHJKS3J5SDRiVjBrUXZ3YWxNZzVLSm5raDRyX3dKNm1DQ193WGY0SExKZVlJd2V0Z19DM0V2OE9qbi1fdDdSc2NuWGNlUXhqVEMtSDFMel9sblRvVXkwVEFUakxnanFyaXp6Si1XTTZPenk3SjlpUkVvQmZIOXBJQk1LN2puUk51TTJabV8z?oc=5",
+      "source": "FIA WEC",
+      "publisher": "FIA WEC",
+      "description": "Genesis Magma Racing premieres ‘Hyperspeed’ documentary FIA WEC",
+      "published_utc": "2026-12-17T11:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOODVTT0tMeHJKS3J5SDRiVjBrUXZ3YWxNZzVLSm5raDRyX3dKNm1DQ193WGY0SExKZVlJd2V0Z19DM0V2OE9qbi1fdDdSc2NuWGNlUXhqVEMtSDFMel9sblRvVXkwVEFUakxnanFyaXp6Si1XTTZPenk3SjlpUkVvQmZIOXBJQk1LN2puUk51TTJabV8z?oc=5",
+          "source": "FIA WEC",
+          "publisher": "FIA WEC",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:00:00+00:00",
+          "title": "Genesis Magma Racing premieres ‘Hyperspeed’ documentary - FIA WEC"
+        }
+      ]
+    },
+    {
+      "id": "72e1472acaf4488746fd6c8c",
+      "topic": "F1",
+      "title": "All the action from FP1 as Perez crashes out - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONVYtN3dQSU1DYUJZalRSSWhTMWNqREhGbkxyMUxmSVFHdjhVVXdId0NvcGMzWi1UM1Z1Q3lPRFdZOGpDQ2phQ3hkdlVHdjdJdkRjYlRHcXRUNFBVTkNXeWVXcFNQbjMzQXRmaGk4bEtFaW14eHZIeUtUd3IwWG94WG1feURtcTNrYUlDMG9RUkNyWGljbVN5UXVwVUFYSWw1VjA4Ul96UW9zUnpnTlZzenAtc1N1UlRHYzNFTFNBZWlHZFMtVEs0RlQ1b1k2bl91OHdQem1PTTVXUQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "All the action from FP1 as Perez crashes out Formula 1",
+      "published_utc": "2026-12-17T12:18:44+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONVYtN3dQSU1DYUJZalRSSWhTMWNqREhGbkxyMUxmSVFHdjhVVXdId0NvcGMzWi1UM1Z1Q3lPRFdZOGpDQ2phQ3hkdlVHdjdJdkRjYlRHcXRUNFBVTkNXeWVXcFNQbjMzQXRmaGk4bEtFaW14eHZIeUtUd3IwWG94WG1feURtcTNrYUlDMG9RUkNyWGljbVN5UXVwVUFYSWw1VjA4Ul96UW9zUnpnTlZzenAtc1N1UlRHYzNFTFNBZWlHZFMtVEs0RlQ1b1k2bl91OHdQem1PTTVXUQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T12:18:44+00:00",
+          "title": "All the action from FP1 as Perez crashes out - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "eba45c16164ae3204cc6d8b2",
+      "topic": "other_motorsport",
+      "title": "ニッサン、新型スカイラインを東京オートサロン2027で一般初公開。MOTUL Niterra Zや日本仕様パトロールなど9台を出展 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVzRQVHpaS1VraTJUd0xGbEVaUXNjc25vam9rX21xT1V5Szc5cXM0MXdCT3RhZlJjdjVBaHctWHNNcEduWFROeEdHOEhPSnR4ZWNoc3ZwUQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "ニッサン、新型スカイラインを東京オートサロン2027で一般初公開。MOTUL Niterra Zや日本仕様パトロールなど9台を出展 autosport web",
+      "published_utc": "2026-12-17T05:33:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "553221d721bf",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVzRQVHpaS1VraTJUd0xGbEVaUXNjc25vam9rX21xT1V5Szc5cXM0MXdCT3RhZlJjdjVBaHctWHNNcEduWFROeEdHOEhPSnR4ZWNoc3ZwUQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T05:33:00+00:00",
+          "title": "ニッサン、新型スカイラインを東京オートサロン2027で一般初公開。MOTUL Niterra Zや日本仕様パトロールなど9台を出展 - autosport web"
         }
       ]
     }

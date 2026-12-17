@@ -216,6 +216,32 @@
       ]
     },
     {
+      "id": "343b6ff78fcb43534f26bfd7",
+      "topic": "wired",
+      "title": "Cable adapters - Linsoul Audio - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWlBZ3Z4ZTF0bUY0MDJNRWllbDQzcE1aOEVoQzFZMmpLNWhwQ01mV21NeDFnQjJVMFNCLUF5UU5MSlFIVjhObDNVbHBOTDJ3T0dwdUhkbnBqRFNhUHpEVDlBczhUUW5Ed2FSSU50OS1kcXVDN3JZOEVWdHhRcDNfbHNzVQ?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Cable adapters - Linsoul Audio Linsoul Audio",
+      "published_utc": "2026-12-17T14:43:50+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWlBZ3Z4ZTF0bUY0MDJNRWllbDQzcE1aOEVoQzFZMmpLNWhwQ01mV21NeDFnQjJVMFNCLUF5UU5MSlFIVjhObDNVbHBOTDJ3T0dwdUhkbnBqRFNhUHpEVDlBczhUUW5Ed2FSSU50OS1kcXVDN3JZOEVWdHhRcDNfbHNzVQ?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:43:50+00:00",
+          "title": "Cable adapters - Linsoul Audio - Linsoul Audio"
+        }
+      ]
+    },
+    {
       "id": "88bf00b50e283966b499c694",
       "topic": "wired",
       "title": "Audio Cable - shenzhenaudio - shenzhenaudio",
@@ -510,12 +536,12 @@
       "url": "https://www.soundguys.com/soundcore-liberty-5-pro-deal-167656",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "The Soundcore Liberty 5 Pro are back to $129.99 on Amazon, their lowest price, touchscreen case included.",
+      "description": "Get $40 off the Soundcore Liberty 5 Pro on Amazon. SoundGuys rated them an 8.1 for their ANC, sound, and live translation.",
       "published_utc": "2026-12-16T15:06:27+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -523,11 +549,15 @@
           "url": "https://www.soundguys.com/soundcore-liberty-5-pro-deal-167656",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T15:06:27+00:00",
           "title": "Save 24% on the Soundcore Liberty 5 Pro at their record low"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T15:06:27+00:00",
+      "article_modified_raw": "2026-12-16T15:06:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a769748b31073c8b0a0da688",
@@ -536,12 +566,12 @@
       "url": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326",
       "source": "MacRumors",
       "publisher": "MacRumors",
-      "description": "Apple today released a firmware update for the Beats Solo Buds, marking the first new firmware the earbuds have received since December 2024 . The firmware has a build number of 3B326, up from 3A130. We don't know what's included in the new firmware, and Apple doesn't typically share information about Beats firmware updates. The Beats Solo Buds are",
+      "description": "Apple today released a firmware update for the Beats Solo Buds, marking the first new firmware the earbuds have received since December 2024. The...",
       "published_utc": "2026-12-16T20:36:09+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -549,11 +579,15 @@
           "url": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326",
           "source": "MacRumors",
           "publisher": "MacRumors",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T20:36:09+00:00",
           "title": "Apple Releases New Firmware for Beats Solo Buds"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T20:36:09+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "649abe6abdd75fabbf0e2eb7",
@@ -1175,7 +1209,7 @@
       "source": "Samsung Audio",
       "publisher": "samsung.com",
       "description": "Galaxy Buds 3FE samsung.com",
-      "published_utc": "2026-12-16T23:06:34+00:00",
+      "published_utc": "2026-12-16T23:06:23+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1188,7 +1222,7 @@
           "source": "Samsung Audio",
           "publisher": "samsung.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T23:06:34+00:00",
+          "published_utc": "2026-12-16T23:06:23+00:00",
           "title": "Galaxy Buds 3FE - samsung.com"
         }
       ]
@@ -1653,12 +1687,12 @@
       "url": "https://www.soundguys.com/best-beats-360-alternatives-167527",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "I'd take these three headphones over the Beats 360.",
+      "description": "The Beats 360 are a midrange pair of wireless over-ears with a hidden trick, but these alternatives are a better value.",
       "published_utc": "2026-12-17T10:00:23+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -1666,11 +1700,15 @@
           "url": "https://www.soundguys.com/best-beats-360-alternatives-167527",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T10:00:23+00:00",
           "title": "3 headphones you should buy instead of the Beats 360"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T10:00:23+00:00",
+      "article_modified_raw": "2026-12-16T17:18:55+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5ebf7929329948a81ebbb3cb",
@@ -1970,7 +2008,7 @@
     {
       "id": "e5381a491379b1ed7c4fb7fb",
       "topic": "tws",
-      "title": "Cuisinart ClearView 4-quart AFC-4 Air Fryer Review",
+      "title": "Cuisinart ClearView 4-quart AFC-4 Review",
       "url": "https://www.rtings.com/air-fryer/reviews/cuisinart/clearview-4-quart-afc-4",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -1989,7 +2027,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-17T14:40:24+00:00",
-          "title": "Cuisinart ClearView 4-quart AFC-4 Air Fryer Review"
+          "title": "Cuisinart ClearView 4-quart AFC-4 Review"
         },
         {
           "url": "https://www.rtings.com/air-fryer/reviews/cuisinart/clearview-4-quart-afc-4",
@@ -1999,7 +2037,11 @@
           "published_utc": "2026-12-17T14:40:24+00:00",
           "title": "Cuisinart ClearView 4-quart AFC-4 Air Fryer Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-17T09:40:24-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "910769934380511115311abb",
@@ -2810,6 +2852,268 @@
           "title": "OnePlus buds pro 2 audio and mic issues - OnePlus Community"
         }
       ]
+    },
+    {
+      "id": "5232014f8dc212661969d780",
+      "topic": "wired",
+      "title": "未来のHiFiオーディオの音が生まれる場所。マランツの試聴室に、Bowers & Wilkins「801 D5」が導入された理由",
+      "url": "http://www.phileweb.com/review/column/202612/18/3224.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "マランツ試聴室のメインスピーカーが、この10月に新しくBowers & Wilkinsの「801 D5」へと入れ替わった。801 D5が投入された背景、そして今後のマランツの音の目指すところを、現在のすべてのマランツの音質設計に関わる尾形氏に伺った。",
+      "published_utc": "2026-12-17T14:46:35+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/18/3224.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T14:46:35+00:00",
+          "title": "未来のHiFiオーディオの音が生まれる場所。マランツの試聴室に、Bowers & Wilkins「801 D5」が導入された理由"
+        }
+      ]
+    },
+    {
+      "id": "f2742d5476dbbdb391c24b13",
+      "topic": "wired",
+      "title": "VGPで評価されたプロジェクターが“ハーマン音質”で完全体へ！Dangbei「N3 Max Sound」を評論家がチェック",
+      "url": "http://www.phileweb.com/review/article/202612/18/6787.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "「VGP2027」プロジェクター（7.5万円以上10万円未満）部門で金賞を受賞したDangbeiの最新モデル「N3 Max Sound」の実力を評論家・岩井 喬氏が実際に視聴、徹底検証する。",
+      "published_utc": "2026-12-17T02:23:59+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/18/6787.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T02:23:59+00:00",
+          "title": "VGPで評価されたプロジェクターが“ハーマン音質”で完全体へ！Dangbei「N3 Max Sound」を評論家がチェック"
+        }
+      ]
+    },
+    {
+      "id": "f42416b82734b54d3b51e992",
+      "topic": "wired",
+      "title": "稲垣吾郎×今泉力哉！悩める大人たちの姿を描く、少し奇妙で愛おしいラブストーリー",
+      "url": "http://www.phileweb.com/review/column/202612/18/3276.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "映画アドバイザーとして活躍するミヤザキタケルが水先案内人となり、選りすぐりの一本をあなたにお届け。今回は2022年公開の『窓辺にて』をご紹介します！",
+      "published_utc": "2026-12-17T10:31:37+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/18/3276.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T10:31:37+00:00",
+          "title": "稲垣吾郎×今泉力哉！悩める大人たちの姿を描く、少し奇妙で愛おしいラブストーリー"
+        }
+      ]
+    },
+    {
+      "id": "dd291cc11c6d35f59ad846db",
+      "topic": "wired",
+      "title": "Schiit Happened - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDVsSjczcmFZVTBrQkc1Y0xvRmdyanRzT2JzQllqRHhySUt2eU1FSGZRekFtQm9WbkJhU0RTMUhLSEhfd1B1WnZ1OW1FMm1wVEdnVmQxdnpRYWlpbGh2TUF3U3RiVHJGNTBwLUlfX2stU3Q4S29EdmVCdXpDMng0eFEtbHktdW44UDJPQVRnbzJNXzhMdVdpejFjQU9CZXpHb3RaMThVbTI4aTQyZmtOTVdsUjJWd1J1?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Happened - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-17T01:57:37+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDVsSjczcmFZVTBrQkc1Y0xvRmdyanRzT2JzQllqRHhySUt2eU1FSGZRekFtQm9WbkJhU0RTMUhLSEhfd1B1WnZ1OW1FMm1wVEdnVmQxdnpRYWlpbGh2TUF3U3RiVHJGNTBwLUlfX2stU3Q4S29EdmVCdXpDMng0eFEtbHktdW44UDJPQVRnbzJNXzhMdVdpejFjQU9CZXpHb3RaMThVbTI4aTQyZmtOTVdsUjJWd1J1?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:57:37+00:00",
+          "title": "Schiit Happened - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "43fb275aeb2690363e688eed",
+      "topic": "wired",
+      "title": "Schiit Heimdall - Discussion Thread - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0p3N3VlTHluLTdNVnM2cTF1ZE9FRmtSeDYyWEdKc3BZN21EVk1WYzNtU2Z4VEN2SFZydnZQQjJqSTRoZE1MN2VRXzBpZ2NId0tBM0F4dDYtOGp6QlJtU1dnT3F2Y3ZzV1ZYUlVlUzIwQ1VRS25wMzE1bHUzUDdVSHQxZVRPOXdVMkVOTllvVQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Heimdall - Discussion Thread - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-17T13:06:36+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "341fc71884c8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0p3N3VlTHluLTdNVnM2cTF1ZE9FRmtSeDYyWEdKc3BZN21EVk1WYzNtU2Z4VEN2SFZydnZQQjJqSTRoZE1MN2VRXzBpZ2NId0tBM0F4dDYtOGp6QlJtU1dnT3F2Y3ZzV1ZYUlVlUzIwQ1VRS25wMzE1bHUzUDdVSHQxZVRPOXdVMkVOTllvVQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:06:36+00:00",
+          "title": "Schiit Heimdall - Discussion Thread - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "2580ce60826fd8fb065ed7e4",
+      "topic": "wired",
+      "title": "Schiit Happened - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY2Jrc0ZQOXNKcnRJSF9zSTBSS1FOUFEyNTJIN1FFb09KZGIwSTViVDdmdE9JbXY0b3lSLTNRUGVYaFdzMWJTaUY2UUduOGljMHRONXE5R2NnY1IzNExaQ0ZuRlhHN1NIUGwtb1d5ckR3TklBdUdaTk9HMFpzczFEWHd3akh0b2VZMkcxYTZJaEplZDFtMmd0MFVsSDMyUmtrRmxab1N1RWNnMUV5eEVWZE15OUZZTHc4?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Happened - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-16T21:01:38+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY2Jrc0ZQOXNKcnRJSF9zSTBSS1FOUFEyNTJIN1FFb09KZGIwSTViVDdmdE9JbXY0b3lSLTNRUGVYaFdzMWJTaUY2UUduOGljMHRONXE5R2NnY1IzNExaQ0ZuRlhHN1NIUGwtb1d5ckR3TklBdUdaTk9HMFpzczFEWHd3akh0b2VZMkcxYTZJaEplZDFtMmd0MFVsSDMyUmtrRmxab1N1RWNnMUV5eEVWZE15OUZZTHc4?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T21:01:38+00:00",
+          "title": "Schiit Happened - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ef7c9de02e97e3b1b300ef8f",
+      "topic": "wired",
+      "title": "Schiit Bifrost 3 - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kU1JZSWJ2NzVnS0ZSZFpyNnpjZTdyMElDZGFINDlMZ0VtUjgxYzVFTzZGbW5pT2QxaVN4NUtDU2dLVWIwdndUVm1vdVlWSTR3dlRvdnVjUHJnb2E0ek5CaTBySVBQWFVKNjdLQ0lFMnZmNC1Qb2ktdw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Bifrost 3 - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-16T15:40:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kU1JZSWJ2NzVnS0ZSZFpyNnpjZTdyMElDZGFINDlMZ0VtUjgxYzVFTzZGbW5pT2QxaVN4NUtDU2dLVWIwdndUVm1vdVlWSTR3dlRvdnVjUHJnb2E0ek5CaTBySVBQWFVKNjdLQ0lFMnZmNC1Qb2ktdw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T15:40:00+00:00",
+          "title": "Schiit Bifrost 3 - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "34fed5b5d2e4454a42ad6ceb",
+      "topic": "wired",
+      "title": "Schiit Heimdall - Discussion Thread - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX3loNV9KVWRHWFVaTG82bGpwbWZ2RkVVSUZ1b1pzU2lZZkRxM3lyRS1KZUI2T24tUmt4YVR2cEo5dlRLbW42dnlHSmRvenBDb3JST1p3c1NiemNaSWE2Y1lkRmtSSFVNakx1YnFsbEY2QWNtbXBEd0U0SUwxeFRiWk5YYWpOUTZKR2dkeW1pUQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Heimdall - Discussion Thread - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-16T22:56:48+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "341fc71884c8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX3loNV9KVWRHWFVaTG82bGpwbWZ2RkVVSUZ1b1pzU2lZZkRxM3lyRS1KZUI2T24tUmt4YVR2cEo5dlRLbW42dnlHSmRvenBDb3JST1p3c1NiemNaSWE2Y1lkRmtSSFVNakx1YnFsbEY2QWNtbXBEd0U0SUwxeFRiWk5YYWpOUTZKR2dkeW1pUQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T22:56:48+00:00",
+          "title": "Schiit Heimdall - Discussion Thread - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6b0182e689aed0570b6934bf",
+      "topic": "wired",
+      "title": "Schiit Happened - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSklrbUxoRWFoRkx2empfTjNDYWRRSV9oUHNsU2Y0Vy1LUmxhYzNuU0JmQzY0LXJad0NkZlRDWm4xMDFIb3BGUGNFcGxoOFhHTHZsZlVQN3RsZmV1N2VqSTZra0ZsOHA1ajZnN0ZVTm1XZzk3NXJfMGQtVXNwWWRibUJqRU5vLW9ZWV91UzRFa2QwS1RIWTVkSmNNZjhxS01DYmkyN240RHR3dFNIQXBFLWJBcnJld1JP?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit Happened - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-17T11:06:14+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSklrbUxoRWFoRkx2empfTjNDYWRRSV9oUHNsU2Y0Vy1LUmxhYzNuU0JmQzY0LXJad0NkZlRDWm4xMDFIb3BGUGNFcGxoOFhHTHZsZlVQN3RsZmV1N2VqSTZra0ZsOHA1ajZnN0ZVTm1XZzk3NXJfMGQtVXNwWWRibUJqRU5vLW9ZWV91UzRFa2QwS1RIWTVkSmNNZjhxS01DYmkyN240RHR3dFNIQXBFLWJBcnJld1JP?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:06:14+00:00",
+          "title": "Schiit Happened - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ee7a317b398b131e4738542b",
+      "topic": "tws",
+      "title": "galaxy earbuds microphone - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3o3Q1h3SnRjcW53Y19YckdEUjU5YW1ra3RKbVpjc1RFVFpiVFBoc3M3R0hKTW9OYlkwRlBobTJDaDBfektQNmhTX1dfVVNBcF94eXdDTnUwREwwT2M3T0xVTHgxaWhOUE9PQy1ueUZzRlgtS0k0RTc2WjdfeFVONjRQNVJDdVFKdWJySDhfdHp3cjJLTjg1Xw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "galaxy earbuds microphone samsung.com",
+      "published_utc": "2026-12-16T15:04:25+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3o3Q1h3SnRjcW53Y19YckdEUjU5YW1ra3RKbVpjc1RFVFpiVFBoc3M3R0hKTW9OYlkwRlBobTJDaDBfektQNmhTX1dfVVNBcF94eXdDTnUwREwwT2M3T0xVTHgxaWhOUE9PQy1ueUZzRlgtS0k0RTc2WjdfeFVONjRQNVJDdVFKdWJySDhfdHp3cjJLTjg1Xw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T15:04:25+00:00",
+          "title": "galaxy earbuds microphone - samsung.com"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -3290,15 +3594,15 @@
     {
       "id": "dc8096bba8b5faa3eb7ad43e",
       "topic": "wired",
-      "title": "Be the First to Review",
+      "title": "TANGZU Wan'er S.G II Bass Version (Lion Edition) + Kiwi Ears AD1",
       "url": "https://www.linsoul.com/products/tangzu-waner-s-g-ii-bass-version-lion-edition-kiwi-ears-ad1",
       "source": "Linsoul",
       "publisher": "Linsoul",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "LINSOUL brings the world's finest in-ear monitors to listeners in 200+ countries — chosen with a discerning ear from 50+ brands, and increasingly built in-house through THIEAUDIO, Kiwi Ears, ZiiGaat and Tripowin. Authentic, authorized, and backed on every delivery; a peer to audiophiles, never a pitch.",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -3309,22 +3613,26 @@
           "publisher": "Linsoul",
           "timestamp_basis": "listing_seen",
           "published_utc": null,
-          "title": "Be the First to Review"
+          "title": "TANGZU Wan'er S.G II Bass Version (Lion Edition) + Kiwi Ears AD1"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "40cbf8d0911c1f83c583d9de",
       "topic": "wired",
-      "title": "Be the First to Review",
+      "title": "SIMGOT EW300 + TANGZU Tang Sancai",
       "url": "https://www.linsoul.com/products/simgot-ew300-tangzu-tang-sancai",
       "source": "Linsoul",
       "publisher": "Linsoul",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "LINSOUL brings the world's finest in-ear monitors to listeners in 200+ countries — chosen with a discerning ear from 50+ brands, and increasingly built in-house through THIEAUDIO, Kiwi Ears, ZiiGaat and Tripowin. Authentic, authorized, and backed on every delivery; a peer to audiophiles, never a pitch.",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -3335,9 +3643,13 @@
           "publisher": "Linsoul",
           "timestamp_basis": "listing_seen",
           "published_utc": null,
-          "title": "Be the First to Review"
+          "title": "SIMGOT EW300 + TANGZU Tang Sancai"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "4671415fc9c980956b657d2e",
@@ -3372,15 +3684,15 @@
     {
       "id": "cd4167882b5dcd50108bb496",
       "topic": "wired",
-      "title": "Be the First to Review",
+      "title": "Kiwi Ears x B_Media: Chorus + Kiwi Ears AD1",
       "url": "https://www.linsoul.com/products/kiwi-ears-x-b_media-chorus-kiwi-ears-ad1",
       "source": "Linsoul",
       "publisher": "Linsoul",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "description": "LINSOUL brings the world's finest in-ear monitors to listeners in 200+ countries — chosen with a discerning ear from 50+ brands, and increasingly built in-house through THIEAUDIO, Kiwi Ears, ZiiGaat and Tripowin. Authentic, authorized, and backed on every delivery; a peer to audiophiles, never a pitch.",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -3391,9 +3703,13 @@
           "publisher": "Linsoul",
           "timestamp_basis": "listing_seen",
           "published_utc": null,
-          "title": "Be the First to Review"
+          "title": "Kiwi Ears x B_Media: Chorus + Kiwi Ears AD1"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "b5274ab4ecc824be85337540",
@@ -3583,9 +3899,9 @@
     }
   ],
   "health": {
-    "partial": 14,
-    "ok": 7,
-    "deferred": 16,
+    "partial": 16,
+    "ok": 10,
+    "deferred": 11,
     "empty": 1,
     "skipped": 4,
     "manual": 2

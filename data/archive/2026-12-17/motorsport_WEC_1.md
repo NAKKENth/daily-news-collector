@@ -1,4 +1,4 @@
-# WEC / 2026-12-17 / 候補 1–16
+# WEC / 2026-12-17 / 候補 1–17
 
 - [2026 DSC Awards: Rising Star Of The Year](https://www.dailysportscar.com/2026/12/17/dscs-2026-rising-star-of-the-year-2.html) — DailySportscar｜要確認｜2026-12-17T13:03:33+00:00 UTC｜feed_published
 - [Burdon & Kraut Return To JDC-Miller For Part-Time LMP2 Effort](https://www.dailysportscar.com/2026/12/16/burdon-kraut-return-to-jdc-miller-for-part-time-lmp2-effort.html) — DailySportscar｜要確認｜2026-12-16T18:56:15+00:00 UTC｜feed_published
@@ -16,3 +16,4 @@
 - [TDS in Talks With Genesis for 2028 IMSA GTP Program](https://sportscar365.com/imsa/iwsc/tds-in-talks-with-genesis-for-2028-imsa-gtp-program) — Sportscar365｜要確認｜2026-12-17T13:00:54+00:00 UTC｜feed_published
 - [Talkie Reunites With ACI for Full-Time Pro-Am Effort](https://sportscar365.com/imsa/porsche-carrera-cup-na/talkie-reunites-with-aci-for-full-time-pro-am-effort) — Sportscar365｜要確認｜2026-12-16T16:13:46+00:00 UTC｜feed_published
 - [Vanier Completes Gradient’s Mustang GT3 Lineup for Rolex 24](https://sportscar365.com/imsa/iwsc/vanier-completes-gradients-lineup-for-rolex-24) — Sportscar365｜要確認｜2026-12-16T17:58:42+00:00 UTC｜feed_published
+- [Genesis Magma Racing premieres ‘Hyperspeed’ documentary - FIA WEC](https://news.google.com/rss/articles/CBMilAFBVV95cUxOODVTT0tMeHJKS3J5SDRiVjBrUXZ3YWxNZzVLSm5raDRyX3dKNm1DQ193WGY0SExKZVlJd2V0Z19DM0V2OE9qbi1fdDdSc2NuWGNlUXhqVEMtSDFMel9sblRvVXkwVEFUakxnanFyaXp6Si1XTTZPenk3SjlpUkVvQmZIOXBJQk1LN2puUk51TTJabV8z?oc=5) — FIA WEC｜要確認｜2026-12-17T11:00:00+00:00 UTC｜discovery_index
