@@ -49,16 +49,49 @@ class SelectionTests(unittest.TestCase):
             self.assertEqual(path.read_bytes(), before)
 
     def test_daily_snapshot_does_not_freeze_rolling_recovery(self):
+        for daily_available in (True, False):
+            with self.subTest(daily_available=daily_available), TemporaryDirectory() as td:
+                root = Path(td)
+                snapshot = dict(generation('all', -24), daily_available=daily_available)
+                with patch('work_pickup.freeze_delta_input') as freeze:
+                    pickup.publish(root, DAY, {}, 'early', pickup.utc_clock(DAY, 5, 22),
+                                   {'id': 1, 'attempt': 1}, snapshots=[snapshot])
+                    freeze.assert_not_called()
+                record = read_json(root / 'data/work/pickup' / f'{DAY}.json')
+                self.assertEqual(record['recovery_policy'], 'previous_day_only')
+                self.assertNotIn('late_index', record)
+                meta = record['carryover_index']
+                path = root / meta['path']
+                self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), meta['sha256'])
+                data = read_json(path)
+                self.assertEqual(data['recovery_date_jst'], str(DAY - timedelta(days=1)))
+                self.assertEqual(data['collection_sha'], snapshot['sha'])
+                self.assertTrue(all(g['candidate_count'] == 0 for g in data['groups'].values()))
+
+    def test_bad_carryover_does_not_block_current_pin(self):
         with TemporaryDirectory() as td:
             root = Path(td)
+            now = pickup.utc_clock(DAY, 5, 22)
             snapshot = dict(generation('all', -24), daily_available=True)
-            with patch('work_pickup.freeze_delta_input') as freeze:
-                pickup.publish(root, DAY, {}, 'early', pickup.utc_clock(DAY, 5, 22),
-                               {'id': 1, 'attempt': 1}, snapshots=[snapshot])
-                freeze.assert_not_called()
+            with patch('work_pickup.freeze_one_day_input', side_effect=ValueError('bad optional ledger')):
+                pickup.publish(root, DAY, {}, 'early', now, {'id': 1, 'attempt': 1}, snapshots=[snapshot])
             record = read_json(root / 'data/work/pickup' / f'{DAY}.json')
-            self.assertEqual(record['recovery_policy'], 'manual_only')
+            self.assertTrue(pickup.usable_record(record, DAY, now))
+            self.assertEqual(record['sha'], snapshot['sha'])
+            self.assertEqual(record['carryover_status'], 'unavailable')
+            self.assertNotIn('carryover_index', record)
+
+    def test_no_valid_snapshot_does_not_create_carryover(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            with patch('work_pickup.freeze_delta_input') as old, patch('work_pickup.freeze_one_day_input') as new:
+                pickup.publish(root, DAY, {}, 'pin', pickup.utc_clock(DAY, 6, 3), snapshots=[])
+                old.assert_not_called()
+                new.assert_not_called()
+            record = read_json(root / 'data/work/pickup' / f'{DAY}.json')
+            self.assertNotIn('carryover_index', record)
             self.assertNotIn('late_index', record)
+            self.assertIsNone(record['sha'])
 
     def test_callback_repairs_missing_pin_once_and_defers_the_first_diff(self):
         with TemporaryDirectory() as td:
@@ -245,6 +278,77 @@ class DeltaTests(unittest.TestCase):
                        link_role='source_article', description='', discovery_url=before['url'])
         after = generation(current={'ai': [entry(current)]})
         self.assertEqual(list(pickup.make_deltas({'ai': [entry(before)]}, after, set())), [])
+
+    def test_one_day_filter_ordinary_late_and_duplicates(self):
+        yesterday = str(DAY - timedelta(days=1))
+        older = str(DAY - timedelta(days=2))
+        ordinary = candidate('Important old model', 'ai', id='a', date_jst=yesterday,
+                             url='https://example.org/a', description='Original facts')
+        ordinary_old = dict(ordinary, id='older', date_jst=older, url='https://example.org/old')
+        ordinary_unknown = dict(ordinary, id='unknown', date_jst=None)
+        late = dict(ordinary, id='b', url='https://example.org/b', title='Distinct new model')
+        different_facts = dict(ordinary, description='Additional features')
+        after_cutoff = dict(ordinary, id='future', url='https://example.org/future')
+        wrong_day = dict(ordinary, id='wrong', date_jst=older, url='https://example.org/wrong')
+        unknown = dict(ordinary, id='late-unknown', date_jst=None, url='https://example.org/unknown')
+        now = pickup.utc_clock(DAY, 5, 22)
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            ledger = root / 'data/work/late'
+            ledger.mkdir(parents=True)
+            def event(row, published=now, previous=None):
+                return {'owner': 'ai', 'candidate': row, 'entry': entry(row),
+                        'published_at_utc': published.isoformat(), 'previous_candidate': previous}
+            path = ledger / f'{yesterday}.json'
+            path.write_text(json_text({'date_jst': yesterday, 'events': [
+                event(ordinary), event(late), event(different_facts, previous=ordinary),
+                event(after_cutoff, pickup.utc_clock(DAY, 5, 50)), event(wrong_day), event(unknown),
+            ]}))
+            # An older ledger must not be opened at all, even if it is invalid.
+            (ledger / f'{older}.json').write_text('INVALID')
+            snapshot = generation(recovery={'ai': [entry(ordinary), entry(ordinary_old), entry(ordinary_unknown)]})
+            meta = pickup.freeze_one_day_input(root, DAY, snapshot, now)
+            output = root / meta['path']
+            data = read_json(output)
+            self.assertEqual(data['policy'], 'previous_day_only')
+            self.assertEqual(data['date_jst'], str(DAY))
+            self.assertEqual(data['recovery_date_jst'], yesterday)
+            self.assertTrue(data['late_ledger_available'])
+            section = data['groups']['ai']
+            self.assertEqual(section['candidate_count'], 3)
+            self.assertEqual(section['source_counts'], {'ordinary': 1, 'late': 2, 'duplicate': 1})
+            detail = read_json(output.parent / section['audit']['path'])['candidates']
+            self.assertEqual({r['candidate']['date_jst'] for r in detail}, {yesterday})
+            self.assertEqual({r['candidate']['id'] for r in detail}, {'a', 'b'})
+            self.assertEqual(len(detail), 3)  # independent new facts at same URL retained
+            for part in section['parts']:
+                content = (output.parent / part['path']).read_bytes()
+                self.assertEqual(hashlib.sha256(content).hexdigest(), part['sha256'])
+            self.assertEqual(hashlib.sha256(output.read_bytes()).hexdigest(), meta['sha256'])
+            self.assertEqual(snapshot['recovery']['ai'][0], entry(ordinary))  # input intact
+
+    def test_one_day_prefers_resolved_article_for_same_fact(self):
+        yesterday = str(DAY - timedelta(days=1))
+        discovery = candidate('Model update', 'ai', id='old', date_jst=yesterday,
+                              url='https://news.google.com/x', link_role='discovery_link')
+        resolved = dict(discovery, id='resolved', url='https://example.org/article',
+                        discovery_url=discovery['url'], link_role='source_article')
+        now = pickup.utc_clock(DAY, 5, 22)
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            ledger = root / 'data/work/late'
+            ledger.mkdir(parents=True)
+            (ledger / f'{yesterday}.json').write_text(json_text({
+                'date_jst': yesterday,
+                'events': [{'owner': 'ai', 'candidate': resolved, 'previous_candidate': None,
+                            'entry': entry(resolved), 'published_at_utc': now.isoformat()}],
+            }))
+            output = root / pickup.freeze_one_day_input(
+                root, DAY, generation(recovery={'ai': [entry(discovery)]}), now,
+            )['path']
+            section = read_json(output)['groups']['ai']
+            self.assertEqual(section['candidate_count'], 1)
+            self.assertIn(resolved['url'], (output.parent / section['markdown']['path']).read_text())
 
     def test_delta_ledger_and_next_day_pack_skip_ordinary_recovery_duplicate(self):
         candidate_row = candidate('New model', 'ai', id='one', url='https://example.com/1', date_jst=str(DAY))
