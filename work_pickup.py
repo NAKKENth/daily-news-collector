@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 from work_four_domains import (
     DOMAINS, READY, archive_path, build_section, daily_rows, file_info, json_text, read_json, write_atomic, write_file,
 )
-from work_v04 import canonical, clean, digest
+from work_v04 import canonical, clean, digest, direct
 
 JST = ZoneInfo('Asia/Tokyo')
 UTC = timezone.utc
@@ -181,7 +181,7 @@ def verify_snapshot(load, day, published):
             target[group] = rows
         # Optional in old archived snapshots; new snapshots must validate the
         # exact deterministic daily representation and every split digest.
-        if manifest.get('collector_version') == '0.5' and 'daily' not in sections:
+        if manifest.get('collector_version') in ('0.5', '0.5.1') and 'daily' not in sections:
             raise ValueError('Missing daily candidate package')
         if 'daily' in sections:
             daily = sections['daily']
@@ -408,6 +408,77 @@ def freeze_delta_input(root, day, selected, now):
     return meta
 
 
+def freeze_one_day_input(root, day, selected, now):
+    """Publish ordinary recovery + added facts for D-1, never the rolling seven days.
+
+    This is a candidate list, not a verified missing-delivery list. Keep the
+    original archive/ledger intact, and omit unknown or different original days.
+    The fixed snapshot and index hashes bind every consumer to the same package.
+    """
+    recovery_day = (day - timedelta(days=1)).isoformat()
+    folder = root / 'data/work/inputs' / str(day) / 'one_day'
+    folder.mkdir(parents=True, exist_ok=True)
+    entries = defaultdict(list)
+    existing = set()
+    source_counts = {group: {'ordinary': 0, 'late': 0, 'duplicate': 0} for group in DOMAINS}
+
+    def add(owner, member, source, event=None):
+        row = member['candidate']
+        if row.get('date_jst') != recovery_day:
+            return
+        keys = {(key, facts(row)) for key in article_keys(row)}
+        if keys & existing:
+            source_counts[owner]['duplicate'] += 1
+            return
+        existing.update(keys)
+        # Copy: build_section adds candidate IDs and must not mutate the verified
+        # ordinary archive or original ledger entry.
+        copy = dict(member, kind='recovery')
+        if event is not None:
+            label = '同記事の差分・追加事実は原典で確認' if event['previous_candidate'] else '新規候補・既報照合'
+            copy.update(candidate=dict(row, title=f'【{label}】{row["title"]}'), change=event)
+        entries[owner].append(copy)
+        source_counts[owner][source] += 1
+
+    pending = [
+        (owner, member, 'ordinary', None)
+        for owner, rows in selected.get('recovery', {}).items()
+        for member in rows if member['candidate'].get('date_jst') == recovery_day
+    ]
+    ledger_path = root / 'data/work/late' / f'{recovery_day}.json'
+    cutoff = min(now, utc_clock(day, 5, 45))
+    if ledger_path.exists():
+        ledger = read_json(ledger_path)
+        if ledger['date_jst'] != recovery_day:
+            raise ValueError('One-day delta ledger date mismatch')
+        for event in ledger['events']:
+            row = event['candidate']
+            if row.get('date_jst') != recovery_day or utc(event['published_at_utc']) > cutoff:
+                continue
+            pending.append((event['owner'], dict(event['entry'], candidate=row), 'late', event))
+    # Prefer a resolved primary URL when the same fact is represented by both
+    # a discovery result and a direct article; retain independent new facts.
+    pending.sort(key=lambda item: not direct(item[1]['candidate']))
+    for owner, member, source, event in pending:
+        add(owner, member, source, event)
+
+    state = {'target_date_jst': day.isoformat(), 'generated_at_utc': now.isoformat()}
+    groups = {}
+    for group in DOMAINS:
+        section = build_section(folder, group, entries[group], state, {}, recovery=True)
+        section['source_counts'] = source_counts[group]
+        groups[group] = section
+    payload = {
+        'policy': 'previous_day_only', 'date_jst': day.isoformat(),
+        'recovery_date_jst': recovery_day, 'generated_at_utc': now.isoformat(),
+        'collection_sha': selected['sha'], 'late_ledger_available': ledger_path.exists(),
+        'groups': groups,
+    }
+    meta = write_file(folder, 'index.json', json_text(payload))
+    meta['path'] = (folder / 'index.json').relative_to(root).as_posix()
+    return meta
+
+
 def publish(root, day, by_day, mode, now, run=None, clock=None, *, snapshots=None):
     pin_path = root / 'data/work/pickup' / f'{day}.json'
     if mode in ('pin', 'early'):
@@ -421,13 +492,20 @@ def publish(root, day, by_day, mode, now, run=None, clock=None, *, snapshots=Non
         if picked is None:
             return
         selected = next((x for x in snapshots if x['sha'] == picked['sha']), None)
-        # v0.5 regular consumption is current-only. Keep the original archive
-        # and delta ledger for explicitly requested historical reconstruction,
-        # but stop producing the rolling seven-day input for daily tasks.
-        if selected and selected.get('daily_available'):
-            picked['recovery_policy'] = 'manual_only'
-        else:
-            picked['late_index'] = freeze_delta_input(root, day, selected, now)
+        # Daily consumers get only D-1 recovery candidates, even when the
+        # verified collection snapshot is from v0.4. No rolling-history input
+        # is generated. Original archives and delta ledgers stay intact.
+        picked['recovery_policy'] = 'previous_day_only'
+        if selected:
+            # One-day recovery is optional. A broken ledger or carryover pack
+            # must never prevent delivery of an otherwise verified current day.
+            try:
+                picked['carryover_index'] = freeze_one_day_input(root, day, selected, now)
+                picked['carryover_status'] = 'ready'
+            except Exception as exc:
+                picked['carryover_status'] = 'unavailable'
+                picked['carryover_error'] = type(exc).__name__
+                print('One-day carryover unavailable:', type(exc).__name__)
         pin_path.parent.mkdir(parents=True, exist_ok=True)
         write_atomic(pin_path, json_text(picked))
         print(json.dumps(picked, ensure_ascii=False))
