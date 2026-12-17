@@ -21,7 +21,7 @@ GROUP_TOPICS = {
 GROUP_IMPORTANT = {
     'motorsport': IMPORTANT,
     'pc_ai': re.compile(r'CVE-|脆弱性|リコール|security advisory|12V-2x6|melting|溶損|TrendForce|NAND|DRAM|HBM|OLED|Mini.?LED|Ryzen|GeForce|Radeon|ChatGPT|Codex|Claude|Gemini|OpenAI|Anthropic|usage limits?|rate limits?|利用制限|release notes|料金|価格改定|利用枠|ローカルAI|Snapdragon|Dimensity|Android [0-9]+',re.I),
-    'games_handhelds': re.compile(r'RPCS3|Xenia|Azahar|Dolphin|xemu|PCSX2|Cemu|ROCKNIX|TeknoParrot|Gran Turismo|Forza|iRacing|Assetto Corsa|WRC|リッジレーサー|Ridge Racer|アズールレーン|Azur Lane|ANBERNIC|AYANEO|Retroid|ハンドヘルド|firmware|互換性|compatibility|移植|delist|shutdown|オフライン|サービス終了|release candidate',re.I),
+    'games_handhelds': re.compile(r'RPCS3|Xenia|Azahar|Dolphin|xemu|xbased|PCSX2|Cemu|ROCKNIX|TeknoParrot|Gran Turismo|Forza|iRacing|Assetto Corsa|WRC|リッジレーサー|Ridge Racer|アズールレーン|Azur Lane|ANBERNIC|AYANEO|Retroid|ハンドヘルド|firmware|互換性|compatibility|移植|delist|shutdown|オフライン|サービス終了|release candidate',re.I),
     'audio': re.compile(r'IEM|イヤホン|ヘッドホン|earbuds?|headphones?|portable DAC|USB DAC|Bluetooth DAC|ポータブルDAC|TWS|LE Audio|Auracast|aptX|MEMS|発売|予約|出荷|launch|pre.?order|shipping|ANC|聴感|測定',re.I),
 }
 TRACKING = {'fbclid', 'gclid', 'mc_cid', 'mc_eid'}

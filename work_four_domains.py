@@ -8,7 +8,7 @@ from tempfile import NamedTemporaryFile, TemporaryDirectory
 
 from work_domains import AI, DOMAINS, GAMES, PC, classify, investigation_lane
 from work_v04 import (
-    GROUP_TOPICS, clean, digest, direct, research_hint, stamp, title, write_parts,
+    GROUP_TOPICS, canonical, clean, digest, direct, research_hint, stamp, title, write_parts,
 )
 
 FORMAT = 'work_four_domains'
@@ -202,6 +202,90 @@ def build_section(out, group, entries, state, context, recovery=False):
     }
 
 
+def daily_rows(group, entries, generated, day, context):
+    """Lightweight current-day work list, with a lossless mapping to current.audit.
+
+    Only exact article copies are grouped. Generic search headlines and observed
+    page changes remain independent, and differing timestamps, content, or topics
+    never disappear. Audit-lane rows are still visible for review.
+    """
+    clusters = {}
+    for entry in entries:
+        row = entry['candidate']
+        key = ('candidate', entry['candidate_id'])
+        if direct(row) and row.get('timestamp_basis') != 'page_change_observed':
+            key = (
+                'article', entry['topic'], entry['lane'], title(row),
+                canonical(row['url']), row.get('date_jst'), row.get('published_utc'),
+                row.get('date_quality'), row.get('timestamp_basis'),
+                clean(row.get('description')), row.get('link_role'),
+            )
+        clusters.setdefault(key, []).append(entry)
+
+    topics = GROUP_TOPICS['motorsport'] if group == 'motorsport' else DOMAINS[group]
+    buckets = defaultdict(list)
+    aliases = {}
+    for cluster in clusters.values():
+        first = cluster[0]
+        cid = first['candidate_id']
+        line = candidate_line(cid, first)
+        if len(cluster) > 1:
+            alias_ids = [x['candidate_id'] for x in cluster[1:]]
+            aliases[cid] = alias_ids
+            line += ' | 同一原典候補 ' + ','.join(alias_ids)
+        buckets[first['lane'], first['topic']].append((title(first['candidate']).casefold(), line))
+
+    lines = [
+        f'# {group} | {day} JST | 日次軽量候補',
+        f'生成 {generated} / 当日・日時不明 {len(entries)}件 / 確認単位 {len(clusters)}件',
+        '当日と日時不明のみ。過去回収・追加回収は通常配信では参照しない。',
+        'priority / direct / discovery / audit は調査順。候補の採否・確度・JST日付は原典で判断。',
+        '同一原典候補は確認を共有するための束。異なる製品・日時・新事実は統合しない。',
+        f'元行と追加根拠は {group}_audit.json、全候補は {group}.md。必要な箇所のみ参照。',
+    ]
+    allowed = set(context['source_ids_by_group'][group])
+    gaps = [
+        h['source_id'] + ':' + h['status'] + (' cap' if h.get('hit_cap') else '')
+        for h in context.get('source_health', [])
+        if h['source_id'] in allowed and (h['status'] != 'ok' or h.get('hit_cap'))
+    ]
+    lines.append('収集補完対象（担当に関係する未確認範囲のみ） ' + (', '.join(gaps) or '記録なし'))
+    if group == AI:
+        lines.extend(
+            'ページ監視の補完候補 ' + m['status'] + ' ' + clean(m.get('url'))
+            for m in context.get('monitor_health', [])
+            if m['status'] in ('changed', 'failed')
+            and context['catalog'].get(m['source_id'], {}).get('topic') == 'ai'
+        )
+    all_topics = tuple(dict.fromkeys(topics + tuple(sorted({e['topic'] for e in entries}))))
+    for lane in LANES:
+        count = sum(len(buckets[lane, tp]) for tp in all_topics)
+        lines.extend(('', f'## {lane} ({count})'))
+        for tp in all_topics:
+            bucket = buckets[lane, tp]
+            if bucket:
+                lines.append(f'### {tp}')
+                lines.extend(line for _, line in sorted(bucket))
+    return '\n'.join(lines) + '\n', aliases
+
+
+def build_daily(out, group, entries, state, context):
+    day, generated = state['target_date_jst'], state['generated_at_utc']
+    markdown, aliases = daily_rows(group, entries, generated, day, context)
+    stem = group + '_daily'
+    info = write_file(out, stem + '.md', markdown)
+    parts = write_parts(out, {
+        'group': stem, 'date_jst': day, 'generated_at_utc': generated, 'markdown': info['path'],
+    }, markdown, write=write_atomic)
+    for part in parts:
+        part['bytes'] = (out / part['path']).stat().st_size
+    return {
+        'policy': 'current_only', 'candidate_count': len(entries),
+        'confirmation_units': len(entries) - sum(map(len, aliases.values())),
+        'aliases': aliases, 'markdown': info, 'parts': parts,
+    }
+
+
 def publish_pack(report, state, sources, out):
     """Commit a dated Work snapshot with its index as the completion marker."""
     day = state['target_date_jst']
@@ -216,6 +300,7 @@ def publish_pack(report, state, sources, out):
             group: {
                 'current': build_section(folder, group, current[group], state, context),
                 'recovery': build_section(folder, group, recovery[group], state, context, recovery=True),
+                'daily': build_daily(folder, group, current[group], state, context),
             } for group in DOMAINS
         }
         coverage = write_file(folder, 'coverage.json', json_text(context))

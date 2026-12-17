@@ -42,7 +42,7 @@ BT_DAC = r'\b(?:Bluetooth (?:(?:USB|portable) )?(?:DAC|(?:audio )?receiver)|BTR\
 PORTABLE_DAC = r'\b(?:(?:USB|portable|dongle) (?:audio )?DAC|DAC dongle)\b|ポータブルDAC'
 WIRED = r'\b(?:wired (?:headphones?|earphones?|earbuds?)|IEMs?|in-ear monitors?|headphones?|earphones?)\b|有線イヤホン|有線ヘッドホン'
 TWS = r'\b(?:true wireless|TWS|AirPods|wireless (?:buds|earbuds)|earbuds)\b|完全ワイヤレス'
-EMU = r'\b(?:emulators?|RPCS3|PCSX2|Xenia|Azahar|Cemu|TeknoParrot|Dolphin Emulator)\b|エミュレータ'
+EMU = r'\b(?:emulators?|RPCS3|PCSX2|Xenia|Azahar|Cemu|xemu|xbased|TeknoParrot|Dolphin Emulator)\b|エミュレータ'
 GAME_ACCESSORY = (
     r'\b(?:gamepads?|(?:game|gaming|Xbox|Switch|PS[45]|wireless) controllers?|'
     r'DualSense|Wolverine V\d+|8BitDo|game controllers?|racing wheels?|wheelbase|'

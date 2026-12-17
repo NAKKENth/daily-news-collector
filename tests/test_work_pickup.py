@@ -48,6 +48,18 @@ class SelectionTests(unittest.TestCase):
                 pickup.publish(root, DAY, groups, 'pin', CUTOFF)
             self.assertEqual(path.read_bytes(), before)
 
+    def test_daily_snapshot_does_not_freeze_rolling_recovery(self):
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            snapshot = dict(generation('all', -24), daily_available=True)
+            with patch('work_pickup.freeze_delta_input') as freeze:
+                pickup.publish(root, DAY, {}, 'early', pickup.utc_clock(DAY, 5, 22),
+                               {'id': 1, 'attempt': 1}, snapshots=[snapshot])
+                freeze.assert_not_called()
+            record = read_json(root / 'data/work/pickup' / f'{DAY}.json')
+            self.assertEqual(record['recovery_policy'], 'manual_only')
+            self.assertNotIn('late_index', record)
+
     def test_callback_repairs_missing_pin_once_and_defers_the_first_diff(self):
         with TemporaryDirectory() as td:
             root = Path(td)
@@ -165,14 +177,36 @@ class IntegrityTests(unittest.TestCase):
         fixture.state.update(scope='all', catalog_sources=len(fixture.sources), overall_status='partial')
         fixture.write(fixture.report / 'coverage.json', {'generated_at_utc': fixture.state['generated_at_utc'], 'sources': []})
         entry = fixture.publish()
-        manifest = dict(fixture.state, work_four_domains=entry)
+        manifest = dict(fixture.state, work_four_domains=entry, collector_version='0.5')
         files = {'data/latest/manifest.json': json_text(manifest).encode()}
         folder = pickup.archive_path(str(origin))
         files.update({f'{folder}/{path.name}': path.read_bytes() for path in fixture.out.iterdir()})
         published = pickup.utc_clock(origin, 4, 5)
-        self.assertEqual(pickup.verify_snapshot(files.__getitem__, origin, published)['scope'], 'all')
+        result = pickup.verify_snapshot(files.__getitem__, origin, published)
+        self.assertEqual(result['scope'], 'all')
+        self.assertTrue(result['daily_available'])
         with self.assertRaisesRegex(ValueError, 'Target day'):
             pickup.verify_snapshot(files.__getitem__, origin + timedelta(days=1), published)
+        original_daily = files[f'{folder}/ai_daily.md']
+        files[f'{folder}/ai_daily.md'] += b'broken'
+        with self.assertRaisesRegex(ValueError, 'integrity'):
+            pickup.verify_snapshot(files.__getitem__, origin, published)
+        files[f'{folder}/ai_daily.md'] = original_daily
+        # Pre-v0.5 snapshots remain valid and use current, not daily.
+        index = json.loads(files[f'{folder}/index.json'])
+        for sections in index['groups'].values():
+            sections.pop('daily')
+        index_text = json_text(index)
+        files[f'{folder}/index.json'] = index_text.encode()
+        manifest['work_four_domains']['index'] = pickup.file_info(f'{folder}/index.json', index_text)
+        files['data/latest/manifest.json'] = json_text(manifest).encode()
+        with self.assertRaisesRegex(ValueError, 'Missing daily'):
+            pickup.verify_snapshot(files.__getitem__, origin, published)
+        manifest['collector_version'] = '0.4'
+        files['data/latest/manifest.json'] = json_text(manifest).encode()
+        result = pickup.verify_snapshot(files.__getitem__, origin, published)
+        self.assertEqual(result['scope'], 'all')
+        self.assertFalse(result['daily_available'])
         files[f'{folder}/ai.md'] += b'broken'
         with self.assertRaisesRegex(ValueError, 'integrity'):
             pickup.verify_snapshot(files.__getitem__, origin, published)

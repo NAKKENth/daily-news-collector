@@ -107,7 +107,7 @@ for label,domain,topic in [
     add('games_handhelds',label,domain,topic,role=role,tier='core' if label in ('Android Authority Handheld','Notebookcheck Handheld','Retro Dodo','Retroid','AYN','AYANEO','ANBERNIC','GTPlanet','Traxion','OverTake','Azur Lane JP') else 'all')
 for label,repo,topic in [
  ('RPCS3','RPCS3/rpcs3','emulators'),('Xenia Canary','xenia-canary/xenia-canary','emulators'),
- ('xemu','xemu-project/xemu','emulators'),('Dolphin','dolphin-emu/dolphin','emulators'),
+ ('xemu','xemu-project/xemu','emulators'),('xbased','crazyriddler/xbased','emulators'),('Dolphin','dolphin-emu/dolphin','emulators'),
  ('Cemu','cemu-project/Cemu','emulators'),('Azahar','azahar-emu/azahar','emulators'),
  ('Eden mirror','eden-emulator/mirror','emulators'),
  ('ROCKNIX','ROCKNIX/distribution','handhelds'),('ROCKNIX nightly','ROCKNIX/distribution-nightly','handhelds'),
@@ -118,6 +118,7 @@ for label,repo,topic in [
 for label,repo,topic in [
  ('ROCKNIX merged PR','ROCKNIX/distribution','handhelds'),
  ('RPCS3 merged PR','RPCS3/rpcs3','emulators'),
+ ('xbased merged PR','crazyriddler/xbased','emulators'),
  ('Dolphin merged PR','dolphin-emu/dolphin','emulators'),
  ('GammaOS merged PR','TheGammaSqueeze/GammaOSNext','handhelds')]:
     git('games_handhelds',label,repo,topic,tier='all',kind='github_merged_pr')
