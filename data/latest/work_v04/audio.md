@@ -1,32 +1,33 @@
 # audio preflight v0.4 | 2026-12-16 JST
-生成: 2026-12-17T07:16:45+00:00
-候補 122行 / 見出しグループ 114 / 同一見出し整理 8行。候補のみ。
+生成: 2026-12-17T13:13:23+00:00
+候補 129行 / 見出しグループ 121 / 同一見出し整理 8行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-e-earphone:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:partial, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial, audio-headfonia:skipped, audio-headfonics:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (25)
+## priority (26)
 ### wired
-C0116 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/new-arrivals/products/ioaudio-pittore-2dd-4ba-in-ear-headphone | 別候補はaudit参照 | 調査束 v03:334e4bb7c677
+C0123 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/new-arrivals/products/ioaudio-pittore-2dd-4ba-in-ear-headphone | 別候補はaudit参照 | 調査束 v03:334e4bb7c677
 C0095 Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound | samsung.com | 12/16 23:17 discovery_index | 5候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:e3344883e394
 C0052 Camerton、12/22に銀座で新ヘッドホン「Binom-ER 2027」を世界初公開＆初試聴会 | PHILE WEB | 12/16 19:00 article_metadata | https://www.phileweb.com/news/audio/202612/16/28536.html
 C0096 Google Find Hub could soon warn you when you leave even a single earbud behind | Android Authority | 12/16 22:39 discovery_index | 見出し検索
 C0021 Headphones in Colorado | Head-Fi.org | 12/16 03:03 discovery_index | 見出し検索
 C0005 I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs | SHENZHENAUDIO | 12/16 02:29 article_metadata | https://shenzhenaudio.com/blogs/news/i-o-audio-pittore-a-new-take-on-mid-range-hybrid-iems
 C0003 In-ear Headphone - shenzhenaudio | shenzhenaudio | 12/16 03:05 discovery_index | 見出し検索
-C0119 Kiwi Ears x B Media Terras V2 Headphone Cable | Modular Audio Cable | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b-media-terras-v2-headphone-cable
-C0120 Kiwi Ears x B_Media: Terras V2 | Modular 4N Copper IEM Cable | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b_media-terras-v2
+C0126 Kiwi Ears x B Media Terras V2 Headphone Cable | Modular Audio Cable | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b-media-terras-v2-headphone-cable
+C0127 Kiwi Ears x B_Media: Terras V2 | Modular 4N Copper IEM Cable | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b_media-terras-v2
+C0115 Over Ear Headphone. Great sub bass | Head-Fi.org | 12/16 06:27 discovery_index | 見出し検索
 C0102 UA React Headphones: Waterproof Information | JBL | 12/16 22:20 discovery_index | 見出し検索
 C0049 【動画】イヤーカフ型「ながら聴き」イヤホン、最新トレンドを専門誌編集長に聞く！｜動画シリーズ「オーディオ聴き記」 | PHILE WEB | 12/16 18:00 article_metadata | https://www.phileweb.com/news/d-av/202612/16/66642.html
 C0020 ガラス振動板を含むハイブリッドドライバー構成！ SGENEの新たな有線イヤホン「Ruri」を聴いてきた | PHILE WEB | 12/16 07:00 article_metadata | https://headphone.phileweb.com/2026/12/16/sgene-ruri
 C0035 ソニー、2016 - 2020年発売の「ブラビア」一部機種でスマートスピーカー連携を終了 | PHILE WEB | 12/16 12:40 article_metadata | https://www.phileweb.com/news/d-av/202612/16/66640.html
 ### portable_dac
 C0018 recomendation Amp and DAC for Susvara Unveiled | Audio Science Review (ASR) Forum | 12/16 04:55 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:556f73053bd1
-C0121 EvoAria Lume Portable USB DAC and Headphone Amplifier | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:7239a98dc996
+C0128 EvoAria Lume Portable USB DAC and Headphone Amplifier | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier | 別候補はaudit参照 | 調査束 v03:7239a98dc996
 C0028 DAC/AMP Combo advice for | Audio Science Review (ASR) Forum | 12/16 06:56 discovery_index | 見出し検索
 C0070 Electro-acoustic notes: dB/mW vs dB/V, amplifier output impedance, and rear-chamber damping in micro dynamic drivers | Audio Science Review (ASR) Forum | 12/16 10:54 discovery_index | 見出し検索
-C0114 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! 2026-12-14 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155829.html
+C0121 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! 2026-12-14 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1155829.html
 ### tws
 C0048 AirPods Max 3: Everything to Expect | MacRumors | 12/16 18:00 article_metadata | https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect
 C0058 Convenient audio recording from wireless headphones | Sony | 12/16 06:52 discovery_index | 見出し検索
@@ -38,7 +39,7 @@ C0006 Soundcore P31i translation earbuds drop under $35 on Amazon | SoundGuys | 
 
 ## direct (23)
 ### wired
-C0118 TOPPING Groove Phono Preamplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/topping-groove-phono-preamplifier | 別候補はaudit参照 | 調査束 v03:b6a40873e4ce
+C0125 TOPPING Groove Phono Preamplifier | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/products/topping-groove-phono-preamplifier | 別候補はaudit参照 | 調査束 v03:b6a40873e4ce
 C0051 A-PAB、9月度テレビ視聴動向リサーチの結果を公表。「放送」「ネット」両面から4Kコンテンツ利用が拡大 | PHILE WEB | 12/16 18:44 feed_published | http://www.phileweb.com/news/d-av/202612/16/66643.html
 C0032 Amazon Music、初の年間CD／アナログレコードランキングを発表。CDはSnow Manが2冠、アナログは米津玄師が首位 | PHILE WEB | 12/16 02:08 feed_published | http://www.phileweb.com/news/hobby/202612/16/8811.html
 C0055 Amazonが「Vポイント」に対応。三井住友カード／Olive決済で還元率＋0.6％ | PHILE WEB | 12/16 16:35 feed_published | http://www.phileweb.com/news/hobby/202612/16/8816.html
@@ -63,8 +64,11 @@ C0007 Get clearer dialogue and deeper bass with $150 off the TCL S60K soundbar |
 C0012 HP Smart Tank 6003 Printer Review | RTINGS Headphones | 12/16 04:58 feed_published | https://www.rtings.com/printer/reviews/hp/smart-tank-6003
 C0071 多面体デザインを採用したAULUMUのAirPodsケースが入荷、AirPods Pro 3対応モデルなど計5種類 | AKIBA PC Hotline | 12/16 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164559.html
 
-## discovery (66)
+## discovery (72)
 ### wired
+C0118 (PD # 1) Campfire Audio Clara with Time Stream Ultra Cable | Head-Fi.org | 12/16 10:16 discovery_index | 見出し検索
+C0120 (PD # 1) Lotoo Paw GT2 with W1 Transmitter | Head-Fi.org | 12/16 10:16 discovery_index | 見出し検索
+C0116 Antipodes K30 - trades | Head-Fi.org | 12/16 10:16 discovery_index | 見出し検索
 C0023 Audeze Maxwell 1 OG Playstation | Head-Fi.org | 12/16 01:10 discovery_index | 見出し検索
 C0104 Brise Ibuki LE - Mint | Head-Fi.org | 12/16 14:01 discovery_index | 見出し検索
 C0084 Chord Hugo TT2 (Black) – Good Condition, Complete w/ Box & Accessories | Head-Fi.org | 12/16 10:16 discovery_index | 見出し検索
@@ -73,9 +77,11 @@ C0001 Digital audio players | Linsoul Audio | 12/16 17:31 discovery_index | 見�
 C0039 Double Helix Complement 2.0 for HD 800. 10 ft, dual Furutech 3-pin XLR + 1/4-inch adapter | Head-Fi.org | 12/16 07:15 discovery_index | 見出し検索
 C0008 Evenir Ascension 4w 6N pure silver - HEX upgrade cable | Head-Fi.org | 12/16 01:10 discovery_index | 見出し検索
 C0044 FIR XE6 Xenon | Head-Fi.org | 12/16 05:26 discovery_index | 見出し検索
+C0119 FPD Hongshu EH1 v4 | Head-Fi.org | 12/16 03:37 discovery_index | 見出し検索
 C0105 HiFiMAN Susvara (3.5mm) – Practically Brand New, Complete w/ Black Stock Cables | Head-Fi.org | 12/16 10:16 discovery_index | 見出し検索
 C0042 Hugo M Scaler/TT2|Qutest BNC Starter Kit | Head-Fi.org | 12/16 11:46 discovery_index | 見出し検索
 C0041 Ibasso DX170 | Head-Fi.org | 12/16 07:15 discovery_index | 見出し検索
+C0114 Introducing YBA VIBE W1 - Compact Desktop Streamer | Head-Fi.org | 12/16 15:20 discovery_index | 見出し検索
 C0022 JM Audio Edition XTC2 | Head-Fi.org | 12/16 04:24 discovery_index | 見出し検索
 C0010 Orders - MusicTeck | MusicTeck | 12/16 02:35 discovery_index | 見出し検索
 C0093 Our 2026 Bang For Buck Awards | Headfonics | 12/16 19:44 discovery_index | 見出し検索
@@ -90,6 +96,7 @@ C0009 STAX SR-407 Signature – Excellent Working Condition – Original Box | H
 C0045 The Complete FiiO BTR Series Guide: Which One is Right For You? | HiFiGo | 12/16 06:37 discovery_index | 見出し検索
 C0086 Violectric V222 | Head-Fi.org | 12/16 07:59 discovery_index | 見出し検索
 C0043 ZMF Atrium Open Stabilized Resin | Head-Fi.org | 12/16 13:16 discovery_index | 見出し検索
+C0117 ZMF Bokeh Stabilized "Magritte" w/Tuning Kit | Head-Fi.org | 12/16 10:16 discovery_index | 見出し検索
 C0106 新製品 アーカイブ - 392ページ目 (396ページ中) | e-earphone.blog | 12/16 19:59 discovery_index | 見出し検索
 ### portable_dac
 C0069 equalizer | Audio Science Review (ASR) Forum | 12/16 17:17 discovery_index | 見出し検索

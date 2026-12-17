@@ -1,6 +1,8 @@
-# pc_hardware_recovery | 2026-12-16 JST | 2026-12-17T07:16:45+00:00 | 候補のみ
-## discovery (330)
+# pc_hardware_recovery | 2026-12-16 JST | 2026-12-17T13:13:23+00:00 | 候補のみ
+## discovery (331)
 ### pc_technology
+R0095 Microsoft 365 Excel – XLOOKUP failure following December 2026 update – Sbusiness disruption | Microsoft Community Hub | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0089 MICROSOFT WORD AND EXCEL ARE NOT OPENDED, | Microsoft Learn | 12/13 23:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0094 MS Office Not working | Microsoft Learn | 12/13 15:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0092 My Word and excel is not working | Microsoft Learn | 12/13 23:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0109 New apps | Microsoft | 12/13 17:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13

@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-16 JST | 見逃し回収
-生成 2026-12-17T07:16:45+00:00 / 候補 362件
+生成 2026-12-17T13:13:23+00:00 / 候補 363件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -26,7 +26,7 @@ R0347 December 8, 2026-KB5137297 Cumulative Update for .NET Framework 4.8.1 for 
 R0334 December 8, 2026-KB5139776 Cumulative Update for .NET Framework 3.5, 4.8 and 4.8.1 for Windows Server 2022 | Microsoft Support | 12/09 05:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
 R0348 KB5134638: Servicing stack update for Windows 10, version 1607 and Windows Server 2016: December 8, 2026 | Microsoft Support | 12/09 03:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
 R0285 PC boot loop no display after windows update? How to fix | Microsoft Community Hub | 12/10 21:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0362 ポタフェス＞飯田ピアノ、伊NTS Audioの40万円超フラグシップIEM「AURORA」初披露。「reTONE」のiOS／Windows 10 Mobile版も | PHILE WEB | 12/11 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:81f655bb7925
+R0363 ポタフェス＞飯田ピアノ、伊NTS Audioの40万円超フラグシップIEM「AURORA」初披露。「reTONE」のiOS／Windows 10 Mobile版も | PHILE WEB | 12/11 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:81f655bb7925
 R0166 install error 0x800f0831 during windows 11 pro update for "2026-12 Update (KB5143899) (26300.10253)" | Microsoft Learn | 12/12 23:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0055 Your 8 or 9 of December Windows Update (or its attached Servicing Stack Update) broke Audio Service | Microsoft Learn | 12/14 08:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 ### pc_technology
@@ -47,7 +47,7 @@ R0088 e.g., How to fix win32kfull.sys BSOD SYSTEM_SERVICE_EXCEPTION on my Window
 ### pc_technology
 R0001 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/15 14:34 feed_published | https://www.nichepcgamer.com/archives/post-134081.html | 元の日付 2026-12-15
 
-## discovery (330)
+## discovery (331)
 ### processors
 R0337 General Purpose Compute on Microsoft Azure: Refresh to Intel® Xeon® 6 Processors for Up to 1.50X the Compute Throughput | Intel | 12/09 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-09
 R0210 Host Setup - vGPU for Compute — Rack Scale GPU Virtualization | NVIDIA Docs | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
@@ -65,6 +65,7 @@ R0227 Missing event logging providers on Exchange Server 2019 on Windows Server 
 R0361 DSP ASIO Bridge - open-source VST3 & auto-rate ASIO bridge for Windows 11 | Audio Science Review (ASR) Forum | 12/15 14:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 ### displays
 R0209 Plasma 6.8.4 multi-monitor setup lags out and completely unresponsive | NVIDIA Developer Forums | 12/11 06:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0362 Sennheiser IE 900 – Audiophile In-Ear Monitors | eu.sennheiser-hearing.com | 12/14 19:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 ### pc_peripherals
 R0103 Excel LTSC 2021 – Ctrl + Mouse Wheel Zoom Not Working Even After Complete PC Replacement | Microsoft Learn | 12/13 15:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 ### pc_technology
@@ -301,5 +302,3 @@ R0105 Line: 232 script error when signing in excel | Microsoft Learn | 12/13 00:
 R0098 Lost old email | NVIDIA Developer Forums | 12/13 10:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0107 Lumberjack Simulator 3D | Microsoft Store | 12/13 07:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0090 Manual Phone Verification Request – Region: Bangladesh (+880) | NVIDIA Developer Forums | 12/13 16:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0095 Microsoft 365 Excel – XLOOKUP failure following December 2026 update – Sbusiness disruption | Microsoft Community Hub | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0089 MICROSOFT WORD AND EXCEL ARE NOT OPENDED, | Microsoft Learn | 12/13 23:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13

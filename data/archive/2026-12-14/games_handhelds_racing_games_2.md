@@ -1,5 +1,6 @@
-# racing_games / 2026-12-14 / 候補 51–96
+# racing_games / 2026-12-14 / 候補 51–97
 
+- [Immersive Performance 1.0.30 - overtake.gg](https://news.google.com/rss/articles/CBMib0FVX3lxTFBKYl9fQXY1Yi1Jd25DTDIxYk1iUi0yREFQMzZ3U1ZYWjJ1bXJwV2NwdFBycjFFMk84QWJjNWpsdWViS0w3dVFTVzcwN0kyMVJ5OG53SW9QeVhJMzM1TVpWRG1wRml5ZE1QcHduWUJ4Yw?oc=5) — OverTake｜要確認｜2026-12-13T20:38:58+00:00 UTC｜discovery_index
 - [Immersive Trophies 1.0.15 - overtake.gg](https://news.google.com/rss/articles/CBMia0FVX3lxTFAtY0VtYkt4eVEtMXJNc2dqZG9SZHlBNWVQdDVmRHYyR1VlU2VMc1JJTVQ1ZlE0TjRNeTYzNFFRTnR1TDFUckNwcDFycElueUFCMldTTDdNQldTV3dHTHhVaDVseTNUeXlBanV3?oc=5) — OverTake｜要確認｜2026-12-13T16:55:52+00:00 UTC｜discovery_index
 - [Indiana 500 (Lapwerks Track) 1.0.0 - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTFBuUVNhYTM5MF8ybVJKRDBEbm1KRVFmYmpBWGFYSlp3UGdDSWY4djFNMHVIbW9ZWDQ4eGVzZHgyVk1hSTVtY3lId3BFR0dCUklLelk0ZUhBTXVSQ2FTM0dPLWpNeGRLYXNEc1NiNnM1TDBlY2N2eFE?oc=5) — OverTake｜要確認｜2026-12-14T03:39:43+00:00 UTC｜discovery_index
 - [Iron Sharpens Iron Racing — GT7 League (PS5, Clean Racing, All Levels) - GTPlanet](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNENmdXdjZWd1a3JGZUk4NWozSmh5ejdXTEl4MFJwZmNLTTdtbVktZjNwNGdIckU4ck5kdUs1TlJ3cjJRQzJJRjdTTnNqQ0gtMnRRRkl0VnliQVR6THpDQVUzcVJQTHRlQXBrUUFWSzZGM0ZiVC1wSGdleGh1bWZmNWxKMmRVRjFsaFowNEVFVFRsdlpPYjhRWkFXd2pOcnAtT3pmU3hOMmJKMERDMDJCOHc1Z1pyaldnWjBVdmln?oc=5) — GTPlanet｜要確認｜2026-12-14T09:12:07+00:00 UTC｜discovery_index

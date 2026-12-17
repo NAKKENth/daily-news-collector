@@ -1,6 +1,7 @@
-# pc_hardware_daily | 2026-12-16 JST | 2026-12-17T07:16:45+00:00 | 候補のみ
+# pc_hardware_daily | 2026-12-16 JST | 2026-12-17T13:13:23+00:00 | 候補のみ
 ## discovery (105)
 ### pc_technology
+C0188 Integrating I2S Audio and MJPEG Video over Ethernet with NVIDIA Holoscan Sensor Bridge | NVIDIA Developer Forums | 12/16 21:37 discovery_index | 見出し検索・詳細JSON参照
 C0222 Intel AX201 regulatory testing | Intel Community | 12/16 22:56 discovery_index | 見出し検索・詳細JSON参照
 C0003 Intel Partner Alliance | Intel | 12/16 06:46 discovery_index | 見出し検索・詳細JSON参照
 C0237 Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET | Microsoft Dev Blogs | 12/16 05:13 discovery_index | 見出し検索・詳細JSON参照
@@ -62,7 +63,7 @@ C0049 What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega G
 C0177 Which character and rendering pipeline were used in the CES 2025 NVIDIA ACE Audio2Face demo? | NVIDIA Developer Forums | 12/16 19:47 discovery_index | 見出し検索・詳細JSON参照
 C0235 Why blockchain could soon make financial services faster and give investors more choice | Microsoft Source | 12/16 02:21 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (5)
+## audit (4)
 ### semiconductors
 C0002 TSMC Online | TSMC | 12/16 16:21 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
 ### displays
@@ -70,4 +71,3 @@ C0023 【本日みつけたお買い得品】1万6千円台で240Hz！アイオ�
 ### pc_technology
 C0001 Outlook - Microsoft | Microsoft | 12/16 01:57 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
 C0024 【本日みつけたお買い得品】5万2千円引きで9万円切り！Dellの15.6型ノートPCがAmazonで安い | PC Watch | 12/16 00:05 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165112.html | retail_or_referral_promotion
-C0022 【本日みつけたお買い得品】山でも改札でも使えるGarminの頑丈スマートウォッチが1万888円引き！ | PC Watch | 12/16 00:09 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165106.html | retail_or_referral_promotion

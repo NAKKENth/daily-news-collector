@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-16 JST | 対象日と日時不明
-生成 2026-12-17T07:16:45+00:00 / 候補 251件
+生成 2026-12-17T13:13:23+00:00 / 候補 251件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -49,7 +49,7 @@ C0085 MINIX Launches ER949-AI Ultra Mini Workstation with Integrated Hardware Mo
 C0030 NVIDIA SHIELD TV Refresh Might Be Around the Corner with New Hardware and OS | TechPowerUp | 12/16 00:55 feed_published | https://www.techpowerup.com/355837/nvidia-shield-tv-refresh-might-be-around-the-corner-with-new-hardware-and-os
 C0156 Windows Drops Legacy BIOS Boot, and Insider Builds Go UEFI-Only in January 2027 | Hardware Busters | 12/16 04:08 article_metadata | https://hwbusters.com/news/windows-drops-legacy-bios-boot-and-insider-builds-go-uefi-only-in-january-2027
 
-## direct (105)
+## direct (106)
 ### processors
 C0166 Intel Core Ultra 9 4970K BFC’s Xe3 iGPU With 16 Compute Units Delivers 32% Lower Geekbench 6 OpenCL Performance Than Arrow Lake | Wccftech | 12/16 19:44 feed_published | https://wccftech.com/ultra-9-4970k-bfc-xe3-igpu-delivers-32-lower-geekbench-6-opencl-performance-than-arrow-lake
 C0165 Qwen4-35B Now Runs Full-Context On 16GB RTX 5080 And M6 Macs, As Google’s LiteRT-LM Shrinks The Model To Just 10 GiB Of GPU Memory | Wccftech | 12/16 19:50 feed_published | https://wccftech.com/qwen4-35b-now-runs-full-context-on-16gb-rtx-5080-and-m6-macs-as-googles-litert-lm-shrinks-the-model-to-just-10-gib-of-gpu-memory
@@ -62,7 +62,7 @@ C0152 Micron 5×00 SATA SSDs Slow to a Crawl at 65,535 Power-On Hours, and the 5
 C0160 Server DDR5 Memory Spot Prices Have Plummeted By Nearly 40% From Their Peak, But PC Gamers Are Still Waiting For Cheaper RAM | Wccftech | 12/16 21:32 feed_published | https://wccftech.com/server-ddr5-memory-spot-prices-have-plummeted-by-nearly-40-from-their-peak-but-pc-gamers-are-still-waiting-for-cheaper-ram
 ### semiconductors
 C0157 2nm半導体「作れる」から「使える」へ 最速製造目指すRapidusの次なる一手：SEMICON Japan 2026（1/2 ページ） | ITmedia Mobile | 12/16 07:30 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/16/news038.html
-C0112 AI時代のセキュリティと半導体ニーズに応え続けるインテル | PC Watch | 12/16 16:49 feed_published | https://pc.watch.impress.co.jp/docs/news/2165378.html
+C0112 AI時代のセキュリティと半導体ニーズに応え続けるインテル | PC Watch | 12/16 16:49 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165378.html
 C0108 Nun offiziell: TSMC baut zweiten Fabrikcampus in den USA | ComputerBase | 12/16 17:45 feed_published | https://www.computerbase.de/news/wirtschaft/nun-offiziell-tsmc-baut-zweiten-fabrikcampus-in-den-usa.100846
 ### ai_hardware
 C0039 Nvidia reportedly pauses AI chip shipments to China | TechCrunch | 12/16 00:11 feed_published | https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china
@@ -77,8 +77,8 @@ C0139 Magic Keyboard, Mouse, and Trackpad get new firmware updates | 9to5Mac | 1
 C0145 カラーシフト塗装の軽量マウス「X2 CrazyLight 2 PRX Edition」がPulsarから | AKIBA PC Hotline | 12/16 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164637.html
 ### pc_technology
 C0083 1047 Games Makes Splitgate and Empulse Free-To-Play, Gives Away Next Game to Empulse Buyers | TechPowerUp | 12/16 08:12 feed_published | https://www.techpowerup.com/355852/1047-games-makes-splitgate-and-empulse-free-to-play-gives-away-next-game-to-empulse-buyers
-C0095 2026年PC Watch年末座談会を12月21日20時より生配信！ | PC Watch | 12/16 14:28 feed_published | https://pc.watch.impress.co.jp/docs/news/2165310.html
-C0094 3万円台で筆圧1万6千段階の液タブ、HUION「Kamvas 12(Gen 3)」 | PC Watch | 12/16 14:41 feed_published | https://pc.watch.impress.co.jp/docs/news/2165318.html
+C0095 2026年PC Watch年末座談会を12月21日20時より生配信！ | PC Watch | 12/16 14:28 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165310.html
+C0094 3万円台で筆圧1万6千段階の液タブ、HUION「Kamvas 12(Gen 3)」 | PC Watch | 12/16 14:41 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165318.html
 C0105 Anker Solix Solarbank Max: Drei Geräte parallel für 13.800 Watt Leistung betreiben | ComputerBase | 12/16 19:21 feed_published | https://www.computerbase.de/news/smart-home/anker-solix-solarbank-max-drei-geraete-parallel-fuer-13-800-watt-leistung-betreiben.100850
 C0133 Apple adia Siri Recap e Live Rewind no watchOS 27.3 após alertas de privacidade | VideoCardz | 12/16 23:46 feed_published | https://tugatech.com.pt/t96059-apple-adia-siri-recap-e-live-rewind-no-watchos-27-3-apos-alertas-de-privacidade
 C0073 Apple Home Collection chega às lojas com acessórios LG e Schneider: fechadura só em 2027 | VideoCardz | 12/16 03:51 feed_published | https://tugatech.com.pt/t95994-apple-home-collection-chega-as-lojas-com-acessorios-lg-e-schneider-fechadura-so-em-2027
@@ -97,7 +97,7 @@ C0161 Elden Ring Path Tracing Mod Outshines NVIDIA DLSS 5 Neural Rendering, But 
 C0084 Epic Games CEO Thinks AI Could Build a GTA 6-Sized Game Within Months | TechPowerUp | 12/16 07:59 feed_published | https://www.techpowerup.com/355853/epic-games-ceo-thinks-ai-could-build-a-gta-6-sized-game-within-months
 C0123 Ex-CEO da Volkswagen alerta que carros chineses podem valer quase zero em cinco anos | VideoCardz | 12/16 20:27 feed_published | https://tugatech.com.pt/t96034-ex-ceo-da-volkswagen-alerta-que-carros-chineses-podem-valer-quase-zero-em-cinco-anos
 C0086 Google fecha acordo plurianual com o New York Times para treinar IA e gerar resumos | VideoCardz | 12/16 06:41 feed_published | https://tugatech.com.pt/t96003-google-fecha-acordo-plurianual-com-o-new-york-times-para-treinar-ia-e-gerar-resumos
-C0093 Google、鼻歌から曲を作れる音楽生成モデル「Lyria 4」。部分編集も可能に | PC Watch | 12/16 15:14 feed_published | https://pc.watch.impress.co.jp/docs/news/2165336.html
+C0093 Google、鼻歌から曲を作れる音楽生成モデル「Lyria 4」。部分編集も可能に | PC Watch | 12/16 15:14 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165336.html
 C0081 GTA 6 Achievement With Profane Name Keeps Getting Xbox Players Suspended | TechPowerUp | 12/16 08:41 feed_published | https://www.techpowerup.com/355857/gta-6-achievement-with-profane-name-keeps-getting-xbox-players-suspended
 C0033 Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI | Tom’s Hardware | 12/16 00:03 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured
 C0062 HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」 | PC Watch | 12/16 06:19 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165121.html
@@ -157,8 +157,9 @@ C0147 コロンバスサークルのPS2用HDMIコンバーターにUSB Type-C給
 C0096 デル、約150万円のRTX Spark搭載ミニPC。2千億パラメータのモデルも動く | PC Watch | 12/16 12:55 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165261.html
 C0141 ド派手な溶岩デザインを採用した特別仕様のレバーレスアケコン「HA10+ Vulcan」が展示中 | AKIBA PC Hotline | 12/16 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164628.html
 C0144 宙に浮いたような構造のピラーレスPCケース「TG7」がMONTECHから | AKIBA PC Hotline | 12/16 12:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164999.html
+C0022 山でも改札でも使えるGarminの頑丈スマートウォッチが1万888円引き！ | PC Watch | 12/16 00:09 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165106.html
 C0064 攻撃AIをゲームで足止め/検知。AWS環境での実験結果が公開 | PC Watch | 12/16 06:12 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165000.html
-C0113 最大128GB、PALITがNVIDIA RTX Spark N1XミニPCを発表 | PC Watch | 12/16 16:12 feed_published | https://pc.watch.impress.co.jp/docs/news/2165369.html
+C0113 最大128GB、PALITがNVIDIA RTX Spark N1XミニPCを発表 | PC Watch | 12/16 16:12 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165369.html
 C0150 涵蓋 RTX Pro 6000D 與 RTX Pro 5500，NVIDIA 部分產品將暫停出口至中國市場 | BenchLife | 12/16 09:03 article_metadata | https://benchlife.info/nvidia-halt-rtx-pro-6000d-rtx-pro-5500-rtx-pro-5000-china-shipment
 C0061 経営難のゲームセンターは「宣伝費」、闘劇の松田氏が30年大会を続ける理由 | PC Watch | 12/16 06:23 article_metadata | https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html
 C0063 電池14時間、価格は20万円切り。約1.2kgのASUS ExpertBook A7 | PC Watch | 12/16 06:16 article_metadata | https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html
@@ -212,4 +213,3 @@ C0055 From Classroom to Insight in Under 60 Minutes | Intel® Industry Solution 
 C0185 Getting Started with the NICo Terraform Provider | NVIDIA Docs | 12/16 12:02 discovery_index | 見出し検索・詳細JSON参照
 C0213 IAM Senior Engineer in MARKHAM, Canada | Advanced Micro Devices, Inc | AMD | 12/16 18:37 discovery_index | 見出し検索・詳細JSON参照
 C0224 IndusVision | Intel | 12/16 09:38 discovery_index | 見出し検索・詳細JSON参照
-C0188 Integrating I2S Audio and MJPEG Video over Ethernet with NVIDIA Holoscan Sensor Bridge | NVIDIA Developer Forums | 12/16 21:37 discovery_index | 見出し検索・詳細JSON参照

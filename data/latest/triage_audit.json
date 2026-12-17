@@ -135,15 +135,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "b3a2e5f63281557c4dbc9677",
-    "group": "motorsport",
-    "topic": "Dakar",
-    "title": "- Dakar official website",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlhfTm4yeG9FbTlvbVBsVG1INHFuZG5KUV8wWk5NUjZNbmR3b0RBVXdQMUZTZXV3N3hWajhTNmRTYlZDY2Y0VkxLejV5dUUyR05XX0FaY3lmRkctd2E5WGhZaHVTeVl3Q09ha0RuLVUwWlgxR0dsUlpzUXZySlNRaFdwVFpOS2d1R2J0eHFMYlhKVlRzOWptcGJEc20tT0p2REo5dnVPWjVBMy02Wk8xUVNMM0MycGJQN1FhdTd5N0c2UXJ4OHdJdHpWeXJaVFd1NEEySw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "81373aa4cf6b7e07dec7dbe5",
     "group": "motorsport",
     "topic": "Dakar",
@@ -1134,15 +1125,6 @@
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "211a734ce59a5302f38d6528",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
     "id": "e9915274b728263c0c460cae",
     "group": "audio",
     "topic": "portable_dac",
@@ -1492,5 +1474,32 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91VkJsVmxFeTJFcW90WFZkcFV1Umlyb05Rb1JZajF1LTdqcE03SkRWUV9OLW5sMTRSVk5VUjRjSnYxNkJ1enhHNW1Mb29kMC1QZFFjTFNNWGNDOE5VNzNn?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "90dc7236a7bb1e3543307067",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2pUYjk5OGtTWkhwamZzd08yQ2o2NHhGbjhUUmVjMXhjRDd4cHBZcXVHVnhGcF9xcDdNdy0xU2czenk5VWMybGF0WnNOa19aRjZJZDZmeVlTdEtVNkJ6U3FXb1FROTZFN2w5ZmFWRUpHLVpTVEV1LXJHYlNzMHVBbk5pdVNFcGlKTkNVLW9pcjQ5UjhDVjd4WGJfLVR1TUNnWWNQOGdBSDhmNDJaa0g1UDJTNjItdjJ5SVdpTHd2UHdKNC1kTGRz?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "17d0bb38ddad78e0689b2c1d",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: FiiO DT11 & Case - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3VHl4NGVmbWZtZkFfaTBRWTIySFpqeEpRUTIwQ01qZ3V5bVhDc3RhTEhpcU1MdDRWdktIdjAzYVUxQnB1N3FNN1hoWDMxeTZtV2lpcmE0Vk40TkpsN19ncVI2a0ttNDB3Zmc?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "8d695df0e73e64ccb607de96",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "News - PlanetF1",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxS0NMNDh6cEowcnhrYzZydE5mMzc2ZzJjbmlMTEw0NVZuS2tWTG9IWjdKcjMxbWo5bUJ5RHZoTTJVQlotN0pxVndFWWU4Zw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

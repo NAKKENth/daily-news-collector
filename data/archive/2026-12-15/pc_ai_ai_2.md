@@ -1,6 +1,5 @@
 # ai / 2026-12-15 / 候補 51–100
 
-- [Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent) — The Verge｜要確認｜2026-12-14T17:00:00+00:00 UTC｜feed_published
 - [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model) — Google DeepMind｜要確認｜2026-12-15T09:55:26+00:00 UTC｜feed_published
 - [Google prepares Immersive Audio Overviews on Gemini Notebook](https://www.testingcatalog.com/google-prepares-immersive-audio-overviews-on-gemini-notebook) — TestingCatalog｜要確認｜2026-12-15T01:07:42+00:00 UTC｜feed_published
 - [Google prepares Lyria 4 music model and Gemini Decision 2](https://www.testingcatalog.com/google-prepares-lyria-4-music-model-and-gemini-decision-2) — TestingCatalog｜要確認｜2026-12-15T08:41:11+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [tvOS 27.3 available now with these new Apple TV 4K features](https://9to5mac.com/2026/12/14/tvos-27-3-available-now-with-these-new-apple-tv-4k-features) — 9to5Mac｜要確認｜2026-12-14T18:18:13+00:00 UTC｜feed_published
 - [watchOS 27.3 available now for Apple Watch, here’s what’s new](https://9to5mac.com/2026/12/14/watchos-27-3-available-now-for-apple-watch-heres-whats-new) — 9to5Mac｜要確認｜2026-12-14T18:16:53+00:00 UTC｜feed_published
 - [一部の Chromebook でギャラリーアプリの画像表示中に読み込みアイコンが消えない問題が報告。一時的な回避策も](https://helentech.jp/issue-chromeos-gallery-app-loading-icon-stuck-94820) — HelenTech｜要確認｜2026-12-15T13:15:44+00:00 UTC｜article_metadata
+- ['Avengers: Doomsday' brings reunions and reinvention to Marvel - Reuters](https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWFRNjlta3ZmXzVTaEx6R0JPZ3lzQWVfZDlqVjdMamExVFJTdzY5OVhlY1JZNEVZeTBSbVZzZ0ZpTXpnSnk4cEdFYUNYVjFnSDVLNy1jVzJQb2VZSDNza2w0LVQ1bTJNY2x0U19ZN2NHMmJiWlBrRmZ4ZTVlcUhpODE2emxkTk93R1dzdXg1VXpRdWg0azlTVlZPaGNQdDA?oc=5) — Reuters AI｜要確認｜2026-12-15T05:42:00+00:00 UTC｜discovery_index

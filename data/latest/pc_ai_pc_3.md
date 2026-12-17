@@ -24,15 +24,15 @@
 - [Zugang zu Daten verweigert: Meta in Frankreich mit 275 Mil­lionen Euro Strafe belegt](https://www.computerbase.de/news/wirtschaft/zugang-zu-daten-verweigert-meta-in-fankreich-275-millionen-euro-strafe-belegt.100842) — ComputerBase｜要確認｜2026-12-16T07:11:00+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】1万6千円台で240Hz！アイオーデータの24.5型モニターが1,800円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165114.html) — PC Watch｜要確認｜2026-12-15T15:07:42+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】5万2千円引きで9万円切り！Dellの15.6型ノートPCがAmazonで安い](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165112.html) — PC Watch｜要確認｜2026-12-15T15:05:00+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】山でも改札でも使えるGarminの頑丈スマートウォッチが1万888円引き！](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165106.html) — PC Watch｜要確認｜2026-12-15T15:09:00+00:00 UTC｜feed_published
 - [ついに「Muse」がWindows上陸。PCの操作まで任せられる](https://pc.watch.impress.co.jp/docs/news/2165136.html) — PC Watch｜要確認｜2026-12-16T00:35:34+00:00 UTC｜article_metadata
 - [カラーシフト塗装の軽量マウス「X2 CrazyLight 2 PRX Edition」がPulsarから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164637.html) — AKIBA PC Hotline｜要確認｜2026-12-16T01:05:00+00:00 UTC｜article_metadata
 - [コロンバスサークルのPS2用HDMIコンバーターにUSB Type-C給電採用モデル、17日発売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164645.html) — AKIBA PC Hotline｜要確認｜2026-12-15T23:05:00+00:00 UTC｜article_metadata
 - [デル、約150万円のRTX Spark搭載ミニPC。2千億パラメータのモデルも動く](https://pc.watch.impress.co.jp/docs/news/2165261.html) — PC Watch｜要確認｜2026-12-16T03:55:14+00:00 UTC｜article_metadata
 - [ド派手な溶岩デザインを採用した特別仕様のレバーレスアケコン「HA10+ Vulcan」が展示中](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164628.html) — AKIBA PC Hotline｜要確認｜2026-12-16T04:30:00+00:00 UTC｜article_metadata
 - [宙に浮いたような構造のピラーレスPCケース「TG7」がMONTECHから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164999.html) — AKIBA PC Hotline｜要確認｜2026-12-16T03:05:00+00:00 UTC｜article_metadata
+- [山でも改札でも使えるGarminの頑丈スマートウォッチが1万888円引き！](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165106.html) — PC Watch｜要確認｜2026-12-15T15:09:00+00:00 UTC｜article_metadata
 - [攻撃AIをゲームで足止め/検知。AWS環境での実験結果が公開](https://pc.watch.impress.co.jp/docs/news/2165000.html) — PC Watch｜要確認｜2026-12-15T21:12:00+00:00 UTC｜article_metadata
-- [最大128GB、PALITがNVIDIA RTX Spark N1XミニPCを発表](https://pc.watch.impress.co.jp/docs/news/2165369.html) — PC Watch｜要確認｜2026-12-16T07:12:54+00:00 UTC｜feed_published
+- [最大128GB、PALITがNVIDIA RTX Spark N1XミニPCを発表](https://pc.watch.impress.co.jp/docs/news/2165369.html) — PC Watch｜要確認｜2026-12-16T07:12:54+00:00 UTC｜article_metadata
 - [涵蓋 RTX Pro 6000D 與 RTX Pro 5500，NVIDIA 部分產品將暫停出口至中國市場](https://benchlife.info/nvidia-halt-rtx-pro-6000d-rtx-pro-5500-rtx-pro-5000-china-shipment) — BenchLife｜要確認｜2026-12-16T00:03:51+00:00 UTC｜article_metadata
 - [経営難のゲームセンターは「宣伝費」、闘劇の松田氏が30年大会を続ける理由](https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html) — PC Watch｜要確認｜2026-12-15T21:23:00+00:00 UTC｜article_metadata
 - [電池14時間、価格は20万円切り。約1.2kgのASUS ExpertBook A7](https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html) — PC Watch｜要確認｜2026-12-15T21:16:00+00:00 UTC｜article_metadata

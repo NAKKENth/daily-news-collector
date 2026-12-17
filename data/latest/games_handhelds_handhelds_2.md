@@ -1,7 +1,5 @@
-# handhelds / 2026-12-16 / 候補 51–68
+# handhelds / 2026-12-16 / 候補 51–67
 
-- [Shroom and Gloom - Steam](https://news.google.com/rss/articles/CBMibEFVX3lxTE1hRmFXLUVuNnpDcThkSXNLbmJ5ODRhUk9zREtUUldQMl9LSFBGd0UxN1VlNm9BcWNpS2w1bjVKZDBzbUNuNHRqX1llUTJURzFQdC00bl9PRWczQ0lmVjNuRUJtMGxybTZGMk1tVQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T18:25:11+00:00 UTC｜discovery_index
-- [Slay the Spire - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ISTlxWG5XbEN4eWxOb0NaRTdNNkJGZUxIODlGUkhZTXE5QmxxNEdtSi1ZclhBdlB5Rk1FY28tU0Z0SXhnVmZiYWFOUDJhbnB4c1JVV1ZyWXdTZmM5LTdrU29NMlRxT01w?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T16:18:19+00:00 UTC｜discovery_index
 - [Solo Leveling: ARISE OVERDRIVE - Steam](https://news.google.com/rss/articles/CBMifkFVX3lxTE1IeEhGQVljb0lBMWY4TUxfdmtSMV82bmowd0d0Zjl2c0lJR2RGSXR3ams1MlFWelR2NEVwMnZwdzJrT2w1cm81TEswbFFRRFNCRUVvdGVtOHc1OVZ6OHVLQ0Y2NUR4V2ZPcnJqOFAyYkh0X1RmcUdyVEF2X05Gdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T18:54:23+00:00 UTC｜discovery_index
 - [Stablemaster Demo - Steam](https://news.google.com/rss/articles/CBMibkFVX3lxTFBGallMX0dxbnZfQnJkcUNLVl90WGg4WXA3czVnVHo5UlowcktOaGNPYWd3SzltQ1RSTGxMbDA1Sk1MRTJyb2RVTmdwaTFocVVYQS1fbS1FTFNjUDlMM2VCYlRfOV8xYTZpOWM3SXJ3?oc=5) — Valve Steam Deck｜要確認｜2026-12-16T14:03:02+00:00 UTC｜discovery_index
 - [Tainted Grail: A King Foretold - Steam](https://news.google.com/rss/articles/CBMifkFVX3lxTE5oWUM0RUdyNTdVb1VIOC1QZFdOWUVVd3lfck9KbHFYcWFiU1lGcVJLNUd4N0FZM2I0dXpOWHVZT2FSMTFsSU1icXpOMUVpblB3QVpaMVZJRUI2S3VVWDZzV21mdHZxNUl2ZTBVMnBNR29yRF9PM1JtVlRER3NrZw?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T16:27:43+00:00 UTC｜discovery_index
@@ -16,5 +14,6 @@
 - [Warhammer 40,000: Rogue Trader - Steam](https://news.google.com/rss/articles/CBMifEFVX3lxTE1wS2pneFlOM21tamdHY2VxUFh6c2toZnhWX0NtdHBwUU1SbjhJYkdqWHlyenZIb0I3YklzZk5JbnpnZFEwOFRmbXVDNlpwMHVjbUNLcDdlYXYxcVp0UFJ2NmVjUmtkVUdoR240TWd2TXZTNHZMQk43RC1la1Q?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T16:44:46+00:00 UTC｜discovery_index
 - [miniopolis Demo - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTFA2TGRIVkFEQmhjQnFZY1BnSzJmdVlyRDB0Rm9KY3d6ZjQ2Y1IzS3pvaWpIcjF4bXVDWUc2VzRMTWNCUUhpSXM5S2RYdWpfQUtxLWZsV3VTUm1Ya2NwSTlYWGRUdVQ5R2N1cHNJ?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T15:16:39+00:00 UTC｜discovery_index
 - [tModLoader - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fRlNWR3paSUpDRzdWclo3eFBHLVhsTEo0ZFRNLTBQRzRUWW5vbEdvUmpVdk5BODNGazdCemt2U3ZFYm9sMXc2S2hmV3BDT1VyMGg4c3dTRndoaUdqS1ZpVVhlMkI?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T18:18:59+00:00 UTC｜discovery_index
+- [ANBERNIC RG 47G1（Coming Soon）](https://anbernic.com/products/rg-47g1) — ANBERNIC｜要確認｜日時不明 UTC｜unknown
 - [ANBERNIC RG353PS](https://anbernic.com/products/rg353ps) — ANBERNIC｜要確認｜日時不明 UTC｜unknown
 - [AYANEO CONTROLLER FLEX +](https://www.ayaneo.com/product/AYANEO_Controller_FLEX) — AYANEO｜要確認｜日時不明 UTC｜unknown

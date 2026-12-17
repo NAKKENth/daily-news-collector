@@ -1,6 +1,5 @@
-# racing_games / 2026-12-11 / 候補 101–108
+# racing_games / 2026-12-11 / 候補 101–107
 
-- [WRC 2015, Citroen DS3 and VW Polo 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMifkFVX3lxTFBIak9kNENLRmJJVG8xQ3daMFc3SEdqb2VkY2NTM0xjZW50QUdobmgtYm9ub2p5ZTRZdlFkcGstbVBXNDdfcm9jUTRId1U3b2FpV2lha0NYV1JaTHBHbTRoLTZ2b1kxdm1ScVp3NGppNVpKTmVyWVp6U195dzdudw?oc=5) — OverTake｜要確認｜2026-12-10T18:20:54+00:00 UTC｜discovery_index
 - [Will Forza Horizon 6's Okinawa Expansion Save its Dropping Popularity? - overtake.gg](https://news.google.com/rss/articles/CBMipgFBVV95cUxPRTVLeWJDNFNyajNjVWdYYXgzVHBQTXhIQXJWbVc0RGVPQlk1cWVEUWI0QUZxbDNPVm1obDlwLVpiQ0E2M18wZEROS0lGSzJnM2FDaGcxalM1enRTVEdkVFVIRmR3bXBwcWJoTDJwQjhjUVEtVU5SbGx2dTFVMjFLaTRYNDV4YXZMMzBYNGhqcndsZTYxR0RLS0hCdEV4Q050ZnN0RTJ3?oc=5) — OverTake｜要確認｜2026-12-11T10:00:01+00:00 UTC｜discovery_index
 - [Wreckreation 2 - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTFBZeXJsamJlVzlablZ3WlB1eUxlRUlYaUlaQkgzbDhtZXk3bk9EQVRqZjJxa0thYW53eWxTSUtZdUhNS1VaZmF2b3dycTRpSmhXTElVSjhDM25HbEtWMWJnVnVqNUN0bmgyM3c?oc=5) — Steam racing updates｜要確認｜2026-12-11T08:00:00+00:00 UTC｜discovery_index
 - [ace news - overtake.gg](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTNzdsYmdycm4yQlZ0bkFNUmFwREc4TExJSWw0aTRncWl5MEJIRFJwazVjVDV3Uy02aU44ZlBITkR6UjRGNTE1TXUydFRnMUE?oc=5) — OverTake｜要確認｜2026-12-10T19:18:49+00:00 UTC｜discovery_index

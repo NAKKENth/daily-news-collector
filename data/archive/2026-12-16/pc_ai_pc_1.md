@@ -25,10 +25,10 @@
 - [(PR) Icy Dock Launches EXLink MB409A4 SlimSAS 8i (SFF-8654) to PCIe 4.0 x8 Adapter Card with Redriver](https://www.techpowerup.com/355838/icy-dock-launches-exlink-mb409a4-slimsas-8i-sff-8654-to-pcie-4-0-x8-adapter-card-with-redriver) — TechPowerUp｜要確認｜2026-12-15T16:30:53+00:00 UTC｜feed_published
 - [1 TB in zehn Minuten: Google Antigravity schreibt SSDs wund](https://www.computerbase.de/news/apps/google-antigravity-ki-assistent-laesst-ssds-im-zeitraffer-altern.100828) — ComputerBase｜要確認｜2026-12-15T18:30:00+00:00 UTC｜feed_published
 - [1047 Games Makes Splitgate and Empulse Free-To-Play, Gives Away Next Game to Empulse Buyers](https://www.techpowerup.com/355852/1047-games-makes-splitgate-and-empulse-free-to-play-gives-away-next-game-to-empulse-buyers) — TechPowerUp｜要確認｜2026-12-15T23:12:22+00:00 UTC｜feed_published
-- [2026年PC Watch年末座談会を12月21日20時より生配信！](https://pc.watch.impress.co.jp/docs/news/2165310.html) — PC Watch｜要確認｜2026-12-16T05:28:59+00:00 UTC｜feed_published
+- [2026年PC Watch年末座談会を12月21日20時より生配信！](https://pc.watch.impress.co.jp/docs/news/2165310.html) — PC Watch｜要確認｜2026-12-16T05:28:59+00:00 UTC｜article_metadata
 - [2nm半導体「作れる」から「使える」へ　最速製造目指すRapidusの次なる一手：SEMICON Japan 2026（1/2 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/16/news038.html) — ITmedia Mobile｜要確認｜2026-12-15T22:30:00+00:00 UTC｜article_metadata
-- [3万円台で筆圧1万6千段階の液タブ、HUION「Kamvas 12(Gen 3)」](https://pc.watch.impress.co.jp/docs/news/2165318.html) — PC Watch｜要確認｜2026-12-16T05:41:07+00:00 UTC｜feed_published
-- [AI時代のセキュリティと半導体ニーズに応え続けるインテル](https://pc.watch.impress.co.jp/docs/news/2165378.html) — PC Watch｜要確認｜2026-12-16T07:49:54+00:00 UTC｜feed_published
+- [3万円台で筆圧1万6千段階の液タブ、HUION「Kamvas 12(Gen 3)」](https://pc.watch.impress.co.jp/docs/news/2165318.html) — PC Watch｜要確認｜2026-12-16T05:41:07+00:00 UTC｜article_metadata
+- [AI時代のセキュリティと半導体ニーズに応え続けるインテル](https://pc.watch.impress.co.jp/docs/news/2165378.html) — PC Watch｜要確認｜2026-12-16T07:49:54+00:00 UTC｜article_metadata
 - [AMD 確定調漲 2027 年第一季 GPU 與 GDDR6 記憶體出貨價格](https://benchlife.info/amd-raise-gddr6-and-gpu-price-again-for-2027-q1) — BenchLife｜要確認｜2026-12-16T07:53:58+00:00 UTC｜article_metadata
 - [Anker Solix Solarbank Max: Drei Geräte parallel für 13.800 Watt Leistung betreiben](https://www.computerbase.de/news/smart-home/anker-solix-solarbank-max-drei-geraete-parallel-fuer-13-800-watt-leistung-betreiben.100850) — ComputerBase｜要確認｜2026-12-16T10:21:00+00:00 UTC｜feed_published
 - [Apple Home Collection chega às lojas com acessórios LG e Schneider: fechadura só em 2027](https://tugatech.com.pt/t95994-apple-home-collection-chega-as-lojas-com-acessorios-lg-e-schneider-fechadura-so-em-2027) — VideoCardz｜要確認｜2026-12-15T18:51:07+00:00 UTC｜feed_published
