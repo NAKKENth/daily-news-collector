@@ -1,4 +1,4 @@
-# wired / 2026-12-15 / 候補 51–60
+# wired / 2026-12-15 / 候補 51–62
 
 - [TANGZU Xuan Wu Gate II - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTFA0RW5femxHSDRkSjFUTGNmeWVKNkxNOEdDemVfazA4S3BwUXdkMTI1ZTI5N2ZkSE14SmRDQVFZQnZqZW8yb2l4RVhKZkJwcVcyb0s0ZXh3eDhHQjN1emx2Qlc0M1RYSHdVVkk5OWY4MVRCQzFy?oc=5) — Head-Fi｜要確認｜2026-12-15T01:37:58+00:00 UTC｜discovery_index
 - [TOPPING Groove Phono Preamplifier - shenzhenaudio](https://news.google.com/rss/articles/CBMimAFBVV95cUxNa1F0dGw3aC12NEpuSzloYk55eHh0RXI4ckFfbndsd2c0RWZHankwTk1ITGxkRDNMVXNEQkp6azdNb2pxdnNPRy1OQ29vMXAyalpuOWJ5NF9jZ3Jlb2JNZ3c4RG0xeXN0RzV5U0xOVEdWLXdVcjZ5QjZPSjZRRkY3S1YydXJKMElTOWFvZEFDOHQ0ZUJpcDhDTg?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-15T12:10:47+00:00 UTC｜discovery_index
@@ -9,4 +9,6 @@
 - [campfire audio andromeda 5 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwZWVMYjBaSFBZQkxIaG9ERDFSek5QUkc5VjRBMjU2WkhoZ05rNERuZEFkY1RpRUZ6ZnNDbDlQVTYxb0drMk9fVHg3alF0bnkwU0ZyVzMyUmFQdy1oMHBiUHBpLXZ0V3c?oc=5) — Head-Fi｜要確認｜2026-12-15T00:33:35+00:00 UTC｜discovery_index｜同一話題候補 09cd1edd7a73
 - [iBasso DC Elite - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE5KVF9NRU5XbzdpMldpSFdlUWdGMjF3U1ZOMDQ1OHZDS2NYQ05sRTNXbnBxX3JHVkxlSVNneVZ5Ymo0QWROSGxmVVhUYXp6X1laY1ZsWHdFMk5CRmlzR05VQUJHRFdpYkp5Y2Nj?oc=5) — Head-Fi｜要確認｜2026-12-14T16:42:14+00:00 UTC｜discovery_index
 - [ultrasone ddf - Head-Fi.org](https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yNm9MR0wwV1V6MWQ2S2xBMTV6WmFiWFJfWWZfOEtaZFdlNVhkMDZVaklNdEhuX1lGcXhGUXpwZldsaC1JRG45Z0Ewcl9qRXQ2ekhVWXFB?oc=5) — Head-Fi｜要確認｜2026-12-15T01:39:57+00:00 UTC｜discovery_index
+- [【#eイヤ名古屋大須店 】12月20日(日)のインプレッション採取会の予約受付を開始しました！ - e-earphone.blog](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JWFZKQWVLNmRFbjJiM24wTlFmMklSTE1lSWFid3YwLXBib1NWYTRMR3NRQVlFc2hCbmluX1gyOTdhOWdYTWhrSVFR?oc=5) — e earphone｜要確認｜2026-12-15T02:42:34+00:00 UTC｜discovery_index｜同一話題候補 5f0ba95bf3bc
+- [【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ - e-earphone.blog](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xb3VXR1dsRFp0cTl1VjY2eUUzeEFhTWR0U0dtYzNseXh6N0JXWDFHZktfVmRIaWwxMUZNdi1DOWFHbXM0WThTc1Jn?oc=5) — e earphone｜要確認｜2026-12-15T02:42:34+00:00 UTC｜discovery_index｜同一話題候補 933b1ef0e542
 - [【レビュー有】ローム、フラグシップ技術を踏襲した小型DACチップ「BD34353MWV」。ポータブル機器等への展開を想定 - PHILE WEB](https://news.google.com/rss/articles/CBMiZkFVX3lxTE51VFFEVS1MOEp3MEotN21iTWdYTGR0bkpLRkFhN3FidUVzVXVDdmltTWtkbFV3VVRXcm1SYW53ektqcGpHQzkxN092ZXBsS0xpVzFtR1dVRnlmaENScms5dl92RFZSZw?oc=5) — PHILE WEB｜要確認｜2026-12-14T17:00:00+00:00 UTC｜discovery_index｜同一話題候補 25aa17578d65

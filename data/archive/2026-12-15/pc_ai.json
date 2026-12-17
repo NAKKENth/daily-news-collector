@@ -4532,7 +4532,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "New York becomes second US city to ban personalized pricing Reuters",
-      "published_utc": "2026-12-14T16:57:00+00:00",
+      "published_utc": "2026-12-14T17:07:53+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4545,7 +4545,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T16:57:00+00:00",
+          "published_utc": "2026-12-14T17:07:53+00:00",
           "title": "New York becomes second US city to ban personalized pricing - Reuters"
         }
       ]
@@ -5941,7 +5941,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say Reuters",
-      "published_utc": "2026-12-15T05:09:00+00:00",
+      "published_utc": "2026-12-15T13:24:36+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5954,7 +5954,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:09:00+00:00",
+          "published_utc": "2026-12-15T13:24:36+00:00",
           "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters"
         }
       ]
@@ -14210,6 +14210,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T19:09:54+00:00",
           "title": "ATLAS-Finance-AA Benchmark - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "cf8ee31173b02b4f442fb551",
+      "topic": "ai",
+      "title": "Ads Manager overview | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zQkVNM2lKM29sQ0NibTZKeEdhR19nRm4zQlc5VjV0ZEV3U25vZFVtVTlMVzlzSVRwc3BYSTA3QTFBb3c0cDVJMFVCd0Z6TFVnVWNOYkN6cnJaOTdqMkNYRFRDeUc0ek1XeEhRa3NfQmhzZjg?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Ads Manager overview | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-15T05:12:10+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zQkVNM2lKM29sQ0NibTZKeEdhR19nRm4zQlc5VjV0ZEV3U25vZFVtVTlMVzlzSVRwc3BYSTA3QTFBb3c0cDVJMFVCd0Z6TFVnVWNOYkN6cnJaOTdqMkNYRFRDeUc0ek1XeEhRa3NfQmhzZjg?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:12:10+00:00",
+          "title": "Ads Manager overview | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },

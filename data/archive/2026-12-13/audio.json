@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "999194b93c9d0527d01f0821",
-      "topic": "tws",
-      "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
-      "source": "Samsung Audio",
-      "publisher": "samsung.com",
-      "description": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan samsung.com",
-      "published_utc": "2026-12-13T08:00:00+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
-          "source": "Samsung Audio",
-          "publisher": "samsung.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T08:00:00+00:00",
-          "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com"
-        }
-      ]
-    },
-    {
       "id": "7e44c54201d76620b2234688",
       "topic": "tws",
       "title": "Member Summit + UPF Testing: Bellevue 2026 - Bluetooth - Bluetooth® Technology Website",
@@ -1433,6 +1407,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d91c02655c95",
       "sources": [
         {
           "url": "https://e-earphone.blog/?p=1564695",
@@ -1460,6 +1435,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b317888916b6",
       "sources": [
         {
           "url": "https://e-earphone.blog/?p=1564714",
@@ -2592,6 +2568,86 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-13T08:00:00+00:00",
           "title": "WTB: Audeze LCD-i4... - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3383e58c4a22efd84a4bc74e",
+      "topic": "wired",
+      "title": "【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】 - e-earphone.blog",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE91SHR5OHBnMjRFc0xkZ211emY3M2ZHM3hqTmp2TXplQWRHYXBjczJQMXZjSDNac0NucFRtVk1FMU9ZWTZfQzM5N2xR?oc=5",
+      "source": "e earphone",
+      "publisher": "e-earphone.blog",
+      "description": "【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】 e-earphone.blog",
+      "published_utc": "2026-12-13T08:00:00+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE91SHR5OHBnMjRFc0xkZ211emY3M2ZHM3hqTmp2TXplQWRHYXBjczJQMXZjSDNac0NucFRtVk1FMU9ZWTZfQzM5N2xR?oc=5",
+          "source": "e earphone",
+          "publisher": "e-earphone.blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T08:00:00+00:00",
+          "title": "【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】 - e-earphone.blog"
+        }
+      ]
+    },
+    {
+      "id": "898ab537418ac8959d7ed001",
+      "topic": "wired",
+      "title": "【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート - e-earphone.blog",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9OWURJUjFpYjc3dmxyMWpDNDhCemphN0I0UlBQelRyYTNvMWgyTzlha2lsVDhGN1plbTlYc1Z1WXZpYkhNYnYwQ293?oc=5",
+      "source": "e earphone",
+      "publisher": "e-earphone.blog",
+      "description": "【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート e-earphone.blog",
+      "published_utc": "2026-12-13T09:48:22+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d91c02655c95",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9OWURJUjFpYjc3dmxyMWpDNDhCemphN0I0UlBQelRyYTNvMWgyTzlha2lsVDhGN1plbTlYc1Z1WXZpYkhNYnYwQ293?oc=5",
+          "source": "e earphone",
+          "publisher": "e-earphone.blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T09:48:22+00:00",
+          "title": "【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート - e-earphone.blog"
+        }
+      ]
+    },
+    {
+      "id": "de65fdac69fd48b149eb44af",
+      "topic": "wired",
+      "title": "【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！ - e-earphone.blog",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PVnZhMXpCdEFZS29HOXh6emwyeHloTFg1TC05VEhPaUZjQlpEVTRhbWNweUw0N245NWVpOGlPNDBvbkIyYkNva0Zn?oc=5",
+      "source": "e earphone",
+      "publisher": "e-earphone.blog",
+      "description": "【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！ e-earphone.blog",
+      "published_utc": "2026-12-13T10:18:04+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b317888916b6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PVnZhMXpCdEFZS29HOXh6emwyeHloTFg1TC05VEhPaUZjQlpEVTRhbWNweUw0N245NWVpOGlPNDBvbkIyYkNva0Zn?oc=5",
+          "source": "e earphone",
+          "publisher": "e-earphone.blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T10:18:04+00:00",
+          "title": "【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！ - e-earphone.blog"
         }
       ]
     }

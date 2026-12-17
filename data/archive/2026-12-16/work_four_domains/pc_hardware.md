@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-16 JST | 対象日と日時不明
-生成 2026-12-17T01:17:00+00:00 / 候補 251件
+生成 2026-12-17T07:16:45+00:00 / 候補 251件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -100,7 +100,7 @@ C0086 Google fecha acordo plurianual com o New York Times para treinar IA e gera
 C0093 Google、鼻歌から曲を作れる音楽生成モデル「Lyria 4」。部分編集も可能に | PC Watch | 12/16 15:14 feed_published | https://pc.watch.impress.co.jp/docs/news/2165336.html
 C0081 GTA 6 Achievement With Profane Name Keeps Getting Xbox Players Suspended | TechPowerUp | 12/16 08:41 feed_published | https://www.techpowerup.com/355857/gta-6-achievement-with-profane-name-keeps-getting-xbox-players-suspended
 C0033 Hobbyist cracks predicting Russian Cold War-era Doomsday Radio using AI | Tom’s Hardware | 12/16 00:03 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/hobbyist-cracks-predicting-russian-cold-war-era-doomsday-radio-using-ai-llms-absorbed-3-759-logged-messages-and-1986-soviet-manual-but-message-meanings-remain-obscured
-C0062 HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」 | PC Watch | 12/16 06:19 feed_published | https://pc.watch.impress.co.jp/docs/news/2165121.html
+C0062 HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」 | PC Watch | 12/16 06:19 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165121.html
 C0074 Indie Hit Vampire Survivors Gets "Final Update," a Collaboration DLC That Pokes Fun at Terraria | TechPowerUp | 12/16 06:56 feed_published | https://www.techpowerup.com/355845/indie-hit-vampire-survivors-gets-final-update-a-collaboration-dlc-that-pokes-fun-at-terraria
 C0168 Insider Gaming’s Tom Henderson Claimed Ubisoft Is Working on a Watch Dogs: Legion Director’s Cut, and Stephen Totilo Now Corroborates the Report | Wccftech | 12/16 19:30 feed_published | https://wccftech.com/watch-dogs-legion-directors-cut-ubisoft-report-corroborated
 C0116 Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing | Tom’s Hardware | 12/16 21:47 feed_published | https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says
@@ -152,16 +152,16 @@ C0037 Windows11 27H2、UEFIモード必須で確定。UEFIでないとインス�
 C0038 Windows11に不具合。TPM 2.0無効のVDI環境でフリーズやパフォーマンス低下など | NichePCGamer | 12/16 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134932.html
 C0136 Zorin OS 18.2 ganha mais apoio a apps Windows, fontes compatíveis e kernel 7.0 | VideoCardz | 12/16 22:54 feed_published | https://tugatech.com.pt/t96055-zorin-os-18-2-ganha-mais-apoio-a-apps-windows-fontes-compativeis-e-kernel-7-0
 C0090 Zugang zu Daten verweigert: Meta in Frankreich mit 275 Mil­lionen Euro Strafe belegt | ComputerBase | 12/16 16:11 feed_published | https://www.computerbase.de/news/wirtschaft/zugang-zu-daten-verweigert-meta-in-fankreich-275-millionen-euro-strafe-belegt.100842
-C0061 【eスポーツチーム代表者に聞く】経営難のゲームセンターは「宣伝費」、闘劇の松田氏が30年大会を続ける理由 | PC Watch | 12/16 06:23 feed_published | https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html
-C0063 【PC短評】電池14時間、価格は20万円切り。約1.2kgのASUS ExpertBook A7 | PC Watch | 12/16 06:16 feed_published | https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html
-C0077 ついに「Muse」がWindows上陸。PCの操作まで任せられる | PC Watch | 12/16 09:35 feed_published | https://pc.watch.impress.co.jp/docs/news/2165136.html
+C0077 ついに「Muse」がWindows上陸。PCの操作まで任せられる | PC Watch | 12/16 09:35 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165136.html
 C0147 コロンバスサークルのPS2用HDMIコンバーターにUSB Type-C給電採用モデル、17日発売 | AKIBA PC Hotline | 12/16 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164645.html
-C0096 デル、約150万円のRTX Spark搭載ミニPC。2千億パラメータのモデルも動く | PC Watch | 12/16 12:55 feed_published | https://pc.watch.impress.co.jp/docs/news/2165261.html
+C0096 デル、約150万円のRTX Spark搭載ミニPC。2千億パラメータのモデルも動く | PC Watch | 12/16 12:55 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165261.html
 C0141 ド派手な溶岩デザインを採用した特別仕様のレバーレスアケコン「HA10+ Vulcan」が展示中 | AKIBA PC Hotline | 12/16 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164628.html
 C0144 宙に浮いたような構造のピラーレスPCケース「TG7」がMONTECHから | AKIBA PC Hotline | 12/16 12:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164999.html
-C0064 攻撃AIをゲームで足止め/検知。AWS環境での実験結果が公開 | PC Watch | 12/16 06:12 feed_published | https://pc.watch.impress.co.jp/docs/news/2165000.html
+C0064 攻撃AIをゲームで足止め/検知。AWS環境での実験結果が公開 | PC Watch | 12/16 06:12 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165000.html
 C0113 最大128GB、PALITがNVIDIA RTX Spark N1XミニPCを発表 | PC Watch | 12/16 16:12 feed_published | https://pc.watch.impress.co.jp/docs/news/2165369.html
 C0150 涵蓋 RTX Pro 6000D 與 RTX Pro 5500，NVIDIA 部分產品將暫停出口至中國市場 | BenchLife | 12/16 09:03 article_metadata | https://benchlife.info/nvidia-halt-rtx-pro-6000d-rtx-pro-5500-rtx-pro-5000-china-shipment
+C0061 経営難のゲームセンターは「宣伝費」、闘劇の松田氏が30年大会を続ける理由 | PC Watch | 12/16 06:23 article_metadata | https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html
+C0063 電池14時間、価格は20万円切り。約1.2kgのASUS ExpertBook A7 | PC Watch | 12/16 06:16 article_metadata | https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html
 
 ## discovery (105)
 ### processors
@@ -266,7 +266,7 @@ C0220 Stuck at base clock on N150 after updates | Intel Community | 12/16 07:24 
 C0187 Support and Services | NVIDIA Docs | 12/16 08:41 discovery_index | 見出し検索・詳細JSON参照
 C0189 System Specialist - Trade Compliance | NVIDIA | 12/16 07:06 discovery_index | 見出し検索・詳細JSON参照
 C0244 Teams Developer events | Microsoft Developer | 12/16 06:25 discovery_index | 見出し検索・詳細JSON参照
-C0088 Trump says he spoke to China's Xi about Nvidia's Huang | Reuters | 12/16 14:04 discovery_index | 見出し検索・詳細JSON参照
+C0088 Trump says he spoke to China's Xi about Nvidia's Huang | Reuters | 12/16 08:16 discovery_index | 見出し検索・詳細JSON参照
 C0228 Unable to submit warranty (RMA) ticket for boxed i9-14900K, Portal & Virtual Assistant are not working | Intel Community | 12/16 01:29 discovery_index | 見出し検索・詳細JSON参照
 C0232 What's new in Microsoft Entra PIM: just-in-time access for the teams around you | Microsoft Community Hub | 12/16 03:01 discovery_index | 見出し検索・詳細JSON参照
 C0048 What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry | NVIDIA Developer Forums | 12/16 03:00 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:f00d202e7cf9

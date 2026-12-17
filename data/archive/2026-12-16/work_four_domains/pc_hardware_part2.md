@@ -1,4 +1,4 @@
-# pc_hardware | 2026-12-16 JST | 2026-12-17T01:17:00+00:00 | 候補のみ
+# pc_hardware | 2026-12-16 JST | 2026-12-17T07:16:45+00:00 | 候補のみ
 ## discovery (105)
 ### pc_technology
 C0222 Intel AX201 regulatory testing | Intel Community | 12/16 22:56 discovery_index | 見出し検索・詳細JSON参照
@@ -54,7 +54,7 @@ C0220 Stuck at base clock on N150 after updates | Intel Community | 12/16 07:24 
 C0187 Support and Services | NVIDIA Docs | 12/16 08:41 discovery_index | 見出し検索・詳細JSON参照
 C0189 System Specialist - Trade Compliance | NVIDIA | 12/16 07:06 discovery_index | 見出し検索・詳細JSON参照
 C0244 Teams Developer events | Microsoft Developer | 12/16 06:25 discovery_index | 見出し検索・詳細JSON参照
-C0088 Trump says he spoke to China's Xi about Nvidia's Huang | Reuters | 12/16 14:04 discovery_index | 見出し検索・詳細JSON参照
+C0088 Trump says he spoke to China's Xi about Nvidia's Huang | Reuters | 12/16 08:16 discovery_index | 見出し検索・詳細JSON参照
 C0228 Unable to submit warranty (RMA) ticket for boxed i9-14900K, Portal & Virtual Assistant are not working | Intel Community | 12/16 01:29 discovery_index | 見出し検索・詳細JSON参照
 C0232 What's new in Microsoft Entra PIM: just-in-time access for the teams around you | Microsoft Community Hub | 12/16 03:01 discovery_index | 見出し検索・詳細JSON参照
 C0048 What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry | NVIDIA Developer Forums | 12/16 03:00 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:f00d202e7cf9

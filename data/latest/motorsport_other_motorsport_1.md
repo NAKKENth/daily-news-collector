@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-16 / 候補 1–39
+# other_motorsport / 2026-12-16 / 候補 1–40
 
 - [Top five roles on Motorsport Jobs this week](https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10883151/10883151) — Autosport all｜要確認｜2026-12-16T10:09:26+00:00 UTC｜feed_published
 - [2027 ETRC ニュース - autosport web](https://news.google.com/rss/articles/CBMiS0FVX3lxTE43ZVlkOTRROTg2ZEZWcEpmQzlmSFY5SjdjaXZNSzY2ZG1zdVdxd1BtZzQxVWh4WEp5Qy1BUnN3UmgwWC02MnBKTGsyWQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T06:53:38+00:00 UTC｜discovery_index
@@ -17,6 +17,7 @@
 - [【写真2】佐藤琢磨（スクーデリア・トロロッソ） - autosport web](https://news.google.com/rss/articles/CBMibEFVX3lxTE05N3QyZy1WNkFuUmJXWFZkTGNaVTdCaTFBRVV6VjZXNWdVTTBYX3plWmdmZWZUb1lSZktQWlFzVkNpQkM0YVhzZlVxRTNiS0hDa2JTeUk0d1dqaEc1MnZ4R0s1eXV6Q3A3SHBGQQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T08:51:00+00:00 UTC｜discovery_index
 - [【写真2】大草りきとイゴール・オオムラ・フラガ - autosport web](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CdF9DN0RTeG1WYW5RYXl2eVlTdlhYb0NGdS1EQWxTQzFrNEx0Q1hoY0tmVHVCMlcyWVlWNnlheU0xTEdSYVAtQ3RCYWxQRTkyTV9JMlNMaXh2c3pYTi1fOG83Q1JyUGM?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T05:46:00+00:00 UTC｜discovery_index
 - [【写真3】『2027年 HRC四輪体制説明会』 - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MUTFGdVI2cEtBYWdOSW8yRTY5X1F2d3VDWmhGRVhOTEc3Y3kzS19CYlZ4eU92Wmc5QWtfbmJ3R3B6ZENESDk0cUlQSGk5Q3RDSlM2dlUwczU2VGRtU3c0RUNn?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T12:01:00+00:00 UTC｜discovery_index
+- [【写真4】ジュール・グーノン - autosport web](https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V2I0ZS04ZFZXcENBWVEza2JrR25DdDRzWExOM1Bib04xbGl2YzhfRURfbnQ1N3I0eFJmVHVydVRRcjlvbHNXNEI1QmJlSU42elpLNHpJOEFBN0NPRDJZcFpwMWdsdWNLMzRjWmg0dC0?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T07:12:00+00:00 UTC｜discovery_index
 - [【写真6】フランシスコ・マセド - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pZWlRWnlxSldhODl6YjRxRzVwczhsUGZSbDR6Y0JCRE9Xa3ZCMXVqc2pIVE9tTjhBMVoxZ0diT1dsRVdnal9pTlBhZ3VPZHFOSElRcV9taw?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T02:59:00+00:00 UTC｜discovery_index
 - [【写真6】フランシスコ・マセド - autosport web](https://news.google.com/rss/articles/CBMibkFVX3lxTE9JeUg0cUswSzlmTW5zZm11Y2ZjVHkyRTVNM0xBVmRzdnF0MkdlLUxJcFlBTVU0TlpNSDBDVm5CU0toaExVSWM5blJvaEJtVlJGUnVueXNaVzZHcGJ1ZXRWSzBUM09GcG5fTUIzSF9B?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T02:59:00+00:00 UTC｜discovery_index
 - [【動画】重圧を背負って戦うニッサンのエースに密着。NISMO千代勝正の心に残る言葉 - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3ZlJNSHl2dGgzOVV0VTZvRkcySm1HSmhHZGkxeWU3aDVfUFc0WF9TRmlRYmZnVEVwekVTMmVuekJ2cC1lNURlbTFYZ0VTQQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-16T02:39:00+00:00 UTC｜discovery_index

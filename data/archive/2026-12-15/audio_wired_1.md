@@ -11,8 +11,8 @@
 - [e☆イヤホン、最高価格100万円の「福耳袋2027」の抽選受付を開始。全20種類をラインナップ](https://www.phileweb.com/news/d-av/202612/15/66633.html) — PHILE WEB｜要確認｜2026-12-15T02:00:00+00:00 UTC｜article_metadata
 - [mora、2026年間ダウンロードランキング発表。Number_iが総合2冠、ハイレゾアルバムは「超かぐや姫！」が首位](https://www.phileweb.com/news/d-av/202612/15/66637.html) — PHILE WEB｜要確認｜2026-12-15T04:47:47+00:00 UTC｜article_metadata
 - [“ガンマ波サウンド”で脳の健康をサポートする「kikippa」からベッドサイド＆TV向けスピーカー](http://www.phileweb.com/news/d-av/202612/15/66639.html) — PHILE WEB｜要確認｜2026-12-15T06:58:58+00:00 UTC｜feed_published
-- [【#eイヤ名古屋大須店 】12月20日(日)のインプレッション採取会の予約受付を開始しました！](https://e-earphone.blog/?p=1564710) — e earphone｜要確認｜2026-12-15T02:35:00+00:00 UTC｜feed_published
-- [【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ](https://e-earphone.blog/?p=1564430) — e earphone｜要確認｜2026-12-15T02:00:00+00:00 UTC｜feed_published
+- [【#eイヤ名古屋大須店 】12月20日(日)のインプレッション採取会の予約受付を開始しました！](https://e-earphone.blog/?p=1564710) — e earphone｜要確認｜2026-12-15T02:35:00+00:00 UTC｜feed_published｜同一話題候補 5f0ba95bf3bc
+- [【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ](https://e-earphone.blog/?p=1564430) — e earphone｜要確認｜2026-12-15T02:00:00+00:00 UTC｜feed_published｜同一話題候補 933b1ef0e542
 - [【レビュー有】ローム、フラグシップ技術を踏襲した小型DACチップ「BD34353MWV」。ポータブル機器等への展開を想定](https://www.phileweb.com/news/audio/202612/15/28521.html) — PHILE WEB｜要確認｜2026-12-14T17:00:00+00:00 UTC｜article_metadata｜同一話題候補 25aa17578d65
 - [ウェルフロートの新世代オーディオボード「TYPE II」。パワーアンプやネットワークプレーヤーにて効果を徹底検証！](http://www.phileweb.com/review/article/202612/15/6761.html) — PHILE WEB｜要確認｜2026-12-14T17:15:50+00:00 UTC｜feed_published
 - [ネットワークスイッチで音はどう変わる？トップウイング「OPT REF SW」を評論家が自宅で検証【前編】](http://www.phileweb.com/review/article/202612/16/6782.html) — PHILE WEB｜要確認｜2026-12-15T08:05:31+00:00 UTC｜feed_published

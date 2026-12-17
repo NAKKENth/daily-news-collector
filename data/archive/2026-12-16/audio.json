@@ -2596,6 +2596,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e3344883e394",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSbmR3NVA1RkdGa1d6Q29ubmNQNHpxVVUwM2NXZUpjQ2pTWmtmWTBBVExsYndiMWkxN3p1LUdEQ0xiZ21QeVV0dnd5Z040RkNsNWFnc3l2QTRVUl9ST1JnR3FTamtGeGI5U28wX0k3TWUzOGlS?oc=5",
@@ -2865,6 +2866,218 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T01:16:05+00:00",
           "title": "HiFiMAN Susvara (3.5mm) – Practically Brand New, Complete w/ Black Stock Cables - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "2afbf69ae8308ddfd43d482d",
+      "topic": "wired",
+      "title": "新製品 アーカイブ - 392ページ目 (396ページ中) - e-earphone.blog",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BNUt6dVp4UzB6c1JDT2RFckY0a0traHZvVEx5cVgxbzFPOTFsNTBXa1FfWWxBTWl3ellFdVZoRURPNFQzSzYzV0tSSDdoMXVhTXZqWV9XTllVTTQ?oc=5",
+      "source": "e earphone",
+      "publisher": "e-earphone.blog",
+      "description": "新製品 アーカイブ - 392ページ目 (396ページ中) e-earphone.blog",
+      "published_utc": "2026-12-16T10:59:56+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BNUt6dVp4UzB6c1JDT2RFckY0a0traHZvVEx5cVgxbzFPOTFsNTBXa1FfWWxBTWl3ellFdVZoRURPNFQzSzYzV0tSSDdoMXVhTXZqWV9XTllVTTQ?oc=5",
+          "source": "e earphone",
+          "publisher": "e-earphone.blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T10:59:56+00:00",
+          "title": "新製品 アーカイブ - 392ページ目 (396ページ中) - e-earphone.blog"
+        }
+      ]
+    },
+    {
+      "id": "9426e073f84f9f5f9784bf75",
+      "topic": "wired",
+      "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSnF5Wk1nTHlqV054NXk2NDRZdlFpajY3aHcwN3ZCNWVna08wcC1HeTFoRXRGVEFxNGFIaDJ4VWRwWGxrVURtVWNycFNINm5IYXR0ZnBlZG1STXhJSllPaU1RUkFlTUxSdUJITXF1cGZHcGhtSUI3UGstcy0xdFhUNGs5cw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound samsung.com",
+      "published_utc": "2026-12-16T13:37:37+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e3344883e394",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSnF5Wk1nTHlqV054NXk2NDRZdlFpajY3aHcwN3ZCNWVna08wcC1HeTFoRXRGVEFxNGFIaDJ4VWRwWGxrVURtVWNycFNINm5IYXR0ZnBlZG1STXhJSllPaU1RUkFlTUxSdUJITXF1cGZHcGhtSUI3UGstcy0xdFhUNGs5cw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:37:37+00:00",
+          "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "15767c203f823cd6c9dc67aa",
+      "topic": "wired",
+      "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPemgtTGM1TnNrRlJ0djhSRFJZelNuMjVhLTFIUUdiUl9MU1F0MFJOYl9qNm5udzV6NmJzbW1IYlNiZkx2UGl5V1ozQmlIaTE0U0ZGVlJpcmdWVllKazhOTWFjc0xrbFpxUmY5V2VGN3MzQ3pMaHZQcUpibGFWZ0tzaGVSZw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound samsung.com",
+      "published_utc": "2026-12-16T13:39:48+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e3344883e394",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPemgtTGM1TnNrRlJ0djhSRFJZelNuMjVhLTFIUUdiUl9MU1F0MFJOYl9qNm5udzV6NmJzbW1IYlNiZkx2UGl5V1ozQmlIaTE0U0ZGVlJpcmdWVllKazhOTWFjc0xrbFpxUmY5V2VGN3MzQ3pMaHZQcUpibGFWZ0tzaGVSZw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:39:48+00:00",
+          "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "d4bfabb8b256d3f5c6ffb1bd",
+      "topic": "wired",
+      "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWNFNkZ4ckszMFdBYk9SNGt6THo2MlY4VkVvaXA0dWVQMldVUVQycE9FUmhDdEZJaXdqN2Fid1dBWTJ4a3RVZ1FTOGtONVRMZWtfc3N6WE0wYzZaZ1VvYXN4U0s1TUx4R0diNGZQdnBkUEhzMEFPTUhoMGxhdFJYNVVVOA?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound samsung.com",
+      "published_utc": "2026-12-16T13:39:05+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e3344883e394",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWNFNkZ4ckszMFdBYk9SNGt6THo2MlY4VkVvaXA0dWVQMldVUVQycE9FUmhDdEZJaXdqN2Fid1dBWTJ4a3RVZ1FTOGtONVRMZWtfc3N6WE0wYzZaZ1VvYXN4U0s1TUx4R0diNGZQdnBkUEhzMEFPTUhoMGxhdFJYNVVVOA?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:39:05+00:00",
+          "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "a8211a7bbba80c54be098e18",
+      "topic": "wired",
+      "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWXVLN2lvelpHRGZxTmM1QWNGWnNaZ0hpT2tMcTBLalBPcW10RUVOTjZFU3dLRWlkMFpiZkl2Zlk4MjVpSjVaUFpCeENPSEdWOW03Wk4wQzlNNlBQcnVNNm04SU03djdkc2xBWUhwRV9rVnQySlRDY0Q0TWstVTQwMEdiRQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound samsung.com",
+      "published_utc": "2026-12-16T13:41:20+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e3344883e394",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWXVLN2lvelpHRGZxTmM1QWNGWnNaZ0hpT2tMcTBLalBPcW10RUVOTjZFU3dLRWlkMFpiZkl2Zlk4MjVpSjVaUFpCeENPSEdWOW03Wk4wQzlNNlBQcnVNNm04SU03djdkc2xBWUhwRV9rVnQySlRDY0Q0TWstVTQwMEdiRQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:41:20+00:00",
+          "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "89e7ef315c97d634ebf4428a",
+      "topic": "tws",
+      "title": "Portable Audio Player - Sony",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qWnF0aUJZNTRsNlBaS0RGRkFJOURtV0NOQ3JYYWxDazVvOXJsVDdoZFp5RTU3ajdvekRMQTJuZXBFYmJ3MS1TT0drRml3SVF4QS0yVUVlVHY4dmhPaFFR?oc=5",
+      "source": "Sony Audio",
+      "publisher": "Sony",
+      "description": "Portable Audio Player Sony",
+      "published_utc": "2026-12-15T20:12:55+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qWnF0aUJZNTRsNlBaS0RGRkFJOURtV0NOQ3JYYWxDazVvOXJsVDdoZFp5RTU3ajdvekRMQTJuZXBFYmJ3MS1TT0drRml3SVF4QS0yVUVlVHY4dmhPaFFR?oc=5",
+          "source": "Sony Audio",
+          "publisher": "Sony",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T20:12:55+00:00",
+          "title": "Portable Audio Player - Sony"
+        }
+      ]
+    },
+    {
+      "id": "13d7872892cef44cca53738e",
+      "topic": "tws",
+      "title": "JBL ONE APP: Software Update Release Notes - JBL",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkdLQzJFaFpucWY5UzNrYTFPUzNLaFJwUGpmTENDWG0zWC1hNXRzQ1JmR1pfWVZYeHIzblhiOUNMZ3d1QV9JWW4xOFRtMEI4MFRMT1E5a1RzRnMwcWw5UGdOQ1lvWk56RExSYVRZQjcxNFlscGV6d19rNXowY3Z6MHdhaXBBZnZmN1ZTRDcxbGcwdFVZQWFOYXlpelJvQQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL ONE APP: Software Update Release Notes JBL",
+      "published_utc": "2026-12-16T13:06:10+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZkdLQzJFaFpucWY5UzNrYTFPUzNLaFJwUGpmTENDWG0zWC1hNXRzQ1JmR1pfWVZYeHIzblhiOUNMZ3d1QV9JWW4xOFRtMEI4MFRMT1E5a1RzRnMwcWw5UGdOQ1lvWk56RExSYVRZQjcxNFlscGV6d19rNXowY3Z6MHdhaXBBZnZmN1ZTRDcxbGcwdFVZQWFOYXlpelJvQQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:06:10+00:00",
+          "title": "JBL ONE APP: Software Update Release Notes - JBL"
+        }
+      ]
+    },
+    {
+      "id": "5fcad87f6110fefa7eb2d561",
+      "topic": "tws",
+      "title": "Media Kit: JBL Quantum 650, Quantum 520, Quantum 520X, Quantum 120 - JBL Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9abURsd0I2UlVRTzNhMnNSZUFsd0R0Yy1aNnAyZHFHZGdsbFJhUWRablZoT3N3WFgwZVZYVmNpV1JJSjI0bFdfTS1NTnA2LWh2SU5R?oc=5",
+      "source": "JBL",
+      "publisher": "JBL Newsroom",
+      "description": "Media Kit: JBL Quantum 650, Quantum 520, Quantum 520X, Quantum 120 JBL Newsroom",
+      "published_utc": "2026-12-16T07:16:34+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9abURsd0I2UlVRTzNhMnNSZUFsd0R0Yy1aNnAyZHFHZGdsbFJhUWRablZoT3N3WFgwZVZYVmNpV1JJSjI0bFdfTS1NTnA2LWh2SU5R?oc=5",
+          "source": "JBL",
+          "publisher": "JBL Newsroom",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T07:16:34+00:00",
+          "title": "Media Kit: JBL Quantum 650, Quantum 520, Quantum 520X, Quantum 120 - JBL Newsroom"
         }
       ]
     }

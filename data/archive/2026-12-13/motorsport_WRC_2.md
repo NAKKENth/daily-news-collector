@@ -1,5 +1,6 @@
-# WRC / 2026-12-13 / 候補 51–81
+# WRC / 2026-12-13 / 候補 51–82
 
+- [Pujol Creus Jose - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GRG9PdUNqZmhYRGV0b0pKT3pJaWdEV0x6VUJUaUNHYktuOWV1WHdjQk9PR0c4YktfSzRtMTNiUmtNUk5CSFg1dmtaaDVscjJFZmpyNlFCWkZuYUxfZk1DWWpvZmZrRUE?oc=5) — eWRC results｜要確認｜2026-12-13T05:51:38+00:00 UTC｜discovery_index
 - [Quintino Miguel Ángel / García González Carlos Javier | 45 Rallye Villa de Teror 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQajVGbHZTTjhiYkNNVmRia0d5LWFKTE55bWZWN3hkTHVUUS1SdkZwZFp5T1JiSmNHdHBFWF9KcFlxV2lxUE5DMWVhVXA1d0liRVltek82QUtURS1qSlU5RnpsRkVEMWFXcmU5OW4zMUVvZklnNE1LeUJpRE5BdTZ4a3YxXzk?oc=5) — eWRC results｜要確認｜2026-12-13T05:51:34+00:00 UTC｜discovery_index
 - [Ratajczyk Michał / Szcześniak Jędrzej | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxPNk9LZ3ZZUklmQkNkRk1aR2Q2VFVadnZaWkpWNllBajdXRWdPUlBkRXdlV1BFaW1XOGYyY19MVElYWU5XVWZ3bmpFVFVaYkdCczh2X3l6dWNEX0dDRG1RZ1VJVjlFR2FMWHNfTnctQzZXR1czaDF0TzMyVmNBSXlvRXk4d2tENXJKdjNVaV8tZGtaUXJKUnRJcjU0OVlfRi1o?oc=5) — eWRC results｜要確認｜2026-12-12T21:53:39+00:00 UTC｜discovery_index
 - [Riehm Hans-Dieter - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tZ3NlMDdrNnh1MnFNRTNGS0lzQ0hkRjd1TGtFN3RONHNXcnRYRXVKVTd4aXl3VFRfLVhQeVN5b1hFS19VUFVPanRCTGlDWndieXZ6X09KQ3ZtLXZjNEM1TUxUcG81MTA?oc=5) — eWRC results｜要確認｜2026-12-12T17:09:43+00:00 UTC｜discovery_index

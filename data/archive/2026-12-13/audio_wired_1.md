@@ -1,8 +1,8 @@
 # wired / 2026-12-13 / 候補 1–50
 
 - [amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中](https://www.phileweb.com/news/hobby/202612/13/8804.html) — PHILE WEB｜要確認｜2026-12-13T01:00:00+00:00 UTC｜article_metadata｜同一話題候補 16c2e59c0d4d
-- [【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート](https://e-earphone.blog/?p=1564695) — e earphone｜要確認｜2026-12-13T09:30:00+00:00 UTC｜feed_published
-- [【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！](https://e-earphone.blog/?p=1564714) — e earphone｜要確認｜2026-12-13T09:27:02+00:00 UTC｜feed_published
+- [【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート](https://e-earphone.blog/?p=1564695) — e earphone｜要確認｜2026-12-13T09:30:00+00:00 UTC｜feed_published｜同一話題候補 d91c02655c95
+- [【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！](https://e-earphone.blog/?p=1564714) — e earphone｜要確認｜2026-12-13T09:27:02+00:00 UTC｜feed_published｜同一話題候補 b317888916b6
 - [＜ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」](https://www.phileweb.com/news/d-av/202612/13/66632.html) — PHILE WEB｜要確認｜2026-12-13T14:13:17+00:00 UTC｜article_metadata｜同一話題候補 5646fee05e2e
 - [(PD) Signal Projects Lynx XLR Interconnects 1m - Head-Fi.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWEpGSUNHVlVDRGJOaGF6M0RSTkNJWmpLSzh4T04wTHY0YTJ5OE1TbFViR3hxd3c4amo2YmNhSWhES0c2SldodzBuMmZhTVBJOFlLTFRaUlNua0JxUTNWZnFDYTNIUVBiSVJjVzNWc0JCVUxxTjRjV1lPdl9meGF2NGZNdzJxbVFGS2NpRC16RjFmZw?oc=5) — Head-Fi｜要確認｜2026-12-12T19:03:50+00:00 UTC｜discovery_index
 - [2x Fosi Audio ZA3 amplifier (pair for dual mono) - Head-Fi.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxOMXVxX2pGaVg0YTVNajdYb1JFWVZSZ0NkQWMtVG1OclN2ZjRfdktZOFM2VGRTMzJJSmZBMXFrU3dVeTFwZFhhYldpVV95dkhBZk5pdldUTVlLU2xaN2tJNEZtQWdYbmtnVmlKTFN1XzduTFdNc3Z6OTZtd3FuQzFxdFZGRVRGUmt2ZG4xeXZnZ3lhTnhR?oc=5) — Head-Fi｜要確認｜2026-12-12T21:45:18+00:00 UTC｜discovery_index

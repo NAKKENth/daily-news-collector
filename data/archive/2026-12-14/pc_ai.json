@@ -325,7 +325,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Uploading files, audio, and videos to ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-13T22:32:50+00:00",
+      "published_utc": "2026-12-14T04:34:34+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -338,7 +338,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T22:32:50+00:00",
+          "published_utc": "2026-12-14T04:34:34+00:00",
           "title": "Uploading files, audio, and videos to ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -2635,7 +2635,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips Reuters",
-      "published_utc": "2026-12-14T06:47:39+00:00",
+      "published_utc": "2026-12-14T06:47:00+00:00",
       "date_jst": "2026-12-14",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2648,7 +2648,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T06:47:39+00:00",
+          "published_utc": "2026-12-14T06:47:00+00:00",
           "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips - Reuters"
         }
       ]
@@ -8874,6 +8874,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T08:00:00+00:00",
           "title": "How do you open a bitlocker encrypted USB drive on mac? - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "5db56eb9b8d0bb1cadee7848",
+      "topic": "ai",
+      "title": "Empowering African creators to build trust with their audiences in the AI era - blog.google",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTnJDUC1fT0RoVm5HN0dWVnlMX1RrNjdtMVBjZWtHN2s4YzZwekw1cUNZRFM4R1JMQmVTVjNXdVdxbXpPVHdPamw5M1pSaVVMNmlURi1yWTZwM21jR01rUEVra3Fwa0JaeXMwMDVuUmtsaEdOa2xZWFRPQ09PUHZscDhId3c0RTVjalJHdE02aGREdDBhd1BPTkNpNTVzT0xLM3A4WGdSWS15MGprRDdmYVNFaw?oc=5",
+      "source": "Google AI",
+      "publisher": "blog.google",
+      "description": "Empowering African creators to build trust with their audiences in the AI era blog.google",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTnJDUC1fT0RoVm5HN0dWVnlMX1RrNjdtMVBjZWtHN2s4YzZwekw1cUNZRFM4R1JMQmVTVjNXdVdxbXpPVHdPamw5M1pSaVVMNmlURi1yWTZwM21jR01rUEVra3Fwa0JaeXMwMDVuUmtsaEdOa2xZWFRPQ09PUHZscDhId3c0RTVjalJHdE02aGREdDBhd1BPTkNpNTVzT0xLM3A4WGdSWS15MGprRDdmYVNFaw?oc=5",
+          "source": "Google AI",
+          "publisher": "blog.google",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "Empowering African creators to build trust with their audiences in the AI era - blog.google"
         }
       ]
     }

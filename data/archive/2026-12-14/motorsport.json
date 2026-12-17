@@ -214,32 +214,6 @@
       ]
     },
     {
-      "id": "296c63d5eeb42df2a14a8a43",
-      "topic": "F1",
-      "title": "Aston Martin News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92UXFpeENGT0I1ekxUNlVFa0ZDZlVHd2x0WkZWSlUxVE5PaUNKQWIzSHFyUlhTS2daS2lyRmd2NjdxR1RadExDTnlmWW5nWHo4MUpvNA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Aston Martin News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-14T13:45:37+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92UXFpeENGT0I1ekxUNlVFa0ZDZlVHd2x0WkZWSlUxVE5PaUNKQWIzSHFyUlhTS2daS2lyRmd2NjdxR1RadExDTnlmWW5nWHo4MUpvNA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T13:45:37+00:00",
-          "title": "Aston Martin News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "cfa27e13aa118d733722357a",
       "topic": "F1",
       "title": "Keith Collantine - RaceFans",
@@ -9984,6 +9958,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T08:00:00+00:00",
           "title": "Chase Briscoe through the years - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "cc312fa821e11df56bac149d",
+      "topic": "F1",
+      "title": "F1: Lewis Hamilton and Charles Leclerc's most HEATED clashes this season - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX0VJbWJURlhCUkpZbENZMmdmN3E4MmJRZ2xxa3JtaldMbEF2TUxGYi1xLXNIT2Vxb1pIdnRGRVZRbUFPT1BRS2RXM3BxWXc5ZHJvQWV3bDVCYXVvcnZ4MldzTkFCVTREYTViaWNETlgxazI4dVR6aVM1XzBPTmFXRGM1UmdiZ3FfRVAtMGpHZGo4M28wOVB5OHhpdlhWMU9oY2QzdVNuZ2ZnOTBJcDF4Y0FDUFU?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1: Lewis Hamilton and Charles Leclerc's most HEATED clashes this season Sky Sports",
+      "published_utc": "2026-12-14T08:00:00+00:00",
+      "date_jst": "2026-12-14",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX0VJbWJURlhCUkpZbENZMmdmN3E4MmJRZ2xxa3JtaldMbEF2TUxGYi1xLXNIT2Vxb1pIdnRGRVZRbUFPT1BRS2RXM3BxWXc5ZHJvQWV3bDVCYXVvcnZ4MldzTkFCVTREYTViaWNETlgxazI4dVR6aVM1XzBPTmFXRGM1UmdiZ3FfRVAtMGpHZGo4M28wOVB5OHhpdlhWMU9oY2QzdVNuZ2ZnOTBJcDF4Y0FDUFU?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T08:00:00+00:00",
+          "title": "F1: Lewis Hamilton and Charles Leclerc's most HEATED clashes this season - Sky Sports"
         }
       ]
     }

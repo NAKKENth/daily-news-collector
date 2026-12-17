@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "999194b93c9d0527d01f0821",
+      "topic": "tws",
+      "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan samsung.com",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com"
+        }
+      ]
+    },
+    {
       "id": "ac47a00e2f06d4c72fb320dd",
       "topic": "tws",
       "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
@@ -134,32 +160,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T16:59:12+00:00",
           "title": "UPF Testing: Shenzhen 2026 - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "13cf50ff59c8dfb056fada6e",
-      "topic": "tws",
-      "title": "JBL Charge 6 - JBL",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16S2d1SHBIT0wzd0RzcFRXd2lZM2NmNl8zS3RHS3BJcjd1QzlYaTdTT3pLRzNlay1OUDZRU3IxRUR1YlBxLV8yOGZERVlFUWl2c0E2NUhud0tEVnFqdFRlaFhhX1lNWVNST21Dd1pCanA0MDNfZWNj?oc=5",
-      "source": "JBL",
-      "publisher": "JBL",
-      "description": "JBL Charge 6 JBL",
-      "published_utc": "2026-12-15T05:19:31+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16S2d1SHBIT0wzd0RzcFRXd2lZM2NmNl8zS3RHS3BJcjd1QzlYaTdTT3pLRzNlay1OUDZRU3IxRUR1YlBxLV8yOGZERVlFUWl2c0E2NUhud0tEVnFqdFRlaFhhX1lNWVNST21Dd1pCanA0MDNfZWNj?oc=5",
-          "source": "JBL",
-          "publisher": "JBL",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:19:31+00:00",
-          "title": "JBL Charge 6 - JBL"
         }
       ]
     },
@@ -1110,6 +1110,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5f0ba95bf3bc",
       "sources": [
         {
           "url": "https://e-earphone.blog/?p=1564710",
@@ -1137,6 +1138,7 @@
       "date_quality": "feed_published",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "933b1ef0e542",
       "sources": [
         {
           "url": "https://e-earphone.blog/?p=1564430",
@@ -4105,6 +4107,87 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T16:42:14+00:00",
           "title": "iBasso DC Elite - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7d8c8814828323e5aa35039a",
+      "topic": "wired",
+      "title": "【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ - e-earphone.blog",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xb3VXR1dsRFp0cTl1VjY2eUUzeEFhTWR0U0dtYzNseXh6N0JXWDFHZktfVmRIaWwxMUZNdi1DOWFHbXM0WThTc1Jn?oc=5",
+      "source": "e earphone",
+      "publisher": "e-earphone.blog",
+      "description": "【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ e-earphone.blog",
+      "published_utc": "2026-12-15T02:42:34+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "933b1ef0e542",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xb3VXR1dsRFp0cTl1VjY2eUUzeEFhTWR0U0dtYzNseXh6N0JXWDFHZktfVmRIaWwxMUZNdi1DOWFHbXM0WThTc1Jn?oc=5",
+          "source": "e earphone",
+          "publisher": "e-earphone.blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T02:42:34+00:00",
+          "title": "【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ - e-earphone.blog"
+        }
+      ]
+    },
+    {
+      "id": "3c91362eb8aa1512cd41172d",
+      "topic": "wired",
+      "title": "【#eイヤ名古屋大須店 】12月20日(日)のインプレッション採取会の予約受付を開始しました！ - e-earphone.blog",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JWFZKQWVLNmRFbjJiM24wTlFmMklSTE1lSWFid3YwLXBib1NWYTRMR3NRQVlFc2hCbmluX1gyOTdhOWdYTWhrSVFR?oc=5",
+      "source": "e earphone",
+      "publisher": "e-earphone.blog",
+      "description": "【#eイヤ名古屋大須店 】12月20日(日)のインプレッション採取会の予約受付を開始しました！ e-earphone.blog",
+      "published_utc": "2026-12-15T02:42:34+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5f0ba95bf3bc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JWFZKQWVLNmRFbjJiM24wTlFmMklSTE1lSWFid3YwLXBib1NWYTRMR3NRQVlFc2hCbmluX1gyOTdhOWdYTWhrSVFR?oc=5",
+          "source": "e earphone",
+          "publisher": "e-earphone.blog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T02:42:34+00:00",
+          "title": "【#eイヤ名古屋大須店 】12月20日(日)のインプレッション採取会の予約受付を開始しました！ - e-earphone.blog"
+        }
+      ]
+    },
+    {
+      "id": "a422b5529405c47faff138b8",
+      "topic": "portable_dac",
+      "title": "I am changing to PC and a miniDSP but which one ? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcy1pNnpQOU1qYV9XaXdsUEw5RG41T1Zld244T3l1YmJqbEVpd2RlbmdzYmhDaDI1ZFg4T2ViWUZlNWZOWGhwWFNaQkNtaW5RcW5EYzFrZjdjWnNWbjNWUDAxUHFSMHB1MzZyNWRqV2VGcXk3dmozcFhyV2JTU1VVYWV3TGR3R2h4cWdaNzNjZUtSNm5UN3VIZ3NYMWtVVTBIN3RJQXJjcm93anZNY1loRkxTZy0xb1JjUkhv?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "I am changing to PC and a miniDSP but which one ? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-14T18:17:38+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5813b347d1fc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcy1pNnpQOU1qYV9XaXdsUEw5RG41T1Zld244T3l1YmJqbEVpd2RlbmdzYmhDaDI1ZFg4T2ViWUZlNWZOWGhwWFNaQkNtaW5RcW5EYzFrZjdjWnNWbjNWUDAxUHFSMHB1MzZyNWRqV2VGcXk3dmozcFhyV2JTU1VVYWV3TGR3R2h4cWdaNzNjZUtSNm5UN3VIZ3NYMWtVVTBIN3RJQXJjcm93anZNY1loRkxTZy0xb1JjUkhv?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:17:38+00:00",
+          "title": "I am changing to PC and a miniDSP but which one ? - Audio Science Review (ASR) Forum"
         }
       ]
     }

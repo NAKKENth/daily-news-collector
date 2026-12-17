@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "21263410766cbbd877553367",
-      "topic": "F1",
-      "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Mercedes News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-13T09:03:59+00:00",
-      "date_jst": "2026-12-13",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83elpGWUdkTU9RbHVNODA0S3B0eUd2SDQ3eEdyeGNoaUdTQXJ1OE80S20wWGxvWUFIc1VxTnVuWlhMUEd6c3pKa05yWm1YZW8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-13T09:03:59+00:00",
-          "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "86d5a67bd7846935b8d9aec6",
       "topic": "IndyCar",
       "title": "ARCO To Serve as Primary Partner for Conor Daly, DRR in 2027 - INDYCAR.com",
@@ -7196,6 +7170,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T21:53:35+00:00",
           "title": "Zaldívar Fau / Der Ohannesian Marcelo | Rally de San Luis 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b7dc20307d0882ca6991b80e",
+      "topic": "WRC",
+      "title": "Bonder Grzegorz / Sitek Łukasz | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2ZjM21iYVZXdW51bUd6bWJXUXNXVUxsNVdNdFMxRlF4NVU2SnhXV2MzeUxKWHpmYkVKWW4tNE1FdVh1MzRGU3l1TnJqdWhhOWVwVEx5QXltbmVJd3Zja2NNTVEteFQtZENmaDZOUTRxbExTV19fUENsSjFWcHBwbzhZWW04TnZOTl95bjdZLThTQUNpSEVUcV80UFk3bENy?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bonder Grzegorz / Sitek Łukasz | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 eWRC-results.com",
+      "published_utc": "2026-12-13T07:49:01+00:00",
+      "date_jst": "2026-12-13",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2ZjM21iYVZXdW51bUd6bWJXUXNXVUxsNVdNdFMxRlF4NVU2SnhXV2MzeUxKWHpmYkVKWW4tNE1FdVh1MzRGU3l1TnJqdWhhOWVwVEx5QXltbmVJd3Zja2NNTVEteFQtZENmaDZOUTRxbExTV19fUENsSjFWcHBwbzhZWW04TnZOTl95bjdZLThTQUNpSEVUcV80UFk3bENy?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-13T07:49:01+00:00",
+          "title": "Bonder Grzegorz / Sitek Łukasz | 64 Avia Unimot Rajd Barbórka - Kryterium Karowa 2026 - eWRC-results.com"
         }
       ]
     }
