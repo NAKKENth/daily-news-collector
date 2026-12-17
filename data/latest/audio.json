@@ -3583,10 +3583,11 @@
     }
   ],
   "health": {
-    "partial": 25,
-    "ok": 10,
-    "deferred": 5,
-    "empty": 2,
+    "partial": 14,
+    "ok": 7,
+    "deferred": 16,
+    "empty": 1,
+    "skipped": 4,
     "manual": 2
   }
 }

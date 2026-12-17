@@ -1,5 +1,6 @@
-# ai / 2026-12-17 / 候補 201–235
+# ai / 2026-12-17 / 候補 201–237
 
+- [What's in Andy Burnham's 10-year plan for Britain, and is it achievable? - Reuters](https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHFqTlVyQVlNV2hBRi1GZWx0ckVEVUxsNlhrRDlBSXdiMDJDMm1rTzRVTDQ2bnA4RWt5MVRKM1VHcDh3a3hIZWNkWVVlT1VhdTVFaFNnY2Q2VmVKVzdNQzRrb19RMHNPVy13Mml5a1JTWS1sTXJhUnAxZDZOQlhyTjNudGx5X3J0TjNFYmxB?oc=5) — Reuters AI｜要確認｜2026-12-17T12:23:01+00:00 UTC｜discovery_index
 - [YOU ARE AN EXPERT FRONTEND WEB DEVELOPER AND UI DESIGNER. YO... - Artificial Analysis](https://news.google.com/rss/articles/CBMitAFBVV95cUxQbC1MaHhzekVoZnI4VTd1TE1GTDVFbHJxSjhWNWxyc1VQb3pyYWVqLU9nRVpqS0NOemFzcUNYbUJXQXpicDZ0cEd5dl9fcW9nZ0YySWFLQTA5LXM0TUVZYVV2S3RmWXZOVGNCaEJqcVE0dWNqa3NGdDVmYW11czItQ2Rhd3RRem4xeHM4X05BUDg2b1poSVlJT0pIWm5nMnJmaklZY2thT0d5ZWl0ZWMxQ2x0N2E?oc=5) — Artificial Analysis｜要確認｜2026-12-16T17:25:43+00:00 UTC｜discovery_index
 - [You can now force Gemini for Home to give shorter, more concise answers - Android Authority](https://news.google.com/rss/articles/CBMihAFBVV95cUxQZzBhQTlzYmt2clFMYnZMMjAzZ2haMGNCa0FNQlpmeFFETW9aZk4wTkoxclUtMVpOaGRwcEdKU0xhVVZ2MlFvU0pkdFJwX2FxOU9UOXh4V0JYdFh3TTUwYUIxVi1jd2g3VWJKTEdPQzNZWkVBdWI4UTBpbzZmRFlNNjVOcmc?oc=5) — Android Authority TWS｜要確認｜2026-12-16T20:10:00+00:00 UTC｜discovery_index
 - [在 ChatGPT 中整合“聊天”与“工作” - OpenAI Help Center](https://news.google.com/rss/articles/CBMimwFBVV95cUxOUDVLa3g5eVl0ZzhzYXJIdm43b3RQRXpBRVE5Ymt0aWFBVDFrbmZoN0kyMFFBVEdYN3haRHUxN3dxRU82cnN3T1pJdURJclhuYU5DSW9yMEZlVExDbDZldFJYaUhvMmJBa1k2RGdQQ3R4b0Q4TnBoSFpaUkRlSHlka2RXQUpNQ19pcU5MWThxbm1NNnA4eXo4QVItZw?oc=5) — OpenAI Help｜要確認｜2026-12-16T22:17:16+00:00 UTC｜discovery_index
@@ -19,6 +20,7 @@
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b

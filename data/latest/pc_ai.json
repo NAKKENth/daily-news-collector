@@ -2253,7 +2253,7 @@
       "url": "https://www.techpowerup.com/355871/nvidia-rtx-3070-ti-re-release-rumors-tip-limited-availability-and-pricing-below-rtx-5060-ti",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We recently reported that NVIDIA was slated to restart production on the GeForce RTX 3070 Ti in order to fill GPU demand, with \"new\" stock expected to be available around late December or early January. However, a new rumor out of DIYAPE (via @Uniko's Hardware on X) has revealed that NVIDIA may not be restarting production at all. Instead, it seems",
+      "description": "We recently reported that NVIDIA was slated to restart production on the GeForce RTX 3070 Ti in order to fill GPU demand, with \"new\" stock expected to be available around late December or early January. However, a new rumor out of DIYAPE (via @Uniko's Hardware on X) has revealed that NVIDIA may...",
       "published_utc": "2026-12-16T15:33:28+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
@@ -2270,7 +2270,11 @@
           "published_utc": "2026-12-16T15:33:28+00:00",
           "title": "NVIDIA RTX 3070 Ti Re-Release Rumors Tip Limited Availability and Pricing Below RTX 5060 Ti"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "3af2500009215de30a8441dd",
@@ -2877,7 +2881,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134699.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "一部環境において、Windows Updateを実行後、更新プログラムのダウンロードとインストールが始まらない不具合が発生しています。 不具合概要 一部のPC環境において、Windows Updateの画面で『更新プログ […]",
+      "description": "一部環境において、Windows Updateを実行後、更新プログラムのダウンロードとインストールが始まらない不具合が発生しています。 不具合概要 一部のPC環境において、Windows Updat...",
       "published_utc": "2026-12-16T15:03:24+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
@@ -2894,7 +2898,11 @@
           "published_utc": "2026-12-16T15:03:24+00:00",
           "title": "Windows Update / 更新プログラムのダウンロードとインストールが始まらない不具合。対処方法あり"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/17",
+      "article_modified_raw": "2026/12/17",
+      "enrichment": "url_only"
     },
     {
       "id": "87b27c43373b3b5f699fcf8c",
@@ -3449,16 +3457,16 @@
     {
       "id": "9ba0e30286f8103138e74f8e",
       "topic": "pc",
-      "title": "Squadron 42 Finally Lands a Concrete June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support",
+      "title": "Squadron 42 Finally Lands a Solid June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support",
       "url": "https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Stop the presses: fourteen years after the founding of Cloud Imperium Games, we finally have a release date for their first complete product, Squadron 42. The standalone cinematic single player adventure set in the sci-fi universe of Star Citizen will be released for PC via Steam and the RSI platform (CIG's own launcher) on June 30, 2027. The game ",
+      "description": "Cloud Imperium Games announced that Squadron 42 will launch on June 30, 2027 for PC, featuring full Virtual Reality support on day one.",
       "published_utc": "2026-12-16T17:45:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -3466,11 +3474,15 @@
           "url": "https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T17:45:00+00:00",
-          "title": "Squadron 42 Finally Lands a Concrete June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support"
+          "title": "Squadron 42 Finally Lands a Solid June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T17:45:00+00:00",
+      "article_modified_raw": "2026-12-17T14:06:26+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3fc314a03a48776efe4168e5",
@@ -4791,7 +4803,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "published_utc": "2026-12-17T03:34:28+00:00",
+      "published_utc": "2026-12-16T23:23:50+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -4804,7 +4816,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-17T03:34:28+00:00",
+          "published_utc": "2026-12-16T23:23:50+00:00",
           "title": "Gemini agent is widely rolling out in 4 countries for free"
         }
       ],
@@ -4974,7 +4986,7 @@
       "url": "https://www.techpowerup.com/355892/gigabyte-teases-an-ultra-thin-aorus-master-gaming-laptop-with-intel-nova-lake",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "GIGABYTE has teased a new AORUS Master gaming laptop on X with a short video, and apparently it's going to be a thin one. The company described it as \"ultra-thin on the outside\" while promising that it won't hold back on power. That last bit is probably a nod to what's under the hood, which is a Core Ultra Series 4 \"Nova Lake\" processor. There's no",
+      "description": "GIGABYTE has teased a new AORUS Master gaming laptop on X with a short video, and apparently it's going to be a thin one. The company described it as \"ultra-thin on the outside\" while promising that it won't hold back on power. That last bit is probably a nod to what's under the hood, which is a...",
       "published_utc": "2026-12-16T23:58:15+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
@@ -4991,7 +5003,11 @@
           "published_utc": "2026-12-16T23:58:15+00:00",
           "title": "GIGABYTE Teases an \"Ultra-Thin\" AORUS Master Gaming Laptop With Intel Nova Lake"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "5b62a1ae4f46f102aadc2596",
@@ -5000,7 +5016,7 @@
       "url": "https://www.techpowerup.com/355887/upcoming-geekom-a10-ultra-mini-pc-packs-amd-500-series-apu-and-lpcamm2-memory-slated-for-early-2027-launch",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "In preparation for CES 2027, Geekom has apparently started preparing its upcoming mini PC releases, the latest of which is the A10 Ultra slated to launch at the January tech show. According to VideoCardz , the A10 Ultra will reportedly be based on AMD's Zen 6 Ryzen 500 Medusa Point APUs, whose previous benchmark leaks indicate significant iGPU perf",
+      "description": "In preparation for CES 2027, Geekom has apparently started preparing its upcoming mini PC releases, the latest of which is the A10 Ultra slated to launch at the January tech show. According to VideoCardz, the A10 Ultra will reportedly be based on AMD's Zen 6 Ryzen 500 Medusa Point APUs, whose...",
       "published_utc": "2026-12-16T23:41:46+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
@@ -5017,7 +5033,11 @@
           "published_utc": "2026-12-16T23:41:46+00:00",
           "title": "Upcoming Geekom A10 Ultra Mini PC Packs AMD 500-Series APU and LPCAMM2 Memory, Slated for Early 2027 Launch"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "909e104a679e74f6d48bcb42",
@@ -5156,7 +5176,7 @@
       "url": "https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "It looks like AMD is not done with Radeon GPU price increases. A new Board Channels report says that AMD is planning another round of price hikes, likely starting in January, and its board partners have been notified already. As expected, a big reason behind the increases is memory costs. The official quote for GDDR6 is reportedly expected to go fr",
+      "description": "It looks like AMD is not done with Radeon GPU price increases. A new Board Channels report says that AMD is planning another round of price hikes, likely starting in January, and its board partners have been notified already. As expected, a big reason behind the increases is memory costs. The...",
       "published_utc": "2026-12-16T21:54:37+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
@@ -5173,7 +5193,11 @@
           "published_utc": "2026-12-16T21:54:37+00:00",
           "title": "AMD Reportedly Plans Another Radeon GPU Price Increase for Early 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "9b6a71e0487e1f55cdbfa5a0",
@@ -5182,12 +5206,12 @@
       "url": "https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "",
+      "description": "We built a robot runner game in one ChatGPT chat with the ElevenCreative MCP, which made its music, sound effects and robot voice.",
       "published_utc": "2026-12-17T00:12:12+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -5195,11 +5219,15 @@
           "url": "https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T00:12:12+00:00",
           "title": "ElevenLabs launches ElevenCreative MCP for ChatGPT"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T00:12:12.000+00:00",
+      "article_modified_raw": "2026-12-17T00:12:12.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80dae739e0421298b168e62b",
@@ -5234,12 +5262,12 @@
       "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Google released Gemini Live Duplex 1, its first full-duplex model that sees, listens and talks at once, alongside Gemini Live 1 for voice agents.",
+      "description": "Gemini Live Duplex 1 and Gemini Live 1 are available in Google AI Studio and the Live Interactions API, and Gemini Live 1 is rolling out in the Gemini app.",
       "published_utc": "2026-12-16T23:52:18+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
@@ -5247,11 +5275,15 @@
           "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T23:52:18+00:00",
           "title": "Google releases Gemini Live Duplex 1 and Gemini Live 1"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T23:52:18.000+00:00",
+      "article_modified_raw": "2026-12-16T23:52:18.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ec5cc645be19047242168938",
@@ -6362,7 +6394,7 @@
       "url": "https://www.techpowerup.com/355896/intel-nova-lake-s-die-shot-gives-an-early-look-at-its-tile-layout-and-bfc-cache",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We may have just gotten an early close look at Intel's big-cache Nova Lake-S chip. This comes from reliable Intel leaker Jaykihn, but not in the usual way. It's actually Jaykihn's new avatar on X, which was spotted by Wccftech . It shows a bare processor with its tiles exposed, which is reportedly the 28-core model with BFC cache. The image is tiny",
+      "description": "We may have just gotten an early close look at Intel's big-cache Nova Lake-S chip. This comes from reliable Intel leaker Jaykihn, but not in the usual way. It's actually Jaykihn's new avatar on X, which was spotted by Wccftech. It shows a bare processor with its tiles exposed, which is reportedly...",
       "published_utc": "2026-12-17T01:17:41+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
@@ -6379,7 +6411,11 @@
           "published_utc": "2026-12-17T01:17:41+00:00",
           "title": "Intel Nova Lake-S \"Die Shot\" Gives an Early Look at Its Tile Layout and BFC Cache"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "d3402186aea09cb550a41f54",
@@ -7223,7 +7259,9 @@
           "published_utc": "2026-12-17T08:19:04+00:00",
           "title": "(PR) LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces"
     },
     {
       "id": "23d5a2551a74717861466dd8",
@@ -10224,28 +10262,32 @@
     {
       "id": "1a01453eb366975660ad66a5",
       "topic": "pc",
-      "title": "Tales of the Abyss Reprise’s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC",
+      "title": "Tales of the Abyss Reprise&#8217;s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC",
       "url": "https://wccftech.com/tales-of-the-abyss-reprise-luke-only-fans-mad-guy-coming-to-tales-of-symphonia",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Tales of the Abyss Reprise is finally bringing Luke Fon Fabre's adventure to PC, PlayStation 5, Xbox Series X|S, and Nintendo Switch 2 in 2027, but Bandai Namco decided to overhaul the original PS2 JRPG completely to make him the only playable character. However, the rest of the cast may soon get a new playable incarnation in an open-source Tales o",
+      "description": "Tales of the Abyss’s Guy Cecil will be playable in Tales of Symphonia’s open-source remake Resonance via Narikiri Dolls.",
       "published_utc": "2026-12-17T11:04:26+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://wccftech.com/tales-of-the-abyss-reprise-luke-only-fans-mad-guy-coming-to-tales-of-symphonia",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T11:04:26+00:00",
-          "title": "Tales of the Abyss Reprise’s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC"
+          "title": "Tales of the Abyss Reprise&#8217;s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T11:04:26+00:00",
+      "article_modified_raw": "2026-12-17T16:55:16+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c1f1cbf1c4b5cddd468772c3",
@@ -10340,12 +10382,12 @@
       "url": "https://wccftech.com/unreal-engine-5-persona-4-revival-pc-system-requirements-rtx-3070-ti",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "The Persona 4 Revival PC system requirements have been revealed today ahead of the game's launch on February 18, 2027, on PC, PlayStation 5, and Xbox Series X|S, and they are definitely more demanding than expected. On the game's Steam store page, Atlus and SEGA recommend an Intel Core i7-12700K or AMD Ryzen 7 7700X CPU, an NVIDIA GeForce RTX 3070 ",
+      "description": "Persona 4 Revival PC system requirements are out ahead of its February 18, 2027 launch, requiring an RTX 3070 Ti for 1080p",
       "published_utc": "2026-12-17T10:11:55+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -10353,11 +10395,15 @@
           "url": "https://wccftech.com/unreal-engine-5-persona-4-revival-pc-system-requirements-rtx-3070-ti",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T10:11:55+00:00",
           "title": "Unreal Engine 5 May Have Pushed Persona 4 Revival PC System Requirements Up, As An RTX 3070 Ti Is Recommended For 1080p@60 FPS"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T10:11:55+00:00",
+      "article_modified_raw": "2026-12-17T16:57:36+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80fd219577bd8b4719220aad",
@@ -13998,7 +14044,7 @@
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help",
-      "description": "前回観測 2026-12-15T19:47:15+00:00 → 今回観測 2026-12-15T21:35:59+00:00。変更内容・発生日は未確定。",
+      "description": "前回観測 2026-12-17T19:03:26+00:00 → 今回観測 2026-12-17T20:59:50+00:00。変更内容・発生日は未確定。",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "page_change_observed",
@@ -14990,13 +15036,68 @@
           "title": "Claude Release Notes：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "9f1759b1d4f4eacbe719cd08",
+      "topic": "ai",
+      "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-17T19:03:26+00:00 → 今回観測 2026-12-17T20:59:50+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "b1569d09984b",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "0665f84721fa46f7b0208cdb",
+      "topic": "ai",
+      "title": "Claude Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "source": "Claude Help",
+      "publisher": "Claude Help",
+      "description": "前回観測 2026-12-17T19:03:26+00:00 → 今回観測 2026-12-17T20:59:50+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "2be941971443",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/12138966-release-notes",
+          "source": "Claude Help",
+          "publisher": "Claude Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Claude Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 35,
-    "partial": 4,
-    "deferred": 3,
-    "empty": 1,
+    "ok": 11,
+    "failed": 1,
+    "deferred": 5,
+    "partial": 2,
+    "skipped": 24,
     "manual": 3
   }
 }

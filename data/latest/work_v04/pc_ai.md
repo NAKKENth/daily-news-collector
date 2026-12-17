@@ -1,16 +1,15 @@
 # pc_ai preflight v0.4 | 2026-12-17 JST
-生成: 2026-12-17T19:03:26+00:00
-候補 570行 / 見出しグループ 566 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-17T20:59:50+00:00
+候補 572行 / 見出しグループ 568 / 同一見出し整理 4行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred
-ページ監視の補完候補: changed https://help.openai.com/en/articles/9624314-model-release-notes（観測は発表日時の証明ではない）
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:failed, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits（観測は発表日時の証明ではない）
-ページ監視の補完候補: changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://support.claude.com/en/articles/12138966-release-notes（観測は発表日時の証明ではない）
 
-## priority (198)
+## priority (199)
 ### pc
 C0452 AMD Software: Adrenalin Edition 26.12.1 Driver Release Notes | AMD | 12/17 01:21 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:298e03bef706
 C0275 (PR) LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027 | TechPowerUp | 12/17 17:19 feed_published | https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027
@@ -42,13 +41,12 @@ C0096 Nvidia Shield 2 running Android 16 with 4GB of RAM leaked in open-source Y
 C0283 PC modder gives father's old 2003 Alienware Predator a custom watercooling loop and Ryzen 5800X3D update | Tom’s Hardware | 12/17 20:50 feed_published | https://www.tomshardware.com/desktops/gaming-pcs/modder-gives-a-2003-alienware-predator-1-custom-loop-cooling-and-a-ryzen-5800x3d-update-and-alienware-itself-approves
 C0238 PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ | PC Watch | 12/17 11:47 feed_published | https://pc.watch.impress.co.jp/docs/news/2165561.html
 C0134 Samsung Says General-Purpose DRAM Will Transition to DDR6 & LPDDR7 by 2030 While KV Cache Alone Is Enough To Exhaust The Entire Global DRAM And NAND Supply By 2026–2027 | Wccftech | 12/17 02:20 feed_published | https://wccftech.com/samsung-general-purpose-dram-transition-to-ddr6-lpddr7-by-2030
-C0132 Squadron 42 Finally Lands a Concrete June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support | Wccftech | 12/17 02:45 feed_published | https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support
+C0132 Squadron 42 Finally Lands a Solid June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support | Wccftech | 12/17 02:45 article_metadata | https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support
 C0091 Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming combo from Newegg | Tom’s Hardware | 12/17 02:22 feed_published | https://www.tomshardware.com/pc-components/start-an-am5-rig-with-32gb-of-ddr5-for-usd205-less-with-this-premium-gaming-combo-from-newegg-3-item-combo-includes-the-venerable-9800x3d-32gb-teamgroup-ddr5-6400-ram-and-a-solid-asus-tuf-gaming-x870e-plus-wi-fi-7-motherboard-for-only-usd1-078
-C0390 Tales of the Abyss Reprise’s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC | Wccftech | 12/17 20:04 feed_published | https://wccftech.com/tales-of-the-abyss-reprise-luke-only-fans-mad-guy-coming-to-tales-of-symphonia
 C0277 The LG UltraGear evo 45GX950C Brings Tandem WOLED to the 45″ OLED Market | TFTCentral | 12/17 16:20 article_metadata | https://tftcentral.co.uk/news/the-lg-ultragear-evo-45gx950c-brings-tandem-woled-to-the-45-oled-market
 C0449 TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas | TSMC | 12/17 21:00 discovery_index | 見出し検索
 C0284 Unbeatable $107 ViewSonic VX2726 gaming monitor has a 240Hz refresh rate and premium-level video processing | Tom’s Hardware | 12/17 20:33 feed_published | https://www.tomshardware.com/monitors/gaming-monitors/unbeatable-usd107-viewsonic-vx2726-gaming-monitor-has-a-240hz-refresh-rate-and-premium-level-video-processing-a-27-inch-ips-display-for-less-than-a-premium-gaming-mouse
-C0394 Unreal Engine 5 May Have Pushed Persona 4 Revival PC System Requirements Up, As An RTX 3070 Ti Is Recommended For 1080p@60 FPS | Wccftech | 12/17 19:11 feed_published | https://wccftech.com/unreal-engine-5-persona-4-revival-pc-system-requirements-rtx-3070-ti
+C0394 Unreal Engine 5 May Have Pushed Persona 4 Revival PC System Requirements Up, As An RTX 3070 Ti Is Recommended For 1080p@60 FPS | Wccftech | 12/17 19:11 article_metadata | https://wccftech.com/unreal-engine-5-persona-4-revival-pc-system-requirements-rtx-3070-ti
 C0191 Upcoming Geekom A10 Ultra Mini PC Packs AMD 500-Series APU and LPCAMM2 Memory, Slated for Early 2027 Launch | TechPowerUp | 12/17 08:41 feed_published | https://www.techpowerup.com/355887/upcoming-geekom-a10-ultra-mini-pc-packs-amd-500-series-apu-and-lpcamm2-memory-slated-for-early-2027-launch
 C0093 ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck | Tom’s Hardware | 12/17 01:00 feed_published | https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review
 C0110 Windows Update / 更新プログラムのダウンロードとインストールが始まらない不具合。対処方法あり | NichePCGamer | 12/17 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134699.html
@@ -63,6 +61,7 @@ C0540 Claude Release Notes：ページ変更を観測（要差分確認） | Cla
 C0546 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0553 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0570 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0572 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0520 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0522 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0526 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
@@ -102,6 +101,7 @@ C0559 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）
 C0561 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0564 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0568 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0571 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0530 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0551 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0567 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
@@ -138,11 +138,11 @@ C0023 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center
 C0043 Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/17 14:19 discovery_index | 見出し検索
 C0511 DeepSeek V4.1 Flash 1214 vs. Claude Fable 5.2: comparación de lanzamientos | Artificial Analysis | 12/17 21:32 discovery_index | 見出し検索
 C0030 Dots privacy, security, and safety FAQs | OpenAI Help Center | OpenAI Help Center | 12/17 07:28 discovery_index | 見出し検索
-C0198 ElevenLabs launches ElevenCreative MCP for ChatGPT | TestingCatalog | 12/17 09:12 feed_published | https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt
+C0198 ElevenLabs launches ElevenCreative MCP for ChatGPT | TestingCatalog | 12/17 09:12 article_metadata | https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt
 C0172 EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say | Reuters | 12/17 08:00 discovery_index | 見出し検索
 C0028 Finances in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/17 01:48 discovery_index | 見出し検索
 C0446 Galaxy S27 could show special Live Updates for 20 AI agent apps, including Gemini and Claude | Android Authority | 12/17 21:43 discovery_index | 見出し検索
-C0183 Gemini agent is widely rolling out in 4 countries for free | 9to5Google | 12/17 12:34 feed_published | https://9to5google.com/2026/12/16/gemini-agent-rollout
+C0183 Gemini agent is widely rolling out in 4 countries for free | 9to5Google | 12/17 08:23 feed_published | https://9to5google.com/2026/12/16/gemini-agent-rollout
 C0181 Gemini could soon let you locate friends and family via Find Hub | Android Authority | 12/17 00:45 discovery_index | 見出し検索
 C0068 Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore | 9to5Google | 12/17 03:15 feed_published | https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real
 C0158 Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa | 9to5Google | 12/17 05:12 feed_published | https://9to5google.com/2026/12/16/gemini-for-home-concise
@@ -159,7 +159,7 @@ C0288 Google lança Gemini Live 1 e Duplex 1: IA full-duplex vê, ouve e fala em
 C0207 Google lança Gemini Titanium para cibersegurança após detetar mais de 100 zero-days | VideoCardz | 12/17 06:29 feed_published | https://tugatech.com.pt/t96070-google-lanca-gemini-titanium-para-ciberseguranca-apos-detetar-mais-de-100-zero-days
 C0157 Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model | 9to5Google | 12/17 05:43 feed_published | https://9to5google.com/2026/12/16/gemini-live-duplex-1
 C0444 Google now lets you make its new Gemini agent the default experience | Android Authority | 12/17 17:10 discovery_index | 見出し検索
-C0200 Google releases Gemini Live Duplex 1 and Gemini Live 1 | TestingCatalog | 12/17 08:52 feed_published | https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1
+C0200 Google releases Gemini Live Duplex 1 and Gemini Live 1 | TestingCatalog | 12/17 08:52 article_metadata | https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1
 C0109 Google がサイバーセキュリティ特化の AI モデル「Gemini Titanium」を発表。審査制でパートナー向けに展開 | HelenTech | 12/17 02:01 article_metadata | https://helentech.jp/news-google-announces-gemini-titanium-cyber-defense-94873
 C0364 Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル | ITmedia Mobile | 12/17 09:05 article_metadata | https://www.itmedia.co.jp/news/article/2612/17/2000004104
 C0370 Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見 | ITmedia Mobile | 12/17 06:44 article_metadata | https://www.itmedia.co.jp/news/article/2612/17/2000004100
@@ -213,7 +213,7 @@ C0259 Critical Display Failure and System Lag After ColorOS 17.0.1.201 Update �
 C0303 OnePlus Turbo 7 Pro announced with Snapdragon 8 Gen 5 and a case with a cooling fan | GSMArena | 12/17 23:24 feed_published | https://www.gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php
 C0302 Samsung Galaxy S28: Galaxy-Flaggschiffe möglicher­weise weltweit ohne Snapdragon | ComputerBase | 12/17 23:02 feed_published | https://www.computerbase.de/news/smartphones/samsung-galaxy-s28-galaxy-flaggschiffe-moeglicherweise-weltweit-ohne-snapdragon.100884
 
-## direct (209)
+## direct (210)
 ### pc
 C0307 $80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS | Tom’s Hardware | 12/17 22:35 feed_published | https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager
 C0089 (PR) Kioxia Develops EG8 Series PCIe 5.0 Client SSDs Featuring BiCS FLASH Generation 8 QLC Flash Memory | TechPowerUp | 12/17 00:14 feed_published | https://www.techpowerup.com/355872/kioxia-develops-eg8-series-pcie-5-0-client-ssds-featuring-bics-flash-generation-8-qlc-flash-memory
@@ -315,6 +315,7 @@ C0317 Senado dos EUA aprova veto a carros chineses até 2042: Mercedes-Benz esca
 C0084 Stardew Valley Dev's Upcoming Cozy RPG "Haunted Chocolatier" Will Lean Into RPG Mechanics | TechPowerUp | 12/17 02:15 feed_published | https://www.techpowerup.com/355876/stardew-valley-devs-upcoming-cozy-rpg-haunted-chocolatier-will-lean-into-rpg-mechanics
 C0388 Starfield’s Starlight Ray Tracing Mod Cuts an RTX 5080 From 99 FPS to 52 FPS at 1440p on Low With DLSS Quality, But Delivers Significant Improvements | Wccftech | 12/17 21:23 feed_published | https://wccftech.com/bethesda-creation-engine-2-ray-tracing-starfield-rtx-5080-60-fps-1440p
 C0296 Steam corrige áudio nas gravações no Windows e acelera arranque em bibliotecas grandes | VideoCardz | 12/17 18:41 feed_published | https://tugatech.com.pt/t96085-steam-corrige-audio-nas-gravacoes-no-windows-e-acelera-arranque-em-bibliotecas-grandes
+C0390 Tales of the Abyss Reprise’s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC | Wccftech | 12/17 20:04 article_metadata | https://wccftech.com/tales-of-the-abyss-reprise-luke-only-fans-mad-guy-coming-to-tales-of-symphonia
 C0204 Termoacumulador com duas RTX 4090 aquece água com IA: custa 799 dólares por mês | VideoCardz | 12/17 06:48 feed_published | https://tugatech.com.pt/t96072-termoacumulador-com-duas-rtx-4090-aquece-agua-com-ia-custa-799-dolares-por-mes
 C0342 The Stupidity Around the “AI Slop” Label | Hardware Busters | 12/17 23:44 feed_published | https://hwbusters.com/freestyle/stupidity-around-ai-slop-label
 C0311 TikTok multada em 1,91 mil milhões de euros na União Europeia por design viciante | VideoCardz | 12/17 23:08 feed_published | https://tugatech.com.pt/t96105-tiktok-multada-em-191-mil-milhoes-de-euros-na-uniao-europeia-por-design-viciante

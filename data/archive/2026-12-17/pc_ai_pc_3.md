@@ -1,6 +1,5 @@
 # pc / 2026-12-17 / 候補 101–150
 
-- [Maximum RGB: MSIs Strike 700 Tastatur leuchtet stark durch HE-Taster](https://www.computerbase.de/news/tastaturen/maximum-rgb-msis-strike-700-tastatur-leuchtet-stark-durch-he-taster.100836) — ComputerBase｜要確認｜2026-12-16T21:23:00+00:00 UTC｜feed_published
 - [Media Enhancement: Frame Generation bringt Kinofilme von 24 auf bis zu 240 FPS](https://www.computerbase.de/news/audio-video-foto/media-enhancement-frame-generation-bringt-kinofilme-von-24-auf-bis-zu-240-fps.100872) — ComputerBase｜要確認｜2026-12-17T06:00:00+00:00 UTC｜feed_published
 - [Mega-Investition: Samsung baut drei neue Fabs für 75 Mrd. USD in den USA](https://www.computerbase.de/news/wirtschaft/mega-investition-samsung-baut-drei-neue-fabs-fuer-75-mrd-usd-in-den-usa.100869) — ComputerBase｜要確認｜2026-12-16T17:58:00+00:00 UTC｜feed_published
 - [Mehr Chips für China: Trump verspricht Xi zusätzliche Exporte](https://www.computerbase.de/news/wirtschaft/mehr-chips-fuer-china-trump-verspricht-xi-zusaetzliche-exporte.100855) — ComputerBase｜要確認｜2026-12-16T15:26:00+00:00 UTC｜feed_published
@@ -40,6 +39,7 @@
 - [Steam corrige áudio nas gravações no Windows e acelera arranque em bibliotecas grandes](https://tugatech.com.pt/t96085-steam-corrige-audio-nas-gravacoes-no-windows-e-acelera-arranque-em-bibliotecas-grandes) — VideoCardz｜要確認｜2026-12-17T09:41:11+00:00 UTC｜feed_published
 - [TSMC Confirms a $22.6 Billion 2nm Fab in Texas, but Its Own Filing Puts First Chips in 2031](https://hwbusters.com/news/tsmc-confirms-a-22-6-billion-2nm-fab-in-texas-but-its-own-filing-puts-first-chips-in-2031) — Hardware Busters｜要確認｜2026-12-17T13:09:13+00:00 UTC｜feed_published
 - [TSMC announces a $22.6 billion 2nm-capable fab in Texas](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab) — Tom’s Hardware｜要確認｜2026-12-17T11:25:00+00:00 UTC｜feed_published
+- [Tales of the Abyss Reprise&#8217;s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC](https://wccftech.com/tales-of-the-abyss-reprise-luke-only-fans-mad-guy-coming-to-tales-of-symphonia) — Wccftech｜要確認｜2026-12-17T11:04:26+00:00 UTC｜article_metadata
 - [Termoacumulador com duas RTX 4090 aquece água com IA: custa 799 dólares por mês](https://tugatech.com.pt/t96072-termoacumulador-com-duas-rtx-4090-aquece-agua-com-ia-custa-799-dolares-por-mes) — VideoCardz｜要確認｜2026-12-16T21:48:10+00:00 UTC｜feed_published
 - [The Stupidity Around the “AI Slop” Label](https://hwbusters.com/freestyle/stupidity-around-ai-slop-label) — Hardware Busters｜要確認｜2026-12-17T14:44:16+00:00 UTC｜feed_published
 - [TikTok multada em 1,91 mil milhões de euros na União Europeia por design viciante](https://tugatech.com.pt/t96105-tiktok-multada-em-191-mil-milhoes-de-euros-na-uniao-europeia-por-design-viciante) — VideoCardz｜要確認｜2026-12-17T14:08:21+00:00 UTC｜feed_published

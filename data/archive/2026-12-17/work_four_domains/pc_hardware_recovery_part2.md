@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-17 JST | 2026-12-17T19:03:26+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-17 JST | 2026-12-17T20:59:50+00:00 | 候補のみ
 ## discovery (345)
 ### pc_technology
 R0083 psuctl | Microsoft Store | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14

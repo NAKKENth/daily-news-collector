@@ -4,7 +4,7 @@
 - [Adobe will let Photoshop and Lightroom users turn off generative AI](https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai) — TechCrunch｜優先｜2026-12-16T14:00:00+00:00 UTC｜article_metadata
 - [Anthropic launches Explore for sharing Claude creations, claim your username \[U\]](https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work) — 9to5Mac｜優先｜2026-12-15T20:23:05+00:00 UTC｜feed_published
 - [ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善](https://www.itmedia.co.jp/news/article/2612/16/2000004074) — ITmedia Mobile｜優先｜2026-12-16T03:29:50+00:00 UTC｜article_metadata
-- [Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free](https://9to5google.com/2026/12/15/gemini-mac-messages-mail) — 9to5Google｜優先｜2026-12-15T17:36:59+00:00 UTC｜feed_published
+- [Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free](https://9to5google.com/2026/12/15/gemini-mac-messages-mail) — 9to5Google｜優先｜2026-12-15T17:36:19+00:00 UTC｜feed_published
 - [Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation) — TechCrunch｜優先｜2026-12-15T23:35:00+00:00 UTC｜article_metadata
 - [Google releases Gemini Decision 2 with faster scoring](https://www.testingcatalog.com/google-releases-gemini-decision-2-with-faster-scoring) — TestingCatalog｜優先｜2026-12-16T10:31:29+00:00 UTC｜article_metadata
 - [Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始](https://www.itmedia.co.jp/news/article/2612/16/2000004070) — ITmedia Mobile｜優先｜2026-12-16T02:22:44+00:00 UTC｜article_metadata

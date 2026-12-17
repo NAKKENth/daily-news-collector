@@ -1,6 +1,8 @@
-# pc_hardware_daily | 2026-12-17 JST | 2026-12-17T19:03:26+00:00 | 候補のみ
-## direct (122)
+# pc_hardware_daily | 2026-12-17 JST | 2026-12-17T20:59:50+00:00 | 候補のみ
+## direct (123)
 ### pc_technology
+C0015 Xbox: USK verlängert Anerkennung um weitere drei Jahre | ComputerBase | 12/17 03:22 feed_published | https://www.computerbase.de/news/gaming/xbox-usk-verlaengert-anerkennung-um-weitere-drei-jahre.100867
+C0141 ‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action | Tom’s Hardware | 12/17 23:50 feed_published | https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation
 C0070 【福田昭のセミコン業界最前線】ニアライン依存がさらに強まるHDD市場 ～IDEMAセミナーレポート【HDD編】 | PC Watch | 12/17 09:53 feed_published | https://pc.watch.impress.co.jp/docs/column/semicon/2165492.html
 C0095 ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」 | PC Watch | 12/17 15:30 feed_published | https://pc.watch.impress.co.jp/docs/news/2165691.html
 C0175 バッファロー(BUFFALO)、大幅値下げ！外付けSSDが最大-60.1％。ほか、カードリーダー/ライターも値下げ | NichePCGamer | 12/17 15:19 feed_published | https://www.nichepcgamer.com/archives/post-134956.html

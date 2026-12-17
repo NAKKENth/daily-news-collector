@@ -1,6 +1,13 @@
-# games_mobile_audio | 2026-12-17 JST | 2026-12-17T19:03:26+00:00 | 候補のみ
+# games_mobile_audio | 2026-12-17 JST | 2026-12-17T20:59:50+00:00 | 候補のみ
 ## discovery (150)
 ### tws
+C0174 Automotive blueprint - Bluetooth | Bluetooth® Technology Website | 12/17 01:17 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a3eab521609
+C0176 Automotive blueprint - Bluetooth | Bluetooth® Technology Website | 12/17 18:01 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a3eab521609
+C0220 Bluetooth® High Data Throughput (HDT): The faster foundation for scalable, efficient, and reliable connected experiences | Bluetooth® Technology Website | 12/17 10:11 discovery_index | 見出し検索・詳細JSON参照
+C0173 Bluetooth® High Data Throughput communications guide | Bluetooth® Technology Website | 12/17 08:54 discovery_index | 見出し検索・詳細JSON参照
+C0222 Can I change my Bluetooth name for my LINK 10, 20, 300 and 500? | JBL | 12/17 10:49 discovery_index | 見出し検索・詳細JSON参照
+C0223 Can the size be adjusted on OR300? | JBL | 12/17 00:03 discovery_index | 見出し検索・詳細JSON参照
+C0246 Exclusive: This is Google's second-gen Nest Cam with Floodlight | Android Authority | 12/17 16:09 discovery_index | 見出し検索・詳細JSON参照
 C0212 Galaxy Buds 3FE | samsung.com | 12/17 08:06 discovery_index | 見出し検索・詳細JSON参照
 C0216 Google backs down and lets schools turn AI off after $1 billion settlement | Android Authority | 12/17 07:06 discovery_index | 見出し検索・詳細JSON参照
 C0249 Google confirms sign-in requirement for extensive search results, blames scraping | Android Authority | 12/17 21:17 discovery_index | 見出し検索・詳細JSON参照

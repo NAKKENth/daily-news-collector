@@ -1,12 +1,12 @@
 # pc_hardware | 2026-12-17 JST | 日次軽量候補
-生成 2026-12-17T19:03:26+00:00 / 当日・日時不明 296件 / 確認単位 296件
+生成 2026-12-17T20:59:50+00:00 / 当日・日時不明 296件 / 確認単位 296件
 当日と日時不明のみ。過去回収・追加回収は通常配信では参照しない。
 priority / direct / discovery / audit は調査順。候補の採否・確度・JST日付は原典で判断。
 同一原典候補は確認を共有するための束。異なる製品・日時・新事実は統合しない。
 元行と追加根拠は pc_hardware_audit.json、全候補は pc_hardware.md。必要な箇所のみ参照。
-収集補完対象（担当に関係する未確認範囲のみ） pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred
+収集補完対象（担当に関係する未確認範囲のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:failed, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (43)
+## priority (42)
 ### processors
 C0049 AMD Brings FSR 4.1.2 To Unity With New Open-Source Plugin, Supporting Radeon RX 6000, RX 7000, RX 9000 GPUs And Gaming Handhelds | Wccftech | 12/17 00:24 article_metadata | https://wccftech.com/amd-brings-fsr-4-1-2-to-unity-with-new-open-source-plugin-supporting-radeon-rx-6000-rx-7000-rx-9000-gpus-and-gaming-handhelds
 C0079 AMD Reportedly Plans Another Radeon GPU Price Increase for Early 2027 | TechPowerUp | 12/17 06:54 feed_published | https://www.techpowerup.com/355883/amd-reportedly-plans-another-radeon-gpu-price-increase-for-early-2027
@@ -49,15 +49,14 @@ C0013 New York AG probes Nvidia board's knowledge of Huang affairs, source says 
 C0200 NVIDIA Quantum-2 Firmware Release Notes v31.2016.2170 LTS (2025 LTS U4) | NVIDIA | 12/17 22:37 discovery_index | 見出し検索・詳細JSON参照
 C0025 NVIDIA RTX 3070 Ti Re-Release Rumors Tip Limited Availability and Pricing Below RTX 5060 Ti | TechPowerUp | 12/17 00:33 feed_published | https://www.techpowerup.com/355871/nvidia-rtx-3070-ti-re-release-rumors-tip-limited-availability-and-pricing-below-rtx-5060-ti
 C0101 PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ | PC Watch | 12/17 11:47 feed_published | https://pc.watch.impress.co.jp/docs/news/2165561.html
-C0044 Squadron 42 Finally Lands a Concrete June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support | Wccftech | 12/17 02:45 feed_published | https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support
-C0183 Tales of the Abyss Reprise’s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC | Wccftech | 12/17 20:04 feed_published | https://wccftech.com/tales-of-the-abyss-reprise-luke-only-fans-mad-guy-coming-to-tales-of-symphonia
-C0187 Unreal Engine 5 May Have Pushed Persona 4 Revival PC System Requirements Up, As An RTX 3070 Ti Is Recommended For 1080p@60 FPS | Wccftech | 12/17 19:11 feed_published | https://wccftech.com/unreal-engine-5-persona-4-revival-pc-system-requirements-rtx-3070-ti
+C0044 Squadron 42 Finally Lands a Solid June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support | Wccftech | 12/17 02:45 article_metadata | https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support
+C0187 Unreal Engine 5 May Have Pushed Persona 4 Revival PC System Requirements Up, As An RTX 3070 Ti Is Recommended For 1080p@60 FPS | Wccftech | 12/17 19:11 article_metadata | https://wccftech.com/unreal-engine-5-persona-4-revival-pc-system-requirements-rtx-3070-ti
 C0073 Upcoming Geekom A10 Ultra Mini PC Packs AMD 500-Series APU and LPCAMM2 Memory, Slated for Early 2027 Launch | TechPowerUp | 12/17 08:41 feed_published | https://www.techpowerup.com/355887/upcoming-geekom-a10-ultra-mini-pc-packs-amd-500-series-apu-and-lpcamm2-memory-slated-for-early-2027-launch
 C0097 「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加 | PC Watch | 12/17 14:38 feed_published | https://pc.watch.impress.co.jp/docs/news/2165663.html
 C0157 バッファローが外付けSSDを最大約60%値下げ、カードリーダー/ライターも対象に価格改定 | AKIBA PC Hotline | 12/17 13:10 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165616.html
 C0100 外付けSSDを最大60.1%値下げ、バッファローが価格改定 | PC Watch | 12/17 12:41 feed_published | https://pc.watch.impress.co.jp/docs/news/2165608.html
 
-## direct (122)
+## direct (123)
 ### processors
 C0142 $80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS | Tom’s Hardware | 12/17 22:35 feed_published | https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager
 C0096 Core Ultra 5/7搭載の14/15.6型ビジネスノート、日本エイサーから | PC Watch | 12/17 15:22 feed_published | https://pc.watch.impress.co.jp/docs/news/2165693.html
@@ -168,6 +167,7 @@ C0152 Senado dos EUA aprova veto a carros chineses até 2042: Mercedes-Benz esca
 C0022 Stardew Valley Dev's Upcoming Cozy RPG "Haunted Chocolatier" Will Lean Into RPG Mechanics | TechPowerUp | 12/17 02:15 feed_published | https://www.techpowerup.com/355876/stardew-valley-devs-upcoming-cozy-rpg-haunted-chocolatier-will-lean-into-rpg-mechanics
 C0181 Starfield’s Starlight Ray Tracing Mod Cuts an RTX 5080 From 99 FPS to 52 FPS at 1440p on Low With DLSS Quality, But Delivers Significant Improvements | Wccftech | 12/17 21:23 feed_published | https://wccftech.com/bethesda-creation-engine-2-ray-tracing-starfield-rtx-5080-60-fps-1440p
 C0138 Steam corrige áudio nas gravações no Windows e acelera arranque em bibliotecas grandes | VideoCardz | 12/17 18:41 feed_published | https://tugatech.com.pt/t96085-steam-corrige-audio-nas-gravacoes-no-windows-e-acelera-arranque-em-bibliotecas-grandes
+C0183 Tales of the Abyss Reprise’s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC | Wccftech | 12/17 20:04 article_metadata | https://wccftech.com/tales-of-the-abyss-reprise-luke-only-fans-mad-guy-coming-to-tales-of-symphonia
 C0081 Termoacumulador com duas RTX 4090 aquece água com IA: custa 799 dólares por mês | VideoCardz | 12/17 06:48 feed_published | https://tugatech.com.pt/t96072-termoacumulador-com-duas-rtx-4090-aquece-agua-com-ia-custa-799-dolares-por-mes
 C0166 The Stupidity Around the “AI Slop” Label | Hardware Busters | 12/17 23:44 feed_published | https://hwbusters.com/freestyle/stupidity-around-ai-slop-label
 C0146 TikTok multada em 1,91 mil milhões de euros na União Europeia por design viciante | VideoCardz | 12/17 23:08 feed_published | https://tugatech.com.pt/t96105-tiktok-multada-em-191-mil-milhoes-de-euros-na-uniao-europeia-por-design-viciante
@@ -178,5 +178,3 @@ C0030 Two stolen trailers containing $200 million in Nvidia chips recovered in C
 C0018 Vorinstallierte Malware: BSI warnt Android-Nutzer direkt auf infizierten Tablets | ComputerBase | 12/17 01:54 feed_published | https://www.computerbase.de/news/tablets/billig-tablets-bsi-nutzt-schadsoftware-fuer-warnung-auf-infizierten-tablets.100866
 C0133 VPN Windscribe deixa o Canadá após 11 anos devido à lei C-22 sobre retenção de metadados | VideoCardz | 12/17 19:12 feed_published | https://tugatech.com.pt/t96091-vpn-windscribe-deixa-o-canada-apos-11-anos-devido-a-lei-c-22-sobre-retencao-de-metadados
 C0113 VPN: Windscribe verlässt Kanada wegen neuer Speicher­pflichten | ComputerBase | 12/17 20:15 feed_published | https://www.computerbase.de/news/apps/vpn-windscribe-verlaesst-kanada-wegen-neuer-speicherpflichten.100882
-C0015 Xbox: USK verlängert Anerkennung um weitere drei Jahre | ComputerBase | 12/17 03:22 feed_published | https://www.computerbase.de/news/gaming/xbox-usk-verlaengert-anerkennung-um-weitere-drei-jahre.100867
-C0141 ‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action | Tom’s Hardware | 12/17 23:50 feed_published | https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation

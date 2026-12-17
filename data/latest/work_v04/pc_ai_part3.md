@@ -1,6 +1,9 @@
-# pc_ai | 2026-12-17 JST | 2026-12-17T19:03:26+00:00 | 候補のみ
-## direct (209)
+# pc_ai | 2026-12-17 JST | 2026-12-17T20:59:50+00:00 | 候補のみ
+## direct (210)
 ### smartphones
+C0304 Honor X90 Pro Max goes on pre-order | GSMArena | 12/17 22:23 feed_published | https://www.gsmarena.com/honor_x90_pro_max_goes_on_preorder-news-75949.php
+C0184 Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery | GSMArena | 12/17 09:11 feed_published | https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php
+C0081 LG caught cheating in RTINGS TV testing by applying test-specific optimizations | GSMArena | 12/17 01:33 feed_published | https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php
 C0098 Massage, heating and cooling while you play: AutoFull M6 Ultra+ 2.0 gaming chair hands-on review | Notebookcheck mobile | 12/17 02:00 feed_published | https://www.notebookcheck.net/Massage-heating-and-cooling-while-you-play-AutoFull-M6-Ultra-2-0-gaming-chair-hands-on-review.1480930.0.html
 C0361 Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応 | ITmedia Mobile | 12/17 10:20 feed_published | https://www.itmedia.co.jp/news/article/2612/17/2000004107
 C0363 Micron、Apple向けに米国初のLPDDR5X生産へ 85億米ドル規模の契約 | ITmedia Mobile | 12/17 09:15 feed_published | https://eetimes.itmedia.co.jp/ee/articles/2612/17/news046.html

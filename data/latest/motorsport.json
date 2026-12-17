@@ -1237,7 +1237,9 @@
           "published_utc": "2026-12-16T15:00:04+00:00",
           "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061"
     },
     {
       "id": "109f9f5b6c00a7b8464bda00",
@@ -1409,9 +1411,9 @@
       "description": "Ferrari's annual media Christmas lunch took on added significance considering Fred Vasseur's resignation. Here's what we learned from it",
       "published_utc": "2026-12-16T17:07:45+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1419,11 +1421,15 @@
           "url": "https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T17:07:45+00:00",
           "title": "What we learned from Ferrari's first post-Vasseur event"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T17:07:45.000Z",
+      "article_modified_raw": "2026-12-16T17:09:16.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80230b93ca312ffae6068d65",
@@ -1858,12 +1864,12 @@
       "url": "https://www.gpblog.com/en/news/lawson-and-gasly-outperform-in-f1s-power-rankings-heres-why",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "The final Drivers’ Championship standings give a clear measure of points accumulated across the year. However, they do not, on their own, show how a driver performed relative to the machinery available at each race. That is the difference behind Formula 1’s Power Rankings, created by a five-judge pa...",
+      "description": "The final Drivers’ Championship standings give a clear measure of points accumulated across the year. However, they do not, on their own, show how a driver performed relative to the machinery availabl...",
       "published_utc": "2026-12-16T15:00:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1871,11 +1877,15 @@
           "url": "https://www.gpblog.com/en/news/lawson-and-gasly-outperform-in-f1s-power-rankings-heres-why",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T15:00:00+00:00",
           "title": "Lawson and Gasly outperform in F1's power rankings - here's why"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T15:00:00.000Z",
+      "article_modified_raw": "2026-12-16T15:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5218bb10b53bf7ff8b1aece5",
@@ -2568,12 +2578,12 @@
       "url": "https://autoracer.it/ferrari-dopo-vasseur-cosa-cerca-vigna-nel-nuovo-team-principal",
       "source": "AutoRacer",
       "publisher": "AutoRacer",
-      "description": "La Ferrari non aveva in programma di cambiare team principal. È stato Frédéric Vasseur a scegliere di lasciare, aprendo una successione che a Maranello non era nei piani. Benedetto Vigna ha detto di rispettare la decisione e ha aperto il suo intervento con un ringraziamento: «Ringrazio ovviamente Fred Vasseur per tutto». Il CEO ha distinto […] L'ar",
+      "description": "Benedetto Vigna non ha commentato i rumors intorno al prossimo Team Principal ma ha detto cosa si aspetta dalla prossima guida della Ferrari.",
       "published_utc": "2026-12-16T19:38:28+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2581,11 +2591,15 @@
           "url": "https://autoracer.it/ferrari-dopo-vasseur-cosa-cerca-vigna-nel-nuovo-team-principal",
           "source": "AutoRacer",
           "publisher": "AutoRacer",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T19:38:28+00:00",
           "title": "Ferrari dopo Vasseur: cosa cerca Vigna nel nuovo team principal"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T19:38:28+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5dbccccac0947190ae6e6897",
@@ -4796,7 +4810,9 @@
           "published_utc": "2026-12-17T13:00:03+00:00",
           "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "7d3f7a01ee18992ca6565a0d",
@@ -4878,7 +4894,9 @@
           "published_utc": "2026-12-17T11:47:44+00:00",
           "title": "Will Audi’s 2027 F1 season actually be a write-off?"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "db03d0280674a20de1bd2835",
@@ -5297,32 +5315,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T11:58:47+00:00",
           "title": "Colapinto makes amends for point-less 2025 with strong first full season for Alpine - RaceFans"
-        }
-      ]
-    },
-    {
-      "id": "67cee849dca25717360a2633",
-      "topic": "F1",
-      "title": "Ferrari, Togninalli verso l’addio alla guida degli ingegneri di pista - AutoRacer.it",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDVRUkluR1BRQjlKZ2czMGhZV3JoQzBTbzZ1eGNxOFFac2REb01PaDVwaWtobENRNlJhZlNYSGhaMHNxZk1zLUFjbzVkVWRLNDNFMGdHNUx1SHdjdFpfWWR0dEdTM1pya2dDNW5NRGVYcjg3RTNIYzh6c0w2NU5XMEVoelJVSkJCeTdNVHVSYlh3UQ?oc=5",
-      "source": "AutoRacer",
-      "publisher": "AutoRacer.it",
-      "description": "Ferrari, Togninalli verso l’addio alla guida degli ingegneri di pista AutoRacer.it",
-      "published_utc": "2026-12-17T11:06:23+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDVRUkluR1BRQjlKZ2czMGhZV3JoQzBTbzZ1eGNxOFFac2REb01PaDVwaWtobENRNlJhZlNYSGhaMHNxZk1zLUFjbzVkVWRLNDNFMGdHNUx1SHdjdFpfWWR0dEdTM1pya2dDNW5NRGVYcjg3RTNIYzh6c0w2NU5XMEVoelJVSkJCeTdNVHVSYlh3UQ?oc=5",
-          "source": "AutoRacer",
-          "publisher": "AutoRacer.it",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T11:06:23+00:00",
-          "title": "Ferrari, Togninalli verso l’addio alla guida degli ingegneri di pista - AutoRacer.it"
         }
       ]
     },
@@ -8176,12 +8168,12 @@
       "url": "https://www.gpblog.com/en/news/verstappen-gives-gp-design-advice-with-cheeky-jab-at-mclaren-drivers",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Max Verstappen gave his former race engineer Gianpiero Lambiase some good tips on how to design his next office at McLaren. After the 2026 season, the longest-standing driver and race engineer duo on the grid will part ways. Verstappen and GP held that distinction after Lewis Hamilton left Mercedes...",
+      "description": "Max Verstappen gave his former race engineer Gianpiero Lambiase some good tips on how to design his next office at McLaren. After the 2026 season, the longest-standing driver and race engineer duo on...",
       "published_utc": "2026-12-17T13:30:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8189,11 +8181,15 @@
           "url": "https://www.gpblog.com/en/news/verstappen-gives-gp-design-advice-with-cheeky-jab-at-mclaren-drivers",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T13:30:00+00:00",
           "title": "Verstappen gives GP design advice with cheeky jab at McLaren drivers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T13:30:00.000Z",
+      "article_modified_raw": "2026-12-17T13:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e62ffa741c1aa4f815633b1e",
@@ -8228,12 +8224,12 @@
       "url": "https://www.gpblog.com/en/news/lambiase-laughs-verstappen-wanted-to-replace-me-at-red-bull",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Gianpiero Lambiase revealed that Max Verstappen would have liked to bring his old race engineer to Red Bull before he began working with him. The Dutchman remembered the story a bit differently. Together with Lewis Hamilton and Peter Bonnington 'Bono', Verstappen and GP formed one of the most memora...",
+      "description": "Gianpiero Lambiase revealed that Max Verstappen would have liked to bring his old race engineer to Red Bull before he began working with him. The Dutchman remembered the story a bit differently. Toget...",
       "published_utc": "2026-12-17T10:00:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8241,11 +8237,15 @@
           "url": "https://www.gpblog.com/en/news/lambiase-laughs-verstappen-wanted-to-replace-me-at-red-bull",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T10:00:00+00:00",
           "title": "Lambiase laughs: 'Verstappen wanted to replace me at Red Bull'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T10:00:00.000Z",
+      "article_modified_raw": "2026-12-17T10:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1b9fb683599c38e724a5ef3f",
@@ -8541,9 +8541,9 @@
       "description": "Toyota revealed its first F1 car on 17 December 2001. Heavy investment over the following eight seasons failed to yield a single grand prix victory before the Japanese marque pulled the plug.",
       "published_utc": "2026-12-17T10:05:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8551,11 +8551,15 @@
           "url": "https://racingnews365.com/toyota-unveil-highly-anticipated-new-f1-car-on-this-day",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T10:05:00+00:00",
           "title": "Toyota unveil highly-anticipated new F1 car - On This Day"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T11:05:00+01:00",
+      "article_modified_raw": "2026-12-17T12:41:38+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "bae0ffa84b6da009b6a32f3f",
@@ -8567,9 +8571,9 @@
       "description": "Lewis Hamilton is still hunting for his record-breaking eighth F1 drivers' championship, and many have suggested he is past his best. However, a significant majority of fans polled recently believe he still has what it takes to clinch that elusive title.",
       "published_utc": "2026-12-17T09:10:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8577,11 +8581,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-handed-huge-backing-in-fight-to-make-f1-history",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T09:10:00+00:00",
           "title": "Lewis Hamilton handed huge backing in fight to make F1 history"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T10:10:00+01:00",
+      "article_modified_raw": "2026-12-17T17:16:24+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c57a85132a37e05ee1b5f073",
@@ -8675,9 +8683,9 @@
       "description": "Red Bull team principal Laurent Mekies has provided an updated timeline on when the six-time F1 constructors' champion expects its new wind tunnel to be up and running.",
       "published_utc": "2026-12-17T05:30:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8685,11 +8693,15 @@
           "url": "https://racingnews365.com/red-bull-provide-complex-update-on-key-f1-development",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T05:30:00+00:00",
           "title": "Red Bull provide update on key F1 development: 'The most complex project we have'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T06:30:00+01:00",
+      "article_modified_raw": "2026-12-17T12:40:47+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f6d77b8935be31bcdfb20432",
@@ -8750,12 +8762,12 @@
       "url": "https://www.rallyplus.net/130264",
       "source": "RALLY PLUS",
       "publisher": "RALLY PLUS",
-      "description": "三菱自動車のクロスカントリーSUV、5代目パジェロの国内販売開始の発表と同時に伝えられた、パリダカ2連覇ドライバ... The post 新型パジェロで再びアフリカ大陸のステージに挑む増岡浩「初めてダカールに出た1987年の時のような気持ち」 first appeared on RALLYPLUS.NET ラリープラス .",
+      "description": "三菱自動車のクロスカントリーSUV、5代目パジェロの国内販売開始の発表と同時に伝えられた、パリダカ2連覇ドライ",
       "published_utc": "2026-12-17T06:00:40+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -8763,11 +8775,15 @@
           "url": "https://www.rallyplus.net/130264",
           "source": "RALLY PLUS",
           "publisher": "RALLY PLUS",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T06:00:40+00:00",
           "title": "新型パジェロで再びアフリカ大陸のステージに挑む増岡浩「初めてダカールに出た1987年の時のような気持ち」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T15:00:40+09:00",
+      "article_modified_raw": "2026-12-17T16:30:31+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5ebac5a93fbcfbfa7033a71e",
@@ -9640,32 +9656,6 @@
       ]
     },
     {
-      "id": "395f5baa2bc6f4f97111261a",
-      "topic": "F1",
-      "title": "I tre fondamentali per il nuovo Team Principal indicati da Vigna: leadership, voglia di progresso e umiltà confidente. - AutoRacer.it",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUQyTjRrQkVrbjBVd01ldVlYcnVkWmx3ZW1abENDR3k2UmozS0Y4TVp6OUphV0VtMTk0T2lvaWdxeDAyQndpUmgtcDZIZ0dhSUZtOURMaGE1WFlUQzMzNWVwSHhQODRXWjZnWi1JV3hzdGJ6ODgxbmQ4dUdDV3d4VXZkNmNQei1UTTBtYXFKX0RkNmlpVlgxdG4wX0M?oc=5",
-      "source": "AutoRacer",
-      "publisher": "AutoRacer.it",
-      "description": "I tre fondamentali per il nuovo Team Principal indicati da Vigna: leadership, voglia di progresso e umiltà confidente. AutoRacer.it",
-      "published_utc": "2026-12-17T14:04:27+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUQyTjRrQkVrbjBVd01ldVlYcnVkWmx3ZW1abENDR3k2UmozS0Y4TVp6OUphV0VtMTk0T2lvaWdxeDAyQndpUmgtcDZIZ0dhSUZtOURMaGE1WFlUQzMzNWVwSHhQODRXWjZnWi1JV3hzdGJ6ODgxbmQ4dUdDV3d4VXZkNmNQei1UTTBtYXFKX0RkNmlpVlgxdG4wX0M?oc=5",
-          "source": "AutoRacer",
-          "publisher": "AutoRacer.it",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T14:04:27+00:00",
-          "title": "I tre fondamentali per il nuovo Team Principal indicati da Vigna: leadership, voglia di progresso e umiltà confidente. - AutoRacer.it"
-        }
-      ]
-    },
-    {
       "id": "d83619d1c63845f9a97a2522",
       "topic": "WRC",
       "title": "In case you missed it: Relive the feel-good story of 2026 - WRC.com",
@@ -9950,13 +9940,378 @@
           "title": "cuttwood e-liquid - RACER - RACER - Racing News"
         }
       ]
+    },
+    {
+      "id": "cc100ec3e40a07f0a56d716d",
+      "topic": "F1",
+      "title": "I tre fondamentali per il nuovo Team Principal indicati da Vigna: leadership, voglia di progresso e umiltà confidente.",
+      "url": "https://autoracer.it/vigna-addio-vasseur-caratteristiche-nuovo-team-principal-ferrari-autonomia",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer",
+      "description": "Nel consueto incontro natalizio che la Scuderia Ferrari organizza con la stampa, a prendere parole è stato Benedetto Vigna. L’Amministratore Delegato e Team Principal ad Interim ha accolto gli ospiti, tra cui diversi membri di AutoRacer, in casa, a Maranello. Vista la situazione particolare, con l’addio di Frederic Vasseur ad inizio settimana, l’AD",
+      "published_utc": "2026-12-17T14:04:18+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://autoracer.it/vigna-addio-vasseur-caratteristiche-nuovo-team-principal-ferrari-autonomia",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T14:04:18+00:00",
+          "title": "I tre fondamentali per il nuovo Team Principal indicati da Vigna: leadership, voglia di progresso e umiltà confidente."
+        }
+      ]
+    },
+    {
+      "id": "64fd46c48b1f18b7391e6706",
+      "topic": "F1",
+      "title": "Ferrari, Togninalli verso l’addio alla guida degli ingegneri di pista",
+      "url": "https://autoracer.it/ferrari-togninalli-verso-addio-alla-guida-degli-ingegneri-di-pista",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer",
+      "description": "Matteo Togninalli dovrebbe lasciare il ruolo di responsabile degli ingegneri di pista della Ferrari. Da dieci anni è il tecnico più alto in grado della Scuderia ai Gran Premi, dove coordina il lavoro degli ingegneri di entrambe le monoposto. Dopo le dimissioni di Frédéric Vasseur, il riassetto di Maranello potrebbe quindi estendersi al muretto. Nel",
+      "published_utc": "2026-12-17T11:04:04+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://autoracer.it/ferrari-togninalli-verso-addio-alla-guida-degli-ingegneri-di-pista",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T11:04:04+00:00",
+          "title": "Ferrari, Togninalli verso l’addio alla guida degli ingegneri di pista"
+        }
+      ]
+    },
+    {
+      "id": "60737a669b050e2f0761f30c",
+      "topic": "WRC",
+      "title": "Final results · Resultados – Baja TT Dehesa Extremadura - Motos 2020 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM3Nyb0xBNkNWcjlueEJiWEpBSll3VERkVzVORWUzZlpiWXdaNWJLbF9yaXZPNWVpaVVWRFhZWWI3RVNFZEdyUUZuM3Z4Y25QRFR3MGxVS1FfLTI4RkF4MUtGbjEwdVlXZ29UdjhOeDdQLW5uS1BIRjl2d3F5N0JibC1JT3JwRVI4UWVMOUx6VTlZSGc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final results · Resultados – Baja TT Dehesa Extremadura - Motos 2020 eWRC-results.com",
+      "published_utc": "2026-12-16T20:43:42+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM3Nyb0xBNkNWcjlueEJiWEpBSll3VERkVzVORWUzZlpiWXdaNWJLbF9yaXZPNWVpaVVWRFhZWWI3RVNFZEdyUUZuM3Z4Y25QRFR3MGxVS1FfLTI4RkF4MUtGbjEwdVlXZ29UdjhOeDdQLW5uS1BIRjl2d3F5N0JibC1JT3JwRVI4UWVMOUx6VTlZSGc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T20:43:42+00:00",
+          "title": "Final results · Resultados – Baja TT Dehesa Extremadura - Motos 2020 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d6c3880ac2b9c76c0b07d905",
+      "topic": "WRC",
+      "title": "Howells Neil - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2VFdSNGl3S2NwUUpvTGV3RE1aYWNmVjlNZjJ1RVg4dElIa1o2UFl5dmJLVjEta00tSWhna2lQYVFCRlNUcWpWcDRMRnJqajIweTdWU1R2bTcza2ljNjlNYXNR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Howells Neil eWRC-results.com",
+      "published_utc": "2026-12-16T19:20:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2VFdSNGl3S2NwUUpvTGV3RE1aYWNmVjlNZjJ1RVg4dElIa1o2UFl5dmJLVjEta00tSWhna2lQYVFCRlNUcWpWcDRMRnJqajIweTdWU1R2bTcza2ljNjlNYXNR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T19:20:00+00:00",
+          "title": "Howells Neil - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "82fb84c851a894eb1cd51b30",
+      "topic": "WRC",
+      "title": "Derrick Richard - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YTktuWkdBOExoVEV2UWl6RHdKTF8xUEJUbzQ2cm1Icl92MjRobkpGUDZLa05PSUlEVVlyZGZ5RnJlSmE5LTR6RUtIWkpRdGdzTFlrdHVxRlpuTzByd2hEYlJyWTBHQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Derrick Richard eWRC-results.com",
+      "published_utc": "2026-12-16T19:18:55+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YTktuWkdBOExoVEV2UWl6RHdKTF8xUEJUbzQ2cm1Icl92MjRobkpGUDZLa05PSUlEVVlyZGZ5RnJlSmE5LTR6RUtIWkpRdGdzTFlrdHVxRlpuTzByd2hEYlJyWTBHQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T19:18:55+00:00",
+          "title": "Derrick Richard - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f3d26e190494e036b5920462",
+      "topic": "WRC",
+      "title": "Boese Herbert - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxS3c3ckhJZGhaVDlmUi1VQW9UOXM3dFhlQjJwTEF6ZlNfSC13VEM0MDY3cnZSVGxuSjJULU1VemVXQTM4U3Q0M1J4TmJVdHE4ZEFnSkNXOWNmS0JsdC12R3JaOA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Boese Herbert eWRC-results.com",
+      "published_utc": "2026-12-17T14:28:51+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxS3c3ckhJZGhaVDlmUi1VQW9UOXM3dFhlQjJwTEF6ZlNfSC13VEM0MDY3cnZSVGxuSjJULU1VemVXQTM4U3Q0M1J4TmJVdHE4ZEFnSkNXOWNmS0JsdC12R3JaOA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:28:51+00:00",
+          "title": "Boese Herbert - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "42a9e7c10d958db99f8038aa",
+      "topic": "WRC",
+      "title": "Modrego Molina Eduardo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMYnR4Rlo3NHJ2MEM3V2lVVFQyU1V4blJybEZxeUxydEZMVXhQcGNETWF2SXduVzFJWG80WTdSRVF0R0VYT3NGNUhFU21XWHBEaTRMWHY1N2ttcUJhYkVlMXl6c19QMjZQUU1ORUpMSQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Modrego Molina Eduardo eWRC-results.com",
+      "published_utc": "2026-12-17T03:11:28+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMYnR4Rlo3NHJ2MEM3V2lVVFQyU1V4blJybEZxeUxydEZMVXhQcGNETWF2SXduVzFJWG80WTdSRVF0R0VYT3NGNUhFU21XWHBEaTRMWHY1N2ttcUJhYkVlMXl6c19QMjZQUU1ORUpMSQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T03:11:28+00:00",
+          "title": "Modrego Molina Eduardo - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "2b8a2733392a61a3ba9c5c1c",
+      "topic": "WRC",
+      "title": "Biesheuvel Leendert - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTUdabFZpcUdNX29LWUtCZkVqd1IxeDliQjRSNU5oUWVMVDdUTmM5NS00cGIwZEpIY1BDLXFMaUhpOHBhZVJrNEZ5Xy02Z3ZlQUZWUWhwX3pjNllnamJybHFlUGZEZmVFTlFJ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Biesheuvel Leendert eWRC-results.com",
+      "published_utc": "2026-12-17T14:27:34+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GTUdabFZpcUdNX29LWUtCZkVqd1IxeDliQjRSNU5oUWVMVDdUTmM5NS00cGIwZEpIY1BDLXFMaUhpOHBhZVJrNEZ5Xy02Z3ZlQUZWUWhwX3pjNllnamJybHFlUGZEZmVFTlFJ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:27:34+00:00",
+          "title": "Biesheuvel Leendert - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "58f4062417ca3536d075dfb4",
+      "topic": "WRC",
+      "title": "Clark Elby - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYVF9TNnJfcmp4ZTc5WmtoRWpLWDAtZzVzU2xrcGpoaVg3dzRYS2hPaXA2QVZiLVpTbG4tM2ZuTEpTNDdUZ3d3MHFFUzZCcHMzVWFPMGRRZFNkU3ZQY3N3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Clark Elby eWRC-results.com",
+      "published_utc": "2026-12-16T18:10:46+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYVF9TNnJfcmp4ZTc5WmtoRWpLWDAtZzVzU2xrcGpoaVg3dzRYS2hPaXA2QVZiLVpTbG4tM2ZuTEpTNDdUZ3d3MHFFUzZCcHMzVWFPMGRRZFNkU3ZQY3N3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:10:46+00:00",
+          "title": "Clark Elby - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e4b56800aa00fb2f39d0889a",
+      "topic": "WRC",
+      "title": "Wallrath Kurt - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NSGdhdWdDb2dYS3lVSDcwdWRWWjREVmY1Y05XZklQTEZpOTZ1QmlZOG9yUUg0bE4xOUF0b24zRGY5V3pmMUNuWDBnVWlkOTBhMlR5WklSaGVheW9DOXhUYmF5UQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Wallrath Kurt eWRC-results.com",
+      "published_utc": "2026-12-17T14:28:51+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NSGdhdWdDb2dYS3lVSDcwdWRWWjREVmY1Y05XZklQTEZpOTZ1QmlZOG9yUUg0bE4xOUF0b24zRGY5V3pmMUNuWDBnVWlkOTBhMlR5WklSaGVheW9DOXhUYmF5UQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:28:51+00:00",
+          "title": "Wallrath Kurt - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cfad108e64c360050ce5b718",
+      "topic": "WRC",
+      "title": "Soderlind Hans - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZZ2NiRG9uSzFMWEhtSzBmems2M3EwbURNek01NEc3X0phSHF4OTdteFZZS2JUTFU5VWtBak5palpuZVZVRDRzd2VmNWtUajIxbHpnYWFuTUNveVoyRTZmR2xwOVY?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Soderlind Hans eWRC-results.com",
+      "published_utc": "2026-12-17T05:33:17+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZZ2NiRG9uSzFMWEhtSzBmems2M3EwbURNek01NEc3X0phSHF4OTdteFZZS2JUTFU5VWtBak5palpuZVZVRDRzd2VmNWtUajIxbHpnYWFuTUNveVoyRTZmR2xwOVY?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T05:33:17+00:00",
+          "title": "Soderlind Hans - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ad965c5c10dba0dbbfcc7d83",
+      "topic": "Dakar",
+      "title": "Cămărășan Călin / Ban Mihai | 49 Dakar - Ultimate 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lVTBid1F5Z2dENGd1bnVDZFJPRE5RRk9FbVdia0VYTmFkc3dwVHlGek1zYzZlYUZGbUFkS2VlT3dIZ0Z3Ui1yWERNQmlSQ2VOQTJCWnUtVVlKZWcxOGR0LXdHVWU5bkVUMWU5N2FPWjQ4VWRKV2VtTC1LTQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Cămărășan Călin / Ban Mihai | 49 Dakar - Ultimate 2027 eWRC-results.com",
+      "published_utc": "2026-12-16T15:49:54+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lVTBid1F5Z2dENGd1bnVDZFJPRE5RRk9FbVdia0VYTmFkc3dwVHlGek1zYzZlYUZGbUFkS2VlT3dIZ0Z3Ui1yWERNQmlSQ2VOQTJCWnUtVVlKZWcxOGR0LXdHVWU5bkVUMWU5N2FPWjQ4VWRKV2VtTC1LTQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T15:49:54+00:00",
+          "title": "Cămărășan Călin / Ban Mihai | 49 Dakar - Ultimate 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b315d349989922f9f104cf61",
+      "topic": "WRC",
+      "title": "Cruppe Alexandre - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhTVZ6QnpsajZoYkRsdFppUTMxa3pYQWtyWXRIZGNmVWoxb1NWSWNtcjQ0THRXMksxbzhQMkM2a0xwTV9jY0RrT2NScHJILUpsUmFZN0tUaC10bXNLRGRqVFIwUENjNjg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Cruppe Alexandre eWRC-results.com",
+      "published_utc": "2026-12-16T22:15:04+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhTVZ6QnpsajZoYkRsdFppUTMxa3pYQWtyWXRIZGNmVWoxb1NWSWNtcjQ0THRXMksxbzhQMkM2a0xwTV9jY0RrT2NScHJILUpsUmFZN0tUaC10bXNLRGRqVFIwUENjNjg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T22:15:04+00:00",
+          "title": "Cruppe Alexandre - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "65acbaf4cbe3e273985cdbda",
+      "topic": "WRC",
+      "title": "Reisinger Jürgen - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVSW56RkYyb1F4VnZqdndSaW4tMmN1SlA5eHBBSDA1LU9aQzJsdzBvemhXZkFyNkdERE5oeXhEZ2xtcFZXRGZ5alZ3dnhCa2FuZWNJdEFRQ0JJRTU4RDZwb2xJWEtpWGs?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Reisinger Jürgen eWRC-results.com",
+      "published_utc": "2026-12-17T05:45:54+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVSW56RkYyb1F4VnZqdndSaW4tMmN1SlA5eHBBSDA1LU9aQzJsdzBvemhXZkFyNkdERE5oeXhEZ2xtcFZXRGZ5alZ3dnhCa2FuZWNJdEFRQ0JJRTU4RDZwb2xJWEtpWGs?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T05:45:54+00:00",
+          "title": "Reisinger Jürgen - eWRC-results.com"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 19,
-    "partial": 6,
-    "deferred": 6,
-    "empty": 2
+    "ok": 8,
+    "deferred": 16,
+    "partial": 1,
+    "empty": 1,
+    "skipped": 7
   }
 }

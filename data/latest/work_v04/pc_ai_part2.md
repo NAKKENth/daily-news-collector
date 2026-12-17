@@ -1,6 +1,8 @@
-# pc_ai | 2026-12-17 JST | 2026-12-17T19:03:26+00:00 | 候補のみ
-## direct (209)
+# pc_ai | 2026-12-17 JST | 2026-12-17T20:59:50+00:00 | 候補のみ
+## direct (210)
 ### pc
+C0203 Anna’s Archive anuncia provável encerramento após perder acesso aos servidores | VideoCardz | 12/17 08:29 feed_published | https://tugatech.com.pt/t96074-anna-s-archive-anuncia-provavel-encerramento-apos-perder-acesso-aos-servidores
+C0386 Apex Legends Bans Over 50,000 PC Players In Just 30 Days, Nearly 12,000 Hit With Hardware Bans As Respawn Cracks Down On Cheaters | Wccftech | 12/17 21:53 feed_published | https://wccftech.com/apex-legends-bans-over-50000-pc-players-in-just-30-days-nearly-12000-hit-with-hardware-bans-as-respawn-cracks-down-on-cheaters
 C0349 Apple Commits $8.5 Billion to Micron for the First US-Made LPDDR5X, and It Is Going Into Apple’s Own Modems | Hardware Busters | 12/17 16:08 feed_published | https://hwbusters.com/news/apple-commits-8-5-billion-to-micron-for-the-first-us-made-lpddr5x-and-it-is-going-into-apples-own-modems
 C0094 Apple to procure American-made memory from Micron starting in 2028 and beyond 2030 | Tom’s Hardware | 12/17 00:50 feed_published | https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal
 C0074 Autonomes Fahren: Here und Nvidia verzahnen Live-Karten mit Alpamayo-Stack | ComputerBase | 12/17 02:32 feed_published | https://www.computerbase.de/news/mobilitaet/autonomes-fahren-here-und-nvidia-verzahnen-live-karten-mit-alpamayo-stack.100870
@@ -82,6 +84,7 @@ C0317 Senado dos EUA aprova veto a carros chineses até 2042: Mercedes-Benz esca
 C0084 Stardew Valley Dev's Upcoming Cozy RPG "Haunted Chocolatier" Will Lean Into RPG Mechanics | TechPowerUp | 12/17 02:15 feed_published | https://www.techpowerup.com/355876/stardew-valley-devs-upcoming-cozy-rpg-haunted-chocolatier-will-lean-into-rpg-mechanics
 C0388 Starfield’s Starlight Ray Tracing Mod Cuts an RTX 5080 From 99 FPS to 52 FPS at 1440p on Low With DLSS Quality, But Delivers Significant Improvements | Wccftech | 12/17 21:23 feed_published | https://wccftech.com/bethesda-creation-engine-2-ray-tracing-starfield-rtx-5080-60-fps-1440p
 C0296 Steam corrige áudio nas gravações no Windows e acelera arranque em bibliotecas grandes | VideoCardz | 12/17 18:41 feed_published | https://tugatech.com.pt/t96085-steam-corrige-audio-nas-gravacoes-no-windows-e-acelera-arranque-em-bibliotecas-grandes
+C0390 Tales of the Abyss Reprise’s Luke-Only Roster Is Making Fans Mad, But Guy Is Coming To Tales of Symphonia on PC | Wccftech | 12/17 20:04 article_metadata | https://wccftech.com/tales-of-the-abyss-reprise-luke-only-fans-mad-guy-coming-to-tales-of-symphonia
 C0204 Termoacumulador com duas RTX 4090 aquece água com IA: custa 799 dólares por mês | VideoCardz | 12/17 06:48 feed_published | https://tugatech.com.pt/t96072-termoacumulador-com-duas-rtx-4090-aquece-agua-com-ia-custa-799-dolares-por-mes
 C0342 The Stupidity Around the “AI Slop” Label | Hardware Busters | 12/17 23:44 feed_published | https://hwbusters.com/freestyle/stupidity-around-ai-slop-label
 C0311 TikTok multada em 1,91 mil milhões de euros na União Europeia por design viciante | VideoCardz | 12/17 23:08 feed_published | https://tugatech.com.pt/t96105-tiktok-multada-em-191-mil-milhoes-de-euros-na-uniao-europeia-por-design-viciante
@@ -171,6 +174,3 @@ C0185 Galaxy S27 Ultra's camera bump now has its exact measurements outed | GSMA
 C0366 Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解 | ITmedia Mobile | 12/17 07:28 feed_published | https://www.itmedia.co.jp/news/article/2612/17/2000004101
 C0224 Honor confirms and teases the Power3 | GSMArena | 12/17 16:04 feed_published | https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php
 C0080 Honor Magic9 Pro Max Lucky Red launches in China with a photography kit | GSMArena | 12/17 02:51 feed_published | https://www.gsmarena.com/honor_magic9_pro_max_lucky_red_launches_in_china_with_a_photography_kit-news-75937.php
-C0304 Honor X90 Pro Max goes on pre-order | GSMArena | 12/17 22:23 feed_published | https://www.gsmarena.com/honor_x90_pro_max_goes_on_preorder-news-75949.php
-C0184 Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery | GSMArena | 12/17 09:11 feed_published | https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php
-C0081 LG caught cheating in RTINGS TV testing by applying test-specific optimizations | GSMArena | 12/17 01:33 feed_published | https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php

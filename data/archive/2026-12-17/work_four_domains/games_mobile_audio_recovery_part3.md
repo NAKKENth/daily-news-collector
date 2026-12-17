@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-17 JST | 2026-12-17T19:03:26+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-17 JST | 2026-12-17T20:59:50+00:00 | 候補のみ
 ## discovery (498)
 ### tws
 R0395 Ordering A Second Wireless Microphone | JBL | 12/15 20:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15

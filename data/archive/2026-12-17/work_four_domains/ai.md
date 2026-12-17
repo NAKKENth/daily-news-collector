@@ -1,15 +1,14 @@
 # ai | 2026-12-17 JST | 対象日と日時不明
-生成 2026-12-17T19:03:26+00:00 / 候補 227件
+生成 2026-12-17T20:59:50+00:00 / 候補 229件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-openai:partial, pc_ai-reuters-ai:partial, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred
-ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:failed, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
-ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 ページ監視の補完候補 changed https://support.claude.com/en/articles/12138966-release-notes
 
-## priority (151)
+## priority (153)
 ### services
 C0152 Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加 | ITmedia Mobile | 12/17 10:57 article_metadata | https://www.itmedia.co.jp/news/article/2612/17/2000004110
 C0058 Advancing frontier cyber defense with Gemini Titanium | Google DeepMind | 12/17 01:00 feed_published | https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium | 調査束 v03:895084435d7f
@@ -51,6 +50,7 @@ C0197 Claude Release Notes：ページ変更を観測（要差分確認） | Cla
 C0203 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0210 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0227 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0229 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0044 Connecting Google Analytics 4 to Ads Manager | OpenAI Help Center | OpenAI Help Center | 12/17 15:58 discovery_index | 見出し検索・詳細JSON参照
 C0126 Creating ad groups for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/17 12:24 discovery_index | 見出し検索・詳細JSON参照
 C0049 Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/17 16:21 discovery_index | 見出し検索・詳細JSON参照
@@ -58,10 +58,10 @@ C0016 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center
 C0035 Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/17 14:19 discovery_index | 見出し検索・詳細JSON参照
 C0168 DeepSeek V4.1 Flash 1214 vs. Claude Fable 5.2: comparación de lanzamientos | Artificial Analysis | 12/17 21:32 discovery_index | 見出し検索・詳細JSON参照
 C0023 Dots privacy, security, and safety FAQs | OpenAI Help Center | OpenAI Help Center | 12/17 07:28 discovery_index | 見出し検索・詳細JSON参照
-C0104 ElevenLabs launches ElevenCreative MCP for ChatGPT | TestingCatalog | 12/17 09:12 feed_published | https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt
+C0104 ElevenLabs launches ElevenCreative MCP for ChatGPT | TestingCatalog | 12/17 09:12 article_metadata | https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt
 C0093 EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say | Reuters | 12/17 08:00 discovery_index | 見出し検索・詳細JSON参照
 C0021 Finances in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/17 01:48 discovery_index | 見出し検索・詳細JSON参照
-C0103 Gemini agent is widely rolling out in 4 countries for free | 9to5Google | 12/17 12:34 feed_published | https://9to5google.com/2026/12/16/gemini-agent-rollout
+C0103 Gemini agent is widely rolling out in 4 countries for free | 9to5Google | 12/17 08:23 feed_published | https://9to5google.com/2026/12/16/gemini-agent-rollout
 C0102 Gemini could soon let you locate friends and family via Find Hub | Android Authority | 12/17 00:45 discovery_index | 見出し検索・詳細JSON参照
 C0055 Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore | 9to5Google | 12/17 03:15 feed_published | https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real
 C0089 Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa | 9to5Google | 12/17 05:12 feed_published | https://9to5google.com/2026/12/16/gemini-for-home-concise
@@ -75,7 +75,7 @@ C0133 Google lança Gemini Decision 2: decisões desde 120 ms e tokens de saída
 C0132 Google lança Gemini Live 1 e Duplex 1: IA full-duplex vê, ouve e fala em simultâneo | VideoCardz | 12/17 20:17 feed_published | https://tugatech.com.pt/t96093-google-lanca-gemini-live-1-e-duplex-1-ia-full-duplex-ve-ouve-e-fala-em-simultaneo
 C0109 Google lança Gemini Titanium para cibersegurança após detetar mais de 100 zero-days | VideoCardz | 12/17 06:29 feed_published | https://tugatech.com.pt/t96070-google-lanca-gemini-titanium-para-ciberseguranca-apos-detetar-mais-de-100-zero-days
 C0166 Google now lets you make its new Gemini agent the default experience | Android Authority | 12/17 17:10 discovery_index | 見出し検索・詳細JSON参照
-C0106 Google releases Gemini Live Duplex 1 and Gemini Live 1 | TestingCatalog | 12/17 08:52 feed_published | https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1
+C0106 Google releases Gemini Live Duplex 1 and Gemini Live 1 | TestingCatalog | 12/17 08:52 article_metadata | https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1
 C0154 Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見 | ITmedia Mobile | 12/17 06:44 article_metadata | https://www.itmedia.co.jp/news/article/2612/17/2000004100
 C0116 Googleの防御AI「Gemini Titanium」。ゼロデイ100件超を発見 | PC Watch | 12/17 12:31 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165597.html
 C0001 How to apply to OpenWorks and follow up on your application | OpenAI Help Center | OpenAI Help Center | 12/17 12:56 discovery_index | 見出し検索・詳細JSON参照
@@ -162,6 +162,7 @@ C0216 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）
 C0218 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0221 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0225 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0228 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0115 Paid weekly ChatGPT and Codex rate limit resets | OpenAI Help Center | 12/17 05:48 discovery_index | 見出し検索・詳細JSON参照
 C0018 Paid weekly ChatGPT and Codex rate limit resets | OpenAI Help Center | OpenAI Help Center | 12/17 05:12 discovery_index | 見出し検索・詳細JSON参照
 C0047 Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center | OpenAI Help Center | 12/17 13:49 discovery_index | 見出し検索・詳細JSON参照

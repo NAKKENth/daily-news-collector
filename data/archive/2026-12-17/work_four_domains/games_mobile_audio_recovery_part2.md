@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-17 JST | 2026-12-17T19:03:26+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-17 JST | 2026-12-17T20:59:50+00:00 | 候補のみ
 ## discovery (498)
 ### racing_games
 R0117 RBIC 0.9.5 | overtake.gg | 12/13 23:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13

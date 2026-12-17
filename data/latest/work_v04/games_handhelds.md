@@ -1,27 +1,28 @@
 # games_handhelds preflight v0.4 | 2026-12-17 JST
-生成: 2026-12-17T19:03:26+00:00
+生成: 2026-12-17T20:59:50+00:00
 候補 122行 / 見出しグループ 120 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:partial, games_handhelds-ayaneo:partial, games_handhelds-ayn:partial, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-xbased-merged-pr:empty
+収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayn:deferred, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
 
-## priority (20)
+## priority (21)
 ### racing_games
 C0093 Forza Horizon 6's first major expansion will pull up in January, now Playground Games just need to offer any kind of hint whatsoever as to what it'll look like | Steam | 12/17 10:14 discovery_index | 3候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:6f90a212eae0
 C0091 Assetto Corsa EVO Freeroam Player Limit Increased: Experimental Steam Branch | overtake.gg | 12/17 20:38 discovery_index | 見出し検索
 C0069 Automobilista 2 FIA GT 2005 Season Pack Released | overtake.gg | 12/17 01:01 discovery_index | 見出し検索
 C0010 Forza Horizon 5 | Steam | 12/17 03:05 discovery_index | 見出し検索
 C0029 iRacing® Studios NASCAR 26 | Steam | 12/17 00:37 discovery_index | 見出し検索
-C0067 iRacing’s 2027 Special Event calendar sees retro event changes | Traxion | 12/17 04:49 feed_published | https://traxion.gg/iracing-2027-special-event-calendar
+C0067 iRacing’s 2027 Special Event calendar sees retro event changes | Traxion | 12/17 04:49 article_metadata | https://traxion.gg/iracing-2027-special-event-calendar
 C0097 Updated: Assetto Corsa EVO complete track list 2026 | Traxion | 12/17 22:31 article_metadata | https://traxion.gg/assetto-corsa-evo-complete-track-list
 C0088 Updated: Assetto Corsa Rally complete car list 2026 | Traxion | 12/17 20:32 article_metadata | https://traxion.gg/assetto-corsa-rally-car-list
 C0087 Updated: Assetto Corsa Rally stage list 2026 | Traxion | 12/17 20:40 article_metadata | https://traxion.gg/assetto-corsa-rally-stage-list
+C0090 Updated: Automobilista 2 complete car list 2026 | Traxion | 12/17 20:25 article_metadata | https://traxion.gg/complete-automobilista-2-car-list
 C0089 Updated: Automobilista 2 complete track list 2026 | Traxion | 12/17 20:25 article_metadata | https://traxion.gg/complete-automobilista-2-track-list
 C0086 Updated: Complete iRacing car list 2026 | Traxion | 12/17 20:59 article_metadata | https://traxion.gg/complete-iracing-car-list
 C0085 Updated: Complete iRacing track list 2026 | Traxion | 12/17 21:58 article_metadata | https://traxion.gg/every-track-available-to-race-on-iracing
-C0096 Updated: Le Mans Ultimate complete car list 2026 | Traxion | 12/17 22:36 feed_published | https://traxion.gg/le-mans-ultimate-complete-car-list
-C0095 Updated: Le Mans Ultimate complete track list 2026 | Traxion | 12/17 22:41 feed_published | https://traxion.gg/le-mans-ultimate-complete-track-list
+C0096 Updated: Le Mans Ultimate complete car list 2026 | Traxion | 12/17 22:36 article_metadata | https://traxion.gg/le-mans-ultimate-complete-car-list
+C0095 Updated: Le Mans Ultimate complete track list 2026 | Traxion | 12/17 22:41 article_metadata | https://traxion.gg/le-mans-ultimate-complete-track-list
 ### emulators
 C0100 Merged PR #20211: patches: use same logic for loading patches in the patch manager and during boot | RPCS3/rpcs3 | 12/17 23:49 github_event | https://github.com/RPCS3/rpcs3/pull/20211
 C0081 xbased 1.3.9 | crazyriddler/xbased | 12/17 03:59 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.3.9
@@ -31,9 +32,7 @@ C0120 ANBERNIC RG353PS | ANBERNIC | 日時不明 unknown | https://anbernic.com/
 C0121 Choose Your Handheld Console | ANBERNIC | 日時不明 unknown | https://anbernic.com/pages/handheld-console-guide
 C0098 Merged PR #3759: azahar-sa: v2127.1.1 | ROCKNIX/distribution | 12/17 22:54 github_event | https://github.com/ROCKNIX/distribution/pull/3759
 
-## direct (7)
-### racing_games
-C0090 Automobilista 2 complete car list 2026 | Traxion | 12/17 20:25 feed_published | https://traxion.gg/complete-automobilista-2-car-list
+## direct (6)
 ### emulators
 C0063 912a647_canary_experimental | xenia-canary/xenia-canary | 12/17 03:34 github_event | https://github.com/xenia-canary/xenia-canary/releases/tag/912a647
 ### handhelds

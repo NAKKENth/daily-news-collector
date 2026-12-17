@@ -1737,12 +1737,12 @@
       "url": "https://traxion.gg/iracing-2027-special-event-calendar",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "Next year’s Special Event calendar is mostly familiar, with some notable tweaks and a new short track event. The post iRacing’s 2027 Special Event calendar sees retro event changes appeared first on Traxion.GG .",
+      "description": "Next year’s Special Event calendar is mostly familiar, with some notable tweaks and a new short track event.",
       "published_utc": "2026-12-16T19:49:45+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
       "sources": [
@@ -1750,11 +1750,15 @@
           "url": "https://traxion.gg/iracing-2027-special-event-calendar",
           "source": "Traxion",
           "publisher": "Traxion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T19:49:45+00:00",
           "title": "iRacing’s 2027 Special Event calendar sees retro event changes"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T19:49:45+00:00",
+      "article_modified_raw": "2026-12-16T19:49:50+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8a1ddfc03ca5127a12f823b2",
@@ -2360,28 +2364,32 @@
     {
       "id": "3f245b26c9789e5d75c31716",
       "topic": "racing_games",
-      "title": "Automobilista 2 complete car list 2026",
+      "title": "Updated: Automobilista 2 complete car list 2026",
       "url": "https://traxion.gg/complete-automobilista-2-car-list",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "We outline every car you can find in Reiza Studios' diverse racing sim, Automobilista 2, including default and paid-for content. The post Automobilista 2 complete car list 2026 appeared first on Traxion.GG .",
+      "description": "We outline every car you can find in Reiza Studios' diverse racing sim, Automobilista 2, including default and paid-for content.",
       "published_utc": "2026-12-17T11:25:09+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "レースゲーム候補",
       "sources": [
         {
           "url": "https://traxion.gg/complete-automobilista-2-car-list",
           "source": "Traxion",
           "publisher": "Traxion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T11:25:09+00:00",
-          "title": "Automobilista 2 complete car list 2026"
+          "title": "Updated: Automobilista 2 complete car list 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T11:25:09+00:00",
+      "article_modified_raw": "2026-12-17T15:40:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4c06c01e424657d10e50d0da",
@@ -2495,12 +2503,12 @@
       "url": "https://traxion.gg/le-mans-ultimate-complete-track-list",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "We list all the tracks available in Studio 397 and Motorsport Games' Early Access endurance racing sim Le Mans Ultimate, including DLC. The post Updated: Le Mans Ultimate complete track list 2026 appeared first on Traxion.GG .",
+      "description": "We list all the tracks available in Studio 397 and Motorsport Games' Early Access endurance racing sim Le Mans Ultimate, including DLC.",
       "published_utc": "2026-12-17T13:41:23+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
       "sources": [
@@ -2508,11 +2516,15 @@
           "url": "https://traxion.gg/le-mans-ultimate-complete-track-list",
           "source": "Traxion",
           "publisher": "Traxion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T13:41:23+00:00",
           "title": "Updated: Le Mans Ultimate complete track list 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T13:41:23+00:00",
+      "article_modified_raw": "2026-12-17T13:43:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2f118c64178ae1481d58002a",
@@ -2521,12 +2533,12 @@
       "url": "https://traxion.gg/le-mans-ultimate-complete-car-list",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "We list all the cars available in Studio 397 and Motorsport Games' Early Access endurance racing sim Le Mans Ultimate. The post Updated: Le Mans Ultimate complete car list 2026 appeared first on Traxion.GG .",
+      "description": "We list all the cars available in Studio 397 and Motorsport Games' Early Access endurance racing sim Le Mans Ultimate, including 2024 updates and DLC.",
       "published_utc": "2026-12-17T13:36:08+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "レースゲーム候補",
       "sources": [
@@ -2534,11 +2546,15 @@
           "url": "https://traxion.gg/le-mans-ultimate-complete-car-list",
           "source": "Traxion",
           "publisher": "Traxion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T13:36:08+00:00",
           "title": "Updated: Le Mans Ultimate complete car list 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T13:36:08+00:00",
+      "article_modified_raw": "2026-12-17T13:36:13+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "715ec6452fc7df11b5805b2b",
@@ -3238,10 +3254,11 @@
     }
   ],
   "health": {
-    "partial": 9,
-    "ok": 18,
-    "deferred": 1,
-    "empty": 15,
+    "deferred": 8,
+    "partial": 3,
+    "ok": 12,
+    "empty": 10,
+    "skipped": 10,
     "manual": 4
   }
 }
