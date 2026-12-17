@@ -32,58 +32,6 @@
       ]
     },
     {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-16T07:21:01+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T07:21:01+00:00",
-          "title": "TSMC Online - TSMC"
-        }
-      ]
-    },
-    {
-      "id": "99f5abd2ea5ff0e7fcb1a62d",
-      "topic": "pc",
-      "title": "Intel Partner Alliance - Intel",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUVnU2x0MTIwblpJUk0xR29ITUdpeGJxVkgzR3NnNzRPREItZEFBSTVsWjY4YmJLV0FnMUtuSGtSeHJnREE1NFR0X01hTGJlZWQ3eEI4TGxFcVhiN1d4OElRRXpYa2NXallZNFRqMEpCRWVCSGhlQjkzZFVDSHBUMUo0QWxra3NRSjZETFJWcw?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "Intel Partner Alliance Intel",
-      "published_utc": "2026-12-15T21:46:58+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUVnU2x0MTIwblpJUk0xR29ITUdpeGJxVkgzR3NnNzRPREItZEFBSTVsWjY4YmJLV0FnMUtuSGtSeHJnREE1NFR0X01hTGJlZWQ3eEI4TGxFcVhiN1d4OElRRXpYa2NXallZNFRqMEpCRWVCSGhlQjkzZFVDSHBUMUo0QWxra3NRSjZETFJWcw?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T21:46:58+00:00",
-          "title": "Intel Partner Alliance - Intel"
-        }
-      ]
-    },
-    {
       "id": "77b6af51b84c999423442579",
       "topic": "ai",
       "title": "Cyber Verification Program | Claude Help Center - Claude Help Center",
@@ -132,32 +80,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T05:44:23+00:00",
           "title": "NVIDIA Holiday - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "c232aeccdf3dc4fbe7abfe11",
-      "topic": "pc",
-      "title": "OpenVINO Toolkit - Intel - Intel",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3pPYWxjaWdRZlByS2VJV3hwbzQ0eHZYYndVRzhEZVkzbnZKT3NDT1ktdnRvejJOQVlZbTRNaF8wanFGSFJ0dzhGdnN1bkdjMkw5dGZReUpuU0pOUThWNEJWN2x1R3lQWXBWUmVMVWVTNGlCLTZnRFJpdDNwblZZVUhwMDdJV0ZRa0YxTVFHNTJkMjBlSHlCdVdZWQ?oc=5",
-      "source": "Intel",
-      "publisher": "Intel",
-      "description": "OpenVINO Toolkit - Intel Intel",
-      "published_utc": "2026-12-15T21:25:37+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3pPYWxjaWdRZlByS2VJV3hwbzQ0eHZYYndVRzhEZVkzbnZKT3NDT1ktdnRvejJOQVlZbTRNaF8wanFGSFJ0dzhGdnN1bkdjMkw5dGZReUpuU0pOUThWNEJWN2x1R3lQWXBWUmVMVWVTNGlCLTZnRFJpdDNwblZZVUhwMDdJV0ZRa0YxTVFHNTJkMjBlSHlCdVdZWQ?oc=5",
-          "source": "Intel",
-          "publisher": "Intel",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T21:25:37+00:00",
-          "title": "OpenVINO Toolkit - Intel - Intel"
         }
       ]
     },
@@ -244,32 +166,6 @@
       ]
     },
     {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
-      "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-16T08:33:11+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T08:33:11+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
-        }
-      ]
-    },
-    {
       "id": "761e97f7478b22b54c6d1025",
       "topic": "ai",
       "title": "How to get support - Claude Help Center",
@@ -318,6 +214,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T22:17:10+00:00",
           "title": "Use Claude’s chat search and memory to build on previous context | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "ca9bd7d6cc3300668287cde2",
+      "topic": "ai",
+      "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-16T13:50:49+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:50:49+00:00",
+          "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -504,32 +426,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T21:24:34+00:00",
           "title": "Samsung Galaxy S25 Ultra: Price, Pros & Cons, and Is It Worth It? - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "4e802967155778cd4568dc37",
-      "topic": "pc",
-      "title": "621.47 release notes - Nvidia Download - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3NWVWlYRC0tVTRiaWRnbmNRTDRlZWdaRW1tMVVPVWRocGJLQThwVjNnMjl0alZzWGJ4Q01LWVNSR3lXRnJjNFhSSXhuRjAyel9hSi1UbjBXXzZXbFN6WXpVSHo2XzhzWUhjMlhidUxFLTZ4YkJKcHRLamwyOVp2eEg0RFZPWlZKRGRGUE95bE9MZw?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "621.47 release notes - Nvidia Download NVIDIA",
-      "published_utc": "2026-12-15T15:36:57+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3NWVWlYRC0tVTRiaWRnbmNRTDRlZWdaRW1tMVVPVWRocGJLQThwVjNnMjl0alZzWGJ4Q01LWVNSR3lXRnJjNFhSSXhuRjAyel9hSi1UbjBXXzZXbFN6WXpVSHo2XzhzWUhjMlhidUxFLTZ4YkJKcHRLamwyOVp2eEg0RFZPWlZKRGRGUE95bE9MZw?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T15:36:57+00:00",
-          "title": "621.47 release notes - Nvidia Download - NVIDIA"
         }
       ]
     },
@@ -768,32 +664,6 @@
       ]
     },
     {
-      "id": "d3a867f187603c5ff034a352",
-      "topic": "pc",
-      "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元",
-      "url": "https://www.nichepcgamer.com/archives/post-134778.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、『Kindle本 まとめ買いキャンペーン』が行われています。Kindle本をまとめて買うと、最大15％のポイントがもらえるお得なキャンペーンとなっています。ポイント還元率は以下。 4～7冊: 5％還元 […]",
-      "published_utc": "2026-12-15T15:05:30+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134778.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-15T15:05:30+00:00",
-          "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元"
-        }
-      ]
-    },
-    {
       "id": "2b0cdd9d386539cb092548cd",
       "topic": "pc",
       "title": "NVIDIA: Reflex 2 en Frame Warp in The Finals - NVIDIA",
@@ -873,54 +743,54 @@
       ]
     },
     {
-      "id": "b791f7f95869c9b8ad9cd866",
-      "topic": "ai",
-      "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using Skydive on your Mac | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-16T12:57:06+00:00",
+      "id": "903955fbe1a973a86090e8c6",
+      "topic": "smartphones",
+      "title": "EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.2.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm5pVnVWX015ZVdLQ1RTdWE2MGhRTUdXREpDbTZvY0RtWU9hSnJCdkJ4WXdJaDRCMEhZckd2Ykh2Q2x6X3doRC05aU9YYnYzZ0ZMQjhBVDhhNnN3bDFEb3lzY0hfTGZEVWVhWUZfUzFuYmlCOTM4dnVaWUVwLTRKTkJsSGRrRWIwVzJxSnF6dXJKeFR4blpzbDI2SEtWeGZxMDFLVnkwS20?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.2.0 overtake.gg",
+      "published_utc": "2026-12-16T01:39:38+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "AI候補",
+      "triage_reason": "スマートフォンへ分類",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm5pVnVWX015ZVdLQ1RTdWE2MGhRTUdXREpDbTZvY0RtWU9hSnJCdkJ4WXdJaDRCMEhZckd2Ykh2Q2x6X3doRC05aU9YYnYzZ0ZMQjhBVDhhNnN3bDFEb3lzY0hfTGZEVWVhWUZfUzFuYmlCOTM4dnVaWUVwLTRKTkJsSGRrRWIwVzJxSnF6dXJKeFR4blpzbDI2SEtWeGZxMDFLVnkwS20?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T12:57:06+00:00",
-          "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-16T01:39:38+00:00",
+          "title": "EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.2.0 - overtake.gg"
         }
       ]
     },
     {
-      "id": "37d0cb2fedd3e0e4b981bcff",
-      "topic": "ai",
-      "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWVxZDRoaFB5eHZURTZKX1IyX0puY25UQlFTR0JOOTM5R3UxYkN0Tnp0MDl4VWt1c3ppcnpIQmZ4b1gtQUhzV0k1azFiNFJNcEJmS1MwQXd1Rzhib1NyUHU2bUNMZldReGNSRDhtbHFQVTlpMTdtSE15dVAwUTNmQlYxOS1CblBKd1VDb1Ezck85OVVGNGFDX0I0ZkhuRVlVQWF2bEZHck9tWjhpYW1Pb2VxMjV5YnJQY3M0?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-16T13:07:34+00:00",
+      "id": "16dea457bf53925fd27ef950",
+      "topic": "pc",
+      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say Reuters",
+      "published_utc": "2026-12-16T08:11:38+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "AI候補",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWVxZDRoaFB5eHZURTZKX1IyX0puY25UQlFTR0JOOTM5R3UxYkN0Tnp0MDl4VWt1c3ppcnpIQmZ4b1gtQUhzV0k1azFiNFJNcEJmS1MwQXd1Rzhib1NyUHU2bUNMZldReGNSRDhtbHFQVTlpMTdtSE15dVAwUTNmQlYxOS1CblBKd1VDb1Ezck85OVVGNGFDX0I0ZkhuRVlVQWF2bEZHck9tWjhpYW1Pb2VxMjV5YnJQY3M0?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T13:07:34+00:00",
-          "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-16T08:11:38+00:00",
+          "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters"
         }
       ]
     },
@@ -1064,7 +934,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows. more…",
-      "published_utc": "2026-12-15T17:36:19+00:00",
+      "published_utc": "2026-12-15T17:36:59+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -1077,7 +947,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-15T17:36:19+00:00",
+          "published_utc": "2026-12-15T17:36:59+00:00",
           "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free"
         }
       ],
@@ -1221,7 +1091,7 @@
     {
       "id": "a56c658bcc931661f02114bd",
       "topic": "pc",
-      "title": "Oracle VirtualBox: Der bekannten Virtualisierungs­software droht das Aus",
+      "title": "Oracle VirtualBox: Der bekannten Virtualisierungs­software droht das Aus (Update)",
       "url": "https://www.computerbase.de/news/apps/oracle-virtualbox-der-bekannten-virtualisierungssoftware-droht-das-aus.100827",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
@@ -1240,7 +1110,7 @@
           "publisher": "ComputerBase",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T17:30:00+00:00",
-          "title": "Oracle VirtualBox: Der bekannten Virtualisierungs­software droht das Aus"
+          "title": "Oracle VirtualBox: Der bekannten Virtualisierungs­software droht das Aus (Update)"
         }
       ]
     },
@@ -2935,32 +2805,6 @@
       ]
     },
     {
-      "id": "221231b886936f7737e02fce",
-      "topic": "pc",
-      "title": "nVidia GTC - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSaDNDZmJnem5wQk5hdHFJMWFYWVJxMkx6UVIwMGFab3V2STZMeXdLUU9HdGhoa0dUMnZFVzJVRVpyOFk3dXFHQVRVLWNQeWZoVnBzV3o5eHRNVE01dzFUQmNFbzRyZw?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "nVidia GTC NVIDIA",
-      "published_utc": "2026-12-16T14:17:16+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSaDNDZmJnem5wQk5hdHFJMWFYWVJxMkx6UVIwMGFab3V2STZMeXdLUU9HdGhoa0dUMnZFVzJVRVpyOFk3dXFHQVRVLWNQeWZoVnBzV3o5eHRNVE01dzFUQmNFbzRyZw?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T14:17:16+00:00",
-          "title": "nVidia GTC - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "6b706f510f002e9c77abfaf8",
       "topic": "pc",
       "title": "Playground | Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA",
@@ -3324,6 +3168,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T15:03:57+00:00",
           "title": "CourtCapture AI: AI-Powered Secure Courtroom Intelligence at the Edge - Intel® Industry Solution Builders"
+        }
+      ]
+    },
+    {
+      "id": "663253d7879c3f0cf9afd461",
+      "topic": "pc",
+      "title": "Users may be prompted to sign in each time Microsoft Office apps are restarted - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTTBXY2ktY0dXNzdId3MtQndnTkt3Z2ZUbVJ6V1RBbUY1R3lqbXBvYUktTUYyeTlrMjhyVnRlclVzZDBuTmIwQ3FsMVR4TVhRMUxDZnZCd2l6T1AwN09XMVZHY0ZpSVhCaUlOay1ZTEpJNEVnRDRaVVhBY0V0NHc5TDMyNzB2TzF5RElrVFp0LThWbGFhNVItb3VaVUNmLVpyR1MzX1F4ZHR0MVVVeGtaRjdkZ003T3pscEYwNHBjRDc5dVhQWnREYkgwU01XVnJp?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Users may be prompted to sign in each time Microsoft Office apps are restarted Microsoft Support",
+      "published_utc": "2026-12-16T08:00:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTTBXY2ktY0dXNzdId3MtQndnTkt3Z2ZUbVJ6V1RBbUY1R3lqbXBvYUktTUYyeTlrMjhyVnRlclVzZDBuTmIwQ3FsMVR4TVhRMUxDZnZCd2l6T1AwN09XMVZHY0ZpSVhCaUlOay1ZTEpJNEVnRDRaVVhBY0V0NHc5TDMyNzB2TzF5RElrVFp0LThWbGFhNVItb3VaVUNmLVpyR1MzX1F4ZHR0MVVVeGtaRjdkZ003T3pscEYwNHBjRDc5dVhQWnREYkgwU01XVnJp?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T08:00:00+00:00",
+          "title": "Users may be prompted to sign in each time Microsoft Office apps are restarted - Microsoft Support"
         }
       ]
     },
@@ -4026,6 +3896,44 @@
           "title": "Smartphones com memória reciclada devem superar os 50 milhões em 2027 para travar preços"
         }
       ]
+    },
+    {
+      "id": "615a88a8e4b7a43c73488346",
+      "topic": "pc",
+      "title": "Dell Alienware AW3226Q Monitor Review",
+      "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
+      "source": "RTINGS Monitor",
+      "publisher": "RTINGS Monitor",
+      "description": "The Dell Alienware AW3226Q is an upper mid-range 4k, 32-inch OLED gaming monitor. It's lower-end in the Alienware gaming lineup than the Dell Alienware AW3926QW,...",
+      "published_utc": "2026-12-15T20:49:16+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
+          "source": "RTINGS Headphones",
+          "publisher": "RTINGS Headphones",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-15T20:49:16+00:00",
+          "title": "Dell Alienware AW3226Q Monitor Review"
+        },
+        {
+          "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
+          "source": "RTINGS Monitor",
+          "publisher": "RTINGS Monitor",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-15T20:49:16+00:00",
+          "title": "Dell Alienware AW3226Q Monitor Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-15T15:49:16-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "a3c62017c7afd63b04ce17d2",
@@ -5369,7 +5277,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows Reuters",
-      "published_utc": "2026-12-16T04:30:36+00:00",
+      "published_utc": "2026-12-16T04:07:00+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5382,7 +5290,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T04:30:36+00:00",
+          "published_utc": "2026-12-16T04:07:00+00:00",
           "title": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows - Reuters"
         }
       ]
@@ -6936,6 +6844,32 @@
       ]
     },
     {
+      "id": "3d78742cea28fed691e97712",
+      "topic": "ai",
+      "title": "US stocks rally, powered by tech shares - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US stocks rally, powered by tech shares Reuters",
+      "published_utc": "2026-12-16T11:03:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T11:03:00+00:00",
+          "title": "US stocks rally, powered by tech shares - Reuters"
+        }
+      ]
+    },
+    {
       "id": "aa77559aef223aeeee3b1fbf",
       "topic": "ai",
       "title": "Morning Bid: Santa rally? Don't think he got the memo - Reuters",
@@ -8162,11 +8096,11 @@
     {
       "id": "bef0f10676eded2d44ca03af",
       "topic": "pc",
-      "title": "Montech King 95 3D Pro Case Benchmarks & Review | Thermals, Noise, Cable Management | GamersNexus",
+      "title": "Montech King 95 3D Pro Case Benchmarks & Review | Thermals, Noise, Cable Management",
       "url": "http://gamersnexus.net/cases/montech-king-95-3d-pro-case-benchmarks-review-thermals-noise-cable-management",
       "source": "Gamers Nexus",
       "publisher": "Gamers Nexus",
-      "description": "Cases Montech King 95 3D Pro Case Benchmarks & Review | Thermals, Noise, Cable Management December 15, 2026 Last Updated: 2026-12-15 In our review of the King 95 3D, we benchmark the case and look at its performance versus HAVN, Fractal, Hyte, Lian Li, Corsair, and others The Highlights The",
+      "description": "Montech King 95 3D Pro Case Benchmarks & Review | Thermals, Noise, Cable Management jimmy_thang December 15, 2026 In our review of the King 95 3D, we benchmark the case and look at its performance versus HAVN, Fractal, Hyte, Lian Li, Corsair, and others The Highlights The Montech King 95 3D and 3D Pro cases follow up Montech's success with its King",
       "published_utc": "2026-12-15T21:17:00+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
@@ -8181,7 +8115,7 @@
           "publisher": "Gamers Nexus",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T21:17:00+00:00",
-          "title": "Montech King 95 3D Pro Case Benchmarks & Review | Thermals, Noise, Cable Management | GamersNexus"
+          "title": "Montech King 95 3D Pro Case Benchmarks & Review | Thermals, Noise, Cable Management"
         }
       ],
       "discovery_url": null,
@@ -9552,6 +9486,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "08d756a5a819",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV1djQllyaWRBUUlfc18wUHZUSnQ3aGF0YUs1OUVOSDF4Z08wNm1HdXB6eHVjNW1pRTVrbHpQcHhWb1dSOVNyT3lVbnJaRVd0a1BLU2Z1RkkzVDZZVXB2RHpkVjVZNlN6Y0h6RDhpQ1JhTndCN3B2cW55WWg5OXozRmFONExHNk5LRWpBM3RYaXNHQTZOZ2NIR1dXc3NucTZXbFBKckxDZWJrRmdhN3VrRC1oQ3NWWWp3VjQ1QU1fVnBfN2hoaXc?oc=5",
@@ -11036,6 +10971,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fb0ef123fd67",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWUlLb1k3YlBvNkNjSXZabHNTOE9IQklKVjFZdHpRZzZnOVJaUFhWMnlXOFZ5UnMzZ2p0VTRzdnM3bldEUDRnSmVObGthS0RBeEk0LXVrV20tRm5NeXRldzlsVFE0bVdad3JuRWlPV1dPbTZwRlBBdDFRWjM0ZWlLMGU4V0JTOUJCc2lfY0EtdDEtdnM?oc=5",
@@ -11492,32 +11428,6 @@
       ]
     },
     {
-      "id": "bfe3b2f188ea9a82ba792c6a",
-      "topic": "pc",
-      "title": "About administrator roles in the Microsoft 365 admin center - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0ljUTlHeGI1a1FxM0ZxcTJmQ2hIdUJDZVFUSGRsOWNIRnIzMUZMVHRkaDZDd0RfamUtVkJuV0hfWUFuREgtODZqOEZsVzZHNHExb1JwN3g4T1p3M3pXWkFTNXFRYTg4alRzcEJiTVVHcUZGQmlCOEpjZjNWQnRVbHBhb0lFSkRxTEtUa1BUcmM3UDVQTFFzWU91ZFFUMkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "About administrator roles in the Microsoft 365 admin center Microsoft Learn",
-      "published_utc": "2026-12-15T20:23:39+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0ljUTlHeGI1a1FxM0ZxcTJmQ2hIdUJDZVFUSGRsOWNIRnIzMUZMVHRkaDZDd0RfamUtVkJuV0hfWUFuREgtODZqOEZsVzZHNHExb1JwN3g4T1p3M3pXWkFTNXFRYTg4alRzcEJiTVVHcUZGQmlCOEpjZjNWQnRVbHBhb0lFSkRxTEtUa1BUcmM3UDVQTFFzWU91ZFFUMkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T20:23:39+00:00",
-          "title": "About administrator roles in the Microsoft 365 admin center - Microsoft Learn"
-        }
-      ]
-    },
-    {
       "id": "be94c751c5a6c05ae9e8fd53",
       "topic": "pc",
       "title": "Connect your domain by adding DNS records - Microsoft Learn",
@@ -11540,32 +11450,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T18:13:36+00:00",
           "title": "Connect your domain by adding DNS records - Microsoft Learn"
-        }
-      ]
-    },
-    {
-      "id": "93d9fc550bfcb9c0c9381cb9",
-      "topic": "pc",
-      "title": "Cancel your subscription in the Microsoft 365 admin center - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWpNT0UwUXVCUTNuR3U3Qkx4akFZYUpheWNWNlpSaTFkelN1UWtnMVh0elVxZi13UTAxV0Y2MVRfSTBxVDRWd05tczh0YTFweTA1em9YZGljb0tyQU13UVMzZm9nN010ZVo3bFRReWxRVERNdFpRbFFPaUhxQ0x3SW1DVGxkdXNtYjgzaDQzc2licHM1eFZvLTNhck5oTWVnUVAw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Cancel your subscription in the Microsoft 365 admin center Microsoft Learn",
-      "published_utc": "2026-12-15T18:56:29+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWpNT0UwUXVCUTNuR3U3Qkx4akFZYUpheWNWNlpSaTFkelN1UWtnMVh0elVxZi13UTAxV0Y2MVRfSTBxVDRWd05tczh0YTFweTA1em9YZGljb0tyQU13UVMzZm9nN010ZVo3bFRReWxRVERNdFpRbFFPaUhxQ0x3SW1DVGxkdXNtYjgzaDQzc2licHM1eFZvLTNhck5oTWVnUVAw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T18:56:29+00:00",
-          "title": "Cancel your subscription in the Microsoft 365 admin center - Microsoft Learn"
         }
       ]
     },
@@ -11826,6 +11710,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T14:18:00+00:00",
           "title": "AI anxiety moves from layoff worries to existential fears - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "cb4e1eb431ea166c2f46f325",
+      "topic": "ai",
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Four US states sue American, Chinese AI giants, demand independent safety oversight Reuters",
+      "published_utc": "2026-12-16T12:47:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T12:47:00+00:00",
+          "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters"
         }
       ]
     },
@@ -12252,6 +12162,710 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T18:51:22+00:00",
           "title": "What is the Max plan? | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "f032639e045290e5b59ef5c7",
+      "topic": "pc",
+      "title": "Micron and Apple Expand Partnership with American-made Memory - Micron Investor Relations",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVZaYVFQakZFbmk2ZUk0ZnF5b3JpX0EyNkl2SzFHOFZySGswYlhxM0wzQVA0clBLYW1BdDVjOHdUMmpObGQxelpEUnluU1VONHlWNjZkWWhPd2JJSFJhck1sWkpTWEVKeGR0OEk4TzRCeDJmTWZJN1ZDRlB5TmdOUTllaVFUbjh5UmQ4endsMzBPWDczSXlqY3RuY3RrOUdMVG1LNXFBNTIyWHdHTVJ0VTRwZ2lQUQ?oc=5",
+      "source": "Micron",
+      "publisher": "Micron Investor Relations",
+      "description": "Micron and Apple Expand Partnership with American-made Memory Micron Investor Relations",
+      "published_utc": "2026-12-16T14:18:59+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "08d756a5a819",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTVZaYVFQakZFbmk2ZUk0ZnF5b3JpX0EyNkl2SzFHOFZySGswYlhxM0wzQVA0clBLYW1BdDVjOHdUMmpObGQxelpEUnluU1VONHlWNjZkWWhPd2JJSFJhck1sWkpTWEVKeGR0OEk4TzRCeDJmTWZJN1ZDRlB5TmdOUTllaVFUbjh5UmQ4endsMzBPWDczSXlqY3RuY3RrOUdMVG1LNXFBNTIyWHdHTVJ0VTRwZ2lQUQ?oc=5",
+          "source": "Micron",
+          "publisher": "Micron Investor Relations",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:18:59+00:00",
+          "title": "Micron and Apple Expand Partnership with American-made Memory - Micron Investor Relations"
+        }
+      ]
+    },
+    {
+      "id": "6df0a1df6b1a290d65e65408",
+      "topic": "pc",
+      "title": "Dynamo kubernetes-operator (Enterprise) - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONDdDX3h3UHRXMEl3bWNHX016Y3ctOEJoR0FyUmpLb3QxdlRlSUFvUHo3dVllRVFWZ2VlMEhTLVQyYkgxNm42VEFEd0dsV2ZGNEgzYl9Pa1hCb1BwLXZhY1Y5UHkzZnVlaUZfVE5sOTVjSVhKZzBmTmNPMWRyZ0JEZ2E0SFVGNjFoamlSN2VGMnJpREM4b2xQelh2Wm0tbG1uWVhjZUc4Z3VGeURXRFFQODNR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Dynamo kubernetes-operator (Enterprise) NVIDIA",
+      "published_utc": "2026-12-16T02:36:33+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONDdDX3h3UHRXMEl3bWNHX016Y3ctOEJoR0FyUmpLb3QxdlRlSUFvUHo3dVllRVFWZ2VlMEhTLVQyYkgxNm42VEFEd0dsV2ZGNEgzYl9Pa1hCb1BwLXZhY1Y5UHkzZnVlaUZfVE5sOTVjSVhKZzBmTmNPMWRyZ0JEZ2E0SFVGNjFoamlSN2VGMnJpREM4b2xQelh2Wm0tbG1uWVhjZUc4Z3VGeURXRFFQODNR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T02:36:33+00:00",
+          "title": "Dynamo kubernetes-operator (Enterprise) - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "35f7c3167708cf03496236ad",
+      "topic": "pc",
+      "title": "Silicon Design Engineer: Hardware-Software Co-Design in Bellevue, Washington | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xRU9Ja0pKMlhiZlE1ZjhpNXJXMG9Md29PcW53bTVXVWhOR3RCZnl5X0RCSEV1dmNDV2lUd0NzU3habDdLU2kyanlVNmtXT3RqU1hDUkdRSHZUNmRHWlQ3TkFBeXV4M1VQclR3?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Silicon Design Engineer: Hardware-Software Co-Design in Bellevue, Washington | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T13:02:16+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xRU9Ja0pKMlhiZlE1ZjhpNXJXMG9Md29PcW53bTVXVWhOR3RCZnl5X0RCSEV1dmNDV2lUd0NzU3habDdLU2kyanlVNmtXT3RqU1hDUkdRSHZUNmRHWlQ3TkFBeXV4M1VQclR3?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:02:16+00:00",
+          "title": "Silicon Design Engineer: Hardware-Software Co-Design in Bellevue, Washington | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "9da49e0774110b4169e408ed",
+      "topic": "pc",
+      "title": "Senior Technical Product Line Manager in Austin, Texas | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Bekl2RmRab3VMZ0cyUDVHQ2JiNFY1Nkc4cW01TlBjeG96Mml3R1ZJeWFobllJa1hTZktDSHNJd1lheUN5TzI4RWJEM0g5bFNHRlo0bW9WbjRSZXZ4Sk10cjlTQ0ZXZm81Vnc?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Senior Technical Product Line Manager in Austin, Texas | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T11:14:35+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Bekl2RmRab3VMZ0cyUDVHQ2JiNFY1Nkc4cW01TlBjeG96Mml3R1ZJeWFobllJa1hTZktDSHNJd1lheUN5TzI4RWJEM0g5bFNHRlo0bW9WbjRSZXZ4Sk10cjlTQ0ZXZm81Vnc?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T11:14:35+00:00",
+          "title": "Senior Technical Product Line Manager in Austin, Texas | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "1e86bf5a3f03f18711c6662b",
+      "topic": "pc",
+      "title": "CPU RTL Design Engineer in Boxborough, Massachusetts | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKRlBqSXY4M2JtRlJIaU4taVg2MVdTVjNXRVZEUXlEZ19EN2NHOXRkN0FLUHpGSzNoNUppNVBKemd4Q3VUZ2FGZkU3d3FZOEl5MlZvaHpHS3Bnc19DZTlVeXJVYXpxSFl2eW9V?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "CPU RTL Design Engineer in Boxborough, Massachusetts | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T05:19:38+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKRlBqSXY4M2JtRlJIaU4taVg2MVdTVjNXRVZEUXlEZ19EN2NHOXRkN0FLUHpGSzNoNUppNVBKemd4Q3VUZ2FGZkU3d3FZOEl5MlZvaHpHS3Bnc19DZTlVeXJVYXpxSFl2eW9V?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T05:19:38+00:00",
+          "title": "CPU RTL Design Engineer in Boxborough, Massachusetts | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "1cd3bc53d48e61461d20d534",
+      "topic": "pc",
+      "title": "エンベデッド パートナー ソリューション - AMD",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFNWRsOWZoTXJlcjlsU0xDYU9kME9hdDJFaXRnMHdna2lsYUpuWW9TWGVlWWM0UDZDWnNrcFdHZ2l6YTJITUUtYXd5YzJvLXNXNE9OZVJBajJMUk1VZHh2NmlsSUEtcFZHdHYyaTFRTWowRk41S2hyYVN0VVlBelU?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "エンベデッド パートナー ソリューション AMD",
+      "published_utc": "2026-12-16T14:26:56+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFNWRsOWZoTXJlcjlsU0xDYU9kME9hdDJFaXRnMHdna2lsYUpuWW9TWGVlWWM0UDZDWnNrcFdHZ2l6YTJITUUtYXd5YzJvLXNXNE9OZVJBajJMUk1VZHh2NmlsSUEtcFZHdHYyaTFRTWowRk41S2hyYVN0VVlBelU?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:26:56+00:00",
+          "title": "エンベデッド パートナー ソリューション - AMD"
+        }
+      ]
+    },
+    {
+      "id": "fc622ba6af861949b5339fa0",
+      "topic": "pc",
+      "title": "GPU System Software Engineer (AI) in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vV3gtNGN1ZHM3WFEtWkVFQWJkb29vbmVsQmpYQzFualJWN0EyYk92VG96YUlZeTJrOTBQcmVnZjFuakFMMVNLQkZn?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "GPU System Software Engineer (AI) in MARKHAM, Canada | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T14:05:01+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vV3gtNGN1ZHM3WFEtWkVFQWJkb29vbmVsQmpYQzFualJWN0EyYk92VG96YUlZeTJrOTBQcmVnZjFuakFMMVNLQkZn?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:05:01+00:00",
+          "title": "GPU System Software Engineer (AI) in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a4d8a6b94dfbc1c84f515f59",
+      "topic": "pc",
+      "title": "Rack Scale Virtual Platform Validation Engineer in Austin, Texas | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKbHpOUnlyXzg4aW5kTVowTFhFOHFad21VSzd6UDFkZjZpdXdXeVF4RHhiT3p0amlFV3UycVdUWUFoYUh0TXRjSFkwMGlJNnV5MzZDXzdfejB2S2wyMG1GNDF0aFZwT0Zpa1lN?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Rack Scale Virtual Platform Validation Engineer in Austin, Texas | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T02:06:30+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKbHpOUnlyXzg4aW5kTVowTFhFOHFad21VSzd6UDFkZjZpdXdXeVF4RHhiT3p0amlFV3UycVdUWUFoYUh0TXRjSFkwMGlJNnV5MzZDXzdfejB2S2wyMG1GNDF0aFZwT0Zpa1lN?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T02:06:30+00:00",
+          "title": "Rack Scale Virtual Platform Validation Engineer in Austin, Texas | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "27c52adb8f74382f28064d43",
+      "topic": "pc",
+      "title": "System Level Debug Engineer in Penang, Malaysia | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDQ1RF9rZDJCTEhWRUp5bzRVNzhrb1lsM2pnTUtYVURmUkVpZk5oaTUyS1g3MGtJV0lQMTBtazVmOUtzYXJFRUVtXzA2WmhnYWVCM0ZGVm5VS2ZlRjVVNlFiLTdhUmtjR3FiMTQwYkZjTzU5YWVPYW96UXhfcEJzLXh2SDIzV3hVb0pfRnRrLW9XMndlUVZneGdSZ2pkdw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "System Level Debug Engineer in Penang, Malaysia | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T13:09:49+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDQ1RF9rZDJCTEhWRUp5bzRVNzhrb1lsM2pnTUtYVURmUkVpZk5oaTUyS1g3MGtJV0lQMTBtazVmOUtzYXJFRUVtXzA2WmhnYWVCM0ZGVm5VS2ZlRjVVNlFiLTdhUmtjR3FiMTQwYkZjTzU5YWVPYW96UXhfcEJzLXh2SDIzV3hVb0pfRnRrLW9XMndlUVZneGdSZ2pkdw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:09:49+00:00",
+          "title": "System Level Debug Engineer in Penang, Malaysia | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "b90a7cb31c5eced76a57b9f4",
+      "topic": "pc",
+      "title": "Immigration Specialist in San Jose, California | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtRXpiNDg5SUhIOEVEUU5nY0JQRHoyZ1p4ZGtVcE1LQXE2OWNuUk5DQ0JaRkFDd3AydXdmM1JFM3owTEVFUE02MFE2WkduTTV6TnR6T29keklHZmhQVHE1SFFNNGstc0dJdk1r?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Immigration Specialist in San Jose, California | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T07:03:57+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtRXpiNDg5SUhIOEVEUU5nY0JQRHoyZ1p4ZGtVcE1LQXE2OWNuUk5DQ0JaRkFDd3AydXdmM1JFM3owTEVFUE02MFE2WkduTTV6TnR6T29keklHZmhQVHE1SFFNNGstc0dJdk1r?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T07:03:57+00:00",
+          "title": "Immigration Specialist in San Jose, California | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "8a50703b31b993dcb4838bf8",
+      "topic": "pc",
+      "title": "HR Operations Manager (Compliance) in Dublin, Ireland | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wSjVLMGNJRFFVZ0ktM3dXaXRwN0dEOExmZVVMNzhWb2JkMDhlNWs2TjROdUtpYkVtWW1iVUF6ZXpRQVlLdFlEeUlPSHgyTFNKcFRwOHZudGw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "HR Operations Manager (Compliance) in Dublin, Ireland | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T11:16:16+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wSjVLMGNJRFFVZ0ktM3dXaXRwN0dEOExmZVVMNzhWb2JkMDhlNWs2TjROdUtpYkVtWW1iVUF6ZXpRQVlLdFlEeUlPSHgyTFNKcFRwOHZudGw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T11:16:16+00:00",
+          "title": "HR Operations Manager (Compliance) in Dublin, Ireland | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a21a84fcf80b1802e67a4aba",
+      "topic": "pc",
+      "title": "Intel PTT 2.0 Attestation Failure – Missing EK Certificate (i5-9400F / B365M DS3H) - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXlOUl9zVW5ZNXpCZ3g5eWZDakNaMkJDZTM1b2R6WVBHM3BZM2FZa3k4QlpsY2NFZGNaSnJGdGlLR2R0WDlZSjBEMXE2MWl6TDhBUW0zbXlSYnJCNjRERERFRHhqRHRUTWg4OURtLWR2bXNOekZCeDNSQi1URmY4eXBodmppLW9aMFkxRGNucXpUSV93NnFrVUxaVlFtc3R4Wlh1LWhOUHgyZ1ZEVm45OTJVbw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Intel PTT 2.0 Attestation Failure – Missing EK Certificate (i5-9400F / B365M DS3H) Intel Community",
+      "published_utc": "2026-12-16T13:57:10+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMXlOUl9zVW5ZNXpCZ3g5eWZDakNaMkJDZTM1b2R6WVBHM3BZM2FZa3k4QlpsY2NFZGNaSnJGdGlLR2R0WDlZSjBEMXE2MWl6TDhBUW0zbXlSYnJCNjRERERFRHhqRHRUTWg4OURtLWR2bXNOekZCeDNSQi1URmY4eXBodmppLW9aMFkxRGNucXpUSV93NnFrVUxaVlFtc3R4Wlh1LWhOUHgyZ1ZEVm45OTJVbw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:57:10+00:00",
+          "title": "Intel PTT 2.0 Attestation Failure – Missing EK Certificate (i5-9400F / B365M DS3H) - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "f365bfa5149a9ae279b1ab54",
+      "topic": "pc",
+      "title": "Elo at NRF 2027 - Retail at the Edge - Intel",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek82MG5WcktlR0lpYThQc3ZDSGt3ZEs4eHRKNlIzbG5OQk9SYkdSTnQyQjJDcGxXY1dPdmRJRXpZa05KSVROQkI4TVNZSnBINmJUX2djUm9RUmhUWjVuaWVkYUZNdnI0MXRkY0wzZE5xOGFaTHJ3U2hmTnAxNEJWNjZLT25HWmkyamNGWlROaXJ4ZmhLZjZNRXJsV3l0bUpDMFI4eg?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Elo at NRF 2027 - Retail at the Edge Intel",
+      "published_utc": "2026-12-16T03:37:49+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPek82MG5WcktlR0lpYThQc3ZDSGt3ZEs4eHRKNlIzbG5OQk9SYkdSTnQyQjJDcGxXY1dPdmRJRXpZa05KSVROQkI4TVNZSnBINmJUX2djUm9RUmhUWjVuaWVkYUZNdnI0MXRkY0wzZE5xOGFaTHJ3U2hmTnAxNEJWNjZLT25HWmkyamNGWlROaXJ4ZmhLZjZNRXJsV3l0bUpDMFI4eg?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T03:37:49+00:00",
+          "title": "Elo at NRF 2027 - Retail at the Edge - Intel"
+        }
+      ]
+    },
+    {
+      "id": "2d0885da66c1ed61e86f5c4a",
+      "topic": "pc",
+      "title": "Real-Time Visual Awareness Powered by Edge AI - Intel® Industry Solution Builders",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeW1nR2REbmg0allueGlEMHI0V2w4Y1J3ODB6UWxXeDVjc1VhTVE4SHZ1YmVBRDBPRU0zMFZybW1rUDM5ZlFWel94WGI2QUFPempSZFdIUGJFb09KTElaUm1SYjJadUdFeXJKRWJzVGVKZHBwazh6WXk4ZGdKZWdEZUpkWUEtTjZOMW13eTRYaDIyYVlqT0JGY1lsRExGRzJYYjQ0UGlzRXhqNEVw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel® Industry Solution Builders",
+      "description": "Real-Time Visual Awareness Powered by Edge AI Intel® Industry Solution Builders",
+      "published_utc": "2026-12-16T10:53:20+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "fb0ef123fd67",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeW1nR2REbmg0allueGlEMHI0V2w4Y1J3ODB6UWxXeDVjc1VhTVE4SHZ1YmVBRDBPRU0zMFZybW1rUDM5ZlFWel94WGI2QUFPempSZFdIUGJFb09KTElaUm1SYjJadUdFeXJKRWJzVGVKZHBwazh6WXk4ZGdKZWdEZUpkWUEtTjZOMW13eTRYaDIyYVlqT0JGY1lsRExGRzJYYjQ0UGlzRXhqNEVw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel® Industry Solution Builders",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T10:53:20+00:00",
+          "title": "Real-Time Visual Awareness Powered by Edge AI - Intel® Industry Solution Builders"
+        }
+      ]
+    },
+    {
+      "id": "9c3b471f0a34afb903a0612c",
+      "topic": "pc",
+      "title": "The case of the bug that caused network cards to catch fire, literally - Microsoft Dev Blogs",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPaDU3X2p4eU9VUUo3TGlNSV9BbGVVS0p5SnpKYnB1cEUxTlQyV3pxWkRENWpIbGloRzltajdPSjV0RF9CNVY1ZUtJQ3VxejhQVktGU25NWUFqdno3Znl3MmV5NjFmUlZvb2dkV0tpTmZaMmM?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Dev Blogs",
+      "description": "The case of the bug that caused network cards to catch fire, literally Microsoft Dev Blogs",
+      "published_utc": "2026-12-16T08:45:25+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPaDU3X2p4eU9VUUo3TGlNSV9BbGVVS0p5SnpKYnB1cEUxTlQyV3pxWkRENWpIbGloRzltajdPSjV0RF9CNVY1ZUtJQ3VxejhQVktGU25NWUFqdno3Znl3MmV5NjFmUlZvb2dkV0tpTmZaMmM?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Dev Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T08:45:25+00:00",
+          "title": "The case of the bug that caused network cards to catch fire, literally - Microsoft Dev Blogs"
+        }
+      ]
+    },
+    {
+      "id": "a0bd87333494e9c26f44fbc0",
+      "topic": "pc",
+      "title": "Security recommendations for Office Online Server beyond end of support - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNXZENHVKdFNXSnE1OHFlYTFhNFBWT1d2MWRrRTI2V0xOWWN2N05Cb2NMM1FqallQR2NaQXlPUGVGM1dTT1FuZkRRc2hRajBQQWtvcmFJS0ZVYVE2aWJBdUtvWEZ4bGFRRERJY013NnljSzJUX2ZGR2lqaTZWZWI1ajgzcEVoVDJIdlpSNVY3SnlNelhLUi05a0U4ZzZ0cmZlNGk3MnFxY1J5TDVFMmw5UllzTEdCMHdtb1dfQmRnYkY2alVONlFKSllR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Security recommendations for Office Online Server beyond end of support Microsoft Community Hub",
+      "published_utc": "2026-12-15T21:19:36+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNXZENHVKdFNXSnE1OHFlYTFhNFBWT1d2MWRrRTI2V0xOWWN2N05Cb2NMM1FqallQR2NaQXlPUGVGM1dTT1FuZkRRc2hRajBQQWtvcmFJS0ZVYVE2aWJBdUtvWEZ4bGFRRERJY013NnljSzJUX2ZGR2lqaTZWZWI1ajgzcEVoVDJIdlpSNVY3SnlNelhLUi05a0U4ZzZ0cmZlNGk3MnFxY1J5TDVFMmw5UllzTEdCMHdtb1dfQmRnYkY2alVONlFKSllR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T21:19:36+00:00",
+          "title": "Security recommendations for Office Online Server beyond end of support - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "47bc7fd8107f2cb0aed9b16c",
+      "topic": "pc",
+      "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year - Microsoft Fabric Community",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPU1FNZzcxTm5PWUJFSGFnZDhkYzZFdXI3aHlnODRBMENDbm1HT2ZQR2RmSUlocnNGMWhoUWVxdE90QWthcUZfbnhUeHdSWkZwVndvaHlNdkVsd19tUUg2Ujg5dVFrUHNvbG9iaEEwVVlMSVRkbEhWbV9wVVBOQVk4VE9JV2RGZEpoWUhOaFJQeGFMSVNlUGpVTktsUWhWS0lISHJFUlhnSW1oRGd4QWhiLTlqbUM5UWM2UWxET0pmLXJ5aDBQVk0wb0NDZnpfcmJhSE5pdTAyS1JRa0lhQjE3TUJrSjdtakZF?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Fabric Community",
+      "description": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year Microsoft Fabric Community",
+      "published_utc": "2026-12-16T03:48:27+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPU1FNZzcxTm5PWUJFSGFnZDhkYzZFdXI3aHlnODRBMENDbm1HT2ZQR2RmSUlocnNGMWhoUWVxdE90QWthcUZfbnhUeHdSWkZwVndvaHlNdkVsd19tUUg2Ujg5dVFrUHNvbG9iaEEwVVlMSVRkbEhWbV9wVVBOQVk4VE9JV2RGZEpoWUhOaFJQeGFMSVNlUGpVTktsUWhWS0lISHJFUlhnSW1oRGd4QWhiLTlqbUM5UWM2UWxET0pmLXJ5aDBQVk0wb0NDZnpfcmJhSE5pdTAyS1JRa0lhQjE3TUJrSjdtakZF?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Fabric Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T03:48:27+00:00",
+          "title": "2026 in review: The Microsoft Fabric and Power BI stories that defined the year - Microsoft Fabric Community"
+        }
+      ]
+    },
+    {
+      "id": "794bc32fa07468913c608762",
+      "topic": "pc",
+      "title": "Microsoft 365 URLs and IP address ranges - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1p0cDdCYnRybUFTMmRicVdGclJXRUlHV21QeVZySjlSaVliUEcwU1V5aTJsc0lERUFNNFlwcmREWHliTm1tYmEwSmRheDhWeHM2b09oTVN3WVZHRHFUNFQxUXdMMXFjaXJBT0JNUU9lZU0ydHhHQ0V2MWV4ZXQ1TkZlTXRfd1hScmZGMFN1MGd6MHZ3VkNCbG5OZEVNNHpsMHVBWUZGWWU?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Microsoft 365 URLs and IP address ranges Microsoft Learn",
+      "published_utc": "2026-12-15T18:05:16+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1p0cDdCYnRybUFTMmRicVdGclJXRUlHV21QeVZySjlSaVliUEcwU1V5aTJsc0lERUFNNFlwcmREWHliTm1tYmEwSmRheDhWeHM2b09oTVN3WVZHRHFUNFQxUXdMMXFjaXJBT0JNUU9lZU0ydHhHQ0V2MWV4ZXQ1TkZlTXRfd1hScmZGMFN1MGd6MHZ3VkNCbG5OZEVNNHpsMHVBWUZGWWU?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T18:05:16+00:00",
+          "title": "Microsoft 365 URLs and IP address ranges - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "8c37d06987076beb34b010c5",
+      "topic": "pc",
+      "title": "Muse from Meta - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDV0ZtcWNZNGtBV0tZeFVBVHFqbW1YNEg2ankxTXJxTmNaNkpLWlJRbTZELUVGdUUtY3RNeXY0NEItMnlyQlE3czN3X3YxeGtENGhYVWFJZFFud25qUXUwa2R4eWNOUjNwV3pVTU5R?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Muse from Meta Microsoft Store",
+      "published_utc": "2026-12-15T18:58:37+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDV0ZtcWNZNGtBV0tZeFVBVHFqbW1YNEg2ankxTXJxTmNaNkpLWlJRbTZELUVGdUUtY3RNeXY0NEItMnlyQlE3czN3X3YxeGtENGhYVWFJZFFud25qUXUwa2R4eWNOUjNwV3pVTU5R?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T18:58:37+00:00",
+          "title": "Muse from Meta - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "b123585656ad52925c4d1430",
+      "topic": "pc",
+      "title": "GyroDeck: Wireless PC Gamepad - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSXRFY0s1ZV8tbUxLSEpCTXlHeUdjcTdmOERybzFoXy0xUUZQMmRhS3VtbGVkd1hvOTZGSi1zU3BEaER2MEhndE5nVWp4TWs3eV9oak1hQlFpUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "GyroDeck: Wireless PC Gamepad Microsoft Store",
+      "published_utc": "2026-12-16T08:00:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXSXRFY0s1ZV8tbUxLSEpCTXlHeUdjcTdmOERybzFoXy0xUUZQMmRhS3VtbGVkd1hvOTZGSi1zU3BEaER2MEhndE5nVWp4TWs3eV9oak1hQlFpUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T08:00:00+00:00",
+          "title": "GyroDeck: Wireless PC Gamepad - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "a5265413fd1617508f609d05",
+      "topic": "pc",
+      "title": "my excel sheet is not opening - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXNfMlhIZ1pBTWUzVDVpRUtLMVhtcmctVlZMdVBtNFJyendpS1o1Tjk2R2huOFZHN3MwblhnZm9kcnc2SE10LUY3S256NTZmeEhxaXJnTWFOMkVGQWRXNnp4Q2NOZmFJc2trYVN2MHMwYlhOeF9ZM296R29iNVJCZXNnX3hvVWE0RUtzMTRFdGlGbnM?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "my excel sheet is not opening Microsoft Learn",
+      "published_utc": "2026-12-16T11:30:41+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQXNfMlhIZ1pBTWUzVDVpRUtLMVhtcmctVlZMdVBtNFJyendpS1o1Tjk2R2huOFZHN3MwblhnZm9kcnc2SE10LUY3S256NTZmeEhxaXJnTWFOMkVGQWRXNnp4Q2NOZmFJc2trYVN2MHMwYlhOeF9ZM296R29iNVJCZXNnX3hvVWE0RUtzMTRFdGlGbnM?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T11:30:41+00:00",
+          "title": "my excel sheet is not opening - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "135755b5c9f69f8d05d20973",
+      "topic": "pc",
+      "title": "Could not be updated - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkF2SHRReGI5OUVkdkRjVVFQVy1CR2NnR1hlNXZORmk2dzhNbFZZMmZvd1pmU3Q5X0JIOWRCU0lxMEtua1lNbXMta1JSTHpfWGFQVDFpR2xzcnJpeTBOemM3dU5vaGlhLXV4TWJpWWFDNkI0bXphX2RmUW91Ym1VQzhibzJHZjA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Could not be updated Microsoft Learn",
+      "published_utc": "2026-12-15T20:37:37+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkF2SHRReGI5OUVkdkRjVVFQVy1CR2NnR1hlNXZORmk2dzhNbFZZMmZvd1pmU3Q5X0JIOWRCU0lxMEtua1lNbXMta1JSTHpfWGFQVDFpR2xzcnJpeTBOemM3dU5vaGlhLXV4TWJpWWFDNkI0bXphX2RmUW91Ym1VQzhibzJHZjA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T20:37:37+00:00",
+          "title": "Could not be updated - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "9a363557fddb37fe461c9bda",
+      "topic": "pc",
+      "title": "Expired Legacy M365 E5 Developer Sandbox marked inactive (Dec 12, 2026) – Is reactivation possible? - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkxvUnFxcnNvTUpXVmlsYlZVQWY0Wnd0QlZxUkZRaFdJSkxINV91TmFqODVYRkVuSlJnb3pYUEtOeXhHdWFGQkdHV3FaVXl5R0JJMlNwa0xTRTVxYVdTVHBFNDlPZFVtbkwyVUcyeGZqN2pvLUxJUkxzU1hLVWpyWndRUXlkLURSUUJSaTdXWVhOREZmLTFVN05US3JHT3ctbnFFUTBIaVZ6b2k3blRV?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Expired Legacy M365 E5 Developer Sandbox marked inactive (Dec 12, 2026) – Is reactivation possible? Microsoft Learn",
+      "published_utc": "2026-12-16T10:01:25+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWkxvUnFxcnNvTUpXVmlsYlZVQWY0Wnd0QlZxUkZRaFdJSkxINV91TmFqODVYRkVuSlJnb3pYUEtOeXhHdWFGQkdHV3FaVXl5R0JJMlNwa0xTRTVxYVdTVHBFNDlPZFVtbkwyVUcyeGZqN2pvLUxJUkxzU1hLVWpyWndRUXlkLURSUUJSaTdXWVhOREZmLTFVN05US3JHT3ctbnFFUTBIaVZ6b2k3blRV?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T10:01:25+00:00",
+          "title": "Expired Legacy M365 E5 Developer Sandbox marked inactive (Dec 12, 2026) – Is reactivation possible? - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "c732d640ef9cacf34e67db62",
+      "topic": "ai",
+      "title": "I cannot find the Copilot Cowork - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDZFRW5oWWoyQXRNSHRmX24yT2thQ0F6MDBLNTJBTHk2OUxaUkRXOXYxTGVFQ0pQT2RUQ3F2S3ZQa0xLc3BITEZMN3B3WmdiMzNLQWxyRWt3bXpaMGF0a3h1VU5fVmJLd1lRNUJRZHdpTDRuY21yODZDYmFxWFllSUhOaWRYV0hwYzFMYmZzdGVzaG9lVlZB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "I cannot find the Copilot Cowork Microsoft Learn",
+      "published_utc": "2026-12-15T23:19:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDZFRW5oWWoyQXRNSHRmX24yT2thQ0F6MDBLNTJBTHk2OUxaUkRXOXYxTGVFQ0pQT2RUQ3F2S3ZQa0xLc3BITEZMN3B3WmdiMzNLQWxyRWt3bXpaMGF0a3h1VU5fVmJLd1lRNUJRZHdpTDRuY21yODZDYmFxWFllSUhOaWRYV0hwYzFMYmZzdGVzaG9lVlZB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T23:19:00+00:00",
+          "title": "I cannot find the Copilot Cowork - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "97e693e9169f783445bddfb4",
+      "topic": "pc",
+      "title": "Microsoft Update Catalog - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tcVNYeG5EZ2FDTkthbjVOVEYwWUFMMUhMOGRTQU5fTnpKSWlOdTlPTzR6UXRPWFpIWUJPX1E2TnZWdk9DWnJLM1Zua1Ztb25OUl8wYTF5ZG9iSlZ0eDFfb3NOOFc2MjZ6N2dIWFg0dkZGbWk2aGs0d21icFBqZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Microsoft Update Catalog Microsoft Update Catalog",
+      "published_utc": "2026-12-16T12:36:28+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tcVNYeG5EZ2FDTkthbjVOVEYwWUFMMUhMOGRTQU5fTnpKSWlOdTlPTzR6UXRPWFpIWUJPX1E2TnZWdk9DWnJLM1Zua1Ztb25OUl8wYTF5ZG9iSlZ0eDFfb3NOOFc2MjZ6N2dIWFg0dkZGbWk2aGs0d21icFBqZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T12:36:28+00:00",
+          "title": "Microsoft Update Catalog - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "3fffb0079e4cfee09bc55615",
+      "topic": "pc",
+      "title": "How can I speak to a live person regarding activating free subscription for my Microsoft 365 for free due to new computer - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUZFZ2dsMG9STDNZeGxGcks4QWdub3dXd2FjeVVkbzNHQ3QwVm5YN3hOSF9JRkxaZkZBcjFRODEwdFJiQ2pCZ0FZTEIxdnBfdEctcFJIdzVqUEJBa2xUZEExWWxXU0hkdGtQX1l0N3BNYlI0cFU1Z3BuQ2pXU0JMU3VEOVU2ZmY2U2NNd0VUVzd1MXVzYVJZSHVHYkRJam9mR19hVnNqRDVmMjR2Mllv?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "How can I speak to a live person regarding activating free subscription for my Microsoft 365 for free due to new computer Microsoft Learn",
+      "published_utc": "2026-12-16T03:40:38+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUZFZ2dsMG9STDNZeGxGcks4QWdub3dXd2FjeVVkbzNHQ3QwVm5YN3hOSF9JRkxaZkZBcjFRODEwdFJiQ2pCZ0FZTEIxdnBfdEctcFJIdzVqUEJBa2xUZEExWWxXU0hkdGtQX1l0N3BNYlI0cFU1Z3BuQ2pXU0JMU3VEOVU2ZmY2U2NNd0VUVzd1MXVzYVJZSHVHYkRJam9mR19hVnNqRDVmMjR2Mllv?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T03:40:38+00:00",
+          "title": "How can I speak to a live person regarding activating free subscription for my Microsoft 365 for free due to new computer - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "12825b72af20765045687d90",
+      "topic": "pc",
+      "title": "how to fix my microsoft word - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSC1UWFRKclpmRF9GaXRHM1ZEMXU2N1lVdVIyUEFVcUY3N3VpTUw3dk52dVN5U1cyckc3dDQxZWZ5aHVwdnZOTHl3T2JkSjVlM0VlWllDNGJ1WGpZQ1ZUSVhWblVkVnFDcFpUdmVYUUNxaF9yd21KM1JxV3hNMmtQcmYyN0ZJcTJMOUd6cFJNeGNTdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "how to fix my microsoft word Microsoft Learn",
+      "published_utc": "2026-12-16T00:27:47+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSC1UWFRKclpmRF9GaXRHM1ZEMXU2N1lVdVIyUEFVcUY3N3VpTUw3dk52dVN5U1cyckc3dDQxZWZ5aHVwdnZOTHl3T2JkSjVlM0VlWllDNGJ1WGpZQ1ZUSVhWblVkVnFDcFpUdmVYUUNxaF9yd21KM1JxV3hNMmtQcmYyN0ZJcTJMOUd6cFJNeGNTdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T00:27:47+00:00",
+          "title": "how to fix my microsoft word - Microsoft Learn"
         }
       ]
     }

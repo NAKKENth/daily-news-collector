@@ -1,5 +1,6 @@
 # pc / 2026-12-15 / 候補 51–100
 
+- [GPD Confirms Win Max 3 Stability and Performance Issues Caused by 1st-Party Software](https://www.techpowerup.com/355799/gpd-confirms-win-max-3-stability-and-performance-issues-caused-by-1st-party-software) — TechPowerUp｜要確認｜2026-12-14T18:24:48+00:00 UTC｜feed_published
 - [GeForce RTX 5000シリーズ卸価格、再び下落へ。ただし、底は近いか](https://www.nichepcgamer.com/archives/post-134901.html) — NichePCGamer｜要確認｜2026-12-14T15:03:39+00:00 UTC｜feed_published
 - [Geralt Will Return in The Witcher 4 As an NPC](https://www.techpowerup.com/355808/geralt-will-return-in-the-witcher-4-as-an-npc) — TechPowerUp｜要確認｜2026-12-15T03:04:34+00:00 UTC｜feed_published
 - [Gigabyte and MSI to Ship Revived RTX 3070 Ti First, Followed by Palit](https://www.techpowerup.com/355817/gigabyte-and-msi-to-ship-revived-rtx-3070-ti-first-followed-by-palit) — TechPowerUp｜要確認｜2026-12-15T00:39:40+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Rocket League Moving to Unreal Engine 6 in Season 26, Per Leak](https://www.techpowerup.com/355818/rocket-league-moving-to-unreal-engine-6-in-season-26-per-leak) — TechPowerUp｜要確認｜2026-12-15T01:11:04+00:00 UTC｜feed_published
 - [Samsung Internet 31.0.2.52 ativa automaticamente o Privacy Display no Modo Secreto](https://tugatech.com.pt/t95942-samsung-internet-31-0-2-52-ativa-automaticamente-o-privacy-display-no-modo-secreto) — VideoCardz｜要確認｜2026-12-14T17:43:07+00:00 UTC｜feed_published
 - [Samsung Reveals Technical Breakdown Of UFS 5.0 Storage Ahead Of CES 2027; 10.8GB/s Sequential Read Speeds, More Than Doubling UFS 4.1 While Using 40% Less Power](https://wccftech.com/samsung-unveils-ufs-5-0-storage-10-8-gbs-speeds-ces-2027-honoree) — Wccftech｜要確認｜2026-12-15T14:25:59+00:00 UTC｜feed_published
-- [Samsung V-NAND: Weil V10 humpelt, erhalten V8 und V9 ein High-Speed-Upgrade](https://www.computerbase.de/news/storage/samsung-v-nand-weil-v10-humpelt-erhalten-v8-und-v9-ein-high-speed-upgrade.100822) — ComputerBase｜要確認｜2026-12-15T05:30:00+00:00 UTC｜feed_published

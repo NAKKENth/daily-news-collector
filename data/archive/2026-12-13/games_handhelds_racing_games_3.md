@@ -1,6 +1,5 @@
-# racing_games / 2026-12-13 / 候補 101–118
+# racing_games / 2026-12-13 / 候補 101–117
 
-- [Toyota Works Livery | VRC Formula G 2024 Mark I 1 - overtake.gg](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUHZRZDhMeE5mclk4RnlCVHZUa2x6NThnQWRISVFGbHIzXzZSU2hQWTV5RlFjX3RlVVpwSE9YR3dwSmtvaHk3X0NMWGFjcE1OM2pYV2VOWlExSC1kczlGU0VyZ1hQeTRJZ280MDR3YlhjUEVhMTU2MlMtS1dweUxBbU1lR0JaUlhia2VNc0dHMA?oc=5) — OverTake｜要確認｜2026-12-12T15:21:28+00:00 UTC｜discovery_index
 - [Trippy Plains - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SYkFxWG8wb2RkcTVQMHdiZWgyUTRqODJZbW05SlZ5Y2dkYmoyUHZJSEVqZ3pWbGJxX3JITVdMM0tmeFdfanB0UzRvTFhtMDZ1dUd3WHJGbFI5dkFVaE84WTdmdmtHcVBl?oc=5) — Steam racing updates｜要確認｜2026-12-13T06:29:02+00:00 UTC｜discovery_index
 - [Ultimate Sound by CEVITEE​ - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTFBjbzBpSm1XSmR2YVJBdWNFRVVCNVJrbEtYcWFDeXFfVWltam43VGdySmRwN1Rob2F4VTA3VEFDYWtSN1dpYzVvSjBaUHVucjJ3Z18xLWtIVktwNTd2cHpPUjNRcmwxVWhrSXZ0UWFfWDBCd0Fs?oc=5) — OverTake｜要確認｜2026-12-12T20:01:49+00:00 UTC｜discovery_index
 - [Vita Corsa – Career Mod 0.7.2 - overtake.gg](https://news.google.com/rss/articles/CBMifEFVX3lxTE44X21XNi1sUzJNSjZUc1R6ZmVwWGhhOTQ0a29jYld4alRjbk1FQTdEYm9FSUtGaDlVdVZ5RkI1eWM1TUk2aHlsMGpsZkh6Y2d2b3VQV0F0ZUpOZjZaOUdwLThRTkVLdVlVYVBfN085QXlPS3VPb1RZb1Vob1I?oc=5) — OverTake｜要確認｜2026-12-13T10:25:39+00:00 UTC｜discovery_index

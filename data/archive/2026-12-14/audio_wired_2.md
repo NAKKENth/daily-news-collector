@@ -1,5 +1,6 @@
-# wired / 2026-12-14 / 候補 51–89
+# wired / 2026-12-14 / 候補 51–90
 
+- [Eletech Lucia 2pin - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE1URmVBNkN0QkxyaFhWYnllb1M4cEpHeF9ONFItQ3JQVHBnaE1kcTFURVNLYzV6U3Nuclp0WGxySzNRMW54MlB0VUpLaENUZHJtdFlTTXhqYzMxTXJqZjhYdDdyVnV3UWg2UnVfOUJaOA?oc=5) — Head-Fi｜要確認｜2026-12-14T00:52:52+00:00 UTC｜discovery_index
 - [Faith Audio Labs E800 - Head-Fi.org](https://news.google.com/rss/articles/CBMibkFVX3lxTE51NzVPRV9BY0F5N1lmX1ljUThJeTNJbnFVSTJqZEJhYk1DTTJQXy14THFHZk5rVjJPdzVZc1lMSEl4MkNMckdvbTd2Q1E5NmMyNTNIeE16bU9BSTh1ZkdJbUJubDZldXJySWRPcXVn?oc=5) — Head-Fi｜要確認｜2026-12-14T11:08:00+00:00 UTC｜discovery_index
 - [Faith Audio Labs E800 - Reviews - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE1TaUxjT05wLXFHMnpIMHN1OUxMSVZXN0dQRUxNcGl5M0QyLTQ4X0w5WVBYMEMyVzVsTHl6S3MtUW5KZm83aEhoYWdJNi1KREg1RTNUYnZ1Xy1zT3BEQ3VmQVpETERMVGlJZGVJTm1BaEpuZHRFVEhB?oc=5) — Head-Fi｜要確認｜2026-12-14T11:08:00+00:00 UTC｜discovery_index
 - [Feliks Audio Envy Performance – Oak – Excellent Condition - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZUxHYzFIUzhsNVVDNzdaeW1XenNBaGpuSEZEWk56NG5QcG54aV95djRGSlVVa05GRnYtTEJGQzNOczdUTm5QQjlCZzZnd29LdWRNTTByUnVQVC1mR1lJUnJBYXZmWTBXM0d2OUhDWWcyMDZIWEVWOEIyWDFtRThVVlAzSk02R1VIUmdBZVFwRWxaaGtqWTNLaW5IUkY4VzkwMmRDdHJFbU1YdUp2N3BIcDBKQVVEVUMt?oc=5) — Head-Fi｜要確認｜2026-12-13T22:22:14+00:00 UTC｜discovery_index

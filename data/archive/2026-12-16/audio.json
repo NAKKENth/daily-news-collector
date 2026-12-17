@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "a99c777e33b21ccbfd483f80",
-      "topic": "tws",
-      "title": "Member Summit + UPF Testing: Copenhagen 2027 - Bluetooth - Bluetooth® Technology Website",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQllCS2FVN2wzaU1kQ05KclZaUGZtODdIMi1TMFl4SkJORWZweDNfRUJxRi13ME1uakU0R013ckRBWUpBQ1k3SGhnMmd6REd2bWx4MUoxbDJEN1ByekI3NXYydmxPUmdqMmk1N3JQSjgzZEM2NFNfNVg3R3VaVElrVA?oc=5",
-      "source": "Bluetooth SIG",
-      "publisher": "Bluetooth® Technology Website",
-      "description": "Member Summit + UPF Testing: Copenhagen 2027 - Bluetooth Bluetooth® Technology Website",
-      "published_utc": "2026-12-16T02:00:03+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQllCS2FVN2wzaU1kQ05KclZaUGZtODdIMi1TMFl4SkJORWZweDNfRUJxRi13ME1uakU0R013ckRBWUpBQ1k3SGhnMmd6REd2bWx4MUoxbDJEN1ByekI3NXYydmxPUmdqMmk1N3JQSjgzZEM2NFNfNVg3R3VaVElrVA?oc=5",
-          "source": "Bluetooth SIG",
-          "publisher": "Bluetooth® Technology Website",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T02:00:03+00:00",
-          "title": "Member Summit + UPF Testing: Copenhagen 2027 - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
       "id": "b128a14d07b642ee515b158a",
       "topic": "wired",
       "title": "I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs",
@@ -276,44 +250,6 @@
           "title": "Orders - MusicTeck - MusicTeck"
         }
       ]
-    },
-    {
-      "id": "2fa92da98a4e29bdabddf5ad",
-      "topic": "tws",
-      "title": "Dell Alienware AW3226Q Monitor Review",
-      "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
-      "source": "RTINGS Headphones",
-      "publisher": "RTINGS Headphones",
-      "description": "The Dell Alienware AW3226Q is an upper mid-range 4k, 32-inch OLED gaming monitor. It's lower-end in the Alienware gaming lineup than the Dell Alienware AW3926QW,...",
-      "published_utc": "2026-12-15T20:49:16+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
-          "source": "RTINGS Headphones",
-          "publisher": "RTINGS Headphones",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-15T20:49:16+00:00",
-          "title": "Dell Alienware AW3226Q Monitor Review"
-        },
-        {
-          "url": "https://www.rtings.com/monitor/reviews/dell/alienware-aw3226q",
-          "source": "RTINGS Monitor",
-          "publisher": "RTINGS Monitor",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-15T20:49:16+00:00",
-          "title": "Dell Alienware AW3226Q Review"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "2026-12-15T15:49:16-05:00",
-      "enrichment": "url_only"
     },
     {
       "id": "d8eb80019498491a2f5cccab",
@@ -3260,6 +3196,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T01:16:04+00:00",
           "title": "(PD # 1) Lotoo Paw GT2 with W1 Transmitter - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7bdd456e03f6cc4169123852",
+      "topic": "tws",
+      "title": "How many Chromecast built-in devices, can I connect through the multi-room mode? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUh6V1ZZQS10a2FuZ29PcDJwYXNRdjN2Smh6cGlfbHhWZjlyNmVEb1NvcWswTFZvZXE2a0hlcnVnakpoSTdOSHkySFZZaERmcjNWeTk3cXgyNzJsZ1FNcmxQVHVaU0tHLTNfODR2WkJkRmtCMzRNU2FtWk1XdFNpc2ZoanVpcXpuNlVUbC1HbElqWmg3ZTR5UlZaQmVkOHZ6TGVPa2RBbXE1dHR5QTcwVUtyNk8xRkhGTmZYdk54YktVV1dXVGpZdnptR05URUk?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "How many Chromecast built-in devices, can I connect through the multi-room mode? JBL",
+      "published_utc": "2026-12-16T12:34:23+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUh6V1ZZQS10a2FuZ29PcDJwYXNRdjN2Smh6cGlfbHhWZjlyNmVEb1NvcWswTFZvZXE2a0hlcnVnakpoSTdOSHkySFZZaERmcjNWeTk3cXgyNzJsZ1FNcmxQVHVaU0tHLTNfODR2WkJkRmtCMzRNU2FtWk1XdFNpc2ZoanVpcXpuNlVUbC1HbElqWmg3ZTR5UlZaQmVkOHZ6TGVPa2RBbXE1dHR5QTcwVUtyNk8xRkhGTmZYdk54YktVV1dXVGpZdnptR05URUk?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T12:34:23+00:00",
+          "title": "How many Chromecast built-in devices, can I connect through the multi-room mode? - JBL"
         }
       ]
     }

@@ -1,6 +1,5 @@
-# NASCAR / 2026-12-14 / 候補 1–9
+# NASCAR / 2026-12-14 / 候補 1–8
 
-- [NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5) — NASCAR Official｜優先｜2026-12-14T04:51:24+00:00 UTC｜discovery_index
 - [Chase Briscoe 2026 season in review - NASCAR.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMlBFbkVFajd3dWxsa3BFMTRUdjJiMXZfMnR3Zk16dG1tVjk4MG43b2ltSGFuTW8zUnB4TkZhd3pwQ1BxRlNoOXJ1bHZNMmxIM0E3ekRHTFFYZFV1b2hvZDhsN0VnQlE5TzkyNTVfcGpHVldlUENJZ09LS2gxQWdtc0c4eTd0empw?oc=5) — NASCAR Official｜要確認｜2026-12-14T13:58:29+00:00 UTC｜discovery_index
 - [Chase Briscoe Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE82cXBvUVQzQnNHVFNKVlc4UmpOWlZWNEo0SDN3RFVLcThGaUllV1B2MnVlVE96SGFNZkp3SmticFdCMnNwYjlIWUJqVmxVeWtwa2xINjVKQkFhYmVFZU5reHBKVmpIOWktZDUxTjA4RW9vY28?oc=5) — NASCAR Official｜要確認｜2026-12-14T09:59:31+00:00 UTC｜discovery_index
 - [Chase Briscoe through the years - NASCAR.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE93TVNuNjk1QmhJV29rMzdqWWR6VWx6NjZRU19Hc2JxQmhfTEcwT292a2ZjX1R5NmJsNUNEYi1aM1cyUHk1cEZ3LXFSTUtrU18yUGlKUjZzempIRG5BTUJHbWlzLWJndk5RemxlVzdKREo?oc=5) — NASCAR Official｜要確認｜2026-12-14T08:00:00+00:00 UTC｜discovery_index

@@ -604,32 +604,6 @@
       ]
     },
     {
-      "id": "30a57dc4d9786483a9fe59de",
-      "topic": "pc",
-      "title": "Internal Auditor - Operations - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NaFk1R3lnRDIxcTI5cUpHNnJaS210bVpPanVOY0NtX0tWZXRENGllc0cxSlhfeUJqNkk0MkFCSS1mNnlaaHlYb3ZEZ1BjWE1TRHNsNmc1T25WMlV4SDRmbVZlSlJ2SmFTcTgzdUEtNS1nWVB0aWJV?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "Internal Auditor - Operations NVIDIA",
-      "published_utc": "2026-12-11T17:40:59+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NaFk1R3lnRDIxcTI5cUpHNnJaS210bVpPanVOY0NtX0tWZXRENGllc0cxSlhfeUJqNkk0MkFCSS1mNnlaaHlYb3ZEZ1BjWE1TRHNsNmc1T25WMlV4SDRmbVZlSlJ2SmFTcTgzdUEtNS1nWVB0aWJV?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T17:40:59+00:00",
-          "title": "Internal Auditor - Operations - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "b634b54ba6a215c984a7a915",
       "topic": "ai",
       "title": "איך להגיש מועמדות ל-OpenWorks ולעקוב אחר הטיפול בה - OpenAI Help Center",
@@ -12804,32 +12778,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-12T07:08:08+00:00",
           "title": "GPT-6.2 Sol vs. Qwen3.5 397B A17B：发布智能、性能与价格对比 - Artificial Analysis"
-        }
-      ]
-    },
-    {
-      "id": "4747d2cd3f4f275bad6b1fdf",
-      "topic": "ai",
-      "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dVM1BlZXFYcVRmeHZwMVBSeVcxV3FwQmFoZkM3TDhrWTFsRDF6ZFlIS3NNc0pUNVV3akxpRGJKLWkzbHZ4MUxrZ2lGd0NjNzJXQUs2MWx4LXI0MzM2U2JnZXM1eDZWSk1zM3o1cUhxN2Jxb1VwMWlYMDczVUw2djM0VktHbkYxYjN4OVZxNTlKUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak Trusted Access requirements OpenAI Help Center",
-      "published_utc": "2026-12-11T18:20:16+00:00",
-      "date_jst": "2026-12-12",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dVM1BlZXFYcVRmeHZwMVBSeVcxV3FwQmFoZkM3TDhrWTFsRDF6ZFlIS3NNc0pUNVV3akxpRGJKLWkzbHZ4MUxrZ2lGd0NjNzJXQUs2MWx4LXI0MzM2U2JnZXM1eDZWSk1zM3o1cUhxN2Jxb1VwMWlYMDczVUw2djM0VktHbkYxYjN4OVZxNTlKUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-11T18:20:16+00:00",
-          "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center"
         }
       ]
     },
