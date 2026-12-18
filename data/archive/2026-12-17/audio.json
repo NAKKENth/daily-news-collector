@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "ed84b888e85cdd7f2c874fde",
+      "topic": "wired",
+      "title": "USB Interface - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHczM1gzQkg3ejVqUkpMTmx4WnBrQzlsZ19tS2U1V1FHcEREcFNUbHE1ZGJkQWhOU0IybWJtTGdkVFkxZXhGM205STFEd09mYThRYUlfdHFwSzlqZG9HTUxZc3EtRDlmQlAydDNjNVJwQzlWVkpsU0tlVTBkd2IxVHNQeVBqT1VCaWcybDJuWVVvZFBiM3dwT1V6RXlCdDg?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "USB Interface - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-17T13:57:53+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHczM1gzQkg3ejVqUkpMTmx4WnBrQzlsZ19tS2U1V1FHcEREcFNUbHE1ZGJkQWhOU0IybWJtTGdkVFkxZXhGM205STFEd09mYThRYUlfdHFwSzlqZG9HTUxZc3EtRDlmQlAydDNjNVJwQzlWVkpsU0tlVTBkd2IxVHNQeVBqT1VCaWcybDJuWVVvZFBiM3dwT1V6RXlCdDg?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:57:53+00:00",
+          "title": "USB Interface - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
       "id": "4bb09f4e438ada7b39e1ceb6",
       "topic": "tws",
       "title": "Bluetooth® High Data Throughput communications guide - Bluetooth® Technology Website",
@@ -499,32 +525,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T05:04:45+00:00",
           "title": "Member Summit + UPF Testing: Denver 2027 - Bluetooth - Bluetooth® Technology Website"
-        }
-      ]
-    },
-    {
-      "id": "b01ace009aa8ed5c8ab19300",
-      "topic": "wired",
-      "title": "IOAUDIO PITTORE 2DD+4BA In-Ear Headphone - shenzhenaudio",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRk1icUtlRXV0NGR4MmxXSWJsUFZDYzcwcGtQRjdPSFVDbDBXd04xQlE2aFdvN3libE4yU0U3aHBQZmNieklfckpmTFhUQ1c1anBlUXF1dDAzbmM4bUk2eXJDbVpHYzdJM3I0ZGFtc1VZMXdWZHVrTjZWSWdiMkh0ZA?oc=5",
-      "source": "SHENZHENAUDIO",
-      "publisher": "shenzhenaudio",
-      "description": "IOAUDIO PITTORE 2DD+4BA In-Ear Headphone shenzhenaudio",
-      "published_utc": "2026-12-17T11:14:35+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRk1icUtlRXV0NGR4MmxXSWJsUFZDYzcwcGtQRjdPSFVDbDBXd04xQlE2aFdvN3libE4yU0U3aHBQZmNieklfckpmTFhUQ1c1anBlUXF1dDAzbmM4bUk2eXJDbVpHYzdJM3I0ZGFtc1VZMXdWZHVrTjZWSWdiMkh0ZA?oc=5",
-          "source": "SHENZHENAUDIO",
-          "publisher": "shenzhenaudio",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T11:14:35+00:00",
-          "title": "IOAUDIO PITTORE 2DD+4BA In-Ear Headphone - shenzhenaudio"
         }
       ]
     },
@@ -2007,7 +2007,7 @@
     {
       "id": "e5381a491379b1ed7c4fb7fb",
       "topic": "tws",
-      "title": "Cuisinart ClearView 4-quart AFC-4 Review",
+      "title": "Cuisinart ClearView 4-quart AFC-4 Air Fryer Review",
       "url": "https://www.rtings.com/air-fryer/reviews/cuisinart/clearview-4-quart-afc-4",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -2026,7 +2026,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-17T14:40:24+00:00",
-          "title": "Cuisinart ClearView 4-quart AFC-4 Review"
+          "title": "Cuisinart ClearView 4-quart AFC-4 Air Fryer Review"
         },
         {
           "url": "https://www.rtings.com/air-fryer/reviews/cuisinart/clearview-4-quart-afc-4",
@@ -3111,6 +3111,318 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T15:04:25+00:00",
           "title": "galaxy earbuds microphone - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "936ac9da79628558c0db321c",
+      "topic": "wired",
+      "title": "FIIO、小型USB-DAC内蔵ヘッドホンアンプ「KA11」に新色レッド",
+      "url": "http://www.phileweb.com/news/d-av/202612/18/66658.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "エミライは、FIIOブランドのスティック型USB-DAC／アンプ「KA11」において、新色 “レッド”を12月25日に発売する。",
+      "published_utc": "2026-12-17T10:28:20+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/18/66658.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T10:28:20+00:00",
+          "title": "FIIO、小型USB-DAC内蔵ヘッドホンアンプ「KA11」に新色レッド"
+        }
+      ]
+    },
+    {
+      "id": "af8cbef11e6fcbeb4b473814",
+      "topic": "tws",
+      "title": "YouTube Music finally lets you save a song to multiple playlists at once - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOG43Uk93b0RTV0VpaEg2WHJLLURQOUFmWEQ5clNmRUh4VEQ2NTJRZmZOUlV3ei1JMkk3S3pPNWhxT2Q0ZWNHbXVrd1p6Si01cGtjTHRqR0ZzdEUwVjgwNmdnUVlISmRNeVdDYVlncVhsel9qZmZRbmJVTVB6VnFpS3lNWDM5N0NWUUE?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "YouTube Music finally lets you save a song to multiple playlists at once Android Authority",
+      "published_utc": "2026-12-17T10:07:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOG43Uk93b0RTV0VpaEg2WHJLLURQOUFmWEQ5clNmRUh4VEQ2NTJRZmZOUlV3ei1JMkk3S3pPNWhxT2Q0ZWNHbXVrd1p6Si01cGtjTHRqR0ZzdEUwVjgwNmdnUVlISmRNeVdDYVlncVhsel9qZmZRbmJVTVB6VnFpS3lNWDM5N0NWUUE?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T10:07:00+00:00",
+          "title": "YouTube Music finally lets you save a song to multiple playlists at once - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "1bf2277ec39b58e69300e327",
+      "topic": "tws",
+      "title": "Survey says readers want the Galaxy Z TriFold 2 far more than Samsung expects - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdU8zYkxfbElyLTlobkZBc1h2MTl3M3pVOUh0eW5QblAwb0NKbWxQaFBPclJhYW85Yk1YVE5rcm80MVB0LVdKd004VTZCM1pvdjBpdTMzQ2k0MjlJU2JQX0Z4bnVCTE1zTURQd3JkMzl3aHd2dGR6dGd3SF8wTk80QnRBVzAxMXVMTlRFZmg1Vy1xOHBNaFpkXw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Survey says readers want the Galaxy Z TriFold 2 far more than Samsung expects Android Authority",
+      "published_utc": "2026-12-17T10:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdU8zYkxfbElyLTlobkZBc1h2MTl3M3pVOUh0eW5QblAwb0NKbWxQaFBPclJhYW85Yk1YVE5rcm80MVB0LVdKd004VTZCM1pvdjBpdTMzQ2k0MjlJU2JQX0Z4bnVCTE1zTURQd3JkMzl3aHd2dGR6dGd3SF8wTk80QnRBVzAxMXVMTlRFZmg1Vy1xOHBNaFpkXw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T10:00:00+00:00",
+          "title": "Survey says readers want the Galaxy Z TriFold 2 far more than Samsung expects - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "f30be052667a7889fd82635a",
+      "topic": "tws",
+      "title": "Does the JBL LINK 10, 20, 300 or 500 record all my conversations? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmlpbUt2aWU0ZWQxand1V0ZlZm5EcDk1aTlDZWNHTU5qem5seGJFV2NQbFl2UHZrYk5QN1ZRZVlZT3VFclpST3NnVjhvZmtkeWJRQ3NtUzhpS1Z1ODFFTS1Jb2FTYzhhRWdVU0tjUHlzVmp4OGxrNTNmbzd6YjVlUnVfMzNpdmUtaG9DeE0xQ1VERzhIRGlFX1NieW9qVl9mYVpyZzVrdUhJWDNDZVZkX1ZxQ1lscXRsSmc?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Does the JBL LINK 10, 20, 300 or 500 record all my conversations? JBL",
+      "published_utc": "2026-12-17T07:09:10+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmlpbUt2aWU0ZWQxand1V0ZlZm5EcDk1aTlDZWNHTU5qem5seGJFV2NQbFl2UHZrYk5QN1ZRZVlZT3VFclpST3NnVjhvZmtkeWJRQ3NtUzhpS1Z1ODFFTS1Jb2FTYzhhRWdVU0tjUHlzVmp4OGxrNTNmbzd6YjVlUnVfMzNpdmUtaG9DeE0xQ1VERzhIRGlFX1NieW9qVl9mYVpyZzVrdUhJWDNDZVZkX1ZxQ1lscXRsSmc?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T07:09:10+00:00",
+          "title": "Does the JBL LINK 10, 20, 300 or 500 record all my conversations? - JBL"
+        }
+      ]
+    },
+    {
+      "id": "36ce6cce4e76277ef003fb30",
+      "topic": "tws",
+      "title": "Media Kit: JBL QuantumENGINE - JBL Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tUmlhZVZYOVFKRThCT3hneGVFamFfWllqNk5Jc1lXTzVtZkpnbWRpMi0waGNEWFhaVTNHckhla2xNY2ktQ1ZtcnRyVzlWdFVSUExr?oc=5",
+      "source": "JBL",
+      "publisher": "JBL Newsroom",
+      "description": "Media Kit: JBL QuantumENGINE JBL Newsroom",
+      "published_utc": "2026-12-17T05:16:40+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tUmlhZVZYOVFKRThCT3hneGVFamFfWllqNk5Jc1lXTzVtZkpnbWRpMi0waGNEWFhaVTNHckhla2xNY2ktQ1ZtcnRyVzlWdFVSUExr?oc=5",
+          "source": "JBL",
+          "publisher": "JBL Newsroom",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T05:16:40+00:00",
+          "title": "Media Kit: JBL QuantumENGINE - JBL Newsroom"
+        }
+      ]
+    },
+    {
+      "id": "6995ca7e0aaf0a0c4d2466ae",
+      "topic": "tws",
+      "title": "How do I switch the enhancer sizes? - JBL",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXFNTXEzM3JRMUJ5dTZYVjNCc1liQWlMS2FxNm5aam1CSmMtTlNjdGstUmFZMVo0ZlU3TWxfTkZicUk5ZkM4OUVjMTdTYk9UWk5RWkRSb3BWVE1BcWF6aUlJM3c4d05TeG5KWFV4cDBwUmExVnpVMnpZYlQ3cnc5Qm5EQUczMFhScTBsRkhZenZBQ2dp?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "How do I switch the enhancer sizes? JBL",
+      "published_utc": "2026-12-17T02:08:06+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXFNTXEzM3JRMUJ5dTZYVjNCc1liQWlMS2FxNm5aam1CSmMtTlNjdGstUmFZMVo0ZlU3TWxfTkZicUk5ZkM4OUVjMTdTYk9UWk5RWkRSb3BWVE1BcWF6aUlJM3c4d05TeG5KWFV4cDBwUmExVnpVMnpZYlQ3cnc5Qm5EQUczMFhScTBsRkhZenZBQ2dp?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T02:08:06+00:00",
+          "title": "How do I switch the enhancer sizes? - JBL"
+        }
+      ]
+    },
+    {
+      "id": "6a17cc3707dc609a23592964",
+      "topic": "tws",
+      "title": "Media Kit: JBL Sound Curve - JBL Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iR0Fuem5BZXM2NnMtNDVtMEg5clh5TXlTTThlaFZsMGt0TGluQUswQ3ExY2NFMndrZDV4aHYzTk9KVnRsczRQTERZVTdBV0prYy1V?oc=5",
+      "source": "JBL",
+      "publisher": "JBL Newsroom",
+      "description": "Media Kit: JBL Sound Curve JBL Newsroom",
+      "published_utc": "2026-12-17T14:27:54+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iR0Fuem5BZXM2NnMtNDVtMEg5clh5TXlTTThlaFZsMGt0TGluQUswQ3ExY2NFMndrZDV4aHYzTk9KVnRsczRQTERZVTdBV0prYy1V?oc=5",
+          "source": "JBL",
+          "publisher": "JBL Newsroom",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:27:54+00:00",
+          "title": "Media Kit: JBL Sound Curve - JBL Newsroom"
+        }
+      ]
+    },
+    {
+      "id": "c50fe70aee399a65f2453c9e",
+      "topic": "tws",
+      "title": "You bought it. Now own it. - JBL",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjF0Z2tNQWJ5M0R5ejRtckNyYzVyNVNQNGlGanY3OXBNUWJFWTFVdURSYV94NllSWDlMcEVMMFJJQThfZGNSLXMzMk9IZUpSaDIySXhfNXlWMEZoZVdQOEJ0X002UEVZaTh5NFA3aldKNzBMM2VSc2pKUjc0T2ZWRXFkLVZsTURiRDdFeHh3R09wUnY3?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "You bought it. Now own it. JBL",
+      "published_utc": "2026-12-17T06:51:08+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjF0Z2tNQWJ5M0R5ejRtckNyYzVyNVNQNGlGanY3OXBNUWJFWTFVdURSYV94NllSWDlMcEVMMFJJQThfZGNSLXMzMk9IZUpSaDIySXhfNXlWMEZoZVdQOEJ0X002UEVZaTh5NFA3aldKNzBMM2VSc2pKUjc0T2ZWRXFkLVZsTURiRDdFeHh3R09wUnY3?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T06:51:08+00:00",
+          "title": "You bought it. Now own it. - JBL"
+        }
+      ]
+    },
+    {
+      "id": "0f25435b708d17fc88501d2b",
+      "topic": "tws",
+      "title": "Product Registration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUJ2UEFjNDBIQ1VHYmhkYjBmUThtU0ROT3M3MEIyMXdXb1huODZOQUZsOWc3WHo0anJBdTRpQ2k2V2EzeExxaWZWdjc5TGpidEVJY1Q0RzRUV09fZndhVVRYNndqcV81aTNMOXhleHhLc2ZhaFdjTEZiMDY0bW5oTUdoWTdia0gwVGNlV2R0dw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Product Registration JBL",
+      "published_utc": "2026-12-17T08:16:43+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUJ2UEFjNDBIQ1VHYmhkYjBmUThtU0ROT3M3MEIyMXdXb1huODZOQUZsOWc3WHo0anJBdTRpQ2k2V2EzeExxaWZWdjc5TGpidEVJY1Q0RzRUV09fZndhVVRYNndqcV81aTNMOXhleHhLc2ZhaFdjTEZiMDY0bW5oTUdoWTdia0gwVGNlV2R0dw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:16:43+00:00",
+          "title": "Product Registration - JBL"
+        }
+      ]
+    },
+    {
+      "id": "a80675fa0f97a2f0490b3bda",
+      "topic": "tws",
+      "title": "Product Registration - JBL",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGdDN2g4Y3BNamNXLUpoWjdsRi1DOTRvNXU0R25RWmU5ZHBnc3V2OGdQMVd1em9wbXE0Y1lYT2cxdHVwVUk0SWo0VlFMNVZlM1htVzNsdFlHRERONnd6RFhQeGpVY25vbHExcmdiOHZjR01RTE5MekczS2pUcnQ3dGU5b2ZLbktqLURpNzM2VQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Product Registration JBL",
+      "published_utc": "2026-12-17T08:13:07+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGdDN2g4Y3BNamNXLUpoWjdsRi1DOTRvNXU0R25RWmU5ZHBnc3V2OGdQMVd1em9wbXE0Y1lYT2cxdHVwVUk0SWo0VlFMNVZlM1htVzNsdFlHRERONnd6RFhQeGpVY25vbHExcmdiOHZjR01RTE5MekczS2pUcnQ3dGU5b2ZLbktqLURpNzM2VQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:13:07+00:00",
+          "title": "Product Registration - JBL"
+        }
+      ]
+    },
+    {
+      "id": "73350a2677beaa87bef0b8d2",
+      "topic": "tws",
+      "title": "My JBL SB250 should turn on automatically when receiving an audio signal at either input, according to the owner's manual. However, this does not happen. - JBL",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWThJY0pTY1lsX1dHWjR5X1JSNG5yMVFSUDczOTl6SU9WMzg3d2YwOGJGNUI3d29sdXJnVDFJcnZEQTlsb0lRdWFoYlFwaW16d0tZX3BOTnlHOWNDVW5SdmRNRHAtWC1IelFtMWhyZ0dHVjVENGUwZWZrcWZfM1BtLVpVeUdGUkJ6bDFQS1g3eExodkRGTW9jREZ3YWoxZzdnOVdKR1l3Yk9ob1Z0MFBOWFJIVkJJT3NQRTlXOEtFSUdHMTBXbDFiME1fOVhtZUwzX09laEhNa0MxWVVnaUhVc05pUzJhQVZjNXAtUFFRSlVJYjBjamdEQ0NiX3dqSWF3anFiWmFZcFlTMGFzQUVNdy1IeFctVnNzRnRVdlUwN3BhNWdXRUI1dFNENy1nQQ?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "My JBL SB250 should turn on automatically when receiving an audio signal at either input, according to the owner's manual. However, this does not happen. JBL",
+      "published_utc": "2026-12-17T10:02:15+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWThJY0pTY1lsX1dHWjR5X1JSNG5yMVFSUDczOTl6SU9WMzg3d2YwOGJGNUI3d29sdXJnVDFJcnZEQTlsb0lRdWFoYlFwaW16d0tZX3BOTnlHOWNDVW5SdmRNRHAtWC1IelFtMWhyZ0dHVjVENGUwZWZrcWZfM1BtLVpVeUdGUkJ6bDFQS1g3eExodkRGTW9jREZ3YWoxZzdnOVdKR1l3Yk9ob1Z0MFBOWFJIVkJJT3NQRTlXOEtFSUdHMTBXbDFiME1fOVhtZUwzX09laEhNa0MxWVVnaUhVc05pUzJhQVZjNXAtUFFRSlVJYjBjamdEQ0NiX3dqSWF3anFiWmFZcFlTMGFzQUVNdy1IeFctVnNzRnRVdlUwN3BhNWdXRUI1dFNENy1nQQ?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T10:02:15+00:00",
+          "title": "My JBL SB250 should turn on automatically when receiving an audio signal at either input, according to the owner's manual. However, this does not happen. - JBL"
+        }
+      ]
+    },
+    {
+      "id": "c9d8565032cfe1c3593051c1",
+      "topic": "tws",
+      "title": "Colour OS 17 Update Issue - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5QXMzT0lERGNGblNKNS0tM25vZ2JWRzc4WWdoSGZRN1dlRlNjRUFNMHlvZG12a0YyUEppNGN3Y3ZqTTdhaG1icHpLNW9tOFA1YUJhTFVBOU1rMnpPZXBmazdnSVNiTmM?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Colour OS 17 Update Issue OnePlus Community",
+      "published_utc": "2026-12-17T13:23:34+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5QXMzT0lERGNGblNKNS0tM25vZ2JWRzc4WWdoSGZRN1dlRlNjRUFNMHlvZG12a0YyUEppNGN3Y3ZqTTdhaG1icHpLNW9tOFA1YUJhTFVBOU1rMnpPZXBmazdnSVNiTmM?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:23:34+00:00",
+          "title": "Colour OS 17 Update Issue - OnePlus Community"
         }
       ]
     }

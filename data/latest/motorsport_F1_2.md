@@ -1,5 +1,6 @@
 # F1 / 2026-12-17 / 候補 51–100
 
+- [Autosport Top 50 of 2026: #25 Ollie Bearman](https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228) — Autosport F1｜要確認｜2026-12-17T08:20:12+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #29 Oscar Piastri](https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196) — Autosport F1｜要確認｜2026-12-17T08:22:21+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #31 Rafael Camara](https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192) — Autosport F1｜要確認｜2026-12-17T08:23:16+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #40 Gabriel Bortoleto](https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170) — Autosport F1｜要確認｜2026-12-17T08:27:32+00:00 UTC｜feed_published
@@ -35,7 +36,7 @@
 - [Marco Antonelli torna davanti al giudice il 26 gennaio: “Questione già archiviata, andremo a chiarire tutto”](https://www.formulapassion.it/f1/f1-news/marco-antonelli-davanti-giudice-chiariremo-tutto-questione-gia-archiviata-vigile-investito) — FormulaPassion｜要確認｜2026-12-17T08:30:00+00:00 UTC｜feed_published
 - [Marquez: “Pensavo che Alex fosse morto. Quell’incidente al Montmeló decisivo per il mio ritiro”](https://www.formulapassion.it/motogp/motogp-news/marquez-pensavo-che-alex-fosse-morto-quellincidente-al-montmelo-decisivo-per-il-mio-ritiro) — FormulaPassion｜要確認｜2026-12-17T07:00:00+00:00 UTC｜feed_published
 - [Maserati, il mito Birdcage rivive con una nuova livrea](https://www.formulapassion.it/auto/auto-news/maserati-birdcage-nuove-livree-fuoriserie-gt2) — FormulaPassion｜要確認｜2026-12-17T10:45:00+00:00 UTC｜feed_published
-- [Max Verstappen moved to tears by emotional farewell video](https://racingnews365.com/max-verstappen-moved-to-tears-by-emotional-farewell-video) — RacingNews365｜要確認｜2026-12-17T11:00:00+00:00 UTC｜feed_published
+- [Max Verstappen moved to tears by emotional farewell video](https://racingnews365.com/max-verstappen-moved-to-tears-by-emotional-farewell-video) — RacingNews365｜要確認｜2026-12-17T11:00:00+00:00 UTC｜article_metadata
 - [Polestar e Google, lunga vita ai comandi vocali](https://www.formulapassion.it/auto/tech/polestar-google-gemini-comandi-vocali) — FormulaPassion｜要確認｜2026-12-17T12:45:00+00:00 UTC｜feed_published
 - [Processo Ferrari, Calvaresi: “Il telaio non ha fatto un favore al motore, che aveva già i suoi problemi”](https://www.formulapassion.it/f1/f1-news/processo-ferrari-calvaresi-il-telaio-non-ha-fatto-un-favore-al-motore-che-aveva-gia-i-suoi-problemi) — FormulaPassion｜要確認｜2026-12-17T09:00:00+00:00 UTC｜feed_published
 - [Quando Opel andava di Corsa](https://www.formulapassion.it/auto/auto-news/opel-corsa-produzione-record-prima-generazione) — FormulaPassion｜要確認｜2026-12-17T09:43:08+00:00 UTC｜feed_published
@@ -45,8 +46,7 @@
 - [Team Principal Ferrari, Vigna: “Piloti coinvolti nella scelta? Decidiamo io e John”](https://www.formulapassion.it/f1/f1-news/team-principal-ferrari-vigna-piloti-coinvolti-nella-scelta-decidiamo-io-e-john) — FormulaPassion｜要確認｜2026-12-17T08:35:06+00:00 UTC｜feed_published
 - [These five Formula 1 drivers disappointed the most in 2026](https://www.gpblog.com/en/opinion/these-five-formula-1-drivers-disappointed-the-most-in-2026) — GPblog｜要確認｜2026-12-16T19:45:00+00:00 UTC｜feed_published
 - [This is the ‘unknown’ top candidate to become Ferrari team principal](https://www.gpblog.com/en/features/this-is-the-unknown-top-candidate-to-become-ferrari-team-principal) — GPblog｜要確認｜2026-12-17T08:00:00+00:00 UTC｜article_metadata
-- [Toto Wolff explains 'room for doubt' at Mercedes in 'dumb pill' claim](https://racingnews365.com/toto-wolff-explains-room-for-doubt-at-mercedes-in-dumb-pill-claim) — RacingNews365｜要確認｜2026-12-17T06:25:00+00:00 UTC｜feed_published
+- [Toto Wolff explains 'room for doubt' at Mercedes in 'dumb pill' claim](https://racingnews365.com/toto-wolff-explains-room-for-doubt-at-mercedes-in-dumb-pill-claim) — RacingNews365｜要確認｜2026-12-17T06:25:00+00:00 UTC｜article_metadata
 - [US Department of Justice makes major decision on Cadillac F1 team owners](https://www.gpblog.com/en/news/us-department-of-justice-shares-major-update-on-investigation-into-cadillacs-owners) — GPblog｜要確認｜2026-12-16T20:43:00+00:00 UTC｜feed_published
 - [Ufficiale, la nuova Ferrari si chiamerà SF-27. Presentazione e shakedown il 17 febbraio](https://www.formulapassion.it/f1/f1-news/ufficiale-presentazione-ferrari-2027-sf-27-shakedown-17-febbraio-vigna) — FormulaPassion｜要確認｜2026-12-16T17:00:00+00:00 UTC｜feed_published
 - [Vasseur saluta la Ferrari: “Sincera gratitudine a tutti coloro che hanno fatto parte di questo percorso, auguro a tutti solo successo”](https://www.formulapassion.it/f1/f1-news/vasseur-saluta-ferrari-auguro-solo-successo-gratitudine-privilegio) — FormulaPassion｜要確認｜2026-12-17T10:30:00+00:00 UTC｜feed_published
-- [Vigna: “Dal nuovo team principal voglio leadership. Horner? Non commento nomi”](https://www.formulapassion.it/f1/f1-news/vigna-dal-nuovo-team-principal-voglio-leadership-horner-ferrari-non-commento-nomi) — FormulaPassion｜要確認｜2026-12-16T17:00:00+00:00 UTC｜feed_published

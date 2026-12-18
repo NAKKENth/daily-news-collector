@@ -1,5 +1,6 @@
-# handhelds / 2026-12-17 / 候補 51–57
+# handhelds / 2026-12-17 / 候補 51–58
 
+- [The Legend of Heroes: Trails beyond the Horizon II -Welcome to NO WORLD- - Steam](https://news.google.com/rss/articles/CBMiswFBVV95cUxOLXZjSEtoOEZObkM0c3hUMnBuR081a0xPTm55T3dfYWhWVE1xQ2wybU5vcEdjRG0tQjhteDBBanI2ejlSZzB6Q0V6cC1EcmtLdE14dXhlSTNVMUowWXE5c1FJWkFvcElIM00xZEJUeW1nRHBJc21UZXQyUnZZaVZkNUVMTW1BVWtGVzdEVTJCLVYxOXVScFlnbGJ3M3BpeDZBUXBxb2d4R2t1RW5tekNfMGZ6UQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-17T05:13:00+00:00 UTC｜discovery_index
 - [The Planet Crafter - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE1qdEZuZ3dzTFIzQUxPcTZGOTVVNm5xZFluTUNXSGJoQ3ZxWktKSnM3Y21PQlVVQi1NUlg3VlYtZFI0N2pPTlV6RkYwdEY3NXJMNTk2Qmtnek5Rd3RUcDRJUWp3MHpQN1hiM0NCMTF3aw?oc=5) — Valve Steam Deck｜要確認｜2026-12-16T17:20:56+00:00 UTC｜discovery_index
 - [The Sims™ 4 - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QbXVaVmZ4X1pmV01xUkZ3dmhodzZiVzBFeUFsNkNPbHNkV2dzMy1JUWJIOG95LWprTzd3Ym1BZHd3T0EzZ1lLcEtUNFdHd09xOHVRZC1yUWJJc0F3WmJLT2V5V1Y?oc=5) — Valve Steam Deck｜要確認｜2026-12-16T15:37:10+00:00 UTC｜discovery_index
 - [UNCHARTED™: Legacy of Thieves Collection - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUkpYMzFJUXllc29CSjVWUDZrMWhNNnhIcTh3RUxSeDFtRERQRElpV01HbVVNODBUaDZfNENBNTNsZU5VXzBDQVJCaHphOTc0ZGxmS3Y1d0Q1ZkVidmZwa3loVDBZRTN0UDQtSDFxU2pFQ3N4UzJYSGZ5anpWTHIwU1JybkVvZnBvdkE?oc=5) — Valve Steam Deck｜要確認｜2026-12-16T18:41:41+00:00 UTC｜discovery_index

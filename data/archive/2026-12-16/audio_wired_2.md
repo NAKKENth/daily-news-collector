@@ -1,5 +1,7 @@
-# wired / 2026-12-16 / 候補 51–72
+# wired / 2026-12-16 / 候補 51–74
 
+- [Ken-Rad 6SN7GT VT-231 Black Glass Pair - Head-Fi.org](https://news.google.com/rss/articles/CBMiigFBVV95cUxONFE4LWFxQ2NVVXdyX3VSa0lZVkhjMUlST0FSQi04NnNYVHBwcmEzNHVHLWxadmpKQV9JTnZGMnVXR1lkaUhxcmdERzM1QUpqX3F2X25QOHB3VXdzclV6R1BYZXFCMk9rRVBlazMydHBSOVphVFY2czF6NGR0eEhJSjRaRWdvdFhrdXc?oc=5) — Head-Fi｜要確認｜2026-12-16T07:19:56+00:00 UTC｜discovery_index
+- [Orders - MusicTeck - MusicTeck](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JSFR0aXkxSGowWm44M3U0VzZqOXV5Z0dqUEczZXZhV19PMWw1cnR3YlVkLVh5Rnh3NW9VMFNqU2VsUjNleHRhV3d2eHYtcTY4cUs0?oc=5) — MusicTeck｜要確認｜2026-12-15T17:35:07+00:00 UTC｜discovery_index
 - [Our 2026 Bang For Buck Awards - Headfonics](https://news.google.com/rss/articles/CBMiY0FVX3lxTE82Q1JnRmZiU2dMWjVHcE9TN0htNnJJaGJucWk3b1lfa1JNVU9JY1RwUld0T1A3MEVydmdmdVVhRDQ4dzhGNUJuTEE1VjVId0hfNFBrdkp6Wmd1YlJTQ19UZGxodw?oc=5) — Headfonics｜要確認｜2026-12-16T10:44:41+00:00 UTC｜discovery_index
 - [Over Ear Headphone. Great sub bass - Head-Fi.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWI1UXBpakliZTJxRVZZWjlXdHBrMnZNUjNzakhGeng2RVN0V2tpR3dQN01SWklBRVB5dVVlOHFkMVVLUlJYbVFqU1VXX2hOTEktMXZLNjJ6aFpzb1NNXy1QczZqTklCd0lsNEpXZ09remRId1h3X3VZaFJ5b1JfbkFJNGFmalp5Y3lzUzVGWQ?oc=5) — Head-Fi｜要確認｜2026-12-15T21:27:53+00:00 UTC｜discovery_index
 - [REMOVED - Head-Fi.org](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GWXRzZTRMYjlSNFd3S2VRcDN5QlAtTUpxN3NxZVVPTFp1bkZuWHRTaG03Z0s2dkpzcVZMdFFSbFlTSHNXeGpIMlVZUlc4T1FwR3NiUzk3NmlEZnc?oc=5) — Head-Fi｜要確認｜2026-12-15T18:03:49+00:00 UTC｜discovery_index

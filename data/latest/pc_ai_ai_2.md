@@ -1,7 +1,10 @@
 # ai / 2026-12-17 / 候補 51–100
 
-- [China says Donald Trump and Xi Jinping agreed to "cooperate" on chips](https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips) — Ars Technica｜要確認｜2026-12-16T15:14:56+00:00 UTC｜feed_published
-- [Chromebook のアップデート履歴まとめ : ChromeOS の最新バージョン、主な変更点、配信時期](https://helentech.jp/chromeos-update-history-94935) — HelenTech｜要確認｜2026-12-17T11:07:41+00:00 UTC｜feed_published
+- [Apple Vision Pro now nearly impossible to buy without long wait](https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores) — 9to5Mac｜要確認｜2026-12-16T18:37:47+00:00 UTC｜feed_published
+- [Apple’s Vision Pro “feels like a dead product” to its own retail staff](https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff) — TechCrunch｜要確認｜2026-12-17T01:25:21+00:00 UTC｜feed_published
+- [Brazil signs new digital services tax into law, targeting App Store revenue](https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue) — 9to5Mac｜要確認｜2026-12-16T19:51:15+00:00 UTC｜feed_published
+- [China says Donald Trump and Xi Jinping agreed to "cooperate" on chips](https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips) — Ars Technica｜要確認｜2026-12-16T15:14:56+00:00 UTC｜article_metadata
+- [Chromebook のアップデート履歴まとめ : ChromeOS の最新バージョン、主な変更点、配信時期](https://helentech.jp/chromeos-update-history-94935) — HelenTech｜要確認｜2026-12-17T11:07:41+00:00 UTC｜article_metadata
 - [Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も](https://pc.watch.impress.co.jp/docs/news/2165515.html) — PC Watch｜要確認｜2026-12-17T01:33:05+00:00 UTC｜feed_published
 - [Cognition acquires Zellic, its second cyber acquisition in as many months](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months) — TechCrunch｜要確認｜2026-12-16T18:00:00+00:00 UTC｜feed_published
 - [Cybersecurity leaders are not all right](https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright) — TechCrunch｜要確認｜2026-12-17T13:45:00+00:00 UTC｜feed_published
@@ -21,7 +24,7 @@
 - [Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement) — TechCrunch｜要確認｜2026-12-16T17:39:53+00:00 UTC｜feed_published
 - [Google will let users publish 10 apps for free via Antigravity](https://www.testingcatalog.com/google-will-let-users-publish-10-apps-for-free-via-antigravity) — TestingCatalog｜要確認｜2026-12-16T22:57:38+00:00 UTC｜feed_published
 - [Google チャット、AI エージェントのリアルタイム応答表示と会話のセッション整理に対応](https://helentech.jp/news-google-chat-ai-agents-adds-message-streaming-sessions-94910) — HelenTech｜要確認｜2026-12-17T06:42:21+00:00 UTC｜feed_published
-- [Google’s hard stance on AI search in schools just cost it $1 billion](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools) — Ars Technica｜要確認｜2026-12-16T17:49:10+00:00 UTC｜feed_published
+- [Google’s hard stance on AI search in schools just cost it $1 billion](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools) — Ars Technica｜要確認｜2026-12-16T17:49:10+00:00 UTC｜article_metadata
 - [Here are our favorite on-sale gifts that will arrive in time for Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026) — The Verge｜要確認｜2026-12-16T17:26:06+00:00 UTC｜feed_published
 - [How Higgsfield built a fast-growing business around AI video](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video) — TechCrunch｜要確認｜2026-12-17T04:53:24+00:00 UTC｜feed_published
 - [I tested several cases for the Switch 2 and these are the best](https://www.theverge.com/reviews/691319/best-switch-2-cases) — The Verge｜要確認｜2026-12-16T18:31:40+00:00 UTC｜feed_published
@@ -47,6 +50,3 @@
 - [Vision Pro may be dead, but I believe the tech still has a future](https://9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future) — 9to5Mac｜要確認｜2026-12-17T13:07:14+00:00 UTC｜feed_published
 - [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law) — The Verge｜要確認｜2026-12-17T13:30:00+00:00 UTC｜feed_published
 - [X Money expands to free accounts in the US with Apple Pay support](https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay) — 9to5Mac｜要確認｜2026-12-16T20:19:34+00:00 UTC｜feed_published
-- [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse) — The Verge｜要確認｜2026-12-16T18:30:00+00:00 UTC｜feed_published
-- [iOS 27.3 upgrades Apple’s Calendar app, here’s what’s new](https://9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new) — 9to5Mac｜要確認｜2026-12-16T16:24:36+00:00 UTC｜feed_published
-- [iPadOS 27.3 gives you a new reason to open the Camera app](https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app) — 9to5Mac｜要確認｜2026-12-16T22:57:19+00:00 UTC｜feed_published

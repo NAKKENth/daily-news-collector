@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-17 JST | 2026-12-17T21:48:33+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-17 JST | 2026-12-18T01:16:41+00:00 | 候補のみ
 ## discovery (346)
 ### pc_technology
 R0088 Power BI December 2026 Feature Summary | Microsoft Fabric Community | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14

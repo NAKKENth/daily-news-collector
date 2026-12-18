@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "fad3cb21598956b9edf787a3",
-      "topic": "racing_games",
-      "title": "Police Simulator: Patrol Officers - Steam",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPODBnOVdDbkxURUdjMDBpeGpjSDBCVzZqVEFva2lXTnNWRzBQbEdMVjAteTUycE9TT016TXU2T0U1VHgydFd2ZG9DdVNfdWQwRTI3LVVoaUh1WkxMTm5ZcFFFV2JmbVVoWklxODA5ZWUweVFpVkxzZUhvSGVXcnJYMQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Police Simulator: Patrol Officers Steam",
-      "published_utc": "2026-12-14T19:16:49+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPODBnOVdDbkxURUdjMDBpeGpjSDBCVzZqVEFva2lXTnNWRzBQbEdMVjAteTUycE9TT016TXU2T0U1VHgydFd2ZG9DdVNfdWQwRTI3LVVoaUh1WkxMTm5ZcFFFV2JmbVVoWklxODA5ZWUweVFpVkxzZUhvSGVXcnJYMQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T19:16:49+00:00",
-          "title": "Police Simulator: Patrol Officers - Steam"
-        }
-      ]
-    },
-    {
       "id": "c86793dedf0a6eda9f2515e9",
       "topic": "emulators",
       "title": "Latest Development Build",
@@ -289,32 +263,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T18:37:05+00:00",
           "title": "Save 30% on Phasmophobia on Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "ad060d04178702cf7383b231",
-      "topic": "racing_games",
-      "title": "Assetto Corsa Rally - Steam",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wTHVwNmx5TEU2bm5WQ0hNeWxCRVdaRlVTQzY0WE9wa3YzOUZ3eUZTdTZmRy1XcVNPSjNPNW84Z21EYXBwc0tWMV93M0NYVV91d0haUU5odnQ4ZHBTalhfd0JqdC11NlZwSFhzdlhIWTA?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Assetto Corsa Rally Steam",
-      "published_utc": "2026-12-14T20:58:29+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wTHVwNmx5TEU2bm5WQ0hNeWxCRVdaRlVTQzY0WE9wa3YzOUZ3eUZTdTZmRy1XcVNPSjNPNW84Z21EYXBwc0tWMV93M0NYVV91d0haUU5odnQ4ZHBTalhfd0JqdC11NlZwSFhzdlhIWTA?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T20:58:29+00:00",
-          "title": "Assetto Corsa Rally - Steam"
         }
       ]
     },
@@ -1069,6 +1017,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T02:44:39+00:00",
           "title": "Persistent Drive 1.11.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "da42b76afbec0f7662245a40",
+      "topic": "racing_games",
+      "title": "Driver Studio by lurz - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4MERvZG81ZG15Q2RoM3ZJZWVLUUVrbVF0Qk5pTXBMWk9NN3d4dEdtTWNwamdEVVdSaGJjN2Q5MTFTWTh3YXlGNEowbVE1ZTB6RWVnWmR5ZlF4NzNCSXRyM19oRm1XQ2lCTkxWMmEwdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Driver Studio by lurz overtake.gg",
+      "published_utc": "2026-12-15T12:27:11+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4MERvZG81ZG15Q2RoM3ZJZWVLUUVrbVF0Qk5pTXBMWk9NN3d4dEdtTWNwamdEVVdSaGJjN2Q5MTFTWTh3YXlGNEowbVE1ZTB6RWVnWmR5ZlF4NzNCSXRyM19oRm1XQ2lCTkxWMmEwdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T12:27:11+00:00",
+          "title": "Driver Studio by lurz - overtake.gg"
         }
       ]
     },
@@ -4120,6 +4094,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T08:00:00+00:00",
           "title": "s&box - Steam"
+        }
+      ]
+    },
+    {
+      "id": "231a834551b3c69a90698387",
+      "topic": "racing_games",
+      "title": "CrashReport: Automated AC video report creation for LFM stewarding 0.0.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTgyZEE2cDFVazlIb1FPRTBNSGFvZTF0VGlGV2gxNDE0X2swX1VxbnZ1XzUxcFZ1VlNBNXhtbEJHcklYdlNHbEJVNWU3b0FmQUZNNzJ4aHNoRzlIaFB0TVpaNHNiT2QxTjJTOUZlV2Q1amZPRV9qOHo1Z3J3ZEFiQ21iTlNzZl9qTEZKOURRTE5GZ1N4NTM5bnN4b2cta3YyeU51V1k5S3FzZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "CrashReport: Automated AC video report creation for LFM stewarding 0.0.5 overtake.gg",
+      "published_utc": "2026-12-15T08:20:27+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTgyZEE2cDFVazlIb1FPRTBNSGFvZTF0VGlGV2gxNDE0X2swX1VxbnZ1XzUxcFZ1VlNBNXhtbEJHcklYdlNHbEJVNWU3b0FmQUZNNzJ4aHNoRzlIaFB0TVpaNHNiT2QxTjJTOUZlV2Q1amZPRV9qOHo1Z3J3ZEFiQ21iTlNzZl9qTEZKOURRTE5GZ1N4NTM5bnN4b2cta3YyeU51V1k5S3FzZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:20:27+00:00",
+          "title": "CrashReport: Automated AC video report creation for LFM stewarding 0.0.5 - overtake.gg"
         }
       ]
     }

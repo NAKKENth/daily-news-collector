@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "ac47a00e2f06d4c72fb320dd",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
+      "source": "Sennheiser",
+      "publisher": "uk.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds uk.sennheiser-hearing.com",
+      "published_utc": "2026-12-15T23:18:53+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
+          "source": "Sennheiser",
+          "publisher": "uk.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T23:18:53+00:00",
+          "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
       "id": "b128a14d07b642ee515b158a",
       "topic": "wired",
       "title": "I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs",
@@ -112,6 +138,32 @@
       "article_published_raw": "2026-12-15T17:29:21Z",
       "article_modified_raw": "",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "6f3de67b68ed6c814ca5e7ba",
+      "topic": "wired",
+      "title": "JBL Tune 530 Wired | Wired on-ear headphones - JBL",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEem51WGlGUUZKcmhrSUxDQUl3SU5tZXBGdzBQekhvdzBoMHhkblJHWjBRS1BxM2NRN2hldUs1UmJVby0xMnZvVGpOeHdmdw?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "JBL Tune 530 Wired | Wired on-ear headphones JBL",
+      "published_utc": "2026-12-15T20:43:56+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEem51WGlGUUZKcmhrSUxDQUl3SU5tZXBGdzBQekhvdzBoMHhkblJHWjBRS1BxM2NRN2hldUs1UmJVby0xMnZvVGpOeHdmdw?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T20:43:56+00:00",
+          "title": "JBL Tune 530 Wired | Wired on-ear headphones - JBL"
+        }
+      ]
     },
     {
       "id": "b1539a60f9e16f8f5fa7a7de",
@@ -3406,6 +3458,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T17:06:06+00:00",
           "title": "Band Name Game II - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0ca9d9ad84baddbf553d2b8c",
+      "topic": "wired",
+      "title": "高級ポータブルCDプレーヤー、EvoAria「Evo Era」を徹底試聴！ USB DACとしても優秀だった",
+      "url": "https://headphone.phileweb.com/2026/12/18/evoera",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "デスクトップ向けのポータブルCDプレーヤー、EvoAriaの「Evo Era」をVGP審査員の岩井喬氏がレビューしました。シルキーかつ高解像度のサウンドをベースに、音のキャラクターを細部まで調整できるCDプレーヤーでUSB DACとしても活用できます。実際に調整しつつ、それぞれの音のインプレッションも解説します。",
+      "published_utc": "2026-12-16T02:43:51+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://headphone.phileweb.com/2026/12/18/evoera",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-16T02:43:51+00:00",
+          "title": "高級ポータブルCDプレーヤー、EvoAria「Evo Era」を徹底試聴！ USB DACとしても優秀だった"
         }
       ]
     }

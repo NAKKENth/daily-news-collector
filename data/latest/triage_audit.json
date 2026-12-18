@@ -1,14 +1,5 @@
 [
   {
-    "id": "e6e723bee931510a5491936b",
-    "group": "motorsport",
-    "topic": "WRC",
-    "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOa1FKZTR0MDNweklhN1daUmhPMEJENWZtTzJGN1g2SVBoTC1QWE9XVEtPRUZKeVFyWFpyR0dqNXQ0aHQ2cm9BRzcxQ05TSXdRMDRJRmFQSVdfMW1sZURYT0xmSi1nQUwzVDdxYnhBRHhOdDlTZkZFSm1ueU5Id3Z6QmFJbGhramtBemdwWEFjMEotRVdQajNWYzQ4eEozcDd3QWkwWTg5LXBKbXM4Vk9uRUhOVVk3Z0JEem5oeEp5VTR5NTROdUFNRllieFo1aF9ZNVB5aXc2LXdZM290V25DVlhxeUE1aHQ3YUtoQXdsdU1CQVcyU2VMeEU0emJFUWdVcG5yaGIzZUFSWVBxZHBEU0pYb2pwTWc2d1BNQVVDRk1xWGpwa0xreDl4eEZjTUVsN3pEQWZYNktsb1dBZzhRWnJCZUdxRndVY28yZ0ZXdFJDOWZSNmNvTVRnYjc0dWpJbGFlVWNyaFN2czRsa0VSemFyMm80dXc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "2b2c93b489bf958cd106e827",
     "group": "motorsport",
     "topic": "WRC",
@@ -135,6 +126,15 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "4472adb2fa9d6df3914042bd",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- shenzhenaudio",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwZUU0Q0VFLWF5a200RkhpODgzUlZ5SUc5OTFwSVlIVWUwN1gyRDRKamNOQWZnTWFjR1d3WEgzQnM1OXNqZVFXcnN3a3hnQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "82d30f799a76ddd796c2e05d",
     "group": "motorsport",
     "topic": "WRC",
@@ -194,15 +194,6 @@
     "topic": "pc",
     "title": "- Microsoft",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DeVFNaW9Heloxdk9FaDVZdmhmb0ttUmVVeGdwM084VTZQaGNFZkt2S05vc1BTYUlaNURYM2ZXMDNVTnVHcXEybHBFWU5yMWhHbkRtY05iLTE3UVk?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "cf8c0a8e0d1ae42d2a966041",
-    "group": "audio",
-    "topic": "tws",
-    "title": "- Bluetooth® Technology Website",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnZubGQyTlN0ckhsYmx5N19kNEFHTV9zcER3Y3MyeUp0ODk3QV9BNGx0UkYxdnBXb1FFQm52R1VOMWJiOE1vQlM0VWJTWlQyZlBZLTVDMDNRcW1LMzZZSUY3SXN5YktwRGVWbzYtZzNWeEt0VjY2T3Q5VjVzTGttS3NrM0Q?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -612,15 +603,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "211a734ce59a5302f38d6528",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
     "id": "6a4e7720b70ee8bd0cee204c",
     "group": "pc_ai",
     "topic": "ai",
@@ -932,6 +914,15 @@
     "topic": "WRC",
     "title": "- WRC.com",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWFYVlUxZThfemx0bl8tWTJYdFBiMVIxSERjVHNvaHdzYm5IV2R4eDhTTVJZUzE1T0VHRlV4WGh5bVMwV0s2UW9WRUthalJIOFltejJiRGRrejVibTFMUjZSM3pvcktUNDlsUVdzb3JJbWRJb2hSV3RnM0JFSFV1bmtJWm5Lbm9iSndCUWlvZW5JT0c2amRmSE41UXcwZkdLck8yY3U0eDVIZw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "f3b936e2322963a37f1b0a48",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbXZDVzEzcGtrYVFnemE4WnY3S294NWpjQmZkaUFkZEEwTmJYOGM0NmpJdk9qQjJrU2c1Y3I3ekRJVW9JZ3BHeWhIXzhsZU9KUi1rWlJiZlRvLWZvTG45a01hY05iVnZ3cWdYV3VXZUw2cTRsX0tZTVFNd1YzNDRya0FLOGE2YlBxSkFnajMzSFEtS2c3OFdiRXk4My1uR1NMdnNQTVBNaEtTWW4xZzdmTnhtaXo4Y1pTSWNnSzE3TmtjZ0lMMDBUY09HVWtXQQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -1627,5 +1618,41 @@
     "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSDZRZVJWdEpKSGczU1hWOXAzUE80ek9HT2Zpem1nel9hVXMyY0VpZ1JvekF6XzlNdlhBcGkzeFdLTm1SWkJfMlp4b01KRm81X1BhS3hVdzM0cWFfdTRwUUlaWHZjOVZNUlpNZFR1ZHc5UHNBai00U1JfZVB1NGRxc0JLWUZjVFlCTmN0N24zUHllV190VC1YaWhnc3JUd2R3OTRlUkl4UmVPU1JVczFZbzFua0pxNzRmSHhOc0ttSmtNbkJnckZoaHpVcGprS25aVkpXdnRiRU5hb1dmcHlsaVVKcENid2E2aWthVWpjbUQ5RXVzUFk3VHo1R05kZHc4M2dTVGZJT2pEWXYyXzhSdHRmTWY5SjNwY1dobDBNMUpsdkp4ZDZORmpDamhkNkNVMnBUaDVkQ3c1UGpTTnJXUmdwXzZjNnN3MEY1amVzRVVLQ1pZSlRWV09waHpoZE9WaUhGMg?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "822eda84bb491a419b16a627",
+    "group": "audio",
+    "topic": "wired",
+    "title": "FIIO、据え置きオーディオに迫るパワーを備えた旗艦Bluetoothアンプ「BTR19」",
+    "url": "http://www.phileweb.com/news/d-av/202612/18/66657.html",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "ec3f6d5790098dc383c8bbaf",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Spotify could soon let users stream their own content across devices - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzJ3cnJYNEtuU0piWnlDcWszc3NUa0l4WnhiME5HTFZUMXJVZzh2ZjBlWUR2MXhyRG9IQ0dBenBrOFRkSUhFX3hkcnBKZGQ2dWc3eVkta19oRUZHa3AtQldHcWxQZmpaZTE0TFJUM0VlOHZWay14WTdtc1oyZVNDZw?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "3c19bf9c30ba5ad996f4c8b1",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEFSbzBYN2dLbTYtaFB4ZUxON1RINHplem0tMXdGdkp5X1hCdllDRmdjaFJSa3N2blVLOVF4STZIRzNfWmJqM1RVUnZDV0NKYi1GRzA5SS00NHpuTHZDaUhCbzgxZE9LTW5WNjJ2V1Z1c1FMb0RhczdyZWxKaXNkQnZXbDFOUFV2TktRVFEtaHhUaG15dU1ZTkpaVVZJZUd6TV9uY1JyM0hEUjJfc3luNU5YRnhGSHhkU2ltdlNVc3E?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0f4c3f9a63ebb440ca788730",
+    "group": "audio",
+    "topic": "tws",
+    "title": "What is the recommended mesh network for Cove Speakers ? - JBL",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkVOR2NXVFZsTlA5c3NqQVpNR2RoNmluQUl4S1VKRGJEYzB3eFdmbGlkT2ZwaU5fYmlrOFByZVpMZGFDRHB0QU5ycFh3QXJrbkFxeS1CaHhodHkxc0FDOWpmeUFhcXRPNHlWR2Z3WlRWUEswRmZ3Y1BTdTg2Tk9IU0R2aWJUbEJTTGlYRWtwRHhYeHNiQ21SdkJCWllXRkx6Q0FtWGlVRjdpcmJFTDNXdFowTUR5Vnl4TzlPNw?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   }
 ]

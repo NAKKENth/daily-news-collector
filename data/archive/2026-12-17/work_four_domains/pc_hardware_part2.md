@@ -1,14 +1,15 @@
-# pc_hardware | 2026-12-17 JST | 2026-12-17T21:48:33+00:00 | 候補のみ
-## direct (124)
+# pc_hardware | 2026-12-17 JST | 2026-12-18T01:16:41+00:00 | 候補のみ
+## direct (125)
 ### pc_technology
-C0140 ‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action | Tom’s Hardware | 12/17 23:50 feed_published | https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation
+C0015 Xbox: USK verlängert Anerkennung um weitere drei Jahre | ComputerBase | 12/17 03:22 feed_published | https://www.computerbase.de/news/gaming/xbox-usk-verlaengert-anerkennung-um-weitere-drei-jahre.100867
+C0139 ‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action | Tom’s Hardware | 12/17 23:50 feed_published | https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation
 C0070 【福田昭のセミコン業界最前線】ニアライン依存がさらに強まるHDD市場 ～IDEMAセミナーレポート【HDD編】 | PC Watch | 12/17 09:53 feed_published | https://pc.watch.impress.co.jp/docs/column/semicon/2165492.html
 C0095 ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」 | PC Watch | 12/17 15:30 feed_published | https://pc.watch.impress.co.jp/docs/news/2165691.html
 C0174 バッファロー(BUFFALO)、大幅値下げ！外付けSSDが最大-60.1％。ほか、カードリーダー/ライターも値下げ | NichePCGamer | 12/17 15:19 feed_published | https://www.nichepcgamer.com/archives/post-134956.html
-C0153 ピラーレスデザインのmicroATXケース「Aqua 3 ARGB」がOkinosから、カラーは2色 | AKIBA PC Hotline | 12/17 15:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165469.html
+C0152 ピラーレスデザインのmicroATXケース「Aqua 3 ARGB」がOkinosから、カラーは2色 | AKIBA PC Hotline | 12/17 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165469.html
 C0064 初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え ～FPSガチ勢が検証する「ASUS TUF Gaming 16 FX610JH」のリアルな実力[Sponsored] | PC Watch | 12/17 06:30 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2163978.html
-C0162 送禮送到心坎裡！金士頓精選實用科技好禮，讓心意陪伴每一天 | BenchLife | 12/17 20:33 article_metadata | https://benchlife.info/gifts-that-truly-resonate-kingstons-curated-selection-of-practical-tech-gifts-thoughtful-gestures-to-accompany-them-every-single-day
-C0152 静音と冷却性能を両立したFractal Designのケースファン「Momentum」に20cm角モデル | AKIBA PC Hotline | 12/17 17:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165468.html
+C0161 送禮送到心坎裡！金士頓精選實用科技好禮，讓心意陪伴每一天 | BenchLife | 12/17 20:33 article_metadata | https://benchlife.info/gifts-that-truly-resonate-kingstons-curated-selection-of-practical-tech-gifts-thoughtful-gestures-to-accompany-them-every-single-day
+C0151 静音と冷却性能を両立したFractal Designのケースファン「Momentum」に20cm角モデル | AKIBA PC Hotline | 12/17 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165468.html
 
 ## discovery (128)
 ### processors
@@ -19,15 +20,15 @@ C0264 Senior Software Engineer - GPU Performance Optimization and Reliability | 
 C0202 System Software Architect, AI and GPU Networking | NVIDIA | 12/17 18:49 discovery_index | 見出し検索・詳細JSON参照
 ### semiconductors
 C0296 [News] Samsung Raises Texas Chip Bet to US$133B with Three New Fabs as TSMC, Terafab Turn Up the Heat | TrendForce | 12/17 12:36 discovery_index | 見出し検索・詳細JSON参照
-C0109 [News] SpaceX Reportedly Taps Broadcom for AI Chip, Eyes TSMC Production in 2028 but Design May Slip to 2029 | TrendForce | 12/17 12:36 discovery_index | 見出し検索・詳細JSON参照
-C0138 How the MATCH Act Could Reshape China’s Lithography Supply Chain | TrendForce | 12/17 19:00 discovery_index | 見出し検索・詳細JSON参照
+C0108 [News] SpaceX Reportedly Taps Broadcom for AI Chip, Eyes TSMC Production in 2028 but Design May Slip to 2029 | TrendForce | 12/17 12:36 discovery_index | 見出し検索・詳細JSON参照
+C0137 How the MATCH Act Could Reshape China’s Lithography Supply Chain | TrendForce | 12/17 19:00 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
-C0106 Chinese companies hunt for access to AI chips in cat-and-mouse game with US | Reuters | 12/17 21:02 discovery_index | 見出し検索・詳細JSON参照
-C0067 EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say | Reuters | 12/17 12:08 discovery_index | 見出し検索・詳細JSON参照
+C0067 EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say | Reuters | 12/17 06:05 discovery_index | 見出し検索・詳細JSON参照
 ### windows
 C0274 Windows 11 Insider Experimental Preview Build 26340.10280 | Microsoft Learn | 12/17 07:22 discovery_index | 見出し検索・詳細JSON参照
 ### pc_technology
 C0297 [Insights] NSA Ramps Up Post-Quantum Cryptography Push, Setting the Stage for Chip and Networking Vendors | TrendForce | 12/17 09:34 discovery_index | 見出し検索・詳細JSON参照
+C0298 [News] CXMT to Take US$340 Million Stake in Telecom Giant ZTE, Deepening China’s AI Supply Chain Ties | TrendForce | 12/17 18:40 discovery_index | 見出し検索・詳細JSON参照
 C0060 Acer Swift SFL16-31P (Intel Core 3 N355 iGPU) – Hard freeze in Chrome, ~2-min fan spin, and power-off (Kernel-Power 41, BugcheckCode 0) | Intel Community | 12/17 00:25 discovery_index | 見出し検索・詳細JSON参照
 C0249 AI/ML SW/HW CO-Design Lead in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 09:32 discovery_index | 見出し検索・詳細JSON参照
 C0057 aitune.triton.config | NVIDIA Docs | 12/17 03:47 discovery_index | 見出し検索・詳細JSON参照
@@ -39,7 +40,7 @@ C0196 Applied Physics ML Research Intern - Summer 2027 | NVIDIA | 12/17 22:17 di
 C0232 Author: Yuliana Zamora | NVIDIA Technical Blog | NVIDIA Developer | 12/17 02:19 discovery_index | 見出し検索・詳細JSON参照
 C0006 Azure - Microsoft Q&A | Microsoft Learn | 12/17 15:16 discovery_index | 見出し検索・詳細JSON参照
 C0194 Build Your Next AI Project Using Open Models on NVIDIA Jetson | NVIDIA Technical Blog | NVIDIA Developer | 12/17 01:05 discovery_index | 見出し検索・詳細JSON参照
-C0107 California police nab more than $200 million in stolen Nvidia chips | Reuters | 12/17 13:41 discovery_index | 見出し検索・詳細JSON参照
+C0106 California police nab more than $200 million in stolen Nvidia chips | Reuters | 12/17 13:41 discovery_index | 見出し検索・詳細JSON参照
 C0223 Certified NIM: AI4Media | NVIDIA | 12/17 05:47 discovery_index | 見出し検索・詳細JSON参照
 C0245 Circuit Design Engineer in Fort Collins, Colorado | Advanced Micro Devices, Inc | AMD | 12/17 10:10 discovery_index | 見出し検索・詳細JSON参照
 C0209 create_network | NVIDIA Docs | 12/17 05:16 discovery_index | 見出し検索・詳細JSON参照

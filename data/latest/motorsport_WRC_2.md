@@ -1,5 +1,9 @@
-# WRC / 2026-12-17 / 候補 51–57
+# WRC / 2026-12-17 / 候補 51–61
 
+- [Reisinger Jürgen - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVSW56RkYyb1F4VnZqdndSaW4tMmN1SlA5eHBBSDA1LU9aQzJsdzBvemhXZkFyNkdERE5oeXhEZ2xtcFZXRGZ5alZ3dnhCa2FuZWNJdEFRQ0JJRTU4RDZwb2xJWEtpWGs?oc=5) — eWRC results｜要確認｜2026-12-17T05:45:54+00:00 UTC｜discovery_index
+- [SS1 Ring külső /1 results – Szilveszter Rallye 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxOdjRqWGNnWHZsby14TVI1WHVTTi10TXI3Tkw4N2x0RUhNZy1WUlRHUm9UcXc3MzhPMExYeExxU3BNRXhuSEx2NUZINTBrVDg3UHNvTHdYQTBMODd4TTdsSWdlekFYNmhIRmdUTklYU0JkdzFtTzF4eDJOUG1tdEVueDVR?oc=5) — eWRC results｜要確認｜2026-12-16T21:46:21+00:00 UTC｜discovery_index
+- [Santos Cláudio - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCSXVzenNVbmt5a2FLTXdDM3hWQi0yMnh3ak9iUmZwUjZJVzFMSkVfZTl6QkNMc2xGM2RGeURsZ29nUUM1SDh4RWVVM3REWHljTG9WdVo0UEpGaWFmQTViV0RHVWc?oc=5) — eWRC results｜要確認｜2026-12-17T05:45:49+00:00 UTC｜discovery_index
+- [Soderlind Hans - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZZ2NiRG9uSzFMWEhtSzBmems2M3EwbURNek01NEc3X0phSHF4OTdteFZZS2JUTFU5VWtBak5palpuZVZVRDRzd2VmNWtUajIxbHpnYWFuTUNveVoyRTZmR2xwOVY?oc=5) — eWRC results｜要確認｜2026-12-17T05:33:17+00:00 UTC｜discovery_index
 - [Uljee Gabriëlle - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZndKN2NWZV8tNUlJc1liYlNEYTMwUm1HaDBXOUZtOGNhWWtNbU5BU0xTbVQ0RjB4OHR2Sk1EZE5adDA2Q2wxVlA0ckxtLWNFXzRydUNkbUZsSmthaE1vbzNiTnllNmkx?oc=5) — eWRC results｜要確認｜2026-12-16T21:05:16+00:00 UTC｜discovery_index
 - [Vianello Lorenzo - eWRC-results.com](https://news.google.com/rss/articles/CBMiakFVX3lxTFBueXNzTXc0QWR5ZWtneTIySXBraXdpc3RPdnNEbTdtSHIzd3cyWGVzT2Z6VFNka3VqQ00ybmxhWElmQmdBZ0trVFpZYXJWbnlQTGw4d1VCWFVvNGdZcW14U0NWbDFRMmlSdVE?oc=5) — eWRC results｜要確認｜2026-12-16T15:13:33+00:00 UTC｜discovery_index
 - [Vidalli Samuel - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yU0ZHM3dtYUp4cmFsRFJ1V3c0X2pPR2tPdm9DMEZJd1BDOG5vOWZ6VXJrcmc1alhDb3VhdGs2eHgwaFFRbWxvOFZ4Uml3bFJUSGRqNktIeG1ENVQyTVJRNjg2N09aNUk?oc=5) — eWRC results｜要確認｜2026-12-16T15:13:33+00:00 UTC｜discovery_index

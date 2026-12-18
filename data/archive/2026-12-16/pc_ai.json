@@ -4451,7 +4451,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? Reuters",
-      "published_utc": "2026-12-15T22:46:00+00:00",
+      "published_utc": "2026-12-16T00:13:05+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4464,7 +4464,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T22:46:00+00:00",
+          "published_utc": "2026-12-16T00:13:05+00:00",
           "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters"
         }
       ]
@@ -5173,7 +5173,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows Reuters",
-      "published_utc": "2026-12-16T04:30:36+00:00",
+      "published_utc": "2026-12-16T04:07:00+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5186,7 +5186,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T04:30:36+00:00",
+          "published_utc": "2026-12-16T04:07:00+00:00",
           "title": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows - Reuters"
         }
       ]
@@ -6736,32 +6736,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T13:53:45+00:00",
           "title": "Europeans willing to trade AI performance for national control, report shows - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "3d78742cea28fed691e97712",
-      "topic": "ai",
-      "title": "US stocks rally, powered by tech shares - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "US stocks rally, powered by tech shares Reuters",
-      "published_utc": "2026-12-16T11:03:00+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T11:03:00+00:00",
-          "title": "US stocks rally, powered by tech shares - Reuters"
         }
       ]
     },
@@ -11632,6 +11606,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T12:47:00+00:00",
           "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "bbfacec9ee18eaa82119b700",
+      "topic": "ai",
+      "title": "Databricks' valuation soars to $236 billion as investors chase AI growth - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Databricks' valuation soars to $236 billion as investors chase AI growth Reuters",
+      "published_utc": "2026-12-16T13:41:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEJra0RJbTZQZHphX1VlOU92WUF4YWlyMUhrejQtMmJMempCMURUQkJoeVJiU3BFQ1BYNEI1VHJfQTFGUkpxM2dPYmVnRkhSZmh6ZDVOU1JnbEl1RTFFSlMyZHNuTjNsbWpmSVNYS3FMVEhwWlpSbzBLcm9RYmIyalI5dEFlbFQtdEk3eGdUVmJGdVA1V1N3bEpZWmIySms?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:41:00+00:00",
+          "title": "Databricks' valuation soars to $236 billion as investors chase AI growth - Reuters"
         }
       ]
     },
