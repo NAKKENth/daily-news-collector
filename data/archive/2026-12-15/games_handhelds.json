@@ -4267,6 +4267,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e968d2185779",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVzR4VGk2XzlCLThNRF9GcXJ5ZzFwRzVlTE9SSnhFNFZHbzliS3FucGMzMUZzN25vNUFxRjhvcXVydDRxUmpsdFhuVnA4anYyVm9kMVF0V1NoMkl0ZzRlNVhuOEpUVzF4UDBtcEdMeUw0Q2ZuVm82bW8wbkFKUDNYb1hTNjdfYzgzbjduOEtuQQ?oc=5",
@@ -4423,6 +4424,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0c26934f1324",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjFzeF96Y3NuOTRnaXRHYUpBVjJMT2xJRTR1WU1xSlV5Unh5V2xiSUo2ZHdCOVNSYjVhY0hIcFZsTjdsN25vTXlDQWM2QndiU29OdGhES0JsSjBTLVZLOXBoQ09PM0hxTkdYeW03UzFod1h2UDUyTkZuaGx0eGNBekoyTmkwdE5K?oc=5",
@@ -4659,6 +4661,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "70593b51f05b",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSlViWDdXakUwcmRxbzk1SURQaFFEbGhBVFdVTG9xNm5kNHlYdGV3MWVoQkt1WF9WUTdTbkdNY3pmSzAzLVB6MDdZMkllT0dsbXJlcEctOXZzOHZiTjJEQzFqYmNQNEtVWnptM180RTdqV01udFM5VXZEcFNkbjhnMUY2MDF6SFFtczlkOQ?oc=5",
@@ -4667,6 +4670,556 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T06:58:25+00:00",
           "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\" - Steam"
+        }
+      ]
+    },
+    {
+      "id": "24b7c60b749f1ffc1958f6c6",
+      "topic": "racing_games",
+      "title": "Need for Speed: Hot Pursuit 2 - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtTUxBSS1DZUtpcU9zT1lyV2k4UUNTbkszMVNtVmJfQkFpUFJiVWVGR0FYVU16MkVJMDBPYmpWN3dkQUZGYllyeUVIdy1vRjJxN1djSnQ0ZW9lMUpVYXUyZkNoY2pHeGR6Qm5DRURWUWo?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Need for Speed: Hot Pursuit 2 PCGamingWiki",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtTUxBSS1DZUtpcU9zT1lyV2k4UUNTbkszMVNtVmJfQkFpUFJiVWVGR0FYVU16MkVJMDBPYmpWN3dkQUZGYllyeUVIdy1vRjJxN1djSnQ0ZW9lMUpVYXUyZkNoY2pHeGR6Qm5DRURWUWo?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Need for Speed: Hot Pursuit 2 - PCGamingWiki"
+        }
+      ]
+    },
+    {
+      "id": "98002f30b966b08ee1443990",
+      "topic": "racing_games",
+      "title": "St. John Circuit (Lapwerks Track) - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzhSVjdWbnJXekhscDNUMTV1WWpZYWNLczhVemFPaXl2Y2t4dkEwWi10SGlHZFZHT2xoaVZhRFlkMl9RaGMxOXJxZHlCRnJmTEoxdFQ1ckVIU0FMd1NUaGlRem5ZSEJ3NVJnbDNMdng1ZXBYbllFTy1MX25Pam5TMnkwOVo?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "St. John Circuit (Lapwerks Track) - Reviews overtake.gg",
+      "published_utc": "2026-12-14T23:57:05+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORzhSVjdWbnJXekhscDNUMTV1WWpZYWNLczhVemFPaXl2Y2t4dkEwWi10SGlHZFZHT2xoaVZhRFlkMl9RaGMxOXJxZHlCRnJmTEoxdFQ1ckVIU0FMd1NUaGlRem5ZSEJ3NVJnbDNMdng1ZXBYbllFTy1MX25Pam5TMnkwOVo?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T23:57:05+00:00",
+          "title": "St. John Circuit (Lapwerks Track) - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9fd3852f7d5cdf826396467c",
+      "topic": "handhelds",
+      "title": "ArcheAge Chronicles - Scheduled Maintenance Completed & Patch Notes - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5leDdWbUt3dUxpOGZhem9wY19PSzluS1UxX0NTMDJ4MlVyVW01MUdvR2J6eEVqdjVGZzN6SzVyOFdpdlpJOEo5QU5QT1FqbndqMGVWc0h3SjJQNW5mNFZ0VUZ2RTZRYUFBQnVQZEVLNmpGcDlIalpYdWdyNA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "ArcheAge Chronicles - Scheduled Maintenance Completed & Patch Notes Steam",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5leDdWbUt3dUxpOGZhem9wY19PSzluS1UxX0NTMDJ4MlVyVW01MUdvR2J6eEVqdjVGZzN6SzVyOFdpdlpJOEo5QU5QT1FqbndqMGVWc0h3SjJQNW5mNFZ0VUZ2RTZRYUFBQnVQZEVLNmpGcDlIalpYdWdyNA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "ArcheAge Chronicles - Scheduled Maintenance Completed & Patch Notes - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3fa3eaf6470ced9daf1e3846",
+      "topic": "handhelds",
+      "title": "Steam Deck - SteamOS 3.10.2 Preview - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MTHIzMnQwSF9NTjMwLTlHdUNtMThjVUkwUUExcFdUZUE1QVdqdmRXSFZ4dGFXaHVXUnJveWd5d280aWxfZjBwUFFtZU1hRlp4Y3YyWWRySlJiZzJnN0lwd3F5Ry1jV2otSXBwY0NGcmVPakIzd3V2NGJUcw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Steam Deck - SteamOS 3.10.2 Preview Steam",
+      "published_utc": "2026-12-14T22:57:57+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MTHIzMnQwSF9NTjMwLTlHdUNtMThjVUkwUUExcFdUZUE1QVdqdmRXSFZ4dGFXaHVXUnJveWd5d280aWxfZjBwUFFtZU1hRlp4Y3YyWWRySlJiZzJnN0lwd3F5Ry1jV2otSXBwY0NGcmVPakIzd3V2NGJUcw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T22:57:57+00:00",
+          "title": "Steam Deck - SteamOS 3.10.2 Preview - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2834e2a429959150c445804e",
+      "topic": "handhelds",
+      "title": "IfSunSets Screenshot Event - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83QnBVMHdIM1pvZDVDQURtUWFNOVkxdmJjbGtYdDhsV1JnWWtKdGtmTGRPXzMySk1FdC0yY0ZIOFlISnJyWkIya2hKQVFPZVBILVRNSk5ScUs5S0FWOVpYUzdfUnk4R2p3SEVQUW1XUFY2d1RUXzJqZl9JcGI?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "IfSunSets Screenshot Event Steam",
+      "published_utc": "2026-12-15T11:59:36+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83QnBVMHdIM1pvZDVDQURtUWFNOVkxdmJjbGtYdDhsV1JnWWtKdGtmTGRPXzMySk1FdC0yY0ZIOFlISnJyWkIya2hKQVFPZVBILVRNSk5ScUs5S0FWOVpYUzdfUnk4R2p3SEVQUW1XUFY2d1RUXzJqZl9JcGI?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T11:59:36+00:00",
+          "title": "IfSunSets Screenshot Event - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f90d95f6bac2dc7de156e4cd",
+      "topic": "handhelds",
+      "title": "Can We Cook? - 30,000 Wishlists! Thank You, Chefs! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnA0ZG1sdnh0QVpodVo2UjZmMGRSQW9wSzNoUjZWN2xLa2xFbHFUbUtPSlF4T3VQaEExaDE2R1ZnZDhVcjI3YWxRVW1WYkdIUUt1enY0ZWxMeS1ucHo4dklWRFlWSzJkR1RZTzZPeC1vZWdCTjhmTFVBa01jeWtPalRwR25LbE9leVdhODVwczdtMnRmMWJzMg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Can We Cook? - 30,000 Wishlists! Thank You, Chefs! Steam",
+      "published_utc": "2026-12-15T10:07:01+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYnA0ZG1sdnh0QVpodVo2UjZmMGRSQW9wSzNoUjZWN2xLa2xFbHFUbUtPSlF4T3VQaEExaDE2R1ZnZDhVcjI3YWxRVW1WYkdIUUt1enY0ZWxMeS1ucHo4dklWRFlWSzJkR1RZTzZPeC1vZWdCTjhmTFVBa01jeWtPalRwR25LbE9leVdhODVwczdtMnRmMWJzMg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T10:07:01+00:00",
+          "title": "Can We Cook? - 30,000 Wishlists! Thank You, Chefs! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9e976d30eb94853bc711fb87",
+      "topic": "handhelds",
+      "title": "Pocket Tactics Official - Thymesia is a Bloodborne-style ARPG that is now at a great price on Steam Deck – Știri Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUJ1RHVTb09MbmhiZ1c0QjNaNHJxd1kyelpkM0R4ejdjMVI2YXU2b3FjZ3lKWjhEeklUbGpiYTk1ZEdadE43d1lmMlpxQmRmRVQyUmRQbUplSVoyQ3hqNEp5YXVGeWFtNmtMWGVaUmdJQWF3aFItQ2hQT183RTNhMjdBaHQ1a3NZY1BhZ3V3?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Pocket Tactics Official - Thymesia is a Bloodborne-style ARPG that is now at a great price on Steam Deck – Știri Steam Steam",
+      "published_utc": "2026-12-15T08:22:30+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUJ1RHVTb09MbmhiZ1c0QjNaNHJxd1kyelpkM0R4ejdjMVI2YXU2b3FjZ3lKWjhEeklUbGpiYTk1ZEdadE43d1lmMlpxQmRmRVQyUmRQbUplSVoyQ3hqNEp5YXVGeWFtNmtMWGVaUmdJQWF3aFItQ2hQT183RTNhMjdBaHQ1a3NZY1BhZ3V3?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:22:30+00:00",
+          "title": "Pocket Tactics Official - Thymesia is a Bloodborne-style ARPG that is now at a great price on Steam Deck – Știri Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "015fc4c3582920b5899c602d",
+      "topic": "handhelds",
+      "title": "RPG Site - Danganronpa 2x2 is Steam Deck Verified and Steam Machine Verified ahead of its launch on January 14 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlJzendOeEVScHFEOGFwLWstYTFLWHFtM3AweE03VVhUeUNzMGpKWlloZDhPTEpzRU5LQnNGbXJ5VDFlUE1pcVNPM0JjeWhVUXA0MkVRanpfWVFMaXFHcEJXNldZZC0yQ2lROWJDUHJsaGhqY1dFa1JDV0lyamREakZyRk1ubVIzX2I1cg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "RPG Site - Danganronpa 2x2 is Steam Deck Verified and Steam Machine Verified ahead of its launch on January 14 Steam",
+      "published_utc": "2026-12-15T14:09:18+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdlJzendOeEVScHFEOGFwLWstYTFLWHFtM3AweE03VVhUeUNzMGpKWlloZDhPTEpzRU5LQnNGbXJ5VDFlUE1pcVNPM0JjeWhVUXA0MkVRanpfWVFMaXFHcEJXNldZZC0yQ2lROWJDUHJsaGhqY1dFa1JDV0lyamREakZyRk1ubVIzX2I1cg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T14:09:18+00:00",
+          "title": "RPG Site - Danganronpa 2x2 is Steam Deck Verified and Steam Machine Verified ahead of its launch on January 14 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f34fc215553239064db87595",
+      "topic": "handhelds",
+      "title": "Virtuix's full-body VR treadmill just got official Meta Quest support - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVllHczhsekZDbENQUzFfZWlZV3JYVy1ySnMyb3libXJXX21TN1hUVElfUm4tRi1SSTlTcTZBN2VIN2lRT1poRWdCVTlabW5NQnF0dk5SMEpIQXIzOGI2NjhoM21XYmxOZjJEWk82QXl2X3Fxd0lnZ21GNE5zdDFVMkJUaUk?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Virtuix's full-body VR treadmill just got official Meta Quest support Steam",
+      "published_utc": "2026-12-14T23:57:48+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVllHczhsekZDbENQUzFfZWlZV3JYVy1ySnMyb3libXJXX21TN1hUVElfUm4tRi1SSTlTcTZBN2VIN2lRT1poRWdCVTlabW5NQnF0dk5SMEpIQXIzOGI2NjhoM21XYmxOZjJEWk82QXl2X3Fxd0lnZ21GNE5zdDFVMkJUaUk?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T23:57:48+00:00",
+          "title": "Virtuix's full-body VR treadmill just got official Meta Quest support - Steam"
+        }
+      ]
+    },
+    {
+      "id": "932bfc3d2bf428892c32a15b",
+      "topic": "handhelds",
+      "title": "Öne Çıkan Küratörlerden Hikâyeler - Steam",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMnAyd1ZfbUpHREVxSm9ySkI5MlJ3bzRmSl82LVJFR1NiVEprbTFyNnBFb09nMnRmRURFUk1oRTZrdDJubzRMWVloVGV2N2ozQmtMbnNnbGxJbXl4WGVkZkxvRUdycWtEVko1WjRoQzNoOHV5SmpTMHN6RmRrR1ZZQmxsQ01ZNzEtRndiemhkRkhHNGlCSkV3RnA5VVJ0ZnFzWmVVWkpQQzBKV2pTS2c?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Öne Çıkan Küratörlerden Hikâyeler Steam",
+      "published_utc": "2026-12-14T21:38:20+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMnAyd1ZfbUpHREVxSm9ySkI5MlJ3bzRmSl82LVJFR1NiVEprbTFyNnBFb09nMnRmRURFUk1oRTZrdDJubzRMWVloVGV2N2ozQmtMbnNnbGxJbXl4WGVkZkxvRUdycWtEVko1WjRoQzNoOHV5SmpTMHN6RmRrR1ZZQmxsQ01ZNzEtRndiemhkRkhHNGlCSkV3RnA5VVJ0ZnFzWmVVWkpQQzBKV2pTS2c?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T21:38:20+00:00",
+          "title": "Öne Çıkan Küratörlerden Hikâyeler - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c33a86d6c7fbe9175bda1c58",
+      "topic": "handhelds",
+      "title": "Castle climbing intense bullet heaven Midnight Horde arrives in February 2027 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVEdYNWNuY2hCbHhoMkZoWVB0S1YzU0RZeTJtdE5BODJXSE5BT1hNX3l6TXBhaDQtakJhU1NJTVd1dFFpUzFwQm1BTTJpRjlsZ1ZUdFF0NEgzdDcydGZJSWhCSTd1MkRwNWpLSExHMFlNeDB5UE9fcHpmN0F1QQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Castle climbing intense bullet heaven Midnight Horde arrives in February 2027 Steam",
+      "published_utc": "2026-12-15T13:08:29+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wVEdYNWNuY2hCbHhoMkZoWVB0S1YzU0RZeTJtdE5BODJXSE5BT1hNX3l6TXBhaDQtakJhU1NJTVd1dFFpUzFwQm1BTTJpRjlsZ1ZUdFF0NEgzdDcydGZJSWhCSTd1MkRwNWpLSExHMFlNeDB5UE9fcHpmN0F1QQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:08:29+00:00",
+          "title": "Castle climbing intense bullet heaven Midnight Horde arrives in February 2027 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1d1edf98bd5e859e525b0d89",
+      "topic": "handhelds",
+      "title": "GamingOnLinux - Castle climbing intense bullet heaven Midnight Horde arrives in February 2027 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXRVREpVbVVmMlpKS1l1dEU2OUFhYlNtZXpXTkVtS3RRR0VhUEN6M2dtSmdpNUJSS2FycWFST3BfM01lYVpsV2kwOW55dmctT1pvTFhYSFgxVWYwYUlLM1J5SlFiUWg1THV1cVJqLUFRRl9NRzFJeUJLS3pwVlJKZ0gtOUZuUy16dC1WZg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - Castle climbing intense bullet heaven Midnight Horde arrives in February 2027 Steam",
+      "published_utc": "2026-12-15T08:36:15+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXRVREpVbVVmMlpKS1l1dEU2OUFhYlNtZXpXTkVtS3RRR0VhUEN6M2dtSmdpNUJSS2FycWFST3BfM01lYVpsV2kwOW55dmctT1pvTFhYSFgxVWYwYUlLM1J5SlFiUWg1THV1cVJqLUFRRl9NRzFJeUJLS3pwVlJKZ0gtOUZuUy16dC1WZg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:36:15+00:00",
+          "title": "GamingOnLinux - Castle climbing intense bullet heaven Midnight Horde arrives in February 2027 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "51c42a6291820a271b10047e",
+      "topic": "handhelds",
+      "title": "GE-Proton 11-19 hotfix released to fix up missing patches - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdV9QUHNrZERMYklPeVd5bFZFRkpjRjNUdktTamItQnlLSG9ySGxrTmVvc3A0Q3AzVHhEMG5PX0pydW0tZnJjY05GOWx3VjNyN1ZRYklGNWxvcU1xOEFYMHJWcTFtSy1DT2lyRnhmTWJIdDhJZ1RtcHd4T0Y0SFN2N3pocld3MHhfWm1R?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GE-Proton 11-19 hotfix released to fix up missing patches Steam",
+      "published_utc": "2026-12-15T08:06:13+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdV9QUHNrZERMYklPeVd5bFZFRkpjRjNUdktTamItQnlLSG9ySGxrTmVvc3A0Q3AzVHhEMG5PX0pydW0tZnJjY05GOWx3VjNyN1ZRYklGNWxvcU1xOEFYMHJWcTFtSy1DT2lyRnhmTWJIdDhJZ1RtcHd4T0Y0SFN2N3pocld3MHhfWm1R?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:06:13+00:00",
+          "title": "GE-Proton 11-19 hotfix released to fix up missing patches - Steam"
+        }
+      ]
+    },
+    {
+      "id": "70cb26292e1e6302d19b3ba3",
+      "topic": "handhelds",
+      "title": "GamingOnLinux - MicroProse announced Wide Dark, an ambitious single-player space sandbox - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnRnNllMTFN6UndvVnFHSVhuMVJnNzR3RXFPSndvNS1LS3ZEc1FSdGRWN1RjNzlpRnA0dTdWb2xSd0JWNEVIYWM4N0VTMG52cWluOHE1VF9NeXVyMW1lcjBkQmU3VlBJUXFjanFZMmJjdk1kNlEzbmg0alpMWkVRMXgxVWxYYjJ3bVh1LQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - MicroProse announced Wide Dark, an ambitious single-player space sandbox Steam",
+      "published_utc": "2026-12-15T12:06:30+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnRnNllMTFN6UndvVnFHSVhuMVJnNzR3RXFPSndvNS1LS3ZEc1FSdGRWN1RjNzlpRnA0dTdWb2xSd0JWNEVIYWM4N0VTMG52cWluOHE1VF9NeXVyMW1lcjBkQmU3VlBJUXFjanFZMmJjdk1kNlEzbmg0alpMWkVRMXgxVWxYYjJ3bVh1LQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T12:06:30+00:00",
+          "title": "GamingOnLinux - MicroProse announced Wide Dark, an ambitious single-player space sandbox - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d2b1a15419f96d91fe27f863",
+      "topic": "handhelds",
+      "title": "Voidcutter Fuzor - Steam Deck Compatibility - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0VGLXdlSEI3UWIySE5RQmpGVEJtb0hQMXVqVktNbWphT1AwajVqdXNfSDhqdDhicUxhdDRqeVBMdmh5VjNIRFBTQnZfU09PNnlPR1BxTnp6RlBKSTZaQ1g0Njc1TzFFT0ZtVGZsaktPZ2lYbGZubGFpdk1NSzlnREJvajlwdFdPTUR5Z1BhM24zRjZsQUtUSA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Voidcutter Fuzor - Steam Deck Compatibility Steam",
+      "published_utc": "2026-12-15T03:51:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0VGLXdlSEI3UWIySE5RQmpGVEJtb0hQMXVqVktNbWphT1AwajVqdXNfSDhqdDhicUxhdDRqeVBMdmh5VjNIRFBTQnZfU09PNnlPR1BxTnp6RlBKSTZaQ1g0Njc1TzFFT0ZtVGZsaktPZ2lYbGZubGFpdk1NSzlnREJvajlwdFdPTUR5Z1BhM24zRjZsQUtUSA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T03:51:00+00:00",
+          "title": "Voidcutter Fuzor - Steam Deck Compatibility - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9e330a8ccfb29d3977eee621",
+      "topic": "racing_games",
+      "title": "추천 뉴스 - Steam 뉴스 허브 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNV9XeU9JSHl5TVhJaE9aM3lxV3IxOHp5RmFPSmRWcWlZY3VIR2Y5WGx6cHMySHFOcUVvYUZBSTVZOXB4NllMYWdjQ09RVm5RM1YxbFg4Yk5JVUtkNWx1TVhiQU9EUFV0c3FLN3lJYWVqVWJtSHlzSDhTaEhCSzNwdGZNNllEZFB3NXNTaDdsYkhyOVhCRUFPbkV1S1RPSnhhaXc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "추천 뉴스 - Steam 뉴스 허브 Steam",
+      "published_utc": "2026-12-15T09:50:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNV9XeU9JSHl5TVhJaE9aM3lxV3IxOHp5RmFPSmRWcWlZY3VIR2Y5WGx6cHMySHFOcUVvYUZBSTVZOXB4NllMYWdjQ09RVm5RM1YxbFg4Yk5JVUtkNWx1TVhiQU9EUFV0c3FLN3lJYWVqVWJtSHlzSDhTaEhCSzNwdGZNNllEZFB3NXNTaDdsYkhyOVhCRUFPbkV1S1RPSnhhaXc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T09:50:00+00:00",
+          "title": "추천 뉴스 - Steam 뉴스 허브 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d5f7584ea307597d98afff47",
+      "topic": "racing_games",
+      "title": "Simpsons Hit and Run remaster is real and it's coming next year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHg4OVlRM0dSaFBRZDlwNTVMdnRKU3dBNDBfVHgxTXUyTnIyMzF2R0EtUlYxb1paczdYb296TDJVdVZuc1Jfb1JpRU9xejQ0cjBmcWtFdzRLdm9PYUtPcmZ1M1pzNGFSTEdnQ1g0NWtPV3dZY2ZuS3lUNzhZX2tZb3VfVUVPcm1HWHlSYURzRQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Simpsons Hit and Run remaster is real and it's coming next year Steam",
+      "published_utc": "2026-12-15T06:22:36+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e968d2185779",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHg4OVlRM0dSaFBRZDlwNTVMdnRKU3dBNDBfVHgxTXUyTnIyMzF2R0EtUlYxb1paczdYb296TDJVdVZuc1Jfb1JpRU9xejQ0cjBmcWtFdzRLdm9PYUtPcmZ1M1pzNGFSTEdnQ1g0NWtPV3dZY2ZuS3lUNzhZX2tZb3VfVUVPcm1HWHlSYURzRQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T06:22:36+00:00",
+          "title": "Simpsons Hit and Run remaster is real and it's coming next year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "967ffc530c1724128b609df4",
+      "topic": "racing_games",
+      "title": "Tin tức nổi bật - Trung tâm tin Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nOU5CWWZnWlRYdm1IMm5ROC1VWmN4b1BLWEhNM0xreEtIaTRqOGRyLV9xblVyWVhzMVpDM0F3TjdMV2VJNDh0NWhpcE5yQ2xwNE5obndzNHpBcDlvNkE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Tin tức nổi bật - Trung tâm tin Steam Steam",
+      "published_utc": "2026-12-15T09:50:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nOU5CWWZnWlRYdm1IMm5ROC1VWmN4b1BLWEhNM0xreEtIaTRqOGRyLV9xblVyWVhzMVpDM0F3TjdMV2VJNDh0NWhpcE5yQ2xwNE5obndzNHpBcDlvNkE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T09:50:00+00:00",
+          "title": "Tin tức nổi bật - Trung tâm tin Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "75c1c1bad3498619e643fd29",
+      "topic": "racing_games",
+      "title": "F1 teams will finally be allowed to use GPUs and AI to design their cars - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGZlbTBGVHBDZTZJbVYxVGJaenZpcDVnRmVFTzI2ZmFMUXZHLW1LM1gzRWhqMW1Td3l5M1lNTmxJbE51bXlBS1JLMGJJdUJyZk9aaGZqTDJhRmpCc1o0WEJLSnFoSUZ1bm03RGY4Slk1MUEwaG9jcTRvWlFSTk9sUG5SQUVnZlRDTEE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "F1 teams will finally be allowed to use GPUs and AI to design their cars Steam",
+      "published_utc": "2026-12-15T04:28:33+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0c26934f1324",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWGZlbTBGVHBDZTZJbVYxVGJaenZpcDVnRmVFTzI2ZmFMUXZHLW1LM1gzRWhqMW1Td3l5M1lNTmxJbE51bXlBS1JLMGJJdUJyZk9aaGZqTDJhRmpCc1o0WEJLSnFoSUZ1bm03RGY4Slk1MUEwaG9jcTRvWlFSTk9sUG5SQUVnZlRDTEE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:28:33+00:00",
+          "title": "F1 teams will finally be allowed to use GPUs and AI to design their cars - Steam"
+        }
+      ]
+    },
+    {
+      "id": "09f16cd1cb655187a89521da",
+      "topic": "racing_games",
+      "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\" - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2VHRFF0WDF5VUV5clRLMzk5N0p1b1BDS3lBUXhiZ1lPVGFuWXBmUXBIRXBUY0h5MERVZGJHazh1SWRyMkhscTJXbW43aWVrZ292VnpVZ3I2MXJ3bWc3Q05oSUttUTY1c1JoVnVHRlQ2SWJCMmo1cm53dHBJV01GUnNSS3dsR1VKTkE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\" Steam",
+      "published_utc": "2026-12-15T07:09:22+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "70593b51f05b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa2VHRFF0WDF5VUV5clRLMzk5N0p1b1BDS3lBUXhiZ1lPVGFuWXBmUXBIRXBUY0h5MERVZGJHazh1SWRyMkhscTJXbW43aWVrZ292VnpVZ3I2MXJ3bWc3Q05oSUttUTY1c1JoVnVHRlQ2SWJCMmo1cm53dHBJV01GUnNSS3dsR1VKTkE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T07:09:22+00:00",
+          "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\" - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8409045b1038e8d480e12c05",
+      "topic": "racing_games",
+      "title": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUkxekNyM0c4Y2wtN2NoX2w3ZnNlSWJBalc0aXpYRGx1RXdmUEVwM08wdkhKRmFOeWFhSmE5QmVkY3hORk1Ia2k1dFNId2JXS1RYM1ZzY2lKUFkzSDNyVUx1WmRwYnZDdXdpd2NtMG5Oc1hqN3o0WHdETXFoNGdyZmZrcUc3T2p1RjN2S3BlQlg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance Steam",
+      "published_utc": "2026-12-15T03:35:47+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "cd352950928f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYUkxekNyM0c4Y2wtN2NoX2w3ZnNlSWJBalc0aXpYRGx1RXdmUEVwM08wdkhKRmFOeWFhSmE5QmVkY3hORk1Ia2k1dFNId2JXS1RYM1ZzY2lKUFkzSDNyVUx1WmRwYnZDdXdpd2NtMG5Oc1hqN3o0WHdETXFoNGdyZmZrcUc3T2p1RjN2S3BlQlg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T03:35:47+00:00",
+          "title": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance - Steam"
         }
       ]
     }

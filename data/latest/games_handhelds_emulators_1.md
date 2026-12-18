@@ -1,5 +1,6 @@
-# emulators / 2026-12-17 / 候補 1–3
+# emulators / 2026-12-18 / 候補 1–4
 
-- [Merged PR #20211: patches: use same logic for loading patches in the patch manager and during boot](https://github.com/RPCS3/rpcs3/pull/20211) — RPCS3 merged PR｜優先｜2026-12-17T14:49:36+00:00 UTC｜github_event
-- [xbased 1.3.9](https://github.com/crazyriddler/xbased/releases/tag/v1.3.9) — xbased｜優先｜2026-12-16T18:59:27+00:00 UTC｜github_event
-- [912a647_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/912a647) — Xenia Canary｜要確認｜2026-12-16T18:34:58+00:00 UTC｜github_event
+- [Latest Development Build](https://github.com/xemu-project/xemu/releases/tag/pre-release) — xemu｜優先｜2026-12-18T07:35:50+00:00 UTC｜github_event
+- [Merged PR #15102: HttpRequest: Locate CA bundle at runtime to fix broken HTTPS in AppImage builds.](https://github.com/dolphin-emu/dolphin/pull/15102) — Dolphin merged PR｜優先｜2026-12-18T06:25:58+00:00 UTC｜github_event
+- [Merged PR #20228: rsx: Maintenance fixes \[3\]](https://github.com/RPCS3/rpcs3/pull/20228) — RPCS3 merged PR｜優先｜2026-12-17T18:49:29+00:00 UTC｜github_event
+- [Merged PR #15131: Data: add Shadow the Hedgehog bloom definitions](https://github.com/dolphin-emu/dolphin/pull/15131) — Dolphin merged PR｜要確認｜2026-12-18T01:00:21+00:00 UTC｜github_event

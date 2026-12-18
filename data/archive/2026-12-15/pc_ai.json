@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "709f9ad3a60fa06930104734",
-      "topic": "pc",
-      "title": "Agentic Coding - NVIDIA Build - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Build",
-      "description": "Agentic Coding - NVIDIA Build NVIDIA",
-      "published_utc": "2026-12-14T19:36:55+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Build",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T19:36:55+00:00",
-          "title": "Agentic Coding - NVIDIA Build - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "b2d773cb9a256349201ed03f",
       "topic": "ai",
       "title": "Manage custom roles on Enterprise plans | Claude Help Center - Claude Help Center",
@@ -192,6 +166,32 @@
       ]
     },
     {
+      "id": "56e31b9081e64dd0f8647482",
+      "topic": "pc",
+      "title": "AI Playground - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XYkJtTVFuTjlJU29NNXRXQWZWaDh3X0REbGRHQTdMQ3hOcnhmU2NwN04xN1Vac1gxZUprUmFSZkFrTDBrUmRxQWZlWGk5aFZMamZUcFE0QU9jdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "AI Playground - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XYkJtTVFuTjlJU29NNXRXQWZWaDh3X0REbGRHQTdMQ3hOcnhmU2NwN04xN1Vac1gxZUprUmFSZkFrTDBrUmRxQWZlWGk5aFZMamZUcFE0QU9jdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "AI Playground - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
       "id": "7a33ca7bc062721f95fd2b4a",
       "topic": "ai",
       "title": "View usage analytics for Team and Enterprise plans | Claude Help Center - Claude Help Center",
@@ -322,32 +322,6 @@
       ]
     },
     {
-      "id": "50ba6faabdade67805abbd22",
-      "topic": "ai",
-      "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-14T23:06:53+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T23:06:53+00:00",
-          "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "5684fedd0f5778508508d71a",
       "topic": "ai",
       "title": "Get started with Claude Docs | Claude Help Center - Claude Help Center",
@@ -452,14 +426,14 @@
       ]
     },
     {
-      "id": "c5af620bdd030c883b0b69c3",
+      "id": "847aeac729d1bbe1b2555848",
       "topic": "ai",
-      "title": "Unified Claude Coverage for HIPAA customers - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlNZZ09jeTNCdXNaeDNSUGNZZkh1NjRZOVkyXzhaSEFlMDVGSVFQeFdxcmU2XzN0Q0c5Ym94WklDQzdWVVNSUXduVTdrSTVLUkNIMktpUk9tSHVMSElRVmtBclZRX3RQbzAxRzhrZC1sbUozV1pDajdzcVBiWDlKalA3eFEtVkJFb1JLS1FGZURCaW1EV3c?oc=5",
+      "title": "Organize your tasks with projects in Claude Cowork | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeE9OaEdRd2JocE5sRHhJXzZ1Z3B1WnRVWmtyTnM0TUVHSHVnd293cEZ0QzZxNDR3SUJaX04taDFibThmdDRmeGhuZDVoMy1fTXpsNW9DNnlaSGR2NkxFaUU0blhXLW5fdEJSdUhiX0ZBcm9FWEJUdmZPM25rd3Z5c29EcEh2UkZDeXJqUzhCX3NWZEhPTll0cmo1eUsxcDg?oc=5",
       "source": "Claude Help",
       "publisher": "Claude Help Center",
-      "description": "Unified Claude Coverage for HIPAA customers Claude Help Center",
-      "published_utc": "2026-12-14T21:16:42+00:00",
+      "description": "Organize your tasks with projects in Claude Cowork | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-15T00:25:50+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -468,12 +442,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlNZZ09jeTNCdXNaeDNSUGNZZkh1NjRZOVkyXzhaSEFlMDVGSVFQeFdxcmU2XzN0Q0c5Ym94WklDQzdWVVNSUXduVTdrSTVLUkNIMktpUk9tSHVMSElRVmtBclZRX3RQbzAxRzhrZC1sbUozV1pDajdzcVBiWDlKalA3eFEtVkJFb1JLS1FGZURCaW1EV3c?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeE9OaEdRd2JocE5sRHhJXzZ1Z3B1WnRVWmtyTnM0TUVHSHVnd293cEZ0QzZxNDR3SUJaX04taDFibThmdDRmeGhuZDVoMy1fTXpsNW9DNnlaSGR2NkxFaUU0blhXLW5fdEJSdUhiX0ZBcm9FWEJUdmZPM25rd3Z5c29EcEh2UkZDeXJqUzhCX3NWZEhPTll0cmo1eUsxcDg?oc=5",
           "source": "Claude Help",
           "publisher": "Claude Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T21:16:42+00:00",
-          "title": "Unified Claude Coverage for HIPAA customers - Claude Help Center"
+          "published_utc": "2026-12-15T00:25:50+00:00",
+          "title": "Organize your tasks with projects in Claude Cowork | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -1188,7 +1162,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Allowing OpenAI web crawlers to access your ad landing pages | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-15T08:08:59+00:00",
+      "published_utc": "2026-12-15T09:55:39+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1201,7 +1175,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T08:08:59+00:00",
+          "published_utc": "2026-12-15T09:55:39+00:00",
           "title": "Allowing OpenAI web crawlers to access your ad landing pages | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1255,6 +1229,32 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-15T08:42:00+00:00",
           "title": "Height-adjustable and rainbow light for the home office: Maidesite Rainbow review"
+        }
+      ]
+    },
+    {
+      "id": "630239ba56ddb819dd9e0aed",
+      "topic": "ai",
+      "title": "Provision and manage skills for your organization | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRHRIS294c0ItWmpWck5wN0w2Yll4RllSQXdsMkljWkNTTk9GanVMQWZZWUpjMXRwSlByVzlPalp6bDBDZkstdWFfUGJhaWNicWNlZXhWMzdCOFFmWWllT3dlbU1vNHRIb2ltQmwtUWZPVmdZOFZCUm5LSlZMR0h1RmhSS2Mya1BSYTZCb2JsTFVTNjc5UU1kZFlvNkxmdw?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Provision and manage skills for your organization | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-15T01:11:48+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRHRIS294c0ItWmpWck5wN0w2Yll4RllSQXdsMkljWkNTTk9GanVMQWZZWUpjMXRwSlByVzlPalp6bDBDZkstdWFfUGJhaWNicWNlZXhWMzdCOFFmWWllT3dlbU1vNHRIb2ltQmwtUWZPVmdZOFZCUm5LSlZMR0h1RmhSS2Mya1BSYTZCb2JsTFVTNjc5UU1kZFlvNkxmdw?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T01:11:48+00:00",
+          "title": "Provision and manage skills for your organization | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -2691,7 +2691,7 @@
     {
       "id": "89ed1f4a3396f994315ec3db",
       "topic": "pc",
-      "title": "Razer Huntsman V3 Pro Low-profile 8KHz Keyboard Review",
+      "title": "Razer Huntsman V3 Pro Low-profile Tenkeyless 8KHz Keyboard Review",
       "url": "https://www.rtings.com/keyboard/reviews/razer/huntsman-v3-pro-low-profile-8khz",
       "source": "RTINGS Monitor",
       "publisher": "RTINGS Monitor",
@@ -2718,7 +2718,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-14T15:13:25+00:00",
-          "title": "Razer Huntsman V3 Pro Low-profile 8KHz Keyboard Review"
+          "title": "Razer Huntsman V3 Pro Low-profile Tenkeyless 8KHz Keyboard Review"
         }
       ]
     },
@@ -5506,6 +5506,32 @@
       ]
     },
     {
+      "id": "37d0cb2fedd3e0e4b981bcff",
+      "topic": "ai",
+      "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWVxZDRoaFB5eHZURTZKX1IyX0puY25UQlFTR0JOOTM5R3UxYkN0Tnp0MDl4VWt1c3ppcnpIQmZ4b1gtQUhzV0k1azFiNFJNcEJmS1MwQXd1Rzhib1NyUHU2bUNMZldReGNSRDhtbHFQVTlpMTdtSE15dVAwUTNmQlYxOS1CblBKd1VDb1Ezck85OVVGNGFDX0I0ZkhuRVlVQWF2bEZHck9tWjhpYW1Pb2VxMjV5YnJQY3M0?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-14T19:27:12+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWVxZDRoaFB5eHZURTZKX1IyX0puY25UQlFTR0JOOTM5R3UxYkN0Tnp0MDl4VWt1c3ppcnpIQmZ4b1gtQUhzV0k1azFiNFJNcEJmS1MwQXd1Rzhib1NyUHU2bUNMZldReGNSRDhtbHFQVTlpMTdtSE15dVAwUTNmQlYxOS1CblBKd1VDb1Ezck85OVVGNGFDX0I0ZkhuRVlVQWF2bEZHck9tWjhpYW1Pb2VxMjV5YnJQY3M0?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T19:27:12+00:00",
+          "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "f761cd9fe38cb74a9273ad6b",
       "topic": "ai",
       "title": "The new Gemini agent is now rolling out in Australia - blog.google",
@@ -7405,7 +7431,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "COMMENTARY: Spiking cyber defense costs risk eating AI's lunch Reuters",
-      "published_utc": "2026-12-15T11:02:48+00:00",
+      "published_utc": "2026-12-15T07:35:44+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7418,7 +7444,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T11:02:48+00:00",
+          "published_utc": "2026-12-15T07:35:44+00:00",
           "title": "COMMENTARY: Spiking cyber defense costs risk eating AI's lunch - Reuters"
         }
       ]
@@ -14892,6 +14918,32 @@
       ]
     },
     {
+      "id": "be94c751c5a6c05ae9e8fd53",
+      "topic": "pc",
+      "title": "Connect your domain by adding DNS records - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWJvYVJOM3p6bFpPbGJ0Q3NSbU91Y3NXOElJb183Q1JfeVNTZlE5NXZuVWZNUV8tVEc0WGRLbWZXajUwVGg2ZTBGR3JBMkR0Y25KbUtOT196YVJXa2dBOEhLTHhsc2R3ak1FeU1YTVFMcHpSeGRhRndiSG16Z2NFSlNWSnUtVUNweUlGdnBHTzJlQlZ6d09aRTRkTDV0MmpCYV9PbGVwc2tKUUVnOWIwQWZSbVBxLTFzTS13WVVnbw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Connect your domain by adding DNS records Microsoft Learn",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVWJvYVJOM3p6bFpPbGJ0Q3NSbU91Y3NXOElJb183Q1JfeVNTZlE5NXZuVWZNUV8tVEc0WGRLbWZXajUwVGg2ZTBGR3JBMkR0Y25KbUtOT196YVJXa2dBOEhLTHhsc2R3ak1FeU1YTVFMcHpSeGRhRndiSG16Z2NFSlNWSnUtVUNweUlGdnBHTzJlQlZ6d09aRTRkTDV0MmpCYV9PbGVwc2tKUUVnOWIwQWZSbVBxLTFzTS13WVVnbw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Connect your domain by adding DNS records - Microsoft Learn"
+        }
+      ]
+    },
+    {
       "id": "93d9fc550bfcb9c0c9381cb9",
       "topic": "pc",
       "title": "Cancel your subscription in the Microsoft 365 admin center - Microsoft Learn",
@@ -15773,6 +15825,318 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T01:06:04+00:00",
           "title": "When to use desktop and web connectors | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "18bc8be4073ec6e379ddd53d",
+      "topic": "pc",
+      "title": "NeMo Helix Agent Installer - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQkJYZ0NMU3RsOXFjTzk0UTFRaVo2eEUwUnR2T1NSZGwwajhIdnlHVkpkcXRFNnBiRGRZSGlWUWJnczZzb2Jha3l5aG54eVRQYWM5bHJGeGV0VUM2Q0gtMWl2RllCWk5YOG42REFNWWRER0xvU3Y5ZFZKamZlVmh1eW0tQXVaMjhSdUhzY3BBNjdOaUdwWnc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NeMo Helix Agent Installer NVIDIA",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQkJYZ0NMU3RsOXFjTzk0UTFRaVo2eEUwUnR2T1NSZGwwajhIdnlHVkpkcXRFNnBiRGRZSGlWUWJnczZzb2Jha3l5aG54eVRQYWM5bHJGeGV0VUM2Q0gtMWl2RllCWk5YOG42REFNWWRER0xvU3Y5ZFZKamZlVmh1eW0tQXVaMjhSdUhzY3BBNjdOaUdwWnc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "NeMo Helix Agent Installer - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "3cd9b9749de49ae76e6148e8",
+      "topic": "pc",
+      "title": "NeMo Helix Unsloth Training - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYUFZbGRVaHR3WGNhZXNtc1ByN0xSTDhpZXZmbm5LNU9pQkVtXzd4dmZnSDl6MDhQd29QYjN5OTh0Wk54RFE2OW5jdTFNa2Zwb1VDVzVRY1pZdUc2aHBzNlZUWFc4OUZQTkhHWTd0YjlmRE5yOTNnT29OS0w1VTdUd0ZEeVVBdXpVbVlxUWtNdjJoS0tmU0pB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "NeMo Helix Unsloth Training NVIDIA",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYUFZbGRVaHR3WGNhZXNtc1ByN0xSTDhpZXZmbm5LNU9pQkVtXzd4dmZnSDl6MDhQd29QYjN5OTh0Wk54RFE2OW5jdTFNa2Zwb1VDVzVRY1pZdUc2aHBzNlZUWFc4OUZQTkhHWTd0YjlmRE5yOTNnT29OS0w1VTdUd0ZEeVVBdXpVbVlxUWtNdjJoS0tmU0pB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "NeMo Helix Unsloth Training - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "88e607ef13de703bd79d14fa",
+      "topic": "pc",
+      "title": "is the stuff here on github legit ? - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblpfYnJZcTAyYWNHM1U0SjVFT1ZzZC0xY0pNMHplbVlsdU9NbnN3VV9nX2RacmxmMmNoUXdlNHZfbHZKb19pZE03MWxJaGpleHZCLS1kRUp4X3RvOE93N1B0ekZKMjZNQmQ3UGFTalhYY0Y5cnRIMVdqNGRMX2J3MmotVVpDQ0ZMUl82N25xVHJpcnUwRFVPTy1hNlZyekk?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "is the stuff here on github legit ? NVIDIA",
+      "published_utc": "2026-12-15T02:25:59+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblpfYnJZcTAyYWNHM1U0SjVFT1ZzZC0xY0pNMHplbVlsdU9NbnN3VV9nX2RacmxmMmNoUXdlNHZfbHZKb19pZE03MWxJaGpleHZCLS1kRUp4X3RvOE93N1B0ekZKMjZNQmQ3UGFTalhYY0Y5cnRIMVdqNGRMX2J3MmotVVpDQ0ZMUl82N25xVHJpcnUwRFVPTy1hNlZyekk?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T02:25:59+00:00",
+          "title": "is the stuff here on github legit ? - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "552aa8865ce0e7a9ced6bb2d",
+      "topic": "pc",
+      "title": "Azure AI Gateway for Foundry Models with AzAPI - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnZ6SUVHbTdQQkdpLW1reE5iWVBCVEI5RTEwYjNkNnZTZDBmeUVwUkNZbDBYMHExcDVrS1d6MEFOd3MwamVKQTdYV3VXYjZ0TGRYYzNEaFBFdU5UTXhFczZBRFVpYTY0TGNMUWhmVzhyaXlVSHdaenlYZ1oxcDNvNXhwWnJwWlVFamlkTVVSZ2VSQTBXbFFmLUxMZVRSZ0l4bjlPUngtbVozQi1Pc2tZeHdUaDVxbGNi?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Azure AI Gateway for Foundry Models with AzAPI Microsoft Community Hub",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnZ6SUVHbTdQQkdpLW1reE5iWVBCVEI5RTEwYjNkNnZTZDBmeUVwUkNZbDBYMHExcDVrS1d6MEFOd3MwamVKQTdYV3VXYjZ0TGRYYzNEaFBFdU5UTXhFczZBRFVpYTY0TGNMUWhmVzhyaXlVSHdaenlYZ1oxcDNvNXhwWnJwWlVFamlkTVVSZ2VSQTBXbFFmLUxMZVRSZ0l4bjlPUngtbVozQi1Pc2tZeHdUaDVxbGNi?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Azure AI Gateway for Foundry Models with AzAPI - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "e4a2af9e9ff693f10186b4a0",
+      "topic": "pc",
+      "title": "Manage Volume Licensing Agreements - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONk5Rb3hibDRWZlJRSk54UXdpZlRYVGZoTkdpNVJ4N1FIRmRUUVBpekRVNDNmbTVFSC1aQjE0QU52V0VNVUZmeU9XNjF0dHZPZlhkb2QyVFVIQ2xxQUktOFlhSlRVa2N3WEJkX2x3TW1uc2wxakRfMER2R3d4aWNRVUFtTXVrVk5CX3h0RUMzUEswaUIwVExOR3NNT2puQTZnM0E?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Manage Volume Licensing Agreements Microsoft Learn",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONk5Rb3hibDRWZlJRSk54UXdpZlRYVGZoTkdpNVJ4N1FIRmRUUVBpekRVNDNmbTVFSC1aQjE0QU52V0VNVUZmeU9XNjF0dHZPZlhkb2QyVFVIQ2xxQUktOFlhSlRVa2N3WEJkX2x3TW1uc2wxakRfMER2R3d4aWNRVUFtTXVrVk5CX3h0RUMzUEswaUIwVExOR3NNT2puQTZnM0E?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Manage Volume Licensing Agreements - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "e5bbe1840dcb84c906454724",
+      "topic": "pc",
+      "title": "Buy or remove licenses for a Microsoft business subscription - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGFTOW45aGkxX3ZhM1VBZGR5eEJPVU41UERLVzRnUkYwZWxVOGk3YU52N2xsbkR6UDdCQjc0NTlNYUxPS2poeFVpOTVMeXktajlMYUR1N0NzVmhxbDhhZ0t3ZGhPMTYwZXJ4S3I2ckZQa1BKRnZVOFQ0MHZMM1I5VHIxNlYwbnZVeUl0cE9nUldybjg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Buy or remove licenses for a Microsoft business subscription Microsoft Learn",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRGFTOW45aGkxX3ZhM1VBZGR5eEJPVU41UERLVzRnUkYwZWxVOGk3YU52N2xsbkR6UDdCQjc0NTlNYUxPS2poeFVpOTVMeXktajlMYUR1N0NzVmhxbDhhZ0t3ZGhPMTYwZXJ4S3I2ckZQa1BKRnZVOFQ0MHZMM1I5VHIxNlYwbnZVeUl0cE9nUldybjg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Buy or remove licenses for a Microsoft business subscription - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "294a3df6e067b8cd62bc19ca",
+      "topic": "pc",
+      "title": "Concepts - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TYUV3RmFDRFZGaG1oRmowbmRjTURmMmdYNlNzTWFMSElRTWc1a0VBV1ZDRjFfdTFSRkd3N0UxUXYzRkhBazgza2daRGJ5cjVZbmFHSEF5N29nZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Concepts - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TYUV3RmFDRFZGaG1oRmowbmRjTURmMmdYNlNzTWFMSElRTWc1a0VBV1ZDRjFfdTFSRkd3N0UxUXYzRkhBazgza2daRGJ5cjVZbmFHSEF5N29nZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Concepts - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "8c53b89eb144cf6e1c714104",
+      "topic": "pc",
+      "title": "Add knowledge sources to an agent in Agent Builder - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LNUZGRkNpU0dHLUNhVDFUZU0zMVFJcXlHbnF1eF9ZQVdyZ3EwWGJtd2FsNlk0NFViQ3QyeERLdlJpaExOYklYX2l0cHFQVWlzTjRHNUJEbHdtbzVlNS02dFNXYTdrZXlOYVphcTAyNjFhOVU0b0VwWQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Add knowledge sources to an agent in Agent Builder Microsoft Learn",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LNUZGRkNpU0dHLUNhVDFUZU0zMVFJcXlHbnF1eF9ZQVdyZ3EwWGJtd2FsNlk0NFViQ3QyeERLdlJpaExOYklYX2l0cHFQVWlzTjRHNUJEbHdtbzVlNS02dFNXYTdrZXlOYVphcTAyNjFhOVU0b0VwWQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Add knowledge sources to an agent in Agent Builder - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "75757512084027f76b249bbc",
+      "topic": "pc",
+      "title": "YT Video Downloader - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NVzRNU0xxa05IZW52YWpzS2lDQnlQOUFLSmUtQjg1c0pCZUJYQVJnd2J2ZjlCaWViS2NrUENRWHZoa1NkUFJGUENrZFYxanBTWGJiY21UaWVyUzlKZXlBQTNtblNQT2lkREZra0NR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "YT Video Downloader - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NVzRNU0xxa05IZW52YWpzS2lDQnlQOUFLSmUtQjg1c0pCZUJYQVJnd2J2ZjlCaWViS2NrUENRWHZoa1NkUFJGUENrZFYxanBTWGJiY21UaWVyUzlKZXlBQTNtblNQT2lkREZra0NR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "YT Video Downloader - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "5caeccc45bf3f33defad10e6",
+      "topic": "pc",
+      "title": "Batch Folder Color and Icon - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HMGFzNU53UERqenFBcXNHVnF5cWkxV2d5ck5lTkZHa2F6S2tqN192d0FLMEx4d3JjSWRCUzFxWVF0eFNEVWU3dDB3R2g0STJTbW5lMllEa3JsUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Batch Folder Color and Icon Microsoft Store",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HMGFzNU53UERqenFBcXNHVnF5cWkxV2d5ck5lTkZHa2F6S2tqN192d0FLMEx4d3JjSWRCUzFxWVF0eFNEVWU3dDB3R2g0STJTbW5lMllEa3JsUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Batch Folder Color and Icon - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "9f157cc761b309979240d35e",
+      "topic": "pc",
+      "title": "Microsoft Store enrollment fails: AlternativeBusinessContact required - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUWJOc292UVpGNTVSMzduVDNKMDFFNjB4SFJ4OFAyZkRpZmZRYWZueDJwX0ItTDhwRXMtQlpzOGxNakg2ZFhoNVlYcjB0SVdwN1JmclVKSGlYNjRfbmRzNg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Microsoft Store enrollment fails: AlternativeBusinessContact required Microsoft",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUWJOc292UVpGNTVSMzduVDNKMDFFNjB4SFJ4OFAyZkRpZmZRYWZueDJwX0ItTDhwRXMtQlpzOGxNakg2ZFhoNVlYcjB0SVdwN1JmclVKSGlYNjRfbmRzNg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Microsoft Store enrollment fails: AlternativeBusinessContact required - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "57b7a2e060dfbd426d61ae39",
+      "topic": "pc",
+      "title": "Lukas WiFi Analyzer - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2bDFMYXA5ZDBDODVrU2lVYmRQTVZPa3Q2X0RMTjJoeGVYcUQ0SEpJSEowTm1Kd2ltU2tqS01adFpDM1EyTi14YnZQTjB5NHcyQUZhU29QdGtaQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Lukas WiFi Analyzer Microsoft Store",
+      "published_utc": "2026-12-15T08:00:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2bDFMYXA5ZDBDODVrU2lVYmRQTVZPa3Q2X0RMTjJoeGVYcUQ0SEpJSEowTm1Kd2ltU2tqS01adFpDM1EyTi14YnZQTjB5NHcyQUZhU29QdGtaQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:00:00+00:00",
+          "title": "Lukas WiFi Analyzer - Microsoft Store"
         }
       ]
     }

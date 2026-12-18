@@ -1,6 +1,7 @@
-# smartphones / 2026-12-17 / 候補 1–38
+# smartphones / 2026-12-17 / 候補 1–43
 
 - [Critical Display Failure and System Lag After ColorOS 17.0.1.201 Update – OnePlus 13s - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LRkluaEJyaGVHMTh4Z2JHanlmNVY2eDU2NWRjbnZmNlJkTm9CSkZwcFpFUVRBV2NOYUdKMU5aR0R5QmdOVFdXY0x1d05HVnB5d3FSZjNudU5wRkNuNVdUcVhCSm14MmM?oc=5) — OnePlus Audio｜優先｜2026-12-17T01:15:32+00:00 UTC｜discovery_index
+- [2027年の「ブロードバンドユニバーサルサービス料」は2.2円から6.6円に値上げ](https://www.itmedia.co.jp/mobile/articles/2612/17/news077.html) — ITmedia Mobile｜要確認｜2026-12-17T08:52:00+00:00 UTC｜feed_published
 - [Apple turns to Micron for American-made memory](https://www.gsmarena.com/apple_turns_to_micron_for_americanmade_memory-news-75943.php) — GSMArena｜要確認｜2026-12-17T06:04:02+00:00 UTC｜feed_published
 - [BIM作成が300から24時間に　独自の建設特化AIで設計〜施工を一貫自動化「KKG ONE」：第11回 JAPAN BUILD TOKYO（1/2 ページ）](https://built.itmedia.co.jp/bt/articles/2612/17/news058.html) — ITmedia Mobile｜要確認｜2026-12-17T04:52:00+00:00 UTC｜article_metadata
 - [Check out the iQOO 16s' camera samples](https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php) — GSMArena｜要確認｜2026-12-17T02:09:02+00:00 UTC｜feed_published
@@ -13,6 +14,7 @@
 - [Honor confirms and teases the Power3](https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php) — GSMArena｜要確認｜2026-12-17T07:04:02+00:00 UTC｜feed_published
 - [Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery](https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php) — GSMArena｜要確認｜2026-12-17T00:11:02+00:00 UTC｜feed_published
 - [LG caught cheating in RTINGS TV testing by applying test-specific optimizations](https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php) — GSMArena｜要確認｜2026-12-16T16:33:02+00:00 UTC｜feed_published
+- [LINEで発毛剤の塗り忘れを防ぐ 大正製薬がミニアプリ「まいにちリアップ」を提供](https://www.itmedia.co.jp/mobile/articles/2612/17/news081.html) — ITmedia Mobile｜要確認｜2026-12-17T09:35:00+00:00 UTC｜feed_published
 - [Massage, heating and cooling while you play: AutoFull M6 Ultra+ 2.0 gaming chair hands-on review](https://www.notebookcheck.net/Massage-heating-and-cooling-while-you-play-AutoFull-M6-Ultra-2-0-gaming-chair-hands-on-review.1480930.0.html) — Notebookcheck mobile｜要確認｜2026-12-16T17:00:00+00:00 UTC｜feed_published
 - [Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応](https://www.itmedia.co.jp/news/article/2612/17/2000004107) — ITmedia Mobile｜要確認｜2026-12-17T01:20:00+00:00 UTC｜feed_published
 - [NEC、AIで働き方が“激変” 長田CHROが語る「人的資本経営」の現在地](https://www.itmedia.co.jp/business/articles/2612/17/news034.html) — ITmedia Mobile｜要確認｜2026-12-16T20:30:00+00:00 UTC｜feed_published
@@ -25,7 +27,10 @@
 - [Ultrahuman releases Dune: Part Three themed special edition of the Ultrahuman Ring Pro](https://www.gsmarena.com/ultrahuman_releases_dune_part_three_themed_special_edition_of_the_ultrahuman_ring_pro-news-75932.php) — GSMArena｜要確認｜2026-12-16T20:44:02+00:00 UTC｜feed_published
 - [YouTube Premium adds custom app icons, TV queues, and more new features](https://www.gsmarena.com/youtube_premium_adds_custom_app_icons_tv_queues_and_more_new_features-news-75942.php) — GSMArena｜要確認｜2026-12-17T08:04:02+00:00 UTC｜feed_published
 - [vivo V80 FE launched in India](https://www.gsmarena.com/vivo_v80_india_price_sale_date-news-75946.php) — GSMArena｜要確認｜2026-12-17T11:19:02+00:00 UTC｜feed_published
+- [「CIO 人気ガジェットが選べる福袋2027」発売 限定パープルカラーは受注生産](https://www.itmedia.co.jp/mobile/articles/2612/17/news079.html) — ITmedia Mobile｜要確認｜2026-12-17T09:07:00+00:00 UTC｜feed_published
 - [「みせるモバイル定期券」はなぜ自動精算に対応しない？ モバイルSuicaの新サービスにまつわる疑問をJR東日本に聞いてみた](https://www.itmedia.co.jp/mobile/articles/2612/17/news066.html) — ITmedia Mobile｜要確認｜2026-12-17T05:45:00+00:00 UTC｜feed_published
+- [なぜドコモの5G SAで3度も障害が起きたのか？ 試験をすり抜けた2つのバグと、4Gへ戻せなかった理由](https://www.itmedia.co.jp/mobile/articles/2612/17/news076.html) — ITmedia Mobile｜要確認｜2026-12-17T11:00:00+00:00 UTC｜feed_published
+- [ドコモ通信障害で「5G SA離れ」を防げるか 坪谷副社長「品質の向上」「丁寧な説明」を重視](https://www.itmedia.co.jp/mobile/articles/2612/17/news080.html) — ITmedia Mobile｜要確認｜2026-12-17T09:13:00+00:00 UTC｜feed_published
 - [一度トップを降りて現場へ→再びトップに就任 元NY弁護士のAudible日本代表が語る「挫折からの復活劇」](https://www.itmedia.co.jp/business/articles/2612/17/news018.html) — ITmedia Mobile｜要確認｜2026-12-16T22:00:00+00:00 UTC｜feed_published
 - [単品で買い足すより1万3860円安い 充電ケースとドングル付き「Poly Voyager Legend 50 USB-C +BT700」は誰に向くか](https://www.itmedia.co.jp/pcuser/articles/2612/17/news055.html) — ITmedia Mobile｜要確認｜2026-12-17T03:30:00+00:00 UTC｜feed_published
 - [建物の安定稼働を支える、デジタルメンテナンスが拓く施設管理の未来：日本オーチスが示すスマートビルへのロードマップ（2）（1/2 ページ）](https://built.itmedia.co.jp/bt/articles/2612/18/news014.html) — ITmedia Mobile｜要確認｜2026-12-17T01:00:00+00:00 UTC｜article_metadata

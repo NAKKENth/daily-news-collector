@@ -1,5 +1,6 @@
-# tws / 2026-12-17 / 候補 51–72
+# tws / 2026-12-17 / 候補 51–73
 
+- [Product Registration - JBL](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdjB3MDdraTZKRmRoMFRYR0dBOC1pSnh5cGV5Q2gxdTFGUmhjUzQycFlxalVEUkZGQ2ppRFk5V0E0blNkSGE2dXVUTmFGSTA1VFk2QVREcjhGSHhoejJucUhWZXdwTml5dTZQMU9vOFdMcWh6YlpwX0F5clNDa3dENXBkN2hlOF9zZkZQNW5sNXRfdnp0UlE?oc=5) — JBL｜要確認｜2026-12-17T08:35:12+00:00 UTC｜discovery_index
 - [Product Registration - JBL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWExUWGVINkRuMFNtQmozbEZZXzNnb3FVSGFpczBYM0ZzR1RkdnNRMTAtN29PU2dXbTZvYWtVWUlZeGtJcGQtdkZrUThIcE1ka1ZfcWFMTDBjQWE5THhsb2JmbS03STltMERHaVhBSzI4NXZoTmx4YzFWcmFmQ0V1R2VUSVZSa2tvU21iUTJfQmxUdkE5YjlHRk1ldXFseHhDM0Rmd3dtc3U4QUFTSGV6aXhnNjZPLWgteFBWb2hBcm0?oc=5) — JBL｜要確認｜2026-12-17T01:44:33+00:00 UTC｜discovery_index
 - [Product Registration - JBL](https://news.google.com/rss/articles/CBMilgFBVV95cUxNdnBEOHBzekpLTFUwLTU5OXhyd3pWS1B5UURFbWo1OWxWbEk3alBsVDNhZktsQXdjLXdkX0hXX0dmR3Vqb1hoYXJzVDdEMk9RSlVxQVdPb1cwRDNUVGY5RDNOM0VVYV9xSXUzUUJ2d2hsNS12N2l2SWI4NHBqUVdRZV9udkp5LXhPZVM0V3duNEJFZGUwUlE?oc=5) — JBL｜要確認｜2026-12-17T04:48:42+00:00 UTC｜discovery_index
 - [Product Registration - JBL](https://news.google.com/rss/articles/CBMimAFBVV95cUxPVk1kQzBybHZSdl94elZabEdTOThEY0FzM1VtRGhUZVlISlFoYmlQdldrN3JMcHMtcmV1TF9VeW1SR1k0Q212cUQxVWVLaFlqZGM5dS1ydTN3c2lBTV9OZWRJZXJxSmh6YWR4WWk0bGJvMkx5YTBod1FuNVdXRFEtSzIxdjk1VzBER3ZCdWZIZ0htc1pUcGx2Tw?oc=5) — JBL｜要確認｜2026-12-17T01:09:08+00:00 UTC｜discovery_index

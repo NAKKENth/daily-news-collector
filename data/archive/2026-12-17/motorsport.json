@@ -6,6 +6,84 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "fa2badfb6c157e133dbc6e2e",
+      "topic": "NASCAR",
+      "title": "NASCAR CRAFTSMAN Truck Series Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQndFTWVTMTFuUktYdGlpM3d6Z3gxUXVVWjFUeW1ucVRwT3NiNnZpRDVhRU5HMmdPbFNOMGxKT0hNNl9Tb2d3Qlg5dm44ZkxqUlhOZXBZa2JoRWNhcmg3ZWZPVC1wOHlxbHpYbnBDLU5INmFkbFk0bGZVTmJIbDZ6U3kyVFRiQzQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR CRAFTSMAN Truck Series Archives NASCAR.com",
+      "published_utc": "2026-12-16T18:18:06+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQndFTWVTMTFuUktYdGlpM3d6Z3gxUXVVWjFUeW1ucVRwT3NiNnZpRDVhRU5HMmdPbFNOMGxKT0hNNl9Tb2d3Qlg5dm44ZkxqUlhOZXBZa2JoRWNhcmg3ZWZPVC1wOHlxbHpYbnBDLU5INmFkbFk0bGZVTmJIbDZ6U3kyVFRiQzQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:18:06+00:00",
+          "title": "NASCAR CRAFTSMAN Truck Series Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "0692eee0a56c4ffde62faf1f",
+      "topic": "NASCAR",
+      "title": "Austin Cindric Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZVFJaHpGMXpVV0Q4M1VZYjlOb3NhcmZLaVFYcV9iYUVIXzRVZUNsY3hLdEJJS2dRMjhYWXh3VWdkb1hXX3o2ZDE1U2g1TmNqd2MwN3F4VzlOQ3NsRTdXME9zZHl1RzhWR3p3OTFzWDNLd25k?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Austin Cindric Archives NASCAR.com",
+      "published_utc": "2026-12-17T06:55:46+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54ZVFJaHpGMXpVV0Q4M1VZYjlOb3NhcmZLaVFYcV9iYUVIXzRVZUNsY3hLdEJJS2dRMjhYWXh3VWdkb1hXX3o2ZDE1U2g1TmNqd2MwN3F4VzlOQ3NsRTdXME9zZHl1RzhWR3p3OTFzWDNLd25k?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T06:55:46+00:00",
+          "title": "Austin Cindric Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "136a83da35b58ef2478b63e9",
+      "topic": "NASCAR",
+      "title": "Joey Logano Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano Archives NASCAR.com",
+      "published_utc": "2026-12-17T06:18:35+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T06:18:35+00:00",
+          "title": "Joey Logano Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "c7f34738962f5c26b6597e5e",
       "topic": "NASCAR",
       "title": "Ross Chastain Archives - NASCAR.com",
@@ -268,6 +346,32 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
+      "id": "25f781dfbcbf6cee17987c7d",
+      "topic": "NASCAR",
+      "title": "William Byron Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "William Byron Archives NASCAR.com",
+      "published_utc": "2026-12-17T09:33:45+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T09:33:45+00:00",
+          "title": "William Byron Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "ecc13ac771d0c5058646ef47",
       "topic": "NASCAR",
       "title": "Richard Childress Racing Archives - NASCAR.com",
@@ -290,6 +394,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T20:25:03+00:00",
           "title": "Richard Childress Racing Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "5c578c4d40771b711dcea5e6",
+      "topic": "NASCAR",
+      "title": "NASCAR Cup Series Chase Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR Cup Series Chase Archives NASCAR.com",
+      "published_utc": "2026-12-17T04:02:50+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T04:02:50+00:00",
+          "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
         }
       ]
     },
@@ -346,6 +476,32 @@
       ]
     },
     {
+      "id": "dc7baa1997f3a0ae35f052fa",
+      "topic": "IndyCar",
+      "title": "What was ‘The Split’? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZZnRRMV9hUUo0ZXRNWGliUUJzdGpJSmpqUmFnNDNCRTZqSFpPbUtJcGlYWFp4RWpqdC1yVjJQbURpTDg3U0tRNXpEOTVIV1dVc2E3T21Pa3dhTlFGNFZ0NktkQVIwUEhlZkl2M1dvVlk0MnpURGlNdw?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "What was ‘The Split’? RACER - Racing News",
+      "published_utc": "2026-12-17T14:11:03+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZZnRRMV9hUUo0ZXRNWGliUUJzdGpJSmpqUmFnNDNCRTZqSFpPbUtJcGlYWFp4RWpqdC1yVjJQbURpTDg3U0tRNXpEOTVIV1dVc2E3T21Pa3dhTlFGNFZ0NktkQVIwUEhlZkl2M1dvVlk0MnpURGlNdw?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:11:03+00:00",
+          "title": "What was ‘The Split’? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "ecab81ddae2912c3da0eccea",
       "topic": "NASCAR",
       "title": "Bubba Wallace - NASCAR.com",
@@ -394,32 +550,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T15:05:48+00:00",
           "title": "What makes the Abu Dhabi Grand Prix special – and why you should see it - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "c0b1f7152d2d96ac30c2fcdc",
-      "topic": "F1",
-      "title": "Why the Barcelona-Catalunya Grand Prix is special - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVpiRC1WMVl1UGg0SDdHQ3JrMkNOeWJrU2d0RENzWWtXOXpLLVpXUVo2OGh5Mmh4VmFwdWRnd2wwX0xjM1U2VnpnRzdBeHRVcmtWeDlDazVLNkxOcF9UZFNkUEM2dkprazA3YkNpX3RSU0FzSU81bGxhbFlwMEVzWE8xeDVKTkozNlpGZU41dUhPVmpQMEF1eHVmRjk0MGNobk1sTkxDLWItMFRmVXdJbmJSM3pCZDhqWm5OS1p6YV9pOUZOVGRYUTVMOGR4QU5JTExWYkt5NEpnUQ?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Why the Barcelona-Catalunya Grand Prix is special Formula 1",
-      "published_utc": "2026-12-17T05:59:45+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVpiRC1WMVl1UGg0SDdHQ3JrMkNOeWJrU2d0RENzWWtXOXpLLVpXUVo2OGh5Mmh4VmFwdWRnd2wwX0xjM1U2VnpnRzdBeHRVcmtWeDlDazVLNkxOcF9UZFNkUEM2dkprazA3YkNpX3RSU0FzSU81bGxhbFlwMEVzWE8xeDVKTkozNlpGZU41dUhPVmpQMEF1eHVmRjk0MGNobk1sTkxDLWItMFRmVXdJbmJSM3pCZDhqWm5OS1p6YV9pOUZOVGRYUTVMOGR4QU5JTExWYkt5NEpnUQ?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T05:59:45+00:00",
-          "title": "Why the Barcelona-Catalunya Grand Prix is special - Formula 1"
         }
       ]
     },
@@ -528,32 +658,6 @@
       ]
     },
     {
-      "id": "6fe9e490e8f281d89c0755c7",
-      "topic": "F1",
-      "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break Formula 1",
-      "published_utc": "2026-12-17T09:59:53+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNlNtVHBaVjFFZEVCMlRMMUZuZTlHQzlXVHhhOVQxc09yeE04YVU4QlkxQjNKOGNOQkhRUlhCZ25uLU1NNks0WWFta0FWRDBUNE1oZnVabU0tVWNRZHdLN2pEZ1Fib2NUdGdxcjdTaTh3VEZULWo5MElSZnVrMjNLeU9JS1B6a3lEU01hMHFUOEZSa0hscEFRVkV4cmxfelZnNFBNU21YMmd5SEdKS3VfNzY1Vm4zd0JrakVRb09mLWJtUUNZYWd4LVpYODVycU1FczVlSndmaVpYb3NMNVFvUjRmb3Nfa2xLeXBraGdRMDRoR2c4S1FQMWRBOGROb1hILUp3VlQyMA?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T09:59:53+00:00",
-          "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "250da5b210e95a9dae3fa924",
       "topic": "IndyCar",
       "title": "What is the difference between stickered and scrubbed/scuffed tires? - RACER - Racing News",
@@ -602,32 +706,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T16:58:46+00:00",
           "title": "Latest F1 News - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "87d1e2fd6621f9de37f24cfb",
-      "topic": "F1",
-      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts Sky Sports",
-      "published_utc": "2026-12-16T17:25:42+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T17:25:42+00:00",
-          "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
         }
       ]
     },
@@ -840,32 +918,6 @@
       ]
     },
     {
-      "id": "8c7d0dbc7fc880c3ca5af5c6",
-      "topic": "F1",
-      "title": "Lewis Hamilton News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hY0hGVEszc0hSU09qOEVQb2VDdktjcjRkZ2RsRlpQaEYxQWdSeDVodmItdTVEVHViNEpyM0VGVkswcW9NbWQ2TEtQOHQtNjg0Q2I4anBWZDd0MmRiZi03bg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton News & Rumours PlanetF1",
-      "published_utc": "2026-12-16T18:55:55+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hY0hGVEszc0hSU09qOEVQb2VDdktjcjRkZ2RsRlpQaEYxQWdSeDVodmItdTVEVHViNEpyM0VGVkswcW9NbWQ2TEtQOHQtNjg0Q2I4anBWZDd0MmRiZi03bg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T18:55:55+00:00",
-          "title": "Lewis Hamilton News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "15702bf2cb7b060df188239e",
       "topic": "F1",
       "title": "Red Bull News & Rumours - PlanetF1",
@@ -940,32 +992,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T18:06:48+00:00",
           "title": "Racing dictionary - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "f8654db6c1a917113c8dfd81",
-      "topic": "NASCAR",
-      "title": "Ty Gibbs - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ORHA1Y2RiVTdjUVJiMV9Dc1NPMzBpb00zSzdOeWNtQWVmeUhIbXE0dm5fdG5RZ1JRSXpFSzFYMm5la2JrLWZtdUQ2dFJFLU1uVHBXdQ?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Ty Gibbs NASCAR.com",
-      "published_utc": "2026-12-16T15:06:20+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ORHA1Y2RiVTdjUVJiMV9Dc1NPMzBpb00zSzdOeWNtQWVmeUhIbXE0dm5fdG5RZ1JRSXpFSzFYMm5la2JrLWZtdUQ2dFJFLU1uVHBXdQ?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T15:06:20+00:00",
-          "title": "Ty Gibbs - NASCAR.com"
         }
       ]
     },
@@ -2034,7 +2060,7 @@
     {
       "id": "0ad8344e561033a1983914f9",
       "topic": "F1",
-      "title": "Formula 2 champion's future confirmed after defeating Red Bull talent",
+      "title": "Formula 2 champion's future is confirmed with overseas move",
       "url": "https://www.gpblog.com/en/news/formula-2-champions-future-confirmed-after-defeating-red-bull-talent",
       "source": "GPblog",
       "publisher": "GPblog",
@@ -2053,7 +2079,7 @@
           "publisher": "GPblog",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-16T15:29:00+00:00",
-          "title": "Formula 2 champion's future confirmed after defeating Red Bull talent"
+          "title": "Formula 2 champion's future is confirmed with overseas move"
         }
       ]
     },
@@ -3739,7 +3765,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Porsche Cayenne für 3.000 Euro: Schnäppchen oder Euro-Grab? Auto Motor und Sport",
-      "published_utc": "2026-12-17T10:54:57+00:00",
+      "published_utc": "2026-12-17T07:11:35+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3752,7 +3778,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T10:54:57+00:00",
+          "published_utc": "2026-12-17T07:11:35+00:00",
           "title": "Porsche Cayenne für 3.000 Euro: Schnäppchen oder Euro-Grab? - Auto Motor und Sport"
         }
       ]
@@ -4149,32 +4175,6 @@
       ]
     },
     {
-      "id": "e53b97cb1fc4d2716bdf7125",
-      "topic": "Super GT",
-      "title": "【2026プレイバック】第2回 GT300クラス総集編その2「96号車が終盤で2連勝！だが、後半戦も着実にポイントを加えた56号車GT-Rが4年ぶり3度目のタイトルを獲得!! - Super GT",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSWJuNmxWN3RCMDRiNk5FZTVkeU9tZkFyTTNKeF9sM05GZWNVbHNUNElpUTEtU3lPSGh1WFBJcmppVGxmUXhDQm1jTVVxdk1qV3pha0xaUjd6b2w5aTNTdzR2RV9paUxFUHRHcVB2XzlnTWhiQkF0UDRvMlgtWWU5N09falY3NmxNellxSHZuMHBOYlpJZVhtSlBlTHA4aFpnMlc5RHZJQVhhNFQzU0h2NWRWdkcwNE9FV0wtSmVldnFYYXBhTkdqRnlxOWYyX3IzeHEzWXZEMEZpSnNYdGZfZi1EWVlGVnZreHZ3cjV3SHJkYW1PM01hbUpuNGROdUw3SVdiRVJpelpwR1ZCU2Z1Q20za3ZYVVpCSDNhYk1ONlFQZzBwX2lEdG15dGcwTk42TzdSMHRGQWdHVlRhNHJoRw?oc=5",
-      "source": "Super GT Official",
-      "publisher": "Super GT",
-      "description": "【2026プレイバック】第2回 GT300クラス総集編その2「96号車が終盤で2連勝！だが、後半戦も着実にポイントを加えた56号車GT-Rが4年ぶり3度目のタイトルを獲得!! Super GT",
-      "published_utc": "2026-12-17T04:59:20+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSWJuNmxWN3RCMDRiNk5FZTVkeU9tZkFyTTNKeF9sM05GZWNVbHNUNElpUTEtU3lPSGh1WFBJcmppVGxmUXhDQm1jTVVxdk1qV3pha0xaUjd6b2w5aTNTdzR2RV9paUxFUHRHcVB2XzlnTWhiQkF0UDRvMlgtWWU5N09falY3NmxNellxSHZuMHBOYlpJZVhtSlBlTHA4aFpnMlc5RHZJQVhhNFQzU0h2NWRWdkcwNE9FV0wtSmVldnFYYXBhTkdqRnlxOWYyX3IzeHEzWXZEMEZpSnNYdGZfZi1EWVlGVnZreHZ3cjV3SHJkYW1PM01hbUpuNGROdUw3SVdiRVJpelpwR1ZCU2Z1Q20za3ZYVVpCSDNhYk1ONlFQZzBwX2lEdG15dGcwTk42TzdSMHRGQWdHVlRhNHJoRw?oc=5",
-          "source": "Super GT Official",
-          "publisher": "Super GT",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T04:59:20+00:00",
-          "title": "【2026プレイバック】第2回 GT300クラス総集編その2「96号車が終盤で2連勝！だが、後半戦も着実にポイントを加えた56号車GT-Rが4年ぶり3度目のタイトルを獲得!! - Super GT"
-        }
-      ]
-    },
-    {
       "id": "82256b1583fd8eeabfcc1a35",
       "topic": "WRC",
       "title": "SS1 Ring külső /1 results – Szilveszter Rallye 2026 - eWRC-results.com",
@@ -4286,7 +4286,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lewis Hamilton's F1 future under spotlight as Martin Brundle makes contract clause claim PlanetF1",
-      "published_utc": "2026-12-17T14:37:29+00:00",
+      "published_utc": "2026-12-17T06:05:13+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4299,7 +4299,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T14:37:29+00:00",
+          "published_utc": "2026-12-17T06:05:13+00:00",
           "title": "Lewis Hamilton's F1 future under spotlight as Martin Brundle makes contract clause claim - PlanetF1"
         }
       ]
@@ -5653,7 +5653,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "VW Golf im Preis-Check: Wie viel Auto können wir uns noch leisten? Auto Motor und Sport",
-      "published_utc": "2026-12-17T11:46:09+00:00",
+      "published_utc": "2026-12-17T09:45:41+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5666,7 +5666,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T11:46:09+00:00",
+          "published_utc": "2026-12-17T09:45:41+00:00",
           "title": "VW Golf im Preis-Check: Wie viel Auto können wir uns noch leisten? - Auto Motor und Sport"
         }
       ]
@@ -8019,7 +8019,7 @@
     {
       "id": "9aa02a8dbf0a323fda3dd034",
       "topic": "WEC",
-      "title": "Ford Teams Complete Rolex 24 And Endurance Line-Ups",
+      "title": "Ford Teams Complete Rolex 24 & Endurance Line-Ups",
       "url": "https://www.dailysportscar.com/2026/12/17/ford-teams-complete-rolex-24-and-endurance-line-ups.html",
       "source": "DailySportscar",
       "publisher": "DailySportscar",
@@ -8038,7 +8038,7 @@
           "publisher": "DailySportscar",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-17T14:09:42+00:00",
-          "title": "Ford Teams Complete Rolex 24 And Endurance Line-Ups"
+          "title": "Ford Teams Complete Rolex 24 & Endurance Line-Ups"
         }
       ]
     },
@@ -8517,7 +8517,7 @@
     {
       "id": "e62ffa741c1aa4f815633b1e",
       "topic": "F1",
-      "title": "Steiner responds to rumors of Ferrari team principal role",
+      "title": "Ferrari looks for new team boss: Steiner says he has 'enough on his plate'",
       "url": "https://www.gpblog.com/en/news/steiner-responds-to-rumors-of-ferrari-team-principal-role",
       "source": "GPblog",
       "publisher": "GPblog",
@@ -8536,7 +8536,7 @@
           "publisher": "GPblog",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-17T12:00:00+00:00",
-          "title": "Steiner responds to rumors of Ferrari team principal role"
+          "title": "Ferrari looks for new team boss: Steiner says he has 'enough on his plate'"
         }
       ]
     },
@@ -11391,6 +11391,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T06:27:22+00:00",
           "title": "Formula 1 ALPINE UNLOCKED Prize Draw - Terms & Conditions | Formula 1® - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "0c3665072dba3bbe05e31efe",
+      "topic": "F1",
+      "title": "The F1 Show: Karun or Santa?! Chandhok gives out presents! - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnZwbGxWNDNSVi1hQlpRcEI2VzJ2NFhqRzd0VXpCUFRuNmlfYVZVVHhYRTEzWlp6YTIwUTI2cGlSdDJCWE11dTdQRmlibC1HZWI1bC1naWxwTGsyZ05aWHoydzBiNi1OWmRxMllHOUROV0s3VW81TkNRV1B4YmRmQ2M1bWlnZ054OUhPSWNtUzduUmNhRlJZZzk4TlMzOTA?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "The F1 Show: Karun or Santa?! Chandhok gives out presents! Sky Sports",
+      "published_utc": "2026-12-17T14:27:56+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnZwbGxWNDNSVi1hQlpRcEI2VzJ2NFhqRzd0VXpCUFRuNmlfYVZVVHhYRTEzWlp6YTIwUTI2cGlSdDJCWE11dTdQRmlibC1HZWI1bC1naWxwTGsyZ05aWHoydzBiNi1OWmRxMllHOUROV0s3VW81TkNRV1B4YmRmQ2M1bWlnZ054OUhPSWNtUzduUmNhRlJZZzk4TlMzOTA?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:27:56+00:00",
+          "title": "The F1 Show: Karun or Santa?! Chandhok gives out presents! - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "e3f0562006fe9433af2d2873",
+      "topic": "Super GT",
+      "title": "TGR TEAM SARD Driver Kenta Yamashita - Super GT",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzcVNGQWdXck9MVTVEY1ZscUhOSXBJSTdyYng5VjNERUtGblRlVEhfczVHQkZzR3J5QVNlbEN1N09OMzJsbnQ3dzNXMmxjY2JfMlVGZFB0TlZCZmoySXZjTHNkakRwakxOSHpBdkpJZTdPSW1M?oc=5",
+      "source": "Super GT Official",
+      "publisher": "Super GT",
+      "description": "TGR TEAM SARD Driver Kenta Yamashita Super GT",
+      "published_utc": "2026-12-17T01:04:08+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzcVNGQWdXck9MVTVEY1ZscUhOSXBJSTdyYng5VjNERUtGblRlVEhfczVHQkZzR3J5QVNlbEN1N09OMzJsbnQ3dzNXMmxjY2JfMlVGZFB0TlZCZmoySXZjTHNkakRwakxOSHpBdkpJZTdPSW1M?oc=5",
+          "source": "Super GT Official",
+          "publisher": "Super GT",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:04:08+00:00",
+          "title": "TGR TEAM SARD Driver Kenta Yamashita - Super GT"
+        }
+      ]
+    },
+    {
+      "id": "c62ff809e111f51185f36c8a",
+      "topic": "WRC",
+      "title": "Suvilehto Seppo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kWFZZZnNuVjdRaXk1SkE3UEFGcEJtNlJfekN1Rml4ZnNfNHZZd1RTb3JuRFFHWWtvTVY2ZjNiUkkyWEpFU3IweWo5UXdRN19oWW1uQXJ6dm83LV81WExHSzhZQVZCZw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Suvilehto Seppo eWRC-results.com",
+      "published_utc": "2026-12-17T10:26:52+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kWFZZZnNuVjdRaXk1SkE3UEFGcEJtNlJfekN1Rml4ZnNfNHZZd1RTb3JuRFFHWWtvTVY2ZjNiUkkyWEpFU3IweWo5UXdRN19oWW1uQXJ6dm83LV81WExHSzhZQVZCZw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T10:26:52+00:00",
+          "title": "Suvilehto Seppo - eWRC-results.com"
         }
       ]
     }

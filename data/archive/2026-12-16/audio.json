@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "ac47a00e2f06d4c72fb320dd",
-      "topic": "tws",
-      "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
-      "source": "Sennheiser",
-      "publisher": "uk.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds uk.sennheiser-hearing.com",
-      "published_utc": "2026-12-15T23:18:53+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
-          "source": "Sennheiser",
-          "publisher": "uk.sennheiser-hearing.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T23:18:53+00:00",
-          "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com"
-        }
-      ]
-    },
-    {
       "id": "b128a14d07b642ee515b158a",
       "topic": "wired",
       "title": "I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs",
@@ -124,6 +98,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "8cef29880a21",
       "sources": [
         {
           "url": "https://shenzhenaudio.com/blogs/news/i-o-audio-pittore-a-new-take-on-mid-range-hybrid-iems",
@@ -3384,6 +3359,33 @@
       ]
     },
     {
+      "id": "fd868cf256d7487cfdeea1c9",
+      "topic": "wired",
+      "title": "I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMkY3bTdEdm96Si1Ob2JVV1RDQ094SXFTSGlrNDZPUi1QRE9MOEs0Ry1nSENZN0tXdk5TOVZoZEo5LW5MRC1lbHdtMW94RUNfNm9KUEVYdHhEbW9hTWE2M28ta0hyMElxSWZ1X1RIRFhNWlpndFlNamxKVFg2NVk3LWtIRVNNWnRPU2RvdkRpeWhSQW9vWVQ0Mg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs Head-Fi.org",
+      "published_utc": "2026-12-16T12:47:23+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "8cef29880a21",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMkY3bTdEdm96Si1Ob2JVV1RDQ094SXFTSGlrNDZPUi1QRE9MOEs0Ry1nSENZN0tXdk5TOVZoZEo5LW5MRC1lbHdtMW94RUNfNm9KUEVYdHhEbW9hTWE2M28ta0hyMElxSWZ1X1RIRFhNWlpndFlNamxKVFg2NVk3LWtIRVNNWnRPU2RvdkRpeWhSQW9vWVQ0Mg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T12:47:23+00:00",
+          "title": "I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs - Head-Fi.org"
+        }
+      ]
+    },
+    {
       "id": "d71f2012adacdecea88e86f7",
       "topic": "wired",
       "title": "Bass head, over ear recommendations for around €200 - Head-Fi.org",
@@ -3642,6 +3644,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T21:51:24+00:00",
           "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8c66a0d7a5672c29b535d521",
+      "topic": "wired",
+      "title": "For those of us with multiple headphones, which ones are you listening with now? - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObkEzQmpvcnA1SkpkYWU1QlBxaVZHQXM2TEkyY0hhRERHakhCeHh0V1VEOC1Qb3NjVUZDdGNKSDd3blF4NUN6MVpIcWc2NlJWaWxscE1wSk45WkdiTkduRzN1eHVNNXYtd2dHODQycDZoTUJNZDhZUVdNWUpsZ2JFdU1qQTZ0bTBaR0VSYUNSSFRvelRFQTdxQXhxdXAtaENzMXhVUVIzQkxmUjJCV2FmNHVKQ2VXNTRCbGcydE5PZDJGUXZEREJtWVdSZw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "For those of us with multiple headphones, which ones are you listening with now? Head-Fi.org",
+      "published_utc": "2026-12-16T13:06:13+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObkEzQmpvcnA1SkpkYWU1QlBxaVZHQXM2TEkyY0hhRERHakhCeHh0V1VEOC1Qb3NjVUZDdGNKSDd3blF4NUN6MVpIcWc2NlJWaWxscE1wSk45WkdiTkduRzN1eHVNNXYtd2dHODQycDZoTUJNZDhZUVdNWUpsZ2JFdU1qQTZ0bTBaR0VSYUNSSFRvelRFQTdxQXhxdXAtaENzMXhVUVIzQkxmUjJCV2FmNHVKQ2VXNTRCbGcydE5PZDJGUXZEREJtWVdSZw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:06:13+00:00",
+          "title": "For those of us with multiple headphones, which ones are you listening with now? - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "577770f3b009b6a71b0b6997",
+      "topic": "wired",
+      "title": "EvoAria Evo Era CD Player - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcHVxUV93aXhOa1ZFdVAwTEhGcHJKNC1kdWZOT3Jkajd5NXgxTC1sNW9obG1fY1FQTTBJbEtYdnQ4S3k3U01qRVB2RnhMODJxSWx1cDlySnB6T0RlZEh5VURJRXhienplaUVUVkRuMXFRb3AtWWtxc0lNN1VNQzJmTDNnZFg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "EvoAria Evo Era CD Player - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-16T13:37:33+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcHVxUV93aXhOa1ZFdVAwTEhGcHJKNC1kdWZOT3Jkajd5NXgxTC1sNW9obG1fY1FQTTBJbEtYdnQ4S3k3U01qRVB2RnhMODJxSWx1cDlySnB6T0RlZEh5VURJRXhienplaUVUVkRuMXFRb3AtWWtxc0lNN1VNQzJmTDNnZFg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:37:33+00:00",
+          "title": "EvoAria Evo Era CD Player - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d9ee8eee7ddc3671e753e158",
+      "topic": "wired",
+      "title": "Flowztone F-R1 impressions/discussion (True ribbon headphones) - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2FMZ2h3UEFtQUJaR2RXNVFIQXFYWlJLWjhMbU51WHhUQWxiWHNJUjByazgza1g3TURud3lndlUtZUFLNHRwRGRnMW9XRmt0ZVUyM0huelVLc1h0OTVjT0x3dkNOLUNIR2JkSTgzU2U4dlZBeFZyVWh2OXgxUGRRM01BY1M4dEFkWmVQMFdPVkdCQVZ1SlBzOUUzRS0tNjZxUXQteGlxWGd4b2tkTHhXODZsbw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Flowztone F-R1 impressions/discussion (True ribbon headphones) - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-16T13:53:49+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV2FMZ2h3UEFtQUJaR2RXNVFIQXFYWlJLWjhMbU51WHhUQWxiWHNJUjByazgza1g3TURud3lndlUtZUFLNHRwRGRnMW9XRmt0ZVUyM0huelVLc1h0OTVjT0x3dkNOLUNIR2JkSTgzU2U4dlZBeFZyVWh2OXgxUGRRM01BY1M4dEFkWmVQMFdPVkdCQVZ1SlBzOUUzRS0tNjZxUXQteGlxWGd4b2tkTHhXODZsbw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T13:53:49+00:00",
+          "title": "Flowztone F-R1 impressions/discussion (True ribbon headphones) - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1c79f78280aa6ed652246b59",
+      "topic": "wired",
+      "title": "Interesting machine from Luxury n Precision - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdWkzSnQ3cldfb2ZwdlZsMlV4YVowaHlWWnE0UFJxSzFDTXRkOFBYSlQxdFlLSXdTZEtPSTRHbHlQdWZRVXpTVElHZkpULUQ5dWRVc0IwM0x2VXVVYVBXSC1BdXBPTk9XNnNVc1BLbktrWFViaVBFY1ZhUXdrRGFid2psX2c0ZHQ0ZERBMkZOYVg0eVZmNkF2cWZ2N0k?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Interesting machine from Luxury n Precision - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-16T10:53:22+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdWkzSnQ3cldfb2ZwdlZsMlV4YVowaHlWWnE0UFJxSzFDTXRkOFBYSlQxdFlLSXdTZEtPSTRHbHlQdWZRVXpTVElHZkpULUQ5dWRVc0IwM0x2VXVVYVBXSC1BdXBPTk9XNnNVc1BLbktrWFViaVBFY1ZhUXdrRGFid2psX2c0ZHQ0ZERBMkZOYVg0eVZmNkF2cWZ2N0k?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T10:53:22+00:00",
+          "title": "Interesting machine from Luxury n Precision - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6791eb972a40071d1336106d",
+      "topic": "wired",
+      "title": "Campfire Audio Cascara MK2 IEMs Review: Bigger Bass, Better Fit, Smoother Highs - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanlFbVBQWlpMQTM5UWpHa3NPY0F2cXp6eUJrTTJSclB1Mzd6Y0s5N1A5NTk1cnZxcDhiUFNoeEo1bndvUTRMd0pUdGxPcWtsdFdiODNJaUJIZ1ZNck9vcUJEd1hnRFFGY1J4ZUhUTEEtUVdCVERFVURqX3hXUHVzUzF2ZXpPTXl1MF9ZMXRYSmlJQXFBVVlZQnVTY0wzZkpBRjFERUZ1LXN1Um53cG9ka3BxdlhiNW1rWHBiUjByMFI2dkNzeURIdQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Campfire Audio Cascara MK2 IEMs Review: Bigger Bass, Better Fit, Smoother Highs Head-Fi.org",
+      "published_utc": "2026-12-15T16:18:17+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanlFbVBQWlpMQTM5UWpHa3NPY0F2cXp6eUJrTTJSclB1Mzd6Y0s5N1A5NTk1cnZxcDhiUFNoeEo1bndvUTRMd0pUdGxPcWtsdFdiODNJaUJIZ1ZNck9vcUJEd1hnRFFGY1J4ZUhUTEEtUVdCVERFVURqX3hXUHVzUzF2ZXpPTXl1MF9ZMXRYSmlJQXFBVVlZQnVTY0wzZkpBRjFERUZ1LXN1Um53cG9ka3BxdlhiNW1rWHBiUjByMFI2dkNzeURIdQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T16:18:17+00:00",
+          "title": "Campfire Audio Cascara MK2 IEMs Review: Bigger Bass, Better Fit, Smoother Highs - Head-Fi.org"
         }
       ]
     }

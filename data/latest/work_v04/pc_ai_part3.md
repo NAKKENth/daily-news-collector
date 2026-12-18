@@ -1,215 +1,249 @@
-# pc_ai | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
-## direct (213)
+# pc_ai | 2026-12-18 JST | 2026-12-18T19:06:00+00:00 | 候補のみ
+## direct (219)
 ### ai
-C0120 You can talk to Muse on Meta’s AI smart glasses now | The Verge | 12/17 03:30 feed_published | https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse
+C0113 Sketch co-founders launch Elyx, a free Mac app for designing with AI | 9to5Mac | 12/18 02:10 feed_published | https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators
+C0486 Small pipes could be a big business—if Autofac can automate it | TechCrunch | 12/18 04:30 feed_published | https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it
+C0148 Spotify will let you stream your own uploaded music and podcast files anywhere | The Verge | 12/18 00:41 feed_published | https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing
+C0136 Suno’s new Spin feature lets users remix AI music without writing prompts | TechCrunch | 12/18 02:30 feed_published | https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts
+C0480 Tesla Cybercab crash in Texas comes amid robotaxi expansion | TechCrunch | 12/18 07:55 feed_published | https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion
+C0488 The first live-action Zelda movie footage is coming next week | The Verge | 12/18 23:21 feed_published | https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date
+C0146 The Fitbit Air and Fitbit Edge are both on sale for the first time | The Verge | 12/18 01:32 feed_published | https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals
+C0147 The Halide camera app is now faster at capturing photos | The Verge | 12/18 00:50 feed_published | https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora
+C0487 The Snap Specs are a disaster | The Verge | 12/18 23:39 feed_published | https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses
+C0478 Thinking Machines launches its real-time AI model in limited preview | TechCrunch | 12/18 10:32 feed_published | https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it
+C0281 Thinking Machines opens Inkling Interaction playground | TestingCatalog | 12/18 07:02 feed_published | https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground
+C0120 TikTok fined $2 billion—largest yet under strict EU tech law | Ars Technica | 12/18 03:46 feed_published | https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law
+C0142 TikTok fined $2B by EU over harmful impact of its ‘addictive design’ | TechCrunch | 12/18 00:14 feed_published | https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design
+C0482 VW spinoff Scout Motors will build an off-road Audi for the US market | TechCrunch | 12/18 06:03 feed_published | https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market
+C0604 We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard. | Anthropic | 日時不明 unknown | https://www.anthropic.com/news/model-hardware-standard-arm
+C0187 生成AIを一括オフ。PhotoshopやLightroomに新設定が追加 | PC Watch | 12/18 06:38 feed_published | https://pc.watch.impress.co.jp/docs/news/2165870.html
 ### smartphones
-C0222 Apple turns to Micron for American-made memory | GSMArena | 12/17 15:04 feed_published | https://www.gsmarena.com/apple_turns_to_micron_for_americanmade_memory-news-75943.php
-C0352 BIM作成が300から24時間に 独自の建設特化AIで設計〜施工を一貫自動化「KKG ONE」：第11回 JAPAN BUILD TOKYO（1/2 ページ） | ITmedia Mobile | 12/17 13:52 article_metadata | https://built.itmedia.co.jp/bt/articles/2612/17/news058.html
-C0225 Check out the iQOO 16s' camera samples | GSMArena | 12/17 11:09 feed_published | https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php
-C0364 DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】 | ITmedia Mobile | 12/17 07:00 feed_published | https://www.itmedia.co.jp/business/articles/2612/17/news009.html
-C0223 Elon Musk’s X Money is now available to everyone in the US with Apple Pay support | GSMArena | 12/17 14:04 feed_published | https://www.gsmarena.com/elon_musks_x_money_is_now_available_to_everyone_in_the_us_with_apple_pay_support-news-75944.php
-C0181 Galaxy S27 Ultra's camera bump now has its exact measurements outed | GSMArena | 12/17 07:23 feed_published | https://www.gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php
-C0362 Google、学校や保護者が検索の「AIモード」をオフ可能に FTCと10億ドルで和解 | ITmedia Mobile | 12/17 07:28 feed_published | https://www.itmedia.co.jp/news/article/2612/17/2000004101
-C0221 Honor confirms and teases the Power3 | GSMArena | 12/17 16:04 feed_published | https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php
-C0078 Honor Magic9 Pro Max Lucky Red launches in China with a photography kit | GSMArena | 12/17 02:51 feed_published | https://www.gsmarena.com/honor_magic9_pro_max_lucky_red_launches_in_china_with_a_photography_kit-news-75937.php
-C0300 Honor X90 Pro Max goes on pre-order | GSMArena | 12/17 22:23 feed_published | https://www.gsmarena.com/honor_x90_pro_max_goes_on_preorder-news-75949.php
-C0180 Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery | GSMArena | 12/17 09:11 feed_published | https://www.gsmarena.com/huaweis_nova_17_se_tipped_to_pack_a_massive_10000mah_battery-news-75939.php
-C0079 LG caught cheating in RTINGS TV testing by applying test-specific optimizations | GSMArena | 12/17 01:33 feed_published | https://www.gsmarena.com/lg_caught_cheating_in_rtings_tv_testing_by_applying_test_specific_optimizations-news-75938.php
-C0096 Massage, heating and cooling while you play: AutoFull M6 Ultra+ 2.0 gaming chair hands-on review | Notebookcheck mobile | 12/17 02:00 feed_published | https://www.notebookcheck.net/Massage-heating-and-cooling-while-you-play-AutoFull-M6-Ultra-2-0-gaming-chair-hands-on-review.1480930.0.html
-C0357 Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応 | ITmedia Mobile | 12/17 10:20 feed_published | https://www.itmedia.co.jp/news/article/2612/17/2000004107
-C0368 NEC、AIで働き方が“激変” 長田CHROが語る「人的資本経営」の現在地 | ITmedia Mobile | 12/17 05:30 feed_published | https://www.itmedia.co.jp/business/articles/2612/17/news034.html
-C0159 New batch of Motorola Razr Flex 27 renders and specs leaves few question marks | GSMArena | 12/17 04:19 feed_published | https://www.gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php
-C0268 Realme 17 Ultra teased with "185 AceFPS" and shorter frame intervals | GSMArena | 12/17 19:19 feed_published | https://www.gsmarena.com/realme_17_ultra_teased_with_185_acefps_and_shorter_frame_intervals-news-75947.php
-C0224 Redmi Pad 3 design and key features revealed, launch set for December 18 | GSMArena | 12/17 13:02 feed_published | https://www.gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php
-C0080 UFS 5.0 is named CES Innovation Awards Honoree, Samsung details what makes it so fast | GSMArena | 12/17 00:18 feed_published | https://www.gsmarena.com/ufs_50_is_namedces_innovation_awards_honoree_samsung_details_what_makes_it_so_fast-news-75934.php
-C0158 Ultrahuman releases Dune: Part Three themed special edition of the Ultrahuman Ring Pro | GSMArena | 12/17 05:44 feed_published | https://www.gsmarena.com/ultrahuman_releases_dune_part_three_themed_special_edition_of_the_ultrahuman_ring_pro-news-75932.php
-C0267 vivo V80 FE launched in India | GSMArena | 12/17 20:19 feed_published | https://www.gsmarena.com/vivo_v80_india_price_sale_date-news-75946.php
-C0269 YouTube Premium adds custom app icons, TV queues, and more new features | GSMArena | 12/17 17:04 feed_published | https://www.gsmarena.com/youtube_premium_adds_custom_app_icons_tv_queues_and_more_new_features-news-75942.php
-C0351 「みせるモバイル定期券」はなぜ自動精算に対応しない？ モバイルSuicaの新サービスにまつわる疑問をJR東日本に聞いてみた | ITmedia Mobile | 12/17 14:45 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/17/news066.html
-C0365 一度トップを降りて現場へ→再びトップに就任 元NY弁護士のAudible日本代表が語る「挫折からの復活劇」 | ITmedia Mobile | 12/17 07:00 feed_published | https://www.itmedia.co.jp/business/articles/2612/17/news018.html
-C0353 単品で買い足すより1万3860円安い 充電ケースとドングル付き「Poly Voyager Legend 50 USB-C +BT700」は誰に向くか | ITmedia Mobile | 12/17 12:30 feed_published | https://www.itmedia.co.jp/pcuser/articles/2612/17/news055.html
-C0358 建物の安定稼働を支える、デジタルメンテナンスが拓く施設管理の未来：日本オーチスが示すスマートビルへのロードマップ（2）（1/2 ページ） | ITmedia Mobile | 12/17 10:00 article_metadata | https://built.itmedia.co.jp/bt/articles/2612/18/news014.html
-C0355 照度測定の生産性が約10倍に パナソニックEWが公開したトンネル用治具と犬型ロボ：ロボット（1/2 ページ） | ITmedia Mobile | 12/17 11:22 article_metadata | https://built.itmedia.co.jp/bt/articles/2612/17/news051.html
-C0367 薄型スマホのブームは終わった？ iPhone Airの後継が出ない中、Huaweiが「Mate 90 Air」を出せた理由 | ITmedia Mobile | 12/17 06:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/17/news006.html
-C0363 足の動きを知り、支援する――身体の理解から靴型歩行支援デバイスの開発へ：人を理解することから始めるモノづくり（2）（1/2 ページ） | ITmedia Mobile | 12/17 07:00 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/17/news003.html
-C0361 鉄鋼材料の検査／試験方法：鉄鋼材料の基礎知識（16）（1/4 ページ） | ITmedia Mobile | 12/17 09:00 article_metadata | https://monoist.itmedia.co.jp/mn/articles/2612/17/news004.html
+C0472 185Hz駆動ディスプレイと2億画素カメラを備えた「POCO F9 Pro 5G」が5％オフの11万3810円に | ITmedia Mobile | 12/18 12:38 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news079.html
+C0168 Apple's Self Service Repair program expands to India | GSMArena | 12/18 04:02 feed_published | https://www.gsmarena.com/apple_self_service_repair_india-news-75955.php
+C0468 auの「OPPO Find X10（512GB）」、MNP＋端末返却で約20万円→2年10万円台に【スマホお得情報】 | ITmedia Mobile | 12/18 16:04 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news084.html
+C0271 Entire Samsung Galaxy S27 series receives one more certification | GSMArena | 12/18 10:03 feed_published | https://www.gsmarena.com/entire_samsung_galaxy_s27_series_receives_one_more_certification-news-75962.php
+C0384 EU hits TikTok with a massive fine over its addictive design | GSMArena | 12/18 17:09 feed_published | https://www.gsmarena.com/eu_hits_tiktok_with_a_massive_fine_over_its_addictive_design-news-75966.php
+C0085 Galaxy Watch sleep apnea detection put to the test in year-long Stanford study | GSMArena | 12/18 01:31 feed_published | https://www.gsmarena.com/galaxy_watch_sleep_apnea_detection_put_to_the_test_in_yearlong_stanford_medicine_study-news-75954.php
+C0130 Google Finance lands on iPhone with a dedicated iOS app | TechCrunch | 12/18 04:01 feed_published | https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app
+C0196 Halide 3.5 acelera fotos no iPhone em 500% ao dispensar a IA da Apple | VideoCardz | 12/18 04:23 feed_published | https://tugatech.com.pt/t96117-halide-3-5-acelera-fotos-no-iphone-em-500-ao-dispensar-a-ia-da-apple
+C0418 Honor details key features of the Magic9 Pro Max | GSMArena | 12/18 22:31 feed_published | https://www.gsmarena.com/honor_magic9_pro_max_key_features-news-75971.php
+C0086 Internal reports suggest Apple's Vision Pro is done for | GSMArena | 12/18 00:28 feed_published | https://www.gsmarena.com/internal_reports_suggest_apples_vision_pro_is_done_for-news-75950.php
+C0382 iPad mini (2026) teardown reveals moderately repairable design | GSMArena | 12/18 20:01 feed_published | https://www.gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php
+C0434 iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award | 9to5Mac | 12/18 05:46 feed_published | https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award
+C0464 JR東日本の「JRE ID」が少なくとも約1.3万人分流出 ネット予約「えきねっと」経由で | ITmedia Mobile | 12/18 17:45 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news102.html
+C0474 Meta「Muse」がリアルタイム音声対話に対応 表情が変わるアバターと旅行計画や面接練習 | ITmedia Mobile | 12/18 11:36 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news075.html
+C0404 Molde do iPhone Air 2 mostra câmara dupla, corpo mais espesso e peças do iPhone Duo | VideoCardz | 12/18 21:23 feed_published | https://tugatech.com.pt/t96140-molde-do-iphone-air-2-mostra-camara-dupla-corpo-mais-espesso-e-pecas-do-iphone-duo
+C0314 Moto G Power (2027) leaks with a fabric back and a new camera island | GSMArena | 12/18 13:02 feed_published | https://www.gsmarena.com/moto_g_power_2027_leaks_with_a_fabric_back_and_a_new_camera_island-news-75963.php
+C0315 nubia Z90 leak reveals colors and specs, global launch date tipped | GSMArena | 12/18 11:34 feed_published | https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php
+C0084 OnePlus Turbo 7 is official with a 10,000mAh battery | GSMArena | 12/18 02:47 feed_published | https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php
+C0312 Oppo Reno17 is coming to India alongside the Reno17c, here's when | GSMArena | 12/18 16:02 feed_published | https://www.gsmarena.com/oppo_reno17_is_coming_to_india_alongside_the_reno17c_heres_when-news-75965.php
+C0417 Redmi Pad 3 arrives with familiar looks and larger battery | GSMArena | 12/18 23:41 feed_published | https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php
+C0272 Samsung Galaxy S27 Pro dimensions and screen size leak via production CAD files | GSMArena | 12/18 08:31 feed_published | https://www.gsmarena.com/samsung_galaxy_s27_pro_dimensions_and_screen_size_leak_viaproduction_cad_files-news-75959.php
+C0313 Samsung's upcoming Galaxy XCover8 Pro Scan has a unique feature | GSMArena | 12/18 15:01 feed_published | https://www.gsmarena.com/samsungs_upcoming_galaxy_xcover8_pro_scan_has_a_unique_feature-news-75964.php
+C0431 WhatsApp is bringing official Harry Potter chat themes to the iPhone app | 9to5Mac | 12/18 07:14 feed_published | https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app
+C0463 「INFOBAR ZERO」はメーカーには作れない“好き”から始まったプロジェクト 復活の舞台裏をKDDI砂原哲氏に聞く | ITmedia Mobile | 12/18 18:20 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news103.html
+C0466 「UGREEN 300W 8ポート デスクトップ充電器」があれば、ノートPCやスマホなど複数の機器を1台でまとめて充電できる | ITmedia Mobile | 12/18 17:01 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news099.html
+C0469 「UGREEN Zapix 25W 2in1ワイヤレス充電器」があれば、iPhoneとAirPodsをケーブルなしで同時充電できる | ITmedia Mobile | 12/18 15:56 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news092.html
+C0476 【ワークマン】3900円の「デイクロスバックパック」 日常利用から旅行まで対応 | ITmedia Mobile | 12/18 10:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news056.html
+C0475 シャープ、法人向けウェアラブル健康管理「LINC Biz health」提供 従業員の睡眠やストレスを把握 | ITmedia Mobile | 12/18 11:22 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news072.html
+C0465 ビックカメラが「d払い」で＋5％還元キャンペーン開催 最大4000ポイント | ITmedia Mobile | 12/18 17:22 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news088.html
+C0470 モバイルSuica利用者内のteppay利用率は？ ポイント還元率で行動変化も ICT総研のコード決済調査 | ITmedia Mobile | 12/18 15:11 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news081.html
+C0473 ライカ5倍望遠カメラやFeliCaに対応した「Xiaomi 15T Pro（12GB＋512GB）」が6％オフの11万2482円に | ITmedia Mobile | 12/18 12:21 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news077.html
+C0467 日本初の「Muse」ポップアップイベントを六本木で開催 Jollyの限定グッズが当たるチャンスも | ITmedia Mobile | 12/18 17:01 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news100.html
 
-## discovery (173)
+## discovery (191)
 ### pc
-C0518 [Insights] NSA Ramps Up Post-Quantum Cryptography Push, Setting the Stage for Chip and Networking Vendors | TrendForce | 12/17 09:34 discovery_index | 見出し検索
-C0526 [News] CXMT to Take US$340 Million Stake in Telecom Giant ZTE, Deepening China’s AI Supply Chain Ties | TrendForce | 12/17 18:40 discovery_index | 見出し検索
-C0517 [News] Samsung Raises Texas Chip Bet to US$133B with Three New Fabs as TSMC, Terafab Turn Up the Heat | TrendForce | 12/17 12:36 discovery_index | 見出し検索
-C0252 [News] SpaceX Reportedly Taps Broadcom for AI Chip, Eyes TSMC Production in 2028 but Design May Slip to 2029 | TrendForce | 12/17 12:36 discovery_index | 見出し検索
-C0147 Acer Swift SFL16-31P (Intel Core 3 N355 iGPU) – Hard freeze in Chrome, ~2-min fan spin, and power-off (Kernel-Power 41, BugcheckCode 0) | Intel Community | 12/17 00:25 discovery_index | 見出し検索
-C0458 AI/ML SW/HW CO-Design Lead in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 09:32 discovery_index | 見出し検索
-C0143 aitune.triton.config | NVIDIA Docs | 12/17 03:47 discovery_index | 見出し検索
-C0140 aitune.triton.config.tensorrt | NVIDIA Docs | 12/17 03:47 discovery_index | 見出し検索
-C0139 aitune.triton.model_repository | NVIDIA Docs | 12/17 03:47 discovery_index | 見出し検索
-C0459 Analog Design Engineer in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 04:14 discovery_index | 見出し検索
-C0443 AOS 3D FeRAM | SK hynix | 12/17 14:56 discovery_index | 見出し検索
-C0400 Applied Physics ML Research Intern - Summer 2027 | NVIDIA | 12/17 22:17 discovery_index | 見出し検索
-C0437 Author: Yuliana Zamora | NVIDIA Technical Blog | NVIDIA Developer | 12/17 02:19 discovery_index | 見出し検索
-C0016 Azure - Microsoft Q&A | Microsoft Learn | 12/17 15:16 discovery_index | 見出し検索
-C0398 Build Your Next AI Project Using Open Models on NVIDIA Jetson | NVIDIA Technical Blog | NVIDIA Developer | 12/17 01:05 discovery_index | 見出し検索
-C0246 California police nab more than $200 million in stolen Nvidia chips | Reuters | 12/17 13:41 discovery_index | 見出し検索
-C0428 Certified NIM: AI4Media | NVIDIA | 12/17 05:47 discovery_index | 見出し検索
-C0454 Circuit Design Engineer in Fort Collins, Colorado | Advanced Micro Devices, Inc | AMD | 12/17 10:10 discovery_index | 見出し検索
-C0414 create_network | NVIDIA Docs | 12/17 05:16 discovery_index | 見出し検索
-C0427 create_state_trace | NVIDIA Docs | 12/17 05:16 discovery_index | 見出し検索
-C0402 DeepSeek V4.1 Flash 1214 RSI on 8 DGX Sparks — what changed over 24 rounds? | NVIDIA Developer Forums | 12/17 07:07 discovery_index | 見出し検索
-C0405 destroy_contraction_autotune_preference | NVIDIA Docs | 12/17 05:32 discovery_index | 見出し検索
-C0432 destroy_state_accumulation | NVIDIA Docs | 12/17 05:12 discovery_index | 見出し検索
-C0399 Dex | NVIDIA | 12/17 14:29 discovery_index | 見出し検索
-C0453 DFT Architect - Lead in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/17 03:47 discovery_index | 見出し検索
-C0470 DFT Lead Verification Engineer in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/17 01:55 discovery_index | 見出し検索
-C0474 Director AI & Data Center System Debug Engineering in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 04:11 discovery_index | 見出し検索
-C0421 DistributedContractionOptions | NVIDIA Docs | 12/17 05:12 discovery_index | 見出し検索
-C0430 EMEA Data Center Ecosystem Manager | NVIDIA | 12/17 07:34 discovery_index | 見出し検索
-C0417 empty_local | NVIDIA Docs | 12/17 05:24 discovery_index | 見出し検索
-C0463 Ericsson Boosts 5G Core Performance with AMD EPYC™ Server CPUs | AMD | 12/17 21:05 discovery_index | 見出し検索
-C0504 FileMeld – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/17 20:03 discovery_index | 見出し検索
-C0478 Financial Accountant (Account Payable Operations) in Penang, Malaysia | Advanced Micro Devices, Inc | AMD | 12/17 07:15 discovery_index | 見出し検索
-C0446 Find Jobs | TSMC | 12/17 00:16 discovery_index | 見出し検索
-C0434 frame_simulator_apply_circuit | NVIDIA Docs | 12/17 05:18 discovery_index | 見出し検索
-C0406 From Sionna PHY to Real-World 5G Testbeds: An Experimental Platform for AI-Native RAN Research | NVIDIA Developer Forums | 12/17 02:23 discovery_index | 見出し検索
-C0481 Gaming Greatness Takes Center Stage at The Game Awards 2026 | Intel Gaming Access | 12/17 06:37 discovery_index | 見出し検索
-C0436 get_default_workspace_size | NVIDIA Docs | 12/17 05:32 discovery_index | 見出し検索
-C0415 Global Account Manager – Enterprise and NPN Software Sales | NVIDIA | 12/17 05:06 discovery_index | 見出し検索
-C0056 GTC - NVIDIA | NVIDIA | 12/17 23:34 discovery_index | 見出し検索
-C0297 How the MATCH Act Could Reshape China’s Lithography Supply Chain | TrendForce | 12/17 19:00 discovery_index | 見出し検索
-C0491 HSBiology+ - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/17 20:59 discovery_index | 見出し検索
-C0004 Intel Partner Alliance - intel (thailand) | Intel | 12/17 05:56 discovery_index | 見出し検索
-C0480 Intel WiiFi 6E and WiFi 7 Clients Fail to Discovery 6GHz only network on non-PSC channel | Intel Community | 12/17 05:34 discovery_index | 見出し検索
-C0041 Internal Auditor - Operations | NVIDIA | 12/17 01:45 discovery_index | 見出し検索
-C0485 Introducing ALM deployment targets, approvals, and projects | Microsoft Community Hub | 12/17 01:36 discovery_index | 見出し検索
-C0431 Issue with quadro rtx mobile and newer drivers | NVIDIA Developer Forums | 12/17 13:11 discovery_index | 見出し検索
-C0494 Kapsl Vellum | Microsoft Store | 12/17 20:03 discovery_index | 見出し検索
-C0462 Lead SoC Diagnostics Engineer, Enterprise Server in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 02:19 discovery_index | 見出し検索
-C0460 License | ROCm Docs | 12/17 05:49 discovery_index | 見出し検索
-C0408 Licensing question: Omniverse CAD Converter (HOOPS) in an internal tool | NVIDIA Developer Forums | 12/17 03:57 discovery_index | 見出し検索
-C0002 LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps | Microsoft | 12/17 23:57 discovery_index | 見出し検索
-C0397 Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills | NVIDIA Technical Blog | NVIDIA Developer | 12/17 02:03 discovery_index | 見出し検索
-C0492 Matchday Online | Microsoft Store | 12/17 06:10 discovery_index | 見出し検索
-C0482 Mega Market | Intel | 12/17 23:48 discovery_index | 見出し検索
-C0136 Micron Commits $90 Million to Accelerate Lake Hazel Road Extension and Orchard Street Realignment Projects in Boise | Micron Investor Relations | 12/17 01:34 discovery_index | 見出し検索
-C0393 Micron to invest $25 billion in Marcy, New York | Micron | 12/17 23:21 discovery_index | 見出し検索
-C0488 Microsoft Update Catalog | Microsoft Update Catalog | 12/17 11:23 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり
-C0423 MiMo-V2.6-Flash-MOPD Overview | NVIDIA | 12/17 17:29 discovery_index | 見出し検索
-C0503 Miravle Motion - Windows官方下载 | 微软应用商店 | Microsoft | 12/17 20:59 discovery_index | 見出し検索
-C0137 Model Recipes | NVIDIA Docs | 12/17 03:47 discovery_index | 見出し検索
-C0019 Models - NVIDIA Build | NVIDIA Build | 12/17 02:31 discovery_index | 見出し検索
-C0487 Mushaf — Madinah Quran - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/17 20:03 discovery_index | 見出し検索
-C0142 Nemo ASR Parakeet CTC 0.6B Pipeline Tuning | NVIDIA Docs | 12/17 03:47 discovery_index | 見出し検索
-C0141 Nemo ASR Parakeet RNNT 1.1B Pipeline Tuning | NVIDIA Docs | 12/17 03:47 discovery_index | 見出し検索
-C0396 NewStreet Big Idea Series | NVIDIA Investor Relations | 12/17 16:15 discovery_index | 見出し検索
-C0426 NVFP4 4-Bit Quantization | NVIDIA Developer | 12/17 17:22 discovery_index | 見出し検索
-C0001 NVIDIA Holiday | NVIDIA | 12/17 00:36 discovery_index | 見出し検索
-C0501 Old News Out: Email Cleaner - Windows官方下载 | 微软应用商店 | Microsoft | 12/17 20:59 discovery_index | 見出し検索
-C0011 OpenVINO Toolkit - intel (thailand) | Intel | 12/17 12:50 discovery_index | 見出し検索
-C0429 operator_action | NVIDIA Docs | 12/17 05:16 discovery_index | 見出し検索
-C0499 OrbiBar - Windows官方下载 | 微软应用商店 | Microsoft | 12/17 20:03 discovery_index | 見出し検索
-C0455 Paralegal Specialist in San Jose, California | Advanced Micro Devices, Inc | AMD | 12/17 11:26 discovery_index | 見出し検索
-C0502 PlainTodoText - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/17 19:30 discovery_index | 見出し検索
-C0146 Principal Firmware Engineer in Santa Clara, California | Advanced Micro Devices, Inc | AMD | 12/17 03:25 discovery_index | 見出し検索
-C0465 Principal Software Solutions Architect in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 03:20 discovery_index | 見出し検索
-C0468 Principal Software System Designer in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/17 16:37 discovery_index | 見出し検索
-C0145 Program Manager in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/17 02:32 discovery_index | 見出し検索
-C0493 PubLens - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/17 11:52 discovery_index | 見出し検索
-C0422 Publish Machine Attestation | NVIDIA Docs | 12/17 14:16 discovery_index | 見出し検索
-C0409 ReaSyn | NVIDIA | 12/17 11:58 discovery_index | 見出し検索
-C0484 Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon | Microsoft Community Hub | 12/17 06:25 discovery_index | 見出し検索
-C0138 ResNet models tuning | NVIDIA Docs | 12/17 03:46 discovery_index | 見出し検索
-C0498 Rocktier Compressor - Windows官方下载 | 微软应用商店 | Microsoft | 12/17 20:59 discovery_index | 見出し検索
-C0486 RoomClock - Exam Countdown - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/17 20:59 discovery_index | 見出し検索
-C0410 RTX 3080 Ti Laptop on Linux 620.85.02 — GSP Xid 120 at PC 0x8100f56c followed by Xid 154 requiring GPU reset | NVIDIA Developer Forums | 12/17 12:56 discovery_index | 見出し検索
-C0500 SeeDesktop – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/17 05:18 discovery_index | 見出し検索
-C0424 Senior AI Frameworks Engineer | NVIDIA | 12/17 04:37 discovery_index | 見出し検索
-C0464 Senior Confidential Computing Software Engineer (Kubernetes & Virtualization) | AMD | 12/17 02:23 discovery_index | 見出し検索
-C0472 Senior Director, Presales Solutions Architecture – Data Center GPU Platforms | AMD | 12/17 03:26 discovery_index | 見出し検索
-C0469 Senior Embedded Linux Development Manager in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/17 09:34 discovery_index | 見出し検索
-C0403 Senior FA Engineer - Supplier Quality | NVIDIA | 12/17 08:38 discovery_index | 見出し検索
-C0447 Senior Manager of Network Engineering – Global Backbone & Next-Generation Data Center Network Architecture | TSMC | 12/17 15:18 discovery_index | 見出し検索
-C0457 Senior Manager, Cloud Partner Program Manager in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 03:40 discovery_index | 見出し検索
-C0471 Senior Physical Design Engineer – EMIR & Power Integrity in Hyderabad, India | Advanced Micro Devices, Inc | AMD | 12/17 16:29 discovery_index | 見出し検索
-C0477 Senior Physical Design Engineer – Timing Constraints & Signoff in Hyderabad, India | Advanced Micro Devices, Inc | AMD | 12/17 16:29 discovery_index | 見出し検索
-C0473 Senior Software Engineer - GPU Performance Optimization and Reliability | AMD | 12/17 09:47 discovery_index | 見出し検索
-C0413 Senior Software Engineer, DOCA | NVIDIA | 12/17 09:51 discovery_index | 見出し検索
-C0452 Senior Systems Design Eng. in Taipei, Taiwan | Advanced Micro Devices, Inc | AMD | 12/17 09:11 discovery_index | 見出し検索
-C0479 Server Systems Security Architect in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 04:55 discovery_index | 見出し検索
-C0057 SharePoint - Microsoft | Microsoft | 12/17 00:31 discovery_index | 見出し検索
-C0490 ShotRift Studio Suite | Microsoft Store | 12/17 02:44 discovery_index | 見出し検索
-C0456 Silicon Support Team Engineer for 3rd Party SERDES PHYs in MARKHAM, Canada | Advanced Micro Devices, Inc | AMD | 12/17 08:41 discovery_index | 見出し検索
-C0475 SOC Physical Integration Engineer in Singapore, Singapore | Advanced Micro Devices, Inc | AMD | 12/17 15:32 discovery_index | 見出し検索
-C0476 SOC Verification Lead in Bangalore, India | Advanced Micro Devices, Inc | AMD | 12/17 02:11 discovery_index | 見出し検索
-C0461 Sr. Public Relations Manager in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 07:56 discovery_index | 見出し検索
-C0419 state_initialize_zero | NVIDIA Docs | 12/17 05:18 discovery_index | 見出し検索
-C0425 state_inner_product_compute | NVIDIA Docs | 12/17 05:30 discovery_index | 見出し検索
-C0438 state_norm_prepare | NVIDIA Docs | 12/17 05:18 discovery_index | 見出し検索
-C0418 state_scaling_compute | NVIDIA Docs | 12/17 05:14 discovery_index | 見出し検索
-C0416 state_scaling_prepare | NVIDIA Docs | 12/17 05:12 discovery_index | 見出し検索
-C0420 state_vector_reassign_wire_ordering | NVIDIA Docs | 12/17 05:12 discovery_index | 見出し検索
-C0433 StateFittingApproachLinSolveConfigAttribute | NVIDIA Docs | 12/17 05:26 discovery_index | 見出し検索
-C0411 StateVectorProperty | NVIDIA Docs | 12/17 05:18 discovery_index | 見出し検索
-C0407 System Software Architect, AI and GPU Networking | NVIDIA | 12/17 18:49 discovery_index | 見出し検索
-C0495 The New Future of Work | Microsoft Source | 12/17 05:09 discovery_index | 見出し検索
-C0435 time_propagation_prepare | NVIDIA Docs | 12/17 05:24 discovery_index | 見出し検索
-C0467 TokenSpeed sets the SOTA for GLM 5.3 Flash | AMD | 12/17 05:30 discovery_index | 見出し検索
-C0003 TSMC Online | TSMC | 12/17 19:15 discovery_index | 見出し検索
-C0412 Ultimate Gaming Linux+Nvidia Configuration 2026 | NVIDIA Developer Forums | 12/17 15:47 discovery_index | 見出し検索
-C0497 Unable to apply to Microsoft for Startups — personal Microsoft account has no Azure directory and free Azure account was refused | Microsoft Learn | 12/17 00:23 discovery_index | 見出し検索
-C0496 unable to verify academic status | Microsoft Learn | 12/17 14:34 discovery_index | 見出し検索
-C0394 What is a data pipeline? | Micron | 12/17 11:07 discovery_index | 見出し検索
-C0395 Where Winds Meet Adds Ray Tracing | NVIDIA | 12/17 23:22 discovery_index | 見出し検索
-C0483 Windows 11 Insider Experimental Preview Build 26340.10280 | Microsoft Learn | 12/17 07:22 discovery_index | 見出し検索
-C0047 Workforce | Micron | 12/17 03:25 discovery_index | 見出し検索
-C0450 嵌入式合作伙伴名录 | AMD | 12/17 14:52 discovery_index | 見出し検索
+C0562 [620.85.02] nvidia-powerd.service fails after 5 starts per boot, even when starts are hours apart | NVIDIA Developer Forums | 12/18 18:35 discovery_index | 見出し検索
+C0331 [News] ByteDance Reportedly Runs AI Video Models on 5-Year-Old Chips; Video Accounts for Just 1.4% of Inference Tokens | TrendForce | 12/18 09:46 discovery_index | 見出し検索
+C0329 [News] Daqing Yitai Semiconductor Begins Volume InP Shipments, Targets 750K-Wafer Capacity in 2027 | TrendForce | 12/18 10:15 discovery_index | 見出し検索
+C0330 [News] Murata Reportedly Plans JPY 1T MLCC Expansion, but Inventory Concerns and Softer Spot Prices Cloud Outlook | TrendForce | 12/18 15:27 discovery_index | 見出し検索
+C0001 Agentic Coding - NVIDIA Build | NVIDIA Build | 12/18 05:23 discovery_index | 見出し検索
+C0559 Agreguen silver palace | NVIDIA | 12/18 13:44 discovery_index | 見出し検索
+C0544 Alpamayo 2 Edge on Jetson AGX Thor: FP8 replay at ~520 ms per request | NVIDIA Developer Forums | 12/18 15:53 discovery_index | 見出し検索
+C0570 AMD PC Processor and Graphics Community | AMD | 12/18 20:50 discovery_index | 見出し検索
+C0581 Announcing TypeScript 7.1 | Microsoft Dev Blogs | 12/18 06:43 discovery_index | 見出し検索
+C0571 AOCC 6.0 EULA | AMD | 12/18 01:56 discovery_index | 見出し検索
+C0573 Articles by Max Dawkins | AMD | 12/18 03:36 discovery_index | 見出し検索
+C0159 Author: Cameron Afzal | NVIDIA Technical Blog | NVIDIA Developer | 12/18 02:33 discovery_index | 見出し検索
+C0561 Author: David Hyde | NVIDIA Technical Blog | NVIDIA Developer | 12/18 02:16 discovery_index | 見出し検索
+C0554 Author: Inna Tokarev Sela | NVIDIA Technical Blog | NVIDIA Developer | 12/18 02:33 discovery_index | 見出し検索
+C0158 Author: Nicholas Edelman | NVIDIA Technical Blog | NVIDIA Developer | 12/18 02:16 discovery_index | 見出し検索
+C0160 Author: Victor Stone | NVIDIA Technical Blog | NVIDIA Developer | 12/18 02:47 discovery_index | 見出し検索
+C0019 Azure - Microsoft Q&A | Microsoft Learn | 12/18 18:49 discovery_index | 見出し検索
+C0546 Bielik-11B-v2.3-Instruct | NVIDIA | 12/18 08:38 discovery_index | 見出し検索
+C0555 Can't Verify My Account | NVIDIA Developer Forums | 12/18 02:02 discovery_index | 見出し検索
+C0567 Cant verify my account on NVIDIA build | NVIDIA Developer Forums | 12/18 23:41 discovery_index | 見出し検索
+C0578 Changsha Huguang Xingming Technology | Intel | 12/18 03:21 discovery_index | 見出し検索
+C0548 Chapter 44. GSP Firmware | NVIDIA | 12/18 03:32 discovery_index | 見出し検索
+C0053 Classification - NVIDIA Build | NVIDIA | 12/18 01:50 discovery_index | 見出し検索
+C0015 Client - intel (thailand) | Intel | 12/18 22:02 discovery_index | 見出し検索
+C0540 Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX | NVIDIA Technical Blog | NVIDIA Developer | 12/18 01:04 discovery_index | 見出し検索
+C0566 Deformable Body (PhysX): ignores high Young's Modulus, acts like a soft rope | NVIDIA Developer Forums | 12/18 18:04 discovery_index | 見出し検索
+C0543 Developer request: disable Game Filters (Freestyle) and Photo Mode for Zero Ops | NVIDIA Developer Forums | 12/18 05:59 discovery_index | 見出し検索
+C0572 Device software glossary | ROCm Docs | 12/18 12:19 discovery_index | 見出し検索
+C0560 DGX Spark + NVFP4 real-science build (local 27B astronomy model) + Brev credits | NVIDIA Developer Forums | 12/18 01:53 discovery_index | 見出し検索
+C0589 Dispensary Market 1.1 - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/18 20:47 discovery_index | 見出し検索
+C0557 DOCA Weave Service Helm Chart | NVIDIA | 12/18 04:38 discovery_index | 見出し検索
+C0569 DPF Storage Host | NVIDIA | 12/18 09:54 discovery_index | 見出し検索
+C0553 Dynamo Planner Nightly | NVIDIA | 12/18 11:20 discovery_index | 見出し検索
+C0539 Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch | NVIDIA Technical Blog | NVIDIA Developer | 12/18 03:03 discovery_index | 見出し検索
+C0552 Garak Tasks | NVIDIA | 12/18 15:24 discovery_index | 見出し検索
+C0593 Get help with Edge | Microsoft Support | 12/18 07:13 discovery_index | 見出し検索
+C0541 Ground Agents in Business Context with NVIDIA Auto-Ontology | NVIDIA Technical Blog | NVIDIA Developer | 12/18 02:02 discovery_index | 見出し検索
+C0073 GTC - NVIDIA | NVIDIA | 12/18 23:33 discovery_index | 見出し検索
+C0582 How Project Hyenas found a missing reference in ksmbd | Microsoft | 12/18 06:07 discovery_index | 見出し検索
+C0568 Inkling 2 | NVIDIA Developer Forums | 12/18 08:04 discovery_index | 見出し検索
+C0004 Intel Partner Alliance - intel (thailand) | Intel | 12/18 05:27 discovery_index | 見出し検索
+C0579 Intel Unified Login | Intel | 12/18 23:36 discovery_index | 見出し検索
+C0577 Intel® Xeon® CPUs deliver strong HPL-MxP performance with Intel® AMX acceleration | Intel | 12/18 07:34 discovery_index | 見出し検索
+C0590 Introducing the new DDM available app experience in Microsoft Intune | Microsoft Community Hub | 12/18 07:44 discovery_index | 見出し検索
+C0587 KL Key (Vietnamese Keyboard) - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/18 20:47 discovery_index | 見出し検索
+C0537 Micron Technology, Inc. Reports Record Results for the First Quarter of Fiscal 2027 | Micron Investor Relations | 12/18 06:22 discovery_index | 見出し検索
+C0584 Microsoft Update Catalog | Microsoft Update Catalog | 12/18 01:15 discovery_index | 見出し検索
+C0575 Misleading intel support article | Intel Community | 12/18 04:54 discovery_index | 見出し検索
+C0586 MS Word - Microsoft | Microsoft | 12/18 19:54 discovery_index | 見出し検索
+C0594 msado15.dll | Microsoft Community Hub | 12/18 23:38 discovery_index | 見出し検索
+C0556 NeMo Helix Agent Installer | NVIDIA | 12/18 13:20 discovery_index | 見出し検索
+C0558 NeMo Helix Automodel Training | NVIDIA | 12/18 09:48 discovery_index | 見出し検索
+C0551 NeMo Helix Gym Tasks | NVIDIA | 12/18 10:23 discovery_index | 見出し検索
+C0157 NewStreet Big Idea Series | NVIDIA Investor Relations | 12/18 04:00 discovery_index | 見出し検索
+C0549 NVIDIA Network Operator Government Ready | NVIDIA Docs | 12/18 09:09 discovery_index | 見出し検索
+C0199 Nvidia shares jump as Lutnick defends China chip controls | Reuters | 12/18 04:11 discovery_index | 見出し検索
+C0545 NVIDIA Sync 0.162.0-9 rejects Spark Skills commit metadata over 1 MiB | NVIDIA Developer Forums | 12/18 06:28 discovery_index | 見出し検索
+C0062 NVIDIA: Reflex 2 en Frame Warp in The Finals | NVIDIA | 12/18 13:37 discovery_index | 見出し検索
+C0014 OpenVINO Toolkit - intel (thailand) | Intel | 12/18 05:13 discovery_index | 見出し検索
+C0564 permission-service-conformance-test | NVIDIA | 12/18 10:27 discovery_index | 見出し検索
+C0563 Pre-training data hygiene: findings from 10,000+ public LeRobot dataset audits | NVIDIA Developer Forums | 12/18 04:48 discovery_index | 見出し検索
+C0585 Protect against Agentic Offensive Frameworks with Microsoft Defender and Microsoft Perception | Microsoft Community Hub | 12/18 04:25 discovery_index | 見出し検索
+C0547 Request for Manual Account Verification to Access NVIDIA Build API Keys (Org: AZIZ) | NVIDIA Developer Forums | 12/18 10:06 discovery_index | 見出し検索
+C0565 Request to enable "Public API Endpoints" for Personal system optimization (401/403 on chat/completions despite valid nvapi- key) | NVIDIA Developer Forums | 12/18 01:01 discovery_index | 見出し検索
+C0574 rocPRIM API Reference | ROCm Docs | 12/18 04:45 discovery_index | 見出し検索
+C0161 RouterFT: Faster MoE Inference by Fine-Tuning Only the Routers | NVIDIA | 12/18 00:55 discovery_index | 見出し検索
+C0538 Sales support contact - Micron Technology | Micron | 12/18 04:39 discovery_index | 見出し検索
+C0595 Self-Aware Apps: What Happens When Your Team Can See the Whole Application | Microsoft Community Hub | 12/18 14:32 discovery_index | 見出し検索
+C0588 system wide config of Server(s)/Service(s) | Microsoft Community Hub | 12/18 04:51 discovery_index | 見出し検索
+C0002 T - http ://go.microsoft.com | Microsoft | 12/18 18:36 discovery_index | 見出し検索
+C0592 TMK Land – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/18 20:47 discovery_index | 見出し検索
+C0576 Trossen Robotics WidowX AI Robotic Arm Platform Partner Brief | Intel | 12/18 08:19 discovery_index | 見出し検索
+C0003 TSMC Online | TSMC | 12/18 19:00 discovery_index | 見出し検索
+C0542 Unable to receive SMS OTP for Vietnam (+84) on build.nvidia.com - Request manual verification | NVIDIA Developer Forums | 12/18 11:05 discovery_index | 見出し検索
+C0550 Unable to verify phone number (+92 Pakistan) – Send Code button disabled | NVIDIA Developer Forums | 12/18 22:20 discovery_index | 見出し検索
+C0583 When propaganda becomes entertainment: How AI is changing foreign influence operations | The Official Microsoft Blog | 12/18 01:02 discovery_index | 見出し検索
+C0056 Workforce | Micron | 12/18 05:09 discovery_index | 見出し検索
 ### ai
-C0063 Australia probes criminal links to cyberattacks as Albanese urges AI safeguards | Reuters | 12/17 08:32 discovery_index | 見出し検索
-C0295 Bessent says dollar will still be world's reserve currency in 25 years | Reuters | 12/17 05:40 discovery_index | 見出し検索
-C0211 Character.AI gets court approval to sell its business for $25 million | Reuters | 12/17 08:28 discovery_index | 見出し検索
-C0241 Chinese companies hunt for access to AI chips in cat-and-mouse game with US | Reuters | 12/17 09:05 discovery_index | 見出し検索
-C0527 COMMENTARY: From G20 to rural Australia, AI firms face backlash and suspicion | Reuters | 12/17 20:55 discovery_index | 見出し検索
-C0148 Copilot Managed Runtime for Apps, Agents & Workflows | Microsoft Copilot | Microsoft | 12/17 08:06 discovery_index | 見出し検索
-C0522 DeepSeek V4.1 Flash 1214 vs. Beam 1.0: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/17 22:05 discovery_index | 見出し検索
-C0508 DeepSeek V4.1 Flash 1214 vs. Exaone 4.0 1.2B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/17 21:54 discovery_index | 見出し検索
-C0519 DeepSeek V4.1 Flash 1214 vs. EXAONE 4.5 33B: comparación de lanzamientos | Artificial Analysis | 12/17 21:37 discovery_index | 見出し検索
-C0521 DeepSeek V4.1 Flash 1214 vs. Gemma 4 12B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/17 22:07 discovery_index | 見出し検索
-C0523 DeepSeek V4.1 Flash 1214 vs. MiniCPM5-1B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/17 21:39 discovery_index | 見出し検索
-C0509 DeepSeek V4.1 Flash 1214 vs. MiniMax-M4: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/17 22:07 discovery_index | 見出し検索
-C0520 DeepSeek V4.1 Flash 1214 vs. Muse Ember 1.1: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/17 22:07 discovery_index | 見出し検索
-C0510 DeepSeek V4.1 Flash 1214 vs. Qwen4 35B A3B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/17 21:39 discovery_index | 見出し検索
-C0168 EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement | Reuters | 12/17 07:11 discovery_index | 見出し検索
-C0166 EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say | Reuters | 12/17 06:05 discovery_index | 見出し検索
-C0170 Four US states sue American, Chinese AI giants, demand independent safety oversight | Reuters | 12/17 18:30 discovery_index | 見出し検索
-C0058 G20 leaders diverge from Trump, US and China discuss trade | Reuters | 12/17 01:28 discovery_index | 見出し検索
-C0176 Generate more AI videos in Google Vids through January 31 | blog.google | 12/17 02:04 discovery_index | 見出し検索
-C0050 Google Workspace SSO/SCIM email mismatch | Claude Help Center | 12/17 08:29 discovery_index | 見出し検索
-C0250 How African researchers are making AI work for everyday life | blog.google | 12/17 09:20 discovery_index | 見出し検索
-C0172 Incoming US House Speaker Jeffries backs mandatory AI safety tests | Reuters | 12/17 08:33 discovery_index | 見出し検索
-C0245 Italy's Seco sees AI boom driving revenue up 39% in 2027 | Reuters | 12/17 02:37 discovery_index | 見出し検索
-C0210 Meta bringing AI token budgets in January to rein in costs, the Information reports | Reuters | 12/17 07:01 discovery_index | 見出し検索
-C0017 Microsoft 365 Copilot for business | Microsoft | 12/17 18:58 discovery_index | 見出し検索
-C0515 Migrating Okta SSO to use Managed Authorization for Plugins | OpenAI Help Center | 12/17 09:40 discovery_index | 見出し検索
-C0247 Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike | Reuters | 12/17 10:33 discovery_index | 見出し検索
-C0173 NYC safety bill could disrupt Amazon's low-cost delivery model | Reuters | 12/17 09:53 discovery_index | 見出し検索
-C0243 Physical Intelligence launches new model after raising $1.5 billion in new round, source says | Reuters | 12/17 04:57 discovery_index | 見出し検索
-C0153 Providing schools and parents controls for AI products | blog.google | 12/17 01:45 discovery_index | 見出し検索
-C0401 Research Intern, AI Agent Evaluation and Generation - Summer 2027 | NVIDIA | 12/17 15:40 discovery_index | 見出し検索
-C0506 Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision Index | Artificial Analysis | 12/17 23:57 discovery_index | 見出し検索
-C0524 Setting up SSO with multiple identity providers | OpenAI Help Center | 12/17 22:23 discovery_index | 見出し検索
-C0214 T. rex skeleton by GPT-6.3 Astra (max) on AA-3D | Artificial Analysis | 12/17 07:25 discovery_index | 見出し検索
-C0244 Trump says Amazon, Microsoft will be allowed to sign White House Accord | Reuters | 12/17 09:39 discovery_index | 見出し検索
-C0209 Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain | Reuters | 12/17 06:20 discovery_index | 見出し検索
-C0167 US Justice Department breached as part of AI-powered hacking wave | Reuters | 12/17 05:59 discovery_index | 見出し検索
-C0062 US stocks jump with tech; US yields, dollar also rise | Reuters | 12/17 07:53 discovery_index | 見出し検索
-C0064 US stocks rally, powered by tech shares | Reuters | 12/17 09:14 discovery_index | 見出し検索
-C0525 Use live translation | Claude Help Center | 12/17 06:47 discovery_index | 見出し検索
-C0171 What does Trump's new power over the Copyright Office mean for AI? | Reuters | 12/17 05:44 discovery_index | 見出し検索
-C0294 What's in Andy Burnham's 10-year plan for Britain, and is it achievable? | Reuters | 12/17 21:23 discovery_index | 見出し検索
-C0296 YOU ARE AN EXPERT FRONTEND WEB DEVELOPER AND UI DESIGNER. YO... | Artificial Analysis | 12/17 02:25 discovery_index | 見出し検索
-### smartphones
-C0505 [Stable] ColorOS 17 is rolling out for the OnePlus 11 [IN] | OnePlus Community | 12/17 21:56 discovery_index | 見出し検索
-C0144 Oneplus 15 cellular connectivity issue | OnePlus Community | 12/17 00:12 discovery_index | 見出し検索
-C0441 Samsung starts testing One UI 9.5 for the Galaxy S24 series | Android Authority | 12/17 15:51 discovery_index | 見出し検索
+C0514 AI boom fuels stronger Dutch economic growth, central bank says | Reuters | 12/18 19:35 discovery_index | 見出し検索
+C0296 Análise de inteligência, desempenho e preço do Mistral 5 Nano | Artificial Analysis | 12/18 07:09 discovery_index | 見出し検索
+C0259 Análisis de inteligencia, rendimiento y precio de Mistral 5 Flash | Artificial Analysis | 12/18 04:21 discovery_index | 見出し検索
+C0510 China stocks lose their lustre as AI euphoria gives way to hard reality | Reuters | 12/18 17:36 discovery_index | 見出し検索
+C0078 Chinese companies hunt for access to AI chips in cat-and-mouse game with US | Reuters | 12/18 08:29 discovery_index | 見出し検索
+C0521 DeepSeek V4.1 Flash 1214 vs Muse Ember 1.1 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 01:00 discovery_index | 見出し検索
+C0518 EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption | Reuters | 12/18 23:51 discovery_index | 見出し検索
+C0332 EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say | Reuters | 12/18 15:14 discovery_index | 見出し検索
+C0519 French investment manager Ardian hit by 'major' cybersecurity incident​ | Reuters | 12/18 08:41 discovery_index | 見出し検索
+C0268 Get started with Smart Reports MCP | Claude Help Center | 12/18 05:13 discovery_index | 見出し検索
+C0203 GitHub Copilot vs Perplexity CLI: Coding Agent Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0520 Hollywood roared back in 2026 as media underwent transformation | Reuters | 12/18 09:23 discovery_index | 見出し検索
+C0517 Indian rupee slips to one-week low on dollar rally, debt outflows | Reuters | 12/18 19:08 discovery_index | 見出し検索
+C0512 Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment | Reuters | 12/18 19:29 discovery_index | 見出し検索
+C0337 Inkling Interaction - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/18 10:45 discovery_index | 見出し検索
+C0345 Inkling Interaction: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/18 10:45 discovery_index | 見出し検索
+C0340 Introducing the Optima CLI: build and run evals from your terminal or coding agent | Artificial Analysis | 12/18 08:49 discovery_index | 見出し検索
+C0334 Lutnick says chip-tracking requirement in the works | Reuters | 12/18 16:53 discovery_index | 見出し検索
+C0282 Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports | Reuters | 12/18 05:05 discovery_index | 見出し検索
+C0198 Micron deepens US chipmaking push with $25 billion New York investment | Reuters | 12/18 01:39 discovery_index | 見出し検索
+C0522 Mirror vs Perplexity CLI: Coding Agent Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0201 Mistral 5 Flash - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/18 04:16 discovery_index | 見出し検索
+C0528 Mistral 5 Flash - 지능, 성능 및 가격 분석 | Artificial Analysis | 12/18 05:30 discovery_index | 見出し検索
+C0285 Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China | Artificial Analysis | 12/18 07:52 discovery_index | 見出し検索
+C0232 Mistral 5 Flash vs DeepSeek V4.1 Flash 1214 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0225 Mistral 5 Flash vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0221 Mistral 5 Flash vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0246 Mistral 5 Flash vs Gemma 4 12B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0251 Mistral 5 Flash vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0245 Mistral 5 Flash vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0212 Mistral 5 Flash vs GLM-5.4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0208 Mistral 5 Flash vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0339 Mistral 5 Flash vs GPT-6.1 Terra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0210 Mistral 5 Flash vs GPT-6.3 Astra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0223 Mistral 5 Flash vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0252 Mistral 5 Flash vs Inkling - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0239 Mistral 5 Flash vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0234 Mistral 5 Flash vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0226 Mistral 5 Flash vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0260 Mistral 5 Flash vs MiniMax-M4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0237 Mistral 5 Flash vs Mistral 5 Nano - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0229 Mistral 5 Flash vs Muse Ember 1.1 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0255 Mistral 5 Flash vs Muse Wonder - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0220 Mistral 5 Flash vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0243 Mistral 5 Flash vs Nova 2.0 Lite - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0248 Mistral 5 Flash vs Nova 2.0 Pro Preview - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0249 Mistral 5 Flash vs Qwen3.5 2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0242 Mistral 5 Flash vs Qwen3.5 397B A17B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0250 Mistral 5 Flash vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0222 Mistral 5 Flash vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0236 Mistral 5 Flash vs Solar Mini 4.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0531 Mistral 5 Flash vs. EXAONE 4.5 33B：发布智能、性能与价格对比 | Artificial Analysis | 12/18 12:38 discovery_index | 見出し検索
+C0306 Mistral 5 Flash vs. GLM-5.4: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/18 07:09 discovery_index | 見出し検索
+C0359 Mistral 5 Flash vs. GLM-5.4：发布智能、性能与价格对比 | Artificial Analysis | 12/18 12:42 discovery_index | 見出し検索
+C0351 Mistral 5 Flash vs. GPT-6.1 Terra：发布智能、性能与价格对比 | Artificial Analysis | 12/18 12:42 discovery_index | 見出し検索
+C0354 Mistral 5 Flash vs. GPT-6.2 Sol：发布智能、性能与价格对比 | Artificial Analysis | 12/18 12:42 discovery_index | 見出し検索
+C0532 Mistral 5 Flash vs. gpt-oss-120b：发布智能、性能与价格对比 | Artificial Analysis | 12/18 12:42 discovery_index | 見出し検索
+C0527 Mistral 5 Flash – Analyse von Intelligenz, Leistung und Preis | Artificial Analysis | 12/18 05:30 discovery_index | 見出し検索
+C0240 Mistral 5 Flash: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/18 04:43 discovery_index | 見出し検索
+C0350 Mistral 5 Flash：智能、性能与价格分析 | Artificial Analysis | 12/18 04:58 discovery_index | 見出し検索
+C0202 Mistral 5 Nano - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/18 04:16 discovery_index | 見出し検索
+C0233 Mistral 5 Nano vs Amazon Ergo - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0526 Mistral 5 Nano vs Beam 1.0 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:46 discovery_index | 見出し検索
+C0235 Mistral 5 Nano vs ERNIE 5.5 Flash Preview - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0224 Mistral 5 Nano vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:02 discovery_index | 見出し検索
+C0254 Mistral 5 Nano vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0253 Mistral 5 Nano vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0265 Mistral 5 Nano vs Gemma 4 E4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0211 Mistral 5 Nano vs GLM-5.4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:02 discovery_index | 見出し検索
+C0214 Mistral 5 Nano vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0213 Mistral 5 Nano vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0266 Mistral 5 Nano vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0230 Mistral 5 Nano vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0231 Mistral 5 Nano vs Ling 3.2 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0257 Mistral 5 Nano vs MiniCPM5-1B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0264 Mistral 5 Nano vs Mistral Small 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0228 Mistral 5 Nano vs Muse Ember 1.1 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0262 Mistral 5 Nano vs Muse Wonder - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0244 Mistral 5 Nano vs Nova 2.0 Lite - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0247 Mistral 5 Nano vs Nova 2.0 Omni - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0258 Mistral 5 Nano vs Qwen3.5 0.8B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0263 Mistral 5 Nano vs Qwen3.5 122B A10B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:02 discovery_index | 見出し検索
+C0256 Mistral 5 Nano vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:05 discovery_index | 見出し検索
+C0227 Mistral 5 Nano vs Qwen4 Max - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0238 Mistral 5 Nano vs Step 5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0530 Mistral 5 Nano vs. GLM-5.4: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/18 12:43 discovery_index | 見出し検索
+C0353 Mistral 5 Nano vs. GPT-6.1 Terra：发布智能、性能与价格对比 | Artificial Analysis | 12/18 12:40 discovery_index | 見出し検索
+C0529 Mistral 5 Nano – Analyse von Intelligenz, Leistung und Preis | Artificial Analysis | 12/18 06:49 discovery_index | 見出し検索
+C0241 Mistral 5 Nano: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/18 04:41 discovery_index | 見出し検索
+C0360 Mistral 5 Nano：智能、性能与价格分析 | Artificial Analysis | 12/18 04:59 discovery_index | 見出し検索
+C0524 Mistral Vibe vs Perplexity CLI: Coding Agent Comparison | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0338 MOSS-TTS-2.0-Pro-Preview API Provider Benchmarking and Analysis | Artificial Analysis | 12/18 12:42 discovery_index | 見出し検索
+C0283 Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide | Reuters | 12/18 07:14 discovery_index | 見出し検索
+C0366 Naudojimasis „Skydive“ „Mac“ kompiuteryje | OpenAI Help Center | 12/18 09:02 discovery_index | 見出し検索
+C0516 NEWSLETTER: AI in 2026: Five surprises that defined the year | Reuters | 12/18 03:30 discovery_index | 見出し検索
+C0352 Optima CLI docs | Artificial Analysis | 12/18 12:12 discovery_index | 見出し検索
+C0215 Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index | Artificial Analysis | 12/18 04:24 discovery_index | 見出し検索
+C0209 Perplexity CLI: Coding Agent Index Score, Performance & Price | Artificial Analysis | 12/18 04:01 discovery_index | 見出し検索
+C0267 Set up separate workspaces to offer zero data retention to your customers on Covered Models | Claude Help Center | 12/18 04:05 discovery_index | 見出し検索
+C0365 Skydive lietošana Mac datorā | OpenAI Help Center | 12/18 08:55 discovery_index | 見出し検索
+C0515 South Korea eyes AI exports as foreign interest grows, deputy PM says | Reuters | 12/18 16:13 discovery_index | 見出し検索
+C0335 South Korea plans to double hacking prison terms as data breaches surge | Reuters | 12/18 13:06 discovery_index | 見出し検索
+C0511 Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen | Reuters | 12/18 22:06 discovery_index | 見出し検索
+C0200 Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up | Reuters | 12/18 05:24 discovery_index | 見出し検索
+C0205 Tencent Yuanbao Search: Search Index Score, Performance & Price | Artificial Analysis | 12/18 06:06 discovery_index | 見出し検索
+C0307 Turn on data retention for a Workspace in a zero data retention organization | Claude Help Center | 12/18 05:02 discovery_index | 見出し検索
+C0513 US current account widens sharply in third quarter as AI spending boosts imports | Reuters | 12/18 23:35 discovery_index | 見出し検索
+C0057 User profiles for platforms FAQ | Claude Help Center | 12/18 05:01 discovery_index | 見出し検索
+C0367 Using your dot on Apple Watch | OpenAI Help Center | 12/18 11:10 discovery_index | 見出し検索
+C0364 Utiliser Skydive sur votre Mac | OpenAI Help Center | 12/18 09:02 discovery_index | 見出し検索
+C0534 Utilizar o Skydive no seu Mac | OpenAI Help Center | 12/18 23:45 discovery_index | 見出し検索
+C0336 Who said what at Senate questioning of Commerce Secretary Lutnick | Reuters | 12/18 03:39 discovery_index | 見出し検索
+C0369 अपने Mac पर Skydive इस्तेमाल करना | OpenAI Help Center | 12/18 08:55 discovery_index | 見出し検索
+C0370 તમારા Mac પર Skydiveનો ઉપયોગ | OpenAI Help Center | 12/18 09:30 discovery_index | 見出し検索
 
 ## audit (0)

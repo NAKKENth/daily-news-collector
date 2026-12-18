@@ -1,5 +1,6 @@
 # pc / 2026-12-17 / 候補 51–100
 
+- [Autonomes Fahren: Here und Nvidia verzahnen Live-Karten mit Alpamayo-Stack](https://www.computerbase.de/news/mobilitaet/autonomes-fahren-here-und-nvidia-verzahnen-live-karten-mit-alpamayo-stack.100870) — ComputerBase｜要確認｜2026-12-16T17:32:00+00:00 UTC｜feed_published
 - [Bluesky estreia edição de publicações em beta com prazo de 5 minutos e uma alteração](https://tugatech.com.pt/t96061-bluesky-estreia-edicao-de-publicacoes-em-beta-com-prazo-de-5-minutos-e-uma-alteracao) — VideoCardz｜要確認｜2026-12-16T15:21:07+00:00 UTC｜feed_published
 - [Broadcom TrueSource Data Services Adds Postgres Encryption, Risk-Ranked CVE Reports, and Fleet Patching](https://www.storagereview.com/news/broadcom-truesource-data-services-postgres-encryption-cve-estate-report-fleet-patching) — StorageReview｜要確認｜2026-12-16T16:58:53+00:00 UTC｜feed_published
 - [Buffalo Slashes External SSD Prices By Up To 60.1% In Japan, As NAND Flash Prices Begin To Decline](https://wccftech.com/buffalo-slashes-external-ssd-prices-by-up-to-60-1-in-japan) — Wccftech｜要確認｜2026-12-17T11:39:48+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Maximum RGB: MSIs Strike 700 Tastatur leuchtet stark durch HE-Taster](https://www.computerbase.de/news/tastaturen/maximum-rgb-msis-strike-700-tastatur-leuchtet-stark-durch-he-taster.100836) — ComputerBase｜要確認｜2026-12-16T21:23:00+00:00 UTC｜feed_published
 - [Media Enhancement: Frame Generation bringt Kinofilme von 24 auf bis zu 240 FPS](https://www.computerbase.de/news/audio-video-foto/media-enhancement-frame-generation-bringt-kinofilme-von-24-auf-bis-zu-240-fps.100872) — ComputerBase｜要確認｜2026-12-17T06:00:00+00:00 UTC｜feed_published
 - [Mega-Investition: Samsung baut drei neue Fabs für 75 Mrd. USD in den USA](https://www.computerbase.de/news/wirtschaft/mega-investition-samsung-baut-drei-neue-fabs-fuer-75-mrd-usd-in-den-usa.100869) — ComputerBase｜要確認｜2026-12-16T17:58:00+00:00 UTC｜feed_published
-- [Mehr Chips für China: Trump verspricht Xi zusätzliche Exporte](https://www.computerbase.de/news/wirtschaft/mehr-chips-fuer-china-trump-verspricht-xi-zusaetzliche-exporte.100855) — ComputerBase｜要確認｜2026-12-16T15:26:00+00:00 UTC｜feed_published

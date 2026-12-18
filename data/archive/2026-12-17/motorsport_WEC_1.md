@@ -4,7 +4,7 @@
 - [Burdon & Kraut Return To JDC-Miller For Part-Time LMP2 Effort](https://www.dailysportscar.com/2026/12/16/burdon-kraut-return-to-jdc-miller-for-part-time-lmp2-effort.html) — DailySportscar｜要確認｜2026-12-16T18:56:15+00:00 UTC｜feed_published
 - [Coppa Florio Revived For 2027 As 12-Hour Race](https://www.dailysportscar.com/2026/12/17/coppa-florio-revived-for-2027-as-12-hour-race.html) — DailySportscar｜要確認｜2026-12-17T08:50:15+00:00 UTC｜feed_published
 - [Fleming To Make Bathurst 12H Debut With Optimum](https://www.dailysportscar.com/2026/12/17/fleming-to-make-bathurst-12h-debut-with-optimum.html) — DailySportscar｜要確認｜2026-12-17T09:31:46+00:00 UTC｜feed_published
-- [Ford Teams Complete Rolex 24 And Endurance Line-Ups](https://www.dailysportscar.com/2026/12/17/ford-teams-complete-rolex-24-and-endurance-line-ups.html) — DailySportscar｜要確認｜2026-12-17T14:09:42+00:00 UTC｜feed_published
+- [Ford Teams Complete Rolex 24 & Endurance Line-Ups](https://www.dailysportscar.com/2026/12/17/ford-teams-complete-rolex-24-and-endurance-line-ups.html) — DailySportscar｜要確認｜2026-12-17T14:09:42+00:00 UTC｜feed_published
 - [IMSA Endurance Hour Podcast: Ep. 46: Gounon & Juncadella](https://sportscar365.com/imsa/iwsc/imsa-endurance-hour-podcast-ep-46-gounon-juncadella) — Sportscar365｜要確認｜2026-12-17T05:01:49+00:00 UTC｜feed_published
 - [IMSA Facing Oversubscribed Grids for Pilot Challenge](https://sportscar365.com/imsa/impc/imsa-facing-oversubscribed-grids-for-pilot-challenge) — Sportscar365｜要確認｜2026-12-17T13:32:57+00:00 UTC｜feed_published
 - [Kraut, Burdon Set for Limited Season JDC-Miller LMP2 Effort](https://sportscar365.com/imsa/iwsc/kraut-burdon-set-for-limited-season-jdc-miller-lmp2-effort) — Sportscar365｜要確認｜2026-12-16T19:49:10+00:00 UTC｜feed_published

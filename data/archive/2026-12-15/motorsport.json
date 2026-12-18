@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "25f781dfbcbf6cee17987c7d",
-      "topic": "NASCAR",
-      "title": "William Byron Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "William Byron Archives NASCAR.com",
-      "published_utc": "2026-12-15T05:38:46+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T05:38:46+00:00",
-          "title": "William Byron Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "39c1823855a5f6ea4d51a927",
       "topic": "NASCAR",
       "title": "Josh Berry Archives - NASCAR.com",
@@ -4988,7 +4962,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Unusual FIA job advert emerges after key F1 2027 announcement PlanetF1",
-      "published_utc": "2026-12-15T08:48:20+00:00",
+      "published_utc": "2026-12-15T06:47:38+00:00",
       "date_jst": "2026-12-15",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5001,7 +4975,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T08:48:20+00:00",
+          "published_utc": "2026-12-15T06:47:38+00:00",
           "title": "Unusual FIA job advert emerges after key F1 2027 announcement - PlanetF1"
         }
       ]
@@ -13843,6 +13817,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T08:00:00+00:00",
           "title": "Formula 1 Unlocked 2026 Survey Prize Draw - Terms & Conditions - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "5caf14894c988a65e4513cf2",
+      "topic": "Super GT",
+      "title": "チームインフォ - Super GT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jQmdhd0ZLbUFkT3hfYWtHUzFPdW9kVWpQSHZmRVNmVEpORHYwUFhDSUlnaGw2QkpmOW5nMmVlUTE5V2Z3X3VRdkNYOG5qOERtdFhxZHdYX0NDMmFsSmprTmoxV1dCbm1NOHU4?oc=5",
+      "source": "Super GT Official",
+      "publisher": "Super GT",
+      "description": "チームインフォ Super GT",
+      "published_utc": "2026-12-15T13:55:27+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jQmdhd0ZLbUFkT3hfYWtHUzFPdW9kVWpQSHZmRVNmVEpORHYwUFhDSUlnaGw2QkpmOW5nMmVlUTE5V2Z3X3VRdkNYOG5qOERtdFhxZHdYX0NDMmFsSmprTmoxV1dCbm1NOHU4?oc=5",
+          "source": "Super GT Official",
+          "publisher": "Super GT",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:55:27+00:00",
+          "title": "チームインフォ - Super GT"
         }
       ]
     }
