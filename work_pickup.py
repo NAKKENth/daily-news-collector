@@ -12,8 +12,9 @@ from urllib.error import URLError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
+from work_prepare import VERSION as PREP_VERSION
 from work_four_domains import (
-    DOMAINS, READY, archive_path, build_section, daily_rows, file_info, json_text, read_json, write_atomic, write_file,
+    DOMAINS, READY, archive_path, build_section, build_prepared, daily_rows, prepared_rows, file_info, json_text, read_json, write_atomic, write_file,
 )
 from work_v04 import canonical, clean, digest, direct
 
@@ -181,20 +182,30 @@ def verify_snapshot(load, day, published):
             target[group] = rows
         # Optional in old archived snapshots; new snapshots must validate the
         # exact deterministic daily representation and every split digest.
-        if manifest.get('collector_version') in ('0.5', '0.5.1') and 'daily' not in sections:
+        if manifest.get('collector_version') in ('0.5', '0.5.1', PREP_VERSION) and 'daily' not in sections:
             raise ValueError('Missing daily candidate package')
         if 'daily' in sections:
             daily = sections['daily']
-            expected, aliases = daily_rows(
-                group, current[group], entry['generated_at_utc'], day_string, coverage,
-            )
+            if manifest.get('collector_version') == PREP_VERSION:
+                expected, stats = prepared_rows(group, current[group], entry['generated_at_utc'], day_string, coverage)
+                if any(daily.get(key) != value for key, value in stats.items()):
+                    raise ValueError('Prepared candidate package mismatch')
+                # Assert every raw candidate belongs to one selected unit,
+                # alias or parked record, including IDs in the split files.
+                aliases = stats['aliases']
+                units = stats['confirmation_units']
+            else:
+                expected, aliases = daily_rows(
+                    group, current[group], entry['generated_at_utc'], day_string, coverage,
+                )
+                units = len(current[group]) - sum(map(len, aliases.values()))
             rendered = file(daily['markdown'])
             parts = [file(part) for part in daily['parts']]
             if (
                 daily['policy'] != 'current_only'
                 or daily['candidate_count'] != len(current[group])
                 or daily['aliases'] != aliases
-                or daily['confirmation_units'] != len(current[group]) - sum(map(len, aliases.values()))
+                or daily['confirmation_units'] != units
                 or rendered != expected
                 or not parts
                 or re.findall(r'^C\d+ .*$', rendered, re.M) != re.findall(r'^C\d+ .*$', ''.join(parts), re.M)
@@ -466,6 +477,11 @@ def freeze_one_day_input(root, day, selected, now):
     groups = {}
     for group in DOMAINS:
         section = build_section(folder, group, entries[group], state, {}, recovery=True)
+        prepared = build_prepared(folder, group, entries[group], state, {}, recovery=True)
+        # The full raw Markdown remains independently addressable; only the
+        # carryover delivery parts become the selected version.
+        section['raw_markdown'], section['raw_parts'] = section['markdown'], section['parts']
+        section.update(prepared)
         section['source_counts'] = source_counts[group]
         groups[group] = section
     payload = {

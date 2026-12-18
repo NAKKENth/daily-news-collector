@@ -297,6 +297,12 @@ def direct_listing(s,retrieved_at):
                 title=simplify_html(a.get_text(' ',strip=True) or a.get('title') or a.get('aria-label') or (a.find('img') or {}).get('alt',''),250)
                 if s.get('include_any') and not any(w.casefold() in (title+' '+path).casefold() for w in s['include_any']):continue
                 if len(title)<5 or re.fullmatch(r'learn more|read more|view details|shop now|more|详情',title,re.I):continue
+                # Store cards can have multiple links to the same product.
+                # Do not let a trailing review/account/price anchor replace the
+                # real product name. If only a weak anchor exists, preserve URL.
+                weak=lambda t: bool(re.fullmatch(r'be the first to review|review(?:s)?|register|account|(?:from )?[$€£¥]\s*[\d,.]+|詳細|レビュー', t, re.I))
+                previous=found.get(u)
+                if previous and (not weak(previous['title']) and weak(title) or weak(previous['title'])==weak(title) and len(previous['title'])>=len(title)):continue
                 found[u]=dict(id=stable_id(u,s['group']),group=s['group'],topic=s['topic'],source_id=s['id'],source=s['label'],source_role=s['role'],title=title,url=u,publisher=s['label'],description='',published_utc=None,date_jst=None,timestamp_basis='listing_seen',link_role='listing_candidate',first_seen_utc=retrieved_at,listing_endpoint=endpoint)
             if not found:raise ValueError('listing selector found no candidate links')
             if len(found)>500:raise ValueError('listing over 500 links; narrow selector')
@@ -580,9 +586,10 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
         attempted+=1;last=t
         try:
             fallback=dict(s,kind='news');payload=request_data(source_endpoint(fallback));validate_feed(payload);xs=parse_rss(payload,fallback,retrieved_at)
+            raw_search_count=len(xs)
             cutoff=datetime.fromisoformat(retrieved_at)-timedelta(days=MAX_AGE_DAYS)
             xs=[x for x in xs if not x['published_utc'] or datetime.fromisoformat(x['published_utc'])>=cutoff]
-            results.extend(xs);h['items']+=len(xs);h['hit_cap']=h['hit_cap'] or len(xs)>=500;h['method']='+'.join(h['direct_methods']+['news']);h['search_status']='ok' if xs else 'empty';h['status']='partial' if h['errors'] else ('ok' if h['items'] else 'empty');success=t
+            results.extend(xs);h['items']+=len(xs);h['hit_cap']=h['hit_cap'] or raw_search_count>=100;h['method']='+'.join(h['direct_methods']+['news']);h['search_status']='ok' if xs else 'empty';h['status']='partial' if h['errors'] else ('ok' if h['items'] else 'empty');success=t
             db.execute('INSERT OR REPLACE INTO search_state VALUES (?,?,?,0)',(sid,last,success))
         except Exception as e:
             h['search_status']='failed';h['errors'].append('search: '+str(e)[:160]);h['error']='; '.join(h['errors'])[:500];h['status']='partial' if h['direct_methods'] else 'failed'
@@ -593,6 +600,7 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
 
 def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=100,search_budget=48):
     global NEWS_BLOCKED, NEWS_RETRY_EPOCH, NEWS_LAST, NEWS_429_COUNT
+    from work_prepare import VERSION, noise_reason
     ENRICH_BLOCKED_HOSTS.clear()
     cfg=json.loads((root/'sources.json').read_text(encoding='utf-8'));all_sources=cfg['sources']
     if target_date is None:target_date=(datetime.now(JST).date()-timedelta(days=1)).isoformat()
@@ -650,7 +658,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     enriched=[];queues=defaultdict(list);already=alias_urls
     for x in candidates:
         t=triage(x)
-        if t['triage']=='exclude' or (x['timestamp_basis'].startswith('github_') or x['timestamp_basis']=='page_change_observed') or x['url'] in already or x.get('enrichment') in ('article_metadata','url_only','feed_title_match','unresolved_discovery'):continue
+        if t['triage']=='exclude' or noise_reason(x) or (x['timestamp_basis'].startswith('github_') or x['timestamp_basis']=='page_change_observed') or x['url'] in already or x.get('enrichment') in ('article_metadata','url_only','feed_title_match','unresolved_discovery'):continue
         if x['link_role']=='discovery_link':continue  # do not spend discovery quota trying opaque Google links
         queues[t['group']].append((t['triage']!='priority',x))
     for q in queues.values():q.sort(key=lambda z:(z[1].get('enrichment_attempted_at',''),z[0],z[1].get('url','')))
@@ -684,7 +692,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         counts[group]=write_report(group,target_date,gr,stat,report)
         audit[group]=dict(Counter(x['triage'] for x in gr))
     # Keep raw candidate database, publish short audit instead of full page content.
-    state={'schema_version':2,'collector_version':'0.5.1','search_attempted':searched,'search_budget':search_budget,'search_deferred':sum(h.get('search_status','').startswith('deferred') for h in health),'pending_search_total':db.execute('SELECT count(*) FROM search_state WHERE pending=1').fetchone()[0],'google_retry_after_utc':datetime.fromtimestamp(NEWS_RETRY_EPOCH,UTC).isoformat() if NEWS_BLOCKED else None,'enrichment_errors':[{'url':x['url'],'error':x.get('enrichment_error','')} for x in enriched if x.get('enrichment')=='failed'],'generated_at_utc':retrieved_at,'target_date_jst':target_date,'scope':scoped,'catalog_sources':len(all_sources),'attempted_sources':len(selected),'status_counts':dict(Counter(x['status'] for x in health)),'new_unique_articles':added,'candidates_per_group':counts,'triage_counts':audit,'raw_target_rows':len(rows),'curated_rows':len(active),'enrichment_attempted':len(chosen),'enrichment_counts':dict(Counter(x.get('enrichment','unknown') for x in enriched+mapped)),'overall_status':'partial' if any(x['status'] in ('failed','partial','skipped','deferred') for x in health) or any(x['status']=='failed' for x in monitor_health) else 'sources_fetched_not_fact_checked','monitor_health':monitor_health,'source_health':sorted(health,key=lambda x:x['source_id'])}
+    state={'schema_version':2,'collector_version':VERSION,'search_attempted':searched,'search_budget':search_budget,'search_deferred':sum(h.get('search_status','').startswith('deferred') for h in health),'pending_search_total':db.execute('SELECT count(*) FROM search_state WHERE pending=1').fetchone()[0],'google_retry_after_utc':datetime.fromtimestamp(NEWS_RETRY_EPOCH,UTC).isoformat() if NEWS_BLOCKED else None,'enrichment_errors':[{'url':x['url'],'error':x.get('enrichment_error','')} for x in enriched if x.get('enrichment')=='failed'],'generated_at_utc':retrieved_at,'target_date_jst':target_date,'scope':scoped,'catalog_sources':len(all_sources),'attempted_sources':len(selected),'status_counts':dict(Counter(x['status'] for x in health)),'new_unique_articles':added,'candidates_per_group':counts,'triage_counts':audit,'raw_target_rows':len(rows),'curated_rows':len(active),'enrichment_attempted':len(chosen),'enrichment_counts':dict(Counter(x.get('enrichment','unknown') for x in enriched+mapped)),'overall_status':'partial' if any(x['status'] in ('failed','partial','skipped','deferred') for x in health) or any(x['status']=='failed' for x in monitor_health) else 'sources_fetched_not_fact_checked','monitor_health':monitor_health,'source_health':sorted(health,key=lambda x:x['source_id'])}
     cov=coverage(db,health,retrieved_at)
     dump(report/'coverage.json',cov)
     state['successful_route_24h']=cov['successful_route_24h']
@@ -711,7 +719,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
                                       'generated_at_utc': retrieved_at, 'error': type(exc).__name__}
         print('Work four-domain pack failed:', type(exc).__name__, str(exc), file=sys.stderr)
     (report/'manifest.json').write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    (report/'README.md').write_text('# 前日ニュース候補 '+target_date+' JST｜v0.5.1\n\n'+'\n'.join(f'- [{GROUP_TITLES[g]}]({g}.md)：{c}件' for g,c in counts.items())+'\n\n候補であり確認済みニュースではありません。manifest.jsonで収集状態を確認。\n',encoding='utf-8')
+    (report/'README.md').write_text('# 前日ニュース候補 '+target_date+' JST｜v'+VERSION+'\n\n'+'\n'.join(f'- [{GROUP_TITLES[g]}]({g}.md)：{c}件' for g,c in counts.items())+'\n\n候補であり確認済みニュースではありません。manifest.jsonで収集状態を確認。\n',encoding='utf-8')
     db.close();print(json.dumps({k:v for k,v in state.items() if k!='source_health'},ensure_ascii=False,indent=2));return state
 
 

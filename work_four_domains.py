@@ -7,6 +7,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 
 from work_domains import AI, DOMAINS, GAMES, PC, classify, investigation_lane
+from work_prepare import VERSION as PREP_VERSION, prepare, coverage_notes
 from work_v04 import (
     GROUP_TOPICS, canonical, clean, digest, direct, research_hint, stamp, title, write_parts,
 )
@@ -269,7 +270,68 @@ def daily_rows(group, entries, generated, day, context):
     return '\n'.join(lines) + '\n', aliases
 
 
+def prepared_rows(group, entries, generated, day, context, *, recovery=False):
+    """Render preselected candidates while keeping the complete raw audit."""
+    selected, stats = prepare(entries)
+    buckets = defaultdict(list)
+    for member in selected:
+        cid = member['candidate_id']
+        line = candidate_line(cid, member)
+        alias_ids = stats['aliases'].get(cid, [])
+        if alias_ids:
+            label = '同見出し検索束（別事実は監査確認）' if stats['alias_types'][cid] == 'same_headline_search' else '同一原典候補'
+            line += ' | ' + label + ' ' + ','.join(alias_ids)
+        buckets[member['lane'], member['topic']].append((title(member['candidate']).casefold(), line))
+    stem = group + ('_recovery' if recovery else '')
+    lines = [
+        f'# {group} | {day} JST | v{PREP_VERSION} 事前整理済み候補',
+        f'生成 {generated} / 元候補 {len(entries)}件 / 確認単位 {len(selected)}件 / 監査退避 {len(stats["parked"])}件',
+        '候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。',
+        '同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。',
+        f'全元候補と退避行は {stem}_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。',
+    ]
+    if stats['parked_reasons'].get('steam_title_only_needs_news_hub'):
+        lines.append('Steam: 見出しだけのストア検索候補は監査退避。公式ニュース・パッチノートで新事実を確認（旧作の終了や新作発売も対象）。')
+    if recovery:
+        lines.extend(['元の日付を保持。前々日の1日分のみ、簡易確認を行う。',
+                      '通常ニュース優先。高優先候補と重点の有用な情報から確認。広範囲の過去検索は不要。'])
+    else:
+        gaps, empty = coverage_notes(group, context)
+        lines.append('収集補完対象（関連経路のみ） ' + (', '.join(gaps) or '記録なし'))
+        if empty:
+            lines.append('GitHub取得成功・対象期間の取得イベントなし（当該エンドポイントのみ）：' + ', '.join(empty))
+        if group == AI:
+            lines.extend('ページ監視の補完候補 ' + m['status'] + ' ' + clean(m.get('url'))
+                         for m in context.get('monitor_health', [])
+                         if m['status'] in ('changed','failed')
+                         and context['catalog'].get(m['source_id'], {}).get('topic') == 'ai')
+    topics = GROUP_TOPICS['motorsport'] if group == 'motorsport' else DOMAINS[group]
+    all_topics = tuple(dict.fromkeys(topics + tuple(sorted({m['topic'] for m in selected}))))
+    for lane in LANES:
+        lines.extend(('', f'## {lane} ({sum(len(buckets[lane,tp]) for tp in all_topics)})'))
+        for tp in all_topics:
+            if buckets[lane,tp]:
+                lines.append(f'### {tp}')
+                lines.extend(line for _,line in sorted(buckets[lane,tp]))
+    return '\n'.join(lines) + '\n', stats
+
+
+def build_prepared(out, group, entries, state, context, *, recovery=False):
+    day, generated = state['target_date_jst'], state['generated_at_utc']
+    markdown, stats = prepared_rows(group, entries, generated, day, context, recovery=recovery)
+    stem = group + ('_recovery_prepared' if recovery else '_daily')
+    info = write_file(out, stem + '.md', markdown)
+    parts = write_parts(out, {'group':stem, 'date_jst':day, 'generated_at_utc':generated,
+                              'markdown':info['path']}, markdown, write=write_atomic)
+    for part in parts:
+        part['bytes'] = (out / part['path']).stat().st_size
+    return {'policy':'previous_day_only' if recovery else 'current_only',
+            **stats, 'markdown':info, 'parts':parts}
+
+
 def build_daily(out, group, entries, state, context):
+    if state.get('collector_version') == PREP_VERSION:
+        return build_prepared(out, group, entries, state, context)
     day, generated = state['target_date_jst'], state['generated_at_utc']
     markdown, aliases = daily_rows(group, entries, generated, day, context)
     stem = group + '_daily'
