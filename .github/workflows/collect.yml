@@ -48,7 +48,7 @@ jobs:
             target=$(python -c 'import os; from work_pickup import dispatch_time, scheduled_target; print(scheduled_target(dispatch_time(os.environ["GITHUB_RUN_ID"]), os.environ["SCHEDULE"]))')
             echo "Scheduled UTC: $SCHEDULE; target JST: $target"
             if [ "$SCHEDULE" = '17 18 * * *' ]; then
-              python collector.py --date "$target" --scope all --search-budget 48
+              python collector.py --date "$target" --scope all --search-budget 64 --enrich-limit 140
             elif [ "$SCHEDULE" = '18 21 * * *' ]; then
               python collector.py --date "$target" --scope core --search-budget 48
             else

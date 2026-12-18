@@ -1023,13 +1023,15 @@
       "group": "pc_ai",
       "label": "ITmedia Mobile",
       "topic": "smartphones",
-      "kind": "news",
+      "kind": "rss",
       "tier": "all",
       "role": "specialist",
       "domain": "itmedia.co.jp",
-      "homepage": "https://itmedia.co.jp",
-      "direct_discovery": true,
-      "locale": "ja"
+      "homepage": "https://www.itmedia.co.jp/mobile/",
+      "direct_discovery": false,
+      "locale": "ja",
+      "query": "site:itmedia.co.jp/mobile/ when:4d",
+      "feed_url": "https://rss.itmedia.co.jp/rss/2.0/mobile.xml"
     },
     {
       "id": "pc_ai-9to5google",
@@ -1216,13 +1218,13 @@
       "kind": "news",
       "tier": "core",
       "role": "official",
-      "domain": "ayn.hk",
+      "domain": "ayntec.com",
       "homepage": "https://ayn.hk",
       "listing_urls": [
-        "https://www.ayn.hk/collections/all",
-        "https://www.ayn.hk/"
+        "https://www.ayntec.com/"
       ],
-      "search_supplement": true
+      "search_supplement": true,
+      "query": "(site:ayntec.com OR site:ayn.hk) (Odin OR Thor OR Loki OR handheld OR firmware OR preorder) when:4d"
     },
     {
       "id": "games_handhelds-ayaneo",
@@ -1325,7 +1327,8 @@
       "role": "official",
       "domain": "store.steampowered.com",
       "homepage": "https://store.steampowered.com",
-      "query": "site:store.steampowered.com when:4d (\"Steam Deck\" OR SteamOS)"
+      "query": "site:store.steampowered.com/news (\"Steam Deck\" OR SteamOS OR Proton OR \"Steam Client\") when:4d",
+      "direct_discovery": false
     },
     {
       "id": "games_handhelds-gtplanet",
@@ -1400,7 +1403,8 @@
       "role": "specialist",
       "domain": "store.steampowered.com",
       "homepage": "https://store.steampowered.com",
-      "direct_discovery": true
+      "direct_discovery": false,
+      "query": "site:store.steampowered.com/news (racing OR \"Assetto Corsa\" OR Forza OR iRacing OR \"Gran Turismo\" OR WRC OR \"Le Mans Ultimate\" OR Automobilista OR \"Need for Speed\") when:4d"
     },
     {
       "id": "games_handhelds-azur-lane-jp",
@@ -2194,7 +2198,8 @@
       "role": "official",
       "domain": "jbl.com",
       "homepage": "https://jbl.com",
-      "direct_discovery": true
+      "direct_discovery": true,
+      "query": "(site:news.jbl.com OR site:jbl.com) (earbuds OR headphones OR headset OR TWS OR firmware OR Auracast OR \"LE Audio\") (announcement OR announces OR launch OR release OR update OR new OR preorder OR availability) when:4d"
     },
     {
       "id": "audio-nothing",
@@ -2271,7 +2276,8 @@
       "direct_discovery": true,
       "feed_candidates": [
         "https://www.bluetooth.com/feed/"
-      ]
+      ],
+      "query": "site:bluetooth.com (\"LE Audio\" OR Auracast OR codec OR \"High Data Throughput\" OR audio) (specification OR release OR update OR announces OR adoption OR interoperability) when:4d"
     },
     {
       "id": "audio-qualcomm-audio",
@@ -2351,7 +2357,8 @@
       "role": "specialist",
       "domain": "androidauthority.com",
       "homepage": "https://androidauthority.com",
-      "direct_discovery": true
+      "direct_discovery": true,
+      "query": "site:androidauthority.com (earbuds OR headphones OR AirPods OR TWS OR \"Bluetooth audio\" OR Auracast) when:4d"
     },
     {
       "id": "audio-9to5mac-airpods",
