@@ -1,11 +1,12 @@
 # ai / 2026-12-17 / 候補 51–100
 
+- [Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores](https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores) — 9to5Mac｜要確認｜2026-12-16T19:16:22+00:00 UTC｜feed_published
 - [Apple Vision Pro now nearly impossible to buy without long wait](https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores) — 9to5Mac｜要確認｜2026-12-16T18:37:47+00:00 UTC｜feed_published
 - [Apple’s Vision Pro “feels like a dead product” to its own retail staff](https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff) — TechCrunch｜要確認｜2026-12-17T01:25:21+00:00 UTC｜feed_published
 - [Brazil signs new digital services tax into law, targeting App Store revenue](https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue) — 9to5Mac｜要確認｜2026-12-16T19:51:15+00:00 UTC｜feed_published
 - [China says Donald Trump and Xi Jinping agreed to "cooperate" on chips](https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips) — Ars Technica｜要確認｜2026-12-16T15:14:56+00:00 UTC｜article_metadata
 - [Chromebook のアップデート履歴まとめ : ChromeOS の最新バージョン、主な変更点、配信時期](https://helentech.jp/chromeos-update-history-94935) — HelenTech｜要確認｜2026-12-17T11:07:41+00:00 UTC｜article_metadata
-- [Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も](https://pc.watch.impress.co.jp/docs/news/2165515.html) — PC Watch｜要確認｜2026-12-17T01:33:05+00:00 UTC｜feed_published
+- [Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も](https://pc.watch.impress.co.jp/docs/news/2165515.html) — PC Watch｜要確認｜2026-12-17T01:33:05+00:00 UTC｜article_metadata
 - [Cognition acquires Zellic, its second cyber acquisition in as many months](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months) — TechCrunch｜要確認｜2026-12-16T18:00:00+00:00 UTC｜feed_published
 - [Cybersecurity leaders are not all right](https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright) — TechCrunch｜要確認｜2026-12-17T13:45:00+00:00 UTC｜feed_published
 - [ESA member states approve 1% of funding required for human spaceflight program](https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program) — Ars Technica｜要確認｜2026-12-17T12:15:24+00:00 UTC｜article_metadata
@@ -16,14 +17,14 @@
 - [GTA VI has made me obsessed with virtual photography](https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode) — The Verge｜要確認｜2026-12-17T14:00:00+00:00 UTC｜feed_published
 - [Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore](https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real) — 9to5Google｜要確認｜2026-12-16T18:15:00+00:00 UTC｜feed_published
 - [Google DeepMind lança Lyria 4 com áudio a 48 kHz e músicas editáveis até 5 minutos](https://tugatech.com.pt/t96089-google-deepmind-lanca-lyria-4-com-audio-a-48-khz-e-musicas-editaveis-ate-5-minutos) — VideoCardz｜要確認｜2026-12-17T09:53:15+00:00 UTC｜feed_published
-- [Google Pixel のアップデート履歴まとめ : 最新の変更点、修正された不具合、対象機種](https://helentech.jp/pixel-update-history-94916) — HelenTech｜要確認｜2026-12-17T07:49:26+00:00 UTC｜feed_published
+- [Google Pixel のアップデート履歴まとめ : 最新の変更点、修正された不具合、対象機種](https://helentech.jp/pixel-update-history-94916) — HelenTech｜要確認｜2026-12-17T07:49:26+00:00 UTC｜article_metadata
 - [Google lança Gemini Decision 2: decisões desde 120 ms e tokens de saída gratuitos](https://tugatech.com.pt/t96092-google-lanca-gemini-decision-2-decisoes-desde-120-ms-e-tokens-de-saida-gratuitos) — VideoCardz｜要確認｜2026-12-17T10:13:18+00:00 UTC｜feed_published
 - [Google lança Gemini Live 1 e Duplex 1: IA full-duplex vê, ouve e fala em simultâneo](https://tugatech.com.pt/t96093-google-lanca-gemini-live-1-e-duplex-1-ia-full-duplex-ve-ouve-e-fala-em-simultaneo) — VideoCardz｜要確認｜2026-12-17T11:17:08+00:00 UTC｜feed_published
 - [Google lança Gemini Titanium para cibersegurança após detetar mais de 100 zero-days](https://tugatech.com.pt/t96070-google-lanca-gemini-titanium-para-ciberseguranca-apos-detetar-mais-de-100-zero-days) — VideoCardz｜要確認｜2026-12-16T21:29:08+00:00 UTC｜feed_published
 - [Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc) — The Verge｜要確認｜2026-12-16T18:20:59+00:00 UTC｜feed_published
 - [Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement) — TechCrunch｜要確認｜2026-12-16T17:39:53+00:00 UTC｜feed_published
 - [Google will let users publish 10 apps for free via Antigravity](https://www.testingcatalog.com/google-will-let-users-publish-10-apps-for-free-via-antigravity) — TestingCatalog｜要確認｜2026-12-16T22:57:38+00:00 UTC｜feed_published
-- [Google チャット、AI エージェントのリアルタイム応答表示と会話のセッション整理に対応](https://helentech.jp/news-google-chat-ai-agents-adds-message-streaming-sessions-94910) — HelenTech｜要確認｜2026-12-17T06:42:21+00:00 UTC｜feed_published
+- [Google チャット、AI エージェントのリアルタイム応答表示と会話のセッション整理に対応](https://helentech.jp/news-google-chat-ai-agents-adds-message-streaming-sessions-94910) — HelenTech｜要確認｜2026-12-17T06:42:21+00:00 UTC｜article_metadata
 - [Google’s hard stance on AI search in schools just cost it $1 billion](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools) — Ars Technica｜要確認｜2026-12-16T17:49:10+00:00 UTC｜article_metadata
 - [Here are our favorite on-sale gifts that will arrive in time for Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026) — The Verge｜要確認｜2026-12-16T17:26:06+00:00 UTC｜feed_published
 - [How Higgsfield built a fast-growing business around AI video](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video) — TechCrunch｜要確認｜2026-12-17T04:53:24+00:00 UTC｜feed_published
@@ -40,7 +41,7 @@
 - [Orange Collective has a new playbook for AI-native venture capital](https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital) — TechCrunch｜要確認｜2026-12-16T15:15:05+00:00 UTC｜feed_published
 - [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — OpenAI｜要確認｜2026-12-17T00:00:00+00:00 UTC｜feed_published
 - [Photoshop and Lightroom will let you disable generative AI](https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai) — The Verge｜要確認｜2026-12-16T15:45:27+00:00 UTC｜article_metadata
-- [Pixel の Android 18 Beta 1、通知バッジの数字スタイルが段階的に展開。未読件数を表示](https://helentech.jp/news-pixel-android-18-beta-notification-badge-numbers-rollout-94930) — HelenTech｜要確認｜2026-12-17T08:43:47+00:00 UTC｜feed_published
+- [Pixel の Android 18 Beta 1、通知バッジの数字スタイルが段階的に展開。未読件数を表示](https://helentech.jp/news-pixel-android-18-beta-notification-badge-numbers-rollout-94930) — HelenTech｜要確認｜2026-12-17T08:43:47+00:00 UTC｜article_metadata
 - [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1) — Google DeepMind｜要確認｜2026-12-16T20:03:38+00:00 UTC｜feed_published｜同一話題候補 fd7a04bfa929
 - [Ramp’s valuation nearly doubles in 6 months with $3B raise](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise) — TechCrunch｜要確認｜2026-12-16T15:54:58+00:00 UTC｜feed_published
 - [Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools](https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war) — Ars Technica｜要確認｜2026-12-16T18:47:34+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [The Legend of Zelda: Ocarina of Time remake is 10 percent off](https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale) — The Verge｜要確認｜2026-12-16T15:09:30+00:00 UTC｜feed_published
 - [Vision Pro may be dead, but I believe the tech still has a future](https://9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future) — 9to5Mac｜要確認｜2026-12-17T13:07:14+00:00 UTC｜feed_published
 - [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law) — The Verge｜要確認｜2026-12-17T13:30:00+00:00 UTC｜feed_published
-- [X Money expands to free accounts in the US with Apple Pay support](https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay) — 9to5Mac｜要確認｜2026-12-16T20:19:34+00:00 UTC｜feed_published

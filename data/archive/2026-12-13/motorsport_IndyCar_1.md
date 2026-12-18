@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-13 / 候補 1–12
+# IndyCar / 2026-12-13 / 候補 1–11
 
 - [F2 champion Dunne weighs IndyCar against Alpine f1 reserve role](https://www.gpblog.com/en/news/f2-champion-dunne-weighs-indycar-against-alpine-f1-reserve-role) — GPblog｜優先｜2026-12-13T14:30:00+00:00 UTC｜article_metadata
 - [ARCO To Serve as Primary Partner for Conor Daly, DRR in 2027 - INDYCAR.com](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zMF9rUnpmd0NfeTdLTXVaczBzQXNNOV83VnZ2bnVIZW85Y1lOQWdqNm5RbXlldGJzN2ozYVp3aUxsT1pvVUx1TWFaNDhSYzVpMVZCaEM4SWxnY0hIVkpyaFVOWUh3enpCcGtrYQ?oc=5) — IndyCar Official｜要確認｜2026-12-12T15:27:33+00:00 UTC｜discovery_index
@@ -10,5 +10,4 @@
 - [TWG confirms split with Colton Herta - RACER - Racing News](https://news.google.com/rss/articles/CBMic0FVX3lxTFByNkcxRVhtVG9aMkI3dV9IQ3VDU0pfc2tmem90QzY3OGJNX3QxZlBSOGtHYlgzSC1ia2U2a3dTQllhT3JCd3gwWHRHajJlaHEweXlOanEzT0JLSUFfNE5taXhqeTFWMm01aDdvaVRTU3ZrQ00?oc=5) — RACER｜要確認｜2026-12-12T17:55:00+00:00 UTC｜discovery_index
 - [Updated Valkyrie notches up first laps at IMSA Daytona test - RACER - Racing News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQRzlaZ1psRjdGYjNWa1BGeHRDWjdCWk5PdzZVbjI5Tk9UV0FYYTFwSXhLcVlyemh3UENBNXlrRFQ4Y3RNV05qeUdoMEtJSXZpNndaRnltalFQNmk4bkY5QmNnZDRaMzlvS21qU2ZqWFYzb0NDU0d1dllmZmhZVzgwUFRXbGdCWWUyZHlrbVZXQU1Zdw?oc=5) — RACER｜要確認｜2026-12-12T16:56:00+00:00 UTC｜discovery_index
 - [Waters looks to build on ‘roller coaster’ Supercars season - RACER - Racing News](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNHNKZzlCbnpHQWladUgtTGFJR0pRRjBBdnRvX00yMDQtX1FfNm91WURFQ2xMTXpIU3FZN1B0VENMR3kxdWFPa3ZteklHM1RNMS15MS1iRzN2Ukw3R1daUzRhazhoZTNMWTVfN3drWHU4LWhwSkxIU0FjS3FSRUg2aUlGUzdPYXJ5aC1zWFd3?oc=5) — RACER｜要確認｜2026-12-12T23:10:00+00:00 UTC｜discovery_index
-- [What are ‘undercut’ and ‘overcut’? - RACER - Racing News](https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQzlhYklEbF9TcU9ncmNTb1hBSkVGMnFUd05DOEdaMnlTZUpIVDlwRWxETkZvTUNlTzJCV3JqdG94TDF0aV9jLU5oT0x6a2o1WFpuWWtEMFQtVXI2WlRuNFN3YUdIQjRKRUE5TXJUZzhOaExFMUtxeA?oc=5) — RACER｜要確認｜2026-12-13T00:42:04+00:00 UTC｜discovery_index
 - [Zeigler automotive group - RACER - Racing News](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBucmtIU3JhdmdPNzFvb0Y3bUtJYjBNTjFsOVBEZzR5R2RVTlJjTFZ0bzMxeEFVdnRSSDFDRFlrblRLYW5uaUgwZzAtLTNuandFSjdtaUZTajIxUXJzSU9r?oc=5) — RACER｜要確認｜2026-12-13T05:03:59+00:00 UTC｜discovery_index

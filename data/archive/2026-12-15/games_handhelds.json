@@ -6,33 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3194 - nv2a/vk: Copy shader constants in one memcpy (@ehw) * #2995 - nv2a/vk: keep occlusion queries inside the render pass (@jessedye) * #2977 - nv2a/vk: fix infinite loop selecting compute workgroup size (@jessedye) * #3212 - nv2a: Suppress degenerate triangles in geometry shader (@abaire) * #3221 - ubuntu-win64-cross: Install",
-      "published_utc": "2026-12-15T07:10:17+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-15T07:10:17+00:00",
-          "title": "Latest Development Build"
-        }
-      ],
-      "prerelease": true
-    },
-    {
       "id": "335e658317d663ce5b6441d8",
       "topic": "handhelds",
       "title": "Dokimon Frontier - Steam",
@@ -4120,6 +4093,580 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T08:20:27+00:00",
           "title": "CrashReport: Automated AC video report creation for LFM stewarding 0.0.5 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f18fda575d277bf2c69e0458",
+      "topic": "racing_games",
+      "title": "Glide BTL - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NRGE2WWZOX3FteXZzOXdxS2RlTzhJajZ3S09nOE92eUVhaEtEc3EyT2pNa3VfQzNmZU1UejQ5RnZmTWZVMGptYjl5Nm9mR0YwalV6QjJyenEtaV9ncnY0MlVLaFVvcVV4OERRdWJJSGhvVzN0c0dobg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Glide BTL Steam",
+      "published_utc": "2026-12-15T04:41:35+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NRGE2WWZOX3FteXZzOXdxS2RlTzhJajZ3S09nOE92eUVhaEtEc3EyT2pNa3VfQzNmZU1UejQ5RnZmTWZVMGptYjl5Nm9mR0YwalV6QjJyenEtaV9ncnY0MlVLaFVvcVV4OERRdWJJSGhvVzN0c0dobg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:41:35+00:00",
+          "title": "Glide BTL - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2941ced587948cd60ecddf74",
+      "topic": "racing_games",
+      "title": "Star Wars: Galactic Racer Gets Local Splitscreen Multiplayer Next Year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDJ2SVVjSTFuLW1hMElsejk2RnQwMEFsR2duQldLUVpEQTV3T3lEQU5GcHVpekdSaDAzRVZLSWpuV2JPUS1iaXdTaHZVcEFhZURGUXlOUmRxNUJnT2tUZldKMWhzNy1QSkRFblpiZ0dHWGxrLWF0WWRCRmh2OXEzR1ZDQnNCZk9XV1I5LS1SbUQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Star Wars: Galactic Racer Gets Local Splitscreen Multiplayer Next Year Steam",
+      "published_utc": "2026-12-14T18:38:45+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDJ2SVVjSTFuLW1hMElsejk2RnQwMEFsR2duQldLUVpEQTV3T3lEQU5GcHVpekdSaDAzRVZLSWpuV2JPUS1iaXdTaHZVcEFhZURGUXlOUmRxNUJnT2tUZldKMWhzNy1QSkRFblpiZ0dHWGxrLWF0WWRCRmh2OXEzR1ZDQnNCZk9XV1I5LS1SbUQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:38:45+00:00",
+          "title": "Star Wars: Galactic Racer Gets Local Splitscreen Multiplayer Next Year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e8a32a5c6c87516cf836d7f8",
+      "topic": "racing_games",
+      "title": "Sakura Drift v1.1 Update is Live! 🌸🏎️ - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzl2U1VYb2ludWxXMVQxbU53U1QwNU1LY2lJSWpKUTh2N0ZRTjFBQUNral9xMmthRngyVkhMYmhpMlFsbURJVmFkVHFzb01sSUtSM1V5aE5KbHdaNUJvMjFJYjBzdWR6cmNoSmNSTHk2U2E1dVJxNEpNV2lkQXFLckoyTXZyLWlGU0xpWG5ISk5YSFJ4dmRDMw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sakura Drift v1.1 Update is Live! 🌸🏎️ Steam",
+      "published_utc": "2026-12-15T06:21:54+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzl2U1VYb2ludWxXMVQxbU53U1QwNU1LY2lJSWpKUTh2N0ZRTjFBQUNral9xMmthRngyVkhMYmhpMlFsbURJVmFkVHFzb01sSUtSM1V5aE5KbHdaNUJvMjFJYjBzdWR6cmNoSmNSTHk2U2E1dVJxNEpNV2lkQXFLckoyTXZyLWlGU0xpWG5ISk5YSFJ4dmRDMw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T06:21:54+00:00",
+          "title": "Sakura Drift v1.1 Update is Live! 🌸🏎️ - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b1fb858d57cdb3931531bd7c",
+      "topic": "racing_games",
+      "title": "摇摆狗狗 - Pre-Order your Wobbledogs Vinyl Today! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjRLSUlFNk1pdEhVU19OZXJzeXZkTkFBUjhvcnZNTzNKMnhQVlVpT0lreHhFbWZoWnZZUTFTSzh4eEQ5VkxtZTJKTlo0VmNiNnhCbERZVnVXOEJOQ3RqOXpUT0lMc3U3b2R3dE9XR2tnMVNfNHR1RFVLSlNjSjBpbk1qeTR4TlcyYjBZUllXaGRNMUduek13bQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "摇摆狗狗 - Pre-Order your Wobbledogs Vinyl Today! Steam",
+      "published_utc": "2026-12-14T18:04:20+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWjRLSUlFNk1pdEhVU19OZXJzeXZkTkFBUjhvcnZNTzNKMnhQVlVpT0lreHhFbWZoWnZZUTFTSzh4eEQ5VkxtZTJKTlo0VmNiNnhCbERZVnVXOEJOQ3RqOXpUT0lMc3U3b2R3dE9XR2tnMVNfNHR1RFVLSlNjSjBpbk1qeTR4TlcyYjBZUllXaGRNMUduek13bQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T18:04:20+00:00",
+          "title": "摇摆狗狗 - Pre-Order your Wobbledogs Vinyl Today! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "11be1066731182cfa613820e",
+      "topic": "racing_games",
+      "title": "GameLuster - Xbox Just Removed A Key Game Pass Benefit, Days After Raising Prices - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMElvcXIwUUFZSm12SFNVUloxcl92dDM1SVFKMzcxazZhSFVNX3ZDQVN6OEhNR05kWXVsNEhDWERhdjdGOUh4M1ZKbVJVVTVSblgzc185QThzRjNiNlZqcVhPQy1xRVBPX2YtYXBiN2RIOWlBNDc1alZvalJSVG9LMHRCQzBNUDdoeE9xWQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "GameLuster - Xbox Just Removed A Key Game Pass Benefit, Days After Raising Prices Steam",
+      "published_utc": "2026-12-15T13:58:14+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMElvcXIwUUFZSm12SFNVUloxcl92dDM1SVFKMzcxazZhSFVNX3ZDQVN6OEhNR05kWXVsNEhDWERhdjdGOUh4M1ZKbVJVVTVSblgzc185QThzRjNiNlZqcVhPQy1xRVBPX2YtYXBiN2RIOWlBNDc1alZvalJSVG9LMHRCQzBNUDdoeE9xWQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T13:58:14+00:00",
+          "title": "GameLuster - Xbox Just Removed A Key Game Pass Benefit, Days After Raising Prices - Steam"
+        }
+      ]
+    },
+    {
+      "id": "05d2ff9706c2fa892d3a3513",
+      "topic": "racing_games",
+      "title": "Star Wars: Galactic Racer Limited-Time Free Download Officially Available Now - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVVVKa0VDSXhpMy1CYThZT0lHckJXQXpaYkhJd2VuY1V3X21RZmRIZllobks3d2g5STc0SVRZMFVjYmNxZ2JkU29qeVJ0VC1jVXEtcHZRd2oweGFObFdLRTBsMV9fcWVpR0VTLWZVWmZEb2gwUmZhRXpDMGVUdUdmYncyQWdPVmdMRmVFdg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Star Wars: Galactic Racer Limited-Time Free Download Officially Available Now Steam",
+      "published_utc": "2026-12-15T02:46:29+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVVVKa0VDSXhpMy1CYThZT0lHckJXQXpaYkhJd2VuY1V3X21RZmRIZllobks3d2g5STc0SVRZMFVjYmNxZ2JkU29qeVJ0VC1jVXEtcHZRd2oweGFObFdLRTBsMV9fcWVpR0VTLWZVWmZEb2gwUmZhRXpDMGVUdUdmYncyQWdPVmdMRmVFdg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T02:46:29+00:00",
+          "title": "Star Wars: Galactic Racer Limited-Time Free Download Officially Available Now - Steam"
+        }
+      ]
+    },
+    {
+      "id": "739d07f025c435af16786386",
+      "topic": "racing_games",
+      "title": "Simpsons Hit and Run remaster is real and it's coming next year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVzR4VGk2XzlCLThNRF9GcXJ5ZzFwRzVlTE9SSnhFNFZHbzliS3FucGMzMUZzN25vNUFxRjhvcXVydDRxUmpsdFhuVnA4anYyVm9kMVF0V1NoMkl0ZzRlNVhuOEpUVzF4UDBtcEdMeUw0Q2ZuVm82bW8wbkFKUDNYb1hTNjdfYzgzbjduOEtuQQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Simpsons Hit and Run remaster is real and it's coming next year Steam",
+      "published_utc": "2026-12-15T08:56:52+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVzR4VGk2XzlCLThNRF9GcXJ5ZzFwRzVlTE9SSnhFNFZHbzliS3FucGMzMUZzN25vNUFxRjhvcXVydDRxUmpsdFhuVnA4anYyVm9kMVF0V1NoMkl0ZzRlNVhuOEpUVzF4UDBtcEdMeUw0Q2ZuVm82bW8wbkFKUDNYb1hTNjdfYzgzbjduOEtuQQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T08:56:52+00:00",
+          "title": "Simpsons Hit and Run remaster is real and it's coming next year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "59ce1133c0d3f9ed8a426047",
+      "topic": "racing_games",
+      "title": "GamesRadar News – Simpsons Hit and Run remaster is real and it's coming next year – novinky - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE96M0JNQVJXZm9RWEMzOEYxQk1ZQmx3QXZBVWE0N1lqZ1hNTFlYN2tnYW5jdkZ6bGZDSUdjZE1WQ093OUJWcXRrR21PUXN5anptdWd1QlJYSjdxWHNwZzlFcWdwNzB5YWlvMmpVb1pEQTR0OVB0TkprVGlzdXB5VG92R2prcmVmZ1E?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "GamesRadar News – Simpsons Hit and Run remaster is real and it's coming next year – novinky Steam",
+      "published_utc": "2026-12-15T04:49:25+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE96M0JNQVJXZm9RWEMzOEYxQk1ZQmx3QXZBVWE0N1lqZ1hNTFlYN2tnYW5jdkZ6bGZDSUdjZE1WQ093OUJWcXRrR21PUXN5anptdWd1QlJYSjdxWHNwZzlFcWdwNzB5YWlvMmpVb1pEQTR0OVB0TkprVGlzdXB5VG92R2prcmVmZ1E?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:49:25+00:00",
+          "title": "GamesRadar News – Simpsons Hit and Run remaster is real and it's coming next year – novinky - Steam"
+        }
+      ]
+    },
+    {
+      "id": "431aac377c8ccf1918cdf35f",
+      "topic": "racing_games",
+      "title": "Silent Hill f’s Heroine And Memes Made The Game Feel More ‘Casual,’ Says Series Producer - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV3NHLWNGdXh3QjVQejRKUFVZSFVjLWFhY09TblQ0Y3dweUhWNVV3SzVEVERXcVM1SEN1cC1qOFByOVJxRlRGYlU5Y1U0QUcybmJNLTA3eWNvVGhuSXVmR1FZZnFGYVV2TDEyTlZpb2FqSDNwbnV6cFV2NEZnc1pxVlNPOHotWW1Sb2c?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Silent Hill f’s Heroine And Memes Made The Game Feel More ‘Casual,’ Says Series Producer Steam",
+      "published_utc": "2026-12-15T02:46:51+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV3NHLWNGdXh3QjVQejRKUFVZSFVjLWFhY09TblQ0Y3dweUhWNVV3SzVEVERXcVM1SEN1cC1qOFByOVJxRlRGYlU5Y1U0QUcybmJNLTA3eWNvVGhuSXVmR1FZZnFGYVV2TDEyTlZpb2FqSDNwbnV6cFV2NEZnc1pxVlNPOHotWW1Sb2c?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T02:46:51+00:00",
+          "title": "Silent Hill f’s Heroine And Memes Made The Game Feel More ‘Casual,’ Says Series Producer - Steam"
+        }
+      ]
+    },
+    {
+      "id": "22b8be3a4279292ccccea6d8",
+      "topic": "racing_games",
+      "title": "New Junji Ito game's producer aims to \"build a sense of unease\" by \"laying breadcrumbs of doubt\" - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFFuUXMza2ZTN2lOdDRxNFpBeDhLeDlzRUk3UklWY3NlZTlLS1VrUXpvVERhNHFYSlRLaS0wYmc5RmE0WW9QSFU2NjBwd0VtLWU4VHdNWFJRNnZrcG55TVc2UzlWZk9IZm80aC1HeGtDS3JtM3lXLW5sZEhyMXI2eFItNTZNeE9YQzNSMmQtcUQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "New Junji Ito game's producer aims to \"build a sense of unease\" by \"laying breadcrumbs of doubt\" Steam",
+      "published_utc": "2026-12-15T12:10:06+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVFFuUXMza2ZTN2lOdDRxNFpBeDhLeDlzRUk3UklWY3NlZTlLS1VrUXpvVERhNHFYSlRLaS0wYmc5RmE0WW9QSFU2NjBwd0VtLWU4VHdNWFJRNnZrcG55TVc2UzlWZk9IZm80aC1HeGtDS3JtM3lXLW5sZEhyMXI2eFItNTZNeE9YQzNSMmQtcUQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T12:10:06+00:00",
+          "title": "New Junji Ito game's producer aims to \"build a sense of unease\" by \"laying breadcrumbs of doubt\" - Steam"
+        }
+      ]
+    },
+    {
+      "id": "700800db07b50df2c3ea03a8",
+      "topic": "racing_games",
+      "title": "Analytics firm estimates that Marathon has sold 1.2 million copies, but says only 19% are on PS5 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYWkzZGo1enB1MU1QWWdxSGNFOW0yZkxmTW02cDJqc3VwYjY4cGFhRlU1REd1cnVVYkFuY0NBa3F2R2xIZW9qZl9LWXJ6ZXRaT21fa3JjWk9tUlFIbTBUMElVeExhOW0zUEYzekJ0VE5GZTRKdldMZnhMQkE2Rnp4cHhVdVktS0premc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Analytics firm estimates that Marathon has sold 1.2 million copies, but says only 19% are on PS5 Steam",
+      "published_utc": "2026-12-15T00:22:19+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYWkzZGo1enB1MU1QWWdxSGNFOW0yZkxmTW02cDJqc3VwYjY4cGFhRlU1REd1cnVVYkFuY0NBa3F2R2xIZW9qZl9LWXJ6ZXRaT21fa3JjWk9tUlFIbTBUMElVeExhOW0zUEYzekJ0VE5GZTRKdldMZnhMQkE2Rnp4cHhVdVktS0premc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:22:19+00:00",
+          "title": "Analytics firm estimates that Marathon has sold 1.2 million copies, but says only 19% are on PS5 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "650fe68d303dc2b65f81da84",
+      "topic": "racing_games",
+      "title": "TechSpot - F1 teams will finally be allowed to use GPUs and AI to design their cars - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2J5dTM1S0RDaGJjdmRJY2JtMDJCYlk5b1ppR1E4OU9wY2FqNjVkWEFMRU9HaVVOaDhRaFNWaGwySHBtZFgwdTlyQ2VodUhmSEJtVFdHeDNFWmxqTXZwVmVtRE9xT2lnN1l1TTRCSTUyeEJuX1FZVlFyOThYMk1HaDJYZnJPSHZW?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "TechSpot - F1 teams will finally be allowed to use GPUs and AI to design their cars Steam",
+      "published_utc": "2026-12-15T04:28:33+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2J5dTM1S0RDaGJjdmRJY2JtMDJCYlk5b1ppR1E4OU9wY2FqNjVkWEFMRU9HaVVOaDhRaFNWaGwySHBtZFgwdTlyQ2VodUhmSEJtVFdHeDNFWmxqTXZwVmVtRE9xT2lnN1l1TTRCSTUyeEJuX1FZVlFyOThYMk1HaDJYZnJPSHZW?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:28:33+00:00",
+          "title": "TechSpot - F1 teams will finally be allowed to use GPUs and AI to design their cars - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0cc6ccab86fd323f0541ebd8",
+      "topic": "racing_games",
+      "title": "F1 teams will finally be allowed to use GPUs and AI to design their cars - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjFzeF96Y3NuOTRnaXRHYUpBVjJMT2xJRTR1WU1xSlV5Unh5V2xiSUo2ZHdCOVNSYjVhY0hIcFZsTjdsN25vTXlDQWM2QndiU29OdGhES0JsSjBTLVZLOXBoQ09PM0hxTkdYeW03UzFod1h2UDUyTkZuaGx0eGNBekoyTmkwdE5K?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "F1 teams will finally be allowed to use GPUs and AI to design their cars Steam",
+      "published_utc": "2026-12-15T04:28:33+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjFzeF96Y3NuOTRnaXRHYUpBVjJMT2xJRTR1WU1xSlV5Unh5V2xiSUo2ZHdCOVNSYjVhY0hIcFZsTjdsN25vTXlDQWM2QndiU29OdGhES0JsSjBTLVZLOXBoQ09PM0hxTkdYeW03UzFod1h2UDUyTkZuaGx0eGNBekoyTmkwdE5K?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:28:33+00:00",
+          "title": "F1 teams will finally be allowed to use GPUs and AI to design their cars - Steam"
+        }
+      ]
+    },
+    {
+      "id": "36d2b2582bc7274675963358",
+      "topic": "racing_games",
+      "title": "Multiplayer has officially docked in ShipShaper! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdVQ0QVd0eWhyYWFqaWRzRXhiVThfTjhFUXRYSDk3dkpzcDRnU1JsQkdILU5QdFNvZ1JhdDJ1LVhzVGlaS21LS0dDWHRKcDVuSzBQQm5MWUswTHlpWWpyQ2d4eDk3OEdCdDhsQ2VJTW9iWk1tM04wRklMWW50SHZuZnlMVGctY0VOQUVKX1ZzdnVKU1JNOVE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Multiplayer has officially docked in ShipShaper! Steam",
+      "published_utc": "2026-12-15T06:53:43+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdVQ0QVd0eWhyYWFqaWRzRXhiVThfTjhFUXRYSDk3dkpzcDRnU1JsQkdILU5QdFNvZ1JhdDJ1LVhzVGlaS21LS0dDWHRKcDVuSzBQQm5MWUswTHlpWWpyQ2d4eDk3OEdCdDhsQ2VJTW9iWk1tM04wRklMWW50SHZuZnlMVGctY0VOQUVKX1ZzdnVKU1JNOVE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T06:53:43+00:00",
+          "title": "Multiplayer has officially docked in ShipShaper! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fcf54c5801d4913365eb7ee4",
+      "topic": "racing_games",
+      "title": "Aero GPX - Visual Update - Sunset Halfpipe - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9reGoxUHVmamFSWktScXIzdzYzODhoSlUwblNSQ2hZbk9Td2k2ZVpzZ0phN3MzXzhDdnllcWVYZ3FkNjl1d3Q2a3FrbDVwaG5yRDF4bUwwV1BPQVNmMWsyeVNQQ1dNVFlmb2otUHpreDJRRnFqZTRjS0RIZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Aero GPX - Visual Update - Sunset Halfpipe Steam",
+      "published_utc": "2026-12-14T16:25:13+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9reGoxUHVmamFSWktScXIzdzYzODhoSlUwblNSQ2hZbk9Td2k2ZVpzZ0phN3MzXzhDdnllcWVYZ3FkNjl1d3Q2a3FrbDVwaG5yRDF4bUwwV1BPQVNmMWsyeVNQQ1dNVFlmb2otUHpreDJRRnFqZTRjS0RIZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T16:25:13+00:00",
+          "title": "Aero GPX - Visual Update - Sunset Halfpipe - Steam"
+        }
+      ]
+    },
+    {
+      "id": "52c8b2571bb890d5d9daaf0f",
+      "topic": "racing_games",
+      "title": "Stories From Featured Curators - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1kxV1VrTmFBLVVoYjc1dktwMS1RMFV4Y09IWUJUMmVLcjFNZjNTbFhYcmhCVVlxZGZiUTdFTGczOXFuN014LXJpSno1aTZwVW9QNXp5TDdGN25oUzBSVTl2YzM2d2JpcF9md0xQbFlYVTQzZ2w5TmVuaUsteFlMemxlQWFLNW9uZU5XUnVwQmRBWkVVampRQw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Stories From Featured Curators Steam",
+      "published_utc": "2026-12-15T07:51:18+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1kxV1VrTmFBLVVoYjc1dktwMS1RMFV4Y09IWUJUMmVLcjFNZjNTbFhYcmhCVVlxZGZiUTdFTGczOXFuN014LXJpSno1aTZwVW9QNXp5TDdGN25oUzBSVTl2YzM2d2JpcF9md0xQbFlYVTQzZ2w5TmVuaUsteFlMemxlQWFLNW9uZU5XUnVwQmRBWkVVampRQw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T07:51:18+00:00",
+          "title": "Stories From Featured Curators - Steam"
+        }
+      ]
+    },
+    {
+      "id": "71bbfe9fd66bf89e4654acf0",
+      "topic": "racing_games",
+      "title": "Asus teases \"next-generation graphics cards\" for CES 2027, sparking RDNA 5 speculation - Steam",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEVIS1VWSU5jSTlRODNJTC1NLVFWN1diTVI1S19haUlNSGJmc0l1MmVDVEowNkZkMmpCcWNHYWJzOTZzbzF0aVJuMGx4bE0tNDRXQndvSlhNLUIxN2NCTWgzWFk0dUxqaWw1TkJVbGVHbVM4NXQyM0NEd3N5T2NtTk5iTQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Asus teases \"next-generation graphics cards\" for CES 2027, sparking RDNA 5 speculation Steam",
+      "published_utc": "2026-12-15T04:28:33+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEVIS1VWSU5jSTlRODNJTC1NLVFWN1diTVI1S19haUlNSGJmc0l1MmVDVEowNkZkMmpCcWNHYWJzOTZzbzF0aVJuMGx4bE0tNDRXQndvSlhNLUIxN2NCTWgzWFk0dUxqaWw1TkJVbGVHbVM4NXQyM0NEd3N5T2NtTk5iTQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:28:33+00:00",
+          "title": "Asus teases \"next-generation graphics cards\" for CES 2027, sparking RDNA 5 speculation - Steam"
+        }
+      ]
+    },
+    {
+      "id": "cb4e47b7588386288619c119",
+      "topic": "racing_games",
+      "title": "The Motor Park Architect demo is out! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXZMcWZOZk1ESDZ1RXJmQ3FoSzlTZTBHUnU4VkhYQW4tbkJCRFpuX3RBc0ZMaGNIX1RGQmtsMkdlbHBkWU1sTDhVMGFhRExJb3Roc3Uwc1UzbFkzRUswMGZWalJnOFlpRTJ5MGE5STBKTWVKc2t5aUdFeUlvMEhMc3pyeU9HaHB2MVFZS1Y5MFVrVkpBcHk0Ug?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Motor Park Architect demo is out! Steam",
+      "published_utc": "2026-12-14T20:37:27+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXZMcWZOZk1ESDZ1RXJmQ3FoSzlTZTBHUnU4VkhYQW4tbkJCRFpuX3RBc0ZMaGNIX1RGQmtsMkdlbHBkWU1sTDhVMGFhRExJb3Roc3Uwc1UzbFkzRUswMGZWalJnOFlpRTJ5MGE5STBKTWVKc2t5aUdFeUlvMEhMc3pyeU9HaHB2MVFZS1Y5MFVrVkpBcHk0Ug?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T20:37:27+00:00",
+          "title": "The Motor Park Architect demo is out! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ee631fc56eb34c1c4bd82f3e",
+      "topic": "racing_games",
+      "title": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMldoQXhTRE9NMm9paUVtV3g4SGdUVE9OTnQySS1ieWtRZFlQVE1kYVFmOGR3NEhLUG41dDNITDNwc01qd3V5SUM2SXk3UnBUNVJ2c1BTUnR3Z0ptWkQ1UG54RzhFOG1STkJ0TkgzdXY1LTRIaVVZcFAybHUzb29uWmYyajZQbHNGUUZ3NA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance Steam",
+      "published_utc": "2026-12-15T05:02:51+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "cd352950928f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMldoQXhTRE9NMm9paUVtV3g4SGdUVE9OTnQySS1ieWtRZFlQVE1kYVFmOGR3NEhLUG41dDNITDNwc01qd3V5SUM2SXk3UnBUNVJ2c1BTUnR3Z0ptWkQ1UG54RzhFOG1STkJ0TkgzdXY1LTRIaVVZcFAybHUzb29uWmYyajZQbHNGUUZ3NA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T05:02:51+00:00",
+          "title": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance - Steam"
+        }
+      ]
+    },
+    {
+      "id": "cf0d10f17c7954d2514225ad",
+      "topic": "racing_games",
+      "title": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEVCb0paUzJ5NEt2VXNPVERCb1NwOVRpSy0xcDU5T0prRndYZ0QtamEydFJYLS02T3dlSmpMWkpmVVc4TmVlSmhCd0FEZDRCX2dQUGRQTVNwYm9vcHRITnlhM3VCTkVBSVhOU2pFc0ltWnR3dk5UUVBKWTY5UUlfUEFEdHVFMEt5UjVB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance Steam",
+      "published_utc": "2026-12-15T04:49:12+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "cd352950928f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEVCb0paUzJ5NEt2VXNPVERCb1NwOVRpSy0xcDU5T0prRndYZ0QtamEydFJYLS02T3dlSmpMWkpmVVc4TmVlSmhCd0FEZDRCX2dQUGRQTVNwYm9vcHRITnlhM3VCTkVBSVhOU2pFc0ltWnR3dk5UUVBKWTY5UUlfUEFEdHVFMEt5UjVB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T04:49:12+00:00",
+          "title": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance - Steam"
+        }
+      ]
+    },
+    {
+      "id": "efda2f6a8dfad11a6b06fe4f",
+      "topic": "racing_games",
+      "title": "CarX Street - Devs Livestream - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSEl4OGJIbURyYVNUc2ZiMC11cVhoRWxaQVFYcUpueUVCbUNJQVFkYTRaaW4yNlEybVd6R1RJZE9sZUtYemZfSXhEaDVPMVFOUWpXOFBqX2FETHR0UUplbXJteWhYa0g1TzRCZzU2U2lKVGdsZ3ctem9CM2dJZkNPVnpEUXhLNGVX?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "CarX Street - Devs Livestream Steam",
+      "published_utc": "2026-12-15T14:33:58+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSEl4OGJIbURyYVNUc2ZiMC11cVhoRWxaQVFYcUpueUVCbUNJQVFkYTRaaW4yNlEybVd6R1RJZE9sZUtYemZfSXhEaDVPMVFOUWpXOFBqX2FETHR0UUplbXJteWhYa0g1TzRCZzU2U2lKVGdsZ3ctem9CM2dJZkNPVnpEUXhLNGVX?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T14:33:58+00:00",
+          "title": "CarX Street - Devs Livestream - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9b6c264d9a2ccddf298d40fa",
+      "topic": "racing_games",
+      "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\" - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSlViWDdXakUwcmRxbzk1SURQaFFEbGhBVFdVTG9xNm5kNHlYdGV3MWVoQkt1WF9WUTdTbkdNY3pmSzAzLVB6MDdZMkllT0dsbXJlcEctOXZzOHZiTjJEQzFqYmNQNEtVWnptM180RTdqV01udFM5VXZEcFNkbjhnMUY2MDF6SFFtczlkOQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\" Steam",
+      "published_utc": "2026-12-15T06:58:25+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSlViWDdXakUwcmRxbzk1SURQaFFEbGhBVFdVTG9xNm5kNHlYdGV3MWVoQkt1WF9WUTdTbkdNY3pmSzAzLVB6MDdZMkllT0dsbXJlcEctOXZzOHZiTjJEQzFqYmNQNEtVWnptM180RTdqV01udFM5VXZEcFNkbjhnMUY2MDF6SFFtczlkOQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T06:58:25+00:00",
+          "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\" - Steam"
         }
       ]
     }

@@ -1,5 +1,6 @@
-# portable_dac / 2026-12-17 / 候補 1–10
+# portable_dac / 2026-12-17 / 候補 1–11
 
+- [HiBy、シースルーデザインと有機ELディスプレイを両立したポータブルDAC／アンプ「FC6 II」](http://www.phileweb.com/news/d-av/202612/18/66656.html) — PHILE WEB｜優先｜2026-12-17T08:31:33+00:00 UTC｜feed_published
 - [DAC dongle w/PEQ - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiigFBVV95cUxOMV91MF9MZDVTSk5aMXp5akRCZzZ1SFktLTF6NkhUb2IxLVczZWxVSUp5S1dlRjM5bDl6M2F0TmJNQVpuSWpIamhyRmRpOUROZW90YzVQdUhQa3F6LTZjYjNfZlFKbW5hMUFBU0NBbVBjdU9WTTZJQW1IQlJCUm9fOTlzd2lLR3IyaGc?oc=5) — Audio Science Review｜優先｜2026-12-17T01:23:05+00:00 UTC｜discovery_index
 - [EvoAria Lume Portable USB DAC and Headphone Amplifier](https://shop.musicteck.com/collections/new-arrivals/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier) — MusicTeck｜優先｜日時不明 UTC｜unknown｜同一話題候補 7239a98dc996
 - [Letshuoer Sonata Review](https://www.headfonia.com/letshuoer-sonata-review) — Headfonia｜要確認｜2026-12-17T08:00:51+00:00 UTC｜article_metadata

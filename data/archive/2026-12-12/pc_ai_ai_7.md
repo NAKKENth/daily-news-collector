@@ -1,5 +1,3 @@
-# ai / 2026-12-12 / 候補 301–303
+# ai / 2026-12-12 / 候補 301–301
 
-- [What are artifacts and how do I use them? | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMikgFBVV95cUxQNm5DYWtZNnFyNjk5cXZFZDNWdUYwZF9ncWVpWXVMckJiVWFpdjJkbkpUVDZYMGhTNl82cTVqWk95eHB4Vms4Q2tmZTM0NEJNZGhDYUh6ZnY0ZnlKZ0FOblJSMUVQeWtwb0pFT05Zc0JRMGhibEVMYzZ6NTV2LTFWUWxxaXZCWWs0VWJGak56TzRsZw?oc=5) — Claude Help｜要確認｜2026-12-11T20:27:49+00:00 UTC｜discovery_index
-- [What is the Enterprise plan? | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMif0FVX3lxTE9vakxCYWcxemtCaThvTXJrX1VlYS1PeWsxcHZYZDRkRDF3ejlFR1lybGJwQldlTnhPN2dudEd1aUl1aDljZGNfd0ZOM3BDYVZ6d01NRlBsWXdwZkdOZjRCZUlZaXhOd0pBOHJvTUlSY1g5MlVIQTlwdGJ2aldSNUE?oc=5) — Claude Help｜要確認｜2026-12-11T23:29:50+00:00 UTC｜discovery_index
 - [איך להגיש מועמדות ל-OpenWorks ולעקוב אחר הטיפול בה - OpenAI Help Center](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTDZ4bEVWMjV3eEs1VWI2RERJUlJ1anZJTW52YkU4azFwbTlUVFhFOEw1WVFWTlE5VllZRUtRZm96OGtoM2N0eXN5Z3N6ZHhHOXRzOVNzSlYtUlk0Qi11bDhGMWpDalNpWVlzSndtU0UwdnBIYXBnZlpsSVlyVE9xbkRIQUVoVXlfWXFmVFBvV0Nleld5RjZTcDdmb0I0YlBoLU0yYmwtbzl6aGc?oc=5) — OpenAI Help｜要確認｜2026-12-12T14:54:00+00:00 UTC｜discovery_index

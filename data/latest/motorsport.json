@@ -294,32 +294,6 @@
       ]
     },
     {
-      "id": "0192cfcd3c80c7da52aafaf9",
-      "topic": "NASCAR",
-      "title": "Ryan Blaney - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aU1pJLUh0OGNJSlpFd3h2LVB4VHpQUTd4WGFzMjl6WlFJRDRJOW9qWVd6VGxoUmliV1JfZlNUU2pTT3pzRENuS2tDaWJTSGRaV0lSLUhB?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Ryan Blaney NASCAR.com",
-      "published_utc": "2026-12-16T19:48:03+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aU1pJLUh0OGNJSlpFd3h2LVB4VHpQUTd4WGFzMjl6WlFJRDRJOW9qWVd6VGxoUmliV1JfZlNUU2pTT3pzRENuS2tDaWJTSGRaV0lSLUhB?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T19:48:03+00:00",
-          "title": "Ryan Blaney - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "21183804abe02511798c4c94",
       "topic": "NASCAR",
       "title": "Tommy Bahama - NASCAR Shop - NASCAR Shop",
@@ -476,14 +450,14 @@
       ]
     },
     {
-      "id": "296c63d5eeb42df2a14a8a43",
-      "topic": "F1",
-      "title": "Aston Martin News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92UXFpeENGT0I1ekxUNlVFa0ZDZlVHd2x0WkZWSlUxVE5PaUNKQWIzSHFyUlhTS2daS2lyRmd2NjdxR1RadExDTnlmWW5nWHo4MUpvNA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Aston Martin News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-16T15:48:24+00:00",
+      "id": "2fb8187f4d91d21ea5d6f695",
+      "topic": "IndyCar",
+      "title": "How does the FIA sports car driver grading system work? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeklpRkRjazFONUowTkFxYk5VSWd6bXVDY0ZvQXA2UXJoQVhKaXhSVUkyamI1Rzl0N2oxemt2T1VKeEFodmxjRDdWaUh2dkJ6MTdZck04b2RSSU1ncVNUMmZoUlF3a21qQjBtUWR4eFcwWFBDQUlaOEZyUHl4elZ0ZVZmMkVvczZLdi1BZVVZNkphTHZDSXhTUTctNGpicG1SdDFsVDFKcVczY3RT?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "How does the FIA sports car driver grading system work? RACER - Racing News",
+      "published_utc": "2026-12-17T13:30:41+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -492,12 +466,12 @@
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92UXFpeENGT0I1ekxUNlVFa0ZDZlVHd2x0WkZWSlUxVE5PaUNKQWIzSHFyUlhTS2daS2lyRmd2NjdxR1RadExDTnlmWW5nWHo4MUpvNA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeklpRkRjazFONUowTkFxYk5VSWd6bXVDY0ZvQXA2UXJoQVhKaXhSVUkyamI1Rzl0N2oxemt2T1VKeEFodmxjRDdWaUh2dkJ6MTdZck04b2RSSU1ncVNUMmZoUlF3a21qQjBtUWR4eFcwWFBDQUlaOEZyUHl4elZ0ZVZmMkVvczZLdi1BZVVZNkphTHZDSXhTUTctNGpicG1SdDFsVDFKcVczY3RT?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T15:48:24+00:00",
-          "title": "Aston Martin News, Results, Standings, Schedule & History - PlanetF1"
+          "published_utc": "2026-12-17T13:30:41+00:00",
+          "title": "How does the FIA sports car driver grading system work? - RACER - Racing News"
         }
       ]
     },
@@ -814,32 +788,6 @@
       ]
     },
     {
-      "id": "f20a07561423f88d07bcb922",
-      "topic": "F1",
-      "title": "Haas News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XSHZSeFNJOFo2MWFvdGVmMWFwX0todWxoYzlmR2stUUg3cmdzaXlTa0x1VUc2SlpNRDlMVXQwOTU2TXdmbnpPN2lR?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Haas News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-16T22:03:30+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XSHZSeFNJOFo2MWFvdGVmMWFwX0todWxoYzlmR2stUUg3cmdzaXlTa0x1VUc2SlpNRDlMVXQwOTU2TXdmbnpPN2lR?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T22:03:30+00:00",
-          "title": "Haas News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "8ba5440faf3b87f39311a59a",
       "topic": "NASCAR",
       "title": "Teams Archives - NASCAR.com",
@@ -970,6 +918,32 @@
       ]
     },
     {
+      "id": "c9ffd4a244c23451aeefde29",
+      "topic": "IndyCar",
+      "title": "What is Push to Pass? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42eERzdlZ3alBGdnNMdzJnR1NINmRPdDAyM0NGNVd5VVJPcUFHYUx4Z2kwTTN0MjdWcTQwaUpRQVhkQmF4YkhxQlR2UHBxQ2FrY1RxVEtxdEN3Q1EyeU1nSzRkSXJVbWdUeHJvclJ4ZWpjLUEwZ1NKbzRHSQ?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "What is Push to Pass? RACER - Racing News",
+      "published_utc": "2026-12-16T17:26:48+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42eERzdlZ3alBGdnNMdzJnR1NINmRPdDAyM0NGNVd5VVJPcUFHYUx4Z2kwTTN0MjdWcTQwaUpRQVhkQmF4YkhxQlR2UHBxQ2FrY1RxVEtxdEN3Q1EyeU1nSzRkSXJVbWdUeHJvclJ4ZWpjLUEwZ1NKbzRHSQ?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T17:26:48+00:00",
+          "title": "What is Push to Pass? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "8b4d2451613ecb230d69bdb6",
       "topic": "IndyCar",
       "title": "Racing dictionary - RACER - Racing News",
@@ -992,32 +966,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T18:06:48+00:00",
           "title": "Racing dictionary - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "05637670f4115fd231718f5d",
-      "topic": "NASCAR",
-      "title": "Denny Hamlin - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Denny Hamlin NASCAR.com",
-      "published_utc": "2026-12-16T23:53:27+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T23:53:27+00:00",
-          "title": "Denny Hamlin - NASCAR.com"
         }
       ]
     },
@@ -1048,28 +996,28 @@
       ]
     },
     {
-      "id": "1e5dabeeb1a12b9953ab3596",
-      "topic": "F1",
-      "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5hcmNQclczSGpzb08yX0MzRVVReFJPc1dvR1lqU0hLWXFuUnhFVjU2MWhnd0pnRnhOTnFqdS1R?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com PlanetF1",
-      "published_utc": "2026-12-16T17:58:46+00:00",
+      "id": "570c875f787f14e99184c883",
+      "topic": "NASCAR",
+      "title": "John Hunter Nemechek - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jMnJGWFdkTDdpdGtrbkNRUVBqN1hTckpoaWs1aUl6bmNGb3FKY0RReUlTUW9kNHM3bGJ6MDZCSVF3SHZaOGsyQmwxQy1nMjJFdmNTNjlqamtDUHd4S2pXS1J3?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "John Hunter Nemechek NASCAR.com",
+      "published_utc": "2026-12-17T13:09:50+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5hcmNQclczSGpzb08yX0MzRVVReFJPc1dvR1lqU0hLWXFuUnhFVjU2MWhnd0pnRnhOTnFqdS1R?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jMnJGWFdkTDdpdGtrbkNRUVBqN1hTckpoaWs1aUl6bmNGb3FKY0RReUlTUW9kNHM3bGJ6MDZCSVF3SHZaOGsyQmwxQy1nMjJFdmNTNjlqamtDUHd4S2pXS1J3?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T17:58:46+00:00",
-          "title": "F1 News, Live Race Coverage, Results & Standings | PlanetF1.com - PlanetF1"
+          "published_utc": "2026-12-17T13:09:50+00:00",
+          "title": "John Hunter Nemechek - NASCAR.com"
         }
       ]
     },
@@ -3791,7 +3739,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Porsche Cayenne für 3.000 Euro: Schnäppchen oder Euro-Grab? Auto Motor und Sport",
-      "published_utc": "2026-12-17T07:11:35+00:00",
+      "published_utc": "2026-12-17T10:54:57+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3804,7 +3752,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T07:11:35+00:00",
+          "published_utc": "2026-12-17T10:54:57+00:00",
           "title": "Porsche Cayenne für 3.000 Euro: Schnäppchen oder Euro-Grab? - Auto Motor und Sport"
         }
       ]
@@ -4155,7 +4103,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Seiko – der Pionier des modernen Chronographen Auto Motor und Sport",
-      "published_utc": "2026-12-17T00:26:39+00:00",
+      "published_utc": "2026-12-17T11:10:38+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4169,7 +4117,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T00:26:39+00:00",
+          "published_utc": "2026-12-17T11:10:38+00:00",
           "title": "Seiko – der Pionier des modernen Chronographen - Auto Motor und Sport"
         }
       ]
@@ -4338,7 +4286,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lewis Hamilton's F1 future under spotlight as Martin Brundle makes contract clause claim PlanetF1",
-      "published_utc": "2026-12-17T14:38:24+00:00",
+      "published_utc": "2026-12-17T14:37:29+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4351,7 +4299,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T14:38:24+00:00",
+          "published_utc": "2026-12-17T14:37:29+00:00",
           "title": "Lewis Hamilton's F1 future under spotlight as Martin Brundle makes contract clause claim - PlanetF1"
         }
       ]
@@ -5005,7 +4953,9 @@
           "published_utc": "2026-12-17T08:16:35+00:00",
           "title": "Autosport Top 50 of 2026: #13 George Russell"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "241aa33b2c455ff6d90fa4a7",
@@ -5699,7 +5649,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "VW Golf im Preis-Check: Wie viel Auto können wir uns noch leisten? Auto Motor und Sport",
-      "published_utc": "2026-12-17T09:45:41+00:00",
+      "published_utc": "2026-12-17T11:46:09+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5712,7 +5662,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T09:45:41+00:00",
+          "published_utc": "2026-12-17T11:46:09+00:00",
           "title": "VW Golf im Preis-Check: Wie viel Auto können wir uns noch leisten? - Auto Motor und Sport"
         }
       ]
@@ -5751,7 +5701,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Porsche-Neuheiten 2027: Diese Modelle stehen auf dem Programm Auto Motor und Sport",
-      "published_utc": "2026-12-17T05:06:30+00:00",
+      "published_utc": "2026-12-17T10:09:24+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5764,7 +5714,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T05:06:30+00:00",
+          "published_utc": "2026-12-17T10:09:24+00:00",
           "title": "Porsche-Neuheiten 2027: Diese Modelle stehen auf dem Programm - Auto Motor und Sport"
         }
       ]
@@ -7470,7 +7420,9 @@
           "published_utc": "2026-12-17T08:17:29+00:00",
           "title": "Autosport Top 50 of 2026: #17 Sami Pajari"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "5240ca2d1034d32fd72068eb",
@@ -7496,7 +7448,9 @@
           "published_utc": "2026-12-17T08:17:14+00:00",
           "title": "Autosport Top 50 of 2026: #16 Sheldon van der Linde"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6ade079088fd100c7a53c74d",
@@ -7522,7 +7476,9 @@
           "published_utc": "2026-12-17T08:17:00+00:00",
           "title": "Autosport Top 50 of 2026: #15 Kakunoshin Ohta"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "baec4b34cf14b095ac565bb9",
@@ -7548,7 +7504,9 @@
           "published_utc": "2026-12-17T08:16:47+00:00",
           "title": "Autosport Top 50 of 2026: #14 Mitch Evans"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "8f63a3d9678e76f0d28d4ba6",
@@ -7574,7 +7532,9 @@
           "published_utc": "2026-12-17T08:16:18+00:00",
           "title": "Autosport Top 50 of 2026: #12 Jack Aitken"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/general/news/autosport-top-50-of-2026-12-jack-aitken/10883282"
     },
     {
       "id": "e18c8bfd8d330ce372762acc",
@@ -10064,7 +10024,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Horse F20 Motor kann aus E-Autos Hybride machen Auto Motor und Sport",
-      "published_utc": "2026-12-17T00:17:39+00:00",
+      "published_utc": "2026-12-17T13:17:07+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10077,7 +10037,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T00:17:39+00:00",
+          "published_utc": "2026-12-17T13:17:07+00:00",
           "title": "Horse F20 Motor kann aus E-Autos Hybride machen - Auto Motor und Sport"
         }
       ]
@@ -10696,7 +10656,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "Possible Contenders To Steal Alex Palou’s Crown in 2027 INDYCAR.com",
-      "published_utc": "2026-12-17T13:44:58+00:00",
+      "published_utc": "2026-12-17T01:33:11+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10709,7 +10669,7 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T13:44:58+00:00",
+          "published_utc": "2026-12-17T01:33:11+00:00",
           "title": "Possible Contenders To Steal Alex Palou’s Crown in 2027 - INDYCAR.com"
         }
       ]
@@ -11131,13 +11091,221 @@
           "title": "Less red, more blue? Williams set for new livery when F1 season restarts after sponsor split | Formula 1® - Formula 1"
         }
       ]
+    },
+    {
+      "id": "6f92c9231c578c3829a09d97",
+      "topic": "WEC",
+      "title": "Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFk4cWFMQjFXRDhFUl9jT19iSEluOE1QSTI1SDhmZXpmcVdYWkhBdmdrTGlWUGNlR1ZlY1NaeVBlWDhrckUyZHdHT1ozR09rM1FTU0lmcUo1ME9tS3hqdGJaOXJ6eFRKd2JDNkV2TnhoRGxhZGRmUEVZa0dWcUs3M250cDJnS2lfc0Nj?oc=5",
+      "source": "RaceFans",
+      "publisher": "RaceFans",
+      "description": "Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage RaceFans",
+      "published_utc": "2026-12-17T07:19:11+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFk4cWFMQjFXRDhFUl9jT19iSEluOE1QSTI1SDhmZXpmcVdYWkhBdmdrTGlWUGNlR1ZlY1NaeVBlWDhrckUyZHdHT1ozR09rM1FTU0lmcUo1ME9tS3hqdGJaOXJ6eFRKd2JDNkV2TnhoRGxhZGRmUEVZa0dWcUs3M250cDJnS2lfc0Nj?oc=5",
+          "source": "RaceFans",
+          "publisher": "RaceFans",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T07:19:11+00:00",
+          "title": "Formula 1, IndyCar, WEC, F2 and more independent motorsport coverage - RaceFans"
+        }
+      ]
+    },
+    {
+      "id": "55604d25247887c36c20d8df",
+      "topic": "WRC",
+      "title": "Final results – Rallijs Talsi 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83VkQ0am1wY205RGF6Q05xZUpiWVBMRWFVSFpGaEJsVEoyTkx1R2c5MlZMakV5MXRXdC1KQjZFWGpVY09wVU91eDJpRlUyMHphT01PNVdaVklTM0h1V21HT2FJUXZiUjBKemFyb3BvX21pb2JpbWk0YWNB?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final results – Rallijs Talsi 2027 eWRC-results.com",
+      "published_utc": "2026-12-16T18:14:01+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83VkQ0am1wY205RGF6Q05xZUpiWVBMRWFVSFpGaEJsVEoyTkx1R2c5MlZMakV5MXRXdC1KQjZFWGpVY09wVU91eDJpRlUyMHphT01PNVdaVklTM0h1V21HT2FJUXZiUjBKemFyb3BvX21pb2JpbWk0YWNB?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:14:01+00:00",
+          "title": "Final results – Rallijs Talsi 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e1ca771f47fad01ddaf261ca",
+      "topic": "WRC",
+      "title": "Entry list – Rallijs Talsi 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kWUZ3V1JIVXJ4SGdRVUFIRFNKLUlYTk5zYVRNbDRyM0FEYkk0R1ZsNVFkSnhXTEZzQjF6T0R2UGVyUG1BdkJkSUltVmpDcncydmV6OVdQbmRiV3RtNElYRXZqbDdLTktqQWc1MmtINV8ydw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rallijs Talsi 2027 eWRC-results.com",
+      "published_utc": "2026-12-17T14:36:31+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kWUZ3V1JIVXJ4SGdRVUFIRFNKLUlYTk5zYVRNbDRyM0FEYkk0R1ZsNVFkSnhXTEZzQjF6T0R2UGVyUG1BdkJkSUltVmpDcncydmV6OVdQbmRiV3RtNElYRXZqbDdLTktqQWc1MmtINV8ydw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:36:31+00:00",
+          "title": "Entry list – Rallijs Talsi 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7446d0607d1d603e38d175b3",
+      "topic": "WRC",
+      "title": "Entry list – Rallijs Madona 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11NHNnXzJLNy1KYTJIYy1KUUZpZ1BxRTdmRUdKcjVESUdnWklqNUlmaTdMWFZvOXFuWGplS1FKLWVSb0tuc3lGUVREOGJmVTRqMjFmczhqYndmN2pfT0FoX3AydTJadDdEUEtFdGtYazRRb2M?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rallijs Madona 2027 eWRC-results.com",
+      "published_utc": "2026-12-17T02:42:47+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11NHNnXzJLNy1KYTJIYy1KUUZpZ1BxRTdmRUdKcjVESUdnWklqNUlmaTdMWFZvOXFuWGplS1FKLWVSb0tuc3lGUVREOGJmVTRqMjFmczhqYndmN2pfT0FoX3AydTJadDdEUEtFdGtYazRRb2M?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T02:42:47+00:00",
+          "title": "Entry list – Rallijs Madona 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9b396760ab04e8d076d727e9",
+      "topic": "WRC",
+      "title": "Entry list · Registreerunud – Lõuna-Eesti Ralli 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KMHZ4RHgtOEw5RnZKeEJydWNFSnJiVHNTX3RIR2hnbHhaMXBUU1JHSGFzY0NvamtjTlZCeWJQbHVhMHNlU29XbHE0bEdKbXdiTzQ3M0VBaE5GaDJqS0VNZ2JfaDB2YUxrWTd5YnM0Uk9mRkdFOEFj?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list · Registreerunud – Lõuna-Eesti Ralli 2027 eWRC-results.com",
+      "published_utc": "2026-12-17T02:15:34+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KMHZ4RHgtOEw5RnZKeEJydWNFSnJiVHNTX3RIR2hnbHhaMXBUU1JHSGFzY0NvamtjTlZCeWJQbHVhMHNlU29XbHE0bEdKbXdiTzQ3M0VBaE5GaDJqS0VNZ2JfaDB2YUxrWTd5YnM0Uk9mRkdFOEFj?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T02:15:34+00:00",
+          "title": "Entry list · Registreerunud – Lõuna-Eesti Ralli 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "33102470bf2c68f4e694fe16",
+      "topic": "Dakar",
+      "title": "Sportity – Dakar - Stock 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRWnpMQlhxT3E1UUx4V2YyX250SE1laXA1eTBTblRqakV1cHUtSzB3TkF1RGctblFPU3dhTDRVSHNXdl9yRE1rcEFscFF4R3c5R1ZwYklBRkI2UkhlX3p0bUMtazdkeXJsb3pGYk9pUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Sportity – Dakar - Stock 2027 eWRC-results.com",
+      "published_utc": "2026-12-17T02:14:27+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRWnpMQlhxT3E1UUx4V2YyX250SE1laXA1eTBTblRqakV1cHUtSzB3TkF1RGctblFPU3dhTDRVSHNXdl9yRE1rcEFscFF4R3c5R1ZwYklBRkI2UkhlX3p0bUMtazdkeXJsb3pGYk9pUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T02:14:27+00:00",
+          "title": "Sportity – Dakar - Stock 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a1d2f0b9a3a2ea0cb15ee020",
+      "topic": "WRC",
+      "title": "Entry list – Rallijsprints Latvija 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNEdndjFMYXhhcWh5LWxKdFRZVndGdFl6OGFkczhMQWRJLU1IM29uN3hNUWdSTmtZZEktc0JyYk9iaG5DaVd4ZHRPSVhvdTg0UkRBdjdXUnNvMUVQczdVOFVvN3o1WnRzLWUxSUEwaXNGN29mRUVFV0JXSm0?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list – Rallijsprints Latvija 2027 eWRC-results.com",
+      "published_utc": "2026-12-17T02:45:44+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNEdndjFMYXhhcWh5LWxKdFRZVndGdFl6OGFkczhMQWRJLU1IM29uN3hNUWdSTmtZZEktc0JyYk9iaG5DaVd4ZHRPSVhvdTg0UkRBdjdXUnNvMUVQczdVOFVvN3o1WnRzLWUxSUEwaXNGN29mRUVFV0JXSm0?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T02:45:44+00:00",
+          "title": "Entry list – Rallijsprints Latvija 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7258da2f1158aacd667f5305",
+      "topic": "WRC",
+      "title": "Entry list · Inscritos – BP Ultimate Baja Portalegre 500 - CPTT 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNEdvU0JIcjJFcGswdU5mUDFuazltR0ozZ2YzWXZ3Tkt1alpXRFhaNnZMWDM2cXBjRFQ0SlhrUThlcUlJajRfY0NUM0FfYjlueUw1dG9BT0RXd2Ztd3otZmhheXhFV1hIcEZhZnRFN2FNcF9LemE0SEZNT0NQX1BnSE0xYTZ4bUtWT0JjbnM2Y1Y?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Entry list · Inscritos – BP Ultimate Baja Portalegre 500 - CPTT 2027 eWRC-results.com",
+      "published_utc": "2026-12-17T14:33:58+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNEdvU0JIcjJFcGswdU5mUDFuazltR0ozZ2YzWXZ3Tkt1alpXRFhaNnZMWDM2cXBjRFQ0SlhrUThlcUlJajRfY0NUM0FfYjlueUw1dG9BT0RXd2Ztd3otZmhheXhFV1hIcEZhZnRFN2FNcF9LemE0SEZNT0NQX1BnSE0xYTZ4bUtWT0JjbnM2Y1Y?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:33:58+00:00",
+          "title": "Entry list · Inscritos – BP Ultimate Baja Portalegre 500 - CPTT 2027 - eWRC-results.com"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
     "ok": 13,
-    "partial": 8,
-    "deferred": 3,
+    "partial": 9,
+    "deferred": 2,
     "empty": 2,
     "skipped": 7
   }

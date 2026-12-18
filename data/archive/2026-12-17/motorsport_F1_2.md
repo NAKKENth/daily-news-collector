@@ -1,6 +1,5 @@
 # F1 / 2026-12-17 / 候補 51–100
 
-- [Autosport Top 50 of 2026: #25 Ollie Bearman](https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228) — Autosport F1｜要確認｜2026-12-17T08:20:12+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #29 Oscar Piastri](https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196) — Autosport F1｜要確認｜2026-12-17T08:22:21+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #31 Rafael Camara](https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192) — Autosport F1｜要確認｜2026-12-17T08:23:16+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #40 Gabriel Bortoleto](https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170) — Autosport F1｜要確認｜2026-12-17T08:27:32+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [US Department of Justice makes major decision on Cadillac F1 team owners](https://www.gpblog.com/en/news/us-department-of-justice-shares-major-update-on-investigation-into-cadillacs-owners) — GPblog｜要確認｜2026-12-16T20:43:00+00:00 UTC｜feed_published
 - [Ufficiale, la nuova Ferrari si chiamerà SF-27. Presentazione e shakedown il 17 febbraio](https://www.formulapassion.it/f1/f1-news/ufficiale-presentazione-ferrari-2027-sf-27-shakedown-17-febbraio-vigna) — FormulaPassion｜要確認｜2026-12-16T17:00:00+00:00 UTC｜feed_published
 - [Vasseur saluta la Ferrari: “Sincera gratitudine a tutti coloro che hanno fatto parte di questo percorso, auguro a tutti solo successo”](https://www.formulapassion.it/f1/f1-news/vasseur-saluta-ferrari-auguro-solo-successo-gratitudine-privilegio) — FormulaPassion｜要確認｜2026-12-17T10:30:00+00:00 UTC｜feed_published
+- [Vigna: “Dal nuovo team principal voglio leadership. Horner? Non commento nomi”](https://www.formulapassion.it/f1/f1-news/vigna-dal-nuovo-team-principal-voglio-leadership-horner-ferrari-non-commento-nomi) — FormulaPassion｜要確認｜2026-12-16T17:00:00+00:00 UTC｜feed_published

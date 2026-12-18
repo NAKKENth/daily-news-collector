@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-17 JST | 見逃し回収
-生成 2026-12-18T01:16:41+00:00 / 候補 368件
+生成 2026-12-18T07:21:26+00:00 / 候補 372件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -16,7 +16,7 @@ R0086 Intern, NAND PI Design Rule | Micron | 12/14 23:22 discovery_index | 見�
 R0257 Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app | Microsoft Community Hub | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 ### windows
 R0339 PC boot loop no display after windows update? How to fix | Microsoft Community Hub | 12/10 21:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0368 ポタフェス＞飯田ピアノ、伊NTS Audioの40万円超フラグシップIEM「AURORA」初披露。「reTONE」のiOS／Windows 10 Mobile版も | PHILE WEB | 12/11 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:81f655bb7925
+R0372 ポタフェス＞飯田ピアノ、伊NTS Audioの40万円超フラグシップIEM「AURORA」初披露。「reTONE」のiOS／Windows 10 Mobile版も | PHILE WEB | 12/11 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:81f655bb7925
 R0220 install error 0x800f0831 during windows 11 pro update for "2026-12 Update (KB5143899) (26300.10253)" | Microsoft Learn | 12/12 23:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0109 Your 8 or 9 of December Windows Update (or its attached Servicing Stack Update) broke Audio Service | Microsoft Learn | 12/14 08:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0045 Fix Windows 10 computer stuck on Windows logo with spinning dots? | Microsoft Community Hub | 12/15 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
@@ -37,12 +37,16 @@ R0142 e.g., How to fix win32kfull.sys BSOD SYSTEM_SERVICE_EXCEPTION on my Window
 ### pc_technology
 R0048 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/15 14:34 feed_published | https://www.nichepcgamer.com/archives/post-134081.html | 元の日付 2026-12-15
 
-## discovery (346)
+## discovery (350)
 ### processors
 R0264 Host Setup - vGPU for Compute — Rack Scale GPU Virtualization | NVIDIA Docs | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0327 Intel MPI 2021.19: GPU offload Alltoall sends from outside the registered memory region (EFA "LKEY invalid" failure) | Intel Community | 12/11 13:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0369 How Much More Expensive Can GPUs Get? | Steam | 12/14 19:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0368 TechSpot - How Much More Expensive Can GPUs Get? | Steam | 12/14 19:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0367 F1 teams will finally be allowed to use GPUs and AI to design their cars | Steam | 12/15 13:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 R0060 Intel Core Ultra 200S Plus Processors Archives | Intel Gaming Access | 12/15 00:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 R0075 Principal Software Engineer - GPU Performance Optimization and Reliability | AMD | 12/15 06:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0366 TechSpot - F1 teams will finally be allowed to use GPUs and AI to design their cars | Steam | 12/15 13:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 R0020 CPU RTL Design Engineer in Boxborough, Massachusetts | Advanced Micro Devices, Inc | AMD | 12/16 14:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
 R0024 GPU System Software Engineer (AI) in MARKHAM, Canada | Advanced Micro Devices, Inc | AMD | 12/16 23:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
 ### semiconductors
@@ -53,10 +57,10 @@ R0056 Wafer Process/ Product Engineer in Hsinchu, Taiwan | Advanced Micro Device
 ### windows
 R0282 Exchange SE PrepareSchema causes Active Directory replication failure on Windows Server 2025 schema master | Microsoft Support | 12/11 04:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0281 Missing event logging providers on Exchange Server 2019 on Windows Server 2022 | Microsoft Support | 12/11 03:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0366 DSP ASIO Bridge - open-source VST3 & auto-rate ASIO bridge for Windows 11 | Audio Science Review (ASR) Forum | 12/15 14:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0370 DSP ASIO Bridge - open-source VST3 & auto-rate ASIO bridge for Windows 11 | Audio Science Review (ASR) Forum | 12/15 14:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 ### displays
 R0263 Plasma 6.8.4 multi-monitor setup lags out and completely unresponsive | NVIDIA Developer Forums | 12/11 06:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0367 Sennheiser IE 900 – Audiophile In-Ear Monitors | eu.sennheiser-hearing.com | 12/14 19:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0371 Sennheiser IE 900 – Audiophile In-Ear Monitors | eu.sennheiser-hearing.com | 12/14 19:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 ### pc_peripherals
 R0157 Excel LTSC 2021 – Ctrl + Mouse Wheel Zoom Not Working Even After Complete PC Replacement | Microsoft Learn | 12/13 15:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0027 Use artifacts with a keyboard or screen reader | Claude Help Center | 12/15 09:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
@@ -304,8 +308,3 @@ R0117 Microsoft Office | Microsoft Learn | 12/14 12:16 discovery_index | 見出�
 R0119 Microsoft Update Catalog | Microsoft Update Catalog | 12/14 18:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0113 My Microsoft word is not opening | Microsoft Learn | 12/14 16:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0124 Outlook Classic Gmail OAuth fails with localhost:8011 ERR_CONNECTION_REFUSED | Microsoft Community Hub | 12/14 01:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0107 Outlook.com keeps sending from my old alias (including via Microsoft Graph) | Microsoft Community Hub | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0098 PassHulk Password Manager | Microsoft Store | 12/14 19:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0105 PhonePcSync | Microsoft Store | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0123 Playground | NVIDIA | 12/14 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0093 Power Apps Developer Plan Guide: Features and Benefits - Power Platform | Microsoft Learn | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14

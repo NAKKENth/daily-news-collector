@@ -1,6 +1,5 @@
-# racing_games / 2026-12-13 / 候補 101–115
+# racing_games / 2026-12-13 / 候補 101–114
 
-- [Ultimate Sound by CEVITEE​ - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTFBjbzBpSm1XSmR2YVJBdWNFRVVCNVJrbEtYcWFDeXFfVWltam43VGdySmRwN1Rob2F4VTA3VEFDYWtSN1dpYzVvSjBaUHVucjJ3Z18xLWtIVktwNTd2cHpPUjNRcmwxVWhrSXZ0UWFfWDBCd0Fs?oc=5) — OverTake｜要確認｜2026-12-12T20:01:49+00:00 UTC｜discovery_index
 - [Vita Corsa – Career Mod 0.7.2 - overtake.gg](https://news.google.com/rss/articles/CBMifEFVX3lxTE44X21XNi1sUzJNSjZUc1R6ZmVwWGhhOTQ0a29jYld4alRjbk1FQTdEYm9FSUtGaDlVdVZ5RkI1eWM1TUk2aHlsMGpsZkh6Y2d2b3VQV0F0ZUpOZjZaOUdwLThRTkVLdVlVYVBfN085QXlPS3VPb1RZb1Vob1I?oc=5) — OverTake｜要確認｜2026-12-13T10:25:39+00:00 UTC｜discovery_index
 - [Yamauchi Wants to Keep Wheel Tuning Simple in Gran Turismo - GTPlanet](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlF4T1hUUTdLQmctN1pSZG5fcU1GUkVKWkc3dkptTkhhd0UwYzBoQUx3Q0hjb3pJLVY5U0JndW1vMFVadVhwZHoxSmpFeUFETTRxOTU3QnkzMm50dlQtbWlrZ2FrdUVNSVYwTzlYaVNtUUxtdHVZMFMzbkpSckQwdi1zRkJCcXFqQXZMTzZMUms1MmNxMHFWag?oc=5) — GTPlanet｜要確認｜2026-12-12T19:36:34+00:00 UTC｜discovery_index｜同一話題候補 e85052c35574
 - [Yellow Faith Mountain Complex 2 - overtake.gg](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0UklzVV9LN0NzVWk4Si12ckt1anRtLVZWSmhqcE0tQW5LUWdTM1QtdWZkSndNaTBKVmR3eFowX0ZKQzhPTmlNeWpCbEg3ek9pQ1B3LVFiUGl0aURmZnRQdS1JOFpNOFlZYmtlV2FoZTkxNUROWWpjZUVB?oc=5) — OverTake｜要確認｜2026-12-13T14:24:45+00:00 UTC｜discovery_index

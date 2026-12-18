@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-17 JST
-生成: 2026-12-18T01:16:41+00:00
-候補 151行 / 見出しグループ 147 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-18T07:21:26+00:00
+候補 170行 / 見出しグループ 160 / 同一見出し整理 10行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:partial, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:ok cap, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
 
 ## priority (26)
 ### racing_games
@@ -32,9 +32,9 @@ C0112 Updated: Le Mans Ultimate complete track list 2026 | Traxion | 12/17 22:41
 C0117 Merged PR #20211: patches: use same logic for loading patches in the patch manager and during boot | RPCS3/rpcs3 | 12/17 23:49 github_event | https://github.com/RPCS3/rpcs3/pull/20211
 C0097 xbased 1.3.9 | crazyriddler/xbased | 12/17 03:59 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.3.9
 ### handhelds
-C0151 ANBERNIC RG 47G1（Coming Soon） | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg-47g1
-C0149 ANBERNIC RG353PS | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg353ps
-C0150 Choose Your Handheld Console | ANBERNIC | 日時不明 unknown | https://anbernic.com/pages/handheld-console-guide
+C0170 ANBERNIC RG 47G1（Coming Soon） | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg-47g1
+C0168 ANBERNIC RG353PS | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg353ps
+C0169 Choose Your Handheld Console | ANBERNIC | 日時不明 unknown | https://anbernic.com/pages/handheld-console-guide
 C0115 Merged PR #3759: azahar-sa: v2127.1.1 | ROCKNIX/distribution | 12/17 22:54 github_event | https://github.com/ROCKNIX/distribution/pull/3759
 
 ## direct (6)
@@ -47,9 +47,14 @@ C0078 Pokémon Burning Sky Brings A Survival Horror Feel In New Fan Game | Retro
 C0095 Taki’s SuperStation Memory Cards are Finally Shipping Alongside Plenty of Product Updates | Retro Handhelds | 12/17 12:53 article_metadata | https://retrohandhelds.gg/takis-superstation-memory-cards-are-finally-shipping-alongside-plenty-of-product-updates
 C0077 The First GameCube Emulator For The PS3 Is Coming Soon | Retro Dodo | 12/17 02:04 article_metadata | https://retrododo.com/the-first-gamecube-emulator-for-the-ps3-is-coming-soon
 
-## discovery (115)
+## discovery (128)
 ### racing_games
+C0161 The Nintendo Switch 2 is getting more expensive later this year | Steam | 12/17 03:10 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:19cff937b596
+C0089 Hauptstadt Racer 42 Pits Extension 1.0 | overtake.gg | 12/17 00:46 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:1b78db653321
+C0164 David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a "place that's very dark" | Steam | 12/17 09:28 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:57881c1af6d5
 C0099 [OUTDATED] Game Over App EVO 1.0.9 | overtake.gg | 12/17 12:25 discovery_index | 見出し検索
+C0160 All challenges in Everything is Crab and how to unlock them | Steam | 12/17 04:11 discovery_index | 見出し検索
+C0157 All the Monopoly Go Super Soiree rewards | Steam | 12/17 07:06 discovery_index | 見出し検索
 C0132 AMS2 Cusom Event Hub 1.1.0 | overtake.gg | 12/17 17:55 discovery_index | 見出し検索
 C0086 Audi quattro Gr.4 – PX Rally Legends – Michèle Mouton Tribute 1 | overtake.gg | 12/17 00:32 discovery_index | 見出し検索
 C0133 Audi R8 GT4 — 20-Skin Staedtler Pack 1.0 | overtake.gg | 12/17 16:53 discovery_index | 見出し検索
@@ -65,12 +70,15 @@ C0056 Cranked | Steam | 12/17 04:51 discovery_index | 見出し検索
 C0068 DARK SOULS™: REMASTERED | Steam | 12/17 00:13 discovery_index | 見出し検索
 C0094 DiRT Legends 2026-12-16 | overtake.gg | 12/17 00:23 discovery_index | 見出し検索
 C0013 Easy Delivery Co. | Steam | 12/17 10:03 discovery_index | 見出し検索
-C0146 F1 1998 Real Weather Full Season Pack for Pure Planner 1.4 | overtake.gg | 12/17 09:53 discovery_index | 見出し検索
+C0146 F1 1998 Real Weather Full Season Pack for Pure Planner 1.5 | overtake.gg | 12/17 09:53 discovery_index | 見出し検索
 C0147 F1 2025 Real Weather Full Season Pack for Pure Planner 1.0 | overtake.gg | 12/17 13:47 discovery_index | 見出し検索
+C0158 FlatOut 4: Total Insanity VR Leaves PC VR Early Access Today With New Features & A New Price | Steam | 12/17 23:13 discovery_index | 見出し検索
 C0090 Formula-Z Apex V1.2 - Next-Gen F1/F2 Vector SimHub Dashboard - Reviews | overtake.gg | 12/17 02:14 discovery_index | 見出し検索
 C0087 Formula-Z Apex V1.2 - Next-Gen F1/F2 Vector SimHub Dashboard | overtake.gg | 12/17 01:59 discovery_index | 見出し検索
 C0074 Gas Station Simulator | Steam | 12/17 20:02 discovery_index | 見出し検索
-C0089 Hauptstadt Racer 42 Pits Extension 1.0 | overtake.gg | 12/17 00:46 discovery_index | 見出し検索
+C0156 GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback | Steam | 12/17 22:15 discovery_index | 見出し検索
+C0159 Glintseeker Island - 50,000+ Wishlists - Closed Playtest soon! | Steam | 12/17 21:29 discovery_index | 見出し検索
+C0163 Hardpack Rally - Launch day fixes: mouse steering, wheels, split screen and more | Steam | 12/17 15:51 discovery_index | 見出し検索
 C0139 Hulkenberg 2026 Helmet Monaco 1.0 | overtake.gg | 12/17 20:40 discovery_index | 見出し検索
 C0073 Immersive Trophies 1.0.15 | overtake.gg | 12/17 00:01 discovery_index | 見出し検索
 C0018 Le Mans Ultimate | Steam | 12/17 10:11 discovery_index | 見出し検索
@@ -105,9 +113,14 @@ C0044 Save 90% on Frostpunk on Steam | Steam | 12/17 05:46 discovery_index | 見
 C0072 Save 94% on Car Mechanic Simulator 2018 on Steam | Steam | 12/17 07:46 discovery_index | 見出し検索
 C0038 Screamer - Demo | Steam | 12/17 06:01 discovery_index | 見出し検索
 C0076 Sid Meier’s Civilization® VI | Steam | 12/17 10:03 discovery_index | 見出し検索
+C0151 Sonic Racing: CrossWorlds | Steam | 12/17 14:56 discovery_index | 4候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり
+C0149 Speed Rivals - Slot Racing - A New Kind of Track: Model Trains Is Here! | Steam | 12/17 04:34 discovery_index | 見出し検索
 C0136 SplitGear | Steam | 12/17 08:37 discovery_index | 見出し検索
+C0155 Star Wars: Galactic Racer Gets Local Splitscreen Multiplayer Next Year | Steam | 12/17 04:52 discovery_index | 見出し検索
 C0030 STAR WARS: Galactic Racer™ Deluxe Upgrade | Steam | 12/17 18:45 discovery_index | 見出し検索
 C0100 Storie da curatori in evidenza | Steam | 12/17 03:08 discovery_index | 見出し検索
+C0166 The Simpsons: Hit & Run (2027) | PCGamingWiki | 12/17 16:38 discovery_index | 見出し検索
+C0150 The Sonic Racing: CrossWorlds – Godzilla Pack is available now! | Steam | 12/17 15:04 discovery_index | 見出し検索
 C0091 The Tram | Steam | 12/17 02:27 discovery_index | 見出し検索
 C0008 Tom Clancy's Ghost Recon® Breakpoint | Steam | 12/17 03:56 discovery_index | 見出し検索
 C0098 Walking Keys - Easy Free Roam on-foot key configurator 0.3.1 | overtake.gg | 12/17 00:18 discovery_index | 見出し検索

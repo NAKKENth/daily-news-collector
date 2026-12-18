@@ -2091,6 +2091,14 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T15:00:00+00:00",
           "title": "The Android Authority Best of 2026 Awards: All the winners! - Android Authority"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMExHY3VzWGlSOUx3M2lwa2lxV1FXNDhCWDU2Tlg0ZFNSSXFNTnRvdDFLaGJMR0trbjZzTkM4dExRUWdqUDR0ZDFqdHJ4cW45Tjc5VlBHMHpFdGNUdl9wSEJYUkczaG1iVUx0dW0wbXVYYVhGdlpFY1FnR1otMmRad1hpSWJNdw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T15:00:00+00:00",
+          "title": "The Android Authority Best of 2026 Awards: All the winners! - Android Authority"
         }
       ]
     },
@@ -2321,6 +2329,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1b78db653321",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGRDQkRPWlJqRTJlRi1fM2p1UGxKajdhT0UwQlFTWDk2amZsZndyNmY2Mjk0T3djMWZpLU4wVE1HcVJXdEdYQ05ocVNBakkybjFKRVJuc2otLXVCRFpSeTlKQ2RnR2lwSVNndWhuU3Q4MFJzV3F5Szh6UWwyckd5cWxZcjMteDVMZEE?oc=5",
@@ -3841,11 +3850,11 @@
     {
       "id": "2ee2dca8c245449657dab1e8",
       "topic": "racing_games",
-      "title": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.4 - overtake.gg",
+      "title": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.5 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUlY0aTk1QkJybXJlQzEybHBfTER0d1JocG1xYm5mSWtJTlZUbmk0RkpHV1ZsbUJ4ejJQRkZTdVhoVWhSMWcxYjVLOGlsOG03VU9PUkRfU0pmTE5MOEx1c2QwTUhXX1E4VVJMVm5UbU1IVzA1SVNsckkxRlpEUVUzVEsweTNWR1NFMENpTnN0cDRLbVM2a3RPV3VlTQ?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.4 overtake.gg",
+      "description": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.5 overtake.gg",
       "published_utc": "2026-12-17T00:53:28+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
@@ -3860,7 +3869,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T00:53:28+00:00",
-          "title": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.4 - overtake.gg"
+          "title": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.5 - overtake.gg"
         }
       ]
     },
@@ -3913,6 +3922,505 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T11:38:54+00:00",
           "title": "Assetto Corsa EVO Freeroam Player Limit Increased: Experimental Steam Branch | Page 2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f3748f18654f22d576a20fde",
+      "topic": "racing_games",
+      "title": "Speed Rivals - Slot Racing - A New Kind of Track: Model Trains Is Here! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ2NqLXU4akRrX2dDRnkwcHV1LXVEb0h4T0RPc09GdUJibTBEWkF2NndpSHRMMi1YbUgwUkRscS1xeUVJNGsxamExREQtSHNxMXJvYXpTNUc5dEw4WEhHSWlzWXBSWnlPYVhBbjJDc3RPMGl1NVZOZW1HSkFTLVVTYnkwcVhFdG1tb3c?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Speed Rivals - Slot Racing - A New Kind of Track: Model Trains Is Here! Steam",
+      "published_utc": "2026-12-16T19:34:34+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ2NqLXU4akRrX2dDRnkwcHV1LXVEb0h4T0RPc09GdUJibTBEWkF2NndpSHRMMi1YbUgwUkRscS1xeUVJNGsxamExREQtSHNxMXJvYXpTNUc5dEw4WEhHSWlzWXBSWnlPYVhBbjJDc3RPMGl1NVZOZW1HSkFTLVVTYnkwcVhFdG1tb3c?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T19:34:34+00:00",
+          "title": "Speed Rivals - Slot Racing - A New Kind of Track: Model Trains Is Here! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "190cb2c6b81b17126e3d4c7d",
+      "topic": "racing_games",
+      "title": "The Sonic Racing: CrossWorlds – Godzilla Pack is available now! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeE9ueVZpR0czWDFVR1QzenI1VDhkVUgtR2NKV2FsZjlBdTZyQkJDRVVjUkJOVDhqMmd3ZlpLWUczRWRROS1qTllxT1Z1MnBOdTkwVTB4NUhEaGh6bmRTQ0x5LUF5Tkt3UW5IUjdVVjA0N21BRFYtcHpjSHJ6b2k2MHdJb1YyUQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Sonic Racing: CrossWorlds – Godzilla Pack is available now! Steam",
+      "published_utc": "2026-12-17T06:04:39+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeE9ueVZpR0czWDFVR1QzenI1VDhkVUgtR2NKV2FsZjlBdTZyQkJDRVVjUkJOVDhqMmd3ZlpLWUczRWRROS1qTllxT1Z1MnBOdTkwVTB4NUhEaGh6bmRTQ0x5LUF5Tkt3UW5IUjdVVjA0N21BRFYtcHpjSHJ6b2k2MHdJb1YyUQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T06:04:39+00:00",
+          "title": "The Sonic Racing: CrossWorlds – Godzilla Pack is available now! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bd8f2d098e852c9a2a451feb",
+      "topic": "racing_games",
+      "title": "Sonic Racing: CrossWorlds - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHB4NnFiQUxqYXc2TUZCX2FWWmNpMDVzVDRVX09CV3N4dGVBTmZSMU1GQ1U2cHhvaF9RTzJxS0xLRHcyOFpmNEx1cFlkS21pR0pkejQzcGdxRUhiLTBYMTdSSnJZVm5yamd5aFoxd296N3JpaGZmZ18ySlU1M1pPdGNRd3Ezd3hy?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sonic Racing: CrossWorlds Steam",
+      "published_utc": "2026-12-17T05:56:50+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHB4NnFiQUxqYXc2TUZCX2FWWmNpMDVzVDRVX09CV3N4dGVBTmZSMU1GQ1U2cHhvaF9RTzJxS0xLRHcyOFpmNEx1cFlkS21pR0pkejQzcGdxRUhiLTBYMTdSSnJZVm5yamd5aFoxd296N3JpaGZmZ18ySlU1M1pPdGNRd3Ezd3hy?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T05:56:50+00:00",
+          "title": "Sonic Racing: CrossWorlds - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bddadf37bc54d52c4553598d",
+      "topic": "racing_games",
+      "title": "Sonic Racing: CrossWorlds - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGJrNVQ4SjlVSkhvY0ZFbWdINi1CaEN3M3JGcmI0em1UVVl1SDNpQnpGNUR4OEdPX0pQNHBtSFlVSzhTN0hRV29ESDVJM01QMzFVYm9sSGdOdUhCaVEwLWVGZHBnRzZ3ODd5NVVYR0Y1Vlg3R1Rwc1ZBUS1tTXZULXZmMkRVcjdh?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sonic Racing: CrossWorlds Steam",
+      "published_utc": "2026-12-17T06:09:27+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGJrNVQ4SjlVSkhvY0ZFbWdINi1CaEN3M3JGcmI0em1UVVl1SDNpQnpGNUR4OEdPX0pQNHBtSFlVSzhTN0hRV29ESDVJM01QMzFVYm9sSGdOdUhCaVEwLWVGZHBnRzZ3ODd5NVVYR0Y1Vlg3R1Rwc1ZBUS1tTXZULXZmMkRVcjdh?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T06:09:27+00:00",
+          "title": "Sonic Racing: CrossWorlds - Steam"
+        }
+      ]
+    },
+    {
+      "id": "80d2383def13744556b281fa",
+      "topic": "racing_games",
+      "title": "Sonic Racing: CrossWorlds - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWk1ZZDhFRXNtNmpwUDJSU3RYSFFDYnU1aVhCRUlIdWo1MnJFYkpYUElqYU1YZ3gweUZqc1p0YVJEby1kSGRyMFlaMzdlckpwSXI2VDFzeWNiWHpFRUF6X3FJTEtzNTRUdjdVQXlTY3lobVJkdjRNT0YyTXZxUExmdS1CUXFHZjdM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sonic Racing: CrossWorlds Steam",
+      "published_utc": "2026-12-17T05:57:04+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWk1ZZDhFRXNtNmpwUDJSU3RYSFFDYnU1aVhCRUlIdWo1MnJFYkpYUElqYU1YZ3gweUZqc1p0YVJEby1kSGRyMFlaMzdlckpwSXI2VDFzeWNiWHpFRUF6X3FJTEtzNTRUdjdVQXlTY3lobVJkdjRNT0YyTXZxUExmdS1CUXFHZjdM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T05:57:04+00:00",
+          "title": "Sonic Racing: CrossWorlds - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0b11d26174710d09e4e0c0bc",
+      "topic": "racing_games",
+      "title": "Sonic Racing: CrossWorlds - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXNMZHpqT2VBYlpFbVFIUnRHaWVXdHdCWXUtUE5kOFNxVUxKOWthT2V4X3J1cTJoOXRqT1JZTDBxT05oWWVkNmJ3U3hRT0R5eGZGR0ZjRmZMOHQ5OHVXTnhaMkstZlZrMXJPV3ZQckUwTGtXTzk3TS1rRkFmcG04TlZuazFDZkU?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Sonic Racing: CrossWorlds Steam",
+      "published_utc": "2026-12-17T06:10:40+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXNMZHpqT2VBYlpFbVFIUnRHaWVXdHdCWXUtUE5kOFNxVUxKOWthT2V4X3J1cTJoOXRqT1JZTDBxT05oWWVkNmJ3U3hRT0R5eGZGR0ZjRmZMOHQ5OHVXTnhaMkstZlZrMXJPV3ZQckUwTGtXTzk3TS1rRkFmcG04TlZuazFDZkU?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T06:10:40+00:00",
+          "title": "Sonic Racing: CrossWorlds - Steam"
+        }
+      ]
+    },
+    {
+      "id": "09f93d39b5bd867cc1181683",
+      "topic": "racing_games",
+      "title": "Star Wars: Galactic Racer Gets Local Splitscreen Multiplayer Next Year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORm5qM3BFdUh0cmotcUxZRTJRTUwwbUN1RFB0cE54QVZ6V0NCemg5V1BKMmhYSThDendYTlVsblhkbW1MY2tCdTBrWmNiOUh5YzhXd0xiaGY3ZjZORzhFdmhmZEJqSzUwcmh5WFhOVm5tMlgxUzQ0VHl6cHB2dW5IeGthOWVDbC01TkE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Star Wars: Galactic Racer Gets Local Splitscreen Multiplayer Next Year Steam",
+      "published_utc": "2026-12-16T19:52:36+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORm5qM3BFdUh0cmotcUxZRTJRTUwwbUN1RFB0cE54QVZ6V0NCemg5V1BKMmhYSThDendYTlVsblhkbW1MY2tCdTBrWmNiOUh5YzhXd0xiaGY3ZjZORzhFdmhmZEJqSzUwcmh5WFhOVm5tMlgxUzQ0VHl6cHB2dW5IeGthOWVDbC01TkE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T19:52:36+00:00",
+          "title": "Star Wars: Galactic Racer Gets Local Splitscreen Multiplayer Next Year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fda77a3a6c9ebcf6764b665e",
+      "topic": "racing_games",
+      "title": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaG1adUt5empQdHRKRTJqUC1CZTR3dlY2T1kzVU5mZUNMYTI4a3N4cmlaRnNxVzdmQ3h5VXEtMTNkeXVnT3ltbFBmWkl6Um5KNlhTNDM5blljMFBGWFpabjB5ek55LWVzQVZDOFNXSkNmc2ItbEhobnYtTXdFdXNyMmU1Ml83dUlaWEE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback Steam",
+      "published_utc": "2026-12-17T13:15:54+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaG1adUt5empQdHRKRTJqUC1CZTR3dlY2T1kzVU5mZUNMYTI4a3N4cmlaRnNxVzdmQ3h5VXEtMTNkeXVnT3ltbFBmWkl6Um5KNlhTNDM5blljMFBGWFpabjB5ek55LWVzQVZDOFNXSkNmc2ItbEhobnYtTXdFdXNyMmU1Ml83dUlaWEE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:15:54+00:00",
+          "title": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ff869d7d918f9056defd0c56",
+      "topic": "racing_games",
+      "title": "All the Monopoly Go Super Soiree rewards - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUM2OUQ1bER3OE5ybWFyeHdFdkFKYUlPUGFZRFJBUWtJRDVxMjJ1eG5mT01pNkRjQlV6c2tqMlkzWTlQNVR1TUdJVHJLU21fN2FNUUp2bzJtVDFDNGlkT0VzYXhvbmpMUTdNck0tbW5TMk9lVld1ZFJMcVN3YWUzdFoybm1YbEpxT05oOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "All the Monopoly Go Super Soiree rewards Steam",
+      "published_utc": "2026-12-16T22:06:12+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZUM2OUQ1bER3OE5ybWFyeHdFdkFKYUlPUGFZRFJBUWtJRDVxMjJ1eG5mT01pNkRjQlV6c2tqMlkzWTlQNVR1TUdJVHJLU21fN2FNUUp2bzJtVDFDNGlkT0VzYXhvbmpMUTdNck0tbW5TMk9lVld1ZFJMcVN3YWUzdFoybm1YbEpxT05oOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T22:06:12+00:00",
+          "title": "All the Monopoly Go Super Soiree rewards - Steam"
+        }
+      ]
+    },
+    {
+      "id": "491cb0c2799f310906216628",
+      "topic": "racing_games",
+      "title": "FlatOut 4: Total Insanity VR Leaves PC VR Early Access Today With New Features & A New Price - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVHBqZ00wb2dWQ2E1RjF0ZkUya09sNnlhUklHZDJEUktMdlNqbTB5MVhXSGUzMVdNQVpDRFBrSWwwZGJKLW12ZkcybTVHX1F2ZGZDaGxTOS1MbC1MOTZsQjVwVng1REFyTzBjVGF4SEdjb09zOG5tUWVHSGZPUWpKVlRYdWRKSkVPbEE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "FlatOut 4: Total Insanity VR Leaves PC VR Early Access Today With New Features & A New Price Steam",
+      "published_utc": "2026-12-17T14:13:56+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVHBqZ00wb2dWQ2E1RjF0ZkUya09sNnlhUklHZDJEUktMdlNqbTB5MVhXSGUzMVdNQVpDRFBrSWwwZGJKLW12ZkcybTVHX1F2ZGZDaGxTOS1MbC1MOTZsQjVwVng1REFyTzBjVGF4SEdjb09zOG5tUWVHSGZPUWpKVlRYdWRKSkVPbEE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:13:56+00:00",
+          "title": "FlatOut 4: Total Insanity VR Leaves PC VR Early Access Today With New Features & A New Price - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3fabbfa5c969aacfab4c6642",
+      "topic": "racing_games",
+      "title": "Glintseeker Island - 50,000+ Wishlists - Closed Playtest soon! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQREFabmVVMGd3YTBmdUFDM0JsS3FSaEdqM0ZpeHBsNDVhTUJfd0paUFp4Yi1lTlhrQVVFalYtWDBwRk16RnFodVFnTFZDLWRTMkI3UGxmNFVGUk1CNlJhd1JfcnFFRVNhTFZJam9FQkZqVWtEblZVSk1LQXlNbnprWVp4ZkVOMmd5?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Glintseeker Island - 50,000+ Wishlists - Closed Playtest soon! Steam",
+      "published_utc": "2026-12-17T12:29:49+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQREFabmVVMGd3YTBmdUFDM0JsS3FSaEdqM0ZpeHBsNDVhTUJfd0paUFp4Yi1lTlhrQVVFalYtWDBwRk16RnFodVFnTFZDLWRTMkI3UGxmNFVGUk1CNlJhd1JfcnFFRVNhTFZJam9FQkZqVWtEblZVSk1LQXlNbnprWVp4ZkVOMmd5?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T12:29:49+00:00",
+          "title": "Glintseeker Island - 50,000+ Wishlists - Closed Playtest soon! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "48fbdb61bd7c5aa86523ab3a",
+      "topic": "racing_games",
+      "title": "All challenges in Everything is Crab and how to unlock them - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamNRajhSTUo2dnl6Ry1HUThGSzdrUHR1MDFmSk94amlPQ1JmSkFEQjZnMWROZ2F2THViSGlfQURfZHNIX2FPTmx2LTM2dU1YQ1FfckJVbmFBdGhjUjUtdGw2U3BxZGo4dzh4eFpxcl9ucmVpZFBJaVNUM3EtU3RNMXdiU2xDVDg1?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "All challenges in Everything is Crab and how to unlock them Steam",
+      "published_utc": "2026-12-16T19:11:20+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamNRajhSTUo2dnl6Ry1HUThGSzdrUHR1MDFmSk94amlPQ1JmSkFEQjZnMWROZ2F2THViSGlfQURfZHNIX2FPTmx2LTM2dU1YQ1FfckJVbmFBdGhjUjUtdGw2U3BxZGo4dzh4eFpxcl9ucmVpZFBJaVNUM3EtU3RNMXdiU2xDVDg1?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T19:11:20+00:00",
+          "title": "All challenges in Everything is Crab and how to unlock them - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bdbddb404df624db933974c7",
+      "topic": "racing_games",
+      "title": "The Nintendo Switch 2 is getting more expensive later this year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3hGNDVOSVVFUTlnZU9uclJNRTdFekhDWXZteG15bXpRWlQ0LWFRTThHWGJmT2RZVlpOVHdsRnVQcDdCcV84d1dGejgteDRqU2w2SXBCWmZPNjMyM1haaDMtSHRkTkFnOHB3QS14Z2tENTVfRFRHZWxMN0lKQXpPbDlyNHBibDZLZ202MQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Nintendo Switch 2 is getting more expensive later this year Steam",
+      "published_utc": "2026-12-16T18:10:35+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "19cff937b596",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3hGNDVOSVVFUTlnZU9uclJNRTdFekhDWXZteG15bXpRWlQ0LWFRTThHWGJmT2RZVlpOVHdsRnVQcDdCcV84d1dGejgteDRqU2w2SXBCWmZPNjMyM1haaDMtSHRkTkFnOHB3QS14Z2tENTVfRFRHZWxMN0lKQXpPbDlyNHBibDZLZ202MQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:10:35+00:00",
+          "title": "The Nintendo Switch 2 is getting more expensive later this year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3c39685ed3107538d1d59e4d",
+      "topic": "racing_games",
+      "title": "The Nintendo Switch 2 is getting more expensive later this year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3RoMVhYNjVlZUo5MC1nMTRScldHdExqYlQ0QUY5bHpBQ2V1Vmk0WlhqWWRBLW80Mmdqa2NRRzU1dC1XUEU3d1JzTUVNbU9NcHQyWlBtYWc2QVhMM3Y1MEd4ak93bzdtTXBOUWJhYlc2dUwtUHlrYnV6cXZMaVk0NG1IeWZ2YURZZXc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Nintendo Switch 2 is getting more expensive later this year Steam",
+      "published_utc": "2026-12-16T18:14:23+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "19cff937b596",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb3RoMVhYNjVlZUo5MC1nMTRScldHdExqYlQ0QUY5bHpBQ2V1Vmk0WlhqWWRBLW80Mmdqa2NRRzU1dC1XUEU3d1JzTUVNbU9NcHQyWlBtYWc2QVhMM3Y1MEd4ak93bzdtTXBOUWJhYlc2dUwtUHlrYnV6cXZMaVk0NG1IeWZ2YURZZXc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:14:23+00:00",
+          "title": "The Nintendo Switch 2 is getting more expensive later this year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6523540328c8d250acde5fb2",
+      "topic": "racing_games",
+      "title": "Hardpack Rally - Launch day fixes: mouse steering, wheels, split screen and more - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LemxPeXQ1c0Fsazkxb0VEUDZ4cW1GM1BwZDk5Ri1lZEwxMzdsZ3k4MnhOc1RKUmZMZVljMkc1aVFMWndEZFhtSFBsNExXUmRvV0tIaDdWQVZDWjRndVN4WjRma1hoTDd6RVBFVW9LZ0RTcDJQMkpjaTNVUQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Hardpack Rally - Launch day fixes: mouse steering, wheels, split screen and more Steam",
+      "published_utc": "2026-12-17T06:51:16+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LemxPeXQ1c0Fsazkxb0VEUDZ4cW1GM1BwZDk5Ri1lZEwxMzdsZ3k4MnhOc1RKUmZMZVljMkc1aVFMWndEZFhtSFBsNExXUmRvV0tIaDdWQVZDWjRndVN4WjRma1hoTDd6RVBFVW9LZ0RTcDJQMkpjaTNVUQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T06:51:16+00:00",
+          "title": "Hardpack Rally - Launch day fixes: mouse steering, wheels, split screen and more - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ca5a82fa5bd0f28755f6eee0",
+      "topic": "racing_games",
+      "title": "David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a \"place that's very dark\" - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3A4QTZDMmp4VEpMaDI1Ti1nQ2xDVTdvT08wLVlSc0JKRFoxSkRsNm02VGtDeFN2YUhzRUkwXzVxc19GMTJObGprMFozWFlQTHJjUVo4TzE4UWUyNDRiSnRKUFR5a0Q0RjVIM0RzaHk2al9lZlZyLTFZN2xfa0FEOWZUOGxNSTZLSndaZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a \"place that's very dark\" Steam",
+      "published_utc": "2026-12-17T00:28:19+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "57881c1af6d5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3A4QTZDMmp4VEpMaDI1Ti1nQ2xDVTdvT08wLVlSc0JKRFoxSkRsNm02VGtDeFN2YUhzRUkwXzVxc19GMTJObGprMFozWFlQTHJjUVo4TzE4UWUyNDRiSnRKUFR5a0Q0RjVIM0RzaHk2al9lZlZyLTFZN2xfa0FEOWZUOGxNSTZLSndaZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T00:28:19+00:00",
+          "title": "David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a \"place that's very dark\" - Steam"
+        }
+      ]
+    },
+    {
+      "id": "76cacbe7a6e1caeb8d7719a6",
+      "topic": "racing_games",
+      "title": "David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a \"place that's very dark\" - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnA4Y1VZbXYzRlJYSHJLV1lObHpSeGdkUXAzYTNfaWpIMDRTRmFxQTV5T0VXUjhJb1k2QnRyQjJWTW1CclhMUlpnTkxzSnkwVThFR21rLW12RGVJbDZ1OHFtMERyZ1ViM2tRVy0xZWxQRUtYTzFGdkhVMTZua25oZURqVW1OVlhIR2c?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a \"place that's very dark\" Steam",
+      "published_utc": "2026-12-17T01:13:42+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "57881c1af6d5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnA4Y1VZbXYzRlJYSHJLV1lObHpSeGdkUXAzYTNfaWpIMDRTRmFxQTV5T0VXUjhJb1k2QnRyQjJWTW1CclhMUlpnTkxzSnkwVThFR21rLW12RGVJbDZ1OHFtMERyZ1ViM2tRVy0xZWxQRUtYTzFGdkhVMTZua25oZURqVW1OVlhIR2c?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:13:42+00:00",
+          "title": "David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a \"place that's very dark\" - Steam"
+        }
+      ]
+    },
+    {
+      "id": "78d0ee1cdd61f11ce97f6fd3",
+      "topic": "racing_games",
+      "title": "The Simpsons: Hit & Run (2027) - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81N0s4UDU5RFJsbU1aZHFpVm9fSHdFcEdrMmZOb2hVUjREOGx3emxfdGljNE1hRGxycnNwRHc0bHdENVo1R2h4YUNPMjg2UC1zSUVwT0RpOU5vNlNHS1hrTC12dHlsY000MUxxUTNBWUdaTEZU?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "The Simpsons: Hit & Run (2027) PCGamingWiki",
+      "published_utc": "2026-12-17T07:38:48+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81N0s4UDU5RFJsbU1aZHFpVm9fSHdFcEdrMmZOb2hVUjREOGx3emxfdGljNE1hRGxycnNwRHc0bHdENVo1R2h4YUNPMjg2UC1zSUVwT0RpOU5vNlNHS1hrTC12dHlsY000MUxxUTNBWUdaTEZU?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T07:38:48+00:00",
+          "title": "The Simpsons: Hit & Run (2027) - PCGamingWiki"
+        }
+      ]
+    },
+    {
+      "id": "1d474f2b1216c3844b891346",
+      "topic": "racing_games",
+      "title": "Hauptstadt Racer 42 Pits Extension 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2IzaXlZeDRxczhKb2hCUU5JQ1h4SURHVFRmM2x6S0FVSVdYcWxfTGpjOVhSemQzVlVvYndPZW9jY1F5d0FscWpjeXVrUkRQa1N6N3ZDWUdvR2VjeHJqYUhHRG56VHl3WlBOSUV0SWxHU1JEY3NKRXg3Vm1RM1ozZA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Hauptstadt Racer 42 Pits Extension 1.0 overtake.gg",
+      "published_utc": "2026-12-16T15:46:23+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1b78db653321",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV2IzaXlZeDRxczhKb2hCUU5JQ1h4SURHVFRmM2x6S0FVSVdYcWxfTGpjOVhSemQzVlVvYndPZW9jY1F5d0FscWpjeXVrUkRQa1N6N3ZDWUdvR2VjeHJqYUhHRG56VHl3WlBOSUV0SWxHU1JEY3NKRXg3Vm1RM1ozZA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T15:46:23+00:00",
+          "title": "Hauptstadt Racer 42 Pits Extension 1.0 - overtake.gg"
         }
       ]
     }

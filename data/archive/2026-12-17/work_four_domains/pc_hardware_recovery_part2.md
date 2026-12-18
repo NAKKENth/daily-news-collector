@@ -1,6 +1,11 @@
-# pc_hardware_recovery | 2026-12-17 JST | 2026-12-18T01:16:41+00:00 | 候補のみ
-## discovery (346)
+# pc_hardware_recovery | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
+## discovery (350)
 ### pc_technology
+R0107 Outlook.com keeps sending from my old alias (including via Microsoft Graph) | Microsoft Community Hub | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0098 PassHulk Password Manager | Microsoft Store | 12/14 19:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0105 PhonePcSync | Microsoft Store | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0123 Playground | NVIDIA | 12/14 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0093 Power Apps Developer Plan Guide: Features and Benefits - Power Platform | Microsoft Learn | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0088 Power BI December 2026 Feature Summary | Microsoft Fabric Community | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0084 psuctl | Microsoft Store | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0099 Pulse Warden | Microsoft Store | 12/14 18:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14

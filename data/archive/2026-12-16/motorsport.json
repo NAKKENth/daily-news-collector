@@ -266,6 +266,32 @@
       ]
     },
     {
+      "id": "0192cfcd3c80c7da52aafaf9",
+      "topic": "NASCAR",
+      "title": "Ryan Blaney - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aU1pJLUh0OGNJSlpFd3h2LVB4VHpQUTd4WGFzMjl6WlFJRDRJOW9qWVd6VGxoUmliV1JfZlNUU2pTT3pzRENuS2tDaWJTSGRaV0lSLUhB?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ryan Blaney NASCAR.com",
+      "published_utc": "2026-12-16T05:48:03+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aU1pJLUh0OGNJSlpFd3h2LVB4VHpQUTd4WGFzMjl6WlFJRDRJOW9qWVd6VGxoUmliV1JfZlNUU2pTT3pzRENuS2tDaWJTSGRaV0lSLUhB?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T05:48:03+00:00",
+          "title": "Ryan Blaney - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "e6d79d3781763f5bf6e07353",
       "topic": "F1",
       "title": "F1 Glossary (K-O) - Formula 1",
@@ -500,14 +526,14 @@
       ]
     },
     {
-      "id": "1d2c1b8011350e04d122b3e2",
-      "topic": "F1",
-      "title": "Esteban Ocon News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WY1hEX1lfOGtNaGwzTk9CYkNCWExDV2ZINU9qcXhsakxGS29QR3lCYlRDN3Jhd0F2VkxoTnZ5MFFHcEtsN3BBSzh3NDV4YjVVQUVWR1JCQQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Esteban Ocon News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-16T14:05:28+00:00",
+      "id": "05637670f4115fd231718f5d",
+      "topic": "NASCAR",
+      "title": "Denny Hamlin - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Denny Hamlin NASCAR.com",
+      "published_utc": "2026-12-16T09:53:27+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -516,12 +542,12 @@
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WY1hEX1lfOGtNaGwzTk9CYkNCWExDV2ZINU9qcXhsakxGS29QR3lCYlRDN3Jhd0F2VkxoTnZ5MFFHcEtsN3BBSzh3NDV4YjVVQUVWR1JCQQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T14:05:28+00:00",
-          "title": "Esteban Ocon News, Results, Career, Biography & Standings - PlanetF1"
+          "published_utc": "2026-12-16T09:53:27+00:00",
+          "title": "Denny Hamlin - NASCAR.com"
         }
       ]
     },
@@ -12380,6 +12406,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T17:45:06+00:00",
           "title": "van Landuyt - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "45adadb84ae0c1e8280ec307",
+      "topic": "WRC",
+      "title": "Final results – Rallijs Sarma 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hUGhRVmpjdDhoRGlHVVBwUkYxRGFaTVV1V3pyRDhCU3Y3UzJZUGFJYmstUXFpVnZBRTJCVGFWSDEwbHV1cmF5WVhMTnQ0T1kwQ0NxUXIzVmxsQnljdXAwaElvbzdndFlSZmVwcEF0dXhLSjVNUXJLUE9R?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final results – Rallijs Sarma 2027 eWRC-results.com",
+      "published_utc": "2026-12-16T14:40:45+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hUGhRVmpjdDhoRGlHVVBwUkYxRGFaTVV1V3pyRDhCU3Y3UzJZUGFJYmstUXFpVnZBRTJCVGFWSDEwbHV1cmF5WVhMTnQ0T1kwQ0NxUXIzVmxsQnljdXAwaElvbzdndFlSZmVwcEF0dXhLSjVNUXJLUE9R?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:40:45+00:00",
+          "title": "Final results – Rallijs Sarma 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9566612093e28d04af4984f1",
+      "topic": "WRC",
+      "title": "Final results · Tulemused – Lõuna-Eesti Ralli 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NM1J2YmxqazB3UTg1ajk4Y0JzaXpJTm10YmNFRUp5NWhUUlU4aUJzQnVKeHlfdWFtcHpnNzRIRkhKWkVLM2J5UVJtRkR0TEV3Z0hreHIwXzdoaHA4OVZYek5ZSnBNRzhoTm94NHhZUkpLak9zQVlTc3ByX1EzUEE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final results · Tulemused – Lõuna-Eesti Ralli 2027 eWRC-results.com",
+      "published_utc": "2026-12-16T14:29:32+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NM1J2YmxqazB3UTg1ajk4Y0JzaXpJTm10YmNFRUp5NWhUUlU4aUJzQnVKeHlfdWFtcHpnNzRIRkhKWkVLM2J5UVJtRkR0TEV3Z0hreHIwXzdoaHA4OVZYek5ZSnBNRzhoTm94NHhZUkpLak9zQVlTc3ByX1EzUEE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:29:32+00:00",
+          "title": "Final results · Tulemused – Lõuna-Eesti Ralli 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b3e3e423dc4f78972eba92ed",
+      "topic": "WRC",
+      "title": "Final results – Rallijs Madona 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VR1lVTmJucUhod1hldVFtV29qQ0ZSSkhxSktmd0hJMTdDU1FObjhzd0FhY3YtQnI0eDYwclRsNWhtZW5lVTcxejJybW8xWjdBMlJYaDVqQVZPbEFzVVVSZk1MNkdBS0RMOEJZYkRHd1VQRFZ5VHBDM0E1MA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Final results – Rallijs Madona 2027 eWRC-results.com",
+      "published_utc": "2026-12-16T14:35:08+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VR1lVTmJucUhod1hldVFtV29qQ0ZSSkhxSktmd0hJMTdDU1FObjhzd0FhY3YtQnI0eDYwclRsNWhtZW5lVTcxejJybW8xWjdBMlJYaDVqQVZPbEFzVVVSZk1MNkdBS0RMOEJZYkRHd1VQRFZ5VHBDM0E1MA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:35:08+00:00",
+          "title": "Final results – Rallijs Madona 2027 - eWRC-results.com"
         }
       ]
     }

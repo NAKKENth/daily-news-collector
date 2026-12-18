@@ -867,6 +867,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "c138140177af",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWlp4ZkJOb1FtZGxrNl9TSjVZY1VweDUwYkJjMS1uczZickhwNHJlV29tU2tncndiaFg5eUtWWWh6RGpnOTdJQkVaWHoxTXU5TTZYMzBwTm4xWHhfR2xrRVFVdExyV05JX2NMZWE5SzFvYXRnNEZ2WXBja19VSVZpcHZPdFVvcHRXci02V005Mm0zeXZmMV9JcHZWY3FWX1ZVWFFfRTVIMUM?oc=5",
@@ -1664,6 +1665,7 @@
       "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "dc8371bc733e",
       "sources": [
         {
           "url": "https://hifigo.com/blogs/news/juzear-light-shuttle-wins-headfonics-best-universal-iem-of-2026-bang-for-buck-award",
@@ -3423,6 +3425,325 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T13:23:34+00:00",
           "title": "Colour OS 17 Update Issue - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "7ae9eb8ce99c3068fc192bf0",
+      "topic": "wired",
+      "title": "Juzear Light Shuttle Wins Headfonics \"Best Universal IEM of 2026 Bang for Buck\" Award!!",
+      "url": "https://hifigo.com/blogs/news/juzear-light-shuttle-headfonics-2026",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "As 2026 comes to an end, we are thrilled to share an exciting milestone for one of the year’s standout products, we are talking about the Juzear Light Shuttle here. The renowned publication house, “Headfonics” has officially announced the Light Shuttle as their “Best Universal IEM of 2026” award. For the past many year",
+      "published_utc": "2026-12-17T10:53:14+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "dc8371bc733e",
+      "sources": [
+        {
+          "url": "https://hifigo.com/blogs/news/juzear-light-shuttle-headfonics-2026",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-17T10:53:14+00:00",
+          "title": "Juzear Light Shuttle Wins Headfonics \"Best Universal IEM of 2026 Bang for Buck\" Award!!"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T05:53:14-05:00",
+      "article_modified_raw": "2026-12-17T05:59:13-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "3b1c61d944485e556a43283b",
+      "topic": "wired",
+      "title": "Campfire Audio、青い半透明筐体のシングルダイナミックイヤホン「Cascara MK2」",
+      "url": "http://www.phileweb.com/news/d-av/202612/18/66650.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ミックスウェーブは、同社取り扱いブランドCampfire Audioから、10mmデュアルマグネット・ダイナミックドライバー1基を搭載する有線イヤホン「Cascara MK2」を、2027年1月下旬に発売する。",
+      "published_utc": "2026-12-17T09:44:12+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/18/66650.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T09:44:12+00:00",
+          "title": "Campfire Audio、青い半透明筐体のシングルダイナミックイヤホン「Cascara MK2」"
+        }
+      ]
+    },
+    {
+      "id": "3cdbc33b25d4336289a2a40a",
+      "topic": "portable_dac",
+      "title": "HiBy、シースルーデザインと有機ELディスプレイを両立したポータブルDAC／アンプ「FC6 II」",
+      "url": "http://www.phileweb.com/news/d-av/202612/18/66656.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ミックスウェーブは、同社取り扱いブランドHiBy Music（ハイビーミュージック）から、内部回路の見えるシースルーウインドウと1.6型有機ELディスプレイを表裏に搭載したスティック型USB-DAC／アンプ「FC6 II」を、12月25日（金）に発売する。",
+      "published_utc": "2026-12-17T08:31:33+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/18/66656.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T08:31:33+00:00",
+          "title": "HiBy、シースルーデザインと有機ELディスプレイを両立したポータブルDAC／アンプ「FC6 II」"
+        }
+      ]
+    },
+    {
+      "id": "5ad0a832502b814cab3d12a1",
+      "topic": "wired",
+      "title": "Maestraudio、バランス接続用に再チューニングしたハイブリッドイヤホン「MAPro2000 Type-S」",
+      "url": "http://www.phileweb.com/news/d-av/202612/18/66654.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "アユートは、同社取り扱いブランドのMaestraudio（マエストローディオ）より、バランス接続を想定したリチューニングを施した限定生産イヤホン「MAPro2000 Type-S」を12月26日に発売する。",
+      "published_utc": "2026-12-17T11:15:24+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/18/66654.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-17T11:15:24+00:00",
+          "title": "Maestraudio、バランス接続用に再チューニングしたハイブリッドイヤホン「MAPro2000 Type-S」"
+        }
+      ]
+    },
+    {
+      "id": "b1728f5ba049f73016652404",
+      "topic": "wired",
+      "title": "Did a headphone ever make you cry, or was it the Song? - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWVuZ2ZyZWFtSnJlSWRlVUxWSy1IazNYZlpZYzlUM0ZtU2JoaGdhMnNLVWtlSDdLaXJRNWo1Wjk3dWJvb3hkTExfaHVRX09wUkx3S3pSQUZ0TURrZnNQS0hmRm5WYm1TNW4yNWwwZG52V09xZmpyWEtMUTZfeG56bVAxa3pCWUR5VTdCOGQ2QUNCeFl6LWM4?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Did a headphone ever make you cry, or was it the Song? Head-Fi.org",
+      "published_utc": "2026-12-16T20:29:22+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "c138140177af",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWVuZ2ZyZWFtSnJlSWRlVUxWSy1IazNYZlpZYzlUM0ZtU2JoaGdhMnNLVWtlSDdLaXJRNWo1Wjk3dWJvb3hkTExfaHVRX09wUkx3S3pSQUZ0TURrZnNQS0hmRm5WYm1TNW4yNWwwZG52V09xZmpyWEtMUTZfeG56bVAxa3pCWUR5VTdCOGQ2QUNCeFl6LWM4?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T20:29:22+00:00",
+          "title": "Did a headphone ever make you cry, or was it the Song? - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "45601f07567fe2cc66dfba16",
+      "topic": "wired",
+      "title": "Super (capacitor) charging your iFi Zen Can (and other zen products and possibly other manufacturers) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNEMwcnFIRGN4czQ0YTVEVDgyeUlmd2l0czI2c0Q5MVV0TGc1MXdxTmtKN2YxenpIY3F5NlJfWmcwQ0JocDNNQlJLcFNDN3gzRFNjSWlrR3V3VW8tcVZhWXVTNno5Q0pCQlRNZWs2NVFDQW56andhZjdOZF91bm5MWkVxd2lqc3RydHBnMXJYbDFZaU5IWS1UN0pLcHViWHBRcjRSWFBQUGhoMm5qVVdOWjlETEI4VXlXOXliLWU0RHdfTXJ2N3pXelN2U3FidnRTT0FJanZuUDljSjBnRWRMaC1Odjg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Super (capacitor) charging your iFi Zen Can (and other zen products and possibly other manufacturers) Head-Fi.org",
+      "published_utc": "2026-12-17T11:06:15+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNEMwcnFIRGN4czQ0YTVEVDgyeUlmd2l0czI2c0Q5MVV0TGc1MXdxTmtKN2YxenpIY3F5NlJfWmcwQ0JocDNNQlJLcFNDN3gzRFNjSWlrR3V3VW8tcVZhWXVTNno5Q0pCQlRNZWs2NVFDQW56andhZjdOZF91bm5MWkVxd2lqc3RydHBnMXJYbDFZaU5IWS1UN0pLcHViWHBRcjRSWFBQUGhoMm5qVVdOWjlETEI4VXlXOXliLWU0RHdfTXJ2N3pXelN2U3FidnRTT0FJanZuUDljSjBnRWRMaC1Odjg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:06:15+00:00",
+          "title": "Super (capacitor) charging your iFi Zen Can (and other zen products and possibly other manufacturers) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7843ed27389a1d889464acb5",
+      "topic": "wired",
+      "title": "Band Name Game II - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qUnB0dlp4UmxiMWJvSk0tMjhqNF9XM0J1NFhoVEVoZFY2Z3ZrVEhmenE5NWJXaWNhRDFZQklmaVVrdTBLdnJwMlI5cHprcEo1bWF6TUdmcEo2dWw4WE11YVB5bWVpd0stdzN2VU5lSnFhY3BFOFFSY0lR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Band Name Game II - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-17T01:01:53+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qUnB0dlp4UmxiMWJvSk0tMjhqNF9XM0J1NFhoVEVoZFY2Z3ZrVEhmenE5NWJXaWNhRDFZQklmaVVrdTBLdnJwMlI5cHprcEo1bWF6TUdmcEo2dWw4WE11YVB5bWVpd0stdzN2VU5lSnFhY3BFOFFSY0lR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:01:53+00:00",
+          "title": "Band Name Game II - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c4e77acee2eafea17d7f1796",
+      "topic": "wired",
+      "title": "HEDDphone® DX - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZHEwblBxMnBxalg0Sloxc3dtTlB6Y241MTVVSmpGb3duWld2S3daUWlWeHVHdFVmbzZPQVBEOFJyb3h1aXZCdEN1dGVnNnd0cGUtTWdUQ21zVGMwWkxSWG9UVW0yRE1oLVJPaEUzUU5lMEMwR3d6NGN1bzZqNWotcUk3M2NQTDV4a09qVkVKalZWMkNNZFhFQm1VaVhuendxeUV0VldOWlZLTUN4N0dPcXZ4RE1kRllv?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "HEDDphone® DX - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-16T16:54:36+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZHEwblBxMnBxalg0Sloxc3dtTlB6Y241MTVVSmpGb3duWld2S3daUWlWeHVHdFVmbzZPQVBEOFJyb3h1aXZCdEN1dGVnNnd0cGUtTWdUQ21zVGMwWkxSWG9UVW0yRE1oLVJPaEUzUU5lMEMwR3d6NGN1bzZqNWotcUk3M2NQTDV4a09qVkVKalZWMkNNZFhFQm1VaVhuendxeUV0VldOWlZLTUN4N0dPcXZ4RE1kRllv?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T16:54:36+00:00",
+          "title": "HEDDphone® DX - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "40b8e983ae2cc020093ac893",
+      "topic": "wired",
+      "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3Vfemx6QlkwVm9NSDlhMEREU0txOWJScFZVd3JrTkJqYTJxTER4MVRvU3Y4ZHZzMzNFazVJVGlWdzlFcGQ0dG5rZkZaUGxaVkx4dFNiM1ZHdVR2Uy0wUG9qdFdzcEJuQmhzVjJFcVVpNWM5ZmNkdTlOMmYyZW9oMWtlU0RZTGcwMGJ6UFJR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Schiit (HappenedStammtisch) Thread - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-17T08:04:40+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3Vfemx6QlkwVm9NSDlhMEREU0txOWJScFZVd3JrTkJqYTJxTER4MVRvU3Y4ZHZzMzNFazVJVGlWdzlFcGQ0dG5rZkZaUGxaVkx4dFNiM1ZHdVR2Uy0wUG9qdFdzcEJuQmhzVjJFcVVpNWM5ZmNkdTlOMmYyZW9oMWtlU0RZTGcwMGJ6UFJR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:04:40+00:00",
+          "title": "Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "437fdad656188dec20336d77",
+      "topic": "wired",
+      "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVWwtUi1salBBMGU0aVlpSExCSW1pT1VWdXpDZFljOVlBeVIyT3RObGZPYUlwbWwxUGs4a2RjNGJZWG1lMXg2LWtjSVBZSzRWYTRHLWJaSHo4d183dmhyZTFBTS1DaDR1RU1iMGVZaXJFRlpIM0dHaWtidWh6aGFHMFYzVQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound samsung.com",
+      "published_utc": "2026-12-17T03:34:37+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e3344883e394",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVWwtUi1salBBMGU0aVlpSExCSW1pT1VWdXpDZFljOVlBeVIyT3RObGZPYUlwbWwxUGs4a2RjNGJZWG1lMXg2LWtjSVBZSzRWYTRHLWJaSHo4d183dmhyZTFBTS1DaDR1RU1iMGVZaXJFRlpIM0dHaWtidWh6aGFHMFYzVQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T03:34:37+00:00",
+          "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "a61b82d93e04d4726a293a45",
+      "topic": "tws",
+      "title": "Direct Drive Turntable System with Built-in Phono Equaliser and Cartridge - White SL-40CE-W - Technics",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ1U1MmhEM2k5VWNnUm95Wl9zRjBQOEVaWE1iOHhNUHBYSjkzV3JNbnZwS0VrXzdfaV9kTnZxRDRNZG80WnJfaDlKR1gtZ3AxemhJSzZXeUNGSlVXbmVtcGxnZUhxODlUVng0WWVRQVpDR3lfUWFPMHJjODJ2aTBiZ1ZuY1JpMDQ3UDFjQy0yZElNWnVyUUdvb1FVUTBSTjJhUlAxUjY2bFl2ckZ6UkJuMDY2TVctbTBlbTJ3RXZSalFOZ1E?oc=5",
+      "source": "Technics",
+      "publisher": "Technics",
+      "description": "Direct Drive Turntable System with Built-in Phono Equaliser and Cartridge - White SL-40CE-W Technics",
+      "published_utc": "2026-12-17T07:14:23+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ1U1MmhEM2k5VWNnUm95Wl9zRjBQOEVaWE1iOHhNUHBYSjkzV3JNbnZwS0VrXzdfaV9kTnZxRDRNZG80WnJfaDlKR1gtZ3AxemhJSzZXeUNGSlVXbmVtcGxnZUhxODlUVng0WWVRQVpDR3lfUWFPMHJjODJ2aTBiZ1ZuY1JpMDQ3UDFjQy0yZElNWnVyUUdvb1FVUTBSTjJhUlAxUjY2bFl2ckZ6UkJuMDY2TVctbTBlbTJ3RXZSalFOZ1E?oc=5",
+          "source": "Technics",
+          "publisher": "Technics",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T07:14:23+00:00",
+          "title": "Direct Drive Turntable System with Built-in Phono Equaliser and Cartridge - White SL-40CE-W - Technics"
+        }
+      ]
+    },
+    {
+      "id": "ff7635e3c380132d8584322b",
+      "topic": "wired",
+      "title": "Sony ULT Wear headphones hit a new record low at $122 off - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PT1pVZzh3emE2UHZ4clBfdExoenRVVWRJWkJJVjdGVkhMRTVuLWVPUGhhdjF6T0h1WE1xdnJEa2I2bDJKQk9KWGZJTkdqdkxmaVVNd05zQkJKMHdiMy03QzJQdkpnd1BEX0hjMWxB?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Sony ULT Wear headphones hit a new record low at $122 off Android Authority",
+      "published_utc": "2026-12-17T14:49:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PT1pVZzh3emE2UHZ4clBfdExoenRVVWRJWkJJVjdGVkhMRTVuLWVPUGhhdjF6T0h1WE1xdnJEa2I2bDJKQk9KWGZJTkdqdkxmaVVNd05zQkJKMHdiMy03QzJQdkpnd1BEX0hjMWxB?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:49:00+00:00",
+          "title": "Sony ULT Wear headphones hit a new record low at $122 off - Android Authority"
         }
       ]
     }
