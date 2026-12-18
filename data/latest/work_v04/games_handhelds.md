@@ -1,6 +1,6 @@
 # games_handhelds preflight v0.4 | 2026-12-18 JST
-生成: 2026-12-18T20:58:07+00:00
-候補 69行 / 見出しグループ 68 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-18T21:45:37+00:00
+候補 70行 / 見出しグループ 69 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
@@ -23,14 +23,15 @@ C0038 Merged PR #15102: HttpRequest: Locate CA bundle at runtime to fix broken H
 C0011 Merged PR #20228: rsx: Maintenance fixes [3] | RPCS3/rpcs3 | 12/18 03:49 github_event | https://github.com/RPCS3/rpcs3/pull/20228
 ### handhelds
 C0006 Anbernic RG 47G1 Goes on Sale on December 19 for $140 | Retro Handhelds | 12/18 02:09 article_metadata | https://retrohandhelds.gg/anbernic-rg-47g1-goes-on-sale-on-december-19-for-140
-C0069 ANBERNIC RG 47G1（Coming Soon） | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg-47g1
+C0070 ANBERNIC RG 47G1（Coming Soon） | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg-47g1
 C0036 Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More | Retro Handhelds | 12/18 23:37 article_metadata | https://retrohandhelds.gg/latest-anbernic-rg-dds-update-adds-azahar-rf-new-turnip-driver-and-more
 C0068 Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look | Android Authority | 12/18 15:12 discovery_index | 見出し検索
 C0037 Retroid’s Not Done Yet: Here’s Our First Look at the Retroid Pocket Flip 3 | Retro Handhelds | 12/18 11:59 article_metadata | https://retrohandhelds.gg/retroids-not-done-yet-heres-our-first-look-at-the-retroid-pocket-flip-3
 
-## direct (7)
+## direct (8)
 ### racing_games
 C0008 Clutch’s online multiplayer supports up to 16 players, free roam and campaign co-op | Traxion | 12/18 02:00 article_metadata | https://traxion.gg/clutchs-online-multiplayer-supports-up-to-16-players-free-roam-and-campaign-co-op
+C0069 Logitech G’s TRUEFORCE explained | Traxion | 12/18 23:45 article_metadata | https://traxion.gg/logitech-gs-trueforce-explained
 ### emulators
 C0039 Merged PR #15131: Data: add Shadow the Hedgehog bloom definitions | dolphin-emu/dolphin | 12/18 10:00 github_event | https://github.com/dolphin-emu/dolphin/pull/15131
 ### handhelds

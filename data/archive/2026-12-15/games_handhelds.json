@@ -2205,6 +2205,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "90922d7b931a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY1lYRTVPNW9MXzFJOXpIQWlKTnNNQmsxM2F1VmFfYjI0VG9iS0VsVXIwb1pvUmI5MTVLbU9URGVNRXNmZi16QmtnR1dxeERjNXZNRHVHb0VTdWIzVWhMd3hISFZYVzNYaS1KcTFtMEJ2VHVSSnF5dlh2cjVhUWpsNjFXaTMtZw?oc=5",
@@ -5220,6 +5221,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T03:35:47+00:00",
           "title": "Knights of the Old Republic Remake ditches the D&D-based combat of the original, and good riddance - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0bf7a37675fac9d6554061d4",
+      "topic": "racing_games",
+      "title": "AC - A ranking of circuits for Assetto Corsa - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzF5X3lHM2tlNktQVmtPTms0TkdFczVQSHFta05fNXQwSjFXMDh0Ry0wNFE1U1gtOWxZNkgxVVNnamF5emxuWmxjUHNObVIySEoyMU5uck1hM0NZMm9aT1R6Mjl4NlZwLVB0UFcxQ1cxUEU1VkQwMTZTZXF6T3oxNmtvMlFPM1FjWFM0eVR3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AC - A ranking of circuits for Assetto Corsa overtake.gg",
+      "published_utc": "2026-12-14T23:26:10+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "90922d7b931a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYzF5X3lHM2tlNktQVmtPTms0TkdFczVQSHFta05fNXQwSjFXMDh0Ry0wNFE1U1gtOWxZNkgxVVNnamF5emxuWmxjUHNObVIySEoyMU5uck1hM0NZMm9aT1R6Mjl4NlZwLVB0UFcxQ1cxUEU1VkQwMTZTZXF6T3oxNmtvMlFPM1FjWFM0eVR3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T23:26:10+00:00",
+          "title": "AC - A ranking of circuits for Assetto Corsa - overtake.gg"
         }
       ]
     }

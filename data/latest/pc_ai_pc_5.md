@@ -1,5 +1,6 @@
-# pc / 2026-12-18 / 候補 201–243
+# pc / 2026-12-18 / 候補 201–244
 
+- [How Project Hyenas found a missing reference in ksmbd - Microsoft](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ3N3QmQzVHE3WThvUVRFaEY0NkRscjFmdV8tTWFKN2VVc0dyRmk3ek5qanZKMVRnZUV5b1hBV3hBbWQzV3ZxTjVOd2paTmdKVE9Cb3RPTjY5U0JRRzlyTTFBOXdqMm5GQ2xRNUktNFVfaVVPSWdodUtlZkhIeVpXeERmcWtLLS1VZ0NXNDA5cDE4R0lubjVud2Vn?oc=5) — Microsoft Windows｜要確認｜2026-12-17T21:07:16+00:00 UTC｜discovery_index
 - [Inkling 2 - NVIDIA Developer Forums](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YaEVWc0E0bEFmSXY3aW1CbjlibzR5MlJKRVpDOVcxTTZ0NzhpWGgxZVBfbkwwZkVLaWNfSTg0Q1BiUXRsT1NIUGE3clgySXJ1Q051QnptYnctZFpBUzE0dUM1dVY?oc=5) — NVIDIA｜要確認｜2026-12-17T23:04:40+00:00 UTC｜discovery_index
 - [Intel Partner Alliance - intel (thailand) - Intel](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUVnU2x0MTIwblpJUk0xR29ITUdpeGJxVkgzR3NnNzRPREItZEFBSTVsWjY4YmJLV0FnMUtuSGtSeHJnREE1NFR0X01hTGJlZWQ3eEI4TGxFcVhiN1d4OElRRXpYa2NXallZNFRqMEpCRWVCSGhlQjkzZFVDSHBUMUo0QWxra3NRSjZETFJWcw?oc=5) — Intel｜要確認｜2026-12-17T20:27:48+00:00 UTC｜discovery_index
 - [Intel Unified Login - Intel](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFFrR21rUXBmSzllTGt4SGI4OUs4OVplWHc2UEl5VUNxYmE1UWp2VnlPYkdBdmplQ3o1bGVpSk9vaW8xS1ZRLWtTb0VDWk9RRTdKUmtlRHdCOFZ3SFBLWWlGTVFQQm5kLVFDRjF0SDdYaFFUUlNXdFNoTFVSbjFRaTkwb3hsdWVrcXEzZ3lpYnBPVDZFOGFJekRHa0NHcl9PdmNrcVFRSEx6cHZKYkRjNUZtX1E1LUdkMi1WemZDM0pwUQ?oc=5) — Intel｜要確認｜2026-12-18T14:36:51+00:00 UTC｜discovery_index

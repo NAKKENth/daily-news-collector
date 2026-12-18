@@ -1,5 +1,6 @@
-# racing_games / 2026-12-17 / 候補 101–121
+# racing_games / 2026-12-17 / 候補 101–122
 
+- [Sonic Racing: CrossWorlds - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXNMZHpqT2VBYlpFbVFIUnRHaWVXdHdCWXUtUE5kOFNxVUxKOWthT2V4X3J1cTJoOXRqT1JZTDBxT05oWWVkNmJ3U3hRT0R5eGZGR0ZjRmZMOHQ5OHVXTnhaMkstZlZrMXJPV3ZQckUwTGtXTzk3TS1rRkFmcG04TlZuazFDZkU?oc=5) — Steam racing updates｜要確認｜2026-12-17T06:10:40+00:00 UTC｜discovery_index
 - [Speed Rivals - Slot Racing - A New Kind of Track: Model Trains Is Here! - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ2NqLXU4akRrX2dDRnkwcHV1LXVEb0h4T0RPc09GdUJibTBEWkF2NndpSHRMMi1YbUgwUkRscS1xeUVJNGsxamExREQtSHNxMXJvYXpTNUc5dEw4WEhHSWlzWXBSWnlPYVhBbjJDc3RPMGl1NVZOZW1HSkFTLVVTYnkwcVhFdG1tb3c?oc=5) — Steam racing updates｜要確認｜2026-12-16T19:34:34+00:00 UTC｜discovery_index
 - [SplitGear - Steam](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LRm1wVkVxMHI0Y2kyeUQ0Y0JLR1lQVk1JYjNuSTdJUGo3dFhLQmRWLWo1d3FjZnNCRl9INzJhQUcwVkR4S3Z6NHRleWk1VFNGN1hUOThoNG9xRF9PZUwtd19IN1RCMDNhQTZXU1dsMS1jNndn?oc=5) — Steam racing updates｜要確認｜2026-12-16T23:37:31+00:00 UTC｜discovery_index
 - [Star Wars: Galactic Racer Gets Local Splitscreen Multiplayer Next Year - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxORm5qM3BFdUh0cmotcUxZRTJRTUwwbUN1RFB0cE54QVZ6V0NCemg5V1BKMmhYSThDendYTlVsblhkbW1MY2tCdTBrWmNiOUh5YzhXd0xiaGY3ZjZORzhFdmhmZEJqSzUwcmh5WFhOVm5tMlgxUzQ0VHl6cHB2dW5IeGthOWVDbC01TkE?oc=5) — Steam racing updates｜要確認｜2026-12-16T19:52:36+00:00 UTC｜discovery_index

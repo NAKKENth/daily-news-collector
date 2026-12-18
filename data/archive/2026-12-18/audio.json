@@ -500,7 +500,8 @@
           "published_utc": "2026-12-18T01:00:00+00:00",
           "title": "【12/25(金)発売】テレビの音声もHi-Fiの時代。Cambridge Audioよりハイレゾ再生・ストリーミングサービス対応のネットワークプレーヤー『CXN100 SE』登場"
         }
-      ]
+      ],
+      "enrichment": "not_article"
     },
     {
       "id": "0f98ab21b264eb2acd1c917e",
@@ -2492,6 +2493,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T01:37:01+00:00",
           "title": "What is Dirac Audio tuner for ? - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "2bd0a74b779188a78627521e",
+      "topic": "wired",
+      "title": "TRI LIMBO — Officially Released - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTlppUjB0NzJRWlZ2VFQ3RVExaFUyYmZlM3VkTVMtNW5pVjRvMHkxUjBiN05zS3JITm1mbUU5VnN3V1A0UjlDNDFlbEJjd1VwTEVTeVRFTkNhV3ZhZXVXby13VmhXa3lEZDQ1OWJWMW9vUld0b2hLUXRHX3RaTE1mTGk0UF81UQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "TRI LIMBO — Officially Released Head-Fi.org",
+      "published_utc": "2026-12-18T03:28:20+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTlppUjB0NzJRWlZ2VFQ3RVExaFUyYmZlM3VkTVMtNW5pVjRvMHkxUjBiN05zS3JITm1mbUU5VnN3V1A0UjlDNDFlbEJjd1VwTEVTeVRFTkNhV3ZhZXVXby13VmhXa3lEZDQ1OWJWMW9vUld0b2hLUXRHX3RaTE1mTGk0UF81UQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T03:28:20+00:00",
+          "title": "TRI LIMBO — Officially Released - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "1bf78bf75de06c707bee5fe1",
+      "topic": "wired",
+      "title": "Brise Audio 2027-FUKUBUKURO-B Limited 8-Wire Copper IEM Cable - MusicTeck",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUZEQTNfSW1QNUpHX2tUaHR2Y1lfSXF0R091YXBETlpkellKVWZUcmFhOWFMYWRMR2diZU5IenUxUzBxZEo1SHJZOHliLWtHWVNCSnhJbldLN01VcEQ3RkxMWTdhUmRxYmZuY2RKb0E3N0NTTER4MjY0OGFsRzQ5WGhGWjQtM2Z1Qm0xbWx4ZU8?oc=5",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Brise Audio 2027-FUKUBUKURO-B Limited 8-Wire Copper IEM Cable MusicTeck",
+      "published_utc": "2026-12-18T07:23:31+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUZEQTNfSW1QNUpHX2tUaHR2Y1lfSXF0R091YXBETlpkellKVWZUcmFhOWFMYWRMR2diZU5IenUxUzBxZEo1SHJZOHliLWtHWVNCSnhJbldLN01VcEQ3RkxMWTdhUmRxYmZuY2RKb0E3N0NTTER4MjY0OGFsRzQ5WGhGWjQtM2Z1Qm0xbWx4ZU8?oc=5",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T07:23:31+00:00",
+          "title": "Brise Audio 2027-FUKUBUKURO-B Limited 8-Wire Copper IEM Cable - MusicTeck"
+        }
+      ]
+    },
+    {
+      "id": "52776a5dc8bb2ca65878a47e",
+      "topic": "tws",
+      "title": "Galaxy Buds One Side Not Working: Audio Checks 2027 - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMXJRb2E4ZG5jdkZtd180dTlhZEFqaEhWQUFQTDgwbEpZdkFJZzB5VE5OVFZPc0hDdjJ0dFlXVDBHaUQ5MTQ5OFJHMHdUX2FqY1pyNjBUbEtYMmVJcFpLeGVybEpFTGFaeHdpMmlCVkpoVWZTdm1wVkZLY1lKU0RZQ2Rvb0lkQnFuOGppeWxSS01fVThHdTdHcC11b0dmYVpIeU1Uako4cDFXbXVERV9KWnNMT1luM3dNS3Bvd3JjVXVqTWxab3BJNEljZExzendVYkpz?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Galaxy Buds One Side Not Working: Audio Checks 2027 samsung.com",
+      "published_utc": "2026-12-18T13:21:45+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMXJRb2E4ZG5jdkZtd180dTlhZEFqaEhWQUFQTDgwbEpZdkFJZzB5VE5OVFZPc0hDdjJ0dFlXVDBHaUQ5MTQ5OFJHMHdUX2FqY1pyNjBUbEtYMmVJcFpLeGVybEpFTGFaeHdpMmlCVkpoVWZTdm1wVkZLY1lKU0RZQ2Rvb0lkQnFuOGppeWxSS01fVThHdTdHcC11b0dmYVpIeU1Uako4cDFXbXVERV9KWnNMT1luM3dNS3Bvd3JjVXVqTWxab3BJNEljZExzendVYkpz?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T13:21:45+00:00",
+          "title": "Galaxy Buds One Side Not Working: Audio Checks 2027 - samsung.com"
         }
       ]
     }

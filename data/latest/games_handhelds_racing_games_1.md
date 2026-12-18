@@ -1,4 +1,4 @@
-# racing_games / 2026-12-18 / 候補 1–44
+# racing_games / 2026-12-18 / 候補 1–45
 
 - [CONSPIT’s 2026 sim racing highlights](https://traxion.gg/conspits-2026-sim-racing-highlights) — Traxion｜優先｜2026-12-18T14:10:00+00:00 UTC｜article_metadata
 - [Clutch&#8217;s answer to Forza Horizon&#8217;s Wheelspin rewards is “entirely unrigged”](https://traxion.gg/clutchs-answer-to-forza-horizons-wheelspin-rewards-is-entirely-unrigged) — Traxion｜優先｜2026-12-18T08:00:00+00:00 UTC｜article_metadata
@@ -8,6 +8,7 @@
 - [Clutch’s online multiplayer supports up to 16 players, free roam and campaign co-op](https://traxion.gg/clutchs-online-multiplayer-supports-up-to-16-players-free-roam-and-campaign-co-op) — Traxion｜要確認｜2026-12-17T17:00:00+00:00 UTC｜article_metadata
 - [Gran Turismo 7 Online Time Trial: It&#8217;s Beginning to Look a Lago Like Christmas](https://www.gtplanet.net/gran-turismo-7-online-time-trial-its-beginning-to-look-a-lago-like-christmas-20261217) — GTPlanet｜要確認｜2026-12-17T19:35:59+00:00 UTC｜article_metadata
 - [Gran Turismo 7 Weekly Challenges: Rockin&#8217; Around the Autumn Ring](https://www.gtplanet.net/gran-turismo-7-weekly-challenges-rockin-around-the-autumn-ring-20261217) — GTPlanet｜要確認｜2026-12-17T19:09:36+00:00 UTC｜article_metadata
+- [Logitech G’s TRUEFORCE explained](https://traxion.gg/logitech-gs-trueforce-explained) — Traxion｜要確認｜2026-12-18T14:45:00+00:00 UTC｜article_metadata
 - [Ridge Racer 2 arcade game makes home console debut](https://traxion.gg/ridge-racer-2-arcade-game-makes-home-console-debut) — Traxion｜要確認｜2026-12-17T15:09:08+00:00 UTC｜article_metadata
 - [Abarth 500 Hillclimb V1.0 - overtake.gg](https://news.google.com/rss/articles/CBMibkFVX3lxTE14SXNEZDJhVkpfRGphWC1rZC1Qbld4MU8yVnd6aGFFV3lHWmtBUXpFa3BETGVPU3RKOEI1ak8xN3lUR2U0MFhHNXo1eHJMRE1MZ1lLLWtzSDVza0FhUHFJWDEtZnpVUHNkb01FNWRB?oc=5) — OverTake｜要確認｜2026-12-17T21:30:55+00:00 UTC｜discovery_index
 - [Alfa GTA 1300 - la pasta sul fuoco 1 - overtake.gg](https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZNnhZTlpBNWJ2OHhtd2NDSm45Nmxfb3EtMjJqT005VUhiQnI4dlZQM2hSRWZiSGlPajZiN09mUmZPRUEtRlZUQVdVX0pISTJXalRjdDVuemZuWjRBWUp2NFpYS3NaWWd3TF9WRFFzWHREUFBxOTlRMmdpWVZTUQ?oc=5) — OverTake｜要確認｜2026-12-18T14:00:04+00:00 UTC｜discovery_index

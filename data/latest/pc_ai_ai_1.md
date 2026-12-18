@@ -42,6 +42,7 @@
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
+- [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) — Anthropic｜優先｜日時不明 UTC｜unknown
 - [2026 tech gift guide for Apple users](https://9to5mac.com/2026/12/18/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended) — 9to5Mac｜要確認｜2026-12-18T13:15:00+00:00 UTC｜feed_published
 - [9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?](https://9to5mac.com/2026/12/17/daily-december-17-2026) — 9to5Mac｜要確認｜2026-12-17T23:25:09+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Anthropic oferece até 100 milhões de dólares para testar pistas do Claude no ADN](https://tugatech.com.pt/t96139-anthropic-oferece-ate-100-milhoes-de-dolares-para-testar-pistas-do-claude-no-adn) — VideoCardz｜要確認｜2026-12-18T12:23:21+00:00 UTC｜feed_published
 - [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) — The Verge｜要確認｜2026-12-18T13:00:03+00:00 UTC｜feed_published
 - [Apple Watch keeps getting better with these four new AI apps](https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri) — 9to5Mac｜要確認｜2026-12-18T13:00:00+00:00 UTC｜feed_published
-- [Apple releases public beta for iPadOS 27.4 and more, here’s what’s new](https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new) — 9to5Mac｜要確認｜2026-12-17T18:32:47+00:00 UTC｜feed_published

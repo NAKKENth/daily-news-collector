@@ -1,6 +1,8 @@
 # pc / 2026-12-18 / 候補 101–150
 
-- [NVIDIA 宣布《控制：共振》免費試玩版現已推出](https://benchlife.info/nvidia-dlss-5-update-dec-2026) — BenchLife｜要確認｜2026-12-17T23:01:04+00:00 UTC｜feed_published
+- [Mold Author’s Research Makes Linux Programs Load Up to 11x Faster, With FFmpeg Starting in 20 ms](https://hwbusters.com/news/mold-authors-research-makes-linux-programs-load-up-to-11x-faster-with-ffmpeg-starting-in-20-ms) — Hardware Busters｜要確認｜2026-12-17T19:08:44+00:00 UTC｜feed_published
+- [Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に](https://pc.watch.impress.co.jp/docs/news/2166197.html) — PC Watch｜要確認｜2026-12-18T09:47:41+00:00 UTC｜feed_published
+- [NVIDIA 宣布《控制：共振》免費試玩版現已推出](https://benchlife.info/nvidia-dlss-5-update-dec-2026) — BenchLife｜要確認｜2026-12-17T23:01:04+00:00 UTC｜article_metadata
 - [NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る](https://pc.watch.impress.co.jp/docs/news/2165899.html) — PC Watch｜要確認｜2026-12-18T01:44:22+00:00 UTC｜feed_published
 - [Nintendo Patent Targets Switch 2’s Storage Squeeze, Aiming to Fit More Games on 64 GB Cartridges and 256 GB Internal Storage](https://wccftech.com/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage) — Wccftech｜要確認｜2026-12-18T10:52:49+00:00 UTC｜feed_published
 - [Noch lange kein Alteisen: Valve verbessert Vulkan für 15 Jahre alte Radeon HD 7000](https://www.computerbase.de/news/grafikkarten/noch-lange-kein-alteisen-valve-verbessert-vulkan-fuer-15-jahre-alte-radeon-hd-7000.100898) — ComputerBase｜要確認｜2026-12-18T13:00:00+00:00 UTC｜feed_published
@@ -32,7 +34,7 @@
 - [Steam Sale: Große Winter-Rabattaktion auf Steam hat begonnen](https://www.computerbase.de/news/gaming/steam-sale-valve-bringt-rabatte-award-abstimmung-und-rueckblick.100851) — ComputerBase｜要確認｜2026-12-17T18:09:00+00:00 UTC｜feed_published
 - [TP-Link Systems muda de nome para Arqorem após proibição de routers nos EUA](https://tugatech.com.pt/t96138-tp-link-systems-muda-de-nome-para-arqorem-apos-proibicao-de-routers-nos-eua) — VideoCardz｜要確認｜2026-12-18T12:22:41+00:00 UTC｜feed_published
 - [Tales of the Abyss Reprise Live 5-Minute Gameplay Shows Increased World Interactivity in Tataroo Valley, Yet Skits Style Mirroring Tales of Arise Could Divide Fans](https://wccftech.com/tales-of-the-abyss-reprise-live-gameplay-world-interactivity-tataroo-valley-skits) — Wccftech｜要確認｜2026-12-18T12:39:39+00:00 UTC｜feed_published
-- [TerraMaster F4-213 NAS Review](https://hwbusters.com/networking/terramaster-f4-213-nas-review) — Hardware Busters｜要確認｜2026-12-17T23:25:56+00:00 UTC｜feed_published
+- [TerraMaster F4-213 NAS Review](https://hwbusters.com/networking/terramaster-f4-213-nas-review) — Hardware Busters｜要確認｜2026-12-17T23:25:56+00:00 UTC｜article_metadata
 - [The Witcher IV Director Names Red Dead Redemption 2 As Inspiration, As The Team Aims For More Organic Exploration And Side Content Built By Dedicated Team](https://wccftech.com/the-witcher-iv-red-dead-redemption-2-inspiration-exploration-side-content) — Wccftech｜要確認｜2026-12-17T15:59:53+00:00 UTC｜feed_published
 - [Thermaltakeのバケットシート付きレーシングコックピット「GR350」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165746.html) — AKIBA PC Hotline｜要確認｜2026-12-18T02:05:00+00:00 UTC｜article_metadata
 - [Thermaltakeの折りたたみ式レーシングホイールスタンド「GR1」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165743.html) — AKIBA PC Hotline｜要確認｜2026-12-18T03:05:00+00:00 UTC｜article_metadata
@@ -44,9 +46,7 @@
 - [Von 4 auf 5.000 Disketten: Fans spendieren Dune II nach 34 Jahren ein 3D-Remake](https://www.computerbase.de/news/gaming/dune-20k-fan-remake-bringt-dune-ii-nach-34-jahren-in-3d.100891) — ComputerBase｜要確認｜2026-12-18T06:12:00+00:00 UTC｜feed_published
 - [Xiaomi lança primeira beta do HyperOS 4.1 com Android 17 para 10 modelos na China](https://tugatech.com.pt/t96108-xiaomi-lanca-primeira-beta-do-hyperos-4-1-com-android-17-para-10-modelos-na-china) — VideoCardz｜要確認｜2026-12-17T17:07:14+00:00 UTC｜feed_published
 - [ZOTAC Rejects RTX 4070 Ti SUPER RMA Over Normal PCIe Contact Wear, Allegedly Closes Case Without Electrical Testing Or Proving Any Kind Of Hardware Failure](https://wccftech.com/zotac-rejects-rtx-4070-ti-super-rma-normal-pcie-contact-wear) — Wccftech｜要確認｜2026-12-17T21:16:30+00:00 UTC｜feed_published
-- [iiyama PC/パソコン工房の「年末年始ウルトラ還元祭」が実施中、最大3万円分還元](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165851.html) — AKIBA PC Hotline｜要確認｜2026-12-17T15:15:00+00:00 UTC｜feed_published
+- [iiyama PC/パソコン工房の「年末年始ウルトラ還元祭」が実施中、最大3万円分還元](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165851.html) — AKIBA PC Hotline｜要確認｜2026-12-17T15:15:00+00:00 UTC｜article_metadata
 - [【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 ［Update 2］](https://www.nichepcgamer.com/archives/post-134867.html) — NichePCGamer｜要確認｜2026-12-17T15:01:24+00:00 UTC｜feed_published
-- [【やじうまミニレビュー】3台買っても4千円以下！IKEAの激安スピーカーで家中どこでも同じ音楽を楽しむ](https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2165686.html) — PC Watch｜要確認｜2026-12-17T21:00:00+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html) — PC Watch｜要確認｜2026-12-18T02:43:56+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html) — PC Watch｜要確認｜2026-12-18T02:15:40+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html) — PC Watch｜要確認｜2026-12-18T01:51:50+00:00 UTC｜feed_published

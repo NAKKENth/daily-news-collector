@@ -1,9 +1,10 @@
 # ai / 2026-12-18 / 候補 51–100
 
+- [Apple releases public beta for iPadOS 27.4 and more, here’s what’s new](https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new) — 9to5Mac｜要確認｜2026-12-17T18:32:47+00:00 UTC｜feed_published
 - [Caution: That typeface could be hazardous to your driving](https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving) — Ars Technica｜要確認｜2026-12-17T17:03:13+00:00 UTC｜article_metadata
 - [Celebrate the holidays with this nanoscale Christmas tree](https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree) — Ars Technica｜要確認｜2026-12-17T20:51:14+00:00 UTC｜article_metadata
-- [Chrome 159、Critical 1 件を含む 16 件の脆弱性を修正 (159.0.8154.112 / .113)](https://helentech.jp/news-chrome-159-minor-update-16-security-fixes-94985) — HelenTech｜要確認｜2026-12-18T06:08:25+00:00 UTC｜feed_published
-- [ChromeOS LTS 150 マイナーアップデート (150.0.7871.323) が展開。89 件の脆弱性を修正](https://helentech.jp/news-chromeos-lts-150-minor-update-261218-94981) — HelenTech｜要確認｜2026-12-18T05:59:42+00:00 UTC｜feed_published
+- [Chrome 159、Critical 1 件を含む 16 件の脆弱性を修正 (159.0.8154.112 / .113)](https://helentech.jp/news-chrome-159-minor-update-16-security-fixes-94985) — HelenTech｜要確認｜2026-12-18T06:08:25+00:00 UTC｜article_metadata
+- [ChromeOS LTS 150 マイナーアップデート (150.0.7871.323) が展開。89 件の脆弱性を修正](https://helentech.jp/news-chromeos-lts-150-minor-update-261218-94981) — HelenTech｜要確認｜2026-12-18T05:59:42+00:00 UTC｜article_metadata
 - [Claude will now let you trigger tasks and write emails by voice](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice) — TechCrunch｜要確認｜2026-12-17T18:00:08+00:00 UTC｜feed_published
 - [Crux raises $100M Series C to help finance energy for the AI buildout](https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout) — TechCrunch｜要確認｜2026-12-17T15:00:00+00:00 UTC｜feed_published
 - [Eight CarPlay apps to check the weather ahead on your next road trip](https://9to5mac.com/2026/12/17/weather-apps-for-carplay) — 9to5Mac｜要確認｜2026-12-17T16:02:46+00:00 UTC｜feed_published
@@ -12,11 +13,11 @@
 - [GPT-6.3 Astra chega ao Microsoft Copilot no Word, Excel, PowerPoint e Cowork](https://tugatech.com.pt/t96141-gpt-6-3-astra-chega-ao-microsoft-copilot-no-word-excel-powerpoint-e-cowork) — VideoCardz｜要確認｜2026-12-18T12:30:06+00:00 UTC｜feed_published
 - [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3) — Ars Technica｜要確認｜2026-12-17T17:57:09+00:00 UTC｜article_metadata
 - [Global post-election report](https://openai.com/index/global-post-election-report) — OpenAI｜要確認｜2026-12-17T17:00:00+00:00 UTC｜feed_published
-- [Google Pixel 11a の一部仕様が量販店の店頭画面に掲載。Tensor G6 採用で RAM は据え置きか](https://helentech.jp/news-pixel-11a-tensor-g6-retail-display-leak-94996) — HelenTech｜要確認｜2026-12-18T12:03:17+00:00 UTC｜feed_published
+- [Google Pixel 11a の一部仕様が量販店の店頭画面に掲載。Tensor G6 採用で RAM は据え置きか](https://helentech.jp/news-pixel-11a-tensor-g6-retail-display-leak-94996) — HelenTech｜要確認｜2026-12-18T12:03:17+00:00 UTC｜article_metadata
 - [Google will pay record $1 billion to settle FTC children's privacy case over Gemini](https://www.gsmarena.com/google_will_pay_record_1_billion_to_settle_ftc_childrens_privacy_case_over_gemini-news-75961.php) — GSMArena｜要確認｜2026-12-17T22:02:02+00:00 UTC｜feed_published
 - [Google will soon let parents and schools block AI in search](https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search) — 9to5Google｜要確認｜2026-12-17T20:25:28+00:00 UTC｜feed_published
-- [Google ドキュメントとドライブ、モバイルアプリでも Markdown (.md) に対応。編集やプレビューが可能に](https://helentech.jp/news-google-docs-drive-mobile-adds-markdown-support-94976) — HelenTech｜要確認｜2026-12-18T05:16:06+00:00 UTC｜feed_published
-- [Google 検索、ログインしないと 3 ページ目までの閲覧に制限。デスクトップ版のシークレットモードなどに影響](https://helentech.jp/news-google-search-desktop-requires-login-after-page-3-94992) — HelenTech｜要確認｜2026-12-18T07:35:07+00:00 UTC｜feed_published
+- [Google ドキュメントとドライブ、モバイルアプリでも Markdown (.md) に対応。編集やプレビューが可能に](https://helentech.jp/news-google-docs-drive-mobile-adds-markdown-support-94976) — HelenTech｜要確認｜2026-12-18T05:16:06+00:00 UTC｜article_metadata
+- [Google 検索、ログインしないと 3 ページ目までの閲覧に制限。デスクトップ版のシークレットモードなどに影響](https://helentech.jp/news-google-search-desktop-requires-login-after-page-3-94992) — HelenTech｜要確認｜2026-12-18T07:35:07+00:00 UTC｜article_metadata
 - [Grok acusado em tribunal de incentivar apostas e dar instruções de suicídio](https://tugatech.com.pt/t96135-grok-acusado-em-tribunal-de-incentivar-apostas-e-dar-instrucoes-de-suicidio) — VideoCardz｜要確認｜2026-12-18T12:11:25+00:00 UTC｜feed_published
 - [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says) — TechCrunch｜要確認｜2026-12-17T22:16:36+00:00 UTC｜feed_published
 - [In 2026, we asked what TVs were really doing with our data](https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying) — The Verge｜要確認｜2026-12-18T12:00:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption) — The Verge｜要確認｜2026-12-17T15:00:00+00:00 UTC｜feed_published
 - [Silksong’s first expansion feels like a grand pirate adventure](https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review) — The Verge｜要確認｜2026-12-18T14:00:00+00:00 UTC｜feed_published
 - [Sketch co-founders launch Elyx, a free Mac app for designing with AI](https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators) — 9to5Mac｜要確認｜2026-12-17T17:10:24+00:00 UTC｜feed_published
-- [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it) — TechCrunch｜要確認｜2026-12-17T19:30:32+00:00 UTC｜feed_published

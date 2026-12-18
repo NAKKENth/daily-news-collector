@@ -6,6 +6,58 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "20d2388fb9d396c2c95e0a5c",
+      "topic": "NASCAR",
+      "title": "Front Row Motorsports Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IUGZWRnVvUDdOenJjYWtqbmh1c0hvNjNqWUhPckhtRzMwT3ZlTm55MjRielA3cDYzNXRaOU5keUFRSzZNWEw4Wk5WM2FfTGtoc3pMT3VDSGdzRFBobGN5RzZIeERvOXJ4emt4WlhKXzlfUE00YWcyS2Jxaw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Front Row Motorsports Archives NASCAR.com",
+      "published_utc": "2026-12-15T09:22:27+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IUGZWRnVvUDdOenJjYWtqbmh1c0hvNjNqWUhPckhtRzMwT3ZlTm55MjRielA3cDYzNXRaOU5keUFRSzZNWEw4Wk5WM2FfTGtoc3pMT3VDSGdzRFBobGN5RzZIeERvOXJ4emt4WlhKXzlfUE00YWcyS2Jxaw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T09:22:27+00:00",
+          "title": "Front Row Motorsports Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "39c1823855a5f6ea4d51a927",
+      "topic": "NASCAR",
+      "title": "Josh Berry Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tSXg0WkFUZGxSWV96WjNqVUMtRHNhanhKNVVHblpEZ0VDWmtKZ0tPdF9neGpERGlnOVpKMkVZWFUta0dROTZyamdKUFhhMTFPdGxlU1hpSDI3c2xoR1FMaTB2LXVQX0tsVE44d1JFLXNNYzBHQXI4YVZR?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Josh Berry Archives NASCAR.com",
+      "published_utc": "2026-12-15T11:11:36+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tSXg0WkFUZGxSWV96WjNqVUMtRHNhanhKNVVHblpEZ0VDWmtKZ0tPdF9neGpERGlnOVpKMkVZWFUta0dROTZyamdKUFhhMTFPdGxlU1hpSDI3c2xoR1FMaTB2LXVQX0tsVE44d1JFLXNNYzBHQXI4YVZR?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T11:11:36+00:00",
+          "title": "Josh Berry Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "7bf0a5aafff7364ca2b83de8",
       "topic": "NASCAR",
       "title": "Carson Hocevar Archives - NASCAR.com",
@@ -54,6 +106,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T15:05:12+00:00",
           "title": "Culture - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "1e08d61646208d622add0e74",
+      "topic": "F1",
+      "title": "McLaren News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "McLaren News & Rumours PlanetF1",
+      "published_utc": "2026-12-15T00:11:53+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T00:11:53+00:00",
+          "title": "McLaren News & Rumours - PlanetF1"
         }
       ]
     },
