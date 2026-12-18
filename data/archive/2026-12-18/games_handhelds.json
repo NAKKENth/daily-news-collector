@@ -33,6 +33,32 @@
       "prerelease": true
     },
     {
+      "id": "2f9a7751bc7c6b2c4de2caef",
+      "topic": "racing_games",
+      "title": "Skin Pack Samson Renault Elf Clio Cup 1992 1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ21hTTRrZEZNQWRTRFgwX0FMa01HUTJBRUw1eXlLN3c0RFF2RUROYk9kUmtNWEZtSWlJdVY4TmFfR2haUElTZjhKM3Y2T2ZCMl9BSFJOSERFTlNFZlNveW42dHNqUk9pRkVHSlQwYUQ2TUt0bEw3aXQxOUlwbHBxRndCSEsxd092MHRB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Skin Pack Samson Renault Elf Clio Cup 1992 1.1 overtake.gg",
+      "published_utc": "2026-12-17T18:23:28+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ21hTTRrZEZNQWRTRFgwX0FMa01HUTJBRUw1eXlLN3c0RFF2RUROYk9kUmtNWEZtSWlJdVY4TmFfR2haUElTZjhKM3Y2T2ZCMl9BSFJOSERFTlNFZlNveW42dHNqUk9pRkVHSlQwYUQ2TUt0bEw3aXQxOUlwbHBxRndCSEsxd092MHRB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T18:23:28+00:00",
+          "title": "Skin Pack Samson Renault Elf Clio Cup 1992 1.1 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "17483341e87c4e224756a05a",
       "topic": "racing_games",
       "title": "Multi Function Display v0.2 - overtake.gg",
@@ -1692,6 +1718,114 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T16:00:25+00:00",
           "title": "Nevada Rework Project: Nature - Steam"
+        }
+      ]
+    },
+    {
+      "id": "69b549331afb41f5f3dde5bc",
+      "topic": "racing_games",
+      "title": "CONSPIT’s 2026 sim racing highlights",
+      "url": "https://traxion.gg/conspits-2026-sim-racing-highlights",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "From a deluge of new products to firmware updates for existing models and exhibiting at sim racing shows, here are CONSPIT’s 2026 highlights.",
+      "published_utc": "2026-12-18T14:10:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://traxion.gg/conspits-2026-sim-racing-highlights",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-18T14:10:00+00:00",
+          "title": "CONSPIT’s 2026 sim racing highlights"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T14:10:00+00:00",
+      "article_modified_raw": "2026-12-18T19:12:55+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "ac1a918bb21c92cb204adb42",
+      "topic": "racing_games",
+      "title": "Alfa GTA 1300 - la pasta sul fuoco 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZNnhZTlpBNWJ2OHhtd2NDSm45Nmxfb3EtMjJqT005VUhiQnI4dlZQM2hSRWZiSGlPajZiN09mUmZPRUEtRlZUQVdVX0pISTJXalRjdDVuemZuWjRBWUp2NFpYS3NaWWd3TF9WRFFzWHREUFBxOTlRMmdpWVZTUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Alfa GTA 1300 - la pasta sul fuoco 1 overtake.gg",
+      "published_utc": "2026-12-18T14:00:04+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZNnhZTlpBNWJ2OHhtd2NDSm45Nmxfb3EtMjJqT005VUhiQnI4dlZQM2hSRWZiSGlPajZiN09mUmZPRUEtRlZUQVdVX0pISTJXalRjdDVuemZuWjRBWUp2NFpYS3NaWWd3TF9WRFFzWHREUFBxOTlRMmdpWVZTUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:00:04+00:00",
+          "title": "Alfa GTA 1300 - la pasta sul fuoco 1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6c38bf8556fd1774ab83390f",
+      "topic": "racing_games",
+      "title": "KS Sky 0.2.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SaEdSYU9nY2tPNzVGQXhjQXppZUdNZFg5VFRFY1ZuSEw1WmZfRDh0cVY4bkRiTGlvaGVyRkVTSGdxWjNHMm9fdEVveFVoYlkzX0ZNN2RUa1E4WEU?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "KS Sky 0.2.1 overtake.gg",
+      "published_utc": "2026-12-18T01:44:25+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SaEdSYU9nY2tPNzVGQXhjQXppZUdNZFg5VFRFY1ZuSEw1WmZfRDh0cVY4bkRiTGlvaGVyRkVTSGdxWjNHMm9fdEVveFVoYlkzX0ZNN2RUa1E4WEU?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T01:44:25+00:00",
+          "title": "KS Sky 0.2.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "510a819bc746a6941740a8dd",
+      "topic": "handhelds",
+      "title": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVi1haDhHdExwMXdncUhxeFFXRUNXaTZjbHV5bUJ5dmVwLTlydTRFNWFWbUhmWjYxdG1ma0l3MkI4MGw5dGY2MmMtRFYyakxwSVpub0pqekpjNFdQN05YeEZ6TlpiZXRUSVBTVHRPN290MzRTVzdpNXRuNlpnZw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look Android Authority",
+      "published_utc": "2026-12-18T06:12:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVi1haDhHdExwMXdncUhxeFFXRUNXaTZjbHV5bUJ5dmVwLTlydTRFNWFWbUhmWjYxdG1ma0l3MkI4MGw5dGY2MmMtRFYyakxwSVpub0pqekpjNFdQN05YeEZ6TlpiZXRUSVBTVHRPN290MzRTVzdpNXRuNlpnZw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T06:12:00+00:00",
+          "title": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look - Android Authority"
         }
       ]
     }

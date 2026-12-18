@@ -1,5 +1,6 @@
-# WRC / 2026-12-17 / 候補 51–68
+# WRC / 2026-12-17 / 候補 51–69
 
+- [Marchio Filippo - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VSlVMak0yaFpzbXp2Q3psdEJKNDNpb2VJSDhnSTdMRnA5V21OeHRmWXc0SVV3amVuUWFXc1NjWUp4ZmxxUUxtTXlHcHVxNzh2VUd1SU5rWGNkS1U4QWJMQWlLbHl3U25M?oc=5) — eWRC results｜要確認｜2026-12-16T15:13:33+00:00 UTC｜discovery_index
 - [Modrego Molina Eduardo - eWRC-results.com](https://news.google.com/rss/articles/CBMib0FVX3lxTFBMYnR4Rlo3NHJ2MEM3V2lVVFQyU1V4blJybEZxeUxydEZMVXhQcGNETWF2SXduVzFJWG80WTdSRVF0R0VYT3NGNUhFU21XWHBEaTRMWHY1N2ttcUJhYkVlMXl6c19QMjZQUU1ORUpMSQ?oc=5) — eWRC results｜要確認｜2026-12-17T03:11:28+00:00 UTC｜discovery_index
 - [Negre Stéphane / Adams Teddy | 33 Rallye Régional Karukera 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVZNd0hCOEZVWG01Zmdwdl9adnJQUmNGUnc0Mm1RRWhXNDJ4Ml92SVNCeDdkRHN2QmNmcWxEOHp5ZkJvV0hsVjhoclpmZmR2MGxfV2UzWExucWx3ZGxZQ1JWWDlzejRFaXVReHVYdXFqcklwcHRPWkw1V09JRW1RT1hPNExObnRp?oc=5) — eWRC results｜要確認｜2026-12-16T21:46:21+00:00 UTC｜discovery_index
 - [Pedetti Giancarlo - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjWTZ0WUE2NzhYcjRWMjFybmhEaGFRM0ZtU0tuUHBNQS00OE9MT3QtZkE1VzVhYzRxV2lqX2hieVJLdXVFdi11ZkhlRVFmdnhTZUZkdTJDQ09JZk4zMmNaWUdwSGVSd0x0?oc=5) — eWRC results｜要確認｜2026-12-17T00:47:58+00:00 UTC｜discovery_index

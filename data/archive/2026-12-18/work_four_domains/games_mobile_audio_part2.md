@@ -1,0 +1,18 @@
+# games_mobile_audio | 2026-12-18 JST | 2026-12-18T20:58:07+00:00 | 候補のみ
+## discovery (81)
+### tws
+C0166 Googlebooks get an experimental Linux app store with over 100 apps ready to install | Android Authority | 12/18 07:39 discovery_index | 見出し検索・詳細JSON参照
+C0165 How to pair and use the Galaxy Buds with your Intelligent Eyewear | samsung.com | 12/18 10:35 discovery_index | 見出し検索・詳細JSON参照
+C0143 IP68 Information | JBL | 12/18 02:40 discovery_index | 見出し検索・詳細JSON参照
+C0123 JBL Go 5 | JBL | 12/18 05:22 discovery_index | 見出し検索・詳細JSON参照
+C0164 Member | Qualcomm | 12/18 04:50 discovery_index | 見出し検索・詳細JSON参照
+C0167 Motorola’s next Moto G Power gets exposed in new leak | Android Authority | 12/18 04:59 discovery_index | 見出し検索・詳細JSON参照
+C0140 Please don’t use this viral hand warming web app | Android Authority | 12/18 03:28 discovery_index | 見出し検索・詳細JSON参照
+C0199 Reset Galaxy Buds Settings: Model-Specific Checks 2027 | samsung.com | 12/18 22:21 discovery_index | 見出し検索・詳細JSON参照
+C0207 Sites-Bose_US-Site | Bose | 12/18 10:55 discovery_index | 見出し検索・詳細JSON参照
+C0168 Some Samsung Galaxy phones are crashing when users try to install apps from the Play Store | Android Authority | 12/18 00:57 discovery_index | 見出し検索・詳細JSON参照
+C0121 Supply chain & logistics blueprint - Bluetooth | Bluetooth® Technology Website | 12/18 08:10 discovery_index | 見出し検索・詳細JSON参照
+C0122 UPF Testing: Shenzhen 2026 - Bluetooth | Bluetooth® Technology Website | 12/18 01:54 discovery_index | 見出し検索・詳細JSON参照
+C0208 What is Dirac Audio tuner for ? | OnePlus Community | 12/18 10:37 discovery_index | 見出し検索・詳細JSON参照
+
+## audit (0)

@@ -1,7 +1,5 @@
 # pc / 2026-12-18 / 候補 101–150
 
-- [Mold Author’s Research Makes Linux Programs Load Up to 11x Faster, With FFmpeg Starting in 20 ms](https://hwbusters.com/news/mold-authors-research-makes-linux-programs-load-up-to-11x-faster-with-ffmpeg-starting-in-20-ms) — Hardware Busters｜要確認｜2026-12-17T19:08:44+00:00 UTC｜feed_published
-- [Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に](https://pc.watch.impress.co.jp/docs/news/2166197.html) — PC Watch｜要確認｜2026-12-18T09:47:41+00:00 UTC｜feed_published
 - [NVIDIA 宣布《控制：共振》免費試玩版現已推出](https://benchlife.info/nvidia-dlss-5-update-dec-2026) — BenchLife｜要確認｜2026-12-17T23:01:04+00:00 UTC｜feed_published
 - [NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る](https://pc.watch.impress.co.jp/docs/news/2165899.html) — PC Watch｜要確認｜2026-12-18T01:44:22+00:00 UTC｜feed_published
 - [Nintendo Patent Targets Switch 2’s Storage Squeeze, Aiming to Fit More Games on 64 GB Cartridges and 256 GB Internal Storage](https://wccftech.com/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage) — Wccftech｜要確認｜2026-12-18T10:52:49+00:00 UTC｜feed_published
@@ -23,6 +21,7 @@
 - [SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり](https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html) — PC Watch｜要確認｜2026-12-18T00:35:39+00:00 UTC｜feed_published
 - [Samsung e Nvidia levam HDR10+ GAMING ao GeForce NOW no primeiro semestre de 2027](https://tugatech.com.pt/t96142-samsung-e-nvidia-levam-hdr10-gaming-ao-geforce-now-no-primeiro-semestre-de-2027) — VideoCardz｜要確認｜2026-12-18T12:32:15+00:00 UTC｜feed_published
 - [Samsung recupera liderança da memória DRAM com 38% e preços seguem altos em 2027](https://tugatech.com.pt/t96155-samsung-recupera-lideranca-da-memoria-dram-com-38-e-precos-seguem-altos-em-2027) — VideoCardz｜要確認｜2026-12-18T14:59:09+00:00 UTC｜feed_published
+- [Samsung’s Rumored 2028 Memory Roadmap Could Rewrite AI Chip Design, With Its Custom HBM Potentially Delivering Up To 8x Faster Performance Than HBM4E](https://wccftech.com/samsung-custom-zhbm-8x-faster-hbm4e) — Wccftech｜要確認｜2026-12-18T09:31:38+00:00 UTC｜article_metadata
 - [Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe](https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony) — Tom’s Hardware｜要確認｜2026-12-18T12:00:00+00:00 UTC｜feed_published
 - [Sony CEO Hiroki Totoki Hints the PS6 Isn’t Coming Anytime Soon: “We’re Not in a Situation Where We Really Need to Push a Generational Transition Aggressively”](https://wccftech.com/sony-ceo-ps6-not-coming-soon-no-rush-generational-transition) — Wccftech｜要確認｜2026-12-17T18:16:01+00:00 UTC｜feed_published
 - [Sony Says the PS5 Is Still Selling, So the PS6 Can Wait](https://www.techpowerup.com/355916/sony-says-the-ps5-is-still-selling-so-the-ps6-can-wait) — TechPowerUp｜要確認｜2026-12-17T22:57:01+00:00 UTC｜feed_published
@@ -38,6 +37,7 @@
 - [Thermaltakeのバケットシート付きレーシングコックピット「GR350」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165746.html) — AKIBA PC Hotline｜要確認｜2026-12-18T02:05:00+00:00 UTC｜article_metadata
 - [Thermaltakeの折りたたみ式レーシングホイールスタンド「GR1」](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165743.html) — AKIBA PC Hotline｜要確認｜2026-12-18T03:05:00+00:00 UTC｜article_metadata
 - [Treasury Secretary Scott Bessent Says Trump Has Drawn “A Very Hard Line” At NVIDIA’s H200 For China, But Rules Could Change As Chips Evolve](https://wccftech.com/treasury-secretary-scott-bessent-says-trump-has-drawn-a-very-hard-line-at-nvidias-h200-for-china-but-rules-could-change-as-chips-evolve) — Wccftech｜要確認｜2026-12-17T20:32:25+00:00 UTC｜feed_published
+- [UC Berkeley Develops FreeToken, An Open-Source MoE System Capable Of Fitting A 753B Frontier Model Onto A Single Workstation GPU; “No Quantization Tricks” Made](https://wccftech.com/uc-berkeley-freetoken-753b-single-gpu) — Wccftech｜要確認｜2026-12-18T11:27:04+00:00 UTC｜article_metadata
 - [US Game Spending Hits a Record $7.14 Billion in November, but Two Games Did Most of the Work](https://hwbusters.com/news/us-game-spending-hits-a-record-7-14-billion-in-november-but-two-games-did-most-of-the-work) — Hardware Busters｜要確認｜2026-12-18T10:08:48+00:00 UTC｜feed_published
 - [VAIOが残価設定型クレジットを導入。月6千円からVAIO SX14-Rが買える](https://pc.watch.impress.co.jp/docs/news/2165937.html) — PC Watch｜要確認｜2026-12-18T05:10:12+00:00 UTC｜feed_published
 - [Veteran Bungie Halo Writer Joins Activision's Methodical Games To Lead the Next Halo Narrative](https://www.techpowerup.com/355902/veteran-bungie-halo-writer-joins-activisions-methodical-games-to-lead-the-next-halo-narrative) — TechPowerUp｜要確認｜2026-12-17T16:55:37+00:00 UTC｜feed_published

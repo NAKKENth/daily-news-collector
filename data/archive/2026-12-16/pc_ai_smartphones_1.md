@@ -1,4 +1,4 @@
-# smartphones / 2026-12-16 / 候補 1–40
+# smartphones / 2026-12-16 / 候補 1–41
 
 - [Amazon’s iPhone app adds dark mode, here’s how to enable it](https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it) — 9to5Mac｜優先｜2026-12-16T14:53:00+00:00 UTC｜feed_published
 - [Apple Music’s latest feature in iOS 27.3 requires newer iPhone model](https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model) — 9to5Mac｜優先｜2026-12-15T16:02:24+00:00 UTC｜feed_published
@@ -34,6 +34,7 @@
 - [ダイワハウスの4カ年GX新戦略　「つくる・つかう・再生する」で2055年環境負荷ゼロへ：建設GX（1/3 ページ）](https://built.itmedia.co.jp/bt/articles/2612/16/news090.html) — ITmedia Mobile｜要確認｜2026-12-16T06:35:00+00:00 UTC｜article_metadata
 - [交通系ICカードで上高地／乗鞍高原の玄関口へ――アルピコ交通が上高地線に「Suica」導入 Suica／モバイルSuica定期券にも対応（注意点あり）](https://www.itmedia.co.jp/mobile/articles/2612/16/news072.html) — ITmedia Mobile｜要確認｜2026-12-16T02:15:00+00:00 UTC｜feed_published
 - [実売2万円弱でトラックパッド搭載！ iPadにつないだままWindowsやAndroidも操作できるエレコムのケース一体型キーボードの使い勝手を検証](https://www.itmedia.co.jp/pcuser/articles/2612/16/news070.html) — ITmedia Mobile｜要確認｜2026-12-16T03:00:00+00:00 UTC｜feed_published
+- [1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader - Android Authority](https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmFYT1NoQWpDYVIzNWN5Yll1RGoxYmRrSkx4NWQ5cThhZTlRTW82clJXbEg1SHZMQTFCOHE5M09NMjZZeTBoRjlLb2JkOFJIVXJLTHRmNVo3ZDN0RDg2Z2dtNkx0alQ4Nk9HZTY4OGxBa3ZIdWVaNzZSNC1yRzBKZ0R5SW55QnJIR1hmMGFiX2t6MnM?oc=5) — Android Authority TWS｜要確認｜2026-12-16T12:57:00+00:00 UTC｜discovery_index
 - [Android fans won't switch to iPhone, but they're itching to try iOS - Android Authority](https://news.google.com/rss/articles/CBMifkFVX3lxTFA4XzI2VkVBblRtWHpCZ0x4Q0ZXYjBnRzl5Y2lQTDNlb2YxbGNwTVJTTTYyeW55b0JkSUNyT1pmdmZCUVliUXNuQkZaRmdKUUhuUVZzMkVMNjdFaV8tZnZlR1dJX1hOTVBva0JqS0ZJcUZabXlwQnU1OWMtWi1jUQ?oc=5) — Android Authority TWS｜要確認｜2026-12-16T08:47:00+00:00 UTC｜discovery_index
 - [EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.2.0 - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNm5pVnVWX015ZVdLQ1RTdWE2MGhRTUdXREpDbTZvY0RtWU9hSnJCdkJ4WXdJaDRCMEhZckd2Ykh2Q2x6X3doRC05aU9YYnYzZ0ZMQjhBVDhhNnN3bDFEb3lzY0hfTGZEVWVhWUZfUzFuYmlCOTM4dnVaWUVwLTRKTkJsSGRrRWIwVzJxSnF6dXJKeFR4blpzbDI2SEtWeGZxMDFLVnkwS20?oc=5) — OverTake｜要確認｜2026-12-16T01:39:38+00:00 UTC｜discovery_index
 - [Email not working on iphone - Microsoft Learn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPV0ZVN1pLYUFyZVhxRHAxZjk5WEZfMVo3ajZOREtieU92TG1PaGRjV01XMU5RV1dBSlBDZVRLS212ZmZXTWFrTEdvSFRqcTR2dW1oVGJSSVcwM2FrOHhOU1JFM0k0eFNDS2lXUzlOWTY4cC1sa3lJdGI0Vmt0UkY5TC10MUlMV2F5RE5hLVdKUDM?oc=5) — Microsoft Windows｜要確認｜2026-12-16T08:00:00+00:00 UTC｜discovery_index

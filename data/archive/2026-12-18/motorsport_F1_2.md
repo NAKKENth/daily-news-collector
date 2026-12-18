@@ -1,5 +1,6 @@
 # F1 / 2026-12-18 / 候補 51–100
 
+- [Why GianPiero Lambiase felt he or Max Verstappen had to leave Red Bull - PlanetF1](https://news.google.com/rss/articles/CBMijAFBVV95cUxNWHcyXzdkNU5MY1dncVgxbW9pMHNScXliSE4xX3gxSDhCN0R2VDUxMkN3TlRPb0N3WHRqRkVsZHdybFcwX3RWN29LMDRiMUpIYVg0WTBEaC1aWWJ1V2pGQUQwTk1sRFpDeFAyYklrSS1iNnFrUDZKTU1rS0hvRm05YU5aVFlOdjFPY2ZLOA?oc=5) — PlanetF1｜優先｜2026-12-18T08:35:18+00:00 UTC｜discovery_index
 - [‘It has been a privilege’ – Fred Vasseur issues first reaction after Ferrari resignation - Formula 1](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU3oxaW9zb0VLZDBsUm0wYWJJR0E0WHpjdDJ2YkxJdVhTa1p4MHlFVlA1YmplOWZjRVJ3ZkdGY011STJGQnN2dG5wYl9RQ2ZJSnprWnAxYktFOFRqbVpLclQxR2pQdFVjT09KSFpVVW1jdTNQNEFZamJQdHdhRzFGU0JDM0p1R0xmYjJvLWx5eVRpakxrR045cEdCZzFsOU5xMnhfZzVpeFF4STFrQTNaV1YwVmhmSHNLWkNrcHkyLUQwaFR2TkFRVXdqTUxydktDclRTMzV2ejVhdnp2VVE?oc=5) — Formula 1 Official｜優先｜2026-12-18T10:58:00+00:00 UTC｜discovery_index
 - ['Ferrari's verdict exposes mismanagement in search for next puppet'](https://www.gpblog.com/en/column/ferrari-ruling-exposes-mismanagement-in-search-for-a-new-puppet) — GPblog｜要確認｜2026-12-18T09:37:00+00:00 UTC｜feed_published
 - [6 Cilindri: Alta Definizione](https://autoracer.it/6-cilindri-alta-definizione-ferrari-team-principal-elkann-vigna) — AutoRacer｜要確認｜2026-12-18T14:21:33+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [カートで未来を体感。A1市街地グランプリ、出光興産の”水と空気で作る”100%合成ガソリン使用。普及へ障壁はコスト「目指すはリッター300円台」](https://jp.motorsport.com/general/news/general-2026-a1-street-gp-idemitsu-fuel/10883219) — Motorsport JP｜要確認｜2026-12-18T08:48:26+00:00 UTC｜feed_published
 - [タイトル逃したマルティン、2026年は「一度も最速ではなかった」アプリリア初年度の欠場連発も影響あり](https://jp.motorsport.com/motogp/news/jorge-martin-concedes-i-was-never-the-fastest-rider-in-2026-motogp-season/10883369) — Motorsport JP｜要確認｜2026-12-18T07:56:59+00:00 UTC｜feed_published
 - [トヨタ育成の海外カテゴリー参戦が続々発表。中村仁F3、佐野雄城FRECに継続参戦……梅垣清が新たにユーロカップ3挑戦](https://jp.motorsport.com/fia-f3/news/nakamura-sano-umegaki-2027-programs/10883570) — Motorsport JP｜要確認｜2026-12-18T01:20:25+00:00 UTC｜feed_published
-- [フェルスタッペン、相棒ランビアーゼの移籍に涙「別れは……いつだって辛いものだよ」](https://jp.motorsport.com/f1/news/max-verstappen-moved-to-tears-by-gianpiero-lambiase-farewell-video/10883571) — Motorsport JP｜要確認｜2026-12-18T02:31:54+00:00 UTC｜feed_published

@@ -6,58 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "20d2388fb9d396c2c95e0a5c",
-      "topic": "NASCAR",
-      "title": "Front Row Motorsports Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IUGZWRnVvUDdOenJjYWtqbmh1c0hvNjNqWUhPckhtRzMwT3ZlTm55MjRielA3cDYzNXRaOU5keUFRSzZNWEw4Wk5WM2FfTGtoc3pMT3VDSGdzRFBobGN5RzZIeERvOXJ4emt4WlhKXzlfUE00YWcyS2Jxaw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Front Row Motorsports Archives NASCAR.com",
-      "published_utc": "2026-12-15T09:22:27+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IUGZWRnVvUDdOenJjYWtqbmh1c0hvNjNqWUhPckhtRzMwT3ZlTm55MjRielA3cDYzNXRaOU5keUFRSzZNWEw4Wk5WM2FfTGtoc3pMT3VDSGdzRFBobGN5RzZIeERvOXJ4emt4WlhKXzlfUE00YWcyS2Jxaw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T09:22:27+00:00",
-          "title": "Front Row Motorsports Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "39c1823855a5f6ea4d51a927",
-      "topic": "NASCAR",
-      "title": "Josh Berry Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tSXg0WkFUZGxSWV96WjNqVUMtRHNhanhKNVVHblpEZ0VDWmtKZ0tPdF9neGpERGlnOVpKMkVZWFUta0dROTZyamdKUFhhMTFPdGxlU1hpSDI3c2xoR1FMaTB2LXVQX0tsVE44d1JFLXNNYzBHQXI4YVZR?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Josh Berry Archives NASCAR.com",
-      "published_utc": "2026-12-15T11:11:36+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tSXg0WkFUZGxSWV96WjNqVUMtRHNhanhKNVVHblpEZ0VDWmtKZ0tPdF9neGpERGlnOVpKMkVZWFUta0dROTZyamdKUFhhMTFPdGxlU1hpSDI3c2xoR1FMaTB2LXVQX0tsVE44d1JFLXNNYzBHQXI4YVZR?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T11:11:36+00:00",
-          "title": "Josh Berry Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "7bf0a5aafff7364ca2b83de8",
       "topic": "NASCAR",
       "title": "Carson Hocevar Archives - NASCAR.com",
@@ -106,32 +54,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T15:05:12+00:00",
           "title": "Culture - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "1e08d61646208d622add0e74",
-      "topic": "F1",
-      "title": "McLaren News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "McLaren News & Rumours PlanetF1",
-      "published_utc": "2026-12-15T00:11:53+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T00:11:53+00:00",
-          "title": "McLaren News & Rumours - PlanetF1"
         }
       ]
     },
@@ -13843,6 +13765,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T13:55:27+00:00",
           "title": "チームインフォ - Super GT"
+        }
+      ]
+    },
+    {
+      "id": "a608c975474c98cbe1bf3714",
+      "topic": "F1",
+      "title": "Thank you for completing the F1 Unlocked survey! - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUZPRm9iZTVaNktQZ0lMcGlUMWx6cGVUbl85Vkw4R0VlMlZfbDBzSktLSVYyb2lYYTV1cVJOVDF4TXB2Y3RYaEhTWlU2OTlBMnFVSG5vNVR3UmhIYlBUWmlRdTB0X2pTV0FTMkUxSno4TUZCWmo0OERrQWJTV3pudkR2UDQzYl9FUWFCaHZKNGN4VXg1QUJMR1dKRjVtTUVaMTE5djJUR0gyVVpLczdHVlV0aw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Thank you for completing the F1 Unlocked survey! Formula 1",
+      "published_utc": "2026-12-15T11:50:00+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUZPRm9iZTVaNktQZ0lMcGlUMWx6cGVUbl85Vkw4R0VlMlZfbDBzSktLSVYyb2lYYTV1cVJOVDF4TXB2Y3RYaEhTWlU2OTlBMnFVSG5vNVR3UmhIYlBUWmlRdTB0X2pTV0FTMkUxSno4TUZCWmo0OERrQWJTV3pudkR2UDQzYl9FUWFCaHZKNGN4VXg1QUJMR1dKRjVtTUVaMTE5djJUR0gyVVpLczdHVlV0aw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T11:50:00+00:00",
+          "title": "Thank you for completing the F1 Unlocked survey! - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "c30625fc3a9667d35f716fb5",
+      "topic": "F1",
+      "title": "Mexico GP - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZFM0R0lsRW1pTFhNRVJsaXMzTFdkVndrdW93blc3QjNRb2RPclhVa1k5eGJVVkNLZFVwNVdvdXg2MVMtVVBHcUtWLUIyd2dQdldXR1N2Yl9tcDlpSkE1NHJlWE5MX1hZb29oQVowM1ZlSnV3bnY1X2Q4bVFWRWNtVWdkNHNiLW1lcFo5S2k1cTdSdmRqWkppYy1nVlVCSUZubmF2V0RwdTlkUEprSTA1S2ZXN204RC1EcTFSVkFXX01VNlBUTEUxNFVPQmtPRjVvdUQ0N2FvSWVzQm55a2MtcERMUjF1aTYxTTdEOGwxcW5MQUI1RWtORlBqT2tVN00?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Mexico GP F1 Store",
+      "published_utc": "2026-12-14T21:54:09+00:00",
+      "date_jst": "2026-12-15",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZFM0R0lsRW1pTFhNRVJsaXMzTFdkVndrdW93blc3QjNRb2RPclhVa1k5eGJVVkNLZFVwNVdvdXg2MVMtVVBHcUtWLUIyd2dQdldXR1N2Yl9tcDlpSkE1NHJlWE5MX1hZb29oQVowM1ZlSnV3bnY1X2Q4bVFWRWNtVWdkNHNiLW1lcFo5S2k1cTdSdmRqWkppYy1nVlVCSUZubmF2V0RwdTlkUEprSTA1S2ZXN204RC1EcTFSVkFXX01VNlBUTEUxNFVPQmtPRjVvdUQ0N2FvSWVzQm55a2MtcERMUjF1aTYxTTdEOGwxcW5MQUI1RWtORlBqT2tVN00?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-14T21:54:09+00:00",
+          "title": "Mexico GP - F1 Store"
         }
       ]
     }

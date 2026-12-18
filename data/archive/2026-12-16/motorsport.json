@@ -162,32 +162,6 @@
       ]
     },
     {
-      "id": "70ae6e7100944ddb4338fcdb",
-      "topic": "NASCAR",
-      "title": "Kyle Larson Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TSm1zNVZ6LTZSZG9QQkx6Zy1qbnEzTnBKU3RhalpZaVp2c0poRWQxcV9xTjFoRnZBRTh3TzZVZEhjRENPdHc0VW0tTW1jOEVxTHhCU09fWlJCTGhCaXJ0LUYyUWlvWTBNR3NCMTlybXk?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Kyle Larson Archives NASCAR.com",
-      "published_utc": "2026-12-16T14:45:00+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TSm1zNVZ6LTZSZG9QQkx6Zy1qbnEzTnBKU3RhalpZaVp2c0poRWQxcV9xTjFoRnZBRTh3TzZVZEhjRENPdHc0VW0tTW1jOEVxTHhCU09fWlJCTGhCaXJ0LUYyUWlvWTBNR3NCMTlybXk?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T14:45:00+00:00",
-          "title": "Kyle Larson Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "0192cfcd3c80c7da52aafaf9",
       "topic": "NASCAR",
       "title": "Ryan Blaney - NASCAR.com",
@@ -10517,7 +10491,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Hier können Sie einen Kombi kaufen, den es bei BMW nie gab Auto Motor und Sport",
-      "published_utc": "2026-12-16T12:36:00+00:00",
+      "published_utc": "2026-12-16T10:35:14+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -10530,7 +10504,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T12:36:00+00:00",
+          "published_utc": "2026-12-16T10:35:14+00:00",
           "title": "Hier können Sie einen Kombi kaufen, den es bei BMW nie gab - Auto Motor und Sport"
         }
       ]
@@ -12434,6 +12408,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-15T21:09:37+00:00",
           "title": "Around the World with INDYCAR - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "25ce719a593881953b6eb4c1",
+      "topic": "IndyCar",
+      "title": "Rebellion-racing,page,2 - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LcWpIRllIdHVVNmlDVV8wbWhiUGVadXJiRm5DYVdvclgxcXlaVjlydFJqWWNqT3hEazBuck9YRjZNakRvRmFOT2g0cTVZRURjemZqSlJ3cFpFcUJFVWc?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Rebellion-racing,page,2 RACER - Racing News",
+      "published_utc": "2026-12-16T14:31:42+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LcWpIRllIdHVVNmlDVV8wbWhiUGVadXJiRm5DYVdvclgxcXlaVjlydFJqWWNqT3hEazBuck9YRjZNakRvRmFOT2g0cTVZRURjemZqSlJ3cFpFcUJFVWc?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:31:42+00:00",
+          "title": "Rebellion-racing,page,2 - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "b0a527b40cb96afc2796cd70",
+      "topic": "IndyCar",
+      "title": "3r,k-pax racing - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuS0dKbUcwc0ZxaGpMVm1ua0F1cU1SbFg0Q1lBS3o5dmlvWXdVaEhNOXNBUFFwWXl4RWZ5SUNBNTFUS3lYZnlTckFEWnM2UTA0?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "3r,k-pax racing RACER - Racing News",
+      "published_utc": "2026-12-16T02:35:44+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuS0dKbUcwc0ZxaGpMVm1ua0F1cU1SbFg0Q1lBS3o5dmlvWXdVaEhNOXNBUFFwWXl4RWZ5SUNBNTFUS3lYZnlTckFEWnM2UTA0?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T02:35:44+00:00",
+          "title": "3r,k-pax racing - RACER - Racing News"
         }
       ]
     }

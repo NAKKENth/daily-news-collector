@@ -1,6 +1,12 @@
-# pc_ai | 2026-12-18 JST | 2026-12-18T19:06:00+00:00 | 候補のみ
-## direct (219)
+# pc_ai | 2026-12-18 JST | 2026-12-18T20:58:07+00:00 | 候補のみ
+## priority (232)
+### smartphones
+C0167 Leak reveals clock speed of Galaxy S27 series' custom Snapdragon chipset | GSMArena | 12/18 05:31 article_metadata | https://www.gsmarena.com/leak_reveals_clock_speed_of_galaxy_s27_series_custom_snapdragon_chipset-news-75948.php
+C0383 Motorola Razr Flex 27 to be powered by an upcoming 'advanced' Snapdragon chip | GSMArena | 12/18 18:51 feed_published | https://www.gsmarena.com/motorola_razr_flex_27_processor_tipped-news-75968.php
+
+## direct (221)
 ### pc
+C0386 (PR) ASUS Advances Post-Quantum Security for Commercial PCs Ahead of 2030 Transition Milestones | TechPowerUp | 12/18 21:54 feed_published | https://www.techpowerup.com/355934/asus-advances-post-quantum-security-for-commercial-pcs-ahead-of-2030-transition-milestones
 C0092 (PR) FSP Group Unveils the EnerXCube 450-M / 550-M All-in-One PSU Plus BBU | TechPowerUp | 12/18 01:17 feed_published | https://www.techpowerup.com/355904/fsp-group-unveils-the-enerxcube-450-m-550-m-all-in-one-psu-plus-bbu
 C0390 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26 | TechPowerUp | 12/18 20:05 feed_published | https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26
 C0193 (PR) Micron Reports Record Results for the First Quarter of Fiscal 2027 | TechPowerUp | 12/18 06:40 feed_published | https://www.techpowerup.com/355915/micron-reports-record-results-for-the-first-quarter-of-fiscal-2027
@@ -9,7 +15,7 @@ C0388 (PR) Supermicro Pioneers Ultra Capacity 20PB Petascale All-Flash Storage S
 C0389 (PR) TP-Link Systems Changes Its Name to Arqorem | TechPowerUp | 12/18 21:16 feed_published | https://www.techpowerup.com/355929/tp-link-systems-changes-its-name-to-arqorem
 C0471 12GBメモリと約5030万画素ライカカメラを搭載した「AQUOS R9（整備済み品）」が6万円 | ITmedia Mobile | 12/18 12:45 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/18/news080.html
 C0446 3 組 EPS 8 PIN 供電與 2L-ILM 機構設計，GIGABYTE Z990 AERO WOOD 主機板亮相 | BenchLife | 12/18 14:51 feed_published | https://benchlife.info/gigabyte-z990-aero-wood-with-3-eps-8-pin-and-2l-ilm
-C0069 50％ポイント還元！Kindle本Amazonマンガ年末7DAYS祭 開催中 | NichePCGamer | 12/18 01:05 feed_published | https://www.nichepcgamer.com/archives/post-134875.html
+C0068 50％ポイント還元！Kindle本Amazonマンガ年末7DAYS祭 開催中 | NichePCGamer | 12/18 01:05 feed_published | https://www.nichepcgamer.com/archives/post-134875.html
 C0310 60 FPS ohne Zeitraffer: C&C Generals bekommt Vulkan und Raytracing | ComputerBase | 12/18 14:00 feed_published | https://www.computerbase.de/news/gaming/c-und-c-generals-fan-portierung-bringt-vulkan-60-fps-und-raytracing.100888
 C0422 Agência Tributária de Espanha confirma ataque que expôs nomes e NIFs de contribuintes | VideoCardz | 12/18 23:40 feed_published | https://tugatech.com.pt/t96153-agencia-tributaria-de-espanha-confirma-ataque-que-expos-nomes-e-nifs-de-contribuintes
 C0375 All-In bei HDDs: Toshiba verkauft letztes SSD-Schnipsel an Kioxia | ComputerBase | 12/18 20:58 feed_published | https://www.computerbase.de/news/wirtschaft/all-in-bei-hdds-toshiba-verkauft-letztes-ssd-schnipsel-an-kioxia.100899
@@ -50,7 +56,7 @@ C0152 Intel CEO Lip-Bu Tan’s “Execution” Is Leading To “Intact” Foundr
 C0494 IO Interactive and Amazon Confirm 007 First Light Sequel, As First Entry In The Series Sells Over 5 Million Copies Worldwide | Wccftech | 12/18 23:41 feed_published | https://wccftech.com/007-first-light-sequel-announced
 C0186 Keine neue 5G-Auktion: Bundesnetzagentur will bestehende Frequenzen halten | ComputerBase | 12/18 06:05 feed_published | https://www.computerbase.de/news/internet/5g-frequenzen-bundesnetzagentur-startet-konsultation-ohne-neuauktion.100890
 C0171 Keychron Expands Magnetic-Switch Gaming Mouse Line-Up with 55 g Carbon Fiber M8 HE 8K | TechPowerUp | 12/18 05:14 feed_published | https://www.techpowerup.com/355906/keychron-expands-magnetic-switch-gaming-mouse-line-up-with-55-g-carbon-fiber-m8-he-8k
-C0061 Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元 | NichePCGamer | 12/18 00:02 feed_published | https://www.nichepcgamer.com/archives/post-134778.html
+C0060 Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元 | NichePCGamer | 12/18 00:02 feed_published | https://www.nichepcgamer.com/archives/post-134778.html
 C0394 Laptop touchpads are bigger than ever, thanks to new laptops and shifting standards | Tom’s Hardware | 12/18 21:50 feed_published | https://www.tomshardware.com/laptops/laptop-touchpads-are-bigger-than-ever-thanks-to-new-laptops-and-shifting-standards-taller-screens-higher-resolution-and-complex-gestures-are-behind-the-change
 C0103 Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup — Legion 7n to make CES 2027 debut | Tom’s Hardware | 12/18 00:59 article_metadata | https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut
 C0124 LG UltraGear evo 45GX950C Reaches 1,700 Nits and Adds an On-Screen AI Assistant | Hardware Busters | 12/18 02:30 feed_published | https://hwbusters.com/news/lg-ultragear-evo-45gx950c-1700-nits-ai-ces-2027
@@ -76,7 +82,7 @@ C0324 NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る | 
 C0182 OMEGA sofre fuga de dados na loja online e expõe encomendas entre 2017 e 2021 | VideoCardz | 12/18 03:05 feed_published | https://tugatech.com.pt/t96111-omega-sofre-fuga-de-dados-na-loja-online-e-expoe-encomendas-entre-2017-e-2021
 C0454 Origin Code Moves Into Cooling With the Vector 120 Fan and a Stella 360 AIO Teaser | Hardware Busters | 12/18 17:30 feed_published | https://hwbusters.com/news/origin-code-vector-120-fan-stella-360-ces-2027
 C0374 Outlook Classic: Microsoft streicht Um­stellung auf Nachfolger für März 2027 | ComputerBase | 12/18 21:25 feed_published | https://www.computerbase.de/news/apps/klassisches-outlook-microsoft-verlaengert-den-support-bis-mindestens-2035.100900
-C0060 Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97 | TechPowerUp | 12/18 21:53 feed_published | https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97
+C0059 Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97 | TechPowerUp | 12/18 21:53 feed_published | https://www.techpowerup.com/355729/own-word-excel-and-access-on-your-pc-with-a-lifetime-office-license-for-usd-29-97
 C0080 Packaging für Speicher: Micron baut Mega-Fabrik für 25 Mrd. USD mit Starttermin 2031 | ComputerBase | 12/18 04:00 feed_published | https://www.computerbase.de/news/arbeitsspeicher/packaging-fuer-speicher-micron-baut-mega-fabrik-fuer-25-mrd-usd-mit-starttermin-2031.100886
 C0169 Palworld Developer Shows Off Palfarm Features and Returning Characters for Pocketpair's Cozy Game | TechPowerUp | 12/18 05:51 feed_published | https://www.techpowerup.com/355913/palworld-developer-shows-off-palfarm-features-and-returning-characters-for-pocketpairs-cozy-game
 C0179 Polícia Judiciária detém casal suspeito de burlas acima de 640.000 € em Pombal | VideoCardz | 12/18 03:25 feed_published | https://tugatech.com.pt/t96114-policia-judiciaria-detem-casal-suspeito-de-burlas-acima-de-640-000-eur-em-pombal
@@ -99,12 +105,13 @@ C0440 Thermaltakeのバケットシート付きレーシングコックピット
 C0439 Thermaltakeの折りたたみ式レーシングホイールスタンド「GR1」 | AKIBA PC Hotline | 12/18 12:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165743.html
 C0406 TP-Link Systems muda de nome para Arqorem após proibição de routers nos EUA | VideoCardz | 12/18 21:22 feed_published | https://tugatech.com.pt/t96138-tp-link-systems-muda-de-nome-para-arqorem-apos-proibicao-de-routers-nos-eua
 C0508 Treasury Secretary Scott Bessent Says Trump Has Drawn “A Very Hard Line” At NVIDIA’s H200 For China, But Rules Could Change As Chips Evolve | Wccftech | 12/18 05:32 feed_published | https://wccftech.com/treasury-secretary-scott-bessent-says-trump-has-drawn-a-very-hard-line-at-nvidias-h200-for-china-but-rules-could-change-as-chips-evolve
+C0502 UC Berkeley Develops FreeToken, An Open-Source MoE System Capable Of Fitting A 753B Frontier Model Onto A Single Workstation GPU; “No Quantization Tricks” Made | Wccftech | 12/18 20:27 article_metadata | https://wccftech.com/uc-berkeley-freetoken-753b-single-gpu
 C0453 US Game Spending Hits a Record $7.14 Billion in November, but Two Games Did Most of the Work | Hardware Busters | 12/18 19:08 feed_published | https://hwbusters.com/news/us-game-spending-hits-a-record-7-14-billion-in-november-but-two-games-did-most-of-the-work
 C0317 VAIOが残価設定型クレジットを導入。月6千円からVAIO SX14-Rが買える | PC Watch | 12/18 14:10 feed_published | https://pc.watch.impress.co.jp/docs/news/2165937.html
 C0091 Veteran Bungie Halo Writer Joins Activision's Methodical Games To Lead the Next Halo Narrative | TechPowerUp | 12/18 01:55 feed_published | https://www.techpowerup.com/355902/veteran-bungie-halo-writer-joins-activisions-methodical-games-to-lead-the-next-halo-narrative
 C0309 Von 4 auf 5.000 Disketten: Fans spendieren Dune II nach 34 Jahren ein 3D-Remake | ComputerBase | 12/18 15:12 feed_published | https://www.computerbase.de/news/gaming/dune-20k-fan-remake-bringt-dune-ii-nach-34-jahren-in-3d.100891
 C0507 ZOTAC Rejects RTX 4070 Ti SUPER RMA Over Normal PCIe Contact Wear, Allegedly Closes Case Without Electrical Testing Or Proving Any Kind Of Hardware Failure | Wccftech | 12/18 06:16 feed_published | https://wccftech.com/zotac-rejects-rtx-4070-ti-super-rma-normal-pcie-contact-wear
-C0068 【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 ［Update 2］ | NichePCGamer | 12/18 00:01 feed_published | https://www.nichepcgamer.com/archives/post-134867.html
+C0067 【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 ［Update 2］ | NichePCGamer | 12/18 00:01 feed_published | https://www.nichepcgamer.com/archives/post-134867.html
 C0192 【やじうまミニレビュー】3台買っても4千円以下！IKEAの激安スピーカーで家中どこでも同じ音楽を楽しむ | PC Watch | 12/18 06:00 feed_published | https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2165686.html
 C0321 【本日みつけたお買い得品】Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale | PC Watch | 12/18 11:43 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html
 C0322 【本日みつけたお買い得品】HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale | PC Watch | 12/18 11:15 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html
@@ -158,7 +165,7 @@ C0095 Meta releases Muse Realtime Voice for developers | TestingCatalog | 12/18 
 C0133 Meta’s Muse wants to be the voice of your app | TechCrunch | 12/18 03:00 feed_published | https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app
 C0098 Mistral released NemoChonk Nano & Flash open-weight models | TestingCatalog | 12/18 01:17 feed_published | https://www.testingcatalog.com/mistral-released-nemochonk-nano-flash-open-weight-models
 C0131 Mistral takes aim at China’s open AI dominance with two new models | TechCrunch | 12/18 03:29 feed_published | https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models
-C0070 Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays | The Verge | 12/18 03:12 feed_published | https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
+C0069 Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays | The Verge | 12/18 03:12 feed_published | https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026
 C0399 Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM | Tom’s Hardware | 12/18 20:30 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds
 C0144 People are going viral turning GPT-6.3 Astra into a surveillance machine | The Verge | 12/18 03:53 feed_published | https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
 C0194 Perplexity turns into coding agent, Perplexity for Engineering | TestingCatalog | 12/18 06:16 feed_published | https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering
@@ -168,7 +175,3 @@ C0137 Pool introduces ‘Sign in with Photos’ to give apps smarter access to y
 C0425 RapidWeaver for Mac lets you add features to built-in components without writing code | 9to5Mac | 12/18 23:10 feed_published | https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes
 C0139 Readwise Books launches its all-in-one alternative to Kindle and Goodreads | TechCrunch | 12/18 01:57 feed_published | https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads
 C0493 Rivian thinks it can shrink Tesla’s self-driving lead — here’s how | The Verge | 12/18 21:00 feed_published | https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day
-C0442 Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis? | Ars Technica | 12/18 21:00 article_metadata | https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis
-C0116 Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 1) | 9to5Mac | 12/18 00:09 feed_published | https://9to5mac.com/2026/12/17/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-1
-C0149 Signal’s Meredith Whittaker warns AI could end private messaging within two years | The Verge | 12/18 00:00 feed_published | https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption
-C0490 Silksong’s first expansion feels like a grand pirate adventure | The Verge | 12/18 23:00 feed_published | https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review

@@ -829,7 +829,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows. more…",
-      "published_utc": "2026-12-15T17:36:59+00:00",
+      "published_utc": "2026-12-15T17:36:19+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -842,7 +842,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-15T17:36:59+00:00",
+          "published_utc": "2026-12-15T17:36:19+00:00",
           "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free"
         }
       ],
@@ -13098,6 +13098,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T14:18:12+00:00",
           "title": "What Customers Asked of Sovereignty in 2026 - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "205e7edc560ec237f9879d4f",
+      "topic": "smartphones",
+      "title": "1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmFYT1NoQWpDYVIzNWN5Yll1RGoxYmRrSkx4NWQ5cThhZTlRTW82clJXbEg1SHZMQTFCOHE5M09NMjZZeTBoRjlLb2JkOFJIVXJLTHRmNVo3ZDN0RDg2Z2dtNkx0alQ4Nk9HZTY4OGxBa3ZIdWVaNzZSNC1yRzBKZ0R5SW55QnJIR1hmMGFiX2t6MnM?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader Android Authority",
+      "published_utc": "2026-12-16T12:57:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmFYT1NoQWpDYVIzNWN5Yll1RGoxYmRrSkx4NWQ5cThhZTlRTW82clJXbEg1SHZMQTFCOHE5M09NMjZZeTBoRjlLb2JkOFJIVXJLTHRmNVo3ZDN0RDg2Z2dtNkx0alQ4Nk9HZTY4OGxBa3ZIdWVaNzZSNC1yRzBKZ0R5SW55QnJIR1hmMGFiX2t6MnM?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T12:57:00+00:00",
+          "title": "1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader - Android Authority"
         }
       ]
     }

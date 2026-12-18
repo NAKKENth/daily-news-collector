@@ -34,6 +34,7 @@
 - [Sketch co-founders launch Elyx, a free Mac app for designing with AI](https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators) — 9to5Mac｜要確認｜2026-12-17T17:10:24+00:00 UTC｜feed_published
 - [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it) — TechCrunch｜要確認｜2026-12-17T19:30:32+00:00 UTC｜feed_published
 - [Spotify will let you stream your own uploaded music and podcast files anywhere](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing) — The Verge｜要確認｜2026-12-17T15:41:55+00:00 UTC｜feed_published
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI｜要確認｜2026-12-18T11:30:00+00:00 UTC｜feed_published
 - [Suno’s new Spin feature lets users remix AI music without writing prompts](https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts) — TechCrunch｜要確認｜2026-12-17T17:30:00+00:00 UTC｜feed_published
 - [Tesla Cybercab crash in Texas comes amid robotaxi expansion](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion) — TechCrunch｜要確認｜2026-12-17T22:55:45+00:00 UTC｜feed_published
 - [The Fitbit Air and Fitbit Edge are both on sale for the first time](https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals) — The Verge｜要確認｜2026-12-17T16:32:31+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [iOS 27.3 gives iCloud+ subscribers two new benefits](https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits) — 9to5Mac｜要確認｜2026-12-17T19:38:52+00:00 UTC｜feed_published
 - [iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on](https://9to5mac.com/2026/12/17/happy-hour-621) — 9to5Mac｜要確認｜2026-12-17T22:01:11+00:00 UTC｜feed_published
 - [iOS 27.4 public beta 1 is out, here’s what’s new and how to install it](https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more) — 9to5Mac｜要確認｜2026-12-17T18:32:39+00:00 UTC｜feed_published
-- [iOS 27.4: New features, release date, more](https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date) — 9to5Mac｜要確認｜2026-12-17T19:11:56+00:00 UTC｜feed_published

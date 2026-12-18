@@ -1,5 +1,6 @@
 # ai / 2026-12-18 / 候補 51–100
 
+- [Caution: That typeface could be hazardous to your driving](https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving) — Ars Technica｜要確認｜2026-12-17T17:03:13+00:00 UTC｜article_metadata
 - [Celebrate the holidays with this nanoscale Christmas tree](https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree) — Ars Technica｜要確認｜2026-12-17T20:51:14+00:00 UTC｜article_metadata
 - [Chrome 159、Critical 1 件を含む 16 件の脆弱性を修正 (159.0.8154.112 / .113)](https://helentech.jp/news-chrome-159-minor-update-16-security-fixes-94985) — HelenTech｜要確認｜2026-12-18T06:08:25+00:00 UTC｜feed_published
 - [ChromeOS LTS 150 マイナーアップデート (150.0.7871.323) が展開。89 件の脆弱性を修正](https://helentech.jp/news-chromeos-lts-150-minor-update-261218-94981) — HelenTech｜要確認｜2026-12-18T05:59:42+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Silksong’s first expansion feels like a grand pirate adventure](https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review) — The Verge｜要確認｜2026-12-18T14:00:00+00:00 UTC｜feed_published
 - [Sketch co-founders launch Elyx, a free Mac app for designing with AI](https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators) — 9to5Mac｜要確認｜2026-12-17T17:10:24+00:00 UTC｜feed_published
 - [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it) — TechCrunch｜要確認｜2026-12-17T19:30:32+00:00 UTC｜feed_published
-- [Spotify will let you stream your own uploaded music and podcast files anywhere](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing) — The Verge｜要確認｜2026-12-17T15:41:55+00:00 UTC｜feed_published
