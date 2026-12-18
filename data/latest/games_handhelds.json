@@ -4518,10 +4518,11 @@
     }
   ],
   "health": {
-    "partial": 6,
-    "ok": 17,
+    "deferred": 5,
+    "ok": 13,
+    "partial": 4,
     "empty": 10,
-    "skipped": 10,
+    "skipped": 11,
     "manual": 4
   }
 }

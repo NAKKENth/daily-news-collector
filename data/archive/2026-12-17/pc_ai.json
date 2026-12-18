@@ -2948,9 +2948,9 @@
       "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
       "published_utc": "2026-12-16T18:00:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2958,11 +2958,15 @@
           "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T18:00:00+00:00",
           "title": "Cognition acquires Zellic, its second cyber acquisition in as many months"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T18:00:00+00:00",
+      "article_modified_raw": "2026-12-16T22:03:44+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dcc5df817a87fd8fd2612edb",
@@ -2974,9 +2978,9 @@
       "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
       "published_utc": "2026-12-16T17:39:53+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2984,11 +2988,15 @@
           "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T17:39:53+00:00",
           "title": "Google will let schools switch off AI in Search after $1B FTC settlement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T17:39:53+00:00",
+      "article_modified_raw": "2026-12-16T20:56:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "808b94c3ad01a204707a2fa7",
@@ -3000,9 +3008,9 @@
       "description": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
       "published_utc": "2026-12-16T17:17:57+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3010,11 +3018,15 @@
           "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T17:17:57+00:00",
           "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T17:17:57+00:00",
+      "article_modified_raw": "2026-12-16T20:30:41+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "15a8bd04f80d67b2c134f3b2",
@@ -3071,16 +3083,16 @@
     {
       "id": "63ed98ed811d8074297da394",
       "topic": "ai",
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "title": "Amazon&#8217;s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
       "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
       "published_utc": "2026-12-16T15:43:42+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3088,11 +3100,15 @@
           "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-16T15:43:42+00:00",
-          "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer"
+          "title": "Amazon&#8217;s Echo Show 16, shipping now, doubles as an AI-powered family organizer"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-16T15:43:42+00:00",
+      "article_modified_raw": "2026-12-16T17:39:33+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "498d75d016e09aa1d77ccc1f",
@@ -6017,9 +6033,9 @@
       "description": "※毎週木曜日にプロ格闘ゲームプレイヤーであるガチくんをパーソナリティに迎え、ストリートファイター6攻略企画「ガチくんに!」をTwitchとYouTubeで配信しています。レギュラー出演者はぷげら、奥村茉実。ここでは当日放送したおおまかな内容を紹介するとともに、YouTubeにアップロードした切り抜きとアーカイブの動画を掲載しています。",
       "published_utc": "2026-12-17T06:30:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6027,11 +6043,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2165691.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T06:30:00+00:00",
           "title": "ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T15:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fe5504a1fff5e0a03e423f6a",
@@ -6043,9 +6063,9 @@
       "description": "日本エイサーは、CPUにCore Ultra 5 125H/7 155Hを搭載したビジネスノートPC「Extensa 14」(14型)と「Extensa 15」(15.6型)の2シリーズ4モデルを順次発売する。発売日はExtensa 14が12月17日、Extensa 15が12月24日。直販価格はExtensa 14のCore Ultra 5 125H搭載モデル「EXO14-72-N56U」が18万5,800円、Core Ultra 7 155H搭載モデル「EXO14-72-N76U」が22万4,800円。なお、Extensa 15の価格は、12月17日時点で直販に掲載されていない。",
       "published_utc": "2026-12-17T06:22:32+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6053,11 +6073,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2165693.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T06:22:32+00:00",
           "title": "Core Ultra 5/7搭載の14/15.6型ビジネスノート、日本エイサーから"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T15:22:32+09:00",
+      "article_modified_raw": "2026-12-17T15:22:33+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9c64e21c231a417880897b1f",
@@ -6069,9 +6093,9 @@
       "description": "ChatGPTは12月16日、常時稼働型AIエージェント「dot」のメール機能「dotmail」をPlusユーザーにも拡大したと発表した。また、Plus/Pro/Businessユーザー向けに、dotがユーザーに代わって他者へメールを送信する機能を追加した。",
       "published_utc": "2026-12-17T05:38:50+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6079,11 +6103,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2165663.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T05:38:50+00:00",
           "title": "「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T14:38:50+09:00",
+      "article_modified_raw": "2026-12-17T14:38:50+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7275cf6f4b591bd3bfa3542a",
@@ -6095,9 +6123,9 @@
       "description": "Windows 11に新たに加わったリカバリオプション「クラウドリビルド」では、ディスク内のデータをより安全に削除できる。Microsoftは12月14日、Windowsにおけるデータのサニタイズ機能の強化について説明した。",
       "published_utc": "2026-12-17T05:14:20+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -6105,11 +6133,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2165652.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T05:14:20+00:00",
           "title": "Windows 11、リカバリ時のデータ消去機能を強化。廃棄時などの安全性向上"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T14:14:20+09:00",
+      "article_modified_raw": "2026-12-17T14:14:21+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cf2ffb5630251d6a73338891",
@@ -6121,9 +6153,9 @@
       "description": "DeNAは12月16日、Aratako氏が公開しているオープンウェイト(モデルの重み)の日本語音声合成モデル「Irodori-TTS」を蒸留し、生成を高速にしたモデルをHugging Faceで公開した。ライセンスは元モデルと同じMITライセンス。Hugging Face Spacesではデモも公開しており、声のクローンや、テキストによる声の指定を試せる。",
       "published_utc": "2026-12-17T04:33:20+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6131,11 +6163,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2165629.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T04:33:20+00:00",
           "title": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T13:33:20+09:00",
+      "article_modified_raw": "2026-12-17T13:33:21+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8cd84f99de8d3776c682818f",
@@ -6147,9 +6183,9 @@
       "description": "バッファローは12月16日、外付けSSDやカードリーダー/ライター製品の価格改定を実施すると発表した。いずれも値下げが行なわれ、新価格は同日より適用される。",
       "published_utc": "2026-12-17T03:41:17+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6157,11 +6193,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2165608.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T03:41:17+00:00",
           "title": "外付けSSDを最大60.1%値下げ、バッファローが価格改定"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T12:41:17+09:00",
+      "article_modified_raw": "2026-12-17T12:41:20+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "636fcc23c02fcc903255699f",
@@ -7992,12 +8032,12 @@
       "url": "https://tftcentral.co.uk/best-settings/samsung-odyssey-g60h-2",
       "source": "TFTCentral",
       "publisher": "TFTCentral",
-      "description": "Get the best settings for the Samsung Odyssey G60H. This guide covers all the settings you need for optimal performance. Category: Best Settings Courtesy of TFTCentral",
+      "description": "Get the best settings for the Samsung Odyssey G60H. This guide covers all the settings you need for optimal performance",
       "published_utc": "2026-12-17T14:41:49+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8005,11 +8045,15 @@
           "url": "https://tftcentral.co.uk/best-settings/samsung-odyssey-g60h-2",
           "source": "TFTCentral",
           "publisher": "TFTCentral",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T14:41:49+00:00",
           "title": "Samsung Odyssey G60H"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T14:41:49+00:00",
+      "article_modified_raw": "2026-12-17T14:41:51+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dcf82a658206e73d2a731340",
@@ -9062,16 +9106,16 @@
     {
       "id": "d28c1d736faf73fdf64ed832",
       "topic": "pc",
-      "title": "Rumien’s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award",
+      "title": "Rumien&#8217;s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award",
       "url": "https://hwbusters.com/news/rumien-multi-layer-glass-interposer-ces-2027-best-of-innovation",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Rumien’s MLG Interposer, a multi-layer glass interposer for AI chip packaging, has been named a CES Innovation Awards 2027 Best of Innovation honoree in the The post Rumien’s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award appeared first on Hardware Busters .",
+      "description": "Rumien's multi-layer glass interposer stacks thin glass sheets with copper wiring to add routing layers, and has won a CES 2027 award.",
       "published_utc": "2026-12-17T14:30:00+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9079,11 +9123,15 @@
           "url": "https://hwbusters.com/news/rumien-multi-layer-glass-interposer-ces-2027-best-of-innovation",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T14:30:00+00:00",
-          "title": "Rumien’s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award"
+          "title": "Rumien&#8217;s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T14:30:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5477c74e8a74853404181353",
@@ -9092,12 +9140,12 @@
       "url": "https://hwbusters.com/news/tsmc-confirms-a-22-6-billion-2nm-fab-in-texas-but-its-own-filing-puts-first-chips-in-2031",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "TSMC has confirmed a $22.6 billion fab in Brazos County, Texas, built for 2nm-class and more advanced processes. It is the company’s third US manufacturing The post TSMC Confirms a $22.6 Billion 2nm Fab in Texas, but Its Own Filing Puts First Chips in 2031 appeared first on Hardware Busters .",
+      "description": "TSMC Texas fab confirmed: a $22.6 billion 2nm-class plant in Brazos County, its third US site, with commercial production planned for 2031.",
       "published_utc": "2026-12-17T13:09:13+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9105,11 +9153,15 @@
           "url": "https://hwbusters.com/news/tsmc-confirms-a-22-6-billion-2nm-fab-in-texas-but-its-own-filing-puts-first-chips-in-2031",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T13:09:13+00:00",
           "title": "TSMC Confirms a $22.6 Billion 2nm Fab in Texas, but Its Own Filing Puts First Chips in 2031"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T13:09:13+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4f87208f90caf152689c12cc",
@@ -9144,16 +9196,16 @@
     {
       "id": "df047c5aaa2d74c7ec784bb9",
       "topic": "pc",
-      "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch",
+      "title": "DeepSeek-V4.1-Flash-1214 vs 1017 &#038; Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch",
       "url": "https://hwbusters.com/systems/deepseek-v41-flash-1214-vs-1017-qwen4-4x-gb10-benchmarks",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "DeepSeek just shipped DeepSeek-V4.1-Flash-1214, and I upgraded my four-node NVIDIA GB10 cluster (Ubuntu 24.04.5, kernel 7.0.0-1027-nvidia, driver 595.112.07) to put its uncensored Heretic build through The post DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch appeared first on Hardware Busters .",
+      "description": "Real 42-task local AI benchmarks comparing uncensored DeepSeek-V4.1-Flash-1214, 1017, and Qwen4-35B-A3B on a 4x NVIDIA GB10 200G RoCE cluster.",
       "published_utc": "2026-12-17T10:21:47+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -9161,11 +9213,15 @@
           "url": "https://hwbusters.com/systems/deepseek-v41-flash-1214-vs-1017-qwen4-4x-gb10-benchmarks",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T10:21:47+00:00",
-          "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch"
+          "title": "DeepSeek-V4.1-Flash-1214 vs 1017 &#038; Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T10:21:47+00:00",
+      "article_modified_raw": "2026-12-17T11:57:38+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "55db474f6850b1f86a9044b1",
@@ -10055,9 +10111,9 @@
       "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
       "published_utc": "2026-12-17T04:53:24+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10065,25 +10121,29 @@
           "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T04:53:24+00:00",
           "title": "How Higgsfield built a fast-growing business around AI video"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T04:53:24+00:00",
+      "article_modified_raw": "2026-12-18T02:08:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8424e98c98ec307fb9200359",
       "topic": "ai",
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "title": "Apple&#8217;s Vision Pro &#8216;feels like a dead product&#8217; to its own retail staff",
       "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
-      "description": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "description": "Only three of Apple's 269 stores still bother stocking the Vision Pro.",
       "published_utc": "2026-12-17T01:25:21+00:00",
       "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10091,11 +10151,15 @@
           "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T01:25:21+00:00",
-          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff"
+          "title": "Apple&#8217;s Vision Pro &#8216;feels like a dead product&#8217; to its own retail staff"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T01:25:21+00:00",
+      "article_modified_raw": "2026-12-18T03:03:18+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f889de45b2791378ae8e633a",

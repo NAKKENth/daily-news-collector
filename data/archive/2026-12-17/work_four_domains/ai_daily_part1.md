@@ -1,14 +1,13 @@
 # ai | 2026-12-17 JST | v0.6.0 事前整理済み候補
-生成 2026-12-18T07:21:26+00:00 / 元候補 240件 / 確認単位 240件 / 監査退避 0件
+生成 2026-12-18T13:09:46+00:00 / 元候補 242件 / 確認単位 242件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-google-ai:partial/search=ok, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial:cap/search=ok, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:partial/search=ok, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:deferred/search=deferred_rate_limit, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok:cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
-## priority (152)
+## priority (154)
 ### services
 C0148 Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加 | ITmedia Mobile | 12/17 10:57 article_metadata | https://www.itmedia.co.jp/news/article/2612/17/2000004110
 C0056 Advancing frontier cyber defense with Gemini Titanium | Google DeepMind | 12/17 01:00 feed_published | https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium | 調査束 v03:895084435d7f
@@ -38,6 +37,7 @@ C0213 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0217 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0226 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0239 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0241 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0049 ChatGPT에서 하나로 통합되는 Chat과 Work | OpenAI Help Center | 12/17 23:11 discovery_index | 見出し検索・詳細JSON参照
 C0040 Claiming ad credits for your ChatGPT Business workspace | OpenAI Help Center | OpenAI Help Center | 12/17 13:16 discovery_index | 見出し検索・詳細JSON参照
 C0037 Claiming ChatGPT Business winback credits | OpenAI Help Center | 12/17 10:03 discovery_index | 見出し検索・詳細JSON参照
@@ -145,6 +145,7 @@ C0223 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確
 C0225 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0228 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0232 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0242 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0184 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0186 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0190 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
@@ -168,29 +169,29 @@ C0021 Using your ChatGPT plan in other apps and sites | OpenAI Help Center | Ope
 
 ## direct (47)
 ### services
-C0068 Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer | TechCrunch | 12/17 00:43 feed_published | https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer
+C0068 Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer | TechCrunch | 12/17 00:43 article_metadata | https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer
 C0139 Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores | 9to5Mac | 12/17 04:16 feed_published | https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores
 C0057 Apple Vision Pro now nearly impossible to buy without long wait | 9to5Mac | 12/17 03:37 feed_published | https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores
-C0155 Apple’s Vision Pro “feels like a dead product” to its own retail staff | TechCrunch | 12/17 10:25 feed_published | https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff
+C0155 Apple’s Vision Pro ‘feels like a dead product’ to its own retail staff | TechCrunch | 12/17 10:25 article_metadata | https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff
 C0138 Brazil signs new digital services tax into law, targeting App Store revenue | 9to5Mac | 12/17 04:51 feed_published | https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue
 C0061 China says Donald Trump and Xi Jinping agreed to "cooperate" on chips | Ars Technica | 12/17 00:14 article_metadata | https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips
 C0144 Chromebook のアップデート履歴まとめ : ChromeOS の最新バージョン、主な変更点、配信時期 | HelenTech | 12/17 20:07 article_metadata | https://helentech.jp/chromeos-update-history-94935
-C0063 Cognition acquires Zellic, its second cyber acquisition in as many months | TechCrunch | 12/17 03:00 feed_published | https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months
+C0063 Cognition acquires Zellic, its second cyber acquisition in as many months | TechCrunch | 12/17 03:00 article_metadata | https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months
 C0153 Cybersecurity leaders are not all right | TechCrunch | 12/17 22:45 feed_published | https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright
 C0136 Epic says court-ordered sampling revealed Apple withheld key financial documents | 9to5Mac | 12/17 05:41 feed_published | https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents
 C0141 ESA member states approve 1% of funding required for human spaceflight program | Ars Technica | 12/17 21:15 article_metadata | https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program
 C0074 Even Apple can’t make ‘health age’ a good idea | The Verge | 12/17 03:00 feed_published | https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app
-C0065 Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google | TechCrunch | 12/17 02:17 feed_published | https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google
+C0065 Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google | TechCrunch | 12/17 02:17 article_metadata | https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google
 C0130 Google DeepMind lança Lyria 4 com áudio a 48 kHz e músicas editáveis até 5 minutos | VideoCardz | 12/17 18:53 feed_published | https://tugatech.com.pt/t96089-google-deepmind-lanca-lyria-4-com-audio-a-48-khz-e-musicas-editaveis-ate-5-minutos
 C0145 Google Pixel のアップデート履歴まとめ : 最新の変更点、修正された不具合、対象機種 | HelenTech | 12/17 16:49 article_metadata | https://helentech.jp/pixel-update-history-94916
 C0073 Google scraps plan to force schools to allow AI summaries to use search | The Verge | 12/17 03:20 feed_published | https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
-C0064 Google will let schools switch off AI in Search after $1B FTC settlement | TechCrunch | 12/17 02:39 feed_published | https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement
+C0064 Google will let schools switch off AI in Search after $1B FTC settlement | TechCrunch | 12/17 02:39 article_metadata | https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement
 C0146 Google チャット、AI エージェントのリアルタイム応答表示と会話のセッション整理に対応 | HelenTech | 12/17 15:42 article_metadata | https://helentech.jp/news-google-chat-ai-agents-adds-message-streaming-sessions-94910
 C0060 Google’s hard stance on AI search in schools just cost it $1 billion | Ars Technica | 12/17 02:49 article_metadata | https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools
 C0157 GTA VI had the biggest game launch in US history | The Verge | 12/17 23:54 feed_published | https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us
 C0158 GTA VI has made me obsessed with virtual photography | The Verge | 12/17 23:00 feed_published | https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode
 C0075 Here are our favorite on-sale gifts that will arrive in time for Christmas | The Verge | 12/17 02:26 feed_published | https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026
-C0154 How Higgsfield built a fast-growing business around AI video | TechCrunch | 12/17 13:53 feed_published | https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video
+C0154 How Higgsfield built a fast-growing business around AI video | TechCrunch | 12/17 13:53 article_metadata | https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video
 C0071 I tested several cases for the Switch 2 and these are the best | The Verge | 12/17 03:31 feed_published | https://www.theverge.com/reviews/691319/best-switch-2-cases
 C0143 LG TV firmware suggests performance tuned for reviews site, not real-life content | Ars Technica | 12/17 04:46 article_metadata | https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content
 C0152 Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’ | TechCrunch | 12/17 23:30 feed_published | https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when
@@ -246,6 +247,3 @@ C0107 Meta bringing AI token budgets in January to rein in costs, the Informatio
 C0011 Microsoft 365 Copilot for business | Microsoft | 12/17 18:58 discovery_index | 見出し検索・詳細JSON参照
 C0172 Migrating Okta SSO to use Managed Authorization for Plugins | OpenAI Help Center | 12/17 09:40 discovery_index | 見出し検索・詳細JSON参照
 C0120 Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike | Reuters | 12/17 10:33 discovery_index | 見出し検索・詳細JSON参照
-C0084 Providing schools and parents controls for AI products | blog.google | 12/17 01:45 discovery_index | 見出し検索・詳細JSON参照
-C0163 Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision Index | Artificial Analysis | 12/17 23:57 discovery_index | 見出し検索・詳細JSON参照
-C0178 Setting up SSO with multiple identity providers | OpenAI Help Center | 12/17 22:23 discovery_index | 見出し検索・詳細JSON参照

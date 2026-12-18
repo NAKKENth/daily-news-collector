@@ -1,6 +1,9 @@
-# ai_daily | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
+# ai_daily | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
 ## discovery (41)
 ### services
+C0084 Providing schools and parents controls for AI products | blog.google | 12/17 01:45 discovery_index | 見出し検索・詳細JSON参照
+C0163 Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision Index | Artificial Analysis | 12/17 23:57 discovery_index | 見出し検索・詳細JSON参照
+C0178 Setting up SSO with multiple identity providers | OpenAI Help Center | 12/17 22:23 discovery_index | 見出し検索・詳細JSON参照
 C0118 Trump says Amazon, Microsoft will be allowed to sign White House Accord | Reuters | 12/17 09:39 discovery_index | 見出し検索・詳細JSON参照
 C0106 Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain | Reuters | 12/17 06:20 discovery_index | 見出し検索・詳細JSON参照
 C0088 US Justice Department breached as part of AI-powered hacking wave | Reuters | 12/17 05:59 discovery_index | 見出し検索・詳細JSON参照

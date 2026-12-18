@@ -1,15 +1,14 @@
 # pc_ai preflight v0.4 | 2026-12-17 JST
-生成: 2026-12-18T07:21:26+00:00
-候補 588行 / 見出しグループ 584 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-18T13:09:46+00:00
+候補 590行 / 見出しグループ 586 / 同一見出し整理 4行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
-ページ監視の補完候補: changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus（観測は発表日時の証明ではない）
 
-## priority (198)
+## priority (200)
 ### pc
 C0448 AMD Software: Adrenalin Edition 26.12.1 Driver Release Notes | AMD | 12/17 01:21 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:298e03bef706
 C0271 (PR) LG to Unveil Brightest UltraGear 5K2K OLED Gaming Monitor Yet With an AI Sidekick at CES 2027 | TechPowerUp | 12/17 17:19 feed_published | https://www.techpowerup.com/355900/lg-to-unveil-brightest-ultragear-5k2k-oled-gaming-monitor-yet-with-an-ai-sidekick-at-ces-2027
@@ -48,9 +47,9 @@ C0390 Unreal Engine 5 May Have Pushed Persona 4 Revival PC System Requirements U
 C0187 Upcoming Geekom A10 Ultra Mini PC Packs AMD 500-Series APU and LPCAMM2 Memory, Slated for Early 2027 Launch | TechPowerUp | 12/17 08:41 feed_published | https://www.techpowerup.com/355887/upcoming-geekom-a10-ultra-mini-pc-packs-amd-500-series-apu-and-lpcamm2-memory-slated-for-early-2027-launch
 C0091 ViewSonic VX2726 27-inch 240 Hz gaming monitor review: Tremendous bang for your buck | Tom’s Hardware | 12/17 01:00 article_metadata | https://www.tomshardware.com/monitors/gaming-monitors/viewsonic-vx2726-27-inch-240-hz-gaming-monitor-review
 C0108 Windows Update / 更新プログラムのダウンロードとインストールが始まらない不具合。対処方法あり | NichePCGamer | 12/17 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134699.html
-C0229 「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加 | PC Watch | 12/17 14:38 feed_published | https://pc.watch.impress.co.jp/docs/news/2165663.html
+C0229 「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加 | PC Watch | 12/17 14:38 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165663.html
 C0325 バッファローが外付けSSDを最大約60%値下げ、カードリーダー/ライターも対象に価格改定 | AKIBA PC Hotline | 12/17 13:10 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165616.html
-C0232 外付けSSDを最大60.1%値下げ、バッファローが価格改定 | PC Watch | 12/17 12:41 feed_published | https://pc.watch.impress.co.jp/docs/news/2165608.html
+C0232 外付けSSDを最大60.1%値下げ、バッファローが価格改定 | PC Watch | 12/17 12:41 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165608.html
 ### ai
 C0536 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0544 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
@@ -74,6 +73,7 @@ C0561 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0565 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0574 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0587 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0589 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0529 Advancing frontier cyber defense with Gemini Titanium | Google DeepMind | 12/17 01:00 article_metadata | 2候補・直接URL 2本 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:895084435d7f
 C0535 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0539 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
@@ -90,6 +90,7 @@ C0571 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確
 C0573 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0576 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0580 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0590 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0532 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0534 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0538 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
@@ -230,4 +231,3 @@ C0308 Agentes de IA já fazem compras, mas quem paga a fatura quando algo corre 
 C0102 Amazon Echo Dot (6th Gen) Speaker Review | RTINGS Monitor | 12/17 00:12 feed_published | https://www.rtings.com/speaker/reviews/amazon/echo-dot-6th-gen
 C0291 AMD leva FSR 4.1.2 ao Unity com plugin open-source para RX 6000, RX 7000 e RX 9000 | VideoCardz | 12/17 18:51 feed_published | https://tugatech.com.pt/t96086-amd-leva-fsr-4-1-2-ao-unity-com-plugin-open-source-para-rx-6000-rx-7000-e-rx-9000
 C0191 AMD's CES 2027 Teaser Focuses on Gaming and Laptops | TechPowerUp | 12/17 07:19 feed_published | https://www.techpowerup.com/355886/amds-ces-2027-teaser-focuses-on-gaming-and-laptops
-C0282 Ancient board game Go resurrected as online quantum computer-powered experience | Tom’s Hardware | 12/17 20:00 feed_published | https://www.tomshardware.com/tech-industry/quantum-computing/ancient-board-game-go-resurrected-as-online-quantum-computer-powered-experience-mothgo-is-a-free-web-game-heralded-as-a-public-proving-ground-for-the-quantum-era

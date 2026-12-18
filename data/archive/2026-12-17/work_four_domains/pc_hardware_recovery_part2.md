@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
 ## discovery (350)
 ### pc_technology
 R0107 Outlook.com keeps sending from my old alias (including via Microsoft Graph) | Microsoft Community Hub | 12/14 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14

@@ -1,6 +1,9 @@
-# pc_ai | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
+# pc_ai | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
 ## direct (213)
+### ai
+C0120 You can talk to Muse on Meta’s AI smart glasses now | The Verge | 12/17 03:30 feed_published | https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse
 ### smartphones
+C0222 Apple turns to Micron for American-made memory | GSMArena | 12/17 15:04 feed_published | https://www.gsmarena.com/apple_turns_to_micron_for_americanmade_memory-news-75943.php
 C0352 BIM作成が300から24時間に 独自の建設特化AIで設計〜施工を一貫自動化「KKG ONE」：第11回 JAPAN BUILD TOKYO（1/2 ページ） | ITmedia Mobile | 12/17 13:52 article_metadata | https://built.itmedia.co.jp/bt/articles/2612/17/news058.html
 C0225 Check out the iQOO 16s' camera samples | GSMArena | 12/17 11:09 feed_published | https://www.gsmarena.com/iqoo_16s_camera_samples-news-75933.php
 C0364 DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】 | ITmedia Mobile | 12/17 07:00 feed_published | https://www.itmedia.co.jp/business/articles/2612/17/news009.html

@@ -1,6 +1,10 @@
-# games_mobile_audio | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
-## discovery (214)
+# games_mobile_audio | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
+## discovery (215)
 ### racing_games
+C0142 RevZone Progressive Career 2014-2026 (MotoGP 24) 3.1 | overtake.gg | 12/17 06:23 discovery_index | 見出し検索・詳細JSON参照
+C0189 rF2AIFuel.dll - Stop AI Ghost Qualifying 1.0 | overtake.gg | 12/17 22:50 discovery_index | 見出し検索・詳細JSON参照
+C0107 Russian Fishing 4 | Steam | 12/17 18:17 discovery_index | 見出し検索・詳細JSON参照
+C0056 Save 20% on Slow Roads on Steam | Steam | 12/17 05:14 discovery_index | 見出し検索・詳細JSON参照
 C0109 Save 30% on Wreckfest 2 on Steam | Steam | 12/17 09:13 discovery_index | 見出し検索・詳細JSON参照
 C0081 Save 50% on Automobilista 2 on Steam | Steam | 12/17 06:38 discovery_index | 見出し検索・詳細JSON参照
 C0108 Save 50% on CarX Street on Steam | Steam | 12/17 05:14 discovery_index | 見出し検索・詳細JSON参照
@@ -108,6 +112,7 @@ C0223 USB Interface - shenzhenaudio | shenzhenaudio | 12/17 22:57 discovery_inde
 ### portable_dac
 C0307 dBPowerAmp Volume attenuation | Audio Science Review (ASR) Forum | 12/17 06:58 discovery_index | 見出し検索・詳細JSON参照
 C0306 Is the noise from the tweeter normal, or is it caused by an aging receiver? | Audio Science Review (ASR) Forum | 12/17 22:06 discovery_index | 見出し検索・詳細JSON参照
+C0359 Is the noise from the tweeter normal, or is it caused by an aging receiver? | Page 2 | Audio Science Review (ASR) Forum | 12/17 22:06 discovery_index | 見出し検索・詳細JSON参照
 C0233 margo | Audio Science Review (ASR) Forum | 12/17 07:07 discovery_index | 見出し検索・詳細JSON参照
 ### tws
 C0225 Automotive blueprint - Bluetooth | Bluetooth® Technology Website | 12/17 01:17 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a3eab521609

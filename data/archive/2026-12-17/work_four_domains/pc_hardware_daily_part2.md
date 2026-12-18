@@ -1,9 +1,9 @@
-# pc_hardware_daily | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
+# pc_hardware_daily | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
 ## direct (125)
 ### pc_technology
 C0140 ‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action | Tom’s Hardware | 12/17 23:50 feed_published | https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation
 C0070 【福田昭のセミコン業界最前線】ニアライン依存がさらに強まるHDD市場 ～IDEMAセミナーレポート【HDD編】 | PC Watch | 12/17 09:53 feed_published | https://pc.watch.impress.co.jp/docs/column/semicon/2165492.html
-C0095 ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」 | PC Watch | 12/17 15:30 feed_published | https://pc.watch.impress.co.jp/docs/news/2165691.html
+C0095 ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」 | PC Watch | 12/17 15:30 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165691.html
 C0175 バッファロー(BUFFALO)、大幅値下げ！外付けSSDが最大-60.1％。ほか、カードリーダー/ライターも値下げ | NichePCGamer | 12/17 15:19 feed_published | https://www.nichepcgamer.com/archives/post-134956.html
 C0153 ピラーレスデザインのmicroATXケース「Aqua 3 ARGB」がOkinosから、カラーは2色 | AKIBA PC Hotline | 12/17 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165469.html
 C0064 初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え ～FPSガチ勢が検証する「ASUS TUF Gaming 16 FX610JH」のリアルな実力[Sponsored] | PC Watch | 12/17 06:30 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2163978.html

@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-17 JST | 対象日と日時不明
-生成 2026-12-18T07:21:26+00:00 / 候補 299件
+生成 2026-12-18T13:09:46+00:00 / 候補 299件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (40)
 ### processors
@@ -49,14 +49,14 @@ C0101 PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ
 C0044 Squadron 42 Finally Lands a Solid June 30, 2027 Release Date on PC, as Cloud Imperium Games Confirms Day-One Virtual Reality Support | Wccftech | 12/17 02:45 article_metadata | https://wccftech.com/squadron-42-release-date-june-30-2027-day-one-vr-support
 C0187 Unreal Engine 5 May Have Pushed Persona 4 Revival PC System Requirements Up, As An RTX 3070 Ti Is Recommended For 1080p@60 FPS | Wccftech | 12/17 19:11 article_metadata | https://wccftech.com/unreal-engine-5-persona-4-revival-pc-system-requirements-rtx-3070-ti
 C0073 Upcoming Geekom A10 Ultra Mini PC Packs AMD 500-Series APU and LPCAMM2 Memory, Slated for Early 2027 Launch | TechPowerUp | 12/17 08:41 feed_published | https://www.techpowerup.com/355887/upcoming-geekom-a10-ultra-mini-pc-packs-amd-500-series-apu-and-lpcamm2-memory-slated-for-early-2027-launch
-C0097 「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加 | PC Watch | 12/17 14:38 feed_published | https://pc.watch.impress.co.jp/docs/news/2165663.html
+C0097 「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加 | PC Watch | 12/17 14:38 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165663.html
 C0156 バッファローが外付けSSDを最大約60%値下げ、カードリーダー/ライターも対象に価格改定 | AKIBA PC Hotline | 12/17 13:10 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165616.html
-C0100 外付けSSDを最大60.1%値下げ、バッファローが価格改定 | PC Watch | 12/17 12:41 feed_published | https://pc.watch.impress.co.jp/docs/news/2165608.html
+C0100 外付けSSDを最大60.1%値下げ、バッファローが価格改定 | PC Watch | 12/17 12:41 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165608.html
 
 ## direct (125)
 ### processors
 C0141 $80 medical imaging GPU converted into a gaming card with 8GB of VRAM, runs Fortnite at 75 FPS | Tom’s Hardware | 12/17 22:35 feed_published | https://www.tomshardware.com/pc-components/gpus/usd80-medical-imaging-gpu-converted-into-a-gaming-card-with-8gb-of-vram-runs-fortnite-at-75-fps-runs-games-on-windows-11-thanks-to-unofficial-radeon-id-driver-packager
-C0096 Core Ultra 5/7搭載の14/15.6型ビジネスノート、日本エイサーから | PC Watch | 12/17 15:22 feed_published | https://pc.watch.impress.co.jp/docs/news/2165693.html
+C0096 Core Ultra 5/7搭載の14/15.6型ビジネスノート、日本エイサーから | PC Watch | 12/17 15:22 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165693.html
 C0176 IBM Storage Scale KV Cache on IBM Storage FlashSystem: Up to 43x Less Cross-Server Recompute and 8x the Inference Output From the Same 16 GPUs | StorageReview | 12/17 06:22 feed_published | https://www.storagereview.com/review/ibm-storage-scale-flashsystem-shared-kv-cache-broadcom-fibre-channel
 C0112 Intel Core Ultra 4 BFC: Nova Lake mit riesigem „Big Fucking Cache“ (L3) gesichtet | ComputerBase | 12/17 16:42 article_metadata | https://www.computerbase.de/news/prozessoren/nova-lake-bfc-die-shot-erste-bilder-zeigen-riesigen-l3-cache-und-tiles-im-details.100876
 C0075 Intel Core Ultra 7 4850K and Ultra 5 4650KF "Nova Lake-S" CPUs Show Up in Geekbench 7 | TechPowerUp | 12/17 08:11 feed_published | https://www.techpowerup.com/355890/intel-core-ultra-7-4850k-and-ultra-5-4650kf-nova-lake-s-cpus-show-up-in-geekbench-7
@@ -72,15 +72,15 @@ C0029 Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming 
 ### semiconductors
 C0125 Chinese state media claims Trump is open to expanding chip exports | Tom’s Hardware | 12/17 21:40 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/chinese-state-media-claims-trump-is-open-to-expanding-chip-exports-no-u-s-confirmation-or-policy-changes-yet
 C0129 TSMC announces a $22.6 billion 2nm-capable fab in Texas | Tom’s Hardware | 12/17 20:25 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab
-C0167 TSMC Confirms a $22.6 Billion 2nm Fab in Texas, but Its Own Filing Puts First Chips in 2031 | Hardware Busters | 12/17 22:09 feed_published | https://hwbusters.com/news/tsmc-confirms-a-22-6-billion-2nm-fab-in-texas-but-its-own-filing-puts-first-chips-in-2031
+C0167 TSMC Confirms a $22.6 Billion 2nm Fab in Texas, but Its Own Filing Puts First Chips in 2031 | Hardware Busters | 12/17 22:09 article_metadata | https://hwbusters.com/news/tsmc-confirms-a-22-6-billion-2nm-fab-in-texas-but-its-own-filing-puts-first-chips-in-2031
 ### ai_hardware
 C0148 Chip de IA da Hygon enfrenta Nvidia GB300 com 290 mil milhões de transístores e 3.000 W | VideoCardz | 12/17 22:47 feed_published | https://tugatech.com.pt/t96101-chip-de-ia-da-hygon-enfrenta-nvidia-gb300-com-290-mil-milhoes-de-transistores-e-3-000-w
-C0169 DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch | Hardware Busters | 12/17 19:21 feed_published | https://hwbusters.com/systems/deepseek-v41-flash-1214-vs-1017-qwen4-4x-gb10-benchmarks
+C0169 DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch | Hardware Busters | 12/17 19:21 article_metadata | https://hwbusters.com/systems/deepseek-v41-flash-1214-vs-1017-qwen4-4x-gb10-benchmarks
 C0028 Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency | Tom’s Hardware | 12/17 02:37 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations
 C0127 US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan | Tom’s Hardware | 12/17 21:10 feed_published | https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record
 ### windows
 C0036 Windows 11 deixa de arrancar com Secure Boot em motherboards ASUS, MSI, GIGABYTE e ASRock | TugaTech | VideoCardz | 12/17 00:08 feed_published | https://tugatech.com.pt/t96060-windows-11-deixa-de-arrancar-com-secure-boot-em-motherboards-asus-msi-gigabyte-e-asrock
-C0098 Windows 11、リカバリ時のデータ消去機能を強化。廃棄時などの安全性向上 | PC Watch | 12/17 14:14 feed_published | https://pc.watch.impress.co.jp/docs/news/2165652.html
+C0098 Windows 11、リカバリ時のデータ消去機能を強化。廃棄時などの安全性向上 | PC Watch | 12/17 14:14 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165652.html
 ### pc_peripherals
 C0158 DarkBeaconのラピトリ対応磁気スイッチキーボードが3製品、AIに音声で設定相談が可能 | AKIBA PC Hotline | 12/17 11:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165014.html
 C0160 ロジクールGの軽量マウス「PRO X SUPERLIGHT 2 DEX/2c」に廉価版の“SE”モデル | AKIBA PC Hotline | 12/17 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165018.html
@@ -113,7 +113,7 @@ C0134 Chips Act 2.0: União Europeia quer rastrear origem dos chips e prevê apr
 C0085 Combustíveis: Banco de Portugal contesta cortes no ISP estimados em 361 milhões | VideoCardz | 12/17 06:26 feed_published | https://tugatech.com.pt/t96068-combustiveis-banco-de-portugal-contesta-cortes-no-isp-estimados-em-361-milhoes
 C0157 Cooler Masterの簡易水冷クーラー「MasterLiquid 360 Atmos II Pro ARGB」が入荷 | AKIBA PC Hotline | 12/17 13:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165466.html
 C0184 Customer Sues Best Buy After Retailer Loses Open-Box ASUS ProArt PX13 Laptop During Repair, Company Offers Measly $250 Store Credit For A Machine With A $2,119.99 MSRP | Wccftech | 12/17 19:53 feed_published | https://wccftech.com/customer-sues-best-buy-lost-asus-proart-px13-laptop-small-claims-court
-C0099 DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化 | PC Watch | 12/17 13:33 feed_published | https://pc.watch.impress.co.jp/docs/news/2165629.html
+C0099 DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化 | PC Watch | 12/17 13:33 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165629.html
 C0034 Developers build an open-source OS that runs AI agents inside an Nvidia GPU | Tom’s Hardware | 12/17 00:00 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu
 C0074 EA Is Headed for Savvy Entertainment Under Saudi Arabia's PIF | TechPowerUp | 12/17 08:35 feed_published | https://www.techpowerup.com/355891/ea-is-headed-for-savvy-entertainment-under-saudi-arabias-pif
 C0119 Es ist soweit!: Squadron 42 hat einen genauen Erscheinungstermin | ComputerBase | 12/17 17:24 feed_published | https://www.computerbase.de/news/gaming/es-ist-soweit-squadron-42-hat-einen-genauen-erscheinungstermin.100877
@@ -158,9 +158,9 @@ C0188 Riot VP Hasan Çolakoğlu Says the Developer Is Working on 3/4 Games, and 
 C0089 RollerCoaster Tycoon 3: Upgrade bringt 4K und Maussteuerung auf die Nintendo Switch 2 | ComputerBase | 12/17 16:02 feed_published | https://www.computerbase.de/news/gaming/rollercoaster-tycoon-3-upgrade-bringt-4k-und-maussteuerung-auf-die-nintendo-switch-2.100873
 C0147 Roubo de chips da Nvidia de 187 milhões de euros leva a duas detenções na Califórnia | VideoCardz | 12/17 22:47 feed_published | https://tugatech.com.pt/t96102-roubo-de-chips-da-nvidia-de-187-milhoes-de-euros-leva-a-duas-detencoes-na-california
 C0082 RTP, SIC e TVI querem desligar a TDT em Portugal até 2031 com TV gratuita na Internet | VideoCardz | 12/17 06:47 feed_published | https://tugatech.com.pt/t96073-rtp-sic-e-tvi-querem-desligar-a-tdt-em-portugal-ate-2031-com-tv-gratuita-na-internet
-C0166 Rumien’s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award | Hardware Busters | 12/17 23:30 feed_published | https://hwbusters.com/news/rumien-multi-layer-glass-interposer-ces-2027-best-of-innovation
+C0166 Rumien’s Multi-Layer Glass Interposer Wins a CES 2027 Best of Innovation Award | Hardware Busters | 12/17 23:30 article_metadata | https://hwbusters.com/news/rumien-multi-layer-glass-interposer-ces-2027-best-of-innovation
 C0124 Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan | Tom’s Hardware | 12/17 22:05 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support
-C0139 Samsung Odyssey G60H | TFTCentral | 12/17 23:41 feed_published | https://tftcentral.co.uk/best-settings/samsung-odyssey-g60h-2
+C0139 Samsung Odyssey G60H | TFTCentral | 12/17 23:41 article_metadata | https://tftcentral.co.uk/best-settings/samsung-odyssey-g60h-2
 C0115 Savvy Entertainment: EA-Chef führt künftig sau­dischen Spiele­konzern | ComputerBase | 12/17 19:30 feed_published | https://www.computerbase.de/news/wirtschaft/savvy-entertainment-ea-chef-fuehrt-kuenftig-saudischen-spielekonzern.100874
 C0151 Senado dos EUA aprova veto a carros chineses até 2042: Mercedes-Benz escapa à proibição | VideoCardz | 12/17 22:40 feed_published | https://tugatech.com.pt/t96098-senado-dos-eua-aprova-veto-a-carros-chineses-ate-2042-mercedes-benz-escapa-a-proibicao
 C0022 Stardew Valley Dev's Upcoming Cozy RPG "Haunted Chocolatier" Will Lean Into RPG Mechanics | TechPowerUp | 12/17 02:15 feed_published | https://www.techpowerup.com/355876/stardew-valley-devs-upcoming-cozy-rpg-haunted-chocolatier-will-lean-into-rpg-mechanics
@@ -180,7 +180,7 @@ C0113 VPN: Windscribe verlässt Kanada wegen neuer Speicher­pflichten | Compute
 C0015 Xbox: USK verlängert Anerkennung um weitere drei Jahre | ComputerBase | 12/17 03:22 feed_published | https://www.computerbase.de/news/gaming/xbox-usk-verlaengert-anerkennung-um-weitere-drei-jahre.100867
 C0140 ‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action | Tom’s Hardware | 12/17 23:50 feed_published | https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation
 C0070 【福田昭のセミコン業界最前線】ニアライン依存がさらに強まるHDD市場 ～IDEMAセミナーレポート【HDD編】 | PC Watch | 12/17 09:53 feed_published | https://pc.watch.impress.co.jp/docs/column/semicon/2165492.html
-C0095 ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」 | PC Watch | 12/17 15:30 feed_published | https://pc.watch.impress.co.jp/docs/news/2165691.html
+C0095 ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」 | PC Watch | 12/17 15:30 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165691.html
 C0175 バッファロー(BUFFALO)、大幅値下げ！外付けSSDが最大-60.1％。ほか、カードリーダー/ライターも値下げ | NichePCGamer | 12/17 15:19 feed_published | https://www.nichepcgamer.com/archives/post-134956.html
 C0153 ピラーレスデザインのmicroATXケース「Aqua 3 ARGB」がOkinosから、カラーは2色 | AKIBA PC Hotline | 12/17 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165469.html
 C0064 初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え ～FPSガチ勢が検証する「ASUS TUF Gaming 16 FX610JH」のリアルな実力[Sponsored] | PC Watch | 12/17 06:30 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2163978.html

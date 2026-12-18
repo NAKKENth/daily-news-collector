@@ -1,4 +1,4 @@
-# motorsport_recovery | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
+# motorsport_recovery | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
 ## audit (127)
 ### WRC
 R0059 FIA Season RRWC - Stock 2027 | eWRC-results.com | 12/14 11:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | legacy_motorsport_index | 調査束 v03:1e119edf80d5

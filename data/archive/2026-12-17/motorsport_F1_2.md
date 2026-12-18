@@ -1,6 +1,5 @@
 # F1 / 2026-12-17 / 候補 51–100
 
-- [Autosport Top 50 of 2026: #29 Oscar Piastri](https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196) — Autosport F1｜要確認｜2026-12-17T08:22:21+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #31 Rafael Camara](https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192) — Autosport F1｜要確認｜2026-12-17T08:23:16+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #40 Gabriel Bortoleto](https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170) — Autosport F1｜要確認｜2026-12-17T08:27:32+00:00 UTC｜feed_published
 - [Autosport Top 50 of 2026: #49 Nico Hulkenberg](https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836) — Autosport F1｜要確認｜2026-12-17T08:30:27+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Ufficiale, la nuova Ferrari si chiamerà SF-27. Presentazione e shakedown il 17 febbraio](https://www.formulapassion.it/f1/f1-news/ufficiale-presentazione-ferrari-2027-sf-27-shakedown-17-febbraio-vigna) — FormulaPassion｜要確認｜2026-12-16T17:00:00+00:00 UTC｜feed_published
 - [Vasseur saluta la Ferrari: “Sincera gratitudine a tutti coloro che hanno fatto parte di questo percorso, auguro a tutti solo successo”](https://www.formulapassion.it/f1/f1-news/vasseur-saluta-ferrari-auguro-solo-successo-gratitudine-privilegio) — FormulaPassion｜要確認｜2026-12-17T10:30:00+00:00 UTC｜feed_published
 - [Vigna: “Dal nuovo team principal voglio leadership. Horner? Non commento nomi”](https://www.formulapassion.it/f1/f1-news/vigna-dal-nuovo-team-principal-voglio-leadership-horner-ferrari-non-commento-nomi) — FormulaPassion｜要確認｜2026-12-16T17:00:00+00:00 UTC｜feed_published
+- [Vigna: “Ho parlato a Leclerc e Hamilton. Ma i piloti sono parte del team, per vincere tutta la squadra deve funzionare”](https://www.formulapassion.it/f1/f1-news/ferrari-leclerc-hamilton-vigna-piloti-parte-del-team-per-vincere-tutta-la-squadra-deve-funzionare) — FormulaPassion｜要確認｜2026-12-16T17:00:00+00:00 UTC｜feed_published

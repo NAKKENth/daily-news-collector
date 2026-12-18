@@ -1,6 +1,9 @@
-# ai | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
+# ai | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
 ## discovery (41)
 ### services
+C0172 Migrating Okta SSO to use Managed Authorization for Plugins | OpenAI Help Center | 12/17 09:40 discovery_index | 見出し検索・詳細JSON参照
+C0120 Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike | Reuters | 12/17 10:33 discovery_index | 見出し検索・詳細JSON参照
+C0084 Providing schools and parents controls for AI products | blog.google | 12/17 01:45 discovery_index | 見出し検索・詳細JSON参照
 C0163 Salesforce's Koa Decisions (Preview) debuts at #1 on the Decision Index | Artificial Analysis | 12/17 23:57 discovery_index | 見出し検索・詳細JSON参照
 C0178 Setting up SSO with multiple identity providers | OpenAI Help Center | 12/17 22:23 discovery_index | 見出し検索・詳細JSON参照
 C0118 Trump says Amazon, Microsoft will be allowed to sign White House Accord | Reuters | 12/17 09:39 discovery_index | 見出し検索・詳細JSON参照

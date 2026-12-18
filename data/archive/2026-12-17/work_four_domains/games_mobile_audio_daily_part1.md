@@ -1,13 +1,13 @@
 # games_mobile_audio | 2026-12-17 JST | v0.6.0 事前整理済み候補
-生成 2026-12-18T07:21:26+00:00 / 元候補 388件 / 確認単位 230件 / 監査退避 142件
+生成 2026-12-18T13:09:46+00:00 / 元候補 390件 / 確認単位 232件 / 監査退避 142件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は games_mobile_audio_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 Steam: 見出しだけのストア検索候補は監査退避。公式ニュース・パッチノートで新事実を確認（旧作の終了や新作発売も対象）。
-収集補完対象（関連経路のみ） audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial:cap/search=ok, audio-apple-airpods:partial, audio-audio-science-review:deferred/search=deferred_budget, audio-aviot:partial, audio-bluetooth-sig:deferred/search=deferred_budget, audio-bose:deferred/search=deferred_budget, audio-canjam:deferred/search=deferred_budget, audio-dunu:partial/search=deferred_budget, audio-earfun:partial/search=deferred_budget, audio-fiio:partial:cap/search=empty, audio-head-fi:partial:cap/search=ok, audio-headfonia:skipped, audio-headfonics:partial/search=ok, audio-ibasso:partial/search=empty, audio-jbl:deferred/search=deferred_budget, audio-l7audiolab:deferred/search=deferred_budget, audio-linsoul:ok:cap/search=ok, audio-manufacturer-weibo:manual, audio-moondrop:partial/search=empty, audio-musicteck:partial:cap/search=ok, audio-nothing:partial, audio-oneplus-audio:deferred/search=deferred_budget, audio-qualcomm-audio:partial/search=ok, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial/search=ok, audio-scarbir:skipped, audio-sennheiser:deferred/search=deferred_budget, audio-shanling:partial/search=empty, audio-sony-audio:partial/search=ok, audio-technics:partial/search=ok, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-android-authority-handheld:partial/search=ok, games_handhelds-azur-lane-jp:partial/search=ok, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-overtake:partial:cap/search=ok, games_handhelds-pcgamingwiki:partial/search=ok, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial/search=empty, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:ok:cap/search=ok, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial/search=empty, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-wccftech:skipped
+収集補完対象（関連経路のみ） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred/search=deferred_rate_limit, audio-apple-airpods:partial, audio-audio-science-review:partial/search=ok, audio-aviot:partial, audio-bluetooth-sig:partial/search=ok, audio-bose:failed/search=failed, audio-canjam:deferred/search=deferred_rate_limit, audio-dunu:partial/search=deferred_rate_limit, audio-earfun:partial/search=deferred_rate_limit, audio-fiio:partial:cap/search=deferred_rate_limit, audio-head-fi:deferred/search=deferred_rate_limit, audio-headfonia:skipped, audio-headfonics:deferred/search=deferred_rate_limit, audio-hifigo:partial/search=deferred_rate_limit, audio-ibasso:partial/search=deferred_rate_limit, audio-jbl:deferred/search=deferred_rate_limit, audio-l7audiolab:deferred/search=deferred_rate_limit, audio-linsoul:partial:cap/search=deferred_rate_limit, audio-manufacturer-weibo:manual, audio-moondrop:deferred/search=deferred_rate_limit, audio-musicteck:partial/search=deferred_rate_limit, audio-nothing:partial, audio-oneplus-audio:deferred/search=deferred_rate_limit, audio-qualcomm-audio:deferred/search=deferred_rate_limit, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial/search=deferred_rate_limit, audio-scarbir:skipped, audio-sennheiser:deferred/search=deferred_rate_limit, audio-shanling:partial/search=deferred_rate_limit, audio-shenzhenaudio:partial/search=deferred_rate_limit, audio-sony-audio:deferred/search=deferred_rate_limit, audio-technics:deferred/search=deferred_rate_limit, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-android-authority-handheld:deferred/search=deferred_rate_limit, games_handhelds-ayn:partial/search=deferred_rate_limit, games_handhelds-azur-lane-jp:partial/search=ok, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-overtake:deferred/search=deferred_rate_limit, games_handhelds-pcgamingwiki:deferred/search=deferred_rate_limit, games_handhelds-powkiddy:partial/search=deferred_rate_limit, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred/search=deferred_rate_limit, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial/search=deferred_rate_limit, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred/search=deferred_rate_limit, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok:cap, pc_ai-the-verge:skipped, pc_ai-wccftech:skipped
 GitHub取得成功・対象期間の取得イベントなし（当該エンドポイントのみ）：games_handhelds-batocera, games_handhelds-cemu, games_handhelds-dolphin, games_handhelds-eden-mirror, games_handhelds-fex, games_handhelds-gammaos-next, games_handhelds-knulli, games_handhelds-proton, games_handhelds-rocknix, games_handhelds-rpcs3
 
-## priority (84)
+## priority (85)
 ### racing_games
 C0156 Assetto Corsa EVO Freeroam Player Limit Increased: Experimental Steam Branch | overtake.gg | 12/17 20:38 discovery_index | 見出し検索・詳細JSON参照
 C0197 Assetto Corsa EVO Freeroam Player Limit Increased: Experimental Steam Branch | Page 2 | overtake.gg | 12/17 20:38 discovery_index | 見出し検索・詳細JSON参照
@@ -44,38 +44,39 @@ C0026 Samsung Galaxy S28: Galaxy-Flaggschiffe möglicher­weise weltweit ohne Sn
 C0049 Snapdragon 8 Elite Extreme Gen 6 for Galaxy could bring crazy 5.1GHz CPU to Galaxy S27 series | Android Authority | 12/17 14:45 discovery_index | 見出し検索・詳細JSON参照
 ### wired
 C0281 3 headphones you should buy instead of the Beats 360 | SoundGuys | 12/17 19:00 article_metadata | https://www.soundguys.com/best-beats-360-alternatives-167527
-C0375 Brise Audio 2027-FUKUBUKURO-A Limited 8-Wire Silver IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-a-limited-8-wire-silver | 調査束 v03:333279386afd
-C0380 Brise Audio 2027-FUKUBUKURO-A Limited 8-Wire Silver IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-a-limited-8-wire-silver | 調査束 v03:333279386afd
-C0374 Brise Audio 2027-FUKUBUKURO-B Limited 8-Wire Copper IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-b-limited-8-wire-copper | 調査束 v03:7b217d1f21a3
-C0381 Brise Audio 2027-FUKUBUKURO-B Limited 8-Wire Copper IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-b-limited-8-wire-copper | 調査束 v03:7b217d1f21a3
-C0373 Brise Audio 2027-FUKUBUKURO-C AKAGANE Concept IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-c-akagane-concept | 調査束 v03:f5bae08898eb
-C0382 Brise Audio 2027-FUKUBUKURO-C AKAGANE Concept IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-c-akagane-concept | 調査束 v03:f5bae08898eb
-C0372 Brise Audio 2027-FUKUBUKURO-D AKAGANE LE3 Concept IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-d-akagane-le3-concept | 調査束 v03:72046a43289b
-C0383 Brise Audio 2027-FUKUBUKURO-D AKAGANE LE3 Concept IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-d-akagane-le3-concept | 調査束 v03:72046a43289b
-C0371 Brise Audio 2027-FUKUBUKURO-E SHIROGANE2 HP Ultimate Concept Headphone Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-e-shirogane2-hp-ultimate-concept | 調査束 v03:04182e16e8e9
-C0384 Brise Audio 2027-FUKUBUKURO-E SHIROGANE2 HP Ultimate Concept Headphone Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-e-shirogane2-hp-ultimate-concept | 調査束 v03:04182e16e8e9
-C0370 Brise Audio 2027-FUKUBUKURO-F AKAGANE HP Ultimate Concept Headphone Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-f-akagane-hp-ultimate-concept | 調査束 v03:f185364361a0
-C0385 Brise Audio 2027-FUKUBUKURO-F AKAGANE HP Ultimate Concept Headphone Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-f-akagane-hp-ultimate-concept | 調査束 v03:f185364361a0
+C0376 Brise Audio 2027-FUKUBUKURO-A Limited 8-Wire Silver IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-a-limited-8-wire-silver | 調査束 v03:333279386afd
+C0381 Brise Audio 2027-FUKUBUKURO-A Limited 8-Wire Silver IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-a-limited-8-wire-silver | 調査束 v03:333279386afd
+C0375 Brise Audio 2027-FUKUBUKURO-B Limited 8-Wire Copper IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-b-limited-8-wire-copper | 調査束 v03:7b217d1f21a3
+C0382 Brise Audio 2027-FUKUBUKURO-B Limited 8-Wire Copper IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-b-limited-8-wire-copper | 調査束 v03:7b217d1f21a3
+C0374 Brise Audio 2027-FUKUBUKURO-C AKAGANE Concept IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-c-akagane-concept | 調査束 v03:f5bae08898eb
+C0383 Brise Audio 2027-FUKUBUKURO-C AKAGANE Concept IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-c-akagane-concept | 調査束 v03:f5bae08898eb
+C0373 Brise Audio 2027-FUKUBUKURO-D AKAGANE LE3 Concept IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-d-akagane-le3-concept | 調査束 v03:72046a43289b
+C0384 Brise Audio 2027-FUKUBUKURO-D AKAGANE LE3 Concept IEM Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-d-akagane-le3-concept | 調査束 v03:72046a43289b
+C0372 Brise Audio 2027-FUKUBUKURO-E SHIROGANE2 HP Ultimate Concept Headphone Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-e-shirogane2-hp-ultimate-concept | 調査束 v03:04182e16e8e9
+C0385 Brise Audio 2027-FUKUBUKURO-E SHIROGANE2 HP Ultimate Concept Headphone Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-e-shirogane2-hp-ultimate-concept | 調査束 v03:04182e16e8e9
+C0371 Brise Audio 2027-FUKUBUKURO-F AKAGANE HP Ultimate Concept Headphone Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-f-akagane-hp-ultimate-concept | 調査束 v03:f185364361a0
+C0386 Brise Audio 2027-FUKUBUKURO-F AKAGANE HP Ultimate Concept Headphone Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-f-akagane-hp-ultimate-concept | 調査束 v03:f185364361a0
 C0348 Campfire Audio、青い半透明筐体のシングルダイナミックイヤホン「Cascara MK2」 | PHILE WEB | 12/17 18:44 feed_published | http://www.phileweb.com/news/d-av/202612/18/66650.html
 C0252 Did a headphone ever make you cry, or was it the Song? | Head-Fi.org | 12/17 05:29 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:c138140177af | 同見出し検索束（別事実は監査確認） C0351
-C0386 FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-jadeaudio-jt5-monitor
+C0387 FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-jadeaudio-jt5-monitor
 C0335 FIIO、小型USB-DAC内蔵ヘッドホンアンプ「KA11」に新色レッド | PHILE WEB | 12/17 19:28 feed_published | http://www.phileweb.com/news/d-av/202612/18/66658.html
 C0231 Headphone Cable - shenzhenaudio | shenzhenaudio | 12/17 01:59 discovery_index | 見出し検索・詳細JSON参照
-C0360 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/ioaudio-pittore-2dd-4ba-in-ear-headphone | 調査束 v03:334e4bb7c677
-C0361 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/ioaudio-pittore-2dd-4ba-in-ear-headphone | 調査束 v03:334e4bb7c677
-C0387 JadeAudio JT5 MONITOR Open-Back Monitor Headphones are Now Officially Available! 2026-12-18 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156393.html
+C0361 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/ioaudio-pittore-2dd-4ba-in-ear-headphone | 調査束 v03:334e4bb7c677
+C0362 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/ioaudio-pittore-2dd-4ba-in-ear-headphone | 調査束 v03:334e4bb7c677
+C0388 JadeAudio JT5 MONITOR Open-Back Monitor Headphones are Now Officially Available! 2026-12-18 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156393.html
 C0280 Juzear Light Shuttle Wins Headfonics "Best Universal IEM of 2026 Bang for Buck" Award!! | HiFiGo | 12/17 19:53 article_metadata | https://hifigo.com/blogs/news/juzear-light-shuttle-wins-headfonics-best-universal-iem-of-2026-bang-for-buck-award | 調査束 v03:dc8371bc733e
 C0347 Juzear Light Shuttle Wins Headfonics "Best Universal IEM of 2026 Bang for Buck" Award!! | HiFiGo | 12/17 19:53 article_metadata | https://hifigo.com/blogs/news/juzear-light-shuttle-headfonics-2026 | 調査束 v03:dc8371bc733e
-C0363 Kiwi Ears x B Media Terras V2 Headphone Cable | Modular Audio Cable | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b-media-terras-v2-headphone-cable
-C0364 Kiwi Ears x B_Media: Terras V2 | Modular 4N Copper IEM Cable | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b_media-terras-v2
+C0364 Kiwi Ears x B Media Terras V2 Headphone Cable | Modular Audio Cable | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b-media-terras-v2-headphone-cable
+C0365 Kiwi Ears x B_Media: Terras V2 | Modular 4N Copper IEM Cable | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b_media-terras-v2
 C0250 Listen to Sennheiser's newest headphones at the Chelsea Market | us.sennheiser-hearing.com | 12/17 07:19 discovery_index | 見出し検索・詳細JSON参照
 C0350 Maestraudio、バランス接続用に再チューニングしたハイブリッドイヤホン「MAPro2000 Type-S」 | PHILE WEB | 12/17 20:15 feed_published | http://www.phileweb.com/news/d-av/202612/18/66654.html
 C0256 NORDOST、次世代ケーブル「NORSE3シリーズ」発売。TYR3／FREY3／HEIMDALL3の3グレード | PHILE WEB | 12/17 14:50 article_metadata | https://www.phileweb.com/news/audio/202612/17/28537.html
 C0253 One Dot Audio Arche Hybrid IEMs | MusicTeck | 12/17 06:26 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:1ebeae912a56 | 同見出し検索束（別事実は監査確認） C0286
 C0244 Shokz OpenRun Air 2 Mini running headphones drop under $100 | Android Authority | 12/17 00:49 discovery_index | 見出し検索・詳細JSON参照
-C0377 SIMGOT EW300 + TANGZU Tang Sancai | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/simgot-ew300-tangzu-tang-sancai
+C0378 SIMGOT EW300 + TANGZU Tang Sancai | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/simgot-ew300-tangzu-tang-sancai
 C0245 Skullcandy Crusher Evo headphones fall under $100 with $110 off | Android Authority | 12/17 01:00 discovery_index | 見出し検索・詳細JSON参照
-C0285 Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | HiFiGo | 12/17 12:15 discovery_index | 見出し検索・詳細JSON参照
+C0285 Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | HiFiGo | 12/17 12:15 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:66297bfb4f30
+C0390 Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | HiFiGo | 日時不明 unknown | https://hifigo.com/products/softears-rsz | 調査束 v03:66297bfb4f30
 C0358 Sony ULT Wear headphones hit a new record low at $122 off | Android Authority | 12/17 23:49 discovery_index | 見出し検索・詳細JSON参照
 C0264 Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound | samsung.com | 12/17 00:16 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e3344883e394 | 同見出し検索束（別事実は監査確認） C0289,C0290,C0291,C0356
 C0294 ZiiGaat、2DD＋3BAのハイブリッドイヤホン「Seraphim」。海外レビュアーJay’s Audioと共同開発 | PHILE WEB | 12/17 19:09 feed_published | http://www.phileweb.com/news/d-av/202612/18/66659.html
@@ -85,8 +86,8 @@ C0283 カナルワークス、16ドライバー／フラグシップイヤホン
 C0270 DAC dongle w/PEQ | Audio Science Review (ASR) Forum | 12/17 10:23 discovery_index | 見出し検索・詳細JSON参照
 C0235 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 12/17 02:30 discovery_index | 見出し検索・詳細JSON参照
 C0254 EvoAria Lume Portable USB DAC and Headphone Amplifier | MusicTeck | 12/17 06:56 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:7239a98dc996 | 同見出し検索束（別事実は監査確認） C0287
-C0365 EvoAria Lume Portable USB DAC and Headphone Amplifier | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier | 調査束 v03:7239a98dc996
-C0366 EvoAria Lume Portable USB DAC and Headphone Amplifier | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier | 調査束 v03:7239a98dc996
+C0366 EvoAria Lume Portable USB DAC and Headphone Amplifier | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier | 調査束 v03:7239a98dc996
+C0367 EvoAria Lume Portable USB DAC and Headphone Amplifier | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier | 調査束 v03:7239a98dc996
 C0349 HiBy、シースルーデザインと有機ELディスプレイを両立したポータブルDAC／アンプ「FC6 II」 | PHILE WEB | 12/17 17:31 feed_published | http://www.phileweb.com/news/d-av/202612/18/66656.html
 ### tws
 C0302 Android's Advanced Protection could soon stop you from turning off Private DNS | Android Authority | 12/17 15:01 discovery_index | 見出し検索・詳細JSON参照
@@ -145,20 +146,20 @@ C0004 8BitDo Launches Retro 68HE: 8BitDo's First Hall Effect Gaming Keyboard | T
 C0008 8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube | The Verge | 12/17 01:00 feed_published | https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum
 C0025 Unbeatable $107 ViewSonic VX2726 gaming monitor has a 240Hz refresh rate and premium-level video processing — a 27-inch IPS display for less than a premium gaming mouse | Tom’s Hardware | 12/17 20:33 article_metadata | https://www.tomshardware.com/monitors/gaming-monitors/unbeatable-usd107-viewsonic-vx2726-gaming-monitor-has-a-240hz-refresh-rate-and-premium-level-video-processing-a-27-inch-ips-display-for-less-than-a-premium-gaming-mouse
 ### wired
-C0378 7HZ x Crinacle Zero: 2 (3.5mm with No Mic) + Tripowin Zonie (0.78mm 2p | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/7hz-x-crinacle-zero-2-3-5mm-with-no-mic-tripowin-zonie-0-78mm-2pin
-C0369 Brise Audio 2027-FUKUBUKURO-G Silver MINI Ultimate Concept Interconnect Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-g-silver-mini-ultimate-concept
-C0368 Brise Audio 2027-FUKUBUKURO-H AKAGANE USB Concept Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-h-akagane-usb-concept
-C0367 Brise Audio 2027-FUKUBUKURO-I WATATSUMI Cu Portable Amplifier | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-i-watatsumi-cu
+C0379 7HZ x Crinacle Zero: 2 (3.5mm with No Mic) + Tripowin Zonie (0.78mm 2p | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/7hz-x-crinacle-zero-2-3-5mm-with-no-mic-tripowin-zonie-0-78mm-2pin
+C0370 Brise Audio 2027-FUKUBUKURO-G Silver MINI Ultimate Concept Interconnect Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-g-silver-mini-ultimate-concept
+C0369 Brise Audio 2027-FUKUBUKURO-H AKAGANE USB Concept Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-h-akagane-usb-concept
+C0368 Brise Audio 2027-FUKUBUKURO-I WATATSUMI Cu Portable Amplifier | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-i-watatsumi-cu
 C0278 FangSound NEREUS Review: Snap It On, Forget It's There | Linsoul | 12/17 12:10 article_metadata | https://www.linsoul.com/blogs/reviews/fangsound-nereus-review-snap-it-on-forget-its-there
 C0284 KEF、「LS60 Wireless」や「Q Meta」など一部製品を値上げ。2027/1/26から | PHILE WEB | 12/17 17:32 feed_published | http://www.phileweb.com/news/d-av/202612/17/66653.html
-C0379 Kiwi Ears x B_Media: Chorus + Kiwi Ears AD1 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b_media-chorus-kiwi-ears-ad1
+C0380 Kiwi Ears x B_Media: Chorus + Kiwi Ears AD1 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/kiwi-ears-x-b_media-chorus-kiwi-ears-ad1
 C0259 Lemino、映画『スパイダーマン：ブランド・ニュー・デイ』を12/25より最速見放題配信。歴代10作品も配信中 | PHILE WEB | 12/17 11:29 feed_published | http://www.phileweb.com/news/hobby/202612/17/8821.html
-C0376 TANGZU Wan'er S.G II Bass Version (Lion Edition) + Kiwi Ears AD1 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/tangzu-waner-s-g-ii-bass-version-lion-edition-kiwi-ears-ad1
-C0359 TOPPING Groove Phono Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/topping-groove-phono-preamplifier | 調査束 v03:b6a40873e4ce
-C0362 TOPPING Groove Phono Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/topping-groove-phono-preamplifier | 調査束 v03:b6a40873e4ce
+C0389 Linsoul Xmas & EOY Sale 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/linsoul-xmas-eoy-sale-2026
+C0377 TANGZU Wan'er S.G II Bass Version (Lion Edition) + Kiwi Ears AD1 | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/tangzu-waner-s-g-ii-bass-version-lion-edition-kiwi-ears-ad1
+C0360 TOPPING Groove Phono Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/topping-groove-phono-preamplifier | 調査束 v03:b6a40873e4ce
+C0363 TOPPING Groove Phono Preamplifier | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/topping-groove-phono-preamplifier | 調査束 v03:b6a40873e4ce
 C0326 VGPで評価されたプロジェクターが“ハーマン音質”で完全体へ！Dangbei「N3 Max Sound」を評論家がチェック | PHILE WEB | 12/17 11:23 feed_published | http://www.phileweb.com/review/article/202612/18/6787.html
 C0258 VITURE、6DoF対応のサイバーパンクコラボモデルAR/XRグラス「Luma Cyber Ultra」 | PHILE WEB | 12/17 14:56 article_metadata | https://www.phileweb.com/news/d-av/202612/17/66649.html
-C0388 Xmas & EOY Sale ends in 14 d 08 h 38 m 27 s Shop now | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/linsoul-xmas-eoy-sale-2026
 C0261 【Qobuzストリーミングランキング】2026年後半をトップで走り切るか、竹内まりや『Expressions』が1位！ | PHILE WEB | 12/17 13:00 article_metadata | https://www.phileweb.com/news/d-av/202612/17/66648.html
 C0279 【大阪日本橋本店】MUSIN製品試聴会【 2026/12/19(土) 12:00～18:00 】 | e earphone | 12/17 12:47 feed_published | https://e-earphone.blog/?p=1564777
 C0257 ブリスオーディオ、2027年新春福袋全9製品を発表。純銅削り出しボディのポタアンや限定ケーブルを展開 | PHILE WEB | 12/17 16:01 article_metadata | https://www.phileweb.com/news/d-av/202612/17/66646.html
@@ -176,7 +177,7 @@ C0241 Apple Releases New Firmware for Beats Solo Buds | MacRumors | 12/17 05:36 
 C0293 Cuisinart ClearView 4-quart AFC-4 Air Fryer Review | RTINGS Headphones | 12/17 23:40 feed_published | https://www.rtings.com/air-fryer/reviews/cuisinart/clearview-4-quart-afc-4
 C0240 Save 24% on the Soundcore Liberty 5 Pro at their record low | SoundGuys | 12/17 00:06 article_metadata | https://www.soundguys.com/soundcore-liberty-5-pro-deal-167656
 
-## discovery (79)
+## discovery (80)
 ### racing_games
 C0148 [OUTDATED] Game Over App EVO 1.0.9 | overtake.gg | 12/17 12:25 discovery_index | 見出し検索・詳細JSON参照
 C0181 AMS2 Cusom Event Hub 1.1.0 | overtake.gg | 12/17 17:55 discovery_index | 見出し検索・詳細JSON参照
@@ -229,6 +230,7 @@ C0223 USB Interface - shenzhenaudio | shenzhenaudio | 12/17 22:57 discovery_inde
 ### portable_dac
 C0307 dBPowerAmp Volume attenuation | Audio Science Review (ASR) Forum | 12/17 06:58 discovery_index | 見出し検索・詳細JSON参照
 C0306 Is the noise from the tweeter normal, or is it caused by an aging receiver? | Audio Science Review (ASR) Forum | 12/17 22:06 discovery_index | 見出し検索・詳細JSON参照
+C0359 Is the noise from the tweeter normal, or is it caused by an aging receiver? | Page 2 | Audio Science Review (ASR) Forum | 12/17 22:06 discovery_index | 見出し検索・詳細JSON参照
 C0233 margo | Audio Science Review (ASR) Forum | 12/17 07:07 discovery_index | 見出し検索・詳細JSON参照
 ### tws
 C0271 Bluetooth® High Data Throughput (HDT): The faster foundation for scalable, efficient, and reliable connected experiences | Bluetooth® Technology Website | 12/17 10:11 discovery_index | 見出し検索・詳細JSON参照
@@ -251,9 +253,3 @@ C0296 Link to Windows could get a more convenient, Bluetooth-first setup flow fo
 C0339 Media Kit: JBL QuantumENGINE | JBL Newsroom | 12/17 14:16 discovery_index | 見出し検索・詳細JSON参照
 C0341 Media Kit: JBL Sound Curve | JBL Newsroom | 12/17 23:27 discovery_index | 見出し検索・詳細JSON参照
 C0298 Microsoft 365 is down again, preventing users from signing in to apps (Update: Recovery underway) | Android Authority | 12/17 19:49 discovery_index | 見出し検索・詳細JSON参照
-C0269 Microsoft Cross-Device Resume is working on support for finishing PC tasks on your phone | Android Authority | 12/17 07:56 discovery_index | 見出し検索・詳細JSON参照
-C0236 Mood-boosting ambient edge lighting | JBL | 12/17 18:49 discovery_index | 見出し検索・詳細JSON参照
-C0345 My JBL SB250 should turn on automatically when receiving an audio signal at either input, according to the owner's manual. However, this does not happen. | JBL | 12/17 19:02 discovery_index | 見出し検索・詳細JSON参照
-C0246 Nothing Ear 3a are back to $69, matching their record low | Android Authority | 12/17 01:08 discovery_index | 見出し検索・詳細JSON参照
-C0277 OnePlus (Portugal) | oneplus.com | 12/17 01:49 discovery_index | 見出し検索・詳細JSON参照
-C0301 Samsung reportedly rejected a Z-shaped design for the Galaxy Z TriFold 2, but plans a wider screen | Android Authority | 12/17 17:07 discovery_index | 見出し検索・詳細JSON参照

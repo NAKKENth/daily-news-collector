@@ -3,22 +3,22 @@
 - [VPN: Windscribe verlässt Kanada wegen neuer Speicher­pflichten](https://www.computerbase.de/news/apps/vpn-windscribe-verlaesst-kanada-wegen-neuer-speicherpflichten.100882) — ComputerBase｜要確認｜2026-12-17T11:15:00+00:00 UTC｜feed_published
 - [Vorinstallierte Malware: BSI warnt Android-Nutzer direkt auf infizierten Tablets](https://www.computerbase.de/news/tablets/billig-tablets-bsi-nutzt-schadsoftware-fuer-warnung-auf-infizierten-tablets.100866) — ComputerBase｜要確認｜2026-12-16T16:54:00+00:00 UTC｜feed_published
 - [Windows 11 deixa de arrancar com Secure Boot em motherboards ASUS, MSI, GIGABYTE e ASRock | TugaTech](https://tugatech.com.pt/t96060-windows-11-deixa-de-arrancar-com-secure-boot-em-motherboards-asus-msi-gigabyte-e-asrock) — VideoCardz｜要確認｜2026-12-16T15:08:06+00:00 UTC｜feed_published
-- [Windows 11、リカバリ時のデータ消去機能を強化。廃棄時などの安全性向上](https://pc.watch.impress.co.jp/docs/news/2165652.html) — PC Watch｜要確認｜2026-12-17T05:14:20+00:00 UTC｜feed_published
+- [Windows 11、リカバリ時のデータ消去機能を強化。廃棄時などの安全性向上](https://pc.watch.impress.co.jp/docs/news/2165652.html) — PC Watch｜要確認｜2026-12-17T05:14:20+00:00 UTC｜article_metadata
 - [Xbox: USK verlängert Anerkennung um weitere drei Jahre](https://www.computerbase.de/news/gaming/xbox-usk-verlaengert-anerkennung-um-weitere-drei-jahre.100867) — ComputerBase｜要確認｜2026-12-16T18:22:00+00:00 UTC｜feed_published
 - [‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action](https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation) — Tom’s Hardware｜要確認｜2026-12-17T14:50:51+00:00 UTC｜feed_published
-- [「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加](https://pc.watch.impress.co.jp/docs/news/2165663.html) — PC Watch｜要確認｜2026-12-17T05:38:50+00:00 UTC｜feed_published
+- [「dotmail」がChatGPT Plusでも利用可能に。代理送信機能も追加](https://pc.watch.impress.co.jp/docs/news/2165663.html) — PC Watch｜要確認｜2026-12-17T05:38:50+00:00 UTC｜article_metadata
 - [【本日みつけたお買い得品】10GbE+5GbEを備える5ベイNASキットが約1万3千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165499.html) — PC Watch｜要確認｜2026-12-17T01:16:23+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】Core Ultra搭載のデル製スリムデスクトップが3万8千円オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165494.html) — PC Watch｜要確認｜2026-12-17T00:59:58+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】GMKtecのCore Ultra 5 226V搭載ミニPCが約3万2千円オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165488.html) — PC Watch｜要確認｜2026-12-17T00:58:24+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】Thunderbolt 5ケーブルが15%オフに！240W/80Gbps対応](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165504.html) — PC Watch｜要確認｜2026-12-17T01:51:56+00:00 UTC｜feed_published
 - [【福田昭のセミコン業界最前線】ニアライン依存がさらに強まるHDD市場 ～IDEMAセミナーレポート【HDD編】](https://pc.watch.impress.co.jp/docs/column/semicon/2165492.html) — PC Watch｜要確認｜2026-12-17T00:53:55+00:00 UTC｜feed_published
-- [ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」](https://pc.watch.impress.co.jp/docs/news/2165691.html) — PC Watch｜要確認｜2026-12-17T06:30:00+00:00 UTC｜feed_published
+- [ガチくんに! 第444回切り抜き「PunkがCR加入/声優×プロのタッグマッチほか」](https://pc.watch.impress.co.jp/docs/news/2165691.html) — PC Watch｜要確認｜2026-12-17T06:30:00+00:00 UTC｜article_metadata
 - [バッファロー(BUFFALO)、大幅値下げ！外付けSSDが最大-60.1％。ほか、カードリーダー/ライターも値下げ](https://www.nichepcgamer.com/archives/post-134956.html) — NichePCGamer｜要確認｜2026-12-17T06:19:08+00:00 UTC｜feed_published
 - [バッファローが外付けSSDを最大約60%値下げ、カードリーダー/ライターも対象に価格改定](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165616.html) — AKIBA PC Hotline｜要確認｜2026-12-17T04:10:00+00:00 UTC｜article_metadata
 - [ピラーレスデザインのmicroATXケース「Aqua 3 ARGB」がOkinosから、カラーは2色](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165469.html) — AKIBA PC Hotline｜要確認｜2026-12-17T06:05:00+00:00 UTC｜article_metadata
 - [ロジクールGの軽量マウス「PRO X SUPERLIGHT 2 DEX/2c」に廉価版の“SE”モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165018.html) — AKIBA PC Hotline｜要確認｜2026-12-17T01:05:00+00:00 UTC｜article_metadata
 - [初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え ～FPSガチ勢が検証する「ASUS TUF Gaming 16 FX610JH」のリアルな実力\[Sponsored\]](https://pc.watch.impress.co.jp/docs/topic/special/2163978.html) — PC Watch｜要確認｜2026-12-16T21:30:00+00:00 UTC｜feed_published
-- [外付けSSDを最大60.1%値下げ、バッファローが価格改定](https://pc.watch.impress.co.jp/docs/news/2165608.html) — PC Watch｜要確認｜2026-12-17T03:41:17+00:00 UTC｜feed_published
+- [外付けSSDを最大60.1%値下げ、バッファローが価格改定](https://pc.watch.impress.co.jp/docs/news/2165608.html) — PC Watch｜要確認｜2026-12-17T03:41:17+00:00 UTC｜article_metadata
 - [送禮送到心坎裡！金士頓精選實用科技好禮，讓心意陪伴每一天](https://benchlife.info/gifts-that-truly-resonate-kingstons-curated-selection-of-practical-tech-gifts-thoughtful-gestures-to-accompany-them-every-single-day) — BenchLife｜要確認｜2026-12-17T11:33:36+00:00 UTC｜article_metadata
 - [静音と冷却性能を両立したFractal Designのケースファン「Momentum」に20cm角モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165468.html) — AKIBA PC Hotline｜要確認｜2026-12-17T08:05:00+00:00 UTC｜article_metadata
 - [AI/ML SW/HW CO-Design Lead in Austin, Texas | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1udjZ2SHJKcElJQ3ZjUV8yUzdCV2ZWUFJzTTVPeTJLSTctS21oVjlJamV3Q0VDS01POUVsRFVXTlExZWJ0QjhtR3Nyd092RTg1U3BIeWFqWXo2QQ?oc=5) — AMD｜要確認｜2026-12-17T00:32:53+00:00 UTC｜discovery_index

@@ -1,5 +1,5 @@
-# games_mobile_audio_recovery | 2026-12-17 JST | 2026-12-18T07:21:26+00:00 | 候補のみ
-## discovery (572)
+# games_mobile_audio_recovery | 2026-12-17 JST | 2026-12-18T13:09:46+00:00 | 候補のみ
+## discovery (573)
 ### racing_games
 R0199 Formation lap & Safety Car Start mod - Updates | overtake.gg | 12/13 19:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0230 Formation lap & Safety Car Start mod 0.41 | overtake.gg | 12/13 19:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
@@ -225,13 +225,13 @@ R0042 STAR WARS™: The Old Republic™ | Steam | 12/16 23:29 discovery_index | 
 R0041 Steam Hardware - Steam Deck - Steam News | Steam | 12/16 02:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
 R0038 The Elder Scrolls V: Skyrim Special Edition | Steam | 12/16 23:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
 ### smartphones
-R0666 Samsung Galaxy Tab A11 Plus is $100 off for streaming and schoolwork | Android Authority | 12/10 01:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0667 Samsung Galaxy Tab A11 Plus is $100 off for streaming and schoolwork | Android Authority | 12/10 01:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
 R0007 Smartphone For AC - Presets Pack 1.0 | overtake.gg | 12/10 20:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:45a0ac7ed963
 R0008 Smartphone For AC - Presets Pack 1.0 | overtake.gg | 12/10 20:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:45a0ac7ed963
 R0009 Smartphone For AC - Presets Pack 1.0 | overtake.gg | 12/10 20:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10 | 調査束 v03:45a0ac7ed963
 R0006 Galaxy Z Fold 9 could somehow fit a bigger battery while getting slimmer | Android Authority | 12/11 20:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0005 Here’s an early preview of Samsung One UI 9.5's WhatsApp call recording feature | Android Authority | 12/11 22:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0541 Galaxy Tab A11 (LTE, 8.7") + Galaxy Buds Core | samsung.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0542 Galaxy Tab A11 (LTE, 8.7") + Galaxy Buds Core | samsung.com | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0004 Outlook iOS app, sudden “Protect your account” warning across multiple accounts | Microsoft Learn | 12/12 10:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0003 Pixel 11 Pro XL 1TB hits a record low with $450 off | Android Authority | 12/12 00:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
 R0001 EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.2.0 | overtake.gg | 12/16 10:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
@@ -252,84 +252,84 @@ R0132 ACE UI Pedal Graph - A native pedals graph app for EVO v0.8.7 | overtake.g
 R0122 Heat: Pedal to the Metal brings fast-paced, nitro-fuelled racing board game action to mobile | Steam | 12/14 22:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0002 GyroDeck: Wireless PC Gamepad | Microsoft Store | 12/16 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
 ### wired
-R0681 [PD] Audirect 4.4mm interconnect cable | Head-Fi.org | 12/10 18:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0684 Audio-Technica ATH-R70xa | Head-Fi.org | 12/10 00:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0678 Aune AR3000/Ibasso SR3 / Hifiman Edition XV | Head-Fi.org | 12/10 18:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0688 Cayin N8iii | Head-Fi.org | 12/10 03:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0680 Closed: (Sold) Beyerdynamic Xelento (1st Generation) | Head-Fi.org | 12/10 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0682 Head(amame) Pro w/ Case and Stand | Head-Fi.org | 12/10 21:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0683 HiFiMan Arya V2 (non-stealth) | Head-Fi.org | 12/10 15:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0659 marmuraedition | Head-Fi.org | 12/10 23:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0686 MOONDROP KADENZ | Head-Fi.org | 12/10 16:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0668 Shanling SM3.3 & SM90T - Duo of Streamers with Tubes! | Head-Fi.org | 12/10 11:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0675 Soltanus Acoustics Euridiche (S, L-SX, or D-SX) – EU only | Head-Fi.org | 12/10 03:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0679 Sony Walkman WM1ZM2 Uncapped Japan Import | Head-Fi.org | 12/10 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0687 Sony XBA-N3 | Head-Fi.org | 12/10 04:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0689 SP3000 | Head-Fi.org | 12/10 06:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0685 Subtonic Storm | Head-Fi.org | 12/10 22:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0677 Takatsuki TA-300B Matched Pair (only used once) | Head-Fi.org | 12/10 11:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0676 Westone Mach 60 + Sogno I/O -iFi GO pod Wireless Bundle | Head-Fi.org | 12/10 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
-R0656 64audio U12Ti Limited Edition | Head-Fi.org | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0594 Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも | PHILE WEB | 12/11 11:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:646e69eb3f89
-R0591 AVIOT、ピエール中野完全監修“ピッドホン”に新モデル「WA-J1-PNK」 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0624 B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催 | PHILE WEB | 12/11 12:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:9da7c41d471d
-R0626 B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催 | PHILE WEB | 12/11 12:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:8f913ab23e13
-R0583 Bluesound「NODEシリーズ」で組むHiFi入門。テレビ・レコード・デスク、3つのスタイルをVGP審査員が推奨！ | PHILE WEB | 12/11 16:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0657 Cable for Softears Twilight | Head-Fi.org | 12/11 18:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0644 dual cs4038p | Head-Fi.org | 12/11 12:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0608 FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催 | PHILE WEB | 12/11 18:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:d92a38f24ebe
-R0645 hp100se | Head-Fi.org | 12/11 00:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0615 LEPIC GAMING、スタンド・持ち運び両用のNintendo Switch 2キャリングポーチ「PITA STANDING POUCH」 | PHILE WEB | 12/11 15:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:f67508e23520
-R0593 MAGNETAR、新旗艦ユニバーサルディスクトランスポート「ULTIMA」。セパレート筐体で“ブランド史上最高”の画質・音質を追求 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0574 Meze Empyrean 2 / II [RESERVED] | Head-Fi.org | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0651 Moondrop/Boomdrop Button | Head-Fi.org | 12/11 10:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0584 NCFの音質効果を最大限に引き出す。4人の評論家が大絶賛、フルテック「Origin Line NCF／Origin T NCF」の魅力 | PHILE WEB | 12/11 06:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:9a9b2787e9ec
-R0612 NOBUNAGA Labs、国産ヤマザクラを採用した限定リケーブル2機種。4N純銀パラジウムメッキ線16芯構成 | PHILE WEB | 12/11 18:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:0cfb7775b2aa
-R0631 PROSTO Love Music | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0573 RESERVED - Audio-gd HE9 mk3 | Head-Fi.org | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0576 Reviews | Linsoul Audio | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0586 『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開 | PHILE WEB | 12/11 11:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:47d06898f20b
-R0603 『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送 | PHILE WEB | 12/11 11:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:3ce87582d8b7
-R0622 アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続 | PHILE WEB | 12/11 17:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:6beb35f91b5d
-R0598 エミライが2026年度冬の注目製品を一挙公開。FIIOの真空管アンプ／デジタルトラポ、iFiのUSB-Cリケーブル等々 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0577 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0682 [PD] Audirect 4.4mm interconnect cable | Head-Fi.org | 12/10 18:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0685 Audio-Technica ATH-R70xa | Head-Fi.org | 12/10 00:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0679 Aune AR3000/Ibasso SR3 / Hifiman Edition XV | Head-Fi.org | 12/10 18:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0689 Cayin N8iii | Head-Fi.org | 12/10 03:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0681 Closed: (Sold) Beyerdynamic Xelento (1st Generation) | Head-Fi.org | 12/10 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0683 Head(amame) Pro w/ Case and Stand | Head-Fi.org | 12/10 21:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0684 HiFiMan Arya V2 (non-stealth) | Head-Fi.org | 12/10 15:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0660 marmuraedition | Head-Fi.org | 12/10 23:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0687 MOONDROP KADENZ | Head-Fi.org | 12/10 16:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0669 Shanling SM3.3 & SM90T - Duo of Streamers with Tubes! | Head-Fi.org | 12/10 11:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0676 Soltanus Acoustics Euridiche (S, L-SX, or D-SX) – EU only | Head-Fi.org | 12/10 03:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0680 Sony Walkman WM1ZM2 Uncapped Japan Import | Head-Fi.org | 12/10 22:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0688 Sony XBA-N3 | Head-Fi.org | 12/10 04:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0690 SP3000 | Head-Fi.org | 12/10 06:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0686 Subtonic Storm | Head-Fi.org | 12/10 22:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0678 Takatsuki TA-300B Matched Pair (only used once) | Head-Fi.org | 12/10 11:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0677 Westone Mach 60 + Sogno I/O -iFi GO pod Wireless Bundle | Head-Fi.org | 12/10 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-10
+R0657 64audio U12Ti Limited Edition | Head-Fi.org | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0595 Audibleが3カ月 月額99円に。500円分のAmazonギフトカードがもらえるキャンペーンも | PHILE WEB | 12/11 11:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:646e69eb3f89
+R0592 AVIOT、ピエール中野完全監修“ピッドホン”に新モデル「WA-J1-PNK」 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0625 B&W「805 D5」店頭試聴イベント、ヨドバシAKIBAで12/12に開催 | PHILE WEB | 12/11 12:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:9da7c41d471d
+R0627 B&Wの60周年記念SACDを「800 D5」で聴くイベント。ビックカメラ5店舗で12/12に開催 | PHILE WEB | 12/11 12:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:8f913ab23e13
+R0584 Bluesound「NODEシリーズ」で組むHiFi入門。テレビ・レコード・デスク、3つのスタイルをVGP審査員が推奨！ | PHILE WEB | 12/11 16:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0658 Cable for Softears Twilight | Head-Fi.org | 12/11 18:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0645 dual cs4038p | Head-Fi.org | 12/11 12:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0609 FIIO、フラグシップDAP「M27」の割引キャンペーン。12/12 - 12/31の期間限定で開催 | PHILE WEB | 12/11 18:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:d92a38f24ebe
+R0646 hp100se | Head-Fi.org | 12/11 00:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0616 LEPIC GAMING、スタンド・持ち運び両用のNintendo Switch 2キャリングポーチ「PITA STANDING POUCH」 | PHILE WEB | 12/11 15:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:f67508e23520
+R0594 MAGNETAR、新旗艦ユニバーサルディスクトランスポート「ULTIMA」。セパレート筐体で“ブランド史上最高”の画質・音質を追求 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0575 Meze Empyrean 2 / II [RESERVED] | Head-Fi.org | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0652 Moondrop/Boomdrop Button | Head-Fi.org | 12/11 10:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0585 NCFの音質効果を最大限に引き出す。4人の評論家が大絶賛、フルテック「Origin Line NCF／Origin T NCF」の魅力 | PHILE WEB | 12/11 06:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:9a9b2787e9ec
+R0613 NOBUNAGA Labs、国産ヤマザクラを採用した限定リケーブル2機種。4N純銀パラジウムメッキ線16芯構成 | PHILE WEB | 12/11 18:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:0cfb7775b2aa
+R0632 PROSTO Love Music | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0574 RESERVED - Audio-gd HE9 mk3 | Head-Fi.org | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0577 Reviews | Linsoul Audio | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0587 『アルプスの少女ハイジ』がYouTubeで無料配信。12/18から毎週3話ずつ公開 | PHILE WEB | 12/11 11:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:47d06898f20b
+R0604 『天空の城ラピュタ』『コクリコ坂から』、新春の金曜ロードショーはジブリ作品を2週連続ノーカット放送 | PHILE WEB | 12/11 11:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:3ce87582d8b7
+R0623 アクシス、FM ACOUSTICSの輸入総代理店契約を終了。次期代理店決定まで可能な限りサポート継続 | PHILE WEB | 12/11 17:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:6beb35f91b5d
+R0599 エミライが2026年度冬の注目製品を一挙公開。FIIOの真空管アンプ／デジタルトラポ、iFiのUSB-Cリケーブル等々 | PHILE WEB | 12/11 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0578 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0580 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0582 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0619 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0621 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0625 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0627 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0579 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0581 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0583 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0620 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0622 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0626 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0628 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0632 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0629 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0633 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0635 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0634 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0636 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
 R0637 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0639 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0623 フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル | PHILE WEB | 12/11 16:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:9f040d609eca
-R0638 ホビー＆カルチャーニュースバックナンバー | PHILE WEB | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0595 ポタフェス＞iBasso 20周年記念モデル「DC-Elite GOLD」日本初披露／「有線ピヤホン7」などHi-Unit新製品多数 | PHILE WEB | 12/11 19:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0599 ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」 | PHILE WEB | 12/11 19:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:11592d94ecbd
-R0607 ポタフェス＞テクニクスの最新フラグシップ「EAH-A1000」体験可能／SHOKZ、ジョジョコラボ機の特別ガイダンス音声を全種確認可能 | PHILE WEB | 12/11 17:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:6f6ab937a42d
-R0620 マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン | PHILE WEB | 12/11 12:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:0b6c7bf11959
-R0581 佐々木 喜洋 | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0585 山之内 正 | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0609 特定商取引法に基づく表記 | PHILE WEB | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0634 米サイバー軍がサイバー攻撃の標的に。2つの内部用ネットワークに侵入される | Gadget Gate | 12/11 16:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0630 遠藤義人 | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0629 野村ケンジ | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
-R0545 *SOLD* Rare NOS RCA 807 Vacuum Tubes with ceramic bases - Pair - (2 pairs or 1 quad available) | Head-Fi.org | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0542 akhc5 | Head-Fi.org | 12/12 05:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0552 Brand New Campfire Audio/ALO Valence-6 | Head-Fi.org | 12/12 04:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0547 Bundle Jade Audio JT7+Kiwi Ears Serene | Head-Fi.org | 12/12 00:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0548 Closed: X | Head-Fi.org | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
-R0557 ポタフェス＞デノン、大規模なレコード再生体験ブースを展開／ビクター、ニッパーグッズの物販が初登場 | PHILE WEB | 12/12 18:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:5cf304d9b13e
-R0537 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/13 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:16c2e59c0d4d
-R0533 Hi Folks - Intro post | Head-Fi.org | 12/13 01:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0520 WTB: Audeze LCD-i4... | Head-Fi.org | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0516 【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート | e-earphone.blog | 12/13 18:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:d91c02655c95
-R0517 【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】 | e-earphone.blog | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0518 【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！ | e-earphone.blog | 12/13 19:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:b317888916b6
-R0502 Activo Scoop | Head-Fi.org | 12/14 15:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0514 Astell & Kern/Ultrasone Virtuoso - Gallery | Head-Fi.org | 12/14 09:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0638 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0640 トピック | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0624 フォステクス、スピーカーユニット「FE163A-VB」。アルニコマグネット搭載の16cm口径モデル | PHILE WEB | 12/11 16:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:9f040d609eca
+R0639 ホビー＆カルチャーニュースバックナンバー | PHILE WEB | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0596 ポタフェス＞iBasso 20周年記念モデル「DC-Elite GOLD」日本初披露／「有線ピヤホン7」などHi-Unit新製品多数 | PHILE WEB | 12/11 19:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0600 ポタフェス＞SAINT XIIIの第1作「BRAVER」は音も見た目も豪華なハイエンドモデル／AZLAから発泡シリコンイヤーピース「SednaEarfit ASTRAL」 | PHILE WEB | 12/11 19:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:11592d94ecbd
+R0608 ポタフェス＞テクニクスの最新フラグシップ「EAH-A1000」体験可能／SHOKZ、ジョジョコラボ機の特別ガイダンス音声を全種確認可能 | PHILE WEB | 12/11 17:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:6f6ab937a42d
+R0621 マランツ、「10シリーズ」購入者全員にAudioQuest高音質ケーブルをプレゼントするキャンペーン | PHILE WEB | 12/11 12:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11 | 調査束 v03:0b6c7bf11959
+R0582 佐々木 喜洋 | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0586 山之内 正 | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0610 特定商取引法に基づく表記 | PHILE WEB | 12/11 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0635 米サイバー軍がサイバー攻撃の標的に。2つの内部用ネットワークに侵入される | Gadget Gate | 12/11 16:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0631 遠藤義人 | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0630 野村ケンジ | PHILE WEB | 12/11 12:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-11
+R0546 *SOLD* Rare NOS RCA 807 Vacuum Tubes with ceramic bases - Pair - (2 pairs or 1 quad available) | Head-Fi.org | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0543 akhc5 | Head-Fi.org | 12/12 05:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0553 Brand New Campfire Audio/ALO Valence-6 | Head-Fi.org | 12/12 04:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0548 Bundle Jade Audio JT7+Kiwi Ears Serene | Head-Fi.org | 12/12 00:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0549 Closed: X | Head-Fi.org | 12/12 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12
+R0558 ポタフェス＞デノン、大規模なレコード再生体験ブースを展開／ビクター、ニッパーグッズの物販が初登場 | PHILE WEB | 12/12 18:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-12 | 調査束 v03:5cf304d9b13e
+R0538 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/13 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:16c2e59c0d4d
+R0534 Hi Folks - Intro post | Head-Fi.org | 12/13 01:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0521 WTB: Audeze LCD-i4... | Head-Fi.org | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0517 【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート | e-earphone.blog | 12/13 18:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:d91c02655c95
+R0518 【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】 | e-earphone.blog | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0519 【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！ | e-earphone.blog | 12/13 19:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:b317888916b6
+R0503 Activo Scoop | Head-Fi.org | 12/14 15:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0515 Astell & Kern/Ultrasone Virtuoso - Gallery | Head-Fi.org | 12/14 09:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
