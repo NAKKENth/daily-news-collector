@@ -1,5 +1,6 @@
-# racing_games / 2026-12-17 / 候補 101–122
+# racing_games / 2026-12-17 / 候補 101–123
 
+- [Sonic Racing: CrossWorlds - Steam](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWk1ZZDhFRXNtNmpwUDJSU3RYSFFDYnU1aVhCRUlIdWo1MnJFYkpYUElqYU1YZ3gweUZqc1p0YVJEby1kSGRyMFlaMzdlckpwSXI2VDFzeWNiWHpFRUF6X3FJTEtzNTRUdjdVQXlTY3lobVJkdjRNT0YyTXZxUExmdS1CUXFHZjdM?oc=5) — Steam racing updates｜要確認｜2026-12-17T05:57:04+00:00 UTC｜discovery_index
 - [Sonic Racing: CrossWorlds - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXNMZHpqT2VBYlpFbVFIUnRHaWVXdHdCWXUtUE5kOFNxVUxKOWthT2V4X3J1cTJoOXRqT1JZTDBxT05oWWVkNmJ3U3hRT0R5eGZGR0ZjRmZMOHQ5OHVXTnhaMkstZlZrMXJPV3ZQckUwTGtXTzk3TS1rRkFmcG04TlZuazFDZkU?oc=5) — Steam racing updates｜要確認｜2026-12-17T06:10:40+00:00 UTC｜discovery_index
 - [Speed Rivals - Slot Racing - A New Kind of Track: Model Trains Is Here! - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ2NqLXU4akRrX2dDRnkwcHV1LXVEb0h4T0RPc09GdUJibTBEWkF2NndpSHRMMi1YbUgwUkRscS1xeUVJNGsxamExREQtSHNxMXJvYXpTNUc5dEw4WEhHSWlzWXBSWnlPYVhBbjJDc3RPMGl1NVZOZW1HSkFTLVVTYnkwcVhFdG1tb3c?oc=5) — Steam racing updates｜要確認｜2026-12-16T19:34:34+00:00 UTC｜discovery_index
 - [SplitGear - Steam](https://news.google.com/rss/articles/CBMidEFVX3lxTE9LRm1wVkVxMHI0Y2kyeUQ0Y0JLR1lQVk1JYjNuSTdJUGo3dFhLQmRWLWo1d3FjZnNCRl9INzJhQUcwVkR4S3Z6NHRleWk1VFNGN1hUOThoNG9xRF9PZUwtd19IN1RCMDNhQTZXU1dsMS1jNndn?oc=5) — Steam racing updates｜要確認｜2026-12-16T23:37:31+00:00 UTC｜discovery_index

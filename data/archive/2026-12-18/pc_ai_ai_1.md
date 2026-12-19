@@ -41,6 +41,7 @@
 - [Crux raises $100M Series C to help finance energy for the AI buildout](https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout) — TechCrunch｜要確認｜2026-12-17T15:00:00+00:00 UTC｜feed_published
 - [Eight CarPlay apps to check the weather ahead on your next road trip](https://9to5mac.com/2026/12/17/weather-apps-for-carplay) — 9to5Mac｜要確認｜2026-12-17T16:02:46+00:00 UTC｜feed_published
 - [First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out \[U: Public\]](https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out) — 9to5Mac｜要確認｜2026-12-17T18:35:20+00:00 UTC｜feed_published
+- [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
 - [Frontier labs aren’t opening up AI chatbots for user safety testing](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing) — TechCrunch｜要確認｜2026-12-17T15:21:16+00:00 UTC｜feed_published
 - [GPT-6.3 Astra chega ao Microsoft Copilot no Word, Excel, PowerPoint e Cowork](https://tugatech.com.pt/t96141-gpt-6-3-astra-chega-ao-microsoft-copilot-no-word-excel-powerpoint-e-cowork) — VideoCardz｜要確認｜2026-12-18T12:30:06+00:00 UTC｜feed_published
 - [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3) — Ars Technica｜要確認｜2026-12-17T17:57:09+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Google will pay record $1 billion to settle FTC children's privacy case over Gemini](https://www.gsmarena.com/google_will_pay_record_1_billion_to_settle_ftc_childrens_privacy_case_over_gemini-news-75961.php) — GSMArena｜要確認｜2026-12-17T22:02:02+00:00 UTC｜feed_published
 - [Google will soon let parents and schools block AI in search](https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search) — 9to5Google｜要確認｜2026-12-17T20:25:28+00:00 UTC｜feed_published
 - [Google ドキュメントとドライブ、モバイルアプリでも Markdown (.md) に対応。編集やプレビューが可能に](https://helentech.jp/news-google-docs-drive-mobile-adds-markdown-support-94976) — HelenTech｜要確認｜2026-12-18T05:16:06+00:00 UTC｜article_metadata
-- [Google 検索、ログインしないと 3 ページ目までの閲覧に制限。デスクトップ版のシークレットモードなどに影響](https://helentech.jp/news-google-search-desktop-requires-login-after-page-3-94992) — HelenTech｜要確認｜2026-12-18T07:35:07+00:00 UTC｜article_metadata

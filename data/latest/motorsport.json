@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "1f2963541f0e21832241fdf1",
+      "topic": "NASCAR",
+      "title": "Chase Elliott Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Chase Elliott Archives NASCAR.com",
+      "published_utc": "2026-12-18T00:57:21+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T00:57:21+00:00",
+          "title": "Chase Elliott Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "cd6f7939791830c4095104be",
       "topic": "F1",
       "title": "When is the earliest Antonelli could win the title? - Formula 1",
@@ -54,6 +80,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T11:02:10+00:00",
           "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - full timetable | Formula 1® - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "f71f0f633394a94c7d923417",
+      "topic": "F1",
+      "title": "Red Bull News, Results, Standings, Schedule & History - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIcnpkcXBoaURJVF9HVTUzQUYwbko0OWJlenFqTkFkX1lMREVaTndBbzUxY0JNWm13VjRwb3JjU2txakNzdDMzanI0c096RE0?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Red Bull News, Results, Standings, Schedule & History PlanetF1",
+      "published_utc": "2026-12-18T14:36:22+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIcnpkcXBoaURJVF9HVTUzQUYwbko0OWJlenFqTkFkX1lMREVaTndBbzUxY0JNWm13VjRwb3JjU2txakNzdDMzanI0c096RE0?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:36:22+00:00",
+          "title": "Red Bull News, Results, Standings, Schedule & History - PlanetF1"
         }
       ]
     },
@@ -240,6 +292,32 @@
       ]
     },
     {
+      "id": "1108fdd74f08bfe444bb182c",
+      "topic": "IndyCar",
+      "title": "How do wings on race cars work? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG1zYThqZlJuN3czUHpRVlBBU1dsVXRxa0c2V29ZVlpHTHFZT3NRZ1NaNXVUUm9CUHdZOW5jLUMzQk9RT0NfT05KUmtNb2RWNUdRWlVOaW5lMEJNb3NJb09LUlRpWXhCRmZId1BYdURwWi1PMWJJakp2V3hLVkNfNHlrc0Y4OEE?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "How do wings on race cars work? RACER - Racing News",
+      "published_utc": "2026-12-17T20:04:27+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRG1zYThqZlJuN3czUHpRVlBBU1dsVXRxa0c2V29ZVlpHTHFZT3NRZ1NaNXVUUm9CUHdZOW5jLUMzQk9RT0NfT05KUmtNb2RWNUdRWlVOaW5lMEJNb3NJb09LUlRpWXhCRmZId1BYdURwWi1PMWJJakp2V3hLVkNfNHlrc0Y4OEE?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T20:04:27+00:00",
+          "title": "How do wings on race cars work? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "77e68b55832b5650800eaeb6",
       "topic": "IndyCar",
       "title": "What are ‘undercut’ and ‘overcut’? - RACER - Racing News",
@@ -262,6 +340,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T15:53:04+00:00",
           "title": "What are ‘undercut’ and ‘overcut’? - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "a01c6f5752e37c0071e0a53b",
+      "topic": "IndyCar",
+      "title": "Why can some series race in the wet and others can’t? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTm9qREZIckpzdjZKUE1JU0VEamJ3N2JDZHgwajlfQi1zQlM0aFd5Q2Z6el93Mll1SnpXeU8wemNHX1hJOHpmNEdadzYwUE02dDFadjM5RzBsUDd2bGJNTF81R0xpLVFBN1JqS0tYWFZnbEQ0VFMxam1raG5GN0YtclVhV0ZQdFYxRDZ0S25ES1o5SlRfbkE?oc=5",
+      "source": "RACER",
+      "publisher": "Racer",
+      "description": "Why can some series race in the wet and others can’t? RACER - Racing News",
+      "published_utc": "2026-12-17T19:19:21+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTm9qREZIckpzdjZKUE1JU0VEamJ3N2JDZHgwajlfQi1zQlM0aFd5Q2Z6el93Mll1SnpXeU8wemNHX1hJOHpmNEdadzYwUE02dDFadjM5RzBsUDd2bGJNTF81R0xpLVFBN1JqS0tYWFZnbEQ0VFMxam1raG5GN0YtclVhV0ZQdFYxRDZ0S25ES1o5SlRfbkE?oc=5",
+          "source": "RACER",
+          "publisher": "Racer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T19:19:21+00:00",
+          "title": "Why can some series race in the wet and others can’t? - RACER - Racing News"
         }
       ]
     },
@@ -418,6 +522,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T10:08:55+00:00",
           "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "87d1e2fd6621f9de37f24cfb",
+      "topic": "F1",
+      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts Sky Sports",
+      "published_utc": "2026-12-18T10:10:58+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T10:10:58+00:00",
+          "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "1e08d61646208d622add0e74",
+      "topic": "F1",
+      "title": "McLaren News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "McLaren News & Rumours PlanetF1",
+      "published_utc": "2026-12-17T15:07:33+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T15:07:33+00:00",
+          "title": "McLaren News & Rumours - PlanetF1"
         }
       ]
     },
@@ -656,6 +812,32 @@
       ]
     },
     {
+      "id": "3ba85a8e6bab0abe08907501",
+      "topic": "NASCAR",
+      "title": "NASCAR Regional Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XdnNXZEdmTVVzUGVOTk11S3c0b2hybzJERG5ZWXVydkN2cEl3ay0yTGFJY0lKc1phaF9zR0J2QXlSNVA4dFZrLXhzLXBkXzZkS3hhUm5aa0NpSEE2RUw0akpES3lkc2lhNjFn?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR Regional Archives NASCAR.com",
+      "published_utc": "2026-12-17T16:18:36+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XdnNXZEdmTVVzUGVOTk11S3c0b2hybzJERG5ZWXVydkN2cEl3ay0yTGFJY0lKc1phaF9zR0J2QXlSNVA4dFZrLXhzLXBkXzZkS3hhUm5aa0NpSEE2RUw0akpES3lkc2lhNjFn?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T16:18:36+00:00",
+          "title": "NASCAR Regional Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "1d2c1b8011350e04d122b3e2",
       "topic": "F1",
       "title": "Esteban Ocon News, Results, Career, Biography & Standings - PlanetF1",
@@ -782,32 +964,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T18:28:32+00:00",
           "title": "Formula 1 Singapore Grand Prix: what makes the race special and why you should see it - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "2a78c9c5f39bbe2e4360c221",
-      "topic": "F1",
-      "title": "Lewis Hamilton's F1 future under spotlight as Martin Brundle makes contract clause claim - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNW1obFQ1VjZERzZMdzlCODg5VllwTTJtbFlvTGxFZmo5WU1iRnlPNENTZk9WRmFXaHNEMUs0dmtxc1hSSUlWY2RGQkMycU9sLXIxLTd1ZnN5dWVSMEpmTlpzbno3Z0c3OFA1dnBlM0dhZkg3aEZIRFVNdHRaLUJPVVBYZ1VaZkQ3RWQtQmtKTVBuQQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton's F1 future under spotlight as Martin Brundle makes contract clause claim PlanetF1",
-      "published_utc": "2026-12-18T08:46:00+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNW1obFQ1VjZERzZMdzlCODg5VllwTTJtbFlvTGxFZmo5WU1iRnlPNENTZk9WRmFXaHNEMUs0dmtxc1hSSUlWY2RGQkMycU9sLXIxLTd1ZnN5dWVSMEpmTlpzbno3Z0c3OFA1dnBlM0dhZkg3aEZIRFVNdHRaLUJPVVBYZ1VaZkQ3RWQtQmtKTVBuQQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T08:46:00+00:00",
-          "title": "Lewis Hamilton's F1 future under spotlight as Martin Brundle makes contract clause claim - PlanetF1"
         }
       ]
     },
@@ -1197,7 +1353,9 @@
           "published_utc": "2026-12-17T18:59:02+00:00",
           "title": "Vervisch, Olsen, Mies Reunite in HRT Mustang GT3 for Bathurst"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst"
     },
     {
       "id": "dbcccab4d12bd4ea3075e1ef",
@@ -1320,12 +1478,12 @@
       "url": "https://www.formulapassion.it/f1/f1-news/ferrari-rivola-horner-o-mister-x-a-voi-la-scelta-elkann-vigna",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Ferrari, il dopo Vasseur: riflessioni sulla scelta di John Elkann e Benedetto Vigna",
+      "description": "Nella lista dei candidati della Ferrari c'è Horner, ma non solo: anche insospettabili figure del paddock si sono offerte a Maranello...",
       "published_utc": "2026-12-17T17:52:48+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1333,11 +1491,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/ferrari-rivola-horner-o-mister-x-a-voi-la-scelta-elkann-vigna",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T17:52:48+00:00",
           "title": "Rivola, Horner o mister X: a voi la scelta"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T17:52:48+00:00",
+      "article_modified_raw": "2026-12-17T18:32:58+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ed958ac5c32d8f7dfb56fc70",
@@ -1637,9 +1799,9 @@
       "description": "Sergio Perez spent much of the 2026 F1 season competing at the back of the field with newcomers Cadillac.",
       "published_utc": "2026-12-17T19:00:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1647,11 +1809,15 @@
           "url": "https://racingnews365.com/sergio-perez-makes-staggering-f1-claim-despite-back-seat-view-in-2026",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T19:00:00+00:00",
           "title": "Sergio Perez makes staggering F1 claim despite back seat view in 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T20:00:00+01:00",
+      "article_modified_raw": "2026-12-18T07:55:19+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2e097deb41798d4360c13614",
@@ -4944,7 +5110,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Major Christian Horner to Ferrari barriers named in Vasseur replacement search PlanetF1",
-      "published_utc": "2026-12-18T09:56:01+00:00",
+      "published_utc": "2026-12-18T06:10:18+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4957,7 +5123,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T09:56:01+00:00",
+          "published_utc": "2026-12-18T06:10:18+00:00",
           "title": "Major Christian Horner to Ferrari barriers named in Vasseur replacement search - PlanetF1"
         }
       ]
@@ -5768,7 +5934,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Every World Champion Pete ‘Bono’ Bonnington has worked with Formula 1",
-      "published_utc": "2026-12-18T12:25:18+00:00",
+      "published_utc": "2026-12-18T12:27:00+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5781,7 +5947,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T12:25:18+00:00",
+          "published_utc": "2026-12-18T12:27:00+00:00",
           "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with - Formula 1"
         }
       ]
@@ -5898,7 +6064,7 @@
       "source": "Formula 1 Official",
       "publisher": "F1 Store",
       "description": "Mercedes-AMG Petronas F1 Team Ladies Toys & Games F1 Store",
-      "published_utc": "2026-12-18T08:44:42+00:00",
+      "published_utc": "2026-12-18T08:58:36+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5911,7 +6077,7 @@
           "source": "Formula 1 Official",
           "publisher": "F1 Store",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T08:44:42+00:00",
+          "published_utc": "2026-12-18T08:58:36+00:00",
           "title": "Mercedes-AMG Petronas F1 Team Ladies Toys & Games - F1 Store"
         }
       ]
@@ -6443,7 +6609,11 @@
           "published_utc": "2026-12-18T14:18:27+00:00",
           "title": "Heart of Racing with SPS Confirms Bathurst 12H Lineup"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-18",
+      "enrichment": "url_only"
     },
     {
       "id": "2e25c51810238d4cc7e471f8",
@@ -6564,16 +6734,16 @@
     {
       "id": "ab1f896f5684bf85f5954841",
       "topic": "F1",
-      "title": "Briatore lancia il suo obiettivo per il 2027: “Lotteremo con i grandi”",
+      "title": "Briatore lancia il suo obiettivo per il 2027: &#8220;Lotteremo con i grandi&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/briatore-lancia-suo-obiettivo-per-2027-lotteremo-con-i-grandi-podi-alpine",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il consulente esecutivo dell'Alpine è sicuro che la squadra di Enstone ha tutte le credenziali per poter compiere ulteriori passi avanti",
+      "description": "Il consulente esecutivo dell'Alpine ritiene che la squadra possa compiere passi avanti per poter competere con i big",
       "published_utc": "2026-12-18T14:05:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6581,11 +6751,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/briatore-lancia-suo-obiettivo-per-2027-lotteremo-con-i-grandi-podi-alpine",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T14:05:00+00:00",
-          "title": "Briatore lancia il suo obiettivo per il 2027: “Lotteremo con i grandi”"
+          "title": "Briatore lancia il suo obiettivo per il 2027: &#8220;Lotteremo con i grandi&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T14:05:00+00:00",
+      "article_modified_raw": "2026-12-18T14:04:26+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ceee0f824b24f05ebfcbe6d3",
@@ -6620,16 +6794,16 @@
     {
       "id": "07142f748c3c05d9c92113f5",
       "topic": "F1",
-      "title": "Retroscena Togninalli: le frizioni, la difesa ad oltranza di Vasseur e poi l’addio deciso da Vigna",
+      "title": "Retroscena Togninalli: le frizioni, la difesa ad oltranza di Vasseur e poi l&#8217;addio deciso da Vigna",
       "url": "https://www.formulapassion.it/f1/f1-news/retroscena-togninalli-le-frizioni-la-difesa-ad-oltranza-di-vasseur-e-poi-laddio-deciso-da-vigna",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Per il ruolo di responsabile dell'ingegneria di pista potrebbe essere scelto Dezoteux, secondo il Corriere della Sera",
+      "description": "La BBC ha rivelato le indiscrezioni dietro l'allontanamento di Togninalli dalla Ferrari, per il Corriere della Sera in pole c'è Dezoteux",
       "published_utc": "2026-12-18T11:16:43+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6637,11 +6811,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/retroscena-togninalli-le-frizioni-la-difesa-ad-oltranza-di-vasseur-e-poi-laddio-deciso-da-vigna",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T11:16:43+00:00",
-          "title": "Retroscena Togninalli: le frizioni, la difesa ad oltranza di Vasseur e poi l’addio deciso da Vigna"
+          "title": "Retroscena Togninalli: le frizioni, la difesa ad oltranza di Vasseur e poi l&#8217;addio deciso da Vigna"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T11:16:43+00:00",
+      "article_modified_raw": "2026-12-18T16:02:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b3848d5b0305141e5cf3bdfd",
@@ -6676,16 +6854,16 @@
     {
       "id": "7c7881c3765a447848a4bb05",
       "topic": "F1",
-      "title": "Inizia il processo all’ex pilota di F1, Adrian Sutil: rischia fino a sei anni di reclusione",
+      "title": "Inizia il processo all&#8217;ex pilota di F1, Adrian Sutil: rischia fino a sei anni di reclusione",
       "url": "https://www.formulapassion.it/f1/f1-news/processo-ex-pilota-f1-adrian-sutil-rischia-sei-anni-reclusione-frode-appropriazione-indebita",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'ex pilota di Force India e Sauber è nei guai per un commercio illegale di automobili di lusso",
+      "description": "L'ex pilota di F1 Adrian Sutil è accusato di frode e appropriazione indebita per il commercio illegale di auto di lusso: al via il processo",
       "published_utc": "2026-12-18T10:00:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6693,11 +6871,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/processo-ex-pilota-f1-adrian-sutil-rischia-sei-anni-reclusione-frode-appropriazione-indebita",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T10:00:00+00:00",
-          "title": "Inizia il processo all’ex pilota di F1, Adrian Sutil: rischia fino a sei anni di reclusione"
+          "title": "Inizia il processo all&#8217;ex pilota di F1, Adrian Sutil: rischia fino a sei anni di reclusione"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T10:00:00+00:00",
+      "article_modified_raw": "2026-12-18T11:04:40+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "85d46be31425651aa69411cc",
@@ -6762,16 +6944,16 @@
     {
       "id": "a57346ecf8648dffb537c369",
       "topic": "F1",
-      "title": "Ferrari, è ufficiale l’addio del responsabile degli ingegneri di pista Matteo Togninalli",
+      "title": "Ferrari, è ufficiale l&#8217;addio del responsabile degli ingegneri di pista Matteo Togninalli",
       "url": "https://www.formulapassion.it/f1/f1-news/ferrari-inizia-post-vasseur-ufficiale-addio-responsabile-ingegneri-pista-matteo-togninalli",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'ingegnere classe '77 era considerato molto vicino alla leadership dell'ex team principal",
+      "description": "Matteo Togninalli paga la vicinanza con l'ex team principal Fred Vasseur: ufficiale il suo addio alla Ferrari dopo oltre 20 anni a Maranello",
       "published_utc": "2026-12-18T08:40:13+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6779,11 +6961,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/ferrari-inizia-post-vasseur-ufficiale-addio-responsabile-ingegneri-pista-matteo-togninalli",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T08:40:13+00:00",
-          "title": "Ferrari, è ufficiale l’addio del responsabile degli ingegneri di pista Matteo Togninalli"
+          "title": "Ferrari, è ufficiale l&#8217;addio del responsabile degli ingegneri di pista Matteo Togninalli"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T08:40:13+00:00",
+      "article_modified_raw": "2026-12-18T10:04:15+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9189ef5ae2a606c5171fcde0",
@@ -6866,16 +7052,16 @@
     {
       "id": "74f8c823a100601e64cf589a",
       "topic": "F1",
-      "title": "Steiner: “Russell deve cambiare squadra, punterei sull’Aston Martin”",
+      "title": "Steiner: &#8220;Russell deve cambiare squadra, punterei sull&#8217;Aston Martin&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/consiglio-steiner-russell-credo-debba-cambiare-team-aston-martin-buona-opzione",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'ex team principal della Haas ritiene che l'inglese non sia più il punto di forza in quel di Brackley, suggerendo un cambio di squadra",
+      "description": "Secondo l'ex team principal della Haas, l'inglese non è più il punto di forza nella squadra di Brackley, al punto da suggerirgli di guardarsi altrove",
       "published_utc": "2026-12-18T07:00:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6883,11 +7069,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/consiglio-steiner-russell-credo-debba-cambiare-team-aston-martin-buona-opzione",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T07:00:00+00:00",
-          "title": "Steiner: “Russell deve cambiare squadra, punterei sull’Aston Martin”"
+          "title": "Steiner: &#8220;Russell deve cambiare squadra, punterei sull&#8217;Aston Martin&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T07:00:00+00:00",
+      "article_modified_raw": "2026-12-18T07:00:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cae378ce9d730bd1fafd9dc0",
@@ -7370,12 +7560,12 @@
       "url": "https://www.gpblog.com/en/column/ferrari-ruling-exposes-mismanagement-in-search-for-a-new-puppet",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Ferrari absolutely does need a big name as its new team principal. CEO Benedetto Vigna’s words once again highlight the team’s biggest problem: excessive bureaucracy, powerful figures who lack the necessary F1 knowledge, and decisions being made over the heads of team principals. “We don't need big...",
+      "description": "Ferrari absolutely does need a big name as its new team principal. CEO Benedetto Vigna’s words once again highlight the team’s biggest problem: excessive bureaucracy, powerful figures who lack the nec...",
       "published_utc": "2026-12-18T09:37:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7383,11 +7573,15 @@
           "url": "https://www.gpblog.com/en/column/ferrari-ruling-exposes-mismanagement-in-search-for-a-new-puppet",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T09:37:00+00:00",
           "title": "'Ferrari's verdict exposes mismanagement in search for next puppet'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T09:37:00.000Z",
+      "article_modified_raw": "2026-12-18T09:37:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "43d487c654a15b4ab5b7444f",
@@ -7833,9 +8027,9 @@
       "description": "McLaren has put its new F1 car under the hammer - months before it makes its competitive debut!",
       "published_utc": "2026-12-18T12:50:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7843,11 +8037,15 @@
           "url": "https://racingnews365.com/mclaren-fetch-eye-watering-fee-for-2027-f1-car-at-unusual-auction",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T12:50:00+00:00",
           "title": "McLaren fetch eye-watering fee for 2027 F1 car at unusual auction"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T13:50:00+01:00",
+      "article_modified_raw": "2026-12-18T18:31:56+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e7bf76a325e9485b5ad09466",
@@ -8640,6 +8838,32 @@
       ]
     },
     {
+      "id": "b50b3630863579b904f6e26a",
+      "topic": "F1",
+      "title": "2.000 Euro für mehr Akku: Geely E5 Pro+ und Max+ im Vergleich - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR19PVW9GR2w3cHM5TnZHMENsc1pGMXRBdjNWYUI0UUxFWWRnaW9hOXdWbTVONzQyNzFrUGpTSENTRlIzQmVYWUlydnNVVFh0d0hnWFdmZmxJQUNERGxfQmpRRDE1OVdDRGFsZVlIdWlwMS12aUR0NFJZWWVRc0Y4SndRUzhOSTNxcnRkd2JvRWJGTVcxMUcwd3J5M09BS3JzV3BYWFh3LW9HZw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "2.000 Euro für mehr Akku: Geely E5 Pro+ und Max+ im Vergleich Auto Motor und Sport",
+      "published_utc": "2026-12-18T11:25:50+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR19PVW9GR2w3cHM5TnZHMENsc1pGMXRBdjNWYUI0UUxFWWRnaW9hOXdWbTVONzQyNzFrUGpTSENTRlIzQmVYWUlydnNVVFh0d0hnWFdmZmxJQUNERGxfQmpRRDE1OVdDRGFsZVlIdWlwMS12aUR0NFJZWWVRc0Y4SndRUzhOSTNxcnRkd2JvRWJGTVcxMUcwd3J5M09BS3JzV3BYWFh3LW9HZw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T11:25:50+00:00",
+          "title": "2.000 Euro für mehr Akku: Geely E5 Pro+ und Max+ im Vergleich - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
       "id": "2b06bf0b0853d2e50f45955a",
       "topic": "F1",
       "title": "Eine neue Motoren-Regel soll Audi näher an die Spitze bringen - Auto Motor und Sport",
@@ -8647,7 +8871,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Eine neue Motoren-Regel soll Audi näher an die Spitze bringen Auto Motor und Sport",
-      "published_utc": "2026-12-17T23:54:20+00:00",
+      "published_utc": "2026-12-18T13:55:41+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8660,7 +8884,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T23:54:20+00:00",
+          "published_utc": "2026-12-18T13:55:41+00:00",
           "title": "Eine neue Motoren-Regel soll Audi näher an die Spitze bringen - Auto Motor und Sport"
         }
       ]
@@ -8673,7 +8897,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "US-Marines suchen Universal-Scanner: Warum sind Beute-Pkw so interessant? Auto Motor und Sport",
-      "published_utc": "2026-12-18T09:04:43+00:00",
+      "published_utc": "2026-12-18T14:00:53+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8686,7 +8910,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T09:04:43+00:00",
+          "published_utc": "2026-12-18T14:00:53+00:00",
           "title": "US-Marines suchen Universal-Scanner: Warum sind Beute-Pkw so interessant? - Auto Motor und Sport"
         }
       ]
@@ -8740,6 +8964,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T13:16:06+00:00",
           "title": "Porsche 911 Carrera 3.2: Der beste luftgekühlte Porsche-Motor? - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "b1dc992fb4b771ff26470793",
+      "topic": "F1",
+      "title": "Änderungen beim Tanken 2027: Rabatt im Rückspiegel, Preisdeckel voraus - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGkzbTdWOGxiRWl0SG5ScVN5OTlQeXNXRV81ZXZVX2NhdFZlck1Jbll1U2ZGTnVZeThzdzhkRUJfb3ZRV2VlbU1FdlE4bjRSY2IwRHRrak5aOGxVWFBFM0thR0lmUEVfMTJPWXFMbjkxUkFEX0Nzb3hxejZDcjlXNTdoTU1IZmJvY3ByaE91RTduUlRhcmdRTFBJaS0zYUNZdEx6eTBSaWNlS2xqNDBGQg?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Änderungen beim Tanken 2027: Rabatt im Rückspiegel, Preisdeckel voraus Auto Motor und Sport",
+      "published_utc": "2026-12-18T06:56:39+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGkzbTdWOGxiRWl0SG5ScVN5OTlQeXNXRV81ZXZVX2NhdFZlck1Jbll1U2ZGTnVZeThzdzhkRUJfb3ZRV2VlbU1FdlE4bjRSY2IwRHRrak5aOGxVWFBFM0thR0lmUEVfMTJPWXFMbjkxUkFEX0Nzb3hxejZDcjlXNTdoTU1IZmJvY3ByaE91RTduUlRhcmdRTFBJaS0zYUNZdEx6eTBSaWNlS2xqNDBGQg?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T06:56:39+00:00",
+          "title": "Änderungen beim Tanken 2027: Rabatt im Rückspiegel, Preisdeckel voraus - Auto Motor und Sport"
         }
       ]
     },
@@ -8803,7 +9053,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Lamborghini Countach strandet auf der A9: Kann der ADAC ihn retten? Auto Motor und Sport",
-      "published_utc": "2026-12-18T10:40:50+00:00",
+      "published_utc": "2026-12-18T06:41:09+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8816,7 +9066,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T10:40:50+00:00",
+          "published_utc": "2026-12-18T06:41:09+00:00",
           "title": "Lamborghini Countach strandet auf der A9: Kann der ADAC ihn retten? - Auto Motor und Sport"
         }
       ]
@@ -8829,7 +9079,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Im Millionenwert: 27 Luxusautos in Deutschland geklaut, in Polen entdeckt Auto Motor und Sport",
-      "published_utc": "2026-12-18T00:05:50+00:00",
+      "published_utc": "2026-12-18T08:21:13+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8842,7 +9092,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T00:05:50+00:00",
+          "published_utc": "2026-12-18T08:21:13+00:00",
           "title": "Im Millionenwert: 27 Luxusautos in Deutschland geklaut, in Polen entdeckt - Auto Motor und Sport"
         }
       ]
@@ -8926,32 +9176,6 @@
       ]
     },
     {
-      "id": "8e400941a1483a97931e060c",
-      "topic": "F1",
-      "title": "Porsche-Zukunft, Cayenne-Schnäppchen, Gewinn-Chance - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnMzhMa3A4Tlh5THdPd0EwS3dmeG1qQS1wU2NPeU1qTUVGYVJlRm9MRWpJeURLbFI0U290Z3QxNzNtQW1VOUVvWG5aUDZQSks2RTBlS2REanZ2M0E5YjFXOEJxa2ZaMV9SdUdPS0VsMGtZOFZJRXZV?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Porsche-Zukunft, Cayenne-Schnäppchen, Gewinn-Chance Auto Motor und Sport",
-      "published_utc": "2026-12-18T07:10:11+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBnMzhMa3A4Tlh5THdPd0EwS3dmeG1qQS1wU2NPeU1qTUVGYVJlRm9MRWpJeURLbFI0U290Z3QxNzNtQW1VOUVvWG5aUDZQSks2RTBlS2REanZ2M0E5YjFXOEJxa2ZaMV9SdUdPS0VsMGtZOFZJRXZV?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T07:10:11+00:00",
-          "title": "Porsche-Zukunft, Cayenne-Schnäppchen, Gewinn-Chance - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "e920e566fe91e403093a6885",
       "topic": "F1",
       "title": "Mehr Reichweite für weniger Geld: Hält der aufgefrischte Elektro-Mégane Wort? - Auto Motor und Sport",
@@ -8985,7 +9209,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Formel 1: Hankook versus Bridgestone: Wer ist bereit für den F1-Einstieg? Auto Motor und Sport",
-      "published_utc": "2026-12-18T06:26:17+00:00",
+      "published_utc": "2026-12-18T12:25:50+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8998,7 +9222,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T06:26:17+00:00",
+          "published_utc": "2026-12-18T12:25:50+00:00",
           "title": "Formel 1: Hankook versus Bridgestone: Wer ist bereit für den F1-Einstieg? - Auto Motor und Sport"
         }
       ]
@@ -9758,32 +9982,6 @@
       ]
     },
     {
-      "id": "f9b681bde5819f42cdff6482",
-      "topic": "F1",
-      "title": "Toto Wolff explains why Fred Vasseur made ‘right choice’ leaving Ferrari - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZV2tVaVpFXy0tYkpXSXpLOVFXWEpCMFNySVJ0dkpsVWI5VjA3WjBiQXdTRU94LWdOSDJrOHpqQVhTblNzMWdiT1ZtU3hGZ096QldRWDFvNm5NMnd3Rl9fc0lRY0NCeXlqREhQQzJKSjZVQ05yVWlnY0xqY3N0d0U?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Toto Wolff explains why Fred Vasseur made ‘right choice’ leaving Ferrari PlanetF1",
-      "published_utc": "2026-12-18T10:50:45+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZV2tVaVpFXy0tYkpXSXpLOVFXWEpCMFNySVJ0dkpsVWI5VjA3WjBiQXdTRU94LWdOSDJrOHpqQVhTblNzMWdiT1ZtU3hGZ096QldRWDFvNm5NMnd3Rl9fc0lRY0NCeXlqREhQQzJKSjZVQ05yVWlnY0xqY3N0d0U?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T10:50:45+00:00",
-          "title": "Toto Wolff explains why Fred Vasseur made ‘right choice’ leaving Ferrari - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "aa0d351225341d252bfd8687",
       "topic": "IndyCar",
       "title": "Meyer Shank Racing | ENVE Expands Into INDY NXT for 2027 Season - INDYCAR.com",
@@ -10084,6 +10282,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "6fd4dc50bc1b",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORllsQVdtZ2NkVThPUV9QOWpGUC00UXdMSUxuM2NicHV4TmRoUGJtVTJkdnRZMlNWaHZvekpNbHhPWTNoQ3BCckczQVhURGVGWlJFcE5ETzlTVFlJNy1uakZIYmZ6R2lRemd5dVhabV9TeFYzYkV5V2tNcHRtVy1MdFRoSk1NdXJTbXc4SnZ3VmpGZ0xhR2pxNmVEUkF4WktXcnR2NFJkY3czOG1oRjE0T2I2MWlsZFlJM0p2OEF6c29rS2hSR0k2Mk4ydVJJNVg5RmJicXBwbw?oc=5",
@@ -11808,6 +12007,501 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T07:26:17+00:00",
           "title": "T-shirt made of cotton and modal - Dakar official website"
+        }
+      ]
+    },
+    {
+      "id": "a5c1e10cae66d449aa1d5684",
+      "topic": "F1",
+      "title": "Mercedes F1 Mens Collectibles, Mercedes F1 Memorabilia - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSmhmM19EMDFuSjNZTGVMU1VnbXNMQXQxZHdMdUZySEE1a05fREx4NWV2Nm9VbjkxMzM2anZjVGZKcEVJR3ZLTmpkdm54VFYxekJqXzJ0N0gyaGotWHVudzZqMHB1MmNtVEZLRUZibjF4WG1HdzY4T1g1dUQ0N3dfT2k2aDlNMEpvZlNZVjg0ZHFRb1BhODFHaDdwcFJCSFZsUXhXSlRfd2lVR0dKRzRzZDRQQUdOMmxTTTJMQWNzNFRldUtpRFBQTExFalQtc3lyNHdwcUtyWUlxYWtyZTVSRFdaYjdYektkc2VsWmVzSWhKUWx3a2c3MGNvQjdRc1QyU2J1T3hMRzltbnhhaHc?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Mercedes F1 Mens Collectibles, Mercedes F1 Memorabilia F1 Store",
+      "published_utc": "2026-12-18T14:30:55+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSmhmM19EMDFuSjNZTGVMU1VnbXNMQXQxZHdMdUZySEE1a05fREx4NWV2Nm9VbjkxMzM2anZjVGZKcEVJR3ZLTmpkdm54VFYxekJqXzJ0N0gyaGotWHVudzZqMHB1MmNtVEZLRUZibjF4WG1HdzY4T1g1dUQ0N3dfT2k2aDlNMEpvZlNZVjg0ZHFRb1BhODFHaDdwcFJCSFZsUXhXSlRfd2lVR0dKRzRzZDRQQUdOMmxTTTJMQWNzNFRldUtpRFBQTExFalQtc3lyNHdwcUtyWUlxYWtyZTVSRFdaYjdYektkc2VsWmVzSWhKUWx3a2c3MGNvQjdRc1QyU2J1T3hMRzltbnhhaHc?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:30:55+00:00",
+          "title": "Mercedes F1 Mens Collectibles, Mercedes F1 Memorabilia - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "2646bd60a05a9784ce4375c0",
+      "topic": "F1",
+      "title": "Cadillac F1 Team Mens Figurines & Bobbleheads - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcEpkWFZWUkVOQjJ5S0xaNXFYVlJlNF9PdHNBdGVqcGo0MGlXOHJpYkU4amlXZWFlbnhvTk81QVAxX1J4ZEZiMXY4Y0JIdXJBRzczbjk2U0dXcW9fbklVZTRpTjlweWo2NW1DWTM5ejNZNjVEeFpQSW1CY3c1VEpJUVpsZS13S1dnXzFIRWp4QlhyQmFGTmFSdm0zS0YxR3NFMVVoaFFaUGdNWG9fc0FYYjdQaHVzOGtrOVp1Z2xDT0FjTTR4a2g2YUtXNFZyN1pWQURqMUgzbDNCX2xEQlJJUGFpajZ2VVJzempfN3VCdzZoWnFkbktWZXdrOFZaM01QbzBuMVBLMEhWZFVO?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Cadillac F1 Team Mens Figurines & Bobbleheads Formula 1",
+      "published_utc": "2026-12-17T19:36:47+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcEpkWFZWUkVOQjJ5S0xaNXFYVlJlNF9PdHNBdGVqcGo0MGlXOHJpYkU4amlXZWFlbnhvTk81QVAxX1J4ZEZiMXY4Y0JIdXJBRzczbjk2U0dXcW9fbklVZTRpTjlweWo2NW1DWTM5ejNZNjVEeFpQSW1CY3c1VEpJUVpsZS13S1dnXzFIRWp4QlhyQmFGTmFSdm0zS0YxR3NFMVVoaFFaUGdNWG9fc0FYYjdQaHVzOGtrOVp1Z2xDT0FjTTR4a2g2YUtXNFZyN1pWQURqMUgzbDNCX2xEQlJJUGFpajZ2VVJzempfN3VCdzZoWnFkbktWZXdrOFZaM01QbzBuMVBLMEhWZFVO?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T19:36:47+00:00",
+          "title": "Cadillac F1 Team Mens Figurines & Bobbleheads - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "697b66aa4c1033b8380e7b92",
+      "topic": "F1",
+      "title": "Mercedes F1 Funko Merchandise, Mercedes Funko Apparel, Clothing - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjFrNng3ajBUTFhrYTljTnJvemM1c1J5bWFhemRXcS0yWEJNUW43ZzdRcjhJZ3psMzROUGdXOENuMDQ2a0lickx0WVZVVzQ3ZHk4WUVaMGV6UE1TTTFrd1d0QldoLWNLNklob3pocmJqX29tQzdEM3JfLVJtbm4tNGNzSmlaYmRFa1FBOEZabVcyT2dIQkVDU3F6SXc5YV9EaWMzemdiQ0Fkdw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Mercedes F1 Funko Merchandise, Mercedes Funko Apparel, Clothing F1 Store",
+      "published_utc": "2026-12-18T09:11:50+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "6fd4dc50bc1b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjFrNng3ajBUTFhrYTljTnJvemM1c1J5bWFhemRXcS0yWEJNUW43ZzdRcjhJZ3psMzROUGdXOENuMDQ2a0lickx0WVZVVzQ3ZHk4WUVaMGV6UE1TTTFrd1d0QldoLWNLNklob3pocmJqX29tQzdEM3JfLVJtbm4tNGNzSmlaYmRFa1FBOEZabVcyT2dIQkVDU3F6SXc5YV9EaWMzemdiQ0Fkdw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T09:11:50+00:00",
+          "title": "Mercedes F1 Funko Merchandise, Mercedes Funko Apparel, Clothing - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "59b6a7ae57cb971296e9993c",
+      "topic": "F1",
+      "title": "Formula 3 Max Verstappen Figurines & Bobbleheads - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUmRGLXNCM1JONG9kZDEtMGVQbFBEWVR1c3poUERNQi01YnEwUVNxRy1EbW9McllPNV9YWWk5M1h0N1hDc05hbDgyY3oxMXRNSkhjVHY3d0hUUjZMSkxsYUhnSDJmaDBpcmh3QUxQUnU5eFFnbWxMcUNDTzRCOWlrVFFsejZUQWhFZDlaQWNhLVdCYlFiNTNEWTJVMGZJWGltYk9SdU1LazNDUG9JTWViQ1FZNEpfcGZOUnZPZ2wwdXlzNExrQmcwUi1uc1lwaFIzSElsMzdVLUNqcDJaZlpyVzZSVXNKdXR0Z0tBS3ZaaGM1LVRpVFBZb2FR?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Formula 3 Max Verstappen Figurines & Bobbleheads Formula 1",
+      "published_utc": "2026-12-17T18:26:23+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUmRGLXNCM1JONG9kZDEtMGVQbFBEWVR1c3poUERNQi01YnEwUVNxRy1EbW9McllPNV9YWWk5M1h0N1hDc05hbDgyY3oxMXRNSkhjVHY3d0hUUjZMSkxsYUhnSDJmaDBpcmh3QUxQUnU5eFFnbWxMcUNDTzRCOWlrVFFsejZUQWhFZDlaQWNhLVdCYlFiNTNEWTJVMGZJWGltYk9SdU1LazNDUG9JTWViQ1FZNEpfcGZOUnZPZ2wwdXlzNExrQmcwUi1uc1lwaFIzSElsMzdVLUNqcDJaZlpyVzZSVXNKdXR0Z0tBS3ZaaGM1LVRpVFBZb2FR?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T18:26:23+00:00",
+          "title": "Formula 3 Max Verstappen Figurines & Bobbleheads - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "5486fb9b919217aa29159f1e",
+      "topic": "F1",
+      "title": "Ladies Collectibles, Memorabilia - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX3JvX01OWkNpSnFfVFhad0ZrVF9CWHdidnV0cGIwSUFqMm9RQ01HcW1XX2JGLV9LaDh5SHkzZGsxdEM2dF9NSlZneFZ4VlVLbHhVWjJVaTg4YjNZUk9pSHJNSTJleGU1dkNYUnFDQUdZQkdTSDMwT0JWcmRWOUdDckFFcks1SDBmSHNZcVhWSWNaeklvS1VlWGpHYTN0OEZ0c0oydWtnODhhbmtOMTZyRmZNa2F4eEZqM1NKUDNPWXZRc0pRYVZnTldfVmJNLUFSdVJ3RllSUWhFU1ZqY0V5SHM4c0MzTkdKYzdB?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Ladies Collectibles, Memorabilia Formula 1",
+      "published_utc": "2026-12-18T11:43:36+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX3JvX01OWkNpSnFfVFhad0ZrVF9CWHdidnV0cGIwSUFqMm9RQ01HcW1XX2JGLV9LaDh5SHkzZGsxdEM2dF9NSlZneFZ4VlVLbHhVWjJVaTg4YjNZUk9pSHJNSTJleGU1dkNYUnFDQUdZQkdTSDMwT0JWcmRWOUdDckFFcks1SDBmSHNZcVhWSWNaeklvS1VlWGpHYTN0OEZ0c0oydWtnODhhbmtOMTZyRmZNa2F4eEZqM1NKUDNPWXZRc0pRYVZnTldfVmJNLUFSdVJ3RllSUWhFU1ZqY0V5SHM4c0MzTkdKYzdB?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T11:43:36+00:00",
+          "title": "Ladies Collectibles, Memorabilia - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "822e75dbf1c674d03471412d",
+      "topic": "F1",
+      "title": "Williams Racing Hats, Williams Racing Cap - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdWl3M0d6enotTUdPalRYa0oxOGtKbFE3MnZFSEpRWVZLNGhFbWNkdTEtNFlSSG5jZGI3NXdxYWdvSXdROGx4WjktcllFN3pKVTFHWUkyVVd6TG5uck5oS1BQV01HcFQtV1MtY0liX3JNRDItOUtBSGNmUExxWFMyYkpvbi10alNDVFBvRFpUSlFELURWOTExSXBaYXBlajJUc0tpQWQ4Y0h5LUdQT2RtR2NXbnhpYnQtOW9XUEY3MA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Williams Racing Hats, Williams Racing Cap Formula 1",
+      "published_utc": "2026-12-18T08:05:10+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdWl3M0d6enotTUdPalRYa0oxOGtKbFE3MnZFSEpRWVZLNGhFbWNkdTEtNFlSSG5jZGI3NXdxYWdvSXdROGx4WjktcllFN3pKVTFHWUkyVVd6TG5uck5oS1BQV01HcFQtV1MtY0liX3JNRDItOUtBSGNmUExxWFMyYkpvbi10alNDVFBvRFpUSlFELURWOTExSXBaYXBlajJUc0tpQWQ4Y0h5LUdQT2RtR2NXbnhpYnQtOW9XUEY3MA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:05:10+00:00",
+          "title": "Williams Racing Hats, Williams Racing Cap - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "a7d0e7af65819b8263b494a8",
+      "topic": "F1",
+      "title": "Red Bull Racing Miami Grand Prix , Red Bull Racing Miami Grand Prix - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcTdMc3lheFpEZ0FTMkVjQkw5OXpSWm1JSjdZTWRrT2pIbm1EYjBVaUEzVlVYdk80RV96d3BLcDNOZkhDbTRYSUdfRjQ3WmdtZXdzekRVdFJNTVkyTFl0M0lMRVZSOWJHa2JCQTNUeFZ4UElMOEZOTVhoNTVneTFQUEs5T2NSVHFqeWFxblNwV3ZyOXJtMy1kSEw4b3VibHpMTVBIYWdiNnVOMW1nV3g2WHM2SmI1M2dXVlhDdTE0UWZoTXNyZ1ZrN2xJYlBoT21DdDRKeEgxTEJjVnRVNUlEUG1R?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Red Bull Racing Miami Grand Prix , Red Bull Racing Miami Grand Prix Formula 1",
+      "published_utc": "2026-12-17T21:57:22+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcTdMc3lheFpEZ0FTMkVjQkw5OXpSWm1JSjdZTWRrT2pIbm1EYjBVaUEzVlVYdk80RV96d3BLcDNOZkhDbTRYSUdfRjQ3WmdtZXdzekRVdFJNTVkyTFl0M0lMRVZSOWJHa2JCQTNUeFZ4UElMOEZOTVhoNTVneTFQUEs5T2NSVHFqeWFxblNwV3ZyOXJtMy1kSEw4b3VibHpMTVBIYWdiNnVOMW1nV3g2WHM2SmI1M2dXVlhDdTE0UWZoTXNyZ1ZrN2xJYlBoT21DdDRKeEgxTEJjVnRVNUlEUG1R?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T21:57:22+00:00",
+          "title": "Red Bull Racing Miami Grand Prix , Red Bull Racing Miami Grand Prix - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "b1e460ab858efaf75327595f",
+      "topic": "F1",
+      "title": "McLaren F1 Team Topps Merchandise, McLaren F1 Racing Topps Apparel, Clothing - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeHhIWUhvaDRrZVJjZnNBdUhoeVpqdEZMeGxSSmlTWklTNEZiNW85c0lzOHN3Qjd3c1pNNEVvVlZRbGxaT0ctUy1jRmhwTkJfd3dFV1oybjk1c3JCbjBRclJyejBIZG5uc1REUThQT05aNXFSSmh1WUF6ay15eWdQb0s0RDQtajgzd0hRMG1zLUVqbUdiY184Mm91MlM0NHJLTjNKWTR3M3pXSmFfc2YyU0d5WGxwZk9fWHRXYkZKblFzOWNLSEE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "McLaren F1 Team Topps Merchandise, McLaren F1 Racing Topps Apparel, Clothing Formula 1",
+      "published_utc": "2026-12-18T08:33:37+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeHhIWUhvaDRrZVJjZnNBdUhoeVpqdEZMeGxSSmlTWklTNEZiNW85c0lzOHN3Qjd3c1pNNEVvVlZRbGxaT0ctUy1jRmhwTkJfd3dFV1oybjk1c3JCbjBRclJyejBIZG5uc1REUThQT05aNXFSSmh1WUF6ay15eWdQb0s0RDQtajgzd0hRMG1zLUVqbUdiY184Mm91MlM0NHJLTjNKWTR3M3pXSmFfc2YyU0d5WGxwZk9fWHRXYkZKblFzOWNLSEE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:33:37+00:00",
+          "title": "McLaren F1 Team Topps Merchandise, McLaren F1 Racing Topps Apparel, Clothing - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "ee6338f0b6c7ecf61c28f0ce",
+      "topic": "F1",
+      "title": "Haas F1 Racing Gifts For Kids , Haas F1 Gifts For Kids - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa01BWDFTQ0ppc1F3eEVoNEphWWFRMDZNaHlRLThYV0JqVzgyRFd5SWRQQW5KNDhDYzJWaEtDR0t3U1FfaUFhS1piZ0xPRmc3LTd1Zms0bDY1U1JKSlJ1VWdXeXpqemw5Y0lJVnQ0VU9JMjByT25JSGg4bkplUEYwd3BXSFZ0aVotbWN3SzgxeGNmUGVqRjU5aU5rdFpsaTFVLVdhTWU1Q3c1a1NRdFFJZWRoYW9idjg5d3psLWMyYTIxY1ozZHZzazhfZ0NDdXdjV1B3cjk0bXVRdk0?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Haas F1 Racing Gifts For Kids , Haas F1 Gifts For Kids Formula 1",
+      "published_utc": "2026-12-17T23:43:55+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa01BWDFTQ0ppc1F3eEVoNEphWWFRMDZNaHlRLThYV0JqVzgyRFd5SWRQQW5KNDhDYzJWaEtDR0t3U1FfaUFhS1piZ0xPRmc3LTd1Zms0bDY1U1JKSlJ1VWdXeXpqemw5Y0lJVnQ0VU9JMjByT25JSGg4bkplUEYwd3BXSFZ0aVotbWN3SzgxeGNmUGVqRjU5aU5rdFpsaTFVLVdhTWU1Q3c1a1NRdFFJZWRoYW9idjg5d3psLWMyYTIxY1ozZHZzazhfZ0NDdXdjV1B3cjk0bXVRdk0?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T23:43:55+00:00",
+          "title": "Haas F1 Racing Gifts For Kids , Haas F1 Gifts For Kids - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "8adb56c4b68ef7f18cb61a7e",
+      "topic": "WRC",
+      "title": "Airó Michele / Airó Carmelo | Ability Rally Stage Concordia I 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWJCM01qZ3h1cU1yUzRTTUU3VzlnRUh2OGVRdThwbkY2X2tKY3NpS3NmQjBLVWVMdURQQ09DVGtVc0R0RzVrSjFaSThrTWtwUVpMR29vd09lWXZzVW8xSWJFV1VtZlUwS0loeEhLbXp4aWlUcTFzOHh6cWR0LUdKSlhaMGx1NWx1MFdsWnQyOWI1QQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Airó Michele / Airó Carmelo | Ability Rally Stage Concordia I 2026 eWRC-results.com",
+      "published_utc": "2026-12-18T13:42:50+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWJCM01qZ3h1cU1yUzRTTUU3VzlnRUh2OGVRdThwbkY2X2tKY3NpS3NmQjBLVWVMdURQQ09DVGtVc0R0RzVrSjFaSThrTWtwUVpMR29vd09lWXZzVW8xSWJFV1VtZlUwS0loeEhLbXp4aWlUcTFzOHh6cWR0LUdKSlhaMGx1NWx1MFdsWnQyOWI1QQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T13:42:50+00:00",
+          "title": "Airó Michele / Airó Carmelo | Ability Rally Stage Concordia I 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "4932dfa68312f5452d47d2f6",
+      "topic": "WRC",
+      "title": "Radziwoński Mateusz - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JcEdqNnlWWGdVbFNmZWVxYzVBNWt6VHMyU3FsOExPWWFhaFFNNzNUc3lsM3RTWHdKdmhTSVA2Z2ZnOWdxc2g4TlZqcjlMXzlHcFo0UkJkRVVueHBMeklGYkJ2UEZPdENzeEdF?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Radziwoński Mateusz eWRC-results.com",
+      "published_utc": "2026-12-18T13:06:48+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JcEdqNnlWWGdVbFNmZWVxYzVBNWt6VHMyU3FsOExPWWFhaFFNNzNUc3lsM3RTWHdKdmhTSVA2Z2ZnOWdxc2g4TlZqcjlMXzlHcFo0UkJkRVVueHBMeklGYkJ2UEZPdENzeEdF?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T13:06:48+00:00",
+          "title": "Radziwoński Mateusz - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "70b22c5ed31921328f35ac29",
+      "topic": "WRC",
+      "title": "Sá Sérgio - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rOC1pMllhUFpJcF9xc2hxYy1TbG1BY1UyZ3RVcmQ2MmdsY2tIMEh1cHBBOW5DZXc1Ui05TVBLRm5kRy1zZVFmS3NIM3diV1AtYjVESlVhZXJDd0ZLa1E?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Sá Sérgio eWRC-results.com",
+      "published_utc": "2026-12-18T13:50:29+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rOC1pMllhUFpJcF9xc2hxYy1TbG1BY1UyZ3RVcmQ2MmdsY2tIMEh1cHBBOW5DZXc1Ui05TVBLRm5kRy1zZVFmS3NIM3diV1AtYjVESlVhZXJDd0ZLa1E?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T13:50:29+00:00",
+          "title": "Sá Sérgio - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "2ec80aa1e432adce8fc9f472",
+      "topic": "WRC",
+      "title": "Noël Maxence - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWDNDZjhIV2ZoRXZod2Juek9LUlp4X1MyZFJlWEYyY1JaVUVyYkNhTk9vaWNxVTRMZGVxSUlzVDg0OG9NM0JQLVFSYmVfeUtJU0dsY2kwdFNDeHR0V3NPYy1n?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Noël Maxence eWRC-results.com",
+      "published_utc": "2026-12-18T11:06:17+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJWDNDZjhIV2ZoRXZod2Juek9LUlp4X1MyZFJlWEYyY1JaVUVyYkNhTk9vaWNxVTRMZGVxSUlzVDg0OG9NM0JQLVFSYmVfeUtJU0dsY2kwdFNDeHR0V3NPYy1n?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T11:06:17+00:00",
+          "title": "Noël Maxence - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "584a0aae2fc7680d55d1cfd0",
+      "topic": "WRC",
+      "title": "Callisori - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUWVjaUgwX2FENjhuV3hPVURQUEtRS2cyd095RGluV3RvQUV6cVFuMXBJbDZmel9mdTZ1T1RRME5yNndYeWpxS1F4RTJhcEJIY2Q0Um9QR2FBanY0SWg4UA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Callisori eWRC-results.com",
+      "published_utc": "2026-12-18T14:24:34+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUWVjaUgwX2FENjhuV3hPVURQUEtRS2cyd095RGluV3RvQUV6cVFuMXBJbDZmel9mdTZ1T1RRME5yNndYeWpxS1F4RTJhcEJIY2Q0Um9QR2FBanY0SWg4UA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:24:34+00:00",
+          "title": "Callisori - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f70179fa113e3b4ea299d86a",
+      "topic": "WRC",
+      "title": "Berne Patrick - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4WEpWX202VkZ4bGFlWlZBY2ZrRWt6b2d0Slg5S3g3UDZIdFhUMVNvU3BQMVVQc3ByQVFudjFkZVphQVNTLUZ1enNvVzFsWHoxNEQ2cGFKUHN3Y2o4RE9nQkRtNEpDUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Berne Patrick eWRC-results.com",
+      "published_utc": "2026-12-18T14:15:11+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4WEpWX202VkZ4bGFlWlZBY2ZrRWt6b2d0Slg5S3g3UDZIdFhUMVNvU3BQMVVQc3ByQVFudjFkZVphQVNTLUZ1enNvVzFsWHoxNEQ2cGFKUHN3Y2o4RE9nQkRtNEpDUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:15:11+00:00",
+          "title": "Berne Patrick - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c43b6b24635c86865be6f731",
+      "topic": "WRC",
+      "title": "Masson Gabriel - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbFJqVEpUc0VfbzlleUlaa2tQay04NElhN0w0VXdES3dRd25Oa3NkVFdGbXM2dVk0TW02VXRlZ2gwb0NEMC1tVG9kcThKUmppeXFVTlBRZ3hsQ1dXUVo3c2hpa0Z4MDQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Masson Gabriel eWRC-results.com",
+      "published_utc": "2026-12-18T14:48:26+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbFJqVEpUc0VfbzlleUlaa2tQay04NElhN0w0VXdES3dRd25Oa3NkVFdGbXM2dVk0TW02VXRlZ2gwb0NEMC1tVG9kcThKUmppeXFVTlBRZ3hsQ1dXUVo3c2hpa0Z4MDQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:48:26+00:00",
+          "title": "Masson Gabriel - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0825c64e404a32010405154a",
+      "topic": "WRC",
+      "title": "Mörä Toni - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45eGJUSnZTZm5lazJjUFQwMkppUlNxajBqZmdKQ09hcW5rT2VmZFFUeDVab0tFb2JoRlh0X3paNGdsQS0tLU5qMWtSOE5Ob2VTWU1iNXdReURfMW45ZHhUcw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Mörä Toni eWRC-results.com",
+      "published_utc": "2026-12-18T14:59:36+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45eGJUSnZTZm5lazJjUFQwMkppUlNxajBqZmdKQ09hcW5rT2VmZFFUeDVab0tFb2JoRlh0X3paNGdsQS0tLU5qMWtSOE5Ob2VTWU1iNXdReURfMW45ZHhUcw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:59:36+00:00",
+          "title": "Mörä Toni - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "2f6851e08f8a71eaec9d3962",
+      "topic": "WRC",
+      "title": "Cribelle Grégory - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aVUNuYlJTOWpzR3lfSFRVNDY3OFFXcno0ZFBFcWFZcWRfdFJoTUh0RGYwWmNPV3VlbXVpeEZvR2hwbHdKOWZaX0JBdW9SaXNMV0gtdW1BZC1lR2RRSjNUMkp2ckpWWlY4Y3c?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Cribelle Grégory eWRC-results.com",
+      "published_utc": "2026-12-18T13:06:40+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aVUNuYlJTOWpzR3lfSFRVNDY3OFFXcno0ZFBFcWFZcWRfdFJoTUh0RGYwWmNPV3VlbXVpeEZvR2hwbHdKOWZaX0JBdW9SaXNMV0gtdW1BZC1lR2RRSjNUMkp2ckpWWlY4Y3c?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T13:06:40+00:00",
+          "title": "Cribelle Grégory - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e443d82cbfc13a7d12d9cefa",
+      "topic": "WRC",
+      "title": "Hermansson Sören - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YM0ZnaFc1ZTcwMDVnem45b0k1V202VGpNM29SelJRc1BjODljckR1dHNId0ZEdUdlNG9LeE90TDlteXVmeGdWanVDdzNMSmFyekRxejljeV8tcDBhN1E4SnA0QS16SGM?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Hermansson Sören eWRC-results.com",
+      "published_utc": "2026-12-18T13:56:46+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YM0ZnaFc1ZTcwMDVnem45b0k1V202VGpNM29SelJRc1BjODljckR1dHNId0ZEdUdlNG9LeE90TDlteXVmeGdWanVDdzNMSmFyekRxejljeV8tcDBhN1E4SnA0QS16SGM?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T13:56:46+00:00",
+          "title": "Hermansson Sören - eWRC-results.com"
         }
       ]
     }

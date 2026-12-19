@@ -1,7 +1,9 @@
 # ai / 2026-12-18 / 候補 51–100
 
+- [Google 検索、ログインしないと 3 ページ目までの閲覧に制限。デスクトップ版のシークレットモードなどに影響](https://helentech.jp/news-google-search-desktop-requires-login-after-page-3-94992) — HelenTech｜要確認｜2026-12-18T07:35:07+00:00 UTC｜article_metadata
 - [Grok acusado em tribunal de incentivar apostas e dar instruções de suicídio](https://tugatech.com.pt/t96135-grok-acusado-em-tribunal-de-incentivar-apostas-e-dar-instrucoes-de-suicidio) — VideoCardz｜要確認｜2026-12-18T12:11:25+00:00 UTC｜feed_published
 - [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says) — TechCrunch｜要確認｜2026-12-17T22:16:36+00:00 UTC｜feed_published
+- [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
 - [In 2026, we asked what TVs were really doing with our data](https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying) — The Verge｜要確認｜2026-12-18T12:00:00+00:00 UTC｜feed_published
 - [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite) — TechCrunch｜要確認｜2026-12-18T01:02:00+00:00 UTC｜feed_published
 - [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — OpenAI｜要確認｜2026-12-18T08:00:00+00:00 UTC｜feed_published
@@ -24,6 +26,7 @@
 - [Perplexity’s Mac app gets the AI coding agent its own engineers use](https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent) — 9to5Mac｜要確認｜2026-12-17T18:02:15+00:00 UTC｜feed_published
 - [Pocket says it has sold 600K devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation) — TechCrunch｜要確認｜2026-12-17T17:00:00+00:00 UTC｜feed_published
 - [Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll](https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll) — TechCrunch｜要確認｜2026-12-17T17:00:00+00:00 UTC｜feed_published
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
 - [RapidWeaver for Mac lets you add features to built-in components without writing code](https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes) — 9to5Mac｜要確認｜2026-12-18T14:10:41+00:00 UTC｜feed_published
 - [Readwise Books launches its all-in-one alternative to Kindle and Goodreads](https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads) — TechCrunch｜要確認｜2026-12-17T16:57:03+00:00 UTC｜feed_published
 - [Rivian thinks it can shrink Tesla’s self-driving lead — here’s how](https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day) — The Verge｜要確認｜2026-12-18T12:00:00+00:00 UTC｜feed_published
@@ -47,6 +50,3 @@
 - [TikTok fined $2B by EU over harmful impact of its ‘addictive design’](https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design) — TechCrunch｜要確認｜2026-12-17T15:14:50+00:00 UTC｜feed_published
 - [VW spinoff Scout Motors will build an off-road Audi for the US market](https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market) — TechCrunch｜要確認｜2026-12-17T21:03:48+00:00 UTC｜feed_published
 - [iFixit tears down the new iPad mini, finds welcome repairability improvements](https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements) — 9to5Mac｜要確認｜2026-12-17T21:51:33+00:00 UTC｜feed_published
-- [iOS 27.3 gives iCloud+ subscribers two new benefits](https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits) — 9to5Mac｜要確認｜2026-12-17T19:38:52+00:00 UTC｜feed_published
-- [iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on](https://9to5mac.com/2026/12/17/happy-hour-621) — 9to5Mac｜要確認｜2026-12-17T22:01:11+00:00 UTC｜feed_published
-- [iOS 27.4 public beta 1 is out, here’s what’s new and how to install it](https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more) — 9to5Mac｜要確認｜2026-12-17T18:32:39+00:00 UTC｜feed_published

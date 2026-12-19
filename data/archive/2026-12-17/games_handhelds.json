@@ -4018,6 +4018,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "レースゲーム候補",
+      "possible_event_id": "309f01c9f9ed",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfZ3F0RWs2VmpmeEFzMDlpRkNWakV3VGlybGhvWG5qUktQS2wwZC1VSEhpeWtod3l6d3ExakNKQ3Z1bWx3MWdUZ1lMV0hQUVc2ek12dklBMjg?oc=5",
@@ -5789,6 +5790,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T21:22:05+00:00",
           "title": "2026 F4 Saudi Arabian Championship skins for Formula RSS 4 2024 FINAL - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f36468d041064653ee1b8750",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO Freeroam Player Limit Increased: Experimental Steam Branch | Page 2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9va2pOVnJ1d3Ayb0VvanlBM2NlM3dQLTBJbU90NkQ0ZGtLN1NVdFI2SmZfX0xQRFhubnFhNkhaUjJpSDIwTVVMbk9zSGVZWU5RVldUaldEM1Y?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa EVO Freeroam Player Limit Increased: Experimental Steam Branch | Page 2 overtake.gg",
+      "published_utc": "2026-12-17T11:38:54+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "309f01c9f9ed",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9va2pOVnJ1d3Ayb0VvanlBM2NlM3dQLTBJbU90NkQ0ZGtLN1NVdFI2SmZfX0xQRFhubnFhNkhaUjJpSDIwTVVMbk9zSGVZWU5RVldUaldEM1Y?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:38:54+00:00",
+          "title": "Assetto Corsa EVO Freeroam Player Limit Increased: Experimental Steam Branch | Page 2 - overtake.gg"
         }
       ]
     }

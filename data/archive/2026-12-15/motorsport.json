@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "1e08d61646208d622add0e74",
-      "topic": "F1",
-      "title": "McLaren News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "McLaren News & Rumours PlanetF1",
-      "published_utc": "2026-12-15T00:11:53+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NdWppaWp0bTVJMk83aUVpWEQtaXNUaG5GR3dYb19HTVpaTEpBUm1HOVIyblVab1BsRlVXdWEwUXd4dXVhWmpCbjJLa0xyVGo4eUk4ag?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T00:11:53+00:00",
-          "title": "McLaren News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "2385903b653eccbe452bd1fb",
       "topic": "NASCAR",
       "title": "John Hunter Nemechek Archives - NASCAR.com",
@@ -340,32 +314,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T22:05:08+00:00",
           "title": "Destination Madrid: An F1 fan’s guide - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "c293b1e22d6296605d7efb10",
-      "topic": "F1",
-      "title": "Competition - F1 - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Y2pxT3UyQ3hSNUlSY0VYZ0tiVm1yWElLNlc2cThnZGlCLW4yWkxQcGdtTHF4VnM3ZTRQSW5GR1NPUjc3c0Z6V3NqUzVhN2tOQ2hyeTdmXzdXVVdTczVQbm8tdnZLVFRlRzlRWFVuVHdDczY3SDFGMTQ5UUtjeXc?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Competition - F1 Formula 1",
-      "published_utc": "2026-12-14T20:28:57+00:00",
-      "date_jst": "2026-12-15",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54Y2pxT3UyQ3hSNUlSY0VYZ0tiVm1yWElLNlc2cThnZGlCLW4yWkxQcGdtTHF4VnM3ZTRQSW5GR1NPUjc3c0Z6V3NqUzVhN2tOQ2hyeTdmXzdXVVdTczVQbm8tdnZLVFRlRzlRWFVuVHdDczY3SDFGMTQ5UUtjeXc?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T20:28:57+00:00",
-          "title": "Competition - F1 - Formula 1"
         }
       ]
     },

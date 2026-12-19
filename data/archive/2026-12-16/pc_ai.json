@@ -482,32 +482,6 @@
       ]
     },
     {
-      "id": "ab1473d085695f5d68271c6e",
-      "topic": "ai",
-      "title": "Create a Claude profile and choose a username | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczJ4Y0o3SmpVWEVta3Q4bXd2X3lWNWIzRjVKdVBseV8wY3ZEQVlnbW1vTHczN1ZERGxsVW43a0pkSXBVUndFTm1pR2M2SHhRVThkTXRZdDVFRG9nR2FTMUVVa3FQY2tBdGxyNGI3VGZRMmU3LTk4RHpNejV0eC1YMlBLaHNMSW1NVWNKTld4WHRzTEpEVXpJSA?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Create a Claude profile and choose a username | Claude Help Center Claude Help Center",
-      "published_utc": "2026-12-15T19:15:25+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNczJ4Y0o3SmpVWEVta3Q4bXd2X3lWNWIzRjVKdVBseV8wY3ZEQVlnbW1vTHczN1ZERGxsVW43a0pkSXBVUndFTm1pR2M2SHhRVThkTXRZdDVFRG9nR2FTMUVVa3FQY2tBdGxyNGI3VGZRMmU3LTk4RHpNejV0eC1YMlBLaHNMSW1NVWNKTld4WHRzTEpEVXpJSA?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T19:15:25+00:00",
-          "title": "Create a Claude profile and choose a username | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
       "id": "46446f7e9eb4fe6f44606d85",
       "topic": "ai",
       "title": "Use Explore to find and make your own artifacts | Claude Help Center - Claude Help Center",
@@ -6746,7 +6720,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "China enters 2027 with upper hand as US trade tensions rumble on Reuters",
-      "published_utc": "2026-12-16T13:28:25+00:00",
+      "published_utc": "2026-12-16T06:30:17+00:00",
       "date_jst": "2026-12-16",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6759,7 +6733,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T13:28:25+00:00",
+          "published_utc": "2026-12-16T06:30:17+00:00",
           "title": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters"
         }
       ]
@@ -13124,6 +13098,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T12:57:00+00:00",
           "title": "1Root-S26 roots the Galaxy S26 Ultra without unlocking the bootloader - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "2710ca5f6e159acf2d6cacc4",
+      "topic": "ai",
+      "title": "ChatGPT users on Android are reporting persistent crashes and freezes - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42SFh6LVJZUW9iQ0dMRkdteVBGSXREZEFXMFFFektXTjEtXy1HbXdEcFZYYWV6SEZjTXRVRVBBdVFUNXhueGJZMmFnLWFSUkRqdHUzVEdfRkRfRHVSLVh4Q1VPWm5COFpfaVNxTFdxeFY4YUpWaFJQeW1R?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "ChatGPT users on Android are reporting persistent crashes and freezes Android Authority",
+      "published_utc": "2026-12-16T07:45:00+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42SFh6LVJZUW9iQ0dMRkdteVBGSXREZEFXMFFFektXTjEtXy1HbXdEcFZYYWV6SEZjTXRVRVBBdVFUNXhueGJZMmFnLWFSUkRqdHUzVEdfRkRfRHVSLVh4Q1VPWm5COFpfaVNxTFdxeFY4YUpWaFJQeW1R?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T07:45:00+00:00",
+          "title": "ChatGPT users on Android are reporting persistent crashes and freezes - Android Authority"
         }
       ]
     }

@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "1f2963541f0e21832241fdf1",
-      "topic": "NASCAR",
-      "title": "Chase Elliott Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Chase Elliott Archives NASCAR.com",
-      "published_utc": "2026-12-14T00:21:49+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T00:21:49+00:00",
-          "title": "Chase Elliott Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "23b01d76538b683c10130de9",
       "topic": "F1",
       "title": "Red Bull hire Gwen Lagrue from Mercedes to lead Junior Programme in 2027 - Formula 1",
@@ -54,32 +28,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-14T04:45:37+00:00",
           "title": "Red Bull hire Gwen Lagrue from Mercedes to lead Junior Programme in 2027 - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "5f15ebf2eb66f46222118892",
-      "topic": "NASCAR",
-      "title": "Chase Briscoe Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82cXBvUVQzQnNHVFNKVlc4UmpOWlZWNEo0SDN3RFVLcThGaUllV1B2MnVlVE96SGFNZkp3SmticFdCMnNwYjlIWUJqVmxVeWtwa2xINjVKQkFhYmVFZU5reHBKVmpIOWktZDUxTjA4RW9vY28?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Chase Briscoe Archives NASCAR.com",
-      "published_utc": "2026-12-14T09:59:31+00:00",
-      "date_jst": "2026-12-14",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82cXBvUVQzQnNHVFNKVlc4UmpOWlZWNEo0SDN3RFVLcThGaUllV1B2MnVlVE96SGFNZkp3SmticFdCMnNwYjlIWUJqVmxVeWtwa2xINjVKQkFhYmVFZU5reHBKVmpIOWktZDUxTjA4RW9vY28?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-14T09:59:31+00:00",
-          "title": "Chase Briscoe Archives - NASCAR.com"
         }
       ]
     },

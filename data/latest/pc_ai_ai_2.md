@@ -1,5 +1,6 @@
 # ai / 2026-12-18 / 候補 51–100
 
+- [Apple Watch keeps getting better with these four new AI apps](https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri) — 9to5Mac｜要確認｜2026-12-18T13:00:00+00:00 UTC｜feed_published
 - [Apple releases public beta for iPadOS 27.4 and more, here’s what’s new](https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new) — 9to5Mac｜要確認｜2026-12-17T18:32:47+00:00 UTC｜feed_published
 - [Caution: That typeface could be hazardous to your driving](https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving) — Ars Technica｜要確認｜2026-12-17T17:03:13+00:00 UTC｜article_metadata
 - [Celebrate the holidays with this nanoscale Christmas tree](https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree) — Ars Technica｜要確認｜2026-12-17T20:51:14+00:00 UTC｜article_metadata
@@ -9,6 +10,7 @@
 - [Crux raises $100M Series C to help finance energy for the AI buildout](https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout) — TechCrunch｜要確認｜2026-12-17T15:00:00+00:00 UTC｜feed_published
 - [Eight CarPlay apps to check the weather ahead on your next road trip](https://9to5mac.com/2026/12/17/weather-apps-for-carplay) — 9to5Mac｜要確認｜2026-12-17T16:02:46+00:00 UTC｜feed_published
 - [First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out \[U: Public\]](https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out) — 9to5Mac｜要確認｜2026-12-17T18:35:20+00:00 UTC｜feed_published
+- [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
 - [Frontier labs aren’t opening up AI chatbots for user safety testing](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing) — TechCrunch｜要確認｜2026-12-17T15:21:16+00:00 UTC｜feed_published
 - [GPT-6.3 Astra chega ao Microsoft Copilot no Word, Excel, PowerPoint e Cowork](https://tugatech.com.pt/t96141-gpt-6-3-astra-chega-ao-microsoft-copilot-no-word-excel-powerpoint-e-cowork) — VideoCardz｜要確認｜2026-12-18T12:30:06+00:00 UTC｜feed_published
 - [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3) — Ars Technica｜要確認｜2026-12-17T17:57:09+00:00 UTC｜article_metadata
@@ -20,6 +22,7 @@
 - [Google 検索、ログインしないと 3 ページ目までの閲覧に制限。デスクトップ版のシークレットモードなどに影響](https://helentech.jp/news-google-search-desktop-requires-login-after-page-3-94992) — HelenTech｜要確認｜2026-12-18T07:35:07+00:00 UTC｜article_metadata
 - [Grok acusado em tribunal de incentivar apostas e dar instruções de suicídio](https://tugatech.com.pt/t96135-grok-acusado-em-tribunal-de-incentivar-apostas-e-dar-instrucoes-de-suicidio) — VideoCardz｜要確認｜2026-12-18T12:11:25+00:00 UTC｜feed_published
 - [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says) — TechCrunch｜要確認｜2026-12-17T22:16:36+00:00 UTC｜feed_published
+- [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
 - [In 2026, we asked what TVs were really doing with our data](https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying) — The Verge｜要確認｜2026-12-18T12:00:00+00:00 UTC｜feed_published
 - [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite) — TechCrunch｜要確認｜2026-12-18T01:02:00+00:00 UTC｜feed_published
 - [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — OpenAI｜要確認｜2026-12-18T08:00:00+00:00 UTC｜feed_published
@@ -42,11 +45,8 @@
 - [Perplexity’s Mac app gets the AI coding agent its own engineers use](https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent) — 9to5Mac｜要確認｜2026-12-17T18:02:15+00:00 UTC｜feed_published
 - [Pocket says it has sold 600K devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation) — TechCrunch｜要確認｜2026-12-17T17:00:00+00:00 UTC｜feed_published
 - [Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll](https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll) — TechCrunch｜要確認｜2026-12-17T17:00:00+00:00 UTC｜feed_published
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
 - [RapidWeaver for Mac lets you add features to built-in components without writing code](https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes) — 9to5Mac｜要確認｜2026-12-18T14:10:41+00:00 UTC｜feed_published
 - [Readwise Books launches its all-in-one alternative to Kindle and Goodreads](https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads) — TechCrunch｜要確認｜2026-12-17T16:57:03+00:00 UTC｜feed_published
 - [Rivian thinks it can shrink Tesla’s self-driving lead — here’s how](https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day) — The Verge｜要確認｜2026-12-18T12:00:00+00:00 UTC｜feed_published
 - [Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?](https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis) — Ars Technica｜要確認｜2026-12-18T12:00:01+00:00 UTC｜article_metadata
-- [Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 1)](https://9to5mac.com/2026/12/17/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-1) — 9to5Mac｜要確認｜2026-12-17T15:09:21+00:00 UTC｜feed_published
-- [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption) — The Verge｜要確認｜2026-12-17T15:00:00+00:00 UTC｜feed_published
-- [Silksong’s first expansion feels like a grand pirate adventure](https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review) — The Verge｜要確認｜2026-12-18T14:00:00+00:00 UTC｜feed_published
-- [Sketch co-founders launch Elyx, a free Mac app for designing with AI](https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators) — 9to5Mac｜要確認｜2026-12-17T17:10:24+00:00 UTC｜feed_published

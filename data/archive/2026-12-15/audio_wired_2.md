@@ -1,5 +1,6 @@
-# wired / 2026-12-15 / 候補 51–80
+# wired / 2026-12-15 / 候補 51–81
 
+- [Modded Modi Multibit - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTFAycG5CN19xWWRWLVg1MnRvX3lyYzREZGFTbm1GbzdOZU5kMG5UUVhKZDRidHFzaHA3cGRxVHhkb0dvUzBxS1lHUUVmckZUNV9OeUdOaVlZSFByQmxRbk9GMnE0YzRTYm03ZlRheS1YeThBUQ?oc=5) — Head-Fi｜要確認｜2026-12-14T23:07:06+00:00 UTC｜discovery_index
 - [NOS 5670 / 2C51 Tubes (1957 Sylvania JAN-CHS-5670WA Black Plate & Tesla 6CC42) – Great for Schiit Vali 3 - Head-Fi.org](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS09WM2ZFSjNZenNBaVg4Zng2clFtZ1l6Ym91OGd6dW9IUFNOY184YVY2VXFrNTRibXhlYmxKR1hzdzZFczVkMWphaGswMHltd1N6MzVLXzZkVWw4elFTeVZMSVBFU3ljY2pDNy13UHExU2hFXy14dTc4blc2YW9qX0s1aUdIWU5xS2tUSHF2M0l0ZWh3c1E0bkdYMXBUUTZDQS05VEczY2FyX2dYSE5sNlJuZWxKQ0x1OTRmZDB3ZnVLUWFmUllkeDkwTE1hQ0xhVllGeEJCSFBESm1TMkdqUU9JSlU?oc=5) — Head-Fi｜要確認｜2026-12-15T07:06:12+00:00 UTC｜discovery_index
 - [New Member Introductions thread - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQUtlODFUS2JKeFhwQk1vMm02LWd5QVIzZ3lfeml1R1Y4OFpxNGkweFdvUWthaFVtck1Cdm1WaWtXWkZuUjRxSFlpTkVlSzVWdDFXMVFfNjd3cGViWGZpTDhDMWNmcHlHS3p6NE1WQVlRMUdqTFc1bTJLVWJMVEY4MVk3VE01SW92UHpNNg?oc=5) — Head-Fi｜要確認｜2026-12-14T22:33:33+00:00 UTC｜discovery_index
 - [Nipo N2 - Head-Fi.org](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5adjBpclJtN1Ezd3JSWFhaNDU1bjM5MTVSQXlTSWNJMjl5S055bl91cGZZS2thU2h5Um5PYXJpbGZOZUZaQ3lJdm13eFRnZnhMVlRkNHBkVkd1dnZDYWhReg?oc=5) — Head-Fi｜要確認｜2026-12-15T10:42:01+00:00 UTC｜discovery_index
