@@ -1,7 +1,5 @@
-# pc / 2026-12-14 / 候補 201–216
+# pc / 2026-12-14 / 候補 201–214
 
-- [Technical support contact - Micron Technology - Micron](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPNGw4aFE2RFRLUUdUTE1ZY19uaC1pRE1tTzM3czF6SUVNb3FfXzNiaEVlLVd6QlNISmpULWlJWUVDQkhuS2NVY3Z4cG5DR2JhcWVjalJKeVFBSFZjMkk1NDMxQlhmNVBNb01pQXRB?oc=5) — Micron｜要確認｜2026-12-14T02:10:27+00:00 UTC｜discovery_index
-- [Trending games - Microsoft](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXpGQjc0V0NyM05qbXpMMUllMk5FTGlvZ1hQYnhHQWNfZ0VMc1ZUZkdmYmpQRm9SWlBSRTBYWS1HYzAwOFJIbGN2SUJ4SnpVSjJKSmc1UEI2czNGT3NrOUszR0R3OXBFOWJscTkwNjZ1Wkk2QU9sbHhFcTFMckYzejE1T3U3aTdv?oc=5) — Microsoft Windows｜要確認｜2026-12-14T01:27:49+00:00 UTC｜discovery_index
 - [Trending games - Microsoft](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHbWpiRS0zajFjc3RXQXFyTm0tRGVXRHZjOUlVanM0U3hCZ0tNdGVsclY4ZEExd01VSERmX0tycjNlNk5KanlyUnN0bTlSbXlldHhZTmFsOHpjWFZJY0NZc2VHeTNFQ3ZmUlh3Vjl2T1JNazJiSHE4Y1AxbHNqdw?oc=5) — Microsoft Windows｜要確認｜2026-12-13T17:55:43+00:00 UTC｜discovery_index
 - [V-Tutor White Label Tutoring Software - Microsoft Store](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xWFVvU2l1T3dGVlE5eEZyemRYU0lzRDk3N3BmaEJvRExxNG1KZFViRGljUEpyb2V1bVgzN1NlcmxCb2ZOTWJfMkJjd2MydXIyMklzOUsxaE9CUQ?oc=5) — Microsoft Windows｜要確認｜2026-12-14T02:45:14+00:00 UTC｜discovery_index
 - [Vicki Batka - Microsoft Source](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82X2d4WE14TzJEZ2taZUxvN1lqMnloTERUMWgzQ1BsekRrZ1p6aDdsZ2puR0VMcEF4MG9VSUpxX09LNnlYbXlsTWhPR3Y2UF9Idks5UzhuU1hiOU5MOVh6Zi1OV01VYXc?oc=5) — Microsoft Windows｜要確認｜2026-12-14T06:25:00+00:00 UTC｜discovery_index

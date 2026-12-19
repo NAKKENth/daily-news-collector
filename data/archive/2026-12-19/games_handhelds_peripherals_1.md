@@ -1,0 +1,3 @@
+# peripherals / 2026-12-19 / 候補 1–1
+
+- [Fanatec&#8217;s PlayStation Wheels Are at the Lowest Prices We&#8217;ve Seen All Year](https://www.gtplanet.net/fanatecs-playstation-wheels-are-at-the-lowest-prices-weve-seen-all-year-20261218) — GTPlanet｜要確認｜2026-12-18T23:00:52+00:00 UTC｜article_metadata

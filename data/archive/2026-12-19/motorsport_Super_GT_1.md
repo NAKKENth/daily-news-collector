@@ -1,0 +1,5 @@
+# Super GT / 2026-12-19 / 候補 1–3
+
+- [GOODSMILE RACING & TeamUKYO、2027年スーパーGTも谷口＆片岡組とAMGで参戦。鈴鹿1000kmには小林可夢偉を起用へ](https://jp.motorsport.com/supergt/news/2027-gsr-gt300-announcement/10883843) — Motorsport JP｜優先｜2026-12-19T06:10:51+00:00 UTC｜feed_published
+- [Goodsmile Racing Announces 2027 SUPER GT Programme &#038; Suzuka 1000KM Entry](https://www.dailysportscar.com/2026/12/19/goodsmile-racing-announces-2027-super-gt-programme-suzuka-1000km-entry.html) — DailySportscar｜優先｜2026-12-19T09:00:16+00:00 UTC｜article_metadata
+- [【2026プレイバック】第2回 GT300クラス総集編その2「96号車が終盤で2連勝！だが、後半戦も着実にポイントを加えた56号車GT-Rが4年ぶり3度目のタイトルを獲得!! - Super GT](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSWJuNmxWN3RCMDRiNk5FZTVkeU9tZkFyTTNKeF9sM05GZWNVbHNUNElpUTEtU3lPSGh1WFBJcmppVGxmUXhDQm1jTVVxdk1qV3pha0xaUjd6b2w5aTNTdzR2RV9paUxFUHRHcVB2XzlnTWhiQkF0UDRvMlgtWWU5N09falY3NmxNellxSHZuMHBOYlpJZVhtSlBlTHA4aFpnMlc5RHZJQVhhNFQzU0h2NWRWdkcwNE9FV0wtSmVldnFYYXBhTkdqRnlxOWYyX3IzeHEzWXZEMEZpSnNYdGZfZi1EWVlGVnZreHZ3cjV3SHJkYW1PM01hbUpuNGROdUw3SVdiRVJpelpwR1ZCU2Z1Q20za3ZYVVpCSDNhYk1ONlFQZzBwX2lEdG15dGcwTk42TzdSMHRGQWdHVlRhNHJoRw?oc=5) — Super GT Official｜要確認｜2026-12-18T17:06:35+00:00 UTC｜discovery_index

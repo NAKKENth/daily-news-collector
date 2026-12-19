@@ -1,20 +1,12 @@
-# WEC / 2026-12-18 / 候補 1–18
+# WEC / 2026-12-19 / 候補 1–10
 
-- [Former F1 driver Adrian Sutil's fraud trial opens over alleged double-financing of hypercars](https://www.motorsport.com/f1/news/former-f1-driver-adrian-sutils-fraud-trial-opens-over-alleged-double-financing-of-hypercars/10883524) — Motorsport EN F1｜優先｜2026-12-17T16:17:38+00:00 UTC｜feed_published
-- [2026 Goodbyes&#8230; Mike Conway](https://www.dailysportscar.com/2026/12/17/2026-goodbyes-mike-conway.html) — DailySportscar｜要確認｜2026-12-17T16:02:44+00:00 UTC｜article_metadata
-- [Doohan Joins SARD as Toyota Shuffles GT500 Roster](https://sportscar365.com/other-series/super-gt/doohan-joins-sard-as-toyota-shuffles-gt500-roster) — Sportscar365｜要確認｜2026-12-18T03:11:07+00:00 UTC｜feed_published
-- [Gilbert, Rueda Complete WRT’s LMGT3 Driver Lineup](https://sportscar365.com/lemans/wec/gilbert-rueda-complete-wrts-lmgt3-driver-lineup) — Sportscar365｜要確認｜2026-12-18T08:51:07+00:00 UTC｜feed_published
-- [Griffin, Flying Lion Confirm Full-Time DHL Effort](https://sportscar365.com/imsa/mustang-challenge-na/griffin-flying-lion-confirm-full-time-dhl-effort) — Sportscar365｜要確認｜2026-12-17T18:09:17+00:00 UTC｜feed_published
-- [HRT Ford Confirms Plans For Bathurst 12 Hour Return](https://www.dailysportscar.com/2026/12/17/hrt-ford-confirms-plans-for-bathurst-12-hour-return.html) — DailySportscar｜要確認｜2026-12-17T19:32:27+00:00 UTC｜article_metadata
-- [Heart Of Racing By SPS Confirms Bathurst 12H Return](https://www.dailysportscar.com/2026/12/17/heart-of-racing-by-sps-confirms-bathurst-12h-return.html) — DailySportscar｜要確認｜2026-12-17T16:26:40+00:00 UTC｜article_metadata
-- [Heart of Racing with SPS Confirms Bathurst 12H Lineup](https://sportscar365.com/sro/igtc/heart-of-racing-confirms-bathurst-12h-lineup) — Sportscar365｜要確認｜2026-12-18T14:18:27+00:00 UTC｜feed_published
-- [Hyundai Reveals Plans for “Entry-Level Customer GT” Car](https://sportscar365.com/industry/hyundai-reveals-plans-for-entry-level-customer-gt-car) — Sportscar365｜要確認｜2026-12-18T09:38:56+00:00 UTC｜feed_published
-- [Ilott Reveals Earlier Talks with BHA w/ PR1 Led To LMP2 Seat](https://sportscar365.com/imsa/iwsc/ilott-reveals-earlier-talks-with-bha-w-pr1-led-to-lmp2-seat) — Sportscar365｜要確認｜2026-12-18T13:58:06+00:00 UTC｜feed_published
-- [Llibre Joins Topp Racing for Full-Season Pro Campaign](https://sportscar365.com/imsa/porsche-carrera-cup-na/llibre-joins-topp-racing-for-full-season-pro-campaign) — Sportscar365｜要確認｜2026-12-17T16:54:41+00:00 UTC｜feed_published
-- [New Genesis Film Reveals Pre-Le Mans Test as “Awful” Moment](https://sportscar365.com/lemans/wec/new-genesis-film-reveals-pre-le-mans-test-as-awful-moment) — Sportscar365｜要確認｜2026-12-18T11:01:36+00:00 UTC｜feed_published
-- [Sportscar365’s Rookie of the Year](https://sportscar365.com/review/sportscar365s-rookie-of-the-year-6) — Sportscar365｜要確認｜2026-12-18T13:00:23+00:00 UTC｜feed_published
-- [Team WRT Finalises LMGT3 Roster](https://www.dailysportscar.com/2026/12/18/team-wrt-finalises-lmgt3-roster.html) — DailySportscar｜要確認｜2026-12-18T09:21:57+00:00 UTC｜article_metadata
-- [Toyota Confirms 2027 GT500 Drivers](https://www.dailysportscar.com/2026/12/18/toyota-confirms-2027-gt500-drivers.html) — DailySportscar｜要確認｜2026-12-18T03:26:02+00:00 UTC｜article_metadata
-- [Vervisch, Olsen, Mies Reunite in HRT Mustang GT3 for Bathurst](https://sportscar365.com/sro/igtc/vervisch-olsen-mies-reunite-in-hrt-mustang-gt3-for-bathurst) — Sportscar365｜要確認｜2026-12-17T18:59:02+00:00 UTC｜feed_published
-- [Watch ‘Hyperspeed: 500 Days to Survive 24 Hours’](https://sportscar365.com/lemans/wec/watch-hyperspeed-500-days-to-survive-24-hours) — Sportscar365｜要確認｜2026-12-18T11:00:15+00:00 UTC｜feed_published
-- [Team WRT rings the changes with new-look #84 BMW line-up - FIA WEC](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHVxN0laUHBQUFdibEd3QWUwTE9uUHhhN1R0RmpTT3ByX3A5MlZFWGpCQ1NFUThiTjRqcTloM0tJLWxGTXNLcm1nRHFXX2RYVkNvYTM3WTNCR000RnNGYlF4aEtRZmZYWlFPQ2gxSlNac0U1ei1TVTJuRmZtY2Z5cmNUZ2t1bUJ1QW96YmY1WnIxWUZVdmJZ?oc=5) — FIA WEC｜要確認｜2026-12-18T08:00:00+00:00 UTC｜discovery_index
+- [2026 DSC Awards: Comeback of the Year](https://www.dailysportscar.com/2026/12/19/2026-dsc-awards-comeback-of-the-year.html) — DailySportscar｜要確認｜2026-12-19T14:09:49+00:00 UTC｜article_metadata
+- [Campbell Excited By Prospect Of Ford Bathurst 12H Outing](https://www.dailysportscar.com/2026/12/19/campbell-excited-by-prospect-of-ford-bathurst-12h-outing.html) — DailySportscar｜要確認｜2026-12-19T12:23:52+00:00 UTC｜article_metadata
+- [Era Motorsport Reveals Line-Up For Pursuit Of Third Daytona 24H Win](https://www.dailysportscar.com/2026/12/18/era-motorsport-reveals-line-up-for-pursuit-of-third-daytona-24h-win.html) — DailySportscar｜要確認｜2026-12-18T17:20:01+00:00 UTC｜article_metadata
+- [Forbush Partners With R-ace GP for Second LMP3 Entry](https://sportscar365.com/imsa/vp-racing-sportscar-challenge/forbush-partners-with-r-ace-gp-for-second-lmp3-entry) — Sportscar365｜要確認｜2026-12-18T19:41:19+00:00 UTC｜feed_published
+- [Hyundai Confirm Plans For New &#8216;Entry-Level&#8217; GT Racing Offering](https://www.dailysportscar.com/2026/12/18/hyundai-confirm-plans-for-new-entry-level-gt-racing-offering.html) — DailySportscar｜要確認｜2026-12-18T18:33:08+00:00 UTC｜article_metadata
+- [Kobayashi Rejoins Goodsmile Racing for Suzuka 1000km](https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km) — Sportscar365｜要確認｜2026-12-19T07:48:51+00:00 UTC｜feed_published
+- [Milesi, Rasmussen Complete Era Lineup for Rolex 24](https://sportscar365.com/imsa/iwsc/milesi-rasmussen-complete-era-lineup-for-rolex-24) — Sportscar365｜要確認｜2026-12-18T16:00:59+00:00 UTC｜feed_published
+- [R-ace GP Announces 2027 VP Challenge Entry, Targeting LMP2 Future](https://www.dailysportscar.com/2026/12/18/r-ace-gp-announces-2027-vp-challenge-entry-targeting-lmp2-future.html) — DailySportscar｜要確認｜2026-12-18T17:19:44+00:00 UTC｜article_metadata
+- [Sportscar Stars Score At BRDC Awards](https://www.dailysportscar.com/2026/12/19/sportscar-stars-score-at-brdc-awards.html) — DailySportscar｜要確認｜2026-12-19T12:23:31+00:00 UTC｜feed_published
+- [Watch ‘Gen M Voices: Vincent Vosse’](https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse) — Sportscar365｜要確認｜2026-12-19T05:01:57+00:00 UTC｜feed_published

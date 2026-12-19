@@ -1,3 +1,3 @@
-# peripherals / 2026-12-18 / 候補 1–1
+# peripherals / 2026-12-19 / 候補 1–1
 
-- [Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set — G29 and G920 are both on sale, making an ideal Christmas gift](https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift) — Tom’s Hardware｜要確認｜2026-12-18T11:50:00+00:00 UTC｜article_metadata
+- [Fanatec&#8217;s PlayStation Wheels Are at the Lowest Prices We&#8217;ve Seen All Year](https://www.gtplanet.net/fanatecs-playstation-wheels-are-at-the-lowest-prices-weve-seen-all-year-20261218) — GTPlanet｜要確認｜2026-12-18T23:00:52+00:00 UTC｜article_metadata

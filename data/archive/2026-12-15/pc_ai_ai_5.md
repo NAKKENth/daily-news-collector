@@ -1,6 +1,5 @@
-# ai / 2026-12-15 / 候補 201–208
+# ai / 2026-12-15 / 候補 201–207
 
-- [Use skills in Claude | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMid0FVX3lxTFBidnYyZDE4eGVEWndDcl9lTzh5dGg2UGVZYXJheGxRM1ZnbWpFVlJSVGJIdllEWUFmT0w2NDIyb2c0SE1Zb0ZGY0QzdWxucmpkU0YtWnpVSjduSU85TW1Ma0RTSnBJVTMzcHFXbHNiaGQzbnhjbWtB?oc=5) — Claude Help｜要確認｜2026-12-15T01:29:01+00:00 UTC｜discovery_index
 - [Use the Claude widget on Android - Claude Help Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTJaeU5NSzIwQ1Y1TTdldUI3N0s3WEVKRHZiVkhvMnRwb19aZ0xELTctR3A5NzEwLXVrcmRoaXY0Zkxib1h5dWtYekxidTNmTnFfall3Wl9xSHBaZVd3TmxoUXVpNG1NNmJmcm1NZ2ZhWXhCZnlNcDNPekhVVFlPUXl1ZVpYVmc?oc=5) — Claude Help｜要確認｜2026-12-14T18:05:10+00:00 UTC｜discovery_index
 - [View usage analytics for Team and Enterprise plans | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVE0alFlY1RPamFSR0FvZnlFd1lzN1AyRmE5MjczQk9sa1Q1eU4xYy1zRTJadGVOMmx4ZkRFTWNKRlFjOUprY00tZlUxN0tESHRHUkF6V1p4Y21ILUIzVGlqNzBka3VnRDhiWnpNeVpiSFB6X0cwZFh0UzNmUk02U1dfeEZma05BdkxubnczTERXeW1WYVl2TnRjUTdBRE0?oc=5) — Claude Help｜要確認｜2026-12-14T20:17:43+00:00 UTC｜discovery_index
 - [Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5) — Reuters AI｜要確認｜2026-12-15T07:13:01+00:00 UTC｜discovery_index

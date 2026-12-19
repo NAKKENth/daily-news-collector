@@ -1,6 +1,5 @@
 # pc / 2026-12-18 / 候補 101–150
 
-- [Microsoft Rewrote the Xbox PC App in Rust, and It Skipped WinUI to Do It](https://hwbusters.com/news/microsoft-rewrote-the-xbox-pc-app-in-rust-and-it-skipped-winui-to-do-it) — Hardware Busters｜要確認｜2026-12-17T16:08:37+00:00 UTC｜article_metadata
 - [Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help](https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship) — Tom’s Hardware｜要確認｜2026-12-18T12:10:00+00:00 UTC｜feed_published
 - [Mold Author&#8217;s Research Makes Linux Programs Load Up to 11x Faster, With FFmpeg Starting in 20 ms](https://hwbusters.com/news/mold-authors-research-makes-linux-programs-load-up-to-11x-faster-with-ffmpeg-starting-in-20-ms) — Hardware Busters｜要確認｜2026-12-17T19:08:44+00:00 UTC｜article_metadata
 - [Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に](https://pc.watch.impress.co.jp/docs/news/2166197.html) — PC Watch｜要確認｜2026-12-18T09:47:41+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [Von 4 auf 5.000 Disketten: Fans spendieren Dune II nach 34 Jahren ein 3D-Remake](https://www.computerbase.de/news/gaming/dune-20k-fan-remake-bringt-dune-ii-nach-34-jahren-in-3d.100891) — ComputerBase｜要確認｜2026-12-18T06:12:00+00:00 UTC｜feed_published
 - [Xiaomi lança primeira beta do HyperOS 4.1 com Android 17 para 10 modelos na China | TugaTech](https://tugatech.com.pt/t96108-xiaomi-lanca-primeira-beta-do-hyperos-4-1-com-android-17-para-10-modelos-na-china) — VideoCardz｜要確認｜2026-12-17T17:07:14+00:00 UTC｜feed_published
 - [ZOTAC Rejects RTX 4070 Ti SUPER RMA Over Normal PCIe Contact Wear, Allegedly Closes Case Without Electrical Testing Or Proving Any Kind Of Hardware Failure](https://wccftech.com/zotac-rejects-rtx-4070-ti-super-rma-normal-pcie-contact-wear) — Wccftech｜要確認｜2026-12-17T21:16:30+00:00 UTC｜feed_published
+- [iiyama PC/パソコン工房の「年末年始ウルトラ還元祭」が実施中、最大3万円分還元](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165851.html) — AKIBA PC Hotline｜要確認｜2026-12-17T15:15:00+00:00 UTC｜article_metadata

@@ -1,5 +1,8 @@
-# WRC / 2026-12-18 / 候補 101–139
+# WRC / 2026-12-18 / 候補 101–142
 
+- [Lane Ethan | Qatar Off Road Championship - Round 4 - Bikes 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUXBWNTJRSVFoSnRFRTRqQmVqYVhBVkdJMnNPeUdJZTktYUhRcHBjSFBTdVBlRGpWUWNHMkdQQXZlMW0xX2ZHVWNEUjZsVDZHT01hQ04zYWpIYU1qVG5VdWFrVGpnVlJqX1ZBZmt6RkJMVHVtNE1YNjVYQjhfTEdPd195QWpyZk1kX3pjR1dCZjliSWp4UEx5VVduTmtyRk0?oc=5) — eWRC results｜要確認｜2026-12-18T13:15:17+00:00 UTC｜discovery_index
+- [Levier Y. - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfX3EtZ3UtRjFTcDVTZWFfc3EwQnhSeXZGbDdGbF9ZS0FGUkh6UHB3b2R2bTJZNFk4bmliNTJWX3pIbUVnb0ZsdmFKU1hnVm10QzZub056azByYnlqMDZz?oc=5) — eWRC results｜要確認｜2026-12-18T13:59:07+00:00 UTC｜discovery_index
+- [Loureiro João - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nZ0xfdEpmQlBIa0VaTUJjQ3ZqcDVvODBiYkx3QWJNNFpPcklkdndfc1R2ZVdxc3BBNnFVTHJSY2N2c2RJOVFtRkI1VlBaX0lZeHV1N25zOUZxQklDWkJUSFFhdw?oc=5) — eWRC results｜要確認｜2026-12-18T14:07:23+00:00 UTC｜discovery_index
 - [Mariani Francis - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FSGNsRzdqUGZLcnhjTHFpRU55MVlUSC1Qd0E3VGs5V25ucWZySmhmT0ZaR2c5SFNIYU8zM0M4eHNZR3Bra3dVeFdSa1NWZkVtaHp5WVMzRHlpYXlyaDBnOGctdGZaVU5x?oc=5) — eWRC results｜要確認｜2026-12-18T14:11:58+00:00 UTC｜discovery_index
 - [Masson Gabriel - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jbFJqVEpUc0VfbzlleUlaa2tQay04NElhN0w0VXdES3dRd25Oa3NkVFdGbXM2dVk0TW02VXRlZ2gwb0NEMC1tVG9kcThKUmppeXFVTlBRZ3hsQ1dXUVo3c2hpa0Z4MDQ?oc=5) — eWRC results｜要確認｜2026-12-18T14:48:26+00:00 UTC｜discovery_index
 - [Mateo Trullenque Sergio - eWRC-results.com](https://news.google.com/rss/articles/CBMic0FVX3lxTFBsZUxTQ1IwWTBldHZRaE9aNDlEVWUxQU4xal81Nms2bkdXUzdnYXFhN2oydmN0ek1OeldFVFFiT3JNNVI3YTBmdHpZeFVFWE13WEFuQ2xiMlQxWVpBRk5TMENqNmtpTHRJNFFzcmpPVlppWWs?oc=5) — eWRC results｜要確認｜2026-12-17T15:02:38+00:00 UTC｜discovery_index

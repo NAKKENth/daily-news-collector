@@ -214,32 +214,6 @@
       ]
     },
     {
-      "id": "27be7812eed06534f15101c2",
-      "topic": "F1",
-      "title": "Andrea Stella - F1 - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVk9lX1I0a2Zlek1sNWVJM2Y3ak9fSjdqSjJMZkJ0SklUMDZHMWdxOE1yTmM0ZGZSbGtjeTEzd09uZDhCclZxRFkyLUY4S01HcUtaSzJRckhDTWJTZzV2dHY4LVNBdnhFeFpQUmVVVkVvbmdNZ1pHQkp3QUNLQXJYVXhB?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Andrea Stella - F1 Formula 1",
-      "published_utc": "2026-12-16T02:27:31+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVk9lX1I0a2Zlek1sNWVJM2Y3ak9fSjdqSjJMZkJ0SklUMDZHMWdxOE1yTmM0ZGZSbGtjeTEzd09uZDhCclZxRFkyLUY4S01HcUtaSzJRckhDTWJTZzV2dHY4LVNBdnhFeFpQUmVVVkVvbmdNZ1pHQkp3QUNLQXJYVXhB?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T02:27:31+00:00",
-          "title": "Andrea Stella - F1 - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "4fd9be08ec41049cf7efb8d1",
       "topic": "F1",
       "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1",
@@ -12408,6 +12382,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T02:35:44+00:00",
           "title": "3r,k-pax racing - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "43011cb85b3b08aa12ccfa44",
+      "topic": "WRC",
+      "title": "Richard Benoit - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95SVVEb2Z0WUstOEtZRmZBMnJwcEdnbDk0MXNLQ2pKLVdwclV6ZVVCZ1lncTNlWERPYWtmNm1XOFpnN20xWlpyRzBBX0N4bHFHSG9xaEtlQVdkejhlaWI5R2ZZd1N0QjA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Richard Benoit eWRC-results.com",
+      "published_utc": "2026-12-16T14:44:18+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95SVVEb2Z0WUstOEtZRmZBMnJwcEdnbDk0MXNLQ2pKLVdwclV6ZVVCZ1lncTNlWERPYWtmNm1XOFpnN20xWlpyRzBBX0N4bHFHSG9xaEtlQVdkejhlaWI5R2ZZd1N0QjA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T14:44:18+00:00",
+          "title": "Richard Benoit - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7e4c3dfc99dba296b9825933",
+      "topic": "WRC",
+      "title": "Fernández José Vicente - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IV2liUWRERnBLQTBfcDh4b0ZEak9vaDVxUXgxendfREtSMldmaWs4M1daMWtqVFF4WjF1Vk45eENXOGRSdXpqTzZUcHI3ZDZZdG5fVHNRaGVZR0p4RmVBNmRYMVgySlhZOWV4Z0dCOA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Fernández José Vicente eWRC-results.com",
+      "published_utc": "2026-12-16T12:29:47+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IV2liUWRERnBLQTBfcDh4b0ZEak9vaDVxUXgxendfREtSMldmaWs4M1daMWtqVFF4WjF1Vk45eENXOGRSdXpqTzZUcHI3ZDZZdG5fVHNRaGVZR0p4RmVBNmRYMVgySlhZOWV4Z0dCOA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T12:29:47+00:00",
+          "title": "Fernández José Vicente - eWRC-results.com"
         }
       ]
     }

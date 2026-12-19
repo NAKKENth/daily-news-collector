@@ -6,28 +6,28 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "0de34794d384bee699d86283",
+      "id": "f18da00d20433d8cc9ac2cd3",
       "topic": "pc",
-      "title": "NVIDIA Holiday - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "NVIDIA Holiday NVIDIA",
-      "published_utc": "2026-12-16T15:36:47+00:00",
+      "title": "Download Microsoft Power BI Desktop from Official Microsoft Download Center - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CTjlJQXFET29mWWNUR3h5WER2V0FTS2ZRS2YxREJ0QjhyaWdfbUE3ZUMyVmZVSGlINEx2MmhZRS1hM3hyVm80Z1k0c3RGMzRWS0xSVkhxRnA0Rjk1bFFzeVUxa2JQelVOaW9rMWRXcw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Download Microsoft Power BI Desktop from Official Microsoft Download Center Microsoft",
+      "published_utc": "2026-12-17T08:00:00+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "PC技術候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CTjlJQXFET29mWWNUR3h5WER2V0FTS2ZRS2YxREJ0QjhyaWdfbUE3ZUMyVmZVSGlINEx2MmhZRS1hM3hyVm80Z1k0c3RGMzRWS0xSVkhxRnA0Rjk1bFFzeVUxa2JQelVOaW9rMWRXcw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T15:36:47+00:00",
-          "title": "NVIDIA Holiday - NVIDIA"
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Download Microsoft Power BI Desktop from Official Microsoft Download Center - Microsoft"
         }
       ]
     },
@@ -54,58 +54,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T04:36:59+00:00",
           "title": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "fbf09d1cd7a58a6f7c157a94",
-      "topic": "ai",
-      "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T11:10:33+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T11:10:33+00:00",
-          "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "dc914a105aa13a646a556133",
-      "topic": "ai",
-      "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T12:24:59+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUpRbVFTYzdEaUx0dDdXZGF0Ry1lMnF0U0dXQlRObGlOV3k2emx2THM1MVJ2anZjN1pxZF9sai1vOTRqS3FHeXd3TW55NldOaHlVZ21UUWpSNzN2RlRHNEI3SXJvNTBWeF9jX2hXQmlxV0UzcjlGUFZTZW9ybTUyazFwbw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T12:24:59+00:00",
-          "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -162,6 +110,32 @@
       ]
     },
     {
+      "id": "10348de9a3307b1ba61bba74",
+      "topic": "ai",
+      "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVNLVBqS2d0VUtYSnI4NTFiODVaLXpRRF96SVFHYm9lb1lodHNEQjMzN2JPNUQ4M2NoRzRVMGpZbmtzUldBazByQ09xRXVZMU40SGZHaUlnSkhhY1h2ZVNvU1UwRXRyS0tIMUthYUNxNXZSbTctT3RNbEJTNlM1TnVCajhka1VMSzVXRXBKZUp4SkdhNl8xWkliY29hLXJHYXc?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-16T17:57:23+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVNLVBqS2d0VUtYSnI4NTFiODVaLXpRRF96SVFHYm9lb1lodHNEQjMzN2JPNUQ4M2NoRzRVMGpZbmtzUldBazByQ09xRXVZMU40SGZHaUlnSkhhY1h2ZVNvU1UwRXRyS0tIMUthYUNxNXZSbTctT3RNbEJTNlM1TnVCajhka1VMSzVXRXBKZUp4SkdhNl8xWkliY29hLXJHYXc?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T17:57:23+00:00",
+          "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "048704cef30e565495385595",
       "topic": "ai",
       "title": "Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -169,7 +143,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Using locked chats in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T11:17:07+00:00",
+      "published_utc": "2026-12-16T17:21:16+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -182,7 +156,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T11:17:07+00:00",
+          "published_utc": "2026-12-16T17:21:16+00:00",
           "title": "Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -396,14 +370,14 @@
       ]
     },
     {
-      "id": "3feba7f904fcad8d1cb3f5d5",
+      "id": "ce3e067eed6364d1769cd7c6",
       "topic": "ai",
-      "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
+      "title": "Privacy Center in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcTVlOTJ1UzFGUHY4WVREbXNGUlBBVXRISFE3M0laZXFYQWZDTHN3U2ZyWjlzbXI4am9IRGkyTVJRVjJZSnV6TnNGT2NvM0JuYXBlVFE1cjRnWmRVc2hsSlV3X2xUTzRQM3kxaWJlZU5aZVByVHJGb0R3?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T12:47:04+00:00",
+      "description": "Privacy Center in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-17T12:27:35+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -412,38 +386,38 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBfcTVlOTJ1UzFGUHY4WVREbXNGUlBBVXRISFE3M0laZXFYQWZDTHN3U2ZyWjlzbXI4am9IRGkyTVJRVjJZSnV6TnNGT2NvM0JuYXBlVFE1cjRnWmRVc2hsSlV3X2xUTzRQM3kxaWJlZU5aZVByVHJGb0R3?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T12:47:04+00:00",
-          "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-17T12:27:35+00:00",
+          "title": "Privacy Center in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
     {
-      "id": "f2aae80c0f1cb0bf764c688a",
-      "topic": "ai",
-      "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1hHNjVQSVlGN3FMWmI2bXRNX2Vvc3B0cGwyRUFwRExxemV5VUxWTFJQMlo3T0xRZTRNaTBLRXF4dHNLVUYtUTYxWmd2QTNrcjZicWt3a0lPRDQ2YW1uRGxJbWE5OGJtNEFWUFNKVEtyaEtRMEJSa2ZQejJqNnZDdkZMSGZsOWpDWEpCQQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T12:30:57+00:00",
+      "id": "dd5eefde06f4f17f5d191a33",
+      "topic": "pc",
+      "title": "Spotify - Music and Podcasts - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbzREejlYQzFjek83OWZEX0RpVGRuS1dlcG9NdXdBTlVKSF9oandsdXk0MnlNVUZubzY5ZGd4LW1wdXBxVVI2Um9Ya2xVYU1MWXFOQzNFdENRUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Spotify - Music and Podcasts - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "AI候補",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1hHNjVQSVlGN3FMWmI2bXRNX2Vvc3B0cGwyRUFwRExxemV5VUxWTFJQMlo3T0xRZTRNaTBLRXF4dHNLVUYtUTYxWmd2QTNrcjZicWt3a0lPRDQ2YW1uRGxJbWE5OGJtNEFWUFNKVEtyaEtRMEJSa2ZQejJqNnZDdkZMSGZsOWpDWEpCQQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbzREejlYQzFjek83OWZEX0RpVGRuS1dlcG9NdXdBTlVKSF9oandsdXk0MnlNVUZubzY5ZGd4LW1wdXBxVVI2Um9Ya2xVYU1MWXFOQzNFdENRUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T12:30:57+00:00",
-          "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Spotify - Music and Podcasts - Free download and install on Windows - Microsoft Store"
         }
       ]
     },
@@ -500,58 +474,6 @@
       ]
     },
     {
-      "id": "9b3c82864fe5e94bf59f2229",
-      "topic": "ai",
-      "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUlvYlhqSGxqLUJtNU1pbEp2M3FPQmlsaHRPQTNpX3p0V3NlMTRfTkE1bExFWmVCWWcyemJEMU1vWDF4am9fOFdQdXFlRWJ1dEh0Mnh0aHhUSnhNMVJ4TjdBMTduZXU4WF92NWxvU0ZRdGRsRWdoQ251U29nQ1ZzdXBhaUFtSHBfM1FZQzJCQQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Back to School offer for students | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T12:24:59+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUlvYlhqSGxqLUJtNU1pbEp2M3FPQmlsaHRPQTNpX3p0V3NlMTRfTkE1bExFWmVCWWcyemJEMU1vWDF4am9fOFdQdXFlRWJ1dEh0Mnh0aHhUSnhNMVJ4TjdBMTduZXU4WF92NWxvU0ZRdGRsRWdoQ251U29nQ1ZzdXBhaUFtSHBfM1FZQzJCQQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T12:24:59+00:00",
-          "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "db5f01a34d3192d1ed2e308a",
-      "topic": "ai",
-      "title": "Buying and redeeming OpenAI gift cards - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1ZGbUJBYWh2aHNYRmM5R1FtMTBRR0ZQUDNzTktucVJsNGJFWDRreFFlVEJmcGRQMEhpdnc5Q3B1dHpWYi1RdERkVzRLZkVnNjlyYlByd1ZzN3JEdlZzNEJUVm5VMTV4endDOF9mZ2w3RkVOZWhyVHZ0cTc3VmZ4TnFLM25mUHV6VXJB?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Buying and redeeming OpenAI gift cards OpenAI Help Center",
-      "published_utc": "2026-12-17T11:58:38+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1ZGbUJBYWh2aHNYRmM5R1FtMTBRR0ZQUDNzTktucVJsNGJFWDRreFFlVEJmcGRQMEhpdnc5Q3B1dHpWYi1RdERkVzRLZkVnNjlyYlByd1ZzN3JEdlZzNEJUVm5VMTV4endDOF9mZ2w3RkVOZWhyVHZ0cTc3VmZ4TnFLM25mUHV6VXJB?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T11:58:38+00:00",
-          "title": "Buying and redeeming OpenAI gift cards - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "321b0082c444962440129efd",
       "topic": "ai",
       "title": "GPT-Rosalind for life sciences research | OpenAI Help Center - OpenAI Help Center",
@@ -574,32 +496,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T17:09:54+00:00",
           "title": "GPT-Rosalind for life sciences research | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "bba2a2d31579c2d898670a70",
-      "topic": "ai",
-      "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T10:37:21+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzRLZXFxaVRRMVFGQ3BtWkFlNVRmNGJ1ZzQtZXM4SzNNQjdYWmF6bHUyWDdNbm5udHgyOVFKMmVreVFGdzlUN2kwWXFFam5MWHJGLW1kcmVKMUhKX1pub3VQWWQ4ckxSWmpiTWVSNmc0TF84N1RSVm5MZVlqRjB3eQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T10:37:21+00:00",
-          "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -656,32 +552,6 @@
       ]
     },
     {
-      "id": "57ec77d9806bab4a1d9f3c86",
-      "topic": "ai",
-      "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Managing ChatGPT Sites for your workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T02:39:30+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T02:39:30+00:00",
-          "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "c5af620bdd030c883b0b69c3",
       "topic": "ai",
       "title": "Unified Claude Coverage for HIPAA customers - Claude Help Center",
@@ -730,6 +600,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T00:27:50+00:00",
           "title": "Set up and manage the new unified Claude experience for your Enterprise organization | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "a2093997d5766bf9a38eaea9",
+      "topic": "ai",
+      "title": "Manage plugins for your organization | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3Q0ZGpOYWFWMEQzSzdUdF9FOFlHMnF6V0pvRF82Z0xwTFBFQm1UbXhudXpER0pweU1WOUVMNF9sMklSWlZBaDVIdVY3b3ZTRjN5NUxNNHlpQ3otdENLc2ZFTXBTY0RVZG9ZSFFkM0FJVlJfOEVRMFJ4WWQ3MTBNMHc3YV9TM0E5WWxXaA?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Manage plugins for your organization | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-17T01:01:06+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3Q0ZGpOYWFWMEQzSzdUdF9FOFlHMnF6V0pvRF82Z0xwTFBFQm1UbXhudXpER0pweU1WOUVMNF9sMklSWlZBaDVIdVY3b3ZTRjN5NUxNNHlpQ3otdENLc2ZFTXBTY0RVZG9ZSFFkM0FJVlJfOEVRMFJ4WWQ3MTBNMHc3YV9TM0E5WWxXaA?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:01:06+00:00",
+          "title": "Manage plugins for your organization | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "db71595a42a8630907690410",
+      "topic": "pc",
+      "title": "HP - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HVlFiNFZ6b2J1SWpDc2xKM3JjNVFyRU90QnZ0bTRLUW1mRTdBMUpLSlBVdnUyX2dqdjhYUmJRdFJVUnBiZ0VvSFFhM3BjbUFaNEZZZ0s1UEJjUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "HP - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HVlFiNFZ6b2J1SWpDc2xKM3JjNVFyRU90QnZ0bTRLUW1mRTdBMUpLSlBVdnUyX2dqdjhYUmJRdFJVUnBiZ0VvSFFhM3BjbUFaNEZZZ0s1UEJjUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "HP - Free download and install on Windows - Microsoft Store"
         }
       ]
     },
@@ -838,6 +760,32 @@
       ]
     },
     {
+      "id": "55604b6fa724ef681168063e",
+      "topic": "pc",
+      "title": "Lively Wallpaper - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtRFI0OWU1ZlhMZUxFTmVUM2s4MVJGNEgtbXJkaTdlVVBrRkREV2Y5OFk1ZVZpbHRVaExKcmtodnczWnFsZkgtSDlWTmJCekEyS09jZ0x0SkFaQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Lively Wallpaper - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtRFI0OWU1ZlhMZUxFTmVUM2s4MVJGNEgtbXJkaTdlVVBrRkREV2Y5OFk1ZVZpbHRVaExKcmtodnczWnFsZkgtSDlWTmJCekEyS09jZ0x0SkFaQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Lively Wallpaper - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
       "id": "3a9cd8324ef01a85d19a7fc1",
       "topic": "ai",
       "title": "Auto-join for ChatGPT Business workspaces - OpenAI Help Center",
@@ -871,7 +819,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T11:02:34+00:00",
+      "published_utc": "2026-12-16T17:06:41+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -884,34 +832,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T11:02:34+00:00",
+          "published_utc": "2026-12-16T17:06:41+00:00",
           "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "5803f9c965cc939904fb9a7a",
-      "topic": "ai",
-      "title": "Bidding strategies and pricing for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeFhsVXVxVFdsVEpsRjJTU2pCUEpHdXJxeXZpNGJNTmRsNTBocmhjVUw4Y1dpWUE3RUlwU2xrUjgxTDE0U29kaWplNktjazRDaVFVYTB6ZHhPN0dWTWtHeERQVjhQSEg1NmxNcjVPYzF3bmJvN3ozaHU5emp0Q3dPcDJjY2t6SGlHQkV1NFctWG9mTXYydXc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Bidding strategies and pricing for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T12:45:04+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeFhsVXVxVFdsVEpsRjJTU2pCUEpHdXJxeXZpNGJNTmRsNTBocmhjVUw4Y1dpWUE3RUlwU2xrUjgxTDE0U29kaWplNktjazRDaVFVYTB6ZHhPN0dWTWtHeERQVjhQSEg1NmxNcjVPYzF3bmJvN3ozaHU5emp0Q3dPcDJjY2t6SGlHQkV1NFctWG9mTXYydXc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T12:45:04+00:00",
-          "title": "Bidding strategies and pricing for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -949,7 +871,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T14:29:22+00:00",
+      "published_utc": "2026-12-17T11:59:43+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -962,7 +884,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T14:29:22+00:00",
+          "published_utc": "2026-12-17T11:59:43+00:00",
           "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1072,6 +994,32 @@
       ]
     },
     {
+      "id": "b605db627903a478541fd7e1",
+      "topic": "ai",
+      "title": "Claiming ChatGPT Business winback credits - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczRUNkd5akFUQ0lIWVp1VFVGRnpCMmlGMnZYX1NTalU2VXhtTEw4Y2x2Zl9IczhsN1JnbUd6cDlXcE4wODFCUkVvX1diMHhaQUxfNVJfU3RSaHZNR0w4M0RGU0hJMmNSeUR3dzB2OGNiSWFOY293RXAwejZsbjZHdEtsTklYREJVblFLTFFCSQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Claiming ChatGPT Business winback credits OpenAI Help Center",
+      "published_utc": "2026-12-17T09:58:18+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczRUNkd5akFUQ0lIWVp1VFVGRnpCMmlGMnZYX1NTalU2VXhtTEw4Y2x2Zl9IczhsN1JnbUd6cDlXcE4wODFCUkVvX1diMHhaQUxfNVJfU3RSaHZNR0w4M0RGU0hJMmNSeUR3dzB2OGNiSWFOY293RXAwejZsbjZHdEtsTklYREJVblFLTFFCSQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T09:58:18+00:00",
+          "title": "Claiming ChatGPT Business winback credits - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "922b5fb581ed92f9e51d1767",
       "topic": "ai",
       "title": "Setting up a Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center",
@@ -1079,7 +1027,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Setting up a Business Agent in Ads Manager | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T12:54:57+00:00",
+      "published_utc": "2026-12-16T18:51:13+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1092,7 +1040,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T12:54:57+00:00",
+          "published_utc": "2026-12-16T18:51:13+00:00",
           "title": "Setting up a Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1105,7 +1053,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Claiming ad credits for your ChatGPT Business workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T09:37:25+00:00",
+      "published_utc": "2026-12-17T13:13:46+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1118,7 +1066,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T09:37:25+00:00",
+          "published_utc": "2026-12-17T13:13:46+00:00",
           "title": "Claiming ad credits for your ChatGPT Business workspace | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1146,6 +1094,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T01:46:10+00:00",
           "title": "Creating ads in Ads Manager | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "4aff610b46175f6cfa2c50c5",
+      "topic": "pc",
+      "title": "Micron's First Quarter 2027 Financial Call - Micron Investor Relations",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOC1TM3hPX0d5eDNpQk4wU0dkVTVHNFhGZG42QUpwc0pZeElLenVsbzJGcUhKLXloMFFGckMzLUN0bmZTYzNvUzlFX1dhbGNlZGRNXzV3TDBvY1IxTktKdVRMdGlQcVdNZE9qWmxZV1Q3RVRvVFNYU2dvNnc0QjlJMEJidXJMQjZpSGVuZzRRZUFQWkNEdDlCV3BBUmd6cm9JXzNuanZLVkdLTzJmTkJRRkxzSm5WaktCS0VkWUVtcVpieDRueHc?oc=5",
+      "source": "Micron",
+      "publisher": "Micron Investor Relations",
+      "description": "Micron's First Quarter 2027 Financial Call Micron Investor Relations",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOC1TM3hPX0d5eDNpQk4wU0dkVTVHNFhGZG42QUpwc0pZeElLenVsbzJGcUhKLXloMFFGckMzLUN0bmZTYzNvUzlFX1dhbGNlZGRNXzV3TDBvY1IxTktKdVRMdGlQcVdNZE9qWmxZV1Q3RVRvVFNYU2dvNnc0QjlJMEJidXJMQjZpSGVuZzRRZUFQWkNEdDlCV3BBUmd6cm9JXzNuanZLVkdLTzJmTkJRRkxzSm5WaktCS0VkWUVtcVpieDRueHc?oc=5",
+          "source": "Micron",
+          "publisher": "Micron Investor Relations",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Micron's First Quarter 2027 Financial Call - Micron Investor Relations"
         }
       ]
     },
@@ -1198,32 +1172,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T23:21:15+00:00",
           "title": "Google Workspace SSO setup - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "4747d2cd3f4f275bad6b1fdf",
-      "topic": "ai",
-      "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dVM1BlZXFYcVRmeHZwMVBSeVcxV3FwQmFoZkM3TDhrWTFsRDF6ZFlIS3NNc0pUNVV3akxpRGJKLWkzbHZ4MUxrZ2lGd0NjNzJXQUs2MWx4LXI0MzM2U2JnZXM1eDZWSk1zM3o1cUhxN2Jxb1VwMWlYMDczVUw2djM0VktHbkYxYjN4OVZxNTlKUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak Trusted Access requirements OpenAI Help Center",
-      "published_utc": "2026-12-17T00:41:23+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dVM1BlZXFYcVRmeHZwMVBSeVcxV3FwQmFoZkM3TDhrWTFsRDF6ZFlIS3NNc0pUNVV3akxpRGJKLWkzbHZ4MUxrZ2lGd0NjNzJXQUs2MWx4LXI0MzM2U2JnZXM1eDZWSk1zM3o1cUhxN2Jxb1VwMWlYMDczVUw2djM0VktHbkYxYjN4OVZxNTlKUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T00:41:23+00:00",
-          "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center"
         }
       ]
     },
@@ -1332,28 +1280,28 @@
       ]
     },
     {
-      "id": "07d22ca86abff522993dd50c",
+      "id": "9c2a7ec685809905212ee4c8",
       "topic": "ai",
-      "title": "G20 leaders diverge from Trump, US and China discuss trade - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
       "source": "Reuters AI",
       "publisher": "Reuters",
-      "description": "G20 leaders diverge from Trump, US and China discuss trade Reuters",
-      "published_utc": "2026-12-16T16:28:46+00:00",
+      "description": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? Reuters",
+      "published_utc": "2026-12-17T11:21:30+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVjdJRkQtNDFjdGxQSElIR0lIbU1ZYUF5T1plekdra1NENG1OVVdSeGlveTNYT0FZYjREUHVBbzAxR0JFWVRzNTVZYjZjekRqc3hUN1BHWG9BUWNVRGFlMThBQnJibDNkMURtWUJUWnNZbFl4ckRwdnZ4dnpSZW5JOTQzN3h5X2F6TnU4ODBkTGJYMEMtZGREaGlyTFhqSUxKNmQ4aHhaWDFlYVA1RDFzdFdR?oc=5",
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T16:28:46+00:00",
-          "title": "G20 leaders diverge from Trump, US and China discuss trade - Reuters"
+          "published_utc": "2026-12-17T11:21:30+00:00",
+          "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters"
         }
       ]
     },
@@ -3059,32 +3007,6 @@
       ]
     },
     {
-      "id": "7df40187e97e6721def6b9f7",
-      "topic": "ai",
-      "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "source": "The Verge",
-      "publisher": "The Verge",
-      "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest […]",
-      "published_utc": "2026-12-16T17:26:06+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-          "source": "The Verge",
-          "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-16T17:26:06+00:00",
-          "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas"
-        }
-      ]
-    },
-    {
       "id": "d6eece6fe0c4168cd94c65df",
       "topic": "ai",
       "title": "OpenAI thinks AI agents need to get simpler",
@@ -4276,6 +4198,32 @@
       ]
     },
     {
+      "id": "cb4e1eb431ea166c2f46f325",
+      "topic": "ai",
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Four US states sue American, Chinese AI giants, demand independent safety oversight Reuters",
+      "published_utc": "2026-12-16T22:47:57+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T22:47:57+00:00",
+          "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters"
+        }
+      ]
+    },
+    {
       "id": "8acb64b23e2c0d7b33f03782",
       "topic": "ai",
       "title": "What does Trump's new power over the Copyright Office mean for AI? - Reuters",
@@ -4491,7 +4439,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "published_utc": "2026-12-16T23:23:50+00:00",
+      "published_utc": "2026-12-17T03:34:28+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -4504,7 +4452,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-16T23:23:50+00:00",
+          "published_utc": "2026-12-17T03:34:28+00:00",
           "title": "Gemini agent is widely rolling out in 4 countries for free"
         }
       ],
@@ -6144,32 +6092,6 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
-    },
-    {
-      "id": "d3402186aea09cb550a41f54",
-      "topic": "ai",
-      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US Reuters",
-      "published_utc": "2026-12-17T00:05:00+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T00:05:00+00:00",
-          "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters"
-        }
-      ]
     },
     {
       "id": "095d08a6c7576393679b23a0",
@@ -10486,6 +10408,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6f8e03278caa",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmcGdfSXk2ZDhsUnFMcFhKQUpma2p2TEstcEpnXzlNTmxKQVRDV3VhcC1wQW5qNEZ0bnB3alBUT2ZkZzZvQzhHLUJ6VjI4M2kyTFpFVXhVd29GUmZ4Z1JzREtQNWdiWGczUS1USA?oc=5",
@@ -14178,6 +14101,32 @@
       ]
     },
     {
+      "id": "048e0e5a5a2faa24d7f610e1",
+      "topic": "ai",
+      "title": "Hollywood roared back in 2026 as media underwent transformation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXc2MWREc2hIWVNlTDFOdVpETXFmT1g1eFBpVjdMZ3d4RTc4ZExYRGNUbmFXLVU0WTZnRmZiUnFqeXU4UEtHYzdyd293bm5CbjBXeXZvc183RHAyekQxRFRjRzV5ODRXbFFwVWVwMHBHNFpUSVdwNl92d1ZxWG1aVDhKdEFoVmhWRS03R1ZiOXRlX0ZGRnBXdmhQTHFWbjJTWFVwVkh6NkFaeFc2QUlUWDhRMFd6Q0FV?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Hollywood roared back in 2026 as media underwent transformation Reuters",
+      "published_utc": "2026-12-17T11:18:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXc2MWREc2hIWVNlTDFOdVpETXFmT1g1eFBpVjdMZ3d4RTc4ZExYRGNUbmFXLVU0WTZnRmZiUnFqeXU4UEtHYzdyd293bm5CbjBXeXZvc183RHAyekQxRFRjRzV5ODRXbFFwVWVwMHBHNFpUSVdwNl92d1ZxWG1aVDhKdEFoVmhWRS03R1ZiOXRlX0ZGRnBXdmhQTHFWbjJTWFVwVkh6NkFaeFc2QUlUWDhRMFd6Q0FV?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:18:00+00:00",
+          "title": "Hollywood roared back in 2026 as media underwent transformation - Reuters"
+        }
+      ]
+    },
+    {
       "id": "b1df5445ea15dd6003bbedb2",
       "topic": "ai",
       "title": "How do I change the email address associated with my account? | Claude Help Center - Claude Help Center",
@@ -15034,6 +14983,683 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T19:55:00+00:00",
           "title": "Google adds music and sound effects to Gemini Notebook’s AI podcasts - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "274846df8a2a9fec622d698c",
+      "topic": "pc",
+      "title": "Nvidia shifts some of Healthcare VP Powell's duties to Rory Kelleher, source says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3NmVzdUeXVhUWtuVDNGUHJpcGx5R2VBR25JeUFsZVQ2MVNqX21LWGhPTkd4NGtGLWoyc2hMaHpzU1pvUW1kMld6dHpFcHZMQzZLcXN2UHBVWkRLSnZKUUlCVWx1R0p4NFpzRXB3U2NpWmV3WXUtYXE5RnV0R1NpNmVrNUtIb05LMDdYQ29Ib0VSTUVEZERtT1Z0X2lVVzJmX0h4VUtveTZPQUtUazFoM25Uck1uNVhfbWhR?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Nvidia shifts some of Healthcare VP Powell's duties to Rory Kelleher, source says Reuters",
+      "published_utc": "2026-12-16T18:15:55+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3NmVzdUeXVhUWtuVDNGUHJpcGx5R2VBR25JeUFsZVQ2MVNqX21LWGhPTkd4NGtGLWoyc2hMaHpzU1pvUW1kMld6dHpFcHZMQzZLcXN2UHBVWkRLSnZKUUlCVWx1R0p4NFpzRXB3U2NpWmV3WXUtYXE5RnV0R1NpNmVrNUtIb05LMDdYQ29Ib0VSTUVEZERtT1Z0X2lVVzJmX0h4VUtveTZPQUtUazFoM25Uck1uNVhfbWhR?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:15:55+00:00",
+          "title": "Nvidia shifts some of Healthcare VP Powell's duties to Rory Kelleher, source says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "0e30aa1f5b9527f757b832e8",
+      "topic": "ai",
+      "title": "Brunello Cucinelli, Loro Piana probe reported cyberattack on Italian luxury firms - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1A5UlVZcjFBSnlYQm1RZ2JZUkxjUTQyZ0xfRk1pS21oOV9GRmFZWllwbGtqZUo2ak1iMGk0VkoxeGpLbWZhaVk0ZkVBVkxHa2VRM0pUSXZ3cjVFSGprWG5uVm5XQWZFbW9pd1Y0MWtKZFVPTEtQZTZVVUlFRzMtZ0FmeTFMeGU4a0ducEthZDRaQnhrZWo4LTZnUlJ0T1FGN3hxcQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Brunello Cucinelli, Loro Piana probe reported cyberattack on Italian luxury firms Reuters",
+      "published_utc": "2026-12-16T18:26:17+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1A5UlVZcjFBSnlYQm1RZ2JZUkxjUTQyZ0xfRk1pS21oOV9GRmFZWllwbGtqZUo2ak1iMGk0VkoxeGpLbWZhaVk0ZkVBVkxHa2VRM0pUSXZ3cjVFSGprWG5uVm5XQWZFbW9pd1Y0MWtKZFVPTEtQZTZVVUlFRzMtZ0FmeTFMeGU4a0ducEthZDRaQnhrZWo4LTZnUlJ0T1FGN3hxcQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:26:17+00:00",
+          "title": "Brunello Cucinelli, Loro Piana probe reported cyberattack on Italian luxury firms - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "78c346244c6514285938a4e9",
+      "topic": "pc",
+      "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory - Micron Investor Relations",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVTRCRWpmRklvTkdwTmROeFRiZW1VenIzbGc2OXRyVU1GdEluUzdEUEVGTnVRYUdDNWRMVXBpQkViSUI0ODdhQ0YtM2xRc0M4QlMtbUdkZVBsY2V1c0R3clM3Y2dFX0RWVXRvcm5QR1ltWmtoaklGdkw4ZGhMeC1wdEtvSjJ1QjB0NFJPc3drRHF1RWtwbDFTU3hFdVhyVlRGSU1IeTFZNXhlUTQ0T3NUekFGcThnLV9wT0d5d2RMWjRrdlZhdDE4M1p1bHkyQXJITE80TlJlRmZyN2p6V2FzNThqT3N0MXRWTV93Y1ZlNFZfX0p3c25FN0FkUVJJMi1zM0VxZjRlYmN3WGd2?oc=5",
+      "source": "Micron",
+      "publisher": "Micron Investor Relations",
+      "description": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory Micron Investor Relations",
+      "published_utc": "2026-12-17T14:21:53+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVTRCRWpmRklvTkdwTmROeFRiZW1VenIzbGc2OXRyVU1GdEluUzdEUEVGTnVRYUdDNWRMVXBpQkViSUI0ODdhQ0YtM2xRc0M4QlMtbUdkZVBsY2V1c0R3clM3Y2dFX0RWVXRvcm5QR1ltWmtoaklGdkw4ZGhMeC1wdEtvSjJ1QjB0NFJPc3drRHF1RWtwbDFTU3hFdVhyVlRGSU1IeTFZNXhlUTQ0T3NUekFGcThnLV9wT0d5d2RMWjRrdlZhdDE4M1p1bHkyQXJITE80TlJlRmZyN2p6V2FzNThqT3N0MXRWTV93Y1ZlNFZfX0p3c25FN0FkUVJJMi1zM0VxZjRlYmN3WGd2?oc=5",
+          "source": "Micron",
+          "publisher": "Micron Investor Relations",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:21:53+00:00",
+          "title": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory - Micron Investor Relations"
+        }
+      ]
+    },
+    {
+      "id": "985e9a24c2ff6f89d41f42eb",
+      "topic": "pc",
+      "title": "Applied Physics ML Research Intern - Summer 2027 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sb3BweUdsRV83UURyZlJJZktLSTRISEdmRWtnSW02bWhpMm5RV3NYT1pPaVJXbmhiQnpNTzg4MlEzdlA4Y3UxSy1OLW0yRXdUSF83dW9ibzZZMDZheW1TWmpMVWpnVkY3Q3RQRFZTcEtfLUlWbGxtb0lpaw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Applied Physics ML Research Intern - Summer 2027 NVIDIA",
+      "published_utc": "2026-12-17T07:47:57+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6f8e03278caa",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sb3BweUdsRV83UURyZlJJZktLSTRISEdmRWtnSW02bWhpMm5RV3NYT1pPaVJXbmhiQnpNTzg4MlEzdlA4Y3UxSy1OLW0yRXdUSF83dW9ibzZZMDZheW1TWmpMVWpnVkY3Q3RQRFZTcEtfLUlWbGxtb0lpaw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T07:47:57+00:00",
+          "title": "Applied Physics ML Research Intern - Summer 2027 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "69ed367615d20f76d2709a46",
+      "topic": "pc",
+      "title": "Senior Account Program Manager, EMEAI Creative Operations - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5OTlQWEFuMHF4UTdDbjgxNHd5a1MwZldsSUF4MWNidWd0NkowQzFuZVZXby1iSG1lLVBFT29lSk1RVzJzVUpsZlhPQTJ3UEswYnl3TzBwVGE0cS1nS2RHeG9kZ194SGJTVXpkaG8xcWY2Zkhn?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Account Program Manager, EMEAI Creative Operations NVIDIA",
+      "published_utc": "2026-12-16T22:34:23+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5OTlQWEFuMHF4UTdDbjgxNHd5a1MwZldsSUF4MWNidWd0NkowQzFuZVZXby1iSG1lLVBFT29lSk1RVzJzVUpsZlhPQTJ3UEswYnl3TzBwVGE0cS1nS2RHeG9kZ194SGJTVXpkaG8xcWY2Zkhn?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T22:34:23+00:00",
+          "title": "Senior Account Program Manager, EMEAI Creative Operations - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "f63dffdecd628d53c1a30b6d",
+      "topic": "pc",
+      "title": "Bulk Atac-seq Low Coverage 1M Reads - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlkxYUNLdHREdXF1U2RKTHhjNUJHMzkycVU5cXh0RW1aaFZ4LXBXZjlRN2JMTDVrZVREd3RXSnIxQ2dwZllGXzBXYjNZaDJDVVVyV1pZSEV6RkJlb1VCTUswd2pZLUZnMnJtOTdobjBPaHc5SGlJNXhlMmNjeEtvbkxrS21XaC1fU3RsOVdiV3FfdDQz?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Bulk Atac-seq Low Coverage 1M Reads NVIDIA",
+      "published_utc": "2026-12-17T12:03:51+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTlkxYUNLdHREdXF1U2RKTHhjNUJHMzkycVU5cXh0RW1aaFZ4LXBXZjlRN2JMTDVrZVREd3RXSnIxQ2dwZllGXzBXYjNZaDJDVVVyV1pZSEV6RkJlb1VCTUswd2pZLUZnMnJtOTdobjBPaHc5SGlJNXhlMmNjeEtvbkxrS21XaC1fU3RsOVdiV3FfdDQz?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T12:03:51+00:00",
+          "title": "Bulk Atac-seq Low Coverage 1M Reads - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "788025c1c13b5a8aee6f8d6e",
+      "topic": "smartphones",
+      "title": "Google Pixel 11 Pro Fold: Price, Pros & Cons, and Is It Worth It? - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tcWlxWWQ1VzBpdG9hU1pYRjV4MmRtcVFqQURxbmZsMDl0LVB3Qk1xbVdhcm1kUmhUbkI4dmJsS0pEUklVTGRuRVYxb2ZRQ3JReGxGV2U2eFJfZEpDYkZaNzhYMkZ4QjJlV1ZzclcwREVsczZP?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Google Pixel 11 Pro Fold: Price, Pros & Cons, and Is It Worth It? Android Authority",
+      "published_utc": "2026-12-16T16:26:42+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tcWlxWWQ1VzBpdG9hU1pYRjV4MmRtcVFqQURxbmZsMDl0LVB3Qk1xbVdhcm1kUmhUbkI4dmJsS0pEUklVTGRuRVYxb2ZRQ3JReGxGV2U2eFJfZEpDYkZaNzhYMkZ4QjJlV1ZzclcwREVsczZP?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T16:26:42+00:00",
+          "title": "Google Pixel 11 Pro Fold: Price, Pros & Cons, and Is It Worth It? - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "9a82329feeb1f8e98e8595d3",
+      "topic": "pc",
+      "title": "Wafer Process/ Product Engineer in Hsinchu, Taiwan | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ha2t5anI5WnRJaC1oWWNheHRxaDNRY0ZVSU13MEZMQ3dINXd3TnR4b2h1cXRESEw0LXV1Rkl0azVtRzRSLWhjX3liekNfV3VuLVE0QVVUaG9lVUkxTXo2THNnRi1QdlZYY3RqRA?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Wafer Process/ Product Engineer in Hsinchu, Taiwan | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-17T01:27:13+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ha2t5anI5WnRJaC1oWWNheHRxaDNRY0ZVSU13MEZMQ3dINXd3TnR4b2h1cXRESEw0LXV1Rkl0azVtRzRSLWhjX3liekNfV3VuLVE0QVVUaG9lVUkxTXo2THNnRi1QdlZYY3RqRA?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:27:13+00:00",
+          "title": "Wafer Process/ Product Engineer in Hsinchu, Taiwan | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "1ece2ee80b71fdd6d7024a54",
+      "topic": "pc",
+      "title": "Director, Engineering Operations & Sustaining in Santa Clara, California | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wZTEzZjRoY3J2Z21NU1RSSmtJcFo2U1E4UTF4WVlQckhFTWhQT1gtTlVQNFU2UnFlTmlwVUR6VkZkcGlLX2laYnNCX3EtSXVYUnYxd3V4d2hERVFOSC1TQUhSRE5NWWZRT193?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Director, Engineering Operations & Sustaining in Santa Clara, California | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-16T18:29:46+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wZTEzZjRoY3J2Z21NU1RSSmtJcFo2U1E4UTF4WVlQckhFTWhQT1gtTlVQNFU2UnFlTmlwVUR6VkZkcGlLX2laYnNCX3EtSXVYUnYxd3V4d2hERVFOSC1TQUhSRE5NWWZRT193?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:29:46+00:00",
+          "title": "Director, Engineering Operations & Sustaining in Santa Clara, California | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "de8b93f1d85172d31c089307",
+      "topic": "pc",
+      "title": "Staff Silicon Design Engineer in Penang, Malaysia | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95WHRnc3dWRm5EbmpEVFhRc0NpTWlLbVUyRUlYUUFadFNDNWE2WXJnWE42Zm9zbjlIbWpPMndMWlUxd240Nk5UZWJpdw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Staff Silicon Design Engineer in Penang, Malaysia | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-17T00:53:45+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95WHRnc3dWRm5EbmpEVFhRc0NpTWlLbVUyRUlYUUFadFNDNWE2WXJnWE42Zm9zbjlIbWpPMndMWlUxd240Nk5UZWJpdw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T00:53:45+00:00",
+          "title": "Staff Silicon Design Engineer in Penang, Malaysia | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "8a2fd06d5bcb2c10e6f6f3ed",
+      "topic": "pc",
+      "title": "Business Analytics, Planning & Reporting (BAPR) – Senior Finance Analyst - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxbm5jcEViZWF2LTJzZVdMUHcwNnJHeW1NUTdXcjB2MEY4LXIwVnNqTm80TmtWdmhWQlE3T21jQkVzVHltSWJsekI2bw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Business Analytics, Planning & Reporting (BAPR) – Senior Finance Analyst AMD",
+      "published_utc": "2026-12-17T01:14:17+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxbm5jcEViZWF2LTJzZVdMUHcwNnJHeW1NUTdXcjB2MEY4LXIwVnNqTm80TmtWdmhWQlE3T21jQkVzVHltSWJsekI2bw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:14:17+00:00",
+          "title": "Business Analytics, Planning & Reporting (BAPR) – Senior Finance Analyst - AMD"
+        }
+      ]
+    },
+    {
+      "id": "fa81909528d2a50ad20cde3a",
+      "topic": "pc",
+      "title": "Manager / Senior Manager, PCIe Transaction Layer Engineering in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96eUU5YVFyeTlDOURWMmQxS2dVdjQtV2RNZmxPX3JIeFp0Mk4wWnh5dkU2a1NobjBkUDBfVHpIRFBCLWw4Zjk0eTI1VXZxZ3gwMG5pYzhhTi1rRjZ0dU9BX1A0SkpQQ3QtZ0VPc3JB?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Manager / Senior Manager, PCIe Transaction Layer Engineering in MARKHAM, Canada | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-17T09:51:35+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96eUU5YVFyeTlDOURWMmQxS2dVdjQtV2RNZmxPX3JIeFp0Mk4wWnh5dkU2a1NobjBkUDBfVHpIRFBCLWw4Zjk0eTI1VXZxZ3gwMG5pYzhhTi1rRjZ0dU9BX1A0SkpQQ3QtZ0VPc3JB?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T09:51:35+00:00",
+          "title": "Manager / Senior Manager, PCIe Transaction Layer Engineering in MARKHAM, Canada | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "4fef5ee0fc6a5663cae10373",
+      "topic": "pc",
+      "title": "Compiler Validation Engineer in Bangalore, India | Advanced Micro Devices, Inc - AMD",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05NWZRX293dzh3cW9BeWpTbnBXQ2oxQVhYbDJLblVTRXhJR1B2NnNkTlZhelhqRG4yVnM0bEFQRDJzSDBzUmtUa1N6Q3RoalpMaDZUa1hQV2EwaXdnaWxqTTBJRU1JVXFXR29Z?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Compiler Validation Engineer in Bangalore, India | Advanced Micro Devices, Inc AMD",
+      "published_utc": "2026-12-17T10:03:50+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05NWZRX293dzh3cW9BeWpTbnBXQ2oxQVhYbDJLblVTRXhJR1B2NnNkTlZhelhqRG4yVnM0bEFQRDJzSDBzUmtUa1N6Q3RoalpMaDZUa1hQV2EwaXdnaWxqTTBJRU1JVXFXR29Z?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T10:03:50+00:00",
+          "title": "Compiler Validation Engineer in Bangalore, India | Advanced Micro Devices, Inc - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a5344aba8f0ba7f8dd22409e",
+      "topic": "pc",
+      "title": "Release Notes Intel® NPU Driver - Intel",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHBXSE1JWEwteDIwMUh5VTRvS25wMmszVVlPVU1kV2NRVHBjUDloTE1rTUw0NHU3NnZtdUpONHIyUlVNdEpoOWlNMGdpb3hpd1dZTmZMaFd5M1ctXzNUTXdIWC0taVYyQ2ZyQzcxa0d1NDlja1FfbTk5MEZZdHl5MWRYdEZwaXM?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Release Notes Intel® NPU Driver Intel",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHBXSE1JWEwteDIwMUh5VTRvS25wMmszVVlPVU1kV2NRVHBjUDloTE1rTUw0NHU3NnZtdUpONHIyUlVNdEpoOWlNMGdpb3hpd1dZTmZMaFd5M1ctXzNUTXdIWC0taVYyQ2ZyQzcxa0d1NDlja1FfbTk5MEZZdHl5MWRYdEZwaXM?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Release Notes Intel® NPU Driver - Intel"
+        }
+      ]
+    },
+    {
+      "id": "90baa747154061b2b3245735",
+      "topic": "pc",
+      "title": "Display Virtualization Drivers for Panther Lake-H - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUtteVp2UGpuVm5sdktSOWt5UU1iX19rdmV1RGkzcG8xeUtlY0xyLTRXMUpXcktLU3IxdHlBamRsVEx5ZlJWbF9iZ2c0cGJsa0h5QnJ0Q2N5b2pwaG1DcEJvbVk3TlVPZ3VvbXk0NmFuOUFMTDlCbDdKbVZ5OW94SWdMRFd5VkljUk16TXlqWUtnMUsxTEY1eFB2dGVjRjc4c1l4UWtGVUlNYzNHRjlmWGE0TVZ4NklF?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Display Virtualization Drivers for Panther Lake-H Intel",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUtteVp2UGpuVm5sdktSOWt5UU1iX19rdmV1RGkzcG8xeUtlY0xyLTRXMUpXcktLU3IxdHlBamRsVEx5ZlJWbF9iZ2c0cGJsa0h5QnJ0Q2N5b2pwaG1DcEJvbVk3TlVPZ3VvbXk0NmFuOUFMTDlCbDdKbVZ5OW94SWdMRFd5VkljUk16TXlqWUtnMUsxTEY1eFB2dGVjRjc4c1l4UWtGVUlNYzNHRjlmWGE0TVZ4NklF?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Display Virtualization Drivers for Panther Lake-H - Intel"
+        }
+      ]
+    },
+    {
+      "id": "b34b7197257b139a57bbe0de",
+      "topic": "pc",
+      "title": "Manuals for Intel® 64 and IA-32 Architectures - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWNfTThyTWZ3SUpQMWNpMUZfUXpaTXFwbWk0cU96cjJmR2JnME9NMVpFNnhGYmF0NnZvRFlQZjdldHBhb0drTFRSay14RWtMa2g4ZklxZ3VEeWFMZy1ZQzl0dWxuMHc4UFlnOEN2ME1mR2ZIM214Q0t5N2FfSlBrczZhRFJULXpFeWw0?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Manuals for Intel® 64 and IA-32 Architectures Intel",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeWNfTThyTWZ3SUpQMWNpMUZfUXpaTXFwbWk0cU96cjJmR2JnME9NMVpFNnhGYmF0NnZvRFlQZjdldHBhb0drTFRSay14RWtMa2g4ZklxZ3VEeWFMZy1ZQzl0dWxuMHc4UFlnOEN2ME1mR2ZIM214Q0t5N2FfSlBrczZhRFJULXpFeWw0?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Manuals for Intel® 64 and IA-32 Architectures - Intel"
+        }
+      ]
+    },
+    {
+      "id": "412d8ae278f51ba27f1d51e3",
+      "topic": "pc",
+      "title": "Your Workbook, Your Call: Review, Filter, and Undo - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVm83Zl9kdlgtenk4WnY1bDhxRzZyQ3p2NHJuY2RScnZUbkt3RHZyLURBV0tjS3VYLWg2T25scVhqQjFDclJEV3dVaXpocVIzMVNYQUxSY194TGk5bEtxVjZnSDNNaHExZW9VR2ZFV3hRRHAxY1Rxd2tOT1Rqc3lMTjFrUFRIWXhNWURaRXVWLTV1TXpvVEZEalVXTHRmNFBTVkpraUViV0s?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Your Workbook, Your Call: Review, Filter, and Undo Microsoft Community Hub",
+      "published_utc": "2026-12-16T19:58:52+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVm83Zl9kdlgtenk4WnY1bDhxRzZyQ3p2NHJuY2RScnZUbkt3RHZyLURBV0tjS3VYLWg2T25scVhqQjFDclJEV3dVaXpocVIzMVNYQUxSY194TGk5bEtxVjZnSDNNaHExZW9VR2ZFV3hRRHAxY1Rxd2tOT1Rqc3lMTjFrUFRIWXhNWURaRXVWLTV1TXpvVEZEalVXTHRmNFBTVkpraUViV0s?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T19:58:52+00:00",
+          "title": "Your Workbook, Your Call: Review, Filter, and Undo - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "f5c79e467bacc4a2a129b60c",
+      "topic": "pc",
+      "title": "Lenovo Vantage - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbmNJWG53WXJHZm5mRkxtWnF1ejljNUFnMnI3amQtZk9WQzZaNG5xaG4tbEdTN3lyYmdnNEJiLUlGUG9hV3JjZ2haQTV1SkNWb01Md09mLTZ3QQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Lenovo Vantage - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbmNJWG53WXJHZm5mRkxtWnF1ejljNUFnMnI3amQtZk9WQzZaNG5xaG4tbEdTN3lyYmdnNEJiLUlGUG9hV3JjZ2haQTV1SkNWb01Md09mLTZ3QQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Lenovo Vantage - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "1b0121a6b473d583738a7cd2",
+      "topic": "pc",
+      "title": "Microsoft PC Manager - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZdUFNMlNrYXM3b0hNcm01U3NDT2h5Tlg4b29xbmplNVVPSGdIUTEtYUJINDBZTjk4SjJiTW9scVVfbEdVcmVORDJNYWRDXzJrUHA2WEExWXZrQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Microsoft PC Manager - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZdUFNMlNrYXM3b0hNcm01U3NDT2h5Tlg4b29xbmplNVVPSGdIUTEtYUJINDBZTjk4SjJiTW9scVVfbEdVcmVORDJNYWRDXzJrUHA2WEExWXZrQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Microsoft PC Manager - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "9322d73b8047d59908d6eb72",
+      "topic": "pc",
+      "title": "Create custom detection rules in Microsoft Defender XDR - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdGZ5WWVpNGNVeThNWnJVeVdlejdUeWZUTjRrUElqeVFmeUNUbjBfYzNyUzFMUDFaNXdPekl5THliWG9NVUlSMl9ZVTRzeEt4NlhKb2Z2M1pWVUJidGl0QU1pbTZad0p6ZkMwMDhmSk5YVlFTamNjWg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Create custom detection rules in Microsoft Defender XDR Microsoft Learn",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SdGZ5WWVpNGNVeThNWnJVeVdlejdUeWZUTjRrUElqeVFmeUNUbjBfYzNyUzFMUDFaNXdPekl5THliWG9NVUlSMl9ZVTRzeEt4NlhKb2Z2M1pWVUJidGl0QU1pbTZad0p6ZkMwMDhmSk5YVlFTamNjWg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Create custom detection rules in Microsoft Defender XDR - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "6be51e7059820cfcba1241bf",
+      "topic": "pc",
+      "title": "Microsoft Clipchamp - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdkt4bHEweURrM2RuUnRZVi1xbjB6c2F4aUU5WEJTYmhpQk0teG5Wemh4ZmVnUVgzWmJNdjk2SVlBYW5fN3NoTktGYXFvcTBJZFlodXktbWJwUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Microsoft Clipchamp - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdkt4bHEweURrM2RuUnRZVi1xbjB6c2F4aUU5WEJTYmhpQk0teG5Wemh4ZmVnUVgzWmJNdjk2SVlBYW5fN3NoTktGYXFvcTBJZFlodXktbWJwUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Microsoft Clipchamp - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "f489335f76546c3a858d6659",
+      "topic": "pc",
+      "title": "Sailyn: Planner & Focus - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OWXZNeTVxbDM1ZkdoS3pWTm1XUGFXUF9ELXNJRTRuY1E2UEtVUmtZeDRUaTI1ZXlFbjh3ZUZxYTBsTFcwRTRnWXVLa1FkWk9xeEF1UkhXRGE1ZE8tUjdHVkRzZ3Y0ZElCeGNINnd3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Sailyn: Planner & Focus - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OWXZNeTVxbDM1ZkdoS3pWTm1XUGFXUF9ELXNJRTRuY1E2UEtVUmtZeDRUaTI1ZXlFbjh3ZUZxYTBsTFcwRTRnWXVLa1FkWk9xeEF1UkhXRGE1ZE8tUjdHVkRzZ3Y0ZElCeGNINnd3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Sailyn: Planner & Focus - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "6a4986ff21deae5609d5511f",
+      "topic": "pc",
+      "title": "ZFile on Ubuntu 24.04 - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObGhmb1ZrQnRnMjRqbnZPNlZNNnEtMkdxdWZGa3U0Nk8tRlkxZ09ucVpiSkZwWUt0ZF85dnp6ZVRoWVlrdG1ySWN5Y29HNndYb2g2clBkLWF4LWt5cHFlTkFZZzV3emtmellCZnk0ZUJzVzg0WC1XbVdndDE4WDZzeg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "ZFile on Ubuntu 24.04 Microsoft Marketplace",
+      "published_utc": "2026-12-17T02:52:34+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObGhmb1ZrQnRnMjRqbnZPNlZNNnEtMkdxdWZGa3U0Nk8tRlkxZ09ucVpiSkZwWUt0ZF85dnp6ZVRoWVlrdG1ySWN5Y29HNndYb2g2clBkLWF4LWt5cHFlTkFZZzV3emtmellCZnk0ZUJzVzg0WC1XbVdndDE4WDZzeg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T02:52:34+00:00",
+          "title": "ZFile on Ubuntu 24.04 - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "ca6a7a292b97f1829a335980",
+      "topic": "pc",
+      "title": "Sellfully: POS & Shop - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zVXl0NkM5enB2cklHMmh4Y3VYU0w4UUt5ODdCR2FlLWoxbHNzcXdMeHN5Nk1BNmZJaW0zdE1NVzNQc09ldjNEQ1lKNWF4SjFBOGxjUG5nd2xDYlJZMkhNM0NfYWFZM3lnRElQb1R3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Sellfully: POS & Shop - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zVXl0NkM5enB2cklHMmh4Y3VYU0w4UUt5ODdCR2FlLWoxbHNzcXdMeHN5Nk1BNmZJaW0zdE1NVzNQc09ldjNEQ1lKNWF4SjFBOGxjUG5nd2xDYlJZMkhNM0NfYWFZM3lnRElQb1R3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Sellfully: POS & Shop - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "9848d865737beffa1d80428a",
+      "topic": "pc",
+      "title": "Pool Forge - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yWVJmU29hWHQyT2hRdkd5ZjFtX2FIWTJrd3MxRXRfXzRfbldJMnJpQkRUZWhWMXJuNmdMYzNDY3U3bmFwcDBjcTk1UFhVMWxGLTBFcnJGeGtFNjlNenRYRlBUbzlJTzhKaXVuTVhB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Pool Forge - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yWVJmU29hWHQyT2hRdkd5ZjFtX2FIWTJrd3MxRXRfXzRfbldJMnJpQkRUZWhWMXJuNmdMYzNDY3U3bmFwcDBjcTk1UFhVMWxGLTBFcnJGeGtFNjlNenRYRlBUbzlJTzhKaXVuTVhB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Pool Forge - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "5690bef526ac8107e32f776d",
+      "topic": "ai",
+      "title": "How to create custom skills | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjJFb1R1TXpfV2diM090T3d3VGx1ZDVqNG9BVVo2VnZ3QWJFZEp4X1dDNkhUMWZ6eXZSTElnZUZsUlI1U3FDT21CaWhLcFhWQkJOSFE0c1hIZ2lVbktmczhpZVpZV0hUMHp3MXozNWlMYUcxWHhyaVNHWWc3RTlyVQ?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "How to create custom skills | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-17T01:01:47+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSjJFb1R1TXpfV2diM090T3d3VGx1ZDVqNG9BVVo2VnZ3QWJFZEp4X1dDNkhUMWZ6eXZSTElnZUZsUlI1U3FDT21CaWhLcFhWQkJOSFE0c1hIZ2lVbktmczhpZVpZV0hUMHp3MXozNWlMYUcxWHhyaVNHWWc3RTlyVQ?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:01:47+00:00",
+          "title": "How to create custom skills | Claude Help Center - Claude Help Center"
         }
       ]
     }

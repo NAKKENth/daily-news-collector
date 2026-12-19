@@ -1,5 +1,6 @@
 # ai / 2026-12-18 / 候補 51–100
 
+- [Google will soon let parents and schools block AI in search](https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search) — 9to5Google｜要確認｜2026-12-17T20:25:28+00:00 UTC｜feed_published
 - [Google ドキュメントとドライブ、モバイルアプリでも Markdown (.md) に対応。編集やプレビューが可能に](https://helentech.jp/news-google-docs-drive-mobile-adds-markdown-support-94976) — HelenTech｜要確認｜2026-12-18T05:16:06+00:00 UTC｜article_metadata
 - [Google 検索、ログインしないと 3 ページ目までの閲覧に制限。デスクトップ版のシークレットモードなどに影響](https://helentech.jp/news-google-search-desktop-requires-login-after-page-3-94992) — HelenTech｜要確認｜2026-12-18T07:35:07+00:00 UTC｜article_metadata
 - [Grok acusado em tribunal de incentivar apostas e dar instruções de suicídio](https://tugatech.com.pt/t96135-grok-acusado-em-tribunal-de-incentivar-apostas-e-dar-instrucoes-de-suicidio) — VideoCardz｜要確認｜2026-12-18T12:11:25+00:00 UTC｜feed_published
@@ -36,7 +37,7 @@
 - [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption) — The Verge｜要確認｜2026-12-17T15:00:00+00:00 UTC｜feed_published
 - [Silksong’s first expansion feels like a grand pirate adventure](https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review) — The Verge｜要確認｜2026-12-18T14:00:00+00:00 UTC｜feed_published
 - [Sketch co-founders launch Elyx, a free Mac app for designing with AI](https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators) — 9to5Mac｜要確認｜2026-12-17T17:10:24+00:00 UTC｜feed_published
-- [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it) — TechCrunch｜要確認｜2026-12-17T19:30:32+00:00 UTC｜feed_published
+- [Small pipes could be a big business — if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it) — TechCrunch｜要確認｜2026-12-17T19:30:32+00:00 UTC｜feed_published
 - [Spotify will let you stream your own uploaded music and podcast files anywhere](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing) — The Verge｜要確認｜2026-12-17T15:41:55+00:00 UTC｜feed_published
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — OpenAI｜要確認｜2026-12-18T11:30:00+00:00 UTC｜feed_published
 - [Suno’s new Spin feature lets users remix AI music without writing prompts](https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts) — TechCrunch｜要確認｜2026-12-17T17:30:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Thinking Machines opens Inkling Interaction playground](https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground) — TestingCatalog｜要確認｜2026-12-17T22:02:23+00:00 UTC｜feed_published
 - [TikTok fined $2 billion—largest yet under strict EU tech law](https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law) — Ars Technica｜要確認｜2026-12-17T18:46:25+00:00 UTC｜article_metadata
 - [TikTok fined $2B by EU over harmful impact of its ‘addictive design’](https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design) — TechCrunch｜要確認｜2026-12-17T15:14:50+00:00 UTC｜feed_published
-- [VW spinoff Scout Motors will build an off-road Audi for the US market](https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market) — TechCrunch｜要確認｜2026-12-17T21:03:48+00:00 UTC｜feed_published

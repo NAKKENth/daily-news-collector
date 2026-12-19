@@ -552,6 +552,32 @@
       ]
     },
     {
+      "id": "009e84362a92db6b129dc079",
+      "topic": "racing_games",
+      "title": "GC Auto Replay – automatic TV director for your replays 0.9.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmk2MXNDOW4xWThzOUlfVGc4NnhKSmRjZGhsRmVkUjZWMEtpeUhiZnpnSHNEZUlFOTVkdHNxTURzTHlIM002M3FFY3RzT2lHbUR2RUhWRkUzTkxweURiOGR5Y2J4eUJ4UWJEYV9WWENqTmpoVEJCRGZmYnV6M002ZEREejJiMHBRREpfZTEtalNaaVJ2dWJTdGsxMGNkNXhEajdTSEotSQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GC Auto Replay – automatic TV director for your replays 0.9.2 overtake.gg",
+      "published_utc": "2026-12-17T09:50:14+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmk2MXNDOW4xWThzOUlfVGc4NnhKSmRjZGhsRmVkUjZWMEtpeUhiZnpnSHNEZUlFOTVkdHNxTURzTHlIM002M3FFY3RzT2lHbUR2RUhWRkUzTkxweURiOGR5Y2J4eUJ4UWJEYV9WWENqTmpoVEJCRGZmYnV6M002ZEREejJiMHBRREpfZTEtalNaaVJ2dWJTdGsxMGNkNXhEajdTSEotSQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T09:50:14+00:00",
+          "title": "GC Auto Replay – automatic TV director for your replays 0.9.2 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "dab019dd3c5018d6703020d0",
       "topic": "racing_games",
       "title": "MXGP 26 - The Official Game - Steam",
@@ -4886,6 +4912,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "ハンドヘルド候補",
+      "possible_event_id": "4e4c871ce0f6",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44YmZtbHNWNXVINXZnSXl2Z0dHdVdObjBaR0VTT01TVjZiZk05SWFtZ3FYNW5VOV9NbTV3bFlKN2VXcWZtWGUxWXpZUm5wVzN6Zm0zUjFNV3ZFbWgzNUQzTVdBYUpLbUVZNUFyR2NCVTJVNkUyQmpSeXZwSHdHZw?oc=5",
@@ -5921,6 +5948,530 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T11:09:12+00:00",
           "title": "Hülkenberg special helmet Belgium GP 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d71867d9e0466dfe89626dc1",
+      "topic": "handhelds",
+      "title": "Pizza Vs. Skeletons on Steam Deck - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkRfd2FfSTB0TkhoZEpLVmgyOWRXbzNYeklWQUJVS0hUaVREMkVOeWxGVVh5X3VqVUFwZjZqdDdrYlVCVXZYN3dvbnhZQ0VvRHMtck5nVnJEMXg4VXRvNUtUSHh2cEtraWNmWGIzN1ZIbzE2UmFGUF9KSmc5WmpwWmljT2s4SFhkaWx1TXBlWFI0dHo1NTFsRw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Pizza Vs. Skeletons on Steam Deck Steam",
+      "published_utc": "2026-12-16T15:40:57+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkRfd2FfSTB0TkhoZEpLVmgyOWRXbzNYeklWQUJVS0hUaVREMkVOeWxGVVh5X3VqVUFwZjZqdDdrYlVCVXZYN3dvbnhZQ0VvRHMtck5nVnJEMXg4VXRvNUtUSHh2cEtraWNmWGIzN1ZIbzE2UmFGUF9KSmc5WmpwWmljT2s4SFhkaWx1TXBlWFI0dHo1NTFsRw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T15:40:57+00:00",
+          "title": "Pizza Vs. Skeletons on Steam Deck - Steam"
+        }
+      ]
+    },
+    {
+      "id": "19b3d9aaab26743414cd1655",
+      "topic": "handhelds",
+      "title": "Which is the best version of Dragon's Dogma 2? PS5 Pro, Switch 2, Xbox, PC, Steam Deck, and PS5 compared - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWHJKRVZsbk1oeFJvTXVBSWQ3bTU1Zzl1M3dxQXBabzZETC0zUlJ0RnczNFd1TTk5eWRCUlB4WVNzWXVBZ1gxdUdPd0xwX2lMZzQxclZjb2tzcXpEeXdRRXdaTmxhTTJnZEQtcDRFZUctb01wdVRWeGZla2h1UGt5U29STmVrX2JZMVgtOA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Which is the best version of Dragon's Dogma 2? PS5 Pro, Switch 2, Xbox, PC, Steam Deck, and PS5 compared Steam",
+      "published_utc": "2026-12-16T20:08:01+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "possible_event_id": "4e4c871ce0f6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWHJKRVZsbk1oeFJvTXVBSWQ3bTU1Zzl1M3dxQXBabzZETC0zUlJ0RnczNFd1TTk5eWRCUlB4WVNzWXVBZ1gxdUdPd0xwX2lMZzQxclZjb2tzcXpEeXdRRXdaTmxhTTJnZEQtcDRFZUctb01wdVRWeGZla2h1UGt5U29STmVrX2JZMVgtOA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T20:08:01+00:00",
+          "title": "Which is the best version of Dragon's Dogma 2? PS5 Pro, Switch 2, Xbox, PC, Steam Deck, and PS5 compared - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d3f611f1ce7e09bd743353af",
+      "topic": "handhelds",
+      "title": "\"One of the challenges with Metaphor was that the length of each battle could vary quite a bit\" - composer Shoji Meguro on Metaphor's orchestra tour, crafting the battle theme, and more - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlpQUlhwOEVuNmZGWlcydEpSaDlsT21vRm44SWJ5LUVNclZseWxlYmY0Wnc0S194OFJEbVducnNhYklncW9HaHBIZkI5VlU2ZVhoNUpUYXNobHdxUURYcXpDb1dkUjBFUFVqUWo3RjZtY2VGSUNWdkRnVExwbG40VTRvdTR0a1RGZV9DSA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "\"One of the challenges with Metaphor was that the length of each battle could vary quite a bit\" - composer Shoji Meguro on Metaphor's orchestra tour, crafting the battle theme, and more Steam",
+      "published_utc": "2026-12-17T05:36:06+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "055339373c71",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlpQUlhwOEVuNmZGWlcydEpSaDlsT21vRm44SWJ5LUVNclZseWxlYmY0Wnc0S194OFJEbVducnNhYklncW9HaHBIZkI5VlU2ZVhoNUpUYXNobHdxUURYcXpDb1dkUjBFUFVqUWo3RjZtY2VGSUNWdkRnVExwbG40VTRvdTR0a1RGZV9DSA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T05:36:06+00:00",
+          "title": "\"One of the challenges with Metaphor was that the length of each battle could vary quite a bit\" - composer Shoji Meguro on Metaphor's orchestra tour, crafting the battle theme, and more - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c4a01b9fafc1855800843d8f",
+      "topic": "handhelds",
+      "title": "Glitchmageddon is here! 🏟️ - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzdNcnBfaGtuX1lYbjQ2Tzg2VTlrMnVIWURSVlRlQUdEbm5YOHEzZTA5cGEwVi01V2NZNjkxdXB2ZjJwblBmdU5mNHBFTWQyVUNmNEl2RkF5MVhYeDZ3TVEwMUtZQll1OTJmeHB1QWpCOHY4eDViR3ZuXzdjZ0pWOXU3bk5tdHAyeUE?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Glitchmageddon is here! 🏟️ Steam",
+      "published_utc": "2026-12-17T13:58:22+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzdNcnBfaGtuX1lYbjQ2Tzg2VTlrMnVIWURSVlRlQUdEbm5YOHEzZTA5cGEwVi01V2NZNjkxdXB2ZjJwblBmdU5mNHBFTWQyVUNmNEl2RkF5MVhYeDZ3TVEwMUtZQll1OTJmeHB1QWpCOHY4eDViR3ZuXzdjZ0pWOXU3bk5tdHAyeUE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:58:22+00:00",
+          "title": "Glitchmageddon is here! 🏟️ - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e372efa28e8618189e5f189b",
+      "topic": "handhelds",
+      "title": "Steam Client Beta - Steam Client Beta - December 16th - Steam News - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mb1lhSXJibE14NjVaWUpQM2dFclJWVExnN3VPbmMweVJyT0pSYTRBc1pGclU0SVZTSWtUTDZoMGd3cTNkTndZaENRdW5ETUQ4dFJOV194VWtiaUZkOV9mczRlNnRCU3haamlDYXEtQVRZY3p2dVJuS0FOOFMtUQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Steam Client Beta - Steam Client Beta - December 16th - Steam News Steam",
+      "published_utc": "2026-12-16T20:14:36+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mb1lhSXJibE14NjVaWUpQM2dFclJWVExnN3VPbmMweVJyT0pSYTRBc1pGclU0SVZTSWtUTDZoMGd3cTNkTndZaENRdW5ETUQ4dFJOV194VWtiaUZkOV9mczRlNnRCU3haamlDYXEtQVRZY3p2dVJuS0FOOFMtUQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T20:14:36+00:00",
+          "title": "Steam Client Beta - Steam Client Beta - December 16th - Steam News - Steam"
+        }
+      ]
+    },
+    {
+      "id": "04636a9cba49fad6e2b66d77",
+      "topic": "handhelds",
+      "title": "Blue Protocol revival confirms release window for the stunning MMORPG - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXpHZXg1QjJycDg0RlhuZlFGaXgzWUdVeHlHVVpXRHdjXzdGUks4ajFyR3ZKdEJGRktsVEtFVEJER0tXYjBodkNoN2pvZ09nVmoxdzhaMkFveWZrSkxoTk5rbmRMQ3JFeVRGdWVCNUJ2Ulc5c2dnbDVfUUZBUHMwWGYtVXVlYlBzTk5j?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Blue Protocol revival confirms release window for the stunning MMORPG Steam",
+      "published_utc": "2026-12-16T20:33:16+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXpHZXg1QjJycDg0RlhuZlFGaXgzWUdVeHlHVVpXRHdjXzdGUks4ajFyR3ZKdEJGRktsVEtFVEJER0tXYjBodkNoN2pvZ09nVmoxdzhaMkFveWZrSkxoTk5rbmRMQ3JFeVRGdWVCNUJ2Ulc5c2dnbDVfUUZBUHMwWGYtVXVlYlBzTk5j?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T20:33:16+00:00",
+          "title": "Blue Protocol revival confirms release window for the stunning MMORPG - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7bce9a53e6849adb7d41e8ce",
+      "topic": "handhelds",
+      "title": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHZjYWxOdGZmNXBRT1Q5Q0FXY1QzQS1GdU9HLXR1S1VHRHhiUWxFRXU0S1AwdUkzUm0tRW9PaU50UTRQMTc1TjNkZG1wT2pOS0I4YkpjTllqS3dnRVRIOVRpSmlacFJhS1RUbFAxcVBfTDcxX2xkczM5Rk0tbzQybGV4VEFENUFwUGFJ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes Steam",
+      "published_utc": "2026-12-16T22:19:43+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "295acd9f1b68",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHZjYWxOdGZmNXBRT1Q5Q0FXY1QzQS1GdU9HLXR1S1VHRHhiUWxFRXU0S1AwdUkzUm0tRW9PaU50UTRQMTc1TjNkZG1wT2pOS0I4YkpjTllqS3dnRVRIOVRpSmlacFJhS1RUbFAxcVBfTDcxX2xkczM5Rk0tbzQybGV4VEFENUFwUGFJ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T22:19:43+00:00",
+          "title": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9d93ea1ead6dd315af5e889e",
+      "topic": "handhelds",
+      "title": "GamingOnLinux - Glory On Pluto is pure incremental space chaos with a new must-try demo and release date - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTB1eGhheWhielJwc2k2ai1INnhsSkFrYlRTZm9pQ3BaazdBSFUyRVJmRjVacGM0NHpxSF9WQ2R0Q1BSOHZTUklua3lFc2dRekZMZHpzdklJNW9PSE16a1FXUlZCOEhyYi1xWmUxdlh6YkpGVzF5TzE2ZjRRSGJsdm5zMVZvVmN4SnZSNg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - Glory On Pluto is pure incremental space chaos with a new must-try demo and release date Steam",
+      "published_utc": "2026-12-17T11:00:04+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTB1eGhheWhielJwc2k2ai1INnhsSkFrYlRTZm9pQ3BaazdBSFUyRVJmRjVacGM0NHpxSF9WQ2R0Q1BSOHZTUklua3lFc2dRekZMZHpzdklJNW9PSE16a1FXUlZCOEhyYi1xWmUxdlh6YkpGVzF5TzE2ZjRRSGJsdm5zMVZvVmN4SnZSNg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:00:04+00:00",
+          "title": "GamingOnLinux - Glory On Pluto is pure incremental space chaos with a new must-try demo and release date - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0a8b7b8e913a0155a464692d",
+      "topic": "handhelds",
+      "title": "Subway Invasion Joins Steam Next Fest! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHlfOWo4eHRoNXRsLWE0TUdJdFl4Q1p6NGgwaGs4WHJObEZfRHJTdEROZ1NaMG5aeW0zRG5RVzZySGdmMVFzYlF6WW1zRVVyanZHdmR4UWdTckMwTWx2MHhablRBaXFmV2lNUVdGNlhrNy15Tjc0OElWV2Y0a3ItWHpaZEFFeTI0X0E?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Subway Invasion Joins Steam Next Fest! Steam",
+      "published_utc": "2026-12-17T04:58:03+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHlfOWo4eHRoNXRsLWE0TUdJdFl4Q1p6NGgwaGs4WHJObEZfRHJTdEROZ1NaMG5aeW0zRG5RVzZySGdmMVFzYlF6WW1zRVVyanZHdmR4UWdTckMwTWx2MHhablRBaXFmV2lNUVdGNlhrNy15Tjc0OElWV2Y0a3ItWHpaZEFFeTI0X0E?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T04:58:03+00:00",
+          "title": "Subway Invasion Joins Steam Next Fest! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7af249d4846117c717b2e332",
+      "topic": "handhelds",
+      "title": "Guide: Steam Deck / Steam Machine / SteamOS game won't launch: how to fix games that won't start - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXJhZldqQ3dQQ09Hd3lkQW0wS01aTFFTX2h2WGZsVFJNQ3pPQnExMHFhU1ZyUlNNNE9LZzd1cmRMNDd5SXJERTJqYlN3YVFVa2hhaXRGXzBFNkFJZnRXY2xhcHF0dEhVNDFSeHFldkg0T0hVQUwzWlhINUVnQ2tBWXkwbTcxUFpKZDMxSnRB?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Guide: Steam Deck / Steam Machine / SteamOS game won't launch: how to fix games that won't start Steam",
+      "published_utc": "2026-12-16T16:23:32+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "possible_event_id": "2f202ebe921f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXJhZldqQ3dQQ09Hd3lkQW0wS01aTFFTX2h2WGZsVFJNQ3pPQnExMHFhU1ZyUlNNNE9LZzd1cmRMNDd5SXJERTJqYlN3YVFVa2hhaXRGXzBFNkFJZnRXY2xhcHF0dEhVNDFSeHFldkg0T0hVQUwzWlhINUVnQ2tBWXkwbTcxUFpKZDMxSnRB?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T16:23:32+00:00",
+          "title": "Guide: Steam Deck / Steam Machine / SteamOS game won't launch: how to fix games that won't start - Steam"
+        }
+      ]
+    },
+    {
+      "id": "90e449f982a26ee26b81754a",
+      "topic": "racing_games",
+      "title": "GamingOnLinux - Got the need for speed? Check out the Full Throttle Racing Bundle - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGlGWUt1bmRweld0M3h2OW9jNXJQZl9kemt4MDNydjJsaUJWZUJCeWktN2Y5Wkgzb0ZCUUZfX1JITFFFR29aNzBXQWIwNjF3Q3VlOHk2Rl9vb29yNDJFU3lQejNEc1ZDRWhIRnFBcnNON1dHdFU5WEFLRkVPMjlSZ3BkMHZjRFY3S21n?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - Got the need for speed? Check out the Full Throttle Racing Bundle Steam",
+      "published_utc": "2026-12-16T20:26:37+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGlGWUt1bmRweld0M3h2OW9jNXJQZl9kemt4MDNydjJsaUJWZUJCeWktN2Y5Wkgzb0ZCUUZfX1JITFFFR29aNzBXQWIwNjF3Q3VlOHk2Rl9vb29yNDJFU3lQejNEc1ZDRWhIRnFBcnNON1dHdFU5WEFLRkVPMjlSZ3BkMHZjRFY3S21n?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T20:26:37+00:00",
+          "title": "GamingOnLinux - Got the need for speed? Check out the Full Throttle Racing Bundle - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5fc1e3b302874202fa8af0ec",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO - Update 0.10.2 is OUT NOW - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wTFk1RDUxR2p0SVRvTG1QLTJ6MGZsc1VxQWNuZjNXZHcySjlHbUotZ0l0MDZRVWFCSU54N1RIa0RLZnUtNVRFTUJZOVRmX21aNW5xeTNvOFM0T0FtZFV6UXdnQWUtdGxRSWhlMkZ3V1ZvMHB2Tk1sSFJSQQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Assetto Corsa EVO - Update 0.10.2 is OUT NOW Steam",
+      "published_utc": "2026-12-17T14:02:55+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wTFk1RDUxR2p0SVRvTG1QLTJ6MGZsc1VxQWNuZjNXZHcySjlHbUotZ0l0MDZRVWFCSU54N1RIa0RLZnUtNVRFTUJZOVRmX21aNW5xeTNvOFM0T0FtZFV6UXdnQWUtdGxRSWhlMkZ3V1ZvMHB2Tk1sSFJSQQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:02:55+00:00",
+          "title": "Assetto Corsa EVO - Update 0.10.2 is OUT NOW - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ea4a0bbd93b006d3c20e730f",
+      "topic": "racing_games",
+      "title": "Избранные новости — Новостной центр Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc28tMW91WUJKS0d0NTZIR2pSYjFCeF80WmE0Q3JEOXFySGZGSkNDZGVrb3FLdG82RjJkT3pGMkRZd1VOSmtyV2FBRjJKYmlMUTc3Y1hrVzZDM1VNRnZvM1N4UlhjSllucUlGUGl1WFNBSjBEcGFIZDRhNmxveXZlU3lUcFMyOUZCSjZCUzk2RnJGSXF2ODA1TTNRT1BtQThYTGxZ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Избранные новости — Новостной центр Steam Steam",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc28tMW91WUJKS0d0NTZIR2pSYjFCeF80WmE0Q3JEOXFySGZGSkNDZGVrb3FLdG82RjJkT3pGMkRZd1VOSmtyV2FBRjJKYmlMUTc3Y1hrVzZDM1VNRnZvM1N4UlhjSllucUlGUGl1WFNBSjBEcGFIZDRhNmxveXZlU3lUcFMyOUZCSjZCUzk2RnJGSXF2ODA1TTNRT1BtQThYTGxZ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Избранные новости — Новостной центр Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b93a847ff43c0b436801be22",
+      "topic": "racing_games",
+      "title": "추천 뉴스 - Steam 뉴스 허브 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmU3YnY3dFZnNnZoSFBxYXZwVFdpMGgxVmtHQ19fU0tFeXk2cDZtTUdmWVVqejFZRUp2cXd2eklFcTFXMVZzZWN5MnotVnZuam5ySE05dk1haU9vMEllZVZ2bnJVdG9OQjZoU1pRdjVGTENvYVBOaWJ3eHJVbHNvbFRRRVFzZDNndEg4TEhjTE9MVm41TDUwSm5pZFVEQTE3ejc0?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "추천 뉴스 - Steam 뉴스 허브 Steam",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmU3YnY3dFZnNnZoSFBxYXZwVFdpMGgxVmtHQ19fU0tFeXk2cDZtTUdmWVVqejFZRUp2cXd2eklFcTFXMVZzZWN5MnotVnZuam5ySE05dk1haU9vMEllZVZ2bnJVdG9OQjZoU1pRdjVGTENvYVBOaWJ3eHJVbHNvbFRRRVFzZDNndEg4TEhjTE9MVm41TDUwSm5pZFVEQTE3ejc0?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "추천 뉴스 - Steam 뉴스 허브 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3a34a245cb7f43cdd54a6ad2",
+      "topic": "racing_games",
+      "title": "2D Mortal Kombat Fan Game With Massive Roster Is Available To Download - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRDBaZjU1eUdYdERJRmtlNmpJT0lfSE1wMGxwQUFTWDM2RmNRNVQ0TzVFWExPOXRyR2poM2RmOWtCV05XLTdfZ0p3d1FoQ043b214T1huVHhjS2VmcDNvRDdOdXRjaTJFa3hDNFliNzJQOThrcDU5bHBoaEF4TFEzc0RuLUpTSXNfcWln?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "2D Mortal Kombat Fan Game With Massive Roster Is Available To Download Steam",
+      "published_utc": "2026-12-17T13:21:39+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRDBaZjU1eUdYdERJRmtlNmpJT0lfSE1wMGxwQUFTWDM2RmNRNVQ0TzVFWExPOXRyR2poM2RmOWtCV05XLTdfZ0p3d1FoQ043b214T1huVHhjS2VmcDNvRDdOdXRjaTJFa3hDNFliNzJQOThrcDU5bHBoaEF4TFEzc0RuLUpTSXNfcWln?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:21:39+00:00",
+          "title": "2D Mortal Kombat Fan Game With Massive Roster Is Available To Download - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8a46997be0c4e0895731c8b0",
+      "topic": "racing_games",
+      "title": "How Much More Expensive Can GPUs Get? - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalo0d01IME1HTzlUSGFGWDhWWDlSQVhVYUhINWR6bTRhYThSSlZnSERNak41ZDZmeHh5UHh2bnEwLTduaW43TDZTSFJuVGw3VGN6LUpaQzlDZHdaNXN3SlVHbFJ3d05Od3VaU2tLMm1TMWZsQUI0S2ZUUlRWZzJqSmFLZGk5VGk1ZGc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "How Much More Expensive Can GPUs Get? Steam",
+      "published_utc": "2026-12-17T04:58:29+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalo0d01IME1HTzlUSGFGWDhWWDlSQVhVYUhINWR6bTRhYThSSlZnSERNak41ZDZmeHh5UHh2bnEwLTduaW43TDZTSFJuVGw3VGN6LUpaQzlDZHdaNXN3SlVHbFJ3d05Od3VaU2tLMm1TMWZsQUI0S2ZUUlRWZzJqSmFLZGk5VGk1ZGc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T04:58:29+00:00",
+          "title": "How Much More Expensive Can GPUs Get? - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b8ee671f733c5346007ae48c",
+      "topic": "racing_games",
+      "title": "Car Dealer Simulator - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YQnlUREtxUmozNnRwc1JFWW43TnY5Mk9tQTNtLVcxTXcxZWFCek9kSGZNNVVFU1NJaWNCVmtaTEpLU1BVNWNoMlBoVThkVjNnamtIZ2RQMWFfMmtFS0E3eHdieDBnd3I2Z1E1Wkl4VTRNWk5wM3VF?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Car Dealer Simulator Steam",
+      "published_utc": "2026-12-17T13:47:22+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YQnlUREtxUmozNnRwc1JFWW43TnY5Mk9tQTNtLVcxTXcxZWFCek9kSGZNNVVFU1NJaWNCVmtaTEpLU1BVNWNoMlBoVThkVjNnamtIZ2RQMWFfMmtFS0E3eHdieDBnd3I2Z1E1Wkl4VTRNWk5wM3VF?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:47:22+00:00",
+          "title": "Car Dealer Simulator - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3c33e16ad48f9ec229d3415f",
+      "topic": "racing_games",
+      "title": "F1 2026 Track Sponsor REWORK - SAO PAULO GP - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWRSSzNXMmQwQUU2b1M1NllqdWRac0tTN2hzQ1BWOXpkOTRpdHlzMVUtQm4tcGVMR0xObk1PV2tNQWdIbUtzUkJzN1lZdldsU29DWmlnellkRnE3MDl0bUF3Y1Qxb2RteDJvWWUwamNqeTZpSXFxRFJjcGdoSmZVbnhvM3hiaHAzWWc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Track Sponsor REWORK - SAO PAULO GP overtake.gg",
+      "published_utc": "2026-12-17T07:42:49+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWRSSzNXMmQwQUU2b1M1NllqdWRac0tTN2hzQ1BWOXpkOTRpdHlzMVUtQm4tcGVMR0xObk1PV2tNQWdIbUtzUkJzN1lZdldsU29DWmlnellkRnE3MDl0bUF3Y1Qxb2RteDJvWWUwamNqeTZpSXFxRFJjcGdoSmZVbnhvM3hiaHAzWWc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T07:42:49+00:00",
+          "title": "F1 2026 Track Sponsor REWORK - SAO PAULO GP - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "93ed369b6ef05d192774dc68",
+      "topic": "racing_games",
+      "title": "F1 1998 Real Weather Full Season Pack for Pure Planner - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelR2OUtFU1kwUF9oWXU4bEczeDctSXNTc2M3QlFqVTYxaUEtbmF3MGFtcmFVbXBsMUd1TTZRMEpRanpWR3o5SXdLSmNDd3BOWjdCb1JVd0VrUXgxN3FOMjh2VDAzcUd6SWpKODBIYzk2Y2VjTU5mTHE4b1hEYjN6aHRDVXJUSUljVmZXcFNPS19FU2FmNDhqZXJRRGpkNkk5MHl6Zw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 1998 Real Weather Full Season Pack for Pure Planner - Updates overtake.gg",
+      "published_utc": "2026-12-17T00:53:28+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelR2OUtFU1kwUF9oWXU4bEczeDctSXNTc2M3QlFqVTYxaUEtbmF3MGFtcmFVbXBsMUd1TTZRMEpRanpWR3o5SXdLSmNDd3BOWjdCb1JVd0VrUXgxN3FOMjh2VDAzcUd6SWpKODBIYzk2Y2VjTU5mTHE4b1hEYjN6aHRDVXJUSUljVmZXcFNPS19FU2FmNDhqZXJRRGpkNkk5MHl6Zw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T00:53:28+00:00",
+          "title": "F1 1998 Real Weather Full Season Pack for Pure Planner - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "2061b25d903380547477cdd3",
+      "topic": "racing_games",
+      "title": "opel RSS FORMULA E GEN 4 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UYXhtd1ZRUkF6VXNHNjMxLUQweEtra0l1UGZrYm9NQ3JVN3FDT3djcU5QMmFVQjhGSE9NQmZRWTRkU2F6TUZHaHZtc3cxc3NfVFI2ZlFaMllyY2NFWFRpSGlZbEFVTkgxVjZyUE8wdUEyVzg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "opel RSS FORMULA E GEN 4 1.0 overtake.gg",
+      "published_utc": "2026-12-17T11:11:13+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UYXhtd1ZRUkF6VXNHNjMxLUQweEtra0l1UGZrYm9NQ3JVN3FDT3djcU5QMmFVQjhGSE9NQmZRWTRkU2F6TUZHaHZtc3cxc3NfVFI2ZlFaMllyY2NFWFRpSGlZbEFVTkgxVjZyUE8wdUEyVzg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:11:13+00:00",
+          "title": "opel RSS FORMULA E GEN 4 1.0 - overtake.gg"
         }
       ]
     }

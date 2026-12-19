@@ -1,4 +1,4 @@
-# WRC / 2026-12-17 / 候補 51–69
+# WRC / 2026-12-17 / 候補 51–70
 
 - [Marchio Filippo - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VSlVMak0yaFpzbXp2Q3psdEJKNDNpb2VJSDhnSTdMRnA5V21OeHRmWXc0SVV3amVuUWFXc1NjWUp4ZmxxUUxtTXlHcHVxNzh2VUd1SU5rWGNkS1U4QWJMQWlLbHl3U25M?oc=5) — eWRC results｜要確認｜2026-12-16T15:13:33+00:00 UTC｜discovery_index
 - [Modrego Molina Eduardo - eWRC-results.com](https://news.google.com/rss/articles/CBMib0FVX3lxTFBMYnR4Rlo3NHJ2MEM3V2lVVFQyU1V4blJybEZxeUxydEZMVXhQcGNETWF2SXduVzFJWG80WTdSRVF0R0VYT3NGNUhFU21XWHBEaTRMWHY1N2ttcUJhYkVlMXl6c19QMjZQUU1ORUpMSQ?oc=5) — eWRC results｜要確認｜2026-12-17T03:11:28+00:00 UTC｜discovery_index
@@ -12,6 +12,7 @@
 - [Santos Cláudio - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCSXVzenNVbmt5a2FLTXdDM3hWQi0yMnh3ak9iUmZwUjZJVzFMSkVfZTl6QkNMc2xGM2RGeURsZ29nUUM1SDh4RWVVM3REWHljTG9WdVo0UEpGaWFmQTViV0RHVWc?oc=5) — eWRC results｜要確認｜2026-12-17T05:45:49+00:00 UTC｜discovery_index
 - [Soderlind Hans - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZZ2NiRG9uSzFMWEhtSzBmems2M3EwbURNek01NEc3X0phSHF4OTdteFZZS2JUTFU5VWtBak5palpuZVZVRDRzd2VmNWtUajIxbHpnYWFuTUNveVoyRTZmR2xwOVY?oc=5) — eWRC results｜要確認｜2026-12-17T05:33:17+00:00 UTC｜discovery_index
 - [Suvilehto Seppo - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kWFZZZnNuVjdRaXk1SkE3UEFGcEJtNlJfekN1Rml4ZnNfNHZZd1RTb3JuRFFHWWtvTVY2ZjNiUkkyWEpFU3IweWo5UXdRN19oWW1uQXJ6dm83LV81WExHSzhZQVZCZw?oc=5) — eWRC results｜要確認｜2026-12-17T10:26:52+00:00 UTC｜discovery_index
+- [Toral Jorge - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qOHRGeEp6aGpua1VfZExBTnk3UkFBNnN4N19CU2ZsZzNxZlhrSG1Qcl9PNDVVWE45UllRR05KdTBieFZUVTc2VE8yMmpjdDltUDFGMy0xTWQwejMxSmgwRQ?oc=5) — eWRC results｜要確認｜2026-12-16T19:42:58+00:00 UTC｜discovery_index
 - [Uljee Gabriëlle - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZZndKN2NWZV8tNUlJc1liYlNEYTMwUm1HaDBXOUZtOGNhWWtNbU5BU0xTbVQ0RjB4OHR2Sk1EZE5adDA2Q2wxVlA0ckxtLWNFXzRydUNkbUZsSmthaE1vbzNiTnllNmkx?oc=5) — eWRC results｜要確認｜2026-12-16T21:05:16+00:00 UTC｜discovery_index
 - [Vianello Lorenzo - eWRC-results.com](https://news.google.com/rss/articles/CBMiakFVX3lxTFBueXNzTXc0QWR5ZWtneTIySXBraXdpc3RPdnNEbTdtSHIzd3cyWGVzT2Z6VFNka3VqQ00ybmxhWElmQmdBZ0trVFpZYXJWbnlQTGw4d1VCWFVvNGdZcW14U0NWbDFRMmlSdVE?oc=5) — eWRC results｜要確認｜2026-12-16T15:13:33+00:00 UTC｜discovery_index
 - [Vidalli Samuel - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yU0ZHM3dtYUp4cmFsRFJ1V3c0X2pPR2tPdm9DMEZJd1BDOG5vOWZ6VXJrcmc1alhDb3VhdGs2eHgwaFFRbWxvOFZ4Uml3bFJUSGRqNktIeG1ENVQyTVJRNjg2N09aNUk?oc=5) — eWRC results｜要確認｜2026-12-16T15:13:33+00:00 UTC｜discovery_index

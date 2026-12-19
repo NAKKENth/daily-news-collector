@@ -424,32 +424,6 @@
       ]
     },
     {
-      "id": "0d0215217cc3c630f72af3f3",
-      "topic": "portable_dac",
-      "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5",
-      "source": "HiFiGo",
-      "publisher": "HiFiGo",
-      "description": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP HiFiGo",
-      "published_utc": "2026-12-16T17:30:23+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5",
-          "source": "HiFiGo",
-          "publisher": "HiFiGo",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T17:30:23+00:00",
-          "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo"
-        }
-      ]
-    },
-    {
       "id": "fe853470064e162db220c22c",
       "topic": "tws",
       "title": "Mood-boosting ambient edge lighting - JBL",
@@ -3840,6 +3814,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "776b401ebf9a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzV2cmpYbHNtTnFieE5Qdml2M2hYMlUyU0JmTzVFNXlURmZwdEN0cDR1LVNvbEZkRmQxbEpHb1VkSUlFaHAwY1E3Nzg4eXNwOUZraHRiQ3QzQXNJMFJ6eW02aEFwVHFENU9LQ2NzRERRQ3RoMXlON2c3UnFMVFlhRjY0eDdGRmpiYnF0SllXYVFhZldBVXVVZUFNYW15NXFRbWNiMjMwN1J1NXJJSUxFaUZIXzF3WVA2TWxGSXZqMDVncFFwZnFOMzkya2kweXVLR09fOUotVlg?oc=5",
@@ -4006,6 +3981,189 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T13:07:34+00:00",
           "title": "Introducing YBA VIBE W1 - Compact Desktop Streamer - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "b3889ec42b560d2daa86f10a",
+      "topic": "tws",
+      "title": "Link to Windows could soon let you change your PC’s wallpaper from your Android phone - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkNSY1d2X0xYOFhQZ2dHek1SN3dsNzNYV3dWWFdHcC1IcUVMVlpYb3Z5TlNqTmxodGxWRU4ySHgtVUFuWF9mbTNlM21xTzduUDNYbk5ndFNJRlZPOEFFRjVYM3lSVzlmd2FMajN3OXZEUHRHeUhzamlYUEpDU0lBZWcyT1g?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Link to Windows could soon let you change your PC’s wallpaper from your Android phone Android Authority",
+      "published_utc": "2026-12-16T21:05:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkNSY1d2X0xYOFhQZ2dHek1SN3dsNzNYV3dWWFdHcC1IcUVMVlpYb3Z5TlNqTmxodGxWRU4ySHgtVUFuWF9mbTNlM21xTzduUDNYbk5ndFNJRlZPOEFFRjVYM3lSVzlmd2FMajN3OXZEUHRHeUhzamlYUEpDU0lBZWcyT1g?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T21:05:00+00:00",
+          "title": "Link to Windows could soon let you change your PC’s wallpaper from your Android phone - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "db81ada6185f18a0ca5c6112",
+      "topic": "tws",
+      "title": "Oura's 2026 Year in Review reveals how we slept, stressed, and stayed active - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zZ0w2T0xIR2ptcHJfQmxLcW0wZzNaRjVhWS1iTXg1S3czeThTWEJ3czR2enM5LU01aXBDbzFoNXVlTEpHZzBtb21aLWlNZjMwMmcxcGtnSUZGc0tXQzlEZmRXbXFMaUlxdl9OekZXMmZWTzZ3?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Oura's 2026 Year in Review reveals how we slept, stressed, and stayed active Android Authority",
+      "published_utc": "2026-12-17T13:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zZ0w2T0xIR2ptcHJfQmxLcW0wZzNaRjVhWS1iTXg1S3czeThTWEJ3czR2enM5LU01aXBDbzFoNXVlTEpHZzBtb21aLWlNZjMwMmcxcGtnSUZGc0tXQzlEZmRXbXFMaUlxdl9OekZXMmZWTzZ3?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T13:00:00+00:00",
+          "title": "Oura's 2026 Year in Review reveals how we slept, stressed, and stayed active - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "fc87ace3c2e8d8459ca2d49b",
+      "topic": "wired",
+      "title": "Sennheiser HD 620S – Closed-Back Audiophile Headphones - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlRTcVVPajR1NXl4N1FxS3VxVjhOeW4yR1gtNXJWbW9iaVY2VUl6aUFOU2tmQVdnMFJYYWFMSEU2b3dnVGJGekNJLVppbnBrQ2N6Q0QwNk9vNEQzdW85U3Y0cExkTEtmRWg2aGRzdTFFb2FLZV9lN3FLOTVyZGcxQXpQRDZ6T1NWNFFKQlBmSHdHQW1wX3RfLThkdDhfb19vTkZEWmR6WQ?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser HD 620S – Closed-Back Audiophile Headphones eu.sennheiser-hearing.com",
+      "published_utc": "2026-12-16T16:56:32+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlRTcVVPajR1NXl4N1FxS3VxVjhOeW4yR1gtNXJWbW9iaVY2VUl6aUFOU2tmQVdnMFJYYWFMSEU2b3dnVGJGekNJLVppbnBrQ2N6Q0QwNk9vNEQzdW85U3Y0cExkTEtmRWg2aGRzdTFFb2FLZV9lN3FLOTVyZGcxQXpQRDZ6T1NWNFFKQlBmSHdHQW1wX3RfLThkdDhfb19vTkZEWmR6WQ?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T16:56:32+00:00",
+          "title": "Sennheiser HD 620S – Closed-Back Audiophile Headphones - eu.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "36963055557a212ad4f09a9c",
+      "topic": "wired",
+      "title": "1st Post - Cable Question - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OUlJeVRNUXd2U2NqUVRkYXpIM3YyZC1KNms4RXhvTkRwMnVxWjZreUZsbEZsbzlIZ1F6aGJkS1pBamtIWHZReFNQOWFXTkk1SHRvcEhRTVVqZmt3cy1VbjdraGJBUm5HLVNrVzlWTWQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "1st Post - Cable Question Head-Fi.org",
+      "published_utc": "2026-12-17T14:42:15+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6OUlJeVRNUXd2U2NqUVRkYXpIM3YyZC1KNms4RXhvTkRwMnVxWjZreUZsbEZsbzlIZ1F6aGJkS1pBamtIWHZReFNQOWFXTkk1SHRvcEhRTVVqZmt3cy1VbjdraGJBUm5HLVNrVzlWTWQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:42:15+00:00",
+          "title": "1st Post - Cable Question - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "24d184dc1d67acb52b47eab0",
+      "topic": "wired",
+      "title": "PSA: Why you shouldn't buy Beyerdynamic headphones this holiday season - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3dod2FWdUJhRFliNlBOYzBPcW15R2lXejBYamVvNmtINXJlSkdiYjZIMU14SEdwaDhJSlA2R09uNl95bU5oT2dsd3RhaVhOX2t4dk91MmRJeG9ONlBRZW9iQUxIYm1OT3A2NDdESXlkMk9pSFE5aWZHR1V5YVUxNDJmTE9qS3djWjBabmJnSzVIUF9pMEdnQ0cxa0V2b0tXZk43U0lnZ0FGWE05?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "PSA: Why you shouldn't buy Beyerdynamic headphones this holiday season Head-Fi.org",
+      "published_utc": "2026-12-17T01:01:50+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3dod2FWdUJhRFliNlBOYzBPcW15R2lXejBYamVvNmtINXJlSkdiYjZIMU14SEdwaDhJSlA2R09uNl95bU5oT2dsd3RhaVhOX2t4dk91MmRJeG9ONlBRZW9iQUxIYm1OT3A2NDdESXlkMk9pSFE5aWZHR1V5YVUxNDJmTE9qS3djWjBabmJnSzVIUF9pMEdnQ0cxa0V2b0tXZk43U0lnZ0FGWE05?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:01:50+00:00",
+          "title": "PSA: Why you shouldn't buy Beyerdynamic headphones this holiday season - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "0e12a64f996c8e679d4ffd89",
+      "topic": "wired",
+      "title": "Hello - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10YUlhT3ZPNkFJWnVjeFhhaFpidU12VGlETm5XWTVDVjBSUXg1WTVvS1p5empPS2Q3aHJrQzhheEhXSGxpSkNERVp6dTNSRkMyclJ4MmtUTVo?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Hello Head-Fi.org",
+      "published_utc": "2026-12-16T18:28:32+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10YUlhT3ZPNkFJWnVjeFhhaFpidU12VGlETm5XWTVDVjBSUXg1WTVvS1p5empPS2Q3aHJrQzhheEhXSGxpSkNERVp6dTNSRkMyclJ4MmtUTVo?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T18:28:32+00:00",
+          "title": "Hello - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "771c962c8ff930a787de3a4f",
+      "topic": "wired",
+      "title": "Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHB6bENBQTcxajFZa2RWdV9xejU0clJ0MFNCby0wUHdHUVlsUTFMdmJFYzRpQlBwdkItQWh5RDRQeGNpdWNCbk1iUlBrNkpoUEktaHdMUXpnaEZxWk9DcndkMGVUeWw3NDQtQWVGa2RQWnpnTlVKQjZiZFNfSDgwZ3hkMWQ5bGVIT0xobUlldU1IdHVKdnVwUjNtdDF3Wm1LRDExcDB1eUhabTZMajNGZDdmM2pfQUVjcDN4b0wyOWVGZnV6OGJR?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide Head-Fi.org",
+      "published_utc": "2026-12-17T14:32:42+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "776b401ebf9a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHB6bENBQTcxajFZa2RWdV9xejU0clJ0MFNCby0wUHdHUVlsUTFMdmJFYzRpQlBwdkItQWh5RDRQeGNpdWNCbk1iUlBrNkpoUEktaHdMUXpnaEZxWk9DcndkMGVUeWw3NDQtQWVGa2RQWnpnTlVKQjZiZFNfSDgwZ3hkMWQ5bGVIT0xobUlldU1IdHVKdnVwUjNtdDF3Wm1LRDExcDB1eUhabTZMajNGZDdmM2pfQUVjcDN4b0wyOWVGZnV6OGJR?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:32:42+00:00",
+          "title": "Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide - Head-Fi.org"
         }
       ]
     }

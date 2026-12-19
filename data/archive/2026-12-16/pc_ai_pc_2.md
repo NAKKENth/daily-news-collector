@@ -1,6 +1,5 @@
 # pc / 2026-12-16 / 候補 51–100
 
-- [Google Fixes Antigravity Bug That Hammered SSDs With Unnecessary Writes](https://www.techpowerup.com/355859/google-fixes-antigravity-bug-that-hammered-ssds-with-unnecessary-writes) — TechPowerUp｜要確認｜2026-12-15T23:58:27+00:00 UTC｜feed_published
 - [Google fecha acordo plurianual com o New York Times para treinar IA e gerar resumos](https://tugatech.com.pt/t96003-google-fecha-acordo-plurianual-com-o-new-york-times-para-treinar-ia-e-gerar-resumos) — VideoCardz｜要確認｜2026-12-15T21:41:07+00:00 UTC｜feed_published
 - [Google prepara APKSim para correr apps Android 17 em janelas nativas no macOS e Linux](https://tugatech.com.pt/t96001-google-prepara-apksim-para-correr-apps-android-17-em-janelas-nativas-no-macos-e-linux) — VideoCardz｜要確認｜2026-12-15T19:44:28+00:00 UTC｜feed_published
 - [Google、鼻歌から曲を作れる音楽生成モデル「Lyria 4」。部分編集も可能に](https://pc.watch.impress.co.jp/docs/news/2165336.html) — PC Watch｜要確認｜2026-12-16T06:14:41+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub](https://www.tomshardware.com/tech-industry/semiconductors/sk-hynix-eyes-up-to-usd3-1-billion-for-its-first-japanese-chip-packaging-plant-and-r-and-d-hub-memory-giant-passed-on-a-full-wafer-fab-over-tech-transfer-concerns) — Tom’s Hardware｜要確認｜2026-12-16T13:10:00+00:00 UTC｜feed_published
 - [Server DDR5 Memory Spot Prices Have Plummeted By Nearly 40% From Their Peak, But PC Gamers Are Still Waiting For Cheaper RAM](https://wccftech.com/server-ddr5-memory-spot-prices-have-plummeted-by-nearly-40-from-their-peak-but-pc-gamers-are-still-waiting-for-cheaper-ram) — Wccftech｜要確認｜2026-12-16T12:32:19+00:00 UTC｜feed_published
 - [Sony lança atualização 26.08-14.42.00 de 1,3 GB para reforçar a segurança da PS5](https://tugatech.com.pt/t96002-sony-lanca-atualizacao-26-08-14-42-00-de-13-gb-para-reforcar-a-seguranca-da-ps5) — VideoCardz｜要確認｜2026-12-15T21:33:24+00:00 UTC｜feed_published
+- [Speicherpreise im Check: Zum Jahresende gibt es neue Höchststände](https://www.computerbase.de/news/storage/speicherpreise-im-check-zum-jahresende-gibt-es-neue-hoechststaende.100831) — ComputerBase｜要確認｜2026-12-15T15:23:00+00:00 UTC｜feed_published

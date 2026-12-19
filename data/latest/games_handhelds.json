@@ -1,47 +1,20 @@
 {
   "schema_version": 2,
-  "date_jst": "2026-12-18",
+  "date_jst": "2026-12-19",
   "group": "games_handhelds",
   "title": "ゲーム・ハンドヘルド",
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #2537 - nv2a: Update Conexant field counter on vblank (@abaire) * #3233 - nv2a/vk: Fix zpass pixel report on VK (@abaire) ## Issues Fixed * #1962 - DreamWorks Over the Hedge: Doesn't make it past the intro FMV's * #3232 - VK: ZPass pixel reports can be reported against a stale DMA context ## Affected Titles The following titles h",
-      "published_utc": "2026-12-18T07:35:50+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-18T07:35:50+00:00",
-          "title": "Latest Development Build"
-        }
-      ],
-      "prerelease": true
-    },
-    {
-      "id": "2f9a7751bc7c6b2c4de2caef",
+      "id": "6b03939c1cd77a679cbdc948",
       "topic": "racing_games",
-      "title": "Skin Pack Samson Renault Elf Clio Cup 1992 1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ21hTTRrZEZNQWRTRFgwX0FMa01HUTJBRUw1eXlLN3c0RFF2RUROYk9kUmtNWEZtSWlJdVY4TmFfR2haUElTZjhKM3Y2T2ZCMl9BSFJOSERFTlNFZlNveW42dHNqUk9pRkVHSlQwYUQ2TUt0bEw3aXQxOUlwbHBxRndCSEsxd092MHRB?oc=5",
+      "title": "PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUdqdm9fc0dDOFJxdnJpRC1PS0M4VzVNLU5MUjlKQkJIbk44c25iR0NpbTNNd2N2RTlya1dVOGpKZ3puREc0d2YybFZsV0dJbnl1RVV2enVpSnZ2MXJxbkNQcW1tMGlCOElocnF0UEcybll4djlIQVVmdzRUR0VLM09HY1FCWXpxSHo4elhoTDctWmZvcjJYalptd1pYWXlfVlZac0l2YTNtbmVTNFBJ?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Skin Pack Samson Renault Elf Clio Cup 1992 1.1 overtake.gg",
-      "published_utc": "2026-12-17T18:23:28+00:00",
-      "date_jst": "2026-12-18",
+      "description": "PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.5 overtake.gg",
+      "published_utc": "2026-12-18T18:29:11+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -49,25 +22,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ21hTTRrZEZNQWRTRFgwX0FMa01HUTJBRUw1eXlLN3c0RFF2RUROYk9kUmtNWEZtSWlJdVY4TmFfR2haUElTZjhKM3Y2T2ZCMl9BSFJOSERFTlNFZlNveW42dHNqUk9pRkVHSlQwYUQ2TUt0bEw3aXQxOUlwbHBxRndCSEsxd092MHRB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUdqdm9fc0dDOFJxdnJpRC1PS0M4VzVNLU5MUjlKQkJIbk44c25iR0NpbTNNd2N2RTlya1dVOGpKZ3puREc0d2YybFZsV0dJbnl1RVV2enVpSnZ2MXJxbkNQcW1tMGlCOElocnF0UEcybll4djlIQVVmdzRUR0VLM09HY1FCWXpxSHo4elhoTDctWmZvcjJYalptd1pYWXlfVlZac0l2YTNtbmVTNFBJ?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T18:23:28+00:00",
-          "title": "Skin Pack Samson Renault Elf Clio Cup 1992 1.1 - overtake.gg"
+          "published_utc": "2026-12-18T18:29:11+00:00",
+          "title": "PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.5 - overtake.gg"
         }
       ]
     },
     {
-      "id": "17483341e87c4e224756a05a",
+      "id": "22db59a6fdec0fd3a4bee163",
       "topic": "racing_games",
-      "title": "Multi Function Display v0.2 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ramlzd2hNRkFtS29vR1VVdkZEWWFNaGYxNUxta2h0ZGluc3BTczV4WUZ3QzZicVNGQ3h2Y3R6dmxZdWMwbTN3ZWhTOTBYNGRZQW1LdkxnSUc2ZVdjdThyYldaYkZkTVJscnYwdXFuQ0M?oc=5",
+      "title": "Vita Corsa – Career Mod 0.7.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44X21XNi1sUzJNSjZUc1R6ZmVwWGhhOTQ0a29jYld4alRjbk1FQTdEYm9FSUtGaDlVdVZ5RkI1eWM1TUk2aHlsMGpsZkh6Y2d2b3VQV0F0ZUpOZjZaOUdwLThRTkVLdVlVYVBfN085QXlPS3VPb1RZb1Vob1I?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Multi Function Display v0.2 overtake.gg",
-      "published_utc": "2026-12-17T15:08:32+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Vita Corsa – Career Mod 0.7.3 overtake.gg",
+      "published_utc": "2026-12-18T18:17:02+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -75,25 +48,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ramlzd2hNRkFtS29vR1VVdkZEWWFNaGYxNUxta2h0ZGluc3BTczV4WUZ3QzZicVNGQ3h2Y3R6dmxZdWMwbTN3ZWhTOTBYNGRZQW1LdkxnSUc2ZVdjdThyYldaYkZkTVJscnYwdXFuQ0M?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44X21XNi1sUzJNSjZUc1R6ZmVwWGhhOTQ0a29jYld4alRjbk1FQTdEYm9FSUtGaDlVdVZ5RkI1eWM1TUk2aHlsMGpsZkh6Y2d2b3VQV0F0ZUpOZjZaOUdwLThRTkVLdVlVYVBfN085QXlPS3VPb1RZb1Vob1I?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:08:32+00:00",
-          "title": "Multi Function Display v0.2 - overtake.gg"
+          "published_utc": "2026-12-18T18:17:02+00:00",
+          "title": "Vita Corsa – Career Mod 0.7.3 - overtake.gg"
         }
       ]
     },
     {
-      "id": "46ab5ae4ee61ef7aa91ae03f",
+      "id": "ec9ee84a7a9099741391f0f0",
       "topic": "racing_games",
-      "title": "TAG Heuer Porsche F1 Team | FULL TEAM PACK 2.2 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQemxjNFZMUXJsNnZJR1pyOWtIU052LVN5S1RyZ2FaVmw5WVYyVXptV0Exbmd0VHREMEhnY0R1NUZjSHFOM3czYXVlQm5XX25TVEEtS2FCTzFVdFpwTW5RT1pqQ1N1dHN1ZzF2Rm95SDF0QkZ3WS1obFpMdWVQa0VOU1dNdERUQi1W?oc=5",
+      "title": "MyHud 1.2.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEYUdDa0JPSGxrdmI4d29HcWdBNFZxSEtZUjQyUWpidEtmVVFPSVJmNEswc0J2RDVOMWs2VFQtdHZYMnFrRm9IUzc3OFgyRFBnQ2VBX3R5WHpUdw?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "TAG Heuer Porsche F1 Team | FULL TEAM PACK 2.2 overtake.gg",
-      "published_utc": "2026-12-17T19:12:27+00:00",
-      "date_jst": "2026-12-18",
+      "description": "MyHud 1.2.0 overtake.gg",
+      "published_utc": "2026-12-18T19:55:51+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -101,55 +74,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQemxjNFZMUXJsNnZJR1pyOWtIU052LVN5S1RyZ2FaVmw5WVYyVXptV0Exbmd0VHREMEhnY0R1NUZjSHFOM3czYXVlQm5XX25TVEEtS2FCTzFVdFpwTW5RT1pqQ1N1dHN1ZzF2Rm95SDF0QkZ3WS1obFpMdWVQa0VOU1dNdERUQi1W?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEYUdDa0JPSGxrdmI4d29HcWdBNFZxSEtZUjQyUWpidEtmVVFPSVJmNEswc0J2RDVOMWs2VFQtdHZYMnFrRm9IUzc3OFgyRFBnQ2VBX3R5WHpUdw?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T19:12:27+00:00",
-          "title": "TAG Heuer Porsche F1 Team | FULL TEAM PACK 2.2 - overtake.gg"
+          "published_utc": "2026-12-18T19:55:51+00:00",
+          "title": "MyHud 1.2.0 - overtake.gg"
         }
       ]
     },
     {
-      "id": "dad745941e4bd14f960680a5",
+      "id": "b25d20c4df94239e56620fa2",
       "topic": "handhelds",
-      "title": "Astral Flux Origins: A Perfectly Crafted GBC Game With Character & Heart",
-      "url": "https://retrododo.com/astral-flux-origins-review",
-      "source": "Retro Dodo",
-      "publisher": "Retro Dodo",
-      "description": "🤝Like our website? Support us as an independent publisher by tipping, joining our paid community or checking out our accessories brand GAMENOOK! I'm very lucky to be living in a time when I can play new Game Boy games and review them, just like I wanted to do back when I was a kid. It's fantastic that we're getting new media and original stories on",
-      "published_utc": "2026-12-17T15:59:08+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://retrododo.com/astral-flux-origins-review",
-          "source": "Retro Dodo",
-          "publisher": "Retro Dodo",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-17T15:59:08+00:00",
-          "title": "Astral Flux Origins: A Perfectly Crafted GBC Game With Character & Heart"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T15:59:08.000Z",
-      "article_modified_raw": "2026-12-17T15:59:08.000Z",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "2de1bf5d73dedb174726f613",
-      "topic": "handhelds",
-      "title": "Anbernic RG 47G1 Goes on Sale on December 19 for $140",
-      "url": "https://retrohandhelds.gg/anbernic-rg-47g1-goes-on-sale-on-december-19-for-140",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "Anbernic has finally revealed RG 47G1 pricing and availability, with its Snapdragon G1 Gen 2 vertical handheld launching December 19 from $139.99.",
-      "published_utc": "2026-12-17T17:09:31+00:00",
-      "date_jst": "2026-12-18",
+      "title": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
+      "source": "Tom’s Hardware",
+      "publisher": "Tom’s Hardware",
+      "description": "Intel's Arc G3 Extreme makes 1200p handheld gaming comfortable, matching the pricier MSI Claw 8 EX AI+ for $350 less, though $1,449.99 is still a lot to spend.",
+      "published_utc": "2026-12-18T15:00:00+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "article_published",
       "link_role": "source_article",
       "date_quality": "article_metadata",
@@ -157,812 +100,86 @@
       "triage_reason": "ハンドヘルド候補",
       "sources": [
         {
-          "url": "https://retrohandhelds.gg/anbernic-rg-47g1-goes-on-sale-on-december-19-for-140",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-17T17:09:31+00:00",
-          "title": "Anbernic RG 47G1 Goes on Sale on December 19 for $140"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T12:09:31-05:00",
-      "article_modified_raw": "2026-12-17T12:18:17-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "2183aeaa9273631c6cfd58a4",
-      "topic": "racing_games",
-      "title": "Tested: Clutch is much more than a Forza Horizon clone",
-      "url": "https://traxion.gg/tested-clutch-is-much-more-than-a-forza-horizon-clone",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "Forza Horizon could have a compelling new challenger next year.",
-      "published_utc": "2026-12-17T17:01:00+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://traxion.gg/tested-clutch-is-much-more-than-a-forza-horizon-clone",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-17T17:01:00+00:00",
-          "title": "Tested: Clutch is much more than a Forza Horizon clone"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T17:01:00+00:00",
-      "article_modified_raw": "2026-12-18T10:04:57+00:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "923476e825fedb24ae664236",
-      "topic": "racing_games",
-      "title": "Clutch’s online multiplayer supports up to 16 players, free roam and campaign co-op",
-      "url": "https://traxion.gg/clutchs-online-multiplayer-supports-up-to-16-players-free-roam-and-campaign-co-op",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "Alongside the single-player campaign, up to 16 players can race online in Clutch's three main modes.",
-      "published_utc": "2026-12-17T17:00:00+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://traxion.gg/clutchs-online-multiplayer-supports-up-to-16-players-free-roam-and-campaign-co-op",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-17T17:00:00+00:00",
-          "title": "Clutch’s online multiplayer supports up to 16 players, free roam and campaign co-op"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T17:00:00+00:00",
-      "article_modified_raw": "2026-12-17T17:05:33+00:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "5cd3c82e53ef59b619c19b36",
-      "topic": "racing_games",
-      "title": "Latest Assetto Corsa EVO update addresses free-roam bugs ",
-      "url": "https://traxion.gg/latest-assetto-corsa-evo-update-addresses-free-roam-bugs",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "A new Assetto Corsa EVO update has solved a few issues with the game's new free-roam mode, including a potentially big FFB problem.",
-      "published_utc": "2026-12-17T16:24:50+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://traxion.gg/latest-assetto-corsa-evo-update-addresses-free-roam-bugs",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-17T16:24:50+00:00",
-          "title": "Latest Assetto Corsa EVO update addresses free-roam bugs "
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T16:24:50+00:00",
-      "article_modified_raw": "2026-12-17T16:24:59+00:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "4c1b0ec0bb1b2bf959e7c20a",
-      "topic": "racing_games",
-      "title": "Ridge Racer 2 arcade game makes home console debut",
-      "url": "https://traxion.gg/ridge-racer-2-arcade-game-makes-home-console-debut",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "After over 30 years, Ridge Racer's arcade sequel is finally playable on modern platforms.",
-      "published_utc": "2026-12-17T15:09:08+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://traxion.gg/ridge-racer-2-arcade-game-makes-home-console-debut",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-17T15:09:08+00:00",
-          "title": "Ridge Racer 2 arcade game makes home console debut"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T15:09:08+00:00",
-      "article_modified_raw": "2026-12-17T15:14:22+00:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "2ea46adbcbca4d268fc4db58",
-      "topic": "emulators",
-      "title": "Merged PR #20228: rsx: Maintenance fixes [3]",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20228",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "### Changes 1. Fix an edge case where LRP instruction could generate invalid GLSL and cause shader compiler to crash. 2. Do not allow programmable blend mask to read from or wrote to targets that have color mask disabled. Closes https://github.com/RPCS3/rpcs3/issues/20186",
-      "published_utc": "2026-12-17T18:49:29+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20228",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-17T18:49:29+00:00",
-          "title": "Merged PR #20228: rsx: Maintenance fixes [3]"
-        }
-      ]
-    },
-    {
-      "id": "8a44e990deded066b95656b0",
-      "topic": "handhelds",
-      "title": "All Night Mahjong Bunny Garden - Steam",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wM0Z0V28xYXY3bndaUXMtcUl1YjZKTFpEU0g1Y25zOWY4Y2JXMmRhTXZFbUI2Mzd3Mk9QTkRDVTNOR3p1M1FFbGtodUx5b2tyRF83Nm9EdWJNSG53SXpjd1ZSNDJoeDJIRTFQYzN2bkstZUNOYmotRHJFeUE4Yms?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "All Night Mahjong Bunny Garden Steam",
-      "published_utc": "2026-12-17T15:33:11+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wM0Z0V28xYXY3bndaUXMtcUl1YjZKTFpEU0g1Y25zOWY4Y2JXMmRhTXZFbUI2Mzd3Mk9QTkRDVTNOR3p1M1FFbGtodUx5b2tyRF83Nm9EdWJNSG53SXpjd1ZSNDJoeDJIRTFQYzN2bkstZUNOYmotRHJFeUE4Yms?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:33:11+00:00",
-          "title": "All Night Mahjong Bunny Garden - Steam"
-        }
-      ]
-    },
-    {
-      "id": "0b844ecad32cdd845d620826",
-      "topic": "racing_games",
-      "title": "OverTake Racing Club: F1 Shadow Series 2026 Recap - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHhJSjV4dXhEYWhxcmltSDZwSEd0V0szN1FHXzNHOXlJN25tT1V0UzJmQWJrUWtnQnhFbllsOVlSdnhLRy1xR2N6VlQ0ZTE3cl9rTnhvUkJGcUlFcVpwSFBLMUZjdjZRNTBIWC1DY3lHc1pON0t6Q0xHNFF3b0Y5X2M0Q0l2QkJUMGZGYWV0TVY3b2hpbmtUbDRHeXFPRjhKLW1qQjZlRlVwQTF5RmJaWnRNQTdEdzJhR1hjQQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "OverTake Racing Club: F1 Shadow Series 2026 Recap overtake.gg",
-      "published_utc": "2026-12-17T15:00:09+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOHhJSjV4dXhEYWhxcmltSDZwSEd0V0szN1FHXzNHOXlJN25tT1V0UzJmQWJrUWtnQnhFbllsOVlSdnhLRy1xR2N6VlQ0ZTE3cl9rTnhvUkJGcUlFcVpwSFBLMUZjdjZRNTBIWC1DY3lHc1pON0t6Q0xHNFF3b0Y5X2M0Q0l2QkJUMGZGYWV0TVY3b2hpbmtUbDRHeXFPRjhKLW1qQjZlRlVwQTF5RmJaWnRNQTdEdzJhR1hjQQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:00:09+00:00",
-          "title": "OverTake Racing Club: F1 Shadow Series 2026 Recap - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "6c0197ae8d91d40f78f00e54",
-      "topic": "racing_games",
-      "title": "Formula-Z Apex V1.3 - Next-Gen F1/F2 Vector SimHub Dashboard - Reviews - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGJ4VUw1RlFpWXlfOTBCTURtU2N4YnNWY3BHYVV0alFVZjZzcmN0MmFIT0lLV2FkQ1BheWI5N0xNQXZkbkRkYVBSS0tRVDdXeUFLYW0xUnYtNkhSM3Y2b0loMi1ZRXhuSkp3MmhubjdQUEh6dmdPSWF3Rnh5dHRUS0xkWm9aRGxid3p6TDhKQ2o4UWNlNDNMQVVrMWVIODA4akFUcy1uLVEyZw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Formula-Z Apex V1.3 - Next-Gen F1/F2 Vector SimHub Dashboard - Reviews overtake.gg",
-      "published_utc": "2026-12-17T17:38:05+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONGJ4VUw1RlFpWXlfOTBCTURtU2N4YnNWY3BHYVV0alFVZjZzcmN0MmFIT0lLV2FkQ1BheWI5N0xNQXZkbkRkYVBSS0tRVDdXeUFLYW0xUnYtNkhSM3Y2b0loMi1ZRXhuSkp3MmhubjdQUEh6dmdPSWF3Rnh5dHRUS0xkWm9aRGxid3p6TDhKQ2o4UWNlNDNMQVVrMWVIODA4akFUcy1uLVEyZw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T17:38:05+00:00",
-          "title": "Formula-Z Apex V1.3 - Next-Gen F1/F2 Vector SimHub Dashboard - Reviews - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "927cfbc0bc11d697ad419e9b",
-      "topic": "racing_games",
-      "title": "Gran Turismo 7 Online Time Trial: It&#8217;s Beginning to Look a Lago Like Christmas",
-      "url": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-its-beginning-to-look-a-lago-like-christmas-20261217",
-      "source": "GTPlanet",
-      "publisher": "GTPlanet",
-      "description": "The Nissan GT-R GT500 '99 heads to Lago Maggiore in this week's GT7 Online Time Trial, one of five events now running in the game's Online Trials menu...",
-      "published_utc": "2026-12-17T19:35:59+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-its-beginning-to-look-a-lago-like-christmas-20261217",
-          "source": "GTPlanet",
-          "publisher": "GTPlanet",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-17T19:35:59+00:00",
-          "title": "Gran Turismo 7 Online Time Trial: It&#8217;s Beginning to Look a Lago Like Christmas"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T14:35:59-05:00",
-      "article_modified_raw": "2026-12-17T14:36:01-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "0606996ddab4b722156a53a8",
-      "topic": "racing_games",
-      "title": "Gran Turismo 7 Weekly Challenges: Rockin&#8217; Around the Autumn Ring",
-      "url": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-rockin-around-the-autumn-ring-20261217",
-      "source": "GTPlanet",
-      "publisher": "GTPlanet",
-      "description": "Autumn Ring appears twice in this week's Gran Turismo 7 Weekly Challenges, with a Japanese FR Special Event on the reverse layout and a 140,000cr World Touring Car 700 race at Autumn Ring East...",
-      "published_utc": "2026-12-17T19:09:36+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-rockin-around-the-autumn-ring-20261217",
-          "source": "GTPlanet",
-          "publisher": "GTPlanet",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-17T19:09:36+00:00",
-          "title": "Gran Turismo 7 Weekly Challenges: Rockin&#8217; Around the Autumn Ring"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T14:09:36-05:00",
-      "article_modified_raw": "2026-12-17T14:12:09-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "ce85777be69c41eb9f0db251",
-      "topic": "racing_games",
-      "title": "Christmas Classic F1 Saturday (1974) - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JZXBBWTI4OE9ZSUZidUlaQUtCTGxLU1ktcDNwM2lRMlNadTJidWVjSTZBQU9zTkQtZzhSU24wY3dsajNVaGFBYVIwbmFGMVMyc3gybm4zcThyUnFfZWNIa0dHTUctbEM2dWNhX2p2aU05ZjljNVJoQjdVWlhSdDg?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Christmas Classic F1 Saturday (1974) overtake.gg",
-      "published_utc": "2026-12-17T19:14:17+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JZXBBWTI4OE9ZSUZidUlaQUtCTGxLU1ktcDNwM2lRMlNadTJidWVjSTZBQU9zTkQtZzhSU24wY3dsajNVaGFBYVIwbmFGMVMyc3gybm4zcThyUnFfZWNIa0dHTUctbEM2dWNhX2p2aU05ZjljNVJoQjdVWlhSdDg?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T19:14:17+00:00",
-          "title": "Christmas Classic F1 Saturday (1974) - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "9e8bb191a2018345703432a3",
-      "topic": "racing_games",
-      "title": "Hyundai i20 // Especial Toñi Ponce 50 Aniversario, Rally Villa de Teror 2026 1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeG9va1VONmFtWkNKTlowaHNQeFZ4QTV0MTVWaHgxaUNzeGRpNEVJOG4xanF0bHQ3eGQ3M1BpbzFwT2VGR0lvYTZyajh4UW5WS2QxTVVvVXhabmYxNHczVHY1RlhJZEUyZG1kSWN2RzlBei1yTnlOX2VzSUQyTHlMWXpNa0o3LUh6MmtRWDZYeEoxZkI2ZWJUWnRVTnlfejlFNjFSaGt3RDZvVUF5aXVPNjJLelhma1ZMSVE?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Hyundai i20 // Especial Toñi Ponce 50 Aniversario, Rally Villa de Teror 2026 1.1 overtake.gg",
-      "published_utc": "2026-12-17T17:00:28+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeG9va1VONmFtWkNKTlowaHNQeFZ4QTV0MTVWaHgxaUNzeGRpNEVJOG4xanF0bHQ3eGQ3M1BpbzFwT2VGR0lvYTZyajh4UW5WS2QxTVVvVXhabmYxNHczVHY1RlhJZEUyZG1kSWN2RzlBei1yTnlOX2VzSUQyTHlMWXpNa0o3LUh6MmtRWDZYeEoxZkI2ZWJUWnRVTnlfejlFNjFSaGt3RDZvVUF5aXVPNjJLelhma1ZMSVE?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T17:00:28+00:00",
-          "title": "Hyundai i20 // Especial Toñi Ponce 50 Aniversario, Rally Villa de Teror 2026 1.1 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "b0fddaba19d681778d9eb345",
-      "topic": "racing_games",
-      "title": "RC Motorsport Experience Racing System v0.9.430 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR2FpNGV3VWRmR19JaGQydzNFVDByV3RKcFg0cTBmTWZLeG5ESU04YU9RZ2NIVW5XVlAxREw2NmVPWGUzMHc2Z0tHak1WX3B2dEFWWUM5WjBEMHVRbW5vMHZRcVFfVGdYcGl5bGJPTmk5QWN1ZEdmTFJKOU1taDBDYS1kQ2dndw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "RC Motorsport Experience Racing System v0.9.430 overtake.gg",
-      "published_utc": "2026-12-17T15:50:33+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR2FpNGV3VWRmR19JaGQydzNFVDByV3RKcFg0cTBmTWZLeG5ESU04YU9RZ2NIVW5XVlAxREw2NmVPWGUzMHc2Z0tHak1WX3B2dEFWWUM5WjBEMHVRbW5vMHZRcVFfVGdYcGl5bGJPTmk5QWN1ZEdmTFJKOU1taDBDYS1kQ2dndw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:50:33+00:00",
-          "title": "RC Motorsport Experience Racing System v0.9.430 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "2889fe034c4710813e254aa3",
-      "topic": "handhelds",
-      "title": "nightly-20261217",
-      "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261217",
-      "source": "ROCKNIX nightly",
-      "publisher": "ROCKNIX/distribution-nightly",
-      "description": "Changelog since last nightly: ### 🐧 Kernel & Boot - linux: kernel config (@github-merge-queue[bot]) ([216ed36](https://github.com/ROCKNIX/distribution/commit/216ed3640bead39e5d0b9332be6d5a13e8ba0d62)) - RTW88: bump to git master HEAD (@porschemad911) ([f8d7ca4](https://github.com/ROCKNIX/distribution/commit/f8d7ca4a25c11d8cd8fb1902fed922680d8a754d)",
-      "published_utc": "2026-12-17T22:30:34+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261217",
-          "source": "ROCKNIX nightly",
-          "publisher": "ROCKNIX/distribution-nightly",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-17T22:30:34+00:00",
-          "title": "nightly-20261217"
-        }
-      ],
-      "prerelease": true
-    },
-    {
-      "id": "6ff16b1dc362cbce03a9f7df",
-      "topic": "racing_games",
-      "title": "STAR WARS: Galactic Racer™ is on Sale Now - Steam",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNRVJyV3pFVXByOERlU2V1ak5wX3lNQkV4WEk0VGJOX1Q3MTNPQjdnNDBsZF92aTZqcWFBUzFKQV9LT3FoNHR3b3B3T1BzYWI0Z0Z4WjB2Ri1iYUthYXJUdEFWZmZlWVREbXpmdXdoSGl0ZV9idlBrdkRVTQ?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "STAR WARS: Galactic Racer™ is on Sale Now Steam",
-      "published_utc": "2026-12-17T18:01:20+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNRVJyV3pFVXByOERlU2V1ak5wX3lNQkV4WEk0VGJOX1Q3MTNPQjdnNDBsZF92aTZqcWFBUzFKQV9LT3FoNHR3b3B3T1BzYWI0Z0Z4WjB2Ri1iYUthYXJUdEFWZmZlWVREbXpmdXdoSGl0ZV9idlBrdkRVTQ?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T18:01:20+00:00",
-          "title": "STAR WARS: Galactic Racer™ is on Sale Now - Steam"
-        }
-      ]
-    },
-    {
-      "id": "6b6d1242eb08773d8bd11c3d",
-      "topic": "racing_games",
-      "title": "Crimson Desert Meets Pokémon In New 2028 Open-World RPG - Steam",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qRmZyeUpQc19sVVhFUmhmQnJrZW5HT0oybld2dEVEUTNkMmc2TVY0WVFsRzV5YXJGcjMwbGxWZHMzalV3dnc0OHVwWEZSYXBwUDRfb1lEVVRtbHB0TXNva3pFMnhYY0h3T2IxXzFwcjFycGh2aXVHM1pRM0twUGc?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Crimson Desert Meets Pokémon In New 2028 Open-World RPG Steam",
-      "published_utc": "2026-12-17T20:38:56+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qRmZyeUpQc19sVVhFUmhmQnJrZW5HT0oybld2dEVEUTNkMmc2TVY0WVFsRzV5YXJGcjMwbGxWZHMzalV3dnc0OHVwWEZSYXBwUDRfb1lEVVRtbHB0TXNva3pFMnhYY0h3T2IxXzFwcjFycGh2aXVHM1pRM0twUGc?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T20:38:56+00:00",
-          "title": "Crimson Desert Meets Pokémon In New 2028 Open-World RPG - Steam"
-        }
-      ]
-    },
-    {
-      "id": "13abb30d6990d13c8a5ed1aa",
-      "topic": "racing_games",
-      "title": "Status update: new road tool and stuff - Steam",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbkZ0SXc2bUFSTEc0NHJoa01FNDUyR3NpRjE2N2RPQVhLbUU1dG9sZ1lVQWh3bnFCSFItaUIyVXRCdk5pdzVzM1Y0UEVvVWFKdWxhVmdoT3JHTnREeEFNT1luVnVLQTNKeWhzVUtyLTdoRkZJWV8zQlk4RTRMWmhJbWItTll4cjNVRmZKUDNXUGR6blE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Status update: new road tool and stuff Steam",
-      "published_utc": "2026-12-17T16:09:43+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbkZ0SXc2bUFSTEc0NHJoa01FNDUyR3NpRjE2N2RPQVhLbUU1dG9sZ1lVQWh3bnFCSFItaUIyVXRCdk5pdzVzM1Y0UEVvVWFKdWxhVmdoT3JHTnREeEFNT1luVnVLQTNKeWhzVUtyLTdoRkZJWV8zQlk4RTRMWmhJbWItTll4cjNVRmZKUDNXUGR6blE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T16:09:43+00:00",
-          "title": "Status update: new road tool and stuff - Steam"
-        }
-      ]
-    },
-    {
-      "id": "d091736b8d24a1faaff30c8f",
-      "topic": "racing_games",
-      "title": "Bilbao Urban Circuit 2005​ - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85UlNOZHhQMmV2U1FydTNkRC1tbDhhX2dUaGtXWmRYR0x3bWF1andnaS1qN3d3ckJnQU9CbDRabzRMbnBtNGFQVnpZZTQtcmJOMER0TTh2d0k4SXpBOW96OGJFcFM0VVBHMGhJSFpzd05hSm1K?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Bilbao Urban Circuit 2005​ overtake.gg",
-      "published_utc": "2026-12-17T17:51:07+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85UlNOZHhQMmV2U1FydTNkRC1tbDhhX2dUaGtXWmRYR0x3bWF1andnaS1qN3d3ckJnQU9CbDRabzRMbnBtNGFQVnpZZTQtcmJOMER0TTh2d0k4SXpBOW96OGJFcFM0VVBHMGhJSFpzd05hSm1K?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T17:51:07+00:00",
-          "title": "Bilbao Urban Circuit 2005​ - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "e86c542c5c782bf4b61033a2",
-      "topic": "racing_games",
-      "title": "Race Distance 1.0.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44c21lRHFUYWlNUTFzQlVsejhjbmtfcXFRWV9zYWdoWWpBSUZQVzZyeFhaRFRPZlV0eU1pU016VGxZZWMycFhGekUyWGhMQlBaa0kwelc1V2gwVnVVQ2xiVUNFMVQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Race Distance 1.0.0 overtake.gg",
-      "published_utc": "2026-12-17T19:05:19+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44c21lRHFUYWlNUTFzQlVsejhjbmtfcXFRWV9zYWdoWWpBSUZQVzZyeFhaRFRPZlV0eU1pU016VGxZZWMycFhGekUyWGhMQlBaa0kwelc1V2gwVnVVQ2xiVUNFMVQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T19:05:19+00:00",
-          "title": "Race Distance 1.0.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "c50c3bc80838e31a4072a104",
-      "topic": "racing_games",
-      "title": "Formula-Z Apex V1.3 - Next-Gen F1/F2 Vector SimHub Dashboard - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX0RRcFNxRjJLLWFjZ0gzSFZEalVsVEdiUENmS3FxMndqZE1CMUVoenNPNTFXT19HYXZpUTNkeUpxcTRWV2lIUjFuVlBiTUJEYVJqa2pra0NTZHpnOXo2YWlUeko4VmtETzd4aHlqUGY1QVFkdFl6WUIwSkJWRkpXQUU4dnNlZ012WkVhRkxDMWE2cWlfLXRKS1ROSUxUeDZz?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Formula-Z Apex V1.3 - Next-Gen F1/F2 Vector SimHub Dashboard overtake.gg",
-      "published_utc": "2026-12-17T17:18:47+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX0RRcFNxRjJLLWFjZ0gzSFZEalVsVEdiUENmS3FxMndqZE1CMUVoenNPNTFXT19HYXZpUTNkeUpxcTRWV2lIUjFuVlBiTUJEYVJqa2pra0NTZHpnOXo2YWlUeko4VmtETzd4aHlqUGY1QVFkdFl6WUIwSkJWRkpXQUU4dnNlZ012WkVhRkxDMWE2cWlfLXRKS1ROSUxUeDZz?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T17:18:47+00:00",
-          "title": "Formula-Z Apex V1.3 - Next-Gen F1/F2 Vector SimHub Dashboard - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "ccd6b9b6619ba75420e5bf98",
-      "topic": "racing_games",
-      "title": "Toyota Castrol TOM’S Racing – F1 25 MyTeam Livery (Swofty Addon) V2.0 2.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVTctdm93YlN4dFU2TEVkQ0huaFFBREFHbUFDWjVQTjk0dlNfYm5LMDI4VnRCRWFsVkg3UTEwaVhhZEpfZl9HTVlzOGRmVGVGb1NMNzdhbjRIa180cFVYNW5yZ0laSVc2OWs0NWRaanM3WEpJSzNYYlNxUVV4dkF1Y0Z1enAyWnIzVlE0Y3o1YXZkaFMxVlhOZUYtQmVYS0VQWHIwbXNQenBZNXdsWl9Vc2FVNThnYV90WjdfallGaGVqUQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Toyota Castrol TOM’S Racing – F1 25 MyTeam Livery (Swofty Addon) V2.0 2.0 overtake.gg",
-      "published_utc": "2026-12-17T22:10:15+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVTctdm93YlN4dFU2TEVkQ0huaFFBREFHbUFDWjVQTjk0dlNfYm5LMDI4VnRCRWFsVkg3UTEwaVhhZEpfZl9HTVlzOGRmVGVGb1NMNzdhbjRIa180cFVYNW5yZ0laSVc2OWs0NWRaanM3WEpJSzNYYlNxUVV4dkF1Y0Z1enAyWnIzVlE0Y3o1YXZkaFMxVlhOZUYtQmVYS0VQWHIwbXNQenBZNXdsWl9Vc2FVNThnYV90WjdfallGaGVqUQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T22:10:15+00:00",
-          "title": "Toyota Castrol TOM’S Racing – F1 25 MyTeam Livery (Swofty Addon) V2.0 2.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "2ee2dca8c245449657dab1e8",
-      "topic": "racing_games",
-      "title": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.5 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUlY0aTk1QkJybXJlQzEybHBfTER0d1JocG1xYm5mSWtJTlZUbmk0RkpHV1ZsbUJ4ejJQRkZTdVhoVWhSMWcxYjVLOGlsOG03VU9PUkRfU0pmTE5MOEx1c2QwTUhXX1E4VVJMVm5UbU1IVzA1SVNsckkxRlpEUVUzVEsweTNWR1NFMENpTnN0cDRLbVM2a3RPV3VlTQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.5 overtake.gg",
-      "published_utc": "2026-12-18T01:23:42+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUlY0aTk1QkJybXJlQzEybHBfTER0d1JocG1xYm5mSWtJTlZUbmk0RkpHV1ZsbUJ4ejJQRkZTdVhoVWhSMWcxYjVLOGlsOG03VU9PUkRfU0pmTE5MOEx1c2QwTUhXX1E4VVJMVm5UbU1IVzA1SVNsckkxRlpEUVUzVEsweTNWR1NFMENpTnN0cDRLbVM2a3RPV3VlTQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T01:23:42+00:00",
-          "title": "F1 1998 Real Weather Full Season Pack for Pure Planner 1.5 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "e11bb752337f185c845ed6f4",
-      "topic": "racing_games",
-      "title": "Abarth 500 Hillclimb V1.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14SXNEZDJhVkpfRGphWC1rZC1Qbld4MU8yVnd6aGFFV3lHWmtBUXpFa3BETGVPU3RKOEI1ak8xN3lUR2U0MFhHNXo1eHJMRE1MZ1lLLWtzSDVza0FhUHFJWDEtZnpVUHNkb01FNWRB?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Abarth 500 Hillclimb V1.0 overtake.gg",
-      "published_utc": "2026-12-17T21:30:55+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14SXNEZDJhVkpfRGphWC1rZC1Qbld4MU8yVnd6aGFFV3lHWmtBUXpFa3BETGVPU3RKOEI1ak8xN3lUR2U0MFhHNXo1eHJMRE1MZ1lLLWtzSDVza0FhUHFJWDEtZnpVUHNkb01FNWRB?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T21:30:55+00:00",
-          "title": "Abarth 500 Hillclimb V1.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "1f5fe0a9fdd1b514f2e5355a",
-      "topic": "racing_games",
-      "title": "CAT04 V1.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3NFNCaDNObHJMM2Q2cWo4Q0RtMWxubWVNLW41U1Bxc3U2LW5BMHpPWks0YkgzUEhKT2N3a0tOd2NvN3k3Smg3endOUXVlRGQyYzRfX2dGMS13UQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "CAT04 V1.0 overtake.gg",
-      "published_utc": "2026-12-17T18:37:25+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3NFNCaDNObHJMM2Q2cWo4Q0RtMWxubWVNLW41U1Bxc3U2LW5BMHpPWks0YkgzUEhKT2N3a0tOd2NvN3k3Smg3endOUXVlRGQyYzRfX2dGMS13UQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T18:37:25+00:00",
-          "title": "CAT04 V1.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "35aad97079d11456aacae469",
-      "topic": "racing_games",
-      "title": "Breakout Garage - Steam",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN3dQUEsxcUJOdFdWM0h4R2N6OXVJOUprUFcyRVdyaWp0WW44eGpwWGZILVQwX1AxUkZfZ0liZ2tzXzlURERta1FQenhMYUNOVzhSbUNIcDBfS3NzYktVRm9fM0hZakRNYzA0QUpZVHVqV3djX0Q4?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Breakout Garage Steam",
-      "published_utc": "2026-12-18T03:45:51+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN3dQUEsxcUJOdFdWM0h4R2N6OXVJOUprUFcyRVdyaWp0WW44eGpwWGZILVQwX1AxUkZfZ0liZ2tzXzlURERta1FQenhMYUNOVzhSbUNIcDBfS3NzYktVRm9fM0hZakRNYzA0QUpZVHVqV3djX0Q4?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T03:45:51+00:00",
-          "title": "Breakout Garage - Steam"
-        }
-      ]
-    },
-    {
-      "id": "44acec8a35eb3ce533fa44db",
-      "topic": "racing_games",
-      "title": "Breakout Garage - Steam",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QWEhJTWhDclFqM2V1NzFKNkxERFNJVllPUXhvZzVvTGJGVzZSUkJEVFpYbkJjdlFjaGU5VjRFOG5EQXRjY0V2V0lOZTVfTThPUUtuZ3ZJVDR5X0JXOVNsbWQzNWY0V0JUVmNrR3VtRU50c3dJSkE?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Breakout Garage Steam",
-      "published_utc": "2026-12-18T03:45:51+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QWEhJTWhDclFqM2V1NzFKNkxERFNJVllPUXhvZzVvTGJGVzZSUkJEVFpYbkJjdlFjaGU5VjRFOG5EQXRjY0V2V0lOZTVfTThPUUtuZ3ZJVDR5X0JXOVNsbWQzNWY0V0JUVmNrR3VtRU50c3dJSkE?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T03:45:51+00:00",
-          "title": "Breakout Garage - Steam"
-        }
-      ]
-    },
-    {
-      "id": "4536ca71b3a5fcb331662414",
-      "topic": "racing_games",
-      "title": "Fishing Planet - All-Times Christmas Holiday Event 2026 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdlBFMWs3dnRDdmR0UTQ1TXBWd1YxV0hEWnFKTk1lR3YtSXRiVWV5NFVDOWR6aVhidGdnaTVJODNsUjdhemNYZWNrZHZtZHhfRldBbldlYXFzSDJ6SG91aVhHOS16R1R1ZnRMdjVwcVFfZEh4b1R4bWRR?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Fishing Planet - All-Times Christmas Holiday Event 2026 Steam",
-      "published_utc": "2026-12-17T16:41:58+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdlBFMWs3dnRDdmR0UTQ1TXBWd1YxV0hEWnFKTk1lR3YtSXRiVWV5NFVDOWR6aVhidGdnaTVJODNsUjdhemNYZWNrZHZtZHhfRldBbldlYXFzSDJ6SG91aVhHOS16R1R1ZnRMdjVwcVFfZEh4b1R4bWRR?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T16:41:58+00:00",
-          "title": "Fishing Planet - All-Times Christmas Holiday Event 2026 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "e16c00cc249325f55aad8a65",
-      "topic": "racing_games",
-      "title": "Flashing Lights - Police, Firefighting, Emergency Services (EMS) Simulator - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03ci11VkNyY0JiN3o4MGZxTzhRNTdwTlhuWnBXTTdFeWlac3pybC1ZWWZJNDI5LWRnWS14bzJMQ2hMSThQam1IMGZKdGNwbkl4SVRXeUc1cFVCYUh5Z0tBRWFHSnUzeDZRMWdqLXdYYTVISmFzMi0xZmxR?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Flashing Lights - Police, Firefighting, Emergency Services (EMS) Simulator Steam",
-      "published_utc": "2026-12-17T15:33:23+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03ci11VkNyY0JiN3o4MGZxTzhRNTdwTlhuWnBXTTdFeWlac3pybC1ZWWZJNDI5LWRnWS14bzJMQ2hMSThQam1IMGZKdGNwbkl4SVRXeUc1cFVCYUh5Z0tBRWFHSnUzeDZRMWdqLXdYYTVISmFzMi0xZmxR?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:33:23+00:00",
-          "title": "Flashing Lights - Police, Firefighting, Emergency Services (EMS) Simulator - Steam"
-        }
-      ]
-    },
-    {
-      "id": "c7df7e8869dadd6bcea0a007",
-      "topic": "peripherals",
-      "title": "Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set — G29 and G920 are both on sale, making an ideal Christmas gift",
-      "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift",
-      "source": "Tom’s Hardware",
-      "publisher": "Tom’s Hardware",
-      "description": "Step into sim racing without breaking the bank",
-      "published_utc": "2026-12-18T11:50:00+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift",
+          "url": "https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
           "timestamp_basis": "article_published",
-          "published_utc": "2026-12-18T11:50:00+00:00",
-          "title": "Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set — G29 and G920 are both on sale, making an ideal Christmas gift"
+          "published_utc": "2026-12-18T15:00:00+00:00",
+          "title": "Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey"
         }
       ],
       "discovery_url": null,
-      "article_published_raw": "2026-12-18T11:50:00+00:00",
-      "article_modified_raw": "2026-12-18T11:50:00+00:00",
+      "article_published_raw": "2026-12-18T15:00:00Z",
+      "article_modified_raw": "",
       "enrichment": "article_metadata"
     },
     {
-      "id": "aa3b669345691e9aa7aa3612",
+      "id": "070c429844e775594178b243",
+      "topic": "handhelds",
+      "title": "Retroid Teases New Pocket Flip 3 Handheld Dropping In 2027",
+      "url": "https://retrododo.com/retroid-teases-new-pocket-flip-3-handheld-dropping-in-2027",
+      "source": "Retro Dodo",
+      "publisher": "Retro Dodo",
+      "description": "Retroid isn't done with 2026 yet. After having a very successful year of releasing handhelds such as the popular Pocket Nova and the infamous Duo, Retroid has one other device left up their sleeve that they have teased on their social channels. This device is the Pocket Flip 3, a single-screen clamshell handheld that follows on from the original Fl",
+      "published_utc": "2026-12-18T15:04:21+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://retrododo.com/retroid-teases-new-pocket-flip-3-handheld-dropping-in-2027",
+          "source": "Retro Dodo",
+          "publisher": "Retro Dodo",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-18T15:04:21+00:00",
+          "title": "Retroid Teases New Pocket Flip 3 Handheld Dropping In 2027"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T15:04:21.000Z",
+      "article_modified_raw": "2026-12-18T15:04:21.000Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "71694f48adc65b29499363e9",
+      "topic": "handhelds",
+      "title": "nightly-20261218",
+      "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261218",
+      "source": "ROCKNIX nightly",
+      "publisher": "ROCKNIX/distribution-nightly",
+      "description": "Changelog since last nightly: ### 🎮 Emulators & Frontend - steam: run gamescope under KWin when cornerstone is active (@beebono) ([864309a](https://github.com/ROCKNIX/distribution/commit/864309ad7e8843a5a8f6137d92bf28774f939017)) - emulationstation: clean up sway hide_cursor setting (@porschemad911) ([a928561](https://github.com/ROCKNIX/distributio",
+      "published_utc": "2026-12-18T17:46:03+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261218",
+          "source": "ROCKNIX nightly",
+          "publisher": "ROCKNIX/distribution-nightly",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-18T17:46:03+00:00",
+          "title": "nightly-20261218"
+        }
+      ],
+      "prerelease": true
+    },
+    {
+      "id": "98f98dcf66b221d04f5ff065",
       "topic": "racing_games",
-      "title": "Clutch&#8217;s answer to Forza Horizon&#8217;s Wheelspin rewards is “entirely unrigged”",
-      "url": "https://traxion.gg/clutchs-answer-to-forza-horizons-wheelspin-rewards-is-entirely-unrigged",
+      "title": "Automobilista 2’s foundational v1.7.0 update released",
+      "url": "https://traxion.gg/automobilista-2s-foundational-v1-7-0-update-released",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "Maverick Games' new open-world racer originally featured a tribute to Sega’s arcade classic OutRun.",
-      "published_utc": "2026-12-18T08:00:00+00:00",
-      "date_jst": "2026-12-18",
+      "description": "It's the 18th December 2026, and the highly anticipated patch is now public.",
+      "published_utc": "2026-12-18T19:02:39+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "article_published",
       "link_role": "source_article",
       "date_quality": "article_metadata",
@@ -970,271 +187,86 @@
       "triage_reason": "レースゲーム候補",
       "sources": [
         {
-          "url": "https://traxion.gg/clutchs-answer-to-forza-horizons-wheelspin-rewards-is-entirely-unrigged",
+          "url": "https://traxion.gg/automobilista-2s-foundational-v1-7-0-update-released",
           "source": "Traxion",
           "publisher": "Traxion",
           "timestamp_basis": "article_published",
-          "published_utc": "2026-12-18T08:00:00+00:00",
-          "title": "Clutch&#8217;s answer to Forza Horizon&#8217;s Wheelspin rewards is “entirely unrigged”"
+          "published_utc": "2026-12-18T19:02:39+00:00",
+          "title": "Automobilista 2’s foundational v1.7.0 update released"
         }
       ],
       "discovery_url": null,
-      "article_published_raw": "2026-12-18T08:00:00+00:00",
-      "article_modified_raw": "2026-12-18T09:15:10+00:00",
+      "article_published_raw": "2026-12-18T19:02:39+00:00",
+      "article_modified_raw": "2026-12-18T22:40:09+00:00",
       "enrichment": "article_metadata"
     },
     {
-      "id": "32c95ffde1b7dc9faaaf0157",
-      "topic": "handhelds",
-      "title": "Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More",
-      "url": "https://retrohandhelds.gg/latest-anbernic-rg-dds-update-adds-azahar-rf-new-turnip-driver-and-more",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "RG DDS firmware V1.6.27 makes troubleshooting easier with emulator configuration repair while also adding Azahar RF and a new Turnip driver.",
-      "published_utc": "2026-12-18T14:37:08+00:00",
-      "date_jst": "2026-12-18",
+      "id": "10bc717fd38c59f5186d5419",
+      "topic": "racing_games",
+      "title": "Tested: Hot Wheels Infinite Rush’s Ferrari Expansion Pack is a fitting tribute",
+      "url": "https://traxion.gg/tested-hot-wheels-infinite-rushs-ferrari-expansion-is-a-fitting-tribute",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Out now, Hot Wheels Infinite Rush’s first major DLC expansion adds eight Ferraris and a themed island.",
+      "published_utc": "2026-12-18T16:20:48+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "article_published",
       "link_role": "source_article",
       "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "ハンドヘルド候補",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://retrohandhelds.gg/latest-anbernic-rg-dds-update-adds-azahar-rf-new-turnip-driver-and-more",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
+          "url": "https://traxion.gg/tested-hot-wheels-infinite-rushs-ferrari-expansion-is-a-fitting-tribute",
+          "source": "Traxion",
+          "publisher": "Traxion",
           "timestamp_basis": "article_published",
-          "published_utc": "2026-12-18T14:37:08+00:00",
-          "title": "Latest Anbernic RG DDS Update Adds Azahar RF, New Turnip Driver, and More"
+          "published_utc": "2026-12-18T16:20:48+00:00",
+          "title": "Tested: Hot Wheels Infinite Rush’s Ferrari Expansion Pack is a fitting tribute"
         }
       ],
       "discovery_url": null,
-      "article_published_raw": "2026-12-18T09:37:08-05:00",
-      "article_modified_raw": "2026-12-18T09:37:11-05:00",
+      "article_published_raw": "2026-12-18T16:20:48+00:00",
+      "article_modified_raw": "2026-12-18T16:27:22+00:00",
       "enrichment": "article_metadata"
     },
     {
-      "id": "bce32069a6bde1d6c131c753",
-      "topic": "handhelds",
-      "title": "Retroid&#8217;s Not Done Yet: Here&#8217;s Our First Look at the Retroid Pocket Flip 3",
-      "url": "https://retrohandhelds.gg/retroids-not-done-yet-heres-our-first-look-at-the-retroid-pocket-flip-3",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "Retroid saved one more clamshell for the end of 2026, teasing the Pocket Flip 3 with a new hinge and familiar single-screen design.",
-      "published_utc": "2026-12-18T02:59:31+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "ハンドヘルド候補",
+      "id": "0cdaed53d60925f503a20a5c",
+      "topic": "emulators",
+      "title": "17df8cb_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/17df8cb",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [Build] Prefer the clang-format version CI uses (`17df8cb`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/912a647...17df8cb",
+      "published_utc": "2026-12-18T19:00:05+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
       "sources": [
         {
-          "url": "https://retrohandhelds.gg/retroids-not-done-yet-heres-our-first-look-at-the-retroid-pocket-flip-3",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-18T02:59:31+00:00",
-          "title": "Retroid&#8217;s Not Done Yet: Here&#8217;s Our First Look at the Retroid Pocket Flip 3"
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/17df8cb",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-18T19:00:05+00:00",
+          "title": "17df8cb_canary_experimental"
         }
       ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-17T21:59:31-05:00",
-      "article_modified_raw": "2026-12-17T21:59:34-05:00",
-      "enrichment": "article_metadata"
+      "prerelease": false
     },
     {
-      "id": "ff59ac0816cc564fdd49bc4a",
-      "topic": "emulators",
-      "title": "Merged PR #15102: HttpRequest: Locate CA bundle at runtime to fix broken HTTPS in AppImage builds.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15102",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "This PR looks for the CA bundle at runtime if the build time determined path appears invalid. Apparently this is not really a solved problem? https://curl.se/mail/lib-2022-05/0038.html Addresses: https://bugs.dolphin-emu.org/issues/14193 This also fixes HTTPS in general with our outdated version of Curl in Externals.",
-      "published_utc": "2026-12-18T06:25:58+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15102",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-18T06:25:58+00:00",
-          "title": "Merged PR #15102: HttpRequest: Locate CA bundle at runtime to fix broken HTTPS in AppImage builds."
-        }
-      ]
-    },
-    {
-      "id": "407be3b611ea715c52a82633",
-      "topic": "emulators",
-      "title": "Merged PR #15131: Data: add Shadow the Hedgehog bloom definitions",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15131",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "We've used these since 2022 October when I was trying out GraphicsMods recently (at the time) supporting Native Res Bloom by @iwubcode Recently came up in discussion that it should be in Dolphin by default, so here it is. Made it GUP so it applies to all regions.",
-      "published_utc": "2026-12-18T01:00:21+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15131",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-18T01:00:21+00:00",
-          "title": "Merged PR #15131: Data: add Shadow the Hedgehog bloom definitions"
-        }
-      ]
-    },
-    {
-      "id": "1eb287d1c04f5b5f86a89f7a",
-      "topic": "handhelds",
-      "title": "Merged PR #3758: feat: add cornerstone for dual screen devices",
-      "url": "https://github.com/ROCKNIX/distribution/pull/3758",
-      "source": "ROCKNIX merged PR",
-      "publisher": "ROCKNIX/distribution",
-      "description": "## Summary ### What does this PR do? Adds cornerstone as a new option for devices with bottom screens, allowing users to use a set of tools while single screen games take the top screen. Included apps are a Keyboard, Calculator, Notes (text), Sketch (drawn), Reader (game manual and image viewer), Music (through mpv), and YouTube (through yt-dlp and",
-      "published_utc": "2026-12-18T02:45:39+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution/pull/3758",
-          "source": "ROCKNIX merged PR",
-          "publisher": "ROCKNIX/distribution",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-18T02:45:39+00:00",
-          "title": "Merged PR #3758: feat: add cornerstone for dual screen devices"
-        }
-      ]
-    },
-    {
-      "id": "245d1b2232e5687718fff480",
-      "topic": "handhelds",
-      "title": "Merged PR #3764: emulationstation: clean up sway hide_cursor setting",
-      "url": "https://github.com/ROCKNIX/distribution/pull/3764",
-      "source": "ROCKNIX merged PR",
-      "publisher": "ROCKNIX/distribution",
-      "description": "## Summary ### What does this PR do? emulationstation: clean up sway hide_cursor setting --- ## Testing & Verification Tested on my OGU (S922X) --- ## Additional Context & Reviewer Notes No longer required after the migration to kwin Related ES PR: https://github.com/ROCKNIX/emulationstation-next/pull/64 --- ## AI Assistance Disclosure Did you use ",
-      "published_utc": "2026-12-17T23:24:21+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution/pull/3764",
-          "source": "ROCKNIX merged PR",
-          "publisher": "ROCKNIX/distribution",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-17T23:24:21+00:00",
-          "title": "Merged PR #3764: emulationstation: clean up sway hide_cursor setting"
-        }
-      ]
-    },
-    {
-      "id": "84b05509b6476b9b9c36c980",
+      "id": "f4cdd2e618961efc378d3a29",
       "topic": "racing_games",
-      "title": "Tor Poznań: Poland's Best Chance at a Formula One Grand Prix - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOekgxcHZMaHhNVjlKd3hzNnVnQ0MwZXl3X1VEMmh0M1RvOW1qSG5JdTJZY3hsc1FjOXZ0cUE5TnBSak5iSy04YXhzMTNsakVlUjdYM2tJM253YWJQYTBEOHhqRmh4MDBlU1pqNG44VVQyUDF4cjJKM1Z0VlFLVmdldW5MX3duWC1ZQVJvLWFpWDc1a1hYWG5DZXVWN25wNW8?oc=5",
+      "title": "F1 2008 SEASON PACK V1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oaGpoTW5nWFBQc25ScXZpNGF4MTJULXhacUhWcUI2QnZTQVljYlQ0ZnV4Q1NvMURoNzNfUFUyVXdKMXZQQU93UE90cklYMWMtdnVFLWdSX1J4TTF6aWZxcWN1aEN3TEplWWRiRw?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Tor Poznań: Poland's Best Chance at a Formula One Grand Prix overtake.gg",
-      "published_utc": "2026-12-18T12:21:52+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOekgxcHZMaHhNVjlKd3hzNnVnQ0MwZXl3X1VEMmh0M1RvOW1qSG5JdTJZY3hsc1FjOXZ0cUE5TnBSak5iSy04YXhzMTNsakVlUjdYM2tJM253YWJQYTBEOHhqRmh4MDBlU1pqNG44VVQyUDF4cjJKM1Z0VlFLVmdldW5MX3duWC1ZQVJvLWFpWDc1a1hYWG5DZXVWN25wNW8?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T12:21:52+00:00",
-          "title": "Tor Poznań: Poland's Best Chance at a Formula One Grand Prix - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "5ccf4b3bebbc4b54e2f00888",
-      "topic": "racing_games",
-      "title": "The Vale Circuit 1931–1937 0.9.5 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamwtWDA4dG4wSDZ3dHRxWm45a3FnLXJNdm1QWVdlaTVlR2RQMWJnV1dDZ1VUd09uNHYzNUR2UFlPUEMzYlB3TV9Fb2ljblJxTWlFcDY2VWxfQnZxcXRRMlBlc2RfWHVFS3UxR1BqU1lEQlUzblpZZUxNRGg4MDFqNQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "The Vale Circuit 1931–1937 0.9.5 overtake.gg",
-      "published_utc": "2026-12-18T12:20:47+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamwtWDA4dG4wSDZ3dHRxWm45a3FnLXJNdm1QWVdlaTVlR2RQMWJnV1dDZ1VUd09uNHYzNUR2UFlPUEMzYlB3TV9Fb2ljblJxTWlFcDY2VWxfQnZxcXRRMlBlc2RfWHVFS3UxR1BqU1lEQlUzblpZZUxNRGg4MDFqNQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T12:20:47+00:00",
-          "title": "The Vale Circuit 1931–1937 0.9.5 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "27c842800648d28d1e360fbb",
-      "topic": "racing_games",
-      "title": "Kurakake_touge_VR46kazu 0.5 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wbEllTi1RNVBZSGZXZ1I0LV9scVN6QklISGw5ODA1ODdFT1ZzR3BiY1Z2dWJTT2IwdDlxR2VqQVNuUDFUTGNoX1NrNlhQb1lfS2oySTUyVE03UTh5ZHR3ZFNWV3VMSG9rbjNfVG02MjRkZw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Kurakake_touge_VR46kazu 0.5 overtake.gg",
-      "published_utc": "2026-12-18T11:50:15+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wbEllTi1RNVBZSGZXZ1I0LV9scVN6QklISGw5ODA1ODdFT1ZzR3BiY1Z2dWJTT2IwdDlxR2VqQVNuUDFUTGNoX1NrNlhQb1lfS2oySTUyVE03UTh5ZHR3ZFNWV3VMSG9rbjNfVG02MjRkZw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T11:50:15+00:00",
-          "title": "Kurakake_touge_VR46kazu 0.5 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "c8fcc701ded764ec9fb374f1",
-      "topic": "racing_games",
-      "title": "Lotus 98T AC1 to Assetto Corsa EVO V.1.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmxKZUJVZExwRlpYYkpPNUlEQXZfOEdSRFg1WlJTWGVRLVNINGRDNC01Z0NUbm1MZEdWZ0FNTzNZcHVyQklVNTdobTZXZXRrOUFMR2xBbFF6eGVHUm9WSzJsV2U1Uk5OOUd4ZzVBdlp3VkJYUDI0aV90T2dhSk1YMA?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Lotus 98T AC1 to Assetto Corsa EVO V.1.0 overtake.gg",
-      "published_utc": "2026-12-18T09:34:54+00:00",
-      "date_jst": "2026-12-18",
+      "description": "F1 2008 SEASON PACK V1.0 overtake.gg",
+      "published_utc": "2026-12-18T16:59:28+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1242,25 +274,25 @@
       "triage_reason": "レースゲーム候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQmxKZUJVZExwRlpYYkpPNUlEQXZfOEdSRFg1WlJTWGVRLVNINGRDNC01Z0NUbm1MZEdWZ0FNTzNZcHVyQklVNTdobTZXZXRrOUFMR2xBbFF6eGVHUm9WSzJsV2U1Uk5OOUd4ZzVBdlp3VkJYUDI0aV90T2dhSk1YMA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oaGpoTW5nWFBQc25ScXZpNGF4MTJULXhacUhWcUI2QnZTQVljYlQ0ZnV4Q1NvMURoNzNfUFUyVXdKMXZQQU93UE90cklYMWMtdnVFLWdSX1J4TTF6aWZxcWN1aEN3TEplWWRiRw?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T09:34:54+00:00",
-          "title": "Lotus 98T AC1 to Assetto Corsa EVO V.1.0 - overtake.gg"
+          "published_utc": "2026-12-18T16:59:28+00:00",
+          "title": "F1 2008 SEASON PACK V1.0 - overtake.gg"
         }
       ]
     },
     {
-      "id": "6c3f43656e38c8acc29614f5",
+      "id": "1ec2151a03a6ad327234ef2b",
       "topic": "racing_games",
-      "title": "Race Distance (Swofty Launcher) 1.0.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02UGZnQXJaWllDWFhEVFl6Y09BRGN5MC14N3U1X3BTR3Btc29iNVJyd0s5b2ZpckFhQXllRXd2cXNoeGlXdUFkZXZkbHI2NGhrMy1MWXRFQmZuY010Z0pUR294N29QbTZxVndhS3BRR1ZVVDJyVmVFdzl3?oc=5",
+      "title": "Tommi Hallman Crowned Inaugeral FIA Esports Global Rally Tour Champion in Shanghai - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3Z4QTBYTTRIeEFzZjcwelpvVXNLZHlKbUFLNmpzS1NSeGtsZnJvSllsdmR2TjVCNWE1VGdJWllwclVRdkdTSG5oOHVmNlZhZ0FLRkpMRmRoWEhUT2h4MEdDTlh5MUdVdUpURDBJQ1FlQ2ZUOEp5dVltNGtGZWg5WmtPWGVUNEpVblBtYlRCZEFZRGJXVV8zV2QyRGVhMkJNckdzU1ZjREZtV2k0QThGRzJWVXM0WGxG?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Race Distance (Swofty Launcher) 1.0.0 overtake.gg",
-      "published_utc": "2026-12-17T19:05:19+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Tommi Hallman Crowned Inaugeral FIA Esports Global Rally Tour Champion in Shanghai overtake.gg",
+      "published_utc": "2026-12-18T16:00:16+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1268,25 +300,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02UGZnQXJaWllDWFhEVFl6Y09BRGN5MC14N3U1X3BTR3Btc29iNVJyd0s5b2ZpckFhQXllRXd2cXNoeGlXdUFkZXZkbHI2NGhrMy1MWXRFQmZuY010Z0pUR294N29QbTZxVndhS3BRR1ZVVDJyVmVFdzl3?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3Z4QTBYTTRIeEFzZjcwelpvVXNLZHlKbUFLNmpzS1NSeGtsZnJvSllsdmR2TjVCNWE1VGdJWllwclVRdkdTSG5oOHVmNlZhZ0FLRkpMRmRoWEhUT2h4MEdDTlh5MUdVdUpURDBJQ1FlQ2ZUOEp5dVltNGtGZWg5WmtPWGVUNEpVblBtYlRCZEFZRGJXVV8zV2QyRGVhMkJNckdzU1ZjREZtV2k0QThGRzJWVXM0WGxG?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T19:05:19+00:00",
-          "title": "Race Distance (Swofty Launcher) 1.0.0 - overtake.gg"
+          "published_utc": "2026-12-18T16:00:16+00:00",
+          "title": "Tommi Hallman Crowned Inaugeral FIA Esports Global Rally Tour Champion in Shanghai - overtake.gg"
         }
       ]
     },
     {
-      "id": "a19cbf11a216eee3ed3e09fe",
+      "id": "033ae3895eb0136f7bffee18",
       "topic": "racing_games",
-      "title": "EifelNav 0.7.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ROEp3eEdWOGZaMFRpTzl4XzVjaEROajNhUGVZTExIYUNGMUZxb2pnd0h4Y2dDN0tTUEltLW1TVExOeHY1SFp2Yk05NW1HbW9zbFhXZTJ4Q0ViaHZjNEE?oc=5",
+      "title": "Kolping livery for Peugeot 206 WRC 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjRJSjJKVXBpVDlpLW0zNE9HbnZUbURFSVo2TzByT0NUdklIelNkcG5wQ2lrVlQ1M01YSjVSUl93UXlWb1BLemZ4bXhSVVMyRGhRSGhmRzFVY3czbFAza3lTNGNPTEVEWENudlhMVTRfR2FNdnRUbk9ZcEhxWDlyQw?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "EifelNav 0.7.1 overtake.gg",
-      "published_utc": "2026-12-17T21:09:32+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Kolping livery for Peugeot 206 WRC 1.0 overtake.gg",
+      "published_utc": "2026-12-18T15:37:10+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1294,25 +326,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ROEp3eEdWOGZaMFRpTzl4XzVjaEROajNhUGVZTExIYUNGMUZxb2pnd0h4Y2dDN0tTUEltLW1TVExOeHY1SFp2Yk05NW1HbW9zbFhXZTJ4Q0ViaHZjNEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjRJSjJKVXBpVDlpLW0zNE9HbnZUbURFSVo2TzByT0NUdklIelNkcG5wQ2lrVlQ1M01YSjVSUl93UXlWb1BLemZ4bXhSVVMyRGhRSGhmRzFVY3czbFAza3lTNGNPTEVEWENudlhMVTRfR2FNdnRUbk9ZcEhxWDlyQw?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T21:09:32+00:00",
-          "title": "EifelNav 0.7.1 - overtake.gg"
+          "published_utc": "2026-12-18T15:37:10+00:00",
+          "title": "Kolping livery for Peugeot 206 WRC 1.0 - overtake.gg"
         }
       ]
     },
     {
-      "id": "0c784bdba493925a17a1294b",
+      "id": "6f757be0393924764c47e6ef",
       "topic": "racing_games",
-      "title": "RaycerRay - LMU Plugin&Overlay Package - Leaderboard, Halo, Driver Timing and more [MEMBERSHIP] - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDZZQWwzbDhSUmdGWnd4SlU0Z0pzbXBZNkQ2QUozRENhd0JoS0xldXE5SkZTUVh5dFgyZ080WDdYTjV1NTdNS3VwN2FZb1VmN3pXbHNkaWdRWFR6cmhIY3VNZEZiNVBBRGRIUTZKTjk2ck1DSkJFMVdyYmUtYzBWdlBwc1o3T3pia3Zwa2xYZnBHTTVTMFA4a0VNdlMxUUthTzZMdGRmNFlXVTNIRGxLcUhvaHgyRWtkWDJrVnp4S0d2anNsdmhj?oc=5",
+      "title": "Tyre smoke 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fWHR5RWpEUDRfU09fR2plVVZYb2IyZ2xyRlEzazJWNjlXU2dWVHlnZ1F3WUp4R3Z3OFJZZ2VoRUJ4aXVmclRtVDhYRXk4ejRSNHp4UTB6VGtCM1NoVlh6LQ?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "RaycerRay - LMU Plugin&Overlay Package - Leaderboard, Halo, Driver Timing and more [MEMBERSHIP] overtake.gg",
-      "published_utc": "2026-12-17T15:04:08+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Tyre smoke 1 overtake.gg",
+      "published_utc": "2026-12-18T17:15:36+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1320,116 +352,12 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDZZQWwzbDhSUmdGWnd4SlU0Z0pzbXBZNkQ2QUozRENhd0JoS0xldXE5SkZTUVh5dFgyZ080WDdYTjV1NTdNS3VwN2FZb1VmN3pXbHNkaWdRWFR6cmhIY3VNZEZiNVBBRGRIUTZKTjk2ck1DSkJFMVdyYmUtYzBWdlBwc1o3T3pia3Zwa2xYZnBHTTVTMFA4a0VNdlMxUUthTzZMdGRmNFlXVTNIRGxLcUhvaHgyRWtkWDJrVnp4S0d2anNsdmhj?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fWHR5RWpEUDRfU09fR2plVVZYb2IyZ2xyRlEzazJWNjlXU2dWVHlnZ1F3WUp4R3Z3OFJZZ2VoRUJ4aXVmclRtVDhYRXk4ejRSNHp4UTB6VGtCM1NoVlh6LQ?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:04:08+00:00",
-          "title": "RaycerRay - LMU Plugin&Overlay Package - Leaderboard, Halo, Driver Timing and more [MEMBERSHIP] - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "49fbe5a7643f31092b02802f",
-      "topic": "racing_games",
-      "title": "GridTalk v0.6.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RRUxZXy0tMjA1dS04TVhVYUNaNFhTeFBmQmlNSzFfdGVBTDdYdk1naFNfTmw3aElMRV8tQWE0U2xxTVJKbjd0d3Vpbm5YSkE5RVZaR19MeWFyU0lsVGc?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "GridTalk v0.6.0 overtake.gg",
-      "published_utc": "2026-12-18T10:50:58+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RRUxZXy0tMjA1dS04TVhVYUNaNFhTeFBmQmlNSzFfdGVBTDdYdk1naFNfTmw3aElMRV8tQWE0U2xxTVJKbjd0d3Vpbm5YSkE5RVZaR19MeWFyU0lsVGc?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T10:50:58+00:00",
-          "title": "GridTalk v0.6.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "467ca2668ca3af29c17e51d5",
-      "topic": "racing_games",
-      "title": "Peugeot 306 Maxi Kit - Thunderstruck 1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVk5XdnhaNEZQaE84ZkpjdS1EbTFRMms4anRicXR6eWhDT0tQM2NoUU1YZGZ3eE1oNlQ3NWhBcWRyd0VCTURkUU1jZzNKUlhhRTNkeHNzOVJsMkFORUhsbGxVbXY4dlJ6RFYtWnk0eUJMdmdNNTNlT05WM19UTk1SWQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Peugeot 306 Maxi Kit - Thunderstruck 1 overtake.gg",
-      "published_utc": "2026-12-17T20:57:26+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVk5XdnhaNEZQaE84ZkpjdS1EbTFRMms4anRicXR6eWhDT0tQM2NoUU1YZGZ3eE1oNlQ3NWhBcWRyd0VCTURkUU1jZzNKUlhhRTNkeHNzOVJsMkFORUhsbGxVbXY4dlJ6RFYtWnk0eUJMdmdNNTNlT05WM19UTk1SWQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T20:57:26+00:00",
-          "title": "Peugeot 306 Maxi Kit - Thunderstruck 1 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "0344624418f8f562798c5d51",
-      "topic": "racing_games",
-      "title": "Lancia Stratos - The Number of the Beast ! 1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb1ozbm5fdkFpTkdTTFgtcnZsYmZtdkpING1vUHloTHBmdzllVVBJR1FFYVdmZW9IRWM4bU95cWNuYTZCaG5UYUZxQmc2SmUzclRWYXdIa3NPWHh5OV9Oa0dySTVoNXlnRUl3Vkxxb3NxYllyVTM0NTFHWjVWTjZJdkVNQVBtdw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Lancia Stratos - The Number of the Beast ! 1 overtake.gg",
-      "published_utc": "2026-12-17T22:20:02+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb1ozbm5fdkFpTkdTTFgtcnZsYmZtdkpING1vUHloTHBmdzllVVBJR1FFYVdmZW9IRWM4bU95cWNuYTZCaG5UYUZxQmc2SmUzclRWYXdIa3NPWHh5OV9Oa0dySTVoNXlnRUl3Vkxxb3NxYllyVTM0NTFHWjVWTjZJdkVNQVBtdw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T22:20:02+00:00",
-          "title": "Lancia Stratos - The Number of the Beast ! 1 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "f384a19c2ec75cfdb24ec77b",
-      "topic": "handhelds",
-      "title": "Steam News - The Steam Winter Sale is here! - Steam News - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uRHFPaEhhVno1OXptMFdoc1E1VmVJd1dWQWhmaUZwcFNnSDVvMkFOYUhmVF9rUnV4RG00eHRpOGpIUzBiMUNBUFFlU2NudWkwa0xjM3FPcGQyZ0NqMUhITXRsZElmdTZDVm9YVXRfQnM0OVRta1ZpQW1n?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Steam News - The Steam Winter Sale is here! - Steam News Steam",
-      "published_utc": "2026-12-17T18:38:50+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uRHFPaEhhVno1OXptMFdoc1E1VmVJd1dWQWhmaUZwcFNnSDVvMkFOYUhmVF9rUnV4RG00eHRpOGpIUzBiMUNBUFFlU2NudWkwa0xjM3FPcGQyZ0NqMUhITXRsZElmdTZDVm9YVXRfQnM0OVRta1ZpQW1n?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T18:38:50+00:00",
-          "title": "Steam News - The Steam Winter Sale is here! - Steam News - Steam"
+          "published_utc": "2026-12-18T17:15:36+00:00",
+          "title": "Tyre smoke 1 - overtake.gg"
         }
       ]
     },
@@ -1441,8 +369,8 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "Water Crisis – A new event Is Live Steam",
-      "published_utc": "2026-12-18T10:21:51+00:00",
-      "date_jst": "2026-12-18",
+      "published_utc": "2026-12-18T21:28:50+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1454,339 +382,239 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T10:21:51+00:00",
+          "published_utc": "2026-12-18T21:28:50+00:00",
           "title": "Water Crisis – A new event Is Live - Steam"
         }
       ]
     },
     {
-      "id": "414298f2e4eacddcae5337ed",
-      "topic": "handhelds",
-      "title": "Steam Deck - SteamOS 3.9.10 Beta - Steam",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMdDRuSm9MSGU4STl1ajU5VEZEYkZMSDFKYnkzYnJ2NW5xNnhrYlI5Y28tY2IzXzdyOTliblZxR3g0TEdUelNZUGRSN2pHN1Rzc0tKSGJaS2NUcnh6NmxrWE9hbzZSdjVxVF9EMDREZk5WLTFZRFRRbEJfdw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Steam Deck - SteamOS 3.9.10 Beta Steam",
-      "published_utc": "2026-12-18T00:27:35+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "ハンドヘルド候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMdDRuSm9MSGU4STl1ajU5VEZEYkZMSDFKYnkzYnJ2NW5xNnhrYlI5Y28tY2IzXzdyOTliblZxR3g0TEdUelNZUGRSN2pHN1Rzc0tKSGJaS2NUcnh6NmxrWE9hbzZSdjVxVF9EMDREZk5WLTFZRFRRbEJfdw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T00:27:35+00:00",
-          "title": "Steam Deck - SteamOS 3.9.10 Beta - Steam"
-        }
-      ]
-    },
-    {
-      "id": "ea355e1bc763a1f30c259e17",
-      "topic": "handhelds",
-      "title": "To celebrate today's release of the PAYDAY mode in PUBG: Battlegrounds, we're kicking off ... - Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOamJlRGwzeGEzZHRPX3JQaWRtaHZHUTUxcEw4VjdDM25qZGJvb0tITTdXVi1NNEw5VkVveG9CLTlXcnlBbV9JZlNNWWZ5ajJoaV8tQzBGYzVBNnJzekNBR21sdTVDV0oyTGtwdVdXTDBodWpWZ0xrR1BiOW14RFpKX1FlUnczSzdtY2JINDMyNDZMQUJseWlzWnlhSlFoYTFFdU5Lb3Y3dWNZWExxeUx3?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "To celebrate today's release of the PAYDAY mode in PUBG: Battlegrounds, we're kicking off ... - Steam Steam",
-      "published_utc": "2026-12-18T06:31:27+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOamJlRGwzeGEzZHRPX3JQaWRtaHZHUTUxcEw4VjdDM25qZGJvb0tITTdXVi1NNEw5VkVveG9CLTlXcnlBbV9JZlNNWWZ5ajJoaV8tQzBGYzVBNnJzekNBR21sdTVDV0oyTGtwdVdXTDBodWpWZ0xrR1BiOW14RFpKX1FlUnczSzdtY2JINDMyNDZMQUJseWlzWnlhSlFoYTFFdU5Lb3Y3dWNZWExxeUx3?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T06:31:27+00:00",
-          "title": "To celebrate today's release of the PAYDAY mode in PUBG: Battlegrounds, we're kicking off ... - Steam - Steam"
-        }
-      ]
-    },
-    {
-      "id": "48a625f2616d09ddf0a8497e",
-      "topic": "handhelds",
-      "title": "Monster Hunter Wilds slays the 8 million units sold milestone in just three days, making it the fastest selling Capcom game, ever - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmY0OXVWOGhoUFN4MllTNHM4ODc4R2FMOUEwVGQzQWtCQUFBakxrS1NJQ2J3TlFINTM1UGluVVNxT0tId3U2Smt2Mkl2Zzh4RHMzUTktN29fU0xMMkhHNktTODBURHNrSTNmWWt0MUx4b1U2SklTbUZfRC1CcEFaYkVUZVNpenZ1NXc?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Monster Hunter Wilds slays the 8 million units sold milestone in just three days, making it the fastest selling Capcom game, ever Steam",
-      "published_utc": "2026-12-17T16:02:39+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQmY0OXVWOGhoUFN4MllTNHM4ODc4R2FMOUEwVGQzQWtCQUFBakxrS1NJQ2J3TlFINTM1UGluVVNxT0tId3U2Smt2Mkl2Zzh4RHMzUTktN29fU0xMMkhHNktTODBURHNrSTNmWWt0MUx4b1U2SklTbUZfRC1CcEFaYkVUZVNpenZ1NXc?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T16:02:39+00:00",
-          "title": "Monster Hunter Wilds slays the 8 million units sold milestone in just three days, making it the fastest selling Capcom game, ever - Steam"
-        }
-      ]
-    },
-    {
-      "id": "10735283cd8881918ef4d08a",
-      "topic": "handhelds",
-      "title": "Save 30% on Star Birds & 35% on Dorfromantik! - Steam",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMUljS0EwS1pHT0xrT1N5N1RrejNPaDMxd0FJMWl5RmtiNk04UWZPeHRwZmxzbUlCN2RFVEZqSTdOakM5czFiZUtJM2pCbzVEMXBIZks4UXRmWnF4T3REU3hJZmIyVkRaMWR3YlJtdjRFX3dRSDZuU1dqT0YyTmZmZXY3ZzRDQQ?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Save 30% on Star Birds & 35% on Dorfromantik! Steam",
-      "published_utc": "2026-12-17T20:49:22+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "9e2b7b309913",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMUljS0EwS1pHT0xrT1N5N1RrejNPaDMxd0FJMWl5RmtiNk04UWZPeHRwZmxzbUlCN2RFVEZqSTdOakM5czFiZUtJM2pCbzVEMXBIZks4UXRmWnF4T3REU3hJZmIyVkRaMWR3YlJtdjRFX3dRSDZuU1dqT0YyTmZmZXY3ZzRDQQ?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T20:49:22+00:00",
-          "title": "Save 30% on Star Birds & 35% on Dorfromantik! - Steam"
-        }
-      ]
-    },
-    {
-      "id": "3ee13286221805bd79477f57",
-      "topic": "handhelds",
-      "title": "Chronicon - Steam News Hub - Steam",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MaDRGcFU4QTVuU0F0dThUOW13WWJwR1V3QUxScVVQbDY4YnU3V0lMaDJEYzRLZUlQUWd0TG9GaURlUHdqdjZuNGVFdjFjaHNoeklaalJQMG1yNDBLNXp3cFBtU3BJZF96RlQyeWxQMm9JWEFHbDhj?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Chronicon - Steam News Hub Steam",
-      "published_utc": "2026-12-17T20:34:46+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MaDRGcFU4QTVuU0F0dThUOW13WWJwR1V3QUxScVVQbDY4YnU3V0lMaDJEYzRLZUlQUWd0TG9GaURlUHdqdjZuNGVFdjFjaHNoeklaalJQMG1yNDBLNXp3cFBtU3BJZF96RlQyeWxQMm9JWEFHbDhj?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T20:34:46+00:00",
-          "title": "Chronicon - Steam News Hub - Steam"
-        }
-      ]
-    },
-    {
-      "id": "75cf425c9e43c4feeeea5d86",
-      "topic": "handhelds",
-      "title": "迪士尼梦幻星谷 - Live magically with new Steam Points Shop items! - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE90QXlKdEhKdk10eEVsVTdEUUVTWkhscEdVWjhuTkMxMlUzSEJ5ZHUyZDl6am1DSVR4ZmNjQnZKazc1RWVweTEwUE5RSkt3cUlNamJxRjQ4djBpdVI4cVVkbDJaZGktUVEwZWtlNV9MRDIzLUxKNlpNeVg2MFo5bzZlaXN3Y2F1S2c?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "迪士尼梦幻星谷 - Live magically with new Steam Points Shop items! Steam",
-      "published_utc": "2026-12-17T16:11:30+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE90QXlKdEhKdk10eEVsVTdEUUVTWkhscEdVWjhuTkMxMlUzSEJ5ZHUyZDl6am1DSVR4ZmNjQnZKazc1RWVweTEwUE5RSkt3cUlNamJxRjQ4djBpdVI4cVVkbDJaZGktUVEwZWtlNV9MRDIzLUxKNlpNeVg2MFo5bzZlaXN3Y2F1S2c?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T16:11:30+00:00",
-          "title": "迪士尼梦幻星谷 - Live magically with new Steam Points Shop items! - Steam"
-        }
-      ]
-    },
-    {
-      "id": "cc779f41aa4877902c44600f",
-      "topic": "handhelds",
-      "title": "Save 30% on Star Birds & 35% on Dorfromantik! - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWVObFlyR0U0X3ZCa2dhMnREMDZkMko5LTFaMnJxclZQMjlHQkJVZURGV181TnpDRHl0dF8wTEloUEZtX2NzS1BzWURQQmU5WDVBLVREa2k0NWdYMkRqNjZYXzRVU0w2UWdsaVZjWjc2MTBjSUJwdmRDaDVjQzBaVGh0Ul9oeGE1?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Save 30% on Star Birds & 35% on Dorfromantik! Steam",
-      "published_utc": "2026-12-17T20:49:23+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "9e2b7b309913",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWVObFlyR0U0X3ZCa2dhMnREMDZkMko5LTFaMnJxclZQMjlHQkJVZURGV181TnpDRHl0dF8wTEloUEZtX2NzS1BzWURQQmU5WDVBLVREa2k0NWdYMkRqNjZYXzRVU0w2UWdsaVZjWjc2MTBjSUJwdmRDaDVjQzBaVGh0Ul9oeGE1?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T20:49:23+00:00",
-          "title": "Save 30% on Star Birds & 35% on Dorfromantik! - Steam"
-        }
-      ]
-    },
-    {
-      "id": "830079cf95258f8ce835f71e",
-      "topic": "handhelds",
-      "title": "Dumpster Gang - Patch Notes v1.0.2 - Steam",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxRUJZOXljY1hVWkhZUExmUk5EUnh0eDlXWFA5NF9DS0hJNXg2TzExVzljcEw1WVRndDFIOHB5NmtnVWRVRGJTZHQybmFzcUlTR1FST3JUaFI3dGRhUndHb21oUk91X00yQ0p0LWs4ZzJrM3hHbXg5c3dxcw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Dumpster Gang - Patch Notes v1.0.2 Steam",
-      "published_utc": "2026-12-17T15:07:15+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxRUJZOXljY1hVWkhZUExmUk5EUnh0eDlXWFA5NF9DS0hJNXg2TzExVzljcEw1WVRndDFIOHB5NmtnVWRVRGJTZHQybmFzcUlTR1FST3JUaFI3dGRhUndHb21oUk91X00yQ0p0LWs4ZzJrM3hHbXg5c3dxcw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:07:15+00:00",
-          "title": "Dumpster Gang - Patch Notes v1.0.2 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "c75a89b47477bc3bb5c33a01",
+      "id": "55fad2de259362d5bdab1e8e",
       "topic": "racing_games",
-      "title": "Forza Horizon 6 On PS5 Delayed To 2027, Will Launch Alongside Game's First Premium Expansion - Steam",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOS04VjZGamlaOUZOaDF3NUVxV1pCd21HV0tOMlZObTItaVRKTFBmMEw0UUxHS3FmYTlId3MtdDFOSkZseFhyeWYxZnNVMDFDcWdHTXdsekstRXZfUW9YdzBwMFRxT3Q1bkYxLUlYNzcxR0UtUHJDUzRkNE5YLVVYY1ViV01icTlIVUtZeA?oc=5",
+      "title": "North Dakota: Settlements - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DQ2N2cktEM0F1cTZUeEd6MTRGSGFMaWZpRUNCU3VROTVfTGQ2dWtPUnBwaDl2SEtCUFlNVjRNbmtYc2U1SVM0SXQ2Z1JCN2o2Tjd2S0drdUFURlJFN1Y1VDZUcnBNX3pwY0E5T2k4Y1ZhUE1PUDdoM1NRM08ydw?oc=5",
       "source": "Steam racing updates",
       "publisher": "Steam",
-      "description": "Forza Horizon 6 On PS5 Delayed To 2027, Will Launch Alongside Game's First Premium Expansion Steam",
-      "published_utc": "2026-12-18T03:46:11+00:00",
-      "date_jst": "2026-12-18",
+      "description": "North Dakota: Settlements Steam",
+      "published_utc": "2026-12-18T16:00:05+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DQ2N2cktEM0F1cTZUeEd6MTRGSGFMaWZpRUNCU3VROTVfTGQ2dWtPUnBwaDl2SEtCUFlNVjRNbmtYc2U1SVM0SXQ2Z1JCN2o2Tjd2S0drdUFURlJFN1Y1VDZUcnBNX3pwY0E5T2k4Y1ZhUE1PUDdoM1NRM08ydw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:00:05+00:00",
+          "title": "North Dakota: Settlements - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7381d466c9c90e3d1ec41f9a",
+      "topic": "racing_games",
+      "title": "American Truck Simulator - North Dakota: Settlements - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15dHpMRzBGZ2hoa3ZjcFg1QW5HYmlkQm5xUkhzUlBmS1ZidlEwdzFobGhnUzlabnI1LWhwT0RQOHFMX00wTnBWd2JZcFl6SWFMLWhVeFRyc1d5ekJHSDdVMFRhQTFmWkp3UFY0bjloVUo3THhPTngwblpn?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "American Truck Simulator - North Dakota: Settlements Steam",
+      "published_utc": "2026-12-18T16:00:02+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15dHpMRzBGZ2hoa3ZjcFg1QW5HYmlkQm5xUkhzUlBmS1ZidlEwdzFobGhnUzlabnI1LWhwT0RQOHFMX00wTnBWd2JZcFl6SWFMLWhVeFRyc1d5ekJHSDdVMFRhQTFmWkp3UFY0bjloVUo3THhPTngwblpn?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:00:02+00:00",
+          "title": "American Truck Simulator - North Dakota: Settlements - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8fb40c08cd3b87620cb3f655",
+      "topic": "emulators",
+      "title": "xbased 1.3.10",
+      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.3.10",
+      "source": "xbased",
+      "publisher": "crazyriddler/xbased",
+      "description": "## 1.3.10 (2026-12) ### New - A size for the E: drive in Settings, System: 16, 64 or 256 GB besides the console's 4.5 GB, for lots of downloaded content and Xbox Live Arcade games (#777). Its free space stays within what the drive it's kept on has free. - Settings: Video is split into Display and Graphics, and the tabs go from what's changed most t",
+      "published_utc": "2026-12-18T19:29:32+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
       "triage": "priority",
-      "triage_reason": "レースゲーム候補",
+      "triage_reason": "GitHub開発情報",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOS04VjZGamlaOUZOaDF3NUVxV1pCd21HV0tOMlZObTItaVRKTFBmMEw0UUxHS3FmYTlId3MtdDFOSkZseFhyeWYxZnNVMDFDcWdHTXdsekstRXZfUW9YdzBwMFRxT3Q1bkYxLUlYNzcxR0UtUHJDUzRkNE5YLVVYY1ViV01icTlIVUtZeA?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T03:46:11+00:00",
-          "title": "Forza Horizon 6 On PS5 Delayed To 2027, Will Launch Alongside Game's First Premium Expansion - Steam"
+          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.3.10",
+          "source": "xbased",
+          "publisher": "crazyriddler/xbased",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-18T19:29:32+00:00",
+          "title": "xbased 1.3.10"
         }
-      ]
+      ],
+      "prerelease": false
     },
     {
-      "id": "c456edfef0223892c1a7ccd0",
-      "topic": "racing_games",
-      "title": "Hub delle notizie di Steam - Notizie in evidenza - Steam",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVW10bFdkUHpmdmNDeVlGQWlUUXJTZlBOMlRlZl9VOFZIWWY3YlpZVXVTQmY3Uy0yc2xPMHVTWjhTT2FGS3poODZ3NkJ0eFFtZnVjNVZweE1pRW5kSWt6NjBMdjI0RVhCNGstZEJ1em1id3J0MVJ5YjJONHZPb0VLcTVFUzdpUFNubHp6UGZ4QWVRWGhEM19aeHJrb28zOENBX1ZLSlVn?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Hub delle notizie di Steam - Notizie in evidenza Steam",
-      "published_utc": "2026-12-18T05:15:43+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
+      "id": "83f8341e42c6362402785b73",
+      "topic": "emulators",
+      "title": "c9e339c_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/c9e339c",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [CI] Don't link libgcc statically in the Linux build (`c9e339c`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/17df8cb...c9e339c",
+      "published_utc": "2026-12-18T20:30:52+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVW10bFdkUHpmdmNDeVlGQWlUUXJTZlBOMlRlZl9VOFZIWWY3YlpZVXVTQmY3Uy0yc2xPMHVTWjhTT2FGS3poODZ3NkJ0eFFtZnVjNVZweE1pRW5kSWt6NjBMdjI0RVhCNGstZEJ1em1id3J0MVJ5YjJONHZPb0VLcTVFUzdpUFNubHp6UGZ4QWVRWGhEM19aeHJrb28zOENBX1ZLSlVn?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T05:15:43+00:00",
-          "title": "Hub delle notizie di Steam - Notizie in evidenza - Steam"
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/c9e339c",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-18T20:30:52+00:00",
+          "title": "c9e339c_canary_experimental"
         }
-      ]
+      ],
+      "prerelease": false
     },
     {
-      "id": "1cc866ff908a532b58189395",
+      "id": "c3c993cd86a9ef72351facae",
       "topic": "racing_games",
-      "title": "Nevada Rework Project: Nature - Steam",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ma1pSWVphd3c5RnhkaWp3bzl0SlN6bEZFdnVidWYzdDFxM0ptbFBIVUdTTkp0MUVielJ3Tm9wbWF3M2w3ZDB3X0lFbTdoSkhQbVRIYzdQcDh2ejRxejduZkphd3lrd1lVRlhVdElVemRFczRlb3hDQXdNMnI4dw?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Nevada Rework Project: Nature Steam",
-      "published_utc": "2026-12-17T16:00:25+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ma1pSWVphd3c5RnhkaWp3bzl0SlN6bEZFdnVidWYzdDFxM0ptbFBIVUdTTkp0MUVielJ3Tm9wbWF3M2w3ZDB3X0lFbTdoSkhQbVRIYzdQcDh2ejRxejduZkphd3lrd1lVRlhVdElVemRFczRlb3hDQXdNMnI4dw?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T16:00:25+00:00",
-          "title": "Nevada Rework Project: Nature - Steam"
-        }
-      ]
-    },
-    {
-      "id": "69b549331afb41f5f3dde5bc",
-      "topic": "racing_games",
-      "title": "CONSPIT’s 2026 sim racing highlights",
-      "url": "https://traxion.gg/conspits-2026-sim-racing-highlights",
+      "title": "Alpine Sim Racing Series: Philipp Drayss wins 2026 title and real-world GT4 test",
+      "url": "https://traxion.gg/alpine-sim-racing-series-philipp-drayss-wins-2026-title",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "From a deluge of new products to firmware updates for existing models and exhibiting at sim racing shows, here are CONSPIT’s 2026 highlights.",
-      "published_utc": "2026-12-18T14:10:00+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Needracing.com 1-2-3 dominance again at the Nordschleife as Philipp Drayss takes Alpine Sim Racing Series title.",
+      "published_utc": "2026-12-18T18:44:00+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "article_published",
       "link_role": "source_article",
       "date_quality": "article_metadata",
-      "triage": "priority",
+      "triage": "review",
       "triage_reason": "レースゲーム候補",
       "sources": [
         {
-          "url": "https://traxion.gg/conspits-2026-sim-racing-highlights",
+          "url": "https://traxion.gg/alpine-sim-racing-series-philipp-drayss-wins-2026-title",
           "source": "Traxion",
           "publisher": "Traxion",
           "timestamp_basis": "article_published",
-          "published_utc": "2026-12-18T14:10:00+00:00",
-          "title": "CONSPIT’s 2026 sim racing highlights"
+          "published_utc": "2026-12-18T18:44:00+00:00",
+          "title": "Alpine Sim Racing Series: Philipp Drayss wins 2026 title and real-world GT4 test"
         }
       ],
       "discovery_url": null,
-      "article_published_raw": "2026-12-18T14:10:00+00:00",
-      "article_modified_raw": "2026-12-18T19:12:55+00:00",
+      "article_published_raw": "2026-12-18T18:44:00+00:00",
+      "article_modified_raw": "2026-12-18T22:40:46+00:00",
       "enrichment": "article_metadata"
     },
     {
-      "id": "ac1a918bb21c92cb204adb42",
+      "id": "371b15aea7abde9ae3a4dcd4",
       "topic": "racing_games",
-      "title": "Alfa GTA 1300 - la pasta sul fuoco 1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZNnhZTlpBNWJ2OHhtd2NDSm45Nmxfb3EtMjJqT005VUhiQnI4dlZQM2hSRWZiSGlPajZiN09mUmZPRUEtRlZUQVdVX0pISTJXalRjdDVuemZuWjRBWUp2NFpYS3NaWWd3TF9WRFFzWHREUFBxOTlRMmdpWVZTUQ?oc=5",
+      "title": "Hockenheimring 2001 for F1 25 1.0.163 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LQzJOcmsyZEdPb1hzMDNCdGVsVmJndURmLVdsLVFIZmg3ZVhobUlWcmdiZU5wMVJGMzh3MGZYY3FXek5CRUg1ZHNlNmo4UnZrS3pHOTBkNVhZUVZua25pQ2JOdU1DRlo5b0R1aWdpQ2FaXzBRazRaNl9n?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Alfa GTA 1300 - la pasta sul fuoco 1 overtake.gg",
-      "published_utc": "2026-12-18T14:00:04+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Hockenheimring 2001 for F1 25 1.0.163 overtake.gg",
+      "published_utc": "2026-12-18T19:45:19+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LQzJOcmsyZEdPb1hzMDNCdGVsVmJndURmLVdsLVFIZmg3ZVhobUlWcmdiZU5wMVJGMzh3MGZYY3FXek5CRUg1ZHNlNmo4UnZrS3pHOTBkNVhZUVZua25pQ2JOdU1DRlo5b0R1aWdpQ2FaXzBRazRaNl9n?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T19:45:19+00:00",
+          "title": "Hockenheimring 2001 for F1 25 1.0.163 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9492165b33cac557afb0442c",
+      "topic": "racing_games",
+      "title": "F1 2008 SEASON PACK - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzRUpiZmpGUFdMR294US1pTGVMTUdubGItdGF5NTVBeWR1Ym0xOVlHekxPd3BtRTEyMXgtVHRjSlVPeVZMT25kSi1qSk1CNTh0MWJHTmRpc1piMGppY3NrYkM4N0NTbzlqZEdVZzdjUXZtREdlM2c?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2008 SEASON PACK - Reviews overtake.gg",
+      "published_utc": "2026-12-18T16:59:28+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzRUpiZmpGUFdMR294US1pTGVMTUdubGItdGF5NTVBeWR1Ym0xOVlHekxPd3BtRTEyMXgtVHRjSlVPeVZMT25kSi1qSk1CNTh0MWJHTmRpc1piMGppY3NrYkM4N0NTbzlqZEdVZzdjUXZtREdlM2c?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:59:28+00:00",
+          "title": "F1 2008 SEASON PACK - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "71d541a7c822727f074a0c87",
+      "topic": "peripherals",
+      "title": "Fanatec&#8217;s PlayStation Wheels Are at the Lowest Prices We&#8217;ve Seen All Year",
+      "url": "https://www.gtplanet.net/fanatecs-playstation-wheels-are-at-the-lowest-prices-weve-seen-all-year-20261218",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Fanatec has added the Gran Turismo DD Pro Wheel Base to its Boxing Week sale at $499...",
+      "published_utc": "2026-12-18T23:00:52+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "周辺機器候補",
+      "sources": [
+        {
+          "url": "https://www.gtplanet.net/fanatecs-playstation-wheels-are-at-the-lowest-prices-weve-seen-all-year-20261218",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-18T23:00:52+00:00",
+          "title": "Fanatec&#8217;s PlayStation Wheels Are at the Lowest Prices We&#8217;ve Seen All Year"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T18:00:52-05:00",
+      "article_modified_raw": "2026-12-18T18:01:46-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "31cf90beb48eda2b4d166536",
+      "topic": "racing_games",
+      "title": "Red Flag: Into the Pits 1.6.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1YUNDeC11Uk0wYlp0UnpPeG5GcU44TFcyTGt4NGRaSTVId0pZNGxMbTNWWEZTTFExU1ZSdDNMd2FlMUoxZ2swTUpuTWNuYzR4Zk94SnYycFJiaVFveGJOa243QnVzVExFWFhxSEFGWTA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Red Flag: Into the Pits 1.6.0 overtake.gg",
+      "published_utc": "2026-12-18T19:04:13+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1794,25 +622,52 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZNnhZTlpBNWJ2OHhtd2NDSm45Nmxfb3EtMjJqT005VUhiQnI4dlZQM2hSRWZiSGlPajZiN09mUmZPRUEtRlZUQVdVX0pISTJXalRjdDVuemZuWjRBWUp2NFpYS3NaWWd3TF9WRFFzWHREUFBxOTlRMmdpWVZTUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1YUNDeC11Uk0wYlp0UnpPeG5GcU44TFcyTGt4NGRaSTVId0pZNGxMbTNWWEZTTFExU1ZSdDNMd2FlMUoxZ2swTUpuTWNuYzR4Zk94SnYycFJiaVFveGJOa243QnVzVExFWFhxSEFGWTA?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T14:00:04+00:00",
-          "title": "Alfa GTA 1300 - la pasta sul fuoco 1 - overtake.gg"
+          "published_utc": "2026-12-18T19:04:13+00:00",
+          "title": "Red Flag: Into the Pits 1.6.0 - overtake.gg"
         }
       ]
     },
     {
-      "id": "6c38bf8556fd1774ab83390f",
+      "id": "5afad2a33e13aa7ba4669caa",
       "topic": "racing_games",
-      "title": "KS Sky 0.2.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SaEdSYU9nY2tPNzVGQXhjQXppZUdNZFg5VFRFY1ZuSEw1WmZfRDh0cVY4bkRiTGlvaGVyRkVTSGdxWjNHMm9fdEVveFVoYlkzX0ZNN2RUa1E4WEU?oc=5",
+      "title": "Automobilista 2 V1.7.0 is Now LIVE Bringing Istanbul Park and FOUR McLaren F1 Cars - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWVUU1FuR1BYTm1pb01sYlliNEtfakNYYXVoQU9kVUt0VjM4OHVLdEhnLWtzdWlzbGE0Y1hYVWI4bUZJTTc2bldNLXpXOU9ObFRpRkQtbzdxR050M2RrVnJUdUs3RzhaLW5wOVJiOUd6aFpTdVBPSG9yc3J0eVZ3eUI1Y3lCU0VKR0hsWDRZVjlPdzFWSm5YU0kwUW1CS0FzdHBxVmpyQlNMT1ozajIwVWtjX25iODJy?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "KS Sky 0.2.1 overtake.gg",
-      "published_utc": "2026-12-18T01:44:25+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Automobilista 2 V1.7.0 is Now LIVE Bringing Istanbul Park and FOUR McLaren F1 Cars overtake.gg",
+      "published_utc": "2026-12-18T22:29:19+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "a1f13e871692",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWWVUU1FuR1BYTm1pb01sYlliNEtfakNYYXVoQU9kVUt0VjM4OHVLdEhnLWtzdWlzbGE0Y1hYVWI4bUZJTTc2bldNLXpXOU9ObFRpRkQtbzdxR050M2RrVnJUdUs3RzhaLW5wOVJiOUd6aFpTdVBPSG9yc3J0eVZ3eUI1Y3lCU0VKR0hsWDRZVjlPdzFWSm5YU0kwUW1CS0FzdHBxVmpyQlNMT1ozajIwVWtjX25iODJy?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T22:29:19+00:00",
+          "title": "Automobilista 2 V1.7.0 is Now LIVE Bringing Istanbul Park and FOUR McLaren F1 Cars - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "cef0b9437c1fd1b18e6d2af5",
+      "topic": "racing_games",
+      "title": "'99 Subaru Impreza WRX STI 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wLTBGUW1jWnowY0NEMzUyYWVGVld5enV2dVhaa0hVMm9MMUdkcHJZN0RRU1VRZW83Y2VidEI3OFR1LUh6aEloV1NQakQyLWFjTmZxMmZnZ0xiUFZsT0YtbFZxSU5VNlN4NWp5XzhveDZpZGg4?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "'99 Subaru Impreza WRX STI 1.0 overtake.gg",
+      "published_utc": "2026-12-18T20:15:39+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1820,51 +675,104 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SaEdSYU9nY2tPNzVGQXhjQXppZUdNZFg5VFRFY1ZuSEw1WmZfRDh0cVY4bkRiTGlvaGVyRkVTSGdxWjNHMm9fdEVveFVoYlkzX0ZNN2RUa1E4WEU?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wLTBGUW1jWnowY0NEMzUyYWVGVld5enV2dVhaa0hVMm9MMUdkcHJZN0RRU1VRZW83Y2VidEI3OFR1LUh6aEloV1NQakQyLWFjTmZxMmZnZ0xiUFZsT0YtbFZxSU5VNlN4NWp5XzhveDZpZGg4?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T01:44:25+00:00",
-          "title": "KS Sky 0.2.1 - overtake.gg"
+          "published_utc": "2026-12-18T20:15:39+00:00",
+          "title": "'99 Subaru Impreza WRX STI 1.0 - overtake.gg"
         }
       ]
     },
     {
-      "id": "510a819bc746a6941740a8dd",
-      "topic": "handhelds",
-      "title": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVi1haDhHdExwMXdncUhxeFFXRUNXaTZjbHV5bUJ5dmVwLTlydTRFNWFWbUhmWjYxdG1ma0l3MkI4MGw5dGY2MmMtRFYyakxwSVpub0pqekpjNFdQN05YeEZ6TlpiZXRUSVBTVHRPN290MzRTVzdpNXRuNlpnZw?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look Android Authority",
-      "published_utc": "2026-12-18T06:12:00+00:00",
-      "date_jst": "2026-12-18",
+      "id": "703563a93e2caabb841b4b56",
+      "topic": "racing_games",
+      "title": "Dynamic Racing Line v2.9 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sOFVQRDZUWjhocFdUTksxb0V1bnRqTjYtWlB1TzlxN0JWZGswejVta2JiTndXUFBzTEkzb281SmxSZHFQY2VWUGhiRlJtdEdacklHbk84eGQ5Sk5rVGQ3Z0s5WU9STVVYaDh6Wg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Dynamic Racing Line v2.9 overtake.gg",
+      "published_utc": "2026-12-19T11:57:55+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "ハンドヘルド候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVi1haDhHdExwMXdncUhxeFFXRUNXaTZjbHV5bUJ5dmVwLTlydTRFNWFWbUhmWjYxdG1ma0l3MkI4MGw5dGY2MmMtRFYyakxwSVpub0pqekpjNFdQN05YeEZ6TlpiZXRUSVBTVHRPN290MzRTVzdpNXRuNlpnZw?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sOFVQRDZUWjhocFdUTksxb0V1bnRqTjYtWlB1TzlxN0JWZGswejVta2JiTndXUFBzTEkzb281SmxSZHFQY2VWUGhiRlJtdEdacklHbk84eGQ5Sk5rVGQ3Z0s5WU9STVVYaDh6Wg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T06:12:00+00:00",
-          "title": "Retroid Pocket Flip 3 is officially coming ‘soon,’ and here’s a first look - Android Authority"
+          "published_utc": "2026-12-19T11:57:55+00:00",
+          "title": "Dynamic Racing Line v2.9 - overtake.gg"
         }
       ]
     },
     {
-      "id": "3700893f8d326e706c9a5a1a",
+      "id": "219849a45902cf480af763be",
       "topic": "racing_games",
-      "title": "Logitech G’s TRUEFORCE explained",
-      "url": "https://traxion.gg/logitech-gs-trueforce-explained",
+      "title": "Monsanto International Circuit 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSG9TNkhtdWxET2VWSHNkSk1sRVlMN044aFNielhXdzFPYmV2UnFjMXB5VE5rM010RFhCTlg3UnBmdEkxd082dGxmSi1JTFpRZ3JMaEc5RjJDV29sQkVCQlBpVWVjNjhRRjFDaktTYkZsa0taZ0tzd0Njc2hXTjRBMGdfT2o?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Monsanto International Circuit 1.0 overtake.gg",
+      "published_utc": "2026-12-18T23:26:13+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1cc7c2e64b28",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSG9TNkhtdWxET2VWSHNkSk1sRVlMN044aFNielhXdzFPYmV2UnFjMXB5VE5rM010RFhCTlg3UnBmdEkxd082dGxmSi1JTFpRZ3JMaEc5RjJDV29sQkVCQlBpVWVjNjhRRjFDaktTYkZsa0taZ0tzd0Njc2hXTjRBMGdfT2o?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T23:26:13+00:00",
+          "title": "Monsanto International Circuit 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6c7425eb9c945b3274916a36",
+      "topic": "racing_games",
+      "title": "Kaikyo_line_super_wide_VR46kazu 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCUDBQVWVWVEhCaEhhdzVNREdxczU0VXZXdW5pM0Z1YVA5YUhvS2VpNnl2VFdnaGQ5OHZhZFh3ekFPRnNybWFfRkhmbUpaYXRENEZ2S29oQVVKcWJjeV9ZZ2V5TmliQUVQcHVUU0xkRThOUjNEcnlxN2NNcDg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Kaikyo_line_super_wide_VR46kazu 1.0 overtake.gg",
+      "published_utc": "2026-12-18T22:26:22+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCUDBQVWVWVEhCaEhhdzVNREdxczU0VXZXdW5pM0Z1YVA5YUhvS2VpNnl2VFdnaGQ5OHZhZFh3ekFPRnNybWFfRkhmbUpaYXRENEZ2S29oQVVKcWJjeV9ZZ2V5TmliQUVQcHVUU0xkRThOUjNEcnlxN2NNcDg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T22:26:22+00:00",
+          "title": "Kaikyo_line_super_wide_VR46kazu 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "af36fcbb18c1c3aa9ad6d5c9",
+      "topic": "racing_games",
+      "title": "Henry Moore wins 2026 British F4 Esports Championship",
+      "url": "https://traxion.gg/henry-moore-wins-2026-british-f4-esports-championship",
       "source": "Traxion",
       "publisher": "Traxion",
-      "description": "Here’s how Logitech G’s TRUEFORCE haptic feedback system can elevate your sim racing experience thanks to added immersion.",
-      "published_utc": "2026-12-18T14:45:00+00:00",
-      "date_jst": "2026-12-18",
+      "description": "It was back-to-back titles for the talented sim racer.",
+      "published_utc": "2026-12-19T06:36:00+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "article_published",
       "link_role": "source_article",
       "date_quality": "article_metadata",
@@ -1872,29 +780,86 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://traxion.gg/logitech-gs-trueforce-explained",
+          "url": "https://traxion.gg/henry-moore-wins-2026-british-f4-esports-championship",
           "source": "Traxion",
           "publisher": "Traxion",
           "timestamp_basis": "article_published",
-          "published_utc": "2026-12-18T14:45:00+00:00",
-          "title": "Logitech G’s TRUEFORCE explained"
+          "published_utc": "2026-12-19T06:36:00+00:00",
+          "title": "Henry Moore wins 2026 British F4 Esports Championship"
         }
       ],
       "discovery_url": null,
-      "article_published_raw": "2026-12-18T14:45:00+00:00",
-      "article_modified_raw": "2026-12-18T21:16:26+00:00",
+      "article_published_raw": "2026-12-19T06:36:00+00:00",
+      "article_modified_raw": "",
       "enrichment": "article_metadata"
     },
     {
-      "id": "60769ddc09204d346b0dc2e5",
+      "id": "9809107a8748739b65c52b34",
       "topic": "racing_games",
-      "title": "NSX - Custom Racing Livery 0.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNdFpaMEdQZzdvdjZFQ0wyY2JTUDNBMGZqU05paU53SWpiaFRTeExNeFhkSlprOENjb0V2ajltcWFuX1VpRzdtdzRQWnJxS1lhdzFFZHFpanBEVk1ZRDhFSklSUkRHVDV1Nm9Pa1RBQXg5SUE?oc=5",
+      "title": "Over the Hill confirms wheel support, local split-screen in 2027 plan",
+      "url": "https://traxion.gg/over-the-hill-confirms-wheel-support-local-split-screen-in-2027-roadmap",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "A runaway success on PC, over the hill creator Funselektor has explained the new features it's working on, plus a free new region before any paid DLC and additional platforms.",
+      "published_utc": "2026-12-19T06:00:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/over-the-hill-confirms-wheel-support-local-split-screen-in-2027-roadmap",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-19T06:00:00+00:00",
+          "title": "Over the Hill confirms wheel support, local split-screen in 2027 plan"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T06:00:00+00:00",
+      "article_modified_raw": "2026-12-19T11:31:45+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "0d520d5fd5fe7b2db13efc32",
+      "topic": "racing_games",
+      "title": "Automobilista 2 V1.7.0 is Now LIVE Bringing Istanbul Park and FOUR McLaren F1 Cars - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMGZSWkhXTU5qM20zY1BMVTNmV280X0hzN1ZBVlBLMkxFb2NuMUJDdHZLc1J3SXhoNXY3eldtTnZRS19LRTA3MTJfZ1RzLUJFS2NrVFNKajJwbXUzRzlfX19rSVNTcjNGTDIxNTJuQXcwMExDNEVfMWY2VHI0OUZ1U2pLTEdjS2VvT3lweThYUUc5ZHV2YjhmM29qTGREY3BsRTZyc3c1THpTOGdIY3p0d21KVTZPM01KaXhWSkdWNGs3QQ?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "NSX - Custom Racing Livery 0.1 overtake.gg",
-      "published_utc": "2026-12-18T14:57:57+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Automobilista 2 V1.7.0 is Now LIVE Bringing Istanbul Park and FOUR McLaren F1 Cars overtake.gg",
+      "published_utc": "2026-12-18T22:29:19+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "a1f13e871692",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMGZSWkhXTU5qM20zY1BMVTNmV280X0hzN1ZBVlBLMkxFb2NuMUJDdHZLc1J3SXhoNXY3eldtTnZRS19LRTA3MTJfZ1RzLUJFS2NrVFNKajJwbXUzRzlfX19rSVNTcjNGTDIxNTJuQXcwMExDNEVfMWY2VHI0OUZ1U2pLTEdjS2VvT3lweThYUUc5ZHV2YjhmM29qTGREY3BsRTZyc3c1THpTOGdIY3p0d21KVTZPM01KaXhWSkdWNGs3QQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T22:29:19+00:00",
+          "title": "Automobilista 2 V1.7.0 is Now LIVE Bringing Istanbul Park and FOUR McLaren F1 Cars - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "905272ba26f42c7843fa729b",
+      "topic": "racing_games",
+      "title": "over the hill Adds Wheel Support & Hood Camera in New Winter Update - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEREM05pMTk2NHJ5bGJ0a2NUUmc2ekdpSmtyT2dhS0xZNHUtUUlkbXFTaW43TnBIc3hpRFpMUF9WWFJJTkF5QVZGTkF4Y1BQRFZCUThaUjdmZmNjNTVhV2xyNzFxeUpnX2N6NHlpYVQxcS1LT0hNYXF1a3ItUUJIRmtMTnI1TmltamoxbzR3alRPODUtZGN5WjI0ZjdNRUE2TkE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "over the hill Adds Wheel Support & Hood Camera in New Winter Update overtake.gg",
+      "published_utc": "2026-12-19T11:00:19+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1902,25 +867,52 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNdFpaMEdQZzdvdjZFQ0wyY2JTUDNBMGZqU05paU53SWpiaFRTeExNeFhkSlprOENjb0V2ajltcWFuX1VpRzdtdzRQWnJxS1lhdzFFZHFpanBEVk1ZRDhFSklSUkRHVDV1Nm9Pa1RBQXg5SUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEREM05pMTk2NHJ5bGJ0a2NUUmc2ekdpSmtyT2dhS0xZNHUtUUlkbXFTaW43TnBIc3hpRFpMUF9WWFJJTkF5QVZGTkF4Y1BQRFZCUThaUjdmZmNjNTVhV2xyNzFxeUpnX2N6NHlpYVQxcS1LT0hNYXF1a3ItUUJIRmtMTnI1TmltamoxbzR3alRPODUtZGN5WjI0ZjdNRUE2TkE?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T14:57:57+00:00",
-          "title": "NSX - Custom Racing Livery 0.1 - overtake.gg"
+          "published_utc": "2026-12-19T11:00:19+00:00",
+          "title": "over the hill Adds Wheel Support & Hood Camera in New Winter Update - overtake.gg"
         }
       ]
     },
     {
-      "id": "a3c14cd590ae810288d5300a",
+      "id": "4b72c155d49f16e470fa21c0",
       "topic": "racing_games",
-      "title": "Drift Lines Draw/Delete 0.7 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1veHpsTmdITnUyVGhrY1E5Tms3emxyT05uNUQxeG5RQW9rLXhWX01UV2Y3ZTNVQUNxbXJyLXl6c1VCb2NGQXBZdk5XYUlUcTZaRW5kS3ZaekhGTURFdm1JTFEtM3hfbzg1VXV1T1pWSXg4Zw?oc=5",
+      "title": "Monsanto International Circuit 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pVkxOTzBoV1VKTXFITjRKWTdFZ1RLekpxMUhLS0NxT1FnXzFxdFZOeE5wcHJleTJ5Vlg4b05BcHk3ZHM4OEZtZ0M4NW1lazM1Sm9ZUGVSdW9oVXpFQWNtaDFpbW4tc3RQWG5sMnQyQWdlNnVyMXIteXU5UQ?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Drift Lines Draw/Delete 0.7 overtake.gg",
-      "published_utc": "2026-12-17T17:26:26+00:00",
-      "date_jst": "2026-12-18",
+      "description": "Monsanto International Circuit 1.0 overtake.gg",
+      "published_utc": "2026-12-18T21:04:42+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1cc7c2e64b28",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pVkxOTzBoV1VKTXFITjRKWTdFZ1RLekpxMUhLS0NxT1FnXzFxdFZOeE5wcHJleTJ5Vlg4b05BcHk3ZHM4OEZtZ0M4NW1lazM1Sm9ZUGVSdW9oVXpFQWNtaDFpbW4tc3RQWG5sMnQyQWdlNnVyMXIteXU5UQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T21:04:42+00:00",
+          "title": "Monsanto International Circuit 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "284f79dc94ae8244f8cd0e90",
+      "topic": "racing_games",
+      "title": "Škoda Fabia RS Rally2 - Škoda Motorsport 2026 Celebration v1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNek5QYlFLUmtVdnMxNy03ZFlja2VoV055T2l3V084WmVVUlc5eENQYXVqLXRqXzl1Xy1lcy1nYTViVXZfaHdfamZULVhCdVRUN1JEb3k4bElRVjBKZGFUMXJCX053LWxvNWRFSHhRdGVjMmphZXNLZHNmV042TkRZZW9VaW50T2pKbXc1VnIyRzJpNWtnV2d6LU9heWpHcHBKaWoxakRqXzFIdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Škoda Fabia RS Rally2 - Škoda Motorsport 2026 Celebration v1.0 overtake.gg",
+      "published_utc": "2026-12-18T23:29:37+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1928,51 +920,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1veHpsTmdITnUyVGhrY1E5Tms3emxyT05uNUQxeG5RQW9rLXhWX01UV2Y3ZTNVQUNxbXJyLXl6c1VCb2NGQXBZdk5XYUlUcTZaRW5kS3ZaekhGTURFdm1JTFEtM3hfbzg1VXV1T1pWSXg4Zw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNek5QYlFLUmtVdnMxNy03ZFlja2VoV055T2l3V084WmVVUlc5eENQYXVqLXRqXzl1Xy1lcy1nYTViVXZfaHdfamZULVhCdVRUN1JEb3k4bElRVjBKZGFUMXJCX053LWxvNWRFSHhRdGVjMmphZXNLZHNmV042TkRZZW9VaW50T2pKbXc1VnIyRzJpNWtnV2d6LU9heWpHcHBKaWoxakRqXzFIdw?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T17:26:26+00:00",
-          "title": "Drift Lines Draw/Delete 0.7 - overtake.gg"
+          "published_utc": "2026-12-18T23:29:37+00:00",
+          "title": "Škoda Fabia RS Rally2 - Škoda Motorsport 2026 Celebration v1.0 - overtake.gg"
         }
       ]
     },
     {
-      "id": "5aff323e2290ea54477a4f6c",
+      "id": "e8fb01f9b652c7e249b5204d",
       "topic": "racing_games",
-      "title": "Headlight Dimmer - Reviews - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRdENQbWZjRFNkNmthT0xlSTBmWV80MEl6YzVWSEw0c3NBUmo4aFdUb3hxaVNxQVhkZ0R3VWFmOTh4TlNGbmtSc1ZySEY4TWRvYS1SUlVEbkVDOVJJSzlXSng1ZnNvaHVWdWNQSW1NMkgyUQ?oc=5",
+      "title": "F1 2026 AI LIVE SCENARIO — FULL SEASON (v1.0) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVZzYlAzSjZDUkU5eE81QXQ4amwzMTBBcW9vTkRfcnQxQjk3T1pJQjMxczZyVzd2VHAxV0k5S1BZYTBrZDB6d2ZrLUZFeWtjY2NYZi1sNlg2eHJWUWN1TVVyVFJuRFlfYjBxRjVkMmQtUE5BN1hiUm5xS3I3Q0d2ams5REs1QUxUSVFsbUhZYVYxRWUwMEVN?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Headlight Dimmer - Reviews overtake.gg",
-      "published_utc": "2026-12-18T13:35:13+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRdENQbWZjRFNkNmthT0xlSTBmWV80MEl6YzVWSEw0c3NBUmo4aFdUb3hxaVNxQVhkZ0R3VWFmOTh4TlNGbmtSc1ZySEY4TWRvYS1SUlVEbkVDOVJJSzlXSng1ZnNvaHVWdWNQSW1NMkgyUQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T13:35:13+00:00",
-          "title": "Headlight Dimmer - Reviews - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "bfe9c4433a412653f69e2819",
-      "topic": "racing_games",
-      "title": "F1 2013 FIA Real Weather Full Season Pack for Pure Planner 1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVVnbUJHRU1xS0JhZ1FYa2hvSzBGcVNFalk3QW1yNUw2ajdNT0pfUmtMRDN5ZC11OE5HemxPWk5WUkVtcGZWZ3R2YkpEdWJ3UDI4UmFsQTF2cXMtdmFtcDRVZTVQdE1rTWVQaDQ3dktiamdhak9LblVoVEwxeXFPaUM1TWN3b2JQZi10eHo4ekpzRDdqRWo2NXNTQU80czlu?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2013 FIA Real Weather Full Season Pack for Pure Planner 1.1 overtake.gg",
-      "published_utc": "2026-12-18T02:10:27+00:00",
-      "date_jst": "2026-12-18",
+      "description": "F1 2026 AI LIVE SCENARIO — FULL SEASON (v1.0) 1.0 overtake.gg",
+      "published_utc": "2026-12-19T07:09:05+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1980,25 +946,25 @@
       "triage_reason": "レースゲーム候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVVnbUJHRU1xS0JhZ1FYa2hvSzBGcVNFalk3QW1yNUw2ajdNT0pfUmtMRDN5ZC11OE5HemxPWk5WUkVtcGZWZ3R2YkpEdWJ3UDI4UmFsQTF2cXMtdmFtcDRVZTVQdE1rTWVQaDQ3dktiamdhak9LblVoVEwxeXFPaUM1TWN3b2JQZi10eHo4ekpzRDdqRWo2NXNTQU80czlu?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaVZzYlAzSjZDUkU5eE81QXQ4amwzMTBBcW9vTkRfcnQxQjk3T1pJQjMxczZyVzd2VHAxV0k5S1BZYTBrZDB6d2ZrLUZFeWtjY2NYZi1sNlg2eHJWUWN1TVVyVFJuRFlfYjBxRjVkMmQtUE5BN1hiUm5xS3I3Q0d2ams5REs1QUxUSVFsbUhZYVYxRWUwMEVN?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T02:10:27+00:00",
-          "title": "F1 2013 FIA Real Weather Full Season Pack for Pure Planner 1.1 - overtake.gg"
+          "published_utc": "2026-12-19T07:09:05+00:00",
+          "title": "F1 2026 AI LIVE SCENARIO — FULL SEASON (v1.0) 1.0 - overtake.gg"
         }
       ]
     },
     {
-      "id": "c963613ac7a2d72ea0cde690",
+      "id": "d83f9fd10e485550bff62e34",
       "topic": "racing_games",
-      "title": "Circuito Del Mar de Andalusia Test 0.01 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWpIRVJjVnNBN3l3YzM1ZDFfd3p3M3hJQUhpQnRHNExSQ1RJNWNrRmh2RjdpeC1YeUlNbHh1bXRUdVVlVEp6M2xPWm9CeUxNMHVOQnNIUXdzUTRKRXZUSGJ5Q0Q5ZEdYRXE1TXpkRWhWYU9GNWFhTXdQeU1Oazd0Zg?oc=5",
+      "title": "AC HUD (cos ir) 1.10.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aY25wXzlpbndmdUtGVk5oSVZYTkhXNFN4NzhlNDEwOWE5a3lTTlRKZW90NzVmeXp4MDZaZFhMNXNLTlJmVks3djZ5OTdlZFUwOEFpbGdkSm9TWDJTTXlfWmRBZkU?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Circuito Del Mar de Andalusia Test 0.01 overtake.gg",
-      "published_utc": "2026-12-18T04:16:36+00:00",
-      "date_jst": "2026-12-18",
+      "description": "AC HUD (cos ir) 1.10.1 overtake.gg",
+      "published_utc": "2026-12-18T16:33:40+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -2006,25 +972,524 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWpIRVJjVnNBN3l3YzM1ZDFfd3p3M3hJQUhpQnRHNExSQ1RJNWNrRmh2RjdpeC1YeUlNbHh1bXRUdVVlVEp6M2xPWm9CeUxNMHVOQnNIUXdzUTRKRXZUSGJ5Q0Q5ZEdYRXE1TXpkRWhWYU9GNWFhTXdQeU1Oazd0Zg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aY25wXzlpbndmdUtGVk5oSVZYTkhXNFN4NzhlNDEwOWE5a3lTTlRKZW90NzVmeXp4MDZaZFhMNXNLTlJmVks3djZ5OTdlZFUwOEFpbGdkSm9TWDJTTXlfWmRBZkU?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T04:16:36+00:00",
-          "title": "Circuito Del Mar de Andalusia Test 0.01 - overtake.gg"
+          "published_utc": "2026-12-18T16:33:40+00:00",
+          "title": "AC HUD (cos ir) 1.10.1 - overtake.gg"
         }
       ]
     },
     {
-      "id": "a63d1f97bbbea16c06c99cf6",
+      "id": "5243841d2fec3b0fefd17b2f",
+      "topic": "handhelds",
+      "title": "nightly-20261219",
+      "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261219",
+      "source": "ROCKNIX nightly",
+      "publisher": "ROCKNIX/distribution-nightly",
+      "description": "Changelog since last nightly: ### 🔩 Other - rgdds: fix dual screen detection (@beebono) ([abb90e1](https://github.com/ROCKNIX/distribution/commit/abb90e10285cb39d0bf1a70db728c589dd6ced04)) - SM7675: initial support for RG DDS (@beebono) ([75c2a69](https://github.com/ROCKNIX/distribution/commit/75c2a694a7193d5b1684a237aa52a1fee02ac5c9)) Alternative ",
+      "published_utc": "2026-12-19T14:19:28+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261219",
+          "source": "ROCKNIX nightly",
+          "publisher": "ROCKNIX/distribution-nightly",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-19T14:19:28+00:00",
+          "title": "nightly-20261219"
+        }
+      ],
+      "prerelease": true
+    },
+    {
+      "id": "7a74e7eef355b7fe61a79076",
+      "topic": "handhelds",
+      "title": "Retroid Pocket Flip 3 &amp; 100,000 reasons to watch // Joey&#39;s Retro Newscast",
+      "url": "https://www.joeysretrohandhelds.com/latest-news/retroid-pocket-flip-3-100000-reasons-to-watch-joeys-retro-newscast",
+      "source": "Joey Retro Handhelds",
+      "publisher": "Joey Retro Handhelds",
+      "description": "Welcome to the Joey’s Retro Newscast where we’ll be wrapping up the weekly news with a focus on retro handhelds & retro gaming every Friday.",
+      "published_utc": "2026-12-18T19:56:22+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://www.joeysretrohandhelds.com/latest-news/retroid-pocket-flip-3-100000-reasons-to-watch-joeys-retro-newscast",
+          "source": "Joey Retro Handhelds",
+          "publisher": "Joey Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-18T19:56:22+00:00",
+          "title": "Retroid Pocket Flip 3 &amp; 100,000 reasons to watch // Joey&#39;s Retro Newscast"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T13:56:22-06:00",
+      "article_modified_raw": "2026-12-18T13:56:25-06:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "1b3850894908b29d2e5735fd",
+      "topic": "emulators",
+      "title": "Merged PR #15118: DolphinQt: Show placeholder text in QComboBox ConfigControl when loaded from a bad config value.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15118",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This addresses: https://bugs.dolphin-emu.org/issues/12333 If a bad value was loaded by our `QComboBox` `ConfigControl` then no text in the UI would be shown which hid the problem. ```ini [DSP] Backend = Nonsense ``` ```ini [Stereoscopy] StereoMode = -1 ``` I've added placeholder text to make the problem more visible. Also a bad StereoMode did nonse",
+      "published_utc": "2026-12-19T11:34:42+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15118",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-19T11:34:42+00:00",
+          "title": "Merged PR #15118: DolphinQt: Show placeholder text in QComboBox ConfigControl when loaded from a bad config value."
+        }
+      ]
+    },
+    {
+      "id": "ecb63a833136fc97b35c4237",
+      "topic": "emulators",
+      "title": "Merged PR #15139: Jit64: fix typo in pre-SSE4.1 packed FMA",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15139",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This fixes a regression introduced in 58487f1633b1e00d0ba7091ec96dc7c39afe8617. It affects a level in Super Mario Sunshine: [issue 14003](https://bugs.dolphin-emu.org/issues/14003), reported by Fawe. Thanks to @jordan-woyak for narrowing it down.",
+      "published_utc": "2026-12-19T11:10:38+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15139",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-19T11:10:38+00:00",
+          "title": "Merged PR #15139: Jit64: fix typo in pre-SSE4.1 packed FMA"
+        }
+      ]
+    },
+    {
+      "id": "65ee8588760de59f145db57d",
+      "topic": "emulators",
+      "title": "Merged PR #15133: ControllerInterface: Explicitly initialize SDL's sensor subsystem.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15133",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This is an attempt to fix hanging on shutdown with ROG Allys: https://bugs.dolphin-emu.org/issues/13897 Edit: One report from discord says it fixed the problem with an \"ROG Ally Z1 Extreme\". Edit: Another discord user says it works.",
+      "published_utc": "2026-12-19T03:53:32+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15133",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-19T03:53:32+00:00",
+          "title": "Merged PR #15133: ControllerInterface: Explicitly initialize SDL's sensor subsystem."
+        }
+      ]
+    },
+    {
+      "id": "0c9d5c5ca9a89840361bc2f2",
+      "topic": "emulators",
+      "title": "Merged PR #15130: AchievementManager: Some minor changes to address intermittent login issues.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15130",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Two users reported that #15082 fixed their RA login issues. This PR is a less invasive version of that PR which should also fix the issues. Existing code considered an empty response body an error which seems to be the main cause of the problems. Apparently the server sometimes returns \"200 OK\" with an empty body. PCSX2 doesn't consider an empty bo",
+      "published_utc": "2026-12-18T21:10:37+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15130",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-18T21:10:37+00:00",
+          "title": "Merged PR #15130: AchievementManager: Some minor changes to address intermittent login issues."
+        }
+      ]
+    },
+    {
+      "id": "a9c639678b4fbc6a28b74479",
+      "topic": "handhelds",
+      "title": "Merged PR #3766: Update kernel configs/device documentation",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3766",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "Automated changes by [create-pull-request]",
+      "published_utc": "2026-12-19T07:25:19+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3766",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-19T07:25:19+00:00",
+          "title": "Merged PR #3766: Update kernel configs/device documentation"
+        }
+      ]
+    },
+    {
+      "id": "122f36224114991ebe8d6321",
+      "topic": "handhelds",
+      "title": "Merged PR #3765: rgdds: fix dual screen detection",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3765",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? fixes a stupid issue I introduced by making the boot splash align itself properly, since this is always a dual screen device we just force the detection now. why must the good be punished. --- ## Testing & Verification * **Device(s) Tested:** * **Build Artifacts / Commit:** ### Test Steps 1. 2. ### Test Results ",
+      "published_utc": "2026-12-18T23:05:51+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3765",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-18T23:05:51+00:00",
+          "title": "Merged PR #3765: rgdds: fix dual screen detection"
+        }
+      ]
+    },
+    {
+      "id": "c897009a476a3bdfb8910d4f",
+      "topic": "handhelds",
+      "title": "Merged PR #3755: SM7675: initial support for RG DDS",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3755",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? Adds a new SM7675 build target for the first device: Anbernic RG DDS. --- ## Testing & Verification * **Device(s) Tested:** Anbernic RG DDS * **Build Artifacts / Commit:** https://github.com/beebono/distribution/actions/runs/50218583841 ### Test Results & Evidence **Tested and working:** - Both panels with corre",
+      "published_utc": "2026-12-18T22:13:41+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3755",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-18T22:13:41+00:00",
+          "title": "Merged PR #3755: SM7675: initial support for RG DDS"
+        }
+      ]
+    },
+    {
+      "id": "235e05531dfc94fd896a8351",
+      "topic": "emulators",
+      "title": "Merged PR #20237: Clans: fix double increment",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20237",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "This tiny change fixes an accidental double-increment bug in a for-loop in the `clans_client::get_clan_list` method.",
+      "published_utc": "2026-12-19T12:20:41+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20237",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-19T12:20:41+00:00",
+          "title": "Merged PR #20237: Clans: fix double increment"
+        }
+      ]
+    },
+    {
+      "id": "df66b55cfa210f25b2774d9a",
+      "topic": "azur_lane",
+      "title": "StarFolio SHOP - 株式会社Yostar",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5T2RzclZseTFzTkkwTmMtOGNHY0dhX0J2eHhXUHpzcWt1blRBVHJIVkc5Q3RSTzRyVm5GdlBUck5QaU53bVNETmF6Si1zamJfTWY3SG52YUFfdw?oc=5",
+      "source": "Yostar JP",
+      "publisher": "株式会社Yostar",
+      "description": "StarFolio SHOP 株式会社Yostar",
+      "published_utc": "2026-12-18T23:24:15+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5T2RzclZseTFzTkkwTmMtOGNHY0dhX0J2eHhXUHpzcWt1blRBVHJIVkc5Q3RSTzRyVm5GdlBUck5QaU53bVNETmF6Si1zamJfTWY3SG52YUFfdw?oc=5",
+          "source": "Yostar JP",
+          "publisher": "株式会社Yostar",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T23:24:15+00:00",
+          "title": "StarFolio SHOP - 株式会社Yostar"
+        }
+      ]
+    },
+    {
+      "id": "2d88450a675de7452e335180",
+      "topic": "handhelds",
+      "title": "Patch 0.22.198 now available! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hcVE0aWkzNUtoc29qTE9xNnFjZzY5Ujc2QndfU3VTdk9VNzZwQmRoWm1td3pPVXBOeVlmZkVNSThOZ0NnMTVpUHNUcl96N1JXamVpMllUUjAyb0l3bEg5Q2RIMFQ4TzlJLW5OZXFyQm1CMjdka0pfOW9B?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Patch 0.22.198 now available! Steam",
+      "published_utc": "2026-12-19T07:51:27+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hcVE0aWkzNUtoc29qTE9xNnFjZzY5Ujc2QndfU3VTdk9VNzZwQmRoWm1td3pPVXBOeVlmZkVNSThOZ0NnMTVpUHNUcl96N1JXamVpMllUUjAyb0l3bEg5Q2RIMFQ4TzlJLW5OZXFyQm1CMjdka0pfOW9B?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T07:51:27+00:00",
+          "title": "Patch 0.22.198 now available! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "82ae28432236baae756cec89",
+      "topic": "handhelds",
+      "title": "Moon Sweepers 1.1.1 Patch - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzLUFIb1VsSUliMjNvZHFBdXlpSnBPNVl4OTFzZHkyNFNsb28yY2hzRVhwT2ozREc1dmktS09FRklHS1d2aUhqTkE3SnFycWY3ZmRDc1JJY2VVZUxmX0Yxa013cXA2MXdTdUQxSGZuSkxWUmFlZk9VeERERQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Moon Sweepers 1.1.1 Patch Steam",
+      "published_utc": "2026-12-18T20:39:48+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzLUFIb1VsSUliMjNvZHFBdXlpSnBPNVl4OTFzZHkyNFNsb28yY2hzRVhwT2ozREc1dmktS09FRklHS1d2aUhqTkE3SnFycWY3ZmRDc1JJY2VVZUxmX0Yxa013cXA2MXdTdUQxSGZuSkxWUmFlZk9VeERERQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T20:39:48+00:00",
+          "title": "Moon Sweepers 1.1.1 Patch - Steam"
+        }
+      ]
+    },
+    {
+      "id": "72f0757dd34895e9b79003cd",
+      "topic": "handhelds",
+      "title": "1.0.2: New update! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZRzctUnB6c0FZbS1NVGxrWUcxLTM2QzZBUjNmR2xxRWpyQ2Y5TXZqb1ZWeUxSMVdZY0xZLVF4elZjMHJTaWtJY3FrN1NzOHRSSGJhMUJsaWVqMkk2amg1NEZRQUJKdFNWMXJDUEQ2aGFuaTN6bjQxLWs3QQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "1.0.2: New update! Steam",
+      "published_utc": "2026-12-19T02:53:40+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZRzctUnB6c0FZbS1NVGxrWUcxLTM2QzZBUjNmR2xxRWpyQ2Y5TXZqb1ZWeUxSMVdZY0xZLVF4elZjMHJTaWtJY3FrN1NzOHRSSGJhMUJsaWVqMkk2amg1NEZRQUJKdFNWMXJDUEQ2aGFuaTN6bjQxLWs3QQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T02:53:40+00:00",
+          "title": "1.0.2: New update! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f85ec0c00028490e81d78a7c",
+      "topic": "handhelds",
+      "title": "进击的机甲球 - GO MECHA BALL IS NOW STEAM DECK VERIFIED! ☄️ - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmRVVEpWSDMzdnlXU2FNV1J6TTZvUWt5R2Ixb0xCSExyVm5yNWhXcWVXeTlSVHpoTkZYbWZ3U1pKT0FZZ2dOVWhValVRWmFuTHdVZXZzTmY3SGEwQzRGWVR4LURNZ0NGaUFqd3dkbWRjUWlEcmllcmNhNDV3blVSQ3FjUWd5NXAtODcw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "进击的机甲球 - GO MECHA BALL IS NOW STEAM DECK VERIFIED! ☄️ Steam",
+      "published_utc": "2026-12-18T17:40:56+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmRVVEpWSDMzdnlXU2FNV1J6TTZvUWt5R2Ixb0xCSExyVm5yNWhXcWVXeTlSVHpoTkZYbWZ3U1pKT0FZZ2dOVWhValVRWmFuTHdVZXZzTmY3SGEwQzRGWVR4LURNZ0NGaUFqd3dkbWRjUWlEcmllcmNhNDV3blVSQ3FjUWd5NXAtODcw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T17:40:56+00:00",
+          "title": "进击的机甲球 - GO MECHA BALL IS NOW STEAM DECK VERIFIED! ☄️ - Steam"
+        }
+      ]
+    },
+    {
+      "id": "28b4dbd64dd8030db25371f0",
+      "topic": "handhelds",
+      "title": "Microlandia 2.5: Private sector update - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTjFfdm5zZmluZ0pzN3lFZ3FINXZpUHhEZ0ZyWGV3WnFnRFVYOVVMM1Nfb21EZGROaWxxZ1ppYjlMNFhOYVRwTTg1Z2NnWlBvRi1Ybk1JR1FVaTNpTmtlS2NxUlE3QmU5U0hTM1J6NjM3VEdNZzV4M1JKcV9INGk2bW5GWlJUWV9yTlpSYnJTNExHUzdhMUhhbjRVdw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Microlandia 2.5: Private sector update Steam",
+      "published_utc": "2026-12-18T18:12:20+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTjFfdm5zZmluZ0pzN3lFZ3FINXZpUHhEZ0ZyWGV3WnFnRFVYOVVMM1Nfb21EZGROaWxxZ1ppYjlMNFhOYVRwTTg1Z2NnWlBvRi1Ybk1JR1FVaTNpTmtlS2NxUlE3QmU5U0hTM1J6NjM3VEdNZzV4M1JKcV9INGk2bW5GWlJUWV9yTlpSYnJTNExHUzdhMUhhbjRVdw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T18:12:20+00:00",
+          "title": "Microlandia 2.5: Private sector update - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5a44ad2470c1e7e1a7bbec57",
+      "topic": "handhelds",
+      "title": "\"Shadow of the Phoenix\" Update - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00dFd4WE9pNkN0bmp0VF9ybHFoU1g1bnJ5c2RPWjlvM1d0MDBkZnlxdW43VnRsN3BTa2pqaG1hVjEwUHBLQTN4US05Z1FaUGliZURweWNXZ1hjQlFvZlBxRmRUcXhaZE9Mb09NcW1IRlQzVEJySk1FWUtGdw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "\"Shadow of the Phoenix\" Update Steam",
+      "published_utc": "2026-12-18T19:20:42+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00dFd4WE9pNkN0bmp0VF9ybHFoU1g1bnJ5c2RPWjlvM1d0MDBkZnlxdW43VnRsN3BTa2pqaG1hVjEwUHBLQTN4US05Z1FaUGliZURweWNXZ1hjQlFvZlBxRmRUcXhaZE9Mb09NcW1IRlQzVEJySk1FWUtGdw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T19:20:42+00:00",
+          "title": "\"Shadow of the Phoenix\" Update - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e00eb9ac82642efe86d4641e",
+      "topic": "handhelds",
+      "title": "Kiemelt hírek - Steam Hírközpont - Steam",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFBIa21lV3A2SDNTMFhOY3ZQTThLMk9QclB5UUJ6R2w2azZlNUk0Zmx4Z3Z2R2xPTE5mWE51UHFmZG02anV6dmJyVUpob3VKOUxBYlI4dTZZUkV4YmtvTDYzb3JxN3ZpTHBBazg4bWFsUHVUX3R4THdId1IyUS1lWkU2Q0c2cHFmdDNDb2RBaE1lY1ZnYk9uaGdydzNsR2o5UUMtTA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Kiemelt hírek - Steam Hírközpont Steam",
+      "published_utc": "2026-12-18T23:26:53+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFBIa21lV3A2SDNTMFhOY3ZQTThLMk9QclB5UUJ6R2w2azZlNUk0Zmx4Z3Z2R2xPTE5mWE51UHFmZG02anV6dmJyVUpob3VKOUxBYlI4dTZZUkV4YmtvTDYzb3JxN3ZpTHBBazg4bWFsUHVUX3R4THdId1IyUS1lWkU2Q0c2cHFmdDNDb2RBaE1lY1ZnYk9uaGdydzNsR2o5UUMtTA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T23:26:53+00:00",
+          "title": "Kiemelt hírek - Steam Hírközpont - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1993f11df7d7a7c8df5eda68",
       "topic": "racing_games",
-      "title": "F1 2021 FIA Real Weather Full Season Pack for Pure Planner 1.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOME5adXgyTllfa0NZTDZrRWhTM2ZMR1p3VkFxR3ZHbVJ3bUp6X2k5S0w1QXdOUHhGYUJXZldHTnZwSEVBemlKREF0WGVwdWxPQnZhSFZXNUV0bEw4QW9vMV82d0w2LWY5NnlDY2ZjZG5ncGkzTjN0MXBUSm0tNDk3b1laNWQ0X0hkN2NDZ3VzNzNpcUFNQ1FvLWFaYWdKU3Y0?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2021 FIA Real Weather Full Season Pack for Pure Planner 1.1 overtake.gg",
-      "published_utc": "2026-12-18T05:14:34+00:00",
-      "date_jst": "2026-12-18",
+      "title": "Notícias de curadores em destaque - Steam",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN1EtUUx6NU1XYVF0V2QzM3lwMWRLLVZrWWFKdkdMdXYzREx3b1gtaTVMMGgzamVUemdCZFdpb2pFYURhMUZyNW9XNTdldjFIQjUwcjdodTBIN1BNaFpjMXFhVFZIT3NzLVVtM09MOVgxaHJfbjg5ekI2RDU2R1RiVzBEUHpzZ1dQR2pEMERZWlBSZ2ZrSktfNEwyVkd6RmFaOXljUm5SVl9sbWlj?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Notícias de curadores em destaque Steam",
+      "published_utc": "2026-12-18T19:08:30+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN1EtUUx6NU1XYVF0V2QzM3lwMWRLLVZrWWFKdkdMdXYzREx3b1gtaTVMMGgzamVUemdCZFdpb2pFYURhMUZyNW9XNTdldjFIQjUwcjdodTBIN1BNaFpjMXFhVFZIT3NzLVVtM09MOVgxaHJfbjg5ekI2RDU2R1RiVzBEUHpzZ1dQR2pEMERZWlBSZ2ZrSktfNEwyVkd6RmFaOXljUm5SVl9sbWlj?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T19:08:30+00:00",
+          "title": "Notícias de curadores em destaque - Steam"
+        }
+      ]
+    },
+    {
+      "id": "468022b82829dc5f72cea890",
+      "topic": "racing_games",
+      "title": "Forza Motorsport 2018 Chevrolet #23 Ruman Racing TA Corvette - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzUThpd01GeEl1Vl9UelBIMlZqWk01RzBJbGE4YVhsY3VFTlRoQ1NmcWV2b0U3MHR5NlhjVEQtUzRNQ2o3N3JNWFlsaEpmR2hGd2Q4cmtoSEJVTW9xald4MTRYcVNCMjlTQWJ6cHUzTUhIbXNV?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Forza Motorsport 2018 Chevrolet #23 Ruman Racing TA Corvette Steam",
+      "published_utc": "2026-12-19T04:14:47+00:00",
+      "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -2032,12 +1497,511 @@
       "triage_reason": "レースゲーム候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOME5adXgyTllfa0NZTDZrRWhTM2ZMR1p3VkFxR3ZHbVJ3bUp6X2k5S0w1QXdOUHhGYUJXZldHTnZwSEVBemlKREF0WGVwdWxPQnZhSFZXNUV0bEw4QW9vMV82d0w2LWY5NnlDY2ZjZG5ncGkzTjN0MXBUSm0tNDk3b1laNWQ0X0hkN2NDZ3VzNzNpcUFNQ1FvLWFaYWdKU3Y0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzUThpd01GeEl1Vl9UelBIMlZqWk01RzBJbGE4YVhsY3VFTlRoQ1NmcWV2b0U3MHR5NlhjVEQtUzRNQ2o3N3JNWFlsaEpmR2hGd2Q4cmtoSEJVTW9xald4MTRYcVNCMjlTQWJ6cHUzTUhIbXNV?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T04:14:47+00:00",
+          "title": "Forza Motorsport 2018 Chevrolet #23 Ruman Racing TA Corvette - Steam"
+        }
+      ]
+    },
+    {
+      "id": "43c51292def5e291cf504e9b",
+      "topic": "racing_games",
+      "title": "登入以獲得個人化的新聞 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDZIa0c3WGtjOElRZEYwZnM4Qk5HaUU3eUxEWHVIaV8xMTNDTlRERTVyc1BVaUFzQmYyMk1TU1oxbU9WWDROd2dSSl81U0dmYnc3bmY4NmRFM0NRSWNxTFFhRHlMelFlTzFNaWRnZ2I5SUc3Ry1IbmZNUmNDTUlFdmNvaDdYNm5pbUdHTndLZ05UUUF6M3ZZcGpBQWVPQkNCSUJ2OHQ4MkZ2UQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "登入以獲得個人化的新聞 Steam",
+      "published_utc": "2026-12-18T20:15:30+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDZIa0c3WGtjOElRZEYwZnM4Qk5HaUU3eUxEWHVIaV8xMTNDTlRERTVyc1BVaUFzQmYyMk1TU1oxbU9WWDROd2dSSl81U0dmYnc3bmY4NmRFM0NRSWNxTFFhRHlMelFlTzFNaWRnZ2I5SUc3Ry1IbmZNUmNDTUlFdmNvaDdYNm5pbUdHTndLZ05UUUF6M3ZZcGpBQWVPQkNCSUJ2OHQ4MkZ2UQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T20:15:30+00:00",
+          "title": "登入以獲得個人化的新聞 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3ecfff9e8d074375197bcf52",
+      "topic": "racing_games",
+      "title": "Hardpack Rally - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZDdxQ0RPYUNSXzBjZEhRR3hzcjVib20xRVZxYzFibDZ3MXJYYmpDbzI0dDNSZElNQnc1bUtuM2RVYURPZU12OUpZWDZlSjlNeEVWa2RqRDJmelk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Hardpack Rally Steam",
+      "published_utc": "2026-12-18T16:16:49+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZDdxQ0RPYUNSXzBjZEhRR3hzcjVib20xRVZxYzFibDZ3MXJYYmpDbzI0dDNSZElNQnc1bUtuM2RVYURPZU12OUpZWDZlSjlNeEVWa2RqRDJmelk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:16:49+00:00",
+          "title": "Hardpack Rally - Steam"
+        }
+      ]
+    },
+    {
+      "id": "87da7d8d14cd23390cf09e5c",
+      "topic": "racing_games",
+      "title": "Esittelyssä olevat uutiset – Steam-uutiskeskus - Steam",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM0FseC1sZE5QU214SkNzUjEyUHpXVzdIX2gzOE9VdFNTRW1oaUVCYnY4WWpnd3hHSzJoYXdMcWVMeTNoWmtKbk8zTk1EU0ZUbVdEWWFCTnFKX1Z1ZV81UkZDTGRJWXJKSUstdTZZWnRMc2VCZllVc2pCNW96NDlOMGVxVFBKWEhyVGUza1ZzSjJZNk05dDBRYjU4S09XRm5ESUVrVjRSYm03em15amdR?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Esittelyssä olevat uutiset – Steam-uutiskeskus Steam",
+      "published_utc": "2026-12-18T16:43:51+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM0FseC1sZE5QU214SkNzUjEyUHpXVzdIX2gzOE9VdFNTRW1oaUVCYnY4WWpnd3hHSzJoYXdMcWVMeTNoWmtKbk8zTk1EU0ZUbVdEWWFCTnFKX1Z1ZV81UkZDTGRJWXJKSUstdTZZWnRMc2VCZllVc2pCNW96NDlOMGVxVFBKWEhyVGUza1ZzSjJZNk05dDBRYjU4S09XRm5ESUVrVjRSYm03em15amdR?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:43:51+00:00",
+          "title": "Esittelyssä olevat uutiset – Steam-uutiskeskus - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fd7fd60aaaa9e18adff5eaf5",
+      "topic": "racing_games",
+      "title": "Help us Decide our Next Update Name! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQzhIS3hQYWc0Y1FMWGg3M2F0eEpxejlrRG0zTXhTQmR2UDlzMmxZZmZjeVdLQnhkanZJcnNCM0JlMVJIWTA0X0t3Y0xuQjllT3pPY0JnWEJOTUM5MnJsdFlGLTA4cnQ0SmdEb25JbnNSOGNreGhmMG1GMWtsMEVyUXR2T0R0NW9yNlBxbHhSZmZnbmNhQTFzSi1sY0I2M0t2MG1Gc25Eb2dwUFotMGV4NXY5NTVJeHc5SlcyZzFmLVZzY1R1QlJFM2FQNUwzRUVLQ2o1N3pMd3JoWVlYVEE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Help us Decide our Next Update Name! Steam",
+      "published_utc": "2026-12-19T13:02:54+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQzhIS3hQYWc0Y1FMWGg3M2F0eEpxejlrRG0zTXhTQmR2UDlzMmxZZmZjeVdLQnhkanZJcnNCM0JlMVJIWTA0X0t3Y0xuQjllT3pPY0JnWEJOTUM5MnJsdFlGLTA4cnQ0SmdEb25JbnNSOGNreGhmMG1GMWtsMEVyUXR2T0R0NW9yNlBxbHhSZmZnbmNhQTFzSi1sY0I2M0t2MG1Gc25Eb2dwUFotMGV4NXY5NTVJeHc5SlcyZzFmLVZzY1R1QlJFM2FQNUwzRUVLQ2o1N3pMd3JoWVlYVEE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T13:02:54+00:00",
+          "title": "Help us Decide our Next Update Name! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ba1e6806f43f140827c3e892",
+      "topic": "racing_games",
+      "title": "Nintendo Switch 2 Sales Top 23 Million, Tomodachi Life Is Year’s Bestseller | GameObserver - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1hPQnRMYkRFQkZMU0tfNmRqT1hENWFVaHAzcl9NU2ZYSWJlQV9Sbm9OMV9VSmNrM0loREQyT1FnUGhlX0x3YXQtVlFQSFR4Y1hROWhyMnhEZU1BWE9paEdiNzNlVmU2MHJvYWFsMTlscWFicG10V2Y3d0c2WGxYUU4yTE1UMU9LXzROaA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Nintendo Switch 2 Sales Top 23 Million, Tomodachi Life Is Year’s Bestseller | GameObserver Steam",
+      "published_utc": "2026-12-18T21:06:21+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX1hPQnRMYkRFQkZMU0tfNmRqT1hENWFVaHAzcl9NU2ZYSWJlQV9Sbm9OMV9VSmNrM0loREQyT1FnUGhlX0x3YXQtVlFQSFR4Y1hROWhyMnhEZU1BWE9paEdiNzNlVmU2MHJvYWFsMTlscWFicG10V2Y3d0c2WGxYUU4yTE1UMU9LXzROaA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T21:06:21+00:00",
+          "title": "Nintendo Switch 2 Sales Top 23 Million, Tomodachi Life Is Year’s Bestseller | GameObserver - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ba170b2fc70ee945b02030a6",
+      "topic": "racing_games",
+      "title": "Minions of the Immortal Serpent - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RMlpzWU91XzlOZmRQMFpvSm5CNlpkQzQ0b0xRcVR6WlFyUFlheTJZSDQ2eG5BZ01kM3FMNXFuS1RZU09MMlZIMnRvb1ZlZlZpcUY1c2hpNVVIZDFfLXRJZ2IxZGZDQm8tV1Qxd1pn?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Minions of the Immortal Serpent Steam",
+      "published_utc": "2026-12-18T17:29:19+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RMlpzWU91XzlOZmRQMFpvSm5CNlpkQzQ0b0xRcVR6WlFyUFlheTJZSDQ2eG5BZ01kM3FMNXFuS1RZU09MMlZIMnRvb1ZlZlZpcUY1c2hpNVVIZDFfLXRJZ2IxZGZDQm8tV1Qxd1pn?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T17:29:19+00:00",
+          "title": "Minions of the Immortal Serpent - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2449823cbbb62548a577801b",
+      "topic": "racing_games",
+      "title": "TechSpot - This browser extension automatically claims free games from Steam, Epic, and more - Noticias de Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Z1RVduaVhzcTF3MURnNzA0TXVuQ2E5YmgteXFQX2dGYnZmaHNfTU5SMUZKYjA5UXRKVk5ZcXF5c2FJaXRFZzFqMFNkazZZQk9yM2pxbmY1Vng2MG5Zb2NFdVhFZHBaNHhWNllSc0IxclVFVGtiWUM2ci0tdG9BNWZZeV8?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "TechSpot - This browser extension automatically claims free games from Steam, Epic, and more - Noticias de Steam Steam",
+      "published_utc": "2026-12-18T18:21:30+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2Z1RVduaVhzcTF3MURnNzA0TXVuQ2E5YmgteXFQX2dGYnZmaHNfTU5SMUZKYjA5UXRKVk5ZcXF5c2FJaXRFZzFqMFNkazZZQk9yM2pxbmY1Vng2MG5Zb2NFdVhFZHBaNHhWNllSc0IxclVFVGtiWUM2ci0tdG9BNWZZeV8?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T18:21:30+00:00",
+          "title": "TechSpot - This browser extension automatically claims free games from Steam, Epic, and more - Noticias de Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "825c64742d17813905bbf32d",
+      "topic": "racing_games",
+      "title": "Code Geass Director Misses When Super Robot Wars Was Brutally Difficult - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSlFzU1ItZFFZVDFEcmRxczlFV2RJZXBWLTFUUS1vWERubW9kdjYtUktLRlkyQzEzdHNaUlQ5VkJEem1odl9TS3ViZG4tanVCb3BFUks4TnJ3aHNmcERORloza0NJeFVuT20xRk00ajlrX3hWd3FjbDNGWjM0M3lNZzdScXVidC1JNDBZNA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Code Geass Director Misses When Super Robot Wars Was Brutally Difficult Steam",
+      "published_utc": "2026-12-18T17:50:20+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5951c953b841",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSlFzU1ItZFFZVDFEcmRxczlFV2RJZXBWLTFUUS1vWERubW9kdjYtUktLRlkyQzEzdHNaUlQ5VkJEem1odl9TS3ViZG4tanVCb3BFUks4TnJ3aHNmcERORloza0NJeFVuT20xRk00ajlrX3hWd3FjbDNGWjM0M3lNZzdScXVidC1JNDBZNA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T17:50:20+00:00",
+          "title": "Code Geass Director Misses When Super Robot Wars Was Brutally Difficult - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2041113d9bf06534c30d6437",
+      "topic": "racing_games",
+      "title": "Code Geass Director Misses When Super Robot Wars Was Brutally Difficult - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3BYeXhsRnlrUzhIX043TktjdUZOMlF5SGIzNzBmdnhUTUNJWW5fMTVkSTRzUmlycmhzNVpPWWNZeTF0bDJnRjdTbmY0LXdJclEyRnlFZjViOWxlQ1IyeUF2Vm1kN1RKRmZfSzQ5UFBiak1nc21MbGgyMy1qMDVXclR0TWRGVWhqbGNpRTlNOA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Code Geass Director Misses When Super Robot Wars Was Brutally Difficult Steam",
+      "published_utc": "2026-12-18T18:23:24+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5951c953b841",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM3BYeXhsRnlrUzhIX043TktjdUZOMlF5SGIzNzBmdnhUTUNJWW5fMTVkSTRzUmlycmhzNVpPWWNZeTF0bDJnRjdTbmY0LXdJclEyRnlFZjViOWxlQ1IyeUF2Vm1kN1RKRmZfSzQ5UFBiak1nc21MbGgyMy1qMDVXclR0TWRGVWhqbGNpRTlNOA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T18:23:24+00:00",
+          "title": "Code Geass Director Misses When Super Robot Wars Was Brutally Difficult - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f0a9f89388c212dc955c58b9",
+      "topic": "racing_games",
+      "title": "Community Highlights #11 + Spacecraft Contest Winners - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVlNjdjNpWG1raUdLYWRYU0hWc3RCcU9BdkpzTXNNbHNhZUV0RGlLZng5Z2RKY0JmZnZ6M0V4ZG1HYk1aa09laTlWMzJ0U2l5b1VxVzJQWndfWXJMbzJUTXd3MklPbjdLeEJtaFBIVExFOUZNR1VCZkJGc29iWUEtWVROVXBNVDNuMlE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Community Highlights #11 + Spacecraft Contest Winners Steam",
+      "published_utc": "2026-12-18T19:34:41+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVlNjdjNpWG1raUdLYWRYU0hWc3RCcU9BdkpzTXNNbHNhZUV0RGlLZng5Z2RKY0JmZnZ6M0V4ZG1HYk1aa09laTlWMzJ0U2l5b1VxVzJQWndfWXJMbzJUTXd3MklPbjdLeEJtaFBIVExFOUZNR1VCZkJGc29iWUEtWVROVXBNVDNuMlE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T19:34:41+00:00",
+          "title": "Community Highlights #11 + Spacecraft Contest Winners - Steam"
+        }
+      ]
+    },
+    {
+      "id": "102147247aa667bbfd1d3dc7",
+      "topic": "racing_games",
+      "title": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjVFTy03U3ZpVjhCVmVfY1BSTVVRWHlQclZya3J4LVRaZXFjbW9EWXZKbkd4SVUtV3ppZlhJa2YydTFKam1XcTdzSmVBb3FYN2hZcFktQTZhR3BUbHQ5VHYyZlpnSzN0UmRESmtwUkd6RTJfcDFYbUVCSkRicEZRcmp6dUJSdVo2bWpGTg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch Steam",
+      "published_utc": "2026-12-18T16:58:16+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1a298f4b140c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjVFTy03U3ZpVjhCVmVfY1BSTVVRWHlQclZya3J4LVRaZXFjbW9EWXZKbkd4SVUtV3ppZlhJa2YydTFKam1XcTdzSmVBb3FYN2hZcFktQTZhR3BUbHQ5VHYyZlpnSzN0UmRESmtwUkd6RTJfcDFYbUVCSkRicEZRcmp6dUJSdVo2bWpGTg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:58:16+00:00",
+          "title": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7c1753dacdc1574798c29b7d",
+      "topic": "racing_games",
+      "title": "Rock, Paper, Shotgun - A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXdERG9FOHpBcHR3d3lkTTcxZHQ1MTF0c3ZUN005MmFENXZjek04dnBCSk43bUdyWXQ1ZjZ0S2VydEk0SkNRc3lvSm41LUtBYkVVSFdCWFdsdG1iNWRLQm45TGE1RWtrRzRvNWVuZ0dvalhZNEJzd1FzckJSMlR0TTJmbDNYN1JjYUE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rock, Paper, Shotgun - A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch Steam",
+      "published_utc": "2026-12-18T16:25:41+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXdERG9FOHpBcHR3d3lkTTcxZHQ1MTF0c3ZUN005MmFENXZjek04dnBCSk43bUdyWXQ1ZjZ0S2VydEk0SkNRc3lvSm41LUtBYkVVSFdCWFdsdG1iNWRLQm45TGE1RWtrRzRvNWVuZ0dvalhZNEJzd1FzckJSMlR0TTJmbDNYN1JjYUE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:25:41+00:00",
+          "title": "Rock, Paper, Shotgun - A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch - Steam"
+        }
+      ]
+    },
+    {
+      "id": "aa82122499e4713a507136cc",
+      "topic": "racing_games",
+      "title": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHc5RlhEdDdDeHpNMkxwMTctNHVkQmdUbDZkUjdQRFFIYmZoV1k5em5fVUZKWmxVTmNLcFFBMlg4MFMwVXlDQWllSDNIZk9fc1hycmc5TlJKOGFVN01xVTB6TEpOeHFpUkI1WW9NSnFWQXBNbWpBUTRvdWQwckMyRG5lellMYmttcGc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch Steam",
+      "published_utc": "2026-12-18T16:41:52+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1a298f4b140c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHc5RlhEdDdDeHpNMkxwMTctNHVkQmdUbDZkUjdQRFFIYmZoV1k5em5fVUZKWmxVTmNLcFFBMlg4MFMwVXlDQWllSDNIZk9fc1hycmc5TlJKOGFVN01xVTB6TEpOeHFpUkI1WW9NSnFWQXBNbWpBUTRvdWQwckMyRG5lellMYmttcGc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:41:52+00:00",
+          "title": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4ff08dc3813f04caecf91dfc",
+      "topic": "racing_games",
+      "title": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVp2VU9HV1ZpMGxDbEdFUUJfczVfRVlJOWVlaEJMaXR5ZnZsbndEX2NTMUJHb0Z3ZndJVDBkSy1qSWxreU41bjhjWTNhOTdiQVVSblA5and4RVlzUTdUWDMtbWlXa3pWclV1RlBuYTMzbnFoaE5EVkg0LUd6bmJ2aE94d1g?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch Steam",
+      "published_utc": "2026-12-18T17:02:54+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1a298f4b140c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdVp2VU9HV1ZpMGxDbEdFUUJfczVfRVlJOWVlaEJMaXR5ZnZsbndEX2NTMUJHb0Z3ZndJVDBkSy1qSWxreU41bjhjWTNhOTdiQVVSblA5and4RVlzUTdUWDMtbWlXa3pWclV1RlBuYTMzbnFoaE5EVkg0LUd6bmJ2aE94d1g?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T17:02:54+00:00",
+          "title": "A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch - Steam"
+        }
+      ]
+    },
+    {
+      "id": "931adf5803fb5848b4138b90",
+      "topic": "racing_games",
+      "title": "Cape Ring 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12M1lGRDdWZnU2TThhdVF5UHBxeS0yTFhDM2ZCT2ZCU1owRFYwOGVYUjNmcUJibm9Ja0xkYmU4MlZDWVVVcmVZNmRwUWdDR1oyeXU3akZlc1hDdkFvaEtv?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Cape Ring 1.0 overtake.gg",
+      "published_utc": "2026-12-19T11:42:43+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12M1lGRDdWZnU2TThhdVF5UHBxeS0yTFhDM2ZCT2ZCU1owRFYwOGVYUjNmcUJibm9Ja0xkYmU4MlZDWVVVcmVZNmRwUWdDR1oyeXU3akZlc1hDdkFvaEtv?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T05:14:34+00:00",
-          "title": "F1 2021 FIA Real Weather Full Season Pack for Pure Planner 1.1 - overtake.gg"
+          "published_utc": "2026-12-19T11:42:43+00:00",
+          "title": "Cape Ring 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9aa76da8c3a188750821795b",
+      "topic": "racing_games",
+      "title": "Monsanto International Circuit 1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ySFVmY1Y5MFFaWDloUTZNOTJMMkk2YWRpYXRvZTZ6bjZKbjZUODlIWDFQUTMtLVNuZXdyZWJ1bGxBRXpkY0pFZXRxaWJhaHRMQTk1RlB6YlppWTB4VVdIcldFUmFwTjNOektBN29fUUJiOTJ6MnZRLWV1dw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Monsanto International Circuit 1.1 overtake.gg",
+      "published_utc": "2026-12-19T11:36:03+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ySFVmY1Y5MFFaWDloUTZNOTJMMkk2YWRpYXRvZTZ6bjZKbjZUODlIWDFQUTMtLVNuZXdyZWJ1bGxBRXpkY0pFZXRxaWJhaHRMQTk1RlB6YlppWTB4VVdIcldFUmFwTjNOektBN29fUUJiOTJ6MnZRLWV1dw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T11:36:03+00:00",
+          "title": "Monsanto International Circuit 1.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "4dbbe94765339f3ab2e5582c",
+      "topic": "racing_games",
+      "title": "1938 Mount Panorama 0.9.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fMkdGNHBROXpJQmZ0WXJKVlJuS3IwWnl6U01sdnpFampULWprbVFBS1ZjbTRoQWhZMTJLSVNBb1lkZXd2aGtadWowSnIteWdfUDVUVWdNTzFGY0hDTWNaYUM4MXprQ2tjVmV0Xw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "1938 Mount Panorama 0.9.5 overtake.gg",
+      "published_utc": "2026-12-19T14:33:38+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fMkdGNHBROXpJQmZ0WXJKVlJuS3IwWnl6U01sdnpFampULWprbVFBS1ZjbTRoQWhZMTJLSVNBb1lkZXd2aGtadWowSnIteWdfUDVUVWdNTzFGY0hDTWNaYUM4MXprQ2tjVmV0Xw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T14:33:38+00:00",
+          "title": "1938 Mount Panorama 0.9.5 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5be87498ed46fce5652d640a",
+      "topic": "racing_games",
+      "title": "Circuito de Navarra 2024 0.9.0-beta - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SbVZ1MEE3Z3FuYThjYUlQWnV4c1lidWpJcmYwNUJYYTRkTU95SWw1Zi1PcURVUXdpMDVEeTFaeEtVX2VGV0xZc0xZeWVQQTZXNVF6SVpUNWs5b3lOaGJiXzhJRmw2ZW4zWW52c09STDRmOEk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Circuito de Navarra 2024 0.9.0-beta overtake.gg",
+      "published_utc": "2026-12-19T13:15:10+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SbVZ1MEE3Z3FuYThjYUlQWnV4c1lidWpJcmYwNUJYYTRkTU95SWw1Zi1PcURVUXdpMDVEeTFaeEtVX2VGV0xZc0xZeWVQQTZXNVF6SVpUNWs5b3lOaGJiXzhJRmw2ZW4zWW52c09STDRmOEk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T13:15:10+00:00",
+          "title": "Circuito de Navarra 2024 0.9.0-beta - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "2e6e56738b72f58ffab9ad03",
+      "topic": "racing_games",
+      "title": "Adjustable AI Difficulty mid session (DATABASE) 1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVk1ZjNoZU5UdmEyZ0VuTmt0S3diMmpCS0w1cVQ4emYyRXY4blVQeUlHY1JGWU5tTElvaDB4LUpEQkNEZ1RUbC10TU11YnpMSWJ1MVFPM0JmdnY4YmUySk1DSnlwQXpHel9oeDl6VmRxVE5IRVB3Q3U0N05ZLThYNUNwMm5kZEliX0FzU3J2MA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Adjustable AI Difficulty mid session (DATABASE) 1.0.0 overtake.gg",
+      "published_utc": "2026-12-19T12:45:16+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVk1ZjNoZU5UdmEyZ0VuTmt0S3diMmpCS0w1cVQ4emYyRXY4blVQeUlHY1JGWU5tTElvaDB4LUpEQkNEZ1RUbC10TU11YnpMSWJ1MVFPM0JmdnY4YmUySk1DSnlwQXpHel9oeDl6VmRxVE5IRVB3Q3U0N05ZLThYNUNwMm5kZEliX0FzU3J2MA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T12:45:16+00:00",
+          "title": "Adjustable AI Difficulty mid session (DATABASE) 1.0.0 - overtake.gg"
         }
       ]
     }
@@ -2075,11 +2039,9 @@
     }
   ],
   "health": {
-    "partial": 7,
-    "ok": 12,
-    "deferred": 3,
-    "empty": 10,
-    "skipped": 11,
+    "partial": 6,
+    "ok": 23,
+    "empty": 14,
     "manual": 4
   }
 }
