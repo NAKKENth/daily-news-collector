@@ -1,8 +1,7 @@
 # pc / 2026-12-18 / 候補 151–200
 
-- [【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html) — PC Watch｜要確認｜2026-12-18T01:51:50+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html) — PC Watch｜要確認｜2026-12-18T01:43:52+00:00 UTC｜feed_published
-- [【本日みつけたお買い得品】約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html) — PC Watch｜要確認｜2026-12-18T02:47:45+00:00 UTC｜feed_published
+- [iiyama PC/パソコン工房の「年末年始ウルトラ還元祭」が実施中、最大3万円分還元](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165851.html) — AKIBA PC Hotline｜要確認｜2026-12-17T15:15:00+00:00 UTC｜article_metadata
+- [【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 ［Update 2］](https://www.nichepcgamer.com/archives/post-134867.html) — NichePCGamer｜要確認｜2026-12-17T15:01:24+00:00 UTC｜feed_published
 - [インテル主催のストリーマーによる『Apex Legends』チャレンジ番組が22日配信](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165819.html) — AKIBA PC Hotline｜要確認｜2026-12-17T15:05:00+00:00 UTC｜article_metadata
 - [エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説\[Sponsored\]](https://pc.watch.impress.co.jp/docs/topic/special/2156696.html) — PC Watch｜要確認｜2026-12-17T23:00:00+00:00 UTC｜feed_published
 - [メモリとNANDのスポットが下落。NANDは1年前より安く](https://pc.watch.impress.co.jp/docs/news/2166043.html) — PC Watch｜要確認｜2026-12-18T05:18:16+00:00 UTC｜article_metadata
@@ -11,6 +10,7 @@
 - [投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕](https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html) — PC Watch｜要確認｜2026-12-17T21:28:00+00:00 UTC｜article_metadata
 - [新しいセキュアブート証明書が適用されていないとWindows11のインストールができなくなる。早ければWindows11 27H2から](https://www.nichepcgamer.com/archives/post-134963.html) — NichePCGamer｜要確認｜2026-12-17T16:08:53+00:00 UTC｜feed_published
 - [有望在 CES 2027 正式亮相，AMD 一款 22 核心的 Zen 6 處理器架構產品曝光](https://benchlife.info/amd-might-show-medusa-point-zen-6-with-22-cores-at-ces-2027) — BenchLife｜要確認｜2026-12-18T01:36:01+00:00 UTC｜article_metadata
+- [約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク](https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html) — PC Watch｜要確認｜2026-12-18T02:47:45+00:00 UTC｜article_metadata
 - [言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」](https://pc.watch.impress.co.jp/docs/news/2165938.html) — PC Watch｜要確認｜2026-12-18T03:13:30+00:00 UTC｜article_metadata
 - [這是一把 65% 的磁軸鍵盤，MSI STRIKE 700 WIRELESS 8K HE 動手玩](https://benchlife.info/msi-strike-700-wireless-8k-he-review) — BenchLife｜要確認｜2026-12-18T02:53:28+00:00 UTC｜article_metadata
 - [AMD PC Processor and Graphics Community - AMD](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPMXd3a2pwWnI0TTZNNXhubVRxZWtuRXp1QUx6QmtOYTIyVV9SQzVDcnc4Rk96d3FxcFdtNTd4WjlRdlRqMmYzbUJQRmRiZXNEdWJXS3htY010QThuQmFqSWhB?oc=5) — AMD｜要確認｜2026-12-18T11:50:20+00:00 UTC｜discovery_index

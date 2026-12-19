@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-18 / 候補 1–8
+# portable_dac / 2026-12-18 / 候補 1–9
 
 - [HiBy、アルバムジャケットも表示できるディスプレイ付きUSB DAC](https://av.watch.impress.co.jp/docs/news/2165802.html) — AV Watch Audio｜優先｜2026-12-18T02:00:00+00:00 UTC｜article_metadata
 - [HiBy、シースルーデザインと有機ELディスプレイを両立したポータブルDAC／アンプ「FC6 II」](https://www.phileweb.com/news/d-av/202612/18/66656.html) — PHILE WEB｜優先｜2026-12-18T02:00:00+00:00 UTC｜article_metadata
@@ -8,3 +8,4 @@
 - [EvoAria Lume Portable USB DAC and Headphone Amplifier](https://shop.musicteck.com/collections/new-arrivals/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier) — MusicTeck｜優先｜日時不明 UTC｜unknown｜同一話題候補 7239a98dc996
 - [Wiim Mini for Synched Steaming? - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMinAFBVV95cUxNU0VuS1hFUUpQODJaU3VrSkpHQmNSUHpfb1FfYVU4MUtiLXFPb2U0eVpITXNkRzl5ZVNvWHJtdG5MeExSaWZpelhLTElVbmdZaGRoVFZBMUJnbDlNQmJtSXdTMmxtbmxZaFVfOTBKVzBteURjZ2ZGSFNRM3RVQXQySHl0TFR5a2JDVTNIOUJESGlvamI0NFViaEtUaFA?oc=5) — Audio Science Review｜要確認｜2026-12-17T17:03:46+00:00 UTC｜discovery_index
 - [EvoAria Lume Portable USB DAC and Headphone Amplifier](https://shop.musicteck.com/products/evoaria-lume-portable-usb-dac-and-headphone-amplifier) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 7239a98dc996
+- [New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19](https://www.fiio.com/newsinfo/1156491.html) — FiiO｜要確認｜日時不明 UTC｜unknown

@@ -1,6 +1,9 @@
-# games_mobile_audio | 2026-12-18 JST | 2026-12-19T01:15:53+00:00 | 候補のみ
+# games_mobile_audio | 2026-12-18 JST | 2026-12-19T07:04:52+00:00 | 候補のみ
 ## discovery (86)
 ### tws
+C0172 Beats Studio Pro are half off on Amazon, now $151 off | Android Authority | 12/18 01:11 discovery_index | 見出し検索・詳細JSON参照
+C0144 Critical Govee vulnerabilities left roughly 37.6 million devices open to remote hijacking (Updated) | Android Authority | 12/18 03:08 discovery_index | 見出し検索・詳細JSON参照
+C0200 Find My Galaxy Buds: Location and Ring Options 2027 | samsung.com | 12/18 22:51 discovery_index | 見出し検索・詳細JSON参照
 C0213 Galaxy Buds One Side Not Working: Audio Checks 2027 | samsung.com | 12/18 22:21 discovery_index | 見出し検索・詳細JSON参照
 C0202 Galaxy Buds Volume Controls and Gesture Options 2027 | samsung.com | 12/18 22:51 discovery_index | 見出し検索・詳細JSON参照
 C0141 Google backtracks on plans to kill off Gmail's ‘Send as’ feature | Android Authority | 12/18 02:15 discovery_index | 見出し検索・詳細JSON参照

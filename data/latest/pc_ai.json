@@ -2071,7 +2071,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike Reuters",
-      "published_utc": "2026-12-17T22:29:27+00:00",
+      "published_utc": "2026-12-17T23:22:57+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2084,7 +2084,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T22:29:27+00:00",
+          "published_utc": "2026-12-17T23:22:57+00:00",
           "title": "Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Reuters"
         }
       ]
@@ -3479,9 +3479,9 @@
       "description": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
       "published_utc": "2026-12-17T19:01:29+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -3489,11 +3489,15 @@
           "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T19:01:29+00:00",
           "title": "Google Finance lands on iPhone with a dedicated iOS app"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T19:01:29+00:00",
+      "article_modified_raw": "2026-12-18T20:06:28+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3dec234d55835bbb357c03ee",
@@ -3580,12 +3584,12 @@
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
-      "description": "Claude can also now live translate a conversation with another person",
+      "description": "Claude can also now live translate a conversation with another person.",
       "published_utc": "2026-12-17T18:00:08+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -3593,11 +3597,15 @@
           "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T18:00:08+00:00",
           "title": "Claude will now let you trigger tasks and write emails by voice"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T18:00:08+00:00",
+      "article_modified_raw": "2026-12-18T23:46:46+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8bc0a11c3cd16cdce74292cd",
@@ -3758,16 +3766,16 @@
     {
       "id": "af7b70b394b4221533b47711",
       "topic": "ai",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "title": "Frontier labs aren&#8217;t opening up AI chatbots for user safety testing",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
       "published_utc": "2026-12-17T15:21:16+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3775,11 +3783,15 @@
           "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T15:21:16+00:00",
-          "title": "Frontier labs aren’t opening up AI chatbots for user safety testing"
+          "title": "Frontier labs aren&#8217;t opening up AI chatbots for user safety testing"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T15:21:16+00:00",
+      "article_modified_raw": "2026-12-17T17:59:36+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7c87c24f44d7eaad289c2c35",
@@ -3817,9 +3829,9 @@
       "description": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
       "published_utc": "2026-12-17T15:00:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3827,11 +3839,15 @@
           "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T15:00:00+00:00",
           "title": "Crux raises $100M Series C to help finance energy for the AI buildout"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T15:00:00+00:00",
+      "article_modified_raw": "2026-12-17T18:34:47+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e3c3a11fee8b4c07a5ac0329",
@@ -4328,6 +4344,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T17:13:22+00:00",
           "title": "Newsweek files class action against OpenAI over AI training - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "4a4243512b30b5e77ea6c140",
+      "topic": "ai",
+      "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHM5eWlGX2o4RU9vcW9kS2hkVU5GV00tb3REUzhxeE1DUW9RMEtHRUpJdUdXYUxzX1Q0LUVBM1Awc3prZ3JCVWstSktBNFF6dXJBa2VVeHFDUkFtVGxrYjloeUUtUkdiSWplbmpWb0hMa3NnNVlaa0ppTUZFUDRsaWZyOUQ0cS1EbTdxQS04TDU0SDVlZXhOMG9yTEZneDYzRkdDUXhGa25NR2xHQlpkOGJjQTRkQQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy Reuters",
+      "published_utc": "2026-12-18T04:07:04+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHM5eWlGX2o4RU9vcW9kS2hkVU5GV00tb3REUzhxeE1DUW9RMEtHRUpJdUdXYUxzX1Q0LUVBM1Awc3prZ3JCVWstSktBNFF6dXJBa2VVeHFDUkFtVGxrYjloeUUtUkdiSWplbmpWb0hMa3NnNVlaa0ppTUZFUDRsaWZyOUQ0cS1EbTdxQS04TDU0SDVlZXhOMG9yTEZneDYzRkdDUXhGa25NR2xHQlpkOGJjQTRkQQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T04:07:04+00:00",
+          "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy - Reuters"
         }
       ]
     },
@@ -8483,16 +8525,16 @@
     {
       "id": "14bccf7b1d89e87e873660e2",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク",
+      "title": "約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいては、アサヒ飲料のエナジードリンク「プレデターエナジー 500ml×24本」が、12月31日までのクーポン適用により、現在の価格から1,841円引きとなる2,762円で販売中だ。1本あたりの価格は約115円。",
       "published_utc": "2026-12-18T02:47:45+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8500,25 +8542,29 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T02:47:45+00:00",
-          "title": "【本日みつけたお買い得品】約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク"
+          "title": "約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T11:47:45+09:00",
+      "article_modified_raw": "2026-12-18T11:47:45+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80171f5e2b2624fe5fe999b8",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale",
+      "title": "Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいて、Edifierのゲーミングモニタースピーカー「QR65」が、セールによる割引と1月2日まで利用可能なクーポン適用により、直近価格から1万1,069円引きの3万7,911円で購入できる。",
       "published_utc": "2026-12-18T02:43:56+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8526,25 +8572,29 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T02:43:56+00:00",
-          "title": "【本日みつけたお買い得品】Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale"
+          "title": "Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T11:43:56+09:00",
+      "article_modified_raw": "2026-12-18T11:43:56+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8ad92cbd08efe3c867ec4e22",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale",
+      "title": "HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonでは12月17日から23日までクリスマスSaleを開催している。セールにおいて、PFUのキーボード「HHKB Professional HYBRID 無刻印／墨(英語配列)」が、直近価格から4,482円引きの2万4,800円で販売されている。",
       "published_utc": "2026-12-18T02:15:40+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8552,25 +8602,29 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T02:15:40+00:00",
-          "title": "【本日みつけたお買い得品】HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale"
+          "title": "HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T11:15:40+09:00",
+      "article_modified_raw": "2026-12-18T11:15:41+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a5784c0d7812a7c0f6401844",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale",
+      "title": "Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールにおいて、ASUSの14型ノートPC「Zenbook 14 OLED UX3405CA」(UX3405CA-TU7161BLWS)は、直近価格から2万9,897円引きの24万9,800円にて購入できる。",
       "published_utc": "2026-12-18T01:51:50+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -8578,11 +8632,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T01:51:50+00:00",
-          "title": "【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale"
+          "title": "Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T10:51:50+09:00",
+      "article_modified_raw": "2026-12-18T10:51:50+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "700dc5be8993b838ef430dcc",
@@ -8617,16 +8675,16 @@
     {
       "id": "bf28021a756eb5a2380f74fd",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale",
+      "title": "Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールでは、MINISFORUMのミニPC「UM760Slim」が、12月15日頃の価格から2万1,800円引きの10万8,999円で販売されている。",
       "published_utc": "2026-12-18T01:43:52+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -8634,11 +8692,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T01:43:52+00:00",
-          "title": "【本日みつけたお買い得品】Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale"
+          "title": "Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T10:43:52+09:00",
+      "article_modified_raw": "2026-12-18T10:43:52+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "77e45272b9692e083e1c0b68",
@@ -8804,7 +8866,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say Reuters",
-      "published_utc": "2026-12-18T06:14:56+00:00",
+      "published_utc": "2026-12-18T05:34:00+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8817,7 +8879,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T06:14:56+00:00",
+          "published_utc": "2026-12-18T05:34:00+00:00",
           "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters"
         }
       ]
@@ -10381,9 +10443,9 @@
       "description": "Metaの先回り型AIエージェント「Muse」と音声でやり取りできる「ボイスモード」が、日本国内でも12月18日に提供開始された。モバイルアプリ、macOS版アプリ、Web版に対応しており、画面右上の通話ボタンから開始できる。",
       "published_utc": "2026-12-18T09:47:41+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10391,11 +10453,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2166197.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T09:47:41+00:00",
           "title": "Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T18:47:41+09:00",
+      "article_modified_raw": "2026-12-18T18:47:43+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "974d4c8781bb07d131d0572d",
@@ -12803,9 +12869,9 @@
       "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
       "published_utc": "2026-12-18T01:02:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12813,11 +12879,15 @@
           "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T01:02:00+00:00",
           "title": "India’s deep tech ambitions collide with its VCs’ risk appetite"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T01:02:00+00:00",
+      "article_modified_raw": "2026-12-18T17:24:09+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5bca5d3b541f46cb87eea3f6",
@@ -12855,9 +12925,9 @@
       "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "published_utc": "2026-12-17T22:16:36+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -12865,11 +12935,15 @@
           "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T22:16:36+00:00",
           "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T22:16:36+00:00",
+      "article_modified_raw": "2026-12-18T18:38:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a2871c3d547b116b1a70ca41",
@@ -16644,6 +16718,88 @@
           "title": "Menggunakan Skydive di Mac Anda - OpenAI Help Center"
         }
       ]
+    },
+    {
+      "id": "ecc0f3557771392da9ba5b1c",
+      "topic": "ai",
+      "title": "TikTok fined record $2 billion by EU over harmful addictive designs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "TikTok fined record $2 billion by EU over harmful addictive designs Reuters",
+      "published_utc": "2026-12-17T19:21:43+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T19:21:43+00:00",
+          "title": "TikTok fined record $2 billion by EU over harmful addictive designs - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "88f7099b51493ae536832310",
+      "topic": "ai",
+      "title": "Japan unveils data centre action plan, activists stress follow-through - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYy1KektzQjEwSklFWVlCczE1dTNySDU4VVd0cEw0czhreU41eFlkLUhYZmwtOGlOSTJjYk9pNFlTMFRZSGk2S1JWd0RlTk11dTlWVXNnZnprMUh5TFFEYjlaNjh0V1VyZHFvckFPUDZwQWFDOTgwMEpEX3g3NWowOVMxT2kyOEl6ZDB2RGYtUU1TajBlNUYtZDlYNnBtelhnbFlSV0NtV2VoQjUzNFhTVWpGTHFIUjg?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Japan unveils data centre action plan, activists stress follow-through Reuters",
+      "published_utc": "2026-12-18T09:40:52+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYy1KektzQjEwSklFWVlCczE1dTNySDU4VVd0cEw0czhreU41eFlkLUhYZmwtOGlOSTJjYk9pNFlTMFRZSGk2S1JWd0RlTk11dTlWVXNnZnprMUh5TFFEYjlaNjh0V1VyZHFvckFPUDZwQWFDOTgwMEpEX3g3NWowOVMxT2kyOEl6ZDB2RGYtUU1TajBlNUYtZDlYNnBtelhnbFlSV0NtV2VoQjUzNFhTVWpGTHFIUjg?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T09:40:52+00:00",
+          "title": "Japan unveils data centre action plan, activists stress follow-through - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "c9b6c14244206d8fa8391f2a",
+      "topic": "ai",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "publisher": "Anthropic",
+      "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "published_utc": "2026-12-18T00:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Anthropic",
+          "publisher": "Anthropic",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-18T00:00:00+00:00",
+          "title": "Expanding our safeguards on AI research"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T00:00:00.000Z",
+      "article_modified_raw": "2026-12-19T01:40:05.251Z",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [
@@ -17412,7 +17568,7 @@
       "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help",
-      "description": "前回観測 2026-12-17T13:13:23+00:00 → 今回観測 2026-12-17T19:03:26+00:00。変更内容・発生日は未確定。",
+      "description": "前回観測 2026-12-19T01:15:53+00:00 → 今回観測 2026-12-19T07:04:52+00:00。変更内容・発生日は未確定。",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "page_change_observed",
@@ -17925,7 +18081,7 @@
       "url": "https://chatgpt.com/pricing",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help",
-      "description": "前回観測 2026-12-18T20:58:07+00:00 → 今回観測 2026-12-18T21:45:37+00:00。変更内容・発生日は未確定。",
+      "description": "前回観測 2026-12-19T01:15:53+00:00 → 今回観測 2026-12-19T07:04:52+00:00。変更内容・発生日は未確定。",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "page_change_observed",
@@ -18106,11 +18262,120 @@
           "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "0aea8268e8dbe301d297846b",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-19T01:15:53+00:00 → 今回観測 2026-12-19T07:04:52+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "53bf183c50a028cda62cf932",
+      "topic": "ai",
+      "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-19T01:15:53+00:00 → 今回観測 2026-12-19T07:04:52+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "b1569d09984b",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "58d4e64d5a05fa0cb8a8b1b9",
+      "topic": "ai",
+      "title": "Claude Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "source": "Claude Help",
+      "publisher": "Claude Help",
+      "description": "前回観測 2026-12-19T01:15:53+00:00 → 今回観測 2026-12-19T07:04:52+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "2be941971443",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/12138966-release-notes",
+          "source": "Claude Help",
+          "publisher": "Claude Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Claude Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "2d1d438790cc5478556d8bff",
+      "topic": "ai",
+      "title": "Claude usage limits：ページ変更を観測（要差分確認）",
+      "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+      "source": "Claude Help",
+      "publisher": "Claude Help",
+      "description": "前回観測 2026-12-19T01:15:53+00:00 → 今回観測 2026-12-19T07:04:52+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+          "source": "Claude Help",
+          "publisher": "Claude Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Claude usage limits：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 13,
-    "partial": 6,
+    "ok": 11,
+    "deferred": 4,
+    "failed": 1,
+    "partial": 3,
     "skipped": 24,
     "manual": 3
   }

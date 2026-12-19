@@ -3546,12 +3546,38 @@
           "title": "Campfire Audio Andromeda 5 IEMs"
         }
       ]
+    },
+    {
+      "id": "64b95e789f500e861e36a45d",
+      "topic": "portable_dac",
+      "title": "New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19",
+      "url": "https://www.fiio.com/newsinfo/1156491.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1156491.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19"
+        }
+      ]
     }
   ],
   "health": {
-    "partial": 22,
-    "ok": 10,
-    "deferred": 5,
+    "partial": 15,
+    "ok": 7,
+    "deferred": 15,
     "empty": 1,
     "skipped": 4,
     "manual": 2

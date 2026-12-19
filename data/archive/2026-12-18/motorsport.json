@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "cd6f7939791830c4095104be",
-      "topic": "F1",
-      "title": "When is the earliest Antonelli could win the title? - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPclFMR1QwQXN2S044SDZUWkExN3h0ZkVWYXZ3YjhKeWxNUmNkLVFHc2RhY1NkQTdmaTJrNURLX0hPN0tUYlBGajNkY25uSURhal8wZHBjanVDQ3AtZ3Noa3c2cFNKR0tORXJvWDZZV0p6MFBSaUxxejk2UkJUdVZPQ0JfUk1jS055V3ViYzB4VkdFeWdvWW9JOHRxQjNzTVBBQk5pb2tpSDhjQllaWGJvMkU3dHpJWjkxYVZrQmlQVTJWNF9ORjVpUGR1WURYelF0Q0xyd1YyaHpFNWlhbHlTSFhFYw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "When is the earliest Antonelli could win the title? Formula 1",
-      "published_utc": "2026-12-18T11:06:41+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPclFMR1QwQXN2S044SDZUWkExN3h0ZkVWYXZ3YjhKeWxNUmNkLVFHc2RhY1NkQTdmaTJrNURLX0hPN0tUYlBGajNkY25uSURhal8wZHBjanVDQ3AtZ3Noa3c2cFNKR0tORXJvWDZZV0p6MFBSaUxxejk2UkJUdVZPQ0JfUk1jS055V3ViYzB4VkdFeWdvWW9JOHRxQjNzTVBBQk5pb2tpSDhjQllaWGJvMkU3dHpJWjkxYVZrQmlQVTJWNF9ORjVpUGR1WURYelF0Q0xyd1YyaHpFNWlhbHlTSFhFYw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T11:06:41+00:00",
-          "title": "When is the earliest Antonelli could win the title? - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "cee53224a275a0325ace07ee",
       "topic": "F1",
       "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - full timetable | Formula 1® - Formula 1",
@@ -1136,7 +1110,9 @@
           "published_utc": "2026-12-17T17:29:23+00:00",
           "title": "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\""
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546"
     },
     {
       "id": "4dfea0cd34e6a7c46772dec9",
@@ -1538,12 +1514,12 @@
       "url": "https://www.formulapassion.it/motogp/motogp-news/ufficiale-raul-fernandez-erede-marquez-ducati-contratto-2028-domenicali-dalligna",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'ex Trackhouse completa con Pedro Acosta una coppia tutta spagnola",
+      "description": "Dopo l'ufficialità da parte del team Trackhouse sul fatto che Raul Fernandez fosse stato liberato è arrivato a ruota l'annuncio di Ducati",
       "published_utc": "2026-12-17T15:30:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1551,11 +1527,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/ufficiale-raul-fernandez-erede-marquez-ducati-contratto-2028-domenicali-dalligna",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T15:30:00+00:00",
           "title": "Ufficiale: Raul Fernandez firma con il team factory Ducati per il biennio 2027-2028"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T15:30:00+00:00",
+      "article_modified_raw": "2026-12-17T15:43:23+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "61342f4a3e3a2dc52732afd4",
@@ -1680,12 +1660,12 @@
       "url": "https://www.gpblog.com/en/motogp/marc-marquez-reacts-trackhouse-raul-fernandez-ducati-announcement",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "MotoGP’s surprise package, Trackhouse, have thankfully been able to see the funny side of Ducati poaching their star rider. The Aprilia satellite squad saw Raul Fernandez’s departure announced today after a standout season where he recorded two victories. Despite having the Spaniard tied down to a t...",
+      "description": "MotoGP’s surprise package, Trackhouse, have thankfully been able to see the funny side of Ducati poaching their star rider. The Aprilia satellite squad saw Raul Fernandez’s departure announced today a...",
       "published_utc": "2026-12-17T17:14:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1693,11 +1673,15 @@
           "url": "https://www.gpblog.com/en/motogp/marc-marquez-reacts-trackhouse-raul-fernandez-ducati-announcement",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T17:14:00+00:00",
           "title": "Marc Marquez reacts as Trackhouse poke fun at him over Ducati transfer"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T17:14:00.000Z",
+      "article_modified_raw": "2026-12-17T17:14:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "38d4e91d4bd8682ccdb2035b",
@@ -5346,7 +5330,9 @@
           "published_utc": "2026-12-18T12:30:03+00:00",
           "title": "Liam Lawson names his dream car and the \"trophy truck for the road\" he loves to drive"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "963a425b7856010b183ffe66",
@@ -5372,7 +5358,9 @@
           "published_utc": "2026-12-18T12:14:26+00:00",
           "title": "How a hidden doctor's stethoscope gave McLaren a boost in F1's refuelling era"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "81479ea117c64427d2cd2527",
@@ -5521,12 +5509,12 @@
       "url": "https://www.rallit.fi/entinen-f1-kuljettaja-oikeudessa-syyttajan-mukaan-jopa-48-miljoonan-euron-vahingot",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Entinen Formula 1 -kuljettaja on joutunut vakavien rikossyytteiden keskelle Saksassa. Stuttgartissa keskiviikkona alkanut oikeudenkäynti liittyy kymmenien miljoonien eurojen arvoisiin luksusautokauppoihin. Artikkeli Entinen F1-kuljettaja oikeudessa – syyttäjän mukaan jopa 48 miljoonan euron vahingot julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Entinen Formula 1 -kuljettaja on joutunut vakavien rikossyytteiden keskelle Saksassa. Stuttgartissa keskiviikkona alkanut oikeudenkäynti liittyy kymmenien miljoonien eurojen arvoisiin luksusautokauppoihin.",
       "published_utc": "2026-12-18T12:21:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5534,11 +5522,15 @@
           "url": "https://www.rallit.fi/entinen-f1-kuljettaja-oikeudessa-syyttajan-mukaan-jopa-48-miljoonan-euron-vahingot",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T12:21:00+00:00",
           "title": "Entinen F1-kuljettaja oikeudessa – syyttäjän mukaan jopa 48 miljoonan euron vahingot"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T12:21:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c6df7483549fc6d3696ddd8e",
@@ -5923,32 +5915,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T10:55:05+00:00",
           "title": "Documents - Federation Internationale de l'Automobile"
-        }
-      ]
-    },
-    {
-      "id": "eb295badf5bd27625a7420d9",
-      "topic": "F1",
-      "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0xvVG50UXViOGxFQWdhS25GQUg2ZWlNS3NpdGlWc1h0Y043SHVYSy1CRHZ3TllVNGxDMV8zU2NqNzAwTU5kcERQMlZiZTM4YU1TT1ZDWnVEZldFMDBKcXRqaWpzcWZrY3MzQUFGSHhiVWV1dVJpaGtqcFpPckE5Q2ZIQmxMeFNwOFM4OUFmQllzNmhpS0pBeWtKUVgwMEdHMUtkSWdkenFQSzVwdHhvQ2J1MXM1Tjh4MVFSNklGWjk?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Every World Champion Pete ‘Bono’ Bonnington has worked with Formula 1",
-      "published_utc": "2026-12-18T12:27:00+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0xvVG50UXViOGxFQWdhS25GQUg2ZWlNS3NpdGlWc1h0Y043SHVYSy1CRHZ3TllVNGxDMV8zU2NqNzAwTU5kcERQMlZiZTM4YU1TT1ZDWnVEZldFMDBKcXRqaWpzcWZrY3MzQUFGSHhiVWV1dVJpaGtqcFpPckE5Q2ZIQmxMeFNwOFM4OUFmQllzNmhpS0pBeWtKUVgwMEdHMUtkSWdkenFQSzVwdHhvQ2J1MXM1Tjh4MVFSNklGWjk?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T12:27:00+00:00",
-          "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with - Formula 1"
         }
       ]
     },
@@ -6974,16 +6940,16 @@
     {
       "id": "9189ef5ae2a606c5171fcde0",
       "topic": "F1",
-      "title": "Wolff: “Vasseur ha fatto bene a lasciare la Ferrari, l’ho visto in difficoltà”",
+      "title": "Wolff: &#8220;Vasseur ha fatto bene a lasciare la Ferrari, l&#8217;ho visto in difficoltà&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/wolff-vasseur-ha-fatto-bene-a-lasciare-la-ferrari-lho-visto-in-difficolta",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il manager Mercedes ha definito la Ferrari \"una bestia difficile da domare\"",
+      "description": "Toto Wolff, amico di lunga data di Frederic Vasseur, ha appoggiato la decisione del francese di lasciare la guida del team Ferrari",
       "published_utc": "2026-12-18T07:34:41+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6991,25 +6957,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/wolff-vasseur-ha-fatto-bene-a-lasciare-la-ferrari-lho-visto-in-difficolta",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T07:34:41+00:00",
-          "title": "Wolff: “Vasseur ha fatto bene a lasciare la Ferrari, l’ho visto in difficoltà”"
+          "title": "Wolff: &#8220;Vasseur ha fatto bene a lasciare la Ferrari, l&#8217;ho visto in difficoltà&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T07:34:41+00:00",
+      "article_modified_raw": "2026-12-18T07:34:45+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6c265aaa149642c06db6ed52",
       "topic": "F1",
-      "title": "Verstappen saluta Lambiase e sfotte Norris e Piastri: “Appendi questa foto in McLaren, così si ricordano chi è il migliore dei tre”",
+      "title": "Verstappen saluta Lambiase e sfotte Norris e Piastri: &#8220;Appendi questa foto in McLaren, così si ricordano chi è il migliore dei tre&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/verstappen-saluta-lambiase-e-sfotte-norris-e-piastri-appendi-questa-foto-in-mclaren-cosi-si-ricordano-chi-e-il-migliore-dei-tre",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "L'olandese non ha perso l'occasione per lanciare l'ennesima frecciata nei confronti dei due piloti del team papaya",
       "published_utc": "2026-12-18T07:34:20+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7017,25 +6987,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/verstappen-saluta-lambiase-e-sfotte-norris-e-piastri-appendi-questa-foto-in-mclaren-cosi-si-ricordano-chi-e-il-migliore-dei-tre",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T07:34:20+00:00",
-          "title": "Verstappen saluta Lambiase e sfotte Norris e Piastri: “Appendi questa foto in McLaren, così si ricordano chi è il migliore dei tre”"
+          "title": "Verstappen saluta Lambiase e sfotte Norris e Piastri: &#8220;Appendi questa foto in McLaren, così si ricordano chi è il migliore dei tre&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T07:34:20+00:00",
+      "article_modified_raw": "2026-12-18T07:42:08+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eed68e7560112dc509ce29cf",
       "topic": "F1",
-      "title": "Wolff: “Il video di Antonelli non era né di destra né di sinistra. Quel che è successo sarà di insegnamento. Lunedì saremo da Meloni”",
+      "title": "Wolff: &#8220;Il video di Antonelli non era né di destra né di sinistra. Quel che è successo sarà di insegnamento. Lunedì saremo da Meloni&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/wolff-video-antonelli-non-era-ne-di-destra-ne-di-sinistra-lunedi-saremo-da-meloni",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il manager austriaco fa scudo attorno al campione del mondo italiano per le recenti polemiche sul caso Atreju",
+      "description": "Toto Wolff della Mercedes è intervenuto sulle tante polemiche generatesi dal video di 38 secondi di Antonelli ad Atreju",
       "published_utc": "2026-12-18T07:15:59+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7043,11 +7017,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/wolff-video-antonelli-non-era-ne-di-destra-ne-di-sinistra-lunedi-saremo-da-meloni",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T07:15:59+00:00",
-          "title": "Wolff: “Il video di Antonelli non era né di destra né di sinistra. Quel che è successo sarà di insegnamento. Lunedì saremo da Meloni”"
+          "title": "Wolff: &#8220;Il video di Antonelli non era né di destra né di sinistra. Quel che è successo sarà di insegnamento. Lunedì saremo da Meloni&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T07:15:59+00:00",
+      "article_modified_raw": "2026-12-18T07:16:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "74f8c823a100601e64cf589a",
@@ -7082,16 +7060,16 @@
     {
       "id": "cae378ce9d730bd1fafd9dc0",
       "topic": "F1",
-      "title": "Villeneuve e il caos tra i piloti Ferrari: “Non credo ci fosse ancora spazio per Vasseur”",
+      "title": "Villeneuve e il caos tra i piloti Ferrari: &#8220;Non credo ci fosse ancora spazio per Vasseur&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/villeneuve-caos-tra-piloti-ferrari-non-credo-ci-fosse-ancora-spazio-per-vasseur",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "In merito alle dimissioni dell'ex team principal, il canadese ha espresso la sua opinione sulle maggiori difficoltà affrontate dal francese",
+      "description": "Il campione del mondo 1997 ha indicato quelle che, secondo lui, sono state le maggiori difficoltà alla base delle dimissioni di Vasseur",
       "published_utc": "2026-12-18T07:00:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7099,25 +7077,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/villeneuve-caos-tra-piloti-ferrari-non-credo-ci-fosse-ancora-spazio-per-vasseur",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T07:00:00+00:00",
-          "title": "Villeneuve e il caos tra i piloti Ferrari: “Non credo ci fosse ancora spazio per Vasseur”"
+          "title": "Villeneuve e il caos tra i piloti Ferrari: &#8220;Non credo ci fosse ancora spazio per Vasseur&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T07:00:00+00:00",
+      "article_modified_raw": "2026-12-18T07:00:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f2b8140715f51cebc84d46ae",
       "topic": "F1",
-      "title": "Marquez: “Avevo avvertito Ducati sull’Aprilia. Il titolo 2025 è loro, nel 2026 sono stato decisivo io”",
+      "title": "Marquez: &#8220;Avevo avvertito Ducati sull&#8217;Aprilia. Il titolo 2025 è loro, nel 2026 sono stato decisivo io&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-avevo-avvertito-ducati-aprilia-il-titolo-2025-e-loro-nel-2026-sono-stato-decisivo-io",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Marc Marquez ritiene di essere stato il fattore decisivo nella lotta contro l'Aprilia nel 2026",
+      "description": "Marc Marquez ha rivelato di aver avvisato a fine 2025 Gigi Dall'Igna sulla crescita dell'Aprilia, poi diventata una realtà nel 2026",
       "published_utc": "2026-12-18T07:00:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7125,11 +7107,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-avevo-avvertito-ducati-aprilia-il-titolo-2025-e-loro-nel-2026-sono-stato-decisivo-io",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T07:00:00+00:00",
-          "title": "Marquez: “Avevo avvertito Ducati sull’Aprilia. Il titolo 2025 è loro, nel 2026 sono stato decisivo io”"
+          "title": "Marquez: &#8220;Avevo avvertito Ducati sull&#8217;Aprilia. Il titolo 2025 è loro, nel 2026 sono stato decisivo io&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T07:00:00+00:00",
+      "article_modified_raw": "2026-12-18T07:00:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "371b0f47e38e7831ad0565d9",
@@ -7534,12 +7520,12 @@
       "url": "https://www.gpblog.com/en/general/red-bull-talent-announces-surprising-new-adventure-for-this-winter",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Red Bull talent Rocco Coronel is starting the new year with an exciting adventure. On New Year's Day, the Red Bull junior will travel to the other side of the world to take on a new challenge in a more powerful category. However, there is more at stake than just gaining experience. On New Year’s Da...",
+      "description": "Red Bull talent Rocco Coronel is starting the new year with an exciting adventure. On New Year's Day, the Red Bull junior will travel to the other side of the world to take on a new challenge in a mor...",
       "published_utc": "2026-12-18T11:00:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7547,11 +7533,15 @@
           "url": "https://www.gpblog.com/en/general/red-bull-talent-announces-surprising-new-adventure-for-this-winter",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T11:00:00+00:00",
           "title": "Red Bull talent announces surprising new adventure for this winter"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T11:00:00.000Z",
+      "article_modified_raw": "2026-12-18T11:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cc47d999a18faeeb273b738d",
@@ -7680,12 +7670,12 @@
       "url": "https://www.gpblog.com/en/news/liam-lawson-sets-f1-2027-target-after-reuniting-with-max-verstappen",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Liam Lawson hopes he can complete a full F1 season in the same car after having to briefly return to Red Bull as Max Verstappen's teammate in 2026. Since his F1 debut in 2023, Lawson has not been able to see out a full season schedule in just one car. The Kiwi's debut came midway through the 2023 s...",
+      "description": "Liam Lawson hopes he can complete a full F1 season in the same car after having to briefly return to Red Bull as Max Verstappen's teammate in 2026. Since his F1 debut in 2023, Lawson has not been abl...",
       "published_utc": "2026-12-18T00:00:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7693,11 +7683,15 @@
           "url": "https://www.gpblog.com/en/news/liam-lawson-sets-f1-2027-target-after-reuniting-with-max-verstappen",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T00:00:00+00:00",
           "title": "Liam Lawson sets F1 2027 target after reuniting with Max Verstappen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T00:00:00.000Z",
+      "article_modified_raw": "2026-12-18T00:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "691931b26b33881f8e4b4e3f",
@@ -7706,12 +7700,12 @@
       "url": "https://www.gpblog.com/en/news/wolff-gives-russell-vote-of-confidence-ahead-of-the-2027-f1-season",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Mercedes CEO and team principal Toto Wolff expects his driver George Russell to bounce back in the 2027 Formula 1 season. Russell started the 2026 F1 campaign on a high after winning the Australian Grand Prix. However, his season quickly took a turn for the worse as his teammate Kimi Antonelli went...",
+      "description": "Mercedes CEO and team principal Toto Wolff expects his driver George Russell to bounce back in the 2027 Formula 1 season. Russell started the 2026 F1 campaign on a high after winning the Australian Gr...",
       "published_utc": "2026-12-17T21:30:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7719,11 +7713,15 @@
           "url": "https://www.gpblog.com/en/news/wolff-gives-russell-vote-of-confidence-ahead-of-the-2027-f1-season",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T21:30:00+00:00",
           "title": "Wolff trusts Russell: 'I have no doubt he can do just that'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T21:30:00.000Z",
+      "article_modified_raw": "2026-12-17T21:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ad89ca60220084914f34d829",
@@ -7762,12 +7760,12 @@
       "url": "https://www.gpblog.com/en/motogp/marc-marquez-ducati-retirement-purchase-valentino-rossi-bmw",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Marc Marquez has joined Valentino Rossi in retirement, and it’s now time to follow him by enjoying his hard-earned millions. Marquez heads into the first winter since he was a child in which he doesn’t have to train for a new campaign, and instead he may be treating himself to a new showpiece at hom...",
+      "description": "Marc Marquez has joined Valentino Rossi in retirement, and it’s now time to follow him by enjoying his hard-earned millions. Marquez heads into the first winter since he was a child in which he doesn’...",
       "published_utc": "2026-12-17T19:30:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -7775,11 +7773,15 @@
           "url": "https://www.gpblog.com/en/motogp/marc-marquez-ducati-retirement-purchase-valentino-rossi-bmw",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T19:30:00+00:00",
           "title": "Marc Marquez eyes luxury purchase as Valentino Rossi flaunts new BMW"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T19:30:00.000Z",
+      "article_modified_raw": "2026-12-17T19:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ff542c9fb9e66488c57297b4",

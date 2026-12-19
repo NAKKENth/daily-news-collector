@@ -1,9 +1,14 @@
-# pc_hardware | 2026-12-18 JST | 2026-12-19T01:15:53+00:00 | 候補のみ
-## direct (117)
+# pc_hardware | 2026-12-18 JST | 2026-12-19T07:04:52+00:00 | 候補のみ
+## direct (120)
 ### pc_technology
+C0014 【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 ［Update 2］ | NichePCGamer | 12/18 00:01 feed_published | https://www.nichepcgamer.com/archives/post-134867.html
+C0037 インテル主催のストリーマーによる『Apex Legends』チャレンジ番組が22日配信 | AKIBA PC Hotline | 12/18 00:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165819.html
+C0085 エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored] | PC Watch | 12/18 08:00 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2156696.html
+C0149 低音・音量調整ノブを備えたラトックシステムのDACが登場、価格は4,980円 | AKIBA PC Hotline | 12/18 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165860.html
 C0075 投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕 | PC Watch | 12/18 06:28 article_metadata | https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html
 C0042 新しいセキュアブート証明書が適用されていないとWindows11のインストールができなくなる。早ければWindows11 27H2から | NichePCGamer | 12/18 01:08 feed_published | https://www.nichepcgamer.com/archives/post-134963.html
 C0157 有望在 CES 2027 正式亮相，AMD 一款 22 核心的 Zen 6 處理器架構產品曝光 | BenchLife | 12/18 10:36 article_metadata | https://benchlife.info/amd-might-show-medusa-point-zen-6-with-22-cores-at-ces-2027
+C0098 約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク | PC Watch | 12/18 11:47 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html
 C0156 這是一把 65% 的磁軸鍵盤，MSI STRIKE 700 WIRELESS 8K HE 動手玩 | BenchLife | 12/18 11:53 article_metadata | https://benchlife.info/msi-strike-700-wireless-8k-he-review
 
 ## discovery (77)
@@ -14,7 +19,7 @@ C0226 Intel® Xeon® CPUs deliver strong HPL-MxP performance with Intel® AMX ac
 C0107 [News] Daqing Yitai Semiconductor Begins Volume InP Shipments, Targets 750K-Wafer Capacity in 2027 | TrendForce | 12/18 10:15 discovery_index | 見出し検索・詳細JSON参照
 C0081 Micron deepens US chipmaking push with $25 billion New York investment | Reuters | 12/18 01:39 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
-C0110 EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say | Reuters | 12/18 15:14 discovery_index | 見出し検索・詳細JSON参照
+C0110 EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say | Reuters | 12/18 14:34 discovery_index | 見出し検索・詳細JSON参照
 ### pc_peripherals
 C0235 KL Key (Vietnamese Keyboard) - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/18 20:47 discovery_index | 見出し検索・詳細JSON参照
 ### pc_technology
@@ -90,13 +95,6 @@ C0199 Unable to verify phone number (+92 Pakistan) – Send Code button disabled
 C0231 When propaganda becomes entertainment: How AI is changing foreign influence operations | The Official Microsoft Blog | 12/18 01:02 discovery_index | 見出し検索・詳細JSON参照
 C0010 Workforce | Micron | 12/18 05:09 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (6)
-### processors
-C0103 【本日みつけたお買い得品】Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale | PC Watch | 12/18 10:43 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html | retail_or_referral_promotion
+## audit (1)
 ### semiconductors
 C0003 TSMC Online | TSMC | 12/18 19:00 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
-### pc_technology
-C0099 【本日みつけたお買い得品】Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale | PC Watch | 12/18 11:43 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html | retail_or_referral_promotion
-C0100 【本日みつけたお買い得品】HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale | PC Watch | 12/18 11:15 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html | retail_or_referral_promotion
-C0101 【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale | PC Watch | 12/18 10:51 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html | retail_or_referral_promotion
-C0098 【本日みつけたお買い得品】約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク | PC Watch | 12/18 11:47 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html | retail_or_referral_promotion

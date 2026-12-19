@@ -1,11 +1,12 @@
 # ai / 2026-12-18 / 候補 51–100
 
+- [Google ドキュメントとドライブ、モバイルアプリでも Markdown (.md) に対応。編集やプレビューが可能に](https://helentech.jp/news-google-docs-drive-mobile-adds-markdown-support-94976) — HelenTech｜要確認｜2026-12-18T05:16:06+00:00 UTC｜article_metadata
 - [Google 検索、ログインしないと 3 ページ目までの閲覧に制限。デスクトップ版のシークレットモードなどに影響](https://helentech.jp/news-google-search-desktop-requires-login-after-page-3-94992) — HelenTech｜要確認｜2026-12-18T07:35:07+00:00 UTC｜article_metadata
 - [Grok acusado em tribunal de incentivar apostas e dar instruções de suicídio](https://tugatech.com.pt/t96135-grok-acusado-em-tribunal-de-incentivar-apostas-e-dar-instrucoes-de-suicidio) — VideoCardz｜要確認｜2026-12-18T12:11:25+00:00 UTC｜feed_published
-- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says) — TechCrunch｜要確認｜2026-12-17T22:16:36+00:00 UTC｜feed_published
+- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says) — TechCrunch｜要確認｜2026-12-17T22:16:36+00:00 UTC｜article_metadata
 - [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
 - [In 2026, we asked what TVs were really doing with our data](https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying) — The Verge｜要確認｜2026-12-18T12:00:00+00:00 UTC｜feed_published
-- [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite) — TechCrunch｜要確認｜2026-12-18T01:02:00+00:00 UTC｜feed_published
+- [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite) — TechCrunch｜要確認｜2026-12-18T01:02:00+00:00 UTC｜article_metadata
 - [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — OpenAI｜要確認｜2026-12-18T08:00:00+00:00 UTC｜feed_published
 - [Klage gegen SpaceX: Grok soll zuerst Spiel­sucht und dann Suizid gefördert haben](https://www.computerbase.de/news/apps/klage-gegen-spacex-grok-soll-zuerst-spielsucht-und-dann-suizid-gefoerdert-haben.100903) — ComputerBase｜要確認｜2026-12-18T14:30:00+00:00 UTC｜feed_published
 - [LG announces "AI sidekick" software for its 2027 monitors](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors) — Ars Technica｜要確認｜2026-12-17T19:18:22+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [TikTok fined $2 billion—largest yet under strict EU tech law](https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law) — Ars Technica｜要確認｜2026-12-17T18:46:25+00:00 UTC｜article_metadata
 - [TikTok fined $2B by EU over harmful impact of its ‘addictive design’](https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design) — TechCrunch｜要確認｜2026-12-17T15:14:50+00:00 UTC｜feed_published
 - [VW spinoff Scout Motors will build an off-road Audi for the US market](https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market) — TechCrunch｜要確認｜2026-12-17T21:03:48+00:00 UTC｜feed_published
-- [iFixit tears down the new iPad mini, finds welcome repairability improvements](https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements) — 9to5Mac｜要確認｜2026-12-17T21:51:33+00:00 UTC｜feed_published

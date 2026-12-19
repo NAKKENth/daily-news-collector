@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-18 JST | 2026-12-19T01:15:53+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-18 JST | 2026-12-19T07:04:52+00:00 | 候補のみ
 ## discovery (585)
 ### racing_games
 R0262 City Car Driving map 1.0 | overtake.gg | 12/14 17:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14

@@ -1,11 +1,11 @@
 # pc_hardware | 2026-12-18 JST | 対象日と日時不明
-生成 2026-12-19T01:15:53+00:00 / 候補 243件
+生成 2026-12-19T07:04:52+00:00 / 候補 243件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:failed, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-techpowerup:ok cap, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (43)
+## priority (45)
 ### processors
 C0120 (PR) Samsung and NVIDIA Collaborate to Bring HDR10+ GAMING to NVIDIA GeForce NOW | TechPowerUp | 12/18 21:58 feed_published | https://www.techpowerup.com/355935/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now
 C0035 AceMagic Retro X5 2026 review: modern Ryzen muscle hides in a nostalgic plastic case | Tom’s Hardware | 12/18 00:00 article_metadata | https://www.tomshardware.com/desktops/mini-pcs/acemagic-retro-x5-2026-review
@@ -16,6 +16,7 @@ C0117 Grafikkarten-Treiber im Test: So viel schneller ist die GeForce RTX 5070 T
 C0026 Intel Releases Arc GPU Graphics Drivers 101.9263 Beta | TechPowerUp | 12/18 01:13 feed_published | https://www.techpowerup.com/355882/intel-releases-arc-gpu-graphics-drivers-101-9263-beta
 C0170 Leaked specs reveal a better processor and battery life for the Google Pixel 11a | The Verge | 12/18 23:18 article_metadata | https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak
 C0111 Noch lange kein Alteisen: Valve verbessert Vulkan für 15 Jahre alte Radeon HD 7000 | ComputerBase | 12/18 22:00 feed_published | https://www.computerbase.de/news/grafikkarten/noch-lange-kein-alteisen-valve-verbessert-vulkan-fuer-15-jahre-alte-radeon-hd-7000.100898
+C0103 Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale | PC Watch | 12/18 10:43 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html
 C0136 Samsung e Nvidia levam HDR10+ GAMING ao GeForce NOW no primeiro semestre de 2027 | VideoCardz | 12/18 21:32 feed_published | https://tugatech.com.pt/t96142-samsung-e-nvidia-levam-hdr10-gaming-ao-geforce-now-no-primeiro-semestre-de-2027
 ### memory_storage
 C0141 [News] Micron Flags Near-Term NAND Risks, High Consumer Inventories in China; Lands First Custom HBM5 Program | TrendForce | 12/18 10:46 discovery_index | 見出し検索・詳細JSON参照
@@ -52,12 +53,13 @@ C0105 Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26, with 
 C0076 MicronとApple、米国初のLPDDR5Xメモリ製造に向けて協業 | PC Watch | 12/18 06:21 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165755.html
 C0086 Modder Gets NVIDIA Frame Warp Running Alongside 6x Multi Frame Generation | TechPowerUp | 12/18 10:09 feed_published | https://www.techpowerup.com/355920/modder-gets-nvidia-frame-warp-running-alongside-6x-multi-frame-generation
 C0178 NVIDIA Releases RTX Mega Geometry Forest Demo With 60 Million Animated Plants, Running At Over 60 FPS On An RTX 4090 With Just 6 GB Of VRAM | Wccftech | 12/18 20:37 article_metadata | https://wccftech.com/nvidia-releases-rtx-mega-geometry-forest-demo-with-60-million-animated-plants-running-at-over-60-fps-on-an-rtx-4090-with-just-6-gb-of-vram
+C0101 Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale | PC Watch | 12/18 10:51 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html
 C0176 PlayStation 6 Ray Tracing Could Get a Major Boost From New Sony Patent for Game-Specific Denoisers That Further Build On Its NVIDIA DLSS Ray Reconstruction Rival | Wccftech | 12/18 21:03 article_metadata | https://wccftech.com/playstation-6-ray-tracing-boost-sony-patent-game-specific-denoisers-dlss-ray-reconstruction-equivalent
 C0096 Windows 11更新時にエラー発生の可能性。99%で失敗することも | PC Watch | 12/18 13:38 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166005.html
 C0094 メモリとNANDのスポットが下落。NANDは1年前より安く | PC Watch | 12/18 14:18 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166043.html
 C0097 言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」 | PC Watch | 12/18 12:13 article_metadata | https://pc.watch.impress.co.jp/docs/news/2165938.html
 
-## direct (117)
+## direct (120)
 ### processors
 C0140 AMD Medusa Point de 22 núcleos Zen 6 bate Core Ultra 9 285HX no Geekbench | VideoCardz | 12/18 21:14 feed_published | https://tugatech.com.pt/t96134-amd-medusa-point-de-22-nucleos-zen-6-bate-core-ultra-9-285hx-no-geekbench
 C0033 Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC | Tom’s Hardware | 12/18 00:45 feed_published | https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd
@@ -112,6 +114,7 @@ C0039 California cops arrest cargo thieves accused of stealing Nvidia chips wort
 C0130 Chinese AI hyperscalers seek to reduce memory purchases under long-term commitments | Tom’s Hardware | 12/18 21:30 feed_published | https://www.tomshardware.com/pc-components/dram/chinese-ai-hyperscalers-seek-to-reduce-memory-purchases-under-long-term-commitments-3d-nand-and-dram-demand-sinks-due-to-tight-us-chip-export-restrictions
 C0072 Combustíveis devem descer em Portugal a 21 de dezembro: gasóleo pode cair 2,79 cêntimos | VideoCardz | 12/18 02:23 feed_published | https://tugatech.com.pt/t96110-combustiveis-devem-descer-em-portugal-a-21-de-dezembro-gasoleo-pode-cair-279-centimos
 C0174 Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp | Wccftech | 12/18 21:22 feed_published | https://wccftech.com/custom-c-cuda-engine-nibbler-pushes-qwen4-35b-to-1249-tokens-per-second-on-nvidias-rtx-spark-windows-on-arm-laptops-up-to-15x-faster-than-llama-cpp
+C0099 Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale | PC Watch | 12/18 11:43 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html
 C0043 Epic Games Storeにて『My Time at Sandrock』が無料配布中。2026年12月19日AM1時まで | NichePCGamer | 12/18 01:06 feed_published | https://www.nichepcgamer.com/archives/post-133164.html
 C0020 EU-Kommission: 1,9 Milliarden Euro Strafe für TikToks Doomscrolling-Algorithmus | ComputerBase | 12/18 00:55 feed_published | https://www.computerbase.de/news/netzpolitik/eu-kommission-1-9-milliarden-euro-strafe-fuer-tiktoks-doomscrolling-algorithmus.100883
 C0070 Falha no Microsoft IIS permite ciberataque com IA ao Departamento de Justiça dos EUA | VideoCardz | 12/18 03:06 feed_published | https://tugatech.com.pt/t96112-falha-no-microsoft-iis-permite-ciberataque-com-ia-ao-departamento-de-justica-dos-eua
@@ -123,6 +126,7 @@ C0073 Google recua e mantém “Enviar como” no Gmail: Gmailify e POP terminam
 C0139 Googlebooks já correm mais de 100 apps Linux como GIMP e LibreOffice sem emulação | VideoCardz | 12/18 21:19 feed_published | https://tugatech.com.pt/t96136-googlebooks-ja-correm-mais-de-100-apps-linux-como-gimp-e-libreoffice-sem-emulacao
 C0142 Grafikdemo „Into the Woods“: Nvidia rendert 60 Millionen animierte Bäume in nur 6 GB VRAM | ComputerBase | 12/18 22:40 feed_published | https://www.computerbase.de/news/gaming/grafikdemo-into-the-woods-nvidia-rendert-60-millionen-animierte-baeume-in-nur-6-gb-vram.100902
 C0028 Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion | Tom’s Hardware | 12/18 02:13 feed_published | https://www.tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time
+C0100 HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale | PC Watch | 12/18 11:15 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html
 C0036 iiyama PC/パソコン工房の「年末年始ウルトラ還元祭」が実施中、最大3万円分還元 | AKIBA PC Hotline | 12/18 00:15 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165851.html
 C0171 IO Interactive and Amazon Confirm 007 First Light Sequel, As First Entry In The Series Sells Over 5 Million Copies Worldwide | Wccftech | 12/18 23:41 feed_published | https://wccftech.com/007-first-light-sequel-announced
 C0074 Keine neue 5G-Auktion: Bundesnetzagentur will bestehende Frequenzen halten | ComputerBase | 12/18 06:05 feed_published | https://www.computerbase.de/news/internet/5g-frequenzen-bundesnetzagentur-startet-konsultation-ohne-neuauktion.100890
@@ -140,7 +144,7 @@ C0041 Microsoft Rewrote the Xbox PC App in Rust, and It Skipped WinUI to Do It |
 C0132 Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help | Tom’s Hardware | 12/18 21:10 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship
 C0166 Mold Author’s Research Makes Linux Programs Load Up to 11x Faster, With FFmpeg Starting in 20 ms | Hardware Busters | 12/18 04:08 article_metadata | https://hwbusters.com/news/mold-authors-research-makes-linux-programs-load-up-to-11x-faster-with-ffmpeg-starting-in-20-ms
 C0045 MS、KB5143899やKB5143579のインストールに失敗する不具合を自動修正。修正されない場合の対処方法もあり | NichePCGamer | 12/18 00:03 feed_published | https://www.nichepcgamer.com/archives/post-134965.html
-C0127 Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に | PC Watch | 12/18 18:47 feed_published | https://pc.watch.impress.co.jp/docs/news/2166197.html
+C0127 Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に | PC Watch | 12/18 18:47 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166197.html
 C0180 Nintendo Patent Targets Switch 2’s Storage Squeeze, Aiming to Fit More Games on 64 GB Cartridges and 256 GB Internal Storage | Wccftech | 12/18 19:52 feed_published | https://wccftech.com/nintendo-switch-2-patent-fit-more-games-on-64-gb-cartridges-256-gb-storage
 C0135 Nvidia sobe 11,75% após secretário do Comércio dos EUA afastar acusação a Jensen Huang | VideoCardz | 12/18 21:44 feed_published | https://tugatech.com.pt/t96143-nvidia-sobe-1175-apos-secretario-do-comercio-dos-eua-afastar-acusacao-a-jensen-huang
 C0158 NVIDIA 宣布《控制：共振》免費試玩版現已推出 | BenchLife | 12/18 08:01 article_metadata | https://benchlife.info/nvidia-dlss-5-update-dec-2026
@@ -182,6 +186,7 @@ C0149 低音・音量調整ノブを備えたラトックシステムのDACが�
 C0075 投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕 | PC Watch | 12/18 06:28 article_metadata | https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html
 C0042 新しいセキュアブート証明書が適用されていないとWindows11のインストールができなくなる。早ければWindows11 27H2から | NichePCGamer | 12/18 01:08 feed_published | https://www.nichepcgamer.com/archives/post-134963.html
 C0157 有望在 CES 2027 正式亮相，AMD 一款 22 核心的 Zen 6 處理器架構產品曝光 | BenchLife | 12/18 10:36 article_metadata | https://benchlife.info/amd-might-show-medusa-point-zen-6-with-22-cores-at-ces-2027
+C0098 約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク | PC Watch | 12/18 11:47 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html
 C0156 這是一把 65% 的磁軸鍵盤，MSI STRIKE 700 WIRELESS 8K HE 動手玩 | BenchLife | 12/18 11:53 article_metadata | https://benchlife.info/msi-strike-700-wireless-8k-he-review
 
 ## discovery (77)
@@ -192,7 +197,7 @@ C0226 Intel® Xeon® CPUs deliver strong HPL-MxP performance with Intel® AMX ac
 C0107 [News] Daqing Yitai Semiconductor Begins Volume InP Shipments, Targets 750K-Wafer Capacity in 2027 | TrendForce | 12/18 10:15 discovery_index | 見出し検索・詳細JSON参照
 C0081 Micron deepens US chipmaking push with $25 billion New York investment | Reuters | 12/18 01:39 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
-C0110 EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say | Reuters | 12/18 15:14 discovery_index | 見出し検索・詳細JSON参照
+C0110 EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say | Reuters | 12/18 14:34 discovery_index | 見出し検索・詳細JSON参照
 ### pc_peripherals
 C0235 KL Key (Vietnamese Keyboard) - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/18 20:47 discovery_index | 見出し検索・詳細JSON参照
 ### pc_technology
@@ -268,13 +273,6 @@ C0199 Unable to verify phone number (+92 Pakistan) – Send Code button disabled
 C0231 When propaganda becomes entertainment: How AI is changing foreign influence operations | The Official Microsoft Blog | 12/18 01:02 discovery_index | 見出し検索・詳細JSON参照
 C0010 Workforce | Micron | 12/18 05:09 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (6)
-### processors
-C0103 【本日みつけたお買い得品】Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale | PC Watch | 12/18 10:43 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html | retail_or_referral_promotion
+## audit (1)
 ### semiconductors
 C0003 TSMC Online | TSMC | 12/18 19:00 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
-### pc_technology
-C0099 【本日みつけたお買い得品】Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale | PC Watch | 12/18 11:43 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html | retail_or_referral_promotion
-C0100 【本日みつけたお買い得品】HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale | PC Watch | 12/18 11:15 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html | retail_or_referral_promotion
-C0101 【本日みつけたお買い得品】Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale | PC Watch | 12/18 10:51 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html | retail_or_referral_promotion
-C0098 【本日みつけたお買い得品】約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク | PC Watch | 12/18 11:47 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html | retail_or_referral_promotion

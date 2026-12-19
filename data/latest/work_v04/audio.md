@@ -1,10 +1,10 @@
 # audio preflight v0.4 | 2026-12-18 JST
-生成: 2026-12-19T01:15:53+00:00
-候補 127行 / 見出しグループ 120 / 同一見出し整理 7行。候補のみ。
+生成: 2026-12-19T07:04:52+00:00
+候補 128行 / 見出しグループ 121 / 同一見出し整理 7行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial cap, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial cap, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonia:skipped, audio-headfonics:deferred, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (53)
 ### wired
@@ -65,7 +65,7 @@ C0013 Wireless headphones won't connect to Bluetooth | samsung.com | 12/18 01:07
 C0014 FIIO、“ポータブルとデスクトップの境界超える”Bluetoothアンプ「BTR19」。8ch DAC、バランス1600mW | AV Watch Audio | 12/18 10:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2165801.html
 C0017 【12/25(金)発売】FIIOよりポータブルでもデスクトップでも使えるDAC/AMP『BTR19』発売 | e earphone | 12/18 10:00 feed_published | https://e-earphone.blog/?p=1564910
 
-## direct (24)
+## direct (25)
 ### wired
 C0113 7HZ x Crinacle Zero: 2 (3.5mm with No Mic) + Tripowin Zonie (0.78mm 2p | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/7hz-x-crinacle-zero-2-3-5mm-with-no-mic-tripowin-zonie-0-78mm-2pin
 C0104 Brise Audio 2027-FUKUBUKURO-G Silver MINI Ultimate Concept Interconnect Cable | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/brise-audio-2027-fukubukuro-g-silver-mini-ultimate-concept
@@ -87,6 +87,8 @@ C0037 デノンのレコードプレーヤー体験イベント、ヨドバシ�
 C0038 ナガオカ、約12万本の特殊素材ブラシを短くしてコシを高めたレコードクリーナー「WCL333」 | PHILE WEB | 12/18 11:01 article_metadata | https://www.phileweb.com/news/audio/202612/18/28540.html
 C0034 光城精工、BOX型仮想アースの最上位モデル「Crystal E-B」。導体表面積は約4800平方メートルまで拡大 | PHILE WEB | 12/18 16:12 feed_published | http://www.phileweb.com/news/audio/202612/18/28542.html
 C0016 小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」 | AV Watch Audio | 12/18 08:00 article_metadata | https://av.watch.impress.co.jp/docs/series/rt/2165075.html
+### portable_dac
+C0128 New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156491.html
 ### tws
 C0008 Beats Studio Pro are $151 off, a gift that works with any phone | SoundGuys | 12/18 01:13 article_metadata | https://www.soundguys.com/beats-studio-pro-deal-3-167701
 C0066 Hisense C3 Pro Projector Review | RTINGS Headphones | 12/18 23:12 feed_published | https://www.rtings.com/projector/reviews/hisense/c3-pro
