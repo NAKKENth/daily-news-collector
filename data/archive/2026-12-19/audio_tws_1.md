@@ -1,9 +1,9 @@
 # tws / 2026-12-19 / 候補 1–21
 
 - [Galaxy Buds Active, Galaxy Studio clear another hurdle for launch - SamMobile](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWt1T3hJWDlCWTlab25CT25SRldBVTZMV1E0RGRfWEZ4UTZXZno4cXdmNGd0cGM3OHhDMzFNMmZGcW1sbWtGa21Ub0x4d05QTVhKelhWVUc0bnpMUU43UXhKZG9rbFJ0Y2ljeHBBVDA5WkUtNDBsOE8zY01vOWFwNnFiaDdsd0x4dWMyMjYyeXJXaVREcVJv?oc=5) — SamMobile｜優先｜2026-12-18T17:25:00+00:00 UTC｜discovery_index
-- [Fujifilm X-E5 Review](https://www.rtings.com/camera/reviews/fujifilm/x-e5) — RTINGS Headphones｜要確認｜2026-12-18T20:22:20+00:00 UTC｜feed_published
+- [Fujifilm X-E5 Camera Review](https://www.rtings.com/camera/reviews/fujifilm/x-e5) — RTINGS Headphones｜要確認｜2026-12-18T20:22:20+00:00 UTC｜feed_published
 - [Pixel Buds 2a drop 23% for Android users on a budget](https://www.soundguys.com/pixel-buds-2a-amazon-deal-167727) — SoundGuys｜要確認｜2026-12-18T15:53:20+00:00 UTC｜article_metadata
-- [Runsifly Flare Elite Review](https://www.rtings.com/running-shoes/reviews/runsifly/flare-elite) — RTINGS Headphones｜要確認｜2026-12-18T19:36:22+00:00 UTC｜feed_published
+- [Runsifly Flare Elite Running Shoe Review](https://www.rtings.com/running-shoes/reviews/runsifly/flare-elite) — RTINGS Headphones｜要確認｜2026-12-18T19:36:22+00:00 UTC｜feed_published
 - [Save 53% on JBL Live Pro 2 earbuds, now under $80](https://www.soundguys.com/jbl-live-pro-2-deal-167737) — SoundGuys｜要確認｜2026-12-18T20:54:32+00:00 UTC｜article_metadata
 - [-AMBEO- Soundbars - uk.sennheiser-hearing.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MOFBxX3Z0M1JabUQ0YkFwRFNDRWQ4OXVvWWk2MnVSTXBVaU13Y1RhSWJuMmxMY1RBbUk0Qk8ybzduNkhyM1l2TFpIdldxSmlncVZYUlk0Y2pLVnhQT3hGeV9ZM0RpUQ?oc=5) — Sennheiser｜要確認｜2026-12-18T15:14:11+00:00 UTC｜discovery_index
 - [Android 18 could make it easier to see which system apps work together - Android Authority](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVh4bzJGVkZfZzFmX192T3h2Y2FBZTFwU2MyQVM4dUk1Qy1DVUZCZHI0NW5EVEtwWHpzNENDOHZSYVYwYWluZDUyQ0hsaGRnWmNkUUZfUzRBNExVQ3dtdi1nWWl0MmhxRmR0RXBYOWM4M3hzdzdJWHVYRHlzWVpBZWYzOTU4TGxKczkwNXJR?oc=5) — Android Authority TWS｜要確認｜2026-12-18T20:33:00+00:00 UTC｜discovery_index

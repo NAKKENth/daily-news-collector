@@ -258,7 +258,7 @@
     {
       "id": "5b61e5f3a9c4d5dcf90ec1db",
       "topic": "tws",
-      "title": "Fujifilm X-E5 Review",
+      "title": "Fujifilm X-E5 Camera Review",
       "url": "https://www.rtings.com/camera/reviews/fujifilm/x-e5",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -277,7 +277,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-18T20:22:20+00:00",
-          "title": "Fujifilm X-E5 Review"
+          "title": "Fujifilm X-E5 Camera Review"
         },
         {
           "url": "https://www.rtings.com/camera/reviews/fujifilm/x-e5",
@@ -296,7 +296,7 @@
     {
       "id": "6a6b3b47e3aa0c10e791067f",
       "topic": "tws",
-      "title": "Runsifly Flare Elite Review",
+      "title": "Runsifly Flare Elite Running Shoe Review",
       "url": "https://www.rtings.com/running-shoes/reviews/runsifly/flare-elite",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -315,7 +315,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-18T19:36:22+00:00",
-          "title": "Runsifly Flare Elite Review"
+          "title": "Runsifly Flare Elite Running Shoe Review"
         },
         {
           "url": "https://www.rtings.com/running-shoes/reviews/runsifly/flare-elite",
@@ -1992,6 +1992,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T06:10:51+00:00",
           "title": "should get an IEM Or a DAC FIRST? - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "283611bad39efac5f0aa5bbe",
+      "topic": "wired",
+      "title": "FiiO Class A Review — Page 2 of 2 - Headfonics",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jamc4NW4zaFhTTE1jY1lTVlpLXzl6d2tzcldrNXlvRXFSMncyRWlzbEV3WlotSHpybWQwNlpSVFl1SHZNbDRvdG5ZUDdWQzcyRFlrQUx6djM?oc=5",
+      "source": "Headfonics",
+      "publisher": "Headfonics",
+      "description": "FiiO Class A Review — Page 2 of 2 Headfonics",
+      "published_utc": "2026-12-19T10:47:50+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jamc4NW4zaFhTTE1jY1lTVlpLXzl6d2tzcldrNXlvRXFSMncyRWlzbEV3WlotSHpybWQwNlpSVFl1SHZNbDRvdG5ZUDdWQzcyRFlrQUx6djM?oc=5",
+          "source": "Headfonics",
+          "publisher": "Headfonics",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T10:47:50+00:00",
+          "title": "FiiO Class A Review — Page 2 of 2 - Headfonics"
+        }
+      ]
+    },
+    {
+      "id": "95bbd1a77131556265468835",
+      "topic": "wired",
+      "title": "MDR-3R USB-C® Wired Headphones - Sony",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTEphNFdfbzBXTzRBNm55TEo4bFVPTzZzTjQ3elRCbV9TaUNVa1dfYldKTE5IdWZWT2d0cHUxN2dIUnNWS003enhLTnQ4OFZpaWRjc0VJM185R3dBQmJyZmpDcjNPWGt3WDgwU1dtakpPMlR2bk11MUJLSEwtZXlleEtYRVVPR0I2Yl93YTNLZDNlenRlYXkxNkhia1RhWmpNdWxyVU5FOFpJdWdfaGIxTl9SOGtGdGdYbkwxeUhKM3lyZXhINEJLRDBxVUxTamlaMDl6MG1HZ1llUUxveFpvQmF1ZGlRMDVFWFE?oc=5",
+      "source": "Sony Audio",
+      "publisher": "Sony",
+      "description": "MDR-3R USB-C® Wired Headphones Sony",
+      "published_utc": "2026-12-19T13:51:02+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTEphNFdfbzBXTzRBNm55TEo4bFVPTzZzTjQ3elRCbV9TaUNVa1dfYldKTE5IdWZWT2d0cHUxN2dIUnNWS003enhLTnQ4OFZpaWRjc0VJM185R3dBQmJyZmpDcjNPWGt3WDgwU1dtakpPMlR2bk11MUJLSEwtZXlleEtYRVVPR0I2Yl93YTNLZDNlenRlYXkxNkhia1RhWmpNdWxyVU5FOFpJdWdfaGIxTl9SOGtGdGdYbkwxeUhKM3lyZXhINEJLRDBxVUxTamlaMDl6MG1HZ1llUUxveFpvQmF1ZGlRMDVFWFE?oc=5",
+          "source": "Sony Audio",
+          "publisher": "Sony",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T13:51:02+00:00",
+          "title": "MDR-3R USB-C® Wired Headphones - Sony"
         }
       ]
     }

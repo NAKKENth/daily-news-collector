@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "f876c554f83a00858cf77235",
+      "topic": "racing_games",
+      "title": "AMS2 Track Randomizer 1.22 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOUXRvRG1kaU1mSjY1aTk1d2NZMVpPWm4tWi1GVGR4NU5RSk9BZ2Y1MHFBeklKRFNjN2xjQWxZaWJqUXF3TlFCN1ZrdGh5QXo3aldCQkFrMmFVclN1UWtpdTJrYnE2cklPaFRlUFZwUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AMS2 Track Randomizer 1.22 overtake.gg",
+      "published_utc": "2026-12-18T21:31:29+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOUXRvRG1kaU1mSjY1aTk1d2NZMVpPWm4tWi1GVGR4NU5RSk9BZ2Y1MHFBeklKRFNjN2xjQWxZaWJqUXF3TlFCN1ZrdGh5QXo3aldCQkFrMmFVclN1UWtpdTJrYnE2cklPaFRlUFZwUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T21:31:29+00:00",
+          "title": "AMS2 Track Randomizer 1.22 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "22db59a6fdec0fd3a4bee163",
       "topic": "racing_games",
       "title": "Vita Corsa – Career Mod 0.7.3 - overtake.gg",
@@ -1978,32 +2004,6 @@
           "title": "Circuito de Navarra 2024 0.9.0-beta - overtake.gg"
         }
       ]
-    },
-    {
-      "id": "2e6e56738b72f58ffab9ad03",
-      "topic": "racing_games",
-      "title": "Adjustable AI Difficulty mid session (DATABASE) 1.0.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVk1ZjNoZU5UdmEyZ0VuTmt0S3diMmpCS0w1cVQ4emYyRXY4blVQeUlHY1JGWU5tTElvaDB4LUpEQkNEZ1RUbC10TU11YnpMSWJ1MVFPM0JmdnY4YmUySk1DSnlwQXpHel9oeDl6VmRxVE5IRVB3Q3U0N05ZLThYNUNwMm5kZEliX0FzU3J2MA?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Adjustable AI Difficulty mid session (DATABASE) 1.0.0 overtake.gg",
-      "published_utc": "2026-12-19T12:45:16+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVk1ZjNoZU5UdmEyZ0VuTmt0S3diMmpCS0w1cVQ4emYyRXY4blVQeUlHY1JGWU5tTElvaDB4LUpEQkNEZ1RUbC10TU11YnpMSWJ1MVFPM0JmdnY4YmUySk1DSnlwQXpHel9oeDl6VmRxVE5IRVB3Q3U0N05ZLThYNUNwMm5kZEliX0FzU3J2MA?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T12:45:16+00:00",
-          "title": "Adjustable AI Difficulty mid session (DATABASE) 1.0.0 - overtake.gg"
-        }
-      ]
     }
   ],
   "date_unknown": [
@@ -2040,8 +2040,9 @@
   ],
   "health": {
     "partial": 6,
-    "ok": 23,
-    "empty": 14,
+    "ok": 16,
+    "empty": 10,
+    "skipped": 11,
     "manual": 4
   }
 }

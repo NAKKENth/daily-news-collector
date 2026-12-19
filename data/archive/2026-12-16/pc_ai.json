@@ -452,32 +452,6 @@
       ]
     },
     {
-      "id": "1dac43746d01857b0b6681c9",
-      "topic": "ai",
-      "title": "Cyber Verification Program Security Requirements | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFUtcDA4OVpHZWhONlh3dG11b1BqZDNLNTlRS0Z4cVNHaWFHUjUyS1Zrb2RlNEFfajZSRjc1X3FxWnhKVkVtQlJBSWJsMjJuQUVCYnlRcFRFMWZYSEV2ZzNFOUE4aEZZRl9Ba015Y0JTNFJZdzktNjVGeTlnUS0wQk9XbzFCVkpzY2lZNWxDaFEtU01EXzhZU3FDZng?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Cyber Verification Program Security Requirements | Claude Help Center Claude Help Center",
-      "published_utc": "2026-12-15T21:00:44+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFUtcDA4OVpHZWhONlh3dG11b1BqZDNLNTlRS0Z4cVNHaWFHUjUyS1Zrb2RlNEFfajZSRjc1X3FxWnhKVkVtQlJBSWJsMjJuQUVCYnlRcFRFMWZYSEV2ZzNFOUE4aEZZRl9Ba015Y0JTNFJZdzktNjVGeTlnUS0wQk9XbzFCVkpzY2lZNWxDaFEtU01EXzhZU3FDZng?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T21:00:44+00:00",
-          "title": "Cyber Verification Program Security Requirements | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
       "id": "903955fbe1a973a86090e8c6",
       "topic": "smartphones",
       "title": "EifelRP — Smartphone Overlay & Economy for Eifel Free Roam 0.2.0 - overtake.gg",
@@ -13354,6 +13328,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T08:00:00+00:00",
           "title": "Can't enroll in Partner Center programs - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "e4c39cd2e89bf39e7d5c8cc7",
+      "topic": "ai",
+      "title": "Fed's Williams says 'some further' policy tightening likely in 2027 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Fed's Williams says 'some further' policy tightening likely in 2027 Reuters",
+      "published_utc": "2026-12-15T21:02:08+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-15T21:02:08+00:00",
+          "title": "Fed's Williams says 'some further' policy tightening likely in 2027 - Reuters"
         }
       ]
     }

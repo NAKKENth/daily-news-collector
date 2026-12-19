@@ -8,5 +8,5 @@
 - [Kobayashi Rejoins Goodsmile Racing for Suzuka 1000km](https://sportscar365.com/sro/igtc/kobayashi-rejoins-goodsmile-racing-for-suzuka-1000km) — Sportscar365｜要確認｜2026-12-19T07:48:51+00:00 UTC｜feed_published
 - [Milesi, Rasmussen Complete Era Lineup for Rolex 24](https://sportscar365.com/imsa/iwsc/milesi-rasmussen-complete-era-lineup-for-rolex-24) — Sportscar365｜要確認｜2026-12-18T16:00:59+00:00 UTC｜feed_published
 - [R-ace GP Announces 2027 VP Challenge Entry, Targeting LMP2 Future](https://www.dailysportscar.com/2026/12/18/r-ace-gp-announces-2027-vp-challenge-entry-targeting-lmp2-future.html) — DailySportscar｜要確認｜2026-12-18T17:19:44+00:00 UTC｜article_metadata
-- [Sportscar Stars Score At BRDC Awards](https://www.dailysportscar.com/2026/12/19/sportscar-stars-score-at-brdc-awards.html) — DailySportscar｜要確認｜2026-12-19T12:23:31+00:00 UTC｜feed_published
+- [Sportscar Stars Score At BRDC Awards](https://www.dailysportscar.com/2026/12/19/sportscar-stars-score-at-brdc-awards.html) — DailySportscar｜要確認｜2026-12-19T12:23:31+00:00 UTC｜article_metadata
 - [Watch ‘Gen M Voices: Vincent Vosse’](https://sportscar365.com/lemans/wec/watch-gen-m-voices-vincent-vosse) — Sportscar365｜要確認｜2026-12-19T05:01:57+00:00 UTC｜feed_published

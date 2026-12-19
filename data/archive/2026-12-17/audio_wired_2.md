@@ -1,5 +1,6 @@
-# wired / 2026-12-17 / 候補 51–69
+# wired / 2026-12-17 / 候補 51–70
 
+- [Reviews - Linsoul Audio](https://news.google.com/rss/articles/CBMiTkFVX3lxTE84V0dwMEtaT2d3X0lwbnBlV2dfVTE2RHk0SGhxeFZkMURSQXJYVnJYNG55dzBkX0IwTUxaMl9DcFJYaXBaYkxNbnVSRzhNdw?oc=5) — Linsoul｜要確認｜2026-12-17T08:00:00+00:00 UTC｜discovery_index
 - [Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3Vfemx6QlkwVm9NSDlhMEREU0txOWJScFZVd3JrTkJqYTJxTER4MVRvU3Y4ZHZzMzNFazVJVGlWdzlFcGQ0dG5rZkZaUGxaVkx4dFNiM1ZHdVR2Uy0wUG9qdFdzcEJuQmhzVjJFcVVpNWM5ZmNkdTlOMmYyZW9oMWtlU0RZTGcwMGJ6UFJR?oc=5) — Head-Fi｜要確認｜2026-12-17T08:04:40+00:00 UTC｜discovery_index
 - [Schiit Bifrost 3 - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMieEFVX3lxTE5kU1JZSWJ2NzVnS0ZSZFpyNnpjZTdyMElDZGFINDlMZ0VtUjgxYzVFTzZGbW5pT2QxaVN4NUtDU2dLVWIwdndUVm1vdVlWSTR3dlRvdnVjUHJnb2E0ek5CaTBySVBQWFVKNjdLQ0lFMnZmNC1Qb2ktdw?oc=5) — Head-Fi｜要確認｜2026-12-16T15:40:00+00:00 UTC｜discovery_index
 - [Schiit Happened - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDVsSjczcmFZVTBrQkc1Y0xvRmdyanRzT2JzQllqRHhySUt2eU1FSGZRekFtQm9WbkJhU0RTMUhLSEhfd1B1WnZ1OW1FMm1wVEdnVmQxdnpRYWlpbGh2TUF3U3RiVHJGNTBwLUlfX2stU3Q4S29EdmVCdXpDMng0eFEtbHktdW44UDJPQVRnbzJNXzhMdVdpejFjQU9CZXpHb3RaMThVbTI4aTQyZmtOTVdsUjJWd1J1?oc=5) — Head-Fi｜要確認｜2026-12-17T01:57:37+00:00 UTC｜discovery_index

@@ -1,12 +1,13 @@
 # pc_hardware | 2026-12-19 JST | 対象日と日時不明
-生成 2026-12-19T18:57:20+00:00 / 候補 194件
+生成 2026-12-19T20:54:36+00:00 / 候補 194件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-amd:ok cap, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-microsoft-windows:ok cap, pc_ai-nvidia:ok cap, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (23)
 ### processors
+C0026 (PR) PowerColor Unveils Red Devil: The Devil Relics Radeon RX 9070 XT Edition | TechPowerUp | 12/19 01:34 feed_published | https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition
 C0029 AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics | Tom’s Hardware | 12/19 01:45 feed_published | https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result
 C0105 ASRock×OZgaming×ソフマップのゲーミングPCが登場、Ryzen 7 9800X3D/ Radeon RX 9070 XT搭載モデルをテスト | AKIBA PC Hotline | 12/19 09:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2165847.html
 C0094 ASUS XG Core Radeon RX 9060 XT LP custa 1.199 € com frequências reduzidas até 60% | VideoCardz | 12/19 18:15 feed_published | https://tugatech.com.pt/t96164-asus-xg-core-radeon-rx-9060-xt-lp-custa-1-199-eur-com-frequencias-reduzidas-ate-60
@@ -17,11 +18,10 @@ C0116 HP ZBook Ultra G3a 16 Review: 192GB of Unified Memory With Up to 160GB for
 C0048 NVIDIA GeForce RTX 3070 Ti Returns At $544 In China, Cheaper Than RTX 5060 Ti But Pricier Than RTX 5060 | Wccftech | 12/19 00:41 feed_published | https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060
 C0024 NVIDIA's GeForce RTX 3070 Ti Returns to Chinese Stores With Repurposed RTX 3080 Ti Dies | TechPowerUp | 12/19 03:31 feed_published | https://www.techpowerup.com/355947/nvidias-geforce-rtx-3070-ti-returns-to-chinese-stores-with-repurposed-rtx-3080-ti-dies
 C0031 Nvidia's RTX 3070 Ti is officially back from the dead in a limited run — Gainward's 'new' GPU goes on sale in China, costs more than an RTX 5060 | Tom’s Hardware | 12/19 01:20 article_metadata | https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060
-C0026 PowerColor Unveils Red Devil: The Devil Relics Radeon RX 9070 XT Edition | TechPowerUp | 12/19 01:34 feed_published | https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition
 C0145 Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs | AMD | 12/19 05:03 discovery_index | 見出し検索・詳細JSON参照
 ### memory_storage
-C0056 ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration | TechPowerUp | 12/19 05:19 feed_published | https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration
-C0089 Another western-market laptop with a YMTC SSD: Lenovo ThinkBook 14 G10 IWC review | Notebookcheck mobile | 12/19 21:22 feed_published | https://www.notebookcheck.net/Another-western-market-laptop-with-a-YMTC-SSD-Lenovo-ThinkBook-14-G10-IWC-review.1478350.0.html
+C0056 (PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration | TechPowerUp | 12/19 05:19 feed_published | https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration
+C0089 Another western-market laptop with a YMTC SSD: Lenovo ThinkBook 14 G10 IWC review | Notebookcheck mobile | 12/19 21:22 article_metadata | https://www.notebookcheck.net/Another-western-market-laptop-with-a-YMTC-SSD-Lenovo-ThinkBook-14-G10-IWC-review.1478350.0.html
 C0062 Kioxia to Acquire Toshiba's Philippine SSD Assembly Plant | TechPowerUp | 12/19 06:05 feed_published | https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant
 ### windows
 C0047 GPT-6.3 Astra Cracked A BitLocker Key By Sifting Through 10 Forgotten Windows Update Files After BIOS Reset Prevented A User From Accessing His Computer | Wccftech | 12/19 01:20 article_metadata | https://wccftech.com/gpt-6-3-astra-bitlocker-bios-reset
@@ -52,7 +52,7 @@ C0043 Microsoft and TITAN Haptics Want to Put Windows 11 Haptics Into More Mice 
 C0025 (PR) Lian Li Introduces Stealth Kit With or Without an 8.8" Screen for the O11 Vision Compact | TechPowerUp | 12/19 02:36 feed_published | https://www.techpowerup.com/355945/lian-li-introduces-stealth-kit-with-or-without-an-8-8-screen-for-the-o11-vision-compact
 C0055 007 First Light Dev Promises a Sequel to Smash Hit Bond Game with a "Creative Approach" | TechPowerUp | 12/19 05:25 feed_published | https://www.techpowerup.com/355940/007-first-light-dev-promises-a-sequel-to-smash-hit-bond-game-with-a-creative-approach
 C0081 007: First Light: Sequel verspricht mehr Bond. James Bond. | ComputerBase | 12/19 19:45 feed_published | https://www.computerbase.de/news/gaming/bond-mehr-bond-sequel-fuer-007-first-light-ist-in-arbeit.100911
-C0104 1GbEはもう卒業！2.5GbE以上に対応した10万円以下のNASをピックアップ 2ベイ、4ベイ、高機能のNASを14製品ご紹介 text by 石川 ひさよし | AKIBA PC Hotline | 12/19 10:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2165752.html
+C0104 1GbEはもう卒業！2.5GbE以上に対応した10万円以下のNASをピックアップ | AKIBA PC Hotline | 12/19 10:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2165752.html
 C0071 5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円 | PC Watch | 12/19 09:37 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166283.html
 C0124 A $174 “Unbootable” RTX 4060-Powered Alienware Gaming Laptop Purchased From Facebook Marketplace Became A Steal For One Person As It Only Needed A $65 RAM Swap | Wccftech | 12/19 06:00 feed_published | https://wccftech.com/alienware-m18-r1-174-facebook-marketplace-win
 C0082 Agenten vs. das offene Web: Reddit schottet sich ab, Wikipedia zahlt, Foren bluten aus | ComputerBase | 12/19 17:30 feed_published | https://www.computerbase.de/artikel/netzpolitik/agenten-web-reddit-wikipedia-foren.100804
@@ -122,7 +122,7 @@ C0040 パソコン工房で「超 歳末大売り出し」が19日からスタ�
 C0059 レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機 | PC Watch | 12/19 06:11 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166090.html
 C0039 対象のGIGABYTE製ノートPC購入で「ストリートファイター6」がもらえるキャンペーン | AKIBA PC Hotline | 12/19 00:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166174.html
 C0060 明日から雪降る寒さ(>_ | PC Watch | 12/19 06:03 feed_published | https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html
-C0106 迫力の3Dシューティングを収録したファミコンカートリッジ「FC-PICO TYPE ZERO」が店頭入荷、ラズパイチップ搭載 | AKIBA PC Hotline | 12/19 08:05 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166241.html
+C0106 迫力の3Dシューティングを収録したファミコンカートリッジ「FC-PICO TYPE ZERO」が店頭入荷、ラズパイチップ搭載 | AKIBA PC Hotline | 12/19 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166241.html
 
 ## discovery (85)
 ### processors
