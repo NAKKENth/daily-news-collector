@@ -5193,6 +5193,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "1fff1921919a",
       "sources": [
         {
           "url": "https://autoracer.it/ferrari-vigna-la-politica-in-f1-e-una-questione-di-essere-leader",
@@ -6366,6 +6367,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "4d67ebb2e934",
       "sources": [
         {
           "url": "https://autoracer.it/6-cilindri-alta-definizione-ferrari-team-principal-elkann-vigna",
@@ -9165,7 +9167,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Dieses Mindset muss der neue Ferrari-Teamchef mitbringen Auto Motor und Sport",
-      "published_utc": "2026-12-18T05:56:10+00:00",
+      "published_utc": "2026-12-18T13:30:52+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9178,7 +9180,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T05:56:10+00:00",
+          "published_utc": "2026-12-18T13:30:52+00:00",
           "title": "Dieses Mindset muss der neue Ferrari-Teamchef mitbringen - Auto Motor und Sport"
         }
       ]
@@ -12772,6 +12774,60 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T08:00:00+00:00",
           "title": "2027 F1 ENTRY LIST - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "d860e323567ec0a61609fcee",
+      "topic": "F1",
+      "title": "6 Cilindri: Alta Definizione - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFU3MnBIdjZhbzk0dEpFUFpaeHhVdXE4eng4Z0YyNGpCZUxJWUdtamVfSmE1emJPZEFGUTgwYWwwZGg1VUJDYzRhb2NGRFpnZGdqOGw3MGpsRWR0b0h6ek5XaXprdTBNY3RnejFFMnpkbDRnNVJ5NGhaTW9Hc0JqSjRyMzZGV0FmRXpEUmhn?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "6 Cilindri: Alta Definizione AutoRacer.it",
+      "published_utc": "2026-12-18T14:24:20+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "4d67ebb2e934",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMFU3MnBIdjZhbzk0dEpFUFpaeHhVdXE4eng4Z0YyNGpCZUxJWUdtamVfSmE1emJPZEFGUTgwYWwwZGg1VUJDYzRhb2NGRFpnZGdqOGw3MGpsRWR0b0h6ek5XaXprdTBNY3RnejFFMnpkbDRnNVJ5NGhaTW9Hc0JqSjRyMzZGV0FmRXpEUmhn?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:24:20+00:00",
+          "title": "6 Cilindri: Alta Definizione - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "9fe0e8795b745b9e46f690fd",
+      "topic": "F1",
+      "title": "Ferrari, Vigna: «La politica in F1 è una questione di essere leader» - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVJmQ2tmX2pPV0t0d19Ick1NeC05TnpVVk9MellpT3Vvb2VBTHBqYk8ycGw1QmU5S1dRYkxaVXlCRGFwM0RxZEV0dlp3dUhBSWpjZjAzQVNoX2JHeHhJcVBlbUlaUE5PMzJzSnBnODVNcEVvVGVFX3M5YWlObUxtR2lRSnRmLTRUb2hwY1Zibw?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "Ferrari, Vigna: «La politica in F1 è una questione di essere leader» AutoRacer.it",
+      "published_utc": "2026-12-18T08:39:39+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "1fff1921919a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVJmQ2tmX2pPV0t0d19Ick1NeC05TnpVVk9MellpT3Vvb2VBTHBqYk8ycGw1QmU5S1dRYkxaVXlCRGFwM0RxZEV0dlp3dUhBSWpjZjAzQVNoX2JHeHhJcVBlbUlaUE5PMzJzSnBnODVNcEVvVGVFX3M5YWlObUxtR2lRSnRmLTRUb2hwY1Zibw?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:39:39+00:00",
+          "title": "Ferrari, Vigna: «La politica in F1 è una questione di essere leader» - AutoRacer.it"
         }
       ]
     }

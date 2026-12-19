@@ -1,257 +1,261 @@
 # ai | 2026-12-19 JST | v0.6.0 事前整理済み候補
-生成 2026-12-19T20:54:36+00:00 / 元候補 299件 / 確認単位 298件 / 監査退避 0件
+生成 2026-12-19T21:41:35+00:00 / 元候補 308件 / 確認単位 308件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-google-ai:partial/search=ok, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:ok:cap/search=ok, pc_ai-reuters-ai:partial:cap/search=ok, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
-## priority (234)
+## priority (242)
 ### services
 C0018 Advanced Account Security | OpenAI Help Center | OpenAI Help Center | 12/19 03:42 discovery_index | 見出し検索・詳細JSON参照
-C0194 Anthropic expands Claude safeguards on AI research | Reuters | 12/19 14:19 discovery_index | 見出し検索・詳細JSON参照
-C0212 Anthropic Is Wrecking Claude: Pretraining Blocks, Double Standards, and a Slipping Opus 5.5 | Hardware Busters | 12/19 21:55 article_metadata | https://hwbusters.com/freestyle/anthropic-wrecking-claude-pretraining-blocks-opus-5-5
-C0061 Anthropic launches Claude Quick Write and live translation | TestingCatalog | 12/19 02:46 article_metadata | https://www.testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation
-C0222 Anthropic wants to pace AI development. Wall Street is betting on acceleration. | TechCrunch | 12/19 05:48 feed_published | https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration
-C0074 Anthropic wants to solve biology. It needs scientists’ help. | Ars Technica | 12/19 02:00 article_metadata | https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help
-C0200 Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit | 9to5Mac | 12/19 10:54 feed_published | https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit
-C0006 Available beta and research preview features | Claude Help Center | Claude Help Center | 12/19 02:47 discovery_index | 見出し検索・詳細JSON参照
+C0197 Anthropic expands Claude safeguards on AI research | Reuters | 12/19 14:19 discovery_index | 見出し検索・詳細JSON参照
+C0215 Anthropic Is Wrecking Claude: Pretraining Blocks, Double Standards, and a Slipping Opus 5.5 | Hardware Busters | 12/19 21:55 article_metadata | https://hwbusters.com/freestyle/anthropic-wrecking-claude-pretraining-blocks-opus-5-5
+C0063 Anthropic launches Claude Quick Write and live translation | TestingCatalog | 12/19 02:46 article_metadata | https://www.testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation
+C0225 Anthropic wants to pace AI development. Wall Street is betting on acceleration. | TechCrunch | 12/19 05:48 article_metadata | https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration
+C0076 Anthropic wants to solve biology. It needs scientists’ help. | Ars Technica | 12/19 02:00 article_metadata | https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help
+C0203 Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit | 9to5Mac | 12/19 10:54 feed_published | https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit
+C0005 Available beta and research preview features | Claude Help Center | Claude Help Center | 12/19 02:47 discovery_index | 見出し検索・詳細JSON参照
+C0048 Bringing Chat and Work together in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 06:59 discovery_index | 見出し検索・詳細JSON参照
 C0026 ChatGPT Business - Single Seat Configuration | OpenAI Help Center | OpenAI Help Center | 12/19 01:55 discovery_index | 見出し検索・詳細JSON参照
 C0030 ChatGPT Business plugin credit promotions | OpenAI Help Center | OpenAI Help Center | 12/19 10:15 discovery_index | 見出し検索・詳細JSON参照
-C0002 ChatGPT for Academic Researchers | OpenAI Help Center | OpenAI Help Center | 12/19 05:19 discovery_index | 見出し検索・詳細JSON参照
 C0022 ChatGPT for Financial Services | OpenAI Help Center | OpenAI Help Center | 12/19 18:29 discovery_index | 見出し検索・詳細JSON参照
 C0035 ChatGPT for PowerPoint | OpenAI Help Center | OpenAI Help Center | 12/19 16:58 discovery_index | 見出し検索・詳細JSON参照
 C0021 ChatGPT for Word | OpenAI Help Center | OpenAI Help Center | 12/19 20:11 discovery_index | 見出し検索・詳細JSON参照
-C0134 ChatGPT recebe GPT-Live-1.2 com vídeo em tempo real, partilha de ecrã e 15 novas vozes | VideoCardz | 12/19 08:04 feed_published | https://tugatech.com.pt/t96162-chatgpt-recebe-gpt-live-1-2-com-video-em-tempo-real-partilha-de-ecra-e-15-novas-vozes
-C0256 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0269 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0271 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0273 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0137 ChatGPT recebe GPT-Live-1.2 com vídeo em tempo real, partilha de ecrã e 15 novas vozes | VideoCardz | 12/19 08:04 feed_published | https://tugatech.com.pt/t96162-chatgpt-recebe-gpt-live-1-2-com-video-em-tempo-real-partilha-de-ecra-e-15-novas-vozes
+C0263 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0276 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0278 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0280 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0285 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0288 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0292 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0294 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0298 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0228 ChatGPT’s Skydive voice control is now on Windows | The Verge | 12/19 08:04 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
-C0214 ChromeOS 158 に 4 回目のマイナーアップデート (158.0.8127.138) が展開。34 件の脆弱性を修正 | HelenTech | 12/19 12:18 article_metadata | https://helentech.jp/news-chromeos-158-4th-minor-update-security-fixes-95017
+C0295 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0299 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0301 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0305 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0307 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0231 ChatGPT’s Skydive voice control is now on Windows | The Verge | 12/19 08:04 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+C0217 ChromeOS 158 に 4 回目のマイナーアップデート (158.0.8127.138) が展開。34 件の脆弱性を修正 | HelenTech | 12/19 12:18 article_metadata | https://helentech.jp/news-chromeos-158-4th-minor-update-security-fixes-95017
 C0016 Claude Cowork and chat are one Claude | Claude Help Center | Claude Help Center | 12/19 06:38 discovery_index | 見出し検索・詳細JSON参照
 C0020 Claude Enterprise consumption guide | Claude Help Center | Claude Help Center | 12/19 02:49 discovery_index | 見出し検索・詳細JSON参照
-C0263 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0265 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0268 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0277 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0270 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0272 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0275 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
 C0284 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0290 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0007 Connecting and managing app accounts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 03:19 discovery_index | 見出し検索・詳細JSON参照
-C0041 Create a Claude profile and choose a username | Claude Help Center | Claude Help Center | 12/19 05:09 discovery_index | 見出し検索・詳細JSON参照
-C0013 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/19 20:25 discovery_index | 見出し検索・詳細JSON参照
+C0291 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0297 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0006 Connecting and managing app accounts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 06:18 discovery_index | 見出し検索・詳細JSON参照
+C0042 Create a Claude profile and choose a username | Claude Help Center | Claude Help Center | 12/19 05:09 discovery_index | 見出し検索・詳細JSON参照
+C0012 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/19 20:25 discovery_index | 見出し検索・詳細JSON参照
 C0027 Creating campaigns for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/19 19:27 discovery_index | 見出し検索・詳細JSON参照
-C0045 Cyber Verification Program Security Requirements | Claude Help Center | Claude Help Center | 12/19 10:34 discovery_index | 見出し検索・詳細JSON参照
-C0005 Cyber Verification Program | Claude Help Center | Claude Help Center | 12/19 10:10 discovery_index | 見出し検索・詳細JSON参照
-C0064 Gemini Helium chega ao Modo IA da Pesquisa Google para planos AI Pro e Ultra | VideoCardz | 12/19 02:48 feed_published | https://tugatech.com.pt/t96159-gemini-helium-chega-ao-modo-ia-da-pesquisa-google-para-planos-ai-pro-e-ultra
-C0076 Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | Ars Technica | 12/19 01:33 article_metadata | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option
-C0145 Gemini Helium vs Beam 1.0 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0155 Gemini Helium vs Claude Fable 5.2 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0148 Gemini Helium vs Claude Haiku 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0176 Gemini Helium vs Claude Opus 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0168 Gemini Helium vs Claude Sonnet 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0150 Gemini Helium vs DeepSeek V4.1 Flash 1214 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0164 Gemini Helium vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0173 Gemini Helium vs Gemini 4 Argon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0151 Gemini Helium vs Gemini 4 Carbon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
-C0098 Gemini Helium vs Gemini 4 Hydrogen - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 02:40 discovery_index | 見出し検索・詳細JSON参照
-C0182 Gemini Helium vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0156 Gemini Helium vs Gemma 4 12B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0147 Gemini Helium vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0162 Gemini Helium vs Gemma 4 31B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0189 Gemini Helium vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0181 Gemini Helium vs Gemma 4 E4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0175 Gemini Helium vs GLM-5.4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0163 Gemini Helium vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0178 Gemini Helium vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:50 discovery_index | 見出し検索・詳細JSON参照
-C0188 Gemini Helium vs Hermes 4 - Llama-3.1 405B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
-C0140 Gemini Helium vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0177 Gemini Helium vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
-C0141 Gemini Helium vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0161 Gemini Helium vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0149 Gemini Helium vs Ling 3.2 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0172 Gemini Helium vs MiniMax-M4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0186 Gemini Helium vs Mistral 5 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0187 Gemini Helium vs Mistral 5 Nano - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0154 Gemini Helium vs Mistral Large 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
-C0167 Gemini Helium vs Mistral Small 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0180 Gemini Helium vs Muse Ember 1.1 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0146 Gemini Helium vs Muse Wonder - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0160 Gemini Helium vs Nova 2.0 Omni - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0158 Gemini Helium vs Nova 2.0 Pro Preview - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0184 Gemini Helium vs Qwen3.5 0.8B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0170 Gemini Helium vs Qwen3.5 122B A10B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0179 Gemini Helium vs Qwen3.5 2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0153 Gemini Helium vs Qwen3.5 397B A17B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0166 Gemini Helium vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0144 Gemini Helium vs Qwen4 35B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0169 Gemini Helium vs Qwen4 Max - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0157 Gemini Helium vs Solar Mini 4.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
-C0152 Gemini Helium vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0249 Gemini Helium vs. Beam 1.0：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:06 discovery_index | 見出し検索・詳細JSON参照
-C0236 Gemini Helium vs. Claude Opus 5.5：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:08 discovery_index | 見出し検索・詳細JSON参照
-C0240 Gemini Helium vs. Claude Sonnet 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:51 discovery_index | 見出し検索・詳細JSON参照
-C0250 Gemini Helium vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索・詳細JSON参照
-C0248 Gemini Helium vs. Gemini 4 Hydrogen – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索・詳細JSON参照
-C0241 Gemini Helium vs. Gemma 4 E4B：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:07 discovery_index | 見出し検索・詳細JSON参照
-C0245 Gemini Helium vs. GLM-5.4 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索・詳細JSON参照
-C0243 Gemini Helium vs. gpt-oss-120b：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:08 discovery_index | 見出し検索・詳細JSON参照
-C0239 Gemini Helium vs. Kimi K3.1 Pro: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:51 discovery_index | 見出し検索・詳細JSON参照
-C0237 Gemini Helium vs. Qwen3.5 0.8B：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:07 discovery_index | 見出し検索・詳細JSON参照
-C0244 Gemini Helium vs. Qwen3.5 4B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:50 discovery_index | 見出し検索・詳細JSON参照
-C0100 Gemini Helium 模型：智能、性能与价格对比 | Artificial Analysis | 12/19 02:15 discovery_index | 見出し検索・詳細JSON参照
-C0099 Gemini Helium: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/19 02:54 discovery_index | 見出し検索・詳細JSON参照
-C0094 Gemini Helium: fast AI for high-volume workloads | blog.google | 12/19 01:35 discovery_index | 見出し検索・詳細JSON参照
+C0046 Cyber Verification Program Security Requirements | Claude Help Center | Claude Help Center | 12/19 10:34 discovery_index | 見出し検索・詳細JSON参照
+C0004 Cyber Verification Program | Claude Help Center | Claude Help Center | 12/19 10:10 discovery_index | 見出し検索・詳細JSON参照
+C0066 Gemini Helium chega ao Modo IA da Pesquisa Google para planos AI Pro e Ultra | TugaTech | VideoCardz | 12/19 02:48 feed_published | https://tugatech.com.pt/t96159-gemini-helium-chega-ao-modo-ia-da-pesquisa-google-para-planos-ai-pro-e-ultra
+C0078 Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | Ars Technica | 12/19 01:33 article_metadata | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option
+C0148 Gemini Helium vs Beam 1.0 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0158 Gemini Helium vs Claude Fable 5.2 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0151 Gemini Helium vs Claude Haiku 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0179 Gemini Helium vs Claude Opus 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0171 Gemini Helium vs Claude Sonnet 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0153 Gemini Helium vs DeepSeek V4.1 Flash 1214 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0167 Gemini Helium vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0176 Gemini Helium vs Gemini 4 Argon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0154 Gemini Helium vs Gemini 4 Carbon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0101 Gemini Helium vs Gemini 4 Hydrogen - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 02:40 discovery_index | 見出し検索・詳細JSON参照
+C0185 Gemini Helium vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0159 Gemini Helium vs Gemma 4 12B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0150 Gemini Helium vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0165 Gemini Helium vs Gemma 4 31B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0192 Gemini Helium vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0184 Gemini Helium vs Gemma 4 E4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0178 Gemini Helium vs GLM-5.4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0166 Gemini Helium vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0181 Gemini Helium vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:50 discovery_index | 見出し検索・詳細JSON参照
+C0191 Gemini Helium vs Hermes 4 - Llama-3.1 405B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0143 Gemini Helium vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0180 Gemini Helium vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0144 Gemini Helium vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0164 Gemini Helium vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0152 Gemini Helium vs Ling 3.2 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0175 Gemini Helium vs MiniMax-M4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0189 Gemini Helium vs Mistral 5 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0190 Gemini Helium vs Mistral 5 Nano - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0157 Gemini Helium vs Mistral Large 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0170 Gemini Helium vs Mistral Small 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0183 Gemini Helium vs Muse Ember 1.1 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0149 Gemini Helium vs Muse Wonder - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0163 Gemini Helium vs Nova 2.0 Omni - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0161 Gemini Helium vs Nova 2.0 Pro Preview - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0187 Gemini Helium vs Qwen3.5 0.8B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0173 Gemini Helium vs Qwen3.5 122B A10B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0182 Gemini Helium vs Qwen3.5 2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0156 Gemini Helium vs Qwen3.5 397B A17B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0169 Gemini Helium vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0147 Gemini Helium vs Qwen4 35B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0172 Gemini Helium vs Qwen4 Max - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0160 Gemini Helium vs Solar Mini 4.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索・詳細JSON参照
+C0155 Gemini Helium vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0252 Gemini Helium vs. Beam 1.0：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:06 discovery_index | 見出し検索・詳細JSON参照
+C0256 Gemini Helium vs. Claude Fable 5.2：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:08 discovery_index | 見出し検索・詳細JSON参照
+C0239 Gemini Helium vs. Claude Opus 5.5：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:08 discovery_index | 見出し検索・詳細JSON参照
+C0243 Gemini Helium vs. Claude Sonnet 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:51 discovery_index | 見出し検索・詳細JSON参照
+C0253 Gemini Helium vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索・詳細JSON参照
+C0251 Gemini Helium vs. Gemini 4 Hydrogen – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索・詳細JSON参照
+C0255 Gemini Helium vs. Gemini 4 Neon：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:07 discovery_index | 見出し検索・詳細JSON参照
+C0244 Gemini Helium vs. Gemma 4 E4B：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:07 discovery_index | 見出し検索・詳細JSON参照
+C0248 Gemini Helium vs. GLM-5.4 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索・詳細JSON参照
+C0246 Gemini Helium vs. gpt-oss-120b：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:08 discovery_index | 見出し検索・詳細JSON参照
+C0242 Gemini Helium vs. Kimi K3.1 Pro: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:51 discovery_index | 見出し検索・詳細JSON参照
+C0240 Gemini Helium vs. Qwen3.5 0.8B：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:07 discovery_index | 見出し検索・詳細JSON参照
+C0247 Gemini Helium vs. Qwen3.5 4B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:50 discovery_index | 見出し検索・詳細JSON参照
+C0257 Gemini Helium vs. Step 5 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索・詳細JSON参照
+C0103 Gemini Helium 模型：智能、性能与价格对比 | Artificial Analysis | 12/19 02:15 discovery_index | 見出し検索・詳細JSON参照
+C0102 Gemini Helium: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/19 02:54 discovery_index | 見出し検索・詳細JSON参照
+C0097 Gemini Helium: fast AI for high-volume workloads | blog.google | 12/19 01:35 discovery_index | 見出し検索・詳細JSON参照
 C0039 Get started with 1Password for Claude | Claude Help Center | Claude Help Center | 12/19 10:53 discovery_index | 見出し検索・詳細JSON参照
+C0040 Get started with Claude Compliance API integrations | Claude Help Center | Claude Help Center | 12/19 10:42 discovery_index | 見出し検索・詳細JSON参照
 C0024 Get started with Claude Docs | Claude Help Center | Claude Help Center | 12/19 10:38 discovery_index | 見出し検索・詳細JSON参照
-C0011 Get started with Claude Duet | Claude Help Center | Claude Help Center | 12/19 06:39 discovery_index | 見出し検索・詳細JSON参照
-C0014 Getting started with Space in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 03:54 discovery_index | 見出し検索・詳細JSON参照
+C0010 Get started with Claude Duet | Claude Help Center | Claude Help Center | 12/19 06:39 discovery_index | 見出し検索・詳細JSON参照
+C0013 Getting started with Space in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 03:54 discovery_index | 見出し検索・詳細JSON参照
 C0001 Getting started with your dot | OpenAI Help Center | OpenAI Help Center | 12/19 05:23 discovery_index | 見出し検索・詳細JSON参照
 C0025 Gifting credits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 08:26 discovery_index | 見出し検索・詳細JSON参照
-C0059 Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen | 9to5Google | 12/19 01:00 feed_published | https://9to5google.com/2026/12/18/gemini-helium
-C0065 Google lança Gemini Helium com menos 40% de tokens e abandona o nome Gemini 4 | VideoCardz | 12/19 01:52 feed_published | https://tugatech.com.pt/t96158-google-lanca-gemini-helium-com-menos-40-de-tokens-e-abandona-o-nome-gemini-4
-C0198 Google lança Gemini Helium: iguala o Claude Opus 5.5 por um terço do custo | VideoCardz | 12/19 18:26 feed_published | https://tugatech.com.pt/t96167-google-lanca-gemini-helium-iguala-o-claude-opus-5-5-por-um-terco-do-custo
-C0063 Google launches Gemini 4 Helium on Gemini apps and APIs | TestingCatalog | 12/19 02:08 article_metadata | https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis
-C0246 Google Wallet could soon let Gemini help you add new loyalty cards, gift cards, and passes | Android Authority | 12/19 02:58 discovery_index | 見出し検索・詳細JSON参照
-C0215 Google チャットに「エージェント」セクションが追加。Gemini などを一括整理、ドライブ内の専用フォルダ作成も | HelenTech | 12/19 11:43 article_metadata | https://helentech.jp/news-google-chat-adds-agents-section-95009
-C0097 Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task | Artificial Analysis | 12/19 02:54 discovery_index | 見出し検索・詳細JSON参照
-C0133 How to enable the Gemini app’s deeper Google Messages integration on Android | 9to5Google | 12/19 08:41 feed_published | https://9to5google.com/2026/12/18/gemini-integration-google-messages-android
-C0043 Install and use Claude Duet for Mac | Claude Help Center | Claude Help Center | 12/19 11:04 discovery_index | 見出し検索・詳細JSON参照
-C0259 Introducing Claude Conjectures | Anthropic | 日時不明 unknown | https://www.anthropic.com/conjectures
-C0048 Make your own Home Screen widgets with Claude for iOS | Claude Help Center | Claude Help Center | 12/19 06:24 discovery_index | 見出し検索・詳細JSON参照
-C0003 Making purchases with ChatGPT Wallet | OpenAI Help Center | OpenAI Help Center | 12/19 09:27 discovery_index | 見出し検索・詳細JSON参照
-C0047 Managing access to personal ChatGPT workspaces | OpenAI Help Center | 12/19 03:22 discovery_index | 見出し検索・詳細JSON参照
+C0061 Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen | 9to5Google | 12/19 01:00 feed_published | https://9to5google.com/2026/12/18/gemini-helium
+C0067 Google lança Gemini Helium com menos 40% de tokens e abandona o nome Gemini 4 | TugaTech | VideoCardz | 12/19 01:52 feed_published | https://tugatech.com.pt/t96158-google-lanca-gemini-helium-com-menos-40-de-tokens-e-abandona-o-nome-gemini-4
+C0201 Google lança Gemini Helium: iguala o Claude Opus 5.5 por um terço do custo | VideoCardz | 12/19 18:26 feed_published | https://tugatech.com.pt/t96167-google-lanca-gemini-helium-iguala-o-claude-opus-5-5-por-um-terco-do-custo
+C0065 Google launches Gemini 4 Helium on Gemini apps and APIs | TestingCatalog | 12/19 02:08 article_metadata | https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis
+C0249 Google Wallet could soon let Gemini help you add new loyalty cards, gift cards, and passes | Android Authority | 12/19 02:58 discovery_index | 見出し検索・詳細JSON参照
+C0218 Google チャットに「エージェント」セクションが追加。Gemini などを一括整理、ドライブ内の専用フォルダ作成も | HelenTech | 12/19 11:43 article_metadata | https://helentech.jp/news-google-chat-adds-agents-section-95009
+C0100 Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task | Artificial Analysis | 12/19 02:54 discovery_index | 見出し検索・詳細JSON参照
+C0136 How to enable the Gemini app’s deeper Google Messages integration on Android | 9to5Google | 12/19 08:41 feed_published | https://9to5google.com/2026/12/18/gemini-integration-google-messages-android
+C0044 Install and use Claude Duet for Mac | Claude Help Center | Claude Help Center | 12/19 11:04 discovery_index | 見出し検索・詳細JSON参照
+C0266 Introducing Claude Conjectures | Anthropic | 日時不明 unknown | https://www.anthropic.com/conjectures
+C0050 Make your own Home Screen widgets with Claude for iOS | Claude Help Center | Claude Help Center | 12/19 06:24 discovery_index | 見出し検索・詳細JSON参照
+C0002 Making purchases with ChatGPT Wallet | OpenAI Help Center | OpenAI Help Center | 12/19 09:27 discovery_index | 見出し検索・詳細JSON参照
+C0049 Managing access to personal ChatGPT workspaces | OpenAI Help Center | 12/19 03:22 discovery_index | 見出し検索・詳細JSON参照
 C0031 Managing ChatGPT Sites for your workspace | OpenAI Help Center | OpenAI Help Center | 12/19 02:29 discovery_index | 見出し検索・詳細JSON参照
-C0247 Microsoft Entra ID SSO setup | Claude Help Center | Claude Help Center | 12/19 08:59 discovery_index | 見出し検索・詳細JSON参照
-C0086 Mistral 5 Flash vs. Claude Sonnet 5.5 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:50 discovery_index | 見出し検索・詳細JSON参照
-C0084 Mistral 5 Flash vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:47 discovery_index | 見出し検索・詳細JSON参照
-C0085 Mistral 5 Flash vs. Gemini 4 Hydrogen – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:50 discovery_index | 見出し検索・詳細JSON参照
-C0207 Mom sues Google, says Gemini urged teen daughter to run away | Ars Technica | 12/19 06:59 feed_published | https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away
-C0008 Moving to the new ChatGPT desktop app | OpenAI Help Center | OpenAI Help Center | 12/19 07:51 discovery_index | 見出し検索・詳細JSON参照
-C0078 OpenAI adds live video chat to ChatGPT | TechCrunch | 12/19 01:00 feed_published | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt
-C0017 OpenAI Daybreak - Trusted Access | OpenAI Help Center | OpenAI Help Center | 12/19 02:50 discovery_index | 見出し検索・詳細JSON参照
-C0062 OpenAI launches GPT-Live-1.2 with full-duplex video | TestingCatalog | 12/19 02:32 article_metadata | https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video
-C0135 OpenAI says its researchers often can't tell what their AI tools decided, even on key choices | Reuters | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0103 Pixelated 129: Gemini, now for your face | 9to5Google | 12/19 06:45 feed_published | https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face
-C0132 Save logins so Claude can sign in for you | Claude Help Center | 12/19 05:00 discovery_index | 見出し検索・詳細JSON参照
-C0251 Save logins so Claude can sign in for you | Claude Help Center | Claude Help Center | 12/19 05:41 discovery_index | 見出し検索・詳細JSON参照
-C0010 Send files to connected apps and save files from them | Claude Help Center | Claude Help Center | 12/19 10:55 discovery_index | 見出し検索・詳細JSON参照
-C0004 Set up and manage the new unified Claude experience for your Team organization | Claude Help Center | Claude Help Center | 12/19 10:55 discovery_index | 見出し検索・詳細JSON参照
+C0250 Microsoft Entra ID SSO setup | Claude Help Center | Claude Help Center | 12/19 08:59 discovery_index | 見出し検索・詳細JSON参照
+C0089 Mistral 5 Flash vs. Claude Sonnet 5.5 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:50 discovery_index | 見出し検索・詳細JSON参照
+C0087 Mistral 5 Flash vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:47 discovery_index | 見出し検索・詳細JSON参照
+C0088 Mistral 5 Flash vs. Gemini 4 Hydrogen – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:50 discovery_index | 見出し検索・詳細JSON参照
+C0210 Mom sues Google, says Gemini urged teen daughter to run away | Ars Technica | 12/19 06:59 article_metadata | https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away
+C0007 Moving to the new ChatGPT desktop app | OpenAI Help Center | OpenAI Help Center | 12/19 07:51 discovery_index | 見出し検索・詳細JSON参照
+C0014 Mulai dengan Claude Duet | Claude Help Center | 12/19 06:41 discovery_index | 見出し検索・詳細JSON参照
+C0080 OpenAI adds live video chat to ChatGPT | TechCrunch | 12/19 01:00 article_metadata | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt
+C0017 OpenAI Daybreak - Trusted Access | OpenAI Help Center | OpenAI Help Center | 12/19 05:55 discovery_index | 見出し検索・詳細JSON参照
+C0064 OpenAI launches GPT-Live-1.2 with full-duplex video | TestingCatalog | 12/19 02:32 article_metadata | https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video
+C0138 OpenAI says its researchers often can't tell what their AI tools decided, even on key choices | Reuters | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0106 Pixelated 129: Gemini, now for your face | 9to5Google | 12/19 06:45 feed_published | https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face
+C0135 Save logins so Claude can sign in for you | Claude Help Center | 12/19 05:00 discovery_index | 見出し検索・詳細JSON参照
+C0254 Save logins so Claude can sign in for you | Claude Help Center | Claude Help Center | 12/19 05:41 discovery_index | 見出し検索・詳細JSON参照
+C0009 Send files to connected apps and save files from them | Claude Help Center | Claude Help Center | 12/19 10:55 discovery_index | 見出し検索・詳細JSON参照
+C0003 Set up and manage the new unified Claude experience for your Team organization | Claude Help Center | Claude Help Center | 12/19 10:55 discovery_index | 見出し検索・詳細JSON参照
 C0038 Set up browser use in Claude Cowork for Team and Enterprise plans | Claude Help Center | Claude Help Center | 12/19 07:34 discovery_index | 見出し検索・詳細JSON参照
 C0037 Set up computer use for Team and Enterprise plans | Claude Help Center | Claude Help Center | 12/19 10:30 discovery_index | 見出し検索・詳細JSON参照
+C0193 Skydive holiday promo | OpenAI Help Center | OpenAI Help Center | 12/19 08:48 discovery_index | 見出し検索・詳細JSON参照
 C0019 Track spend by cost code with project tags | Claude Help Center | Claude Help Center | 12/19 02:58 discovery_index | 見出し検索・詳細JSON参照
 C0029 Understanding card and device limits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 18:37 discovery_index | 見出し検索・詳細JSON参照
-C0042 Use Explore to find and make your own artifacts | Claude Help Center | Claude Help Center | 12/19 05:11 discovery_index | 見出し検索・詳細JSON参照
-C0057 Use quick write in Claude Desktop | Claude Help Center | Claude Help Center | 12/19 02:39 discovery_index | 見出し検索・詳細JSON参照
+C0043 Use Explore to find and make your own artifacts | Claude Help Center | Claude Help Center | 12/19 05:11 discovery_index | 見出し検索・詳細JSON参照
+C0059 Use quick write in Claude Desktop | Claude Help Center | Claude Help Center | 12/19 02:39 discovery_index | 見出し検索・詳細JSON参照
 C0036 Use the built-in browser in Claude Cowork | Claude Help Center | Claude Help Center | 12/19 07:27 discovery_index | 見出し検索・詳細JSON参照
-C0192 Use the cloud browser in Claude | Claude Help Center | 12/19 06:39 discovery_index | 見出し検索・詳細JSON参照
-C0009 Using College Planner in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 01:56 discovery_index | 見出し検索・詳細JSON参照
-C0050 Using Skydive on Mac and Windows | OpenAI Help Center | OpenAI Help Center | 12/19 06:04 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:c71745e950f9 | 同見出し検索束（別事実は監査確認） C0190
-C0088 Using your dot on Apple Watch | OpenAI Help Center | OpenAI Help Center | 12/19 15:20 discovery_index | 見出し検索・詳細JSON参照
-C0040 What is the Ultra plan? | Claude Help Center | Claude Help Center | 12/19 05:14 discovery_index | 見出し検索・詳細JSON参照
+C0195 Use the cloud browser in Claude | Claude Help Center | 12/19 06:39 discovery_index | 見出し検索・詳細JSON参照
+C0008 Using College Planner in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 01:56 discovery_index | 見出し検索・詳細JSON参照
+C0052 Using Skydive on Mac and Windows | OpenAI Help Center | OpenAI Help Center | 12/19 06:04 discovery_index | 見出し検索・詳細JSON参照
+C0091 Using your dot on Apple Watch | OpenAI Help Center | OpenAI Help Center | 12/19 15:20 discovery_index | 見出し検索・詳細JSON参照
+C0041 What is the Ultra plan? | Claude Help Center | Claude Help Center | 12/19 05:14 discovery_index | 見出し検索・詳細JSON参照
 ### models
-C0104 Anthropic is pulling further ahead in LLM revenue | GSMArena | 12/19 06:21 article_metadata | https://www.gsmarena.com/anthropic_is_pulling_further_ahead_in_llm_revenue-news-75983.php
-C0044 Covered Models under a Business Associate Agreement (BAA) | Claude Help Center | Claude Help Center | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0046 Data retention practices for Covered Models | Claude Help Center | Claude Help Center | 12/19 08:50 discovery_index | 見出し検索・詳細JSON参照
-C0096 Gemini Helium Models - Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 02:14 discovery_index | 見出し検索・詳細JSON参照
-C0174 Gemini Helium vs Amazon Ergo - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0165 Gemini Helium vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
-C0139 Gemini Helium vs GPT-6.1 Terra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
-C0159 Gemini Helium vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0171 Gemini Helium vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
-C0185 Gemini Helium vs NVIDIA Nemotron 3 Nano 30B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
-C0183 Gemini Helium vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
-C0211 Gemini Helium vs Sonnet 5.5, Hydrogen, GPT-6.2 Sol, Qwen4 & DeepSeek V4.1: 13 Live Tests & Full AA v5.1 Data | Hardware Busters | 12/19 23:20 article_metadata | https://hwbusters.com/systems/gemini-helium-vs-sonnet-5-5-gpt-6-2-sol-qwen4-deepseek-benchmarks
-C0238 Gemini Helium vs. GPT-6.3 Astra: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:48 discovery_index | 見出し検索・詳細JSON参照
-C0235 Gemini Helium vs. Nemotron 3.5 Super VL: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 11:04 discovery_index | 見出し検索・詳細JSON参照
-C0242 Gemini Helium vs. NVIDIA Nemotron Nano 9B V2: comparación de lanzamientos | Artificial Analysis | 12/19 10:50 discovery_index | 見出し検索・詳細JSON参照
-C0197 Google introduces Gemini Helium, a faster and cheaper model for heavy workloads | GSMArena | 12/19 19:09 article_metadata | https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php
-C0230 Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU | Wccftech | 12/19 22:59 article_metadata | https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu
-C0260 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0274 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0295 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0107 Anthropic is pulling further ahead in LLM revenue | GSMArena | 12/19 06:21 article_metadata | https://www.gsmarena.com/anthropic_is_pulling_further_ahead_in_llm_revenue-news-75983.php
+C0045 Covered Models under a Business Associate Agreement (BAA) | Claude Help Center | Claude Help Center | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0047 Data retention practices for Covered Models | Claude Help Center | Claude Help Center | 12/19 08:50 discovery_index | 見出し検索・詳細JSON参照
+C0099 Gemini Helium Models - Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 02:14 discovery_index | 見出し検索・詳細JSON参照
+C0177 Gemini Helium vs Amazon Ergo - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0168 Gemini Helium vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索・詳細JSON参照
+C0142 Gemini Helium vs GPT-6.1 Terra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0162 Gemini Helium vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0174 Gemini Helium vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0188 Gemini Helium vs NVIDIA Nemotron 3 Nano 30B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索・詳細JSON参照
+C0186 Gemini Helium vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索・詳細JSON参照
+C0214 Gemini Helium vs Sonnet 5.5, Hydrogen, GPT-6.2 Sol, Qwen4 & DeepSeek V4.1: 13 Live Tests & Full AA v5.1 Data | Hardware Busters | 12/19 23:20 article_metadata | https://hwbusters.com/systems/gemini-helium-vs-sonnet-5-5-gpt-6-2-sol-qwen4-deepseek-benchmarks
+C0241 Gemini Helium vs. GPT-6.3 Astra: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:48 discovery_index | 見出し検索・詳細JSON参照
+C0238 Gemini Helium vs. Nemotron 3.5 Super VL: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 11:04 discovery_index | 見出し検索・詳細JSON参照
+C0245 Gemini Helium vs. NVIDIA Nemotron Nano 9B V2: comparación de lanzamientos | Artificial Analysis | 12/19 10:50 discovery_index | 見出し検索・詳細JSON参照
+C0200 Google introduces Gemini Helium, a faster and cheaper model for heavy workloads | GSMArena | 12/19 19:09 article_metadata | https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php
+C0233 Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU | Wccftech | 12/19 22:59 article_metadata | https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu
+C0267 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0281 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0302 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 ### agents
-C0191 End of Intel Mac support for ChatGPT and Codex | OpenAI Help Center | 12/19 21:59 discovery_index | 見出し検索・詳細JSON参照
+C0194 End of Intel Mac support for ChatGPT and Codex | OpenAI Help Center | 12/19 21:59 discovery_index | 見出し検索・詳細JSON参照
 C0015 How resets work in Codex | OpenAI Help Center | OpenAI Help Center | 12/19 17:25 discovery_index | 見出し検索・詳細JSON参照
-C0054 Luna Reserve in Codex and ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 13:12 discovery_index | 見出し検索・詳細JSON参照
-C0051 Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center | OpenAI Help Center | 12/19 21:40 discovery_index | 見出し検索・詳細JSON参照
+C0056 Luna Reserve in Codex and ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 13:12 discovery_index | 見出し検索・詳細JSON参照
+C0053 Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center | OpenAI Help Center | 12/19 21:40 discovery_index | 見出し検索・詳細JSON参照
 C0032 Response speed and usage resets in Work and Codex | OpenAI Help Center | OpenAI Help Center | 12/19 09:16 discovery_index | 見出し検索・詳細JSON参照
-C0012 Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center | OpenAI Help Center | 12/19 00:08 discovery_index | 見出し検索・詳細JSON参照
-C0055 Support for ChatGPT and Codex usage on personal plans | OpenAI Help Center | 12/19 06:08 discovery_index | 見出し検索・詳細JSON参照
+C0011 Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center | OpenAI Help Center | 12/19 12:10 discovery_index | 見出し検索・詳細JSON参照
+C0057 Support for ChatGPT and Codex usage on personal plans | OpenAI Help Center | 12/19 06:08 discovery_index | 見出し検索・詳細JSON参照
 C0034 Use Codex with Amazon Bedrock | OpenAI Help Center | 12/19 21:05 discovery_index | 見出し検索・詳細JSON参照
 C0033 Using the Data plugin in ChatGPT Work and Codex | OpenAI Help Center | OpenAI Help Center | 12/19 20:01 discovery_index | 見出し検索・詳細JSON参照
 ### plans_limits
-C0279 ChatGPT plan/pricing：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://chatgpt.com/pricing | 調査束 v03:c7edc2f50303
-C0281 ChatGPT plan/pricing：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://chatgpt.com/pricing | 調査束 v03:c7edc2f50303
-C0253 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0255 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0258 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0286 ChatGPT plan/pricing：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://chatgpt.com/pricing | 調査束 v03:c7edc2f50303
+C0288 ChatGPT plan/pricing：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://chatgpt.com/pricing | 調査束 v03:c7edc2f50303
+C0260 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0262 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0272 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0276 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0280 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0265 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0269 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0279 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0283 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0287 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0297 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0053 ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center | OpenAI Help Center | 12/19 16:09 discovery_index | 見出し検索・詳細JSON参照
-C0252 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0254 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0257 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0290 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0294 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0304 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0308 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0055 ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center | OpenAI Help Center | 12/19 16:09 discovery_index | 見出し検索・詳細JSON参照
+C0259 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0261 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0264 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0266 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0267 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0270 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0275 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0268 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0271 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0273 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0274 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0277 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0282 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0286 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0289 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0293 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0296 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0299 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0291 Claude usage limits：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
-C0106 Gemini Helium vs. Claude Fable 5.2：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索・詳細JSON参照
-C0123 Gemini Helium vs. Claude Haiku 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0113 Gemini Helium vs. Claude Opus 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0116 Gemini Helium vs. Exaone 4.0 1.2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0115 Gemini Helium vs. Gemma 4 12B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0128 Gemini Helium vs. Gemma 4 26B A4B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0126 Gemini Helium vs. Gemma 4 31B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0108 Gemini Helium vs. Gemma 4 E2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0117 Gemini Helium vs. Grok 4.7：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0112 Gemini Helium vs. Hermes 4 - Llama-3.1 405B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0122 Gemini Helium vs. Hermes 4 - Llama-3.1 70B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0118 Gemini Helium vs. K2 Horizon 375B A23B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0109 Gemini Helium vs. Kimi K3.1 Pro：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索・詳細JSON参照
-C0121 Gemini Helium vs. MiniMax-M4：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索・詳細JSON参照
-C0124 Gemini Helium vs. Mistral 5 Nano：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0119 Gemini Helium vs. Nemotron 3.5 Super VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0111 Gemini Helium vs. Nova 2.0 Pro Preview：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0110 Gemini Helium vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0107 Gemini Helium vs. NVIDIA Nemotron Nano 12B v2 VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0120 Gemini Helium vs. Qwen3.5 122B A10B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0127 Gemini Helium vs. Qwen3.5 2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0129 Gemini Helium vs. Qwen3.5 9B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0125 Gemini Helium vs. Qwen4 35B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:09 discovery_index | 見出し検索・詳細JSON参照
-C0114 Gemini Helium vs. Solar Mini 4.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
-C0193 Monthly API credits for Max, Ultra, and Team plans | Claude Help Center | Claude Help Center | 12/19 08:43 discovery_index | 見出し検索・詳細JSON参照
-C0203 Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have | 9to5Mac | 12/19 04:24 feed_published | https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex
+C0300 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0303 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0306 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0298 Claude usage limits：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
+C0109 Gemini Helium vs. Claude Fable 5.2：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索・詳細JSON参照
+C0126 Gemini Helium vs. Claude Haiku 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0116 Gemini Helium vs. Claude Opus 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0119 Gemini Helium vs. Exaone 4.0 1.2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0118 Gemini Helium vs. Gemma 4 12B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0131 Gemini Helium vs. Gemma 4 26B A4B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0129 Gemini Helium vs. Gemma 4 31B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0111 Gemini Helium vs. Gemma 4 E2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0120 Gemini Helium vs. Grok 4.7：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0115 Gemini Helium vs. Hermes 4 - Llama-3.1 405B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0125 Gemini Helium vs. Hermes 4 - Llama-3.1 70B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0121 Gemini Helium vs. K2 Horizon 375B A23B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0112 Gemini Helium vs. Kimi K3.1 Pro：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索・詳細JSON参照
+C0124 Gemini Helium vs. MiniMax-M4：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索・詳細JSON参照
+C0127 Gemini Helium vs. Mistral 5 Nano：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0122 Gemini Helium vs. Nemotron 3.5 Super VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0114 Gemini Helium vs. Nova 2.0 Pro Preview：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0113 Gemini Helium vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0110 Gemini Helium vs. NVIDIA Nemotron Nano 12B v2 VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0123 Gemini Helium vs. Qwen3.5 122B A10B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0130 Gemini Helium vs. Qwen3.5 2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0132 Gemini Helium vs. Qwen3.5 9B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0128 Gemini Helium vs. Qwen4 35B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:09 discovery_index | 見出し検索・詳細JSON参照
+C0117 Gemini Helium vs. Solar Mini 4.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
+C0196 Monthly API credits for Max, Ultra, and Team plans | Claude Help Center | Claude Help Center | 12/19 08:43 discovery_index | 見出し検索・詳細JSON参照
+C0206 Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have | 9to5Mac | 12/19 04:24 feed_published | https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex
 C0023 Token-based billing for ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/19 00:26 discovery_index | 見出し検索・詳細JSON参照
-C0049 Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center | OpenAI Help Center | 12/19 20:56 discovery_index | 見出し検索・詳細JSON参照
+C0051 Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center | OpenAI Help Center | 12/19 20:56 discovery_index | 見出し検索・詳細JSON参照
 C0028 Using your ChatGPT plan in other apps and sites | OpenAI Help Center | OpenAI Help Center | 12/19 16:27 discovery_index | 見出し検索・詳細JSON参照
 
 ## direct (37)
 ### services
-C0081 007 First Light is getting a sequel | The Verge | 12/19 00:18 feed_published | https://www.theverge.com/entertainment/1059072/007-first-light-sequel
-C0073 A new era of meaner, stealthier payment card skimming attacks is dawning | Ars Technica | 12/19 02:23 article_metadata | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way
-C0219 a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse | TechCrunch | 12/19 08:43 feed_published | https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse
-C0077 AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’ | TechCrunch | 12/19 02:04 feed_published | https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern
-C0080 Amazon’s latest streaming sticks are over 50 percent off right now | The Verge | 12/19 00:21 feed_published | https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
-C0201 Apple News+ puzzles are now available in more countries | 9to5Mac | 12/19 07:42 feed_published | https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries
+C0083 007 First Light is getting a sequel | The Verge | 12/19 00:18 feed_published | https://www.theverge.com/entertainment/1059072/007-first-light-sequel

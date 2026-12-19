@@ -1,5 +1,6 @@
-# wired / 2026-12-19 / 候補 51–62
+# wired / 2026-12-19 / 候補 51–63
 
+- [Brise Audio 2027-FUKUBUKURO-C AKAGANE Concept IEM Cable](https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-c-akagane-concept) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 f5bae08898eb
 - [Brise Audio 2027-FUKUBUKURO-D AKAGANE LE3 Concept IEM Cable](https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-d-akagane-le3-concept) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 72046a43289b
 - [Brise Audio 2027-FUKUBUKURO-E SHIROGANE2 HP Ultimate Concept Headphone Cable](https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-e-shirogane2-hp-ultimate-concept) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 04182e16e8e9
 - [Brise Audio 2027-FUKUBUKURO-F AKAGANE HP Ultimate Concept Headphone Cable](https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-f-akagane-hp-ultimate-concept) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 f185364361a0

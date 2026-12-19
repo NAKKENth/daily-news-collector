@@ -91,7 +91,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-16T17:57:23+00:00",
+      "published_utc": "2026-12-16T20:58:24+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,7 +104,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T17:57:23+00:00",
+          "published_utc": "2026-12-16T20:58:24+00:00",
           "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -682,6 +682,32 @@
       ]
     },
     {
+      "id": "a94b8f6bc927667a9a196736",
+      "topic": "ai",
+      "title": "What is ChatGPT Go? | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdFRlNWJtRjVqY3JhcWF5Z1hjSF9teGF5SU9IZ1M3QlY3V1d5YzVoSnFwT2xFb3BTVVM3NHBlbV83d2NJM29TYldMTlVzemZKd0prQVBINGpobUZHSHBpSC1pU2dlZFNxclE3ZEYwODA?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "What is ChatGPT Go? | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-16T20:56:08+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdFRlNWJtRjVqY3JhcWF5Z1hjSF9teGF5SU9IZ1M3QlY3V1d5YzVoSnFwT2xFb3BTVVM3NHBlbV83d2NJM29TYldMTlVzemZKd0prQVBINGpobUZHSHBpSC1pU2dlZFNxclE3ZEYwODA?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T20:56:08+00:00",
+          "title": "What is ChatGPT Go? | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "67ebdca1659153ffdcd809d0",
       "topic": "ai",
       "title": "Delete your Claude account | Claude Help Center - Claude Help Center",
@@ -864,14 +890,14 @@
       ]
     },
     {
-      "id": "0fedb07cd2abdf94be4a5943",
+      "id": "655522fe52860498f682f9f9",
       "topic": "ai",
-      "title": "Get started with Claude Compliance API integrations | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWdaZU1FSldOY0dXMXd4MzZNbnVxNzJYd2FEd3FxcE44R01ibzhybFlQSHl6UGJfd01SOE5pVEg1cmwzSXBlV0lhMm82amxjNmVtNk1mOENreHFvaENueHdrWF8yeEtHX0FTc3E4ck5aS2szOWdacnltVDhJeTVoaEVtNXJJTUxqNnBfNXhSVlFlWjhIUXg1eENweElyQU5R?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Get started with Claude Compliance API integrations | Claude Help Center Claude Help Center",
-      "published_utc": "2026-12-16T19:30:29+00:00",
+      "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE82OWZTSGZNS0ltMUR3ZXRtUjVxZkt2RGlab1V4QnhkM2laODdtVW10OWxST250ZWx2RUM1aGY0dUs4b0s1Q2dBUlVqUWk5Zmc1Y0VPOU5OQU1UZzB5TkxfSzFhYUVrR2JWZjVSZldCMWI1ZUFyU0JQX05SUmozUnZuQnFiNFFJbWo0Mk9Jd0twNjRjZU5NSGhR?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-17T11:59:43+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -880,12 +906,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVWdaZU1FSldOY0dXMXd4MzZNbnVxNzJYd2FEd3FxcE44R01ibzhybFlQSHl6UGJfd01SOE5pVEg1cmwzSXBlV0lhMm82amxjNmVtNk1mOENreHFvaENueHdrWF8yeEtHX0FTc3E4ck5aS2szOWdacnltVDhJeTVoaEVtNXJJTUxqNnBfNXhSVlFlWjhIUXg1eENweElyQU5R?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE82OWZTSGZNS0ltMUR3ZXRtUjVxZkt2RGlab1V4QnhkM2laODdtVW10OWxST250ZWx2RUM1aGY0dUs4b0s1Q2dBUlVqUWk5Zmc1Y0VPOU5OQU1UZzB5TkxfSzFhYUVrR2JWZjVSZldCMWI1ZUFyU0JQX05SUmozUnZuQnFiNFFJbWo0Mk9Jd0twNjRjZU5NSGhR?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T19:30:29+00:00",
-          "title": "Get started with Claude Compliance API integrations | Claude Help Center - Claude Help Center"
+          "published_utc": "2026-12-17T11:59:43+00:00",
+          "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },

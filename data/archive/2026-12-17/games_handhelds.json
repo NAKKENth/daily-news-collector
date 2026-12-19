@@ -6474,6 +6474,32 @@
           "title": "opel RSS FORMULA E GEN 4 1.0 - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "7ced673a2a3016145e2b4bb2",
+      "topic": "racing_games",
+      "title": "KroketSteer 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbkpfTlpxNGo1bmhVVG9aQ1BMZWQ2U1kySUQ2VHFuaFEtUFNSY1BJZ3B6UkpQNTZOakJZZEQzUWhIX1A3Njh1cnQ4S2lfakt3NjZLbl9zNU9YNG1QSUZLdmt3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "KroketSteer 1.0 overtake.gg",
+      "published_utc": "2026-12-17T11:05:31+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbkpfTlpxNGo1bmhVVG9aQ1BMZWQ2U1kySUQ2VHFuaFEtUFNSY1BJZ3B6UkpQNTZOakJZZEQzUWhIX1A3Njh1cnQ4S2lfakt3NjZLbl9zNU9YNG1QSUZLdmt3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:05:31+00:00",
+          "title": "KroketSteer 1.0 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [],

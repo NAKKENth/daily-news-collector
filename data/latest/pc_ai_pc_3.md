@@ -1,13 +1,13 @@
 # pc / 2026-12-19 / 候補 101–150
 
-- [【本日みつけたお買い得品】ノートPCにもう1画面！アイリスオーヤマの15.6型モニターが5千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166285.html) — PC Watch｜要確認｜2026-12-19T00:56:36+00:00 UTC｜feed_published
 - [インク不要のBluetooth対応ラベルプリンタがHIDISCから、手のひらサイズで価格は3,400円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165816.html) — AKIBA PC Hotline｜要確認｜2026-12-18T23:05:00+00:00 UTC｜article_metadata
+- [ノートPCにもう1画面！アイリスオーヤマの15.6型モニターが5千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166285.html) — PC Watch｜要確認｜2026-12-19T00:56:36+00:00 UTC｜article_metadata
 - [ノートPCの電池劣化を抑える100W充電器、Ankerから登場](https://pc.watch.impress.co.jp/docs/news/2166067.html) — PC Watch｜要確認｜2026-12-18T21:01:00+00:00 UTC｜article_metadata
 - [パソコン工房で「超 歳末大売り出し」が19日からスタート](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166156.html) — AKIBA PC Hotline｜要確認｜2026-12-18T15:01:00+00:00 UTC｜article_metadata
 - [レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機](https://pc.watch.impress.co.jp/docs/news/2166090.html) — PC Watch｜要確認｜2026-12-18T21:11:00+00:00 UTC｜article_metadata
 - [中国でGeForce RTX 3070 Tiの再販が始まる。日本円換算で8万円台後半](https://www.nichepcgamer.com/archives/post-134996.html) — NichePCGamer｜要確認｜2026-12-19T02:34:32+00:00 UTC｜feed_published
 - [対象のGIGABYTE製ノートPC購入で「ストリートファイター6」がもらえるキャンペーン](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166174.html) — AKIBA PC Hotline｜要確認｜2026-12-18T15:05:00+00:00 UTC｜article_metadata
-- [明日から雪降る寒さ(>_](https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html) — PC Watch｜要確認｜2026-12-18T21:03:00+00:00 UTC｜feed_published
+- [明日から雪降る寒さ(&amp;gt;_&lt;)！デスク周りのあったかグッズ一挙紹介](https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html) — PC Watch｜要確認｜2026-12-18T21:03:00+00:00 UTC｜article_metadata
 - [迫力の3Dシューティングを収録したファミコンカートリッジ「FC-PICO TYPE ZERO」が店頭入荷、ラズパイチップ搭載](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166241.html) — AKIBA PC Hotline｜要確認｜2026-12-18T23:05:00+00:00 UTC｜article_metadata
 - [123PDFWORLD-READER – tasuta allalaadimine ja installimine Windowsis - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTE9rR2xUX1BHRnhBM2lsNXNFeGJtbHpRMGh2NXZDMk5lNmFSZkVTbXpJLUlYQVR1OG9tWlllWVg2QllySzNxV3dSNWM5N2pZYnlLTmpPZTFBTHpfWFNucEJycXpWd1F4VnR2eUY2czdB?oc=5) — Microsoft Windows｜要確認｜2026-12-19T11:36:00+00:00 UTC｜discovery_index
 - [AI Engines for DSP - AMD](https://news.google.com/rss/articles/CBMihgFBVV95cUxPemVDMm40bFpXMzR6R204OS1CMGthclF3R05pV1E2MlphS0NBdFY0OFJDNkZobWc4ZC1HZ2xzaThkZnpkcG5nSmNfbzFtcjRla0QtdkxPVmpUVUducDlFTG9OdDQtbGdGMkdGZ2VZM3VER2VTYVBsaFhjMEVkU0E4ZGNGS1pPZw?oc=5) — AMD｜要確認｜2026-12-18T22:17:57+00:00 UTC｜discovery_index
