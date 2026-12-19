@@ -1,6 +1,5 @@
-# ai / 2026-12-15 / 候補 201–209
+# ai / 2026-12-15 / 候補 201–208
 
-- [Use live artifacts in Claude Cowork | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQnluLWV1aUQ1UVI0WDRMNlZmZVZ4VEFyS0Z2SnZQcTZTYTRfS3BfSlZCYjRnR2hBejBXRXNFN1QxN2FJX05MTE5SNUdDcnoxcmV6blh0cks4c1FiRHd2U2pjVVBmM0xPUnJ4cTRCaGxpQlhJWlRxcXBIbGl4WXNGbXpmaVYtUENPYWxj?oc=5) — Claude Help｜要確認｜2026-12-15T00:14:29+00:00 UTC｜discovery_index
 - [Use skills in Claude | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMid0FVX3lxTFBidnYyZDE4eGVEWndDcl9lTzh5dGg2UGVZYXJheGxRM1ZnbWpFVlJSVGJIdllEWUFmT0w2NDIyb2c0SE1Zb0ZGY0QzdWxucmpkU0YtWnpVSjduSU85TW1Ma0RTSnBJVTMzcHFXbHNiaGQzbnhjbWtB?oc=5) — Claude Help｜要確認｜2026-12-15T01:29:01+00:00 UTC｜discovery_index
 - [Use the Claude widget on Android - Claude Help Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTJaeU5NSzIwQ1Y1TTdldUI3N0s3WEVKRHZiVkhvMnRwb19aZ0xELTctR3A5NzEwLXVrcmRoaXY0Zkxib1h5dWtYekxidTNmTnFfall3Wl9xSHBaZVd3TmxoUXVpNG1NNmJmcm1NZ2ZhWXhCZnlNcDNPekhVVFlPUXl1ZVpYVmc?oc=5) — Claude Help｜要確認｜2026-12-14T18:05:10+00:00 UTC｜discovery_index
 - [View usage analytics for Team and Enterprise plans | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVE0alFlY1RPamFSR0FvZnlFd1lzN1AyRmE5MjczQk9sa1Q1eU4xYy1zRTJadGVOMmx4ZkRFTWNKRlFjOUprY00tZlUxN0tESHRHUkF6V1p4Y21ILUIzVGlqNzBka3VnRDhiWnpNeVpiSFB6X0cwZFh0UzNmUk02U1dfeEZma05BdkxubnczTERXeW1WYVl2TnRjUTdBRE0?oc=5) — Claude Help｜要確認｜2026-12-14T20:17:43+00:00 UTC｜discovery_index

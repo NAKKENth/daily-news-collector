@@ -1,0 +1,4 @@
+# racing_games / 2026-12-18 / 候補 51–52
+
+- [Tor Poznań: Poland's Best Chance at a Formula One Grand Prix - overtake.gg](https://news.google.com/rss/articles/CBMinwFBVV95cUxOekgxcHZMaHhNVjlKd3hzNnVnQ0MwZXl3X1VEMmh0M1RvOW1qSG5JdTJZY3hsc1FjOXZ0cUE5TnBSak5iSy04YXhzMTNsakVlUjdYM2tJM253YWJQYTBEOHhqRmh4MDBlU1pqNG44VVQyUDF4cjJKM1Z0VlFLVmdldW5MX3duWC1ZQVJvLWFpWDc1a1hYWG5DZXVWN25wNW8?oc=5) — OverTake｜要確認｜2026-12-18T12:21:52+00:00 UTC｜discovery_index
+- [Toyota Castrol TOM’S Racing – F1 25 MyTeam Livery (Swofty Addon) V2.0 2.0 - overtake.gg](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVTctdm93YlN4dFU2TEVkQ0huaFFBREFHbUFDWjVQTjk0dlNfYm5LMDI4VnRCRWFsVkg3UTEwaVhhZEpfZl9HTVlzOGRmVGVGb1NMNzdhbjRIa180cFVYNW5yZ0laSVc2OWs0NWRaanM3WEpJSzNYYlNxUVV4dkF1Y0Z1enAyWnIzVlE0Y3o1YXZkaFMxVlhOZUYtQmVYS0VQWHIwbXNQenBZNXdsWl9Vc2FVNThnYV90WjdfallGaGVqUQ?oc=5) — OverTake｜要確認｜2026-12-17T22:10:15+00:00 UTC｜discovery_index

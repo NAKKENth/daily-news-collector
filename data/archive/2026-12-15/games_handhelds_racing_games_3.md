@@ -1,5 +1,6 @@
-# racing_games / 2026-12-15 / 候補 101–117
+# racing_games / 2026-12-15 / 候補 101–118
 
+- [Techspeed Kart​ - overtake.gg](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DWkFNeWVoUkQzX0N4UjhQRkVqVzVJLTZYZW5MdFJWUHpMNHZWa0hFWXFtVURnRDZfUm9tRUVtMm5Remk3RGxUYjg0TENubXVDRWRPSGhmQ05YM3JiYmo4MzBVRDFaZw?oc=5) — OverTake｜要確認｜2026-12-15T14:11:37+00:00 UTC｜discovery_index
 - [The Crew™ 2 - Steam](https://news.google.com/rss/articles/CBMiY0FVX3lxTE44NFZDNFkzTGc0eHhJR0lCWjB3U3Z6aFBDNGdxY2xBSkM0NUl2d1I3NUU3ckVjMkhyU1I1cEhYcW93ZnNieUhkT1hKQkZNY2Z6ZjhwLW9wN1c1SWNMMHlRMHhfOA?oc=5) — Steam racing updates｜要確認｜2026-12-14T16:02:55+00:00 UTC｜discovery_index
 - [The Motor Park Architect demo is out! - Steam](https://news.google.com/rss/articles/CBMimAFBVV95cUxPQXZMcWZOZk1ESDZ1RXJmQ3FoSzlTZTBHUnU4VkhYQW4tbkJCRFpuX3RBc0ZMaGNIX1RGQmtsMkdlbHBkWU1sTDhVMGFhRExJb3Roc3Uwc1UzbFkzRUswMGZWalJnOFlpRTJ5MGE5STBKTWVKc2t5aUdFeUlvMEhMc3pyeU9HaHB2MVFZS1Y5MFVrVkpBcHk0Ug?oc=5) — Steam racing updates｜要確認｜2026-12-14T20:37:27+00:00 UTC｜discovery_index
 - [There Is ALREADY An AC EVO Career Mode?! - overtake.gg](https://news.google.com/rss/articles/CBMif0FVX3lxTFBGbVk2VVZsS19jeWFQdmlSV2djZlB1RXVaSnNmT3JmTUhwa0ZLS0RoOVRiZjZZSXJxTUpON0hnRThYVEtxWEUzZVpYSm1fbEs2SnE4b00tSGVPc2JLZjJSNGV4aHZmdGRGdThVbDJHU0xYYlp0Um5ZTURIQ2JoYmM?oc=5) — OverTake｜要確認｜2026-12-15T08:28:45+00:00 UTC｜discovery_index

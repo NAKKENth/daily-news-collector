@@ -1,6 +1,5 @@
-# racing_games / 2026-12-13 / 候補 101–112
+# racing_games / 2026-12-13 / 候補 101–111
 
-- [Yellow Faith Mountain Complex 2 - overtake.gg](https://news.google.com/rss/articles/CBMiekFVX3lxTFA0UklzVV9LN0NzVWk4Si12ckt1anRtLVZWSmhqcE0tQW5LUWdTM1QtdWZkSndNaTBKVmR3eFowX0ZKQzhPTmlNeWpCbEg3ek9pQ1B3LVFiUGl0aURmZnRQdS1JOFpNOFlZYmtlV2FoZTkxNUROWWpjZUVB?oc=5) — OverTake｜要確認｜2026-12-13T14:24:45+00:00 UTC｜discovery_index
 - [\[Swofty\] Mexico 2026 Accurate Track Overhaul - overtake.gg](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVDZjZnRjcnh5cGk5MlB6Mk1YUWxvM09ta0h2cEpoNUlmeDUtTDB3MVNuWjFGLUFrVkZfQVBDR25LUTJKMjByb2x1SU56NFpLUVNKSW1NUGozM25KUXpHdG5DamVGZ3VsazJvRS1hb0Q5REpmNWlKQUJKRGJsSUVOOWxoX3g5YUZlVk1J?oc=5) — OverTake｜要確認｜2026-12-12T19:40:03+00:00 UTC｜discovery_index
 - [art of rally - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2NWtCamZ0bUszOW95QnFDUmlaQjRLaTFPTWxjVDBBZEg5MnVDZ1BYeWg5THlNcFp3WVpGRldodUlabGdXYm5hek0xTU5CVUFHVnVDZEFLWU5Fd0Yxd3R0aERnejM2Zw?oc=5) — Steam racing updates｜要確認｜2026-12-12T23:25:46+00:00 UTC｜discovery_index
 - [f1 26 madring - overtake.gg](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rWXBwODBJRzV2V3BMcUNPeG1yaGdvb0lMWTFDbXhuaElkRVhlT3luQUNYU2dJS2d6QzBWV0Z5aUZMTjlpaWJwRUxUdlh5M09YcDNmMl9OU2dnN0pV?oc=5) — OverTake｜要確認｜2026-12-12T19:57:32+00:00 UTC｜discovery_index

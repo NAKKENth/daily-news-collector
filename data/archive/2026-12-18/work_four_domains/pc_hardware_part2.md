@@ -1,9 +1,9 @@
-# pc_hardware | 2026-12-18 JST | 2026-12-19T07:04:52+00:00 | 候補のみ
+# pc_hardware | 2026-12-18 JST | 2026-12-19T12:59:45+00:00 | 候補のみ
 ## direct (120)
 ### pc_technology
 C0014 【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 ［Update 2］ | NichePCGamer | 12/18 00:01 feed_published | https://www.nichepcgamer.com/archives/post-134867.html
 C0037 インテル主催のストリーマーによる『Apex Legends』チャレンジ番組が22日配信 | AKIBA PC Hotline | 12/18 00:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165819.html
-C0085 エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored] | PC Watch | 12/18 08:00 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2156696.html
+C0085 エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる | PC Watch | 12/18 08:00 article_metadata | https://pc.watch.impress.co.jp/docs/topic/special/2156696.html
 C0149 低音・音量調整ノブを備えたラトックシステムのDACが登場、価格は4,980円 | AKIBA PC Hotline | 12/18 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165860.html
 C0075 投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕 | PC Watch | 12/18 06:28 article_metadata | https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html
 C0042 新しいセキュアブート証明書が適用されていないとWindows11のインストールができなくなる。早ければWindows11 27H2から | NichePCGamer | 12/18 01:08 feed_published | https://www.nichepcgamer.com/archives/post-134963.html

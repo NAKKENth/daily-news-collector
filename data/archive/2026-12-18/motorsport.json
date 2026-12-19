@@ -708,6 +708,32 @@
       ]
     },
     {
+      "id": "276186595ff14c3ddd7c0e0c",
+      "topic": "NASCAR",
+      "title": "Denny Hamlin Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWldnRGlmaUl3YkZ6T1FQUVhfVkFnQmpOS1RoZzIyc2lBQ1JOcFNkT2tPbVRkRHpkV0hGUENyaGs4RW5tYTZjLUZnSDM2N0k3V0NfMW5mMVZpTjRxUk5tV2ZINUIxRFJJUkhyVEtLRk1qdw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Denny Hamlin Archives NASCAR.com",
+      "published_utc": "2026-12-18T04:00:33+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWldnRGlmaUl3YkZ6T1FQUVhfVkFnQmpOS1RoZzIyc2lBQ1JOcFNkT2tPbVRkRHpkV0hGUENyaGs4RW5tYTZjLUZnSDM2N0k3V0NfMW5mMVZpTjRxUk5tV2ZINUIxRFJJUkhyVEtLRk1qdw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T04:00:33+00:00",
+          "title": "Denny Hamlin Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "5232f752a5fceb360a609710",
       "topic": "NASCAR",
       "title": "Ty Dillon - NASCAR.com",
@@ -1286,12 +1312,12 @@
       "url": "https://www.rallit.fi/ferrari-pomolta-tiukka-linjaus-tallipaallikkojahtiin-emme-tarvitse-suuria-nimia",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Ferrari etsii parhaillaan uutta tallipäällikköä Formula 1 -talliinsa. Italialaisvalmistajan toimitusjohtaja Benedetto Vigna on nyt kertonut, millaista henkilöä tehtävään etsitään. Artikkeli Ferrari-pomolta tiukka linjaus tallipäällikköjahtiin: ”Emme tarvitse suuria nimiä” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Ferrari etsii parhaillaan uutta tallipäällikköä Formula 1 -talliinsa. Italialaisvalmistajan toimitusjohtaja Benedetto Vigna on nyt kertonut, millaista henkilöä tehtävään etsitään.",
       "published_utc": "2026-12-17T16:30:45+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1299,11 +1325,15 @@
           "url": "https://www.rallit.fi/ferrari-pomolta-tiukka-linjaus-tallipaallikkojahtiin-emme-tarvitse-suuria-nimia",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T16:30:45+00:00",
           "title": "Ferrari-pomolta tiukka linjaus tallipäällikköjahtiin: ”Emme tarvitse suuria nimiä”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T16:30:45+00:00",
+      "article_modified_raw": "2026-12-17T16:30:48+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4f744ff851fc38ea9b332580",
@@ -1544,12 +1574,12 @@
       "url": "https://www.formulapassion.it/motogp/motogp-news/ufficiale-raul-fernandez-lascia-team-trackhouse-libero-ducati-marc-marquez-gonzalez",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il pilota spagnolo sarà il sostituto di Marc Marquez al fianco di Pedro Acosta",
+      "description": "Raul Fernandez lascia il team Aprilia Trackhouse, è ora libero per prendere il posto di Marc Marquez nel team ufficiale Ducati",
       "published_utc": "2026-12-17T15:10:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1557,11 +1587,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/ufficiale-raul-fernandez-lascia-team-trackhouse-libero-ducati-marc-marquez-gonzalez",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T15:10:00+00:00",
           "title": "Ufficiale: Raul Fernandez lascia il team Trackhouse, è libero per andare in Ducati"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T15:10:00+00:00",
+      "article_modified_raw": "2026-12-17T15:14:29+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2116ed87d2edaceb162d3950",
@@ -2506,12 +2540,12 @@
       "url": "https://www.rallit.fi/lando-norris-nimesi-ensi-kauden-f1-suosikin",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "McLarenin Lando Norris uskoo, että Formula 1 -sarjan voimasuhteet voivat pysyä ensi kaudella ennallaan. Brittikuljettaja nostaa yhden tallin muita vahvempaan asemaan. Artikkeli Lando Norris nimesi ensi kauden F1-suosikin julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "McLarenin Lando Norris uskoo, että Formula 1 -sarjan voimasuhteet voivat pysyä ensi kaudella ennallaan. Brittikuljettaja nostaa yhden tallin muita vahvempaan asemaan.",
       "published_utc": "2026-12-17T20:47:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2519,11 +2553,15 @@
           "url": "https://www.rallit.fi/lando-norris-nimesi-ensi-kauden-f1-suosikin",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-17T20:47:00+00:00",
           "title": "Lando Norris nimesi ensi kauden F1-suosikin"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-17T20:47:00+00:00",
+      "article_modified_raw": "2026-12-17T20:47:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "00e28fe16e64285fe3b22bea",
@@ -5565,12 +5603,12 @@
       "url": "https://www.rallit.fi/ferrarin-johtoporras-harvenee-jalleen-yksi-konkari-lahtee",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Vain muutama päivä tallipäällikkö Fred Vasseurin shokkieron jälkeen Ferrari on vahvistanut päättäneensä yhteistyön pitkäaikaisen ratainsinööriosastonsa johtajan Matteo Togninallin kanssa. Artikkeli Ferrarin johtoporras harvenee – jälleen yksi konkari lähtee julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Vain muutama päivä tallipäällikkö Fred Vasseurin shokkieron jälkeen Ferrari on vahvistanut päättäneensä yhteistyön pitkäaikaisen ratainsinööriosastonsa johtajan Matteo Togninallin kanssa.",
       "published_utc": "2026-12-18T10:38:33+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5578,11 +5616,15 @@
           "url": "https://www.rallit.fi/ferrarin-johtoporras-harvenee-jalleen-yksi-konkari-lahtee",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T10:38:33+00:00",
           "title": "Ferrarin johtoporras harvenee – jälleen yksi konkari lähtee"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T10:38:33+00:00",
+      "article_modified_raw": "2026-12-18T10:38:35+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8630b7c453541ed10b568a64",
@@ -6480,12 +6522,12 @@
       "url": "https://www.rallit.fi/f1-lupaus-lopetti-uransa-tahtaa-nyt-avaruuteen",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "F1 Academy -sarjassa ajanut Kaylee Countryman ilmoitti lopettavansa ajouransa. Artikkeli F1-lupaus lopetti uransa – tähtää nyt avaruuteen julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "F1 Academy -sarjassa ajanut Kaylee Countryman ilmoitti lopettavansa ajouransa.",
       "published_utc": "2026-12-18T14:54:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6493,11 +6535,15 @@
           "url": "https://www.rallit.fi/f1-lupaus-lopetti-uransa-tahtaa-nyt-avaruuteen",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T14:54:00+00:00",
           "title": "F1-lupaus lopetti uransa – tähtää nyt avaruuteen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T14:54:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1885302d6493a9b94cc4e6d4",
@@ -6506,12 +6552,12 @@
       "url": "https://www.rallit.fi/hyundain-tahtikuskin-turhautuminen-purkautui-en-ole-alakuloinen-vaan-realisti",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Hyundain WRC-tiimin sisäiset näkemyserot tulivat esille jo kauden alkupuolella. Artikkeli Hyundain tähtikuskin turhautuminen purkautui – ”En ole alakuloinen vaan realisti” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Hyundain WRC-tiimin sisäiset näkemyserot tulivat esille jo kauden alkupuolella.",
       "published_utc": "2026-12-18T13:45:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6519,11 +6565,15 @@
           "url": "https://www.rallit.fi/hyundain-tahtikuskin-turhautuminen-purkautui-en-ole-alakuloinen-vaan-realisti",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T13:45:00+00:00",
           "title": "Hyundain tähtikuskin turhautuminen purkautui – ”En ole alakuloinen vaan realisti”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T13:45:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6d18281b36526583016d1117",
@@ -6532,12 +6582,12 @@
       "url": "https://www.rallit.fi/mclaren-pomo-tyrmaa-saantohelpotukset-yksi-talli-on-eri-asia",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "McLarenin toimitusjohtaja Zak Brown vastustaa F1-sarjan taloudellisten sääntöjen höllentämistä entisestään vaikeuksissa olevien moottorivalmistajien auttamiseksi. Artikkeli McLaren-pomo tyrmää sääntöhelpotukset – yksi talli on eri asia julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "McLarenin toimitusjohtaja Zak Brown vastustaa F1-sarjan taloudellisten sääntöjen höllentämistä entisestään vaikeuksissa olevien moottorivalmistajien auttamiseksi.",
       "published_utc": "2026-12-18T13:08:00+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6545,11 +6595,15 @@
           "url": "https://www.rallit.fi/mclaren-pomo-tyrmaa-saantohelpotukset-yksi-talli-on-eri-asia",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T13:08:00+00:00",
           "title": "McLaren-pomo tyrmää sääntöhelpotukset – yksi talli on eri asia"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T13:08:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c1e53b76b709618bc6c2782e",
@@ -7940,12 +7994,12 @@
       "url": "https://www.rallyplus.net/130281",
       "source": "RALLY PLUS",
       "publisher": "RALLY PLUS",
-      "description": "WRCのトップカテゴリーに新たな車両規定が導入される2027年、新規コンストラクターとしての参入を表明しマシン開... The post プロジェクト・ラリーワンの2027年WRC参戦ラインナップはレオ・ロッセルとステファン・ルフェーブル first appeared on RALLYPLUS.NET ラリープラス .",
+      "description": "WRCのトップカテゴリーに新たな車両規定が導入される2027年、新規コンストラクターとしての参入を表明しマシン",
       "published_utc": "2026-12-18T01:15:55+00:00",
       "date_jst": "2026-12-18",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -7953,11 +8007,15 @@
           "url": "https://www.rallyplus.net/130281",
           "source": "RALLY PLUS",
           "publisher": "RALLY PLUS",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T01:15:55+00:00",
           "title": "プロジェクト・ラリーワンの2027年WRC参戦ラインナップはレオ・ロッセルとステファン・ルフェーブル"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T10:15:55+09:00",
+      "article_modified_raw": "2026-12-18T10:13:18+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "29e14e879dc973a78a3ee810",
@@ -8925,7 +8983,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Volle Händlerhöfe, wartende Zulieferer: Wie tief steckt Stellantis in der Krise? Auto Motor und Sport",
-      "published_utc": "2026-12-18T11:12:10+00:00",
+      "published_utc": "2026-12-18T08:30:50+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8938,7 +8996,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T11:12:10+00:00",
+          "published_utc": "2026-12-18T08:30:50+00:00",
           "title": "Volle Händlerhöfe, wartende Zulieferer: Wie tief steckt Stellantis in der Krise? - Auto Motor und Sport"
         }
       ]
@@ -8966,32 +9024,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T13:16:06+00:00",
           "title": "Porsche 911 Carrera 3.2: Der beste luftgekühlte Porsche-Motor? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "b1dc992fb4b771ff26470793",
-      "topic": "F1",
-      "title": "Änderungen beim Tanken 2027: Rabatt im Rückspiegel, Preisdeckel voraus - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGkzbTdWOGxiRWl0SG5ScVN5OTlQeXNXRV81ZXZVX2NhdFZlck1Jbll1U2ZGTnVZeThzdzhkRUJfb3ZRV2VlbU1FdlE4bjRSY2IwRHRrak5aOGxVWFBFM0thR0lmUEVfMTJPWXFMbjkxUkFEX0Nzb3hxejZDcjlXNTdoTU1IZmJvY3ByaE91RTduUlRhcmdRTFBJaS0zYUNZdEx6eTBSaWNlS2xqNDBGQg?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Änderungen beim Tanken 2027: Rabatt im Rückspiegel, Preisdeckel voraus Auto Motor und Sport",
-      "published_utc": "2026-12-18T06:56:39+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGkzbTdWOGxiRWl0SG5ScVN5OTlQeXNXRV81ZXZVX2NhdFZlck1Jbll1U2ZGTnVZeThzdzhkRUJfb3ZRV2VlbU1FdlE4bjRSY2IwRHRrak5aOGxVWFBFM0thR0lmUEVfMTJPWXFMbjkxUkFEX0Nzb3hxejZDcjlXNTdoTU1IZmJvY3ByaE91RTduUlRhcmdRTFBJaS0zYUNZdEx6eTBSaWNlS2xqNDBGQg?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T06:56:39+00:00",
-          "title": "Änderungen beim Tanken 2027: Rabatt im Rückspiegel, Preisdeckel voraus - Auto Motor und Sport"
         }
       ]
     },
@@ -9055,7 +9087,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Lamborghini Countach strandet auf der A9: Kann der ADAC ihn retten? Auto Motor und Sport",
-      "published_utc": "2026-12-18T06:41:09+00:00",
+      "published_utc": "2026-12-18T10:40:50+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9068,34 +9100,8 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T06:41:09+00:00",
+          "published_utc": "2026-12-18T10:40:50+00:00",
           "title": "Lamborghini Countach strandet auf der A9: Kann der ADAC ihn retten? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "fd961e78234376f97a66595a",
-      "topic": "F1",
-      "title": "Im Millionenwert: 27 Luxusautos in Deutschland geklaut, in Polen entdeckt - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdkxEN2M1bzJZVUs5dUdkRWVwV2V5cjJFM3pxU2xRZEhLdHZyM3FsZGpBN2hfZG82UWZYTjVKVnIwNnJObkJ5TUVTamhSWTdmQ3Mxd2J4SmZuV0pKNlVCRjdYUnNtSGwyanhzTklsdTlxdGJHR0VnSmo0Qng0Skw5VUhuNVZkWFpXUmZ5bjdSMVBpNExVa3dDWmpYa1A2TzRybDhjczR3em9ITlhwRU5jWU1NWExzbTg?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Im Millionenwert: 27 Luxusautos in Deutschland geklaut, in Polen entdeckt Auto Motor und Sport",
-      "published_utc": "2026-12-18T08:21:13+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdkxEN2M1bzJZVUs5dUdkRWVwV2V5cjJFM3pxU2xRZEhLdHZyM3FsZGpBN2hfZG82UWZYTjVKVnIwNnJObkJ5TUVTamhSWTdmQ3Mxd2J4SmZuV0pKNlVCRjdYUnNtSGwyanhzTklsdTlxdGJHR0VnSmo0Qng0Skw5VUhuNVZkWFpXUmZ5bjdSMVBpNExVa3dDWmpYa1A2TzRybDhjczR3em9ITlhwRU5jWU1NWExzbTg?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T08:21:13+00:00",
-          "title": "Im Millionenwert: 27 Luxusautos in Deutschland geklaut, in Polen entdeckt - Auto Motor und Sport"
         }
       ]
     },
@@ -9107,7 +9113,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Rekordpreis erwartet: Seinfelds Porsche 917-022 wird erneut verkauft Auto Motor und Sport",
-      "published_utc": "2026-12-18T09:35:50+00:00",
+      "published_utc": "2026-12-18T12:48:10+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9120,7 +9126,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T09:35:50+00:00",
+          "published_utc": "2026-12-18T12:48:10+00:00",
           "title": "Rekordpreis erwartet: Seinfelds Porsche 917-022 wird erneut verkauft - Auto Motor und Sport"
         }
       ]
@@ -12504,6 +12510,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T13:56:46+00:00",
           "title": "Hermansson Sören - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "2f1b2d93cb7e32592d235af9",
+      "topic": "F1",
+      "title": "AC Schnitzer BMW 3er-Reihe (4. Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRYOFpMandUZ1Nyb0FfRy1Ma0E2dTVzcElpYmU2eVZuTTNReVBldU05UDlPY0dRMjVJOHpUWGRWZUtncDFrUTJOeVFhNlRQMk50SE9LN3dZVGxKOE1DUjR3ZjViTzZOZ2l2d3hCMVpDaTZaWVEyZkJWb1JiclhnWFNLR3pxck9wb1IzZVlHRjVTVGhDNVZway1yRjYtOXVhTEpubA?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "AC Schnitzer BMW 3er-Reihe (4. Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-12-18T14:03:45+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkRYOFpMandUZ1Nyb0FfRy1Ma0E2dTVzcElpYmU2eVZuTTNReVBldU05UDlPY0dRMjVJOHpUWGRWZUtncDFrUTJOeVFhNlRQMk50SE9LN3dZVGxKOE1DUjR3ZjViTzZOZ2l2d3hCMVpDaTZaWVEyZkJWb1JiclhnWFNLR3pxck9wb1IzZVlHRjVTVGhDNVZway1yRjYtOXVhTEpubA?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:03:45+00:00",
+          "title": "AC Schnitzer BMW 3er-Reihe (4. Generation) Bewertungen - Auto Motor und Sport"
         }
       ]
     }

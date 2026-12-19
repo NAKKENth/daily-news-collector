@@ -3,7 +3,7 @@
 - [iiyama PC/パソコン工房の「年末年始ウルトラ還元祭」が実施中、最大3万円分還元](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165851.html) — AKIBA PC Hotline｜要確認｜2026-12-17T15:15:00+00:00 UTC｜article_metadata
 - [【Windows11】 WindowsUpdate 2026年12月 不具合情報 - 緊急リリース KB5143899 ［Update 2］](https://www.nichepcgamer.com/archives/post-134867.html) — NichePCGamer｜要確認｜2026-12-17T15:01:24+00:00 UTC｜feed_published
 - [インテル主催のストリーマーによる『Apex Legends』チャレンジ番組が22日配信](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165819.html) — AKIBA PC Hotline｜要確認｜2026-12-17T15:05:00+00:00 UTC｜article_metadata
-- [エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説\[Sponsored\]](https://pc.watch.impress.co.jp/docs/topic/special/2156696.html) — PC Watch｜要確認｜2026-12-17T23:00:00+00:00 UTC｜feed_published
+- [エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる](https://pc.watch.impress.co.jp/docs/topic/special/2156696.html) — PC Watch｜要確認｜2026-12-17T23:00:00+00:00 UTC｜article_metadata
 - [メモリとNANDのスポットが下落。NANDは1年前より安く](https://pc.watch.impress.co.jp/docs/news/2166043.html) — PC Watch｜要確認｜2026-12-18T05:18:16+00:00 UTC｜article_metadata
 - [低音・音量調整ノブを備えたラトックシステムのDACが登場、価格は4,980円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165860.html) — AKIBA PC Hotline｜要確認｜2026-12-18T05:05:00+00:00 UTC｜article_metadata
 - [感度最適化機能を備えたCORSAIR製マウス「SABRE v3 PRO PureVector」にマグネシウム合金モデル](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165799.html) — AKIBA PC Hotline｜要確認｜2026-12-18T04:05:00+00:00 UTC｜article_metadata

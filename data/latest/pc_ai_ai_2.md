@@ -1,5 +1,6 @@
 # ai / 2026-12-18 / 候補 51–100
 
+- [Anthropic lança widgets personalizados do Claude no iPhone, iPad e Android](https://tugatech.com.pt/t96118-anthropic-lanca-widgets-personalizados-do-claude-no-iphone-ipad-e-android) — VideoCardz｜要確認｜2026-12-17T19:24:19+00:00 UTC｜feed_published
 - [Anthropic oferece até 100 milhões de dólares para testar pistas do Claude no ADN](https://tugatech.com.pt/t96139-anthropic-oferece-ate-100-milhoes-de-dolares-para-testar-pistas-do-claude-no-adn) — VideoCardz｜要確認｜2026-12-18T12:23:21+00:00 UTC｜feed_published
 - [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) — The Verge｜要確認｜2026-12-18T13:00:03+00:00 UTC｜feed_published
 - [Apple Watch keeps getting better with these four new AI apps](https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri) — 9to5Mac｜要確認｜2026-12-18T13:00:00+00:00 UTC｜feed_published
@@ -31,13 +32,13 @@
 - [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — OpenAI｜要確認｜2026-12-18T08:00:00+00:00 UTC｜feed_published
 - [Klage gegen SpaceX: Grok soll zuerst Spiel­sucht und dann Suizid gefördert haben](https://www.computerbase.de/news/apps/klage-gegen-spacex-grok-soll-zuerst-spielsucht-und-dann-suizid-gefoerdert-haben.100903) — ComputerBase｜要確認｜2026-12-18T14:30:00+00:00 UTC｜feed_published
 - [LG announces "AI sidekick" software for its 2027 monitors](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors) — Ars Technica｜要確認｜2026-12-17T19:18:22+00:00 UTC｜article_metadata
-- [Lovable now lets you vibe-code native iOS and Android apps](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps) — TechCrunch｜要確認｜2026-12-17T18:09:35+00:00 UTC｜feed_published
-- [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china) — TechCrunch｜要確認｜2026-12-17T19:55:41+00:00 UTC｜feed_published
-- [Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer](https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer) — TechCrunch｜要確認｜2026-12-17T16:00:00+00:00 UTC｜feed_published
+- [Lovable now lets you vibe-code native iOS and Android apps](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps) — TechCrunch｜要確認｜2026-12-17T18:09:35+00:00 UTC｜article_metadata
+- [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china) — TechCrunch｜要確認｜2026-12-17T19:55:41+00:00 UTC｜article_metadata
+- [Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer](https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer) — TechCrunch｜要確認｜2026-12-17T16:00:00+00:00 UTC｜article_metadata
 - [Market beyond your means](https://openai.com/index/market-beyond-your-means) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
-- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident) — TechCrunch｜要確認｜2026-12-17T20:58:38+00:00 UTC｜feed_published
+- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident) — TechCrunch｜要確認｜2026-12-17T20:58:38+00:00 UTC｜article_metadata
 - [Meta releases Muse Realtime Voice for developers](https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers) — TestingCatalog｜要確認｜2026-12-17T18:10:20+00:00 UTC｜feed_published
-- [Meta’s Muse wants to be the voice of your app](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app) — TechCrunch｜要確認｜2026-12-17T18:00:31+00:00 UTC｜feed_published
+- [Meta&#8217;s Muse wants to be the voice of your app](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app) — TechCrunch｜要確認｜2026-12-17T18:00:31+00:00 UTC｜article_metadata
 - [Mistral released NemoChonk Nano & Flash open-weight models](https://www.testingcatalog.com/mistral-released-nemochonk-nano-flash-open-weight-models) — TestingCatalog｜要確認｜2026-12-17T16:17:50+00:00 UTC｜feed_published
 - [Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models) — TechCrunch｜要確認｜2026-12-17T18:29:37+00:00 UTC｜feed_published
 - [Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026) — The Verge｜要確認｜2026-12-17T18:12:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Pocket says it has sold 600K devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation) — TechCrunch｜要確認｜2026-12-17T17:00:00+00:00 UTC｜feed_published
 - [Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll](https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll) — TechCrunch｜要確認｜2026-12-17T17:00:00+00:00 UTC｜feed_published
 - [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo) — OpenAI｜要確認｜2026-12-18T00:00:00+00:00 UTC｜feed_published
-- [RapidWeaver for Mac lets you add features to built-in components without writing code](https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes) — 9to5Mac｜要確認｜2026-12-18T14:10:41+00:00 UTC｜feed_published

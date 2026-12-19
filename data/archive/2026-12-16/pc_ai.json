@@ -114,6 +114,32 @@
       "enrichment": "url_only"
     },
     {
+      "id": "10348de9a3307b1ba61bba74",
+      "topic": "ai",
+      "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVNLVBqS2d0VUtYSnI4NTFiODVaLXpRRF96SVFHYm9lb1lodHNEQjMzN2JPNUQ4M2NoRzRVMGpZbmtzUldBazByQ09xRXVZMU40SGZHaUlnSkhhY1h2ZVNvU1UwRXRyS0tIMUthYUNxNXZSbTctT3RNbEJTNlM1TnVCajhka1VMSzVXRXBKZUp4SkdhNl8xWkliY29hLXJHYXc?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-16T11:55:16+00:00",
+      "date_jst": "2026-12-16",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVNLVBqS2d0VUtYSnI4NTFiODVaLXpRRF96SVFHYm9lb1lodHNEQjMzN2JPNUQ4M2NoRzRVMGpZbmtzUldBazByQ09xRXVZMU40SGZHaUlnSkhhY1h2ZVNvU1UwRXRyS0tIMUthYUNxNXZSbTctT3RNbEJTNlM1TnVCajhka1VMSzVXRXBKZUp4SkdhNl8xWkliY29hLXJHYXc?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T11:55:16+00:00",
+          "title": "ChatGPT Go India trial renewals and continuation offers | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "14e6f908be60c5a38c8b8e76",
       "topic": "ai",
       "title": "Prism to Codex migration guide - OpenAI Help Center",
@@ -378,32 +404,6 @@
       ]
     },
     {
-      "id": "4039fcc724cd14b175cffabc",
-      "topic": "ai",
-      "title": "ChatGPT for PowerPoint | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRWloR0M5X0pfbHVqVnJ5THdjSEdyTWhqb3IzZ01JS1JqWnhCNzVBUHNHd3ByWUg2WjR5c3JGSnA0S3dkU3ptRU0zSjN4RHhnRzNlUkQ0YmoyZmxfdGxoSGFqd19vVVQ2NndNRThuYm5qT0k0Znc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for PowerPoint | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-16T14:50:19+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRWloR0M5X0pfbHVqVnJ5THdjSEdyTWhqb3IzZ01JS1JqWnhCNzVBUHNHd3ByWUg2WjR5c3JGSnA0S3dkU3ptRU0zSjN4RHhnRzNlUkQ0YmoyZmxfdGxoSGFqd19vVVQ2NndNRThuYm5qT0k0Znc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T14:50:19+00:00",
-          "title": "ChatGPT for PowerPoint | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "6c7be346f6178ce167bccb43",
       "topic": "pc",
       "title": "621.47-win11-x64-nsd-release-notes.pdf - NVIDIA",
@@ -530,32 +530,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T13:24:32+00:00",
           "title": "Claiming ChatGPT Business winback credits - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "a52d6bd6d6919e8a6c394ae3",
-      "topic": "ai",
-      "title": "Install Claude Desktop | Claude Help Center - Claude Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yUDhYejdTM3VMNWl2czJQTndLT1I1MFFBamRuNXpsUFFzQVNwRnBTZjhOV0JVaWNfSDJveDFjNWM5OHUzenR6S1c3Z29CR081ckZjdHpSOVJkYlpFcnZ4dGFMODREN0lLQUVBLWExdEVlcERMX0gyLVFR?oc=5",
-      "source": "Claude Help",
-      "publisher": "Claude Help Center",
-      "description": "Install Claude Desktop | Claude Help Center Claude Help Center",
-      "published_utc": "2026-12-15T22:22:47+00:00",
-      "date_jst": "2026-12-16",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yUDhYejdTM3VMNWl2czJQTndLT1I1MFFBamRuNXpsUFFzQVNwRnBTZjhOV0JVaWNfSDJveDFjNWM5OHUzenR6S1c3Z29CR081ckZjdHpSOVJkYlpFcnZ4dGFMODREN0lLQUVBLWExdEVlcERMX0gyLVFR?oc=5",
-          "source": "Claude Help",
-          "publisher": "Claude Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-15T22:22:47+00:00",
-          "title": "Install Claude Desktop | Claude Help Center - Claude Help Center"
         }
       ]
     },

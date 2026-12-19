@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "2733bb7728c759689d37f6b1",
+      "topic": "tws",
+      "title": "Galaxy Buds4 Pro vs Galaxy Buds3 Pro: Which one should you choose? - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGpneERvbDBSLTZ1bHVwNVRMczUwWUpjWHpuQzlDRElnWk92cmVmcC1TX3lzTHZMNVpBOHRKOGVoRk5ULUN3cG1hMEhCUEdWMndxeTBPRGF5cV9CeTUyMHhCMVF6cnd1dTFBMjFBbmE2NDlmZE8yT1lfQkxmcnhHSndBcGd6ZG9oWkFwQTFTVUQzeG95SlVzXzFtRzEzZw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Galaxy Buds4 Pro vs Galaxy Buds3 Pro: Which one should you choose? samsung.com",
+      "published_utc": "2026-12-18T02:39:39+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGpneERvbDBSLTZ1bHVwNVRMczUwWUpjWHpuQzlDRElnWk92cmVmcC1TX3lzTHZMNVpBOHRKOGVoRk5ULUN3cG1hMEhCUEdWMndxeTBPRGF5cV9CeTUyMHhCMVF6cnd1dTFBMjFBbmE2NDlmZE8yT1lfQkxmcnhHSndBcGd6ZG9oWkFwQTFTVUQzeG95SlVzXzFtRzEzZw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T02:39:39+00:00",
+          "title": "Galaxy Buds4 Pro vs Galaxy Buds3 Pro: Which one should you choose? - samsung.com"
+        }
+      ]
+    },
+    {
       "id": "508be4528bdce62f67787a3a",
       "topic": "wired",
       "title": "Account - Linsoul Audio - Linsoul Audio",
@@ -3572,13 +3598,40 @@
           "title": "New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19"
         }
       ]
+    },
+    {
+      "id": "d9f722cb022ccba0fa39703e",
+      "topic": "portable_dac",
+      "title": "SNOWSKY DISC V2.73 Firmware Released — Unlock Third-Party Apps and More! 2026-12-19",
+      "url": "https://www.fiio.com/newsinfo/1156495.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1156495.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "SNOWSKY DISC V2.73 Firmware Released — Unlock Third-Party Apps and More! 2026-12-19"
+        }
+      ]
     }
   ],
   "health": {
-    "partial": 15,
+    "partial": 16,
     "ok": 7,
-    "deferred": 15,
+    "deferred": 13,
     "empty": 1,
+    "failed": 1,
     "skipped": 4,
     "manual": 2
   }

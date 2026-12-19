@@ -38,6 +38,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -49,4 +50,3 @@
 - [Introducing Claude Conjectures](https://www.anthropic.com/conjectures) — Anthropic｜優先｜日時不明 UTC｜unknown
 - [2026 tech gift guide for Apple users](https://9to5mac.com/2026/12/18/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended) — 9to5Mac｜要確認｜2026-12-18T13:15:00+00:00 UTC｜feed_published
 - [9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?](https://9to5mac.com/2026/12/17/daily-december-17-2026) — 9to5Mac｜要確認｜2026-12-17T23:25:09+00:00 UTC｜feed_published
-- [Anthropic lança widgets personalizados do Claude no iPhone, iPad e Android](https://tugatech.com.pt/t96118-anthropic-lanca-widgets-personalizados-do-claude-no-iphone-ipad-e-android) — VideoCardz｜要確認｜2026-12-17T19:24:19+00:00 UTC｜feed_published

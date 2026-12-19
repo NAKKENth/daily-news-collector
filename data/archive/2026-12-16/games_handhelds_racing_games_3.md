@@ -1,6 +1,5 @@
-# racing_games / 2026-12-16 / 候補 101–113
+# racing_games / 2026-12-16 / 候補 101–112
 
-- [The Riftbreaker - Steam](https://news.google.com/rss/articles/CBMiakFVX3lxTE1TQS1PejdUc1BTZVJZRDl1djlfSjlkTENqNC1tWVZhNEh4T2dYcTZNbXc4SDFjZTNGdE51NHl0VkN5NHA2emJkbWc5VEIyOEoydE01cFFSUV9VYXRFS2tBWlNEV3h4QklNbGc?oc=5) — Steam racing updates｜要確認｜2026-12-16T08:48:52+00:00 UTC｜discovery_index
 - [Tokyo Xtreme Racer - Steam 뉴스 허브 - Steam](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOWxJU2piUDNqcTBIbzBpSzhQdjAyRDRxc0FJaDJtN3pjUXlUWkhtTTZ4YkN5d2dsRlF2NXVRX2RKTzd2OXF6elQzM0Nhbk1VTG93WTc1TFhJUjBNdTNZWDFYa2ZjR3dPTVpTSG9pV0xqQUdrSU1ORkdWRzZwalI3WFd4ZjNfQQ?oc=5) — Steam racing updates｜要確認｜2026-12-16T08:36:02+00:00 UTC｜discovery_index
 - [Touhou Sukusuku Racing - Steam](https://news.google.com/rss/articles/CBMidEFVX3lxTE9Lc0x3UDh4T2RsaTR0QjNjY0NheFBhTWQ2WDlPSmwzMGo0RkFMSkpQSzBfMGZmaGg0MEYyOXRMc1hMQnI3dmhOUTRMWWVKNHlfT1RWV1c2WFFIblhRT1lVSEpLcW9HVC0yWTI3dlhvSEJnd3Bn?oc=5) — Steam racing updates｜要確認｜2026-12-16T12:23:22+00:00 UTC｜discovery_index
 - [Toyota Castrol TOM’S Racing – F1 25 MyTeam Livery (Swofty Addon) 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeGlYRGpyWk9kTV9xN1AtQjNUSlFZbmkxMmdhUDJ6MldFblpCYWVZQXRKVEdYdjdSYlNQWjBzRWxjYV9MTk83MXBuY2h5bW1EdllaQzI1QjY5Z0N5b2d2cVVOTnpubEgzWXhBTGdoX1RWTExVN016VVgza3AwdC1jYXJHU0l1RW9NUXFTMjRXQ3dqY3VYeU9Od2oweW9FeXBudkhJMkZONlk3LXpCNVlJUUlQMzNlSEM5aDdz?oc=5) — OverTake｜要確認｜2026-12-16T00:40:19+00:00 UTC｜discovery_index

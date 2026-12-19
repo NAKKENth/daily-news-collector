@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-18 JST | 2026-12-19T07:04:52+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-18 JST | 2026-12-19T12:59:45+00:00 | 候補のみ
 ## discovery (379)
 ### pc_technology
 R0083 Buy or remove licenses for a Microsoft business subscription | Microsoft Learn | 12/15 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
