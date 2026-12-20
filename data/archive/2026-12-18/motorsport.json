@@ -9914,32 +9914,6 @@
       ]
     },
     {
-      "id": "f9b681bde5819f42cdff6482",
-      "topic": "F1",
-      "title": "Toto Wolff explains why Fred Vasseur made ‘right choice’ leaving Ferrari - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZV2tVaVpFXy0tYkpXSXpLOVFXWEpCMFNySVJ0dkpsVWI5VjA3WjBiQXdTRU94LWdOSDJrOHpqQVhTblNzMWdiT1ZtU3hGZ096QldRWDFvNm5NMnd3Rl9fc0lRY0NCeXlqREhQQzJKSjZVQ05yVWlnY0xqY3N0d0U?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Toto Wolff explains why Fred Vasseur made ‘right choice’ leaving Ferrari PlanetF1",
-      "published_utc": "2026-12-18T10:50:45+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZV2tVaVpFXy0tYkpXSXpLOVFXWEpCMFNySVJ0dkpsVWI5VjA3WjBiQXdTRU94LWdOSDJrOHpqQVhTblNzMWdiT1ZtU3hGZ096QldRWDFvNm5NMnd3Rl9fc0lRY0NCeXlqREhQQzJKSjZVQ05yVWlnY0xqY3N0d0U?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T10:50:45+00:00",
-          "title": "Toto Wolff explains why Fred Vasseur made ‘right choice’ leaving Ferrari - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "c2bec037ddf02d01bfd69c6b",
       "topic": "IndyCar",
       "title": "Inside Line Extra: Biggest 2027 Story at ECR - INDYCAR.com",
@@ -12828,6 +12802,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T08:39:39+00:00",
           "title": "Ferrari, Vigna: «La politica in F1 è una questione di essere leader» - AutoRacer.it"
+        }
+      ]
+    },
+    {
+      "id": "42a075dbac24f32b0b2d5e52",
+      "topic": "WRC",
+      "title": "Hoffman - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UHVaSXhMTXdpOVBYVHpBVlBmS09DTERmM1JMM3I0NEtRU3dXSU9WUHJyNVJJQmR0MXBkblVCMURrOEs4MDdYMkpETVpFZm5INF9tM2hsMzJEbDZlYUE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Hoffman eWRC-results.com",
+      "published_utc": "2026-12-18T14:11:25+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96UHVaSXhMTXdpOVBYVHpBVlBmS09DTERmM1JMM3I0NEtRU3dXSU9WUHJyNVJJQmR0MXBkblVCMURrOEs4MDdYMkpETVpFZm5INF9tM2hsMzJEbDZlYUE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:11:25+00:00",
+          "title": "Hoffman - eWRC-results.com"
         }
       ]
     }

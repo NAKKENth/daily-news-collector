@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "6be95d95447ab72f48538241",
-      "topic": "ai",
-      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T20:23:34+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T20:23:34+00:00",
-          "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "943dffa0e5a1f3bafecd65b7",
       "topic": "ai",
       "title": "Making purchases with ChatGPT Wallet | OpenAI Help Center - OpenAI Help Center",
@@ -91,7 +65,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Making purchases with ChatGPT Wallet | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T00:27:04+00:00",
+      "published_utc": "2026-12-19T14:40:45+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,8 +78,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T00:27:04+00:00",
+          "published_utc": "2026-12-19T14:40:45+00:00",
           "title": "Making purchases with ChatGPT Wallet | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "35be23e3be545a970f18a701",
+      "topic": "ai",
+      "title": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWVvSWd3Zkx2eUUxdTFBdHFOSTF2U2x6U3pqNXYyelVLUHVxSF9EY0Vlbkoxc2xkSjFYR0Nla1RlWDdhNWFTS29jcTl5RFFUc3hOdkFFaVpFbGE2bi00Tzh2VUVJcDRNd0lHTlhBUEdaNlBNUTVXU005bVBVaUs2TXBxX0pfQVdyd2duYy1fR0NWZkpHUnI3Q3dLNmt6YXN3?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-18T23:28:02+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWVvSWd3Zkx2eUUxdTFBdHFOSTF2U2x6U3pqNXYyelVLUHVxSF9EY0Vlbkoxc2xkSjFYR0Nla1RlWDdhNWFTS29jcTl5RFFUc3hOdkFFaVpFbGE2bi00Tzh2VUVJcDRNd0lHTlhBUEdaNlBNUTVXU005bVBVaUs2TXBxX0pfQVdyd2duYy1fR0NWZkpHUnI3Q3dLNmt6YXN3?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T23:28:02+00:00",
+          "title": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -303,7 +303,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T21:18:02+00:00",
+      "published_utc": "2026-12-19T00:20:46+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -316,7 +316,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T21:18:02+00:00",
+          "published_utc": "2026-12-19T00:20:46+00:00",
           "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -329,7 +329,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Moving to the new ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T22:51:43+00:00",
+      "published_utc": "2026-12-18T22:54:13+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -342,7 +342,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T22:51:43+00:00",
+          "published_utc": "2026-12-18T22:54:13+00:00",
           "title": "Moving to the new ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -355,7 +355,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using College Planner in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T16:56:48+00:00",
+      "published_utc": "2026-12-18T21:32:48+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -368,8 +368,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T16:56:48+00:00",
+          "published_utc": "2026-12-18T21:32:48+00:00",
           "title": "Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "6e1e9322cb067fc6fadbb8c7",
+      "topic": "ai",
+      "title": "Managing legacy Codex seats in ChatGPT Business - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdOOEF3NjNueHgweHowVzV3ODAybE1XaE1KZHJ5eWM4ZmhtODFkc255ZGVWSmxLVDZLRW42eW91bzJTdUdFUm9QOU45a0JEZ2ttRDh1YlFyZmcxY2dvdVlTM3oyeGpVOV93dzNxSEp1cHZOMXVrb3VybkhrOGhGazRVX0hRaFNkTFJlZE9NMVhiYzJ2cHZN?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Managing legacy Codex seats in ChatGPT Business OpenAI Help Center",
+      "published_utc": "2026-12-19T13:48:16+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdOOEF3NjNueHgweHowVzV3ODAybE1XaE1KZHJ5eWM4ZmhtODFkc255ZGVWSmxLVDZLRW42eW91bzJTdUdFUm9QOU45a0JEZ2ttRDh1YlFyZmcxY2dvdVlTM3oyeGpVOV93dzNxSEp1cHZOMXVrb3VybkhrOGhGazRVX0hRaFNkTFJlZE9NMVhiYzJ2cHZN?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T13:48:16+00:00",
+          "title": "Managing legacy Codex seats in ChatGPT Business - OpenAI Help Center"
         }
       ]
     },
@@ -485,7 +511,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T11:25:19+00:00",
+      "published_utc": "2026-12-19T08:31:05+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -498,7 +524,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T11:25:19+00:00",
+          "published_utc": "2026-12-19T08:31:05+00:00",
           "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -619,7 +645,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T08:25:10+00:00",
+      "published_utc": "2026-12-19T08:26:25+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -632,7 +658,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T08:25:10+00:00",
+          "published_utc": "2026-12-19T08:26:25+00:00",
           "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -671,7 +697,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T20:55:17+00:00",
+      "published_utc": "2026-12-18T23:52:23+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -684,7 +710,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T20:55:17+00:00",
+          "published_utc": "2026-12-18T23:52:23+00:00",
           "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -879,7 +905,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Gifting credits in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T23:26:12+00:00",
+      "published_utc": "2026-12-19T00:53:58+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -892,7 +918,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T23:26:12+00:00",
+          "published_utc": "2026-12-19T00:53:58+00:00",
           "title": "Gifting credits in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -905,7 +931,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T16:55:14+00:00",
+      "published_utc": "2026-12-18T21:49:47+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -918,7 +944,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T16:55:14+00:00",
+          "published_utc": "2026-12-18T21:49:47+00:00",
           "title": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1009,7 +1035,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Business plugin credit promotions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T01:15:38+00:00",
+      "published_utc": "2026-12-19T13:55:19+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1022,7 +1048,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T01:15:38+00:00",
+          "published_utc": "2026-12-19T13:55:19+00:00",
           "title": "ChatGPT Business plugin credit promotions | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1206,6 +1232,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T01:30:14+00:00",
           "title": "Set up computer use for Team and Enterprise plans | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "194e6cecf9a9359c22ad7f7b",
+      "topic": "ai",
+      "title": "Respond to an Enterprise domain claim on your Claude account | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0NpcnpadWhyNUs2QTdhSE12c2lxRThfek9EejhuRTRNYUVIU0pMTzQzWnJoRm5QMFhpQ3dLZUlyWWtXdmtlVDl2WEJiSVJybDlxMjhUSXpkZEp1MVVJRHFkRGR2bk5QMjU4SU1EZHhtSHBJQ2NnX0lPNGd5RldLUnF2NG9JcUpSNGhOY0p6MGRMR01hQ09fUDY5bVlPWml5bXYtajJWUXBTUG9r?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Respond to an Enterprise domain claim on your Claude account | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-19T01:54:27+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0NpcnpadWhyNUs2QTdhSE12c2lxRThfek9EejhuRTRNYUVIU0pMTzQzWnJoRm5QMFhpQ3dLZUlyWWtXdmtlVDl2WEJiSVJybDlxMjhUSXpkZEp1MVVJRHFkRGR2bk5QMjU4SU1EZHhtSHBJQ2NnX0lPNGd5RldLUnF2NG9JcUpSNGhOY0p6MGRMR01hQ09fUDY5bVlPWml5bXYtajJWUXBTUG9r?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:54:27+00:00",
+          "title": "Respond to an Enterprise domain claim on your Claude account | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -1627,32 +1679,6 @@
       ]
     },
     {
-      "id": "75502e44332851ce3f6726ae",
-      "topic": "ai",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T21:59:04+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T21:59:04+00:00",
-          "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "edeaf20beb41d815f86a0e07",
       "topic": "ai",
       "title": "Managing access to personal ChatGPT workspaces - OpenAI Help Center",
@@ -1675,6 +1701,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T18:22:54+00:00",
           "title": "Managing access to personal ChatGPT workspaces - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "cacc58e337f20803f4e765e5",
+      "topic": "ai",
+      "title": "Make your own home screen widgets with Claude for Android | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTDJiWTVqeV9ZX1lZZTFMeEVVa1FnMUFzSXZmMWdRaHZDUDJmWENSNThSSWVnenBTRmRjbUFBSG9iSWhtUDEwNEpsOFdMOW5qeDI5T09xcm8wXzZVRGhxOWhpWVdzUlZCY1dnbzNjN1FiT01ubHl4S0Qxelk1YlFQZXIwZDBhVFJKQTNEWmx4dFMzaUktOGVDZEk4emRnSHFuc0Itck9vVEs?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Make your own home screen widgets with Claude for Android | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-18T21:25:22+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTDJiWTVqeV9ZX1lZZTFMeEVVa1FnMUFzSXZmMWdRaHZDUDJmWENSNThSSWVnenBTRmRjbUFBSG9iSWhtUDEwNEpsOFdMOW5qeDI5T09xcm8wXzZVRGhxOWhpWVdzUlZCY1dnbzNjN1FiT01ubHl4S0Qxelk1YlFQZXIwZDBhVFJKQTNEWmx4dFMzaUktOGVDZEk4emRnSHFuc0Itck9vVEs?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T21:25:22+00:00",
+          "title": "Make your own home screen widgets with Claude for Android | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -1712,7 +1764,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T11:56:45+00:00",
+      "published_utc": "2026-12-19T07:58:38+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1725,7 +1777,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T11:56:45+00:00",
+          "published_utc": "2026-12-19T07:58:38+00:00",
           "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1764,7 +1816,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T12:40:45+00:00",
+      "published_utc": "2026-12-19T08:40:34+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1777,7 +1829,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T12:40:45+00:00",
+          "published_utc": "2026-12-19T08:40:34+00:00",
           "title": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -2104,12 +2156,12 @@
       "url": "https://www.computerbase.de/news/gaming/titan-quest-2-entwickler-zeigen-neuerungen-fuer-version-1-0.100907",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Titan Quest 2 ist fast fertig. Was Spieler im Januar im letzten Akt des Action-RPGs auf Basis der Unreal Engine 5 erwartet, ist das große Finale mit ihrer Nemesis. Darüber hinaus erläutern die Entwickler ihre Pläne für das Endgame, Fertigkeitsbäume und Waffen.",
+      "description": "Titan Quest 2 ist fast fertig. Was Spieler im Januar im letzten Akt des Action-RPGs erwartet, ist das große Finale mit ihrer Nemesis.",
       "published_utc": "2026-12-18T17:48:00+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2117,11 +2169,15 @@
           "url": "https://www.computerbase.de/news/gaming/titan-quest-2-entwickler-zeigen-neuerungen-fuer-version-1-0.100907",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T17:48:00+00:00",
           "title": "Nemesis gefunden: Titan Quest 2 plant den großen Bosskampf"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T18:48:00+01:00",
+      "article_modified_raw": "2026-12-18T18:48:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1df0bfb1432df561dda0a2c1",
@@ -2130,12 +2186,12 @@
       "url": "https://www.computerbase.de/news/gaming/path-of-exile-2-spieler-opfert-ersten-level-100-charakter-fuer-die-community.100908",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Knapp fünf Tage nach dem Start der Vollversion von Path of Exile 2 hat ein Spieler als Erster die Maximalstufe 100 erreicht. Rund 92 Stunden hatte er dafür investiert. Statt den Charakter weiterzuspielen, opferte er ihn, um anderen Spielern einen zusätzlichen Fertigkeitspunkt zu verschaffen.",
+      "description": "Nach rund 92 Stunden Spielzeit ließ der erste Spieler auf Stufe 100 seinen Charakter in Path of Exile 2 unwiderruflich löschen.",
       "published_utc": "2026-12-18T16:44:00+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2143,11 +2199,15 @@
           "url": "https://www.computerbase.de/news/gaming/path-of-exile-2-spieler-opfert-ersten-level-100-charakter-fuer-die-community.100908",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T16:44:00+00:00",
           "title": "Path of Exile 2: Spieler opfert ersten Level-100-Charakter für die Community"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T17:44:00+01:00",
+      "article_modified_raw": "2026-12-18T17:44:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e199e1e26f0199564ee27f33",
@@ -3814,12 +3874,12 @@
     {
       "id": "82adebd09198aa268f71a53f",
       "topic": "ai",
-      "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike - Reuters",
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike - Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
       "source": "Reuters AI",
       "publisher": "Reuters",
-      "description": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike Reuters",
-      "published_utc": "2026-12-18T17:55:52+00:00",
+      "description": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike Reuters",
+      "published_utc": "2026-12-18T22:06:59+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3832,34 +3892,8 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T17:55:52+00:00",
-          "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "382fe6adaeb443a85e7d11ed",
-      "topic": "ai",
-      "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Stocks close higher for third day but Micron weighs on chip rally Reuters",
-      "published_utc": "2026-12-18T18:55:00+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T18:55:00+00:00",
-          "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters"
+          "published_utc": "2026-12-18T22:06:59+00:00",
+          "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike - Reuters"
         }
       ]
     },
@@ -3975,7 +4009,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T06:20:40+00:00",
+      "published_utc": "2026-12-19T14:16:06+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3988,7 +4022,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T06:20:40+00:00",
+          "published_utc": "2026-12-19T14:16:06+00:00",
           "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -4230,17 +4264,17 @@
     {
       "id": "50aca8928239799e6627df47",
       "topic": "ai",
-      "title": "Gemini Helium: fast AI for high-volume workloads - blog.google",
+      "title": "Introducing Gemini Helium - blog.google",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
       "source": "Google AI",
       "publisher": "blog.google",
-      "description": "Gemini Helium: fast AI for high-volume workloads blog.google",
+      "description": "Introducing Gemini Helium blog.google",
       "published_utc": "2026-12-18T16:35:20+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "AI候補",
       "sources": [
         {
@@ -4249,7 +4283,7 @@
           "publisher": "blog.google",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T16:35:20+00:00",
-          "title": "Gemini Helium: fast AI for high-volume workloads - blog.google"
+          "title": "Introducing Gemini Helium - blog.google"
         }
       ]
     },
@@ -5898,11 +5932,11 @@
     {
       "id": "f038ae9134b515f9d0a74098",
       "topic": "pc",
-      "title": "FreshBooks deixa clientes sem faturação há mais de 24 horas após ameaça de segurança",
+      "title": "FreshBooks deixa clientes sem faturação há mais de 24 horas após ameaça de segurança | TugaTech",
       "url": "https://tugatech.com.pt/t96163-freshbooks-deixa-clientes-sem-faturacao-ha-mais-de-24-horas-apos-ameaca-de-seguranca",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A FreshBooks desligou preventivamente os seus sistemas a 17 de dezembro de 2026 após detetar uma ameaça de segurança e deixou empresas e contabilistas sem acesso às contas durante mais de 24 horas. A confirmação chegou através da página de estado oficial da FreshBooks, que aponta agora para uma reposição no fim de semana.",
+      "description": "A FreshBooks desligou preventivamente os seus sistemas a 17 de dezembro de 2026 após detetar uma ameaça de segurança e deixou empresas e contabilistas sem acess",
       "published_utc": "2026-12-18T23:06:08+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -5917,18 +5951,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-18T23:06:08+00:00",
-          "title": "FreshBooks deixa clientes sem faturação há mais de 24 horas após ameaça de segurança"
+          "title": "FreshBooks deixa clientes sem faturação há mais de 24 horas após ameaça de segurança | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "beff30e94a5900cae4f6f950",
       "topic": "ai",
-      "title": "ChatGPT recebe GPT-Live-1.2 com vídeo em tempo real, partilha de ecrã e 15 novas vozes",
+      "title": "ChatGPT recebe GPT-Live-1.2 com vídeo em tempo real, partilha de ecrã e 15 novas vozes | TugaTech",
       "url": "https://tugatech.com.pt/t96162-chatgpt-recebe-gpt-live-1-2-com-video-em-tempo-real-partilha-de-ecra-e-15-novas-vozes",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A OpenAI lançou a 18 de dezembro de 2026 o modelo GPT-Live-1.2 para o ChatGPT, que permite ao assistente ouvir, falar e ver através da câmara ou da partilha de ecrã em simultâneo. Segundo o comunicado oficial da OpenAI, a atualização estende a arquitetura full-duplex ao vídeo em direto no Android e no iOS.",
+      "description": "A OpenAI lançou a 18 de dezembro de 2026 o modelo GPT-Live-1.2 para o ChatGPT, que permite ao assistente ouvir, falar e ver através da câmara ou da partilha de",
       "published_utc": "2026-12-18T23:04:08+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -5943,9 +5981,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-18T23:04:08+00:00",
-          "title": "ChatGPT recebe GPT-Live-1.2 com vídeo em tempo real, partilha de ecrã e 15 novas vozes"
+          "title": "ChatGPT recebe GPT-Live-1.2 com vídeo em tempo real, partilha de ecrã e 15 novas vozes | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "d5d05848e99ac7d7fdeee369",
@@ -7385,7 +7427,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T23:48:15+00:00",
+      "published_utc": "2026-12-19T01:16:06+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7398,7 +7440,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T23:48:15+00:00",
+          "published_utc": "2026-12-19T01:16:06+00:00",
           "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -7411,20 +7453,21 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "End of Intel Mac support for ChatGPT and Codex OpenAI Help Center",
-      "published_utc": "2026-12-19T12:59:31+00:00",
+      "published_utc": "2026-12-19T00:04:01+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "AI候補",
+      "possible_event_id": "f8777030c225",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd3p4X3hGMHZhclFoVmFmY3FIXzM5OG4yTEhUSnM2NndhRGJBQ0lxSFNHVzdoZmI2NVQ3QmNYQ21DcFhwZVlDekpoWm5GTjZkcGcwYVpiVjBkQXA4LWZxel9KSS1JVERjMVIzX0dKelc1bW92M3o0dnYzc1ZTMnpIV2l5SjdnMzZKcGdodE1DRGg2OENUbXc?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T12:59:31+00:00",
+          "published_utc": "2026-12-19T00:04:01+00:00",
           "title": "End of Intel Mac support for ChatGPT and Codex - OpenAI Help Center"
         }
       ]
@@ -7437,7 +7480,7 @@
       "source": "Claude Help",
       "publisher": "Claude Help Center",
       "description": "Use the cloud browser in Claude Claude Help Center",
-      "published_utc": "2026-12-18T21:39:11+00:00",
+      "published_utc": "2026-12-19T00:56:59+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7450,7 +7493,7 @@
           "source": "Claude Help",
           "publisher": "Claude Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T21:39:11+00:00",
+          "published_utc": "2026-12-19T00:56:59+00:00",
           "title": "Use the cloud browser in Claude - Claude Help Center"
         }
       ]
@@ -7782,12 +7825,12 @@
       "url": "https://www.computerbase.de/news/gaming/k-ai-nen-schimmer-ki-kann-keinen-spass-in-videospielen-generieren.100912",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "„Sie hat keine verdammten Schimmer davon, was Spaß ist“. KI hat für BioShock-Vater Ken Levine bei der Spieleentwicklung einen klaren Platz. Sie ersetzt keinen menschlichen Input, sondern erleichtert ihn lediglich.",
+      "description": "„Sie hat keine verdammten Schimmer davon, was Spaß ist“. KI hat für BioShock-Vater Ken Levine bei der Spieleentwicklung einen klaren Platz.",
       "published_utc": "2026-12-19T11:08:00+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7795,11 +7838,15 @@
           "url": "https://www.computerbase.de/news/gaming/k-ai-nen-schimmer-ki-kann-keinen-spass-in-videospielen-generieren.100912",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T11:08:00+00:00",
           "title": "k-AI-nen Schimmer: KI kann keinen Spaß in Videospielen generie­ren"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T12:08:00+01:00",
+      "article_modified_raw": "2026-12-19T12:08:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0e2d1da80bd3443d2a0fc3d0",
@@ -8160,11 +8207,11 @@
     {
       "id": "e097a88b9b3d803723976355",
       "topic": "pc",
-      "title": "Spotify sincroniza até 100 horas de áudio pessoal e permite partilha com 10 pessoas",
+      "title": "Spotify sincroniza até 100 horas de áudio pessoal e permite partilha com 10 pessoas | TugaTech",
       "url": "https://tugatech.com.pt/t96166-spotify-sincroniza-ate-100-horas-de-audio-pessoal-e-permite-partilha-com-10-pessoas",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O Spotify reformulou a funcionalidade de ficheiros locais para permitir carregar gravações e músicas pessoais para a conta, com sincronização automática entre telemóvel, portátil e televisão. Segundo o comunicado divulgado a 17 de dezembro de 2026 pelo Spotify, os utilizadores passam também a poder partilhar faixas importadas de forma privada com a",
+      "description": "O Spotify reformulou a funcionalidade de ficheiros locais para permitir carregar gravações e músicas pessoais para a conta, com sincronização automática entre t",
       "published_utc": "2026-12-19T09:28:48+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -8179,9 +8226,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T09:28:48+00:00",
-          "title": "Spotify sincroniza até 100 horas de áudio pessoal e permite partilha com 10 pessoas"
+          "title": "Spotify sincroniza até 100 horas de áudio pessoal e permite partilha com 10 pessoas | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "d96e2ec2491503424e4988cc",
@@ -8212,11 +8263,11 @@
     {
       "id": "2be3497cd8e4222197aaf2a7",
       "topic": "ai",
-      "title": "Google lança Gemini Helium: iguala o Claude Opus 5.5 por um terço do custo",
+      "title": "Google lança Gemini Helium: iguala o Claude Opus 5.5 por um terço do custo | TugaTech",
       "url": "https://tugatech.com.pt/t96167-google-lanca-gemini-helium-iguala-o-claude-opus-5-5-por-um-terco-do-custo",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Google lançou o Gemini Helium, o sucessor do Gemini 4 Hydrogen pensado para cargas de trabalho de elevado volume, programação e múltiplos subagentes em paralelo. Segundo o comunicado oficial da Google, o modelo iguala o desempenho máximo do antecessor no modo predefinido e consome mais de 40% menos tokens de saída.",
+      "description": "A Google lançou o Gemini Helium, o sucessor do Gemini 4 Hydrogen pensado para cargas de trabalho de elevado volume, programação e múltiplos subagentes em parale",
       "published_utc": "2026-12-19T09:26:09+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -8231,18 +8282,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T09:26:09+00:00",
-          "title": "Google lança Gemini Helium: iguala o Claude Opus 5.5 por um terço do custo"
+          "title": "Google lança Gemini Helium: iguala o Claude Opus 5.5 por um terço do custo | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "74ffda370d2d65b0f662c692",
       "topic": "pc",
-      "title": "Microsoft antecipa criptografia pós-quântica para o fim de 2027 após avanços na IA",
+      "title": "Microsoft antecipa criptografia pós-quântica para o fim de 2027 após avanços na IA | TugaTech",
       "url": "https://tugatech.com.pt/t96165-microsoft-antecipa-criptografia-pos-quantica-para-o-fim-de-2027-apos-avancos-na-ia",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Microsoft antecipou em dois anos a migração dos seus produtos e serviços críticos para criptografia pós-quântica e passou a meta de 2029 para o fim de 2027. A medida, anunciada pela Microsoft a 18 de dezembro de 2026, responde a avanços na inteligência artificial que afetam os métodos de encriptação atuais.",
+      "description": "A Microsoft antecipou em dois anos a migração dos seus produtos e serviços críticos para criptografia pós-quântica e passou a meta de 2029 para o fim de 2027. A",
       "published_utc": "2026-12-19T09:18:08+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -8257,14 +8312,18 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T09:18:08+00:00",
-          "title": "Microsoft antecipa criptografia pós-quântica para o fim de 2027 após avanços na IA"
+          "title": "Microsoft antecipa criptografia pós-quântica para o fim de 2027 após avanços na IA | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "ff8277698904acd1106326c6",
       "topic": "pc",
-      "title": "ASUS XG Core Radeon RX 9060 XT LP custa 1.199 € com frequências reduzidas até 60%",
+      "title": "ASUS XG Core Radeon RX 9060 XT LP custa 1.199 € com frequências reduzidas até 60% | TugaTech",
       "url": "https://tugatech.com.pt/t96164-asus-xg-core-radeon-rx-9060-xt-lp-custa-1-199-eur-com-frequencias-reduzidas-ate-60",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
@@ -8283,9 +8342,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T09:15:22+00:00",
-          "title": "ASUS XG Core Radeon RX 9060 XT LP custa 1.199 € com frequências reduzidas até 60%"
+          "title": "ASUS XG Core Radeon RX 9060 XT LP custa 1.199 € com frequências reduzidas até 60% | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "c870800c24c8d2d0c32c6b05",
@@ -9832,16 +9895,16 @@
     {
       "id": "79974f46f42f827570b07e94",
       "topic": "ai",
-      "title": "What Colossal didn’t say about its dire wolves",
+      "title": "What Colossal didn&#8217;t say about its dire wolves",
       "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "The dire wolf story is coming apart.",
       "published_utc": "2026-12-19T01:10:18+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9849,11 +9912,15 @@
           "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T01:10:18+00:00",
-          "title": "What Colossal didn’t say about its dire wolves"
+          "title": "What Colossal didn&#8217;t say about its dire wolves"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T01:10:18+00:00",
+      "article_modified_raw": "2026-12-19T20:10:30+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a9e69f6877cacc50c8f0d400",
@@ -9895,9 +9962,9 @@
       "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
       "published_utc": "2026-12-18T22:30:13+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9905,11 +9972,15 @@
           "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T22:30:13+00:00",
           "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T22:30:13+00:00",
+      "article_modified_raw": "2026-12-19T00:26:35+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "92d4a27dfe6ffd22171ae25e",
@@ -9981,9 +10052,9 @@
       "description": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
       "published_utc": "2026-12-18T19:29:10+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9991,11 +10062,15 @@
           "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T19:29:10+00:00",
           "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T19:29:10+00:00",
+      "article_modified_raw": "2026-12-18T19:29:16+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "822b6e2a1bc6416db40e386e",
@@ -10280,16 +10355,16 @@
     {
       "id": "22c4153f58f4f3ffda380385",
       "topic": "pc",
-      "title": "Red Dead Redemption Fan Spends Three Years Remastering Rockstar’s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More",
+      "title": "Red Dead Redemption Fan Spends Three Years Remastering Rockstar&#8217;s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More",
       "url": "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "More than 16 years after the original release of Red Dead Redemption, a dedicated modder has finished giving Rockstar Games's critically acclaimed open-world Western an unofficial remaster. Dubbed Reality Redemption, the ambitious overhaul project has been in development for nearly three years and goes well beyond simply improving the game's visual",
+      "description": "A Red Dead Redemption fan has finished a three-year remaster project featuring improved graphics, volumetric clouds, smarter NPCs, and new dialogue.",
       "published_utc": "2026-12-19T12:33:53+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10297,11 +10372,15 @@
           "url": "https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T12:33:53+00:00",
-          "title": "Red Dead Redemption Fan Spends Three Years Remastering Rockstar’s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More"
+          "title": "Red Dead Redemption Fan Spends Three Years Remastering Rockstar&#8217;s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T12:33:53+00:00",
+      "article_modified_raw": "2026-12-19T17:28:19+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "94e088a983f831c25116c63d",
@@ -10336,16 +10415,16 @@
     {
       "id": "d7b1bb00e055770ba13bda5e",
       "topic": "pc",
-      "title": "Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight & 3-Minute Memory Test",
+      "title": "Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight &amp; 3-Minute Memory Test",
       "url": "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Irrespective of how pricey GPUs have become, buying a secondhand flagship unit is always a gamble, especially when sellers know exactly which benchmarks buyers trust to make an easy sale. One prospective buyer recently shared a close call that shows how compute farms can disguise worn-out GPUs as clean secondhand hardware. He stated that he almost ",
+      "description": "A buyer almost paid over $2,000 for a used RTX 4090 disguised to pass FurMark at 69°C, until a 3-minute memtest_vulkan run and a flashlight exposed severe VRAM and 12VHPWR damage",
       "published_utc": "2026-12-19T09:28:25+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10353,11 +10432,15 @@
           "url": "https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T09:28:25+00:00",
-          "title": "Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight & 3-Minute Memory Test"
+          "title": "Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight &amp; 3-Minute Memory Test"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T09:28:25+00:00",
+      "article_modified_raw": "2026-12-19T09:28:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fe27168a85125f07ea2fee94",
@@ -10422,16 +10505,16 @@
     {
       "id": "28b4d5a6d589630a66c99ef9",
       "topic": "pc",
-      "title": "West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy’s $2.48 Billion “Vaporware” Data Center Power Plant",
+      "title": "West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy&#8217;s $2.48 Billion &#8220;Vaporware&#8221; Data Center Power Plant",
       "url": "https://wccftech.com/west-virginia-locals-up-in-arms-over-515-million-in-surcharges-to-fund-firstenergys-2-48-billion-vaporware-data-center-power-plant",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "It is easy to see why West Virginia residents are suing FirstEnergy over its planned $2.48 billion data center power plant. Under a newly approved surcharge, everyday ratepayers are being forced to front $515 million — which equates to around $500 per customer — to finance the construction of a massive 1.2GW gas facility meant to power a yet-to-be-",
+      "description": "The surcharge for West Virginia residents starts March 1, 2027 at $1.18 a month, but the 1.2GW data center power plant isn't slated to go online until 2031.",
       "published_utc": "2026-12-18T19:53:19+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10439,11 +10522,15 @@
           "url": "https://wccftech.com/west-virginia-locals-up-in-arms-over-515-million-in-surcharges-to-fund-firstenergys-2-48-billion-vaporware-data-center-power-plant",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T19:53:19+00:00",
-          "title": "West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy’s $2.48 Billion “Vaporware” Data Center Power Plant"
+          "title": "West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy&#8217;s $2.48 Billion &#8220;Vaporware&#8221; Data Center Power Plant"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T19:53:19+00:00",
+      "article_modified_raw": "2026-12-18T19:53:26+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "62f66bd3c15b72799566f15f",
@@ -10520,6 +10607,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T17:10:19+00:00",
           "title": "Microsoft sued over technology used in AI processing chips - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "9e53f7873a4db74ee9358544",
+      "topic": "pc",
+      "title": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Nvidia board consulted US national security officials before Huang's return Reuters",
+      "published_utc": "2026-12-18T23:25:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T23:25:00+00:00",
+          "title": "Nvidia board consulted US national security officials before Huang's return - Reuters"
         }
       ]
     },
@@ -12886,6 +12999,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T01:52:33+00:00",
           "title": "Muse Glimmer 1.5: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "753d059f820464f4a6f16643",
+      "topic": "ai",
+      "title": "India watchdog proposes social media curbs, not ban, for children - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "India watchdog proposes social media curbs, not ban, for children Reuters",
+      "published_utc": "2026-12-19T08:27:52+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T08:27:52+00:00",
+          "title": "India watchdog proposes social media curbs, not ban, for children - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2a4b6c4e482ca8c2fee013b6",
+      "topic": "ai",
+      "title": "End of Intel Mac support for ChatGPT and Codex - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUx1TWFPdnhuMXo3ZFZsMjlnZy1zQUFUYmJoWlRnRFFBU0RVYnZKUFctMzJZbW1lWjNIalJuLUJqNVRIOGM1WVlRTTcyNmpaMDNLWGlxb19ELUdvMVg3Y3czOXUxSmVDSUlwWFJYeExWNXF0dlhvOEZmSGhiWjJzRkNKY3ctLVpMeTVfd0g0cUpmNTJYX2NCT2xn?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "End of Intel Mac support for ChatGPT and Codex OpenAI Help Center",
+      "published_utc": "2026-12-19T01:01:23+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "possible_event_id": "f8777030c225",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUx1TWFPdnhuMXo3ZFZsMjlnZy1zQUFUYmJoWlRnRFFBU0RVYnZKUFctMzJZbW1lWjNIalJuLUJqNVRIOGM1WVlRTTcyNmpaMDNLWGlxb19ELUdvMVg3Y3czOXUxSmVDSUlwWFJYeExWNXF0dlhvOEZmSGhiWjJzRkNKY3ctLVpMeTVfd0g0cUpmNTJYX2NCT2xn?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:01:23+00:00",
+          "title": "End of Intel Mac support for ChatGPT and Codex - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "5716e7b8cf751408818ca1af",
+      "topic": "ai",
+      "title": "Understanding your Claude API invoices | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0VVdTgySDJXTGZtQVc4azJLVVJyR09yZ1dwWm94aTJzcDN3Tlg3ZE94RTNWQ3RfQUpGZWtRM1AwYWp1b0RWVWpvdU1QQTY1Y2hGQy1LOGdFYUEwalNxWElXYUhDcTlOQVBWTFoyNV8yZ1RWR2Y5OVpDV3FrUHV3aWVjZlZxUFd4MU1HbnZCZw?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Understanding your Claude API invoices | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-18T23:38:44+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0VVdTgySDJXTGZtQVc4azJLVVJyR09yZ1dwWm94aTJzcDN3Tlg3ZE94RTNWQ3RfQUpGZWtRM1AwYWp1b0RWVWpvdU1QQTY1Y2hGQy1LOGdFYUEwalNxWElXYUhDcTlOQVBWTFoyNV8yZ1RWR2Y5OVpDV3FrUHV3aWVjZlZxUFd4MU1HbnZCZw?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T23:38:44+00:00",
+          "title": "Understanding your Claude API invoices | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "9eda0cc5264cd449d0d50097",
+      "topic": "ai",
+      "title": "ChatGPT’s new voice model can see, listen, and talk to you at the same time - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1BnVW5RSXpfUGk3TkcxTGU3S0RBVzJXSnRicjZ0THRXaUxvXzZFVTZVN1VpcFdDRTJRVzBxY25JUzYtVnFuQzllR2FSdUE1cUtyaTFoTFNUQ2ZfRW1PYWpKd255Tnk2SkZQWl95RXpOMFpvUm9JOXZlbjVSMG9JWG1TaEFOcnc?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "ChatGPT’s new voice model can see, listen, and talk to you at the same time Android Authority",
+      "published_utc": "2026-12-18T20:16:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc1BnVW5RSXpfUGk3TkcxTGU3S0RBVzJXSnRicjZ0THRXaUxvXzZFVTZVN1VpcFdDRTJRVzBxY25JUzYtVnFuQzllR2FSdUE1cUtyaTFoTFNUQ2ZfRW1PYWpKd255Tnk2SkZQWl95RXpOMFpvUm9JOXZlbjVSMG9JWG1TaEFOcnc?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T20:16:00+00:00",
+          "title": "ChatGPT’s new voice model can see, listen, and talk to you at the same time - Android Authority"
         }
       ]
     }

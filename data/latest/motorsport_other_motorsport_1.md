@@ -1,7 +1,9 @@
-# other_motorsport / 2026-12-19 / 候補 1–6
+# other_motorsport / 2026-12-19 / 候補 1–8
 
 - [GMがF1パワーユニット部門の新施設をアメリカにオープン。2030年に向け、キャデラックに搭載する次世代PUを開発 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WMERqUUd1cDJnMk1fcm5LbXlmMExMRU5WX2xReUxqa0x1NVhCMEVoUDRKREluZU5xYTh2eGtaT3owTjR3ejFv?oc=5) — AUTOSPORT web｜要確認｜2026-12-19T02:42:00+00:00 UTC｜discovery_index
+- [GOAT ニュース - autosport web](https://news.google.com/rss/articles/CBMiREFVX3lxTFBZV2Nhd3RqR2s2ZDQyQ1VXZFZmUTZNeDFQa0t3aHlrWmFxa2k2dkcwb0dzQjBOZHNEbHhXbW5nSWgzSTdp?oc=5) — AUTOSPORT web｜要確認｜2026-12-19T04:42:40+00:00 UTC｜discovery_index
 - [GOODSMILE RACING & Team UKYO、2027年も谷口信輝／片岡龍也のコンビでGT300に挑む - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE12N3dXYWR4MUhveFZ6WENJa1dHbnR2Z1JBbmFoRWt6WG1NbEI5a0twSnF0S2JzSVNTdGlPRDUtOUlWUlUtNl90YlZkRTB4QQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-19T06:03:00+00:00 UTC｜discovery_index
+- [「あの厳しい状況から、ここまで挽回したチームを本当に誇りに思う」／フェルスタッペン密着コラム - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1qM1ZPMzBkOFJ4NGp1M1RGYlRlS1hhcWhPdGtvUlZzRmNUYnlLOUtfQmlTQVk3UGFCc1FwaGRUS3o4X0tUTUlV?oc=5) — AUTOSPORT web｜要確認｜2026-12-19T03:32:00+00:00 UTC｜discovery_index
 - [フェラーリF1、トラックエンジニアリング部門責任者の離脱を発表。セットアップや戦略の判断にハミルトンらが不満 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wczhBWEtILVRCc0FkX1pQM0stck94VFk3anpNZ0VPTGdJZGZ5RWdZVmdHREdRUVJscjBlRktyX3YzNUEtN1Rv?oc=5) — AUTOSPORT web｜要確認｜2026-12-19T01:08:00+00:00 UTC｜discovery_index
 - [フェラーリ代表を辞任したバスールが別れのメッセージ「揺るぎない情熱とサポートをくれたティフォシに心から感謝」 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJUUVmaHpBVVB0Rk4tY2FzNDZfeFY5QjZNOXVzNERoQm1Dd3RxS09ycGRZVWlDZ1BNalo4cUJOVVRVbTZKaDFZ?oc=5) — AUTOSPORT web｜要確認｜2026-12-18T22:00:00+00:00 UTC｜discovery_index
 - [レースアンバサダーアワード2026、グランプリを決めるファイナルステージの投票がスタート - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pYjJGVXV6TjRxeFNBQ1pHempxMzl0V091TXQyYUk1cnF3c1RZQnFfLUFna19KWnp6VVVzaWtfTjUyblZ3NFNHaXNtbWNGUkpCb3c?oc=5) — AUTOSPORT web｜要確認｜2026-12-19T07:23:00+00:00 UTC｜discovery_index

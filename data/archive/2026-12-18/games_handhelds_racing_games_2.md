@@ -1,5 +1,7 @@
-# racing_games / 2026-12-18 / 候補 51–74
+# racing_games / 2026-12-18 / 候補 51–76
 
+- [MapleStory - Steam](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WOWtsaWQzcllHbkxqWGxDTUtFSGcyQ2pvcmtLUHcxM0NVQnhoTm1QVkRPYW1DS2J2bzZIaFpIVFNpRTlJTGo0b25hODljaFhKLXE0SS1uZTY4dw?oc=5) — Steam racing updates｜要確認｜2026-12-17T18:20:25+00:00 UTC｜discovery_index
+- [Multi Function Display v0.2 - overtake.gg](https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ramlzd2hNRkFtS29vR1VVdkZEWWFNaGYxNUxta2h0ZGluc3BTczV4WUZ3QzZicVNGQ3h2Y3R6dmxZdWMwbTN3ZWhTOTBYNGRZQW1LdkxnSUc2ZVdjdThyYldaYkZkTVJscnYwdXFuQ0M?oc=5) — OverTake｜要確認｜2026-12-17T15:08:32+00:00 UTC｜discovery_index
 - [NSX - Custom Racing Livery 0.1 - overtake.gg](https://news.google.com/rss/articles/CBMic0FVX3lxTFBNdFpaMEdQZzdvdjZFQ0wyY2JTUDNBMGZqU05paU53SWpiaFRTeExNeFhkSlprOENjb0V2ajltcWFuX1VpRzdtdzRQWnJxS1lhdzFFZHFpanBEVk1ZRDhFSklSUkRHVDV1Nm9Pa1RBQXg5SUE?oc=5) — OverTake｜要確認｜2026-12-18T14:57:57+00:00 UTC｜discovery_index
 - [Nevada Rework Project: Nature - Steam](https://news.google.com/rss/articles/CBMifkFVX3lxTE9ma1pSWVphd3c5RnhkaWp3bzl0SlN6bEZFdnVidWYzdDFxM0ptbFBIVUdTTkp0MUVielJ3Tm9wbWF3M2w3ZDB3X0lFbTdoSkhQbVRIYzdQcDh2ejRxejduZkphd3lrd1lVRlhVdElVemRFczRlb3hDQXdNMnI4dw?oc=5) — Steam racing updates｜要確認｜2026-12-17T16:00:25+00:00 UTC｜discovery_index
 - [Noticias destacadas - Centro de noticias de Steam - Steam](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjhKS2RpeUZWaVNlbm4tVmgwWmtkVEpzMmdobHV5Mk5qTnZJc3Q2WE5sRjFzZGQ5b1ZiSmJLUHhHWjRqVS16a1BROW1ULS03ZWM0T0xqOXZLTUpvWF9lalpKdFUzYUJTZEJWeWt1RGlpd3RNTlN2UE81OEg3bnJRTGtmbFBQTFFtN2ZWR0dnNlRmREZxZkNpRy1oZm9FUTJKZUtV?oc=5) — Steam racing updates｜要確認｜2026-12-18T04:26:02+00:00 UTC｜discovery_index

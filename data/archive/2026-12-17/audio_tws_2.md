@@ -1,5 +1,6 @@
-# tws / 2026-12-17 / 候補 51–76
+# tws / 2026-12-17 / 候補 51–77
 
+- [PartyBox pole compatibility - JBL](https://news.google.com/rss/articles/CBMimgFBVV95cUxPSkVVSG9DcDl3cWFLU3Qwdzl2M2wwdzlRYmpRYjZCZF9ScV9SZDFLblQwSDIwS205TllfN2N4ZE9CN1ZuTWo2RkhsbGpGOVpaT0phaEZ2alo2SWRScjBhNjAycG80S296WW03NlV3aXR5NjNlQUpZU1hyYjFuMmI1cG5rTm5YN1ZJd1BaUE9uakR3MGx6Sm9WdU9R?oc=5) — JBL｜要確認｜2026-12-16T21:56:47+00:00 UTC｜discovery_index
 - [Product Detail - Bose](https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVFpUk1LaXdyMkN5eFNYallrY0lhUUZsOXdDcU1ESWttSlppbFYwQjhZRlZYc0FaVFJCcEZ0dV81UjdSbEFuTWhZRWM1bXRaQzBxb0s1SzdpY3hpRkFWeFFyTVo0TFZrMEtaZFBrbkpDck55amJTMXRmc1MxZ2FfX0JHQ29Rb2hDTEVEUk84S0c4VkdfTzJLaXU0Tm12cnpWLWJ0ZTNR?oc=5) — Bose｜要確認｜2026-12-17T12:45:24+00:00 UTC｜discovery_index
 - [Product Registration - JBL](https://news.google.com/rss/articles/CBMimAFBVV95cUxNU01DbU1PRDQ3eEtaS0RjOHpLTGhGWjBlTkw4allzMW15dHc5QWVTUnh3MWk1VlRrVUI2d29Sb1BpanphRzFEOEZ1UzJabGptQW9yUHZwa1pLVkVUT0tOY2NMZ1NBZGZEUHJ1SmJJZmhwVHJCSFVxQWVYMEdUMFRCZTJwUXhWZDRfUFZzSy1INzlENVRvMlU1Tw?oc=5) — JBL｜要確認｜2026-12-17T11:54:26+00:00 UTC｜discovery_index
 - [Product Registration - JBL](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdjB3MDdraTZKRmRoMFRYR0dBOC1pSnh5cGV5Q2gxdTFGUmhjUzQycFlxalVEUkZGQ2ppRFk5V0E0blNkSGE2dXVUTmFGSTA1VFk2QVREcjhGSHhoejJucUhWZXdwTml5dTZQMU9vOFdMcWh6YlpwX0F5clNDa3dENXBkN2hlOF9zZkZQNW5sNXRfdnp0UlE?oc=5) — JBL｜要確認｜2026-12-17T08:35:12+00:00 UTC｜discovery_index

@@ -1,6 +1,5 @@
-# pc / 2026-12-14 / 候補 201–214
+# pc / 2026-12-14 / 候補 201–213
 
-- [Trending games - Microsoft](https://news.google.com/rss/articles/CBMifkFVX3lxTFBHbWpiRS0zajFjc3RXQXFyTm0tRGVXRHZjOUlVanM0U3hCZ0tNdGVsclY4ZEExd01VSERmX0tycjNlNk5KanlyUnN0bTlSbXlldHhZTmFsOHpjWFZJY0NZc2VHeTNFQ3ZmUlh3Vjl2T1JNazJiSHE4Y1AxbHNqdw?oc=5) — Microsoft Windows｜要確認｜2026-12-13T17:55:43+00:00 UTC｜discovery_index
 - [V-Tutor White Label Tutoring Software - Microsoft Store](https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xWFVvU2l1T3dGVlE5eEZyemRYU0lzRDk3N3BmaEJvRExxNG1KZFViRGljUEpyb2V1bVgzN1NlcmxCb2ZOTWJfMkJjd2MydXIyMklzOUsxaE9CUQ?oc=5) — Microsoft Windows｜要確認｜2026-12-14T02:45:14+00:00 UTC｜discovery_index
 - [Vicki Batka - Microsoft Source](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82X2d4WE14TzJEZ2taZUxvN1lqMnloTERUMWgzQ1BsekRrZ1p6aDdsZ2puR0VMcEF4MG9VSUpxX09LNnlYbXlsTWhPR3Y2UF9Idks5UzhuU1hiOU5MOVh6Zi1OV01VYXc?oc=5) — Microsoft Windows｜要確認｜2026-12-14T06:25:00+00:00 UTC｜discovery_index
 - [Weekly Radar 014: MLCC Suppliers Diverge on 1Q27 Pricing - TrendForce](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hbWFGcEdiVHduLUp1dUNiUEJIODU4NWJCbTlDY2I1eExpNW51THlUUVZPWHNCYVZZSzZxZ0h6SGhvdXdpRlNiYjk1LXd1OHNVX1didGpsOVhfN2o3MEp3?oc=5) — TrendForce｜要確認｜2026-12-14T10:00:06+00:00 UTC｜discovery_index

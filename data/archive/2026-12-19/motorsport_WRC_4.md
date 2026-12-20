@@ -1,0 +1,8 @@
+# WRC / 2026-12-19 / 候補 151–156
+
+- [Vayrette Henri - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mNTl6c0l3enhGcDZlNDJXOTFKaUNnakZwUWh5dUxmb2IwbUpGZXFxcS1tcTJaUElKUXVtbnVfd0JTSlpmYWhWQ2t3ZFIxalcxQzE0cWFRdVhlb1RyZGp6d3c2bmNkVjQ?oc=5) — eWRC results｜要確認｜2026-12-18T23:44:29+00:00 UTC｜discovery_index
+- [Vlachos Makis - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsMTIyZUNRa3ZFajdZcVRJWlIwYURWZkNSNTVZVl9vZUd0SG41Vi1pZnF5QTQwNW81eFZlV0V6ZEVtYVpfV0Y4eDd3cy1KOVd1dW9GV2JzT2hib0FlX2gxa0FISXE?oc=5) — eWRC results｜要確認｜2026-12-18T16:55:05+00:00 UTC｜discovery_index
+- [Voigt André - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Pbzg2MWFwLTF0U0phVFdqZk9vMDMzUG9xb2gxQ0w2OHN2bDVoU256MUpPcmhRXzBGY0tuZl9FY19YOGFiTllmQjBralFmOEw5Z1pxTGJ5dE1pSjZjSzVYQnNSRQ?oc=5) — eWRC results｜要確認｜2026-12-19T04:05:44+00:00 UTC｜discovery_index
+- [Voorman W.G.M - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wem4xV1RVTk1aTHNrYlFwcVgySlc4T0puZVRCSHoxa2JobGpQT1Nvb1hwYV9aSVBHUnJpS3R2cWVsMHg5dEpvMUJHMlFWT0RCMmg0dzM4VmFQUFdTTnpOMw?oc=5) — eWRC results｜要確認｜2026-12-19T10:39:13+00:00 UTC｜discovery_index
+- [van den Langenberg Twan - eWRC-results.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFAyQ0l2OFFKSG83Y2R2aDI0LTVmLTA5eU5sdFB2VnZwYS0yT3EtaXE4elA1LXZ2a2owN3pJNGl6cTBncVltWGJrbDNTaVY5MG1JUkplNVhNUVA3TGFSSF9nN2ZpWHhGbXBZTTFrUlI0UVE?oc=5) — eWRC results｜要確認｜2026-12-18T21:45:15+00:00 UTC｜discovery_index
+- [プロジェクト・ラリー・ワンのドライバーが決定。開幕戦ラリー・モンテカルロに2台投入へ - autosport web](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9heXlUeEpVWFE5RTRkS24wVnlmVkxQQ05NN2tKbG1LUmFGdVJPTkEtR0pNYTNfSU4zREJPNVE1SV9xc1VpWWJST1Bidw?oc=5) — AUTOSPORT web｜要確認｜2026-12-19T05:46:00+00:00 UTC｜discovery_index

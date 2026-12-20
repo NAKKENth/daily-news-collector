@@ -1,6 +1,5 @@
-# racing_games / 2026-12-14 / 候補 101–112
+# racing_games / 2026-12-14 / 候補 101–111
 
-- [Telemetry Unmasked - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE1PRWlXbGg5c25KQ1VlVjdlSDNJUkJXSGFGRkcyZm9QeDh3OEdWaVJwbzgxMjBWdUZSMFMtYVZHR3hMRlFWdFIwa0F1UERXeGo5V2lPcE1IbGVTbi1KaloyTjFvc2JBY0lMbjNnY3R3MXByN3JS?oc=5) — OverTake｜要確認｜2026-12-13T19:59:50+00:00 UTC｜discovery_index
 - [Telemetry Unmasked - overtake.gg](https://news.google.com/rss/articles/CBMia0FVX3lxTE5EWDBIR0Vua2FCUHNaRFZuSy1jVzBCN2N1QW9oMnJ6ZVM3dG80djBJakFuTl9SR0FCY3RseUVyYlhEY0xyMjYzRURTa19vZExCdDRSOURMSWwxdEdfX1BhUVZaeWFlak0yekRJ?oc=5) — OverTake｜要確認｜2026-12-13T19:59:50+00:00 UTC｜discovery_index
 - [The Crew Motorfest - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YcEwxRDZaY0luRUZRNTJTdVdLRW9sREUyS0N3bFMtd3p5dlJ5cGVYTXpNM3FEaS1rR1ZZR1ZMY0hkUGVRZ2RVSUdJWGFXS3Fua2pFSHdaTE8yb3hCcEhXZ0k5ZEV0blJDRmZqX2hmTQ?oc=5) — Steam racing updates｜要確認｜2026-12-13T16:33:22+00:00 UTC｜discovery_index
 - [The Simpsons: Hit & Run - PCGamingWiki](https://news.google.com/rss/articles/CBMia0FVX3lxTFA4R0JLV19oeDZ0UTc0UDBURWRZZGtGUXIwLXFDTGxSalk5T0dON3BLX1FFUUJmZHNuc20tYlJzaHFZYjR6V1cwcWhLRW9nUFk1X2VDZlZkc0ttT0ZUcFJDVjFuMDE5emIwd3RR?oc=5) — PCGamingWiki｜要確認｜2026-12-14T08:00:00+00:00 UTC｜discovery_index

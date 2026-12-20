@@ -1,5 +1,6 @@
-# WRC / 2026-12-18 / 候補 101–142
+# WRC / 2026-12-18 / 候補 101–143
 
+- [Ivarsson L. - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JSmphQUNfNU1pVS1Vd0tvV09tRGI3aHBUM1NWUDNaU2pBMHZIcDJuekZyX2dCS3JJNi04UUdYRy1tV3IxQmhOajFTT0w5RnNhOHdlVGhERmZwTG1KeVVn?oc=5) — eWRC results｜要確認｜2026-12-18T12:03:29+00:00 UTC｜discovery_index
 - [Lane Ethan | Qatar Off Road Championship - Round 4 - Bikes 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUXBWNTJRSVFoSnRFRTRqQmVqYVhBVkdJMnNPeUdJZTktYUhRcHBjSFBTdVBlRGpWUWNHMkdQQXZlMW0xX2ZHVWNEUjZsVDZHT01hQ04zYWpIYU1qVG5VdWFrVGpnVlJqX1ZBZmt6RkJMVHVtNE1YNjVYQjhfTEdPd195QWpyZk1kX3pjR1dCZjliSWp4UEx5VVduTmtyRk0?oc=5) — eWRC results｜要確認｜2026-12-18T13:15:17+00:00 UTC｜discovery_index
 - [Levier Y. - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfX3EtZ3UtRjFTcDVTZWFfc3EwQnhSeXZGbDdGbF9ZS0FGUkh6UHB3b2R2bTJZNFk4bmliNTJWX3pIbUVnb0ZsdmFKU1hnVm10QzZub056azByYnlqMDZz?oc=5) — eWRC results｜要確認｜2026-12-18T13:59:07+00:00 UTC｜discovery_index
 - [Loureiro João - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nZ0xfdEpmQlBIa0VaTUJjQ3ZqcDVvODBiYkx3QWJNNFpPcklkdndfc1R2ZVdxc3BBNnFVTHJSY2N2c2RJOVFtRkI1VlBaX0lZeHV1N25zOUZxQklDWkJUSFFhdw?oc=5) — eWRC results｜要確認｜2026-12-18T14:07:23+00:00 UTC｜discovery_index
