@@ -1,14 +1,13 @@
 # ai | 2026-12-19 JST | 対象日と日時不明
-生成 2026-12-20T07:09:30+00:00 / 候補 318件
+生成 2026-12-20T13:03:29+00:00 / 候補 320件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
-ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:failed, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
-ページ監視の補完候補 changed https://support.claude.com/en/articles/12138966-release-notes
 
-## priority (251)
+## priority (253)
 ### services
 C0017 Advanced Account Security | OpenAI Help Center | OpenAI Help Center | 12/19 03:42 discovery_index | 見出し検索・詳細JSON参照
 C0195 Anthropic expands Claude safeguards on AI research | Reuters | 12/19 11:01 discovery_index | 見出し検索・詳細JSON参照
@@ -36,6 +35,7 @@ C0306 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0310 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0312 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0314 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0319 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0229 ChatGPT’s Skydive voice control is now on Windows | The Verge | 12/19 08:04 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 C0215 ChromeOS 158 に 4 回目のマイナーアップデート (158.0.8127.138) が展開。34 件の脆弱性を修正 | HelenTech | 12/19 12:18 article_metadata | https://helentech.jp/news-chromeos-158-4th-minor-update-security-fixes-95017
 C0016 Claude Cowork and chat are one Claude | Claude Help Center | Claude Help Center | 12/19 06:38 discovery_index | 見出し検索・詳細JSON参照
@@ -218,6 +218,7 @@ C0309 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確
 C0313 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0316 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0317 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0320 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0264 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0266 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0269 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b

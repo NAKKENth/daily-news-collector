@@ -1,14 +1,13 @@
 # ai | 2026-12-19 JST | v0.6.0 事前整理済み候補
-生成 2026-12-20T07:09:30+00:00 / 元候補 318件 / 確認単位 318件 / 監査退避 0件
+生成 2026-12-20T13:03:29+00:00 / 元候補 320件 / 確認単位 320件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-google-ai:partial/search=ok, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:ok:cap/search=ok, pc_ai-reuters-ai:partial:cap/search=ok, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
-ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:deferred/search=deferred_rate_limit, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:failed/search=failed, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
-ページ監視の補完候補 changed https://support.claude.com/en/articles/12138966-release-notes
 
-## priority (251)
+## priority (253)
 ### services
 C0017 Advanced Account Security | OpenAI Help Center | OpenAI Help Center | 12/19 03:42 discovery_index | 見出し検索・詳細JSON参照
 C0195 Anthropic expands Claude safeguards on AI research | Reuters | 12/19 11:01 discovery_index | 見出し検索・詳細JSON参照
@@ -36,6 +35,7 @@ C0306 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0310 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0312 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0314 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0319 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0229 ChatGPT’s Skydive voice control is now on Windows | The Verge | 12/19 08:04 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
 C0215 ChromeOS 158 に 4 回目のマイナーアップデート (158.0.8127.138) が展開。34 件の脆弱性を修正 | HelenTech | 12/19 12:18 article_metadata | https://helentech.jp/news-chromeos-158-4th-minor-update-security-fixes-95017
 C0016 Claude Cowork and chat are one Claude | Claude Help Center | Claude Help Center | 12/19 06:38 discovery_index | 見出し検索・詳細JSON参照
@@ -218,6 +218,7 @@ C0309 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確
 C0313 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0316 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0317 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0320 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0264 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0266 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0269 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
@@ -252,6 +253,3 @@ C0124 Gemini Helium vs. MiniMax-M4：リリースの知能・性能・料金の�
 C0127 Gemini Helium vs. Mistral 5 Nano：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
 C0122 Gemini Helium vs. Nemotron 3.5 Super VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
 C0114 Gemini Helium vs. Nova 2.0 Pro Preview：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0113 Gemini Helium vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0110 Gemini Helium vs. NVIDIA Nemotron Nano 12B v2 VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
-C0123 Gemini Helium vs. Qwen3.5 122B A10B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照

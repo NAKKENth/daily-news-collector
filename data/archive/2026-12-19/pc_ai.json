@@ -1571,7 +1571,9 @@
           "published_utc": "2026-12-18T16:11:50+00:00",
           "title": "Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai"
     },
     {
       "id": "d3a867f187603c5ff034a352",
@@ -1580,7 +1582,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134778.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Amazonにて、『Kindle本 まとめ買いキャンペーン』が行われています。Kindle本をまとめて買うと、最大15％のポイントがもらえるお得なキャンペーンとなっています。ポイント還元率は以下。 4～7冊: 5％還元 […]",
+      "description": "Amazonにて、『Kindle本 まとめ買いキャンペーン』が行われています。Kindle本をまとめて買うと、最大15％のポイントがもらえるお得なキャンペーンとなっています。ポイント還元率は以下。 ...",
       "published_utc": "2026-12-19T03:12:30+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -1597,7 +1599,11 @@
           "published_utc": "2026-12-19T03:12:30+00:00",
           "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/19",
+      "article_modified_raw": "2026/12/19",
+      "enrichment": "url_only"
     },
     {
       "id": "2b0cdd9d386539cb092548cd",
@@ -2413,7 +2419,9 @@
           "published_utc": "2026-12-18T16:05:52+00:00",
           "title": "Paradox Interactive Leans Into Generative AI and \"Refusing Has Consequences\""
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "0e728e0a7cdc20affce2c3e3",
@@ -2688,40 +2696,6 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-18T15:15:59+00:00",
           "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap"
-        }
-      ]
-    },
-    {
-      "id": "68ba71af70ff3b2698deb30b",
-      "topic": "smartphones",
-      "title": "Lofree Flow Lite 2 mechanical keyboard review: A worthy successor!",
-      "url": "https://www.notebookcheck.net/Lofree-Flow-Lite-2-mechanical-keyboard-review-A-worthy-successor.1481902.0.html",
-      "source": "Notebookcheck mobile",
-      "publisher": "Notebookcheck mobile",
-      "description": "If you’re in the market for low-profile keyboards, this one is worth considering. | Lofree did something new and unique with the Hyzen, but it went back to perfecting the basics with its Flow Lite 2. The new keyboard improves on the shortcomings of its predecessor at the same price.",
-      "published_utc": "2026-12-18T16:22:00+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/Lofree-Flow-Lite-2-mechanical-keyboard-review-A-worthy-successor.1481902.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-18T16:22:00+00:00",
-          "title": "Lofree Flow Lite 2 mechanical keyboard review: A worthy successor!"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Lofree-Flow-Lite-2-mechanical-keyboard-review-A-worthy-successor.1481902.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-18T16:22:00+00:00",
-          "title": "Lofree Flow Lite 2 mechanical keyboard review: A worthy successor!"
         }
       ]
     },
@@ -3464,7 +3438,7 @@
     {
       "id": "5bb33e7f4e3b9cee018ee01e",
       "topic": "pc",
-      "title": "Marshall Stockwell III Speaker Review",
+      "title": "Marshall Stockwell III Review",
       "url": "https://www.rtings.com/speaker/reviews/marshall/stockwell-iii",
       "source": "RTINGS Monitor",
       "publisher": "RTINGS Monitor",
@@ -3491,9 +3465,13 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-18T18:42:40+00:00",
-          "title": "Marshall Stockwell III Speaker Review"
+          "title": "Marshall Stockwell III Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-18T13:42:40-05:00",
+      "enrichment": "url_only"
     },
     {
       "id": "cf1baa4281934ae404513091",
@@ -3592,7 +3570,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134542.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Epic Games Storeにて、『プレートアップ！』(PlateUp!)が無料配布されています。 [shudoxxx] プレートアップ！ 『PlateUp!』は料理店経営ゲームだ。お客さんを席へと案内し、注文に対応 […]",
+      "description": "Epic Games Storeにて、『プレートアップ！』(PlateUp!)が無料配布されています。 プレートアップ！ 『PlateUp!』は料理店経営ゲームだ。お客さんを席へと案内し、注文に対応...",
       "published_utc": "2026-12-18T16:44:06+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -3609,7 +3587,11 @@
           "published_utc": "2026-12-18T16:44:06+00:00",
           "title": "『プレートアップ！』(PlateUp!)が無料配布中。Epic Games Storeにて。2026年12月20日AM1時まで"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/19",
+      "article_modified_raw": "2026/12/19",
+      "enrichment": "url_only"
     },
     {
       "id": "1b34d4d3f30b0621cdb88544",
@@ -8464,74 +8446,6 @@
       ]
     },
     {
-      "id": "6858243c729f3ecb31d005b7",
-      "topic": "smartphones",
-      "title": "A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review",
-      "url": "https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html",
-      "source": "Notebookcheck mobile",
-      "publisher": "Notebookcheck mobile",
-      "description": "Problematic PWM flickering. | Samsung's Galaxy Book6 Pro 14 is a slim 14-inch laptop with the powerful Intel Core Ultra X7 SoC including the Arc B390 iGPU, which makes it one of the fastest subnotebooks you can buy. The new OLED touchscreen looks great, but has a major issue with PWM flickering.",
-      "published_utc": "2026-12-19T14:26:00+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-19T14:26:00+00:00",
-          "title": "A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review"
-        },
-        {
-          "url": "https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-19T14:26:00+00:00",
-          "title": "A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review"
-        }
-      ]
-    },
-    {
-      "id": "84845a44ce2b8dd833900754",
-      "topic": "smartphones",
-      "title": "Bambu Lab S1 hands-on review: Is 3D scanning finally plug-and-play?",
-      "url": "https://www.notebookcheck.net/Bambu-Lab-S1-hands-on-review-Is-3D-scanning-finally-plug-and-play.1483397.0.html",
-      "source": "Notebookcheck mobile",
-      "publisher": "Notebookcheck mobile",
-      "description": "Bambu Lab tackles 3D scanning. | The Bambu Lab S1 is a new 3D scanner designed for ease of use and high-quality scans. It makes 3D scanning accessible even to beginners and supports Wi-Fi, though it still requires a PC and has a few drawbacks.",
-      "published_utc": "2026-12-19T13:08:00+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/Bambu-Lab-S1-hands-on-review-Is-3D-scanning-finally-plug-and-play.1483397.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-19T13:08:00+00:00",
-          "title": "Bambu Lab S1 hands-on review: Is 3D scanning finally plug-and-play?"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Bambu-Lab-S1-hands-on-review-Is-3D-scanning-finally-plug-and-play.1483397.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-19T13:08:00+00:00",
-          "title": "Bambu Lab S1 hands-on review: Is 3D scanning finally plug-and-play?"
-        }
-      ]
-    },
-    {
       "id": "c2eda992a9ca0d29a2d765b4",
       "topic": "pc",
       "title": "Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU",
@@ -9606,16 +9520,16 @@
     {
       "id": "b3d378251a67bcdd8229e6d8",
       "topic": "smartphones",
-      "title": "折りたたみスマホは「約3mmの異物」で壊れる？ 国民生活センターの警告とサムスン電子の対策",
+      "title": "折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "国民生活センターが折りたたみスマートフォンのディスプレイ破損に関するテスト結果を公表した。約3ミリの異物を挟み約2キロの荷重をかけると、約20回の開閉で画面に傷が入り表示異常が起きるという。サムスン電子ジャパン広報への取材をもとに、日常で避けるべき行動や修理・保証体制をまとめた。",
       "published_utc": "2026-12-19T04:00:00+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -9623,11 +9537,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T04:00:00+00:00",
-          "title": "折りたたみスマホは「約3mmの異物」で壊れる？ 国民生活センターの警告とサムスン電子の対策"
+          "title": "折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T13:00:00+09:00",
+      "article_modified_raw": "2026-12-19T13:31:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "df2f28821e48614b6077bd57",
@@ -9662,16 +9580,16 @@
     {
       "id": "6e5dc5ac418b05f863e9b913",
       "topic": "smartphones",
-      "title": "ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果",
+      "title": "ダイソーで550円の「Type-C充電池」は実用的か？　USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果：格安雑貨店のガジェットを試す",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "100円ショップなどの安価なガジェットを実際に試す連載。今回はダイソーにおいて550円で販売されている単3形の「Type-C充電池」を取り上げる。充電池本体にUSB Type-C端子を備えていて、ケーブルを直接挿して充電できることが特徴だ。",
       "published_utc": "2026-12-19T02:00:00+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9679,11 +9597,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T02:00:00+00:00",
-          "title": "ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果"
+          "title": "ダイソーで550円の「Type-C充電池」は実用的か？　USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果：格安雑貨店のガジェットを試す"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T11:00:00+09:00",
+      "article_modified_raw": "2026-12-19T11:00:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ebb3279d04620c6df7a95825",
@@ -9695,9 +9617,9 @@
       "description": "Xiaomiのスマートフォン「Xiaomi 15」がAmazonで販売されている。ライカと共同開発したトリプル5000万画素カメラシステムや、6.36型ディスプレイなどを搭載する。現在は15％オフの10万4000円で提供中だ。",
       "published_utc": "2026-12-19T01:00:00+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -9705,25 +9627,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news003.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T01:00:00+00:00",
           "title": "トリプル5000万画素カメラ搭載スマホ「Xiaomi 15」、Amazonで15％オフの約10万円に"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T10:00:00+09:00",
+      "article_modified_raw": "2026-12-19T10:00:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fc81e676c4d1328fd9f4dbf3",
       "topic": "smartphones",
-      "title": "ドコモ5G SAの3連続障害で浮き彫りになった完全仮想化の運用課題 「宝の持ち腐れ」だった自動復旧機能",
+      "title": "ドコモ5G SAの3連続障害で浮き彫りになった完全仮想化の運用課題　「宝の持ち腐れ」だった自動復旧機能：石野純也のMobile Eye（1/3 ページ）",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news011.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "NTTドコモの5G SAで3回連続の通信障害が発生し、最大約170万人に影響が及んだ。原因はコアネットワークのバグ改修手順の誤りや輻輳制御の不具合で、運用ノウハウの未成熟さが露呈した。完全仮想化の強みである自動復旧機能も生かせておらず、5G SA普及に向けた信頼回復が急務だ。",
       "published_utc": "2026-12-18T21:00:00+00:00",
       "date_jst": "2026-12-19",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9731,11 +9657,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/19/news011.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-18T21:00:00+00:00",
-          "title": "ドコモ5G SAの3連続障害で浮き彫りになった完全仮想化の運用課題 「宝の持ち腐れ」だった自動復旧機能"
+          "title": "ドコモ5G SAの3連続障害で浮き彫りになった完全仮想化の運用課題　「宝の持ち腐れ」だった自動復旧機能：石野純也のMobile Eye（1/3 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T06:00:00+09:00",
+      "article_modified_raw": "2026-12-19T06:00:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e863141e196fbd974e14eeb8",
@@ -9744,7 +9674,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-135005.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "AMD Software: Adrenalin Edition 26.12.1をインストールした一部のPC環境において、動画再生に不具合が発生するとの報告が出ています。 不具合概要 AMD Software: Adren […]",
+      "description": "AMD Software: Adrenalin Edition 26.12.1をインストールした一部のPC環境において、動画再生に不具合が発生するとの報告が出ています。 不具合概要 AMD Soft...",
       "published_utc": "2026-12-19T03:13:14+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -9761,7 +9691,11 @@
           "published_utc": "2026-12-19T03:13:14+00:00",
           "title": "AMD Software: Adrenalin 26.12.1、動画再生に不具合。カクついたり映像がループする。主にRadeon RX 7000 / 6000シリーズで発生か"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/19",
+      "article_modified_raw": "2026/12/19",
+      "enrichment": "url_only"
     },
     {
       "id": "5875bbb0031559d401f420e3",
@@ -9770,7 +9704,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134996.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "以前より再販が囁かれていたGeForce RTX 3070 Tiですが、中国で再販が始まりました。 [shudoxxx] Gainward GeForce RTX 3070 Ti 追风X3 OC 販売が始まったのはGai […]",
+      "description": "以前より再販が囁かれていたGeForce RTX 3070 Tiですが、中国で再販が始まりました。 Gainward GeForce RTX 3070 Ti 追风X3 OC 販売が始まったのはGai...",
       "published_utc": "2026-12-19T02:34:32+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -9787,7 +9721,11 @@
           "published_utc": "2026-12-19T02:34:32+00:00",
           "title": "中国でGeForce RTX 3070 Tiの再販が始まる。日本円換算で8万円台後半"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/19",
+      "article_modified_raw": "2026/12/19",
+      "enrichment": "url_only"
     },
     {
       "id": "002bb10e213204e269d431e0",
@@ -9826,7 +9764,7 @@
       "url": "https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r",
       "source": "StorageReview",
       "publisher": "StorageReview",
-      "description": "Supermicro announced the ASG-4116S-NU160R, a 4U Petascale all-flash server that holds 160 U.2 NVMe SSDs in top-loading drawers and is positioned to replace hard drive arrays in terms of density and power. Supermicro rates it for up to 20PB of raw capacity with 122TB drives. Seagate’s 106-bay Exos 4U106, the densest hard drive enclosure shipping, Th",
+      "description": "Supermicro Petascale 4U server holds 160 U.2 NVMe SSDs and 19.66PB of flash, 4.2 times the densest 44TB hard drive enclosure.",
       "published_utc": "2026-12-18T20:57:13+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
@@ -9843,7 +9781,11 @@
           "published_utc": "2026-12-18T20:57:13+00:00",
           "title": "Supermicro Petascale 4U Server Packs in 160 NVMe SSDs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "f5b25e5d98aaff48651d45e7",

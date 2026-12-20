@@ -140,6 +140,44 @@
       "enrichment": "article_metadata"
     },
     {
+      "id": "12b0a6ab5dd3ab36fbfec135",
+      "topic": "handhelds",
+      "title": "Lofree Flow Lite 2 mechanical keyboard review: A worthy successor!",
+      "url": "https://www.notebookcheck.net/Lofree-Flow-Lite-2-mechanical-keyboard-review-A-worthy-successor.1481902.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "A hands-on review of the Lofree Flow Lite 2 mechanical keyboard.",
+      "published_utc": "2026-12-18T16:22:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Lofree-Flow-Lite-2-mechanical-keyboard-review-A-worthy-successor.1481902.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-18T16:22:00+00:00",
+          "title": "Lofree Flow Lite 2 mechanical keyboard review: A worthy successor!"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Lofree-Flow-Lite-2-mechanical-keyboard-review-A-worthy-successor.1481902.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-18T16:22:00+00:00",
+          "title": "Lofree Flow Lite 2 mechanical keyboard review: A worthy successor!"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-18T17:22:00+01:00",
+      "article_modified_raw": "2026-12-18T17:22:01+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
       "id": "070c429844e775594178b243",
       "topic": "handhelds",
       "title": "Retroid Teases New Pocket Flip 3 Handheld Dropping In 2027",
@@ -1006,6 +1044,82 @@
           "title": "AC HUD (cos ir) 1.10.1 - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "f174be1e8338773d0df5e0e6",
+      "topic": "handhelds",
+      "title": "A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review",
+      "url": "https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "Notebookcheck review of the Samsung Galaxy Book6 Pro 14 with Core Ultra X7 358H, Arc B390 iGPU and 120 Hz OLED touchscreen.",
+      "published_utc": "2026-12-19T14:26:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-19T14:26:00+00:00",
+          "title": "A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review"
+        },
+        {
+          "url": "https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-19T14:26:00+00:00",
+          "title": "A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T15:26:00+01:00",
+      "article_modified_raw": "2026-12-19T15:26:59+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "0c397f5ba592467609863f32",
+      "topic": "handhelds",
+      "title": "Bambu Lab S1 hands-on review: Is 3D scanning finally plug-and-play?",
+      "url": "https://www.notebookcheck.net/Bambu-Lab-S1-hands-on-review-Is-3D-scanning-finally-plug-and-play.1483397.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "The Bambu Lab S1 is a capable, precise, and easy-to-use 3D scanner, but it requires fairly powerful hardware and doesn’t eliminate every barrier for beginners.",
+      "published_utc": "2026-12-19T13:08:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Bambu-Lab-S1-hands-on-review-Is-3D-scanning-finally-plug-and-play.1483397.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-19T13:08:00+00:00",
+          "title": "Bambu Lab S1 hands-on review: Is 3D scanning finally plug-and-play?"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Bambu-Lab-S1-hands-on-review-Is-3D-scanning-finally-plug-and-play.1483397.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-19T13:08:00+00:00",
+          "title": "Bambu Lab S1 hands-on review: Is 3D scanning finally plug-and-play?"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T14:08:00+01:00",
+      "article_modified_raw": "2026-12-19T14:08:53+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5243841d2fec3b0fefd17b2f",
@@ -2195,9 +2309,10 @@
     }
   ],
   "health": {
-    "partial": 6,
-    "ok": 16,
-    "empty": 10,
+    "deferred": 6,
+    "partial": 4,
+    "empty": 11,
+    "ok": 11,
     "skipped": 11,
     "manual": 4
   }

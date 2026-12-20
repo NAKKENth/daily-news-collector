@@ -1,6 +1,8 @@
-# motorsport | 2026-12-19 JST | 2026-12-20T07:09:30+00:00 | 候補のみ
+# motorsport | 2026-12-19 JST | 2026-12-20T13:03:29+00:00 | 候補のみ
 ## discovery (136)
 ### IndyCar
+C0061 Bart harrison | RACER - Racing News | 12/19 03:19 discovery_index | 見出し検索
+C0047 Bkr (brad keselowski racing) | RACER - Racing News | 12/19 01:52 discovery_index | 見出し検索
 C0083 Concord, n.c. | RACER - Racing News | 12/19 06:01 discovery_index | 見出し検索
 C0082 Defender facility | RACER - Racing News | 12/19 06:01 discovery_index | 見出し検索
 C0016 Driver News | INDYCAR.com | 12/19 01:41 discovery_index | 見出し検索

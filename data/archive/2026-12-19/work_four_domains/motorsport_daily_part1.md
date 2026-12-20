@@ -1,9 +1,9 @@
 # motorsport | 2026-12-19 JST | v0.6.0 事前整理済み候補
-生成 2026-12-20T07:09:30+00:00 / 元候補 410件 / 確認単位 407件 / 監査退避 0件
+生成 2026-12-20T13:03:29+00:00 / 元候補 410件 / 確認単位 407件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は motorsport_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） motorsport-amus:partial:cap/search=ok, motorsport-autosport-all:skipped, motorsport-autosport-web:partial:cap/search=ok, motorsport-dailysportscar:skipped, motorsport-ewrc-results:partial:cap/search=ok, motorsport-f1technical:partial/search=empty, motorsport-fia:deferred/search=deferred_budget, motorsport-fia-wec:deferred/search=deferred_budget, motorsport-formula-1-official:ok:cap/search=ok, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial/search=ok, motorsport-racefans:partial/search=ok, motorsport-racer:partial/search=ok, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial/search=ok, motorsport-super-formula-official:empty/search=empty, motorsport-wrcwings:empty
+収集補完対象（関連経路のみ） motorsport-amus:deferred/search=deferred_rate_limit, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred/search=deferred_rate_limit, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred/search=deferred_rate_limit, motorsport-ewrc-results:deferred/search=deferred_rate_limit, motorsport-f1technical:deferred/search=deferred_rate_limit, motorsport-fia:deferred/search=deferred_rate_limit, motorsport-fia-wec:partial/search=ok, motorsport-formula-1-official:deferred/search=deferred_rate_limit, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred/search=deferred_rate_limit, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred/search=deferred_rate_limit, motorsport-planetf1:deferred/search=deferred_rate_limit, motorsport-racefans:deferred/search=deferred_rate_limit, motorsport-racer:deferred/search=deferred_rate_limit, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred/search=deferred_rate_limit, motorsport-super-formula-official:deferred/search=deferred_rate_limit, motorsport-super-gt-official:deferred/search=deferred_rate_limit, motorsport-wrc-official:deferred/search=deferred_rate_limit, motorsport-wrcwings:empty
 
 ## priority (43)
 ### F1
@@ -233,7 +233,3 @@ C0155 Sternzeichen Waage: Charakter, Stärken und Fahrstil | Auto Motor und Spor
 C0152 Sternzeichen Wassermann: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/19 15:09 discovery_index | 見出し検索・詳細JSON参照
 C0158 Sternzeichen Widder: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/19 15:09 discovery_index | 見出し検索・詳細JSON参照
 C0157 Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/19 15:09 discovery_index | 見出し検索・詳細JSON参照
-C0003 The 2026 Qualifying and race head-to-heads | Formula 1 | 12/19 07:18 discovery_index | 見出し検索・詳細JSON参照
-C0043 Wegen "Temu-Defender": Land Rover verklagt BYD | Auto Motor und Sport | 12/19 00:20 discovery_index | 見出し検索・詳細JSON参照
-C0165 Wert verdreifacht: Ist der Golf GTI G60 ein Kauftipp? | Auto Motor und Sport | 12/19 18:45 discovery_index | 見出し検索・詳細JSON参照
-C0007 What makes the Abu Dhabi Grand Prix special – and why you should see it | Formula 1 | 12/19 10:23 discovery_index | 見出し検索・詳細JSON参照

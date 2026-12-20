@@ -1,6 +1,8 @@
-# motorsport | 2026-12-19 JST | 2026-12-20T07:09:30+00:00 | 候補のみ
+# motorsport | 2026-12-19 JST | 2026-12-20T13:03:29+00:00 | 候補のみ
 ## discovery (139)
 ### F1
+C0003 The 2026 Qualifying and race head-to-heads | Formula 1 | 12/19 07:18 discovery_index | 見出し検索・詳細JSON参照
+C0043 Wegen "Temu-Defender": Land Rover verklagt BYD | Auto Motor und Sport | 12/19 00:20 discovery_index | 見出し検索・詳細JSON参照
 C0165 Wert verdreifacht: Ist der Golf GTI G60 ein Kauftipp? | Auto Motor und Sport | 12/19 18:45 discovery_index | 見出し検索・詳細JSON参照
 C0007 What makes the Abu Dhabi Grand Prix special – and why you should see it | Formula 1 | 12/19 10:23 discovery_index | 見出し検索・詳細JSON参照
 C0002 When is the earliest Antonelli could win the title? | Formula 1 | 12/19 23:56 discovery_index | 見出し検索・詳細JSON参照

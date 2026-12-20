@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-19 JST | 対象日と日時不明
-生成 2026-12-20T07:09:30+00:00 / 候補 195件
+生成 2026-12-20T13:03:29+00:00 / 候補 196件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:failed, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (23)
 ### processors
@@ -35,9 +35,10 @@ C0114 AMD Software: Adrenalin 26.12.1、動画再生に不具合。カクつい�
 C0041 NVIDIA RTX Spark搭載のミニPC「ProArt GR1X」がASUSから、約1.1Lのコンパクト筐体を採用 | AKIBA PC Hotline | 12/19 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166201.html
 C0115 中国でGeForce RTX 3070 Tiの再販が始まる。日本円換算で8万円台後半 | NichePCGamer | 12/19 11:34 feed_published | https://www.nichepcgamer.com/archives/post-134996.html
 
-## direct (86)
+## direct (87)
 ### processors
 C0063 15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer | Tom’s Hardware | 12/19 06:30 feed_published | https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix
+C0196 A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review | Notebookcheck Handheld | 12/19 23:26 article_metadata | https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html
 C0123 Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight & 3-Minute Memory Test | Wccftech | 12/19 18:28 article_metadata | https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan
 C0098 Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU | Tom’s Hardware | 12/19 23:50 feed_published | https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c
 C0086 Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs — boosts Metro: Last Light to 245 FPS and beats GPU acceleration | Tom’s Hardware | 12/19 20:55 article_metadata | https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration
@@ -88,7 +89,7 @@ C0080 k-AI-nen Schimmer: KI kann keinen Spaß in Videospielen generie­ren | Com
 C0013 Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元 | NichePCGamer | 12/19 12:12 feed_published | https://www.nichepcgamer.com/archives/post-134778.html
 C0008 Linux Mint 27 Goes Wayland, Overhauls System Apps, and Officially Fixes Hibernation | TechPowerUp | 12/19 01:17 feed_published | https://www.techpowerup.com/355280/linux-mint-27-goes-wayland-overhauls-system-apps-and-officially-fixes-hibernation
 C0125 Ludicrous RAM Prices Became Beacon Of Motivation For Indie Team, Who Built A Pinball Game Simulating Thousands Of Balls Using 400MB Less Memory | Wccftech | 12/19 04:54 article_metadata | https://wccftech.com/ludicrous-ram-prices-inspire-pinbomb-400mb
-C0042 Marshall Stockwell III Speaker Review | RTINGS Monitor | 12/19 03:42 feed_published | https://www.rtings.com/speaker/reviews/marshall/stockwell-iii
+C0042 Marshall Stockwell III Review | RTINGS Monitor | 12/19 03:42 feed_published | https://www.rtings.com/speaker/reviews/marshall/stockwell-iii
 C0092 Meta vai usar conversas do Muse nos anúncios do Facebook e Instagram com o Interests | TugaTech | VideoCardz | 12/19 18:28 feed_published | https://tugatech.com.pt/t96168-meta-vai-usar-conversas-do-muse-nos-anuncios-do-facebook-e-instagram-com-o-interests
 C0064 Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing | Tom’s Hardware | 12/19 06:00 feed_published | https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028
 C0093 Microsoft antecipa criptografia pós-quântica para o fim de 2027 após avanços na IA | TugaTech | VideoCardz | 12/19 18:18 feed_published | https://tugatech.com.pt/t96165-microsoft-antecipa-criptografia-pos-quantica-para-o-fim-de-2027-apos-avancos-na-ia

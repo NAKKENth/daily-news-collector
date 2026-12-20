@@ -1,6 +1,9 @@
-# ai_daily | 2026-12-19 JST | 2026-12-20T07:09:30+00:00 | 候補のみ
-## priority (251)
+# ai_daily | 2026-12-19 JST | 2026-12-20T13:03:29+00:00 | 候補のみ
+## priority (253)
 ### plans_limits
+C0113 Gemini Helium vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0110 Gemini Helium vs. NVIDIA Nemotron Nano 12B v2 VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
+C0123 Gemini Helium vs. Qwen3.5 122B A10B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
 C0130 Gemini Helium vs. Qwen3.5 2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索・詳細JSON参照
 C0132 Gemini Helium vs. Qwen3.5 9B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索・詳細JSON参照
 C0128 Gemini Helium vs. Qwen4 35B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:09 discovery_index | 見出し検索・詳細JSON参照

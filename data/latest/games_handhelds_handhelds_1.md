@@ -1,9 +1,12 @@
-# handhelds / 2026-12-19 / 候補 1–17
+# handhelds / 2026-12-19 / 候補 1–20
 
 - [Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey](https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey) — Tom’s Hardware｜優先｜2026-12-18T15:00:00+00:00 UTC｜article_metadata
 - [Merged PR #3765: rgdds: fix dual screen detection](https://github.com/ROCKNIX/distribution/pull/3765) — ROCKNIX merged PR｜優先｜2026-12-18T23:05:51+00:00 UTC｜github_event
 - [Retroid Teases New Pocket Flip 3 Handheld Dropping In 2027](https://retrododo.com/retroid-teases-new-pocket-flip-3-handheld-dropping-in-2027) — Retro Dodo｜優先｜2026-12-18T15:04:21+00:00 UTC｜article_metadata
 - [nightly-20261219](https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261219) — ROCKNIX nightly｜優先｜2026-12-19T14:19:28+00:00 UTC｜github_event
+- [A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review](https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html) — Notebookcheck Handheld｜要確認｜2026-12-19T14:26:00+00:00 UTC｜article_metadata
+- [Bambu Lab S1 hands-on review: Is 3D scanning finally plug-and-play?](https://www.notebookcheck.net/Bambu-Lab-S1-hands-on-review-Is-3D-scanning-finally-plug-and-play.1483397.0.html) — Notebookcheck Handheld｜要確認｜2026-12-19T13:08:00+00:00 UTC｜article_metadata
+- [Lofree Flow Lite 2 mechanical keyboard review: A worthy successor!](https://www.notebookcheck.net/Lofree-Flow-Lite-2-mechanical-keyboard-review-A-worthy-successor.1481902.0.html) — Notebookcheck Handheld｜要確認｜2026-12-18T16:22:00+00:00 UTC｜article_metadata
 - [Merged PR #3755: SM7675: initial support for RG DDS](https://github.com/ROCKNIX/distribution/pull/3755) — ROCKNIX merged PR｜要確認｜2026-12-18T22:13:41+00:00 UTC｜github_event
 - [Merged PR #3766: Update kernel configs/device documentation](https://github.com/ROCKNIX/distribution/pull/3766) — ROCKNIX merged PR｜要確認｜2026-12-19T07:25:19+00:00 UTC｜github_event
 - [Retroid Pocket Flip 3 &amp; 100,000 reasons to watch // Joey&#39;s Retro Newscast](https://www.joeysretrohandhelds.com/latest-news/retroid-pocket-flip-3-100000-reasons-to-watch-joeys-retro-newscast) — Joey Retro Handhelds｜要確認｜2026-12-18T19:56:22+00:00 UTC｜article_metadata

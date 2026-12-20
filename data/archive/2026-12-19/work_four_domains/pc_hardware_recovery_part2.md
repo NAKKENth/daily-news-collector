@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-19 JST | 2026-12-20T07:09:30+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-19 JST | 2026-12-20T13:03:29+00:00 | 候補のみ
 ## discovery (363)
 ### pc_technology
 R0131 Microsoft 365 URLs and IP address ranges | Microsoft Learn | 12/16 03:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16

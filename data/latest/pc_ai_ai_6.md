@@ -1,5 +1,6 @@
 # ai / 2026-12-19 / 候補 251–300
 
+- [Response speed and usage resets in Work and Codex | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd05oRFhIejZONUwwVmt4Z0FHZWNUT2ppbkExSGFyMzJOZTZrTGp5ZUVCOV9JS2o0VTJRaDFoZXNHZnlndENUOGRuc2xrM1NTMTlkYmEtMVlXS2xsdG1MdmthWjFnTkRod3lnMmdpaHM3YW10LXRhY1RPTkVEVFFEZW5tdVh1OUZ2eWNtSXVVcnczYkVzQ3NwbERR?oc=5) — OpenAI Help｜要確認｜2026-12-19T10:18:04+00:00 UTC｜discovery_index
 - [Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnlYTUVrdnUzRm9JaVV2eHVBNHBXNXdOYllwaDZBOEd2UXg3djJ0QUVWb2MzRFVHb1NhRHdYZEhjMVg5VHZHaG5xN29FWGdBRWY4ZHh5bnJQcEtVLWl1UmVqZEtQTjRNWFJLcVloSi1PWHFENFpUTl9Gci1MOUFuLU1INzNPYy1WOEdSeVFyRE5SR0NXWUt3MnB4N0xBZktTRk9aMDliTkozQXlBUTZvUFRUSGlyQzlHMlRWN0hZUUM?oc=5) — OpenAI Help｜要確認｜2026-12-19T03:10:42+00:00 UTC｜discovery_index
 - [Save logins so Claude can sign in for you - Claude Help Center](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zMG95RzFSRlNEVGJ2RVhSMXVDWVJnN0hPVlJyNTBZblBtdTBlc1UzN0ZQSkIzbVcwbGpaMFR2d2I2N1FxYjJxaGppM1pYbDlfbkhoMktubnNQNzQ?oc=5) — Claude Help｜要確認｜2026-12-18T20:00:43+00:00 UTC｜discovery_index
 - [Save logins so Claude can sign in for you | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHcxQnZMS3VFOWVSR2xTVVd1SVBySEZEcURLcnMzbUMtSXgyLVpkMWo0WGxELUo5a0dMM1dwaFpiQWlPbmxlWkhSejdrVEYwWVZpcDhsVHU2ZC1IU2lXMGZ6R0VFdFBPN1d1MFZjMEpHWjlLY0o2dnJzNVV3RkphMEN4TTk4UGVvUTJjNk5oTFBlcHM?oc=5) — Claude Help｜要確認｜2026-12-18T20:41:16+00:00 UTC｜discovery_index
@@ -47,6 +48,5 @@
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT plan/pricing：ページ変更を観測（要差分確認）](https://chatgpt.com/pricing) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 c7edc2f50303
-- [ChatGPT plan/pricing：ページ変更を観測（要差分確認）](https://chatgpt.com/pricing) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 c7edc2f50303
-- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b

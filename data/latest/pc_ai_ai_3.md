@@ -1,5 +1,6 @@
 # ai / 2026-12-19 / 候補 101–150
 
+- [007 First Light is getting a sequel](https://www.theverge.com/entertainment/1059072/007-first-light-sequel) — The Verge｜要確認｜2026-12-18T15:18:04+00:00 UTC｜feed_published
 - [A new era of meaner, stealthier payment card skimming attacks is dawning](https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way) — Ars Technica｜要確認｜2026-12-18T17:23:52+00:00 UTC｜article_metadata
 - [AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern) — TechCrunch｜要確認｜2026-12-18T17:04:15+00:00 UTC｜article_metadata
 - [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale) — The Verge｜要確認｜2026-12-18T15:21:38+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [What Colossal didn&#8217;t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves) — TechCrunch｜要確認｜2026-12-19T01:10:18+00:00 UTC｜article_metadata
 - [WhatsApp is testing a welcome redesign of its chat bar on iOS](https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios) — 9to5Mac｜要確認｜2026-12-18T21:34:12+00:00 UTC｜feed_published
 - [a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse) — TechCrunch｜要確認｜2026-12-18T23:43:27+00:00 UTC｜article_metadata
-- [watchOS 27’s new Siri AI is an upgrade, but I changed this one setting](https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting) — 9to5Mac｜要確認｜2026-12-18T15:37:47+00:00 UTC｜feed_published

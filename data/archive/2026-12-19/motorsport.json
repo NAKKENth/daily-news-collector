@@ -1542,8 +1542,8 @@
           "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809"
     },
     {
       "id": "67c42808a27f108df505b1f5",
@@ -1571,8 +1571,8 @@
           "title": "Cadillac opens factory for F1 2030 V8 engines"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "ef7f2e8d8a56416b88bd5290",
@@ -5434,8 +5434,8 @@
           "title": "ゼネラスモーターズ／GM、F1用パワーユニットを開発・製造する巨大施設を開設「米国製ワークスチームの野望に重要な要素」"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883836"
     },
     {
       "id": "38805e55d4f071947f3489f5",
@@ -5462,8 +5462,8 @@
           "title": "フェラーリ代表電撃退任。バスールが沈黙破る「才能と情熱を持った人々と働けて光栄だった」"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-exit-with-message-to-tifosi/10883835"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "bef1ff58f6d212a33a19d367",
