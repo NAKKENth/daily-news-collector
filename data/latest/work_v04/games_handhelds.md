@@ -1,6 +1,6 @@
 # games_handhelds preflight v0.4 | 2026-12-19 JST
-生成: 2026-12-20T01:13:44+00:00
-候補 81行 / 見出しグループ 76 / 同一見出し整理 5行。候補のみ。
+生成: 2026-12-20T07:09:30+00:00
+候補 82行 / 見出しグループ 77 / 同一見出し整理 5行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
@@ -20,7 +20,7 @@ C0047 Merged PR #20237: Clans: fix double increment | RPCS3/rpcs3 | 12/19 21:20 
 C0018 xbased 1.3.10 | crazyriddler/xbased | 12/19 04:29 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.3.10
 ### handhelds
 C0005 Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey | Tom’s Hardware | 12/19 00:00 article_metadata | https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey
-C0081 ANBERNIC RG 47G1（Coming Soon） | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg-47g1
+C0082 ANBERNIC RG 47G1（Coming Soon） | ANBERNIC | 日時不明 unknown | https://anbernic.com/products/rg-47g1
 C0045 Merged PR #3765: rgdds: fix dual screen detection | ROCKNIX/distribution | 12/19 08:05 github_event | https://github.com/ROCKNIX/distribution/pull/3765
 C0038 nightly-20261219 | ROCKNIX/distribution-nightly | 12/19 23:19 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261219
 C0039 Retroid Pocket Flip 3 & 100,000 reasons to watch // Joey's Retro Newscast | Joey Retro Handhelds | 12/19 04:56 article_metadata | https://www.joeysretrohandhelds.com/latest-news/retroid-pocket-flip-3-100000-reasons-to-watch-joeys-retro-newscast
@@ -42,7 +42,7 @@ C0007 nightly-20261218 | ROCKNIX/distribution-nightly | 12/19 02:46 github_event
 ### peripherals
 C0023 Fanatec’s PlayStation Wheels Are at the Lowest Prices We’ve Seen All Year | GTPlanet | 12/19 08:00 article_metadata | https://www.gtplanet.net/fanatecs-playstation-wheels-are-at-the-lowest-prices-weve-seen-all-year-20261218
 
-## discovery (51)
+## discovery (52)
 ### racing_games
 C0068 A rare and cursed Total War: Warhammer 3 item, bashier Blood Knights and a smaller file size are all here in the latest patch | Steam | 12/19 01:58 discovery_index | 3候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:1a298f4b140c
 C0028 Monsanto International Circuit 1.0 | overtake.gg | 12/19 08:26 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:1cc7c2e64b28
@@ -74,6 +74,7 @@ C0016 North Dakota: Settlements | Steam | 12/19 01:00 discovery_index | 見出�
 C0056 Notícias de curadores em destaque | Steam | 12/19 04:08 discovery_index | 見出し検索
 C0079 On The Radio! 1.0 | overtake.gg | 12/19 20:28 discovery_index | 見出し検索
 C0033 over the hill Adds Wheel Support & Hood Camera in New Winter Update | overtake.gg | 12/19 20:00 discovery_index | 見出し検索
+C0081 PEUGEOT 1.6L 16V 206/106/SAXO gr.A 1.0 | overtake.gg | 12/19 09:43 discovery_index | 見出し検索
 C0001 PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.5 | overtake.gg | 12/19 03:29 discovery_index | 見出し検索
 C0024 Red Flag: Into the Pits 1.6.0 | overtake.gg | 12/19 04:04 discovery_index | 見出し検索
 C0076 Resources by apexiq | overtake.gg | 12/19 17:15 discovery_index | 見出し検索

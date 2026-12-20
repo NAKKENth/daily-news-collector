@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-18 / 候補 1–22
+# other_motorsport / 2026-12-18 / 候補 1–23
 
 - [Project Rally One unveils line-up for Monte Carlo](https://www.autosport.com/wrc/news/project-rally-one-monte-carlo-drivers/10883528) — Autosport all｜要確認｜2026-12-17T16:19:00+00:00 UTC｜feed_published
 - [2027年KYOJO CUPのトヨタ／GRラインアップ発表。“女王”斎藤愛未が継続、佐藤こころはF1アカデミーと両立へ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4S0F6RWNlQkpuNWxLRHVjbnhON1VSM0NkNjZMTk03Z1Zwc0hJeDZYUHRWZTB6TFQ4ZVJfREh6cURRQUVudFZfT3YtV1FicGM?oc=5) — AUTOSPORT web｜要確認｜2026-12-18T03:33:00+00:00 UTC｜discovery_index
@@ -8,6 +8,7 @@
 - [PUカスタマー1チーム制限案で、注目集まるメルセデスの選択。マクラーレンは契約維持に自信 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5iOFh0R2hfS0Q1dXdkQlo3WktKNWN1bE82aFhaUWtyTkFTZ3VCaWtDa1BRN1hucnc5WGtmWFJScklwYmp6WW1r?oc=5) — AUTOSPORT web｜要確認｜2026-12-17T23:08:00+00:00 UTC｜discovery_index
 - [SDG Team HARC-PRO.Hondaが2027年の全日本ロード参戦体制を発表 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qWHhtWXF6aGJQYXR6Mk8yczZLbHpVMFFwT3BUejEzSkZ4UDVaOVZpbEotTWFXTk5FUGJ4cE41bUV2a1RfMGhtbnln?oc=5) — AUTOSPORT web｜要確認｜2026-12-18T06:14:00+00:00 UTC｜discovery_index
 - [TR TEAM KeePer CERUMO、2027年も大湯都史樹／小林利徠斗のコンビでチャンピオンを目指す - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBNcmVOaWFHQWM0bHRHSERveC1zZU5nSjQ0Y0liS3lBYk9SX2FHRzg3cGc3RnM3NktuZjA1ek9pMkVZMmFKNV9GeGJiZlVJZw?oc=5) — AUTOSPORT web｜要確認｜2026-12-18T08:27:00+00:00 UTC｜discovery_index
+- [TR TEAM SARD ニュース - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE80LUVHUnFkMWl2OWJoaUUyblh6andtR0YyUWx6aUotQXNicHFheVdZNVltaGRmdDdHYzBPTEhha2ZxRkU2bTVrWkpLeUJFTGc?oc=5) — AUTOSPORT web｜要確認｜2026-12-18T14:54:39+00:00 UTC｜discovery_index
 - [「開幕仕様は安定して走るスペック」ホンダ／HRCのF1プロジェクト総責任者・深尾LPLが語るPUの課題と“前年と異なる方針” - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE81b2hJZWVVM1ZrOXhIQ2VBUG1RLS1FbnBjY09aWm1FUVFsVTNZbHF1MU5lbkMzYURXN3hWaEtiZXM1QVhZODBz?oc=5) — AUTOSPORT web｜要確認｜2026-12-18T08:53:00+00:00 UTC｜discovery_index
 - [ウイリアムズF1、ブラウニングのリザーブドライバー留任を発表。2027年ドライバーラインアップに変更なし - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE16d0lLOUh1YUU2WnpxZlpnUDZobTV1N0J2UmFQblBybU5WM1FtSkhFRnFDdS1sbmpzTFNkdU51Q0Q1VUVqa1BJ?oc=5) — AUTOSPORT web｜要確認｜2026-12-18T02:50:00+00:00 UTC｜discovery_index
 - [スバル、BRZ『Cup Car Basic』改良モデルを発表。2027年新設のATクラスに対応する6速AT仕様を追加 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJaTBZSTJxNE40OHoyODk4WWxWeTBQSG9xV2tncVh2c2FGM1dSWHNqazZBWFNVblBPNTRfTEE0ZjB6MWxZT3E0WElpWThNbzQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-18T07:38:00+00:00 UTC｜discovery_index

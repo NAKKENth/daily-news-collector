@@ -33,6 +33,32 @@
       "prerelease": true
     },
     {
+      "id": "f1947e04319404d610cba9cf",
+      "topic": "racing_games",
+      "title": "Setup Assistant 1.29.9 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnUF8wS0ZJT2s2SzBEZUlueHZuSnl1WG44YVNvMUFRLVZaQ2hOY3VKWEw3VWN5ZWxDWkhYQ1ZBSGdZSVRIX1FVenowbm9LQlliazBqblFpbncySXhVM1owN3dlWUw1WUE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Setup Assistant 1.29.9 overtake.gg",
+      "published_utc": "2026-12-18T10:43:07+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnUF8wS0ZJT2s2SzBEZUlueHZuSnl1WG44YVNvMUFRLVZaQ2hOY3VKWEw3VWN5ZWxDWkhYQ1ZBSGdZSVRIX1FVenowbm9LQlliazBqblFpbncySXhVM1owN3dlWUw1WUE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T10:43:07+00:00",
+          "title": "Setup Assistant 1.29.9 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "e8306384c1b61bbbeed09512",
       "topic": "racing_games",
       "title": "Free Roam Gas Stations 1.05 - overtake.gg",
@@ -191,12 +217,12 @@
     {
       "id": "17483341e87c4e224756a05a",
       "topic": "racing_games",
-      "title": "Multi Function Display v0.2 - overtake.gg",
+      "title": "Multi Function Display v0.4 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ramlzd2hNRkFtS29vR1VVdkZEWWFNaGYxNUxta2h0ZGluc3BTczV4WUZ3QzZicVNGQ3h2Y3R6dmxZdWMwbTN3ZWhTOTBYNGRZQW1LdkxnSUc2ZVdjdThyYldaYkZkTVJscnYwdXFuQ0M?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Multi Function Display v0.2 overtake.gg",
-      "published_utc": "2026-12-17T15:08:32+00:00",
+      "description": "Multi Function Display v0.4 overtake.gg",
+      "published_utc": "2026-12-17T15:31:57+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -209,8 +235,8 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:08:32+00:00",
-          "title": "Multi Function Display v0.2 - overtake.gg"
+          "published_utc": "2026-12-17T15:31:57+00:00",
+          "title": "Multi Function Display v0.4 - overtake.gg"
         }
       ]
     },
@@ -583,32 +609,6 @@
       "article_published_raw": "2026-12-17T14:09:36-05:00",
       "article_modified_raw": "2026-12-17T14:12:09-05:00",
       "enrichment": "article_metadata"
-    },
-    {
-      "id": "ce85777be69c41eb9f0db251",
-      "topic": "racing_games",
-      "title": "Christmas Classic F1 Saturday (1974) - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JZXBBWTI4OE9ZSUZidUlaQUtCTGxLU1ktcDNwM2lRMlNadTJidWVjSTZBQU9zTkQtZzhSU24wY3dsajNVaGFBYVIwbmFGMVMyc3gybm4zcThyUnFfZWNIa0dHTUctbEM2dWNhX2p2aU05ZjljNVJoQjdVWlhSdDg?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Christmas Classic F1 Saturday (1974) overtake.gg",
-      "published_utc": "2026-12-17T19:14:17+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JZXBBWTI4OE9ZSUZidUlaQUtCTGxLU1ktcDNwM2lRMlNadTJidWVjSTZBQU9zTkQtZzhSU24wY3dsajNVaGFBYVIwbmFGMVMyc3gybm4zcThyUnFfZWNIa0dHTUctbEM2dWNhX2p2aU05ZjljNVJoQjdVWlhSdDg?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T19:14:17+00:00",
-          "title": "Christmas Classic F1 Saturday (1974) - overtake.gg"
-        }
-      ]
     },
     {
       "id": "9e8bb191a2018345703432a3",
@@ -2872,6 +2872,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T22:55:16+00:00",
           "title": "Resources by DaBlueNinja188 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a9c53521d6a99b3f390c37e9",
+      "topic": "racing_games",
+      "title": "Resources by Pzyummer - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nN0llaVVFckNRV2UteWZXUjhZTHVkYTE2WTdvRURsci1RMlQ3c1cwUk4zcXlNOFFHVWJOWU9hX241bUVnZkRVNUYyLTdQbVJmSGJ1b2dSakxFZW5vWkVXN3R2T3FZaXRXc2tB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Resources by Pzyummer overtake.gg",
+      "published_utc": "2026-12-17T19:05:19+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nN0llaVVFckNRV2UteWZXUjhZTHVkYTE2WTdvRURsci1RMlQ3c1cwUk4zcXlNOFFHVWJOWU9hX241bUVnZkRVNUYyLTdQbVJmSGJ1b2dSakxFZW5vWkVXN3R2T3FZaXRXc2tB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T19:05:19+00:00",
+          "title": "Resources by Pzyummer - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "06ac211623e68b6f9ba35e0d",
+      "topic": "racing_games",
+      "title": "Super GT - ARTA Mugen - GT500 - Sakura Prestige-GT Class 1 2026 2.01 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0NucDUzMGFYand1R1JFb3BiLU93Nzd4bC1USDZpNmVjd05TRk9XeU9zS2JIYXZpWEYwaEZ6dThFbGJhbW1iRm9jNFFTU01Vbk02Y0JDcDdtNHpkZjdtYjRSRExUZGRxU21jRENtUG1UdFpuSzBKdVNuWG8zWUk1Y1RkcmpmZ0xIQ1A5MWNEMlVtblMtbm8zZUM1TTRtbTd5a3MxRjF3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Super GT - ARTA Mugen - GT500 - Sakura Prestige-GT Class 1 2026 2.01 overtake.gg",
+      "published_utc": "2026-12-18T11:20:33+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV0NucDUzMGFYand1R1JFb3BiLU93Nzd4bC1USDZpNmVjd05TRk9XeU9zS2JIYXZpWEYwaEZ6dThFbGJhbW1iRm9jNFFTU01Vbk02Y0JDcDdtNHpkZjdtYjRSRExUZGRxU21jRENtUG1UdFpuSzBKdVNuWG8zWUk1Y1RkcmpmZ0xIQ1A5MWNEMlVtblMtbm8zZUM1TTRtbTd5a3MxRjF3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T11:20:33+00:00",
+          "title": "Super GT - ARTA Mugen - GT500 - Sakura Prestige-GT Class 1 2026 2.01 - overtake.gg"
         }
       ]
     }

@@ -1,5 +1,7 @@
-# wired / 2026-12-17 / 候補 51–70
+# wired / 2026-12-17 / 候補 51–72
 
+- [Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide - Head-Fi.org](https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWFOdktVSTh1Y2w2U1BrTVRmdTBQNlNKOFVCbnNndUhJeWxja3puN3Bjd256M2htVk9YaTFNelZKSlI3Vkt4c24wMEd2WTQ5NW44TUdMRG5abFlya25JUjhtOGhsY2YtX3g4cEY3Vk1rRmRoLWZiR09ZUW9wVk1sTXA4U2VScU9MM1pjaGZJUFQ5TmtrRmYtUkRFWkpha3ZTc3VmWlFDRWVIOVNESGYzSmxrOWtOWFpTWG9WVUFRcFlhTzU3V05j?oc=5) — Head-Fi｜要確認｜2026-12-17T14:34:28+00:00 UTC｜discovery_index｜同一話題候補 776b401ebf9a
+- [Register - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-16T16:59:17+00:00 UTC｜discovery_index
 - [Reviews - Linsoul Audio](https://news.google.com/rss/articles/CBMiTkFVX3lxTE84V0dwMEtaT2d3X0lwbnBlV2dfVTE2RHk0SGhxeFZkMURSQXJYVnJYNG55dzBkX0IwTUxaMl9DcFJYaXBaYkxNbnVSRzhNdw?oc=5) — Linsoul｜要確認｜2026-12-17T08:00:00+00:00 UTC｜discovery_index
 - [Schiit (HappenedStammtisch) Thread - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3Vfemx6QlkwVm9NSDlhMEREU0txOWJScFZVd3JrTkJqYTJxTER4MVRvU3Y4ZHZzMzNFazVJVGlWdzlFcGQ0dG5rZkZaUGxaVkx4dFNiM1ZHdVR2Uy0wUG9qdFdzcEJuQmhzVjJFcVVpNWM5ZmNkdTlOMmYyZW9oMWtlU0RZTGcwMGJ6UFJR?oc=5) — Head-Fi｜要確認｜2026-12-17T08:04:40+00:00 UTC｜discovery_index
 - [Schiit Bifrost 3 - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMieEFVX3lxTE5kU1JZSWJ2NzVnS0ZSZFpyNnpjZTdyMElDZGFINDlMZ0VtUjgxYzVFTzZGbW5pT2QxaVN4NUtDU2dLVWIwdndUVm1vdVlWSTR3dlRvdnVjUHJnb2E0ek5CaTBySVBQWFVKNjdLQ0lFMnZmNC1Qb2ktdw?oc=5) — Head-Fi｜要確認｜2026-12-16T15:40:00+00:00 UTC｜discovery_index

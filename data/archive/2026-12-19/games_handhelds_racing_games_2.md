@@ -1,5 +1,6 @@
-# racing_games / 2026-12-19 / 候補 51–54
+# racing_games / 2026-12-19 / 候補 51–55
 
+- [Vita Corsa – Career Mod 0.7.3 - overtake.gg](https://news.google.com/rss/articles/CBMifEFVX3lxTE44X21XNi1sUzJNSjZUc1R6ZmVwWGhhOTQ0a29jYld4alRjbk1FQTdEYm9FSUtGaDlVdVZ5RkI1eWM1TUk2aHlsMGpsZkh6Y2d2b3VQV0F0ZUpOZjZaOUdwLThRTkVLdVlVYVBfN085QXlPS3VPb1RZb1Vob1I?oc=5) — OverTake｜要確認｜2026-12-18T18:17:02+00:00 UTC｜discovery_index
 - [WorldGrid Expansion 2026-12-18 - overtake.gg](https://news.google.com/rss/articles/CBMibEFVX3lxTE5RTkNiU2VfWFlacldtMmtySTdrS0g2SDRDeU82R2ZucnljcVZtb0VIbXZVRDhTdk9rUnE3WUVpS1RydFNHVXUzQXpYRUltYUZUZmVWbkJLRlVQUHVrbUdUN0xjRVZyUmlrUzNfWA?oc=5) — OverTake｜要確認｜2026-12-18T18:58:36+00:00 UTC｜discovery_index
 - [over the hill Adds Wheel Support & Hood Camera in New Winter Update - overtake.gg](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSEREM05pMTk2NHJ5bGJ0a2NUUmc2ekdpSmtyT2dhS0xZNHUtUUlkbXFTaW43TnBIc3hpRFpMUF9WWFJJTkF5QVZGTkF4Y1BQRFZCUThaUjdmZmNjNTVhV2xyNzFxeUpnX2N6NHlpYVQxcS1LT0hNYXF1a3ItUUJIRmtMTnI1TmltamoxbzR3alRPODUtZGN5WjI0ZjdNRUE2TkE?oc=5) — OverTake｜要確認｜2026-12-19T11:00:19+00:00 UTC｜discovery_index
 - [Škoda Fabia RS Rally2 - Škoda Motorsport 2026 Celebration v1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNek5QYlFLUmtVdnMxNy03ZFlja2VoV055T2l3V084WmVVUlc5eENQYXVqLXRqXzl1Xy1lcy1nYTViVXZfaHdfamZULVhCdVRUN1JEb3k4bElRVjBKZGFUMXJCX053LWxvNWRFSHhRdGVjMmphZXNLZHNmV042TkRZZW9VaW50T2pKbXc1VnIyRzJpNWtnV2d6LU9heWpHcHBKaWoxakRqXzFIdw?oc=5) — OverTake｜要確認｜2026-12-18T23:29:37+00:00 UTC｜discovery_index

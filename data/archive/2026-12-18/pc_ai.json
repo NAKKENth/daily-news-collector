@@ -117,7 +117,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T01:10:41+00:00",
+      "published_utc": "2026-12-18T05:15:28+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -130,7 +130,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T01:10:41+00:00",
+          "published_utc": "2026-12-18T05:15:28+00:00",
           "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -158,32 +158,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T19:23:51+00:00",
           "title": "Using ChatGPT for accounting work | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "6c1b62b4b3d2c74c4873d378",
-      "topic": "ai",
-      "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWtUc05MdGdDeks3Tm1XTjVXcE1JTkhxdENHc1lCTGlGQXJZbGJUNGUwdVdqVWhqaHBkMTk0WmU3a2xQQllmN29SUHBMbXpPUlVXaTNlWDJyWk5LX29rRjBZR091T012QzBjM3otZnRTdTlQLVRuZ0xGYVNEcEx3RjJva2R1NndRTGlZTVZuU3k4azhqR3VkS2txUEtPS1pzN2V1eFJSMEc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T19:04:44+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSWtUc05MdGdDeks3Tm1XTjVXcE1JTkhxdENHc1lCTGlGQXJZbGJUNGUwdVdqVWhqaHBkMTk0WmU3a2xQQllmN29SUHBMbXpPUlVXaTNlWDJyWk5LX29rRjBZR091T012QzBjM3otZnRTdTlQLVRuZ0xGYVNEcEx3RjJva2R1NndRTGlZTVZuU3k4azhqR3VkS2txUEtPS1pzN2V1eFJSMEc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T19:04:44+00:00",
-          "title": "Why does ChatGPT say “Context window full” or “Chat memory full”? | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -370,32 +344,6 @@
       ]
     },
     {
-      "id": "048704cef30e565495385595",
-      "topic": "ai",
-      "title": "Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OaXFlekxiYk1nMWJRelNPLUVCd3pvOFhMRUFmUXJudGJ6OWhPNno5OW5pYlk1UXhhMXdzRDNTaElreWM3VmtXZzBBZlF5Tzh5cV9IV25VUkt6OTFzZVI3dnlma18yV1ItcmJRbTdMWFVOR2QzeEd3aUlZVTQ0cm8?oc=5",
-      "source": "OpenAI",
-      "publisher": "OpenAI Help Center",
-      "description": "Using locked chats in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T23:26:25+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OaXFlekxiYk1nMWJRelNPLUVCd3pvOFhMRUFmUXJudGJ6OWhPNno5OW5pYlk1UXhhMXdzRDNTaElreWM3VmtXZzBBZlF5Tzh5cV9IV25VUkt6OTFzZVI3dnlma18yV1ItcmJRbTdMWFVOR2QzeEd3aUlZVTQ0cm8?oc=5",
-          "source": "OpenAI",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T23:26:25+00:00",
-          "title": "Using locked chats in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "ffe9be854de12471daeeba23",
       "topic": "ai",
       "title": "Block files and email from Claude by sensitivity label | Claude Help Center - Claude Help Center",
@@ -496,6 +444,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T16:39:20+00:00",
           "title": "Archiving and deleting Codex chats in the ChatGPT app | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "50ba6faabdade67805abbd22",
+      "topic": "ai",
+      "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-18T05:55:36+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T05:55:36+00:00",
+          "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "97c588e1a0e707a12bd6cba4",
+      "topic": "ai",
+      "title": "Claude Code power user tips | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3hXN1c2SUVTX0hwR0RaT051T2tULXJIVjhtbDM3dDREV2FfczRrdEpuenI5S08tc29nSDNUd3NubTdPN091MnJqYlRrZkhRcjR4WVJTSzNqRU9sR1FLUFlhMmVEdS00VUp6RjR5dDNkaU0xNnZSVzM3WmN5YUVITA?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Claude Code power user tips | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-17T17:45:42+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3hXN1c2SUVTX0hwR0RaT051T2tULXJIVjhtbDM3dDREV2FfczRrdEpuenI5S08tc29nSDNUd3NubTdPN091MnJqYlRrZkhRcjR4WVJTSzNqRU9sR1FLUFlhMmVEdS00VUp6RjR5dDNkaU0xNnZSVzM3WmN5YUVITA?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T17:45:42+00:00",
+          "title": "Claude Code power user tips | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -630,32 +630,6 @@
       ]
     },
     {
-      "id": "d4bbb93e7a62115d7f47f983",
-      "topic": "ai",
-      "title": "Using Daybreak in Codex CLI - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yS1FrR3V3MEZnLWRqWTFsdlRsb0t3UzB3WE8wYnI1cWJJeHJETVAtT29ZRi1pbkRacm5adllOcU5GUlU5ODE1aVBsc0h5RDJaN3JCcVRKRkxYVFotM254a0V0T1cxRFB0NWVQYm5yRVg4MkhlR25WSDljUWM?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using Daybreak in Codex CLI OpenAI Help Center",
-      "published_utc": "2026-12-18T09:51:50+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yS1FrR3V3MEZnLWRqWTFsdlRsb0t3UzB3WE8wYnI1cWJJeHJETVAtT29ZRi1pbkRacm5adllOcU5GUlU5ODE1aVBsc0h5RDJaN3JCcVRKRkxYVFotM254a0V0T1cxRFB0NWVQYm5yRVg4MkhlR25WSDljUWM?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T09:51:50+00:00",
-          "title": "Using Daybreak in Codex CLI - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "448685747aae3757426adc99",
       "topic": "ai",
       "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center",
@@ -678,32 +652,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T23:48:39+00:00",
           "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "662da95a8140ee9e81006a06",
-      "topic": "ai",
-      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T05:34:17+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T05:34:17+00:00",
-          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -812,14 +760,14 @@
       ]
     },
     {
-      "id": "4517880f789206cfddab50fe",
+      "id": "f2ad6ea73349dd5f89939be2",
       "topic": "ai",
-      "title": "Intelligent UI in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53aklLZklzRkdkSjlnMTFpNHBGWjlja245U2M2NTRLQUlTaDltS3N5a1dnSVMxZnJ0RENCdTZsRmpVM1lyd19XekRIWHdRVm5aOEhINE43VEZsSU5LTlk5UC1WMFlRMzlaWFd3LTBxeUdzMmo4NVNvSzJR?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Intelligent UI in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T00:13:36+00:00",
+      "title": "Enable and use web search | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb2s2SUtnMlphMlN2bG1zVC0wWGQ2TmctOGpLdndrOWxfTzJmY0hrOHFVMVpxeXJOUEk5UUhCLTNUMnFqamFLQ3N4Mkx4Z19fUVN0QmZ3emdjMjZOQU1ubEdhZlp1VEpYUEZiYjJxcDI4MXFkRkJkbXlJaWdrUQ?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Enable and use web search | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-17T21:37:13+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -828,12 +776,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53aklLZklzRkdkSjlnMTFpNHBGWjlja245U2M2NTRLQUlTaDltS3N5a1dnSVMxZnJ0RENCdTZsRmpVM1lyd19XekRIWHdRVm5aOEhINE43VEZsSU5LTlk5UC1WMFlRMzlaWFd3LTBxeUdzMmo4NVNvSzJR?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zb2s2SUtnMlphMlN2bG1zVC0wWGQ2TmctOGpLdndrOWxfTzJmY0hrOHFVMVpxeXJOUEk5UUhCLTNUMnFqamFLQ3N4Mkx4Z19fUVN0QmZ3emdjMjZOQU1ubEdhZlp1VEpYUEZiYjJxcDI4MXFkRkJkbXlJaWdrUQ?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T00:13:36+00:00",
-          "title": "Intelligent UI in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-17T21:37:13+00:00",
+          "title": "Enable and use web search | Claude Help Center - Claude Help Center"
         }
       ]
     },
@@ -912,32 +860,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T14:29:05+00:00",
           "title": "Smartphone for AC — Your phone, your drive. 2.2.10 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "655522fe52860498f682f9f9",
-      "topic": "ai",
-      "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE82OWZTSGZNS0ltMUR3ZXRtUjVxZkt2RGlab1V4QnhkM2laODdtVW10OWxST250ZWx2RUM1aGY0dUs4b0s1Q2dBUlVqUWk5Zmc1Y0VPOU5OQU1UZzB5TkxfSzFhYUVrR2JWZjVSZldCMWI1ZUFyU0JQX05SUmozUnZuQnFiNFFJbWo0Mk9Jd0twNjRjZU5NSGhR?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T19:40:46+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE82OWZTSGZNS0ltMUR3ZXRtUjVxZkt2RGlab1V4QnhkM2laODdtVW10OWxST250ZWx2RUM1aGY0dUs4b0s1Q2dBUlVqUWk5Zmc1Y0VPOU5OQU1UZzB5TkxfSzFhYUVrR2JWZjVSZldCMWI1ZUFyU0JQX05SUmozUnZuQnFiNFFJbWo0Mk9Jd0twNjRjZU5NSGhR?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T19:40:46+00:00",
-          "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1176,6 +1098,32 @@
       ]
     },
     {
+      "id": "0033ca7acf92219f5761606d",
+      "topic": "ai",
+      "title": "How to use Shop Pay with Claude Duet | Claude Help Center - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ2syV3AyengzRzZlaVZVSkszRzJNd09vZDE5dWVqUlV6Y1ZEbzhqOHA2S1llQ0pBSERLUEowbHktUm1KSU9aQTMzT3V6VzAzTzJ6X1N3d0t2WjhLWGFaYVVyVXFVRC05b0lsMjZKRzdDNHZBWmh1X1gyeHJrZW5UYlFtT1NoT2h4OHBPVQ?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "How to use Shop Pay with Claude Duet | Claude Help Center Claude Help Center",
+      "published_utc": "2026-12-18T00:05:25+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ2syV3AyengzRzZlaVZVSkszRzJNd09vZDE5dWVqUlV6Y1ZEbzhqOHA2S1llQ0pBSERLUEowbHktUm1KSU9aQTMzT3V6VzAzTzJ6X1N3d0t2WjhLWGFaYVVyVXFVRC05b0lsMjZKRzdDNHZBWmh1X1gyeHJrZW5UYlFtT1NoT2h4OHBPVQ?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T00:05:25+00:00",
+          "title": "How to use Shop Pay with Claude Duet | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
       "id": "345d91cc3a74ea95239f7bcb",
       "topic": "pc",
       "title": "Own Word, Excel, and Access on Your PC With a Lifetime Office License for $29.97",
@@ -1395,7 +1343,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T01:06:46+00:00",
+      "published_utc": "2026-12-18T07:07:55+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1408,7 +1356,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T01:06:46+00:00",
+          "published_utc": "2026-12-18T07:07:55+00:00",
           "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1488,6 +1436,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T08:56:01+00:00",
           "title": "Ads Manager overview | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "bf73c8d9aa9a63934abd135b",
+      "topic": "ai",
+      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain Reuters",
+      "published_utc": "2026-12-18T03:24:31+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T03:24:31+00:00",
+          "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters"
         }
       ]
     },
@@ -3810,6 +3784,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T17:13:22+00:00",
           "title": "Newsweek files class action against OpenAI over AI training - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "cd06d485f61be780cfb76f0b",
+      "topic": "pc",
+      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal Reuters",
+      "published_utc": "2026-12-17T20:49:35+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T20:49:35+00:00",
+          "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal - Reuters"
         }
       ]
     },
@@ -8325,7 +8325,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say Reuters",
-      "published_utc": "2026-12-18T06:14:56+00:00",
+      "published_utc": "2026-12-18T05:34:00+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8338,7 +8338,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T06:14:56+00:00",
+          "published_utc": "2026-12-18T05:34:00+00:00",
           "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters"
         }
       ]
@@ -13156,6 +13156,32 @@
       ]
     },
     {
+      "id": "82adebd09198aa268f71a53f",
+      "topic": "ai",
+      "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike Reuters",
+      "published_utc": "2026-12-18T01:55:40+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T01:55:40+00:00",
+          "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike - Reuters"
+        }
+      ]
+    },
+    {
       "id": "5385585f9be3a6f8cf9b2373",
       "topic": "ai",
       "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters",
@@ -13777,32 +13803,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T00:15:22+00:00",
           "title": "Korzystanie ze Skydive na Macu - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "b2b573c1646d14cd2149837c",
-      "topic": "ai",
-      "title": "Managed Authorization for ChatGPT plugins | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1BpWlhManA2QVU1Q2pSM2d6YThHR0hWaFFKN0wtZ0JsRU0wbGFpellNcGs0eVZUZjhuUEVPb0pIekpFX3Vud2ZNNXlUVzAyelAxTjBSeHpCd0V5aElWa2NrS3VRZVVRUEtpXzFzYWY4SUwtVW5yQkZhWUQ4ekpTZUpPd2JfMExLZTJPUnlfaw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Managed Authorization for ChatGPT plugins | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T02:29:45+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1BpWlhManA2QVU1Q2pSM2d6YThHR0hWaFFKN0wtZ0JsRU0wbGFpellNcGs0eVZUZjhuUEVPb0pIekpFX3Vud2ZNNXlUVzAyelAxTjBSeHpCd0V5aElWa2NrS3VRZVVRUEtpXzFzYWY4SUwtVW5yQkZhWUQ4ekpTZUpPd2JfMExLZTJPUnlfaw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T02:29:45+00:00",
-          "title": "Managed Authorization for ChatGPT plugins | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -17190,6 +17190,32 @@
       ]
     },
     {
+      "id": "a8bdf1e4ea591487f9851e09",
+      "topic": "ai",
+      "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook Reuters",
+      "published_utc": "2026-12-18T11:13:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T11:13:00+00:00",
+          "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters"
+        }
+      ]
+    },
+    {
       "id": "f93327963e1f31db3e37fcc1",
       "topic": "ai",
       "title": "Utiliser Skydive sur votre Mac - OpenAI Help Center",
@@ -17239,6 +17265,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T17:53:13+00:00",
           "title": "Use quick entry with Claude Desktop on Mac | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "205d70aef63662c0aec89818",
+      "topic": "ai",
+      "title": "PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated) - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUNQN05ab0RtTV9QaWNjSjU5V2haT1o4RmtyRmVNLU5JT0FJZjh1cEp3VmZLWnJ1M1dGemIxQXdpd2tuMF8zVzJWYzNMMGEyenNGNnBMLVMyOG5YUjdiZmhtcFlpSVRmaDhmZjJtcnQ2UVdjSjI2blFpcThYV0ZaaUE3Yi1TY0J5LXZqMnh5UnB6V214T1BEU3c1OWNLcERCWEtyTlI3ZW5fUmNlUjA0cnFSbm94Zm5hcGVob3Z3SmM3QQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated) Reuters",
+      "published_utc": "2026-12-18T10:42:48+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUNQN05ab0RtTV9QaWNjSjU5V2haT1o4RmtyRmVNLU5JT0FJZjh1cEp3VmZLWnJ1M1dGemIxQXdpd2tuMF8zVzJWYzNMMGEyenNGNnBMLVMyOG5YUjdiZmhtcFlpSVRmaDhmZjJtcnQ2UVdjSjI2blFpcThYV0ZaaUE3Yi1TY0J5LXZqMnh5UnB6V214T1BEU3c1OWNLcERCWEtyTlI3ZW5fUmNlUjA0cnFSbm94Zm5hcGVob3Z3SmM3QQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T10:42:48+00:00",
+          "title": "PODCAST: Congress overrides Trump's Epstein veto, Lutnick grilled, TikTok fine (Updated) - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "203a228dd739e84f42e54a87",
+      "topic": "ai",
+      "title": "US bank stocks endure worst rout in decades as pitfalls multiply - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVBUTTBmaGh2VWFjSzZMa0VXSzBuRU95YVVkVlJkY0FvbmNDSjl0OTZrYy1LenBFNk0zbGg5cW9OdzJjNTRUWFpqaFZFY253THNxek5GSHcwUFZya2lzeFB6VU5DZDc5cXNlU1pualZ3bzI5UU9IS3BoVmE3bHhXdllfdzBSSGl3M0FkNXYzTXVWSHluR2hHR3c4Rkp3Vk1WV25yR09CODBxS3NCR2hIWA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US bank stocks endure worst rout in decades as pitfalls multiply Reuters",
+      "published_utc": "2026-12-17T17:05:26+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVBUTTBmaGh2VWFjSzZMa0VXSzBuRU95YVVkVlJkY0FvbmNDSjl0OTZrYy1LenBFNk0zbGg5cW9OdzJjNTRUWFpqaFZFY253THNxek5GSHcwUFZya2lzeFB6VU5DZDc5cXNlU1pualZ3bzI5UU9IS3BoVmE3bHhXdllfdzBSSGl3M0FkNXYzTXVWSHluR2hHR3c4Rkp3Vk1WV25yR09CODBxS3NCR2hIWA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T17:05:26+00:00",
+          "title": "US bank stocks endure worst rout in decades as pitfalls multiply - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "161ca0d12dc1cd7b8970b2de",
+      "topic": "ai",
+      "title": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein Reuters",
+      "published_utc": "2026-12-17T17:39:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0JaTkYzRHlMY1IwbkpVSXI5bkhqaDhsWThNOUQ2THVVVUVnckkxMjFRdDhGOEp2bGxBaXdEV1FhNDBVT2U3cEoxUWFPbE5qdVUyXzVRRjBSMTBQRGp4UkI4M3RHOTg2akQ3UkxPQTVJV3pEMHFaaTJsLXBmUEdyNlJtUjJ4enBNNE5RbzIxR0dRdFJieHV5UTUzZUxCM0Y0azdabGRsTzBwd0Z1WjU2Wkdn?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T17:39:00+00:00",
+          "title": "Takeaways: Republicans turn on Trump ally Lutnick, defy president over Epstein - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "1631cdc83432631a3d04be49",
+      "topic": "ai",
+      "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Micron flags pressure on chip demand from export controls, China weakness Reuters",
+      "published_utc": "2026-12-17T23:39:05+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T23:39:05+00:00",
+          "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters"
         }
       ]
     }

@@ -1,5 +1,8 @@
-# wired / 2026-12-19 / 候補 51–64
+# wired / 2026-12-19 / 候補 51–67
 
+- [UM Mason Fusang (EU only) - Head-Fi.org](https://news.google.com/rss/articles/CBMidkFVX3lxTE1YSnI0NE9NbmdhSExCZFVTWmRMcUh3X0RTY1o0cGdLN2hxSmlGRm83bWNQdTJZbGRCX21DbXlsMGRERUF1RkRVSlk5My1kRkxIX3NkNnZqMlJvUktSRFVxbmtXZHFUOU9iNWNYaTNFbFpOd3pEWWc?oc=5) — Head-Fi｜要確認｜2026-12-19T14:10:12+00:00 UTC｜discovery_index
+- [7HZ x Crinacle Zero: 2 (3.5mm with No Mic) + Tripowin Zonie (0.78mm 2p](https://www.linsoul.com/products/7hz-x-crinacle-zero-2-3-5mm-with-no-mic-tripowin-zonie-0-78mm-2pin) — Linsoul｜要確認｜日時不明 UTC｜unknown
+- [Brise Audio 2027-FUKUBUKURO-A Limited 8-Wire Silver IEM Cable](https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-a-limited-8-wire-silver) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 333279386afd
 - [Brise Audio 2027-FUKUBUKURO-B Limited 8-Wire Copper IEM Cable](https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-b-limited-8-wire-copper) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 7b217d1f21a3
 - [Brise Audio 2027-FUKUBUKURO-C AKAGANE Concept IEM Cable](https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-c-akagane-concept) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 f5bae08898eb
 - [Brise Audio 2027-FUKUBUKURO-D AKAGANE LE3 Concept IEM Cable](https://shop.musicteck.com/products/brise-audio-2027-fukubukuro-d-akagane-le3-concept) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 72046a43289b

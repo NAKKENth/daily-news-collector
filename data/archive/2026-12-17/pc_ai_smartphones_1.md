@@ -1,4 +1,4 @@
-# smartphones / 2026-12-17 / 候補 1–45
+# smartphones / 2026-12-17 / 候補 1–46
 
 - [Critical Display Failure and System Lag After ColorOS 17.0.1.201 Update – OnePlus 13s - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LRkluaEJyaGVHMTh4Z2JHanlmNVY2eDU2NWRjbnZmNlJkTm9CSkZwcFpFUVRBV2NOYUdKMU5aR0R5QmdOVFdXY0x1d05HVnB5d3FSZjNudU5wRkNuNVdUcVhCSm14MmM?oc=5) — OnePlus Audio｜優先｜2026-12-17T01:15:32+00:00 UTC｜discovery_index
 - [2027年の「ブロードバンドユニバーサルサービス料」は2.2円から6.6円に値上げ](https://www.itmedia.co.jp/mobile/articles/2612/17/news077.html) — ITmedia Mobile｜要確認｜2026-12-17T08:52:00+00:00 UTC｜feed_published
@@ -38,6 +38,7 @@
 - [薄型スマホのブームは終わった？ iPhone Airの後継が出ない中、Huaweiが「Mate 90 Air」を出せた理由](https://www.itmedia.co.jp/mobile/articles/2612/17/news006.html) — ITmedia Mobile｜要確認｜2026-12-16T21:00:00+00:00 UTC｜feed_published
 - [足の動きを知り、支援する――身体の理解から靴型歩行支援デバイスの開発へ：人を理解することから始めるモノづくり（2）（1/2 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/17/news003.html) — ITmedia Mobile｜要確認｜2026-12-16T22:00:00+00:00 UTC｜article_metadata
 - [鉄鋼材料の検査／試験方法：鉄鋼材料の基礎知識（16）（1/4 ページ）](https://monoist.itmedia.co.jp/mn/articles/2612/17/news004.html) — ITmedia Mobile｜要確認｜2026-12-17T00:00:00+00:00 UTC｜article_metadata
+- [Breakingviews - COMMENTARY: Apple’s iPhone gift will give another $2.5 trln - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGlFOWI2dHBva25qdWNabjR6VHNkdlc3cGVwanJ3eTJCY2FMeGNpRmNfTllLT21wejdtaEdjWi1LSjBHREpiSVRlU3N5ZEdzRE5uNmFYOUtNRXk3MkdlRnZrT1NpQ3N4VEZFZ2xYMHFDQXNGTE0ycVJIbWlVWUZIc0NxTGtfUnladjY0V0hlVkIxakZQY29jU19PSFBJLWVhSnROd016ZnM?oc=5) — Reuters AI｜要確認｜2026-12-17T07:03:08+00:00 UTC｜discovery_index
 - [Britain considers advising smartphone ban for under-11s - Reuters](https://news.google.com/rss/articles/CBMinwFBVV95cUxPQU4weHhQRk4tVEFfYnl3b2VkUTZPRVlIdUd2ZXRLUERUa1ozd2ZWelY2MHJibzc4eHF6YXJqZ1pOMFFhSG95NVRYbUNBb2VfdC1lNllNdTU4R1RHQXg2Rnh4SlE4dmlHVGpmamRyZzJyMmFpMU9oVFFKQlFTZl9ramRWT1RremRVSTBEYzVvd052ajlEWkNqOVhRVG1jUms?oc=5) — Reuters AI｜要確認｜2026-12-17T14:40:58+00:00 UTC｜discovery_index
 - [Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTFBKNE1FNUtFY0dNNFpqMEFaREVnLUNUaUJOOXhGeEg0Ynh6X0dDUU1YdjJvcXdNNTR3cF9VOUZfMVNfTDZ5SmYzY2FmV0o5WnEtVTlXT3BydXgwbU0yUGJQTm91YXMxX01kRXlfdE1adzY?oc=5) — TrendForce｜要確認｜2026-12-17T06:08:06+00:00 UTC｜discovery_index
 - [Google Pixel 11 Pro Fold: Price, Pros & Cons, and Is It Worth It? - Android Authority](https://news.google.com/rss/articles/CBMidEFVX3lxTE0tcWlxWWQ1VzBpdG9hU1pYRjV4MmRtcVFqQURxbmZsMDl0LVB3Qk1xbVdhcm1kUmhUbkI4dmJsS0pEUklVTGRuRVYxb2ZRQ3JReGxGV2U2eFJfZEpDYkZaNzhYMkZ4QjJlV1ZzclcwREVsczZP?oc=5) — Android Authority TWS｜要確認｜2026-12-16T16:26:42+00:00 UTC｜discovery_index

@@ -1,5 +1,6 @@
-# racing_games / 2026-12-17 / 候補 101–139
+# racing_games / 2026-12-17 / 候補 101–140
 
+- [Save 20% on Slow Roads on Steam - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMcE8yV1RrNE5BdGFwbVpxdHJsWS1PeGVVZlB2Wm9tZ2MyU282NEU4QTVJVThKLU1vLXN5XzRMWW03VVJPdG9zdjI5ZHVMWnVraEh4WFlXUDZkZjJWNWxETmJRVmg?oc=5) — Steam racing updates｜要確認｜2026-12-16T20:14:33+00:00 UTC｜discovery_index
 - [Save 30% on Wreckfest 2 on Steam - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE12alZpcU9LcWxub0lLeGUzaHFhRDNjb0VNeHgzXzIwY2Y3UlFxSDJaME1mVmV2aklSeTVfMkFfX3A4dm9ZYXh0V0pFNkZPcmZUb185d1VOdGdvWDU1RmFkMktGR0ZqZw?oc=5) — Steam racing updates｜要確認｜2026-12-17T00:13:51+00:00 UTC｜discovery_index
 - [Save 50% on Automobilista 2 on Steam - Steam](https://news.google.com/rss/articles/CBMia0FVX3lxTE9GS2xpUVlqVmNjLWpkazh5dlRJQmowOVNHRWJDck1ZaUktbHB1cjYtbXFTYWEwZGxmalRhcF9tLVlTSEVtbVozUFFzWDBqZzYyOHdTNXlBR0RlcVB2bUVUY2puS2VqdjYzd0lB?oc=5) — Steam racing updates｜要確認｜2026-12-16T21:38:48+00:00 UTC｜discovery_index
 - [Save 50% on CarX Street on Steam - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBTHI5ck11MG1yMFpKWXVlRzRUQ0RfdXdVVmw5S1c4eWtKYkVhV29pMVdtZnR2WkM5S0pseXFjdmpDNjJuQVFYZFRmWVFpRE9tLUFNdUN2d0pqNFdaaDdrYjR4T09fQQ?oc=5) — Steam racing updates｜要確認｜2026-12-16T20:14:33+00:00 UTC｜discovery_index
