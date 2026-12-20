@@ -1,6 +1,5 @@
-# handhelds / 2026-12-15 / 候補 51–74
+# handhelds / 2026-12-15 / 候補 51–73
 
-- [REANIMAL: Red Flags - Steam](https://news.google.com/rss/articles/CBMib0FVX3lxTFBzT2MybWxTZXdtSk9BX3VzSTBVbFFKWnQ1S3Z4bnk0bVB2LU1WRkJ1TU1TNjJtMFBNblRNVnlMTXdfejcyUExSSk95REg4dTdsRVNZZjhFZ0RIS1A0SXgwUUJDeHpwWmp2QVprbWRSNA?oc=5) — Valve Steam Deck｜要確認｜2026-12-15T08:00:00+00:00 UTC｜discovery_index
 - [Resident Evil 5 - Steam](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXRWt3ckRJN3BXekx5UG4wclloZlRoQ05IYnlsZlBRX1JEbmlrQlk0Qy1yZms1aW94dzdzWEFwYk1aTFFSU29SY2RTWjZSS1Rwczd4YUNvT2QzaV9QRHRiYWtxM1h6aGto?oc=5) — Valve Steam Deck｜要確認｜2026-12-14T19:02:30+00:00 UTC｜discovery_index
 - [RimWorld - Steam](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrcTRNV0d4WUpwWENYWGlRMkNfVkVTVnZhSmctZ2FuTzlfT01PRGluWjZ0V3NvenFmdnFhVWk1Q05faDZHcHMwSXFWaUNwd0FVQ2hpa2psYVNpNC1uWTdFbw?oc=5) — Valve Steam Deck｜要確認｜2026-12-14T19:23:50+00:00 UTC｜discovery_index
 - [SILENT HILL: Townfall - Steam](https://news.google.com/rss/articles/CBMickFVX3lxTFBFTkFkRHVmV3RYQWk1eUdYYWI5aURKUENXZmVWcTNjcHplUVlFekpReDFrWXZ5YWJYcTUxdlhtdF9TVTBTTzlKR1JmOXlxS09BVGlwa0k1Ymo2Y2lraXlsUXNPbnRYcVhKYndNU09UcG9Hdw?oc=5) — Valve Steam Deck｜要確認｜2026-12-14T15:26:44+00:00 UTC｜discovery_index

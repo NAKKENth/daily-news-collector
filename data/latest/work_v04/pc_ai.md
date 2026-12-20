@@ -1,562 +1,258 @@
-# pc_ai preflight v0.4 | 2026-12-19 JST
-生成: 2026-12-20T13:03:29+00:00
-候補 538行 / 見出しグループ 537 / 同一見出し整理 1行。候補のみ。
+# pc_ai preflight v0.4 | 2026-12-20 JST
+生成: 2026-12-20T19:03:52+00:00
+候補 231行 / 見出しグループ 231 / 同一見出し整理 0行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:failed, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
-ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
+収集補完対象（最新回）: pc_ai-amd:ok cap, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-microsoft-windows:deferred, pc_ai-nvidia:ok cap, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial
+ページ監視の補完候補: changed https://help.openai.com/en/articles/9624314-model-release-notes（観測は発表日時の証明ではない）
+ページ監視の補完候補: changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus（観測は発表日時の証明ではない）
 
-## priority (286)
+## priority (99)
 ### pc
-C0160 (PR) ADATA Japan Announces Chainsaw Man: Reze Arc SSD & USB Drive Collaboration | TechPowerUp | 12/19 05:19 feed_published | https://www.techpowerup.com/355948/adata-japan-announces-chainsaw-man-reze-arc-ssd-usb-drive-collaboration
-C0090 (PR) PowerColor Unveils Red Devil: The Devil Relics Radeon RX 9070 XT Edition | TechPowerUp | 12/19 01:34 feed_published | https://www.techpowerup.com/355939/powercolor-unveils-red-devil-the-devil-relics-radeon-rx-9070-xt-edition
-C0115 3連ファンクーラーを搭載したASUS ROGブランドのGeForce RTX 5070 Tiが登場、ドスパラ専売モデル | AKIBA PC Hotline | 12/19 00:25 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166238.html
-C0212 Ace Combat 8: Wings of Theve Gets a Free Demo on PC and Consoles | TechPowerUp | 12/19 08:31 feed_published | https://www.techpowerup.com/355955/ace-combat-8-wings-of-theve-gets-a-free-demo-on-pc-and-consoles
-C0299 Amazon Alexa Tablet 11 review – A budget tablet with an excellent display puts rivals under pressure | Notebookcheck mobile | 12/19 19:49 article_metadata | https://www.notebookcheck.net/Amazon-Alexa-Tablet-11-review-A-budget-tablet-with-an-excellent-display-puts-rivals-under-pressure.1483024.0.html
-C0353 AMD Software: Adrenalin 26.12.1、動画再生に不具合。カクついたり映像がループする。主にRadeon RX 7000 / 6000シリーズで発生か | NichePCGamer | 12/19 12:13 feed_published | https://www.nichepcgamer.com/archives/post-135005.html
-C0097 AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics | Tom’s Hardware | 12/19 01:45 feed_published | https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result
-C0300 Android 18 prepara ajustes de sensibilidade e zona morta contra drift em comandos | TugaTech | VideoCardz | 12/19 18:50 feed_published | https://tugatech.com.pt/t96169-android-18-prepara-ajustes-de-sensibilidade-e-zona-morta-contra-drift-em-comandos
-C0298 Another western-market laptop with a YMTC SSD: Lenovo ThinkBook 14 G10 IWC review | Notebookcheck mobile | 12/19 21:22 article_metadata | https://www.notebookcheck.net/Another-western-market-laptop-with-a-YMTC-SSD-Lenovo-ThinkBook-14-G10-IWC-review.1478350.0.html
-C0325 ASRock×OZgaming×ソフマップのゲーミングPCが登場、Ryzen 7 9800X3D/ Radeon RX 9070 XT搭載モデルをテスト | AKIBA PC Hotline | 12/19 09:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/parts_review/showcase/2165847.html
-C0305 ASUS XG Core Radeon RX 9060 XT LP custa 1.199 € com frequências reduzidas até 60% | TugaTech | VideoCardz | 12/19 18:15 feed_published | https://tugatech.com.pt/t96164-asus-xg-core-radeon-rx-9060-xt-lp-custa-1-199-eur-com-frequencias-reduzidas-ate-60
-C0213 Crowxis Brings Low-Profile Radeon RX 9050 to Japan for Around $300 | TechPowerUp | 12/19 08:07 feed_published | https://www.techpowerup.com/355954/crowxis-brings-low-profile-radeon-rx-9050-to-japan-for-around-usd-300
-C0064 GeForce RTX - NVIDIA | NVIDIA | 12/19 09:22 discovery_index | 見出し検索
-C0157 Gerüchte bestätigt: GeForce RTX 3070 Ti steht mit „neuer“ GPU wieder im Handel | ComputerBase | 12/19 04:16 article_metadata | https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909
-C0137 GPT-6.3 Astra Cracked A BitLocker Key By Sifting Through 10 Forgotten Windows Update Files After BIOS Reset Prevented A User From Accessing His Computer | Wccftech | 12/19 01:20 article_metadata | https://wccftech.com/gpt-6-3-astra-bitlocker-bios-reset
-C0355 HP ZBook Ultra G3a 16 Review: 192GB of Unified Memory With Up to 160GB for the GPU | StorageReview | 12/19 06:34 feed_published | https://www.storagereview.com/review/hp-zbook-ultra-g3a-16-review-192gb-unified-memory
-C0176 Kioxia to Acquire Toshiba's Philippine SSD Assembly Plant | TechPowerUp | 12/19 06:05 feed_published | https://www.techpowerup.com/355949/kioxia-to-acquire-toshibas-philippine-ssd-assembly-plant
-C0371 Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU | Wccftech | 12/19 22:59 article_metadata | https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu
-C0138 NVIDIA GeForce RTX 3070 Ti Returns At $544 In China, Cheaper Than RTX 5060 Ti But Pricier Than RTX 5060 | Wccftech | 12/19 00:41 article_metadata | https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060
-C0118 NVIDIA RTX Spark搭載のミニPC「ProArt GR1X」がASUSから、約1.1Lのコンパクト筐体を採用 | AKIBA PC Hotline | 12/19 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166201.html
-C0088 NVIDIA's GeForce RTX 3070 Ti Returns to Chinese Stores With Repurposed RTX 3080 Ti Dies | TechPowerUp | 12/19 03:31 feed_published | https://www.techpowerup.com/355947/nvidias-geforce-rtx-3070-ti-returns-to-chinese-stores-with-repurposed-rtx-3080-ti-dies
-C0099 Nvidia's RTX 3070 Ti is officially back from the dead in a limited run — Gainward's 'new' GPU goes on sale in China, costs more than an RTX 5060 | Tom’s Hardware | 12/19 01:20 article_metadata | https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060
-C0415 Run DeepSeek V4.1 Flash on AMD Ryzen™ AI Max PRO 400 Series Agentic PCs | AMD | 12/19 05:03 discovery_index | 見出し検索
-C0335 TCL Brings a 115-Inch SQD-Mini LED TV and a First SQD-Mini LED Monitor to CES 2027 | Hardware Busters | 12/19 23:30 article_metadata | https://hwbusters.com/news/tcl-115-inch-sqd-mini-led-tv-monitor-ces-2027
-C0354 中国でGeForce RTX 3070 Tiの再販が始まる。日本円換算で8万円台後半 | NichePCGamer | 12/19 11:34 feed_published | https://www.nichepcgamer.com/archives/post-134996.html
+C0076 AMD Adrenalin 26.12.1 Bug Makes Videos Stutter and Loop on Radeon RX 7000 Cards | TechPowerUp | 12/20 07:53 feed_published | https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards
+C0102 AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip | Tom’s Hardware | 12/20 21:50 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter
+C0043 Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz | Tom’s Hardware | 12/20 01:00 article_metadata | https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg259qwpg-ace-25-inch-oled-esports-gaming-monitor-review
+C0049 GeForce RTX 3070 Ti、中国以外でも再販されそう。少なくともドイツでは2026年12月28日に入荷 | NichePCGamer | 12/20 02:46 feed_published | https://www.nichepcgamer.com/archives/post-135021.html
+C0152 GPT-6.2 Sol vs NVIDIA Nemotron Nano 9B V2 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/20 05:54 discovery_index | 見出し検索
+C0055 HP Unveils Next-Gen EliteBook X “Intel Core Ultra Series 4” & ZBook Ultra “AMD Ryzen AI 500” Laptops: Nova Lake With Up To 85 TOPS NPU, 9600 MT/s Memory, Launches In March | Wccftech | 12/20 02:45 article_metadata | https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops
+C0148 Japanese Retailer Surprises Customers By Dropping Radeon RX 9060 XT 16 GB To Just $246, But Gets Sold Out Quickly | Wccftech | 12/20 19:04 article_metadata | https://wccftech.com/japanese-retailer-surprises-customers-by-dropping-radeon-rx-9060-xt-16-gb-to-just-246
+C0161 NAND power calculator - Micron Technology | Micron | 12/20 22:48 discovery_index | 見出し検索
+C0135 Nvidia Laptops Stuck at 210 MHz Get a Free Fix, but It Works by Ignoring the Broken Sensor | Hardware Busters | 12/20 19:08 article_metadata | https://hwbusters.com/news/nvidia-laptops-stuck-at-210-mhz-get-a-free-fix-but-it-works-by-ignoring-the-broken-sensor
+C0044 Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays | Tom’s Hardware | 12/20 00:50 article_metadata | https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays
+C0174 Topic: NVIDIA DO SOMETHING!!!!!!!! on NVIDIA #GeForce Forums | NVIDIA | 12/20 06:50 discovery_index | 見出し検索
 ### ai
-C0493 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0495 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0498 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0507 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0514 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0520 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0536 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
-C0486 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0499 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0501 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0503 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0508 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0515 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0518 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0522 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0524 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0528 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0530 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0532 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0537 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
-C0483 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0485 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0488 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0492 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0502 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0506 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0510 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0513 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0517 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0527 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0531 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0534 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0535 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0538 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
-C0482 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0484 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0487 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0491 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0494 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0496 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0497 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0500 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0505 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0512 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0516 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0519 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0523 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0526 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0529 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0533 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0509 ChatGPT plan/pricing：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://chatgpt.com/pricing | 調査束 v03:c7edc2f50303
-C0511 ChatGPT plan/pricing：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://chatgpt.com/pricing | 調査束 v03:c7edc2f50303
-C0490 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0504 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0525 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
-C0026 Advanced Account Security | OpenAI Help Center | OpenAI Help Center | 12/19 03:42 discovery_index | 見出し検索
-C0285 Anthropic expands Claude safeguards on AI research | Reuters | 12/19 11:01 discovery_index | 見出し検索
-C0172 Anthropic is pulling further ahead in LLM revenue | GSMArena | 12/19 06:21 article_metadata | https://www.gsmarena.com/anthropic_is_pulling_further_ahead_in_llm_revenue-news-75983.php
-C0337 Anthropic Is Wrecking Claude: Pretraining Blocks, Double Standards, and a Slipping Opus 5.5 | Hardware Busters | 12/19 21:55 article_metadata | https://hwbusters.com/freestyle/anthropic-wrecking-claude-pretraining-blocks-opus-5-5
-C0092 Anthropic launches Claude Quick Write and live translation | TestingCatalog | 12/19 02:46 article_metadata | https://www.testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation
-C0362 Anthropic wants to pace AI development. Wall Street is betting on acceleration. | TechCrunch | 12/19 05:48 article_metadata | https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration
-C0123 Anthropic wants to solve biology. It needs scientists’ help. | Ars Technica | 12/19 02:00 article_metadata | https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help
-C0317 Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit | 9to5Mac | 12/19 10:54 feed_published | https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit
-C0040 Astra for Law | OpenAI Help Center | OpenAI Help Center | 12/19 09:13 discovery_index | 見出し検索
-C0006 Available beta and research preview features | Claude Help Center | Claude Help Center | 12/19 02:47 discovery_index | 見出し検索
-C0034 ChatGPT Business - Single Seat Configuration | OpenAI Help Center | OpenAI Help Center | 12/19 06:49 discovery_index | 見出し検索
-C0038 ChatGPT Business plugin credit promotions | OpenAI Help Center | OpenAI Help Center | 12/19 22:55 discovery_index | 見出し検索
-C0029 ChatGPT for Financial Services | OpenAI Help Center | OpenAI Help Center | 12/19 18:29 discovery_index | 見出し検索
-C0045 ChatGPT for PowerPoint | OpenAI Help Center | OpenAI Help Center | 12/19 20:06 discovery_index | 見出し検索
-C0219 ChatGPT recebe GPT-Live-1.2 com vídeo em tempo real, partilha de ecrã e 15 novas vozes | TugaTech | VideoCardz | 12/19 08:04 feed_published | https://tugatech.com.pt/t96162-chatgpt-recebe-gpt-live-1-2-com-video-em-tempo-real-partilha-de-ecra-e-15-novas-vozes
-C0112 ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch | 9to5Mac | 12/19 01:15 feed_published | https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing
-C0478 ChatGPT’s new voice model can see, listen, and talk to you at the same time | Android Authority | 12/19 05:16 discovery_index | 見出し検索
-C0368 ChatGPT’s Skydive voice control is now on Windows | The Verge | 12/19 08:04 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
-C0345 ChromeOS 158 に 4 回目のマイナーアップデート (158.0.8127.138) が展開。34 件の脆弱性を修正 | HelenTech | 12/19 12:18 article_metadata | https://helentech.jp/news-chromeos-158-4th-minor-update-security-fixes-95017
-C0025 Claude Cowork and chat are one Claude | Claude Help Center | Claude Help Center | 12/19 06:38 discovery_index | 見出し検索
-C0028 Claude Enterprise consumption guide | Claude Help Center | Claude Help Center | 12/19 02:49 discovery_index | 見出し検索
-C0521 Claude usage limits：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
-C0011 Connecting and managing app accounts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 15:25 discovery_index | 見出し検索
-C0058 Covered Models under a Business Associate Agreement (BAA) | Claude Help Center | Claude Help Center | 12/19 08:46 discovery_index | 見出し検索
-C0054 Create a Claude profile and choose a username | Claude Help Center | Claude Help Center | 12/19 05:09 discovery_index | 見出し検索
-C0019 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/19 17:34 discovery_index | 見出し検索
-C0035 Creating campaigns for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/19 19:27 discovery_index | 見出し検索
-C0059 Cyber Verification Program Security Requirements | Claude Help Center | Claude Help Center | 12/19 10:34 discovery_index | 見出し検索
-C0005 Cyber Verification Program | Claude Help Center | Claude Help Center | 12/19 10:10 discovery_index | 見出し検索
-C0063 Data retention practices for Covered Models | Claude Help Center | Claude Help Center | 12/19 08:50 discovery_index | 見出し検索
-C0476 End of Intel Mac support for ChatGPT and Codex | OpenAI Help Center | 12/19 10:01 discovery_index | 見出し検索
-C0480 Gemini 4 Carbon vs. gpt-oss-20b：发布智能、性能与价格对比 | Artificial Analysis | 12/19 19:48 discovery_index | 見出し検索
-C0103 Gemini Helium chega ao Modo IA da Pesquisa Google para planos AI Pro e Ultra | TugaTech | VideoCardz | 12/19 02:48 feed_published | https://tugatech.com.pt/t96159-gemini-helium-chega-ao-modo-ia-da-pesquisa-google-para-planos-ai-pro-e-ultra
-C0125 Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen | Ars Technica | 12/19 01:33 article_metadata | https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option
-C0164 Gemini Helium Models - Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 02:14 discovery_index | 見出し検索
-C0259 Gemini Helium vs Amazon Ergo - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0230 Gemini Helium vs Beam 1.0 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0240 Gemini Helium vs Claude Fable 5.2 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0233 Gemini Helium vs Claude Haiku 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0261 Gemini Helium vs Claude Opus 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0253 Gemini Helium vs Claude Sonnet 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0235 Gemini Helium vs DeepSeek V4.1 Flash 1214 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0249 Gemini Helium vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0258 Gemini Helium vs Gemini 4 Argon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0236 Gemini Helium vs Gemini 4 Carbon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索
-C0166 Gemini Helium vs Gemini 4 Hydrogen - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 02:40 discovery_index | 見出し検索
-C0267 Gemini Helium vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0241 Gemini Helium vs Gemma 4 12B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0232 Gemini Helium vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0247 Gemini Helium vs Gemma 4 31B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0274 Gemini Helium vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0266 Gemini Helium vs Gemma 4 E4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0260 Gemini Helium vs GLM-5.4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0250 Gemini Helium vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0224 Gemini Helium vs GPT-6.1 Terra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索
-C0244 Gemini Helium vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0248 Gemini Helium vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0263 Gemini Helium vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:50 discovery_index | 見出し検索
-C0273 Gemini Helium vs Hermes 4 - Llama-3.1 405B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索
-C0225 Gemini Helium vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0262 Gemini Helium vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索
-C0226 Gemini Helium vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0246 Gemini Helium vs Kimi K3.1 Pro - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0234 Gemini Helium vs Ling 3.2 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0257 Gemini Helium vs MiniMax-M4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0271 Gemini Helium vs Mistral 5 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0272 Gemini Helium vs Mistral 5 Nano - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0239 Gemini Helium vs Mistral Large 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索
-C0252 Gemini Helium vs Mistral Small 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0265 Gemini Helium vs Muse Ember 1.1 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0231 Gemini Helium vs Muse Wonder - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0256 Gemini Helium vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索
-C0245 Gemini Helium vs Nova 2.0 Omni - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0243 Gemini Helium vs Nova 2.0 Pro Preview - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0270 Gemini Helium vs NVIDIA Nemotron 3 Nano 30B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:49 discovery_index | 見出し検索
-C0268 Gemini Helium vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0269 Gemini Helium vs Qwen3.5 0.8B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0255 Gemini Helium vs Qwen3.5 122B A10B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0264 Gemini Helium vs Qwen3.5 2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0238 Gemini Helium vs Qwen3.5 397B A17B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0251 Gemini Helium vs Qwen3.5 4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0229 Gemini Helium vs Qwen4 35B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0254 Gemini Helium vs Qwen4 Max - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:46 discovery_index | 見出し検索
-C0242 Gemini Helium vs Solar Mini 4.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:44 discovery_index | 見出し検索
-C0336 Gemini Helium vs Sonnet 5.5, Hydrogen, GPT-6.2 Sol, Qwen4 & DeepSeek V4.1: 13 Live Tests & Full AA v5.1 Data | Hardware Busters | 12/19 23:20 article_metadata | https://hwbusters.com/systems/gemini-helium-vs-sonnet-5-5-gpt-6-2-sol-qwen4-deepseek-benchmarks
-C0237 Gemini Helium vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 08:47 discovery_index | 見出し検索
-C0468 Gemini Helium vs. Beam 1.0：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:06 discovery_index | 見出し検索
-C0180 Gemini Helium vs. Claude Fable 5.2：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索
-C0472 Gemini Helium vs. Claude Fable 5.2：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:08 discovery_index | 見出し検索
-C0197 Gemini Helium vs. Claude Haiku 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0187 Gemini Helium vs. Claude Opus 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0386 Gemini Helium vs. Claude Opus 5.5：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:08 discovery_index | 見出し検索
-C0390 Gemini Helium vs. Claude Sonnet 5.5: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:51 discovery_index | 見出し検索
-C0190 Gemini Helium vs. Exaone 4.0 1.2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0469 Gemini Helium vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索
-C0467 Gemini Helium vs. Gemini 4 Hydrogen – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索
-C0471 Gemini Helium vs. Gemini 4 Neon：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:07 discovery_index | 見出し検索
-C0189 Gemini Helium vs. Gemma 4 12B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0202 Gemini Helium vs. Gemma 4 26B A4B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0200 Gemini Helium vs. Gemma 4 31B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索
-C0182 Gemini Helium vs. Gemma 4 E2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0391 Gemini Helium vs. Gemma 4 E4B：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:07 discovery_index | 見出し検索
-C0395 Gemini Helium vs. GLM-5.4 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索
-C0388 Gemini Helium vs. GPT-6.3 Astra: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:48 discovery_index | 見出し検索
-C0393 Gemini Helium vs. gpt-oss-120b：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:08 discovery_index | 見出し検索
-C0191 Gemini Helium vs. Grok 4.7：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索
-C0186 Gemini Helium vs. Hermes 4 - Llama-3.1 405B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0196 Gemini Helium vs. Hermes 4 - Llama-3.1 70B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索
-C0192 Gemini Helium vs. K2 Horizon 375B A23B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0389 Gemini Helium vs. Kimi K3.1 Pro: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:51 discovery_index | 見出し検索
-C0183 Gemini Helium vs. Kimi K3.1 Pro：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索
-C0195 Gemini Helium vs. MiniMax-M4：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:11 discovery_index | 見出し検索
-C0198 Gemini Helium vs. Mistral 5 Nano：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0385 Gemini Helium vs. Nemotron 3.5 Super VL: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 11:04 discovery_index | 見出し検索
-C0193 Gemini Helium vs. Nemotron 3.5 Super VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0185 Gemini Helium vs. Nova 2.0 Pro Preview：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索
-C0184 Gemini Helium vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索
-C0181 Gemini Helium vs. NVIDIA Nemotron Nano 12B v2 VL：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索
-C0392 Gemini Helium vs. NVIDIA Nemotron Nano 9B V2: comparación de lanzamientos | Artificial Analysis | 12/19 10:50 discovery_index | 見出し検索
-C0387 Gemini Helium vs. Qwen3.5 0.8B：发布智能、性能与价格对比 | Artificial Analysis | 12/19 11:07 discovery_index | 見出し検索
-C0194 Gemini Helium vs. Qwen3.5 122B A10B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索
-C0201 Gemini Helium vs. Qwen3.5 2B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:12 discovery_index | 見出し検索
-C0394 Gemini Helium vs. Qwen3.5 4B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/19 10:50 discovery_index | 見出し検索
-C0203 Gemini Helium vs. Qwen3.5 9B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0199 Gemini Helium vs. Qwen4 35B A3B：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:09 discovery_index | 見出し検索
-C0188 Gemini Helium vs. Solar Mini 4.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/19 06:13 discovery_index | 見出し検索
-C0473 Gemini Helium vs. Step 5 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 22:36 discovery_index | 見出し検索
-C0168 Gemini Helium 模型：智能、性能与价格对比 | Artificial Analysis | 12/19 02:15 discovery_index | 見出し検索
-C0167 Gemini Helium: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/19 02:54 discovery_index | 見出し検索
-C0051 Get started with 1Password for Claude | Claude Help Center | Claude Help Center | 12/19 10:53 discovery_index | 見出し検索
-C0052 Get started with Claude Compliance API integrations | Claude Help Center | Claude Help Center | 12/19 10:42 discovery_index | 見出し検索
-C0032 Get started with Claude Docs | Claude Help Center | Claude Help Center | 12/19 10:38 discovery_index | 見出し検索
-C0017 Get started with Claude Duet | Claude Help Center | Claude Help Center | 12/19 06:39 discovery_index | 見出し検索
-C0020 Getting started with Space in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 03:54 discovery_index | 見出し検索
-C0033 Gifting credits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 09:53 discovery_index | 見出し検索
-C0080 Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen | 9to5Google | 12/19 01:00 feed_published | https://9to5google.com/2026/12/18/gemini-helium
-C0292 Google introduces Gemini Helium, a faster and cheaper model for heavy workloads | GSMArena | 12/19 19:09 article_metadata | https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php
-C0105 Google lança Gemini Helium com menos 40% de tokens e abandona o nome Gemini 4 | TugaTech | VideoCardz | 12/19 01:52 feed_published | https://tugatech.com.pt/t96158-google-lanca-gemini-helium-com-menos-40-de-tokens-e-abandona-o-nome-gemini-4
-C0303 Google lança Gemini Helium: iguala o Claude Opus 5.5 por um terço do custo | TugaTech | VideoCardz | 12/19 18:26 feed_published | https://tugatech.com.pt/t96167-google-lanca-gemini-helium-iguala-o-claude-opus-5-5-por-um-terco-do-custo
-C0094 Google launches Gemini 4 Helium on Gemini apps and APIs | TestingCatalog | 12/19 02:08 article_metadata | https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis
-C0414 Google Wallet could soon let Gemini help you add new loyalty cards, gift cards, and passes | Android Authority | 12/19 02:58 discovery_index | 見出し検索
-C0346 Google チャットに「エージェント」セクションが追加。Gemini などを一括整理、ドライブ内の専用フォルダ作成も | HelenTech | 12/19 11:43 article_metadata | https://helentech.jp/news-google-chat-adds-agents-section-95009
-C0165 Google's new Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at about a third of its Cost per Task | Artificial Analysis | 12/19 02:54 discovery_index | 見出し検索
-C0030 GPT-Rosalind for life sciences research | OpenAI Help Center | OpenAI Help Center | 12/19 18:25 discovery_index | 見出し検索
-C0024 How resets work in Codex | OpenAI Help Center | OpenAI Help Center | 12/19 17:29 discovery_index | 見出し検索
-C0207 How to enable the Gemini app’s deeper Google Messages integration on Android | 9to5Google | 12/19 08:41 feed_published | https://9to5google.com/2026/12/18/gemini-integration-google-messages-android
-C0057 Install and use Claude Duet for Mac | Claude Help Center | Claude Help Center | 12/19 11:04 discovery_index | 見出し検索
-C0489 Introducing Claude Conjectures | Anthropic | 日時不明 unknown | https://www.anthropic.com/conjectures
-C0156 Introducing Gemini Helium | blog.google | 12/19 01:35 discovery_index | 見出し検索
-C0075 Luna Reserve in Codex and ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 13:12 discovery_index | 見出し検索
-C0066 Make your own home screen widgets with Claude for Android | Claude Help Center | Claude Help Center | 12/19 06:25 discovery_index | 見出し検索
-C0067 Make your own Home Screen widgets with Claude for iOS | Claude Help Center | Claude Help Center | 12/19 06:24 discovery_index | 見出し検索
-C0003 Making purchases with ChatGPT Wallet | OpenAI Help Center | OpenAI Help Center | 12/19 23:40 discovery_index | 見出し検索
-C0148 Managed Authorization for ChatGPT plugins | OpenAI Help Center | OpenAI Help Center | 12/19 16:00 discovery_index | 見出し検索
-C0065 Managing access to personal ChatGPT workspaces | OpenAI Help Center | 12/19 03:22 discovery_index | 見出し検索
-C0039 Managing ChatGPT Sites for your workspace | OpenAI Help Center | OpenAI Help Center | 12/19 02:29 discovery_index | 見出し検索
-C0014 Managing legacy Codex seats in ChatGPT Business | OpenAI Help Center | 12/19 22:48 discovery_index | 見出し検索
-C0070 Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center | OpenAI Help Center | 12/19 22:45 discovery_index | 見出し検索
-C0466 Microsoft Entra ID SSO setup | Claude Help Center | Claude Help Center | 12/19 08:59 discovery_index | 見出し検索
-C0143 Mistral 5 Flash vs. Claude Sonnet 5.5 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:50 discovery_index | 見出し検索
-C0141 Mistral 5 Flash vs. Gemini 4 Carbon – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:47 discovery_index | 見出し検索
-C0142 Mistral 5 Flash vs. Gemini 4 Hydrogen – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:50 discovery_index | 見出し検索
-C0331 Mom sues Google, says Gemini urged teen daughter to run away | Ars Technica | 12/19 06:59 article_metadata | https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away
-C0276 Monthly API credits for Max, Ultra, and Team plans | Claude Help Center | Claude Help Center | 12/19 08:43 discovery_index | 見出し検索
-C0012 Moving to the new ChatGPT desktop app | OpenAI Help Center | OpenAI Help Center | 12/19 14:00 discovery_index | 見出し検索
-C0022 Mulai dengan Claude Duet | Claude Help Center | 12/19 06:41 discovery_index | 見出し検索
-C0133 OpenAI adds live video chat to ChatGPT | TechCrunch | 12/19 01:00 article_metadata | https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt
-C0093 OpenAI launches GPT-Live-1.2 with full-duplex video | TestingCatalog | 12/19 02:32 article_metadata | https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video
-C0220 OpenAI says its researchers often can't tell what their AI tools decided, even on key choices | Reuters | 12/19 06:13 discovery_index | 見出し検索
-C0343 Pixel 向け Android 18 Beta 2 の新機能と変更点。ホームの設定刷新や先回りアシストのタイル追加など | HelenTech | 12/19 16:09 article_metadata | https://helentech.jp/news-pixel-android-18-beta-2-adds-ui-changes-new-features-95037
-C0171 Pixelated 129: Gemini, now for your face | 9to5Google | 12/19 06:45 feed_published | https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face
-C0323 Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have | 9to5Mac | 12/19 04:24 feed_published | https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex
-C0048 Respond to an Enterprise domain claim on your Claude account | Claude Help Center | Claude Help Center | 12/19 10:54 discovery_index | 見出し検索
-C0041 Response speed and usage resets in Work and Codex | OpenAI Help Center | OpenAI Help Center | 12/19 19:18 discovery_index | 見出し検索
-C0018 Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center | OpenAI Help Center | 12/19 12:10 discovery_index | 見出し検索
-C0206 Save logins so Claude can sign in for you | Claude Help Center | 12/19 05:00 discovery_index | 見出し検索
-C0470 Save logins so Claude can sign in for you | Claude Help Center | Claude Help Center | 12/19 05:41 discovery_index | 見出し検索
-C0015 Send files to connected apps and save files from them | Claude Help Center | Claude Help Center | 12/19 10:55 discovery_index | 見出し検索
-C0044 Set up and manage the new unified Claude experience for your Enterprise organization | Claude Help Center | Claude Help Center | 12/19 10:32 discovery_index | 見出し検索
-C0004 Set up and manage the new unified Claude experience for your Team organization | Claude Help Center | Claude Help Center | 12/19 10:55 discovery_index | 見出し検索
-C0049 Set up browser use in Claude Cowork for Team and Enterprise plans | Claude Help Center | Claude Help Center | 12/19 07:34 discovery_index | 見出し検索
-C0047 Set up computer use for Team and Enterprise plans | Claude Help Center | Claude Help Center | 12/19 10:30 discovery_index | 見出し検索
-C0076 Support for ChatGPT and Codex usage on personal plans | OpenAI Help Center | 12/19 06:08 discovery_index | 見出し検索
-C0031 Token-based billing for ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/19 00:26 discovery_index | 見出し検索
-C0027 Track spend by cost code with project tags | Claude Help Center | Claude Help Center | 12/19 02:58 discovery_index | 見出し検索
-C0037 Understanding card and device limits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 18:37 discovery_index | 見出し検索
-C0068 Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center | OpenAI Help Center | 12/19 16:59 discovery_index | 見出し検索
-C0477 Understanding your Claude API invoices | Claude Help Center | Claude Help Center | 12/19 08:38 discovery_index | 見出し検索
-C0043 Use Codex with Amazon Bedrock | OpenAI Help Center | 12/19 14:17 discovery_index | 見出し検索
-C0055 Use Explore to find and make your own artifacts | Claude Help Center | Claude Help Center | 12/19 05:11 discovery_index | 見出し検索
-C0078 Use quick write in Claude Desktop | Claude Help Center | Claude Help Center | 12/19 02:39 discovery_index | 見出し検索
-C0046 Use the built-in browser in Claude Cowork | Claude Help Center | Claude Help Center | 12/19 07:27 discovery_index | 見出し検索
-C0275 Use the cloud browser in Claude | Claude Help Center | 12/19 09:56 discovery_index | 見出し検索
-C0013 Using College Planner in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/19 06:32 discovery_index | 見出し検索
-C0069 Using Skydive on Mac and Windows | OpenAI Help Center | OpenAI Help Center | 12/19 06:04 discovery_index | 見出し検索
-C0042 Using the Data plugin in ChatGPT Work and Codex | OpenAI Help Center | OpenAI Help Center | 12/19 20:01 discovery_index | 見出し検索
-C0036 Using your ChatGPT plan in other apps and sites | OpenAI Help Center | OpenAI Help Center | 12/19 21:07 discovery_index | 見出し検索
-C0145 Using your dot on Apple Watch | OpenAI Help Center | OpenAI Help Center | 12/19 17:18 discovery_index | 見出し検索
-C0053 What is the Ultra plan? | Claude Help Center | Claude Help Center | 12/19 05:14 discovery_index | 見出し検索
+C0189 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0198 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0205 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0211 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0227 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0190 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0192 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0194 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0199 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0206 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0209 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0213 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0215 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0219 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0221 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0223 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0228 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0193 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0197 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0201 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0204 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0208 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0218 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0222 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0225 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0226 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0229 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0231 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0188 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0191 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0196 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0203 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0207 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0210 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0214 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0217 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0220 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0224 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0200 ChatGPT plan/pricing：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://chatgpt.com/pricing | 調査束 v03:c7edc2f50303
+C0202 ChatGPT plan/pricing：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://chatgpt.com/pricing | 調査束 v03:c7edc2f50303
+C0195 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0216 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0230 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0027 Analyze uploaded audio with Audio Understanding | OpenAI Help Center | OpenAI Help Center | 12/20 10:09 discovery_index | 見出し検索
+C0078 Anthropic bloqueia pré-treino de IA no próximo Claude Opus e gera onda de críticas | VideoCardz | 12/20 07:55 feed_published | https://tugatech.com.pt/t96189-anthropic-bloqueia-pre-treino-de-ia-no-proximo-claude-opus-e-gera-onda-de-criticas
+C0124 Anthropic lança Quick Write no Claude para ditar em apps no Windows, macOS e Linux | VideoCardz | 12/20 23:14 feed_published | https://tugatech.com.pt/t96200-anthropic-lanca-quick-write-no-claude-para-ditar-em-apps-no-windows-macos-e-linux
+C0005 API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center | OpenAI Help Center | 12/20 18:32 discovery_index | 見出し検索
+C0020 Astra for Law | OpenAI Help Center | OpenAI Help Center | 12/20 17:40 discovery_index | 見出し検索
+C0022 Bidding strategies and pricing for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/20 17:28 discovery_index | 見出し検索
+C0012 Buying and redeeming OpenAI gift cards | OpenAI Help Center | 12/20 18:16 discovery_index | 見出し検索
+C0010 ChatGPT Back to School offer for students | OpenAI Help Center | OpenAI Help Center | 12/20 17:38 discovery_index | 見出し検索
+C0017 ChatGPT Business - Single Seat Configuration | OpenAI Help Center | OpenAI Help Center | 12/20 10:27 discovery_index | 見出し検索
+C0014 ChatGPT for Financial Services | OpenAI Help Center | OpenAI Help Center | 12/20 09:53 discovery_index | 見出し検索
+C0011 ChatGPT for Word | OpenAI Help Center | OpenAI Help Center | 12/20 09:18 discovery_index | 見出し検索
+C0032 ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center | OpenAI Help Center | 12/20 12:14 discovery_index | 見出し検索
+C0212 Claude usage limits：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
+C0006 Connecting and managing app accounts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/20 03:36 discovery_index | 見出し検索
+C0007 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/20 01:41 discovery_index | 見出し検索
+C0009 Daybreak Trusted Access - troubleshooting | OpenAI Help Center | OpenAI Help Center | 12/20 17:52 discovery_index | 見出し検索
+C0037 End of Intel Mac support for ChatGPT and Codex | OpenAI Help Center | 12/20 14:49 discovery_index | 見出し検索
+C0094 Gemini 4 Argon vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/20 06:41 discovery_index | 見出し検索
+C0095 Gemini 4 Hydrogen vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/20 04:22 discovery_index | 見出し検索
+C0070 Gemini 4 Hydrogen vs. Qwen3.5 0.8B：发布智能、性能与价格对比 | Artificial Analysis | 12/20 02:21 discovery_index | 見出し検索
+C0096 Gemini 4 Neon vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/20 10:02 discovery_index | 見出し検索
+C0002 Getting started with your dot | OpenAI Help Center | OpenAI Help Center | 12/20 17:31 discovery_index | 見出し検索
+C0016 Gifting credits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/20 11:17 discovery_index | 見出し検索
+C0110 GitHub: 50 falsas correções espalham malware no OpenAI Codex e Claude Code | VideoCardz | 12/20 19:11 feed_published | https://tugatech.com.pt/t96193-github-50-falsas-correcoes-espalham-malware-no-openai-codex-e-claude-code
+C0008 How resets work in Codex | OpenAI Help Center | OpenAI Help Center | 12/20 02:33 discovery_index | 見出し検索
+C0145 Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | TechCrunch | 12/20 05:05 article_metadata | https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors
+C0003 Making purchases with ChatGPT Wallet | OpenAI Help Center | OpenAI Help Center | 12/20 06:23 discovery_index | 見出し検索
+C0030 Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center | OpenAI Help Center | 12/20 10:52 discovery_index | 見出し検索
+C0153 Muse Ember 1.1 vs Gemini 4 Argon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/20 14:35 discovery_index | 見出し検索
+C0147 OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics | The Verge | 12/20 20:59 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+C0157 OpenAI faces harsher demands from lenders, FT reports | Reuters | 12/20 21:04 discovery_index | 見出し検索
+C0060 OpenAI lança controlo por voz Skydive no Windows com acesso no Plus até 2 de janeiro | VideoCardz | 12/20 05:24 feed_published | https://tugatech.com.pt/t96182-openai-lanca-controlo-por-voz-skydive-no-windows-com-acesso-no-plus-ate-2-de-janeiro
+C0046 Perplexity for Mac can now import your Codex and Claude Code setup | 9to5Mac | 12/20 02:55 feed_published | https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code
+C0004 Setting up your business on ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/20 16:54 discovery_index | 見出し検索
+C0036 Skydive holiday promo | OpenAI Help Center | OpenAI Help Center | 12/20 14:21 discovery_index | 見出し検索
+C0015 Token-based billing for ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/20 17:19 discovery_index | 見出し検索
+C0019 Understanding card and device limits in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/20 05:52 discovery_index | 見出し検索
+C0029 Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center | OpenAI Help Center | 12/20 10:27 discovery_index | 見出し検索
+C0021 Use Codex with Amazon Bedrock | OpenAI Help Center | 12/20 01:29 discovery_index | 見出し検索
+C0018 Using Daybreak in Codex CLI | OpenAI Help Center | 12/20 13:01 discovery_index | 見出し検索
+C0035 Using Skydive on Mac and Windows | OpenAI Help Center | OpenAI Help Center | 12/20 17:20 discovery_index | 見出し検索
+C0013 Using your ChatGPT balance | OpenAI Help Center | 12/20 18:02 discovery_index | 見出し検索
+C0034 Using your dot on Apple Watch | OpenAI Help Center | OpenAI Help Center | 12/20 10:08 discovery_index | 見出し検索
 ### smartphones
-C0318 9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update | 9to5Mac | 12/19 08:46 feed_published | https://9to5mac.com/2026/12/18/daily-december-18-2026
-C0114 iOS 27.3 adds new features in six iPhone apps, details here | 9to5Mac | 12/19 00:13 feed_published | https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here
-C0321 iOS 27.3’s redesigned Apple Health app requires newer iPhone model | 9to5Mac | 12/19 05:42 feed_published | https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model
-C0108 iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more | 9to5Mac | 12/19 03:23 feed_published | https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more
-C0209 iPhone Air 2, 18 and 18e dummy units detail their design changes | GSMArena | 12/19 07:51 article_metadata | https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php
-C0158 Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review | GSMArena | 12/19 04:51 feed_published | https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php
-C0465 OnePlus 12 | ColorOS 17 Update | All App Notifications Silent (No Sound or Vibration) | OnePlus Community | 12/19 06:50 discovery_index | 見出し検索
+C0142 Huaweiが5年ぶりにサブブランドを復活 新ブランド「OSTA」の第1弾は横ワイドスマホ「O1 Pro」：山根康宏の海外モバイル探訪記 | ITmedia Mobile | 12/20 06:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html
+C0085 Huge battery Drain andDual Audio Sharing problem after coloros update in oneplus 13s | OnePlus Community | 12/20 05:07 discovery_index | 見出し検索
 
-## direct (136)
+## direct (92)
 ### pc
-C0089 (PR) Lian Li Introduces Stealth Kit With or Without an 8.8" Screen for the O11 Vision Compact | TechPowerUp | 12/19 02:36 feed_published | https://www.techpowerup.com/355945/lian-li-introduces-stealth-kit-with-or-without-an-8-8-screen-for-the-o11-vision-compact
-C0159 007 First Light Dev Promises a Sequel to Smash Hit Bond Game with a "Creative Approach" | TechPowerUp | 12/19 05:25 feed_published | https://www.techpowerup.com/355940/007-first-light-dev-promises-a-sequel-to-smash-hit-bond-game-with-a-creative-approach
-C0289 007: First Light: Sequel verspricht mehr Bond. James Bond. | ComputerBase | 12/19 19:45 article_metadata | https://www.computerbase.de/news/gaming/bond-mehr-bond-sequel-fuer-007-first-light-ist-in-arbeit.100911
-C0283 120Hz表示の27型モニターが約6千円引きで1万円ちょっと。アイリスオーヤマ製 | PC Watch | 12/19 10:38 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166290.html
-C0178 15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer | Tom’s Hardware | 12/19 06:30 feed_published | https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix
-C0324 1GbEはもう卒業！2.5GbE以上に対応した10万円以下のNASをピックアップ | AKIBA PC Hotline | 12/19 10:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2165752.html
-C0216 5万5千円値下がり。ASUSの16型Arm版Windowsノートが10万4,800円 | PC Watch | 12/19 09:37 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166283.html
-C0377 A $174 “Unbootable” RTX 4060-Powered Alienware Gaming Laptop Purchased From Facebook Marketplace Became A Steal For One Person As It Only Needed A $65 RAM Swap | Wccftech | 12/19 06:00 article_metadata | https://wccftech.com/alienware-m18-r1-174-facebook-marketplace-win
-C0290 Agenten vs. das offene Web: Reddit schottet sich ab, Wikipedia zahlt, Foren bluten aus | ComputerBase | 12/19 17:30 article_metadata | https://www.computerbase.de/artikel/netzpolitik/agenten-web-reddit-wikipedia-foren.100804
-C0339 AMD Medusa Point Hits 22 Cores in Geekbench, but Its 192 MB Cache Looks Like a Misread | Hardware Busters | 12/19 19:08 article_metadata | https://hwbusters.com/news/amd-medusa-point-hits-22-cores-in-geekbench-but-its-192-mb-cache-looks-like-a-misread
-C0104 Ataque informático à Konami Style coloca em risco dados de clientes desde 2003 | TugaTech | VideoCardz | 12/19 02:44 feed_published | https://tugatech.com.pt/t96160-ataque-informatico-a-konami-style-coloca-em-risco-dados-de-clientes-desde-2003
-C0010 Audible 3か月分4500円が297円！さらに500円分のアマギフ付き | NichePCGamer | 12/19 11:33 feed_published | https://www.nichepcgamer.com/archives/post-134114.html
-C0281 BioShock Legend Ken Levine Says AI Could Be Useful in Game Dev, But "It Has No F*cking Idea What Fun Is" | TechPowerUp | 12/19 14:01 feed_published | https://www.techpowerup.com/355951/bioshock-legend-ken-levine-says-ai-could-be-useful-in-game-dev-but-it-has-no-f-cking-idea-what-fun-is
-C0210 Call of Duty: Modern Warfare 4 Is Free to Play Until December 21, DMZ Included | TechPowerUp | 12/19 09:55 feed_published | https://www.techpowerup.com/355957/call-of-duty-modern-warfare-4-is-free-to-play-until-december-21-dmz-included
-C0376 Compute Farms Can Disguise Worn Out GPUs As Regular Second-Hand Parts That Pass FurMark; One Buyer Saved $2,000 On An RTX 4090 With A Flashlight & 3-Minute Memory Test | Wccftech | 12/19 18:28 article_metadata | https://wccftech.com/used-rtx-4090-furmark-trap-memtest-vulkan
-C0081 Cookie-Urteil: Bundesgerichtshof nimmt auch Drittan­bie­ter in die Pflicht | ComputerBase | 12/19 03:16 article_metadata | https://www.computerbase.de/news/netzpolitik/bgh-urteil-auch-drittanbieter-koennen-fuer-cookies-ohne-einwilligung-haften.100904
-C0370 Corsair’s Updated Nautilus II RS Brackets Add Retention Springs To Every Screw To Curb The Excess Pressure Linked To Coolant Leaks | Wccftech | 12/19 23:53 article_metadata | https://wccftech.com/corsair-adds-retention-springs-to-its-updated-nautilus-ii-rs-mounting-brackets
-C0308 Datendiebstahl bei mydealz: Nutzer sollten schnellst­möglich Passwörter ändern | ComputerBase | 12/19 22:45 article_metadata | https://www.computerbase.de/news/netzpolitik/datendiebstahl-bei-mydealz-angreifer-erbeutet-e-mail-adressen-und-passwort-hashes.100913
-C0314 Dune II 3D remake expands game footprint from four to 5,000 floppy disks | Tom’s Hardware | 12/19 23:00 feed_published | https://www.tomshardware.com/video-games/retro-gaming/dune-ii-3d-remake-expands-game-footprint-from-four-to-5-000-floppy-disks-thankfully-dune-20k-is-actually-a-free-7-7gb-zip-download-with-no-diskettes-required
-C0102 Epic Games Store oferece PlateUp! no PC durante 24 horas até 19 de dezembro | TugaTech | VideoCardz | 12/19 02:49 feed_published | https://tugatech.com.pt/t96161-epic-games-store-oferece-plateup-no-pc-durante-24-horas-ate-19-de-dezembro
-C0338 ESGAMING TORRENT PRO AIO Coolers Put a Vortex Lighting Effect on the Pump Head | Hardware Busters | 12/19 21:33 article_metadata | https://hwbusters.com/news/esgaming-torrent-pro-aio-liquid-coolers-vortex-pump-head
-C0294 Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership | Tom’s Hardware | 12/19 21:20 feed_published | https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community
-C0095 For the first time in 7 years, research teams unlock new superconductivity record | Tom’s Hardware | 12/19 02:45 feed_published | https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit
-C0297 Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings | Tom’s Hardware | 12/19 20:05 feed_published | https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps
-C0218 FreshBooks deixa clientes sem faturação há mais de 24 horas após ameaça de segurança | TugaTech | VideoCardz | 12/19 08:06 feed_published | https://tugatech.com.pt/t96163-freshbooks-deixa-clientes-sem-faturacao-ha-mais-de-24-horas-apos-ameaca-de-seguranca
-C0311 Gaming PC stuffed inside an outdoor air conditioning unit runs 30C cooler on the RTX 3080 GPU | Tom’s Hardware | 12/19 23:50 feed_published | https://www.tomshardware.com/pc-components/pc-cases/gaming-pc-stuffed-inside-an-outdoor-air-conditioning-unit-runs-30c-cooler-on-the-rtx-3080-gpu-intel-core-i9-14900k-cpu-temps-drop-to-20c
-C0282 GIGABYTE Teases Z990 AERO Wood for Intel Nova Lake-S | TechPowerUp | 12/19 10:45 feed_published | https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s
-C0316 Give yourself the gift of an ad-free Tom's Hardware this holiday season | Tom’s Hardware | 12/19 22:00 feed_published | https://www.tomshardware.com/gift-guides-seasonal-sales/give-yourself-the-gift-of-an-ad-free-toms-hardware-this-holiday-season-unlock-access-to-bench-deeper-stories-and-much-more-with-a-premium-subscription
-C0375 God of War Laufey Is Estimated To Be The #1 Most Pre-Ordered PlayStation 5 Game Of 2027, Despite Vocal Online Criticism | Wccftech | 12/19 21:02 article_metadata | https://wccftech.com/god-of-war-laufey-1-most-pre-ordered-playstation-5-2027
-C0291 GOG Winter Sale: Baldur’s Gate 3 zum Tiefpreis und ein Gratisspiel | ComputerBase | 12/19 16:45 article_metadata | https://www.computerbase.de/news/gaming/gog-winter-sale-baldur-s-gate-3-zum-tiefpreis-und-ein-gratisspiel.100910
-C0106 Google e Bing sem AI Overviews: extensão gratuita da EFF bloqueia resumos de IA | TugaTech | VideoCardz | 12/19 00:01 feed_published | https://tugatech.com.pt/t96157-google-e-bing-sem-ai-overviews-extensao-gratuita-da-eff-bloqueia-resumos-de-ia
-C0084 Govee: Hacker konnte Nutzer orten und alle Geräte steuern | ComputerBase | 12/19 00:34 article_metadata | https://www.computerbase.de/news/smart-home/govee-hacker-konnte-nutzer-orten-und-alle-geraete-steuern.100905
-C0211 Graphics Card Shipments in China Drop 56% Year-Over-Year as Prices Stay High | TechPowerUp | 12/19 08:59 feed_published | https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high
-C0277 Im Test vor 15 Jahren: Die 5,3 Zoll des Samsung Galaxy Note galten als absurd groß | ComputerBase | 12/19 16:00 article_metadata | https://www.computerbase.de/news/smartphones/im-test-vor-15-jahren-die-5-3-zoll-des-samsung-galaxy-note-galten-als-absurd-gross.100812
-C0217 Jackeryのポタ電が5万316円引き！UPS機能付きの1,000Whクラス | PC Watch | 12/19 09:05 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166250.html
-C0288 k-AI-nen Schimmer: KI kann keinen Spaß in Videospielen generie­ren | ComputerBase | 12/19 20:08 article_metadata | https://www.computerbase.de/news/gaming/k-ai-nen-schimmer-ki-kann-keinen-spass-in-videospielen-generieren.100912
-C0061 Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元 | NichePCGamer | 12/19 12:12 feed_published | https://www.nichepcgamer.com/archives/post-134778.html
-C0021 Linux Mint 27 Goes Wayland, Overhauls System Apps, and Officially Fixes Hibernation | TechPowerUp | 12/19 01:17 feed_published | https://www.techpowerup.com/355280/linux-mint-27-goes-wayland-overhauls-system-apps-and-officially-fixes-hibernation
-C0378 Ludicrous RAM Prices Became Beacon Of Motivation For Indie Team, Who Built A Pinball Game Simulating Thousands Of Balls Using 400MB Less Memory | Wccftech | 12/19 04:54 article_metadata | https://wccftech.com/ludicrous-ram-prices-inspire-pinbomb-400mb
-C0127 Marshall Stockwell III Review | RTINGS Monitor | 12/19 03:42 feed_published | https://www.rtings.com/speaker/reviews/marshall/stockwell-iii
-C0302 Meta vai usar conversas do Muse nos anúncios do Facebook e Instagram com o Interests | TugaTech | VideoCardz | 12/19 18:28 feed_published | https://tugatech.com.pt/t96168-meta-vai-usar-conversas-do-muse-nos-anuncios-do-facebook-e-instagram-com-o-interests
-C0179 Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing | Tom’s Hardware | 12/19 06:00 feed_published | https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028
-C0128 Microsoft and TITAN Haptics Want to Put Windows 11 Haptics Into More Mice | Hardware Busters | 12/19 02:30 article_metadata | https://hwbusters.com/news/microsoft-titan-haptics-windows-11-haptic-mice-ces-2027
-C0304 Microsoft antecipa criptografia pós-quântica para o fim de 2027 após avanços na IA | TugaTech | VideoCardz | 12/19 18:18 feed_published | https://tugatech.com.pt/t96165-microsoft-antecipa-criptografia-pos-quantica-para-o-fim-de-2027-apos-avancos-na-ia
-C0214 Microsoft Backs Off New Outlook Push, Classic App Supported Until at Least 2035 | TechPowerUp | 12/19 07:41 feed_published | https://www.techpowerup.com/355953/microsoft-backs-off-new-outlook-push-classic-app-supported-until-at-least-2035
-C0082 Nemesis gefunden: Titan Quest 2 plant den großen Bosskampf | ComputerBase | 12/19 02:48 article_metadata | https://www.computerbase.de/news/gaming/titan-quest-2-entwickler-zeigen-neuerungen-fuer-version-1-0.100907
-C0161 Nintendo patent filing details AI trick for shrinking game files without losing quality | Tom’s Hardware | 12/19 05:30 feed_published | https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times
-C0162 Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned | Tom’s Hardware | 12/19 05:02 feed_published | https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement
-C0312 NZXT warranty swap sent a customer used RAM and SSDs in place of his $3,000 workstation | Tom’s Hardware | 12/19 23:30 feed_published | https://www.tomshardware.com/desktops/gaming-pcs/nzxt-warranty-swap-sent-a-customer-used-ram-and-ssds-in-place-of-his-usd3-000-workstation-emails-show-the-rma-process-that-took-months
-C0295 Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs — boosts Metro: Last Light to 245 FPS and beats GPU acceleration | Tom’s Hardware | 12/19 20:55 article_metadata | https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration
-C0372 Open-Source Tool Claims To Reduce macOS Gaming Input Lag By 72%, Pushed Quake3e FPS From 120 To 2,094 On Older M4, Newer Titles Like Doom Also Tested | Wccftech | 12/19 22:32 article_metadata | https://wccftech.com/hedgehogwsi-reduces-macos-gaming-input-lag-72-percent
-C0083 Path of Exile 2: Spieler opfert ersten Level-100-Charakter für die Community | ComputerBase | 12/19 01:44 article_metadata | https://www.computerbase.de/news/gaming/path-of-exile-2-spieler-opfert-ersten-level-100-charakter-fuer-die-community.100908
-C0293 PBS station recovers 50 terabytes of 70-year-old TV archives after cloud provider went under | Tom’s Hardware | 12/19 21:40 feed_published | https://www.tomshardware.com/software/cloud-storage/pbs-station-recovers-50-terabytes-of-70-year-old-tv-archives-after-cloud-provider-went-under-court-ordered-iron-mountain-to-cooperate-but-station-had-to-pay-overdue-storage-fees
-C0130 Phanteks EX6 Case Review & Benchmarks: Thermals & Build Quality | GamersNexus | Gamers Nexus | 12/19 00:50 feed_published | http://gamersnexus.net/cases/phanteks-ex6-case-review-benchmarks-thermals-build-quality
-C0278 Power Supply Deception: APNX Deluxe G1 750W with Platinum Logo but No Cybenetics Certification, and What ATX 3.1 Is All About | Igor’sLAB | 12/19 13:30 feed_published | https://www.igorslab.de/en/apnx-deluxe-g1-750w-platinum-logo-no-cybenetics-certification-atx-3-1
-C0107 Prometheus de Jeff Bezos rejeita investimento de 14 milhões de dólares ligado aos Trump | TugaTech | VideoCardz | 12/19 00:00 feed_published | https://tugatech.com.pt/t96156-prometheus-de-jeff-bezos-rejeita-investimento-de-14-milhoes-de-dolares-ligado-aos-trump
-C0096 PS5 goes through intense cigarette smoking torture tests, PlayStation Portal shaken in bags of flour | Tom’s Hardware | 12/19 02:16 feed_published | https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints
-C0374 Red Dead Redemption Fan Spends Three Years Remastering Rockstar’s Classic, Adding Volumetric Clouds, Smarter NPCs, Improved Graphics, And More | Wccftech | 12/19 21:33 article_metadata | https://wccftech.com/red-dead-redemption-fan-spends-three-years-remastering-rockstars-classic-adding-volumetric-clouds-smarter-npcs-improved-graphics-and-more
-C0060 Replace Per-Seat AI Subscriptions With a $69.97 Lifetime Plan to 1min.AI | TechPowerUp | 12/19 01:11 feed_published | https://www.techpowerup.com/355728/replace-per-seat-ai-subscriptions-with-a-usd-69-97-lifetime-plan-to-1min-ai
-C0342 RTX 3070 Ti Returns at $544 With a Relabeled RTX 3080 Ti Chip and a 320W Power Rating | Hardware Busters | 12/19 04:08 article_metadata | https://hwbusters.com/news/rtx-3070-ti-returns-at-544-with-a-relabeled-rtx-3080-ti-chip-and-a-320w-power-rating
-C0086 Samsung and Nvidia team up to bring HDR10+ Gaming to the cloud | GSMArena | 12/19 02:08 article_metadata | https://www.gsmarena.com/samsung_and_nvidia_team_up_to_bring_hdr10_gaming_to_the_cloud-news-75975.php
-C0129 Samsung DDR6 Roadmap Points to 2030, With Only 17% More Performance Than DDR5 | Hardware Busters | 12/19 01:09 article_metadata | https://hwbusters.com/news/samsung-ddr6-roadmap-points-to-2030-with-only-17-more-performance-than-ddr5
-C0313 Save up to 39% on a new Elegoo 3D printer before the holidays, starting from $159 | Tom’s Hardware | 12/19 23:00 feed_published | https://www.tomshardware.com/3d-printing/save-up-to-39-percent-on-a-new-elegoo-3d-printer-before-the-holidays-starting-from-usd159-score-christmas-sale-discounts-on-top-resin-and-fdm-models-with-extra-savings-on-bundles-and-consumables
-C0296 Scientists build edible 'noodle battery' powered by gastric fluids | Tom’s Hardware | 12/19 20:30 feed_published | https://www.tomshardware.com/peripherals/wearable-tech/scientists-build-edible-noodle-battery-to-power-implanted-devices-digestible-energy-source-stores-enough-power-to-run-pacemakers-nerve-stimulators-daily
-C0307 Sichere Verschlüsselung: Microsoft forciert Um­stieg auf Post-Quan­ten-Kryptografie | ComputerBase | 12/19 23:15 article_metadata | https://www.computerbase.de/news/apps/sichere-verschluesselung-microsoft-forciert-umstieg-auf-post-quanten-kryptografie.100915
-C0301 Spotify sincroniza até 100 horas de áudio pessoal e permite partilha com 10 pessoas | TugaTech | VideoCardz | 12/19 18:28 feed_published | https://tugatech.com.pt/t96166-spotify-sincroniza-ate-100-horas-de-audio-pessoal-e-permite-partilha-com-10-pessoas
-C0101 Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap | Tom’s Hardware | 12/19 00:15 feed_published | https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start
-C0373 Super Mario Galaxy 2 Gets A Native PC Port With Path Tracing, NVIDIA DLSS Ray Reconstruction, HDR, And Uncapped FPS | Wccftech | 12/19 22:28 article_metadata | https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps
-C0341 Superconductivity Record Climbs to -3°C, but It Takes Two Million Atmospheres | Hardware Busters | 12/19 16:09 article_metadata | https://hwbusters.com/news/superconductivity-record-climbs-to-3c-but-it-takes-two-million-atmospheres
-C0340 Superheat I2C Puts Two RTX 4090s Inside a 50-Gallon Water Heater | Hardware Busters | 12/19 17:30 article_metadata | https://hwbusters.com/news/superheat-i2c-two-rtx-4090-water-heater-ces-2027
-C0356 Supermicro Petascale 4U Server Packs in 160 NVMe SSDs | StorageReview | 12/19 05:57 feed_published | https://www.storagereview.com/news/supermicro-petascale-4u-160-nvme-ssd-20pb-asg-4116s-nu160r
-C0100 Texas researchers show closed-loop AI data center cooling reduces water consumption to nearly zero with digital 3D model | Tom’s Hardware | 12/19 01:00 feed_published | https://www.tomshardware.com/tech-industry/data-centers/texas-researchers-show-closed-loop-ai-data-center-cooling-reduces-water-consumption-to-nearly-zero-with-digital-3d-model-off-site-usage-still-offsets-much-of-the-benefit-of-the-cooling-system
-C0098 TP-Link Systems changes name to Arqorem in desperate effort to skirt US router ban | Tom’s Hardware | 12/19 01:30 feed_published | https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand
-C0315 Upgrade to a Mini PC and save on space and power | Tom’s Hardware | 12/19 22:20 feed_published | https://www.tomshardware.com/desktops/mini-pcs/upgrade-to-a-mini-pc-and-save-on-space-and-power-choose-from-acemagic-beelink-geekom-gmktec-and-minisforum
-C0306 Von 16 auf 245 FPS: UnhobbleX löst die CPU-Bremse alter PhysX-Spiele | ComputerBase | 12/19 23:31 article_metadata | https://www.computerbase.de/news/grafikkarten/physx-ohne-geforce-unhobblex-verteilt-physikeffekte-auf-bis-zu-32-cpu-threads.100914
-C0379 West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy’s $2.48 Billion “Vaporware” Data Center Power Plant | Wccftech | 12/19 04:53 article_metadata | https://wccftech.com/west-virginia-locals-up-in-arms-over-515-million-in-surcharges-to-fund-firstenergys-2-48-billion-vaporware-data-center-power-plant
-C0131 『プレートアップ！』(PlateUp!)が無料配布中。Epic Games Storeにて。2026年12月20日AM1時まで | NichePCGamer | 12/19 01:44 feed_published | https://www.nichepcgamer.com/archives/post-134542.html
-C0284 アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電 | PC Watch | 12/19 10:21 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166287.html
-C0327 インク不要のBluetooth対応ラベルプリンタがHIDISCから、手のひらサイズで価格は3,400円 | AKIBA PC Hotline | 12/19 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165816.html
-C0215 ノートPCにもう1画面！アイリスオーヤマの15.6型モニターが5千円引き | PC Watch | 12/19 09:56 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166285.html
-C0175 ノートPCの電池劣化を抑える100W充電器、Ankerから登場 | PC Watch | 12/19 06:01 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166067.html
-C0117 パソコン工房で「超 歳末大売り出し」が19日からスタート | AKIBA PC Hotline | 12/19 00:01 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166156.html
-C0173 レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機 | PC Watch | 12/19 06:11 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166090.html
-C0116 対象のGIGABYTE製ノートPC購入で「ストリートファイター6」がもらえるキャンペーン | AKIBA PC Hotline | 12/19 00:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166174.html
-C0174 明日から雪降る寒さ(&gt;_<)！デスク周りのあったかグッズ一挙紹介 | PC Watch | 12/19 06:03 article_metadata | https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html
-C0326 迫力の3Dシューティングを収録したファミコンカートリッジ「FC-PICO TYPE ZERO」が店頭入荷、ラズパイチップ搭載 | AKIBA PC Hotline | 12/19 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166241.html
+C0065 1000xRESIST está grátis na Epic Games Store para PC até às 16h00 de 20 de dezembro | TugaTech | VideoCardz | 12/20 04:37 feed_published | https://tugatech.com.pt/t96177-1000xresist-esta-gratis-na-epic-games-store-para-pc-ate-as-16h00-de-20-de-dezembro
+C0107 42% of tested websites with 'reject all' cookies option still loaded tracking services anyway | Tom’s Hardware | 12/20 20:00 feed_published | https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks
+C0151 A Broken HP Omen Max Warranty Refund Turned Into A Lucky RTX 5090-Powered Lenovo Legion Pro 7 Purchase That Cost The Buyer Just $975 | Wccftech | 12/20 04:45 article_metadata | https://wccftech.com/hp-omen-max-refund-legion-pro-7
+C0039 Adobe Creative Cloud: Photoshop und Lightroom lassen generative KI abschalten | ComputerBase | 12/20 01:22 article_metadata | https://www.computerbase.de/news/apps/adobe-creative-cloud-photoshop-und-lightroom-lassen-generative-ki-abschalten.100918
+C0119 Alegada venda de dados de 11 milhões de portugueses motiva apelo por mais cibersegurança | VideoCardz | 12/20 23:37 feed_published | https://tugatech.com.pt/t96205-alegada-venda-de-dados-de-11-milhoes-de-portugueses-motiva-apelo-por-mais-ciberseguranca
+C0033 Amazon、『クリスマスSale』を開催中！ | NichePCGamer | 12/20 02:45 feed_published | https://www.nichepcgamer.com/archives/post-134950.html
+C0062 ARTE corrige incidente no Autenticação.gov e encerra sessões ativas em Portugal | VideoCardz | 12/20 05:20 feed_published | https://tugatech.com.pt/t96180-arte-corrige-incidente-no-autenticacao-gov-e-encerra-sessoes-ativas-em-portugal
+C0090 AWS Quick chega à região de Espanha: dados ficam em Aragão, mas a IA pode sair do país | VideoCardz | 12/20 09:13 feed_published | https://tugatech.com.pt/t96191-aws-quick-chega-a-regiao-de-espanha-dados-ficam-em-aragao-mas-a-ia-pode-sair-do-pais
+C0038 Booking.com: Angreifer erbeuteten Aus­weis­da­ten bei Rei­se­portal-Dienstleister | ComputerBase | 12/20 03:43 feed_published | https://www.computerbase.de/news/wirtschaft/datenleck-bei-dienstleister-booking-com-warnt-vor-moeglichem-zugriff-auf-ausweisdaten.100916
+C0091 Caos nas filmagens de Avengers: Doomsday terá custado 100 mil dólares mensais por ator | VideoCardz | 12/20 09:08 feed_published | https://tugatech.com.pt/t96192-caos-nas-filmagens-de-avengers-doomsday-tera-custado-100-mil-dolares-mensais-por-ator
+C0120 Ciberataque ao banco Crédit Mutuel Arkéa terá desviado 220 milhões de euros | VideoCardz | 12/20 23:36 feed_published | https://tugatech.com.pt/t96204-ciberataque-ao-banco-credit-mutuel-arkea-tera-desviado-220-milhoes-de-euros
+C0123 Ciberataque ao Governo de Alberta pode ter exposto dados de cerca de 350 mil pessoas | VideoCardz | 12/20 23:15 feed_published | https://tugatech.com.pt/t96201-ciberataque-ao-governo-de-alberta-pode-ter-exposto-dados-de-cerca-de-350-mil-pessoas
+C0057 Cyberangriff: Shelly Cloud setzt Firm­ware-Updates vorläufig aus | ComputerBase | 12/20 05:00 article_metadata | https://www.computerbase.de/news/smart-home/angriff-auf-shelly-cloud-smart-home-hersteller-fordert-nutzer-zum-passwortwechsel-auf.100917
+C0112 Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints — 3D-print-monitor uses simulated G-code and computer vision to match real-world geometry | Tom’s Hardware | 12/20 23:50 article_metadata | https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry
+C0083 DIGI confirma que não aumenta preços em Portugal em 2027 e soma 5.000 estações base | VideoCardz | 12/20 07:06 feed_published | https://tugatech.com.pt/t96184-digi-confirma-que-nao-aumenta-precos-em-portugal-em-2027-e-soma-5-000-estacoes-base
+C0084 Down.pt monitoriza 156 serviços em Portugal em tempo real e oferece API gratuita | VideoCardz | 12/20 07:05 feed_published | https://tugatech.com.pt/t96183-down-pt-monitoriza-156-servicos-em-portugal-em-tempo-real-e-oferece-api-gratuita
+C0115 Drones achieved 12-hour flight time using ground-based 225W laser power | Tom’s Hardware | 12/20 22:40 feed_published | https://www.tomshardware.com/tech-industry/drones/drones-achieved-12-hour-flight-time-using-ground-based-225w-laser-power-japanese-startup-solanika-demonstrated-world-record-flight-endurance-feat-earlier-this-month
+C0098 Ein Vierteljahrhundert später: Fans rekonstruieren C&C Yuris Rache bytegenau | ComputerBase | 12/20 20:47 article_metadata | https://www.computerbase.de/news/gaming/c-und-c-fans-rekonstruieren-nach-25-jahren-den-quellcode-von-yuris-rache.100921
+C0050 Epic Games Storeにて『1000xRESIST』が無料配布中。2026年12月21日AM1時まで | NichePCGamer | 12/20 01:14 feed_published | https://www.nichepcgamer.com/archives/post-134544.html
+C0059 Ferramenta de Recorte do Windows 11 recebe edição de texto nativa e dispensa o Paint | TugaTech | VideoCardz | 12/20 03:35 feed_published | https://tugatech.com.pt/t96170-ferramenta-de-recorte-do-windows-11-recebe-edicao-de-texto-nativa-e-dispensa-o-paint
+C0104 Flipper Zero used as a live GPU monitor to monitor stats — the handy gadget's display can toggle between stats and charts for up to four GPUs | Tom’s Hardware | 12/20 21:25 article_metadata | https://www.tomshardware.com/pc-components/gpus/flipper-zero-used-as-a-live-gpu-monitor-for-linux-users-the-handy-gadgets-display-can-toggle-between-stats-and-charts-for-up-to-four-gpus
+C0066 Frio perto dos 0 °C descarrega o smartwatch mais depressa: como proteger a bateria | TugaTech | VideoCardz | 12/20 04:36 feed_published | https://tugatech.com.pt/t96176-frio-perto-dos-0-c-descarrega-o-smartwatch-mais-depressa-como-proteger-a-bateria
+C0077 GIGABYTE's Revived RTX 3070 Ti Shows Up in Europe at €707 | TechPowerUp | 12/20 07:30 feed_published | https://www.techpowerup.com/355970/gigabytes-revived-rtx-3070-ti-shows-up-in-europe-at-eur-707
+C0132 GIGABYTE’s AORUS C510 Glass Infinity Case Has a Detachable 16-Inch Screen | Hardware Busters | 12/20 23:30 article_metadata | https://hwbusters.com/news/gigabyte-aorus-c510-glass-infinity-ces-2027-award
+C0125 Google Cloud recomenda Markdown e llms.txt para bots de IA, mas Googlebot mantém HTML | VideoCardz | 12/20 23:04 feed_published | https://tugatech.com.pt/t96199-google-cloud-recomenda-markdown-e-llms-txt-para-bots-de-ia-mas-googlebot-mantem-html
+C0061 Google Photos aplica 25% de desconto em fotografias, telas e álbuns até 20 de dezembro | VideoCardz | 12/20 05:22 feed_published | https://tugatech.com.pt/t96181-google-photos-aplica-25-de-desconto-em-fotografias-telas-e-albuns-ate-20-de-dezembro
+C0092 Google Pixel 11a surge em loja da Austrália com Tensor G6, mais 300 nits e autofoco | VideoCardz | 12/20 09:03 feed_published | https://tugatech.com.pt/t96190-google-pixel-11a-surge-em-loja-da-australia-com-tensor-g6-mais-300-nits-e-autofoco
+C0149 Intel Nova Lake Expected To Have eCLK Overclocking Exclusive To The Main Compute Tile While Hard-Locking The SoC Fabrics And iGPU At 100 MHz | Wccftech | 12/20 17:19 article_metadata | https://wccftech.com/intel-nova-lake-expected-to-have-eclk-exclusive-to-the-main-compute-tile
+C0136 Intel’s CES 2027 Keynote Is Set for 5 January, but Its Alert Names No Processor | Hardware Busters | 12/20 17:30 article_metadata | https://hwbusters.com/news/intel-ces-2027-keynote-january-5-schedule
+C0067 Lucros da Micron disparam 801% com crise da RAM e escassez deve piorar em 2027 | TugaTech | VideoCardz | 12/20 04:35 feed_published | https://tugatech.com.pt/t96175-lucros-da-micron-disparam-801-com-crise-da-ram-e-escassez-deve-piorar-em-2027
+C0075 MAXSUN Registers Seven Z990 Motherboards, Including an MCIO Mini-ITX Model | TechPowerUp | 12/20 08:14 feed_published | https://www.techpowerup.com/355972/maxsun-registers-seven-z990-motherboards-including-an-mcio-mini-itx-model
+C0042 Memory shortage pushes brand-new gaming PCs to ship with used RAM | Tom’s Hardware | 12/20 01:20 feed_published | https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112
+C0081 Microsoft exige CPUs x86-64-v2 no .NET 11 e iguala requisito mínimo do Windows 11 | VideoCardz | 12/20 07:36 feed_published | https://tugatech.com.pt/t96186-microsoft-exige-cpus-x86-64-v2-no-net-11-e-iguala-requisito-minimo-do-windows-11
+C0073 MSI RTX 5080 Limited Edition Sells Out at Japanese Retailer for $2,480 | TechPowerUp | 12/20 08:59 feed_published | https://www.techpowerup.com/355974/msi-rtx-5080-limited-edition-sells-out-at-japanese-retailer-for-usd-2-480
+C0116 MSI’s Doctor Doom RTX 5070 hits the U.S. at $939.99 — just $10 more than the standard Ventus 2X OC, with a 12 cm Doom figure included | Tom’s Hardware | 12/20 22:10 feed_published | https://www.tomshardware.com/pc-components/gpus/msis-doctor-doom-rtx-5070-hits-the-u-s-at-usd939-99-just-usd10-more-than-the-standard-ventus-2x-oc-with-a-12-cm-doom-figure-included
+C0099 Nach vier Jahren: Steam lässt sich jetzt auch offline offline schalten | ComputerBase | 12/20 18:17 article_metadata | https://www.computerbase.de/news/apps/nach-vier-jahren-steam-laesst-sich-jetzt-auch-offline-offline-schalten.100920
+C0088 Nintendo Developing Lossless Compression for Game Data Using Neural Networks | TechPowerUp | 12/20 09:56 feed_published | https://www.techpowerup.com/355975/nintendo-developing-lossless-compression-for-game-data-using-neural-networks
+C0072 Nintendo Is Working on Lossless Compression for Game Data Using Neural Networks | TechPowerUp | 12/20 09:56 feed_published | https://www.techpowerup.com/355975/nintendo-is-working-on-lossless-compression-for-game-data-using-neural-networks
+C0133 Nintendo Neural Compression Patent Trains a Tiny AI for Every Game File, but Skips the Ratios | Hardware Busters | 12/20 22:09 article_metadata | https://hwbusters.com/news/nintendo-neural-compression-patent-trains-a-tiny-ai-for-every-game-file-but-skips-the-ratios
+C0063 Nintendo regista patente de compressão por IA sem perdas para reduzir jogos na Switch 2 | VideoCardz | 12/20 05:19 feed_published | https://tugatech.com.pt/t96179-nintendo-regista-patente-de-compressao-por-ia-sem-perdas-para-reduzir-jogos-na-switch-2
+C0068 Nvidia admite ao Congresso que reintegrou Jensen Huang por não ter sucessor | TugaTech | VideoCardz | 12/20 04:28 feed_published | https://tugatech.com.pt/t96174-nvidia-admite-ao-congresso-que-reintegrou-jensen-huang-por-nao-ter-sucessor
+C0069 Nvidia RTX Spark corre Qwen4-35B a 1.249 tokens por segundo graças ao motor Nibbler | TugaTech | VideoCardz | 12/20 04:14 feed_published | https://tugatech.com.pt/t96173-nvidia-rtx-spark-corre-qwen4-35b-a-1-249-tokens-por-segundo-gracas-ao-motor-nibbler
+C0113 Open-source Stuttometer pinpoints PC game stutter causes in real time — runs on 24MB of RAM with no DLL injection or kernel drivers | Tom’s Hardware | 12/20 23:30 article_metadata | https://www.tomshardware.com/video-games/pc-gaming/open-source-stuttometer-pinpoints-pc-game-stutter-causes-in-real-time-runs-on-24mb-of-ram-with-no-dll-injection-or-kernel-drivers
+C0082 PS5 com disco externo USB: o que pode guardar e porque só o SSD M.2 corre jogos | VideoCardz | 12/20 07:10 feed_published | https://tugatech.com.pt/t96185-ps5-com-disco-externo-usb-o-que-pode-guardar-e-porque-so-o-ssd-m-2-corre-jogos
+C0041 Raspberry Pi confirms it will close its flagship store in Cambridge | Tom’s Hardware | 12/20 01:50 feed_published | https://www.tomshardware.com/raspberry-pi/raspberry-pi-confirms-it-will-close-its-flagship-store-in-cambridge-firm-gives-no-reason-for-dec-31-shutdown-hasnt-ruled-out-future-pop-up-stores
+C0114 Redditor says a stranger keeps remotely hijacking their 3D printer, starting rogue Christmas prints — Creality K2 Combo factory reset fails to stop prints, blocking Alibaba Cloud buys eight quiet hours | Tom’s Hardware | 12/20 23:00 article_metadata | https://www.tomshardware.com/3d-printing/redditor-says-a-stranger-keeps-hijacking-their-3d-printer-creality-k2-combo-factory-reset-fails-to-stop-rogue-christmas-prints-blocking-alibaba-cloud-buys-eight-quiet-hours
+C0106 Report warns 130 AI data center gas plants in US could rival Canada's entire 2024 emissions | Tom’s Hardware | 12/20 20:50 feed_published | https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors
+C0111 Rückblick 2026: Welche Technik und Hardware habt ihr dieses Jahr gekauft? | ComputerBase | 12/20 23:30 article_metadata | https://www.computerbase.de/news/in-eigener-sache/rueckblick-2026-welche-technik-und-hardware-habt-ihr-dieses-jahr-gekauft.100922
+C0134 Samsung’s 512GB DDR5 RDIMM, SOCAMM2 and UFS 5.0 Win CES 2027 Innovation Awards | Hardware Busters | 12/20 20:30 article_metadata | https://hwbusters.com/news/samsung-512gb-rdimm-socamm2-ufs-5-ces-2027-awards
+C0080 Sistema de IA da FAA confunde controladores e aumenta risco no tráfego aéreo | VideoCardz | 12/20 07:46 feed_published | https://tugatech.com.pt/t96187-sistema-de-ia-da-faa-confunde-controladores-e-aumenta-risco-no-trafego-aereo
+C0117 Site da CGD com falhas intermitentes apresenta aviso “Em manutenção” sem explicação | VideoCardz | 12/20 23:57 feed_published | https://tugatech.com.pt/t96207-site-da-cgd-com-falhas-intermitentes-apresenta-aviso-em-manutencao-sem-explicacao
+C0087 SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices | TechPowerUp | 12/20 11:00 feed_published | https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices
+C0103 Students use a robotic arm controlling a mouse to play an aim trainer | Tom’s Hardware | 12/20 21:30 feed_published | https://www.tomshardware.com/tech-industry/robotics/students-make-a-robotic-arm-control-a-mouse-to-play-an-aim-trainer-open-source-so-101-hits-100-percent-accuracy-and-beats-its-creators-without-ai
+C0137 SVT-AV2 Encoder Goes Public, but Give It 16 Threads and It Uses Fewer Than Three | Hardware Busters | 12/20 04:08 article_metadata | https://hwbusters.com/news/svt-av2-encoder-goes-public-but-give-it-16-threads-and-it-uses-fewer-than-three
+C0150 System Integrators Begin Pushing 8 GB RAM And 4 GB GPUs In Sub-$1000 Pre-Built Gaming PCs, Throttling Performance Greatly | Wccftech | 12/20 05:46 article_metadata | https://wccftech.com/system-integrators-begin-pushing-8-gb-ram-and-4-gb-gpus-in-sub-1000-pre-built-gaming-pcs
+C0045 Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months | Tom’s Hardware | 12/20 00:20 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex
+C0101 This Week in Gaming (Week 52) | TechPowerUp | 12/20 20:46 feed_published | https://www.techpowerup.com/355984/this-week-in-gaming-week-52
+C0048 UnhobbleX PhysX Tool Spreads Old Game Physics Across 32 CPU Threads, and Edges Past an RTX 3090 | Hardware Busters | 12/20 01:08 feed_published | https://hwbusters.com/news/unhobblex-physx-tool-spreads-old-game-physics-across-32-cpu-threads-and-edges-past-an-rtx-3090
+C0105 Unofficial GTA 6 Linux port clears 30 FPS | Tom’s Hardware | 12/20 21:10 feed_published | https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable
+C0058 Website von Retro Gamer gehackt: Angreifer erbeutet Adres­sen, aber keine Zahlungsmittel | ComputerBase | 12/20 04:08 feed_published | https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919
+C0122 Windows 11 promete 40% mais rapidez em PCs de 8 GB: campanha da Microsoft gera críticas | VideoCardz | 12/20 23:17 feed_published | https://tugatech.com.pt/t96202-windows-11-promete-40-mais-rapidez-em-pcs-de-8-gb-campanha-da-microsoft-gera-criticas
+C0086 Wochenrück- und Ausblick: Treiber-Winterstarre bei RX 9070 XT und RTX 5070 Ti | ComputerBase | 12/20 16:00 article_metadata | https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w51.100906
+C0074 Xbox Lines Up a Halo Film and Warcraft Series With Skydance | TechPowerUp | 12/20 08:39 feed_published | https://www.techpowerup.com/355973/xbox-lines-up-a-halo-film-and-warcraft-series-with-skydance
+C0129 まるで本物？赤外線リモコンで動く伊勢海老デザインのラジコンが1,750円 | AKIBA PC Hotline | 12/20 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166315.html
+C0127 外出先で簡易パーテーションにもなる「のぞき見防止できるPCバッグ」がサンコーから | AKIBA PC Hotline | 12/20 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165703.html
+C0028 本日最終日！50％ポイント還元！Kindle本Amazonマンガ年末7DAYS祭 開催中 | NichePCGamer | 12/20 01:13 feed_published | https://www.nichepcgamer.com/archives/post-134875.html
+C0128 突然の発火に備える「モバイルバッテリー用耐火ポーチ」がサンコーから、耐熱温度は1200℃ | AKIBA PC Hotline | 12/20 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2164903.html
 ### ai
-C0136 007 First Light is getting a sequel | The Verge | 12/19 00:18 feed_published | https://www.theverge.com/entertainment/1059072/007-first-light-sequel
-C0122 A new era of meaner, stealthier payment card skimming attacks is dawning | Ars Technica | 12/19 02:23 article_metadata | https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way
-C0359 a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse | TechCrunch | 12/19 08:43 article_metadata | https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse
-C0132 AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’ | TechCrunch | 12/19 02:04 article_metadata | https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern
-C0135 Amazon’s latest streaming sticks are over 50 percent off right now | The Verge | 12/19 00:21 feed_published | https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
-C0319 Apple News+ puzzles are now available in more countries | 9to5Mac | 12/19 07:42 feed_published | https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries
-C0322 Apple now owes just $2 rather than $110.7 million in patent dispute | 9to5Mac | 12/19 05:30 feed_published | https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute
-C0110 Apple TV changes release schedule next week for three big finales | 9to5Mac | 12/19 02:23 feed_published | https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales
-C0109 CarPlay upgrades keep coming with these 10 AI chatbot apps | 9to5Mac | 12/19 03:07 feed_published | https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay
-C0329 Chemists turn carbon dioxide from the air into recyclable plastic | Ars Technica | 12/19 08:23 article_metadata | https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic
-C0357 Cybersecurity leaders are not alright | TechCrunch | 12/19 11:45 article_metadata | https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright
-C0119 Dozens of ICE critics may be unmasked as judge declines to block data demands | Ars Technica | 12/19 03:41 article_metadata | https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands
-C0120 Drone swarm talks like dolphins to hide military comms while hunting subs | Ars Technica | 12/19 02:59 article_metadata | https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs
-C0124 Edible "battery noodles" used to power implants | Ars Technica | 12/19 02:00 article_metadata | https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants
-C0361 EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension | TechCrunch | 12/19 07:19 article_metadata | https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension
-C0334 Foxfire is the key to this wooden necklace's green glow | Ars Technica | 12/19 04:40 article_metadata | https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood
-C0369 FTC and DOJ say that reverse acquihires need to go through antitrust review | The Verge | 12/19 07:37 feed_published | https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
-C0344 Google Vids、AI ナレーションに地域別の音声を追加。日本語は東京、大阪、福岡の 3 地域に対応 | HelenTech | 12/19 13:05 article_metadata | https://helentech.jp/news-google-vids-adds-regional-voices-voiceovers-95024
-C0347 Google Workspace の MCP と CLI、ToDo リストとチャットの新ツールを追加。権限管理にも対応 | HelenTech | 12/19 11:17 article_metadata | https://helentech.jp/news-google-workspace-mcp-cli-updates-studio-approval-controls-95005
-C0332 Here's the roadmap for Starship's first flight from Florida's Space Coast | Ars Technica | 12/19 06:06 article_metadata | https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast
-C0365 It sure looks like LG tried to cheat on TV benchmarks earlier this year | The Verge | 12/19 23:00 feed_published | https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
-C0367 Linux app support fixes one of the Googlebooks’ biggest problems | The Verge | 12/19 08:47 feed_published | https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
-C0177 Meta releases Muse Glimmer 1.5 for local coding and ai agents | TestingCatalog | 12/19 06:35 feed_published | https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents
-C0310 Mistral develops Bytes, new proactive AI agents for Vibe | TestingCatalog | 12/19 22:55 feed_published | https://www.testingcatalog.com/mistral-develops-bytes-new-proactive-ai-agents-for-vibe
-C0364 Of course AI can’t make GTA VI | The Verge | 12/19 23:00 feed_published | https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
-C0366 Our favorite Installer things of 2026 | The Verge | 12/19 22:00 feed_published | https://www.theverge.com/tech/1059462/best-things-installer-2026
-C0091 Paradox Interactive Leans Into Generative AI and "Refusing Has Consequences" | TechPowerUp | 12/19 01:05 feed_published | https://www.techpowerup.com/355932/paradox-interactive-leans-into-generative-ai-and-refusing-has-consequences
-C0330 PBS station learned “important lessons” after losing access to 50TB of data | Ars Technica | 12/19 07:55 article_metadata | https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data
-C0121 Reminder: Donate to win swag in our annual Charity Drive sweepstakes | Ars Technica | 12/19 02:45 article_metadata | https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20
-C0111 Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 2) | 9to5Mac | 12/19 01:44 feed_published | https://9to5mac.com/2026/12/18/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-2
-C0360 Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates | TechCrunch | 12/19 07:30 article_metadata | https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates
-C0333 State Department takes systems offline amid cybersecurity investigation | Ars Technica | 12/19 05:48 article_metadata | https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation
-C0363 TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt | TechCrunch | 12/19 04:29 article_metadata | https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt
-C0328 Trump aims to cement lax methane rules for oil and gas | Ars Technica | 12/19 21:15 article_metadata | https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas
-C0134 Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday | The Verge | 12/19 04:01 feed_published | https://www.theverge.com/games/1059335/vampire-survivors-party-poncle
-C0113 watchOS 27’s new Siri AI is an upgrade, but I changed this one setting | 9to5Mac | 12/19 00:37 feed_published | https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting
-C0358 What Colossal didn’t say about its dire wolves | TechCrunch | 12/19 10:10 article_metadata | https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves
-C0320 WhatsApp is testing a welcome redesign of its chat bar on iOS | 9to5Mac | 12/19 06:34 feed_published | https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios
+C0126 Apple says its Siri team is building the ‘next generation of agents’ | 9to5Mac | 12/20 07:11 feed_published | https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device
+C0139 Chromebook・Googlebook 週間まとめ : 2026年12月14日〜20日 | HelenTech | 12/20 12:28 article_metadata | https://helentech.jp/news-weekly-chromebook-googlebook-recap-261220
+C0144 FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ | TechCrunch | 12/20 05:43 article_metadata | https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated
+C0138 Google Pixel 11a のリーク情報まとめ。発売日と価格予想、スペック、Pixel 10a との比較など | HelenTech | 12/20 21:33 article_metadata | https://helentech.jp/google-pixel-11a-release-date-specs-price-rumors-95066
+C0047 Grok Build can now run Xcode on a virtual Mac | 9to5Mac | 12/20 02:00 feed_published | https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps
+C0143 Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban | TechCrunch | 12/20 06:26 article_metadata | https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban
+C0118 Líder de interpretabilidade demite-se da Google DeepMind e alerta para “Chernobyl da IA” | VideoCardz | 12/20 23:45 feed_published | https://tugatech.com.pt/t96206-lider-de-interpretabilidade-demite-se-da-google-deepmind-e-alerta-para-chernobyl-da-ia
+C0131 Review: With Dune Part III, we have a sci-fi trilogy for the ages | Ars Technica | 12/20 06:46 article_metadata | https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages
+C0052 The best gadgets to make traveling easier this holiday season | TechCrunch | 12/20 02:23 article_metadata | https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season
+C0146 The US is supercharging car dependency | The Verge | 12/20 22:00 article_metadata | https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit
+C0053 The Verge’s 2026 holiday gift guide for kids | The Verge | 12/20 00:00 article_metadata | https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
+C0051 The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free | TechCrunch | 12/20 03:00 article_metadata | https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free
+C0054 The year AI got better, and the backlash got worse | The Verge | 12/20 00:00 article_metadata | https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+C0130 What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. | Ars Technica | 12/20 21:05 article_metadata | https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer
 ### smartphones
-C0280 Honor confirms key details about the upcoming Tablet X10 Note | GSMArena | 12/19 11:03 article_metadata | https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php
-C0085 iQOO is joining the wide screen craze, new rumor claims | GSMArena | 12/19 03:19 article_metadata | https://www.gsmarena.com/iqoo_is_joining_the_wide_screen_craze_new_rumor_claims-news-75988.php
-C0087 itel is bringing a familiar phone case feature to its upcoming Atom series | GSMArena | 12/19 00:49 article_metadata | https://www.gsmarena.com/itel_is_bringing_a_familiar_phone_case_feature_to_its_upcoming_atom_series-news-75977.php
-C0309 Motorola Razr Flex 27's new live images give us our best look at it yet, US price surfaces | GSMArena | 12/19 22:09 article_metadata | https://www.gsmarena.com/motorola_razr_flex_27_live_images_usa_price-news-75991.php
-C0279 Redmi Note 18 Pro Max has its battery capacity officially confirmed | GSMArena | 12/19 13:21 article_metadata | https://www.gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php
-C0208 Samsung Galaxy S27 to skip the latest storage and memory chip standards | GSMArena | 12/19 09:11 article_metadata | https://www.gsmarena.com/samsung_galaxy_s27_to_skip_the_latest_storage_and_memory_chip_standards-news-75982.php
-C0126 Smartphones have been two-handed devices for years—wide foldables make it official | Ars Technica | 12/19 00:47 article_metadata | https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official
-C0349 Suicaの新キャラ「B案」紫のうさぎを描いたのは誰？ 原案者・世戸ヒロアキ氏は「みんなの銀行」アプリのイラストも手掛けていた（1/2 ページ） | ITmedia Mobile | 12/19 12:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/18/news101.html
-C0350 ダイソーで550円の「Type-C充電池」は実用的か？ USB Type-Cケーブルで充電してから無線マウスの電池として使ってみた結果：格安雑貨店のガジェットを試す | ITmedia Mobile | 12/19 11:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/19/news012.html
-C0351 トリプル5000万画素カメラ搭載スマホ「Xiaomi 15」、Amazonで15％オフの約10万円に | ITmedia Mobile | 12/19 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/19/news003.html
-C0352 ドコモ5G SAの3連続障害で浮き彫りになった完全仮想化の運用課題 「宝の持ち腐れ」だった自動復旧機能：石野純也のMobile Eye（1/3 ページ） | ITmedia Mobile | 12/19 06:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/19/news011.html
-C0348 折りたたみスマホは「約3mmの異物」で壊れる？ 国民生活センターの警告とサムスン電子の対策（1/2 ページ） | ITmedia Mobile | 12/19 13:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html
+C0108 Apple leva o Self Service Repair e peças originais para iPhone, iPad e Mac à Índia | VideoCardz | 12/20 19:46 feed_published | https://tugatech.com.pt/t96195-apple-leva-o-self-service-repair-e-pecas-originais-para-iphone-ipad-e-mac-a-india
+C0071 Google Pixel 11a makes a surprising appearance in an electronics store in Australia | GSMArena | 12/20 07:21 article_metadata | https://www.gsmarena.com/google_pixel_11a_makes_a_surprising_appearance_in_an_electronics_store_in_australia-news-75993.php
+C0079 iCloud e Apple Mail: como apagar e-mails em massa ou por remetente no iPhone | VideoCardz | 12/20 07:47 feed_published | https://tugatech.com.pt/t96188-icloud-e-apple-mail-como-apagar-e-mails-em-massa-ou-por-remetente-no-iphone
+C0064 Metadados EXIF em fotos do iPhone e Android expõem coordenadas GPS: saiba como remover | VideoCardz | 12/20 04:40 feed_published | https://tugatech.com.pt/t96178-metadados-exif-em-fotos-do-iphone-e-android-expoem-coordenadas-gps-saiba-como-remover
+C0140 Nokiaに育てられ、折りたたみスマホが手放せなくなった25年 世界中で海外端末を追い続けた歩み：私とモバイルの25年（1/2 ページ） | ITmedia Mobile | 12/20 11:30 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/20/news007.html
+C0109 PIN ou palavra-passe no iPhone e Android: 8 caracteres superam 200 biliões de combinações | VideoCardz | 12/20 19:17 feed_published | https://tugatech.com.pt/t96194-pin-ou-palavra-passe-no-iphone-e-android-8-caracteres-superam-200-bilioes-de-combinacoes
+C0040 Redmi Turbo 6 Max may not be called that after all | GSMArena | 12/20 01:09 article_metadata | https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php
+C0121 Samsung Galaxy S27 Pro: desenhos CAD indicam ecrã de 6,48 polegadas e molduras do Ultra | VideoCardz | 12/20 23:34 feed_published | https://tugatech.com.pt/t96203-samsung-galaxy-s27-pro-desenhos-cad-indicam-ecra-de-648-polegadas-e-molduras-do-ultra
+C0100 Weekly poll results: the Xiaomi 18 might prove more popular than its Pro sibling | GSMArena | 12/20 18:01 article_metadata | https://www.gsmarena.com/weekly_poll_results_the_xiaomi_18_might_prove_more_popular_than_its_pro_sibling-news-75952.php
+C0089 Xiaomi Redmi Note 18 series leaks in full | GSMArena | 12/20 14:33 article_metadata | https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php
+C0141 【ワークマン】3900円の「デイクロス2wayショルダートート」 荷物量に合わせて使い分けられる | ITmedia Mobile | 12/20 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/20/news006.html
 
-## discovery (115)
+## discovery (40)
 ### pc
-C0062 NVIDIA: Reflex 2 en Frame Warp in The Finals | NVIDIA | 12/19 12:07 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:6a3660ed430d
-C0449 123PDFWORLD-READER – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/19 20:36 discovery_index | 見出し検索
-C0404 [RTX 3060 / 620.85.02 open] ELDEN RING NIGHTREIGN (2622380) crashes with Xid 13 SKEDCHECK23_CONSTANT_BUFFER_SIZE + Xid 31 | NVIDIA Developer Forums | 12/19 17:45 discovery_index | 見出し検索
-C0398 About NVIDIA-Labs Open Computer Agent (NOCA) | NVIDIA Docs | 12/19 06:51 discovery_index | 見出し検索
-C0155 Accelerating the transition to stronger cryptography | Microsoft | 12/19 02:00 discovery_index | 見出し検索
-C0429 AI Engines for DSP | AMD | 12/19 07:17 discovery_index | 見出し検索
-C0447 AI-Accelerated Cryptographic Risk | Microsoft Trust Center | Microsoft | 12/19 03:26 discovery_index | 見出し検索
-C0460 Alice Desktop – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/19 20:35 discovery_index | 見出し検索
-C0425 AMD Adaptive SoCs: Embedded AI at Every Scale. | AMD | 12/19 09:38 discovery_index | 見出し検索
-C0416 AMD EPYC™ Embedded 9255 | AMD | 12/19 21:18 discovery_index | 見出し検索
-C0432 AMD EPYC™ Embedded 9335 | AMD | 12/19 21:18 discovery_index | 見出し検索
-C0435 AMD EPYC™ Embedded 9655 | AMD | 12/19 22:33 discovery_index | 見出し検索
-C0420 AMD Integrated RF | AMD | 12/19 07:51 discovery_index | 見出し検索
-C0431 AMD Specialized Portfolio | AMD | 12/19 07:51 discovery_index | 見出し検索
-C0445 Announcing availability of Muse models from Meta in Microsoft Foundry | Microsoft Community Hub | 12/19 05:55 discovery_index | 見出し検索
-C0423 Articles by Jeremey Flowers | AMD | 12/19 09:22 discovery_index | 見出し検索
-C0430 Articles by Kirshna Sivakumar | AMD | 12/19 09:22 discovery_index | 見出し検索
-C0428 Articles by Sawan Srivasta | AMD | 12/19 09:22 discovery_index | 見出し検索
-C0458 Audiotopia - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/19 20:36 discovery_index | 見出し検索
-C0413 Author: Ria Jain | NVIDIA Technical Blog | NVIDIA Developer | 12/19 03:21 discovery_index | 見出し検索
-C0438 AX210 will not connect to TP-Link BE65 6GHz | Intel Community | 12/19 22:26 discovery_index | 見出し検索
-C0016 Azure - Microsoft Q&A | Microsoft Learn | 12/19 19:08 discovery_index | 見出し検索
-C0451 Beyond Cloverfield Adventure | Microsoft Store | 12/19 17:56 discovery_index | 見出し検索
-C0437 Bf6 poor Performance with Arc b580 | Intel Community | 12/19 15:52 discovery_index | 見出し検索
-C0411 Business Operations Innovation Intern, Software and Services Operations – 2027 | NVIDIA | 12/19 11:07 discovery_index | 見出し検索
-C0009 Client - intel (thailand) | Intel | 12/19 16:30 discovery_index | 見出し検索
-C0400 Cunjun Yu | NVIDIA | 12/19 05:49 discovery_index | 見出し検索
-C0402 David Hsu | NVIDIA | 12/19 05:24 discovery_index | 見出し検索
-C0424 Deploying ModelScope Models on AMD with vLLM and SGLang | AMD | 12/19 01:54 discovery_index | 見出し検索
-C0448 Developer technologies - Microsoft Q&A | Microsoft | 12/19 16:30 discovery_index | 見出し検索
-C0409 Documentation Index | NVIDIA Docs | 12/19 08:26 discovery_index | 見出し検索
-C0452 Edge Dev | Microsoft Community Hub | 12/19 08:45 discovery_index | 見出し検索
-C0440 First-Time Setup | Intel | 12/19 18:24 discovery_index | 見出し検索
-C0397 Five Controls That Help Keep Computer-Use Agents Within Scope | NVIDIA | 12/19 02:00 discovery_index | 見出し検索
-C0455 Foliodrift PDF Compare | Microsoft Store | 12/19 20:36 discovery_index | 見出し検索
-C0456 FreeX by Freevia - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/19 19:34 discovery_index | 見出し検索
-C0140 From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts | Reuters | 12/19 01:18 discovery_index | 見出し検索
-C0436 FY25 Intel Public CbCR | Intel | 12/19 02:29 discovery_index | 見出し検索
-C0405 GPU Driver Crash, Black screen & window render bugs | NVIDIA | 12/19 15:17 discovery_index | 見出し検索
-C0071 GTC - NVIDIA | NVIDIA | 12/19 23:43 discovery_index | 見出し検索
-C0441 How to Customize | Intel | 12/19 18:24 discovery_index | 見出し検索
-C0439 How to Fix "A Newer Product Version Is Already Installed" When... | Intel | 12/19 01:41 discovery_index | 見出し検索
-C0443 How to Use | Intel | 12/19 18:22 discovery_index | 見出し検索
-C0426 imm16 | ROCm Docs | 12/19 18:47 discovery_index | 見出し検索
-C0002 Intel Partner Alliance - intel (thailand) | Intel | 12/19 05:13 discovery_index | 見出し検索
-C0450 KeyFlow Typing Master – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/19 20:36 discovery_index | 見出し検索
-C0442 Lifecycle and Troubleshooting | Intel | 12/19 18:22 discovery_index | 見出し検索
-C0153 Lifelike AI Concierges Serving Customers On-Device, 24/7 | Intel® Industry Solution Builders | 12/19 00:38 discovery_index | 見出し検索
-C0419 Lux Opens in Support of Genesis Mission (Livestream) | AMD | 12/19 01:00 discovery_index | 見出し検索
-C0454 MangaSwift: Tracker - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/19 19:34 discovery_index | 見出し検索
-C0151 Manual Account Verification Request – Algeria (+213) 12-Hour OTP Suspension on build.nvidia.com | NVIDIA Developer Forums | 12/19 00:20 discovery_index | 見出し検索
-C0446 MDASH helps teams strengthen cryptography in source code | Microsoft | 12/19 02:00 discovery_index | 見出し検索
-C0154 MEDHA SERVO DRIVES PRIVATE LIMITED | Intel | 12/19 01:48 discovery_index | 見出し検索
-C0453 Microsoft Update Catalog | Microsoft Update Catalog | 12/19 04:15 discovery_index | 見出し検索
-C0396 New College Grad - Equipment Engineer | Micron | 12/19 00:14 discovery_index | 見出し検索
-C0422 NexTron on AMD Instinct GPU: Unlocking Hardware Performance with Software | AMD | 12/19 06:06 discovery_index | 見出し検索
-C0462 novaloop music player – tasuta allalaadimine ja installimine Windowsis | Microsoft Store | 12/19 20:36 discovery_index | 見出し検索
-C0383 Nvidia board consulted US national security officials before Huang's return | Reuters | 12/19 08:25 discovery_index | 見出し検索
-C0001 NVIDIA Holiday | NVIDIA | 12/19 11:19 discovery_index | 見出し検索
-C0007 NVIDIA Holiday | NVIDIA | 12/19 13:23 discovery_index | 見出し検索
-C0427 One Model, Two Service-Level Objectives: Wide Expert Parallelism for GLM-5.3-FP8 on AMD Instinct™ MI300X GPU | ROCm™ Blogs | 12/19 08:09 discovery_index | 見出し検索
-C0008 OpenVINO Toolkit - intel (thailand) | Intel | 12/19 05:10 discovery_index | 見出し検索
-C0461 Park Cosy | Microsoft Store | 12/19 18:37 discovery_index | 見出し検索
-C0401 Platform Requirements | NVIDIA Docs | 12/19 07:14 discovery_index | 見出し検索
-C0433 Posts by Naveen Kumar Elumalai | ROCm™ Blogs | 12/19 09:13 discovery_index | 見出し検索
-C0417 Powered by AMD, the Lux Supercomputer Accelerates US Science and Sovereign AI | AMD | 12/19 03:33 discovery_index | 見出し検索
-C0444 Prepare for post-quantum cryptography by modernizing your IT estate | Microsoft Azure | 12/19 02:00 discovery_index | 見出し検索
-C0421 Press Kit: AMD Supports the Lux Supercomputer and Genesis Mission | AMD | 12/19 03:23 discovery_index | 見出し検索
-C0459 QuadPen - Windows官方下载 | 微软应用商店 | Microsoft | 12/19 19:34 discovery_index | 見出し検索
-C0403 RL Integration Reference | NVIDIA Docs | 12/19 00:03 discovery_index | 見出し検索
-C0434 rocsolver_cgehrd_batched Interface Reference | ROCm Docs | 12/19 07:47 discovery_index | 見出し検索
-C0410 Rotating Credentials | NVIDIA Docs | 12/19 09:15 discovery_index | 見出し検索
-C0152 Run Any Inference Engine in Its Own Container with a More Modular Dynamo | NVIDIA Developer | 12/19 02:08 discovery_index | 見出し検索
-C0412 Samyak Shrimali | NVIDIA | 12/19 02:00 discovery_index | 見出し検索
-C0407 Senior AI Model Test Developer, SDET | NVIDIA | 12/19 04:32 discovery_index | 見出し検索
-C0399 Senior Forward Deployed Engineer, Post-Training | NVIDIA Corporation | NVIDIA | 12/19 07:34 discovery_index | 見出し検索
-C0050 SetIcon function | Microsoft Support | 12/19 11:07 discovery_index | 見出し検索
-C0418 State-of-the-Art FlashAttention Backward on AMD Instinct MI350X GPUs with TLX | AMD | 12/19 05:27 discovery_index | 見出し検索
-C0406 Step5 and Kimi | NVIDIA Developer Forums | 12/19 23:11 discovery_index | 見出し検索
-C0023 Technical support contact - Micron Technology | Micron | 12/19 04:49 discovery_index | 見出し検索
-C0072 Users may be prompted to sign in each time Microsoft Office apps are restarted | Microsoft Support | 12/19 10:30 discovery_index | 見出し検索
-C0457 VoxLane | Microsoft Store | 12/19 10:24 discovery_index | 見出し検索
-C0056 Workforce | Micron | 12/19 03:23 discovery_index | 見出し検索
-C0408 Your Physical AI Guide to NVIDIA at CES 2027 | NVIDIA Developer Forums | 12/19 09:31 discovery_index | 見出し検索
-C0463 Zanmato - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/19 20:36 discovery_index | 見出し検索
-C0464 Zenvora MiniWorld - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/19 19:34 discovery_index | 見出し検索
+C0168 580.178.04: Kitty freezes after s2idle resume; REGISTER_WAITER returns NV_ERR_GPU_NOT_FULL_POWER before NVKMS resume | NVIDIA Developer Forums | 12/20 02:23 discovery_index | 見出し検索
+C0172 [Driver 621.47] Background Application Max Frame Rate incorrectly limits foreground games | NVIDIA | 12/20 23:13 discovery_index | 見出し検索
+C0175 Adam Clark | NVIDIA | 12/20 09:55 discovery_index | 見出し検索
+C0023 Adaptive Support | AMD | 12/20 14:56 discovery_index | 見出し検索
+C0171 Arch Linux RTX 3080: NVIDIA 620.85.02 kernel Oops and hard lockup under PRAGMATA | NVIDIA Developer Forums | 12/20 21:22 discovery_index | 見出し検索
+C0024 Classification - NVIDIA Build | NVIDIA | 12/20 23:08 discovery_index | 見出し検索
+C0176 Commercial use of research results obtained through free NVIDIA NIM APIs | NVIDIA Developer Forums | 12/20 02:05 discovery_index | 見出し検索
+C0186 Contec Americas | Intel | 12/20 19:47 discovery_index | 見出し検索
+C0160 CSN-51: EIPD on Industry-Standard DDR5 Modules | Micron | 12/20 03:22 discovery_index | 見出し検索
+C0180 Deploy vLLM Semantic Router | AMD Developer Portal | 12/20 07:43 discovery_index | 見出し検索
+C0179 Deploy Warehouse Restocking | AMD Developer Portal | 12/20 08:28 discovery_index | 見出し検索
+C0164 Dgpp version 0.4.10! - Qwen4, NemoChonk Flash, Glimmer 1.5, DSv4.1-1214, and more! | NVIDIA Developer Forums | 12/20 08:24 discovery_index | 見出し検索
+C0187 Digilan AG | Intel | 12/20 19:16 discovery_index | 見出し検索
+C0031 GTC - NVIDIA | NVIDIA | 12/20 23:50 discovery_index | 見出し検索
+C0167 HTTP 451 для всех моделей API NVIDIA в OpenCode | NVIDIA Developer Forums | 12/20 17:09 discovery_index | 見出し検索
+C0001 LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps | Microsoft | 12/20 00:15 discovery_index | 見出し検索
+C0185 MACNICA GALAXY INC . | Intel | 12/20 01:57 discovery_index | 見出し検索
+C0166 Manager, Software Development – Physical Security Technology | NVIDIA | 12/20 16:03 discovery_index | 見出し検索
+C0182 My Second Stupid Question: Can Quantum Computing Increase CPU Threads? | Intel Community | 12/20 20:27 discovery_index | 見出し検索
+C0163 NemoChonk Nano 84.6 tok/s prose Single DGX SPARK 531 GB/s effective | NVIDIA Developer Forums | 12/20 13:01 discovery_index | 見出し検索
+C0162 Nemotron 3 Ultra 550B – HTTP 400 DEGRADED function cannot be invoked | NVIDIA Developer Forums | 12/20 02:42 discovery_index | 見出し検索
+C0178 Notify me | AMD | 12/20 02:30 discovery_index | 見出し検索
+C0173 NVIDIA RTX A1000 8GB – Successful Upgrade and Real-Time AI Video Testing on a Lenovo 260W Desktop | NVIDIA Developer Forums | 12/20 03:50 discovery_index | 見出し検索
+C0026 NVIDIA: Reflex 2 en Frame Warp in The Finals | NVIDIA | 12/20 07:38 discovery_index | 見出し検索
+C0183 OpenGL ICD (igxelpgicd64.dll) leaks ~50 GB of commit memory in ~20 s and crashes with EXCEPTION_ACCESS_VIOLATION during glDrawArrays | Intel Community | 12/20 22:39 discovery_index | 見出し検索
+C0170 Public API Endpoints Access – 401 Unauthorized | NVIDIA Developer Forums | 12/20 15:34 discovery_index | 見出し検索
+C0165 Request to Enable Public API Endpoints for My NVIDIA Account | NVIDIA Developer Forums | 12/20 06:51 discovery_index | 見出し検索
+C0181 rocsolver_dgehd2_batched Interface Reference | ROCm Docs | 12/20 05:24 discovery_index | 見出し検索
+C0169 Senior Silicon Validation Engineer | NVIDIA | 12/20 21:46 discovery_index | 見出し検索
+C0056 Subject: NVIDIA hosted inference POST requests time out across multiple models | NVIDIA Developer Forums | 12/20 00:40 discovery_index | 見出し検索
+C0177 tcp-smack-test 1.0 | AMD | 12/20 09:25 discovery_index | 見出し検索
+C0025 Workforce | Micron | 12/20 03:23 discovery_index | 見出し検索
 ### ai
-C0170 Använda Skydive på din Mac | OpenAI Help Center | 12/19 02:56 discovery_index | 見出し検索
-C0287 Bitcoin likely to remain subdued next year after a painful 2026 | Reuters | 12/19 05:26 discovery_index | 見出し検索
-C0147 Como usar o Skydive no Mac | OpenAI Help Center | 12/19 03:20 discovery_index | 見出し検索
-C0074 Copilot Managed Runtime for Apps, Agents & Workflows | Microsoft Copilot | Microsoft | 12/19 01:43 discovery_index | 見出し検索
-C0479 ECB policymakers sparred over higher inflation projections, sources say | Reuters | 12/19 01:15 discovery_index | 見出し検索
-C0381 FAA officials push for AI to take some air traffic control duties, NYT reports | Reuters | 12/19 14:18 discovery_index | 見出し検索
-C0475 India watchdog proposes social media curbs, not ban, for children | Reuters | 12/19 17:27 discovery_index | 見出し検索
-C0204 Mac’inizde Skydive’ı kullanma | OpenAI Help Center | 12/19 09:08 discovery_index | 見出し検索
-C0139 Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats | Reuters | 12/19 02:10 discovery_index | 見出し検索
-C0382 Microsoft sued over technology used in AI processing chips | Reuters | 12/19 02:10 discovery_index | 見出し検索
-C0144 Mistral 5 Flash vs. GPT-6.2 Sol – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/19 01:49 discovery_index | 見出し検索
-C0222 Muse Glimmer 1.5 - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/19 06:49 discovery_index | 見出し検索
-C0221 Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters | Artificial Analysis | 12/19 07:39 discovery_index | 見出し検索
-C0223 Muse Glimmer 1.5 vs Qwen4 35B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/19 07:34 discovery_index | 見出し検索
-C0474 Muse Glimmer 1.5: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/19 10:52 discovery_index | 見出し検索
-C0384 Muse Glimmer 1.5：智能、性能与价格分析 | Artificial Analysis | 12/19 10:04 discovery_index | 見出し検索
-C0481 Ping Identity SSO setup | Claude Help Center | 12/19 09:01 discovery_index | 見出し検索
-C0077 Research Intern, AI Agent Evaluation and Generation - Summer 2027 | NVIDIA | 12/19 11:29 discovery_index | 見出し検索
-C0163 Schumer says putting guardrails on AI will top Democrats' agenda in new Congress | Reuters | 12/19 04:10 discovery_index | 見出し検索
-C0169 Skydive auf deinem Mac nutzen | OpenAI Help Center | 12/19 03:22 discovery_index | 見出し検索
-C0079 South Korea plans to double hacking prison terms as data breaches surge | Reuters | 12/19 06:41 discovery_index | 見出し検索
-C0227 TinkerBench-AA Benchmark | Artificial Analysis | 12/19 08:21 discovery_index | 見出し検索
-C0228 TinkerBench-AA: how well AI agents fine-tune off-the-shelf models for real-world tasks | Artificial Analysis | 12/19 08:03 discovery_index | 見出し検索
-C0286 Trump administration blacklists Megaspeed unit | Reuters | 12/19 03:31 discovery_index | 見出し検索
-C0146 Usar Skydive en tu Mac | OpenAI Help Center | 12/19 03:20 discovery_index | 見出し検索
-C0380 Young people fear AI is taking their jobs. Mounting evidence suggests they're right | Reuters | 12/19 18:00 discovery_index | 見出し検索
-C0149 Использование Skydive на Mac | OpenAI Help Center | 12/19 03:35 discovery_index | 見出し検索
-C0205 استخدام Skydive على جهاز Mac | OpenAI Help Center | 12/19 05:52 discovery_index | 見出し検索
-C0150 在 Mac 上使用 Skydive | OpenAI Help Center | 12/19 03:12 discovery_index | 見出し検索
+C0093 Artificial Analysis Intelligence Index v5.1 | Artificial Analysis | 12/20 10:23 discovery_index | 見出し検索
+C0159 Australia’s Home Affairs hit by cyber attack on online services | Reuters | 12/20 10:39 discovery_index | 見出し検索
+C0154 GPT-6.2 Sol vs. Gemma 4 26B A4B：发布智能、性能与价格对比 | Artificial Analysis | 12/20 02:45 discovery_index | 見出し検索
+C0097 Make a 3D farm game in one HTML file with http://Three.js. P... | Artificial Analysis | 12/20 07:00 discovery_index | 見出し検索
+C0155 Minecraft | Artificial Analysis | 12/20 12:40 discovery_index | 見出し検索
+C0158 PODCAST: Luigi Mangione, Rubio moves to deport Somali refugees and AI squeezes young workers | Reuters | 12/20 05:23 discovery_index | 見出し検索
+C0156 test | Artificial Analysis | 12/20 10:21 discovery_index | 見出し検索
+### smartphones
+C0184 My Third Stupid Question: Will We Ever Have a Foldable Intel CPU? | Intel Community | 12/20 20:53 discovery_index | 見出し検索
 
 ## audit (0)

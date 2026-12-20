@@ -1,6 +1,5 @@
-# pc / 2026-12-15 / 候補 301–343
+# pc / 2026-12-15 / 候補 301–342
 
-- [Sr. Manager, AI Strategy & Solutions in Santa Clara, California | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMia0FVX3lxTE9xX280aWxXVlMzMHlBanJnUlV0dzAzVC11el9oSnBLQzVnb19GaWZRVzFsUlllMXVxUmxqZmppY1FtUnpSOEEyc0x6aE5fdHN5ZzlQckZjRDZWMnVVd3QzeHRlNjc1R1ZCekVN?oc=5) — AMD｜要確認｜2026-12-15T05:03:59+00:00 UTC｜discovery_index
 - [Storage Ecosystem Enabling Manager in Austin, Texas | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMia0FVX3lxTE02d2IzWkJNNldkZ3VJLVN2a2U1bjVXeUkyOWlQa2tOdVpiZk81Mkc2NnYzYldJbmhoeE5hN0NqdTJ3OHdyS0YtTkUzMjJmWmhqbEZzWnNPbGwyeDZseVdrRXd1MDJLeWlxUzBn?oc=5) — AMD｜要確認｜2026-12-15T01:12:39+00:00 UTC｜discovery_index
 - [Strategic Sourcing Manager - Software in Austin, Texas | Advanced Micro Devices, Inc - AMD](https://news.google.com/rss/articles/CBMiakFVX3lxTE10elhPaUFLempXbnd2NTV0cFRGTjZVb2RYRTk5NzNOSzZXZmJ3T3FGdFpaaG40OTZ2RUdXNHF0VGRiLURGZFpMTWZIMWRxcVRVNTl2X0JzSnlMZ3J1NVpkVWZkbElHTEw2ZGc?oc=5) — AMD｜要確認｜2026-12-15T05:06:48+00:00 UTC｜discovery_index
 - [Support - NVIDIA Docs](https://news.google.com/rss/articles/CBMiW0FVX3lxTE50TXppRERmYzdrQlM4bndPY0tzTWlkZ2FjYk5jZjhLMk4zUGJDRWdPR1Y3aGNiZ1JBVlBGUUtBam9aaEVzRjhUUEFLemV1cHRxNHpYZEV1OVd4RkU?oc=5) — NVIDIA｜要確認｜2026-12-15T02:17:16+00:00 UTC｜discovery_index

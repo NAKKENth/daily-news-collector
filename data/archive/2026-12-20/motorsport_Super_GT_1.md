@@ -1,0 +1,3 @@
+# Super GT / 2026-12-20 / 候補 1–1
+
+- [【2026プレイバック】第2回 GT300クラス総集編その2「96号車が終盤で2連勝！だが、後半戦も着実にポイントを加えた56号車GT-Rが4年ぶり3度目のタイトルを獲得!! - Super GT](https://news.google.com/rss/articles/CBMiwAJBVV95cUxOSWJuNmxWN3RCMDRiNk5FZTVkeU9tZkFyTTNKeF9sM05GZWNVbHNUNElpUTEtU3lPSGh1WFBJcmppVGxmUXhDQm1jTVVxdk1qV3pha0xaUjd6b2w5aTNTdzR2RV9paUxFUHRHcVB2XzlnTWhiQkF0UDRvMlgtWWU5N09falY3NmxNellxSHZuMHBOYlpJZVhtSlBlTHA4aFpnMlc5RHZJQVhhNFQzU0h2NWRWdkcwNE9FV0wtSmVldnFYYXBhTkdqRnlxOWYyX3IzeHEzWXZEMEZpSnNYdGZfZi1EWVlGVnZreHZ3cjV3SHJkYW1PM01hbUpuNGROdUw3SVdiRVJpelpwR1ZCU2Z1Q20za3ZYVVpCSDNhYk1ONlFQZzBwX2lEdG15dGcwTk42TzdSMHRGQWdHVlRhNHJoRw?oc=5) — Super GT Official｜要確認｜2026-12-20T06:11:01+00:00 UTC｜discovery_index

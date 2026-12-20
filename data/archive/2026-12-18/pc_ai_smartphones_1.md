@@ -1,4 +1,4 @@
-# smartphones / 2026-12-18 / 候補 1–40
+# smartphones / 2026-12-18 / 候補 1–41
 
 - [10年前の「iPhone 7」が女子中高生に人気のワケ　“エモい”写りの正体と「完璧すぎない写真」を求める流れ（1/2 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html) — ITmedia Mobile｜優先｜2026-12-17T23:00:00+00:00 UTC｜article_metadata
 - [Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details](https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks) — 9to5Mac｜優先｜2026-12-18T13:23:01+00:00 UTC｜feed_published
@@ -38,5 +38,6 @@
 - [ライカ5倍望遠カメラやFeliCaに対応した「Xiaomi 15T Pro（12GB＋512GB）」が6％オフの11万2482円に](https://www.itmedia.co.jp/mobile/articles/2612/18/news077.html) — ITmedia Mobile｜要確認｜2026-12-18T03:21:00+00:00 UTC｜feed_published
 - [日本初の「Muse」ポップアップイベントを六本木で開催 Jollyの限定グッズが当たるチャンスも](https://www.itmedia.co.jp/mobile/articles/2612/18/news100.html) — ITmedia Mobile｜要確認｜2026-12-18T08:01:00+00:00 UTC｜feed_published
 - [Galaxy S26 series gets One UI 9.5 Beta 3 hotfix for broken video calls - Android Authority](https://news.google.com/rss/articles/CBMif0FVX3lxTFB0enJQZklFaHVhcTJjSHFLRE00QmRtMHcwb3NvZDkyTGtBemZoaE5CTTJFWXR4OE4wSDZSZkw2WnNMbjdBREJEeVJLU0gtdTVONTdpbW1MR1VBbFlUdEl6YkxRbHBiMzEySzdDa19YWHhORkdzal9Ealk2ckx4UjA?oc=5) — Android Authority TWS｜要確認｜2026-12-18T08:42:00+00:00 UTC｜discovery_index
+- [Galaxy S27 Pro reportedly gets the same M16 OLED panel and thin bezels as the S27 Ultra - Android Authority](https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGY0Ukgxak5FaHlnbUVFUFQtNUlDc3lxWExRY0cwUlFSY04wUmZNVFg3dHpZVUluWmNuNm42Ny0yTGlYUDdIM1BXcUtnUEFRMTIzOVlLbGtYdHJYT1ZaUFhYb0FWTkU1eEdId01QMEJhU0xFUXFHVEdvTGRIcEduYmV4a09VbHlRUXNYdS1rZ08xM2FjUGt5QlpBczBGNE1T?oc=5) — Android Authority TWS｜要確認｜2026-12-18T08:37:00+00:00 UTC｜discovery_index
 - [Galaxy S27 series tipped to miss out on next-gen LPDDR6 RAM and UFS 5.0 storage - Android Authority](https://news.google.com/rss/articles/CBMigwFBVV95cUxPY3cwYkF0U3lodHZiXzljb3o2Y1VTZm1pdnlETmFGY3lFUDk1TkExdUw5NWU3a1B6WXhxbzAzbEFuTUlQcW43S2l4eTdxR3M1bVdybVJZRzNsQ1lUcUNNYk4xT0tJOVE1Ull1dXd5eHZxaVNDVVhNMmRUak5UbWpxWEV5OA?oc=5) — Android Authority TWS｜要確認｜2026-12-18T12:25:00+00:00 UTC｜discovery_index
 - [Smartphone for AC — Your phone, your drive. 2.2.10 - overtake.gg](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjJ5TWFJNTFoYnZ5T1phUmJaWEMtSTZONVB2T3gxMmFDNTNRTVlfNEV0V25TdFI4TGRfdEJqZW9vUVZkMTJLbjdXcHdzZjVMUW9QRWRxZ0tETS0wOEpoSWw4WF9mWUZUZ2d4YlFKdEUxVXlucUcza1FxRHo0cWlvRi1vMWo1WFNObkZvSWFkeEx2bnZv?oc=5) — OverTake｜要確認｜2026-12-18T14:29:05+00:00 UTC｜discovery_index

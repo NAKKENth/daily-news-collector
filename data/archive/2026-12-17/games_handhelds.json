@@ -4582,32 +4582,6 @@
       ]
     },
     {
-      "id": "aa827a5cf2836d7b3711c873",
-      "topic": "racing_games",
-      "title": "SteadyState (LMU) - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EX3pOcDM0ZW5KS2gwVkN0cTBTZ1A0elNKTU80WmtRVnZoazRIdHEtZ3loSWdCWDZvb0FUOWQ0RHFaN3pMY05Lc3BoZVo0alBUbVphOFdWYTlMRU9Na1JQNmJESWtVSjA?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "SteadyState (LMU) overtake.gg",
-      "published_utc": "2026-12-16T18:53:40+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EX3pOcDM0ZW5KS2gwVkN0cTBTZ1A0elNKTU80WmtRVnZoazRIdHEtZ3loSWdCWDZvb0FUOWQ0RHFaN3pMY05Lc3BoZVo0alBUbVphOFdWYTlMRU9Na1JQNmJESWtVSjA?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T18:53:40+00:00",
-          "title": "SteadyState (LMU) - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "765a4c299b692e1c44a98bc0",
       "topic": "racing_games",
       "title": "Browser Game - overtake.gg",
@@ -4682,6 +4656,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T18:52:36+00:00",
           "title": "EVO Roleplay Demo - Roleplay jobs, online rooms with shared rules, career story and voice GPS for th - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9fd3852f7d5cdf826396467c",
+      "topic": "handhelds",
+      "title": "ArcheAge Chronicles - Scheduled Maintenance Completed & Patch Notes - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5leDdWbUt3dUxpOGZhem9wY19PSzluS1UxX0NTMDJ4MlVyVW01MUdvR2J6eEVqdjVGZzN6SzVyOFdpdlpJOEo5QU5QT1FqbndqMGVWc0h3SjJQNW5mNFZ0VUZ2RTZRYUFBQnVQZEVLNmpGcDlIalpYdWdyNA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "ArcheAge Chronicles - Scheduled Maintenance Completed & Patch Notes Steam",
+      "published_utc": "2026-12-17T08:40:28+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5leDdWbUt3dUxpOGZhem9wY19PSzluS1UxX0NTMDJ4MlVyVW01MUdvR2J6eEVqdjVGZzN6SzVyOFdpdlpJOEo5QU5QT1FqbndqMGVWc0h3SjJQNW5mNFZ0VUZ2RTZRYUFBQnVQZEVLNmpGcDlIalpYdWdyNA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:40:28+00:00",
+          "title": "ArcheAge Chronicles - Scheduled Maintenance Completed & Patch Notes - Steam"
         }
       ]
     },
@@ -6098,6 +6098,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "78ed1d8d797c",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQXpHZXg1QjJycDg0RlhuZlFGaXgzWUdVeHlHVVpXRHdjXzdGUks4ajFyR3ZKdEJGRktsVEtFVEJER0tXYjBodkNoN2pvZ09nVmoxdzhaMkFveWZrSkxoTk5rbmRMQ3JFeVRGdWVCNUJ2Ulc5c2dnbDVfUUZBUHMwWGYtVXVlYlBzTk5j?oc=5",
@@ -6524,6 +6525,322 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T08:35:58+00:00",
           "title": "AC HUD (cos ir) - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "c1c4221e0cd77e5a48173f21",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwbFFnQ0pLcjRqRG9UQWtjQzVHWVladFZfeFZFMWt5akw2UmwxZk80SlFOcklvbHNnSGNod0JoekdNTjI1NkJPSmFVT3phRGIxajA1MlpaZEdoNlJZVzNpVA?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Assetto Corsa EVO PCGamingWiki",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwbFFnQ0pLcjRqRG9UQWtjQzVHWVladFZfeFZFMWt5akw2UmwxZk80SlFOcklvbHNnSGNod0JoekdNTjI1NkJPSmFVT3phRGIxajA1MlpaZEdoNlJZVzNpVA?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Assetto Corsa EVO - PCGamingWiki"
+        }
+      ]
+    },
+    {
+      "id": "537b1b238ccc084fe52f2dc5",
+      "topic": "handhelds",
+      "title": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdjEtVXdCaWttSjZPMWhMdnRWWW82NEU5bzRSMmZqWVhpdlBxOFpnbEdvV2kwMWw4aU55NEhSMDlVT05RYkNMSmlJd1FhbHZWVmt3Rlg0N053TGlRM19Xa29jMWFweGR3MThlOEstLW5DM0JabV8ycG5abllYVmNvaUthVlpDaHc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes Steam",
+      "published_utc": "2026-12-16T22:19:43+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "295acd9f1b68",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdjEtVXdCaWttSjZPMWhMdnRWWW82NEU5bzRSMmZqWVhpdlBxOFpnbEdvV2kwMWw4aU55NEhSMDlVT05RYkNMSmlJd1FhbHZWVmt3Rlg0N053TGlRM19Xa29jMWFweGR3MThlOEstLW5DM0JabV8ycG5abllYVmNvaUthVlpDaHc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T22:19:43+00:00",
+          "title": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes - Steam"
+        }
+      ]
+    },
+    {
+      "id": "998ce4885b87a6465540abc2",
+      "topic": "handhelds",
+      "title": "Steam Client Update improves Offline Mode, Steam Input, Big Picture Mode and lots of bug fixes - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4UDloeHM3cmRNVUJaVUhYbGlOWnBNM09nQTlhSmpzdW5lWktHUHNFYmtyUmpWdE9KUmZ5NmQ1Zzd6dE43Q0g5N1ozS1Vjb0tJTVdtM2FnTTk1ZzByZUFsdVJuMDdXU3Q0aVEwTzNlY1RJSFZpV0JTM2RwQ1EyUQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Steam Client Update improves Offline Mode, Steam Input, Big Picture Mode and lots of bug fixes Steam",
+      "published_utc": "2026-12-17T08:49:55+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4UDloeHM3cmRNVUJaVUhYbGlOWnBNM09nQTlhSmpzdW5lWktHUHNFYmtyUmpWdE9KUmZ5NmQ1Zzd6dE43Q0g5N1ozS1Vjb0tJTVdtM2FnTTk1ZzByZUFsdVJuMDdXU3Q0aVEwTzNlY1RJSFZpV0JTM2RwQ1EyUQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:49:55+00:00",
+          "title": "Steam Client Update improves Offline Mode, Steam Input, Big Picture Mode and lots of bug fixes - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5f811d4a9feaddb7491fc73d",
+      "topic": "handhelds",
+      "title": "GrandChase - [Announcement] Bug Fixes/Improvements - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFJDdHBmMDR4RlNmdmFyNloyN2FrTWdRZUlVQTRIS0hXamIycmREM1BIZ1NCcWtwOXdFUnZnaEMyUTBvb0JNQUloSTN5Z0RlUnVrTUl4TEVOTzhUTzhxbkNGb1NzZzU2bWFiREpzak9aM2NsbXVIUlI2X1VDVC1TRnhua21kbXR4?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GrandChase - [Announcement] Bug Fixes/Improvements Steam",
+      "published_utc": "2026-12-17T01:55:24+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFJDdHBmMDR4RlNmdmFyNloyN2FrTWdRZUlVQTRIS0hXamIycmREM1BIZ1NCcWtwOXdFUnZnaEMyUTBvb0JNQUloSTN5Z0RlUnVrTUl4TEVOTzhUTzhxbkNGb1NzZzU2bWFiREpzak9aM2NsbXVIUlI2X1VDVC1TRnhua21kbXR4?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T01:55:24+00:00",
+          "title": "GrandChase - [Announcement] Bug Fixes/Improvements - Steam"
+        }
+      ]
+    },
+    {
+      "id": "be426c25b3f544de2c1fcbcc",
+      "topic": "handhelds",
+      "title": "Faith Ekstrand of Collabora thinks it's time for a new Vulkan runtime for GPU drivers - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QaWZpQXYyVTNRWkpFSGN5RFl3c3ZhOUhFcWM2d0FvOWFiVVlOeERLSzdwUGFXZ3pSU00wVnp4RjE1bDBkVm1SbU1uaENNdlVuYXpwWlZDZkdSeEhGMWpRS0dRWm9sYmplVzl4QVpYTUtGQ3IyNWRBLWtkellxZw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Faith Ekstrand of Collabora thinks it's time for a new Vulkan runtime for GPU drivers Steam",
+      "published_utc": "2026-12-17T07:49:50+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QaWZpQXYyVTNRWkpFSGN5RFl3c3ZhOUhFcWM2d0FvOWFiVVlOeERLSzdwUGFXZ3pSU00wVnp4RjE1bDBkVm1SbU1uaENNdlVuYXpwWlZDZkdSeEhGMWpRS0dRWm9sYmplVzl4QVpYTUtGQ3IyNWRBLWtkellxZw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T07:49:50+00:00",
+          "title": "Faith Ekstrand of Collabora thinks it's time for a new Vulkan runtime for GPU drivers - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a2ca0d7c673cb680cb3430a2",
+      "topic": "handhelds",
+      "title": "See the first gameplay reveal of BLACKFROST: The Long Dark 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ncDBEVGNrN3Naa0cwTkg2UV9uRnNWM0l4dUE1NGtuX09LR0I1cEtjV09JR3Y5YkdScmY5SkRKNWp3WldCSlVIUDQtbE55VWlxdkNkRDBUUnpDd0oyTkZYZlJ4aktta0lCY1FmSk5WZy1KY2xVaXVrbmdhdFU1Zw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "See the first gameplay reveal of BLACKFROST: The Long Dark 2 Steam",
+      "published_utc": "2026-12-17T08:09:52+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ncDBEVGNrN3Naa0cwTkg2UV9uRnNWM0l4dUE1NGtuX09LR0I1cEtjV09JR3Y5YkdScmY5SkRKNWp3WldCSlVIUDQtbE55VWlxdkNkRDBUUnpDd0oyTkZYZlJ4aktta0lCY1FmSk5WZy1KY2xVaXVrbmdhdFU1Zw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:09:52+00:00",
+          "title": "See the first gameplay reveal of BLACKFROST: The Long Dark 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "93ae94ac4a690aa38b93ee04",
+      "topic": "handhelds",
+      "title": "Try the first demo for Neon Quarry, a 3D block breaker incremental game - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjeDlLM2Jvak1fV3NTT0h4eDNQemV5dVhLOTdJbEFFamplOFJCNFhlVXJ5c0lUcUljUmp3b0pidGtMejBmcmppTFJTZkFSb1VYV3ozT3BFbmFGTmRjYWFyR204dWFvN3oyLVhycmFIRjI5YW9keUpMallsUFBDdw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Try the first demo for Neon Quarry, a 3D block breaker incremental game Steam",
+      "published_utc": "2026-12-17T10:20:01+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjeDlLM2Jvak1fV3NTT0h4eDNQemV5dVhLOTdJbEFFamplOFJCNFhlVXJ5c0lUcUljUmp3b0pidGtMejBmcmppTFJTZkFSb1VYV3ozT3BFbmFGTmRjYWFyR204dWFvN3oyLVhycmFIRjI5YW9keUpMallsUFBDdw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T10:20:01+00:00",
+          "title": "Try the first demo for Neon Quarry, a 3D block breaker incremental game - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b8819585ca60e3744f02063d",
+      "topic": "handhelds",
+      "title": "Barbie™ Rewind - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQktneE1RUDF5aTlKNndzNlU4d2RmM2dqa0dtQUgwakkybFJVWU4tNmJ1c0VWMnlnZTU0a2NyQ2hWckNiM3B5cUk1djkxS2V0VVB0bEZlTDVSeW5GZ19TQzVoTFNOQnJnUlE?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Barbie™ Rewind Steam",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQktneE1RUDF5aTlKNndzNlU4d2RmM2dqa0dtQUgwakkybFJVWU4tNmJ1c0VWMnlnZTU0a2NyQ2hWckNiM3B5cUk1djkxS2V0VVB0bEZlTDVSeW5GZ19TQzVoTFNOQnJnUlE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Barbie™ Rewind - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3c71519faf1d9d1595763e90",
+      "topic": "handhelds",
+      "title": "Blue Protocol revival confirms release window for the stunning MMORPG - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFhyeklHS1NmX0V0cWQzTDZfSV9jWTdmNHpxMVQxN0hqcjBKUS1IRnZLREhRX2t2SU9Sd0xzU1dJajVCdnlHVjV4QmpraGpLczY4ZWRVdTNfWFZBMnpEdGxrSVpkOW5WY3Q5QjJQQ1pHUGJMcjNGcG9ZM09nWUVMak9rLTczdUdZNk5MUHY1MA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Blue Protocol revival confirms release window for the stunning MMORPG Steam",
+      "published_utc": "2026-12-16T20:36:19+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "78ed1d8d797c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFhyeklHS1NmX0V0cWQzTDZfSV9jWTdmNHpxMVQxN0hqcjBKUS1IRnZLREhRX2t2SU9Sd0xzU1dJajVCdnlHVjV4QmpraGpLczY4ZWRVdTNfWFZBMnpEdGxrSVpkOW5WY3Q5QjJQQ1pHUGJMcjNGcG9ZM09nWUVMak9rLTczdUdZNk5MUHY1MA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T20:36:19+00:00",
+          "title": "Blue Protocol revival confirms release window for the stunning MMORPG - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6a5c1bb6262dc171c2f17901",
+      "topic": "handhelds",
+      "title": "\"One of the challenges with Metaphor was that the length of each battle could vary quite a bit\" - composer Shoji Meguro on Metaphor's orchestra tour, crafting the battle theme, and more - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOFZUVURwQmRzdzB6c2FGUVQ4bDBOeTFmS0ZyN1NLdWZtN1RGY0dvTkdpRmYxWnBLMTBUMG44STJySFdXQ1hMbUd3OUIwcU5JSzFaUVJWTEFZUE9iMmRWb25LWWt3ZFMwU2NqT1RZUmJVNGhublc5aWx3cmRtV2djdlYyRXo3R3Az?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "\"One of the challenges with Metaphor was that the length of each battle could vary quite a bit\" - composer Shoji Meguro on Metaphor's orchestra tour, crafting the battle theme, and more Steam",
+      "published_utc": "2026-12-17T04:20:24+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "055339373c71",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOFZUVURwQmRzdzB6c2FGUVQ4bDBOeTFmS0ZyN1NLdWZtN1RGY0dvTkdpRmYxWnBLMTBUMG44STJySFdXQ1hMbUd3OUIwcU5JSzFaUVJWTEFZUE9iMmRWb25LWWt3ZFMwU2NqT1RZUmJVNGhublc5aWx3cmRtV2djdlYyRXo3R3Az?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T04:20:24+00:00",
+          "title": "\"One of the challenges with Metaphor was that the length of each battle could vary quite a bit\" - composer Shoji Meguro on Metaphor's orchestra tour, crafting the battle theme, and more - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1b28ce4b4599dbc950a3a4f4",
+      "topic": "handhelds",
+      "title": "King Arthur: Knight's Tale - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYOURsYWZzd3NLVTlnc281ZkJpVjVtdGNXZlJXRHlSOWlrN2dDVG5uNVhoQzZUZWhMTlc5TUlsXzdzQTRRaHI5Qm1YcjVOa3NnU0kxdzRoWUhhcGJpRmJJWGNEWmxZVGpoVnc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "King Arthur: Knight's Tale Steam",
+      "published_utc": "2026-12-17T03:50:57+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYOURsYWZzd3NLVTlnc281ZkJpVjVtdGNXZlJXRHlSOWlrN2dDVG5uNVhoQzZUZWhMTlc5TUlsXzdzQTRRaHI5Qm1YcjVOa3NnU0kxdzRoWUhhcGJpRmJJWGNEWmxZVGpoVnc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T03:50:57+00:00",
+          "title": "King Arthur: Knight's Tale - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c3abade30351697955e990a8",
+      "topic": "handhelds",
+      "title": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSHBtM2x6UVJjMHpvWllCWk4zaFExU3JmT3NBajZwd0ZYdkJyU0JKSTZWcUZMLVIxU0VFUTI5Q1k0cTQ3UUdfbEk3c202UThHQ0tmb3NTM2VyVXVhVmY3LWVVX1RETlByUXFmbTU0bGNGQU92MlV2RHhBUG1hR1RIM2hsenRVT2V2QWx2MA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes Steam",
+      "published_utc": "2026-12-16T22:19:43+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "295acd9f1b68",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSHBtM2x6UVJjMHpvWllCWk4zaFExU3JmT3NBajZwd0ZYdkJyU0JKSTZWcUZMLVIxU0VFUTI5Q1k0cTQ3UUdfbEk3c202UThHQ0tmb3NTM2VyVXVhVmY3LWVVX1RETlByUXFmbTU0bGNGQU92MlV2RHhBUG1hR1RIM2hsenRVT2V2QWx2MA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-16T22:19:43+00:00",
+          "title": "Hammer & Harvest: Dwarven Roots v1.2 - Patch Notes - Steam"
         }
       ]
     }

@@ -1,3 +1,5 @@
-# Dakar / 2026-12-19 / 候補 1–1
+# Dakar / 2026-12-20 / 候補 1–3
 
-- [Cotton cargo pants - Dakar official website](https://news.google.com/rss/articles/CBMiZkFVX3lxTE12WXBIeHpURGpBWmlQTVJ6VUVfRVVJSGxSRHJidWhBM3dmMXFKdGdDMXl0OEd5bUg0a0dQUVUtYjluZXVGZ21oeGR4MG5PX0Rtb1d4WmprdjMyblMzbXZzNHVYbHYzdw?oc=5) — Dakar Official｜要確認｜2026-12-18T16:23:15+00:00 UTC｜discovery_index
+- [Heger looks to keep his Dakar party rolling toward a hat trick of wins in SSV - RACER - Racing News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWnY4bjhmYkN1b1MwOGY5LWV3U1d3QTZqU0gyRHJ0VVNhanR0dU5pbVRFQWFnU1N3VXJ2ck9mZVZLZEFpM2NXckpQREVaVzlKS1c0MmpXbzJibl9UQUxOdmFuNTRPXzFtN09vcE9xVlRXZS1EZmVsbUk0RWcwWTFMT291aWVMcHozcXlMWnZhZjRYbW5uVTcxWDFkZU8zbmxzUjg5b0drdjIxUQ?oc=5) — RACER｜優先｜2026-12-19T18:34:00+00:00 UTC｜discovery_index
+- [2027 dakar - RACER - Racing News](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MUlNjTjhkRnBwZzJPeHA4eGlVTm5TSzk0NVNLeDJIZXhXX1JrYWNuM1lTVjVvQmRIOFdZYjg4aFNpY0sxUmJqUll3?oc=5) — RACER｜要確認｜2026-12-19T23:02:47+00:00 UTC｜discovery_index
+- [Short jacket with stand-up collar - Dakar official website](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjdmQ3eVZIWkRIbmRDVEMtclNRbUlCeUV1a3ZJallqdG93ZzdZZExKbGIzSm5rRzRhNGpjM2FCZE5adXNfZ1RFdXA0SUlVTjVuOTNBN3c4SUwwaWVDZld2WGtWYkY?oc=5) — Dakar Official｜要確認｜2026-12-19T15:30:48+00:00 UTC｜discovery_index

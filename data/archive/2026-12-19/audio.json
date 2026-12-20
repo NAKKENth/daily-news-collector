@@ -339,7 +339,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-18T20:22:20+00:00",
-          "title": "Fujifilm X-E5 Review"
+          "title": "Fujifilm X-E5 Camera Review"
         }
       ],
       "discovery_url": null,
@@ -377,7 +377,7 @@
           "publisher": "RTINGS Monitor",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-18T19:36:22+00:00",
-          "title": "Runsifly Flare Elite Review"
+          "title": "Runsifly Flare Elite Running Shoe Review"
         }
       ],
       "discovery_url": null,
@@ -430,6 +430,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "44ef07855a30",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWt1T3hJWDlCWTlab25CT25SRldBVTZMV1E0RGRfWEZ4UTZXZno4cXdmNGd0cGM3OHhDMzFNMmZGcW1sbWtGa21Ub0x4d05QTVhKelhWVUc0bnpMUU43UXhKZG9rbFJ0Y2ljeHBBVDA5WkUtNDBsOE8zY01vOWFwNnFiaDdsd0x4dWMyMjYyeXJXaVREcVJv?oc=5",
@@ -1231,6 +1232,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "35a2fe56f55a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcnBBVW4yZmZsTHIwaGlVQzZyRHNYN1hTSmo4Q25tc2JWY2oyQWQ5YjVfSWVUTE80dTQ0el8zekFZcmRYaDhyUVljR0t5Z0NrU0VtNHR6dWZUcjRRdEhMRUdwUWVMVnJBbmlxdmc3M291aG4tN0VuRG9UXzBXZ0JpcjJhWVRnaWVXWjFwdzhRcERkYUJQT21ldVMwbUsyX2R6Z3FkMlJRMzNkYWdJSXI5am1kRkkzbmprSmhWc2Vjaw?oc=5",
@@ -2351,9 +2353,274 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "73fd578189e5",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEkxUV85SnZJajBLMF82d0RzSlM3TkZvWG05NjFvWTJ6dl9fX29FcG56cjhyOW5TVFV4ampTbElMTXU1akVoQXhfSXZFaHRSMmhpaGdra0JQaHE0N2RNRzI2UVdvMk5CM2toVUhUVllScUVybzVQNkx5VXdjMDhOYWlWTkVWTGVYR1JjWVg2RnZFMURONWRYOHlxZXNfWFJoUVhDRjlHNjhjTHJVTGpMWkxYMUw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T02:02:08+00:00",
+          "title": "The FiiO R29 made its debut at the Guangzhou Headphone Show！ - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a60409ca5e039b3954577c0e",
+      "topic": "tws",
+      "title": "Galaxy Buds Active, Galaxy Studio clear another hurdle for launch",
+      "url": "https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch",
+      "source": "SamMobile",
+      "publisher": "SamMobile",
+      "description": "According to multiple reports, Samsung is developing at least two new wearable audio products: the Galaxy Buds Active and the Galaxy Studio. The former are truly wireless stereo (TWS) in-ear earbuds with an ear-hook design, while the latter are on-ear wireless headphones. So far, multiple leaks have revealed details about these products’ designs, f",
+      "published_utc": "2026-12-18T17:25:43+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "44ef07855a30",
+      "sources": [
+        {
+          "url": "https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch",
+          "source": "SamMobile",
+          "publisher": "SamMobile",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-18T17:25:43+00:00",
+          "title": "Galaxy Buds Active, Galaxy Studio clear another hurdle for launch"
+        }
+      ]
+    },
+    {
+      "id": "4a74784cf7bbaebe09f2342f",
+      "topic": "portable_dac",
+      "title": "12. How to connect an external DAC via USB Audio output? - FiiO",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CbW9VR0hSVGZyTWNYZG92VXZlZjUxbHFEendBcHRGeDR0a1dPcE5CeE9LX19KY19EdEM0MEZyY0tJdWxLR1RnaHpKYVlRV1lOeU1wZg?oc=5",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "12. How to connect an external DAC via USB Audio output? FiiO",
+      "published_utc": "2026-12-19T05:46:50+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CbW9VR0hSVGZyTWNYZG92VXZlZjUxbHFEendBcHRGeDR0a1dPcE5CeE9LX19KY19EdEM0MEZyY0tJdWxLR1RnaHpKYVlRV1lOeU1wZg?oc=5",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T05:46:50+00:00",
+          "title": "12. How to connect an external DAC via USB Audio output? - FiiO"
+        }
+      ]
+    },
+    {
+      "id": "6e5a7d2b036f693b8de07808",
+      "topic": "portable_dac",
+      "title": "Fiio CLASS A Preamp & HPA Review (NTTY) - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbE1vZVV5TE9aMDZXU0IweThrQXNVRHI5NjJzM0FIVUg3WWl0Nk1LdmNUeXJWdzh2d1Q4OFpZcF81eHZ1dk5IUkxOMXBZNGFJZlFlMnVyb0thVGdYNkY1NVVueU9tVVB3VndYeTY4UGVzdnR2ZUczeEVWVG1WaUhBbVg5WE01M0NuZV9ITEhpVFpZRjc1V2ZxX1IteTNGY2Rla2RsQUo0enlPUVV6XzdtWFRjYw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Fiio CLASS A Preamp & HPA Review (NTTY) Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-18T19:36:13+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1fb30bee708d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbE1vZVV5TE9aMDZXU0IweThrQXNVRHI5NjJzM0FIVUg3WWl0Nk1LdmNUeXJWdzh2d1Q4OFpZcF81eHZ1dk5IUkxOMXBZNGFJZlFlMnVyb0thVGdYNkY1NVVueU9tVVB3VndYeTY4UGVzdnR2ZUczeEVWVG1WaUhBbVg5WE01M0NuZV9ITEhpVFpZRjc1V2ZxX1IteTNGY2Rla2RsQUo0enlPUVV6XzdtWFRjYw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T19:36:13+00:00",
+          "title": "Fiio CLASS A Preamp & HPA Review (NTTY) - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "1eb90ba46e440d6fc88eef33",
+      "topic": "portable_dac",
+      "title": "Melamine foam around the tweeter –Any better solutions? | Page 2 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbVBfUExSNklvZ2dQc0tHZThHRFFnWVRTWlpIWERkaWJqaFhIQmFEQWQ2cUJ6V2U1SEhrbW9ILUxROGpDcUFfM1Z4ZzF4cllnalYwdXFLYkpzckdnWm1MYl8xOGNITlNGV2lFNVRtOHc5U3ZYa0stZjFQSFNVUng3RmhXOElOQzNha055al95bG5qbFZ6eHd5d2lqcjIzQjFGT2RlbHFKNmtmM0lwX1BFaFlITFBsUHVsWEoxTXdnMTA3RDNJRks3WGlhUldYajA?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Melamine foam around the tweeter –Any better solutions? | Page 2 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-18T20:19:31+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbVBfUExSNklvZ2dQc0tHZThHRFFnWVRTWlpIWERkaWJqaFhIQmFEQWQ2cUJ6V2U1SEhrbW9ILUxROGpDcUFfM1Z4ZzF4cllnalYwdXFLYkpzckdnWm1MYl8xOGNITlNGV2lFNVRtOHc5U3ZYa0stZjFQSFNVUng3RmhXOElOQzNha055al95bG5qbFZ6eHd5d2lqcjIzQjFGT2RlbHFKNmtmM0lwX1BFaFlITFBsUHVsWEoxTXdnMTA3RDNJRks3WGlhUldYajA?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T20:19:31+00:00",
+          "title": "Melamine foam around the tweeter –Any better solutions? | Page 2 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "a8d416ed4edae4dc47964bb3",
+      "topic": "portable_dac",
+      "title": "Which is better, the Starke Sound SW15 or the SVS SB3000R? Which one offers more accurate sound reproduction? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLTBMaExCaW1vSzdaNjNmVEdhd09oQV9FU0dJcDVvajFjQWpISWxLRV93NklGRVlRdDMzOW1tRFJJdXhhWHlNVW96Q1ZleXMzY3ZPRkFRVXh1UVFENU0xb1FqWHNNblJ0S2Y3eWtfQ2VZcTZrOTJxQk9RVWtsMjFCdWZqWVVUcGo2dmNsZXVDRnFlMFhmejBManpvOVVBdWY1ZjhCaEdPVTNud2dXQmNWN3J6TFUwcWt3Y2hFMmJIdWJyZlk4Ym9YdUtDSmdkNXZDZVVORl9aMHRYa09GeGZsbjgzaDEzcUIyTWM2LTFwd0VGUDdqYTJZbnNXYjk3dlZnN0E?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Which is better, the Starke Sound SW15 or the SVS SB3000R? Which one offers more accurate sound reproduction? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-19T03:19:11+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLTBMaExCaW1vSzdaNjNmVEdhd09oQV9FU0dJcDVvajFjQWpISWxLRV93NklGRVlRdDMzOW1tRFJJdXhhWHlNVW96Q1ZleXMzY3ZPRkFRVXh1UVFENU0xb1FqWHNNblJ0S2Y3eWtfQ2VZcTZrOTJxQk9RVWtsMjFCdWZqWVVUcGo2dmNsZXVDRnFlMFhmejBManpvOVVBdWY1ZjhCaEdPVTNud2dXQmNWN3J6TFUwcWt3Y2hFMmJIdWJyZlk4Ym9YdUtDSmdkNXZDZVVORl9aMHRYa09GeGZsbjgzaDEzcUIyTWM2LTFwd0VGUDdqYTJZbnNXYjk3dlZnN0E?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T03:19:11+00:00",
+          "title": "Which is better, the Starke Sound SW15 or the SVS SB3000R? Which one offers more accurate sound reproduction? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "24af4af9801500871723ffc3",
+      "topic": "portable_dac",
+      "title": "request for opinion: earc 7.1 chanel lpcm dac - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjQyMVJDekhmbWtpTzc0UnhfMnFaMmNrbVM4REZVWlhfcE1iaFZqUjdqRGtNdW5HRlVTeU1fbWVsU3hHU1VKaDJrbEp3QXFGVFZuR3hVTURNN203aEtlYXBpNmlERnBDSlZzVFV4cjhGTlZSejFaOU5iNzNxRjZzMjRicUNDTkpmSlE0STFnOXI4M1ZhZkdMNk9JckppN3BaREdhczdYSVpxWndLdkZJ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "request for opinion: earc 7.1 chanel lpcm dac Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-19T05:43:23+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "35a2fe56f55a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjQyMVJDekhmbWtpTzc0UnhfMnFaMmNrbVM4REZVWlhfcE1iaFZqUjdqRGtNdW5HRlVTeU1fbWVsU3hHU1VKaDJrbEp3QXFGVFZuR3hVTURNN203aEtlYXBpNmlERnBDSlZzVFV4cjhGTlZSejFaOU5iNzNxRjZzMjRicUNDTkpmSlE0STFnOXI4M1ZhZkdMNk9JckppN3BaREdhczdYSVpxWndLdkZJ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T05:43:23+00:00",
+          "title": "request for opinion: earc 7.1 chanel lpcm dac - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "93be11a7fa250ef1e88fa929",
+      "topic": "tws",
+      "title": "Color OS Network Issue - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YMWNhS2JWZEtDamxUZ0l1Q0RnaWh6N1JJandjMzJWR1ZvRC0xMVpIYXJmeDVUWDdkTG01VlczRWE0WGxEbTF6U3BYS1NQbG91ZEcxVHh0MTVtdGc1dTN6U1E0WWJpYkk?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Color OS Network Issue OnePlus Community",
+      "published_utc": "2026-12-19T14:53:59+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YMWNhS2JWZEtDamxUZ0l1Q0RnaWh6N1JJandjMzJWR1ZvRC0xMVpIYXJmeDVUWDdkTG01VlczRWE0WGxEbTF6U3BYS1NQbG91ZEcxVHh0MTVtdGc1dTN6U1E0WWJpYkk?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T14:53:59+00:00",
+          "title": "Color OS Network Issue - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "f66695a68ed9bff3a166aa93",
+      "topic": "tws",
+      "title": "Network Issue on 13R - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBocmJCa1lFZUlCR2dISjJZYnU4cU1pOGQxdHpmWWphc3BCWWYyZzZBSk1mb0FnY0FvLTYxcjdBT1ItLWxjbjRoTWQ3OFdObmhOYjJlZ3JWaDU3dlFIbmE4UkJLQmVlbWs?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Network Issue on 13R OnePlus Community",
+      "published_utc": "2026-12-19T04:08:33+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBocmJCa1lFZUlCR2dISjJZYnU4cU1pOGQxdHpmWWphc3BCWWYyZzZBSk1mb0FnY0FvLTYxcjdBT1ItLWxjbjRoTWQ3OFdObmhOYjJlZ3JWaDU3dlFIbmE4UkJLQmVlbWs?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T04:08:33+00:00",
+          "title": "Network Issue on 13R - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "062bc3f262db0e53dce9bb0b",
+      "topic": "wired",
+      "title": "Audeze LCD Balanced XLR, Dan Clark 4.4mm Cable, Ether C Flow Angled Pads - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd2hQSmJxOHhILTltbjI4UlM1dGkzTk1hOXMyUW5PRWVCdmE3RkRWYzdLU21TbmlIZ0pRVkZWM3lLdktkR0VBVjVqeXhob3BoT04wMDFYM2xtT1dUc1FZWnVQaUVIeDhtQ0hKQm1sRUpTNjEyZFhTX0E4ckI3d2ZGQ1JXbkN3cE5aODNNZzZUTnNCMVhLM1R5S19sQWRsRmJ0X09Fc0lBeXotN2JEcTB1QXE3T20?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Audeze LCD Balanced XLR, Dan Clark 4.4mm Cable, Ether C Flow Angled Pads Head-Fi.org",
+      "published_utc": "2026-12-19T08:00:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd2hQSmJxOHhILTltbjI4UlM1dGkzTk1hOXMyUW5PRWVCdmE3RkRWYzdLU21TbmlIZ0pRVkZWM3lLdktkR0VBVjVqeXhob3BoT04wMDFYM2xtT1dUc1FZWnVQaUVIeDhtQ0hKQm1sRUpTNjEyZFhTX0E4ckI3d2ZGQ1JXbkN3cE5aODNNZzZUTnNCMVhLM1R5S19sQWRsRmJ0X09Fc0lBeXotN2JEcTB1QXE3T20?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T08:00:00+00:00",
+          "title": "Audeze LCD Balanced XLR, Dan Clark 4.4mm Cable, Ether C Flow Angled Pads - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c2b58e682efb4b6d57cabcc9",
+      "topic": "wired",
+      "title": "The FiiO R29 made its debut at the Guangzhou Headphone Show！ - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOel9HTTNIcXFEQjNDUXlVeFA2SXk0TDV1OF9YUktvRmltazBCSDZDeXc1S1pKTk9NakRfWGRHaGlvdVlrdVcyYlM1MVRYRGJndm11WC1FcTRkUzNwVDJhdmlFSGtwdFVnQzFPLWU2RDU5RmhnVWRFWWJOQzRtejlqU2tNLV9QUk1iT212eWxCb2Q2aTZQb2ZaOF9HTFREWUwzVENVQktPWnA1YUlj?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "The FiiO R29 made its debut at the Guangzhou Headphone Show！ Head-Fi.org",
+      "published_utc": "2026-12-19T02:02:08+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "73fd578189e5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOel9HTTNIcXFEQjNDUXlVeFA2SXk0TDV1OF9YUktvRmltazBCSDZDeXc1S1pKTk9NakRfWGRHaGlvdVlrdVcyYlM1MVRYRGJndm11WC1FcTRkUzNwVDJhdmlFSGtwdFVnQzFPLWU2RDU5RmhnVWRFWWJOQzRtejlqU2tNLV9QUk1iT212eWxCb2Q2aTZQb2ZaOF9HTFREWUwzVENVQktPWnA1YUlj?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",

@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-18 / 候補 1–20
+# NASCAR / 2026-12-18 / 候補 1–21
 
 - [Nascar horsepower regulations - RACER - Racing News](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3ZDVKVW1LcVVDbDFtYlpZa052X212VlgwWnc3dVJTRmZodUxrcU1JdVRyZmZMN2ZMY3RZU2g3Wk9XdGRoTmhLMzNLeTVZc0l0Sm1ZZUNzQzJ5ZTEyaHVLUEp2RGEzUQ?oc=5) — RACER｜優先｜2026-12-17T17:30:54+00:00 UTC｜discovery_index
 - [Speedway presented by Bar Harbor Bank & Trust joins NASCAR for the 2027 season - NASCAR.com](https://news.google.com/rss/articles/CBMiogFBVV95cUxOMl9UYWRkcUVMSDVOeU5hanZFeXcwWFRnU1VEY3FLY3htZ002RWZ3V2tHX21COE5iRWxkQXhPT2k5cTgtbVQ3ZTA0RmRfdHpHZVY1Y1dkQkdsNDEtVjdBMW5JRXozV0RRWHJwSVNXT1lSejZKc1lSWW94SWZyemhFY3gtZVgwaHh6bmxVaVNDbkozZWhJR0NxRnpyX1p3Wk1UTEE?oc=5) — NASCAR Official｜優先｜2026-12-17T19:07:56+00:00 UTC｜discovery_index
@@ -20,3 +20,4 @@
 - [Ricky Stenhouse Jr. - NASCAR.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3alQ1MTJjalBITEhZSi1HbTJGRHpxaEVkR2x0RHZLcm1DdDJFd1hvbXRTUmZpUThNY2djT2NOVEtXMlFZWHhKWU1zZk9RZVlpcV81b1llOEJmdG02cy0w?oc=5) — NASCAR Official｜要確認｜2026-12-18T05:41:07+00:00 UTC｜discovery_index
 - [Ross Chastain - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PeGNYbmdfSkZ0R2NlbG1zYXlyMDBYcUVRNWlyYnBfZ1BZVlFzX1NSeWVXLUFWSTUyRTJqZHl5Tm1nYWcxd1NTNEEyVVY0Y1lDLUUyUWFsNFI?oc=5) — NASCAR Official｜要確認｜2026-12-18T03:54:55+00:00 UTC｜discovery_index
 - [Ty Dillon - NASCAR.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE53dWRBQk91QldGLUxCNXYtLWRsZE0tUE5PRXVwb1kwbV96OGdubEJRV2Fkci1DbmxBNXZCRzhqTnNvcmlCeDNFWkdad29vZHdMYjNn?oc=5) — NASCAR Official｜要確認｜2026-12-18T01:58:04+00:00 UTC｜discovery_index
+- [William Byron - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE50RF94dklRTlNORm82eEUwTXBaYU1RNXdUbmNMOU9rTTZYZGRQNzN2Z3BUbzFiejZDdHVlVlZsbWpJNzBxREJwWHdramtGeElfSlN5eE9GUDA?oc=5) — NASCAR Official｜要確認｜2026-12-18T07:06:07+00:00 UTC｜discovery_index
