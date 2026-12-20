@@ -1,5 +1,6 @@
 # pc / 2026-12-19 / 候補 51–100
 
+- [Govee: Hacker konnte Nutzer orten und alle Geräte steuern](https://www.computerbase.de/news/smart-home/govee-hacker-konnte-nutzer-orten-und-alle-geraete-steuern.100905) — ComputerBase｜要確認｜2026-12-18T15:34:00+00:00 UTC｜article_metadata
 - [Graphics Card Shipments in China Drop 56% Year-Over-Year as Prices Stay High](https://www.techpowerup.com/355956/graphics-card-shipments-in-china-drop-56-year-over-year-as-prices-stay-high) — TechPowerUp｜要確認｜2026-12-18T23:59:19+00:00 UTC｜feed_published
 - [Im Test vor 15 Jahren: Die 5,3 Zoll des Samsung Galaxy Note galten als absurd groß](https://www.computerbase.de/news/smartphones/im-test-vor-15-jahren-die-5-3-zoll-des-samsung-galaxy-note-galten-als-absurd-gross.100812) — ComputerBase｜要確認｜2026-12-19T07:00:00+00:00 UTC｜article_metadata
 - [Jackeryのポタ電が5万316円引き！UPS機能付きの1,000Whクラス](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166250.html) — PC Watch｜要確認｜2026-12-19T00:05:25+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [k-AI-nen Schimmer: KI kann keinen Spaß in Videospielen generie­ren](https://www.computerbase.de/news/gaming/k-ai-nen-schimmer-ki-kann-keinen-spass-in-videospielen-generieren.100912) — ComputerBase｜要確認｜2026-12-19T11:08:00+00:00 UTC｜article_metadata
 - [『プレートアップ！』(PlateUp!)が無料配布中。Epic Games Storeにて。2026年12月20日AM1時まで](https://www.nichepcgamer.com/archives/post-134542.html) — NichePCGamer｜要確認｜2026-12-18T16:44:06+00:00 UTC｜feed_published
 - [アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166287.html) — PC Watch｜要確認｜2026-12-19T01:21:23+00:00 UTC｜article_metadata
-- [インク不要のBluetooth対応ラベルプリンタがHIDISCから、手のひらサイズで価格は3,400円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165816.html) — AKIBA PC Hotline｜要確認｜2026-12-18T23:05:00+00:00 UTC｜article_metadata

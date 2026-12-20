@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "63edffaa0faf08706e91fde4",
-      "topic": "pc",
-      "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "LOGIN to Viking Portal - My Apps - Microsoft Microsoft MyApps",
-      "published_utc": "2026-12-19T15:15:20+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T15:15:20+00:00",
-          "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps"
-        }
-      ]
-    },
-    {
       "id": "6be95d95447ab72f48538241",
       "topic": "ai",
       "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
@@ -39,7 +13,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T08:31:29+00:00",
+      "published_utc": "2026-12-20T08:32:09+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -52,7 +26,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T08:31:29+00:00",
+          "published_utc": "2026-12-20T08:32:09+00:00",
           "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -91,7 +65,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T07:54:04+00:00",
+      "published_utc": "2026-12-20T07:56:06+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,7 +78,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T07:54:04+00:00",
+          "published_utc": "2026-12-20T07:56:06+00:00",
           "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -162,6 +136,32 @@
       ]
     },
     {
+      "id": "6e1e9322cb067fc6fadbb8c7",
+      "topic": "ai",
+      "title": "Managing legacy Codex seats in ChatGPT Business - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdOOEF3NjNueHgweHowVzV3ODAybE1XaE1KZHJ5eWM4ZmhtODFkc255ZGVWSmxLVDZLRW42eW91bzJTdUdFUm9QOU45a0JEZ2ttRDh1YlFyZmcxY2dvdVlTM3oyeGpVOV93dzNxSEp1cHZOMXVrb3VybkhrOGhGazRVX0hRaFNkTFJlZE9NMVhiYzJ2cHZN?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Managing legacy Codex seats in ChatGPT Business OpenAI Help Center",
+      "published_utc": "2026-12-20T03:26:05+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdOOEF3NjNueHgweHowVzV3ODAybE1XaE1KZHJ5eWM4ZmhtODFkc255ZGVWSmxLVDZLRW42eW91bzJTdUdFUm9QOU45a0JEZ2ttRDh1YlFyZmcxY2dvdVlTM3oyeGpVOV93dzNxSEp1cHZOMXVrb3VybkhrOGhGazRVX0hRaFNkTFJlZE9NMVhiYzJ2cHZN?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T03:26:05+00:00",
+          "title": "Managing legacy Codex seats in ChatGPT Business - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "d91b2418ae600e9cf902811b",
       "topic": "ai",
       "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
@@ -169,7 +169,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T16:41:17+00:00",
+      "published_utc": "2026-12-19T19:41:37+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -182,34 +182,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T16:41:17+00:00",
+          "published_utc": "2026-12-19T19:41:37+00:00",
           "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "3cde8a715aa8fca843fc82df",
-      "topic": "ai",
-      "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXSW94TktPLUpjR1lYRF9sX3lmM0pyUDVWVlN5ckphdmRoMHhoeGd3UHRYMlhfUmdwU1lORjF2UWljN0gwaXhaNlJRYnVkbGFzcWRwWkh0cTU4LWM5RVlrb1dDNE5DLWtfSzlFemoyckNYcFNLMXF4MQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T17:33:27+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXSW94TktPLUpjR1lYRF9sX3lmM0pyUDVWVlN5ckphdmRoMHhoeGd3UHRYMlhfUmdwU1lORjF2UWljN0gwaXhaNlJRYnVkbGFzcWRwWkh0cTU4LWM5RVlrb1dDNE5DLWtfSzlFemoyckNYcFNLMXF4MQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T17:33:27+00:00",
-          "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -236,6 +210,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T08:52:07+00:00",
           "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "54094cdad12ed663bddfe1c7",
+      "topic": "ai",
+      "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Advanced Account Security | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-19T19:05:42+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T19:05:42+00:00",
+          "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -429,7 +429,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T01:27:39+00:00",
+      "published_utc": "2026-12-20T10:35:37+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -442,7 +442,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T01:27:39+00:00",
+          "published_utc": "2026-12-20T10:35:37+00:00",
           "title": "ChatGPT Business - Single Seat Configuration | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -474,6 +474,32 @@
       ]
     },
     {
+      "id": "b36e0d1cc67c6f8ff7e024a3",
+      "topic": "ai",
+      "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-20T03:08:24+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T03:08:24+00:00",
+          "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "2a6654a9a15b706c484b21b3",
       "topic": "ai",
       "title": "Understanding card and device limits in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -500,6 +526,32 @@
       ]
     },
     {
+      "id": "448685747aae3757426adc99",
+      "topic": "ai",
+      "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Rosalind Academic Plan | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-20T02:16:28+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T02:16:28+00:00",
+          "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "662da95a8140ee9e81006a06",
       "topic": "ai",
       "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
@@ -507,7 +559,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T08:40:45+00:00",
+      "published_utc": "2026-12-19T19:01:06+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -520,7 +572,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T08:40:45+00:00",
+          "published_utc": "2026-12-19T19:01:06+00:00",
           "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -552,6 +604,32 @@
       ]
     },
     {
+      "id": "4039fcc724cd14b175cffabc",
+      "topic": "ai",
+      "title": "ChatGPT for PowerPoint | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRWloR0M5X0pfbHVqVnJ5THdjSEdyTWhqb3IzZ01JS1JqWnhCNzVBUHNHd3ByWUg2WjR5c3JGSnA0S3dkU3ptRU0zSjN4RHhnRzNlUkQ0YmoyZmxfdGxoSGFqd19vVVQ2NndNRThuYm5qT0k0Znc?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT for PowerPoint | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-20T02:00:04+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRWloR0M5X0pfbHVqVnJ5THdjSEdyTWhqb3IzZ01JS1JqWnhCNzVBUHNHd3ByWUg2WjR5c3JGSnA0S3dkU3ptRU0zSjN4RHhnRzNlUkQ0YmoyZmxfdGxoSGFqd19vVVQ2NndNRThuYm5qT0k0Znc?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T02:00:04+00:00",
+          "title": "ChatGPT for PowerPoint | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "5803f9c965cc939904fb9a7a",
       "topic": "ai",
       "title": "Bidding strategies and pricing for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
@@ -559,7 +637,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Bidding strategies and pricing for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T08:28:08+00:00",
+      "published_utc": "2026-12-20T08:26:14+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -572,7 +650,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T08:28:08+00:00",
+          "published_utc": "2026-12-20T08:26:14+00:00",
           "title": "Bidding strategies and pricing for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -743,7 +821,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T01:27:46+00:00",
+      "published_utc": "2026-12-20T02:05:41+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -756,7 +834,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T01:27:46+00:00",
+          "published_utc": "2026-12-20T02:05:41+00:00",
           "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -769,7 +847,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T01:52:00+00:00",
+      "published_utc": "2026-12-20T04:59:16+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -782,7 +860,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T01:52:00+00:00",
+          "published_utc": "2026-12-20T04:59:16+00:00",
           "title": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -840,6 +918,32 @@
       ]
     },
     {
+      "id": "dacc1a269c72713eac8d28b4",
+      "topic": "ai",
+      "title": "Support for ChatGPT and Codex usage on personal plans - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXBwQ0lKZzFqRGQ1OER1ZnhYRlVxNnI4akxhSm11Q1YxZ2lJV3J4bzBxV2s0MG9HZjJpVExPUXNvbnJsakFDR3l2S21GTXpVWW1FNjFFcmQ2MG13M0Y0SkpaNUh3c2VJbk5hU2VQNnJBRUo2TGloWl9Kd0c3RzJnLVhtRXBLMEFSd01KazF1SjBKeHdtek9OXzVJQm4tRk0?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Support for ChatGPT and Codex usage on personal plans OpenAI Help Center",
+      "published_utc": "2026-12-20T08:25:59+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXBwQ0lKZzFqRGQ1OER1ZnhYRlVxNnI4akxhSm11Q1YxZ2lJV3J4bzBxV2s0MG9HZjJpVExPUXNvbnJsakFDR3l2S21GTXpVWW1FNjFFcmQ2MG13M0Y0SkpaNUh3c2VJbk5hU2VQNnJBRUo2TGloWl9Kd0c3RzJnLVhtRXBLMEFSd01KazF1SjBKeHdtek9OXzVJQm4tRk0?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T08:25:59+00:00",
+          "title": "Support for ChatGPT and Codex usage on personal plans - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "32ba2c0719cc00b5fb2ea35a",
       "topic": "pc",
       "title": "Amazon、『クリスマスSale』を開催中！",
@@ -877,7 +981,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T01:08:31+00:00",
+      "published_utc": "2026-12-19T17:08:31+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -890,7 +994,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T01:08:31+00:00",
+          "published_utc": "2026-12-19T17:08:31+00:00",
           "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -903,7 +1007,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T08:20:01+00:00",
+      "published_utc": "2026-12-20T08:33:28+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -916,7 +1020,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T08:20:01+00:00",
+          "published_utc": "2026-12-20T08:33:28+00:00",
           "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -929,7 +1033,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T05:21:14+00:00",
+      "published_utc": "2026-12-20T08:21:27+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -942,7 +1046,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T05:21:14+00:00",
+          "published_utc": "2026-12-20T08:21:27+00:00",
           "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -980,12 +1084,12 @@
       "url": "https://www.computerbase.de/news/wirtschaft/datenleck-bei-dienstleister-booking-com-warnt-vor-moeglichem-zugriff-auf-ausweisdaten.100916",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Booking.com warnt vor einem Datenleck bei einem Dienstleister, der für das Buchungsportal die Identität von Nutzern überprüft. Unbefugte könnten auf persönliche Daten aus Ausweisdokumenten, eingereichten Bildern und Prüfergebnisse zugegriffen haben. Wie viele Personen betroffen sind, ist bislang unklar.",
+      "description": "Booking.com warnt vor einem Datenleck bei einem Dienstleister, der für das Buchungsportal die Identität von Nutzern überprüft.",
       "published_utc": "2026-12-19T18:43:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -993,11 +1097,15 @@
           "url": "https://www.computerbase.de/news/wirtschaft/datenleck-bei-dienstleister-booking-com-warnt-vor-moeglichem-zugriff-auf-ausweisdaten.100916",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T18:43:00+00:00",
           "title": "Booking.com: Angreifer erbeuteten Aus­weis­da­ten bei Rei­se­portal-Dienstleister"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T19:43:00+01:00",
+      "article_modified_raw": "2026-12-19T19:43:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "12c9e0697f4bb55a92cefc2a",
@@ -1260,12 +1368,12 @@
       "url": "https://hwbusters.com/news/unhobblex-physx-tool-spreads-old-game-physics-across-32-cpu-threads-and-edges-past-an-rtx-3090",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "A free tool called UnhobbleX takes the physics in old PhysX games off a single CPU core and spreads it over as many as 32 The post UnhobbleX PhysX Tool Spreads Old Game Physics Across 32 CPU Threads, and Edges Past an RTX 3090 appeared first on Hardware Busters .",
+      "description": "The open-source UnhobbleX PhysX tool runs legacy game physics on up to 32 CPU threads, taking Metro: Last Light from 16 to 245 fps without GPU PhysX.",
       "published_utc": "2026-12-19T16:08:49+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -1273,11 +1381,15 @@
           "url": "https://hwbusters.com/news/unhobblex-physx-tool-spreads-old-game-physics-across-32-cpu-threads-and-edges-past-an-rtx-3090",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T16:08:49+00:00",
           "title": "UnhobbleX PhysX Tool Spreads Old Game Physics Across 32 CPU Threads, and Edges Past an RTX 3090"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T16:08:49+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8f4b06d48edf994858a77a62",
@@ -1552,12 +1664,12 @@
       "url": "https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Ein Angreifer hat über das Support-Ticketsystem von Retro Gamer Schadcode auf den Server der Website eingeschleust. Laut ersten Erkenntnissen sollen dabei keine Zahlungsmittel erbeutet worden sein. Die Betreiber raten Nutzern vorsorglich zum Passwortwechsel und warnen vor Phishing-Mails mit echten Angaben zu ihren Zahlungen.",
+      "description": "Ein Angreifer hat Malware auf den Server der Website des Retro Gamers eingeschleust. Dabei sollen keine Zahlungsmittel erbeutet worden sein.",
       "published_utc": "2026-12-19T19:08:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1565,11 +1677,15 @@
           "url": "https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T19:08:00+00:00",
           "title": "Website von Retro Gamer gehackt: Angreifer erbeutet Adres­sen, aber keine Zahlungsmittel"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T20:08:00+01:00",
+      "article_modified_raw": "2026-12-19T20:08:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c9c9e58dc9810433b5f91c35",
@@ -1604,11 +1720,11 @@
     {
       "id": "ec796400c9a74661c78ff2cb",
       "topic": "ai",
-      "title": "OpenAI lança controlo por voz Skydive no Windows com acesso no Plus até 2 de janeiro",
+      "title": "OpenAI lança controlo por voz Skydive no Windows com acesso no Plus até 2 de janeiro | TugaTech",
       "url": "https://tugatech.com.pt/t96182-openai-lanca-controlo-por-voz-skydive-no-windows-com-acesso-no-plus-ate-2-de-janeiro",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A OpenAI lançou o Skydive para Windows através da aplicação desktop do ChatGPT, poucos dias após a estreia no macOS. Segundo a publicação oficial do ChatGPT na plataforma X, o controlo do computador por voz passa a incluir acesso temporário para subscritores de planos mais acessíveis até 2 de janeiro de 2027.",
+      "description": "A OpenAI lançou o Skydive para Windows através da aplicação desktop do ChatGPT, poucos dias após a estreia no macOS. Segundo a publicação oficial do ChatGPT na",
       "published_utc": "2026-12-19T20:24:23+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -1623,18 +1739,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T20:24:23+00:00",
-          "title": "OpenAI lança controlo por voz Skydive no Windows com acesso no Plus até 2 de janeiro"
+          "title": "OpenAI lança controlo por voz Skydive no Windows com acesso no Plus até 2 de janeiro | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "bcab4acc6f217009c2305fb0",
       "topic": "pc",
-      "title": "Google Photos aplica 25% de desconto em fotografias, telas e álbuns até 20 de dezembro",
+      "title": "Google Photos aplica 25% de desconto em fotografias, telas e álbuns até 20 de dezembro | TugaTech",
       "url": "https://tugatech.com.pt/t96181-google-photos-aplica-25-de-desconto-em-fotografias-telas-e-albuns-ate-20-de-dezembro",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A loja de impressão do Google Photos está com uma promoção de 25% de desconto válida até 20 de dezembro. A campanha abrange fotografias impressas, telas canvas e álbuns fotográficos, numa oportunidade económica para transformar memórias digitais em prendas físicas nesta época natalícia.",
+      "description": "A loja de impressão do Google Photos está com uma promoção de 25% de desconto válida até 20 de dezembro. A campanha abrange fotografias impressas, telas canvas",
       "published_utc": "2026-12-19T20:22:30+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -1649,18 +1769,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T20:22:30+00:00",
-          "title": "Google Photos aplica 25% de desconto em fotografias, telas e álbuns até 20 de dezembro"
+          "title": "Google Photos aplica 25% de desconto em fotografias, telas e álbuns até 20 de dezembro | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "324a03fee347a8e10f303efc",
       "topic": "pc",
-      "title": "ARTE corrige incidente no Autenticação.gov e encerra sessões ativas em Portugal",
+      "title": "ARTE corrige incidente no Autenticação.gov e encerra sessões ativas em Portugal | TugaTech",
       "url": "https://tugatech.com.pt/t96180-arte-corrige-incidente-no-autenticacao-gov-e-encerra-sessoes-ativas-em-portugal",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Agência para a Reforma Tecnológica do Estado (ARTE) identificou e corrigiu um incidente de segurança no serviço Autenticação.gov após um utilizador reportar uma autenticação não autorizada. Segundo o comunicado oficial da ARTE, a entidade encerrou as sessões ativas por precaução e não encontrou evidências de acesso indevido a dados pessoais.",
+      "description": "A Agência para a Reforma Tecnológica do Estado (ARTE) identificou e corrigiu um incidente de segurança no serviço Autenticação.gov após um utilizador reportar u",
       "published_utc": "2026-12-19T20:20:30+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -1675,18 +1799,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T20:20:30+00:00",
-          "title": "ARTE corrige incidente no Autenticação.gov e encerra sessões ativas em Portugal"
+          "title": "ARTE corrige incidente no Autenticação.gov e encerra sessões ativas em Portugal | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "48c39575f38ddadca51e1c8f",
       "topic": "pc",
-      "title": "Nintendo regista patente de compressão por IA sem perdas para reduzir jogos na Switch 2",
+      "title": "Nintendo regista patente de compressão por IA sem perdas para reduzir jogos na Switch 2 | TugaTech",
       "url": "https://tugatech.com.pt/t96179-nintendo-regista-patente-de-compressao-por-ia-sem-perdas-para-reduzir-jogos-na-switch-2",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Nintendo propõe um sistema de compressão de dados sem perdas por inteligência artificial capaz de reduzir o espaço ocupado pelos videojogos. A tecnologia consta num pedido de patente publicado a 17 de dezembro de 2026 no USPTO e pode aliviar as restrições de armazenamento da Nintendo Switch 2.",
+      "description": "A Nintendo propõe um sistema de compressão de dados sem perdas por inteligência artificial capaz de reduzir o espaço ocupado pelos videojogos. A tecnologia cons",
       "published_utc": "2026-12-19T20:19:12+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -1701,18 +1829,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T20:19:12+00:00",
-          "title": "Nintendo regista patente de compressão por IA sem perdas para reduzir jogos na Switch 2"
+          "title": "Nintendo regista patente de compressão por IA sem perdas para reduzir jogos na Switch 2 | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "cab717ae4148971d93cd2bc3",
       "topic": "smartphones",
-      "title": "Metadados EXIF em fotos do iPhone e Android expõem coordenadas GPS: saiba como remover",
+      "title": "Metadados EXIF em fotos do iPhone e Android expõem coordenadas GPS: saiba como remover | TugaTech",
       "url": "https://tugatech.com.pt/t96178-metadados-exif-em-fotos-do-iphone-e-android-expoem-coordenadas-gps-saiba-como-remover",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Cada fotografia tirada num iPhone ou num smartphone Android guarda, dentro do próprio ficheiro, metadados EXIF com coordenadas GPS capazes de identificar o local com uma margem de poucos metros. Embora invisíveis na imagem, estes dados podem expor moradas, locais de trabalho e rotinas sempre que o ficheiro original é partilhado.",
+      "description": "Cada fotografia tirada num iPhone ou num smartphone Android guarda, dentro do próprio ficheiro, metadados EXIF com coordenadas GPS capazes de identificar o loca",
       "published_utc": "2026-12-19T19:40:07+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -1727,9 +1859,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T19:40:07+00:00",
-          "title": "Metadados EXIF em fotos do iPhone e Android expõem coordenadas GPS: saiba como remover"
+          "title": "Metadados EXIF em fotos do iPhone e Android expõem coordenadas GPS: saiba como remover | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0e6e6ee3e935acabaeb33b28",
@@ -1970,7 +2106,7 @@
       "url": "https://www.techpowerup.com/355974/msi-rtx-5080-limited-edition-sells-out-at-japanese-retailer-for-usd-2-480",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Japanese retailer Sofmap started taking preorders for the MSI GeForce RTX 5080 16G SUPRIM DRACO EPIC EDITION on December 18 for ¥400,000 (about $2,480). However, now its listing shows the limited allocation has been sold out, which gives you an idea of where the GPU market stands nowadays. MSI...",
+      "description": "Japanese retailer Sofmap started taking preorders for the MSI GeForce RTX 5080 16G SUPRIM DRACO EPIC EDITION on December 18 for ¥400,000 (about $2,480). However, now its listing shows the limited allocation has been sold out, which gives you an idea of where the GPU market stands nowadays. MSI Japan has set the launch for December 25, and this card",
       "published_utc": "2026-12-19T23:59:25+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2000,7 +2136,7 @@
       "url": "https://www.techpowerup.com/355973/xbox-lines-up-a-halo-film-and-warcraft-series-with-skydance",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "It looks like Halo is finally getting a feature film two decades after its first big-screen attempt fell apart. Xbox officially announced today that it has expanded its partnership with Skydance to develop what it calls the first-ever Halo movie, along with a Warcraft television series. The...",
+      "description": "It looks like Halo is finally getting a feature film two decades after its first big-screen attempt fell apart. Xbox officially announced today that it has expanded its partnership with Skydance to develop what it calls the first-ever Halo movie, along with a Warcraft television series. The Warcraft show will be executive produced by Jonathan Nolan",
       "published_utc": "2026-12-19T23:39:15+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2030,7 +2166,7 @@
       "url": "https://www.techpowerup.com/355972/maxsun-registers-seven-z990-motherboards-including-an-mcio-mini-itx-model",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Motherboard manufacturers are preparing their Z990 models for Intel Nova Lake-S, as the official announcement is expected to be right around the corner. Seven of MAXSUN's Z990 motherboards have just surfaced in a Eurasian Economic Commission (EEC) filing, spotted by @momomo_us on X. There's one...",
+      "description": "Motherboard manufacturers are preparing their Z990 models for Intel Nova Lake-S, as the official announcement is expected to be right around the corner. Seven of MAXSUN's Z990 motherboards have just surfaced in a Eurasian Economic Commission (EEC) filing, spotted by @momomo_us on X . There's one interesting one: a Mini-ITX board called the Terminat",
       "published_utc": "2026-12-19T23:14:32+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2060,7 +2196,7 @@
       "url": "https://www.techpowerup.com/355971/amd-adrenalin-26-12-1-bug-makes-videos-stutter-and-loop-on-radeon-rx-7000-cards",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Since AMD released Adrenalin 26.12.1 on December 16, several users have reported that their YouTube videos have suddenly started stuttering. Apparently, this is due to broken hardware-accelerated video playback caused by a bug in the new AMD drivers. An RX 7900 XTX owner on r/AMDHelp describes...",
+      "description": "Since AMD released Adrenalin 26.12.1 on December 16, several users have reported that their YouTube videos have suddenly started stuttering. Apparently, this is due to broken hardware-accelerated video playback caused by a bug in the new AMD drivers. An RX 7900 XTX owner on r/AMDHelp describes random stutters and short loops where the same few fram",
       "published_utc": "2026-12-19T22:53:05+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2090,7 +2226,7 @@
       "url": "https://www.techpowerup.com/355970/gigabytes-revived-rtx-3070-ti-shows-up-in-europe-at-eur-707",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We have covered previously that NVIDIA is bringing back the RTX 3070 Ti based on the 6-year-old \"Ampere\" architecture. Recently, the China-only Gainward model was spotted selling for 3,648 RMB ($544), which is quite a bit of money for a card that first came out in 2021. However, now it looks like...",
+      "description": "We have covered previously that NVIDIA is bringing back the RTX 3070 Ti based on the 6-year-old \"Ampere\" architecture. Recently, the China-only Gainward model was spotted selling for 3,648 RMB ($544), which is quite a bit of money for a card that first came out in 2021. However, now it looks like the GeForce RTX 3070 Ti comeback won't stay in China",
       "published_utc": "2026-12-19T22:30:28+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2272,11 +2408,11 @@
     {
       "id": "5f353977dccc7bd8d4129cbc",
       "topic": "pc",
-      "title": "Down.pt monitoriza 156 serviços em Portugal em tempo real e oferece API gratuita",
+      "title": "Down.pt monitoriza 156 serviços em Portugal em tempo real e oferece API gratuita | TugaTech",
       "url": "https://tugatech.com.pt/t96183-down-pt-monitoriza-156-servicos-em-portugal-em-tempo-real-e-oferece-api-gratuita",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A plataforma down.pt monitoriza em tempo real 156 serviços digitais em Portugal para indicar rapidamente quais os que estão acessíveis e quais os que apresentam potenciais falhas. O website acompanha várias plataformas nacionais em contínuo e inclui ainda uma API gratuita aberta a qualquer utilizador.",
+      "description": "A plataforma down.pt monitoriza em tempo real 156 serviços digitais em Portugal para indicar rapidamente quais os que estão acessíveis e quais os que apresentam",
       "published_utc": "2026-12-19T22:05:08+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2291,9 +2427,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-19T22:05:08+00:00",
-          "title": "Down.pt monitoriza 156 serviços em Portugal em tempo real e oferece API gratuita"
+          "title": "Down.pt monitoriza 156 serviços em Portugal em tempo real e oferece API gratuita | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0f2dc3aef1585485983b7a06",
@@ -2358,7 +2498,7 @@
       "url": "https://www.techpowerup.com/355976/sk-hynix-claims-its-contract-prices-unaffected-by-falling-spot-prices",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We have reported recently that memory spot prices are starting to fall , although SK hynix insists the drop hasn't reached its contract prices. We also pointed out that server DDR5 prices have been falling too, yet consumer DDR5 prices have stayed the same. The memory market is dynamic with several factors at play, which is what SK hynix is also re",
+      "description": "We have reported recently that memory spot prices are starting to fall, although SK hynix insists the drop hasn't reached its contract prices. We also pointed out that server DDR5 prices have been falling too, yet consumer DDR5 prices have stayed the same. The memory market is dynamic with...",
       "published_utc": "2026-12-20T02:00:53+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2375,7 +2515,11 @@
           "published_utc": "2026-12-20T02:00:53+00:00",
           "title": "SK hynix Claims Its Contract Prices Unaffected by Falling Spot Prices"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "fcbe830ee90a78c281077bba",
@@ -2384,7 +2528,7 @@
       "url": "https://www.techpowerup.com/355975/nintendo-developing-lossless-compression-for-game-data-using-neural-networks",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "It looks like Nintendo is working on a way to squeeze more game data into pricey cartridges without throwing away a single byte. A patent application published by the USPTO on December 17 describes a \"lossless neural compression\" method where each file, or chunk of a file, gets its own small, custom-trained neural network. The network predicts ever",
+      "description": "It looks like Nintendo is working on a way to squeeze more game data into pricey cartridges without throwing away a single byte. A patent application published by the USPTO on December 17 describes a \"lossless neural compression\" method where each file, or chunk of a file, gets its own small,...",
       "published_utc": "2026-12-20T00:56:33+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2402,8 +2546,10 @@
           "title": "Nintendo Developing Lossless Compression for Game Data Using Neural Networks"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/355975/nintendo-developing-lossless-compression-for-game-data-using-neural-networks"
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "61bb59f93a586a6368b64cee",
@@ -2740,7 +2886,7 @@
       "url": "https://www.techpowerup.com/355984/this-week-in-gaming-week-52",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "As we enter Christmas week, things are slowing down, but we still got a week of somewhat decent releases, compared to what it has looked like in the past. We kick off Christmas week with a hike with some dude called Mike as this week's major release. This is followed by some space exploration, guarding your home and the New York underworld in the 1",
+      "description": "As we enter Christmas week, things are slowing down, but we still got a week of somewhat decent releases, compared to what it has looked like in the past. We kick off Christmas week with a hike with some dude called Mike as this week's major release. This is followed by some space exploration,...",
       "published_utc": "2026-12-20T11:46:17+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "source_feed_published",
@@ -2757,7 +2903,11 @@
           "published_utc": "2026-12-20T11:46:17+00:00",
           "title": "This Week in Gaming (Week 52)"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "a693c1460e78d12099f8d768",
@@ -5114,6 +5264,292 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T10:16:25+00:00",
           "title": "Digilan AG - Intel"
+        }
+      ]
+    },
+    {
+      "id": "5a674bb292bd9af609495a6d",
+      "topic": "pc",
+      "title": "Smash Feather - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVDVwTmhtTHpzeHJtbWt3RE1CWU9lZHBwRlNaelozTFh6di1iVGJVSU9IVXp6WVV2elI3S1drS1c1V2RmU09MY3NtTGtVR2FIUXpzMHA0NEtCR3NKR3BKQzBRYXBNNVpKczV2SlhB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Smash Feather Microsoft Store",
+      "published_utc": "2026-12-20T10:31:11+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tVDVwTmhtTHpzeHJtbWt3RE1CWU9lZHBwRlNaelozTFh6di1iVGJVSU9IVXp6WVV2elI3S1drS1c1V2RmU09MY3NtTGtVR2FIUXpzMHA0NEtCR3NKR3BKQzBRYXBNNVpKczV2SlhB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:31:11+00:00",
+          "title": "Smash Feather - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "f0e5f1371c3983e87d84e8bb",
+      "topic": "pc",
+      "title": "Balloon Siege - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81VGJ6Vzh4YUpVWUJkQ3VmWUdPb3g5dzJrVzVWMHg2bXVVZm5uY1pGOTdPVnNjM21yMUx2NWJFbG92QWpRUXY0OHNoa2I5RGZNNEJXQUsxYjV0MWlLVnZqNHlhWGlKOUc4M2NUV3N3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Balloon Siege Microsoft Store",
+      "published_utc": "2026-12-20T08:24:49+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81VGJ6Vzh4YUpVWUJkQ3VmWUdPb3g5dzJrVzVWMHg2bXVVZm5uY1pGOTdPVnNjM21yMUx2NWJFbG92QWpRUXY0OHNoa2I5RGZNNEJXQUsxYjV0MWlLVnZqNHlhWGlKOUc4M2NUV3N3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T08:24:49+00:00",
+          "title": "Balloon Siege - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "bcea8133e00cad959f5b41ad",
+      "topic": "pc",
+      "title": "Dockvana - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jb0tiMnRhU1hJT3ZHTjI2eHVrQmRSXzFMNHFQYWxTVjctMFR3ZmtDV25OTk1VU3BhZmE2VDRZaTFkYjAyRjgzY3ZmNVRGU3ZLM2lJZ28yY3lmcU5OZjdoUjFxSFBRZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Dockvana - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-20T10:48:25+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jb0tiMnRhU1hJT3ZHTjI2eHVrQmRSXzFMNHFQYWxTVjctMFR3ZmtDV25OTk1VU3BhZmE2VDRZaTFkYjAyRjgzY3ZmNVRGU3ZLM2lJZ28yY3lmcU5OZjdoUjFxSFBRZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:48:25+00:00",
+          "title": "Dockvana - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "a8d8e1f995cc2e216ecad79a",
+      "topic": "ai",
+      "title": "Work orchestration with GitHub Copilot - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2FBZ1N0TzVZVTVZcW9uSV85TVRhRUVzUlZ6QmNpTFdmWFk1YUhaZFZoT29ZVFVxc1B4X3JCQUJxSzhLR3Z5amZhR1h1MWd2OHE2dF81TU9zTm9CZTY0RkFUVXI4eXk5Sk01ajVwbi0xWXNsTW5qSXhlazBRVU9CSmdyOVhGTV9xY0NXRXJ3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Work orchestration with GitHub Copilot Microsoft Learn",
+      "published_utc": "2026-12-20T04:35:35+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc2FBZ1N0TzVZVTVZcW9uSV85TVRhRUVzUlZ6QmNpTFdmWFk1YUhaZFZoT29ZVFVxc1B4X3JCQUJxSzhLR3Z5amZhR1h1MWd2OHE2dF81TU9zTm9CZTY0RkFUVXI4eXk5Sk01ajVwbi0xWXNsTW5qSXhlazBRVU9CSmdyOVhGTV9xY0NXRXJ3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T04:35:35+00:00",
+          "title": "Work orchestration with GitHub Copilot - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "21daec437c2d3e917f2a11ee",
+      "topic": "pc",
+      "title": "Gopher State Bait Shop - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRHpUWEViZzQzMzFmenJOSXl6SjNIb2I0QldnMXR5YXVFaHBBaTlOUmVDaTFzbzF0VlVidkp2bVZxQzhpbzFPQ0hTNW5jY3QtQ1BnQVBUNlk0ZzB2TkFJeEdkM3RMMXJDNHc1Tndn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Gopher State Bait Shop Microsoft Store",
+      "published_utc": "2026-12-20T07:25:07+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HRHpUWEViZzQzMzFmenJOSXl6SjNIb2I0QldnMXR5YXVFaHBBaTlOUmVDaTFzbzF0VlVidkp2bVZxQzhpbzFPQ0hTNW5jY3QtQ1BnQVBUNlk0ZzB2TkFJeEdkM3RMMXJDNHc1Tndn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T07:25:07+00:00",
+          "title": "Gopher State Bait Shop - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "a91553f9bace7c0ef6b558e1",
+      "topic": "pc",
+      "title": "MAVOLERO Finance Control Professional - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qdEFwNmxvWDA5VFI5UGdFeVVYQXpzRFcyNUlBNVE3MWtSZzlYOVkxYU4xWXZINVlHQTRaS1pRcUpKU0NNUllFTnM2dS16OVVjZ3dJZmpmc2pQdEIySnlVNVgtUkpzaGFtQzlpVExn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "MAVOLERO Finance Control Professional Microsoft Store",
+      "published_utc": "2026-12-20T11:21:45+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qdEFwNmxvWDA5VFI5UGdFeVVYQXpzRFcyNUlBNVE3MWtSZzlYOVkxYU4xWXZINVlHQTRaS1pRcUpKU0NNUllFTnM2dS16OVVjZ3dJZmpmc2pQdEIySnlVNVgtUkpzaGFtQzlpVExn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T11:21:45+00:00",
+          "title": "MAVOLERO Finance Control Professional - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "287bc6cf65ae546f2db67428",
+      "topic": "pc",
+      "title": "Corin's Mine Ride - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aUzN3Tk50cFlYakRfcE02SVdfZVh2Y2dqVkdRc1IzTXZFNEoxUnpqQ25vWk1wQ05DUGgyS1c5MTdHLTlsNUFsODNDMEV3YVp4TmsyUkJzT0tiMFlZNHJESVJ0bkFtZi0ybmYzMkV3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Corin's Mine Ride Microsoft Store",
+      "published_utc": "2026-12-20T05:24:41+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aUzN3Tk50cFlYakRfcE02SVdfZVh2Y2dqVkdRc1IzTXZFNEoxUnpqQ25vWk1wQ05DUGgyS1c5MTdHLTlsNUFsODNDMEV3YVp4TmsyUkJzT0tiMFlZNHJESVJ0bkFtZi0ybmYzMkV3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T05:24:41+00:00",
+          "title": "Corin's Mine Ride - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "c1617ddf7bc0730275395e07",
+      "topic": "pc",
+      "title": "PerformanieVJ - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBOTE0Vm14WUxTV2wyMEIxbjBnM1lrcGh2NlJrRjdxTkpxeExLN29CQVVRUWhNb1JBOGZsVVd4Sm1aaWJoT2duNjFoSVJYSmJRa3F5b2dwbjhIOTJTejVnc19NZW14bnFGTzNqcA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "PerformanieVJ Microsoft",
+      "published_utc": "2026-12-20T11:21:44+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBOTE0Vm14WUxTV2wyMEIxbjBnM1lrcGh2NlJrRjdxTkpxeExLN29CQVVRUWhNb1JBOGZsVVd4Sm1aaWJoT2duNjFoSVJYSmJRa3F5b2dwbjhIOTJTejVnc19NZW14bnFGTzNqcA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T11:21:44+00:00",
+          "title": "PerformanieVJ - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "d802a8f62254318c199c1cc9",
+      "topic": "ai",
+      "title": "Control Copilot costs, model choice, and governance - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGlheUFHTHJSM0dxVnFZTkhiN2d0UWRLZlM2MU5XSHktMzNUWHB0ZlZjN1RGdkJBZzUxTU1mblZpWjVVZFpGOUtWWTZSeklIczU1MWstY05aVlc5NXc0Y0p1OG5kUFlmN1A5OHNYR1J2eUw2OFNVWHg3SVNlRjByUjBDWkdOZVIySFN3U0FhVUFUMzdJeGdpQTI2MHBIdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Control Copilot costs, model choice, and governance Microsoft Learn",
+      "published_utc": "2026-12-20T04:35:35+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGlheUFHTHJSM0dxVnFZTkhiN2d0UWRLZlM2MU5XSHktMzNUWHB0ZlZjN1RGdkJBZzUxTU1mblZpWjVVZFpGOUtWWTZSeklIczU1MWstY05aVlc5NXc0Y0p1OG5kUFlmN1A5OHNYR1J2eUw2OFNVWHg3SVNlRjByUjBDWkdOZVIySFN3U0FhVUFUMzdJeGdpQTI2MHBIdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T04:35:35+00:00",
+          "title": "Control Copilot costs, model choice, and governance - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "beb24f8b97ded78d342fb93e",
+      "topic": "pc",
+      "title": "CACalm – tasuta allalaadimine ja installimine Windowsis - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83R21xbWtWcTNodUdlcHE5WGdrNllUdk1YOVZ4ZDJPSGFaMC1YN002akdMb0hlNnhZN29qbG5GVVMyalZBbE1QTnM4SUFUTV94RmRDMzBITU5qMzVkeGc3RjNmN2p3eHlhSGNNWjFR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "CACalm – tasuta allalaadimine ja installimine Windowsis Microsoft Store",
+      "published_utc": "2026-12-20T11:21:46+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83R21xbWtWcTNodUdlcHE5WGdrNllUdk1YOVZ4ZDJPSGFaMC1YN002akdMb0hlNnhZN29qbG5GVVMyalZBbE1QTnM4SUFUTV94RmRDMzBITU5qMzVkeGc3RjNmN2p3eHlhSGNNWjFR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T11:21:46+00:00",
+          "title": "CACalm – tasuta allalaadimine ja installimine Windowsis - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "578519ecae4a72ba2db125e6",
+      "topic": "pc",
+      "title": "SpaceWise – tasuta allalaadimine ja installimine Windowsis - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uT2tQd052bUdiWFg4QWhFTXRFNnk1OHBKZGs5ajhjbThXcVpyY0JEbWx1dGtBSXVCZTZNcFA4T29IWGJjWjFITi1ibGt4N0tjajNsWC1HeGtjTkZPRkJPUlhxOHFKYmpzWHpEak1B?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "SpaceWise – tasuta allalaadimine ja installimine Windowsis Microsoft Store",
+      "published_utc": "2026-12-20T11:21:46+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uT2tQd052bUdiWFg4QWhFTXRFNnk1OHBKZGs5ajhjbThXcVpyY0JEbWx1dGtBSXVCZTZNcFA4T29IWGJjWjFITi1ibGt4N0tjajNsWC1HeGtjTkZPRkJPUlhxOHFKYmpzWHpEak1B?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T11:21:46+00:00",
+          "title": "SpaceWise – tasuta allalaadimine ja installimine Windowsis - Microsoft Store"
         }
       ]
     }
