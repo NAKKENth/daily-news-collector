@@ -1,5 +1,6 @@
-# racing_games / 2026-12-19 / 候補 51–73
+# racing_games / 2026-12-19 / 候補 51–74
 
+- [PEUGEOT 1.6L 16V 206/106/SAXO gr.A 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMigAFBVV95cUxQNHJ6Q0JmQlB1YmpGdGdGQWd0TC00OUpmaHYwWTFwQVhNYUg4a291WThtYTZRWmZGN0dLbWVJUE9BZ21SLUdqQjRIbUZtaEJmTHVjTW5fd0VidldJNVEwVlk4ajZaMjN0SkJnNzNDdXExZGRjTFN4dmgyalBOd1d0WQ?oc=5) — OverTake｜要確認｜2026-12-19T00:43:40+00:00 UTC｜discovery_index
 - [PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.5 - overtake.gg](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUdqdm9fc0dDOFJxdnJpRC1PS0M4VzVNLU5MUjlKQkJIbk44c25iR0NpbTNNd2N2RTlya1dVOGpKZ3puREc0d2YybFZsV0dJbnl1RVV2enVpSnZ2MXJxbkNQcW1tMGlCOElocnF0UEcybll4djlIQVVmdzRUR0VLM09HY1FCWXpxSHo4elhoTDctWmZvcjJYalptd1pYWXlfVlZac0l2YTNtbmVTNFBJ?oc=5) — OverTake｜要確認｜2026-12-18T18:29:11+00:00 UTC｜discovery_index
 - [Pocket Gamer – Candy Crush Saga lets you celebrate Xbox's 25th anniversary with new Game On season – novinky - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVE9WRUdwWFl6RUlEVW03ckJRQkpGbnRnaG9rLWw4MkVGUE14dC1ORHBMVXI3RnZVeEczbTJucnFhMDNzM213eXRrMm9lSkpOYWlvc0QzY1VVU1R6dlYwckwtQWNpVmQ3NzFoSXdnN21IbGxJbkZpVWwydlNXYjEzdnh1dmtncWVxYnc?oc=5) — Steam racing updates｜要確認｜2026-12-19T10:56:52+00:00 UTC｜discovery_index
 - [PodiumScope 0.3.21 - overtake.gg](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81STZKOWNBellYU0lwbkNPRDVlQnlnQngwNThqdk45dzVXTHFSZHdGOHg5dzc2WE5mV01Bc2hka19jUzVHQnZFVVRVTmpMUVFqU2JxUUdrdlFTVk1Mb1pRRnNR?oc=5) — OverTake｜要確認｜2026-12-18T17:08:04+00:00 UTC｜discovery_index

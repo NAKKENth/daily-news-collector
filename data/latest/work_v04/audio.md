@@ -1,44 +1,45 @@
 # audio preflight v0.4 | 2026-12-20 JST
-生成: 2026-12-20T21:16:09+00:00
-候補 67行 / 見出しグループ 63 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-20T21:55:20+00:00
+候補 76行 / 見出しグループ 72 / 同一見出し整理 4行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonics:partial, audio-hifigo:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial cap, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonia:skipped, audio-headfonics:partial, audio-ibasso:partial, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (18)
 ### wired
-C0060 Campfire Audio Andromeda 5 IEMs | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-andromeda-5 | 別候補はaudit参照 | 調査束 v03:170a79e310fd
-C0059 Campfire Audio Solaris: Eclipse IEMs | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-solaris-eclipse | 別候補はaudit参照 | 調査束 v03:e6f59394f4b1
+C0069 Campfire Audio Andromeda 5 IEMs | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-andromeda-5 | 別候補はaudit参照 | 調査束 v03:170a79e310fd
+C0068 Campfire Audio Solaris: Eclipse IEMs | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-solaris-eclipse | 別候補はaudit参照 | 調査束 v03:e6f59394f4b1
 C0012 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | shenzhenaudio | 12/20 04:54 discovery_index | 見出し検索 | 調査束 v03:e7f24e5566a4
-C0063 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/new-arrivals/products/softears-rsz-2dd-2ba-1mems-in-ear-headphone | 別候補はaudit参照 | 調査束 v03:e7f24e5566a4
+C0072 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/new-arrivals/products/softears-rsz-2dd-2ba-1mems-in-ear-headphone | 別候補はaudit参照 | 調査束 v03:e7f24e5566a4
 C0034 Audio enhancements not working with wired headphones | OnePlus Community | 12/20 19:51 discovery_index | 見出し検索
 C0049 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! - Thread Gallery | Head-Fi.org | 12/20 19:42 discovery_index | 見出し検索
-C0054 FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-jadeaudio-jt5-monitor
+C0063 FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-jadeaudio-jt5-monitor
 C0050 Headphone jack is not working | samsung.com | 12/20 12:10 discovery_index | 見出し検索
 C0004 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | shenzhenaudio | 12/20 17:19 discovery_index | 見出し検索
-C0055 JadeAudio JT5 MONITOR Open-Back Monitor Headphones are Now Officially Available! 2026-12-18 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156393.html
+C0064 JadeAudio JT5 MONITOR Open-Back Monitor Headphones are Now Officially Available! 2026-12-18 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156393.html
 C0051 Samsung Type C headphone | samsung.com | 12/20 10:13 discovery_index | 見出し検索
-C0057 Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | HiFiGo | 日時不明 unknown | https://hifigo.com/products/softears-rsz
+C0066 Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | HiFiGo | 日時不明 unknown | https://hifigo.com/products/softears-rsz
 C0025 Sonos’ original Ace headphones are a great buy at $120 off | The Verge | 12/20 23:00 article_metadata | https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
 C0053 Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound | samsung.com | 12/20 08:31 discovery_index | 見出し検索
 ### portable_dac
-C0058 Campfire Audio Relay 2 Portable DAC/Amp | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-relay-2 | 別候補はaudit参照 | 調査束 v03:d1347b78086f
+C0067 Campfire Audio Relay 2 Portable DAC/Amp | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-relay-2 | 別候補はaudit参照 | 調査束 v03:d1347b78086f
 ### tws
 C0026 Auracast explained: How to broadcast Bluetooth audio from your Android phone | Android Authority | 12/20 20:00 discovery_index | 見出し検索
 C0036 lost one of my earbuds | OnePlus Community | 12/20 03:21 discovery_index | 見出し検索
 C0035 WhatsApp/Instagram/Telegram calls via TWS bug - OxygenOS 16 Regression: Audio Router / Bluetooth SCO | OnePlus Community | 12/20 00:40 discovery_index | 見出し検索
 
-## direct (5)
+## direct (6)
 ### wired
-C0056 Linsoul Xmas & EOY Sale 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/linsoul-xmas-eoy-sale-2026
+C0065 Linsoul Xmas & EOY Sale 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/linsoul-xmas-eoy-sale-2026
 C0024 PILIUM、自然で色付けのないダイナミックなサウンドを追求したフラグシップ・プリアンプ「OLYMPUS」 | PHILE WEB | 12/20 17:07 article_metadata | https://www.phileweb.com/news/audio/202612/20/28544.html
 C0023 『M-1グランプリ』本日18:30から決勝戦。関連番組、ネット配信情報まとめ | PHILE WEB | 12/20 12:30 article_metadata | https://www.phileweb.com/news/hobby/202612/20/8809.html
+C0054 ラグジュアリー・オーディオの理想を求めて。角田郁雄氏、DEVIALET「ASTRA Opera de Paris」の2台目を導入！ | PHILE WEB | 12/20 12:05 feed_published | http://www.phileweb.com/review/article/202612/21/6788.html
 ### portable_dac
-C0061 New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156491.html
-C0062 SNOWSKY DISC V2.73 Firmware Released — Unlock Third-Party Apps and More! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156495.html
+C0070 New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156491.html
+C0071 SNOWSKY DISC V2.73 Firmware Released — Unlock Third-Party Apps and More! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156495.html
 
-## discovery (40)
+## discovery (48)
 ### wired
 C0041 Connecting Type-C Wired Earphones to OnePlus Pad 4 | OnePlus Community | 12/20 00:41 discovery_index | 見出し検索
 C0003 EarAcoustic Audio | Linsoul Audio | 12/20 12:14 discovery_index | 見出し検索
@@ -67,19 +68,27 @@ C0031 The AI hack wave is going on | Audio Science Review (ASR) Forum | 12/20 19
 C0008 USB connection hell on Rotel 1590 Mk II | Audio Science Review (ASR) Forum | 12/20 05:13 discovery_index | 見出し検索
 ### tws
 C0045 [Pending] Nearby Share Not Working Reliably on OnePlus Pad 4 | OnePlus Community | 12/20 10:11 discovery_index | 見出し検索
+C0061 after update my phone airtel both sim card showing no networ | OnePlus Community | 12/20 20:58 discovery_index | 見出し検索
 C0044 After updating my phone, my SIM cards are not working. How c | OnePlus Community | 12/20 05:12 discovery_index | 見出し検索
+C0056 Bluetooth audio dropouts with Galaxy Buds2 when phone is in pants pocket (post-major update) | OnePlus Community | 12/20 18:27 discovery_index | 見出し検索
 C0037 Buds 4 | OnePlus Community | 12/20 19:11 discovery_index | 見出し検索
 C0046 Does anyone have issues with the internet and calling With t | OnePlus Community | 12/20 05:12 discovery_index | 見出し検索
+C0055 Dual bluetooth audio not working. if both devices paired then not able to play same time both device | OnePlus Community | 12/20 21:58 discovery_index | 見出し検索
 C0006 Feature Suggestion: Music "Like" / Enjoyment Detection via Galaxy Buds Head Trac | samsung.com | 12/20 00:35 discovery_index | 見出し検索
 C0052 Galaxy buds2 pro | samsung.com | 12/20 11:37 discovery_index | 見出し検索
 C0027 Google Search can edit your photos with AI — here's how to use it | Android Authority | 12/20 21:00 discovery_index | 見出し検索
 C0013 I am experiencing connectivity issues with my OnePlus 9RT, b | OnePlus Community | 12/20 02:07 discovery_index | 見出し検索
 C0009 Is anyone else facing internet connectivity issues (mobile data +wifi) after the update ? | OnePlus Community | 12/20 01:01 discovery_index | 見出し検索
+C0062 Issue with 5g network after the update | OnePlus Community | 12/20 22:08 discovery_index | 見出し検索
 C0039 My one plus 3r not connected vivo mobile | OnePlus Community | 12/20 19:23 discovery_index | 見出し検索
 C0047 Oneplus buds pro 2 r | OnePlus Community | 12/20 05:42 discovery_index | 見出し検索
+C0059 Oneplus buds pro 3? | OnePlus Community | 12/20 20:54 discovery_index | 見出し検索
 C0038 Oneplus norrd buds 4 pro auto mode switching | OnePlus Community | 12/20 00:43 discovery_index | 見出し検索
 C0048 OnePlus Open (CPH2551) on 17.0.0.100(EX01): Jio SMS fails on 4G and 5G because SMS over IMS never tu | OnePlus Community | 12/20 20:52 discovery_index | 見出し検索
+C0057 Spatial Audio: | OnePlus Community | 12/20 22:39 discovery_index | 見出し検索
+C0060 Switching 5g to 4g automatically after updating | OnePlus Community | 12/20 19:58 discovery_index | 見出し検索
 C0042 Title: OnePlus Nord 4 – No Service / No Network After Display and Frame Replacement. Need Help! | OnePlus Community | 12/20 12:39 discovery_index | 見出し検索
+C0058 Unable to send any file with bluetoothHi from last few days | OnePlus Community | 12/20 21:57 discovery_index | 見出し検索
 C0043 Vonr 5g update & 5g network issue | OnePlus Community | 12/20 15:50 discovery_index | 見出し検索
 C0040 Yesterday, I watched a 3.5-hour movie using my OnePlus Nord | OnePlus Community | 12/20 17:53 discovery_index | 見出し検索
 

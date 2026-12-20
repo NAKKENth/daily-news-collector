@@ -1,5 +1,6 @@
-# ai / 2026-12-18 / 候補 351–359
+# ai / 2026-12-18 / 候補 351–360
 
+- [Xeeladaha dalab-dhigista iyo qiimaynta Xayaysiisyada ChatGPT - OpenAI Help Center](https://news.google.com/rss/articles/CBMimgFBVV95cUxQV21ubU11VWk1UWNad0FJQmYwOEt0VVdKRlZCTXVoNkU3Z1Z3dGhzZEJMR0VWZzRGMGh6Qy0zQmdVSTdYSUVYNThtX0t3R1NxSk9SbEUyWnRQS2F6V2d3VUh1aEFSb25tSDJWbVBvczlJUFVXVG90bDAwZEFZdlNsQk9TbWl1ZGw0T2NkcnJtSFpjTWFTT2NjQUNB?oc=5) — OpenAI Help｜要確認｜2026-12-17T19:39:00+00:00 UTC｜discovery_index
 - [Користење на Skydive на вашиот Mac - OpenAI Help Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxObkhEOWJCaE1sVGU5QThRaXhhVkJ2TW8zSHJGSXQxM0N3UFJ5VW9pUkY4dWVydWhjV01XSERvZTFPalozTllQR01NeHRaSV92VHZsa1g0OEZiNnRKZHdSbGtrZnN0bEZLSndNY2pGaldrSG9wV3h5Z21nS2Nmd3pPX0RqdklYRmM?oc=5) — OpenAI Help｜要確認｜2026-12-18T00:32:16+00:00 UTC｜discovery_index
 - [שימוש ב-Skydive ב-Mac שלכם - OpenAI Help Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTDFWTWFRQndhajZiTGJseGdnd0pJbXFpYjNRMjNYMmlPYm8zZDdtZDNKMGZPaHhPd0lOVHZtcVE0TDVhRkc4QzZKa0N4N0FQM25KcjNrN2JZdDR4NVM2NXEwZDg5czBDOUZPTVpHemdPM3hpU1N5Tmh6UmRpZE1GdVF1TWpiYXc?oc=5) — OpenAI Help｜要確認｜2026-12-18T01:00:38+00:00 UTC｜discovery_index
 - [استفاده از Skydive روی مک - OpenAI Help Center](https://news.google.com/rss/articles/CBMihwFBVV95cUxOemNkTEJNSWZrUkExNGZKSnZCNXBCT3NzcTdpb0lQRkxJY1BabWdJVi1FM1ZCZUptRm1TdEMwcm1fQjB3c1lLNEdXYmNFMDAzZDJCVEZLVnRrTjZFQ1pQblA1ZC13dDBUcDh4Qk5ENXBHbDJKRzdheFZSQ2JJVTBFUm1rTE1JMWc?oc=5) — OpenAI Help｜要確認｜2026-12-18T00:25:31+00:00 UTC｜discovery_index

@@ -1,5 +1,6 @@
-# racing_games / 2026-12-20 / 候補 51–84
+# racing_games / 2026-12-20 / 候補 51–85
 
+- [HRC Cristmas Tourist + Christmas Cars 0.1.14 - overtake.gg](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOE0yT2phQnBFRTJ2NUxhNVRTOGVuUkpobFI0ZXdmTjJDR0NqbkE0OVAtWDg2TFVYcEp6NE90cTd5bC15M0NJQ2ozV1cwLTREY1pHYW9ETmJSN2VIbmNVZjJRcVFBR1BTQ0RHOWVFQXZPb0t0U0FJcnVSVm9STTAwNEFR?oc=5) — OverTake｜要確認｜2026-12-19T15:53:12+00:00 UTC｜discovery_index
 - [Laguna Seca for F1 25 - overtake.gg](https://news.google.com/rss/articles/CBMib0FVX3lxTE5KMVpZS2lYSm1yYlJyYUxNT2FoRUNrQXozdjRUUFF0MjhwMW85LVE4M0J1bzRtbVZqQ0h1NmlYVWxDcFlTdDltbUVjR1JqZDdSeUplMmFScTdTYzZDaVU3N2UwcnZyMGw2RUk5U05uVQ?oc=5) — OverTake｜要確認｜2026-12-19T20:56:09+00:00 UTC｜discovery_index
 - [Make a realistic 3D car racing game in one HTML file with Th... - Artificial Analysis](https://news.google.com/rss/articles/CBMitgFBVV95cUxNdEs4NlFwd1BKUkFWS3FRVXRwTEZjSkE1c0YyX2gwbGZBbGRGOHVVdXdfNXJxVnpEMUJ3c0VacjA4UzlsUnMtX2NqQ3lkdDJfWHowcm5yQTZScGhzaHdKcEFjLTMwcDlvMjQwNUp3SlVibVVwTWdEX1FzZlhaaWhGX3NtczU0RlRwYmNIb3ZWQV9kQWdwcmxVamQ4Y2F1Q29rb1F5OXNCZGh5b183U2g0X2FxYU1rQQ?oc=5) — Artificial Analysis｜要確認｜2026-12-20T00:56:31+00:00 UTC｜discovery_index
 - [Mazda MX-5 NE GT4 V1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiakFVX3lxTE96UVJUX05Ea2NlMkgyWFVyQWw2QTRSWHh3bGFsNjY4azlRUVlRM2ZrSWt3MDBCZHpmX0J5TkVHX0kxd1ljdjM2REx6NXJYaUtSMGJZVXhkZzhDSnoxeU8yQzVZdWRXby1LSlE?oc=5) — OverTake｜要確認｜2026-12-20T11:29:15+00:00 UTC｜discovery_index

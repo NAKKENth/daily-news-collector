@@ -1,5 +1,6 @@
-# other_motorsport / 2026-12-20 / 候補 1–10
+# other_motorsport / 2026-12-20 / 候補 1–11
 
+- [2026GP第20戦カタールGP ニュース - autosport web](https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGFZeS11ZndoZVBBUldDUlM0dmN1azlEZmRTN0RVYUl6WUQzbGw2eFdyNmRZOGx2X3V1TEsxNF80OHZmNUkwYWM0alB1d0x1X0lXMFVlUEY5QzJNcjhUQjhaRGNDbFF0VDc3ejBoMzl4WHAxZ2ZaUmtJdW9fejZORUZfUUhxUzhlVkR0cjU4VmNlckIy?oc=5) — AUTOSPORT web｜要確認｜2026-12-20T06:55:08+00:00 UTC｜discovery_index
 - [FIAGTWorldCup | 3ページ目 (3ページ中) - autosport web](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FY0gyTzNHbXhCWFg3R3k1U19SQ2Y3RVVzR19UanpHWkY3eXB3eVpVRUtONFlSUV9qYXlxTzhjSHdNd3RNd0F0V1k4Yk1odWpMOVZrQXpucTRiaEhwSTQ1WHEwcHphSGpV?oc=5) — AUTOSPORT web｜要確認｜2026-12-19T23:09:48+00:00 UTC｜discovery_index
 - [W14 | 2ページ目 (2ページ中) - autosport web](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0YlFoWFBCdzR3T3NmelU4NjU3WFd6Wjg3T2FEblZsbTNWSFJwbUNqR1J3OERQbVlyNVM3ZjhxUnNGUEV2V2szekxWLTFpNlJvZm11dVhHOUt0ZGs?oc=5) — AUTOSPORT web｜要確認｜2026-12-20T09:36:41+00:00 UTC｜discovery_index
 - [lexu フォト - autosport web](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IVUZQczJZbUI1aHhnTXFpcnNqdVdtdEVQT012UTZfUDF2TmpSZ2prYmlwQ2xUTzdBczJEVEZvU3dXSE9xM3B4SURpdlZlLW9YOWJz?oc=5) — AUTOSPORT web｜要確認｜2026-12-20T06:39:08+00:00 UTC｜discovery_index

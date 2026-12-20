@@ -1,6 +1,5 @@
-# racing_games / 2026-12-16 / 候補 101–109
+# racing_games / 2026-12-16 / 候補 101–108
 
-- [Track Line Editor - Reviews - overtake.gg](https://news.google.com/rss/articles/CBMic0FVX3lxTFAxcWJPUlJDWko3V0lmQ3dpT3ZobmhhMjJScDZHS2xpd1Z0ZWFkdXRqZVctOFU3a0E0cEVIbWVGWndxQ2FtVGNYd3JMN0ZfY0RyVVJISWlOWWF3QTFnZjRnNF9RY283YjQ0T1BGTjRGRk9ESE0?oc=5) — OverTake｜要確認｜2026-12-15T22:13:56+00:00 UTC｜discovery_index
 - [Track Line Editor 1.0.0 - overtake.gg](https://news.google.com/rss/articles/CBMiakFVX3lxTE42cHFIUk9USEx0NHBUVWdzcnVZMzZKX2t4NEQwQmVPMGE2amhDbk9mbjBqdmNFdk9uQVhCX1BLRE91YmIwQXdwbUFZWDZ2Vm9xXzhNYy1nb2JEU2dEXzlmNmxLbUtoSXBjQWc?oc=5) — OverTake｜要確認｜2026-12-15T21:58:25+00:00 UTC｜discovery_index
 - [Trackmania - Steam](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jS1EwMEQ5dlF6dVJZZkNzSVlSd2doMlNjTUFyN1Z4bU5SOUZ5cUVtVDl6ZEFjU0NJaWFhTjRYWU5WZFktZUdOY2ZTSjg0WFdHU2ItT0JzRUk1RmNGTWVtVWxrck4?oc=5) — Steam racing updates｜要確認｜2026-12-15T23:40:58+00:00 UTC｜discovery_index
 - [VisorFX 0.9.0 - overtake.gg](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JanFGZzJveEN4NjNQVk1OT3N1WjlmQUlidk1wM3htQklVX0VncTBKdkFqMlVIbjVYQW1lZ3NRck1LN1VCWm9oMjFLRXd5cndPSkZuZGJKS25JRFpa?oc=5) — OverTake｜要確認｜2026-12-16T12:43:06+00:00 UTC｜discovery_index

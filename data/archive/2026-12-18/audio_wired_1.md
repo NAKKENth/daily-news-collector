@@ -22,6 +22,7 @@
 - [【#カスタムIEM】NOBLE AUDIO期間限定試聴機展示](https://e-earphone.blog/?p=1564702) — e earphone｜要確認｜2026-12-18T09:00:00+00:00 UTC｜feed_published
 - [【12/25(金)発売】HiByMusicより回路が見えるシースルーデザインDAC/AMP『FC6 II』登場](https://e-earphone.blog/?p=1564823) — e earphone｜要確認｜2026-12-18T02:00:00+00:00 UTC｜feed_published
 - [【12/25(金)発売】テレビの音声もHi-Fiの時代。Cambridge Audioよりハイレゾ再生・ストリーミングサービス対応のネットワークプレーヤー『CXN100 SE』登場](https://e-earphone.blog/?p=1564888) — e earphone｜要確認｜2026-12-18T01:00:00+00:00 UTC｜feed_published
+- [【ミニレビュー】ホールトーンが精緻に広がる。〈ネオフェード〉を採用したクリプトンのターンテーブルシート「TTS-300」](http://www.phileweb.com/review/article/202612/21/6783.html) — PHILE WEB｜要確認｜2026-12-18T05:03:12+00:00 UTC｜feed_published
 - [【動画】「オーディオ銘機賞2027」発表！編集長が語る、審査会の裏側から注目の新製品まで｜動画シリーズ「オーディオ聴き記」](http://www.phileweb.com/news/d-av/202612/18/66663.html) — PHILE WEB｜要確認｜2026-12-18T06:01:17+00:00 UTC｜feed_published
 - [アイオーデータ、『ファイナルファンタジー』40周年記念マルチケース。“チョコボの森”をイメージしたデザイン](http://www.phileweb.com/news/mobile_pc/202612/18/3813.html) — PHILE WEB｜要確認｜2026-12-18T08:00:35+00:00 UTC｜feed_published
 - [ディスクユニオン、折りたたみレコード収納ボックス「レコードクレート」に新色サンドベージュ／ダークグリーン](http://www.phileweb.com/news/audio/202612/18/28543.html) — PHILE WEB｜要確認｜2026-12-18T07:44:50+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Medals awarded to Arrived84 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UZ1BfM2FLbUNsVjlqdDVadnd5cjA2WjVYMnpTNDh3ZjM0eF9aRFhldVNWVTVrZklXRXhNdFhJTXpsdlRVQThHN3F5dVVON211d21yOFIyblJzMW9GYkU3RHVFaTQxUQ?oc=5) — Head-Fi｜要確認｜2026-12-18T12:00:08+00:00 UTC｜discovery_index
 - [New Holiday Bundle! - Head-Fi.org](https://news.google.com/rss/articles/CBMiakFVX3lxTE9EZ1BDT1JYUjNlcGpXeW9nX3oySGpPNEhzVXhXVmVjbE5zcjRPY3JNMUpBS0dLWjUzMVBCb3E2RC16Sjg5UFBNV0xQZlZ5NDZCZm9YRHh0N01lSGZsbU1LVTFNYXdWWHhfdnc?oc=5) — Head-Fi｜要確認｜2026-12-17T15:49:56+00:00 UTC｜discovery_index
 - [Noble Audio - the Wizard returns! - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeld5emdUX1JvaVdFeWpGdGpsYUM5dU9YM096MnRPWUl4ZzZQRXdXNkJHcklOLWpoTjMxTk14TnA5RlhFX3k2ZnNmczYtc09JSVFBUlpJMnlwLVVIY0lwVk1PNTV5V3lrN2tJOU5qZnZPVjJLYXNtaTlYN0R5M0puOFNxNzZZTGVJZk9z?oc=5) — Head-Fi｜要確認｜2026-12-17T19:26:08+00:00 UTC｜discovery_index
-- [Schiit Happened - Head-Fi - Head-Fi.org](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZFlSSGFmZ3FESW1VQ1pWazNLVUNaZlVVQXJJYWxQMEkxVGxITVdrQWI2YWhIbkhFdzg4ZS1OelRxVTVWRDdfWURoc1pLMktsZE5xeXRjTGpzNTdTdTlDLXFJNGFhdkVxTXA5NkVzOTgwNGlEN2Fjam94TFNVX05yZDdUbzdmQTh0SnpXYzhzb216MUxhNjBpTXhJN1NPU3B3eWJaTk93VlE1WEFfYnRyS251NkNyRkRi?oc=5) — Head-Fi｜要確認｜2026-12-17T23:09:25+00:00 UTC｜discovery_index

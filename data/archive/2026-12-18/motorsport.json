@@ -162,6 +162,32 @@
       ]
     },
     {
+      "id": "f6d0cc4b73ff92f34294de51",
+      "topic": "NASCAR",
+      "title": "Hendrick Motorsports Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zbS1UeGkycmkwdkQxRm91WkF4VExlTi13ZVFzOWlsWEhtTW1IV3k2VVlzTTR5QUlmYTA3V05GRmZvNEZDZ0hYSVpQTXpaWW5sZVBiUHZwN0JTNlNva3J3d3lGZXlZb2xrNTkyVTV1QXZiS2ZCaWFnWWpn?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Hendrick Motorsports Archives NASCAR.com",
+      "published_utc": "2026-12-18T01:12:13+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zbS1UeGkycmkwdkQxRm91WkF4VExlTi13ZVFzOWlsWEhtTW1IV3k2VVlzTTR5QUlmYTA3V05GRmZvNEZDZ0hYSVpQTXpaWW5sZVBiUHZwN0JTNlNva3J3d3lGZXlZb2xrNTkyVTV1QXZiS2ZCaWFnWWpn?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T01:12:13+00:00",
+          "title": "Hendrick Motorsports Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "9d18ef400d7d0075cf824a9b",
       "topic": "NASCAR",
       "title": "AJ Allmendinger Archives - NASCAR.com",
@@ -730,6 +756,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T20:42:24+00:00",
           "title": "Lewis Hamilton News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "b69260fdc386c2465bab59fa",
+      "topic": "NASCAR",
+      "title": "Staff Report - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PTlpSOVA1VXQtclpVZFlfckM3eWRDb2NXYk0tWU1QZTRUUmZYdWlKaDZ5V0FtdnNicXY3V1hHOEFyUGtkeXN2eVNDZVJmRWdKQ2Q4cDdxOFZWV2M3YU5CenhIbXk?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Staff Report NASCAR.com",
+      "published_utc": "2026-12-18T05:43:18+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PTlpSOVA1VXQtclpVZFlfckM3eWRDb2NXYk0tWU1QZTRUUmZYdWlKaDZ5V0FtdnNicXY3V1hHOEFyUGtkeXN2eVNDZVJmRWdKQ2Q4cDdxOFZWV2M3YU5CenhIbXk?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T05:43:18+00:00",
+          "title": "Staff Report - NASCAR.com"
         }
       ]
     },

@@ -2341,32 +2341,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "8a1ddfc03ca5127a12f823b2",
-      "topic": "racing_games",
-      "title": "Browser Game - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRmZyQnhQc2R5UlNrWWoxdjFFVFBXelNRZldiaHUzSFFVaFpHdmtLd1VjNE01SThFd0NiSUx1RE4yTnBDYkRwWDNPUXg3dnF3RllaMg?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Browser Game overtake.gg",
-      "published_utc": "2026-12-16T22:00:14+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRmZyQnhQc2R5UlNrWWoxdjFFVFBXelNRZldiaHUzSFFVaFpHdmtLd1VjNE01SThFd0NiSUx1RE4yTnBDYkRwWDNPUXg3dnF3RllaMg?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T22:00:14+00:00",
-          "title": "Browser Game - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "b3aa30789b1680ca81377441",
       "topic": "racing_games",
       "title": "Automobilista 2 FIA GT 2005 Season Pack Released - overtake.gg",
@@ -6867,6 +6841,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T12:17:41+00:00",
           "title": "CarX Street - Beyond the Limits Update! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "795a784c1888adf6061988c2",
+      "topic": "racing_games",
+      "title": "Clutch (2027) - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iUnFtYU1TSlowbWt6cUswczdjZnJLY19QeUY0UFg4cWhZb3NYY2NoYVlBWENEdGYyOVVXbVlidWY1bVRKZkVEamlWTXJ6MWxpdFlTSHFQcWtoTlk?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Clutch (2027) PCGamingWiki",
+      "published_utc": "2026-12-17T08:00:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iUnFtYU1TSlowbWt6cUswczdjZnJLY19QeUY0UFg4cWhZb3NYY2NoYVlBWENEdGYyOVVXbVlidWY1bVRKZkVEamlWTXJ6MWxpdFlTSHFQcWtoTlk?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T08:00:00+00:00",
+          "title": "Clutch (2027) - PCGamingWiki"
         }
       ]
     }

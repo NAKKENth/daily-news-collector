@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "539babba8103fc51bf0079ae",
+      "topic": "F1",
+      "title": "Mercedes: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ib0YweGdVSHRrX1htMFRZS1FnOWNFTDNUNzVsQWRJSkRNQ1Z1SXRFUXJrSzFvTzBxUUdiM2paTU1JbVpKTGhXSQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Mercedes: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-20T10:46:16+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Ib0YweGdVSHRrX1htMFRZS1FnOWNFTDNUNzVsQWRJSkRNQ1Z1SXRFUXJrSzFvTzBxUUdiM2paTU1JbVpKTGhXSQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:46:16+00:00",
+          "title": "Mercedes: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "21263410766cbbd877553367",
       "topic": "F1",
       "title": "Mercedes News, Results, Standings, Schedule & History - PlanetF1",
@@ -132,32 +158,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T11:21:22+00:00",
           "title": "How long do the drivers’ current contracts last? - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "44b963907c443ceb07de46ac",
-      "topic": "F1",
-      "title": "Latest F1 News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Latest F1 News PlanetF1",
-      "published_utc": "2026-12-20T12:37:31+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T12:37:31+00:00",
-          "title": "Latest F1 News - PlanetF1"
         }
       ]
     },
@@ -603,9 +603,9 @@
       "description": "Would Liam Lawson look good in papaya? F1 fans think so!",
       "published_utc": "2026-12-19T18:10:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -613,11 +613,15 @@
           "url": "https://racingnews365.com/liam-lawson-urged-to-force-mclaren-move-in-red-bull-family-exit-circumstance",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T18:10:00+00:00",
           "title": "Liam Lawson urged to force McLaren move in Red Bull family exit circumstance"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T19:10:00+01:00",
+      "article_modified_raw": "2026-12-20T13:05:41+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "be960bff4c2ad829f272e812",
@@ -659,9 +663,9 @@
       "description": "Formula E's Gen4 era was set to begin this weekend in Saudi Arabia, only for it to be postponed until April.",
       "published_utc": "2026-12-19T16:55:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -669,11 +673,15 @@
           "url": "https://racingnews365.com/why-formula-e-season-opener-postponement-could-trigger-pecking-order-shock",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T16:55:00+00:00",
           "title": "Why Formula E season-opener postponement could trigger pecking order shock"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T17:55:00+01:00",
+      "article_modified_raw": "2026-12-20T09:09:37+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2995b25560c55fbd65b1e97e",
@@ -963,7 +971,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli PlanetF1",
-      "published_utc": "2026-12-20T08:35:15+00:00",
+      "published_utc": "2026-12-20T12:52:08+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -976,8 +984,34 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T08:35:15+00:00",
+          "published_utc": "2026-12-20T12:52:08+00:00",
           "title": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "b8d5ffbfa2163708e180e68a",
+      "topic": "F1",
+      "title": "Lewis Hamilton 2008 title faces fresh Felipe Massa court challenge - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9saXZNY0lmbnh1WW81ZE5ieUVkclJqeElrTkluNVFqM0JxcW1uWDdaMVNSa25mcVRJUF9INEt5eDN2ZmNKcnNSeE8tcTY5OGhjalNQTS1iVXNxRzJuSlBnVVpWaG5OczRISDRrMU01Z01iTHdFT0NJekpmMWFWb0E?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton 2008 title faces fresh Felipe Massa court challenge PlanetF1",
+      "published_utc": "2026-12-20T03:01:46+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9saXZNY0lmbnh1WW81ZE5ieUVkclJqeElrTkluNVFqM0JxcW1uWDdaMVNSa25mcVRJUF9INEt5eDN2ZmNKcnNSeE8tcTY5OGhjalNQTS1iVXNxRzJuSlBnVVpWaG5OczRISDRrMU01Z01iTHdFT0NJekpmMWFWb0E?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T03:01:46+00:00",
+          "title": "Lewis Hamilton 2008 title faces fresh Felipe Massa court challenge - PlanetF1"
         }
       ]
     },
@@ -2451,12 +2485,12 @@
       "url": "https://www.rallit.fi/toyotan-uusi-wrc-auto-ei-ole-helppo-ajettava-japanilaistahti-paljasti-syyn",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Rallin MM-sarjan tähdillä on edessään iso työmaa tottua uusiin autoihin ennen kauden 2027 alkua vain kuukauden päästä. Artikkeli Toyotan uusi WRC-auto ei ole helppo ajettava – japanilaistähti paljasti syyn julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Rallin MM-sarjan tähdillä on edessään iso työmaa tottua uusiin autoihin ennen kauden 2027 alkua vain kuukauden päästä.",
       "published_utc": "2026-12-20T06:45:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2464,11 +2498,15 @@
           "url": "https://www.rallit.fi/toyotan-uusi-wrc-auto-ei-ole-helppo-ajettava-japanilaistahti-paljasti-syyn",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T06:45:00+00:00",
           "title": "Toyotan uusi WRC-auto ei ole helppo ajettava – japanilaistähti paljasti syyn"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T06:45:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "681f08b8c52888819a1cd5f9",
@@ -2894,7 +2932,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Audi Q8 TDi und BMW X6 30d im Test: Viel Sport für die große Reise Auto Motor und Sport",
-      "published_utc": "2026-12-20T05:10:14+00:00",
+      "published_utc": "2026-12-20T12:10:39+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2907,7 +2945,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T05:10:14+00:00",
+          "published_utc": "2026-12-20T12:10:39+00:00",
           "title": "Audi Q8 TDi und BMW X6 30d im Test: Viel Sport für die große Reise - Auto Motor und Sport"
         }
       ]
@@ -2972,7 +3010,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "680 PS für den Alltag? Zeekr 7X AWD Privilege im Test Auto Motor und Sport",
-      "published_utc": "2026-12-20T12:10:35+00:00",
+      "published_utc": "2026-12-20T05:10:14+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2985,7 +3023,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T12:10:35+00:00",
+          "published_utc": "2026-12-20T05:10:14+00:00",
           "title": "680 PS für den Alltag? Zeekr 7X AWD Privilege im Test - Auto Motor und Sport"
         }
       ]
@@ -3986,7 +4024,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Charles Leclerc not facing peak Lewis Hamilton at Ferrari, says Rosberg PlanetF1",
-      "published_utc": "2026-12-20T06:05:46+00:00",
+      "published_utc": "2026-12-20T14:38:23+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3999,7 +4037,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T06:05:46+00:00",
+          "published_utc": "2026-12-20T14:38:23+00:00",
           "title": "Charles Leclerc not facing peak Lewis Hamilton at Ferrari, says Rosberg - PlanetF1"
         }
       ]
@@ -4349,16 +4387,16 @@
     {
       "id": "1188858112231d5a119dd07e",
       "topic": "WRC",
-      "title": "WRC-tallipomolta suorat sanat kuljettajilleen – ”Olemme pitäneet teitä kädestä jo riittävän pitkään”",
+      "title": "WRC-tallipomolta suorat sanat kuljettajilleen – &#8221;Olemme pitäneet teitä kädestä jo riittävän pitkään&#8221;",
       "url": "https://www.rallit.fi/wrc-tallipomolta-suorat-sanat-kuljettajilleen-olemme-pitaneet-teita-kadesta-jo-riittavan-pitkaan",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Irlantilaiset Josh McErlean sekä Jon Armstrong saavat jatkaa M-Sport Fordin rallitiimissä kaudella 2027. Artikkeli WRC-tallipomolta suorat sanat kuljettajilleen – ”Olemme pitäneet teitä kädestä jo riittävän pitkään” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Irlantilaiset Josh McErlean sekä Jon Armstrong saavat jatkaa M-Sport Fordin rallitiimissä kaudella 2027.",
       "published_utc": "2026-12-20T09:20:23+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4366,11 +4404,15 @@
           "url": "https://www.rallit.fi/wrc-tallipomolta-suorat-sanat-kuljettajilleen-olemme-pitaneet-teita-kadesta-jo-riittavan-pitkaan",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T09:20:23+00:00",
-          "title": "WRC-tallipomolta suorat sanat kuljettajilleen – ”Olemme pitäneet teitä kädestä jo riittävän pitkään”"
+          "title": "WRC-tallipomolta suorat sanat kuljettajilleen – &#8221;Olemme pitäneet teitä kädestä jo riittävän pitkään&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T09:20:23+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3adf70453174b8d58ea6c7e3",
@@ -4555,12 +4597,12 @@
       "url": "https://www.rallit.fi/toyota-julkisti-suunnitelmansa-jari-matti-latvalan-kartanlukija-vahvistettiin",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Autojätti Toyota julkisti perjantaina kuljettajiaan eri moottoriurheilusarjoissa. Artikkeli Toyota julkisti suunnitelmansa – Jari-Matti Latvalan kartanlukija vahvistettiin julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Autojätti Toyota julkisti perjantaina kuljettajiaan eri moottoriurheilusarjoissa.",
       "published_utc": "2026-12-20T13:25:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4568,11 +4610,15 @@
           "url": "https://www.rallit.fi/toyota-julkisti-suunnitelmansa-jari-matti-latvalan-kartanlukija-vahvistettiin",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T13:25:00+00:00",
           "title": "Toyota julkisti suunnitelmansa – Jari-Matti Latvalan kartanlukija vahvistettiin"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T13:25:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "edc83e3316bc16635142913e",
@@ -4667,16 +4713,16 @@
     {
       "id": "963f44bbac827b79ce3969fd",
       "topic": "F1",
-      "title": "Scontro Marquez-Bezzecchi, Rossi svela il retroscena di Valencia 2023: “Marc disse a Bez ‘In Ducati ti farò un c**o così'”",
+      "title": "Scontro Marquez-Bezzecchi, Rossi svela il retroscena di Valencia 2023: &#8220;Marc disse a Bez &#8216;In Ducati ti farò un c**o così'&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/scontro-marquez-bezzecchi-rossi-svela-il-retroscena-di-valencia-2023-marc-disse-a-bez-in-ducati-ti-faro-un-co-cosi",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Il Dottore ha rivelato nel suo libro un interessante 'dietro le quinte' che risale all'ultima gara di quella stagione",
       "published_utc": "2026-12-20T11:43:14+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4684,11 +4730,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/scontro-marquez-bezzecchi-rossi-svela-il-retroscena-di-valencia-2023-marc-disse-a-bez-in-ducati-ti-faro-un-co-cosi",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T11:43:14+00:00",
-          "title": "Scontro Marquez-Bezzecchi, Rossi svela il retroscena di Valencia 2023: “Marc disse a Bez ‘In Ducati ti farò un c**o così'”"
+          "title": "Scontro Marquez-Bezzecchi, Rossi svela il retroscena di Valencia 2023: &#8220;Marc disse a Bez &#8216;In Ducati ti farò un c**o così'&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T11:43:14+00:00",
+      "article_modified_raw": "2026-12-20T12:00:13+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1daf94ebe9855b4da235c8af",
@@ -4753,16 +4803,16 @@
     {
       "id": "add69bc51bcb8749a5c877b2",
       "topic": "F1",
-      "title": "Marquez infiamma il Camp Nou e dà il calcio d’inizio del 3-0 del Barcellona alla Real Sociedad – VIDEO",
+      "title": "Marquez infiamma il Camp Nou e dà il calcio d&#8217;inizio del 3-0 del Barcellona alla Real Sociedad &#8211; VIDEO",
       "url": "https://www.formulapassion.it/motogp/motogp-news/marc-marquez-infiamma-camp-nou-show-ducati-panigale-barcellona-real-sociedad",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'idolo di casa ha sfoggiato il trofeo dell'ottavo Mondiale ottenuto in MotoGP",
+      "description": "Marc Marquez ha infiammato il Camp Nou dando il calcio d'inizio di Barcellona-Real Sociedad, che show con la Ducati Panigale",
       "published_utc": "2026-12-20T10:00:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4770,11 +4820,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/marc-marquez-infiamma-camp-nou-show-ducati-panigale-barcellona-real-sociedad",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T10:00:00+00:00",
-          "title": "Marquez infiamma il Camp Nou e dà il calcio d’inizio del 3-0 del Barcellona alla Real Sociedad – VIDEO"
+          "title": "Marquez infiamma il Camp Nou e dà il calcio d&#8217;inizio del 3-0 del Barcellona alla Real Sociedad &#8211; VIDEO"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T10:00:00+00:00",
+      "article_modified_raw": "2026-12-20T10:05:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80a7b812037d49329af1a29e",
@@ -4809,16 +4863,16 @@
     {
       "id": "c4182dd639011eb8bc922cec",
       "topic": "F1",
-      "title": "Martin, l’ennesima sfida contro tutti: “Fiducia in Yamaha, a lungo termine sarà un progetto vincente”",
+      "title": "Martin, l&#8217;ennesima sfida contro tutti: &#8220;Fiducia in Yamaha, a lungo termine sarà un progetto vincente&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/martin-lennesima-sfida-contro-tutti-fiducia-in-yamaha-a-lungo-termine-sara-un-progetto-vincente",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Lo spagnolo è pronto per iniziare l'ennesimo nuovo capitolo di una carriera che lo ha visto sempre nel ruolo di 'underdog'",
       "published_utc": "2026-12-20T08:36:30+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4826,11 +4880,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/martin-lennesima-sfida-contro-tutti-fiducia-in-yamaha-a-lungo-termine-sara-un-progetto-vincente",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T08:36:30+00:00",
-          "title": "Martin, l’ennesima sfida contro tutti: “Fiducia in Yamaha, a lungo termine sarà un progetto vincente”"
+          "title": "Martin, l&#8217;ennesima sfida contro tutti: &#8220;Fiducia in Yamaha, a lungo termine sarà un progetto vincente&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T08:36:30+00:00",
+      "article_modified_raw": "2026-12-20T08:41:37+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7e9b1ab6630f72e82c4dc3cf",
@@ -4895,16 +4953,16 @@
     {
       "id": "38c69833e53f437f5aaab2c0",
       "topic": "F1",
-      "title": "Marquez: “C’è anche Rossi nel mio titolo 2026. Da lui ho imparato a vincere anche senza la moto migliore”",
+      "title": "Marquez: &#8220;C&#8217;è anche Rossi nel mio titolo 2026. Da lui ho imparato a vincere anche senza la moto migliore&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-ce-anche-rossi-nel-mio-titolo-2026-da-lui-ho-imparato-a-vincere-anche-senza-la-moto-migliore",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Marc Marquez attribuisce a Valentino Rossi il merito di saper vincere senza la moto migliore. Un'arte che ha appreso e applicato nel 2026",
       "published_utc": "2026-12-20T07:00:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4912,11 +4970,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/marquez-ce-anche-rossi-nel-mio-titolo-2026-da-lui-ho-imparato-a-vincere-anche-senza-la-moto-migliore",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T07:00:00+00:00",
-          "title": "Marquez: “C’è anche Rossi nel mio titolo 2026. Da lui ho imparato a vincere anche senza la moto migliore”"
+          "title": "Marquez: &#8220;C&#8217;è anche Rossi nel mio titolo 2026. Da lui ho imparato a vincere anche senza la moto migliore&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T07:00:00+00:00",
+      "article_modified_raw": "2026-12-20T07:00:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3061b28a5176e1bc48a8d63c",
@@ -5482,9 +5544,9 @@
       "description": "Lewis Hamilton has revealed a remarkable experience he had ahead of the United States GP earlier this year.",
       "published_utc": "2026-12-20T14:40:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5492,11 +5554,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-takes-unbelievable-flight-with-insane-fighter-jet-experience",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T14:40:00+00:00",
           "title": "Lewis Hamilton takes unbelievable flight with 'insane' fighter jet experience"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T15:40:00+01:00",
+      "article_modified_raw": "2026-12-20T16:16:39+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1a4319cbea9b4e041d4ae029",
@@ -5538,9 +5604,9 @@
       "description": "Jenson Button has laid out exactly what he believes Ferrari must say to Lewis Hamilton and Charles Leclerc to fix their broken on-track dynamic.",
       "published_utc": "2026-12-20T12:50:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5548,11 +5614,15 @@
           "url": "https://racingnews365.com/jenson-button-hands-ferrari-unmistakeable-instruction-over-hamilton-leclerc-dilemma",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T12:50:00+00:00",
           "title": "Jenson Button hands Ferrari unmistakeable instruction over Hamilton-Leclerc dilemma"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T13:50:00+01:00",
+      "article_modified_raw": "2026-12-20T16:16:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "29765e8daf576de82c8116f7",
@@ -5684,9 +5754,9 @@
       "description": "Kimi Antonelli surprised Toto Wolff in 2026 with one key factor about himself.",
       "published_utc": "2026-12-20T08:15:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5694,11 +5764,15 @@
           "url": "https://racingnews365.com/toto-wolff-reveals-intriguing-kimi-antonelli-insight-this-makes-him-different",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-20T08:15:00+00:00",
           "title": "Toto Wolff reveals intriguing Kimi Antonelli insight: ‘This makes him different’"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T09:15:00+01:00",
+      "article_modified_raw": "2026-12-20T13:05:57+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7acfbcf99e6fa9cb2a6faaa2",
@@ -5800,9 +5874,9 @@
       "description": "Check out today's biggest stories with the RacingNews365 Review!",
       "published_utc": "2026-12-19T21:00:00+00:00",
       "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5810,11 +5884,15 @@
           "url": "https://racingnews365.com/mercedes-boss-issues-george-russell-prediction-as-ferrari-dealt-warning-racingnews365-review",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-19T21:00:00+00:00",
           "title": "Mercedes boss issues George Russell prediction as Ferrari dealt warning – RacingNews365 Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-19T22:00:00+01:00",
+      "article_modified_raw": "2026-12-20T09:09:54+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8da542dbc28a9afe92669c2b",
@@ -6974,7 +7052,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Neuer elektrischer Rolls-Royce: Kommt der SUV mit Split-Haube? Auto Motor und Sport",
-      "published_utc": "2026-12-20T07:09:49+00:00",
+      "published_utc": "2026-12-20T09:17:37+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6987,7 +7065,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T07:09:49+00:00",
+          "published_utc": "2026-12-20T09:17:37+00:00",
           "title": "Neuer elektrischer Rolls-Royce: Kommt der SUV mit Split-Haube? - Auto Motor und Sport"
         }
       ]
@@ -7026,7 +7104,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Neue Regeln in Österreich: Das ändert sich 2027 für Autofahrer Auto Motor und Sport",
-      "published_utc": "2026-12-20T05:25:41+00:00",
+      "published_utc": "2026-12-20T09:54:55+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7039,7 +7117,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T05:25:41+00:00",
+          "published_utc": "2026-12-20T09:54:55+00:00",
           "title": "Neue Regeln in Österreich: Das ändert sich 2027 für Autofahrer - Auto Motor und Sport"
         }
       ]
@@ -8040,7 +8118,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Jeremy Clarkson joins Elon Musk in scathing Lewis Hamilton attack PlanetF1",
-      "published_utc": "2026-12-20T06:35:31+00:00",
+      "published_utc": "2026-12-20T09:36:05+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8053,7 +8131,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T06:35:31+00:00",
+          "published_utc": "2026-12-20T09:36:05+00:00",
           "title": "Jeremy Clarkson joins Elon Musk in scathing Lewis Hamilton attack - PlanetF1"
         }
       ]
@@ -8092,7 +8170,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Honda sets sights on Red Bull amid F1 2027 engine breakthrough PlanetF1",
-      "published_utc": "2026-12-20T06:43:50+00:00",
+      "published_utc": "2026-12-20T11:59:37+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8105,7 +8183,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T06:43:50+00:00",
+          "published_utc": "2026-12-20T11:59:37+00:00",
           "title": "Honda sets sights on Red Bull amid F1 2027 engine breakthrough - PlanetF1"
         }
       ]
@@ -8144,7 +8222,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Fred Vasseur ‘regrets’ signing Lewis Hamilton to Ferrari, claims Steiner PlanetF1",
-      "published_utc": "2026-12-20T06:59:34+00:00",
+      "published_utc": "2026-12-20T08:55:57+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8157,7 +8235,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T06:59:34+00:00",
+          "published_utc": "2026-12-20T08:55:57+00:00",
           "title": "Fred Vasseur ‘regrets’ signing Lewis Hamilton to Ferrari, claims Steiner - PlanetF1"
         }
       ]
@@ -8265,14 +8343,534 @@
           "title": "Der Mann hinter dem BMW-Design: Sieben Autos der van-Hooydonk-Ära - Auto Motor und Sport"
         }
       ]
+    },
+    {
+      "id": "8dddacbcb850e40bc67f7a52",
+      "topic": "WRC",
+      "title": "Milonas Konstantinos - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTVZjU01Idld5LU5zQ00tRTBfOGVLMjlaR3NIZUM0LUF6dmJROHdONHVtSWtiS0gzYXNTR0N0SGNQWmJEdVM4RXh2VHlSYmxqeWw3ZTNHYkNxbXU5QmpncExkZkZOLUd6Nndr?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Milonas Konstantinos eWRC-results.com",
+      "published_utc": "2026-12-20T00:45:47+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTVZjU01Idld5LU5zQ00tRTBfOGVLMjlaR3NIZUM0LUF6dmJROHdONHVtSWtiS0gzYXNTR0N0SGNQWmJEdVM4RXh2VHlSYmxqeWw3ZTNHYkNxbXU5QmpncExkZkZOLUd6Nndr?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T00:45:47+00:00",
+          "title": "Milonas Konstantinos - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a646cbea166ec86af5794944",
+      "topic": "WRC",
+      "title": "Larson W. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrUmN6Z0N1eGhqTTl3dEV5NEhCMzFneS1Uc3dYbXk1OTFaU2JvY3o2cGlVdWkyVUtIaXJkT2UtTlpoSTc0MURBUEN3UG1WZzBLU2wzS0lwbno5WmllWVVr?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Larson W. eWRC-results.com",
+      "published_utc": "2026-12-20T13:54:32+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrUmN6Z0N1eGhqTTl3dEV5NEhCMzFneS1Uc3dYbXk1OTFaU2JvY3o2cGlVdWkyVUtIaXJkT2UtTlpoSTc0MURBUEN3UG1WZzBLU2wzS0lwbno5WmllWVVr?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T13:54:32+00:00",
+          "title": "Larson W. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7db4993f0fe2db4cc7be89dd",
+      "topic": "WRC",
+      "title": "Echeverría Juan Mari - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQTzV2THFTTk9zRk5iYUJCS0ZmM3dSTHphRFA1eWNPTnhSdVdyY0w0QXVzT0NDbTNhYmFtcWgweVBtUk1BS0R4Q3lZMzRBbmtYcjVJZDRkTmF2MGZESkVPM2NoWGdkYkxoeXdnNzJ4Yw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Echeverría Juan Mari eWRC-results.com",
+      "published_utc": "2026-12-20T10:59:53+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQTzV2THFTTk9zRk5iYUJCS0ZmM3dSTHphRFA1eWNPTnhSdVdyY0w0QXVzT0NDbTNhYmFtcWgweVBtUk1BS0R4Q3lZMzRBbmtYcjVJZDRkTmF2MGZESkVPM2NoWGdkYkxoeXdnNzJ4Yw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:59:53+00:00",
+          "title": "Echeverría Juan Mari - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "87d5bee81c9153835a40511e",
+      "topic": "WRC",
+      "title": "Horent Matheis - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sOURtamFZVWlIMEJsR0FSYUk3eFNsTTloM2Q4OHJYQWxzTXI5WUxWNnJWWHgwS3NUamN2ZmU2WERGajV4d1ROYlFMVG5KcGFKN1ZQcHN1SlJUUmV0ZGN4U3ZkS2JPTFk?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Horent Matheis eWRC-results.com",
+      "published_utc": "2026-12-20T01:52:06+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sOURtamFZVWlIMEJsR0FSYUk3eFNsTTloM2Q4OHJYQWxzTXI5WUxWNnJWWHgwS3NUamN2ZmU2WERGajV4d1ROYlFMVG5KcGFKN1ZQcHN1SlJUUmV0ZGN4U3ZkS2JPTFk?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T01:52:06+00:00",
+          "title": "Horent Matheis - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7c6efd87109602db5787c2fc",
+      "topic": "WRC",
+      "title": "Scorano T. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSVXB6YWFhWGMwU0FBS3ROMXBIUXBCQnhUTUlTRmFycEdmOFZJTlVMb1VBOE5vT0cxakhLY3NPZkY0ejFDS1Z5djIzU2RiSkJhcFZGeFlHdU5hZjlSeDlhYw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Scorano T. eWRC-results.com",
+      "published_utc": "2026-12-20T10:36:55+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSVXB6YWFhWGMwU0FBS3ROMXBIUXBCQnhUTUlTRmFycEdmOFZJTlVMb1VBOE5vT0cxakhLY3NPZkY0ejFDS1Z5djIzU2RiSkJhcFZGeFlHdU5hZjlSeDlhYw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:36:55+00:00",
+          "title": "Scorano T. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "df5635c83c87fd68dcf362d5",
+      "topic": "WRC",
+      "title": "Pieroni Roland - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSZV9pQVFueVgtc2xhdU1DOHVLck9KUmpWNTdJVUtzRnh4S1c0MkMzdDZiV0Y0X0ticExzZkNYM2VzYkFHNWVRQzhnOEcwckhqSTJTSlptSG5vZUliWENybzBCeFduQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Pieroni Roland eWRC-results.com",
+      "published_utc": "2026-12-20T01:35:25+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSZV9pQVFueVgtc2xhdU1DOHVLck9KUmpWNTdJVUtzRnh4S1c0MkMzdDZiV0Y0X0ticExzZkNYM2VzYkFHNWVRQzhnOEcwckhqSTJTSlptSG5vZUliWENybzBCeFduQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T01:35:25+00:00",
+          "title": "Pieroni Roland - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "990cd4bd1da05ff3639d3561",
+      "topic": "WRC",
+      "title": "Maas M. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BRFBGX2dKdmtlUU9zbFFlYUtIdTRlajRNaEp3aDVvRWZ0UVA3NmlYVXNMd0hVVzdXRjRMV1VLM1BOcU50S3lCbWQ0MVgyNzRYQUFtQ1c3MEFTdw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Maas M. eWRC-results.com",
+      "published_utc": "2026-12-20T01:10:18+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BRFBGX2dKdmtlUU9zbFFlYUtIdTRlajRNaEp3aDVvRWZ0UVA3NmlYVXNMd0hVVzdXRjRMV1VLM1BOcU50S3lCbWQ0MVgyNzRYQUFtQ1c3MEFTdw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T01:10:18+00:00",
+          "title": "Maas M. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "db810235810c849159a1d990",
+      "topic": "WRC",
+      "title": "Collignon Stéphane - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51RzZmOHdxRllKbHRsM0dwUGp3MC1FOGJDZHhYMHpoTUVQM29sLVF6T1J0M2dHaWdBSldmZHVGZFJWbFRUVE9kWThTYkRQVjZHQ0hvVklVY1p6YkZ3UzVaS2tFNUlCTjFfWlE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Collignon Stéphane eWRC-results.com",
+      "published_utc": "2026-12-20T09:45:53+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51RzZmOHdxRllKbHRsM0dwUGp3MC1FOGJDZHhYMHpoTUVQM29sLVF6T1J0M2dHaWdBSldmZHVGZFJWbFRUVE9kWThTYkRQVjZHQ0hvVklVY1p6YkZ3UzVaS2tFNUlCTjFfWlE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T09:45:53+00:00",
+          "title": "Collignon Stéphane - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d912300995aea74ae26e4fa3",
+      "topic": "WRC",
+      "title": "Crucioli - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzV3pVQVZnYnI4RFRmcW83MW5aVFNsZ2Z0c0FBQ0R1TVI1XzVCbG5wZlU3eXZvNHhSMm5kYlk1empXM0s2SGtJeXozM0t0dkctYThpczc4TWhveXFHWGRv?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Crucioli eWRC-results.com",
+      "published_utc": "2026-12-20T01:55:47+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzV3pVQVZnYnI4RFRmcW83MW5aVFNsZ2Z0c0FBQ0R1TVI1XzVCbG5wZlU3eXZvNHhSMm5kYlk1empXM0s2SGtJeXozM0t0dkctYThpczc4TWhveXFHWGRv?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T01:55:47+00:00",
+          "title": "Crucioli - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f42d1fc52ccb002c80bfcb26",
+      "topic": "WRC",
+      "title": "Weitman Douglas - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54enFaOGM3dGlVUmtwRXl4b2xDUzk1cVlRaHlJMm9PU3dEZnROWUNVUGNNOUtmaE9JVjZBUFVkbnpKVWoyREZCX0cxN0ZHYzJqNmhSZERhTmVMWjRMX08zS3c5aGw1c2Vw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Weitman Douglas eWRC-results.com",
+      "published_utc": "2026-12-20T05:49:17+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54enFaOGM3dGlVUmtwRXl4b2xDUzk1cVlRaHlJMm9PU3dEZnROWUNVUGNNOUtmaE9JVjZBUFVkbnpKVWoyREZCX0cxN0ZHYzJqNmhSZERhTmVMWjRMX08zS3c5aGw1c2Vw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T05:49:17+00:00",
+          "title": "Weitman Douglas - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cffce20fc3c9165efbc24207",
+      "topic": "WRC",
+      "title": "Canivet Henri - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93NExHNEl2dVUtbmJvUm1idEVoamFROHRNZ2JnRnFheDNFZW9UMUt6N3I0d2s3RDI4UEs2TmUwM1ItRlIwYm5TS1BPc19tOGFjRTI1R3FQdXpUVHNNTHRpWWREc0NDQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Canivet Henri eWRC-results.com",
+      "published_utc": "2026-12-20T10:36:36+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93NExHNEl2dVUtbmJvUm1idEVoamFROHRNZ2JnRnFheDNFZW9UMUt6N3I0d2s3RDI4UEs2TmUwM1ItRlIwYm5TS1BPc19tOGFjRTI1R3FQdXpUVHNNTHRpWWREc0NDQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:36:36+00:00",
+          "title": "Canivet Henri - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "14c7af50d7d62f59db6dc618",
+      "topic": "WRC",
+      "title": "Bernini Paolo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xVFdfdWFJOHpNLXVfNTVBZ21DQW1JTHZRRktPTkRlVGFjRzFKNG80VFFxUmR6TFJiMFNGRXA0T3VpQ0cxb2VvUjVZbWZtWERUQkdWYm5XVEJmdmc4Rklyd045U3V4UQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bernini Paolo eWRC-results.com",
+      "published_utc": "2026-12-20T03:50:33+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xVFdfdWFJOHpNLXVfNTVBZ21DQW1JTHZRRktPTkRlVGFjRzFKNG80VFFxUmR6TFJiMFNGRXA0T3VpQ0cxb2VvUjVZbWZtWERUQkdWYm5XVEJmdmc4Rklyd045U3V4UQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T03:50:33+00:00",
+          "title": "Bernini Paolo - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a62715564d9bcdd37e9b311a",
+      "topic": "WRC",
+      "title": "Lieto Kari - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXd0UzRms1bFVhNHJLMFNncGR2TldKYVh0WnpIUzR5bEswSjNvR055RFpBSmQ3YnZ5UDlUZEg4XzhHMVQ1bHNOYjNMWFFENi02YmtHMVplUkRsaFgwVjJBRHVR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Lieto Kari eWRC-results.com",
+      "published_utc": "2026-12-20T05:24:44+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXd0UzRms1bFVhNHJLMFNncGR2TldKYVh0WnpIUzR5bEswSjNvR055RFpBSmQ3YnZ5UDlUZEg4XzhHMVQ1bHNOYjNMWFFENi02YmtHMVplUkRsaFgwVjJBRHVR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T05:24:44+00:00",
+          "title": "Lieto Kari - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "2918f968f8754b703178a4ff",
+      "topic": "WRC",
+      "title": "Maino William - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwbDQ4ajZOWlU2QUUyaENnZkMtZXVwd1VvNVgtaElWMDRFUUlkOHdscS0xOEt0Um9vMmZrbV95YXlZWnBZTVhqZ2tSM2s0bFNxZ243a3N5aTJtTzNBeThmVGFyWQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Maino William eWRC-results.com",
+      "published_utc": "2026-12-20T13:54:45+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwbDQ4ajZOWlU2QUUyaENnZkMtZXVwd1VvNVgtaElWMDRFUUlkOHdscS0xOEt0Um9vMmZrbV95YXlZWnBZTVhqZ2tSM2s0bFNxZ243a3N5aTJtTzNBeThmVGFyWQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T13:54:45+00:00",
+          "title": "Maino William - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0000581875fc9e3254a68445",
+      "topic": "WRC",
+      "title": "Marcon - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5LU1TVWY4V2Q4aGl3dzJSU2dfQUlwRHd3S0pQdU1vWXNxdXNESWV4WVhFTVFqekVXbDdGTERNdWJlRlJqM05tYU1KSVBfZEFOeFI3T1BEX2Jndw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Marcon eWRC-results.com",
+      "published_utc": "2026-12-19T22:57:48+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5LU1TVWY4V2Q4aGl3dzJSU2dfQUlwRHd3S0pQdU1vWXNxdXNESWV4WVhFTVFqekVXbDdGTERNdWJlRlJqM05tYU1KSVBfZEFOeFI3T1BEX2Jndw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T22:57:48+00:00",
+          "title": "Marcon - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "79145f7fa6b8f737e6c8c81e",
+      "topic": "WRC",
+      "title": "Uchida M. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00aW5TSk9MLW5iRjR3bXliSDZqeDd6clhQLV9iaFdfR241aWNMRmF1OFdNcDUzYlhJNXI3TDlQZFJkYzZWZ0xvN3hJWl9FRUg3NGplV1kycFZFZmdHZEhJ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Uchida M. eWRC-results.com",
+      "published_utc": "2026-12-19T22:12:32+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00aW5TSk9MLW5iRjR3bXliSDZqeDd6clhQLV9iaFdfR241aWNMRmF1OFdNcDUzYlhJNXI3TDlQZFJkYzZWZ0xvN3hJWl9FRUg3NGplV1kycFZFZmdHZEhJ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T22:12:32+00:00",
+          "title": "Uchida M. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "013d261218775c6caca6306b",
+      "topic": "F1",
+      "title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026 - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVpiZk14by01a1I3dXJBREtJNlE0cGtQSGJHYTRpSlp5Wk1teUk5WHAxbkJzcjV2c0hGbjRNb09pRHRfUzlXTGNPcmp3VGd2aVo1REdzekhIdGVxUDhFNUxTT291SnZISVV0cURCMGwyUlQ0clJmeDYzRmdCeHdLTTlORGw?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026 PlanetF1",
+      "published_utc": "2026-12-19T21:54:08+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVpiZk14by01a1I3dXJBREtJNlE0cGtQSGJHYTRpSlp5Wk1teUk5WHAxbkJzcjV2c0hGbjRNb09pRHRfUzlXTGNPcmp3VGd2aVo1REdzekhIdGVxUDhFNUxTT291SnZISVV0cURCMGwyUlQ0clJmeDYzRmdCeHdLTTlORGw?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T21:54:08+00:00",
+          "title": "The ‘bogey track’ curse that followed Oscar Piastri in F1 2026 - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "183923bed568954a549c65b7",
+      "topic": "F1",
+      "title": "Fédération Internationale de l'Automobile - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnZJOWFyYjJxRmNjOUN1ZWJrQWlBTWVvY1k4VkRyNFlyM3RtemV1Sl82YlN3LTJOeUNxRXFfVkMyTk1NNzBBd0wtazJYNFdKMDEtZHJmN05wS2I5VkpLcTJUbE9kR2NYRUc3OXRwWUFiRkJxcXJLWW9zbExHSFMtOFcxTXV2c1I2bDRyZEFEUjE?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "Fédération Internationale de l'Automobile Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-20T13:03:47+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnZJOWFyYjJxRmNjOUN1ZWJrQWlBTWVvY1k4VkRyNFlyM3RtemV1Sl82YlN3LTJOeUNxRXFfVkMyTk1NNzBBd0wtazJYNFdKMDEtZHJmN05wS2I5VkpLcTJUbE9kR2NYRUc3OXRwWUFiRkJxcXJLWW9zbExHSFMtOFcxTXV2c1I2bDRyZEFEUjE?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T13:03:47+00:00",
+          "title": "Fédération Internationale de l'Automobile - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "51c3d0ef3a397c3c81f70b07",
+      "topic": "F1",
+      "title": "FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2026 - Monza Teams' Championship - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVk4MG4xWHM3QUdQbkNzNWttV3Job2k5WFV5cEV0cUM2NUpLV1ZTdHdvajk2a2wxb0hnTWpuekJhYjgtNnhlNHlXUXJ2RVV5RjJOamg0M0hUR1JGVHNRbXVrWVdRS3JFdV9wUEgzQlNyOGRlbUkyRGFlaUJpSmk0VHFRNFBYeTNnbEttNDJFUTN3RnN6?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2026 - Monza Teams' Championship Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-20T13:17:06+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVk4MG4xWHM3QUdQbkNzNWttV3Job2k5WFV5cEV0cUM2NUpLV1ZTdHdvajk2a2wxb0hnTWpuekJhYjgtNnhlNHlXUXJ2RVV5RjJOamg0M0hUR1JGVHNRbXVrWVdRS3JFdV9wUEgzQlNyOGRlbUkyRGFlaUJpSmk0VHFRNFBYeTNnbEttNDJFUTN3RnN6?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T13:17:06+00:00",
+          "title": "FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2026 - Monza Teams' Championship - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "c66f6ac78a168293b7529cce",
+      "topic": "other_motorsport",
+      "title": "2026GP第20戦カタールGP ニュース - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGFZeS11ZndoZVBBUldDUlM0dmN1azlEZmRTN0RVYUl6WUQzbGw2eFdyNmRZOGx2X3V1TEsxNF80OHZmNUkwYWM0alB1d0x1X0lXMFVlUEY5QzJNcjhUQjhaRGNDbFF0VDc3ejBoMzl4WHAxZ2ZaUmtJdW9fejZORUZfUUhxUzhlVkR0cjU4VmNlckIy?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "2026GP第20戦カタールGP ニュース autosport web",
+      "published_utc": "2026-12-20T06:55:08+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGFZeS11ZndoZVBBUldDUlM0dmN1azlEZmRTN0RVYUl6WUQzbGw2eFdyNmRZOGx2X3V1TEsxNF80OHZmNUkwYWM0alB1d0x1X0lXMFVlUEY5QzJNcjhUQjhaRGNDbFF0VDc3ejBoMzl4WHAxZ2ZaUmtJdW9fejZORUZfUUhxUzhlVkR0cjU4VmNlckIy?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T06:55:08+00:00",
+          "title": "2026GP第20戦カタールGP ニュース - autosport web"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 13,
-    "partial": 8,
-    "empty": 2,
-    "deferred": 3,
+    "ok": 14,
+    "partial": 9,
+    "deferred": 2,
+    "empty": 1,
     "skipped": 7
   }
 }
