@@ -27,6 +27,15 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "d3191311d2efc4cc9e110410",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aeUJlVGl3bmUtcG9mZ0RaVGpTZ0g1NjZabmFxbjFpcW04WmlzVXNzczBjZVd4Tk1GelE5eDltQkRCRlZ5b1JuZHhGNGpnaDVoeU8wV0F2Q2MxRUwtLW9laGFEeWRpaXJHaWU5bDB2Yml6cHM?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "51d61e16f395e2f258a37168",
     "group": "audio",
     "topic": "wired",
@@ -63,11 +72,56 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "0381298604e122874595b14e",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "- Claude Help Center",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tUUpKZ1hsNUtlTWQwU2xxZnptME9zMFB5VjM2RnlYeGhFekRPTHV0dU5kMi1GNGxyWWN0Vjc4S212bVpOOW05LVIxeDZCRzY2OHhLbWhvM3BvZmU1UXczLWJreG94UVZld0VlMG4tUC1KaHZa?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9bc6e0c57e1ad9ddbed4dc8c",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "- Claude Help Center",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVc1R0hTOTBtSV9fYXpXNFZHM3lfTkpza05MRjJEeUt6a2VlSGpzbkphR1d0LXBJSkIzTkYtMlBYNExtRVVqbkhSMU9mVVJST2FuVVlydzFVTVJpWVdaaGNGS2llRk9IZ0R4MGxSWGNNaU5GMlhqVW02MlE2TFg3SXVYc3JzUG1oa21tNVJhREc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "56ceb8bdd844e31c717ebb2f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS0xXMWhvc2pwem1JbWIwTG9pVUIxalRaYV9sMjltVnFrRWNpcm45X200VTN5TGl6RW9pYXpwbUJSOEQ4Q1dMM1NvQllTeHEzY1RTWGpYSmQ1SUln?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ac435faa391ffb490cee58aa",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnUmpxZEpYTTFCME5MS0cwTnhzeFF3M2V1UkIyeVNqb0Z3RUFCZEVWQ0k1NDhuSTFQaUJvdDBoWlhOUUY1al9pTWZWOFZRZw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "d6ae5b97b9d250481ac6b7e2",
     "group": "audio",
     "topic": "wired",
     "title": "- Linsoul Audio",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oRFY4cTk2RmtXTk11RHJRS1JsWGZ3Y2hDY3hIb2RoTUJBVlA1d2F3dDdoaTNkSWNYeHhPenVDZXRGd0tvU3JXd21yYw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "666ae1b44ca8e6c49653da82",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3F4MmtVbVJUVDZaZXc4bmxMaExKYzFEXzZ4UWpjYU1YUDhlc0d0eTlzMmpvc3RzcVg0bE1YVmVyakV4Rktnd1BKbjBka25MU0NiZHhQTVctbVFDNVpCclJsdDQwRnR4Rk52SFVmNnJqUlQ3M0Mta29mcGkzZXo0WmRJeDNOdE1hSk8xYUc0QzZLVk02aFEzVHJ4UWoyTU01el9VNGt4NkhJejB1aU5vZ0dlV3VKQU1RMUlUcGxCSFk?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -412,5 +466,95 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlhmX3o2NmE2eC1HQ2VXNEl2ODJ4blBSZGVENWlFQmlmcksxVHFQMDNjMFdmaVlLZjhoVVZXTG1GMGppM1pqc0h3VG10MkhQbElyeU9PVUFGWUdsWmtVTlR6aFRSN0ZCbUZadjlFTDUtTnA4NDJZMEsydDJUcmtTZkd0M3NUVVdub1hCSmpzMl9URVY1R1BvUWNRMml3TmNEOEtNOFhQQmhrZw?oc=5",
     "triage": "exclude",
     "reason": "対象外競技"
+  },
+  {
+    "id": "3aa7bd977a67e238714f3460",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUGw0SXllYUYyV2hNczJ5V3lZMXdoMDZ2dWtTcXlQTVNzZ2IwUWcyQUI2dzY5ZmhIc182aDFQdWRTcHlUdTM3SFhoQ1lheG9aMzliMXJsVXk1OHRLUkJaM3I5Q0E1YzRnRlIyS3d0aHVfeERkSkFGNEotakxXUF8tWGFrcFFlUEhUZ2E1TmJOdlBGSk1kRVA5OFhRU2VZRGtmdXJxTktPRHNhcDBTSFhxN0thTzRabGpaWkw1YkJPS3JfUUljQzJjc29EVTdZV0RsWVV5VQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "267d4713306dac77e318d07b",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel Community",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50TE01V2NiMHVFSTdtTjdLR0s5Q1BhZnRLeU0yM3I5dXJUWDFZa2RrTm81RFlXNGZCRDc4UUVpY01ZeE5tSVVMc3YwRy0?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "c9051aff15529fe45b18f7e4",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel Community",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSTdvS3VyS3htV29pbTU0d1hWdXhVb09TdmszM2NocWtzemF6VHNCUW9mVE9aS3h3QkVIa18tSWVGazNyWWZtZ0x3U2U3c2pCOGtJSF82bVY4dU5xOHFWdnUtdWdDdlNXZ3VudmpSNG5wOGg0akdNR29ZRlZKZDM4N2lqWEs0WHR1V3BCTkdMeVFkQjhMeU5hWklnNkMtT2lvQjkzd08zaDdNb2FWUWFUaEU1Vml4Y0liTFc1S3lJYkV2SWhUWjNZbw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0c93dfc884bbd415c1acb657",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Bose QuietComfort Ultra Headphones (2nd Gen) drop to $339 in White Smoke - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTWFodlRwRVFQUk05NUNMcE9uVEZVYnNEb1gtMV8wczk5bkRacWpUU0Mwa0hiRl93ajlJQUQwRHlRaUNIUndXeUlOcUM3aEpRcG9lakRHR19xaWdra1pzREhyWFZMbVNBQVBRcDA1ZDFLTktWTHB0YlNSMFRpSjZQX3NJS3R6S2I4amxtcDVxOVhUWHNIaDBNd3g3dW5MUjdKR0VB?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "b5396410fae66feb04ab548c",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Shokz OpenDots 2 clip-on earbuds are 30% off on Amazon - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmY3cwNG16enFSUHJCYmRMZmlVWllKalhXWEVnVVlBZ0lxclh5UThXd1RUUnpNWWJuNHJ4OVZKbjJ1N2tNUV9KMGFKbm5TZms2Z2tBUFBnaDIycXc1c1EwZFFnbjdPY3ZEcUd4ZGNuTV83V3hITzVsUHNR?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "35fb5a15b2cbb6a37f89136a",
+    "group": "audio",
+    "topic": "tws",
+    "title": "YouTube TV warns that multiview support is ending on some devices after January 2027 - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbml0cEJfN2dlVDZWTElUOTE0ejNQblZ4djN2REwycU1YLW9IR1ZRRmc3VEkySC1nc0pRbktsc3JtWVVvNDBra1U4VUVlS0V2anVrNjJNZkhXenNYNm5Pc2VOc1V6TWkwaF94R0RFOGsteXNta3JDWUluOWtIVVZJR3d0Qmo2Y2ZEeEE?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "f00e674f57225d406389ad8e",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Samsung Galaxy Watch 8 LTE gets a $70 price cut on Amazon - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuS0t0Tmw3YldjVXRkQXFlN1NqVUJDOTlFZVVaX3lXZ0FkNTc3czVrTFZYcWotRUFCME4tUFpIaklfdUx4ZWUtcTl4WVVvVjhxU0FaY25pdVJ4SmlNLUVtX25qMGxPYm5leEpsR0tzM05UQk02?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "90fc5a5201981e9a7a88f3c0",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Samsung reportedly wants MicroLED on the Galaxy Watch, but it could come with a long wait - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KZWpPWkxRV21jRFNiY3BWSDhfTUoxVld4VWgxdXcxZ3FrcXZQVlJ4NDZsaHZqWnpJaklCYmN5ODRFc1RWTGVMSGVBODVJRElrQzViVjloLU5LSjRZc2hQMmxTMy1BTTAyZVhwRDhxcTFwTkl1Q3RoYnNheTY?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "f1fa0ee83b0911890921cd5f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93a1d5WW5ocnIxeEloX3lydDY2UTh3azEydlBWM2VWcmFnM0YxT0JmaXF1YWNXa3J4NnlYczJzZmw5cmhQakpOQW5iXzc4dnd0cXViVW16aHRuTTg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b4900fdb8eeef2401cd9bc89",
+    "group": "pc_ai",
+    "topic": "ai",
+    "title": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZGRuWjhYc1ZJdDJTMHF0czV4YU5yQ0RYNTI5bUpWR2swVzhWakZrTFduZWtPMnJDdE4yLW11MVJmRUpKZEJhdTdDM2t2b25TcVlNWEZjZi0xV3NSQWpnTW1CRWlUaThtSDM2eDQ3OVo0VUpINy1rTUJLZGRtckpkOTJERHR6blVRZmw1NjlFZUhZNUgweWdCWjI4c1dKS095Um1FUVZuVmg3ZE9YTVNYSWplXzJtUUJSaG5SYml3?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
   }
 ]

@@ -1,5 +1,7 @@
-# WRC / 2026-12-19 / 候補 151–166
+# WRC / 2026-12-19 / 候補 151–168
 
+- [Stelse Michael - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jMmlGQTdMbE40dUdrSDE1UHd4c0RkV19hN1RmVnRpX3h2bEtBVEJiN0ZEczd1ZHNPRW43UmN6QlVNN3JQTHc1bFd5NEUtSlYtNHNwU0Q4SVRpcmsyUlpobXotMVdtTkU?oc=5) — eWRC results｜要確認｜2026-12-18T16:05:48+00:00 UTC｜discovery_index
+- [Stütz Lars / Schreiber Jana | 12 ADAC PROTRACK Rallye Fränkisches Weinland 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMXVPQVZtVlM1WjJVUHFoMnlpYVVTSlZ3bUhra2wyRlpVbGZnejN1Qk1GOGFrNTlCTTZSUGc4ZHJRNDRkTldvWllxb2FURVNnYVRUckU4SHN4dVYxNXJqcE9lSzViclZDdmFNU1U2MWRnNmp3b2ZfdFQyel9acWdzZEhCQTRVd3hiaXFqZTZsME1IRWg2OU44U2Z2Q0piWmM?oc=5) — eWRC results｜要確認｜2026-12-18T17:04:28+00:00 UTC｜discovery_index
 - [Svensson Leif - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZ0hac1hmSW9PMUFBZjJnS0V4ODVCekU2c3l2TUg3YmljVURNcW1jR09qYXdLSDlzYTdLNXk0bDdzNmlGNWlhVXFLOG1PSnNoRlphWHRrdHdHbEVVYmExVk1HSUIzZw?oc=5) — eWRC results｜要確認｜2026-12-19T11:55:07+00:00 UTC｜discovery_index
 - [Swanepoel Etienne - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tV09oTWk4MEp2ck52UFZHSkRNT0hOWnZHSkVRbXFlUDdCNkhQWTRwSzJFM3dHZzJweTlvM0FVQzI0UEtOcElfaldBY1ZBMzdubThUTG9JQWFYZ0Z0ZmJGcFBrU2tpR2tf?oc=5) — eWRC results｜要確認｜2026-12-18T23:29:14+00:00 UTC｜discovery_index
 - [TOYOTA RACING - WRC.com](https://news.google.com/rss/articles/CBMia0FVX3lxTFBLeTBCU2lqdWx1T0N3TU5HeXQ5SkREZnFKZklSQVhCYWhTMS1qSGVLZ3I0ajEtT3lQUkRYUHJ1blI2LXg0eEp1SXlzRGlJNUxpY21aWHVMWXpLT1BGcTc2YUgtVm0xa002VTBz?oc=5) — WRC Official｜要確認｜2026-12-18T16:46:50+00:00 UTC｜discovery_index

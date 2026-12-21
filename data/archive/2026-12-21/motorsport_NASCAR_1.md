@@ -1,6 +1,7 @@
-# NASCAR / 2026-12-21 / 候補 1–8
+# NASCAR / 2026-12-21 / 候補 1–9
 
 - [NASCAR driver gives Verstappen tips for racing in the rain](https://www.gpblog.com/en/news/nascar-driver-gives-verstappen-tips-for-racing-in-the-rain) — GPblog｜優先｜2026-12-20T18:00:00+00:00 UTC｜article_metadata
+- [All about NASCAR’s Next Gen car - RACER - Racing News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGhIUGRSWFhEZnpCQ3lOU0RsOGo3Yi1NdTg3RDZRR2Q2b0UtU3hRYU5XT3B2RU5ialRTaGoyOVgyaDJGcl9FdEwyUEd4SE9ZZm9PNWhnZDc3bVJVNE83Wm9xemNyQ3lSZFRDUVdkUFA3RXZLWWdTWWJ3QWl2Q1lEUldxSG8xMWdP?oc=5) — RACER｜要確認｜2026-12-21T14:56:10+00:00 UTC｜discovery_index
 - [Chase Briscoe Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE82cXBvUVQzQnNHVFNKVlc4UmpOWlZWNEo0SDN3RFVLcThGaUllV1B2MnVlVE96SGFNZkp3SmticFdCMnNwYjlIWUJqVmxVeWtwa2xINjVKQkFhYmVFZU5reHBKVmpIOWktZDUxTjA4RW9vY28?oc=5) — NASCAR Official｜要確認｜2026-12-21T14:32:27+00:00 UTC｜discovery_index
 - [Dodge Archives - NASCAR.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUjJBSUluby04VldsMndjVGNNSHFfWXNlR2JiWElOeVBGeGFFeXVTdzFMSWdjanJDRWxYQWh1MmFkNUI5Nld5ejlvcUQ0dHpnLXNweFQ1WFF6Q3ZfZVVLclQ4NHdRSkNYbWkyMkVwaw?oc=5) — NASCAR Official｜要確認｜2026-12-21T13:10:20+00:00 UTC｜discovery_index
 - [Hot New Arrivals, Collection, Hot New Arrivals Gear - NASCAR Shop](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVEhXdGxUY2YxS19TOTM2dHJCSVp1WWlTUVRxYk0xSlFtOE9oSU9OakVLcmhFVjdiM0VhWTBYcVlfWjVKLTBRZHJINzVlU2xVN1d0SVRlVnU4a2dRdk1XQ2JHOUh0OUtYVVZZdGxwTTVWZjFYeEhmMExCbVpvQ09DeTlCS1FKVmFLRTRHSDZ6OTRUU2VmUFpMWVBiRmpmZTJwWDZjaWsxNGlpdGlCeEpFdkxoMTZvTkVCaW1GZEtQRFBKS0FzaVZ2bmdDajV6YzVHVzJuTWJTUQ?oc=5) — NASCAR Official｜要確認｜2026-12-20T20:06:03+00:00 UTC｜discovery_index

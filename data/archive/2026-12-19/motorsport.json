@@ -4069,7 +4069,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Endstation oder Ausgangspunkt? So geht's für Rimac nach dem Nevera-Aus weiter Auto Motor und Sport",
-      "published_utc": "2026-12-19T09:25:45+00:00",
+      "published_utc": "2026-12-19T12:25:32+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4082,7 +4082,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T09:25:45+00:00",
+          "published_utc": "2026-12-19T12:25:32+00:00",
           "title": "Endstation oder Ausgangspunkt? So geht's für Rimac nach dem Nevera-Aus weiter - Auto Motor und Sport"
         }
       ]
@@ -11733,6 +11733,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T05:55:54+00:00",
           "title": "FIA press conference schedule - Malaysia - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "28ab125e0ce3cc3c207135a8",
+      "topic": "IndyCar",
+      "title": "Motorsport training - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVNXJjaUZCeW56Q0M3V0NVZWc3OFpablNJdV93SURmT1h0V2VSdG1xVFVuMmNQSzVSeUxCb1hFbjNzQ201bGFkS2dob0dLVVRDVEhRQnNB?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Motorsport training RACER - Racing News",
+      "published_utc": "2026-12-19T14:12:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVNXJjaUZCeW56Q0M3V0NVZWc3OFpablNJdV93SURmT1h0V2VSdG1xVFVuMmNQSzVSeUxCb1hFbjNzQ201bGFkS2dob0dLVVRDVEhRQnNB?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T14:12:00+00:00",
+          "title": "Motorsport training - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "3ed964f17e1bd26a62e5264e",
+      "topic": "WRC",
+      "title": "La Russa Joël - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ka0ZZZXZtNHhUaTBWX3dZSFRkVGJ1NkxGQXF4bnR5Z2tKUll6ejU1NXpYZkw1RjUyM0ppNzlGUjRDc0p5di1mYWhHb1JXMXJ5UXBScXhmR2JQSkhsRVVrU0ZfX3Vpdw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "La Russa Joël eWRC-results.com",
+      "published_utc": "2026-12-19T04:08:45+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ka0ZZZXZtNHhUaTBWX3dZSFRkVGJ1NkxGQXF4bnR5Z2tKUll6ejU1NXpYZkw1RjUyM0ppNzlGUjRDc0p5di1mYWhHb1JXMXJ5UXBScXhmR2JQSkhsRVVrU0ZfX3Vpdw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T04:08:45+00:00",
+          "title": "La Russa Joël - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c80d14f54e4a116b176226e1",
+      "topic": "WRC",
+      "title": "Schuhmacher K. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pU0ZxaFdlQ2x0S0lvZFk3cUVPaXVqUk1MM0xUVFRBV244TVhxWHVNY1lrRVd2WmVZNVNSU0ltZy0tNndzNGFKdDZ6OVJ1RDVESVR5TkgzbVBCOG1jWU1oUC1yYw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Schuhmacher K. eWRC-results.com",
+      "published_utc": "2026-12-19T00:33:09+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pU0ZxaFdlQ2x0S0lvZFk3cUVPaXVqUk1MM0xUVFRBV244TVhxWHVNY1lrRVd2WmVZNVNSU0ltZy0tNndzNGFKdDZ6OVJ1RDVESVR5TkgzbVBCOG1jWU1oUC1yYw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T00:33:09+00:00",
+          "title": "Schuhmacher K. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d2dc56759ac16ade1c17857b",
+      "topic": "IndyCar",
+      "title": "ECR - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kVzkySXJ1T2xWS0wyWnlFQW9waE1mbGFzamdLN3VkanRST3lUc01qZHUxQlZHOUE2RHBFZjg4QkpTTm15eGR6dw?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "ECR INDYCAR.com",
+      "published_utc": "2026-12-18T18:17:43+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9kVzkySXJ1T2xWS0wyWnlFQW9waE1mbGFzamdLN3VkanRST3lUc01qZHUxQlZHOUE2RHBFZjg4QkpTTm15eGR6dw?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T18:17:43+00:00",
+          "title": "ECR - INDYCAR.com"
         }
       ]
     }

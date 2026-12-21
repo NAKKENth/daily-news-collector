@@ -33,28 +33,28 @@
       "prerelease": true
     },
     {
-      "id": "877efb6846311e3e23bbc396",
+      "id": "6c8d97bef11245071c498ad6",
       "topic": "racing_games",
-      "title": "F1 26 Mods & Downloads - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX3hmVVJsZkpQUUU4bTNjektxcTZjV0JjclpMVkoteEFTVlYtNDgtREtiQ09KSnVRZVB5RnR4Rm1tcVBGd0p3UmdTQ3Ixdm01N1VSQ3JDdTJOWVBEQjYzMHJmdjhRZw?oc=5",
+      "title": "VymaxCore - Free F1 TV Broadcast Overlays & SimHub Plugin - 100% FREE - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkhpZmR3S1cxN1N5WDZlSEwwZnJYOURoeDNDa0xxVW4yUjRtMmotMUlDSkV3cWJ6aThsb200TlM3QWJOYXAtZ1cydXN1VTY0aHlUSVR6QWtQTXg5WXJYSnZEUlJMWjhCbUh3bGg0NXpnZGFaaW5pOXlNSEY5UjVXZ1FUSzFJQ1Jabkg2bTVuN3FlaWZLRGIzSmhpUjBkN01GRWhaRlRR?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "F1 26 Mods & Downloads overtake.gg",
-      "published_utc": "2026-12-20T19:00:42+00:00",
+      "description": "VymaxCore - Free F1 TV Broadcast Overlays & SimHub Plugin - 100% FREE overtake.gg",
+      "published_utc": "2026-12-20T21:54:33+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "レースゲーム候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX3hmVVJsZkpQUUU4bTNjektxcTZjV0JjclpMVkoteEFTVlYtNDgtREtiQ09KSnVRZVB5RnR4Rm1tcVBGd0p3UmdTQ3Ixdm01N1VSQ3JDdTJOWVBEQjYzMHJmdjhRZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkhpZmR3S1cxN1N5WDZlSEwwZnJYOURoeDNDa0xxVW4yUjRtMmotMUlDSkV3cWJ6aThsb200TlM3QWJOYXAtZ1cydXN1VTY0aHlUSVR6QWtQTXg5WXJYSnZEUlJMWjhCbUh3bGg0NXpnZGFaaW5pOXlNSEY5UjVXZ1FUSzFJQ1Jabkg2bTVuN3FlaWZLRGIzSmhpUjBkN01GRWhaRlRR?oc=5",
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T19:00:42+00:00",
-          "title": "F1 26 Mods & Downloads - overtake.gg"
+          "published_utc": "2026-12-20T21:54:33+00:00",
+          "title": "VymaxCore - Free F1 TV Broadcast Overlays & SimHub Plugin - 100% FREE - overtake.gg"
         }
       ]
     },
@@ -923,6 +923,711 @@
       "article_published_raw": "2026-12-21T12:20:55+00:00",
       "article_modified_raw": "2026-12-21T18:31:47+00:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "b5a6e0427f963a454e3d81e1",
+      "topic": "handhelds",
+      "title": "The best Marvel game ever made is now at its cheapest price - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPelhWQnc5dmQtX3dnYXVRWTI4Q0U2aG0wdVEyRHlTVTRkYlR6TS1KUmRYcHpVNy14VzNOVTA4QzhaNEt4SHlKRWdVNDhjMFVLRTg0VTk3SHBXLTFyN01iVUhpaFJPM0dXcHVySTFwM05jOVc0ZldRRWhra3pkWl94UHBZWWRjb19mZllScHJGYw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "The best Marvel game ever made is now at its cheapest price Steam",
+      "published_utc": "2026-12-20T16:30:45+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "047d7bd113e0",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPelhWQnc5dmQtX3dnYXVRWTI4Q0U2aG0wdVEyRHlTVTRkYlR6TS1KUmRYcHpVNy14VzNOVTA4QzhaNEt4SHlKRWdVNDhjMFVLRTg0VTk3SHBXLTFyN01iVUhpaFJPM0dXcHVySTFwM05jOVc0ZldRRWhra3pkWl94UHBZWWRjb19mZllScHJGYw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T16:30:45+00:00",
+          "title": "The best Marvel game ever made is now at its cheapest price - Steam"
+        }
+      ]
+    },
+    {
+      "id": "412da285fb03d02bc1dad62e",
+      "topic": "handhelds",
+      "title": "Pocket Tactics Official – The best Marvel game ever made is now at its cheapest price – novinky - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0F2b3VFZy1PN2pDTTRpQ1I0OWg1alB6eXFpaXUtVGxHY2F1VWxZWmVBNHFLN0VsSGtiY0tPZkJKM2tZLWxwa0VTakMwWWo5aXFfME1pVU92c0J3S1A1RXROOG9KYzJicFVBWEFuWkthMzQxT1dhY2QyamtpanRLeFFkaHpHRUttNHc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Pocket Tactics Official – The best Marvel game ever made is now at its cheapest price – novinky Steam",
+      "published_utc": "2026-12-20T15:03:19+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0F2b3VFZy1PN2pDTTRpQ1I0OWg1alB6eXFpaXUtVGxHY2F1VWxZWmVBNHFLN0VsSGtiY0tPZkJKM2tZLWxwa0VTakMwWWo5aXFfME1pVU92c0J3S1A1RXROOG9KYzJicFVBWEFuWkthMzQxT1dhY2QyamtpanRLeFFkaHpHRUttNHc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T15:03:19+00:00",
+          "title": "Pocket Tactics Official – The best Marvel game ever made is now at its cheapest price – novinky - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6ceafdab8aef9450248d94e7",
+      "topic": "handhelds",
+      "title": "Pocket Tactics Official - The best Marvel game ever made is now at its cheapest price - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnRRT29jQ3NhTVNyMWFiMEpqZWZWVGpmNVlPQ2Zyc3QzOGs5eEtjS0E2VC1RaFVKTzNCWGZvR2p5V2hDX1Z6YTcyVV9UWnZEUmZ3Nzg1aFd3ejZPcnhzZlRMaFNmS1RfeE55QnJzMEZtdHd6UmozN2V4RlVJb2hLWEtmY2xUZko1RDVycENR?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Pocket Tactics Official - The best Marvel game ever made is now at its cheapest price Steam",
+      "published_utc": "2026-12-20T18:33:36+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWnRRT29jQ3NhTVNyMWFiMEpqZWZWVGpmNVlPQ2Zyc3QzOGs5eEtjS0E2VC1RaFVKTzNCWGZvR2p5V2hDX1Z6YTcyVV9UWnZEUmZ3Nzg1aFd3ejZPcnhzZlRMaFNmS1RfeE55QnJzMEZtdHd6UmozN2V4RlVJb2hLWEtmY2xUZko1RDVycENR?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:33:36+00:00",
+          "title": "Pocket Tactics Official - The best Marvel game ever made is now at its cheapest price - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b5ef81b57c2a00345914e7c5",
+      "topic": "handhelds",
+      "title": "Anniversary Update - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS1d4amFMWEpkX0ZKTEtPT0RpUlFNSzgzSF94WHhBTDRRNFJhTEVZWmdIYS05dXRCY0hNMmk4dnJDU0pueE83SmxneXdGRGlIang4MjR1LXNyRTRkWkYxN1lLTnN2RExON1ZmOFVMOUFCX2tHamkxMnBBQ3BqVlF3TllNWjVWdXM?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Anniversary Update Steam",
+      "published_utc": "2026-12-21T01:40:12+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS1d4amFMWEpkX0ZKTEtPT0RpUlFNSzgzSF94WHhBTDRRNFJhTEVZWmdIYS05dXRCY0hNMmk4dnJDU0pueE83SmxneXdGRGlIang4MjR1LXNyRTRkWkYxN1lLTnN2RExON1ZmOFVMOUFCX2tHamkxMnBBQ3BqVlF3TllNWjVWdXM?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T01:40:12+00:00",
+          "title": "Anniversary Update - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d3dff53c3338b3ffc1055ff4",
+      "topic": "handhelds",
+      "title": "Game Informer Magazine - New Dragon Quest Monsters Game Announced, Dragon Quest XI S Is Coming To Switch 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVd0ZElabnJnbmlXZVRrOFdvb2Eycm1ONnZUa2FpSGlBZkhUZ0JsQi05eFZqMTFUZ2Z5ZTFiLWxYclhHWDBnTW90ZHlpR0FkcU9Bc1Z4RE9kQ3c2eU9zR3pHaHpfYndGMURJRXZ4a3pZYkx1V1U1NXhCdzdDYXBxS3hodzE2bW03c3JiS0d3?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Game Informer Magazine - New Dragon Quest Monsters Game Announced, Dragon Quest XI S Is Coming To Switch 2 Steam",
+      "published_utc": "2026-12-20T18:42:20+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMVd0ZElabnJnbmlXZVRrOFdvb2Eycm1ONnZUa2FpSGlBZkhUZ0JsQi05eFZqMTFUZ2Z5ZTFiLWxYclhHWDBnTW90ZHlpR0FkcU9Bc1Z4RE9kQ3c2eU9zR3pHaHpfYndGMURJRXZ4a3pZYkx1V1U1NXhCdzdDYXBxS3hodzE2bW03c3JiS0d3?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:42:20+00:00",
+          "title": "Game Informer Magazine - New Dragon Quest Monsters Game Announced, Dragon Quest XI S Is Coming To Switch 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3ac4a8bc539ae994bd9d9685",
+      "topic": "handhelds",
+      "title": "This mod lets Nvidia GeForce owners run a custom VBIOS without flashing the card - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMEJ6TmJlOEpVT2YyY0hZb3lGdlBaTDNfRmZOcEI2UEs1bHlxclZGZ2Zkb3BYRWhoMlp5U25oY3NlTFdDSzlhSDdsSkRXak1wMDhwSzRwcjF1dFprS25CeV91UzA2S1NHejBMZ1dlVDdMRnozUEI4eFJ6QU5xWlRCc2JhbXo5QUU?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "This mod lets Nvidia GeForce owners run a custom VBIOS without flashing the card Steam",
+      "published_utc": "2026-12-20T20:13:04+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMEJ6TmJlOEpVT2YyY0hZb3lGdlBaTDNfRmZOcEI2UEs1bHlxclZGZ2Zkb3BYRWhoMlp5U25oY3NlTFdDSzlhSDdsSkRXak1wMDhwSzRwcjF1dFprS25CeV91UzA2S1NHejBMZ1dlVDdMRnozUEI4eFJ6QU5xWlRCc2JhbXo5QUU?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T20:13:04+00:00",
+          "title": "This mod lets Nvidia GeForce owners run a custom VBIOS without flashing the card - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0896cefbd98fbad9fba05bbb",
+      "topic": "handhelds",
+      "title": "Избранные новости — Новостной центр Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkhzNTZkUHNtOExoYklKMUtESHhldnZyMVM1azNfcVQ2QnRQd3lpbXkteFRTenZFLUFaZ0NublFlZUs2UEZfZFVJVWZnNTZHVlhqRXlzNnRDXzU5dGU1T2xueDVwaTJWOUhVRXVSR2ZWVXRnXzlFdEJsU2NEMFhhNmNUTGt5WTFhOFpZdUViWEdOTzM3cFRjVm1ENVg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Избранные новости — Новостной центр Steam Steam",
+      "published_utc": "2026-12-21T02:33:41+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkhzNTZkUHNtOExoYklKMUtESHhldnZyMVM1azNfcVQ2QnRQd3lpbXkteFRTenZFLUFaZ0NublFlZUs2UEZfZFVJVWZnNTZHVlhqRXlzNnRDXzU5dGU1T2xueDVwaTJWOUhVRXVSR2ZWVXRnXzlFdEJsU2NEMFhhNmNUTGt5WTFhOFpZdUViWEdOTzM3cFRjVm1ENVg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T02:33:41+00:00",
+          "title": "Избранные новости — Новостной центр Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "dd4052bcd8f3d0d54d6d3fb6",
+      "topic": "handhelds",
+      "title": "The best Marvel game ever made is now at its cheapest price - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjRJdFY3UG85TU5uZnhMQXMtY1pSWHBOVDkySmNTN1BCRHN2UDBzOFFmTENTV2Q2amFpMWMxMTJGMTRpVU1QSVdlLXRoU1dRem16blhJQVhpRnhrLW1tTlNQY3BHZFhYcHBCVEhvc3VBV3I1MHhfc0VYZUdQM3ZFV2JrcVdiMmdReTFGcQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "The best Marvel game ever made is now at its cheapest price Steam",
+      "published_utc": "2026-12-20T16:39:34+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "047d7bd113e0",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjRJdFY3UG85TU5uZnhMQXMtY1pSWHBOVDkySmNTN1BCRHN2UDBzOFFmTENTV2Q2amFpMWMxMTJGMTRpVU1QSVdlLXRoU1dRem16blhJQVhpRnhrLW1tTlNQY3BHZFhYcHBCVEhvc3VBV3I1MHhfc0VYZUdQM3ZFV2JrcVdiMmdReTFGcQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T16:39:34+00:00",
+          "title": "The best Marvel game ever made is now at its cheapest price - Steam"
+        }
+      ]
+    },
+    {
+      "id": "28744e1dcc945500b2dd0a0d",
+      "topic": "handhelds",
+      "title": "Hollow Knight: Silksong - Sea of Sorrow is out now - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkR5YlJzVFZlV00zbWc2amRQNVhMM0U0b3dBWVRwT1d1QmpXLVVmanpITlhMb1JBdlJ6Mzk0dFVtMURQVzZLZzZfRWRXU1U3elZWLWx3ampNYkFWZ2Z6S01SbHN1MFE5NU1TSmdMYWdzY0VhV1FTZXJrWmg3dmFiNWRBZnJQNlh5Tnc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Hollow Knight: Silksong - Sea of Sorrow is out now Steam",
+      "published_utc": "2026-12-20T22:10:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkR5YlJzVFZlV00zbWc2amRQNVhMM0U0b3dBWVRwT1d1QmpXLVVmanpITlhMb1JBdlJ6Mzk0dFVtMURQVzZLZzZfRWRXU1U3elZWLWx3ampNYkFWZ2Z6S01SbHN1MFE5NU1TSmdMYWdzY0VhV1FTZXJrWmg3dmFiNWRBZnJQNlh5Tnc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T22:10:00+00:00",
+          "title": "Hollow Knight: Silksong - Sea of Sorrow is out now - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d963241126b584583e2bff5f",
+      "topic": "handhelds",
+      "title": "Vacuum Everything! is an upcoming cosy incremental game about a tiny robot vacuum - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1JKT29zRTZnMElqdl9UQWxNWHhZNkJSeWRmcjhxUjNUWkFMazg2QTFZRklBY1liV3pTSlBtVllrSy1mdGEyUHBNbW9YeFZYR3liLWVMQXdzR29TTjlSZjJRTWpMVWtQSHFEckNiSzhDMGlJQ3ZIaFJBZ3htaGpYNHdxVERYck5yVnc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Vacuum Everything! is an upcoming cosy incremental game about a tiny robot vacuum Steam",
+      "published_utc": "2026-12-21T00:34:55+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY1JKT29zRTZnMElqdl9UQWxNWHhZNkJSeWRmcjhxUjNUWkFMazg2QTFZRklBY1liV3pTSlBtVllrSy1mdGEyUHBNbW9YeFZYR3liLWVMQXdzR29TTjlSZjJRTWpMVWtQSHFEckNiSzhDMGlJQ3ZIaFJBZ3htaGpYNHdxVERYck5yVnc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T00:34:55+00:00",
+          "title": "Vacuum Everything! is an upcoming cosy incremental game about a tiny robot vacuum - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a3845d080d855e9a52a2cd2f",
+      "topic": "handhelds",
+      "title": "The best Marvel game ever made is now at its cheapest price - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQm5pcS1fT3IxY1VONlhSblBNVHBNZDlhSGZtLUVIU0JKbHFJT3N0dHpwVkY2SGhOVzZON19KU3VyOEVEWnNiZHoyT3BISS02VHJuY0NGeFFZaXUtcWFuSnJIS0dkTkZqSEQtR045RWROV1RDQ2pXakVBeW81ZU1adG5PWUJBOWR4SVJrZw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "The best Marvel game ever made is now at its cheapest price Steam",
+      "published_utc": "2026-12-20T18:29:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "047d7bd113e0",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQm5pcS1fT3IxY1VONlhSblBNVHBNZDlhSGZtLUVIU0JKbHFJT3N0dHpwVkY2SGhOVzZON19KU3VyOEVEWnNiZHoyT3BISS02VHJuY0NGeFFZaXUtcWFuSnJIS0dkTkZqSEQtR045RWROV1RDQ2pXakVBeW81ZU1adG5PWUJBOWR4SVJrZw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:29:24+00:00",
+          "title": "The best Marvel game ever made is now at its cheapest price - Steam"
+        }
+      ]
+    },
+    {
+      "id": "15ffafce11677e7d3a953972",
+      "topic": "handhelds",
+      "title": "[HERROR] 加油站案件 - From the Creators of HERROR — Try Expand TD for Free! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWlZSXzV6cmd5RHJfOC15NFlSM0ZOa2Ewd0RLMXAwY0J5SEhpZXBWVThqMXVlTVhmd1lDLUp1Z1pLYjZfWGtHVndHcjFVM2VLTHZxdW9KOW5VOXVQZDBoT1FEYVRtUzVqMlJaX29kOVpXQmFzTjVRM051SmMzSlVCSDZuVW5lQWUyU1E?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "[HERROR] 加油站案件 - From the Creators of HERROR — Try Expand TD for Free! Steam",
+      "published_utc": "2026-12-20T22:23:58+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWlZSXzV6cmd5RHJfOC15NFlSM0ZOa2Ewd0RLMXAwY0J5SEhpZXBWVThqMXVlTVhmd1lDLUp1Z1pLYjZfWGtHVndHcjFVM2VLTHZxdW9KOW5VOXVQZDBoT1FEYVRtUzVqMlJaX29kOVpXQmFzTjVRM051SmMzSlVCSDZuVW5lQWUyU1E?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T22:23:58+00:00",
+          "title": "[HERROR] 加油站案件 - From the Creators of HERROR — Try Expand TD for Free! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bb3dcdc66891942b7a716991",
+      "topic": "handhelds",
+      "title": "DIVE or DIE - Children of Rain is OUT NOW on PC! 🥳🎉 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMmZnUm8zT1FLdkNyeVZMZC1vLUt4bDB6ZlpfS2xlZTBZRGdIN0Y2RFFuVUxES0pkY1oxczlGSmRiUG5ZbEdlSE5wSjRKWjlGcVQya1ZZMnk4N2lfNW5ZTmxkRTRBa1EtTDM3cDJVY3lBMGs3U0FIX0RtWkcyY2tKNFpUNlQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "DIVE or DIE - Children of Rain is OUT NOW on PC! 🥳🎉 Steam",
+      "published_utc": "2026-12-20T15:50:41+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMmZnUm8zT1FLdkNyeVZMZC1vLUt4bDB6ZlpfS2xlZTBZRGdIN0Y2RFFuVUxES0pkY1oxczlGSmRiUG5ZbEdlSE5wSjRKWjlGcVQya1ZZMnk4N2lfNW5ZTmxkRTRBa1EtTDM3cDJVY3lBMGs3U0FIX0RtWkcyY2tKNFpUNlQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T15:50:41+00:00",
+          "title": "DIVE or DIE - Children of Rain is OUT NOW on PC! 🥳🎉 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0e615374125ba1a4d567304b",
+      "topic": "racing_games",
+      "title": "Vybrané novinky – novinkové centrum - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjIwZjgtbUNUSlNJMGVwQnJ0dmd3eU5tVzRRREJYdDYtbmlSazJFWUlVVDhHcHNRQUZzc3BINnFfN3F5blppd2xyYkxIbXZsS19jbUowa1JyRDJwSGRWMF9Uc1Bzd2lnTzJKYnIzU3hhc2xELUw1TFNTMTh0WVJPWTIyRFhKSDRoQjFucEpIOTlINDZXeDk1UHotOFZBQzlfZnN4ajNqQ0JpOGM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Vybrané novinky – novinkové centrum Steam",
+      "published_utc": "2026-12-21T03:57:50+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjIwZjgtbUNUSlNJMGVwQnJ0dmd3eU5tVzRRREJYdDYtbmlSazJFWUlVVDhHcHNRQUZzc3BINnFfN3F5blppd2xyYkxIbXZsS19jbUowa1JyRDJwSGRWMF9Uc1Bzd2lnTzJKYnIzU3hhc2xELUw1TFNTMTh0WVJPWTIyRFhKSDRoQjFucEpIOTlINDZXeDk1UHotOFZBQzlfZnN4ajNqQ0JpOGM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T03:57:50+00:00",
+          "title": "Vybrané novinky – novinkové centrum - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a8236d1f11283445cd4c3d18",
+      "topic": "racing_games",
+      "title": "Rig'n'Roll: GOLD is Available Now! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTkRqa0ppc0p0cHEwLXFSRzN0cllUVXpLN2dGWGpaUHZYM1BrdFB6Tmh6ekJ5YmJZa0NRX1ZCN2ZWOFJINHZzNnNhTEFmRk1Ia1VpZ0p3MXpDcXFPcnY4aGpscm0yUG51V3Jsa0lBMnM3OWV2aTh1cmhCRzd0cXlMbXpOMVVBT1VBa2M4ckUyRWdYYjZ3dk1xWmI4ZTR1QW5pbXNTOWhxbXVoaFJYSG1hLXh2SmIzU2wwS0d3RkF4SHJ5cHJzbDVHYkR0RHhLZW5PWnpQTU1KUHhSX2RHREVGU0NyQ2V2dw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rig'n'Roll: GOLD is Available Now! Steam",
+      "published_utc": "2026-12-20T19:46:41+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTkRqa0ppc0p0cHEwLXFSRzN0cllUVXpLN2dGWGpaUHZYM1BrdFB6Tmh6ekJ5YmJZa0NRX1ZCN2ZWOFJINHZzNnNhTEFmRk1Ia1VpZ0p3MXpDcXFPcnY4aGpscm0yUG51V3Jsa0lBMnM3OWV2aTh1cmhCRzd0cXlMbXpOMVVBT1VBa2M4ckUyRWdYYjZ3dk1xWmI4ZTR1QW5pbXNTOWhxbXVoaFJYSG1hLXh2SmIzU2wwS0d3RkF4SHJ5cHJzbDVHYkR0RHhLZW5PWnpQTU1KUHhSX2RHREVGU0NyQ2V2dw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T19:46:41+00:00",
+          "title": "Rig'n'Roll: GOLD is Available Now! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1c03f0b97c240aaa81c83c8f",
+      "topic": "racing_games",
+      "title": "Car Flipper - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qSDJWejFiNnVyMXZOQ3UtZWFVNGtlRnlCamY4dXVYOWJ6WG4tX0htQ3ZTbWdCUC1jTHVucHdSRjN5czQ4TDBVMTFpRG9YenFBX0pITXp0Rm8xVVk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Car Flipper Steam",
+      "published_utc": "2026-12-20T19:34:06+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qSDJWejFiNnVyMXZOQ3UtZWFVNGtlRnlCamY4dXVYOWJ6WG4tX0htQ3ZTbWdCUC1jTHVucHdSRjN5czQ4TDBVMTFpRG9YenFBX0pITXp0Rm8xVVk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T19:34:06+00:00",
+          "title": "Car Flipper - Steam"
+        }
+      ]
+    },
+    {
+      "id": "31f80d9b9eb8cd638b40cf1f",
+      "topic": "racing_games",
+      "title": "추천 뉴스 - Steam 뉴스 허브 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94Qk41N3drREpGUWlvR0ZyOE1YQkVNY2k0dnJQS3R2NEUwQTNPN1Y2RkowNDdSQThScnY4UE55SXVtWV9IaE5LNjBCemwzZkE0UFpCcnRVVXhtanBsa0pBMEtvcjNmNW9NRC1oemRsTURzRUVzRXctag?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "추천 뉴스 - Steam 뉴스 허브 Steam",
+      "published_utc": "2026-12-20T18:22:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94Qk41N3drREpGUWlvR0ZyOE1YQkVNY2k0dnJQS3R2NEUwQTNPN1Y2RkowNDdSQThScnY4UE55SXVtWV9IaE5LNjBCemwzZkE0UFpCcnRVVXhtanBsa0pBMEtvcjNmNW9NRC1oemRsTURzRUVzRXctag?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:22:24+00:00",
+          "title": "추천 뉴스 - Steam 뉴스 허브 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5986aa3ef36a024a31495989",
+      "topic": "racing_games",
+      "title": "Вибрані новини: центр новин Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3AyWmFtdVV3RmhETm9MWlppb3BVQkxpMEM1ajRkTW5nMjNaRHgxRWU2emgxSDhqT0FVeTgxRGR4aVJGZEFOLXpfWGdKdUlVWlZmVENFdldWSU5JQ1pVRFBFZEtQaWpPWUtjcDFpQm1VenpXSEdpUk5vU0F5TlhCMkllWjZxVlE2RjZnQTByYUdpZFA3OE5Tb3hJUWRuQjBna2VNbXVpWi1vaGc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Вибрані новини: центр новин Steam Steam",
+      "published_utc": "2026-12-20T17:41:53+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3AyWmFtdVV3RmhETm9MWlppb3BVQkxpMEM1ajRkTW5nMjNaRHgxRWU2emgxSDhqT0FVeTgxRGR4aVJGZEFOLXpfWGdKdUlVWlZmVENFdldWSU5JQ1pVRFBFZEtQaWpPWUtjcDFpQm1VenpXSEdpUk5vU0F5TlhCMkllWjZxVlE2RjZnQTByYUdpZFA3OE5Tb3hJUWRuQjBna2VNbXVpWi1vaGc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T17:41:53+00:00",
+          "title": "Вибрані новини: центр новин Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bbd80042966bc4903cc1851c",
+      "topic": "racing_games",
+      "title": "Asphalt Legends' latest team-up lets you get behind the wheel of Formula E's new GEN4 car - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1lUUEQ0QVBpSmpyRWh2anBHR2dmM2t1RktEQ0UtWC1aazBoRFlFZDBNVUlBNm5JbW91bVhmRUhEVU5ENjMweUZXR0NreXFOMjZjdWczSVd2cnNFMVMycDQzWE5VRVFqNkZkbUQ0M2RXaXJnVTF3UWVxaG05clJKY0hQblFDNmg5b1Frb21Hbjk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Asphalt Legends' latest team-up lets you get behind the wheel of Formula E's new GEN4 car Steam",
+      "published_utc": "2026-12-20T18:31:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1lUUEQ0QVBpSmpyRWh2anBHR2dmM2t1RktEQ0UtWC1aazBoRFlFZDBNVUlBNm5JbW91bVhmRUhEVU5ENjMweUZXR0NreXFOMjZjdWczSVd2cnNFMVMycDQzWE5VRVFqNkZkbUQ0M2RXaXJnVTF3UWVxaG05clJKY0hQblFDNmg5b1Frb21Hbjk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:31:24+00:00",
+          "title": "Asphalt Legends' latest team-up lets you get behind the wheel of Formula E's new GEN4 car - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2c22dd5d4d5b15dad00ab496",
+      "topic": "racing_games",
+      "title": "Cycling Champion - Preview 0.1.5 – Challenge Mode Rework - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdlhweEtBUC1sQjhNZVlOZG5YSzZmTWlKZXE3WUo1ZDlITlJXd19ZWmVCWUszNzV2cXlWb2kzbU1RQ3hrd0thSmgwX1VhaEcyX1N0UFhqektWeHJVcWotSGdhd1RZdEVzZUVpS0xQcGZtYmNKeFFLb1hKZFRmakxoS2Z0THI0c2MyYUJIU0tpOHFNYklmN2dYUA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Cycling Champion - Preview 0.1.5 – Challenge Mode Rework Steam",
+      "published_utc": "2026-12-20T15:16:50+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdlhweEtBUC1sQjhNZVlOZG5YSzZmTWlKZXE3WUo1ZDlITlJXd19ZWmVCWUszNzV2cXlWb2kzbU1RQ3hrd0thSmgwX1VhaEcyX1N0UFhqektWeHJVcWotSGdhd1RZdEVzZUVpS0xQcGZtYmNKeFFLb1hKZFRmakxoS2Z0THI0c2MyYUJIU0tpOHFNYklmN2dYUA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T15:16:50+00:00",
+          "title": "Cycling Champion - Preview 0.1.5 – Challenge Mode Rework - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ccea1e8412530fa4eef1b2ea",
+      "topic": "racing_games",
+      "title": "Nvidia’s Jensen Huang reunites with Sega exec who saved the company with $5M investment - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUFndXJSdERtTm4yQzUwMVg3WDlOV0dpZXRDRUxSdHpWUS1CcVlXdzBGaWozN2JBU2I2eHhFYWNDVWx4RXZseGlLcmZEc1F0UElra2t5YTE0OFh3ZjlrWGtjOTBuTlplMnMwWVhYUy13NU0zS041Z3RnZkhEdVVERkUzZEY4ZDFUeUZzOU5n?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Nvidia’s Jensen Huang reunites with Sega exec who saved the company with $5M investment Steam",
+      "published_utc": "2026-12-20T16:10:30+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUFndXJSdERtTm4yQzUwMVg3WDlOV0dpZXRDRUxSdHpWUS1CcVlXdzBGaWozN2JBU2I2eHhFYWNDVWx4RXZseGlLcmZEc1F0UElra2t5YTE0OFh3ZjlrWGtjOTBuTlplMnMwWVhYUy13NU0zS041Z3RnZkhEdVVERkUzZEY4ZDFUeUZzOU5n?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T16:10:30+00:00",
+          "title": "Nvidia’s Jensen Huang reunites with Sega exec who saved the company with $5M investment - Steam"
+        }
+      ]
+    },
+    {
+      "id": "65607617b928490a1d225e2f",
+      "topic": "racing_games",
+      "title": "The Witcher 3: Songs Of The Past Is A New Expansion Starring Geralt And It Launches Next Year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1N3dkNHdWd0Z1EwT3NFRTQwRWl0RHBxSEg2V2c5RTdlVWdnOFJVaVZPQjB3aUtlaWZNQzVGOHNmaElZVnFvUEN1WXp2SHN2LWFlNEVDSU1XUW1wVXBYYVFldnR3TVphV0VwcjBfRkZnTmdjRVVTZGtfY01WX0ZrcklySFh1Skg2TElNR2NZWQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "The Witcher 3: Songs Of The Past Is A New Expansion Starring Geralt And It Launches Next Year Steam",
+      "published_utc": "2026-12-20T18:05:16+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1N3dkNHdWd0Z1EwT3NFRTQwRWl0RHBxSEg2V2c5RTdlVWdnOFJVaVZPQjB3aUtlaWZNQzVGOHNmaElZVnFvUEN1WXp2SHN2LWFlNEVDSU1XUW1wVXBYYVFldnR3TVphV0VwcjBfRkZnTmdjRVVTZGtfY01WX0ZrcklySFh1Skg2TElNR2NZWQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:05:16+00:00",
+          "title": "The Witcher 3: Songs Of The Past Is A New Expansion Starring Geralt And It Launches Next Year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "781c179ce10d145be900fdf8",
+      "topic": "racing_games",
+      "title": "Ghosts of the Mountain Pass - Free demo coming April 7, 2027! New trailer! Official soundtrack artist! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qOFZsbUZtUnJYcjdnblNUeW0zZVBlbDRhNUFaZnhTSjhtdXk2Z250TjF0N2FVdURZeGRqdXZSbXdFbXhVQ0FzZTdxcVprT0NGZFkwRnFjQlY2RGRVR0lsdExZTTBmNnVvV1VzLWVMdW8wSnJvZzZPUTlxVQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Ghosts of the Mountain Pass - Free demo coming April 7, 2027! New trailer! Official soundtrack artist! Steam",
+      "published_utc": "2026-12-21T14:14:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qOFZsbUZtUnJYcjdnblNUeW0zZVBlbDRhNUFaZnhTSjhtdXk2Z250TjF0N2FVdURZeGRqdXZSbXdFbXhVQ0FzZTdxcVprT0NGZFkwRnFjQlY2RGRVR0lsdExZTTBmNnVvV1VzLWVMdW8wSnJvZzZPUTlxVQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:14:24+00:00",
+          "title": "Ghosts of the Mountain Pass - Free demo coming April 7, 2027! New trailer! Official soundtrack artist! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "cde875e793a38dad09a50d29",
+      "topic": "racing_games",
+      "title": "A Stratos on the Isle of Man: Reliving Andy Dawson and Kevin Gormley's 1980 Manx Rally in Assetto Corsa Rally - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdk84b3cwQUVNdXYwYkhpa212NXdoVW9wY1VfdFNMR19WdFR3cHYtdWZUM0xYbnNUMVFUVDdaYXduUHZZU3FnYlUxTUg3TXlIVkd1Q0VWUzJnUlByUjdTN2g5aVFlMjhWd2VESi1vVnZRT1ItdWFObE5TWkZsNkZ6WDYxNWtsRExQX3BhYXdXX2h6WDBXdnBwcHctcXRtRTRkT0I3ZzlDSFNIN0ZWUWM2OTNhQlJQOEJJazJmbmMwUzNtajZzbWxiaTRPZHpMZXdpRm9xdWI2WWY5QQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "A Stratos on the Isle of Man: Reliving Andy Dawson and Kevin Gormley's 1980 Manx Rally in Assetto Corsa Rally overtake.gg",
+      "published_utc": "2026-12-21T14:24:23+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdk84b3cwQUVNdXYwYkhpa212NXdoVW9wY1VfdFNMR19WdFR3cHYtdWZUM0xYbnNUMVFUVDdaYXduUHZZU3FnYlUxTUg3TXlIVkd1Q0VWUzJnUlByUjdTN2g5aVFlMjhWd2VESi1vVnZRT1ItdWFObE5TWkZsNkZ6WDYxNWtsRExQX3BhYXdXX2h6WDBXdnBwcHctcXRtRTRkT0I3ZzlDSFNIN0ZWUWM2OTNhQlJQOEJJazJmbmMwUzNtajZzbWxiaTRPZHpMZXdpRm9xdWI2WWY5QQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:24:23+00:00",
+          "title": "A Stratos on the Isle of Man: Reliving Andy Dawson and Kevin Gormley's 1980 Manx Rally in Assetto Corsa Rally - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b0c1eaeffce58ce4ec22362b",
+      "topic": "racing_games",
+      "title": "Hyperpursuit PP Filter 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10cHAwTVdDanczMmhlaEVVN19sQkwzWEZkZGxqdXNSaXFDTUEwRDhhS0dhakhuY2JKRXo3UWMwOThmUjktVVRXaEZMd19acWdGUjdUeDE0a2t3Q3RaYlRRLXExWG5FTkVvd0xHaTJISnQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Hyperpursuit PP Filter 1.0 overtake.gg",
+      "published_utc": "2026-12-21T14:11:23+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10cHAwTVdDanczMmhlaEVVN19sQkwzWEZkZGxqdXNSaXFDTUEwRDhhS0dhakhuY2JKRXo3UWMwOThmUjktVVRXaEZMd19acWdGUjdUeDE0a2t3Q3RaYlRRLXExWG5FTkVvd0xHaTJISnQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:11:23+00:00",
+          "title": "Hyperpursuit PP Filter 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "199c0258ab84caf942f89772",
+      "topic": "racing_games",
+      "title": "Emerald Valley 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lQVlJZ0ZyV01VNktGMEF0OG9sTmdENG5zREVJODlOa01IallrLWlnTTRZb3NMM294dm56cXpROVRxTVdnNjlFRTJxOUhDbUVTY1VPcEduWXVCUllsMElBbGx0bHdhZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Emerald Valley 1 overtake.gg",
+      "published_utc": "2026-12-21T07:10:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lQVlJZ0ZyV01VNktGMEF0OG9sTmdENG5zREVJODlOa01IallrLWlnTTRZb3NMM294dm56cXpROVRxTVdnNjlFRTJxOUhDbUVTY1VPcEduWXVCUllsMElBbGx0bHdhZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T07:10:24+00:00",
+          "title": "Emerald Valley 1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "016e4ed02a25537075033288",
+      "topic": "racing_games",
+      "title": "1939 Lobethal - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STzBaWk5FeVFBWlpSTnV5MGt2LV9xUzZ2TVpGT2tNTnRnNFlZQml3WjdmMTRxZ2FWV0dtUXllTHo3OWI3ZDNrbGxPb2M0czhoUmRVTXpDSHIzUC02SUZ1ekp4YUFWVnZLa1ZEbVN3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "1939 Lobethal - Reviews overtake.gg",
+      "published_utc": "2026-12-20T19:49:14+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STzBaWk5FeVFBWlpSTnV5MGt2LV9xUzZ2TVpGT2tNTnRnNFlZQml3WjdmMTRxZ2FWV0dtUXllTHo3OWI3ZDNrbGxPb2M0czhoUmRVTXpDSHIzUC02SUZ1ekp4YUFWVnZLa1ZEbVN3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T19:49:14+00:00",
+          "title": "1939 Lobethal - Reviews - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [],

@@ -1,4 +1,4 @@
-# smartphones / 2026-12-19 / 候補 1–19
+# smartphones / 2026-12-19 / 候補 1–20
 
 - [9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update](https://9to5mac.com/2026/12/18/daily-december-18-2026) — 9to5Mac｜優先｜2026-12-18T23:46:40+00:00 UTC｜feed_published
 - [iOS 27.3 adds new features in six iPhone apps, details here](https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here) — 9to5Mac｜優先｜2026-12-18T15:13:28+00:00 UTC｜feed_published
@@ -18,4 +18,5 @@
 - [トリプル5000万画素カメラ搭載スマホ「Xiaomi 15」、Amazonで15％オフの約10万円に](https://www.itmedia.co.jp/mobile/articles/2612/19/news003.html) — ITmedia Mobile｜要確認｜2026-12-19T01:00:00+00:00 UTC｜article_metadata
 - [ドコモ5G SAの3連続障害で浮き彫りになった完全仮想化の運用課題　「宝の持ち腐れ」だった自動復旧機能：石野純也のMobile Eye（1/3 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/19/news011.html) — ITmedia Mobile｜要確認｜2026-12-18T21:00:00+00:00 UTC｜article_metadata
 - [折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策（1/2 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html) — ITmedia Mobile｜要確認｜2026-12-19T04:00:00+00:00 UTC｜article_metadata
+- [Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery - Android Authority](https://news.google.com/rss/articles/CBMieEFVX3lxTE9PdGVmVk1oQ1NiWEN0ZlBSS3BBWDRQSUJYZjA3dnV5MlpaWTV5bFF3NlhZdXJodXRJaGp5bUlIcnllbk1oYWVQc1NjNjYtd1QxaU1tSHFQblhsZU9EQTRNOXBhS2VxS0VLM00yempmcFRSamEzSjdXZw?oc=5) — Android Authority TWS｜要確認｜2026-12-18T21:28:00+00:00 UTC｜discovery_index
 - [Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back - Android Authority](https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2REYXQ3SVZ4VF91MFZuMEJTTGw0SURVYXN6RDRGdXdPYTNub2Z1bVI5MGNDU1d6Q3ZxUGxtMURTVW5IQ2ZSTTFIY19GVXlSeFJfMzl2ODRYV1BDR2N4NjRqUXhzME1JOFFDUVZoVUZwUWEydHlRZEdMaUhnVFl6eXRSLXhqOV9mTVE?oc=5) — Android Authority TWS｜要確認｜2026-12-18T18:30:00+00:00 UTC｜discovery_index

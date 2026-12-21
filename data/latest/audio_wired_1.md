@@ -1,7 +1,8 @@
-# wired / 2026-12-21 / 候補 1–23
+# wired / 2026-12-21 / 候補 1–24
 
 - [FiiO Jade Audio Presents JT5 50mm Dynamic Driver Open-Back Studio Monitoring Headphones](https://hifigo.com/blogs/news/fiio-jade-audio-presents-jt5-50mm-dynamic-driver-open-back-studio-monitoring-headphones) — HiFiGo｜優先｜2026-12-20T17:15:56+00:00 UTC｜article_metadata
 - [A Noble Affair - New IEMS In Stock Now @HeadAmp - Thread Gallery - Head-Fi.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUVwUm5nUnFLRjBOMFhHVmJtd19vZVZwbFpmM01DTUZ0M0xqdzZydGpUZFFHb0l5Uk5RcXVIV1NJR2xxNmZqWUpWdm9wYnlqMHoyV1ZGOWFHblBabFBabDVJejV6eTM0WHQzb3Y3cm1CUjNJWF83QWMwMVd0SExHWjhLTUxSeFBZbEVUenpZNzc1eV9N?oc=5) — Head-Fi｜優先｜2026-12-20T18:08:34+00:00 UTC｜discovery_index
+- [Recommend an analogue headphone amp - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmhDV1VHV19rblpVZUxXZmN5QTJPVC1VVVpZQlpRbE1tdHJjMDNmbUNYVHRJNDlXRzhBZEgtV3pJRERvYXd3aTlKelhSSUp0SmZjUjFNT0l3QTViNENIXzJqNGJZWVNfQmNteFVBel9ET2MtbmlsNWp0TEc0eWdCY1gwR29kak1LTW5CbDdlTkJpUDlUSGo5b3pGaDNyVlBnaHBR?oc=5) — Audio Science Review｜優先｜2026-12-21T14:36:09+00:00 UTC｜discovery_index
 - [SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone](https://shenzhenaudio.com/collections/new-arrivals/products/softears-rsz-2dd-2ba-1mems-in-ear-headphone) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown｜同一話題候補 e7f24e5566a4
 - [ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone](https://shenzhenaudio.com/collections/new-arrivals/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown｜同一話題候補 ded54ae195fd
 - [12/21はケンウッド創業80周年。特設ページ公開、記念モデル第2弾のアマチュア無線機は来年春ごろ予約開始](https://www.phileweb.com/news/d-av/202612/21/66673.html) — PHILE WEB｜要確認｜2026-12-21T07:25:58+00:00 UTC｜article_metadata

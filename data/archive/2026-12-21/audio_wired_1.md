@@ -1,7 +1,8 @@
-# wired / 2026-12-21 / 候補 1–16
+# wired / 2026-12-21 / 候補 1–17
 
 - [FiiO Jade Audio Presents JT5 50mm Dynamic Driver Open-Back Studio Monitoring Headphones](https://hifigo.com/blogs/news/fiio-jade-audio-presents-jt5-50mm-dynamic-driver-open-back-studio-monitoring-headphones) — HiFiGo｜優先｜2026-12-20T17:15:56+00:00 UTC｜article_metadata
 - [A Noble Affair - New IEMS In Stock Now @HeadAmp - Thread Gallery - Head-Fi.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUVwUm5nUnFLRjBOMFhHVmJtd19vZVZwbFpmM01DTUZ0M0xqdzZydGpUZFFHb0l5Uk5RcXVIV1NJR2xxNmZqWUpWdm9wYnlqMHoyV1ZGOWFHblBabFBabDVJejV6eTM0WHQzb3Y3cm1CUjNJWF83QWMwMVd0SExHWjhLTUxSeFBZbEVUenpZNzc1eV9N?oc=5) — Head-Fi｜優先｜2026-12-20T18:08:34+00:00 UTC｜discovery_index
+- [Recommend an analogue headphone amp - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmhDV1VHV19rblpVZUxXZmN5QTJPVC1VVVpZQlpRbE1tdHJjMDNmbUNYVHRJNDlXRzhBZEgtV3pJRERvYXd3aTlKelhSSUp0SmZjUjFNT0l3QTViNENIXzJqNGJZWVNfQmNteFVBel9ET2MtbmlsNWp0TEc0eWdCY1gwR29kak1LTW5CbDdlTkJpUDlUSGo5b3pGaDNyVlBnaHBR?oc=5) — Audio Science Review｜優先｜2026-12-21T14:36:09+00:00 UTC｜discovery_index
 - [12/21はケンウッド創業80周年。特設ページ公開、記念モデル第2弾のアマチュア無線機は来年春ごろ予約開始](https://www.phileweb.com/news/d-av/202612/21/66673.html) — PHILE WEB｜要確認｜2026-12-21T07:25:58+00:00 UTC｜article_metadata
 - [DAC交換して音の違いが楽しめる単体DACに、フィリップス向けに回路追求した新モデル](https://av.watch.impress.co.jp/docs/news/2166589.html) — AV Watch Audio｜要確認｜2026-12-21T09:00:00+00:00 UTC｜article_metadata
 - [ひさご電材、GOURDブランドのRCAラインケーブル「NUMERO 1399R」。3種の無酸素銅導体を混合](https://www.phileweb.com/news/audio/202612/21/28545.html) — PHILE WEB｜要確認｜2026-12-21T02:20:47+00:00 UTC｜article_metadata

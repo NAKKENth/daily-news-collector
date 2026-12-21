@@ -1053,32 +1053,6 @@
       ]
     },
     {
-      "id": "1f5fe0a9fdd1b514f2e5355a",
-      "topic": "racing_games",
-      "title": "CAT04 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3NFNCaDNObHJMM2Q2cWo4Q0RtMWxubWVNLW41U1Bxc3U2LW5BMHpPWks0YkgzUEhKT2N3a0tOd2NvN3k3Smg3endOUXVlRGQyYzRfX2dGMS13UQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "CAT04 overtake.gg",
-      "published_utc": "2026-12-17T18:37:25+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3NFNCaDNObHJMM2Q2cWo4Q0RtMWxubWVNLW41U1Bxc3U2LW5BMHpPWks0YkgzUEhKT2N3a0tOd2NvN3k3Smg3endOUXVlRGQyYzRfX2dGMS13UQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T18:37:25+00:00",
-          "title": "CAT04 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "35aad97079d11456aacae469",
       "topic": "racing_games",
       "title": "Breakout Garage - Steam",
@@ -3625,6 +3599,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T08:00:00+00:00",
           "title": "Need for Speed: Underground - PCGamingWiki"
+        }
+      ]
+    },
+    {
+      "id": "ae572e7cad6560041c9a649d",
+      "topic": "handhelds",
+      "title": "Hotfix 1.0.1.1 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlRMV1d6UWJZMzNYTmlWZkk2S2JoSXZqUjF2V2FJWUx4N3JQYjdWZXhydC1BSXd4MXdzd2dXazkyZW9meGdJVjJUT1hpMy1WME9XY1hPVlEyM245RzlpQTRmR3BYb3NINEtwYlRUV0RIWXR0VHNIVTdVaWJSV2hhNGttaEZZQQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Hotfix 1.0.1.1 Steam",
+      "published_utc": "2026-12-17T21:21:26+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlRMV1d6UWJZMzNYTmlWZkk2S2JoSXZqUjF2V2FJWUx4N3JQYjdWZXhydC1BSXd4MXdzd2dXazkyZW9meGdJVjJUT1hpMy1WME9XY1hPVlEyM245RzlpQTRmR3BYb3NINEtwYlRUV0RIWXR0VHNIVTdVaWJSV2hhNGttaEZZQQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T21:21:26+00:00",
+          "title": "Hotfix 1.0.1.1 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a6f6e56a641cd29950180b58",
+      "topic": "handhelds",
+      "title": "Hotfix 1.0.1.1 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWFrdWJaMlRkd3VTOWozMlEyN2FVWjNadTRRVjhGZmJ6eXVNUFZqUWY5NDYwcndHR2tOekZ1SmZyUzZpXzVHdlBjWjZxc250eWhuWm9DekVUbl8zbVd6ZW5yZUZabFp0NUVRT0NoQk9jREZOSUJHaTBXVmhqZ2NibGdKVll6VjQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Hotfix 1.0.1.1 Steam",
+      "published_utc": "2026-12-17T21:21:26+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWFrdWJaMlRkd3VTOWozMlEyN2FVWjNadTRRVjhGZmJ6eXVNUFZqUWY5NDYwcndHR2tOekZ1SmZyUzZpXzVHdlBjWjZxc250eWhuWm9DekVUbl8zbVd6ZW5yZUZabFp0NUVRT0NoQk9jREZOSUJHaTBXVmhqZ2NibGdKVll6VjQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T21:21:26+00:00",
+          "title": "Hotfix 1.0.1.1 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "539cb35a7c59d1bd65839947",
+      "topic": "handhelds",
+      "title": "Sovereign Tower - Steam",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1dQRG5tMFRGU1lDb0hhemhRMGFaZUJteU1sTThsaEpURUVsRWVycER2NzZLU1pGVGVYSjlyLWU3Y1U2OE83YnNmdFRfYUQ1em53dEVYcTRGTGxOZFdPdENpT2dYVURMVXRzTlo5M2kwVFEzOEUtMERHb1ZaUkFvZkxQQ2kzLS1MSFlEQzVacjBiYm9HVF8wazF1cFhOZWM?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Sovereign Tower Steam",
+      "published_utc": "2026-12-17T22:53:54+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1dQRG5tMFRGU1lDb0hhemhRMGFaZUJteU1sTThsaEpURUVsRWVycER2NzZLU1pGVGVYSjlyLWU3Y1U2OE83YnNmdFRfYUQ1em53dEVYcTRGTGxOZFdPdENpT2dYVURMVXRzTlo5M2kwVFEzOEUtMERHb1ZaUkFvZkxQQ2kzLS1MSFlEQzVacjBiYm9HVF8wazF1cFhOZWM?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T22:53:54+00:00",
+          "title": "Sovereign Tower - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4325931ed1d60247b20427e9",
+      "topic": "racing_games",
+      "title": "Minions of the Immortal Serpent - Steam",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Gc0w5bExCSGNGdVdteDM3NHpPelEzSTBHV0NqOE44ZjE3bzJOOHJhQ0ZPODZEY3NMbTZiV2dsekJJdFpZMVFZVHgybjBXc0ROaFdSZmkxWlN4eVlSd3lLMHhEdFpjSE9OZ2o0Sw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Minions of the Immortal Serpent Steam",
+      "published_utc": "2026-12-18T00:18:28+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Gc0w5bExCSGNGdVdteDM3NHpPelEzSTBHV0NqOE44ZjE3bzJOOHJhQ0ZPODZEY3NMbTZiV2dsekJJdFpZMVFZVHgybjBXc0ROaFdSZmkxWlN4eVlSd3lLMHhEdFpjSE9OZ2o0Sw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T00:18:28+00:00",
+          "title": "Minions of the Immortal Serpent - Steam"
+        }
+      ]
+    },
+    {
+      "id": "53260533b0c65b62565c49fa",
+      "topic": "racing_games",
+      "title": "Rumor Suggests Microsoft Might Be Shaking Up Game Pass – With Major Price Increase - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUIxM2tYREZxcUxLUkJXV1h4YkttSXdkUnVQSHRhSEpteDBwZVJuaVJkd28tajl1V1p6S3lIQ1picGZDQ2dZWXRxNVhsMEoxazhjeUlGU2lnc2NCZXlySXhnTWRMcHlTYmdIQWtUNHVyckJvdDRiREh6OHRtT0pUcEtTMjVuZXk2cC01Yw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Rumor Suggests Microsoft Might Be Shaking Up Game Pass – With Major Price Increase Steam",
+      "published_utc": "2026-12-18T08:52:34+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUIxM2tYREZxcUxLUkJXV1h4YkttSXdkUnVQSHRhSEpteDBwZVJuaVJkd28tajl1V1p6S3lIQ1picGZDQ2dZWXRxNVhsMEoxazhjeUlGU2lnc2NCZXlySXhnTWRMcHlTYmdIQWtUNHVyckJvdDRiREh6OHRtT0pUcEtTMjVuZXk2cC01Yw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:52:34+00:00",
+          "title": "Rumor Suggests Microsoft Might Be Shaking Up Game Pass – With Major Price Increase - Steam"
         }
       ]
     }

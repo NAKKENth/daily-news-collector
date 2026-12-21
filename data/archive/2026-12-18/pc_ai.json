@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-18T10:00:43+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T10:00:43+00:00",
-          "title": "TSMC Online - TSMC"
-        }
-      ]
-    },
-    {
       "id": "2ea5dcbc07b82d7503060594",
       "topic": "ai",
       "title": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center - OpenAI Help Center",
@@ -578,28 +552,28 @@
       ]
     },
     {
-      "id": "3feba7f904fcad8d1cb3f5d5",
-      "topic": "ai",
-      "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T04:29:20+00:00",
+      "id": "e602469dfbc4145000d89305",
+      "topic": "pc",
+      "title": "FreeLLMAPI - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83VEtXb3VLR3lXOUt1ZHBCcnBxbnV2bDFuWlFPWWlTNHZGZHgzTlIxcGY0dUxjcUluNDN4YmJYcW9hbndhSW5fUlNfaWFvbnJnRzFyNVczXzFzdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "FreeLLMAPI - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-18T08:00:00+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "AI候補",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG5id1oyWVVUQ0RRN1NnMlhRSEp0SlNxLVRsajZDcDF4RzN1MzZhVUVTS01RNUNwckYzT0tGeF9CMS1ieThXUHhYcld1T0ZTYWl2ZTZiTVowQmpCLV9RYm15T0tOMTlvWUFEM1Bvc3FueDlSZktLSEc1VjBMNW1rak1fMGNOc2JRREE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83VEtXb3VLR3lXOUt1ZHBCcnBxbnV2bDFuWlFPWWlTNHZGZHgzTlIxcGY0dUxjcUluNDN4YmJYcW9hbndhSW5fUlNfaWFvbnJnRzFyNVczXzFzdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T04:29:20+00:00",
-          "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "FreeLLMAPI - Free download and install on Windows - Microsoft Store"
         }
       ]
     },
@@ -912,32 +886,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T20:03:40+00:00",
           "title": "Get started with Claude Whiteboards | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "db2fe5c118c241f9cfb6a7cf",
-      "topic": "ai",
-      "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T23:23:32+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T23:23:32+00:00",
-          "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1544,14 +1492,14 @@
       ]
     },
     {
-      "id": "75502e44332851ce3f6726ae",
+      "id": "b791f7f95869c9b8ad9cd866",
       "topic": "ai",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+      "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T13:19:31+00:00",
+      "description": "Using Skydive on your Mac | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-18T14:45:45+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1560,12 +1508,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T13:19:31+00:00",
-          "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-18T14:45:45+00:00",
+          "title": "Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1629,7 +1577,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Ads Manager overview | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-18T01:36:52+00:00",
+      "published_utc": "2026-12-18T13:16:45+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1642,7 +1590,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T01:36:52+00:00",
+          "published_utc": "2026-12-18T13:16:45+00:00",
           "title": "Ads Manager overview | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -13962,6 +13910,32 @@
       ]
     },
     {
+      "id": "3c2b01ba9c2a8531db7cc5a6",
+      "topic": "ai",
+      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-18T03:07:19+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T03:07:19+00:00",
+          "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "65cd6f52a2e5e1392bde9295",
       "topic": "ai",
       "title": "Utilizar o Skydive no seu Mac - OpenAI Help Center",
@@ -15368,32 +15342,6 @@
       ]
     },
     {
-      "id": "fde30dabac50a9525f9a0302",
-      "topic": "pc",
-      "title": "MS Word - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tdkJoOVZyamFyenBmcHVHZTgzeDFSZjJ5cnB4M3NldHQ4UHJtR0U1OW10cDd4Y1NGcS02ZENVbVQ1TU0xQnJUTEM1UXJxZHcxVnZGaGx5cHpIdnM?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "MS Word - Microsoft Microsoft",
-      "published_utc": "2026-12-18T10:54:59+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tdkJoOVZyamFyenBmcHVHZTgzeDFSZjJ5cnB4M3NldHQ4UHJtR0U1OW10cDd4Y1NGcS02ZENVbVQ1TU0xQnJUTEM1UXJxZHcxVnZGaGx5cHpIdnM?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T10:54:59+00:00",
-          "title": "MS Word - Microsoft - Microsoft"
-        }
-      ]
-    },
-    {
       "id": "2b11200ee1decf182443e4c3",
       "topic": "pc",
       "title": "KL Key (Vietnamese Keyboard) - Windows官方下载 | 微软应用商店 - Microsoft Store",
@@ -15584,7 +15532,7 @@
       "source": "Microsoft Windows",
       "publisher": "Microsoft Community Hub",
       "description": "msado15.dll Microsoft Community Hub",
-      "published_utc": "2026-12-18T14:38:46+00:00",
+      "published_utc": "2026-12-18T12:39:08+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -15597,7 +15545,7 @@
           "source": "Microsoft Windows",
           "publisher": "Microsoft Community Hub",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T14:38:46+00:00",
+          "published_utc": "2026-12-18T12:39:08+00:00",
           "title": "msado15.dll - Microsoft Community Hub"
         }
       ]
@@ -19345,6 +19293,370 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T04:47:16+00:00",
           "title": "Troubleshoot Definitions - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "0ed9e81a18e665ac0e26b699",
+      "topic": "pc",
+      "title": "AMD Solarflare X4522 Ethernet Adapter Installation Guide (UG1735) - Describes how to set up an X4522 NIC, and to provide an environment for testing it. - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ydEhEcDF3c3pPUWFXY2psNmpjOWE4WW5JeVBQWk94OG1ocWFmRVQxWjR1XzNJLWVjckROUTVmTEpRQlRJRDZUakNfYTBOWWNoclV6VDI1ZnE2SE9ET2tIUHdDRlI?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "AMD Solarflare X4522 Ethernet Adapter Installation Guide (UG1735) - Describes how to set up an X4522 NIC, and to provide an environment for testing it. AMD Technical Information Portal",
+      "published_utc": "2026-12-18T08:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ydEhEcDF3c3pPUWFXY2psNmpjOWE4WW5JeVBQWk94OG1ocWFmRVQxWjR1XzNJLWVjckROUTVmTEpRQlRJRDZUakNfYTBOWWNoclV6VDI1ZnE2SE9ET2tIUHdDRlI?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "AMD Solarflare X4522 Ethernet Adapter Installation Guide (UG1735) - Describes how to set up an X4522 NIC, and to provide an environment for testing it. - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "384bee989440324d8673e432",
+      "topic": "pc",
+      "title": "AMD EPYC™ Embedded 9535 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNS1QRnY3eUtqa1E1LWdXV0ZsWmRfSG1VQkRYNlpvNHJ1VWJLUG85Mk44b0NnZmFvQnFUWE5CY21wQnk2M3l0NmhtaUlrd2JTSDJ0ZVMtNkQzNDJxYzJ2dVV6b0l4TDlKeVFDaWc5amU1blpVRHZoM0xoTjZBaVUzNVkybEUxMFBo?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "AMD EPYC™ Embedded 9535 AMD",
+      "published_utc": "2026-12-18T05:16:11+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNS1QRnY3eUtqa1E1LWdXV0ZsWmRfSG1VQkRYNlpvNHJ1VWJLUG85Mk44b0NnZmFvQnFUWE5CY21wQnk2M3l0NmhtaUlrd2JTSDJ0ZVMtNkQzNDJxYzJ2dVV6b0l4TDlKeVFDaWc5amU1blpVRHZoM0xoTjZBaVUzNVkybEUxMFBo?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T05:16:11+00:00",
+          "title": "AMD EPYC™ Embedded 9535 - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d91849ce5d7d6315aacbc72e",
+      "topic": "pc",
+      "title": "Vivado 2025.2 xsim: $countones/$countbits/$onehot/$onehot0/$isunknown read uninitialized upper bits when widened >32 bits - AMD",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVWtnNlVrQ19CM2s3My16ZUtsSGpnbkdTdmhfMzdYRHAtTkV2YU5HUE1MOXlHS3lqXzF6aVBNSnBTTWZvRm1YTE93a1dsNnBqOEh3X3RNQW5Vei1yREZoaVRwR2dEbG1RMjNKZ2hIUmR0anEtS21LZ0ZSY1UwOXRPSndrVlZ6RmNLX21CbkJIMWs3d18xWG1PXzlmcUVuYVI2UjBOQnk4SVdHWTh1Y1F3ekZGemtmZEVIRTdIVVlxMm1odS1mMWVnZ0hEVWZWUEJOZk9GNENlcVVaYUFCQ2dkYy04Z2lSMnlrVDIzR1Z5emM3OUhhVHdPYUlvWnQ4T0st?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Vivado 2025.2 xsim: $countones/$countbits/$onehot/$onehot0/$isunknown read uninitialized upper bits when widened >32 bits AMD",
+      "published_utc": "2026-12-18T08:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVWtnNlVrQ19CM2s3My16ZUtsSGpnbkdTdmhfMzdYRHAtTkV2YU5HUE1MOXlHS3lqXzF6aVBNSnBTTWZvRm1YTE93a1dsNnBqOEh3X3RNQW5Vei1yREZoaVRwR2dEbG1RMjNKZ2hIUmR0anEtS21LZ0ZSY1UwOXRPSndrVlZ6RmNLX21CbkJIMWs3d18xWG1PXzlmcUVuYVI2UjBOQnk4SVdHWTh1Y1F3ekZGemtmZEVIRTdIVVlxMm1odS1mMWVnZ0hEVWZWUEJOZk9GNENlcVVaYUFCQ2dkYy04Z2lSMnlrVDIzR1Z5emM3OUhhVHdPYUlvWnQ4T0st?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "Vivado 2025.2 xsim: $countones/$countbits/$onehot/$onehot0/$isunknown read uninitialized upper bits when widened >32 bits - AMD"
+        }
+      ]
+    },
+    {
+      "id": "6a94aa639a3b674583b661f8",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52TDFXSVVJdXpwTUNoUVQycmtmX29RcXBTMGZVZERyVlFTYVR2NkJMZ05EWjFmdm1MaDNlN09WSnZZRkZ2RU9RQU9GRm5aQkxFa0lsblh1dmgtazFucUVaT2NiSWVSU0pWbG9mNk8xU3BvdjlmMW5TS2IyMU8?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-17T21:48:29+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52TDFXSVVJdXpwTUNoUVQycmtmX29RcXBTMGZVZERyVlFTYVR2NkJMZ05EWjFmdm1MaDNlN09WSnZZRkZ2RU9RQU9GRm5aQkxFa0lsblh1dmgtazFucUVaT2NiSWVSU0pWbG9mNk8xU3BvdjlmMW5TS2IyMU8?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T21:48:29+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "20f15e812091f4196d88a01d",
+      "topic": "pc",
+      "title": "December 2026 - Azure Databricks - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVXo4UE9SaFhFSEFGekdDRWo5VWlhWmZYRlh0V0RkN0tkblpBcDF6WTJmX05yc3VxNVRXRFBCSDJ4cnhROTg4SC03U19jQlhlVHl3QzA2d0lHZzh2ZHdNdmNzYjlWMVZqV1UxZUwzOFNsVTZQd2xQSGRVc0QtSWpHNmpqaE5fTTVMX1YybzJPUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "December 2026 - Azure Databricks Microsoft Learn",
+      "published_utc": "2026-12-18T08:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVXo4UE9SaFhFSEFGekdDRWo5VWlhWmZYRlh0V0RkN0tkblpBcDF6WTJmX05yc3VxNVRXRFBCSDJ4cnhROTg4SC03U19jQlhlVHl3QzA2d0lHZzh2ZHdNdmNzYjlWMVZqV1UxZUwzOFNsVTZQd2xQSGRVc0QtSWpHNmpqaE5fTTVMX1YybzJPUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "December 2026 - Azure Databricks - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "13d7edd1533290a9fbb1435d",
+      "topic": "pc",
+      "title": "Roshan Students Finance - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5udkxiRlY0djIwRGgwLU8tSGl4X211aTg5SHE2eUpKQjdXcDRPNmMxdUdRdzdnR0dORUJPZzBfdXk0VnZRTWlJdDRoajhaVUxaWDBJcE9vcGdRZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Roshan Students Finance Microsoft Store",
+      "published_utc": "2026-12-18T08:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5udkxiRlY0djIwRGgwLU8tSGl4X211aTg5SHE2eUpKQjdXcDRPNmMxdUdRdzdnR0dORUJPZzBfdXk0VnZRTWlJdDRoajhaVUxaWDBJcE9vcGdRZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "Roshan Students Finance - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "9a9586518994cd8907ec3077",
+      "topic": "pc",
+      "title": "Body Fat Calculator 2027 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HcTJyc0dJNW5VenNabGZyZXlHTDNhRnA3X2pLdlRHbFVzUzBkUUdoa19tMzVMNHB3Z21LdEhaRWp4WkoxZkpNUWtneDI1UHJLRFlOSWxMN3dsZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Body Fat Calculator 2027 Microsoft Store",
+      "published_utc": "2026-12-18T08:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HcTJyc0dJNW5VenNabGZyZXlHTDNhRnA3X2pLdlRHbFVzUzBkUUdoa19tMzVMNHB3Z21LdEhaRWp4WkoxZkpNUWtneDI1UHJLRFlOSWxMN3dsZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "Body Fat Calculator 2027 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "6dc30a560f0722ac302e6f42",
+      "topic": "pc",
+      "title": "Visual Studio WPF Designer: Tab Order mode absent - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDJEeGlmRDJsT3lQbEhlTTNpT0kwN09ZeFZYY2ZXSU1GcU9hbzVLVVJVOWxQNHJwUWdnVFY4bW5JbmxqTzR5LS1XVXBHMXVIN2JzR0Q1anFMR19LZG1wRkhfUFNISjQ0di05M0U3VFRJRXdZbGpHUVR1RXdSV21NOGhhWHlkYkJMOUZxLXRWa0RKVWx4YjhWcVhUUTJEWTlwZU55V0VFMA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Visual Studio WPF Designer: Tab Order mode absent Microsoft",
+      "published_utc": "2026-12-18T11:30:06+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDJEeGlmRDJsT3lQbEhlTTNpT0kwN09ZeFZYY2ZXSU1GcU9hbzVLVVJVOWxQNHJwUWdnVFY4bW5JbmxqTzR5LS1XVXBHMXVIN2JzR0Q1anFMR19LZG1wRkhfUFNISjQ0di05M0U3VFRJRXdZbGpHUVR1RXdSV21NOGhhWHlkYkJMOUZxLXRWa0RKVWx4YjhWcVhUUTJEWTlwZU55V0VFMA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T11:30:06+00:00",
+          "title": "Visual Studio WPF Designer: Tab Order mode absent - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "1b0d8dae795b0683ae1ff3f7",
+      "topic": "pc",
+      "title": "Norsktippin - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DeExkZUNmNEZWUHJZT1d5VEpKdnJFaWU4VnNXOTVVcm5BdS1SeWFZbXdFeF9KTFZlRVVnQ3Ezc1JHNXd6ODJGY3lGLURQYU9JT2JGMEI3ZzdUUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Norsktippin Microsoft Store",
+      "published_utc": "2026-12-18T08:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DeExkZUNmNEZWUHJZT1d5VEpKdnJFaWU4VnNXOTVVcm5BdS1SeWFZbXdFeF9KTFZlRVVnQ3Ezc1JHNXd6ODJGY3lGLURQYU9JT2JGMEI3ZzdUUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "Norsktippin - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "2cc12264bf68a92cc8c29cf7",
+      "topic": "pc",
+      "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2NKSF9qbjVHVjNzMUJtb1NRRXdsLVlHUHhlRGhCZEsyMzcxVk5lTUlOUHY4ZUNTbmRlWGdfdEdYM29Jd242bEZ5MjkzdUhGQXo5d3VNM3MxbHFoNFdCYy1Wc2FLU2JEYWNCSDVnVzFJbktGT3JHTzg1ODlJckoySjlacDNuVl8xbmt4WHFVbTBETUxlUmZQck9TaWdoOE55djBXUmRGMjJnQnVNVThCQk92SjdJTkdNdGkyNTcwMEVRNXM2NnVsTm5IbEN1TlhfRU1sNUJQNXJ5V1hZeEtz?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon Microsoft Community Hub",
+      "published_utc": "2026-12-18T09:47:38+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2NKSF9qbjVHVjNzMUJtb1NRRXdsLVlHUHhlRGhCZEsyMzcxVk5lTUlOUHY4ZUNTbmRlWGdfdEdYM29Jd242bEZ5MjkzdUhGQXo5d3VNM3MxbHFoNFdCYy1Wc2FLU2JEYWNCSDVnVzFJbktGT3JHTzg1ODlJckoySjlacDNuVl8xbmt4WHFVbTBETUxlUmZQck9TaWdoOE55djBXUmRGMjJnQnVNVThCQk92SjdJTkdNdGkyNTcwMEVRNXM2NnVsTm5IbEN1TlhfRU1sNUJQNXJ5V1hZeEtz?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T09:47:38+00:00",
+          "title": "Reminder: SMTP AUTH Basic Authentication Will Be Disabled by Default Soon - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "3476500a171f08418c193a68",
+      "topic": "pc",
+      "title": "Artemis II - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NTlg2Tkh6OXBLYkJJbkFlaEZCcVpvWjlYLTdBMGxubUhLb0hjeW9fa0hNZDdkeW9pWVFfNTc4bk5KVzltTWRsRTNOSVM4YUI5NXZyLTZMam91UQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Artemis II Microsoft Store",
+      "published_utc": "2026-12-18T08:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NTlg2Tkh6OXBLYkJJbkFlaEZCcVpvWjlYLTdBMGxubUhLb0hjeW9fa0hNZDdkeW9pWVFfNTc4bk5KVzltTWRsRTNOSVM4YUI5NXZyLTZMam91UQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "Artemis II - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "5814de422f195d3d6333c778",
+      "topic": "pc",
+      "title": "Evolution CMS on Ubuntu 24.04 LTS by cloudimg - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR1pNUTVDTE9ra21ZVkFvb3JQTmNUTkREX3VLMGhsLS1VaGFGV0hGUXBOTElPemZXOTFUbEI2bjBMcWc3ZkU4b0d3bFJ3V2h3eGdkLXotbk1KMHpaM21WS2ttTllkZ3NxOW1wbnEzYkVoT2pRRTVZVGZPcGVwZFcydTRxS29SRTRweW9R?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Evolution CMS on Ubuntu 24.04 LTS by cloudimg Microsoft Marketplace",
+      "published_utc": "2026-12-18T04:51:29+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR1pNUTVDTE9ra21ZVkFvb3JQTmNUTkREX3VLMGhsLS1VaGFGV0hGUXBOTElPemZXOTFUbEI2bjBMcWc3ZkU4b0d3bFJ3V2h3eGdkLXotbk1KMHpaM21WS2ttTllkZ3NxOW1wbnEzYkVoT2pRRTVZVGZPcGVwZFcydTRxS29SRTRweW9R?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T04:51:29+00:00",
+          "title": "Evolution CMS on Ubuntu 24.04 LTS by cloudimg - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "9444a6940c5fb39087da3b3d",
+      "topic": "ai",
+      "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters",
+      "published_utc": "2026-12-18T10:04:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T10:04:00+00:00",
+          "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "8e66bdc3bf098070e8703b4d",
+      "topic": "ai",
+      "title": "Japan solar use drops due to record wasted output, bucking global surge - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHZVUDJ0VmJVelhmMmNySWt3RkRCMEZkRll1MG9VTmVlWndZTGd1VWxvWWZtckZEdElDRlZ4OWVFcG9nTzEtT2lnTW0ycENvTHhfUkwwbERJNHNnQmliY19YWDNHUFNjVjl2YkFFdXNPVTVZRVhGZ09lMElGQjRIT1pUR19qMGxjUHYzYlVtcmZhWEJGV2ExZ1JoRnA4WkQzYTBQQ2ZPTHRjRFpOdzZFbEFTRUZnZGliTTU4?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Japan solar use drops due to record wasted output, bucking global surge Reuters",
+      "published_utc": "2026-12-17T23:40:45+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVHZVUDJ0VmJVelhmMmNySWt3RkRCMEZkRll1MG9VTmVlWndZTGd1VWxvWWZtckZEdElDRlZ4OWVFcG9nTzEtT2lnTW0ycENvTHhfUkwwbERJNHNnQmliY19YWDNHUFNjVjl2YkFFdXNPVTVZRVhGZ09lMElGQjRIT1pUR19qMGxjUHYzYlVtcmZhWEJGV2ExZ1JoRnA4WkQzYTBQQ2ZPTHRjRFpOdzZFbEFTRUZnZGliTTU4?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T23:40:45+00:00",
+          "title": "Japan solar use drops due to record wasted output, bucking global surge - Reuters"
         }
       ]
     }

@@ -1,4 +1,4 @@
-# smartphones / 2026-12-21 / 候補 1–17
+# smartphones / 2026-12-21 / 候補 1–20
 
 - [Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review](https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php) — GSMArena｜優先｜2026-12-21T01:32:02+00:00 UTC｜feed_published
 - [Motorola&#039;s wide foldable surfaces in hands-on and unboxing videos](https://www.gsmarena.com/motorolas_wide_foldable_surfaces_in_handson_and_unboxing_videos-news-76005.php) — GSMArena｜優先｜2026-12-21T13:45:02+00:00 UTC｜article_metadata
@@ -17,3 +17,6 @@
 - [三菱UFJ銀行、スマホの不正プログラム感染へ注意喚起 口座から不正送金の恐れ](https://www.itmedia.co.jp/mobile/articles/2612/21/news081.html) — ITmedia Mobile｜要確認｜2026-12-21T13:00:00+00:00 UTC｜feed_published
 - [平均約30dBのノイズを低減 ワイヤレスイヤフォン「HUAWEI FreeBuds Neo」がAmazonで13％オフ](https://www.itmedia.co.jp/mobile/articles/2612/21/news028.html) — ITmedia Mobile｜要確認｜2026-12-21T01:00:00+00:00 UTC｜feed_published
 - [買い物を「AIに丸投げ」する時代が来る？ VisaやGoogleが仕掛ける次世代ショッピングの現在地と課題](https://www.itmedia.co.jp/mobile/articles/2612/21/news069.html) — ITmedia Mobile｜要確認｜2026-12-21T05:22:00+00:00 UTC｜feed_published
+- [After the EU, Japan wants to open up iPhone notifications, fast pairing to third-party smartwatches - Android Authority](https://news.google.com/rss/articles/CBMimAFBVV95cUxNWktBR3FGNXFnb3VjZk1RQWg4R3E4dmpndUtFRG9zOHJVQjF5YkE1VW1NV19yR1FXMmdyODc1N2RLeURkenNxVjctaERiU3VwQ0k3aDJPdUdoU0lhcEI1dXV5T3VyazJPZEZERnFha09YRmJ6UUdiTHcySEx2NElJRC1XMUpfTmM4TGFkRUFoekE5QWpmclNJeg?oc=5) — Android Authority TWS｜要確認｜2026-12-21T09:28:00+00:00 UTC｜discovery_index
+- [Galaxy Watch 7 LTE and the original Watch Ultra are now getting One UI 9 with Wear OS 7 - Android Authority](https://news.google.com/rss/articles/CBMifEFVX3lxTE41MHo4TElxMEhLSlJKOW1FSm5Ec0ZjOWVQdXpGTF9EWjhPZE9aZlFHTHRyNTFEaDEtb1FOSldOOXBIQ1NkN2llSU1wMW1meHBScTQ2VzdpTzZYTzhVckp1cWduSHZDX2FmcXJzZG1xUGRPQjB2LXNPTXNfNS0?oc=5) — Android Authority TWS｜要確認｜2026-12-21T08:04:00+00:00 UTC｜discovery_index
+- [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad Go 2 \[IN\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5) — OnePlus Audio｜要確認｜2026-12-21T12:43:24+00:00 UTC｜discovery_index

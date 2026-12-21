@@ -1,0 +1,5 @@
+# IndyCar / 2026-12-21 / 候補 1–3
+
+- [Changes at the top, and a new focus on Honda partnership for Aston Martin - RACER - Racing News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEFPUlNiaHZwNVBET2NNNnkzMWMwTEsyWXd2ekJ4bXd6UlBCSEhpMl9pSDBqcnk2cmdIYUR1U0xyQVFrSDZrSDZRMnhLeGNmcGZFRFJ4WmJBblE3U0hjSjVtNDVJSmJmcDBJUkc1QmJOUElXSWVrTGtjQUxQa05VUUNtYmdkdHZkYjR2cjhPdU9JQjVKVVBkYmtjd2JwMU5lX3Jz?oc=5) — RACER｜要確認｜2026-12-21T13:48:00+00:00 UTC｜discovery_index
+- [Kx250f - RACER - Racing News](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAtMTc3V1lUN0hSa3UwNUdjYktMOVlMaGtQZE1nU0UzWHFHQlNmU0tSZXAwOWZSMW95NFNqZktydlF5STg?oc=5) — RACER｜要確認｜2026-12-21T06:40:28+00:00 UTC｜discovery_index
+- [VeeKay signs multi-year extension with Hollinger Motorsport - RACER - Racing News](https://news.google.com/rss/articles/CBMikwFBVV95cUxOV0E4d2VPQjlmUVRpNUYwX19pd2JNOF9HcTJtN0hBeHRoTGpfQnAxMlF0eVN6VlR0T1RwREtfSlcwYUxkd19Gcm5IVWNxczFhVTM1eVk3UzI0a2RrYW9BTE5mUWdxeTMzV1pPRGZuYVFuSEs3eGtuTnhXN2hKcWNqdWhtaXc2SmRIUExQTXZKWi1SOTg?oc=5) — RACER｜要確認｜2026-12-21T14:55:00+00:00 UTC｜discovery_index
