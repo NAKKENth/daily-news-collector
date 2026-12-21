@@ -1,6 +1,9 @@
-# emulators / 2026-12-20 / 候補 1–4
+# emulators / 2026-12-21 / 候補 1–7
 
-- [1abdb0b_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/1abdb0b) — Xenia Canary｜要確認｜2026-12-19T18:47:40+00:00 UTC｜github_event
-- [Merged PR #12318: Change Sensor Bar Position Default to Bottom](https://github.com/dolphin-emu/dolphin/pull/12318) — Dolphin merged PR｜要確認｜2026-12-19T23:55:59+00:00 UTC｜github_event
-- [Merged PR #20231: Optimize SPU LLVM x86 specific register usage](https://github.com/RPCS3/rpcs3/pull/20231) — RPCS3 merged PR｜要確認｜2026-12-19T20:26:34+00:00 UTC｜github_event
-- [Merged PR #20243: vk/macos: Allow building with SDK headers 370+](https://github.com/RPCS3/rpcs3/pull/20243) — RPCS3 merged PR｜要確認｜2026-12-20T09:10:57+00:00 UTC｜github_event
+- [Latest Development Build](https://github.com/xemu-project/xemu/releases/tag/pre-release) — xemu｜優先｜2026-12-21T07:49:28+00:00 UTC｜github_event
+- [xbased 1.4.0](https://github.com/crazyriddler/xbased/releases/tag/v1.4.0) — xbased｜優先｜2026-12-20T16:22:47+00:00 UTC｜github_event
+- [xbased 1.4.1](https://github.com/crazyriddler/xbased/releases/tag/v1.4.1) — xbased｜優先｜2026-12-20T18:57:24+00:00 UTC｜github_event
+- [xbased 1.4.2](https://github.com/crazyriddler/xbased/releases/tag/v1.4.2) — xbased｜優先｜2026-12-20T22:26:54+00:00 UTC｜github_event
+- [xbased 1.4.3](https://github.com/crazyriddler/xbased/releases/tag/v1.4.3) — xbased｜優先｜2026-12-20T23:44:24+00:00 UTC｜github_event
+- [xbased 1.4.4](https://github.com/crazyriddler/xbased/releases/tag/v1.4.4) — xbased｜優先｜2026-12-21T07:58:36+00:00 UTC｜github_event
+- [dad0401_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/dad0401) — Xenia Canary｜要確認｜2026-12-20T21:43:15+00:00 UTC｜github_event

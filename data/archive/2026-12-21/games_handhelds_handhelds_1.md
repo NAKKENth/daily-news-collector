@@ -1,0 +1,12 @@
+# handhelds / 2026-12-21 / 候補 1–10
+
+- [ANBERNIC RG DDS V1.6.27: Performance & Fixes](https://anbernic.com/blogs/news/rg-dds-v1-6-27-system-update) — ANBERNIC｜優先｜2026-12-21T05:56:02+00:00 UTC｜article_metadata
+- [Merged PR #3782: kwin: fix focus, keyboard icons and Drastic layout](https://github.com/ROCKNIX/distribution/pull/3782) — ROCKNIX merged PR｜優先｜2026-12-21T09:12:37+00:00 UTC｜github_event
+- [Merged PR #3783: azahar-sa: let InputPlumber devices use their IMUs](https://github.com/ROCKNIX/distribution/pull/3783) — ROCKNIX merged PR｜優先｜2026-12-21T09:14:04+00:00 UTC｜github_event
+- [“アドバンス”な見た目にAndroidを搭載した3.5インチ携帯ゲーム機「KONKR POCKET ADVANCE」に新色、22日発売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166301.html) — AKIBA PC Hotline｜優先｜2026-12-21T04:05:00+00:00 UTC｜article_metadata
+- [2026 Was Crazy, Here Are Three Things I Want From Handhelds in 2027](https://retrohandhelds.gg/2026-was-crazy-here-are-three-things-i-want-from-handhelds-in-2027) — Retro Handhelds｜要確認｜2026-12-20T22:23:02+00:00 UTC｜article_metadata
+- [Merged PR #3775: iwd: move ath11k quirks to an SM7675-specific main.conf](https://github.com/ROCKNIX/distribution/pull/3775) — ROCKNIX merged PR｜要確認｜2026-12-20T20:09:00+00:00 UTC｜github_event
+- [Merged PR #3776: RK3399: switch u-boot to github mirror](https://github.com/ROCKNIX/distribution/pull/3776) — ROCKNIX merged PR｜要確認｜2026-12-20T20:57:14+00:00 UTC｜github_event
+- [Nintendo Switch 2 Homebrew Runs PS4 Exclusive inFAMOUS Second Son, Turning Nintendo&#8217;s Handheld Into the PS Vita 2 Sony Never Made](https://wccftech.com/nintendo-switch-2-homebrew-ps4-exclusive-infamous-second-son-ps-vita-2-sony) — Wccftech｜要確認｜2026-12-21T12:20:55+00:00 UTC｜article_metadata
+- [6.0.4 — GPU Benchmark Added, Combat Optimization and Co-op Fixes - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE1SNm9kWmIwOEdsTklaOW5yXy04bTk1aVlGcExsdFQyUE12UXlZYl9BUGllR1pReDdCd3lVS25kSFN2QkRZZ1lzaXhVVzIxbUJ1bHV1QVlJUnA5TGUtZC04ejBRZVRDdUJDRVJYYW14OVZpOVhabnRBOUJMOA?oc=5) — Valve Steam Deck｜要確認｜2026-12-20T17:19:24+00:00 UTC｜discovery_index
+- [Patch 0.7.7 Notes: Quest System Overhaul, Offline Dual-Tasking & Combat Polish - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE1EMzFiX21tR2kzanlfYk9tMGo5ZjNYM1NNR3JueGhXejk0NmhMRXgwQkotQWpWZmlrRFJldDZlc2QwdGVESkJ0Mng4M0w5clRzMjFUbDU5T0kzZnFCNG84emlQMGNCblgwa2NqcmRZUWRvQ3kweGs4d04yTQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-20T18:39:01+00:00 UTC｜discovery_index

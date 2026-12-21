@@ -4131,7 +4131,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
-      "published_utc": "2026-12-16T23:23:50+00:00",
+      "published_utc": "2026-12-17T03:34:28+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -4144,7 +4144,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-16T23:23:50+00:00",
+          "published_utc": "2026-12-17T03:34:28+00:00",
           "title": "Gemini agent is widely rolling out in 4 countries for free"
         }
       ],
@@ -10711,32 +10711,6 @@
       ]
     },
     {
-      "id": "a76511975e8f35698eed28aa",
-      "topic": "pc",
-      "title": "NVFP4 4-Bit Quantization - NVIDIA Developer",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbEpjS0tDNW5RZGFmMkJISmM4RjY4X056ODRVWDZLeTZEMHNHYmtuNnFiVVVZeHM0SkZGR2RnMkVtZVNTNkhhaU9B?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Developer",
-      "description": "NVFP4 4-Bit Quantization NVIDIA Developer",
-      "published_utc": "2026-12-17T08:22:42+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbEpjS0tDNW5RZGFmMkJISmM4RjY4X056ODRVWDZLeTZEMHNHYmtuNnFiVVVZeHM0SkZGR2RnMkVtZVNTNkhhaU9B?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Developer",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T08:22:42+00:00",
-          "title": "NVFP4 4-Bit Quantization - NVIDIA Developer"
-        }
-      ]
-    },
-    {
       "id": "b47083ad3bcd9ae1b5b2e4aa",
       "topic": "pc",
       "title": "create_state_trace - NVIDIA Docs",
@@ -16264,6 +16238,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T11:14:00+00:00",
           "title": "Republicans confront their Gen Z problem at conservative youth summit - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "ba0314322335a36d98cece7e",
+      "topic": "pc",
+      "title": "Upcoming Geekom A10 Ultra Mini PC Reportedly Packs AMD 500-Series APU and LPCAMM2 Memory",
+      "url": "https://www.techpowerup.com/355887/upcoming-geekom-a10-ultra-mini-pc-reportedly-packs-amd-500-series-apu-and-lpcamm2-memory",
+      "source": "TechPowerUp",
+      "publisher": "TechPowerUp",
+      "description": "According to VideoCardz , Geekom is preparing a new mini PC called A10 Ultra, which will reportedly be based on AMD's Zen 6 Ryzen 500 Medusa Point APUs, whose previous benchmark leaks indicate significant iGPU performance improvements over the current crop of Radeon 800-series iGPUs. Geekom hasn't specified whether the A10 Ultra will feature the Ra",
+      "published_utc": "2026-12-16T23:41:46+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://www.techpowerup.com/355887/upcoming-geekom-a10-ultra-mini-pc-reportedly-packs-amd-500-series-apu-and-lpcamm2-memory",
+          "source": "TechPowerUp",
+          "publisher": "TechPowerUp",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-16T23:41:46+00:00",
+          "title": "Upcoming Geekom A10 Ultra Mini PC Reportedly Packs AMD 500-Series APU and LPCAMM2 Memory"
         }
       ]
     }

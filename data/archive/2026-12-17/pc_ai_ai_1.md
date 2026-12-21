@@ -5,7 +5,7 @@
 - [ElevenLabs launches ElevenCreative MCP for ChatGPT](https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt) — TestingCatalog｜優先｜2026-12-17T00:12:12+00:00 UTC｜article_metadata
 - [Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers](https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews) — 9to5Google｜優先｜2026-12-16T18:06:43+00:00 UTC｜feed_published
 - [Gemini Titanium is Google’s new frontier cybersecurity model](https://9to5google.com/2026/12/16/gemini-titanium) — 9to5Google｜優先｜2026-12-16T16:00:01+00:00 UTC｜feed_published
-- [Gemini agent is widely rolling out in 4 countries for free](https://9to5google.com/2026/12/16/gemini-agent-rollout) — 9to5Google｜優先｜2026-12-16T23:23:50+00:00 UTC｜feed_published
+- [Gemini agent is widely rolling out in 4 countries for free](https://9to5google.com/2026/12/16/gemini-agent-rollout) — 9to5Google｜優先｜2026-12-17T03:34:28+00:00 UTC｜feed_published
 - [Gemini for Home adding concise responses, more visual Nest Hub answers, & Santa](https://9to5google.com/2026/12/16/gemini-for-home-concise) — 9to5Google｜優先｜2026-12-16T20:12:00+00:00 UTC｜feed_published
 - [Google Home、Gemini の回答を短く抑える「簡潔な応答スタイル」を展開開始。スマートディスプレイの視覚的な回答も拡充](https://helentech.jp/news-google-home-adds-gemini-concise-response-style-visual-answers-94907) — HelenTech｜優先｜2026-12-17T04:17:44+00:00 UTC｜article_metadata
 - [Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model](https://9to5google.com/2026/12/16/gemini-live-duplex-1) — 9to5Google｜優先｜2026-12-16T20:43:51+00:00 UTC｜feed_published

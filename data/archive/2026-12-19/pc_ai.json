@@ -292,6 +292,32 @@
       ]
     },
     {
+      "id": "543bc06a77f6acd9f9fc5a6e",
+      "topic": "pc",
+      "title": "Text-to-Image - Nvidia NIM - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oWkM4X3dHNjZfeU92bi1VTmkzanc1SlU2X29DOHl1WmZFV2g4QmdZNm9yOTFqdzdLS2NYa0NXb0FaSUNBWnBZREloYmNmdXItZFlLMFFtZnd2UTB5MXhFMzNzQzR4UXZuTzk2VFRRTHB6ZGo2R0lkVHFGZw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Build",
+      "description": "Text-to-Image - Nvidia NIM NVIDIA",
+      "published_utc": "2026-12-18T19:58:21+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oWkM4X3dHNjZfeU92bi1VTmkzanc1SlU2X29DOHl1WmZFV2g4QmdZNm9yOTFqdzdLS2NYa0NXb0FaSUNBWnBZREloYmNmdXItZFlLMFFtZnd2UTB5MXhFMzNzQzR4UXZuTzk2VFRRTHB6ZGo2R0lkVHFGZw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Build",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T19:58:21+00:00",
+          "title": "Text-to-Image - Nvidia NIM - NVIDIA"
+        }
+      ]
+    },
+    {
       "id": "be8f50c23a6f753df132f1b0",
       "topic": "pc",
       "title": "NVIDIA Holiday - NVIDIA",
@@ -2337,7 +2363,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement. This model is meant for “high-volume workloads, parallel subagents, and complex everyday tasks.” more…",
-      "published_utc": "2026-12-18T16:00:00+00:00",
+      "published_utc": "2026-12-18T16:10:54+00:00",
       "date_jst": "2026-12-19",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -2350,7 +2376,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-18T16:00:00+00:00",
+          "published_utc": "2026-12-18T16:10:54+00:00",
           "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen"
         }
       ],
@@ -14552,6 +14578,344 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T12:25:01+00:00",
           "title": "Generate an SVG of a pelican riding a bicycle - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "69f0b37c2bbf83758f892062",
+      "topic": "pc",
+      "title": "Quickstart - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdGgtc294V2NRTGVLd0dhdVFWbXYwRW9lQ2lNTGlHeUpXLXczZ1RUWFYteTlTanczMzI2RWtMY1JHTDhzNkRSQjNNTXdRbFRjVzZCNzBHNA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Quickstart NVIDIA Docs",
+      "published_utc": "2026-12-18T20:59:13+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdGgtc294V2NRTGVLd0dhdVFWbXYwRW9lQ2lNTGlHeUpXLXczZ1RUWFYteTlTanczMzI2RWtMY1JHTDhzNkRSQjNNTXdRbFRjVzZCNzBHNA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T20:59:13+00:00",
+          "title": "Quickstart - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "b89ab5eb7767709c58ceb2e7",
+      "topic": "pc",
+      "title": "How It Works - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wc0hwbk5kRkE2VDlWNHJ2a2w5VnVLVUV0d3laSTJvcXZDdGNWalEzQXJ2dW1zZVJxRGNIOHhyWlR3LVlKbVZRV2QzOTNyd1Y0TmI1dmd6a2lndw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "How It Works NVIDIA Docs",
+      "published_utc": "2026-12-18T22:02:37+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wc0hwbk5kRkE2VDlWNHJ2a2w5VnVLVUV0d3laSTJvcXZDdGNWalEzQXJ2dW1zZVJxRGNIOHhyWlR3LVlKbVZRV2QzOTNyd1Y0TmI1dmd6a2lndw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T22:02:37+00:00",
+          "title": "How It Works - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "924fe4093c5080077277043e",
+      "topic": "pc",
+      "title": "Get Active Operations - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUttbGZ6TXU2MHpjcnp2Z1dmV0NGaURxQVRWLWtwR01vNGg4OXJhYmVNWVNUblpxeVNvandBZURXMkJ2bDJCbExEeVN3ZGtocTBPVkU0QXVySGkwYmNnYnVwcHRCc21Td2xEUFpfNV9zaUkyRXlBZGFJaWZtREd5Yl9yNEt2ZGZrZjdES3NXc2VpV2pXNU9YdGRBRm9oWXpBMTlrMUhMaU0?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Get Active Operations NVIDIA Docs",
+      "published_utc": "2026-12-19T01:43:39+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUttbGZ6TXU2MHpjcnp2Z1dmV0NGaURxQVRWLWtwR01vNGg4OXJhYmVNWVNUblpxeVNvandBZURXMkJ2bDJCbExEeVN3ZGtocTBPVkU0QXVySGkwYmNnYnVwcHRCc21Td2xEUFpfNV9zaUkyRXlBZGFJaWZtREd5Yl9yNEt2ZGZrZjdES3NXc2VpV2pXNU9YdGRBRm9oWXpBMTlrMUhMaU0?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:43:39+00:00",
+          "title": "Get Active Operations - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "57268503d1ab24c0a3dc421e",
+      "topic": "pc",
+      "title": "Input Text - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlVvM3RuWkZQOS1kb2k5djl5ckltQlRqdUVPaGVqelZQZnExYTlSSG5BN1NxM2UtOFZOWWcxcXl0Q0tuVHhFbHY3U1ppdF9VZnlzOFMzSEpzY2ZfWFBaX3E5b2ZoNjlvc1JXcUE3cFVYcFFwZFJoQktfSjZ4ZVRrajJPSjROTUlSdjZrRnlzSDdHTDhjQVZzZXZJSHNvZ0pGc1oybk94RkhXUF9Zc2c?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Input Text NVIDIA Docs",
+      "published_utc": "2026-12-19T01:43:40+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlVvM3RuWkZQOS1kb2k5djl5ckltQlRqdUVPaGVqelZQZnExYTlSSG5BN1NxM2UtOFZOWWcxcXl0Q0tuVHhFbHY3U1ppdF9VZnlzOFMzSEpzY2ZfWFBaX3E5b2ZoNjlvc1JXcUE3cFVYcFFwZFJoQktfSjZ4ZVRrajJPSjROTUlSdjZrRnlzSDdHTDhjQVZzZXZJSHNvZ0pGc1oybk94RkhXUF9Zc2c?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:43:40+00:00",
+          "title": "Input Text - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "036a45e699b2fb5b0b47dd10",
+      "topic": "pc",
+      "title": "Migrate to Sidecar Backends - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSExqZE1xb3d1OGdyZmdjeC1HcG1vNG56dDAtc3pzWmdudFo3bWd0U0xYQ1hrX19lZ3FNRGNpQ0RHcmMxNTZUTzZNbnQxT0J1UFZhQ3VhaVUtX21aNF9NeDlkZUZoZVFrUm93S0U1akk2T2dYRHNPRkM5THJxYlphUFhPVkJmT3g4aHlob1dUWFJUSGNSdDZJeg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Migrate to Sidecar Backends NVIDIA Docs",
+      "published_utc": "2026-12-18T15:10:20+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSExqZE1xb3d1OGdyZmdjeC1HcG1vNG56dDAtc3pzWmdudFo3bWd0U0xYQ1hrX19lZ3FNRGNpQ0RHcmMxNTZUTzZNbnQxT0J1UFZhQ3VhaVUtX21aNF9NeDlkZUZoZVFrUm93S0U1akk2T2dYRHNPRkM5THJxYlphUFhPVkJmT3g4aHlob1dUWFJUSGNSdDZJeg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T15:10:20+00:00",
+          "title": "Migrate to Sidecar Backends - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "fada7753d00d886faa9c1f7c",
+      "topic": "pc",
+      "title": "Accessibility Expand - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzE3bFEtTTU2Vzlib1YzWHlpSl9tQ3E4VWNMbUZXUldfVDQ5Xzl6Ri04Y2VudWt3aE94Q0ZnOUlINWNqckM0NWhGWWJWSVBjUEFsX0ZJbjYxV0VLV0YyQlVBY0kwNnZhWVlmZ3NLaE9qWTNNZlFXRWVBZjc2RURoMi1acVI5MWw3ZlEtSk04Wng0Sk1nZ01FWlR2UEw3VHpHV3ItU2tJY0JyZw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Accessibility Expand NVIDIA Docs",
+      "published_utc": "2026-12-19T01:43:38+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzE3bFEtTTU2Vzlib1YzWHlpSl9tQ3E4VWNMbUZXUldfVDQ5Xzl6Ri04Y2VudWt3aE94Q0ZnOUlINWNqckM0NWhGWWJWSVBjUEFsX0ZJbjYxV0VLV0YyQlVBY0kwNnZhWVlmZ3NLaE9qWTNNZlFXRWVBZjc2RURoMi1acVI5MWw3ZlEtSk04Wng0Sk1nZ01FWlR2UEw3VHpHV3ItU2tJY0JyZw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:43:38+00:00",
+          "title": "Accessibility Expand - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "4b91e4b0414258641111a288",
+      "topic": "pc",
+      "title": "Artifact - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORnpsQmNFeGVLbklBOEthWUhuTkoxQ3Y3M1R5UDRjZzFmdENFS1lEa1g0V1k0OTM1WHppcDIteTRId0d2VkgzYmFXaHNuREFNUlRTWUlSX0x4Q1hobVVHRHhMMzMweFhxaURfRVRYSzBPRDdKTnZfSkpZYVprWXZKY2thTjBKTWVuNU9VQXFjRHZ0dUZVTjhQWl9hb3pCX3pyYUtfNElOOA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Artifact NVIDIA Docs",
+      "published_utc": "2026-12-18T21:54:51+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORnpsQmNFeGVLbklBOEthWUhuTkoxQ3Y3M1R5UDRjZzFmdENFS1lEa1g0V1k0OTM1WHppcDIteTRId0d2VkgzYmFXaHNuREFNUlRTWUlSX0x4Q1hobVVHRHhMMzMweFhxaURfRVRYSzBPRDdKTnZfSkpZYVprWXZKY2thTjBKTWVuNU9VQXFjRHZ0dUZVTjhQWl9hb3pCX3pyYUtfNElOOA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T21:54:51+00:00",
+          "title": "Artifact - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "95cc4a57aec6e8093af38c59",
+      "topic": "pc",
+      "title": "Create New Tab - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVE4b252SHFfN3pCMlo2cVlxcl9lVUc2Y3ZrWUllQmNXdk8wd0NHaXJ6UlFWMzVueVhxelQ2ZlRSRnFaenhJOS0tTkVnWnRxMU5DTW5rdk02UVprMV9ZaEpybVJpYW5yVUFCdGh3NUpYb0NZMzVrSE14cGc0Y3lmWUxsUW1DeGVxaFFHOEhIQWI4Q3d3T0VlcmZUa3pxcWhWZkV0VTBveTFFRWxBVHpxOXZ3Z0dRdw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Create New Tab NVIDIA Docs",
+      "published_utc": "2026-12-19T01:45:01+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVE4b252SHFfN3pCMlo2cVlxcl9lVUc2Y3ZrWUllQmNXdk8wd0NHaXJ6UlFWMzVueVhxelQ2ZlRSRnFaenhJOS0tTkVnWnRxMU5DTW5rdk02UVprMV9ZaEpybVJpYW5yVUFCdGh3NUpYb0NZMzVrSE14cGc0Y3lmWUxsUW1DeGVxaFFHOEhIQWI4Q3d3T0VlcmZUa3pxcWhWZkV0VTBveTFFRWxBVHpxOXZ3Z0dRdw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:45:01+00:00",
+          "title": "Create New Tab - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "3326e73c63fbadaf1e8efb95",
+      "topic": "pc",
+      "title": "Agent overview - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TRmM5cXUxSlJGOXVtakt0TEhhUXhHcUhjemJKVnZVcGVSbVM3ZmpFNmxseHhGcUV5SlIwLXdtXzF6R2RabmdfWEhXc0Z6aDVhbjUydUVLZlNiQXZSLWxuTnln?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Agent overview NVIDIA Docs",
+      "published_utc": "2026-12-18T23:13:27+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TRmM5cXUxSlJGOXVtakt0TEhhUXhHcUhjemJKVnZVcGVSbVM3ZmpFNmxseHhGcUV5SlIwLXdtXzF6R2RabmdfWEhXc0Z6aDVhbjUydUVLZlNiQXZSLWxuTnln?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T23:13:27+00:00",
+          "title": "Agent overview - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "73cdfba77a51cad0667d374c",
+      "topic": "pc",
+      "title": "Get Download Status - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTHR5cmlySC1sWjl5TE1Kdjl0eE9WNXZpOHhFckltNjlaeEVYemRqblh1UlYxa1RScERZVlpqd1gtMXNUS09rRm5PaVZ5aHlJNUtXZXRaTXFjdnY1SzNtOTIxbkFOTHZDZHdwVGVidXM5S2lBNUZYUllPVks5aUkyMWpxVGpIU2dKbG01bjNMSDAtaWxLaVNTeUF4Y2h1X3RwTnpvSDZva1cxOVp0YmlYdmZn?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Get Download Status NVIDIA Docs",
+      "published_utc": "2026-12-19T01:45:01+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTHR5cmlySC1sWjl5TE1Kdjl0eE9WNXZpOHhFckltNjlaeEVYemRqblh1UlYxa1RScERZVlpqd1gtMXNUS09rRm5PaVZ5aHlJNUtXZXRaTXFjdnY1SzNtOTIxbkFOTHZDZHdwVGVidXM5S2lBNUZYUllPVks5aUkyMWpxVGpIU2dKbG01bjNMSDAtaWxLaVNTeUF4Y2h1X3RwTnpvSDZva1cxOVp0YmlYdmZn?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:45:01+00:00",
+          "title": "Get Download Status - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "546cce091260705e9fb7c874",
+      "topic": "pc",
+      "title": "Senior Integrated Marketing Specialist, AI Infrastructure - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14c1h2MFRYdDN6STRKS2kxNzdKTUNBV2xzUUpHSzJSdWV0bmU5RjZrMEpxd2l0VFVUb0hhREF2QnhRc05jVW5IdXUzSk4wZ3VSUWtUYTUyUG1GdXlxZHJjUXZjbUF2RjlJZHk4bGdZODZNNFVYb0E?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Integrated Marketing Specialist, AI Infrastructure NVIDIA",
+      "published_utc": "2026-12-19T03:13:46+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14c1h2MFRYdDN6STRKS2kxNzdKTUNBV2xzUUpHSzJSdWV0bmU5RjZrMEpxd2l0VFVUb0hhREF2QnhRc05jVW5IdXUzSk4wZ3VSUWtUYTUyUG1GdXlxZHJjUXZjbUF2RjlJZHk4bGdZODZNNFVYb0E?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T03:13:46+00:00",
+          "title": "Senior Integrated Marketing Specialist, AI Infrastructure - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "d41ee3c1b698cc49a324e557",
+      "topic": "pc",
+      "title": "Accessibility Roots - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVJTc0lINjl1d3BDaUR0QTFLalJVZnhpak1PeUE3MGZPbTZGQXdVUkVvdnExdFRqMTNWNnRHcm9hY2V6MXFMYzB6WnB0Z0NUN3N2S2tsNjJGLUJKNjNZUk1McjhIYlpvZ2FpOGVlN2RPQ29yRWFJcnliNjc1MUtQRXpMWTU1U19PSVdGV2VKWV9KbW0tQ0g3ckNGVVNZOWstSkg0Z0tR?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Accessibility Roots NVIDIA Docs",
+      "published_utc": "2026-12-19T01:43:40+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcVJTc0lINjl1d3BDaUR0QTFLalJVZnhpak1PeUE3MGZPbTZGQXdVUkVvdnExdFRqMTNWNnRHcm9hY2V6MXFMYzB6WnB0Z0NUN3N2S2tsNjJGLUJKNjNZUk1McjhIYlpvZ2FpOGVlN2RPQ29yRWFJcnliNjc1MUtQRXpMWTU1U19PSVdGV2VKWV9KbW0tQ0g3ckNGVVNZOWstSkg0Z0tR?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:43:40+00:00",
+          "title": "Accessibility Roots - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "1c5e0bbef5ffe6e7e4e122ee",
+      "topic": "pc",
+      "title": "Switch Tab - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUkZMYUVFRWNlcWRWZEtVOFVPQ0ZSVGk5OXhoTkdhZDFkVHA5bU82TjdWbXBOQlV1bnB4dGdtQTRfY3hRQWtfdV9hR0VpWU52TVRsdUgyOUp3YXdZb3plRVFkMWNoLVdnMGZOTHg1QmswbDUzSkN4all3VFNPd3dhTTh2MVdlRzdOTnBZSGdRRmVranItbFZQTWVkVHpOdkpaY2JaVU9IRGt2eWc?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Switch Tab NVIDIA Docs",
+      "published_utc": "2026-12-19T01:45:01+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUkZMYUVFRWNlcWRWZEtVOFVPQ0ZSVGk5OXhoTkdhZDFkVHA5bU82TjdWbXBOQlV1bnB4dGdtQTRfY3hRQWtfdV9hR0VpWU52TVRsdUgyOUp3YXdZb3plRVFkMWNoLVdnMGZOTHg1QmswbDUzSkN4all3VFNPd3dhTTh2MVdlRzdOTnBZSGdRRmVranItbFZQTWVkVHpOdkpaY2JaVU9IRGt2eWc?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T01:45:01+00:00",
+          "title": "Switch Tab - NVIDIA Docs"
         }
       ]
     }

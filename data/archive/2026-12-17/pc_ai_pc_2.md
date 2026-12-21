@@ -1,5 +1,6 @@
 # pc / 2026-12-17 / 候補 51–100
 
+- [Apple to procure American-made memory from Micron starting in 2028 and beyond 2030](https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal) — Tom’s Hardware｜要確認｜2026-12-16T15:50:06+00:00 UTC｜feed_published
 - [Apple-Modems erhalten US-DRAM: Micron liefert ab 2028 LPDDR5X im Wert von 8,5 Mrd. US-Dollar](https://www.computerbase.de/news/arbeitsspeicher/apple-modems-erhalten-us-dram-micron-liefert-ab-2028-lpddr5x-im-wert-von-8-5-mrd-us-dollar.100864) — ComputerBase｜要確認｜2026-12-16T16:27:00+00:00 UTC｜feed_published
 - [Autonomes Fahren: Here und Nvidia verzahnen Live-Karten mit Alpamayo-Stack](https://www.computerbase.de/news/mobilitaet/autonomes-fahren-here-und-nvidia-verzahnen-live-karten-mit-alpamayo-stack.100870) — ComputerBase｜要確認｜2026-12-16T17:32:00+00:00 UTC｜feed_published
 - [Bluesky estreia edição de publicações em beta com prazo de 5 minutos e uma alteração](https://tugatech.com.pt/t96061-bluesky-estreia-edicao-de-publicacoes-em-beta-com-prazo-de-5-minutos-e-uma-alteracao) — VideoCardz｜要確認｜2026-12-16T15:21:07+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Liquid Gallium and Sunlight Pull Gold Out of E-Waste at Up to 99.8% Purity, No Cyanide Required](https://hwbusters.com/news/liquid-gallium-and-sunlight-pull-gold-out-of-e-waste-at-up-to-99-8-purity-no-cyanide-required) — Hardware Busters｜要確認｜2026-12-16T16:08:54+00:00 UTC｜article_metadata
 - [Marathon Gets Free-To-Play "Starter Edition" in Bungie's Latest Attempt To Save Extraction Shooter](https://www.techpowerup.com/355885/marathon-gets-free-to-play-starter-edition-in-bungies-latest-attempt-to-save-extraction-shooter) — TechPowerUp｜要確認｜2026-12-16T22:14:10+00:00 UTC｜feed_published
 - [Maximum RGB: MSIs Strike 700 Tastatur leuchtet stark durch HE-Taster](https://www.computerbase.de/news/tastaturen/maximum-rgb-msis-strike-700-tastatur-leuchtet-stark-durch-he-taster.100836) — ComputerBase｜要確認｜2026-12-16T21:23:00+00:00 UTC｜feed_published
-- [Media Enhancement: Frame Generation bringt Kinofilme von 24 auf bis zu 240 FPS](https://www.computerbase.de/news/audio-video-foto/media-enhancement-frame-generation-bringt-kinofilme-von-24-auf-bis-zu-240-fps.100872) — ComputerBase｜要確認｜2026-12-17T06:00:00+00:00 UTC｜feed_published

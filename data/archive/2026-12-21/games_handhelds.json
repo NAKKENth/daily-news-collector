@@ -1,0 +1,930 @@
+{
+  "schema_version": 2,
+  "date_jst": "2026-12-21",
+  "group": "games_handhelds",
+  "title": "ゲーム・ハンドヘルド",
+  "status": "candidate_collection_only",
+  "items": [
+    {
+      "id": "c86793dedf0a6eda9f2515e9",
+      "topic": "emulators",
+      "title": "Latest Development Build",
+      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
+      "source": "xemu",
+      "publisher": "xemu-project/xemu",
+      "description": "## Pull Requests * #3259 - meson: Bump SPIRV-Reflect to vulkan-sdk-1.4.370.0 (@xemu-robot) * #2537 - nv2a: Update Conexant field counter on vblank (@abaire) * #3233 - nv2a/vk: Fix zpass pixel report on VK (@abaire) ## Issues Fixed * #1962 - DreamWorks Over the Hedge: Doesn't make it past the intro FMV's * #3232 - VK: ZPass pixel reports can be repo",
+      "published_utc": "2026-12-21T07:49:28+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
+          "source": "xemu",
+          "publisher": "xemu-project/xemu",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-21T07:49:28+00:00",
+          "title": "Latest Development Build"
+        }
+      ],
+      "prerelease": true
+    },
+    {
+      "id": "877efb6846311e3e23bbc396",
+      "topic": "racing_games",
+      "title": "F1 26 Mods & Downloads - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX3hmVVJsZkpQUUU4bTNjektxcTZjV0JjclpMVkoteEFTVlYtNDgtREtiQ09KSnVRZVB5RnR4Rm1tcVBGd0p3UmdTQ3Ixdm01N1VSQ3JDdTJOWVBEQjYzMHJmdjhRZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 26 Mods & Downloads overtake.gg",
+      "published_utc": "2026-12-20T19:00:42+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX3hmVVJsZkpQUUU4bTNjektxcTZjV0JjclpMVkoteEFTVlYtNDgtREtiQ09KSnVRZVB5RnR4Rm1tcVBGd0p3UmdTQ3Ixdm01N1VSQ3JDdTJOWVBEQjYzMHJmdjhRZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T19:00:42+00:00",
+          "title": "F1 26 Mods & Downloads - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "01478e127bff063b612e3f54",
+      "topic": "racing_games",
+      "title": "F1 26 Skins Mods & Downloads | Page 4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1URGd0V0MtczBXMENCMkVZX1VackVmOWUweWgzeE1jNndyZ2gteGZDQk13OFZPYU9sdDZfQ1NFNUEyRUFHWWd2YUpVb3JDVUJwVS0zZ0RiU3ZFeDlHZ3BDZGtNNDMtb2hSOExzYmtnME9ucldnZ180?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 26 Skins Mods & Downloads | Page 4 overtake.gg",
+      "published_utc": "2026-12-21T04:09:54+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1URGd0V0MtczBXMENCMkVZX1VackVmOWUweWgzeE1jNndyZ2gteGZDQk13OFZPYU9sdDZfQ1NFNUEyRUFHWWd2YUpVb3JDVUJwVS0zZ0RiU3ZFeDlHZ3BDZGtNNDMtb2hSOExzYmtnME9ucldnZ180?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T04:09:54+00:00",
+          "title": "F1 26 Skins Mods & Downloads | Page 4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8a1ddfc03ca5127a12f823b2",
+      "topic": "racing_games",
+      "title": "Browser Game - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRmZyQnhQc2R5UlNrWWoxdjFFVFBXelNRZldiaHUzSFFVaFpHdmtLd1VjNE01SThFd0NiSUx1RE4yTnBDYkRwWDNPUXg3dnF3RllaMg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Browser Game overtake.gg",
+      "published_utc": "2026-12-20T18:01:01+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRmZyQnhQc2R5UlNrWWoxdjFFVFBXelNRZldiaHUzSFFVaFpHdmtLd1VjNE01SThFd0NiSUx1RE4yTnBDYkRwWDNPUXg3dnF3RllaMg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:01:01+00:00",
+          "title": "Browser Game - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "ded3c6bcdaf8ecd8a81d3144",
+      "topic": "emulators",
+      "title": "xbased 1.4.1",
+      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.1",
+      "source": "xbased",
+      "publisher": "crazyriddler/xbased",
+      "description": "## 1.4.1 (2026-12) ### Which file | System | File | |---|---| | Windows 10/11 (x64) | `xbased-1.4.1-windows-x64.zip` | | Linux (x86-64) | `xbased-1.4.1-x86_64.AppImage` | | Linux (ARM64), experimental | `xbased-1.4.1-aarch64.AppImage` | | Mac (Apple Silicon), experimental | `xbased-1.4.1-macos-arm64.zip`, see the [Mac guide](https://github.com/craz",
+      "published_utc": "2026-12-20T18:57:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.1",
+          "source": "xbased",
+          "publisher": "crazyriddler/xbased",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-20T18:57:24+00:00",
+          "title": "xbased 1.4.1"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "c539186ec5d5b7339b2ee224",
+      "topic": "emulators",
+      "title": "xbased 1.4.0",
+      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.0",
+      "source": "xbased",
+      "publisher": "crazyriddler/xbased",
+      "description": "## 1.4.0 (2026-12) ### Which file | System | File | |---|---| | Windows 10/11 (x64) | `xbased-1.4.0-windows-x64.zip` | | Linux (x86-64) | `xbased-1.4.0-x86_64.AppImage` | | Linux (ARM64), experimental | `xbased-1.4.0-aarch64.AppImage` | | Mac (Apple Silicon), experimental | `xbased-1.4.0-macos-arm64.zip`, see the [Mac guide](https://github.com/craz",
+      "published_utc": "2026-12-20T16:22:47+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.0",
+          "source": "xbased",
+          "publisher": "crazyriddler/xbased",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-20T16:22:47+00:00",
+          "title": "xbased 1.4.0"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "7a6dbcc08962b0270924d321",
+      "topic": "racing_games",
+      "title": "Nacon Revosim RS Lite Review: Is This the Best Beginner Direct-Drive Option? - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONXAtbjg2c1pqblJiOUw2RnFxVVZadXYxa2F3ZGV1UDZkR2dHd2JJZXY2ZWJNamdObnV6T2p0enFiLThYN2Q1X3Q1dDMtUmswZ3RSTlVIUml6aVhhdGpETEZZa0JFZ24xajNraVlVMkxkMEFqMnNqWUI4V011Vk1WYkFTT0lLVnJmVWZkbVY3dGczNHh4WWgwUnBrcE5BRDZkX2NlRXBkNGhKdS05aFE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Nacon Revosim RS Lite Review: Is This the Best Beginner Direct-Drive Option? overtake.gg",
+      "published_utc": "2026-12-20T18:01:01+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONXAtbjg2c1pqblJiOUw2RnFxVVZadXYxa2F3ZGV1UDZkR2dHd2JJZXY2ZWJNamdObnV6T2p0enFiLThYN2Q1X3Q1dDMtUmswZ3RSTlVIUml6aVhhdGpETEZZa0JFZ24xajNraVlVMkxkMEFqMnNqWUI4V011Vk1WYkFTT0lLVnJmVWZkbVY3dGczNHh4WWgwUnBrcE5BRDZkX2NlRXBkNGhKdS05aFE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:01:01+00:00",
+          "title": "Nacon Revosim RS Lite Review: Is This the Best Beginner Direct-Drive Option? - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b10b2489919cee8c9e213d18",
+      "topic": "racing_games",
+      "title": "1939 Lobethal 0.9.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMENRT2dwSkV6RTEtbzZFZzR3bEVhSzVURHFRZWFMbTdNWWk3TnVjYXZfYTVjd1VuNXJMY0ZreGwwWkIzcjM0NTNOVXlaZV8ySUFNVkV4VzZQTlEwOHoxX2NaOHo?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "1939 Lobethal 0.9.5 overtake.gg",
+      "published_utc": "2026-12-20T15:25:36+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yMENRT2dwSkV6RTEtbzZFZzR3bEVhSzVURHFRZWFMbTdNWWk3TnVjYXZfYTVjd1VuNXJMY0ZreGwwWkIzcjM0NTNOVXlaZV8ySUFNVkV4VzZQTlEwOHoxX2NaOHo?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T15:25:36+00:00",
+          "title": "1939 Lobethal 0.9.5 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "ea8a232c936a6d9b8135ab87",
+      "topic": "handhelds",
+      "title": "6.0.4 — GPU Benchmark Added, Combat Optimization and Co-op Fixes - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SNm9kWmIwOEdsTklaOW5yXy04bTk1aVlGcExsdFQyUE12UXlZYl9BUGllR1pReDdCd3lVS25kSFN2QkRZZ1lzaXhVVzIxbUJ1bHV1QVlJUnA5TGUtZC04ejBRZVRDdUJDRVJYYW14OVZpOVhabnRBOUJMOA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "6.0.4 — GPU Benchmark Added, Combat Optimization and Co-op Fixes Steam",
+      "published_utc": "2026-12-20T17:19:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SNm9kWmIwOEdsTklaOW5yXy04bTk1aVlGcExsdFQyUE12UXlZYl9BUGllR1pReDdCd3lVS25kSFN2QkRZZ1lzaXhVVzIxbUJ1bHV1QVlJUnA5TGUtZC04ejBRZVRDdUJDRVJYYW14OVZpOVhabnRBOUJMOA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T17:19:24+00:00",
+          "title": "6.0.4 — GPU Benchmark Added, Combat Optimization and Co-op Fixes - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d1762112a905981889e91781",
+      "topic": "handhelds",
+      "title": "Patch 0.7.7 Notes: Quest System Overhaul, Offline Dual-Tasking & Combat Polish - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EMzFiX21tR2kzanlfYk9tMGo5ZjNYM1NNR3JueGhXejk0NmhMRXgwQkotQWpWZmlrRFJldDZlc2QwdGVESkJ0Mng4M0w5clRzMjFUbDU5T0kzZnFCNG84emlQMGNCblgwa2NqcmRZUWRvQ3kweGs4d04yTQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Patch 0.7.7 Notes: Quest System Overhaul, Offline Dual-Tasking & Combat Polish Steam",
+      "published_utc": "2026-12-20T18:39:01+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EMzFiX21tR2kzanlfYk9tMGo5ZjNYM1NNR3JueGhXejk0NmhMRXgwQkotQWpWZmlrRFJldDZlc2QwdGVESkJ0Mng4M0w5clRzMjFUbDU5T0kzZnFCNG84emlQMGNCblgwa2NqcmRZUWRvQ3kweGs4d04yTQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:39:01+00:00",
+          "title": "Patch 0.7.7 Notes: Quest System Overhaul, Offline Dual-Tasking & Combat Polish - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c160c2ded45c086994dab6c7",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO Mods & Downloads | Page 2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tbUlFMi1Zc2ZxSmR4TzNkMFltSFlqRWhlUHdoczI4Y3ZnOF83bTRHeGdnTkxhQzB0aWpvWG9oeFBfZmRmY0hpay1MNzNDU0VwamozenNGa05OeVB3ZDVBNG5uMmRfQlc5cVRWRWpIeDBnNmtyMVAzM0VvcXVvcUk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa EVO Mods & Downloads | Page 2 overtake.gg",
+      "published_utc": "2026-12-20T19:00:49+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tbUlFMi1Zc2ZxSmR4TzNkMFltSFlqRWhlUHdoczI4Y3ZnOF83bTRHeGdnTkxhQzB0aWpvWG9oeFBfZmRmY0hpay1MNzNDU0VwamozenNGa05OeVB3ZDVBNG5uMmRfQlc5cVRWRWpIeDBnNmtyMVAzM0VvcXVvcUk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T19:00:49+00:00",
+          "title": "Assetto Corsa EVO Mods & Downloads | Page 2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "508939b561db559a5a6829e8",
+      "topic": "emulators",
+      "title": "dad0401_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/dad0401",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [GPU] Read MipMaxLevel for inverted mip ranges (`dad0401`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/1abdb0b...dad0401",
+      "published_utc": "2026-12-20T21:43:15+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/dad0401",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-20T21:43:15+00:00",
+          "title": "dad0401_canary_experimental"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "89743bf3419908d873a93b32",
+      "topic": "racing_games",
+      "title": "Assetto Corsa EVO Mods & Downloads | Page 4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtN0lOQ3RjalhQa0J0amZEZ2lZTW1PVWROUHgtNTlGbUd6NkttVFlLM1kxQnZ4ZkdESmUxdjM3bDBHb2U5UDBFam9KdU1XTHB1UmJiTUhBakMxdUxpcXE5SXNna01fdEJNcHQ5Q0xUcDdNQ2M0V05MQlVENmRWZDg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa EVO Mods & Downloads | Page 4 overtake.gg",
+      "published_utc": "2026-12-20T19:00:37+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtN0lOQ3RjalhQa0J0amZEZ2lZTW1PVWROUHgtNTlGbUd6NkttVFlLM1kxQnZ4ZkdESmUxdjM3bDBHb2U5UDBFam9KdU1XTHB1UmJiTUhBakMxdUxpcXE5SXNna01fdEJNcHQ5Q0xUcDdNQ2M0V05MQlVENmRWZDg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T19:00:37+00:00",
+          "title": "Assetto Corsa EVO Mods & Downloads | Page 4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "21fe07f88e7cb1f60677a4f6",
+      "topic": "racing_games",
+      "title": "Nordschleife 24h Layout for F1 25 (Swoftyaddon) 0.4.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkZlUndXSkVYeVNCMW4zWnVJdE93R09HOUpXc2JoSlZRZEJJNHNDY1psTmZQZm96V21aUkl3aFlIMzBGMTJGNkNlc0p1QkRKNmlJcXcybTdFaC1FMmRHY3NsMVdlbWkzT2tEUjR5cVIyd0NWbVRzb1ZpU0M0ZHZqUFc3WURRbUFPS2p6ZVZhRQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Nordschleife 24h Layout for F1 25 (Swoftyaddon) 0.4.5 overtake.gg",
+      "published_utc": "2026-12-20T18:32:51+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUkZlUndXSkVYeVNCMW4zWnVJdE93R09HOUpXc2JoSlZRZEJJNHNDY1psTmZQZm96V21aUkl3aFlIMzBGMTJGNkNlc0p1QkRKNmlJcXcybTdFaC1FMmRHY3NsMVdlbWkzT2tEUjR5cVIyd0NWbVRzb1ZpU0M0ZHZqUFc3WURRbUFPS2p6ZVZhRQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:32:51+00:00",
+          "title": "Nordschleife 24h Layout for F1 25 (Swoftyaddon) 0.4.5 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b2215a7f8996bf8956efb5a9",
+      "topic": "emulators",
+      "title": "xbased 1.4.3",
+      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.3",
+      "source": "xbased",
+      "publisher": "crazyriddler/xbased",
+      "description": "## 1.4.3 (2026-12) ### Which file | System | File | |---|---| | Windows 10/11 (x64) | `xbased-1.4.3-windows-x64.zip` | | Linux (x86-64) | `xbased-1.4.3-x86_64.AppImage` | | Linux (ARM64), experimental | `xbased-1.4.3-aarch64.AppImage` | | Mac (Apple Silicon), experimental | `xbased-1.4.3-macos-arm64.zip`, see the [Mac guide](https://github.com/craz",
+      "published_utc": "2026-12-20T23:44:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.3",
+          "source": "xbased",
+          "publisher": "crazyriddler/xbased",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-20T23:44:24+00:00",
+          "title": "xbased 1.4.3"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "e61aa9416965c21a7765bd63",
+      "topic": "emulators",
+      "title": "xbased 1.4.2",
+      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.2",
+      "source": "xbased",
+      "publisher": "crazyriddler/xbased",
+      "description": "## 1.4.2 (2026-12) ### Which file | System | File | |---|---| | Windows 10/11 (x64) | `xbased-1.4.2-windows-x64.zip` | | Linux (x86-64) | `xbased-1.4.2-x86_64.AppImage` | | Linux (ARM64), experimental | `xbased-1.4.2-aarch64.AppImage` | | Mac (Apple Silicon), experimental | `xbased-1.4.2-macos-arm64.zip`, see the [Mac guide](https://github.com/craz",
+      "published_utc": "2026-12-20T22:26:54+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.2",
+          "source": "xbased",
+          "publisher": "crazyriddler/xbased",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-20T22:26:54+00:00",
+          "title": "xbased 1.4.2"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "200eac7970e75b3555654702",
+      "topic": "handhelds",
+      "title": "2026 Was Crazy, Here Are Three Things I Want From Handhelds in 2027",
+      "url": "https://retrohandhelds.gg/2026-was-crazy-here-are-three-things-i-want-from-handhelds-in-2027",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "Handhelds had a wild 2026, but there’s still plenty to improve. Here’s what I want manufacturers and developers to focus on in 2027.",
+      "published_utc": "2026-12-20T22:23:02+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/2026-was-crazy-here-are-three-things-i-want-from-handhelds-in-2027",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-20T22:23:02+00:00",
+          "title": "2026 Was Crazy, Here Are Three Things I Want From Handhelds in 2027"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T17:23:02-05:00",
+      "article_modified_raw": "2026-12-20T17:23:05-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "f45ae735b75509b20c6870e8",
+      "topic": "racing_games",
+      "title": "Japanese Drift Master to receive demon-infested combat spin-off",
+      "url": "https://traxion.gg/japanese-drift-master-to-receive-demon-infested-combat-spin-off",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "JDM: Ph4ntom Driver turns the open-world racing game into a spirit-infested brawler.",
+      "published_utc": "2026-12-21T07:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/japanese-drift-master-to-receive-demon-infested-combat-spin-off",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T07:00:00+00:00",
+          "title": "Japanese Drift Master to receive demon-infested combat spin-off"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T07:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "c4595ad15f0ff84f6b1a5572",
+      "topic": "racing_games",
+      "title": "Half Grip is a unique driving combat game where you can only use one hand",
+      "url": "https://traxion.gg/half-grip-is-a-unique-driving-combat-game-where-you-can-only-use-one-hand",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Driving, shooting and reloading are all done with your mouse.",
+      "published_utc": "2026-12-21T06:59:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/half-grip-is-a-unique-driving-combat-game-where-you-can-only-use-one-hand",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T06:59:00+00:00",
+          "title": "Half Grip is a unique driving combat game where you can only use one hand"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T06:59:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "3ca17e1625d4d0132f57adba",
+      "topic": "racing_games",
+      "title": "Ferrari 599XX Evo DHL unofficial livery v1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTNfZXhxb2d4NEFpb0NVWXA4S050TldoU2NIcWdZdUtqSWhTYThfV0d6N2Y4RlB3dzNDQ2xNTm0xVjA5dUdVQ2YtQy0zbldsQm1PcklVeVF4eFBYWGh2LS1WMnZTdlRPMFJvd2s4cDRzTnVmZm9tVHppelh1TW5CSHlsT0NyWEk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Ferrari 599XX Evo DHL unofficial livery v1.0 overtake.gg",
+      "published_utc": "2026-12-20T19:19:47+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTNfZXhxb2d4NEFpb0NVWXA4S050TldoU2NIcWdZdUtqSWhTYThfV0d6N2Y4RlB3dzNDQ2xNTm0xVjA5dUdVQ2YtQy0zbldsQm1PcklVeVF4eFBYWGh2LS1WMnZTdlRPMFJvd2s4cDRzTnVmZm9tVHppelh1TW5CSHlsT0NyWEk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T19:19:47+00:00",
+          "title": "Ferrari 599XX Evo DHL unofficial livery v1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "aac89559d3a2fdb70595b069",
+      "topic": "racing_games",
+      "title": "F1 Mexico 2026 - Accurate Track Overhaul [Swofty Addon] - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmh6TDgtRnJFSEk2ckppUTdXWW4yWmtYMk12ODlVSFdqTnNYOWdmZ0pfWFlfMVhOam1Ha2ZIX2xtTjJadExiaENyeXRjbUtwc2FBbGxQQVhlMmR0V0RyUW5TR3JmbU55TWpzbDRTbFRFZFRFaVFRTnlmcHY2YURRRGNOTjF5Z1puX2xNUkYxbjNwYjZJX2pR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 Mexico 2026 - Accurate Track Overhaul [Swofty Addon] overtake.gg",
+      "published_utc": "2026-12-20T22:38:53+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmh6TDgtRnJFSEk2ckppUTdXWW4yWmtYMk12ODlVSFdqTnNYOWdmZ0pfWFlfMVhOam1Ha2ZIX2xtTjJadExiaENyeXRjbUtwc2FBbGxQQVhlMmR0V0RyUW5TR3JmbU55TWpzbDRTbFRFZFRFaVFRTnlmcHY2YURRRGNOTjF5Z1puX2xNUkYxbjNwYjZJX2pR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T22:38:53+00:00",
+          "title": "F1 Mexico 2026 - Accurate Track Overhaul [Swofty Addon] - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6f400cc6c79924baad9c0faf",
+      "topic": "racing_games",
+      "title": "HRC World – Gravel Works | Kieswerk 0.4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenRBdnNGNmczYUZUZnFidHpmUEs5M3VURHpUNGNNUV9YekFyemF6UHhyeTFSNV9HdmNWdnFNUUxsU1JvMlh4QjR5SExTZ3JIdGktcmNCblJFVVZ6VnNfQk5lbzM3dEFCZ3BZdE5IXzZQZ0JMb2xwbUF0S19Pai1vQWt4a3pNMkFiQXc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "HRC World – Gravel Works | Kieswerk 0.4 overtake.gg",
+      "published_utc": "2026-12-21T02:24:17+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenRBdnNGNmczYUZUZnFidHpmUEs5M3VURHpUNGNNUV9YekFyemF6UHhyeTFSNV9HdmNWdnFNUUxsU1JvMlh4QjR5SExTZ3JIdGktcmNCblJFVVZ6VnNfQk5lbzM3dEFCZ3BZdE5IXzZQZ0JMb2xwbUF0S19Pai1vQWt4a3pNMkFiQXc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T02:24:17+00:00",
+          "title": "HRC World – Gravel Works | Kieswerk 0.4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a710bd5252a857231203c086",
+      "topic": "handhelds",
+      "title": "ANBERNIC RG DDS V1.6.27: Performance & Fixes",
+      "url": "https://anbernic.com/blogs/news/rg-dds-v1-6-27-system-update",
+      "source": "ANBERNIC",
+      "publisher": "ANBERNIC",
+      "description": "ANBERNIC RG DDS V1.6.27 is rolling out via OTA with Control Center fixes, one-step Emulator Configuration Repair, the Azahar RF emulator, and the Turnip A22 graphics driver.",
+      "published_utc": "2026-12-21T05:56:02+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://anbernic.com/blogs/news/rg-dds-v1-6-27-system-update",
+          "source": "ANBERNIC",
+          "publisher": "ANBERNIC",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T05:56:02+00:00",
+          "title": "ANBERNIC RG DDS V1.6.27: Performance & Fixes"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-20T21:56:02-08:00",
+      "article_modified_raw": "2026-12-20T22:37:49-08:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "70d11f73374295d7d291055f",
+      "topic": "racing_games",
+      "title": "Ridge Racer 2 Arcade Archives review: Small but welcome improvements",
+      "url": "https://traxion.gg/ridge-racer-2-arcade-archives-review-small-but-welcome-improvements",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Playing ‘spot the difference’ with this almost identical arcade sequel from 1994.",
+      "published_utc": "2026-12-21T11:24:30+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/ridge-racer-2-arcade-archives-review-small-but-welcome-improvements",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T11:24:30+00:00",
+          "title": "Ridge Racer 2 Arcade Archives review: Small but welcome improvements"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T11:24:30+00:00",
+      "article_modified_raw": "2026-12-21T15:05:11+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "0e40f9d89837045be34e6bf1",
+      "topic": "emulators",
+      "title": "xbased 1.4.4",
+      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.4",
+      "source": "xbased",
+      "publisher": "crazyriddler/xbased",
+      "description": "## 1.4.4 (2026-12) ### Which file | System | File | |---|---| | Windows 10/11 (x64) | `xbased-1.4.4-windows-x64.zip` | | Linux (x86-64) | `xbased-1.4.4-x86_64.AppImage` | | Linux (ARM64), experimental | `xbased-1.4.4-aarch64.AppImage` | | Mac (Apple Silicon), experimental | `xbased-1.4.4-macos-arm64.zip`, see the [Mac guide](https://github.com/craz",
+      "published_utc": "2026-12-21T07:58:36+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.4",
+          "source": "xbased",
+          "publisher": "crazyriddler/xbased",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-21T07:58:36+00:00",
+          "title": "xbased 1.4.4"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "efa17a72b2422be8eb386179",
+      "topic": "racing_games",
+      "title": "Wada Pass (Tokyo side) 0.1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tMm92ckJZY3lORFNEeVhRQ2k2bkgzdUVCak95ZTRsWVBOeW41OVo5dDM0NmUtWFhRMGJrb09tTXBXYlZSUEppdkdDc1h4MXgzQ3h5NU52eWNUWkltUmwzYUJDUGdraG5LOFpDN2hR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Wada Pass (Tokyo side) 0.1.0 overtake.gg",
+      "published_utc": "2026-12-21T09:14:03+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tMm92ckJZY3lORFNEeVhRQ2k2bkgzdUVCak95ZTRsWVBOeW41OVo5dDM0NmUtWFhRMGJrb09tTXBXYlZSUEppdkdDc1h4MXgzQ3h5NU52eWNUWkltUmwzYUJDUGdraG5LOFpDN2hR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T09:14:03+00:00",
+          "title": "Wada Pass (Tokyo side) 0.1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "677b27138bfd319a70d87ab9",
+      "topic": "racing_games",
+      "title": "The V8 Ring 0.4.6 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jWVFDZ2tWSUxBclhXSl9oajdPUTBXcmdKRFhwRmE1RVJCZzNGY0VQZXdCcHBDNnI5S0JJMWdXdC0zb0hfQ2U3QUhwaEl1QWJRWkF5NTdud0o3cTJRNTNkM09MRldNNXdIX3dV?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "The V8 Ring 0.4.6 overtake.gg",
+      "published_utc": "2026-12-20T23:15:53+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jWVFDZ2tWSUxBclhXSl9oajdPUTBXcmdKRFhwRmE1RVJCZzNGY0VQZXdCcHBDNnI5S0JJMWdXdC0zb0hfQ2U3QUhwaEl1QWJRWkF5NTdud0o3cTJRNTNkM09MRldNNXdIX3dV?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T23:15:53+00:00",
+          "title": "The V8 Ring 0.4.6 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "663e0f4726554751a4d16e8a",
+      "topic": "racing_games",
+      "title": "GT3 Gen 2 - Factory Livery pack 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KR0tvMEhwamdtVE5kLU9QcXRrQWg3djJxLVYtcElOdlFmN2JTbC1jNFN3VF9VTGZLNm5zNy1uQU1zU09OUDdFYmEwRDFTd3dVbXJ4Q0s3MHY5ZDZ6UWtFdk1KNXRwNkJZbklZYWdDeERnWjgxNUgwWXRB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GT3 Gen 2 - Factory Livery pack 1.0 overtake.gg",
+      "published_utc": "2026-12-20T23:08:09+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KR0tvMEhwamdtVE5kLU9QcXRrQWg3djJxLVYtcElOdlFmN2JTbC1jNFN3VF9VTGZLNm5zNy1uQU1zU09OUDdFYmEwRDFTd3dVbXJ4Q0s3MHY5ZDZ6UWtFdk1KNXRwNkJZbklZYWdDeERnWjgxNUgwWXRB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T23:08:09+00:00",
+          "title": "GT3 Gen 2 - Factory Livery pack 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "dc9a04cc9598ec12725f93a6",
+      "topic": "handhelds",
+      "title": "“アドバンス”な見た目にAndroidを搭載した3.5インチ携帯ゲーム機「KONKR POCKET ADVANCE」に新色、22日発売",
+      "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2166301.html",
+      "source": "AKIBA PC Hotline",
+      "publisher": "AKIBA PC Hotline",
+      "description": "Android搭載携帯ゲーム機「KONKR POCKET ADVANCE 国内正規版」のラインアップに、新色の「アイスブルー」と「アイスピンク」が追加された。株式会社天空は12月22日（火）より販売を開始するとしている。",
+      "published_utc": "2026-12-21T04:05:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2166301.html",
+          "source": "AKIBA PC Hotline",
+          "publisher": "AKIBA PC Hotline",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T04:05:00+00:00",
+          "title": "“アドバンス”な見た目にAndroidを搭載した3.5インチ携帯ゲーム機「KONKR POCKET ADVANCE」に新色、22日発売"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T13:05:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "893d8d62edef8a723dfe2781",
+      "topic": "handhelds",
+      "title": "Merged PR #3782: kwin: fix focus, keyboard icons and Drastic layout",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3782",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? Fixes: Focus on dual screen Keyboard icons Drastic --- ## Testing & Verification * **Device(s) Tested:** * **Build Artifacts / Commit:** ### Test Steps 1. 2. ### Test Results & Evidence --- ## Additional Context & Reviewer Notes --- ## AI Assistance Disclosure While ROCKNIX has no restrictions on using AI tools,",
+      "published_utc": "2026-12-21T09:12:37+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3782",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-21T09:12:37+00:00",
+          "title": "Merged PR #3782: kwin: fix focus, keyboard icons and Drastic layout"
+        }
+      ]
+    },
+    {
+      "id": "2c4ad02fa7b7e3774fa4787d",
+      "topic": "handhelds",
+      "title": "Merged PR #3783: azahar-sa: let InputPlumber devices use their IMUs",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3783",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? Sets the default InputPlumber azahar-sa config to use the dualsense as its motion source, in anticipation for upcoming IMU enable across qualcomm devices --- ## Testing & Verification * **Device(s) Tested:** Anbernic RG DDS * **Build Artifacts / Commit:** ### Test Steps 1. Launch a gyro enabled game in Azahar-sa",
+      "published_utc": "2026-12-21T09:14:04+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3783",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-21T09:14:04+00:00",
+          "title": "Merged PR #3783: azahar-sa: let InputPlumber devices use their IMUs"
+        }
+      ]
+    },
+    {
+      "id": "e686b5b57c0ac2470797eda3",
+      "topic": "handhelds",
+      "title": "Merged PR #3775: iwd: move ath11k quirks to an SM7675-specific main.conf",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3775",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? The SM7675 iwd quirks for the RG DDS originally applied to all devices, but we have a device case block, so we're using that now to keep things cleaner. --- ## Testing & Verification * **Device(s) Tested:** Anbernic RG DDS * **Build Artifacts / Commit:** ### Test Steps 1. 2. ### Test Results & Evidence --- ## Ad",
+      "published_utc": "2026-12-20T20:09:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3775",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-20T20:09:00+00:00",
+          "title": "Merged PR #3775: iwd: move ath11k quirks to an SM7675-specific main.conf"
+        }
+      ]
+    },
+    {
+      "id": "d0612a35985cc7bad4d56178",
+      "topic": "handhelds",
+      "title": "Merged PR #3776: RK3399: switch u-boot to github mirror",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3776",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? The denx ftp that RK3399 u-boot is pinned to seems to be migrating to `u-boot-project.org` so switch it to a stable github mirror like RK3326 to get builds going again. --- ## Testing & Verification * **Device(s) Tested:** * **Build Artifacts / Commit:** ### Test Steps 1. 2. ### Test Results & Evidence --- ## Ad",
+      "published_utc": "2026-12-20T20:57:14+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3776",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-20T20:57:14+00:00",
+          "title": "Merged PR #3776: RK3399: switch u-boot to github mirror"
+        }
+      ]
+    },
+    {
+      "id": "c721e91e656c0950ff0f4c3b",
+      "topic": "handhelds",
+      "title": "Nintendo Switch 2 Homebrew Runs PS4 Exclusive inFAMOUS Second Son, Turning Nintendo&#8217;s Handheld Into the PS Vita 2 Sony Never Made",
+      "url": "https://wccftech.com/nintendo-switch-2-homebrew-ps4-exclusive-infamous-second-son-ps-vita-2-sony",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "A homebrew demo shows inFAMOUS Second Son hitting 40 FPS on Nintendo Switch 2 using OunceVK and shadPS4",
+      "published_utc": "2026-12-21T12:20:55+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/nintendo-switch-2-homebrew-ps4-exclusive-infamous-second-son-ps-vita-2-sony",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T12:20:55+00:00",
+          "title": "Nintendo Switch 2 Homebrew Runs PS4 Exclusive inFAMOUS Second Son, Turning Nintendo&#8217;s Handheld Into the PS Vita 2 Sony Never Made"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T12:20:55+00:00",
+      "article_modified_raw": "2026-12-21T18:31:47+00:00",
+      "enrichment": "article_metadata"
+    }
+  ],
+  "date_unknown": [],
+  "health": {}
+}

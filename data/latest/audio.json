@@ -1,46 +1,46 @@
 {
   "schema_version": 2,
-  "date_jst": "2026-12-20",
+  "date_jst": "2026-12-21",
   "group": "audio",
   "title": "オーディオ",
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "30c25b8b0b2c402c65dbbf2e",
-      "topic": "wired",
-      "title": "Eminent Ears - Linsoul Audio - Linsoul Audio",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWTdxeVUyVzFPbFJadnhIQktEcXZoV04zVmFVNGRtLW9pVG1wVFdxZUxWZnFaNzJyNlZoNkJjbUtrNGlPOGs4TmI4UXJQeUJKMUVuV3ZWanB3cTkyS2dtRGRITEhCd2R1WlE?oc=5",
-      "source": "Linsoul",
-      "publisher": "Linsoul Audio",
-      "description": "Eminent Ears - Linsoul Audio Linsoul Audio",
-      "published_utc": "2026-12-20T03:14:10+00:00",
-      "date_jst": "2026-12-20",
+      "id": "2fa6ea08d6ec51276b26194a",
+      "topic": "tws",
+      "title": "Wireless Headphone - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONnBOOTMzWmpuWEJEUFRGVl9sTHJENVh5cVRVbkl1dnFzNDFvSXh3WDJTbjhOcUwtSWtnZVpIdVN4ZHpzZlhjZkdTd010OFN4RS1LYmRERDZqN1dNZm1HUlBHcmJmQzZnODBld2VlQ1I0WmJDc29FVzE5NFMzN090Z0ttZUxCRHpnUzFkSWoxRWt5c0lqUl96ZEpwWUppTnY1SlpZRnlta0NRcTMwY2RBQlo5eFFzODV5dGZoVURSX1phbTlTWE1zYnJzWjZsaEQyN0VPLVl0SF9OT2hHdnBRam9Maw?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Wireless Headphone - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-20T20:59:14+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWTdxeVUyVzFPbFJadnhIQktEcXZoV04zVmFVNGRtLW9pVG1wVFdxZUxWZnFaNzJyNlZoNkJjbUtrNGlPOGs4TmI4UXJQeUJKMUVuV3ZWanB3cTkyS2dtRGRITEhCd2R1WlE?oc=5",
-          "source": "Linsoul",
-          "publisher": "Linsoul Audio",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONnBOOTMzWmpuWEJEUFRGVl9sTHJENVh5cVRVbkl1dnFzNDFvSXh3WDJTbjhOcUwtSWtnZVpIdVN4ZHpzZlhjZkdTd010OFN4RS1LYmRERDZqN1dNZm1HUlBHcmJmQzZnODBld2VlQ1I0WmJDc29FVzE5NFMzN090Z0ttZUxCRHpnUzFkSWoxRWt5c0lqUl96ZEpwWUppTnY1SlpZRnlta0NRcTMwY2RBQlo5eFFzODV5dGZoVURSX1phbTlTWE1zYnJzWjZsaEQyN0VPLVl0SF9OT2hHdnBRam9Maw?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T03:14:10+00:00",
-          "title": "Eminent Ears - Linsoul Audio - Linsoul Audio"
+          "published_utc": "2026-12-20T20:59:14+00:00",
+          "title": "Wireless Headphone - shenzhenaudio - shenzhenaudio"
         }
       ]
     },
     {
-      "id": "7454d4d724174776e4b8e417",
+      "id": "09f9abae03a4ccd318ec4a03",
       "topic": "wired",
-      "title": "Open Audio - Linsoul Audio - Linsoul Audio",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hUUZRYmFwbXFWbGw2TkxMZjl5YndLTWNhdzZiZnNIbm1SMjBBekl3cWhoQjVBdEtZYW1oZFpRTW5YdklBQ1p0ODFsRVFJMTRPMU1PRlR2Vy1OV1hEM3QzdjVueFo2V1U?oc=5",
-      "source": "Linsoul",
-      "publisher": "Linsoul Audio",
-      "description": "Open Audio - Linsoul Audio Linsoul Audio",
-      "published_utc": "2026-12-20T03:14:10+00:00",
-      "date_jst": "2026-12-20",
+      "title": "Account - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ScnNxN3p0b0RjMEw5RmU1VTZGdExsTzV6aXRHbHduUjBRZ0RSV2ozdTg2RGp3cjF4TzZIMDh6ZXFLR3JMYVRsSg?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Account - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-20T20:59:12+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -48,25 +48,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hUUZRYmFwbXFWbGw2TkxMZjl5YndLTWNhdzZiZnNIbm1SMjBBekl3cWhoQjVBdEtZYW1oZFpRTW5YdklBQ1p0ODFsRVFJMTRPMU1PRlR2Vy1OV1hEM3QzdjVueFo2V1U?oc=5",
-          "source": "Linsoul",
-          "publisher": "Linsoul Audio",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ScnNxN3p0b0RjMEw5RmU1VTZGdExsTzV6aXRHbHduUjBRZ0RSV2ozdTg2RGp3cjF4TzZIMDh6ZXFLR3JMYVRsSg?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T03:14:10+00:00",
-          "title": "Open Audio - Linsoul Audio - Linsoul Audio"
+          "published_utc": "2026-12-20T20:59:12+00:00",
+          "title": "Account - shenzhenaudio - shenzhenaudio"
         }
       ]
     },
     {
-      "id": "24cfa947b9e73cc5583558f6",
+      "id": "ed84b888e85cdd7f2c874fde",
       "topic": "wired",
-      "title": "EarAcoustic Audio - Linsoul Audio",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wc0MtSlpHYXJ4RjUtUHFRTnZyZEFvSnQ3Wk8tLTI2Yk9ud0pxenNBMGdmSkl2MUFNT29RdEM5WEtWdEVDdWM5aktBWk9MeW1yWEIwSV9tMkFZU1VvVm9jVmFTZHNCbUVhVmQ0UjFEc2U?oc=5",
-      "source": "Linsoul",
-      "publisher": "Linsoul Audio",
-      "description": "EarAcoustic Audio Linsoul Audio",
-      "published_utc": "2026-12-20T03:14:10+00:00",
-      "date_jst": "2026-12-20",
+      "title": "USB Interface - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHczM1gzQkg3ejVqUkpMTmx4WnBrQzlsZ19tS2U1V1FHcEREcFNUbHE1ZGJkQWhOU0IybWJtTGdkVFkxZXhGM205STFEd09mYThRYUlfdHFwSzlqZG9HTUxZc3EtRDlmQlAydDNjNVJwQzlWVkpsU0tlVTBkd2IxVHNQeVBqT1VCaWcybDJuWVVvZFBiM3dwT1V6RXlCdDg?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "USB Interface - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-20T20:59:11+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -74,12 +74,64 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wc0MtSlpHYXJ4RjUtUHFRTnZyZEFvSnQ3Wk8tLTI2Yk9ud0pxenNBMGdmSkl2MUFNT29RdEM5WEtWdEVDdWM5aktBWk9MeW1yWEIwSV9tMkFZU1VvVm9jVmFTZHNCbUVhVmQ0UjFEc2U?oc=5",
-          "source": "Linsoul",
-          "publisher": "Linsoul Audio",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHczM1gzQkg3ejVqUkpMTmx4WnBrQzlsZ19tS2U1V1FHcEREcFNUbHE1ZGJkQWhOU0IybWJtTGdkVFkxZXhGM205STFEd09mYThRYUlfdHFwSzlqZG9HTUxZc3EtRDlmQlAydDNjNVJwQzlWVkpsU0tlVTBkd2IxVHNQeVBqT1VCaWcybDJuWVVvZFBiM3dwT1V6RXlCdDg?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T03:14:10+00:00",
-          "title": "EarAcoustic Audio - Linsoul Audio"
+          "published_utc": "2026-12-20T20:59:11+00:00",
+          "title": "USB Interface - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "88bf00b50e283966b499c694",
+      "topic": "wired",
+      "title": "Audio Cable - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSVN0NXRuNmpzbTBIYmgtcHFwaVVLUk94N0FKRFVjeTBUZGgwR2FhanZXb0V0RTUwTWg5UThiMnpfSUlvdXRoVVRSdjRWc3J1OGdMWDRyY25GTVYwR2JZcEo5V0w3d1pGVkR4SFpkT0ZjWkxTelZSQTJhUWI5WDJBTXpKazBWYnlXZ0pzR0ZsX0RHa0ZSUzFuYlVVZXkySTJRNzF2bUF4OHdWMWxEb1RPbF8ydVFhb3hTV1RxdXQweEZUZExqaFI3eTlyVDJqYTdtbm11YWN2RGlfeEhFVkE?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Audio Cable - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-20T20:59:12+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSVN0NXRuNmpzbTBIYmgtcHFwaVVLUk94N0FKRFVjeTBUZGgwR2FhanZXb0V0RTUwTWg5UThiMnpfSUlvdXRoVVRSdjRWc3J1OGdMWDRyY25GTVYwR2JZcEo5V0w3d1pGVkR4SFpkT0ZjWkxTelZSQTJhUWI5WDJBTXpKazBWYnlXZ0pzR0ZsX0RHa0ZSUzFuYlVVZXkySTJRNzF2bUF4OHdWMWxEb1RPbF8ydVFhb3hTV1RxdXQweEZUZExqaFI3eTlyVDJqYTdtbm11YWN2RGlfeEhFVkE?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T20:59:12+00:00",
+          "title": "Audio Cable - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "990990d683118874ed8ee134",
+      "topic": "wired",
+      "title": "Headphone Cable - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEF2VTd4aUpCY0c5UjBEdC05ajUxNmVYUl8xaWwwMDlzR2pJRGRFcDVHYlJyY2F4Yk96Vk9sZGNOSU5qb3hwSHZUVXZ3eVpoamtKUjB4OEZYT1ZtN2JVY09VTmNyTzRPNzg4dmd4Y3YzbVFKNEJtZTVfRnVmTUMtM1dENXFXd3o4azIxazg2QXVvRmEzeGdOVE8zZy1BWU1rTHZKSFYtb3lLM3ZyRjJoa25MdXlpU1ViR01IM3BDMVRaUFdsNjl4cXEybjE2b0RsWUNDLW8zYVJZYkNQOFc0ejdB?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Headphone Cable - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-20T20:59:14+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEF2VTd4aUpCY0c5UjBEdC05ajUxNmVYUl8xaWwwMDlzR2pJRGRFcDVHYlJyY2F4Yk96Vk9sZGNOSU5qb3hwSHZUVXZ3eVpoamtKUjB4OEZYT1ZtN2JVY09VTmNyTzRPNzg4dmd4Y3YzbVFKNEJtZTVfRnVmTUMtM1dENXFXd3o4azIxazg2QXVvRmEzeGdOVE8zZy1BWU1rTHZKSFYtb3lLM3ZyRjJoa25MdXlpU1ViR01IM3BDMVRaUFdsNjl4cXEybjE2b0RsWUNDLW8zYVJZYkNQOFc0ejdB?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T20:59:14+00:00",
+          "title": "Headphone Cable - shenzhenaudio - shenzhenaudio"
         }
       ]
     },
@@ -91,8 +143,8 @@
       "source": "SHENZHENAUDIO",
       "publisher": "shenzhenaudio",
       "description": "IOAUDIO PITTORE 2DD+4BA In-Ear Headphone shenzhenaudio",
-      "published_utc": "2026-12-20T08:19:23+00:00",
-      "date_jst": "2026-12-20",
+      "published_utc": "2026-12-21T11:20:47+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -104,558 +156,51 @@
           "source": "SHENZHENAUDIO",
           "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T08:19:23+00:00",
+          "published_utc": "2026-12-21T11:20:47+00:00",
           "title": "IOAUDIO PITTORE 2DD+4BA In-Ear Headphone - shenzhenaudio"
         }
       ]
     },
     {
-      "id": "bdfd9a6bf7fcd200d2b02beb",
-      "topic": "portable_dac",
-      "title": "4. How to use D.MODE desktop mode and Super High Gain mode? - FiiO",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TR0JPVzN1MGg1bXVrbkFkQ1lNakFJU3lGVmdRX3JmNzJBS0JJejE3OWR0cWNDQ3c1dGY0VE00YzVNOXBlU3BrYy1TN1BlYURoeThCWg?oc=5",
-      "source": "FiiO",
-      "publisher": "FiiO",
-      "description": "4. How to use D.MODE desktop mode and Super High Gain mode? FiiO",
-      "published_utc": "2026-12-19T15:18:13+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TR0JPVzN1MGg1bXVrbkFkQ1lNakFJU3lGVmdRX3JmNzJBS0JJejE3OWR0cWNDQ3c1dGY0VE00YzVNOXBlU3BrYy1TN1BlYURoeThCWg?oc=5",
-          "source": "FiiO",
-          "publisher": "FiiO",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T15:18:13+00:00",
-          "title": "4. How to use D.MODE desktop mode and Super High Gain mode? - FiiO"
-        }
-      ]
-    },
-    {
-      "id": "1e7303cb035bae380b5b6b35",
-      "topic": "tws",
-      "title": "Feature Suggestion: Music \"Like\" / Enjoyment Detection via Galaxy Buds Head Trac - samsung.com",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVlZscDZkMkc4YkVVcV93SW9ScHd1aUlweWgzLUUxQkI5c091aEU2azg0LWRzbHVJUkF2dGZQZURkOE1yaUFxb2NKQzd4VGszaFNuSExOcm1ocEh2cVJ4ZVBJUjd2M21YU0R4V1dlMlRNT2p0QjZmR0huNi1ib25uOFdVZW5tN2w0RnhBWnMyRVRFVG9TYUdwSDhkUUhBUzBNX1NLTEZqNnRadjFxS21QYTZlQzJZaHhwX0VJQnpUNndGaUdSdVl2Wi1zdkM0S2hmWWo1R2podDlTSmN1QjVNcW1mMy1HUzlDODI4T1FxNlY?oc=5",
-      "source": "Samsung Audio",
-      "publisher": "samsung.com",
-      "description": "Feature Suggestion: Music \"Like\" / Enjoyment Detection via Galaxy Buds Head Trac samsung.com",
-      "published_utc": "2026-12-19T15:35:19+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVlZscDZkMkc4YkVVcV93SW9ScHd1aUlweWgzLUUxQkI5c091aEU2azg0LWRzbHVJUkF2dGZQZURkOE1yaUFxb2NKQzd4VGszaFNuSExOcm1ocEh2cVJ4ZVBJUjd2M21YU0R4V1dlMlRNT2p0QjZmR0huNi1ib25uOFdVZW5tN2w0RnhBWnMyRVRFVG9TYUdwSDhkUUhBUzBNX1NLTEZqNnRadjFxS21QYTZlQzJZaHhwX0VJQnpUNndGaUdSdVl2Wi1zdkM0S2hmWWo1R2podDlTSmN1QjVNcW1mMy1HUzlDODI4T1FxNlY?oc=5",
-          "source": "Samsung Audio",
-          "publisher": "samsung.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T15:35:19+00:00",
-          "title": "Feature Suggestion: Music \"Like\" / Enjoyment Detection via Galaxy Buds Head Trac - samsung.com"
-        }
-      ]
-    },
-    {
-      "id": "dafe72209094c6f7209fc712",
-      "topic": "portable_dac",
-      "title": "DonCon - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vVU9RMVcxZ2pCdUFWSlNfcVJjb1F3ODJJSHgzVlhTdWlvWGJNSF9UNUxNMlBsbExENHdEMm9RZ3ZMelhNWjlZTzlMVGlsZ3RBLXduS21hLWRZSmZRRGt5RkNxY2t1MVJ0cXp3alZDbTVuUXBGVXBqXzRaUjR3QQ?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "DonCon Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-19T20:06:40+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vVU9RMVcxZ2pCdUFWSlNfcVJjb1F3ODJJSHgzVlhTdWlvWGJNSF9UNUxNMlBsbExENHdEMm9RZ3ZMelhNWjlZTzlMVGlsZ3RBLXduS21hLWRZSmZRRGt5RkNxY2t1MVJ0cXp3alZDbTVuUXBGVXBqXzRaUjR3QQ?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:06:40+00:00",
-          "title": "DonCon - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "786b8cce62e807a029899480",
-      "topic": "portable_dac",
-      "title": "USB connection hell on Rotel 1590 Mk II - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmVTeVNRVXEwUy1QQ3hmOWRsQ2dJdVI0R2VoSHFMaG4yeXp0QXFhZW81QlhjblljUFdDRFZndld1a0tNV3F1WEZGUnlGVFlMeTAxVUtHdHpVZ18xQWY0ZkdLYzYzRmhYTVdIYlZBMzMyLTc3RDc2WmZzRlJBNkRMaHU1dV9fZWVyZ1VPZWVrMnJsVnFwLWc4QjY5N05sR3o5OHFiMnExV0k?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "USB connection hell on Rotel 1590 Mk II Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-19T20:13:02+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmVTeVNRVXEwUy1QQ3hmOWRsQ2dJdVI0R2VoSHFMaG4yeXp0QXFhZW81QlhjblljUFdDRFZndld1a0tNV3F1WEZGUnlGVFlMeTAxVUtHdHpVZ18xQWY0ZkdLYzYzRmhYTVdIYlZBMzMyLTc3RDc2WmZzRlJBNkRMaHU1dV9fZWVyZ1VPZWVrMnJsVnFwLWc4QjY5N05sR3o5OHFiMnExV0k?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:13:02+00:00",
-          "title": "USB connection hell on Rotel 1590 Mk II - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "25595cb66ff27dcba8f9041e",
-      "topic": "tws",
-      "title": "Is anyone else facing internet connectivity issues (mobile data +wifi) after the update ? - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CR0VldTcyNTB1UHNHOGxqSXlGWFd0S1dVdGtyaFNKWmRvc19ESE1KRE5Zb00zUm9UNFlFTVdXVDdqVDNNRzdiUGlsWW9TRmRNM0lrWG9HbWdSVDJfdjV0QklJWHZEWEU?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Is anyone else facing internet connectivity issues (mobile data +wifi) after the update ? OnePlus Community",
-      "published_utc": "2026-12-19T16:01:19+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CR0VldTcyNTB1UHNHOGxqSXlGWFd0S1dVdGtyaFNKWmRvc19ESE1KRE5Zb00zUm9UNFlFTVdXVDdqVDNNRzdiUGlsWW9TRmRNM0lrWG9HbWdSVDJfdjV0QklJWHZEWEU?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T16:01:19+00:00",
-          "title": "Is anyone else facing internet connectivity issues (mobile data +wifi) after the update ? - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "81fcd1b7b427943851fd0b55",
+      "id": "18b9e9a8303d1396ad34cc64",
       "topic": "wired",
-      "title": "Fiio K13 R2R - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pM1dfQ2hiVDl6Zk1RZ0p3Mm9KQ1JZYXk0NDZ5MXp4THVxV2FjcjBiVUJkc3Nhd012Tm9ETDk4alY5TFgzNlo1Qk5yQ1poRlR6cUpCRGVzZFBKTEhha3B2bU1NbXhma28?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Fiio K13 R2R Head-Fi.org",
-      "published_utc": "2026-12-19T16:28:23+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pM1dfQ2hiVDl6Zk1RZ0p3Mm9KQ1JZYXk0NDZ5MXp4THVxV2FjcjBiVUJkc3Nhd012Tm9ETDk4alY5TFgzNlo1Qk5yQ1poRlR6cUpCRGVzZFBKTEhha3B2bU1NbXhma28?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T16:28:23+00:00",
-          "title": "Fiio K13 R2R - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "814fcdf9449b1492c88e5e00",
-      "topic": "wired",
-      "title": "Schiit Heimdall - Discussion Thread - Head-Fi - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZERLRzlrM2ZwWE5HcEFkRjlDNXBmQ0ltaHBya3E5eDk2bjFRTW13aFZaVC1YZVJlMHp4eU16XzVQT3dNN3FySUxLSmZ0ekd6LWxvdWJBbnRVV0FRdmJfbjRsTExWeks2eHFMa1p6QTVxNHZOYWJGU0lkdURmM0ZkMjFZSDFhV0I0WVdNNy0yaw?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Schiit Heimdall - Discussion Thread - Head-Fi Head-Fi.org",
-      "published_utc": "2026-12-19T17:36:56+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZERLRzlrM2ZwWE5HcEFkRjlDNXBmQ0ltaHBya3E5eDk2bjFRTW13aFZaVC1YZVJlMHp4eU16XzVQT3dNN3FySUxLSmZ0ekd6LWxvdWJBbnRVV0FRdmJfbjRsTExWeks2eHFMa1p6QTVxNHZOYWJGU0lkdURmM0ZkMjFZSDFhV0I0WVdNNy0yaw?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T17:36:56+00:00",
-          "title": "Schiit Heimdall - Discussion Thread - Head-Fi - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "7bd0497cd8c267e96bb07c9f",
-      "topic": "wired",
-      "title": "SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone - shenzhenaudio",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM0pTYmUwSXpRcjMzenoyQmNQbXhtMFF2UFlaX3hOY1RlNldyQnVHcFBpWF9pYkw5NmhKZWpaU0VBNUwtTnJxV09CMGVxZW56aW5Sc1FTOHhBal9hS1g0bG0wQ3JDZDRibWlIRVdDTEU3Q1JVR0hPS0ZJeHB4SFVtQ2FURVZMNXdHcGpqY2phRXQ4ZmlYdFlleHg4SFRRUTFyYW5pelRR?oc=5",
-      "source": "SHENZHENAUDIO",
-      "publisher": "shenzhenaudio",
-      "description": "SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone shenzhenaudio",
-      "published_utc": "2026-12-19T19:54:57+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "e7f24e5566a4",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM0pTYmUwSXpRcjMzenoyQmNQbXhtMFF2UFlaX3hOY1RlNldyQnVHcFBpWF9pYkw5NmhKZWpaU0VBNUwtTnJxV09CMGVxZW56aW5Sc1FTOHhBal9hS1g0bG0wQ3JDZDRibWlIRVdDTEU3Q1JVR0hPS0ZJeHB4SFVtQ2FURVZMNXdHcGpqY2phRXQ4ZmlYdFlleHg4SFRRUTFyYW5pelRR?oc=5",
-          "source": "SHENZHENAUDIO",
-          "publisher": "shenzhenaudio",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T19:54:57+00:00",
-          "title": "SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone - shenzhenaudio"
-        }
-      ]
-    },
-    {
-      "id": "77b162c4d526bcbc9dbeb800",
-      "topic": "tws",
-      "title": "I am experiencing connectivity issues with my OnePlus 9RT, b - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MdXNwSWNybnVRdGc5bzdtR1hBVllWUm9yc3ZFbGlRRkxZU09qZWhrSTc5MXliMjR2eV9scXdJb3hSXzJPQml2cHAwUUJFaU1vTWs4SVd2Wk9VUHFYdjl5U2VGdk1YTUU?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "I am experiencing connectivity issues with my OnePlus 9RT, b OnePlus Community",
-      "published_utc": "2026-12-19T17:07:22+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MdXNwSWNybnVRdGc5bzdtR1hBVllWUm9yc3ZFbGlRRkxZU09qZWhrSTc5MXliMjR2eV9scXdJb3hSXzJPQml2cHAwUUJFaU1vTWs4SVd2Wk9VUHFYdjl5U2VGdk1YTUU?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T17:07:22+00:00",
-          "title": "I am experiencing connectivity issues with my OnePlus 9RT, b - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "0255f0eca3939299a607cd06",
-      "topic": "wired",
-      "title": "I/O AUDIO PITTORE - Reviews - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QcmtBdjRqdU9hb0trTkZKV2dKd3NSdHhzQnlHOVdTb2VMZENhb3FiTk4zN0RBNVF2MHpPTFBPSEU0bFAzeDdfRUtsam1VVUZReHNkMmM2V1UwZ3k1aGxnLUtzb1JURVQ4QmtnR29Ud0xrUQ?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "I/O AUDIO PITTORE - Reviews Head-Fi.org",
-      "published_utc": "2026-12-20T02:16:40+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QcmtBdjRqdU9hb0trTkZKV2dKd3NSdHhzQnlHOVdTb2VMZENhb3FiTk4zN0RBNVF2MHpPTFBPSEU0bFAzeDdfRUtsam1VVUZReHNkMmM2V1UwZ3k1aGxnLUtzb1JURVQ4QmtnR29Ud0xrUQ?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T02:16:40+00:00",
-          "title": "I/O AUDIO PITTORE - Reviews - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "56d8408c4c214987837dbbb7",
-      "topic": "wired",
-      "title": "Ziigaat Odyssey - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92bFVUWmkwY3Q0cW1sc2x1ZVg2dHh5Mmt1REZVclBZTW0zSDlTaWZqd243U2pNVnpsWTRRWjlTaXRHTDRZbmlqaFN2NUxCaXlTUjBGWGxBY29neld3d3QxMWttejJ3OFh3bkxF?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Ziigaat Odyssey Head-Fi.org",
-      "published_utc": "2026-12-19T22:11:28+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92bFVUWmkwY3Q0cW1sc2x1ZVg2dHh5Mmt1REZVclBZTW0zSDlTaWZqd243U2pNVnpsWTRRWjlTaXRHTDRZbmlqaFN2NUxCaXlTUjBGWGxBY29neld3d3QxMWttejJ3OFh3bkxF?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T22:11:28+00:00",
-          "title": "Ziigaat Odyssey - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "f76d5f6be02c62efcbc2da31",
-      "topic": "wired",
-      "title": "My first thread for a little Preamp LSYSAQ T3 - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMHgyVmJSS2VIQy1jTmlaQXo5R2dJdmRRbURFZEY1ODR6dk5pQ0ZqSXZmT1BCWDhQaE1KSUhpalpoaU9lR3JqaTFTTDNHQ2pZbUVLRGVxNlBqMllRZk5ObnZfWWkxU0pSeUg3VC1RcXFYcXlpUEI5UFUzX21YWGptLW91Rm1PWlZvUktrTW1GUXpMQnNkaHk1b2x6cU9Rcms?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "My first thread for a little Preamp LSYSAQ T3 Head-Fi.org",
-      "published_utc": "2026-12-19T20:41:10+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMHgyVmJSS2VIQy1jTmlaQXo5R2dJdmRRbURFZEY1ODR6dk5pQ0ZqSXZmT1BCWDhQaE1KSUhpalpoaU9lR3JqaTFTTDNHQ2pZbUVLRGVxNlBqMllRZk5ObnZfWWkxU0pSeUg3VC1RcXFYcXlpUEI5UFUzX21YWGptLW91Rm1PWlZvUktrTW1GUXpMQnNkaHk1b2x6cU9Rcms?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:41:10+00:00",
-          "title": "My first thread for a little Preamp LSYSAQ T3 - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "f5fb738b3119a3cac6bf4889",
-      "topic": "wired",
-      "title": "Supra CAT 8 Ethernet Cable 0.5 m - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalNPTGxLTnpnQnBlVFA0eWNXS2NkeW8tQkNFdVpwejduQ1A1OFZpTHVsY1RYWnU3Nk1sY182TS02YnJKQlZXNC1vTDZnNVQ5TEFnQmZ1d3NQNDZacXAyTWtJUlBxUW9rZ3pMT3A5QXdTSTVRR0hlZDRLNlo4czdudUNR?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Supra CAT 8 Ethernet Cable 0.5 m Head-Fi.org",
-      "published_utc": "2026-12-19T20:52:53+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNalNPTGxLTnpnQnBlVFA0eWNXS2NkeW8tQkNFdVpwejduQ1A1OFZpTHVsY1RYWnU3Nk1sY182TS02YnJKQlZXNC1vTDZnNVQ5TEFnQmZ1d3NQNDZacXAyTWtJUlBxUW9rZ3pMT3A5QXdTSTVRR0hlZDRLNlo4czdudUNR?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:52:53+00:00",
-          "title": "Supra CAT 8 Ethernet Cable 0.5 m - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "4e8ceb80cb364f4c402ce30e",
-      "topic": "wired",
-      "title": "NIPO PD ONE Impressions - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56N0VyYnFTX2tYOXZGU0MyeVc4R2tWZXlPemdGUXVRSG1fUTM3ODkwVzVwUHRFODYxMTZxZENZZElJc3ZvV21vVmFxME9DVGxZb1VUak5lbV9wUlV3cjVEcm1ER0V0aWF3b1dLNlhvdGQ?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "NIPO PD ONE Impressions Head-Fi.org",
-      "published_utc": "2026-12-19T23:15:53+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56N0VyYnFTX2tYOXZGU0MyeVc4R2tWZXlPemdGUXVRSG1fUTM3ODkwVzVwUHRFODYxMTZxZENZZElJc3ZvV21vVmFxME9DVGxZb1VUak5lbV9wUlV3cjVEcm1ER0V0aWF3b1dLNlhvdGQ?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T23:15:53+00:00",
-          "title": "NIPO PD ONE Impressions - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "2a3525ad698112e8508e479d",
-      "topic": "wired",
-      "title": "From Doscincos to Unocinco 🦻🪇 - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEhRRTFmYzBDMjVYNWdBNTJIcE00elNrUnVGOFhQV0R4cUVJaWZXMkFNNlphNDJUSWhTcFF6QUVYajRNSzAzd3A3akdoMm81OXFTMWNxUW1IOXV5S1hUUVgwdDZyemtwQnozNU9PR0RGM2RwRHdmYlNtRm9LOHN2UUhiVy1QbHhXRVdDYkxoZ2dVVVZJUXc?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "From Doscincos to Unocinco 🦻🪇 Head-Fi.org",
-      "published_utc": "2026-12-19T16:42:04+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEhRRTFmYzBDMjVYNWdBNTJIcE00elNrUnVGOFhQV0R4cUVJaWZXMkFNNlphNDJUSWhTcFF6QUVYajRNSzAzd3A3akdoMm81OXFTMWNxUW1IOXV5S1hUUVgwdDZyemtwQnozNU9PR0RGM2RwRHdmYlNtRm9LOHN2UUhiVy1QbHhXRVdDYkxoZ2dVVVZJUXc?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T16:42:04+00:00",
-          "title": "From Doscincos to Unocinco 🦻🪇 - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "f891ca1f8dab0d3f35516551",
-      "topic": "wired",
-      "title": "Sennheiser HD 600 marble - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAweVZ4Qk9iRDNFdHY4Mm5VMWc4T0RtSk8tSk9BYi15R09xQ2lXSVlVelU2ZXk5enA0MEI4ZjJhTkw0ZTJYUmJXeVRnd3VnMUJTeGVFaFZfX2x1cVpEWXRPZmZFVjdTYVJ6blFNZGRUM3FtSnFmSUZV?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "Sennheiser HD 600 marble Head-Fi.org",
-      "published_utc": "2026-12-19T20:55:52+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAweVZ4Qk9iRDNFdHY4Mm5VMWc4T0RtSk8tSk9BYi15R09xQ2lXSVlVelU2ZXk5enA0MEI4ZjJhTkw0ZTJYUmJXeVRnd3VnMUJTeGVFaFZfX2x1cVpEWXRPZmZFVjdTYVJ6blFNZGRUM3FtSnFmSUZV?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:55:52+00:00",
-          "title": "Sennheiser HD 600 marble - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "cb9312f99efec4f4a61f8b70",
-      "topic": "wired",
-      "title": "HEDDphone® DX - Head-Fi - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGc0dENGWjdQV0ZHSWNodmI2TTJnNWVpVGFRb1VwcUFaYktUYlVSWV93cHB5Z19Rc1l6R0N4My1pQlp6VldwZGpUcDNwLVBnQ3NGV2VGNnZ0Q3lhSzhjRk9DRjFROGlOM0IxdmJDWTAxSzUtM1BiYWZtQmtzZHdqWDN0ekZoTU1wa2lSNXowUzBHS1Z6MjhYemNQa3p1VjhvYUl1bHY1cktiNEV6QV9Rdy1XMXJ1czI4?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "HEDDphone® DX - Head-Fi Head-Fi.org",
-      "published_utc": "2026-12-19T18:56:19+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGc0dENGWjdQV0ZHSWNodmI2TTJnNWVpVGFRb1VwcUFaYktUYlVSWV93cHB5Z19Rc1l6R0N4My1pQlp6VldwZGpUcDNwLVBnQ3NGV2VGNnZ0Q3lhSzhjRk9DRjFROGlOM0IxdmJDWTAxSzUtM1BiYWZtQmtzZHdqWDN0ekZoTU1wa2lSNXowUzBHS1Z6MjhYemNQa3p1VjhvYUl1bHY1cktiNEV6QV9Rdy1XMXJ1czI4?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T18:56:19+00:00",
-          "title": "HEDDphone® DX - Head-Fi - Head-Fi.org"
-        }
-      ]
-    },
-    {
-      "id": "a832944164423f6ee8493e6d",
-      "topic": "wired",
-      "title": "Open Box Matrix Audio Element M2 Streamer - HiFiGo",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWGpuaXBJNXp2Zk0zenMzV0JCemxUM3hTTTQ5MUxSNmMtQUFUTmk5QUNUTzhEeUdVYWN3Um04R1lTdTg4dFJNZDlzU1hvSWtDRUFGZGNRTzlRdFlpRmVWVHVqclU4QlJCMVJtM3FHc2lWNjVSRWJCdEtUUjlhMWdwZTV2YUJxUQ?oc=5",
+      "title": "FiiO Jade Audio Presents JT5 50mm Dynamic Driver Open-Back Studio Monitoring Headphones",
+      "url": "https://hifigo.com/blogs/news/fiio-jade-audio-presents-jt5-50mm-dynamic-driver-open-back-studio-monitoring-headphones",
       "source": "HiFiGo",
       "publisher": "HiFiGo",
-      "description": "Open Box Matrix Audio Element M2 Streamer HiFiGo",
-      "published_utc": "2026-12-19T20:27:45+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "description": "FiiO along with its sub-brand, has brought us a fascinating new release, introducing the all-new FiiO JadeAudio JT5. It is a full-sized over-ear pair of headphones developed with a large 50mm dynamic driver and an open-back architecture, and specifically tuned for studio monitoring and recording studios. FiiO and Jade",
+      "published_utc": "2026-12-20T17:15:56+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWGpuaXBJNXp2Zk0zenMzV0JCemxUM3hTTTQ5MUxSNmMtQUFUTmk5QUNUTzhEeUdVYWN3Um04R1lTdTg4dFJNZDlzU1hvSWtDRUFGZGNRTzlRdFlpRmVWVHVqclU4QlJCMVJtM3FHc2lWNjVSRWJCdEtUUjlhMWdwZTV2YUJxUQ?oc=5",
+          "url": "https://hifigo.com/blogs/news/fiio-jade-audio-presents-jt5-50mm-dynamic-driver-open-back-studio-monitoring-headphones",
           "source": "HiFiGo",
           "publisher": "HiFiGo",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:27:45+00:00",
-          "title": "Open Box Matrix Audio Element M2 Streamer - HiFiGo"
-        }
-      ]
-    },
-    {
-      "id": "1bbd65501f4f84f409485601",
-      "topic": "wired",
-      "title": "『M-1グランプリ』本日18:30から決勝戦。関連番組、ネット配信情報まとめ",
-      "url": "https://www.phileweb.com/news/hobby/202612/20/8809.html",
-      "source": "PHILE WEB",
-      "publisher": "PHILE WEB",
-      "description": "『M-1グランプリ2026』の決勝戦が、12月20日（日）18:3から放送される。テレビではABCテレビ・テレビ朝日系列での生放送となるほか、ネットではTVerでのリアルタイム配信が実施される。また、同日15:00からの敗者復活戦もテレビとTVerでの同時配信となる。",
-      "published_utc": "2026-12-20T03:30:00+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.phileweb.com/news/hobby/202612/20/8809.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
           "timestamp_basis": "article_published",
-          "published_utc": "2026-12-20T03:30:00+00:00",
-          "title": "『M-1グランプリ』本日18:30から決勝戦。関連番組、ネット配信情報まとめ"
+          "published_utc": "2026-12-20T17:15:56+00:00",
+          "title": "FiiO Jade Audio Presents JT5 50mm Dynamic Driver Open-Back Studio Monitoring Headphones"
         }
       ],
       "discovery_url": null,
-      "article_published_raw": "2026-12-20T12:30:00+09:00",
-      "article_modified_raw": "2026-12-20T12:30:00+09:00",
+      "article_published_raw": "2026-12-20T12:15:56-05:00",
+      "article_modified_raw": "2026-12-20T12:19:49-05:00",
       "enrichment": "article_metadata"
     },
     {
-      "id": "6d9ba406c43ae4cc0189a187",
-      "topic": "wired",
-      "title": "PILIUM、自然で色付けのないダイナミックなサウンドを追求したフラグシップ・プリアンプ「OLYMPUS」",
-      "url": "https://www.phileweb.com/news/audio/202612/20/28544.html",
-      "source": "PHILE WEB",
-      "publisher": "PHILE WEB",
-      "description": "ディバインは、同社が取り扱うPILIUMのフラグシップシリーズ“Master Divine”より、プリアンプ「OLYMPUS（オリンパス）」を2027年1月10日に発売する。価格は19,800,000円（税込）。",
-      "published_utc": "2026-12-20T08:07:05+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "http://www.phileweb.com/news/audio/202612/20/28544.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-20T08:07:05+00:00",
-          "title": "PILIUM、自然で色付けのないダイナミックなサウンドを追求したフラグシップ・プリアンプ「OLYMPUS」"
-        },
-        {
-          "url": "https://www.phileweb.com/news/audio/202612/20/28544.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-20T08:07:05+00:00",
-          "title": "PILIUM、自然で色付けのないダイナミックなサウンドを追求したフラグシップ・プリアンプ「OLYMPUS」"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-20T17:07:05+09:00",
-      "article_modified_raw": "2026-12-20T17:07:05+09:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "693cfee800fa4e90f021818b",
-      "topic": "wired",
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-      "source": "The Verge",
-      "publisher": "The Verge",
-      "description": "The Ace Ultra are Sonos’ latest, greatest headphones. However, given that the original Ace now cost just $229, we’d argue they’re a better pick for most people.",
-      "published_utc": "2026-12-20T14:00:00+00:00",
-      "date_jst": "2026-12-20",
+      "id": "2b35fc22a64e1dfe440d3d39",
+      "topic": "tws",
+      "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
+      "url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+      "source": "GSMArena",
+      "publisher": "GSMArena",
+      "description": "There's no word from Samsung about the launch. Samsung is preparing to launch the Galaxy Studio and Galaxy Buds Active. The South Korean brand hasn't...",
+      "published_utc": "2026-12-20T19:21:02+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "article_published",
       "link_role": "source_article",
       "date_quality": "article_metadata",
@@ -663,785 +208,255 @@
       "triage_reason": "オーディオへ再分類",
       "sources": [
         {
-          "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-          "source": "The Verge",
-          "publisher": "The Verge",
+          "url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+          "source": "GSMArena",
+          "publisher": "GSMArena",
           "timestamp_basis": "article_published",
-          "published_utc": "2026-12-20T14:00:00+00:00",
-          "title": "Sonos’ original Ace headphones are a great buy at $120 off"
+          "published_utc": "2026-12-20T19:21:02+00:00",
+          "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified"
         }
       ],
       "discovery_url": null,
-      "article_published_raw": "2026-12-20T14:00:00+00:00",
-      "article_modified_raw": "2026-12-20T14:00:00+00:00",
+      "article_published_raw": "2026-12-20T20:21:02+01:00",
+      "article_modified_raw": "2026-12-20T20:21:02+01:00",
       "enrichment": "article_metadata"
     },
     {
-      "id": "418d7dc24b991ebb94caf01c",
-      "topic": "tws",
-      "title": "Auracast explained: How to broadcast Bluetooth audio from your Android phone - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUlJRbU1nWmw5WkU2V1M0UW5VTVhiSkVXcXRMalNUd3JXTTFLcm9odjNhaUVJenc1RDcwcXBMWS1PNjRFcnN0Xzl0Sjl6anBEd2NGNDNpdUNjTkJPb1djUkZIQ1d4UnNEMEFZMG1iZE9Hci1SQko2Z2ZoZi1zcTRXMG1LWEFRWndCeHlwQlVJM0hVbU9vbzVLZUJhd1h5Zw?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Auracast explained: How to broadcast Bluetooth audio from your Android phone Android Authority",
-      "published_utc": "2026-12-20T11:00:00+00:00",
-      "date_jst": "2026-12-20",
+      "id": "1e34ab7c6b800687a7f1ee72",
+      "topic": "portable_dac",
+      "title": "DAC Headphone Amp Combo for HD660S2 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVm1fdkxJcS1YWEVfT0RpNjl1Z241dGZGU2Z4XzZiZlB1S0pIRUhqNjI5S1NJNW83c1VOTk9rVVRBSk9nYnBFZUlKRmJuaGM1dGpjSUpCZEpXM28wcllIQ2VBa3NDV291cV9Ta3llWC1Gc2NQNndlcHctbGpTZXpGRXNfcGpybFNjb0o1a3NqelEyZDZzRi1GcHBWYkZ2N3l5VmpwUmlrcTMweEtXTHA3R2tFcw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "DAC Headphone Amp Combo for HD660S2 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-20T20:14:02+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUlJRbU1nWmw5WkU2V1M0UW5VTVhiSkVXcXRMalNUd3JXTTFLcm9odjNhaUVJenc1RDcwcXBMWS1PNjRFcnN0Xzl0Sjl6anBEd2NGNDNpdUNjTkJPb1djUkZIQ1d4UnNEMEFZMG1iZE9Hci1SQko2Z2ZoZi1zcTRXMG1LWEFRWndCeHlwQlVJM0hVbU9vbzVLZUJhd1h5Zw?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T11:00:00+00:00",
-          "title": "Auracast explained: How to broadcast Bluetooth audio from your Android phone - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "4b2dcb2491efae3550dd5b54",
-      "topic": "tws",
-      "title": "Google Search can edit your photos with AI — here's how to use it - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCbVJTVkxMQkVXbkZjZHExUXlWakdNS0ZIdkdNVXp6TmFYZ2hBeXNtVEk5VDJtZDdnVm8yVHNGbGtwQUJsVGxuRGZoTDZkbVAtRXhlNHpETS1teTRfSlRoZEtNVWdSWWFpNm1uSlJNd005Vlc3M05Fc0pVb3k?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Google Search can edit your photos with AI — here's how to use it Android Authority",
-      "published_utc": "2026-12-20T12:00:00+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCbVJTVkxMQkVXbkZjZHExUXlWakdNS0ZIdkdNVXp6TmFYZ2hBeXNtVEk5VDJtZDdnVm8yVHNGbGtwQUJsVGxuRGZoTDZkbVAtRXhlNHpETS1teTRfSlRoZEtNVWdSWWFpNm1uSlJNd005Vlc3M05Fc0pVb3k?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T12:00:00+00:00",
-          "title": "Google Search can edit your photos with AI — here's how to use it - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "847a54654c18b4b66f80bfe0",
-      "topic": "portable_dac",
-      "title": "Septo7 - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ibjFuMzJadUJkOWVkODYtb0psdVNjdDJkNHpzcVIxZGtxSUUxdzFjLTE3WWNLSVNLMnFnTmt4UHlaQXpnbzRhT2I2c3ZhMmxwUk9ZUjdqZS1QdkN0QUdlQW1UMFhleGFTamJuOV81MGEtWjlvd3RvTFFNbVIwQQ?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "Septo7 Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-20T14:39:50+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ibjFuMzJadUJkOWVkODYtb0psdVNjdDJkNHpzcVIxZGtxSUUxdzFjLTE3WWNLSVNLMnFnTmt4UHlaQXpnbzRhT2I2c3ZhMmxwUk9ZUjdqZS1QdkN0QUdlQW1UMFhleGFTamJuOV81MGEtWjlvd3RvTFFNbVIwQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVm1fdkxJcS1YWEVfT0RpNjl1Z241dGZGU2Z4XzZiZlB1S0pIRUhqNjI5S1NJNW83c1VOTk9rVVRBSk9nYnBFZUlKRmJuaGM1dGpjSUpCZEpXM28wcllIQ2VBa3NDV291cV9Ta3llWC1Gc2NQNndlcHctbGpTZXpGRXNfcGpybFNjb0o1a3NqelEyZDZzRi1GcHBWYkZ2N3l5VmpwUmlrcTMweEtXTHA3R2tFcw?oc=5",
           "source": "Audio Science Review",
           "publisher": "Audio Science Review (ASR) Forum",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T14:39:50+00:00",
-          "title": "Septo7 - Audio Science Review (ASR) Forum"
+          "published_utc": "2026-12-20T20:14:02+00:00",
+          "title": "DAC Headphone Amp Combo for HD660S2 - Audio Science Review (ASR) Forum"
         }
       ]
     },
     {
-      "id": "75910d9c5972a8b0ba77a229",
-      "topic": "portable_dac",
-      "title": "Skabilan - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGctZGRhOEhRUFU4X2tKc1drMlZkXzA5NENiUEM3WnAxVlNLZTAxWEktQTVmWGVmUnNZUGd0c2NXSDlqakQtZ253YTJtSGdhXzRVYkJqcDNQeF9VQzA0RVZHODVNOUlxRW5UdWxBOGstNXhxZzE3LXlJREFpNjdtcQ?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "Skabilan Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-20T01:00:38+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcGctZGRhOEhRUFU4X2tKc1drMlZkXzA5NENiUEM3WnAxVlNLZTAxWEktQTVmWGVmUnNZUGd0c2NXSDlqakQtZ253YTJtSGdhXzRVYkJqcDNQeF9VQzA0RVZHODVNOUlxRW5UdWxBOGstNXhxZzE3LXlJREFpNjdtcQ?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T01:00:38+00:00",
-          "title": "Skabilan - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "d1740f992078f6f825e71a38",
-      "topic": "portable_dac",
-      "title": "Not a complete newbie but returning after long absence | Page 2 - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTJ1OVZQM1l4ZjFJTzZGbmprZU90ck1TLUs1aDNSZFdEMGp5OWxHRzNWT1l3STR5TVdVNFFHbC1ZTmFua0FCMHBYVVpucWR0amZYUmZCYmExTkNVdmJOQWlya2xydXBfakZpYk5sWkRlM0Q0LXg4a3dsWnBuQXMyLWpTNi0zQ2dLMm9jU3lpTWhOQTRZZjJrajlvUWxKYmVrTmpjVUVMclprR2h0UDY3cXloS2s0WlVNSEFaV3d0UUd0Sm9s?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "Not a complete newbie but returning after long absence | Page 2 Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-19T23:55:13+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTJ1OVZQM1l4ZjFJTzZGbmprZU90ck1TLUs1aDNSZFdEMGp5OWxHRzNWT1l3STR5TVdVNFFHbC1ZTmFua0FCMHBYVVpucWR0amZYUmZCYmExTkNVdmJOQWlya2xydXBfakZpYk5sWkRlM0Q0LXg4a3dsWnBuQXMyLWpTNi0zQ2dLMm9jU3lpTWhOQTRZZjJrajlvUWxKYmVrTmpjVUVMclprR2h0UDY3cXloS2s0WlVNSEFaV3d0UUd0Sm9s?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T23:55:13+00:00",
-          "title": "Not a complete newbie but returning after long absence | Page 2 - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "740dbfd6f4f18b5ca5064347",
-      "topic": "portable_dac",
-      "title": "The AI hack wave is going on - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVZDd1JzYVF5X0FncU4tamJtcUljNExpT2J3LWszdE1zenBMS0tFcVF5RFh5MUx0cnI0ZzdEUFllbXlLNms2TkE5VURuTXZvWkZuV0d0N2JpdWs4b2JSNU1kb2hhSW8wZ3FHZGhGOG9hNVU5bEJZNGwzV1BCUVZ6UlRNbF8xQXctRjRpdVhCT3lpR0xUbVhiNHI2SW9kSEhZZTNzWTNKN3lDQQ?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "The AI hack wave is going on Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-20T10:57:09+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "25c4e5a88ebd",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVZDd1JzYVF5X0FncU4tamJtcUljNExpT2J3LWszdE1zenBMS0tFcVF5RFh5MUx0cnI0ZzdEUFllbXlLNms2TkE5VURuTXZvWkZuV0d0N2JpdWs4b2JSNU1kb2hhSW8wZ3FHZGhGOG9hNVU5bEJZNGwzV1BCUVZ6UlRNbF8xQXctRjRpdVhCT3lpR0xUbVhiNHI2SW9kSEhZZTNzWTNKN3lDQQ?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T10:57:09+00:00",
-          "title": "The AI hack wave is going on - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "39ce4401f23290113e3c872f",
-      "topic": "portable_dac",
-      "title": "SMSL PA400 GaN Amplifier Review - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWdCcEh2ZnM2QXo1V2VQeU1GMGhQUTZyU1MyS2hybkw4M2M0NGU1WHliczZnUUtQUXZVb0o1WHBSVldvcVdDS0lpczVZTUZWN28zTGVqLXRFdFJnVGhtVVljekxlcmJaY2VsYVNJaXRIaG9UYk1ac0NCZUROUmNEMk1mZWtWaVY5Q0dOVjlxaHRnaVdxamtyQzBXaG9VUQ?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "SMSL PA400 GaN Amplifier Review Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-20T11:51:47+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWdCcEh2ZnM2QXo1V2VQeU1GMGhQUTZyU1MyS2hybkw4M2M0NGU1WHliczZnUUtQUXZVb0o1WHBSVldvcVdDS0lpczVZTUZWN28zTGVqLXRFdFJnVGhtVVljekxlcmJaY2VsYVNJaXRIaG9UYk1ac0NCZUROUmNEMk1mZWtWaVY5Q0dOVjlxaHRnaVdxamtyQzBXaG9VUQ?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T11:51:47+00:00",
-          "title": "SMSL PA400 GaN Amplifier Review - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "165ca91e72f34fcae9169883",
-      "topic": "portable_dac",
-      "title": "Firmware improves Eversolo Sound Quality - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXJGUHhRUHNvcFVFdEp1Q2lfUE1aZGtGM0lSOWRNaWpJSTRmNDhiSEp4M19wVlM1eDM0LUpGZXp2b0MteHhXUHZhdmdVSmNwSjlqdnZTWjRkX3o3MW0wcWJMZEVfSUxkUHF6cVN2VV9DYmlYb1lvUzFBNmg4ajdfbUNPRmJWQnFwZ2FrZjhJXzBzaGlpUVphckotYThwS0pHMUliS3Ffdmp5QQ?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "Firmware improves Eversolo Sound Quality Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-20T02:16:19+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "6d24e6b5d898",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXJGUHhRUHNvcFVFdEp1Q2lfUE1aZGtGM0lSOWRNaWpJSTRmNDhiSEp4M19wVlM1eDM0LUpGZXp2b0MteHhXUHZhdmdVSmNwSjlqdnZTWjRkX3o3MW0wcWJMZEVfSUxkUHF6cVN2VV9DYmlYb1lvUzFBNmg4ajdfbUNPRmJWQnFwZ2FrZjhJXzBzaGlpUVphckotYThwS0pHMUliS3Ffdmp5QQ?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T02:16:19+00:00",
-          "title": "Firmware improves Eversolo Sound Quality - Audio Science Review (ASR) Forum"
-        }
-      ]
-    },
-    {
-      "id": "11f5f5785b82dedd01a3edd9",
+      "id": "42947bbe190549b7c6dfbc7c",
       "topic": "wired",
-      "title": "Audio enhancements not working with wired headphones - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmZ2QxZ3hfQXBXdHpYZlFjQkpLVjktRjlGX1daOG54X3BVLV9uNVZFU1p3MUd4TkdOS3k0NG9PaXFkTEZPc1VmeWx0Q3pUR1B5VktHUUlEeWhfNXdPY19GOHBGSHd4Wjg?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Audio enhancements not working with wired headphones OnePlus Community",
-      "published_utc": "2026-12-20T10:51:30+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmZ2QxZ3hfQXBXdHpYZlFjQkpLVjktRjlGX1daOG54X3BVLV9uNVZFU1p3MUd4TkdOS3k0NG9PaXFkTEZPc1VmeWx0Q3pUR1B5VktHUUlEeWhfNXdPY19GOHBGSHd4Wjg?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T10:51:30+00:00",
-          "title": "Audio enhancements not working with wired headphones - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "19089e51610b84310a8b631e",
-      "topic": "tws",
-      "title": "WhatsApp/Instagram/Telegram calls via TWS bug - OxygenOS 16 Regression: Audio Router / Bluetooth SCO - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGTU5GTGllbWdCb2x4NzN0RGVLQnJ6c0tnQWdHQ0tycWxkOUptVkoyNGNIb01jdXY3YURrOW9vVDNzN2tJeEFZcjctSHpfRXRXS2Z0VDYtM3NnNVEwVEpld29SMUNxbnc?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "WhatsApp/Instagram/Telegram calls via TWS bug - OxygenOS 16 Regression: Audio Router / Bluetooth SCO OnePlus Community",
-      "published_utc": "2026-12-19T15:40:57+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGTU5GTGllbWdCb2x4NzN0RGVLQnJ6c0tnQWdHQ0tycWxkOUptVkoyNGNIb01jdXY3YURrOW9vVDNzN2tJeEFZcjctSHpfRXRXS2Z0VDYtM3NnNVEwVEpld29SMUNxbnc?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T15:40:57+00:00",
-          "title": "WhatsApp/Instagram/Telegram calls via TWS bug - OxygenOS 16 Regression: Audio Router / Bluetooth SCO - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "168da1eacbbab9f614b7285c",
-      "topic": "tws",
-      "title": "lost one of my earbuds - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hakZQRzlMOE1uVTI0QndTb3ZLbVMxNmJfV0hqVFJaRjJWXzlSVkszLU5CRXZDX3YzR085ekdLd3BkSEcxV1REdHBxUkZfcFQyMG0zWkpaQlVFYW5zTW1fMFpyMHBlbXM?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "lost one of my earbuds OnePlus Community",
-      "published_utc": "2026-12-19T18:21:49+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hakZQRzlMOE1uVTI0QndTb3ZLbVMxNmJfV0hqVFJaRjJWXzlSVkszLU5CRXZDX3YzR085ekdLd3BkSEcxV1REdHBxUkZfcFQyMG0zWkpaQlVFYW5zTW1fMFpyMHBlbXM?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T18:21:49+00:00",
-          "title": "lost one of my earbuds - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "381dfc685a72a607543850aa",
-      "topic": "tws",
-      "title": "Buds 4 - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IcHJtcVdXVjQyTXBITXJNcF9pTkJ2bnJqbWcyRlpoN0pKdC1NZFJROVF3Mk41Z29oNUJUalMzNTBPZ0FfNjJHZjc0WU1kMVRMVHdPZ1lMY3NYMVR3T1dKRFRxQTMxSjA?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Buds 4 OnePlus Community",
-      "published_utc": "2026-12-20T10:11:20+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IcHJtcVdXVjQyTXBITXJNcF9pTkJ2bnJqbWcyRlpoN0pKdC1NZFJROVF3Mk41Z29oNUJUalMzNTBPZ0FfNjJHZjc0WU1kMVRMVHdPZ1lMY3NYMVR3T1dKRFRxQTMxSjA?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T10:11:20+00:00",
-          "title": "Buds 4 - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "decaa669787c3f87676a615e",
-      "topic": "tws",
-      "title": "Oneplus norrd buds 4 pro auto mode switching - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LdVVHOWlsY3hWcFBrY21aQnd3aXEzR2o1V01aQzlrOTg0T245bFlveHdpM25XMEYtM0pBNWJzYXhITll4UzFEMmxrd3o1TzlmRHA5VGlyS3pHWHVoQ3JsSF80UFBTaTg?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Oneplus norrd buds 4 pro auto mode switching OnePlus Community",
-      "published_utc": "2026-12-19T15:43:36+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LdVVHOWlsY3hWcFBrY21aQnd3aXEzR2o1V01aQzlrOTg0T245bFlveHdpM25XMEYtM0pBNWJzYXhITll4UzFEMmxrd3o1TzlmRHA5VGlyS3pHWHVoQ3JsSF80UFBTaTg?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T15:43:36+00:00",
-          "title": "Oneplus norrd buds 4 pro auto mode switching - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "449b408d92aafb8b99f9a0cc",
-      "topic": "tws",
-      "title": "My one plus 3r not connected vivo mobile - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waTZNWDhEa2lSMm1Pc2RhLS02SGNZdjFmTmhFTFEzRUc2bDE1QjVyV3paWkpQWThCSUZEdk5CNDViOWUwejBkWlV1SDdQMXlsZ2ZqTXczZE83M1VCeWVrWHNCN0lEaWs?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "My one plus 3r not connected vivo mobile OnePlus Community",
-      "published_utc": "2026-12-20T10:23:11+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8waTZNWDhEa2lSMm1Pc2RhLS02SGNZdjFmTmhFTFEzRUc2bDE1QjVyV3paWkpQWThCSUZEdk5CNDViOWUwejBkWlV1SDdQMXlsZ2ZqTXczZE83M1VCeWVrWHNCN0lEaWs?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T10:23:11+00:00",
-          "title": "My one plus 3r not connected vivo mobile - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "6b108a1f800517029b1a1288",
-      "topic": "tws",
-      "title": "Yesterday, I watched a 3.5-hour movie using my OnePlus Nord - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CQk5IVk1feFN0Z1VTaFkxeFpBa0lHUnNZVHRnRVo5NG9VMUhYeGtKeEtPOERQTDU5WG1BRFBtZmVOWENwVk5nS3c1T3pyamZTRExrYXN4ei1EU2o3dHNLaDEtSUNqV2s?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Yesterday, I watched a 3.5-hour movie using my OnePlus Nord OnePlus Community",
-      "published_utc": "2026-12-20T08:53:52+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CQk5IVk1feFN0Z1VTaFkxeFpBa0lHUnNZVHRnRVo5NG9VMUhYeGtKeEtPOERQTDU5WG1BRFBtZmVOWENwVk5nS3c1T3pyamZTRExrYXN4ei1EU2o3dHNLaDEtSUNqV2s?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T08:53:52+00:00",
-          "title": "Yesterday, I watched a 3.5-hour movie using my OnePlus Nord - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "52b9b81fc7e448fea4465d42",
-      "topic": "wired",
-      "title": "Connecting Type-C Wired Earphones to OnePlus Pad 4 - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sblFfOXZhMkZYZ2RLeWo3SzY2ZGNYMGJCNUFEYUZqVnRjcGRQaTZmZGJ1dTVpUXE3TXl3UDFBd2tjcEp5RlJBcnVpUkF3SEZsRnppN21wY05QYnNxVGthTHZBQzN2VUk?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Connecting Type-C Wired Earphones to OnePlus Pad 4 OnePlus Community",
-      "published_utc": "2026-12-19T15:41:50+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sblFfOXZhMkZYZ2RLeWo3SzY2ZGNYMGJCNUFEYUZqVnRjcGRQaTZmZGJ1dTVpUXE3TXl3UDFBd2tjcEp5RlJBcnVpUkF3SEZsRnppN21wY05QYnNxVGthTHZBQzN2VUk?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T15:41:50+00:00",
-          "title": "Connecting Type-C Wired Earphones to OnePlus Pad 4 - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "15770fe498d070bc9162032c",
-      "topic": "tws",
-      "title": "Title: OnePlus Nord 4 – No Service / No Network After Display and Frame Replacement. Need Help! - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42U182eWxfUXU4RmlPbVhLSENqYWJmNUZBelIzSTJuTzY3dE5BZGR6WDJpWW1Wa29lSzRSdi16ZUxQLVRNQ3pvS1FLcTlaRXZOdmU2ZVgwX2FGQWE2X3JKbGp2V0F4NHc?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Title: OnePlus Nord 4 – No Service / No Network After Display and Frame Replacement. Need Help! OnePlus Community",
-      "published_utc": "2026-12-20T03:39:13+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42U182eWxfUXU4RmlPbVhLSENqYWJmNUZBelIzSTJuTzY3dE5BZGR6WDJpWW1Wa29lSzRSdi16ZUxQLVRNQ3pvS1FLcTlaRXZOdmU2ZVgwX2FGQWE2X3JKbGp2V0F4NHc?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T03:39:13+00:00",
-          "title": "Title: OnePlus Nord 4 – No Service / No Network After Display and Frame Replacement. Need Help! - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "9c93be02b4e0d53e9d902e92",
-      "topic": "tws",
-      "title": "Vonr 5g update & 5g network issue - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5eW93eEtDWFhraDVyY1I5ZVpaNGNMa1I4eDMwS2JHV0ltZ3RQMWJudnpZZFVEbXA2d254UUxKLXRWVFhldlhXdVZEZ1Y2Rkg3THN0dnFzNVVpRU51bUkwdWtISnB2XzA?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Vonr 5g update & 5g network issue OnePlus Community",
-      "published_utc": "2026-12-20T06:50:13+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5eW93eEtDWFhraDVyY1I5ZVpaNGNMa1I4eDMwS2JHV0ltZ3RQMWJudnpZZFVEbXA2d254UUxKLXRWVFhldlhXdVZEZ1Y2Rkg3THN0dnFzNVVpRU51bUkwdWtISnB2XzA?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T06:50:13+00:00",
-          "title": "Vonr 5g update & 5g network issue - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "fea27cee96046f9c31b23f3a",
-      "topic": "tws",
-      "title": "After updating my phone, my SIM cards are not working. How c - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qSmhjcm5IRF9ZQjFqTDR2dGVESmc0RjlWTE9Oc285RkphanpqbkllaWlwM1EyaHJFMVNIaGxHRTZCSFVrOXpFZDRfNTBoREdFRlUtYnJVR2VfVmZPUXFySlREcVJaUWM?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "After updating my phone, my SIM cards are not working. How c OnePlus Community",
-      "published_utc": "2026-12-19T20:12:02+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qSmhjcm5IRF9ZQjFqTDR2dGVESmc0RjlWTE9Oc285RkphanpqbkllaWlwM1EyaHJFMVNIaGxHRTZCSFVrOXpFZDRfNTBoREdFRlUtYnJVR2VfVmZPUXFySlREcVJaUWM?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:12:02+00:00",
-          "title": "After updating my phone, my SIM cards are not working. How c - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "6e6aaadef5c00072155f843b",
-      "topic": "tws",
-      "title": "[Pending] Nearby Share Not Working Reliably on OnePlus Pad 4 - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtLWJtcDBLS1JtT1E1aHVSQVhZVHYwd0RDcXRLSE1vdFZ5RFFFY3ZYRjNuSmxwRVJjNTRuWEdqTG55ZHN1OXNFVl9TZmdVa2NDRkxMUzdhZU9QVy00WWd3S3lSM2RVZjg?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "[Pending] Nearby Share Not Working Reliably on OnePlus Pad 4 OnePlus Community",
-      "published_utc": "2026-12-20T01:11:47+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtLWJtcDBLS1JtT1E1aHVSQVhZVHYwd0RDcXRLSE1vdFZ5RFFFY3ZYRjNuSmxwRVJjNTRuWEdqTG55ZHN1OXNFVl9TZmdVa2NDRkxMUzdhZU9QVy00WWd3S3lSM2RVZjg?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T01:11:47+00:00",
-          "title": "[Pending] Nearby Share Not Working Reliably on OnePlus Pad 4 - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "79f44ae61cafef3dab2009ce",
-      "topic": "tws",
-      "title": "Does anyone have issues with the internet and calling With t - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ySHNFbEhyQWVORzlyNFdzWFJKTjZkamFFNE9YVGoweVE2eENDcjcxaXY2dXI0b19BdlF3ZDJYM2gtVzI1dW1jRHlKNUZPTktfbUxWdkNISWN0WVVzQTRodWFZa21pZlE?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Does anyone have issues with the internet and calling With t OnePlus Community",
-      "published_utc": "2026-12-19T20:12:24+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ySHNFbEhyQWVORzlyNFdzWFJKTjZkamFFNE9YVGoweVE2eENDcjcxaXY2dXI0b19BdlF3ZDJYM2gtVzI1dW1jRHlKNUZPTktfbUxWdkNISWN0WVVzQTRodWFZa21pZlE?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:12:24+00:00",
-          "title": "Does anyone have issues with the internet and calling With t - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "1558e4797f9c3df41cfbb062",
-      "topic": "tws",
-      "title": "Oneplus buds pro 2 r - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNzh1SU5WTVJFYk0yTHZGd001c2poZGdZb1JxSG9uMk83dGFqUFQyaElWVi1ybTBocWk4X2VHbG5DZGhsdUNka1hSdGc3ZXBQSTk0eXlrcmxDLUtPOFZ5RDBtWGtiTms?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Oneplus buds pro 2 r OnePlus Community",
-      "published_utc": "2026-12-19T20:42:09+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNzh1SU5WTVJFYk0yTHZGd001c2poZGdZb1JxSG9uMk83dGFqUFQyaElWVi1ybTBocWk4X2VHbG5DZGhsdUNka1hSdGc3ZXBQSTk0eXlrcmxDLUtPOFZ5RDBtWGtiTms?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T20:42:09+00:00",
-          "title": "Oneplus buds pro 2 r - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "d372f1b9ab3825374db2fc57",
-      "topic": "tws",
-      "title": "OnePlus Open (CPH2551) on 17.0.0.100(EX01): Jio SMS fails on 4G and 5G because SMS over IMS never tu - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBucUFIUDd5N1lNbGpKc0lPUGNoVUkxWkZjSEZxejBVY0lQOWc1X1k2dDBXbWt4T1d2cVRLVkVQdkN1WkQ3VEtPdkVJcVJ3T0ZHRVdCM3ZvRjBRWXk1SHVXWUU3ckdJaUU?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "OnePlus Open (CPH2551) on 17.0.0.100(EX01): Jio SMS fails on 4G and 5G because SMS over IMS never tu OnePlus Community",
-      "published_utc": "2026-12-20T11:52:13+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBucUFIUDd5N1lNbGpKc0lPUGNoVUkxWkZjSEZxejBVY0lQOWc1X1k2dDBXbWt4T1d2cVRLVkVQdkN1WkQ3VEtPdkVJcVJ3T0ZHRVdCM3ZvRjBRWXk1SHVXWUU3ckdJaUU?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T11:52:13+00:00",
-          "title": "OnePlus Open (CPH2551) on 17.0.0.100(EX01): Jio SMS fails on 4G and 5G because SMS over IMS never tu - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "cc36f82ba592ad1f70fb8456",
-      "topic": "wired",
-      "title": "FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! - Thread Gallery - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUGNYSUJLZ1RuaXZkbnZaLXE5T2lDNUh4MjlFOW9ISVVwUmU3bk1qRlhrckl6VlBzNFoyVlJVMURkTVNrWmQ4bzh2dF9xM0NOak5PUkdKaFJhS2NQSzZwd1hCMG9FUHJrbkkxZ2tjU2N0Z0ZYMmMyLUJLRVhtbkRsSWN6R0dGTUhuRDI2U2NWOXJDODhXX3lEUzk3Z2pLa19POWktRklEWWlERVJHYWNIdnZaNnNmaU84NWtpQ3JmTjE?oc=5",
+      "title": "A Noble Affair - New IEMS In Stock Now @HeadAmp - Thread Gallery - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUVwUm5nUnFLRjBOMFhHVmJtd19vZVZwbFpmM01DTUZ0M0xqdzZydGpUZFFHb0l5Uk5RcXVIV1NJR2xxNmZqWUpWdm9wYnlqMHoyV1ZGOWFHblBabFBabDVJejV6eTM0WHQzb3Y3cm1CUjNJWF83QWMwMVd0SExHWjhLTUxSeFBZbEVUenpZNzc1eV9N?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! - Thread Gallery Head-Fi.org",
-      "published_utc": "2026-12-20T10:42:42+00:00",
-      "date_jst": "2026-12-20",
+      "description": "A Noble Affair - New IEMS In Stock Now @HeadAmp - Thread Gallery Head-Fi.org",
+      "published_utc": "2026-12-20T18:08:34+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUGNYSUJLZ1RuaXZkbnZaLXE5T2lDNUh4MjlFOW9ISVVwUmU3bk1qRlhrckl6VlBzNFoyVlJVMURkTVNrWmQ4bzh2dF9xM0NOak5PUkdKaFJhS2NQSzZwd1hCMG9FUHJrbkkxZ2tjU2N0Z0ZYMmMyLUJLRVhtbkRsSWN6R0dGTUhuRDI2U2NWOXJDODhXX3lEUzk3Z2pLa19POWktRklEWWlERVJHYWNIdnZaNnNmaU84NWtpQ3JmTjE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUVwUm5nUnFLRjBOMFhHVmJtd19vZVZwbFpmM01DTUZ0M0xqdzZydGpUZFFHb0l5Uk5RcXVIV1NJR2xxNmZqWUpWdm9wYnlqMHoyV1ZGOWFHblBabFBabDVJejV6eTM0WHQzb3Y3cm1CUjNJWF83QWMwMVd0SExHWjhLTUxSeFBZbEVUenpZNzc1eV9N?oc=5",
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T10:42:42+00:00",
-          "title": "FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! - Thread Gallery - Head-Fi.org"
+          "published_utc": "2026-12-20T18:08:34+00:00",
+          "title": "A Noble Affair - New IEMS In Stock Now @HeadAmp - Thread Gallery - Head-Fi.org"
         }
       ]
     },
     {
-      "id": "2e30e4428af901efd86f178b",
-      "topic": "wired",
-      "title": "Headphone jack is not working - samsung.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFRpQURrZThTaHV2OHd3ZFlmc2tNczBlQjU5c1owMFNldi10Ml82czlLMHM4X3lDMVpuQlVna1h6LVB4M0Z6MUVxdTRXWU9rTUFQWm5jSl9GMUVPUHBoUW5GSmFEUzdiZTIwZGxXR3N3QTlKcE1EWlh6VjFfR2F4RE9KRDF4MHY1dzhEZE9MdVdVOWRUd0VJdE1Vb0JFZw?oc=5",
-      "source": "Samsung Audio",
-      "publisher": "samsung.com",
-      "description": "Headphone jack is not working samsung.com",
-      "published_utc": "2026-12-20T03:10:15+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRFRpQURrZThTaHV2OHd3ZFlmc2tNczBlQjU5c1owMFNldi10Ml82czlLMHM4X3lDMVpuQlVna1h6LVB4M0Z6MUVxdTRXWU9rTUFQWm5jSl9GMUVPUHBoUW5GSmFEUzdiZTIwZGxXR3N3QTlKcE1EWlh6VjFfR2F4RE9KRDF4MHY1dzhEZE9MdVdVOWRUd0VJdE1Vb0JFZw?oc=5",
-          "source": "Samsung Audio",
-          "publisher": "samsung.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T03:10:15+00:00",
-          "title": "Headphone jack is not working - samsung.com"
-        }
-      ]
-    },
-    {
-      "id": "ea3a1f4732074f1774327ff2",
-      "topic": "wired",
-      "title": "Samsung Type C headphone - samsung.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQkhpNjM2Z1htSkxxa1lpR1MwSFFNWVFvLThyNGFiM1BUSjNHbUVrQVRnbm0wWWFRRkctQW01UVFKV1REeHRBVjNGaFJGd2h2ZUtrMnQwdzFjSElsdERpYW8zN1JtYU9fUEJvQjNKQ0wwdW9rWm1DY1VEMHRtbmJ4aUxabG9JTzNyLU9MdWNsX2UtcWxwTWZZNzJuZXBLeWQyV3VmVXNjdFY?oc=5",
-      "source": "Samsung Audio",
-      "publisher": "samsung.com",
-      "description": "Samsung Type C headphone samsung.com",
-      "published_utc": "2026-12-20T01:13:29+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQkhpNjM2Z1htSkxxa1lpR1MwSFFNWVFvLThyNGFiM1BUSjNHbUVrQVRnbm0wWWFRRkctQW01UVFKV1REeHRBVjNGaFJGd2h2ZUtrMnQwdzFjSElsdERpYW8zN1JtYU9fUEJvQjNKQ0wwdW9rWm1DY1VEMHRtbmJ4aUxabG9JTzNyLU9MdWNsX2UtcWxwTWZZNzJuZXBLeWQyV3VmVXNjdFY?oc=5",
-          "source": "Samsung Audio",
-          "publisher": "samsung.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T01:13:29+00:00",
-          "title": "Samsung Type C headphone - samsung.com"
-        }
-      ]
-    },
-    {
-      "id": "1b14f015532691d88f82b64f",
-      "topic": "tws",
-      "title": "Galaxy buds2 pro - samsung.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkJpTmlnNDZVMC1NVXJnQmtzR21neWxJa3ZWbjlnbi1BRmlMMFJBU2FDYmc5N1RXNElObEZZLTNlRFdBbmxtcTk0MjBJLUdNODB2dWljWXRCUzNuWHl4SEpWeGcyVU5SaG5oSHFHbGc3eklHcUpJcUNkVEotR3g0eDBTVzJDN1VSQ2dRd2ZBQWhhS2ktcjFnbm43Xy1Ed2gycFE?oc=5",
-      "source": "Samsung Audio",
-      "publisher": "samsung.com",
-      "description": "Galaxy buds2 pro samsung.com",
-      "published_utc": "2026-12-20T02:37:26+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQkJpTmlnNDZVMC1NVXJnQmtzR21neWxJa3ZWbjlnbi1BRmlMMFJBU2FDYmc5N1RXNElObEZZLTNlRFdBbmxtcTk0MjBJLUdNODB2dWljWXRCUzNuWHl4SEpWeGcyVU5SaG5oSHFHbGc3eklHcUpJcUNkVEotR3g0eDBTVzJDN1VSQ2dRd2ZBQWhhS2ktcjFnbm43Xy1Ed2gycFE?oc=5",
-          "source": "Samsung Audio",
-          "publisher": "samsung.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T02:37:26+00:00",
-          "title": "Galaxy buds2 pro - samsung.com"
-        }
-      ]
-    },
-    {
-      "id": "f14645f698dec8f95621b41b",
-      "topic": "wired",
-      "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVRSLXJsc2VlcmNFVDRpdWhNVUtQODVyNWgwOFZTQ2Y3UUJLSzlOS3ZJTW8xTTR1aEVERUZhY1dZczRNR0FrNkpjbUNkNjFtQzYwdEZmWjNWYXF1X3lQQnl2RHl3SWpjbndYQkIyVTYwRWJpaUM3S3FrcGpXRXF1cjZrMA?oc=5",
-      "source": "Samsung Audio",
-      "publisher": "samsung.com",
-      "description": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound samsung.com",
-      "published_utc": "2026-12-19T23:31:29+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVRSLXJsc2VlcmNFVDRpdWhNVUtQODVyNWgwOFZTQ2Y3UUJLSzlOS3ZJTW8xTTR1aEVERUZhY1dZczRNR0FrNkpjbUNkNjFtQzYwdEZmWjNWYXF1X3lQQnl2RHl3SWpjbndYQkIyVTYwRWJpaUM3S3FrcGpXRXF1cjZrMA?oc=5",
-          "source": "Samsung Audio",
-          "publisher": "samsung.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T23:31:29+00:00",
-          "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com"
-        }
-      ]
-    },
-    {
-      "id": "d359e3b673c481c90d2073cc",
+      "id": "d56714d230c9223d7e4389c2",
       "topic": "wired",
       "title": "ラグジュアリー・オーディオの理想を求めて。角田郁雄氏、DEVIALET「ASTRA Opera de Paris」の2台目を導入！",
-      "url": "http://www.phileweb.com/review/article/202612/21/6788.html",
+      "url": "https://www.phileweb.com/review/article/202612/21/6788.html",
       "source": "PHILE WEB",
       "publisher": "PHILE WEB",
       "description": "オーディオ評論家の角田郁雄氏が、このたび、DEVIALETのプリメインアンプ「ASTRA “Opéra de Paris”」の2台目を導入した。シンプルでラグジュアリーなオーディオシステムを追求する角田氏。その導入の背景とたどり着いた音質を語っていただいた。",
-      "published_utc": "2026-12-20T03:05:04+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "source_feed_published",
+      "published_utc": "2026-12-20T21:30:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "http://www.phileweb.com/review/article/202612/21/6788.html",
+          "url": "https://www.phileweb.com/review/article/202612/21/6788.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-20T21:30:00+00:00",
+          "title": "ラグジュアリー・オーディオの理想を求めて。角田郁雄氏、DEVIALET「ASTRA Opera de Paris」の2台目を導入！"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T06:30:00+09:00",
+      "article_modified_raw": "2026-12-21T06:30:00+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "c4076fdaa7a56624205468dd",
+      "topic": "wired",
+      "title": "レコードで育った開発者が作る、デノンのレコードプレーヤー。アナログを“やめなかった”理由と、Bluetooth搭載の狙い",
+      "url": "https://av.watch.impress.co.jp/docs/topic/special/2164354.html",
+      "source": "AV Watch Audio",
+      "publisher": "AV Watch Audio",
+      "description": "“レコードのある生活”を始めたい人が増えている……と書くと、「物心ついた頃からYouTubeや音楽配信があった若者が、モノとして触れられるメディアとしてレコードに興味を持って」という話になる事が多い。だが、実は若者だけではない。中年世代でもレコードに針を落とした経験がない人は多い。",
+      "published_utc": "2026-12-20T23:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://av.watch.impress.co.jp/docs/topic/special/2164354.html",
+          "source": "AV Watch Audio",
+          "publisher": "AV Watch Audio",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-20T23:00:00+00:00",
+          "title": "レコードで育った開発者が作る、デノンのレコードプレーヤー。アナログを“やめなかった”理由と、Bluetooth搭載の狙い"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T08:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "d9d994a0a4f1476fa1e33bd3",
+      "topic": "wired",
+      "title": "ひさご電材、GOURDブランドのRCAラインケーブル「NUMERO 1399R」。3種の無酸素銅導体を混合",
+      "url": "https://www.phileweb.com/news/audio/202612/21/28545.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ひさご電材は、同社のGOURDブランドから、RCAラインケーブル「NUMERO 1399R」を12月21日に発売する。",
+      "published_utc": "2026-12-21T02:20:47+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/21/28545.html",
           "source": "PHILE WEB",
           "publisher": "PHILE WEB",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-20T03:05:04+00:00",
-          "title": "ラグジュアリー・オーディオの理想を求めて。角田郁雄氏、DEVIALET「ASTRA Opera de Paris」の2台目を導入！"
+          "published_utc": "2026-12-21T02:20:47+00:00",
+          "title": "ひさご電材、GOURDブランドのRCAラインケーブル「NUMERO 1399R」。3種の無酸素銅導体を混合"
+        },
+        {
+          "url": "https://www.phileweb.com/news/audio/202612/21/28545.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T02:20:47+00:00",
+          "title": "ひさご電材、GOURDブランドのRCAラインケーブル「NUMERO 1399R」。3種の無酸素銅導体を混合"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T11:20:47+09:00",
+      "article_modified_raw": "2026-12-21T11:20:47+09:00",
+      "enrichment": "article_metadata"
     },
     {
-      "id": "998e53320f720f2894ad7732",
+      "id": "31b1f470718f4509e1c1531f",
+      "topic": "wired",
+      "title": "コンクルージョン、フィリップス製DACに最適化したボード交換式DAコンバーター「D-10VN2」",
+      "url": "https://www.phileweb.com/news/audio/202612/21/28547.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "Conclusion（コンクルージョン）は、DACボード交換式のD/Aコンバーター「Conclusion D-10VN2」のクラウドファンディングをGREEN FUNDINGにて開始した。リターンの配送は2027年9月末を予定している。",
+      "published_utc": "2026-12-21T05:37:47+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/21/28547.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-21T05:37:47+00:00",
+          "title": "コンクルージョン、フィリップス製DACに最適化したボード交換式DAコンバーター「D-10VN2」"
+        },
+        {
+          "url": "https://www.phileweb.com/news/audio/202612/21/28547.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T05:37:47+00:00",
+          "title": "コンクルージョン、フィリップス製DACに最適化したボード交換式DAコンバーター「D-10VN2」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T14:37:47+09:00",
+      "article_modified_raw": "2026-12-21T14:37:47+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "ce596104dd9df58198a41a78",
+      "topic": "wired",
+      "title": "12/21はケンウッド創業80周年。特設ページ公開、記念モデル第2弾のアマチュア無線機は来年春ごろ予約開始",
+      "url": "https://www.phileweb.com/news/d-av/202612/21/66673.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "JVCケンウッドは、KENWOODブランドの源流である有限会社春日無線電機商会の創業から、2026年12月21日で80周年を迎えたことをアナウンス。これに合わせて周年記念サイトをリニューアルし、特設ページ「KENWOOD IDENTITY」を公開した。",
+      "published_utc": "2026-12-21T07:25:58+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/d-av/202612/21/66673.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-21T07:25:58+00:00",
+          "title": "12/21はケンウッド創業80周年。特設ページ公開、記念モデル第2弾のアマチュア無線機は来年春ごろ予約開始"
+        },
+        {
+          "url": "https://www.phileweb.com/news/d-av/202612/21/66673.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T07:25:58+00:00",
+          "title": "12/21はケンウッド創業80周年。特設ページ公開、記念モデル第2弾のアマチュア無線機は来年春ごろ予約開始"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T16:25:58+09:00",
+      "article_modified_raw": "2026-12-21T16:25:58+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "fd0f20b5159c1f07542eb4d1",
       "topic": "tws",
-      "title": "Dual bluetooth audio not working. if both devices paired then not able to play same time both device - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Qi03eEdpaVQwbDdjS2o4UHVsRDlLU3V2VC0yTjN6cWtWcExFRXlzdE9KbEdZdWFDVDlGdnRZX2dJQ0FKLU40YkFqLXlQRjY5cmE1Q3N0NEtQMHNKZEcxQlhtZUxiTFk?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Dual bluetooth audio not working. if both devices paired then not able to play same time both device OnePlus Community",
-      "published_utc": "2026-12-20T12:58:12+00:00",
-      "date_jst": "2026-12-20",
+      "title": "Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch (Update: Another one) - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMl9aZ295bS1WcVc2MnVMajVnQUVYOU54RnlZQU5pY1QxRkFjdnhLQ2lrRTdjMnpkQlV2QVB5OGU0XzRCSkVlQW03eTFhU3hvNzEtMzY3RDJvMHB3N0NLeEhPVmJJYk80a2ZEVG5NWnhzN3BDcHlhX2N6MU5ZZllqb1pBeF96ZHplQVpV?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch (Update: Another one) Android Authority",
+      "published_utc": "2026-12-21T06:30:00+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1449,234 +464,51 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Qi03eEdpaVQwbDdjS2o4UHVsRDlLU3V2VC0yTjN6cWtWcExFRXlzdE9KbEdZdWFDVDlGdnRZX2dJQ0FKLU40YkFqLXlQRjY5cmE1Q3N0NEtQMHNKZEcxQlhtZUxiTFk?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMl9aZ295bS1WcVc2MnVMajVnQUVYOU54RnlZQU5pY1QxRkFjdnhLQ2lrRTdjMnpkQlV2QVB5OGU0XzRCSkVlQW03eTFhU3hvNzEtMzY3RDJvMHB3N0NLeEhPVmJJYk80a2ZEVG5NWnhzN3BDcHlhX2N6MU5ZZllqb1pBeF96ZHplQVpV?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T12:58:12+00:00",
-          "title": "Dual bluetooth audio not working. if both devices paired then not able to play same time both device - OnePlus Community"
+          "published_utc": "2026-12-21T06:30:00+00:00",
+          "title": "Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch (Update: Another one) - Android Authority"
         }
       ]
     },
     {
-      "id": "4c954b32d74a2ee16936d871",
-      "topic": "tws",
-      "title": "Bluetooth audio dropouts with Galaxy Buds2 when phone is in pants pocket (post-major update) - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VT0ZURVFlSHlHVXJZWW11UEZZTmhQUkJVMlg0ZFRHZlZsbGdmbWpBMmowSVJHSGwwRDlHdW9wQTZYbFMtVDhtOGRMSWVlWGFhM0lyUmJtZ3lFTjNlaVcySGFSNXNpNWM?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Bluetooth audio dropouts with Galaxy Buds2 when phone is in pants pocket (post-major update) OnePlus Community",
-      "published_utc": "2026-12-20T09:27:48+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VT0ZURVFlSHlHVXJZWW11UEZZTmhQUkJVMlg0ZFRHZlZsbGdmbWpBMmowSVJHSGwwRDlHdW9wQTZYbFMtVDhtOGRMSWVlWGFhM0lyUmJtZ3lFTjNlaVcySGFSNXNpNWM?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T09:27:48+00:00",
-          "title": "Bluetooth audio dropouts with Galaxy Buds2 when phone is in pants pocket (post-major update) - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "db8e0a368ad1cdc55870b5e1",
-      "topic": "tws",
-      "title": "Spatial Audio: - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xSWkwd0pGMUxBWUhQNTRha0Z5ZTFsNE5vS2V4WTAtbWMweDVpdnVvYWtmVVJCUzZsUVpqbHFkWm1pNUlIZFhQOVozOWhQU3ItaHRodi1yTXhNOVZSOEE2dmlCcEUwNDQ?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Spatial Audio: OnePlus Community",
-      "published_utc": "2026-12-20T13:39:15+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xSWkwd0pGMUxBWUhQNTRha0Z5ZTFsNE5vS2V4WTAtbWMweDVpdnVvYWtmVVJCUzZsUVpqbHFkWm1pNUlIZFhQOVozOWhQU3ItaHRodi1yTXhNOVZSOEE2dmlCcEUwNDQ?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T13:39:15+00:00",
-          "title": "Spatial Audio: - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "0d875f7619149ddcccfe3bbc",
-      "topic": "tws",
-      "title": "Unable to send any file with bluetoothHi from last few days - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMmxlNURZRC12M0tCYUJiaGV1c0lzaVc2UFE0VndPajdKV0ljRXRCTHhwdjZnQnMxQmY0Z3VxWWxsWUtyWmhqdXIyaFRjNE5ZRkNSYXZBQ1lpYXM3bUtSa2JiclllZUU?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Unable to send any file with bluetoothHi from last few days OnePlus Community",
-      "published_utc": "2026-12-20T12:57:51+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pMmxlNURZRC12M0tCYUJiaGV1c0lzaVc2UFE0VndPajdKV0ljRXRCTHhwdjZnQnMxQmY0Z3VxWWxsWUtyWmhqdXIyaFRjNE5ZRkNSYXZBQ1lpYXM3bUtSa2JiclllZUU?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T12:57:51+00:00",
-          "title": "Unable to send any file with bluetoothHi from last few days - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "f937f9cb4ed2b6759fce1ed0",
-      "topic": "tws",
-      "title": "Oneplus buds pro 3? - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93YjAyU1BvclhseFo4LUxlVjFXRVRBNUpvRC1RRXJ2bVZnSWZvQ0l2bVc2U1JwMGhwSE5NeUxlM3NTcnprZmdPc1N2cGlWWC1BWW5zS3BERy1SM1ZXTEtIeFZQSUVYOWM?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Oneplus buds pro 3? OnePlus Community",
-      "published_utc": "2026-12-20T11:54:04+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93YjAyU1BvclhseFo4LUxlVjFXRVRBNUpvRC1RRXJ2bVZnSWZvQ0l2bVc2U1JwMGhwSE5NeUxlM3NTcnprZmdPc1N2cGlWWC1BWW5zS3BERy1SM1ZXTEtIeFZQSUVYOWM?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T11:54:04+00:00",
-          "title": "Oneplus buds pro 3? - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "1d953d564d6e6ca7f8f89883",
-      "topic": "tws",
-      "title": "Switching 5g to 4g automatically after updating - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGRV9KMnFxbFF6aDFmSTJhSVpEbDhDdWVab2swN2R3VVZJcWhwa096UWpVanlQN25YU0lSQlYtdFplalFRakE5RlBaZ2tYRTlMUEdlZnA0cVNyY1MxVTFjbmN5dHluY1U?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Switching 5g to 4g automatically after updating OnePlus Community",
-      "published_utc": "2026-12-20T10:58:45+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGRV9KMnFxbFF6aDFmSTJhSVpEbDhDdWVab2swN2R3VVZJcWhwa096UWpVanlQN25YU0lSQlYtdFplalFRakE5RlBaZ2tYRTlMUEdlZnA0cVNyY1MxVTFjbmN5dHluY1U?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T10:58:45+00:00",
-          "title": "Switching 5g to 4g automatically after updating - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "34f63a95d8200c84779b774d",
-      "topic": "tws",
-      "title": "after update my phone airtel both sim card showing no networ - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jNnRSYTM5SlVnYXROQXp3NWVxaUszZ0tTZVg0Rzg0RzhldDNpWENScUx3YzR2UTJ2eVZkUUhhYklQa3NNaTYtdzZkY3RiNXB2dDZqb3JqMUxWMDR3UzFVY0ctbkR3MHM?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "after update my phone airtel both sim card showing no networ OnePlus Community",
-      "published_utc": "2026-12-20T11:58:32+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jNnRSYTM5SlVnYXROQXp3NWVxaUszZ0tTZVg0Rzg0RzhldDNpWENScUx3YzR2UTJ2eVZkUUhhYklQa3NNaTYtdzZkY3RiNXB2dDZqb3JqMUxWMDR3UzFVY0ctbkR3MHM?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T11:58:32+00:00",
-          "title": "after update my phone airtel both sim card showing no networ - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "2014c3a5cdf3607ea56afd06",
-      "topic": "tws",
-      "title": "Issue with 5g network after the update - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fYVZhUEd0OUJyWG1aUDJHUlJQTkVkb0ZzSFBHXzNZbkJtT1BKamlTNjlfNG9HbW1KZWYyd3lERUJmeUs3dkU1WDloV1VmX1JranFLUVpqTDZHWW82S056dS1vUkNvbGc?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Issue with 5g network after the update OnePlus Community",
-      "published_utc": "2026-12-20T13:08:55+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fYVZhUEd0OUJyWG1aUDJHUlJQTkVkb0ZzSFBHXzNZbkJtT1BKamlTNjlfNG9HbW1KZWYyd3lERUJmeUs3dkU1WDloV1VmX1JranFLUVpqTDZHWW82S056dS1vUkNvbGc?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T13:08:55+00:00",
-          "title": "Issue with 5g network after the update - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "3cb7d32fabf01dbe2ea6b6ae",
+      "id": "b296056b2d24b50034126893",
       "topic": "portable_dac",
-      "title": "The AI hack wave is going on - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTl2WVd2SWMwcDR5SHNqUUtRNDJQN2Izd2M0TkhIeXM3bENJeXl6RkFfb3hRdzZVSFhHYVlwUDNySTByZlF1aGVmQWhCUGUzQWFNUjdGRV9sRXduaDR1M1UybWdqRkt4Q0lvSWlYMGpfT2xGVFJxQ1BRdU5Qb0JaUi1LVHE5SFpub3RDVHhOZUJ2UzdsSHFjQVpR?oc=5",
+      "title": "Want to know how Jcally jm98max and jm98max2 are - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaEZIVE55SHBITWYxN0JqZ1lWbVpRWEVNMG9CaXg5bUhYbWJhVExzd2E1Z2VWMzVQNlRoNkVRLWZTYmNfeHl4T2ppbmhJMnB6dWdJV1VUc1F0UEplUFN1XzQxaVhMYnB5OTdiXzRncUpFaUZVYlNBbVQ0UV9SOVRZLUVjMzBscXNHU0NBQkF6LVZtMmZBdnZDalUxTERmMnVmeHZLNloxV1hWd0NaN1FGMDJqMW4?oc=5",
       "source": "Audio Science Review",
       "publisher": "Audio Science Review (ASR) Forum",
-      "description": "The AI hack wave is going on Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-20T10:57:09+00:00",
-      "date_jst": "2026-12-20",
+      "description": "Want to know how Jcally jm98max and jm98max2 are Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-20T21:50:56+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "25c4e5a88ebd",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTl2WVd2SWMwcDR5SHNqUUtRNDJQN2Izd2M0TkhIeXM3bENJeXl6RkFfb3hRdzZVSFhHYVlwUDNySTByZlF1aGVmQWhCUGUzQWFNUjdGRV9sRXduaDR1M1UybWdqRkt4Q0lvSWlYMGpfT2xGVFJxQ1BRdU5Qb0JaUi1LVHE5SFpub3RDVHhOZUJ2UzdsSHFjQVpR?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaEZIVE55SHBITWYxN0JqZ1lWbVpRWEVNMG9CaXg5bUhYbWJhVExzd2E1Z2VWMzVQNlRoNkVRLWZTYmNfeHl4T2ppbmhJMnB6dWdJV1VUc1F0UEplUFN1XzQxaVhMYnB5OTdiXzRncUpFaUZVYlNBbVQ0UV9SOVRZLUVjMzBscXNHU0NBQkF6LVZtMmZBdnZDalUxTERmMnVmeHZLNloxV1hWd0NaN1FGMDJqMW4?oc=5",
           "source": "Audio Science Review",
           "publisher": "Audio Science Review (ASR) Forum",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T10:57:09+00:00",
-          "title": "The AI hack wave is going on - Audio Science Review (ASR) Forum"
+          "published_utc": "2026-12-20T21:50:56+00:00",
+          "title": "Want to know how Jcally jm98max and jm98max2 are - Audio Science Review (ASR) Forum"
         }
       ]
     },
     {
-      "id": "658ea3b362c06eeb3e608edb",
+      "id": "1b4c2b102f46a38eeaf1d45f",
       "topic": "portable_dac",
-      "title": "surjray - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JS1h1R0laaHBzbDB3aUo0NTJ0enhxR0VZeVFMOVRCNU5uWGpzMFNiVENWakhGUWtRdW5jU0wyMkN1LWhoMXEzcjZoLU1PY1JjazQxbDNYSzlnbTZCVkRLTUZocld5NGUxc1dONEVBazRBRFhKMEhNZFhtbm1qUQ?oc=5",
+      "title": "Ariana Grande – petal – Review of the album – Digital stereo vs Flower Filled Crystal Clear vinyl record vs Dolby Atmos mix nominated in the Immersive - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOa2dUUVBZSkdHSVlpajJHTmg3UG5BbnNQQ2FhU1hmTUJhbkg3eGlEZlJBci1rRDE2emtjZEVCZFJUQTd6M1M4Z1Y4cnVTZlY5M29aNXVMSlBqT1V0alN1b3VqckRPcERxdTNlY0QwT1hmM1hnRWpKeVEzR2p0X0RTTUFRRF9tUklqd1RUWnlNeE13Um5GeDR1TU5hNG1RWW10SmF4QXdVYmh2RkdJQUJfWGJGd2MyR1Q1YUFKU0RlZlEta2ZRVVp5VWx5aFBidXU1MkdWbGc1ZTV4WVZwMkRtVVpsYW9faEZUSnBfMjgzYjc4MURUaTV6N3FDMDFqY1pQa1VrQXROZzF1WGd2ZFVIcy1kV3BLSTU1QjBrTXEyNXllOWgyMlBzbW5tUzZ0cjBJV2h3QWdxSU90bFdtd3F1cmt3TE94eWVzV2dRYWY3RTdvaEd0ZDY0Qk02WWg?oc=5",
       "source": "Audio Science Review",
       "publisher": "Audio Science Review (ASR) Forum",
-      "description": "surjray Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-20T05:28:48+00:00",
-      "date_jst": "2026-12-20",
+      "description": "Ariana Grande – petal – Review of the album – Digital stereo vs Flower Filled Crystal Clear vinyl record vs Dolby Atmos mix nominated in the Immersive Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-20T21:37:35+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1684,52 +516,51 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JS1h1R0laaHBzbDB3aUo0NTJ0enhxR0VZeVFMOVRCNU5uWGpzMFNiVENWakhGUWtRdW5jU0wyMkN1LWhoMXEzcjZoLU1PY1JjazQxbDNYSzlnbTZCVkRLTUZocld5NGUxc1dONEVBazRBRFhKMEhNZFhtbm1qUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOa2dUUVBZSkdHSVlpajJHTmg3UG5BbnNQQ2FhU1hmTUJhbkg3eGlEZlJBci1rRDE2emtjZEVCZFJUQTd6M1M4Z1Y4cnVTZlY5M29aNXVMSlBqT1V0alN1b3VqckRPcERxdTNlY0QwT1hmM1hnRWpKeVEzR2p0X0RTTUFRRF9tUklqd1RUWnlNeE13Um5GeDR1TU5hNG1RWW10SmF4QXdVYmh2RkdJQUJfWGJGd2MyR1Q1YUFKU0RlZlEta2ZRVVp5VWx5aFBidXU1MkdWbGc1ZTV4WVZwMkRtVVpsYW9faEZUSnBfMjgzYjc4MURUaTV6N3FDMDFqY1pQa1VrQXROZzF1WGd2ZFVIcy1kV3BLSTU1QjBrTXEyNXllOWgyMlBzbW5tUzZ0cjBJV2h3QWdxSU90bFdtd3F1cmt3TE94eWVzV2dRYWY3RTdvaEd0ZDY0Qk02WWg?oc=5",
           "source": "Audio Science Review",
           "publisher": "Audio Science Review (ASR) Forum",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T05:28:48+00:00",
-          "title": "surjray - Audio Science Review (ASR) Forum"
+          "published_utc": "2026-12-20T21:37:35+00:00",
+          "title": "Ariana Grande – petal – Review of the album – Digital stereo vs Flower Filled Crystal Clear vinyl record vs Dolby Atmos mix nominated in the Immersive - Audio Science Review (ASR) Forum"
         }
       ]
     },
     {
-      "id": "ee78688c0992ef6e7890b332",
-      "topic": "portable_dac",
-      "title": "Firmware improves Eversolo Sound Quality - Audio Science Review (ASR) Forum",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMVZZWW5WcElHcTlaYnBvdG15aTlPNm9VbEdlbXN6Q29OelBqUGEybVhPdlhYbXRYcHY2eWtJYk1LblVrNUF4VTZZR09vVC1NWGd3ckVKQ0N0U2dFcnVIZkJPTHotZjMzV0h0QjhEUVRJTFNpcDJrV1BZaWIzVVJBdDB1QjA0MUgtRW9hTkszOU5wWWgyWlJ2bHJFT0JhLXZpamlMaEV4UHlJVkRaTldtcEw2WWZXMFpzWHc?oc=5",
-      "source": "Audio Science Review",
-      "publisher": "Audio Science Review (ASR) Forum",
-      "description": "Firmware improves Eversolo Sound Quality Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-20T02:16:19+00:00",
-      "date_jst": "2026-12-20",
+      "id": "50307eaf233ff9ab052a3eb9",
+      "topic": "tws",
+      "title": "Unboxing JBL's new flagship TWS that's bringing in the future of audio technology, the JBL Live Beam 3! Follow the link... - JBL",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNOUFiRHNueGFIeXpYLWxUUXkwT0RtN3M3b2UzYkJPVXBUZDhLVkhKemgyY3o0TVJmRGxhaVpFMFFSRU80dFE2UEpGb2xPVnp4dzhCRUNRanRJRXl3ZmNBbDBfdHprN1NyUGdOUnVTYnloNDUyR25ZQWU1Q2RQYWhlLWFjR2l1X0dYVnZ2YzNla1lHR1Y4dWlvai1uSmRtMWYxZGliUlUyWlRQRGFQZ0NSUTFFMVpmbldxYkhMeXQxRmdBS0wyd0o3a0ZlNzA3Sk9mY1lCd3ZKUzZWZ0NENUFMV2oyZWRmQ1YxTmtoYU5RbGhyTHZhZnJpdDNJU01NNjlFdVZ0NDd6NHBGRE1Lc2pTQmIxN1hVWFVPTkh1RF9FNEV4U0lhVTM5VmRGdldXQmc3djdpUkVxOFZGbE5xTGpaRDVYclpfcXh5M0ZJOVM2ZXBzNkRT?oc=5",
+      "source": "JBL",
+      "publisher": "JBL",
+      "description": "Unboxing JBL's new flagship TWS that's bringing in the future of audio technology, the JBL Live Beam 3! Follow the link... JBL",
+      "published_utc": "2026-12-20T15:27:03+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "6d24e6b5d898",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMVZZWW5WcElHcTlaYnBvdG15aTlPNm9VbEdlbXN6Q29OelBqUGEybVhPdlhYbXRYcHY2eWtJYk1LblVrNUF4VTZZR09vVC1NWGd3ckVKQ0N0U2dFcnVIZkJPTHotZjMzV0h0QjhEUVRJTFNpcDJrV1BZaWIzVVJBdDB1QjA0MUgtRW9hTkszOU5wWWgyWlJ2bHJFT0JhLXZpamlMaEV4UHlJVkRaTldtcEw2WWZXMFpzWHc?oc=5",
-          "source": "Audio Science Review",
-          "publisher": "Audio Science Review (ASR) Forum",
+          "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNOUFiRHNueGFIeXpYLWxUUXkwT0RtN3M3b2UzYkJPVXBUZDhLVkhKemgyY3o0TVJmRGxhaVpFMFFSRU80dFE2UEpGb2xPVnp4dzhCRUNRanRJRXl3ZmNBbDBfdHprN1NyUGdOUnVTYnloNDUyR25ZQWU1Q2RQYWhlLWFjR2l1X0dYVnZ2YzNla1lHR1Y4dWlvai1uSmRtMWYxZGliUlUyWlRQRGFQZ0NSUTFFMVpmbldxYkhMeXQxRmdBS0wyd0o3a0ZlNzA3Sk9mY1lCd3ZKUzZWZ0NENUFMV2oyZWRmQ1YxTmtoYU5RbGhyTHZhZnJpdDNJU01NNjlFdVZ0NDd6NHBGRE1Lc2pTQmIxN1hVWFVPTkh1RF9FNEV4U0lhVTM5VmRGdldXQmc3djdpUkVxOFZGbE5xTGpaRDVYclpfcXh5M0ZJOVM2ZXBzNkRT?oc=5",
+          "source": "JBL",
+          "publisher": "JBL",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T02:16:19+00:00",
-          "title": "Firmware improves Eversolo Sound Quality - Audio Science Review (ASR) Forum"
+          "published_utc": "2026-12-20T15:27:03+00:00",
+          "title": "Unboxing JBL's new flagship TWS that's bringing in the future of audio technology, the JBL Live Beam 3! Follow the link... - JBL"
         }
       ]
     },
     {
-      "id": "261abb5de2770502bc0aeba2",
+      "id": "179a6414c966cfedfa2c04bb",
       "topic": "tws",
-      "title": "Issues with One plus Nord buds 4 - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdFlEeWIwck1lNUdtTi1NT0xMeGRWVVgtZ2lzaFQwS25iM05MOVJRRVJBOWVyUGsxMHE2NEpUd0hLSkJvUG9POHlVOGVtU0lUTUZWMllDWGdrNllNUkdCcU5JaE84UVE?oc=5",
+      "title": "Oneplus Buds 4 Battery Issue - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWmlEeWE1UjJGM3R4NW05YS1CWms1U3A3eEI4ZHZzWEFNdjFwaFl0RXdXVFFnS1k3djE4dVlxVjNfbUVtdVdrTUU1Y2VxZUl0aUtSR3dfZGduQ3d3a0N5ZExqa05wT3c?oc=5",
       "source": "OnePlus Audio",
       "publisher": "OnePlus Community",
-      "description": "Issues with One plus Nord buds 4 OnePlus Community",
-      "published_utc": "2026-12-20T11:51:44+00:00",
-      "date_jst": "2026-12-20",
+      "description": "Oneplus Buds 4 Battery Issue OnePlus Community",
+      "published_utc": "2026-12-21T03:50:10+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1737,25 +568,25 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdFlEeWIwck1lNUdtTi1NT0xMeGRWVVgtZ2lzaFQwS25iM05MOVJRRVJBOWVyUGsxMHE2NEpUd0hLSkJvUG9POHlVOGVtU0lUTUZWMllDWGdrNllNUkdCcU5JaE84UVE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWmlEeWE1UjJGM3R4NW05YS1CWms1U3A3eEI4ZHZzWEFNdjFwaFl0RXdXVFFnS1k3djE4dVlxVjNfbUVtdVdrTUU1Y2VxZUl0aUtSR3dfZGduQ3d3a0N5ZExqa05wT3c?oc=5",
           "source": "OnePlus Audio",
           "publisher": "OnePlus Community",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T11:51:44+00:00",
-          "title": "Issues with One plus Nord buds 4 - OnePlus Community"
+          "published_utc": "2026-12-21T03:50:10+00:00",
+          "title": "Oneplus Buds 4 Battery Issue - OnePlus Community"
         }
       ]
     },
     {
-      "id": "6e626f2afa33bef986fb06af",
+      "id": "43f5461f4dbf9cb8ce7a89cd",
       "topic": "tws",
-      "title": "OnePlus Buds 4 Charging Case Spare Unavailable for 4 Months – Need an Urgent Resolution - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZMzI5c3lRakR5V2pfSjRfeWh3UE1JVTZ2TVJETmR6M29nT1NOU0NHenVRUTczSXFqcnlCZm1KWDBWMEhvTmt6UnZCRkxSck9kUGlZOW82Sy1TSTFaQXNDZGZkZnR6dE0?oc=5",
+      "title": "K1775099717714 - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oWkRmeVN2X0JCbV9nSFQ1M1k1UUxpZWYxSGFpSVJPV3BFaDlPdjh1ZFF0REdURnlZUXBUNzgxaEM1VVdqUFp0aGlCNEFTUUlQU3h2MTRzZV81VG5mdjE0ZDJEU2w?oc=5",
       "source": "OnePlus Audio",
       "publisher": "OnePlus Community",
-      "description": "OnePlus Buds 4 Charging Case Spare Unavailable for 4 Months – Need an Urgent Resolution OnePlus Community",
-      "published_utc": "2026-12-20T07:43:10+00:00",
-      "date_jst": "2026-12-20",
+      "description": "K1775099717714 OnePlus Community",
+      "published_utc": "2026-12-20T21:15:54+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
@@ -1763,297 +594,234 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZMzI5c3lRakR5V2pfSjRfeWh3UE1JVTZ2TVJETmR6M29nT1NOU0NHenVRUTczSXFqcnlCZm1KWDBWMEhvTmt6UnZCRkxSck9kUGlZOW82Sy1TSTFaQXNDZGZkZnR6dE0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oWkRmeVN2X0JCbV9nSFQ1M1k1UUxpZWYxSGFpSVJPV3BFaDlPdjh1ZFF0REdURnlZUXBUNzgxaEM1VVdqUFp0aGlCNEFTUUlQU3h2MTRzZV81VG5mdjE0ZDJEU2w?oc=5",
           "source": "OnePlus Audio",
           "publisher": "OnePlus Community",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T07:43:10+00:00",
-          "title": "OnePlus Buds 4 Charging Case Spare Unavailable for 4 Months – Need an Urgent Resolution - OnePlus Community"
+          "published_utc": "2026-12-20T21:15:54+00:00",
+          "title": "K1775099717714 - OnePlus Community"
         }
       ]
     },
     {
-      "id": "ce01b72339b6eb5707428981",
+      "id": "eef4cf653540acf2bd6c1b49",
       "topic": "tws",
-      "title": "OnePlus Buds Pro 3 – ANC Automatically Turns On When Removing One Earbud - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oTTNWVU1zam1fbllFNUdUWU1kOFQ4VnE0eG9fRlFoSHpSdnZLVFluNTdSdWR2elFUV203cnlPTGtFeG9PTE9PS0UzZGN0WjByd21kdFBjTEhvRExCakNBbVp2ZTlLenM?oc=5",
+      "title": "Sim card services stopped after updating - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yWXdPRkI1ZVV1VHRpZUVzbnlrNDRqSGtCWmtOT2dtNlFwRUdqbjFFUzRJMTRiOTZfM0hmX3NJYzZlR2xFWkpvNVBxbmIyUjZWNk5qSU5NSmtwdV9sRWFaMHo4Nm1MVTQ?oc=5",
       "source": "OnePlus Audio",
       "publisher": "OnePlus Community",
-      "description": "OnePlus Buds Pro 3 – ANC Automatically Turns On When Removing One Earbud OnePlus Community",
-      "published_utc": "2026-12-20T10:22:42+00:00",
-      "date_jst": "2026-12-20",
+      "description": "Sim card services stopped after updating OnePlus Community",
+      "published_utc": "2026-12-20T20:11:40+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yWXdPRkI1ZVV1VHRpZUVzbnlrNDRqSGtCWmtOT2dtNlFwRUdqbjFFUzRJMTRiOTZfM0hmX3NJYzZlR2xFWkpvNVBxbmIyUjZWNk5qSU5NSmtwdV9sRWFaMHo4Nm1MVTQ?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T20:11:40+00:00",
+          "title": "Sim card services stopped after updating - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "a30f2caa7c18ee6bbab09f1e",
+      "topic": "tws",
+      "title": "D1796406516530 - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uXzBaZV85dHlSQXFNWUJ1V3NuRkZMYWtYRHFjY3o4Y0lhaUxqckdYYml0clRpc2tuTUxuQjM0b3lONDhxSTRBQ21Nb202NWZaSWNHOFRlWlBWR3NBVHpmWE1sYS0?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "D1796406516530 OnePlus Community",
+      "published_utc": "2026-12-20T20:10:37+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uXzBaZV85dHlSQXFNWUJ1V3NuRkZMYWtYRHFjY3o4Y0lhaUxqckdYYml0clRpc2tuTUxuQjM0b3lONDhxSTRBQ21Nb202NWZaSWNHOFRlWlBWR3NBVHpmWE1sYS0?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T20:10:37+00:00",
+          "title": "D1796406516530 - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "be2a0fecf1c5d7bae485f4a9",
+      "topic": "tws",
+      "title": "Replacement Batteries - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NR0ZLZUpaR3JwSkhLYUZzNjkxWHhFUVNkRHJCdlFWM3hxak1qOXhJcHZjMlI3TDM0cmJhUjB4S1dPX2NzdWFYekhJaFJicEx1RTlmWkF3SjhFa0NoNTE3ZEtYVVVhQWZWX0RIYUNzd3l3UE1XQWFwWW9ZUlkxUQ?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Replacement Batteries eu.sennheiser-hearing.com",
+      "published_utc": "2026-12-21T00:15:12+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NR0ZLZUpaR3JwSkhLYUZzNjkxWHhFUVNkRHJCdlFWM3hxak1qOXhJcHZjMlI3TDM0cmJhUjB4S1dPX2NzdWFYekhJaFJicEx1RTlmWkF3SjhFa0NoNTE3ZEtYVVVhQWZWX0RIYUNzd3l3UE1XQWFwWW9ZUlkxUQ?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T00:15:12+00:00",
+          "title": "Replacement Batteries - eu.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "910fad7e067adbb4559e43a6",
+      "topic": "wired",
+      "title": "Newbie diving into the deep end….how to best dial-in a fancy setup? - Head-Fi - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkZ1dTRYZU9fQm5UUkhNUnlaMURkcTBDdXl3cEIxNENaQW5IQXZDR1htcVNjaU05TzVrQ3RTYWllbVFyb2hfZ2JNbkNkLXVKNGlGdjV3VlFCNTVWRE9XZ0gzTHpQbVlvM0EwX3M2RVVyVEprZ092bzY4V0VQTlF5Q1pXR3lRRTNHWGs2ZzRYX2FnUjVBR1c1dUV5TW1CTUtiRGVoQVp1b2FzMG9DSHIxRHZ1bUZYaTAtS0M4ZDVhZkt3ckR6aGc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Newbie diving into the deep end….how to best dial-in a fancy setup? - Head-Fi Head-Fi.org",
+      "published_utc": "2026-12-20T21:01:01+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMkZ1dTRYZU9fQm5UUkhNUnlaMURkcTBDdXl3cEIxNENaQW5IQXZDR1htcVNjaU05TzVrQ3RTYWllbVFyb2hfZ2JNbkNkLXVKNGlGdjV3VlFCNTVWRE9XZ0gzTHpQbVlvM0EwX3M2RVVyVEprZ092bzY4V0VQTlF5Q1pXR3lRRTNHWGs2ZzRYX2FnUjVBR1c1dUV5TW1CTUtiRGVoQVp1b2FzMG9DSHIxRHZ1bUZYaTAtS0M4ZDVhZkt3ckR6aGc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T21:01:01+00:00",
+          "title": "Newbie diving into the deep end….how to best dial-in a fancy setup? - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d4e966e9a87381238efea269",
+      "topic": "wired",
+      "title": "DAC交換して音の違いが楽しめる単体DACに、フィリップス向けに回路追求した新モデル",
+      "url": "https://av.watch.impress.co.jp/docs/news/2166589.html",
+      "source": "AV Watch Audio",
+      "publisher": "AV Watch Audio",
+      "description": "Conclusionは、DACチップを4種類から交換して楽しめる単体DAC「D-10VN2」のクラウドファンディングを、GREEN FUNDINGにて開始した。本体とフィリップス製「TDA1540P」ボードがセットになった基本セットが199,800円、基本セットにフィリップス製「TDA1541A」も加えたフィリップス・セットが287,800円など、数量限定の超早割価格など複数プランを用意している。リターン配送は2027年9月末ごろ。",
+      "published_utc": "2026-12-21T09:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://av.watch.impress.co.jp/docs/news/2166589.html",
+          "source": "AV Watch Audio",
+          "publisher": "AV Watch Audio",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T09:00:00+00:00",
+          "title": "DAC交換して音の違いが楽しめる単体DACに、フィリップス向けに回路追求した新モデル"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T18:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "b46702e9a400a617e5371663",
+      "topic": "tws",
+      "title": "Apple Released the Original AirPods Over 10 Years Ago",
+      "url": "https://www.macrumors.com/2026/12/21/apple-released-the-original-airpods-10-years-ago",
+      "source": "MacRumors",
+      "publisher": "MacRumors",
+      "description": "Saturday marked 10 years since the original AirPods reached customers, just six days before Christmas in 2016. Apple unveiled AirPods at its...",
+      "published_utc": "2026-12-21T13:02:51+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.macrumors.com/2026/12/21/apple-released-the-original-airpods-10-years-ago",
+          "source": "MacRumors",
+          "publisher": "MacRumors",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-21T13:02:51+00:00",
+          "title": "Apple Released the Original AirPods Over 10 Years Ago"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-21T13:02:51+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "aac5b6b0ce65a9c42139ca54",
+      "topic": "wired",
+      "title": "Campfire Audio Chimera Review - Headfonics",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50c19CSTZfM003VnZVNFZnNnVMancwS0hHcS1mTXpsSnMwUVVBT2p3eFJBZ2NEdXBlZ3JfMTc0aU5kRVVXbTVBU0Zzb3ZBbDZpSmdMR3poRWo2SlYwOWw0Qk9xcw?oc=5",
+      "source": "Headfonics",
+      "publisher": "Headfonics",
+      "description": "Campfire Audio Chimera Review Headfonics",
+      "published_utc": "2026-12-21T10:46:57+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50c19CSTZfM003VnZVNFZnNnVMancwS0hHcS1mTXpsSnMwUVVBT2p3eFJBZ2NEdXBlZ3JfMTc0aU5kRVVXbTVBU0Zzb3ZBbDZpSmdMR3poRWo2SlYwOWw0Qk9xcw?oc=5",
+          "source": "Headfonics",
+          "publisher": "Headfonics",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T10:46:57+00:00",
+          "title": "Campfire Audio Chimera Review - Headfonics"
+        }
+      ]
+    },
+    {
+      "id": "ba20c3470af7f30c87b93c2e",
+      "topic": "wired",
+      "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaExuelRGbHBJWVhEdVZYOW5oTFVaTE0temtOcEMzd0RHTXE5RVhFdUVzeXFFYS1mQ25va09kT1hRZUNvRzAtd3VoWUFYTWRNbkg0ZWxlTlJBaG9vOEVNcXk4Rnc4dWN2cVoyS3hKTkVFcmdmT1A2TzBZazZrajhtR1M1enRISURNQXUyamFRclI?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone shenzhenaudio",
+      "published_utc": "2026-12-21T11:04:48+00:00",
+      "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "ded54ae195fd",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oTTNWVU1zam1fbllFNUdUWU1kOFQ4VnE0eG9fRlFoSHpSdnZLVFluNTdSdWR2elFUV203cnlPTGtFeG9PTE9PS0UzZGN0WjByd21kdFBjTEhvRExCakNBbVp2ZTlLenM?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaExuelRGbHBJWVhEdVZYOW5oTFVaTE0temtOcEMzd0RHTXE5RVhFdUVzeXFFYS1mQ25va09kT1hRZUNvRzAtd3VoWUFYTWRNbkg0ZWxlTlJBaG9vOEVNcXk4Rnc4dWN2cVoyS3hKTkVFcmdmT1A2TzBZazZrajhtR1M1enRISURNQXUyamFRclI?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T10:22:42+00:00",
-          "title": "OnePlus Buds Pro 3 – ANC Automatically Turns On When Removing One Earbud - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "1f918f144e8568268aaf656d",
-      "topic": "tws",
-      "title": "Network issue on my phone - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTaS1nWHBGM3ByNmd0Uk5yN3JITUZ3YUYyZmxOaHJmU3R1U3QxbXgtNnZ5a0xmMkxIZmQxTExWNjJSSUtMNmdzTVJkVF9SRktDSjZKY2NfT3B2ZHpOSjl2THlMNzJFT00?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "Network issue on my phone OnePlus Community",
-      "published_utc": "2026-12-20T12:45:26+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTaS1nWHBGM3ByNmd0Uk5yN3JITUZ3YUYyZmxOaHJmU3R1U3QxbXgtNnZ5a0xmMkxIZmQxTExWNjJSSUtMNmdzTVJkVF9SRktDSjZKY2NfT3B2ZHpOSjl2THlMNzJFT00?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T12:45:26+00:00",
-          "title": "Network issue on my phone - OnePlus Community"
-        }
-      ]
-    },
-    {
-      "id": "f1e81793fc731d7fc18232b2",
-      "topic": "wired",
-      "title": "DSH-Studio Amber Lite - Reviews - Head-Fi.org",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12NHFlZEpucTlRYlVBamowWXhlSDFUSDgyWGhMSFFFeWNuNVdoQ1dxRy1Peld0NGh6aGF2anNlUnhsdVdhOVJaTy02VUxwTmY4RVpKTElkRl91NjlDaGxzbldLaXhXb3dfZXNNMFRkazZ2R3pnN1NF?oc=5",
-      "source": "Head-Fi",
-      "publisher": "Head-Fi.org",
-      "description": "DSH-Studio Amber Lite - Reviews Head-Fi.org",
-      "published_utc": "2026-12-19T21:11:28+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12NHFlZEpucTlRYlVBamowWXhlSDFUSDgyWGhMSFFFeWNuNVdoQ1dxRy1Peld0NGh6aGF2anNlUnhsdVdhOVJaTy02VUxwTmY4RVpKTElkRl91NjlDaGxzbldLaXhXb3dfZXNNMFRkazZ2R3pnN1NF?oc=5",
-          "source": "Head-Fi",
-          "publisher": "Head-Fi.org",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T21:11:28+00:00",
-          "title": "DSH-Studio Amber Lite - Reviews - Head-Fi.org"
+          "published_utc": "2026-12-21T11:04:48+00:00",
+          "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone - shenzhenaudio"
         }
       ]
     }
   ],
   "date_unknown": [
-    {
-      "id": "a9b89b84d9d6e1476856dbce",
-      "topic": "wired",
-      "title": "FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones",
-      "url": "https://hifigo.com/products/fiio-jadeaudio-jt5-monitor",
-      "source": "HiFiGo",
-      "publisher": "HiFiGo",
-      "description": "Buy FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones with Free shipping on HiFiGo, you can enjoy a year warranty and the best after-sales service.",
-      "published_utc": null,
-      "date_jst": null,
-      "timestamp_basis": "listing_seen",
-      "link_role": "source_article",
-      "date_quality": "unknown",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://hifigo.com/products/fiio-jadeaudio-jt5-monitor",
-          "source": "HiFiGo",
-          "publisher": "HiFiGo",
-          "timestamp_basis": "listing_seen",
-          "published_utc": null,
-          "title": "FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
-      "id": "2e4b7b8c6a434973112b4243",
-      "topic": "wired",
-      "title": "JadeAudio JT5 MONITOR Open-Back Monitor Headphones are Now Officially Available! 2026-12-18",
-      "url": "https://www.fiio.com/newsinfo/1156393.html",
-      "source": "FiiO",
-      "publisher": "FiiO",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
-      "published_utc": null,
-      "date_jst": null,
-      "timestamp_basis": "listing_seen",
-      "link_role": "source_article",
-      "date_quality": "unknown",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://www.fiio.com/newsinfo/1156393.html",
-          "source": "FiiO",
-          "publisher": "FiiO",
-          "timestamp_basis": "listing_seen",
-          "published_utc": null,
-          "title": "JadeAudio JT5 MONITOR Open-Back Monitor Headphones are Now Officially Available! 2026-12-18"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
-      "id": "dfa92dd5e39404f66e8d74a8",
-      "topic": "wired",
-      "title": "Linsoul Xmas & EOY Sale 2026",
-      "url": "https://www.linsoul.com/pages/linsoul-xmas-eoy-sale-2026",
-      "source": "Linsoul",
-      "publisher": "Linsoul",
-      "description": "LINSOUL brings the world's finest in-ear monitors to listeners in 200+ countries — chosen with a discerning ear from 50+ brands, and increasingly built in-house through THIEAUDIO, Kiwi Ears, ZiiGaat and Tripowin. Authentic, authorized, and backed on every delivery; a peer to audiophiles, never a pitch.",
-      "published_utc": null,
-      "date_jst": null,
-      "timestamp_basis": "listing_seen",
-      "link_role": "source_article",
-      "date_quality": "unknown",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.linsoul.com/pages/linsoul-xmas-eoy-sale-2026",
-          "source": "Linsoul",
-          "publisher": "Linsoul",
-          "timestamp_basis": "listing_seen",
-          "published_utc": null,
-          "title": "Linsoul Xmas & EOY Sale 2026"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
-      "id": "0312b4c77f1da1d8d3003bd7",
-      "topic": "wired",
-      "title": "Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors",
-      "url": "https://hifigo.com/products/softears-rsz",
-      "source": "HiFiGo",
-      "publisher": "HiFiGo",
-      "description": "Buy Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors with Free shipping on HiFiGo, you can enjoy a year warranty and the best after-sales service",
-      "published_utc": null,
-      "date_jst": null,
-      "timestamp_basis": "listing_seen",
-      "link_role": "source_article",
-      "date_quality": "unknown",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "66297bfb4f30",
-      "sources": [
-        {
-          "url": "https://hifigo.com/products/softears-rsz",
-          "source": "HiFiGo",
-          "publisher": "HiFiGo",
-          "timestamp_basis": "listing_seen",
-          "published_utc": null,
-          "title": "Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
-      "id": "c3169f9bfb865aeb124ffb5a",
-      "topic": "portable_dac",
-      "title": "Campfire Audio Relay 2 Portable DAC/Amp",
-      "url": "https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-relay-2",
-      "source": "MusicTeck",
-      "publisher": "MusicTeck",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
-      "published_utc": null,
-      "date_jst": null,
-      "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
-      "date_quality": "unknown",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "d1347b78086f",
-      "sources": [
-        {
-          "url": "https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-relay-2",
-          "source": "MusicTeck",
-          "publisher": "MusicTeck",
-          "timestamp_basis": "listing_seen",
-          "published_utc": null,
-          "title": "Campfire Audio Relay 2 Portable DAC/Amp"
-        }
-      ]
-    },
-    {
-      "id": "a16f5130c436757e562855dc",
-      "topic": "wired",
-      "title": "Campfire Audio Solaris: Eclipse IEMs",
-      "url": "https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-solaris-eclipse",
-      "source": "MusicTeck",
-      "publisher": "MusicTeck",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
-      "published_utc": null,
-      "date_jst": null,
-      "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
-      "date_quality": "unknown",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "e6f59394f4b1",
-      "sources": [
-        {
-          "url": "https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-solaris-eclipse",
-          "source": "MusicTeck",
-          "publisher": "MusicTeck",
-          "timestamp_basis": "listing_seen",
-          "published_utc": null,
-          "title": "Campfire Audio Solaris: Eclipse IEMs"
-        }
-      ]
-    },
-    {
-      "id": "3cb0049d01103add11ac8129",
-      "topic": "wired",
-      "title": "Campfire Audio Andromeda 5 IEMs",
-      "url": "https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-andromeda-5",
-      "source": "MusicTeck",
-      "publisher": "MusicTeck",
-      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
-      "published_utc": null,
-      "date_jst": null,
-      "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
-      "date_quality": "unknown",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "170a79e310fd",
-      "sources": [
-        {
-          "url": "https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-andromeda-5",
-          "source": "MusicTeck",
-          "publisher": "MusicTeck",
-          "timestamp_basis": "listing_seen",
-          "published_utc": null,
-          "title": "Campfire Audio Andromeda 5 IEMs"
-        }
-      ]
-    },
     {
       "id": "64b95e789f500e861e36a45d",
       "topic": "portable_dac",
@@ -2187,7 +955,6 @@
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "170a79e310fd",
       "sources": [
         {
           "url": "https://shop.musicteck.com/products/campfire-audio-andromeda-5",
@@ -2218,7 +985,6 @@
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "d1347b78086f",
       "sources": [
         {
           "url": "https://shop.musicteck.com/products/campfire-audio-relay-2",
@@ -2249,7 +1015,6 @@
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
-      "possible_event_id": "e6f59394f4b1",
       "sources": [
         {
           "url": "https://shop.musicteck.com/products/campfire-audio-solaris-eclipse",
@@ -2280,7 +1045,6 @@
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "66297bfb4f30",
       "sources": [
         {
           "url": "https://www.linsoul.com/products/softears-rsz",
@@ -2356,11 +1120,10 @@
     }
   ],
   "health": {
-    "partial": 17,
-    "ok": 7,
-    "deferred": 12,
-    "empty": 1,
-    "skipped": 5,
+    "ok": 12,
+    "partial": 14,
+    "deferred": 14,
+    "empty": 2,
     "manual": 2
   }
 }
