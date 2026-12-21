@@ -1,10 +1,10 @@
 # motorsport preflight v0.4 | 2026-12-20 JST
-生成: 2026-12-20T21:55:20+00:00
-候補 329行 / 見出しグループ 326 / 同一見出し整理 3行。候補のみ。
+生成: 2026-12-21T01:44:25+00:00
+候補 334行 / 見出しグループ 331 / 同一見出し整理 3行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial cap, motorsport-autosport-all:skipped, motorsport-autosport-web:partial cap, motorsport-dailysportscar:skipped, motorsport-ewrc-results:partial cap, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-formula-1-official:ok cap, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrcwings:empty
+収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autoracer:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:partial cap, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:empty, motorsport-wrc-official:failed, motorsport-wrcwings:empty
 
 ## priority (40)
 ### F1
@@ -250,7 +250,7 @@ C0069 マクラーレン、未発表の2027年型マシンをオークション�
 C0070 去就が危ぶまれるウイリアムズF1代表。2026年に予想以上の低迷、来季序盤が正念場か | autosport web | 12/20 07:35 discovery_index | 見出し検索
 C0246 益田アンナ | autosport web | 12/20 23:16 discovery_index | 見出し検索
 
-## audit (104)
+## audit (109)
 ### WRC
 C0280 Averbach Silvien | eWRC-results.com | 12/20 19:00 discovery_index | 見出し検索
 C0141 Aymond G. | eWRC-results.com | 12/20 04:50 discovery_index | 見出し検索
@@ -303,6 +303,7 @@ C0056 Hughes Dave | eWRC-results.com | 12/20 00:29 discovery_index | 見出し�
 C0289 Hvam Peter | eWRC-results.com | 12/20 05:19 discovery_index | 見出し検索
 C0080 Imberdis Olivier | eWRC-results.com | 12/20 01:22 discovery_index | 見出し検索
 C0137 Isaksson Anders | eWRC-results.com | 12/20 11:40 discovery_index | 見出し検索
+C0334 Jarans Ainars | eWRC-results.com | 12/20 14:16 discovery_index | 見出し検索
 C0300 Johansson Jan-Erik | eWRC-results.com | 12/20 12:34 discovery_index | 見出し検索
 C0065 Kretschmer Gernot | eWRC-results.com | 12/20 00:51 discovery_index | 見出し検索
 C0032 Kucharczyk Tymoteusz | eWRC-results.com | 12/20 02:30 discovery_index | 見出し検索
@@ -312,6 +313,7 @@ C0311 Larson W. | eWRC-results.com | 12/20 22:54 discovery_index | 見出し検�
 C0284 Laval | eWRC-results.com | 12/20 01:27 discovery_index | 見出し検索
 C0264 Leiba - | eWRC-results.com | 12/20 05:07 discovery_index | 見出し検索
 C0322 Lieto Kari | eWRC-results.com | 12/20 14:24 discovery_index | 見出し検索
+C0333 Lucchetta Shara | eWRC-results.com | 12/20 09:16 discovery_index | 見出し検索
 C0078 López López Hector | eWRC-results.com | 12/20 07:55 discovery_index | 見出し検索
 C0316 Maas M. | eWRC-results.com | 12/20 10:10 discovery_index | 見出し検索
 C0323 Maino William | eWRC-results.com | 12/20 22:54 discovery_index | 見出し検索
@@ -320,6 +322,7 @@ C0146 Marchat Manuel | eWRC-results.com | 12/20 08:09 discovery_index | 見出�
 C0324 Marcon | eWRC-results.com | 12/20 07:57 discovery_index | 見出し検索
 C0298 Mauveaux Jean-François | eWRC-results.com | 12/20 11:05 discovery_index | 見出し検索
 C0062 Merani Edgardo | eWRC-results.com | 12/20 01:27 discovery_index | 見出し検索
+C0332 Michon Gerard | eWRC-results.com | 12/20 11:09 discovery_index | 見出し検索
 C0134 Miklau Roswita | eWRC-results.com | 12/20 04:33 discovery_index | 見出し検索
 C0310 Milonas Konstantinos | eWRC-results.com | 12/20 09:45 discovery_index | 見出し検索
 C0288 Montmasson Georges | eWRC-results.com | 12/20 08:12 discovery_index | 見出し検索
@@ -328,7 +331,9 @@ C0299 Osborn Hal | eWRC-results.com | 12/20 05:07 discovery_index | 見出し検
 C0296 Pawels M. | eWRC-results.com | 12/20 12:13 discovery_index | 見出し検索
 C0051 Perttilä Mika | eWRC-results.com | 12/20 00:47 discovery_index | 見出し検索
 C0315 Pieroni Roland | eWRC-results.com | 12/20 10:35 discovery_index | 見出し検索
+C0330 Piquerez Mathieu | eWRC-results.com | 12/20 19:47 discovery_index | 見出し検索
 C0079 Protta Paolo | eWRC-results.com | 12/20 02:07 discovery_index | 見出し検索
+C0331 Raimondi Maurice | eWRC-results.com | 12/20 14:03 discovery_index | 見出し検索
 C0274 Rajnoha František | eWRC-results.com | 12/20 08:16 discovery_index | 見出し検索
 C0144 Rettenbacher Martin | eWRC-results.com | 12/20 05:00 discovery_index | 見出し検索
 C0286 Roelens Ignace | eWRC-results.com | 12/20 10:31 discovery_index | 見出し検索

@@ -1,7 +1,6 @@
-# smartphones / 2026-12-19 / 候補 1–19
+# smartphones / 2026-12-19 / 候補 1–18
 
 - [9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update](https://9to5mac.com/2026/12/18/daily-december-18-2026) — 9to5Mac｜優先｜2026-12-18T23:46:40+00:00 UTC｜feed_published
-- [Moto Razr Flex pictured next to iPhone Duo, vivo S70 arrives, Week 51 in review](https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php) — GSMArena｜優先｜2026-12-18T19:51:02+00:00 UTC｜feed_published
 - [iOS 27.3 adds new features in six iPhone apps, details here](https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here) — 9to5Mac｜優先｜2026-12-18T15:13:28+00:00 UTC｜feed_published
 - [iOS 27.3’s redesigned Apple Health app requires newer iPhone model](https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model) — 9to5Mac｜優先｜2026-12-18T20:42:33+00:00 UTC｜feed_published
 - [iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more](https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more) — 9to5Mac｜優先｜2026-12-18T18:23:30+00:00 UTC｜feed_published

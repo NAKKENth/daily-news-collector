@@ -1,5 +1,5 @@
-# games_mobile_audio_recovery | 2026-12-20 JST | 2026-12-20T21:55:20+00:00 | 候補のみ
-## discovery (546)
+# games_mobile_audio_recovery | 2026-12-20 JST | 2026-12-21T01:44:25+00:00 | 候補のみ
+## discovery (547)
 ### racing_games
 R0154 David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a "place that's very dark" | Steam | 12/17 09:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:57881c1af6d5
 R0157 David Gasman, the voice of Rayman, is all about the fun in Legends Retold, but would love to see the series go to a "place that's very dark" | Steam | 12/17 09:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:57881c1af6d5
@@ -248,8 +248,8 @@ R0013 Email not working on iphone | Microsoft Learn | 12/16 17:00 discovery_inde
 R0003 Breakingviews - COMMENTARY: Apple’s iPhone gift will give another $2.5 trln | Reuters | 12/17 16:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0004 Britain considers advising smartphone ban for under-11s | Reuters | 12/17 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0005 Google Pixel 11 Pro Fold: Price, Pros & Cons, and Is It Worth It? | Android Authority | 12/17 01:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0484 Just now · OnePlus Nord 5 | OnePlus Community | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0483 Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8 | Android Authority | 12/18 20:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0485 Just now · OnePlus Nord 5 | OnePlus Community | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0484 Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8 | Android Authority | 12/18 20:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0002 Smartphone for AC — Your phone, your drive. 2.2.10 | overtake.gg | 12/18 23:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 ### azur_lane
 R0361 Yostar OFFICIAL SHOP | Yostar OFFICIAL SHOP | 12/15 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
@@ -261,44 +261,44 @@ R0375 ACE UI Pedal Graph - A native pedals graph app for EVO v0.8.7 | overtake.g
 R0365 Heat: Pedal to the Metal brings fast-paced, nitro-fuelled racing board game action to mobile | Steam | 12/14 22:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0011 GyroDeck: Wireless PC Gamepad | Microsoft Store | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 ### wired
-R0647 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/13 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:16c2e59c0d4d
-R0643 Hi Folks - Intro post | Head-Fi.org | 12/13 01:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0630 WTB: Audeze LCD-i4... | Head-Fi.org | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0626 【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート | e-earphone.blog | 12/13 18:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:d91c02655c95
-R0627 【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】 | e-earphone.blog | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0628 【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！ | e-earphone.blog | 12/13 19:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:b317888916b6
-R0612 Activo Scoop | Head-Fi.org | 12/14 15:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0624 Astell & Kern/Ultrasone Virtuoso - Gallery | Head-Fi.org | 12/14 09:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0622 Bass head, over ear recommendations for around €200 | Head-Fi.org | 12/14 08:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:53b1200b5ad0
-R0604 Cayin N8ii | Head-Fi.org | 12/14 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0625 Faith Audio Labs E800 - Reviews | Head-Fi.org | 12/14 20:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0615 Hot-Rodded Fosi Audio ZA3: Upgraded with Three Burson V7 Vivid Op-Amps | Head-Fi.org | 12/14 11:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:a2ffa60e758f
-R0603 Mac Mini M4 | Head-Fi.org | 12/14 01:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0605 Meze Poets | Head-Fi.org | 12/14 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0611 MUSES 02 OPAMP Pair | Head-Fi.org | 12/14 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0601 Tangzu Xuan Wu Gate II | Head-Fi.org | 12/14 03:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0600 Thieaudio Monarch Mk IV | Head-Fi.org | 12/14 09:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0554 (PD) IBasso DX180 | Head-Fi.org | 12/15 23:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0595 64 Audio Tia Trio | Head-Fi.org | 12/15 10:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0593 Andromeda 5 by Campfire Audio (Official Thread) | Head-Fi.org | 12/15 04:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0573 Aroma Fei Wan Mint | Head-Fi.org | 12/15 08:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0568 Danacable Lazuli Ultra light | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0558 FiiO Christmas Sale - Now Live at Apos | Head-Fi.org | 12/15 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0582 Gustard U26 with high quality I2S cable | Head-Fi.org | 12/15 01:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0592 Head(amame) Pro w/ 3d printed Case and Stand | Head-Fi.org | 12/15 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0555 Hello | Head-Fi.org | 12/15 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0584 Hello | Head-Fi.org | 12/15 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0581 Hifiman HE1000 V2 Non-stealth HEKv2 3.5mm | Head-Fi.org | 12/15 13:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0585 iBasso DC Elite | Head-Fi.org | 12/15 01:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0575 iBasso DC-Tonfa | Head-Fi.org | 12/15 05:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0596 Jomo Impulse Ti | Head-Fi.org | 12/15 07:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0571 Linsoul x HBB Jupiter | Head-Fi.org | 12/15 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0557 New Member Introductions thread - Head-Fi | Head-Fi.org | 12/15 07:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0576 NOS 5670 / 2C51 Tubes (1957 Sylvania JAN-CHS-5670WA Black Plate & Tesla 6CC42) – Great for Schiit Vali 3 | Head-Fi.org | 12/15 16:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0574 Quloos MUB5 R2R | Head-Fi.org | 12/15 03:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0565 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/15 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0566 Schiit Forkbeard - Head-Fi | Head-Fi.org | 12/15 12:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0560 Schiit Happened - Head-Fi | Head-Fi.org | 12/15 04:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0562 Schiit Happened - Head-Fi | Head-Fi.org | 12/15 14:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0572 Schiit Mimir black | Head-Fi.org | 12/15 10:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0583 Schiit Valhalla 2 | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0648 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/13 10:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:16c2e59c0d4d
+R0644 Hi Folks - Intro post | Head-Fi.org | 12/13 01:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0631 WTB: Audeze LCD-i4... | Head-Fi.org | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0627 【#ポタフェス 2026冬 秋葉原】ポタフェス会場レポート | e-earphone.blog | 12/13 18:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:d91c02655c95
+R0628 【随時更新】ポタフェス 2026冬 秋葉原 情報まとめ【12月12日(土)・13日(日)開催】 | e-earphone.blog | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0629 【鬼買取】12月14日(月)～12月20日(日) 対象機種を高額買取いたします！ | e-earphone.blog | 12/13 19:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:b317888916b6
+R0613 Activo Scoop | Head-Fi.org | 12/14 15:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0625 Astell & Kern/Ultrasone Virtuoso - Gallery | Head-Fi.org | 12/14 09:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0623 Bass head, over ear recommendations for around €200 | Head-Fi.org | 12/14 08:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:53b1200b5ad0
+R0605 Cayin N8ii | Head-Fi.org | 12/14 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0626 Faith Audio Labs E800 - Reviews | Head-Fi.org | 12/14 20:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0616 Hot-Rodded Fosi Audio ZA3: Upgraded with Three Burson V7 Vivid Op-Amps | Head-Fi.org | 12/14 11:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:a2ffa60e758f
+R0604 Mac Mini M4 | Head-Fi.org | 12/14 01:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0606 Meze Poets | Head-Fi.org | 12/14 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0612 MUSES 02 OPAMP Pair | Head-Fi.org | 12/14 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0602 Tangzu Xuan Wu Gate II | Head-Fi.org | 12/14 03:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0601 Thieaudio Monarch Mk IV | Head-Fi.org | 12/14 09:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0555 (PD) IBasso DX180 | Head-Fi.org | 12/15 23:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0596 64 Audio Tia Trio | Head-Fi.org | 12/15 10:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0594 Andromeda 5 by Campfire Audio (Official Thread) | Head-Fi.org | 12/15 04:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0574 Aroma Fei Wan Mint | Head-Fi.org | 12/15 08:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0569 Danacable Lazuli Ultra light | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0559 FiiO Christmas Sale - Now Live at Apos | Head-Fi.org | 12/15 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0583 Gustard U26 with high quality I2S cable | Head-Fi.org | 12/15 01:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0593 Head(amame) Pro w/ 3d printed Case and Stand | Head-Fi.org | 12/15 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0556 Hello | Head-Fi.org | 12/15 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0585 Hello | Head-Fi.org | 12/15 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0582 Hifiman HE1000 V2 Non-stealth HEKv2 3.5mm | Head-Fi.org | 12/15 13:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0586 iBasso DC Elite | Head-Fi.org | 12/15 01:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0576 iBasso DC-Tonfa | Head-Fi.org | 12/15 05:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0597 Jomo Impulse Ti | Head-Fi.org | 12/15 07:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0572 Linsoul x HBB Jupiter | Head-Fi.org | 12/15 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0558 New Member Introductions thread - Head-Fi | Head-Fi.org | 12/15 07:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0577 NOS 5670 / 2C51 Tubes (1957 Sylvania JAN-CHS-5670WA Black Plate & Tesla 6CC42) – Great for Schiit Vali 3 | Head-Fi.org | 12/15 16:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0575 Quloos MUB5 R2R | Head-Fi.org | 12/15 03:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0566 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/15 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0567 Schiit Forkbeard - Head-Fi | Head-Fi.org | 12/15 12:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0561 Schiit Happened - Head-Fi | Head-Fi.org | 12/15 04:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0563 Schiit Happened - Head-Fi | Head-Fi.org | 12/15 14:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0573 Schiit Mimir black | Head-Fi.org | 12/15 10:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0584 Schiit Valhalla 2 | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15

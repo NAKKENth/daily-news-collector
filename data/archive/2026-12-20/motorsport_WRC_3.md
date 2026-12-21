@@ -1,5 +1,10 @@
-# WRC / 2026-12-20 / 候補 101–112
+# WRC / 2026-12-20 / 候補 101–117
 
+- [Störig Detlef - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VaTBqNENNei1EcmZlVzNFTGxZVl8td1RRRGdPNGxkdGRUWGxHdXhJbW9kMkpWRWQ4d2NfcFVQZTdyTXYyUW12dE5pYlF3b2hJSVp5QVJ6WS1nTWl0U0dlcXlsOVNYQQ?oc=5) — eWRC results｜要確認｜2026-12-20T07:09:51+00:00 UTC｜discovery_index
+- [Svensson Kent - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zX2ltNUhRdzlxTUl1cFliTTZqOVpYcDAycU1DNC1SYjhmc0J4aVdOVE5yc1A3OTViRnM4cVBJZElSQWsxWHhqc1RUY2RTeGxlN1hJUjlQRlZudmdmNFJRcnpsWQ?oc=5) — eWRC results｜要確認｜2026-12-19T21:06:30+00:00 UTC｜discovery_index
+- [Toulou Loane - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QcmpGUzhpVzBxR2xIMm10aHJ1SDdFQTlLdTFSY253R3pwVjhhUDdGX2Z2eTctOFBLTmRFUDh0bzZ0ckFEYUdWN2dqV2J6WkM0OUEySDJwaVRVZUx5bFRLcDJXVkE?oc=5) — eWRC results｜要確認｜2026-12-20T02:06:42+00:00 UTC｜discovery_index
+- [Trautsch Finn - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pNWYzQUVLblpnc1BKRlVYT0owMG44THZVTE1BdU5XQlVnQ0lMWXNXQmVfU0lvY0lGTFFhblBnY3pZQmlNVy1TcWpmNnJUWkdGa1cwZG9HMDB3Z3piVE5IUmwwZ2VlUQ?oc=5) — eWRC results｜要確認｜2026-12-19T17:04:52+00:00 UTC｜discovery_index
+- [Uchida M. - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE00aW5TSk9MLW5iRjR3bXliSDZqeDd6clhQLV9iaFdfR241aWNMRmF1OFdNcDUzYlhJNXI3TDlQZFJkYzZWZ0xvN3hJWl9FRUg3NGplV1kycFZFZmdHZEhJ?oc=5) — eWRC results｜要確認｜2026-12-19T22:12:32+00:00 UTC｜discovery_index
 - [Vasquez - eWRC-results.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfTHpwbmdWX3psNFlWQmhTcXJ2cVhtcDQ0WlRFTFotU29jcVVoVWZ3bkJCUUN0djc5YW50TURyV0c5NWMtZ1J2bzkySEdCMDVpODBFX25fQ2lRbGxtd0E?oc=5) — eWRC results｜要確認｜2026-12-20T07:29:21+00:00 UTC｜discovery_index
 - [Veski Priit - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZZTQwd2dMQTJjaEdxNjBtdEw1UExzQ3F0aldXT2xjNEFkUE1qSmVVdmF2a0ZDbGM3cnNULU1IU2dGTTRuOUZ5TEs5S2ZESWpXVVk5czV4RC1VOFhDSVRESg?oc=5) — eWRC results｜要確認｜2026-12-19T19:47:41+00:00 UTC｜discovery_index
 - [Vinci Francesco - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mOXNXbjZHVFBRTHR2d0hyQlRnSmI2bHFjS1hBTENVUmExOHdadkREMDYzRlpPQTI4U0NEdHlPMFNNM2FXQUFmOVRnNmxPV0VKYkNwZV8xYXRnUVRzb3NPUTk1QVA5QQ?oc=5) — eWRC results｜要確認｜2026-12-19T19:22:00+00:00 UTC｜discovery_index

@@ -1,9 +1,9 @@
 # motorsport | 2026-12-20 JST | v0.6.0 事前整理済み候補
-生成 2026-12-20T21:55:20+00:00 / 元候補 329件 / 確認単位 326件 / 監査退避 0件
+生成 2026-12-21T01:44:25+00:00 / 元候補 334件 / 確認単位 331件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は motorsport_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） motorsport-amus:partial:cap/search=ok, motorsport-autosport-all:skipped, motorsport-autosport-web:partial:cap/search=ok, motorsport-dailysportscar:skipped, motorsport-ewrc-results:partial:cap/search=ok, motorsport-f1technical:partial/search=empty, motorsport-fia-wec:partial/search=ok, motorsport-formula-1-official:ok:cap/search=ok, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial/search=ok, motorsport-racefans:partial/search=ok, motorsport-racer:partial/search=ok, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial/search=ok, motorsport-super-formula-official:deferred/search=deferred_budget, motorsport-super-gt-official:deferred/search=deferred_budget, motorsport-wrcwings:empty
+収集補完対象（関連経路のみ） motorsport-amus:deferred/search=deferred_rate_limit, motorsport-autoracer:partial/search=ok, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred/search=deferred_rate_limit, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred/search=deferred_rate_limit, motorsport-ewrc-results:partial:cap/search=ok, motorsport-f1technical:deferred/search=deferred_rate_limit, motorsport-fia:deferred/search=deferred_rate_limit, motorsport-fia-wec:deferred/search=deferred_rate_limit, motorsport-formula-1-official:deferred/search=deferred_rate_limit, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred/search=deferred_rate_limit, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred/search=deferred_rate_limit, motorsport-planetf1:deferred/search=deferred_rate_limit, motorsport-racefans:deferred/search=deferred_rate_limit, motorsport-racer:deferred/search=deferred_rate_limit, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred/search=deferred_rate_limit, motorsport-super-formula-official:empty/search=empty, motorsport-wrc-official:failed/search=failed, motorsport-wrcwings:empty
 
 ## priority (40)
 ### F1
@@ -249,8 +249,5 @@ C0069 マクラーレン、未発表の2027年型マシンをオークション�
 C0070 去就が危ぶまれるウイリアムズF1代表。2026年に予想以上の低迷、来季序盤が正念場か | autosport web | 12/20 07:35 discovery_index | 見出し検索・詳細JSON参照
 C0246 益田アンナ | autosport web | 12/20 23:16 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (104)
+## audit (109)
 ### WRC
-C0280 Averbach Silvien | eWRC-results.com | 12/20 19:00 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
-C0141 Aymond G. | eWRC-results.com | 12/20 04:50 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
-C0031 Barrette Anick | eWRC-results.com | 12/20 02:08 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

@@ -4293,8 +4293,8 @@
           "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c8bd28bdbf4816ca561372c3",
@@ -5391,8 +5391,8 @@
           "title": "2万人のファンが熱狂！ イモラでアントネッリのタイトル獲得を祝う"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883993"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "53f91c5a835f82a4b5412a5e",
@@ -8861,6 +8861,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T06:55:08+00:00",
           "title": "2026GP第20戦カタールGP ニュース - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "2ba9731ee12c6bc0c772962a",
+      "topic": "WRC",
+      "title": "Piquerez Mathieu - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82c2RLeExLdUZZaXJpV2VmX0ZJSW95clB0SHdTVEh2ZDNXVk1HNTBNeDh6dlBZYVBwSjdhT3FBZTBYSzNDR28wM0tQRXJuQWtRbWxkZUktX0YzeUlEQ1FzQkZuZXhUQmFER2c?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Piquerez Mathieu eWRC-results.com",
+      "published_utc": "2026-12-20T10:47:20+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82c2RLeExLdUZZaXJpV2VmX0ZJSW95clB0SHdTVEh2ZDNXVk1HNTBNeDh6dlBZYVBwSjdhT3FBZTBYSzNDR28wM0tQRXJuQWtRbWxkZUktX0YzeUlEQ1FzQkZuZXhUQmFER2c?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:47:20+00:00",
+          "title": "Piquerez Mathieu - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ccca806d0daf8dbce46e5ad0",
+      "topic": "WRC",
+      "title": "Raimondi Maurice - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wbjNXUHNYYWllVHRJQ29ycm9PVGM2cmg2VWNqTzF0S3JmZC02Z2cweVdMRXh3dWQ5UHJnUkh2Ri1ZUnY1MlMzVmVGU2VZaGFsN1o1MklNNlJLOFJkTndnaXRpVHl1RGs?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Raimondi Maurice eWRC-results.com",
+      "published_utc": "2026-12-20T05:03:47+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wbjNXUHNYYWllVHRJQ29ycm9PVGM2cmg2VWNqTzF0S3JmZC02Z2cweVdMRXh3dWQ5UHJnUkh2Ri1ZUnY1MlMzVmVGU2VZaGFsN1o1MklNNlJLOFJkTndnaXRpVHl1RGs?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T05:03:47+00:00",
+          "title": "Raimondi Maurice - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9e40afd5f34f8ccd0c1f8516",
+      "topic": "WRC",
+      "title": "Michon Gerard - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QeXVDcDZhbHdxV3ZWUUFYRzB3NGhnNHptVGlqdUlwcmZUWHJ4Tk9naVVVU1Fwb0c0V2hDV09udVYyeHlya3dBdlVUbFlIMXUyRG8xdkZRX0JQV0VRMUZaV3p2dTVtUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Michon Gerard eWRC-results.com",
+      "published_utc": "2026-12-20T02:09:24+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QeXVDcDZhbHdxV3ZWUUFYRzB3NGhnNHptVGlqdUlwcmZUWHJ4Tk9naVVVU1Fwb0c0V2hDV09udVYyeHlya3dBdlVUbFlIMXUyRG8xdkZRX0JQV0VRMUZaV3p2dTVtUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T02:09:24+00:00",
+          "title": "Michon Gerard - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cd73808259e99412686a2db7",
+      "topic": "WRC",
+      "title": "Lucchetta Shara - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ec0ljZWZud2pvblhXclJYNWdBeF9JLVZuSm1CeDB2Vm5rcXhOOVVkTEduUUQ3ZXI1Wl8yVDcwTUJGUGhyMngxRXFHd0JQZGJRRU95OGJiZGRFWUl3cUp3b2NKVmJCSWw1?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Lucchetta Shara eWRC-results.com",
+      "published_utc": "2026-12-20T00:16:53+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ec0ljZWZud2pvblhXclJYNWdBeF9JLVZuSm1CeDB2Vm5rcXhOOVVkTEduUUQ3ZXI1Wl8yVDcwTUJGUGhyMngxRXFHd0JQZGJRRU95OGJiZGRFWUl3cUp3b2NKVmJCSWw1?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T00:16:53+00:00",
+          "title": "Lucchetta Shara - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cc72dfbf12848a964d61990a",
+      "topic": "WRC",
+      "title": "Jarans Ainars - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Oc05JcDNBeWFCYUhYbUxHeDhac3pDeW9tUk1QMDFXSTJGeVN1ZEJCMjJteHlHLVJYSmZHTGxid3A0UjdVX3J5T1hWMXZiY2JPU1pGQU96bDZpRHhyWkU2UENQQW5oQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Jarans Ainars eWRC-results.com",
+      "published_utc": "2026-12-20T05:16:38+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Oc05JcDNBeWFCYUhYbUxHeDhac3pDeW9tUk1QMDFXSTJGeVN1ZEJCMjJteHlHLVJYSmZHTGxid3A0UjdVX3J5T1hWMXZiY2JPU1pGQU96bDZpRHhyWkU2UENQQW5oQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T05:16:38+00:00",
+          "title": "Jarans Ainars - eWRC-results.com"
         }
       ]
     }

@@ -1,10 +1,10 @@
 # motorsport preflight v0.4 | 2026-12-20 JST
-生成: 2026-12-20T21:55:20+00:00
-候補 329行 / 見出しグループ 326 / 同一見出し整理 3行。候補のみ。
+生成: 2026-12-21T01:44:25+00:00
+候補 334行 / 見出しグループ 331 / 同一見出し整理 3行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial cap, motorsport-autosport-all:skipped, motorsport-autosport-web:partial cap, motorsport-dailysportscar:skipped, motorsport-ewrc-results:partial cap, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-formula-1-official:ok cap, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrcwings:empty
+収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autoracer:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:partial cap, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:empty, motorsport-wrc-official:failed, motorsport-wrcwings:empty
 
 ## priority (40)
 ### F1
@@ -250,7 +250,7 @@ C0069 マクラーレン、未発表の2027年型マシンをオークション�
 C0070 去就が危ぶまれるウイリアムズF1代表。2026年に予想以上の低迷、来季序盤が正念場か | autosport web | 12/20 07:35 discovery_index | 見出し検索
 C0246 益田アンナ | autosport web | 12/20 23:16 discovery_index | 見出し検索
 
-## audit (104)
+## audit (109)
 ### WRC
 C0280 Averbach Silvien | eWRC-results.com | 12/20 19:00 discovery_index | 見出し検索
 C0141 Aymond G. | eWRC-results.com | 12/20 04:50 discovery_index | 見出し検索
@@ -271,6 +271,3 @@ C0130 Carifi Dominique | eWRC-results.com | 12/20 12:10 discovery_index | 見出
 C0067 Carlsson K. | eWRC-results.com | 12/20 01:02 discovery_index | 見出し検索
 C0285 Carnal Sylvain | eWRC-results.com | 12/20 00:45 discovery_index | 見出し検索
 C0145 Cloesier Valerie | eWRC-results.com | 12/20 10:04 discovery_index | 見出し検索
-C0317 Collignon Stéphane | eWRC-results.com | 12/20 18:45 discovery_index | 見出し検索
-C0052 Collin Gérôme | eWRC-results.com | 12/20 00:14 discovery_index | 見出し検索
-C0064 Combaud | eWRC-results.com | 12/20 02:07 discovery_index | 見出し検索

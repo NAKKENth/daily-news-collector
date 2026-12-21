@@ -2823,8 +2823,9 @@
   ],
   "date_unknown": [],
   "health": {
-    "partial": 6,
-    "ok": 15,
+    "deferred": 4,
+    "partial": 4,
+    "ok": 13,
     "empty": 11,
     "skipped": 11,
     "manual": 4

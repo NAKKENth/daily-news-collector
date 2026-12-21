@@ -1,5 +1,5 @@
 # games_mobile_audio | 2026-12-20 JST | 見逃し回収
-生成 2026-12-20T21:55:20+00:00 / 候補 650件
+生成 2026-12-21T01:44:25+00:00 / 候補 651件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -50,67 +50,67 @@ R0470 Android 18 could give gamers control over thumbstick sensitivity and deadz
 ### game_peripherals
 R0147 Improved Force Feedback for F1 25 / 26 DLC - Reviews | overtake.gg | 12/17 07:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 ### wired
-R0632 [PD] Aful Miracle One IEM | Head-Fi.org | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0642 A custom, minimalistic, one stage OTL headphone amp | Head-Fi.org | 12/13 00:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:65fe5b7ebcef
-R0635 My headphones don't turn on (WF-SP700N) | Sony | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0636 The headphones won't pair with the device or won't connect with the device once paired (WF-SP700N) | Sony | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0648 ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」 | PHILE WEB | 12/13 23:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:5646fee05e2e
-R0616 [PD] Juzear Light Shuttle IEM | Head-Fi.org | 12/14 10:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0598 Are any Beyerdynamic open back headphones recommended by this site/community? | Audio Science Review (ASR) Forum | 12/14 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:5bc7a554d46c
-R0614 Are any Beyerdynamic open back headphones recommended by this site/community? | Audio Science Review (ASR) Forum | 12/14 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:5bc7a554d46c
-R0618 Are any Beyerdynamic open back headphones recommended by this site/community? | Audio Science Review (ASR) Forum | 12/14 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:5bc7a554d46c
-R0607 Are any Beyerdynamic open back headphones recommended by this site/community? | Page 2 | Audio Science Review (ASR) Forum | 12/14 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0608 Bass head, over ear recommendations for around €200 | Page 2 | Headphone Reviews and Discussion | Head-Fi.org | 12/14 08:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0621 Bose QuietComfort Headphones (2nd Gen) | Bose | 12/14 01:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0613 Looking for a warm, musical headphone amplifier. | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:94276f2c2916
-R0617 Looking for a warm, musical headphone amplifier. | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:94276f2c2916
-R0620 Looking for a warm, musical headphone amplifier. | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:94276f2c2916
-R0619 Looking for a warm, musical headphone amplifier. | Page 2 | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0623 Shure SRH1540 (Balanced Cable; Spare Pads) | Head-Fi.org | 12/14 09:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0599 TRN Baiji Review – A Warm, Bass-Rich IEM with a Bright Treble Edge | Head-Fi.org | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0602 🍑 SoundFactor V2 🍇Victory Bionic Sound 🍑 AMT Heil IEM - Opened for price offers or Trade offers | Head-Fi.org | 12/14 06:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0569 Headphone suggestion - Thread Gallery | Head-Fi.org | 12/15 17:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0563 JadeAudio JT5 MONITOR Open-Back Monitor Headphones Coming Soon! | Head-Fi.org | 12/15 11:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0589 Meze Empyrean II Planar Magnetic Headphones + extra pads | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0579 【#eイヤ名古屋大須店 】12月20日(日)のインプレッション採取会の予約受付を開始しました！ | e-earphone.blog | 12/15 11:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15 | 調査束 v03:5f0ba95bf3bc
-R0580 【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ | e-earphone.blog | 12/15 11:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15 | 調査束 v03:933b1ef0e542
-R0532 Campfire Audio Cascara MK2 IEMs Review: Bigger Bass, Better Fit, Smoother Highs | Head-Fi.org | 12/16 01:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0537 Class A Headphone Amplifier & Preamplifier FIIO CLASS A is Now Officially Released! - Head-Fi | Head-Fi.org | 12/16 03:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0533 Flowztone F-R1 impressions/discussion (True ribbon headphones) - Head-Fi | Head-Fi.org | 12/16 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0531 For those of us with multiple headphones, which ones are you listening with now? | Head-Fi.org | 12/16 22:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0549 Holiday Special for NOIRE and MsM headphones: Go Portable! | Head-Fi.org | 12/16 07:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0535 I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs | Head-Fi.org | 12/16 21:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16 | 調査束 v03:8cef29880a21
-R0544 JBL Tune 530 Wired | Wired on-ear headphones | JBL | 12/16 05:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0545 高級ポータブルCDプレーヤー、EvoAria「Evo Era」を徹底試聴！ USB DACとしても優秀だった | PHILE WEB | 12/16 11:43 feed_published | https://headphone.phileweb.com/2026/12/18/evoera | 元の日付 2026-12-16
-R0506 Campfire Audio Cascara MK2 IEMs Review: Bigger Bass, Better Fit, Smoother Highs | Head-Fi.org | 12/17 23:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0518 MOONDROP UP 2.0 Headphone Upgrade Cable | shenzhenaudio | 12/17 14:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0505 Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide | Head-Fi.org | 12/17 23:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:776b401ebf9a
-R0510 Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide | Head-Fi.org | 12/17 23:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:776b401ebf9a
-R0525 Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide | Head-Fi.org | 12/17 23:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:776b401ebf9a
-R0511 PSA: Why you shouldn't buy Beyerdynamic headphones this holiday season | Head-Fi.org | 12/17 10:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0512 Sennheiser HD 620S – Closed-Back Audiophile Headphones | eu.sennheiser-hearing.com | 12/17 01:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0500 Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound | samsung.com | 12/17 12:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:e3344883e394
-R0489 Sony MDR-MV700 Open-Back headphone | Head-Fi.org | 12/18 17:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0633 [PD] Aful Miracle One IEM | Head-Fi.org | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0643 A custom, minimalistic, one stage OTL headphone amp | Head-Fi.org | 12/13 00:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:65fe5b7ebcef
+R0636 My headphones don't turn on (WF-SP700N) | Sony | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0637 The headphones won't pair with the device or won't connect with the device once paired (WF-SP700N) | Sony | 12/13 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0649 ポタフェス＞MADOO初のヘッドホン＆最上位イヤホンの特別仕様が2日目に到着／ガラス振動板＆BAの透き通った音色、SGENE「Ruri」 | PHILE WEB | 12/13 23:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13 | 調査束 v03:5646fee05e2e
+R0617 [PD] Juzear Light Shuttle IEM | Head-Fi.org | 12/14 10:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0599 Are any Beyerdynamic open back headphones recommended by this site/community? | Audio Science Review (ASR) Forum | 12/14 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:5bc7a554d46c
+R0615 Are any Beyerdynamic open back headphones recommended by this site/community? | Audio Science Review (ASR) Forum | 12/14 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:5bc7a554d46c
+R0619 Are any Beyerdynamic open back headphones recommended by this site/community? | Audio Science Review (ASR) Forum | 12/14 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:5bc7a554d46c
+R0608 Are any Beyerdynamic open back headphones recommended by this site/community? | Page 2 | Audio Science Review (ASR) Forum | 12/14 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0609 Bass head, over ear recommendations for around €200 | Page 2 | Headphone Reviews and Discussion | Head-Fi.org | 12/14 08:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0622 Bose QuietComfort Headphones (2nd Gen) | Bose | 12/14 01:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0614 Looking for a warm, musical headphone amplifier. | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:94276f2c2916
+R0618 Looking for a warm, musical headphone amplifier. | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:94276f2c2916
+R0621 Looking for a warm, musical headphone amplifier. | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14 | 調査束 v03:94276f2c2916
+R0620 Looking for a warm, musical headphone amplifier. | Page 2 | Audio Science Review (ASR) Forum | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0624 Shure SRH1540 (Balanced Cable; Spare Pads) | Head-Fi.org | 12/14 09:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0600 TRN Baiji Review – A Warm, Bass-Rich IEM with a Bright Treble Edge | Head-Fi.org | 12/14 20:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0603 🍑 SoundFactor V2 🍇Victory Bionic Sound 🍑 AMT Heil IEM - Opened for price offers or Trade offers | Head-Fi.org | 12/14 06:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0570 Headphone suggestion - Thread Gallery | Head-Fi.org | 12/15 17:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0564 JadeAudio JT5 MONITOR Open-Back Monitor Headphones Coming Soon! | Head-Fi.org | 12/15 11:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0590 Meze Empyrean II Planar Magnetic Headphones + extra pads | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0580 【#eイヤ名古屋大須店 】12月20日(日)のインプレッション採取会の予約受付を開始しました！ | e-earphone.blog | 12/15 11:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15 | 調査束 v03:5f0ba95bf3bc
+R0581 【2027年も販売！】e☆イヤホン年始恒例『福耳袋』まとめ | e-earphone.blog | 12/15 11:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15 | 調査束 v03:933b1ef0e542
+R0533 Campfire Audio Cascara MK2 IEMs Review: Bigger Bass, Better Fit, Smoother Highs | Head-Fi.org | 12/16 01:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0538 Class A Headphone Amplifier & Preamplifier FIIO CLASS A is Now Officially Released! - Head-Fi | Head-Fi.org | 12/16 03:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0534 Flowztone F-R1 impressions/discussion (True ribbon headphones) - Head-Fi | Head-Fi.org | 12/16 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0532 For those of us with multiple headphones, which ones are you listening with now? | Head-Fi.org | 12/16 22:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0550 Holiday Special for NOIRE and MsM headphones: Go Portable! | Head-Fi.org | 12/16 07:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0536 I/O AUDIO PITTORE: A New Take on Mid-Range Hybrid IEMs | Head-Fi.org | 12/16 21:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16 | 調査束 v03:8cef29880a21
+R0545 JBL Tune 530 Wired | Wired on-ear headphones | JBL | 12/16 05:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0546 高級ポータブルCDプレーヤー、EvoAria「Evo Era」を徹底試聴！ USB DACとしても優秀だった | PHILE WEB | 12/16 11:43 feed_published | https://headphone.phileweb.com/2026/12/18/evoera | 元の日付 2026-12-16
+R0507 Campfire Audio Cascara MK2 IEMs Review: Bigger Bass, Better Fit, Smoother Highs | Head-Fi.org | 12/17 23:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0519 MOONDROP UP 2.0 Headphone Upgrade Cable | shenzhenaudio | 12/17 14:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0506 Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide | Head-Fi.org | 12/17 23:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:776b401ebf9a
+R0511 Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide | Head-Fi.org | 12/17 23:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:776b401ebf9a
+R0526 Part-Time Audiophile put both of our tube amps in their 2026 Headphone Gear Buyer's Guide | Head-Fi.org | 12/17 23:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:776b401ebf9a
+R0512 PSA: Why you shouldn't buy Beyerdynamic headphones this holiday season | Head-Fi.org | 12/17 10:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0513 Sennheiser HD 620S – Closed-Back Audiophile Headphones | eu.sennheiser-hearing.com | 12/17 01:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0501 Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound | samsung.com | 12/17 12:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:e3344883e394
+R0490 Sony MDR-MV700 Open-Back headphone | Head-Fi.org | 12/18 17:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0474 Audeze LCD Balanced XLR, Dan Clark 4.4mm Cable, Ether C Flow Angled Pads | Head-Fi.org | 12/19 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 R0477 The FiiO R29 made its debut at the Guangzhou Headphone Show！ | Head-Fi.org | 12/19 11:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:73fd578189e5
 ### portable_dac
-R0645 Bundle: ETA Headphones and ifi Signature DAC/Amp | Head-Fi.org | 12/13 10:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0606 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched!-FIIO---BORN FOR MUSIC | FiiO | 12/14 15:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
-R0586 Help Us Build a Balanced Version of the VOL-4 Volume Controller! | Audio Science Review (ASR) Forum | 12/15 21:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0501 DAC dongle w/PEQ | Audio Science Review (ASR) Forum | 12/17 10:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0646 Bundle: ETA Headphones and ifi Signature DAC/Amp | Head-Fi.org | 12/13 10:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0607 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched!-FIIO---BORN FOR MUSIC | FiiO | 12/14 15:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0587 Help Us Build a Balanced Version of the VOL-4 Volume Controller! | Audio Science Review (ASR) Forum | 12/15 21:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0502 DAC dongle w/PEQ | Audio Science Review (ASR) Forum | 12/17 10:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0476 request for opinion: earc 7.1 chanel lpcm dac | Audio Science Review (ASR) Forum | 12/19 14:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:35a2fe56f55a
 ### bluetooth_dac
-R0538 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! - Head-Fi | Head-Fi.org | 12/16 22:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0521 The FIIO BTR19 Bluetooth DAC/Headphone Amp - Now Available on Apos | Head-Fi.org | 12/17 14:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0539 Concept Bluetooth DAC/AMP FIIO BTR19 is Now Officially Available! - Head-Fi | Head-Fi.org | 12/16 22:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0522 The FIIO BTR19 Bluetooth DAC/Headphone Amp - Now Available on Apos | Head-Fi.org | 12/17 14:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 ### tws
-R0631 JBL Endurance Pace | JBL UK | 12/13 02:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0638 JBL Endurance Race 2 | JBL | 12/13 01:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0649 Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 | OnePlus Community | 12/13 08:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
-R0578 Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan | samsung.com | 12/15 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0588 NW-WM1ZM3 | Walkman® | Portable Audio Player | Sony Yemen | Sony | 12/15 20:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0543 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/16 04:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0503 ARMSX3 brings a big performance and battery life boost to EA Sports games | Android Authority | 12/17 18:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0523 Samsung Have new launch earbuds | samsung.com | 12/17 21:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0632 JBL Endurance Pace | JBL UK | 12/13 02:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0639 JBL Endurance Race 2 | JBL | 12/13 01:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0650 Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 | OnePlus Community | 12/13 08:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
+R0579 Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan | samsung.com | 12/15 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0589 NW-WM1ZM3 | Walkman® | Portable Audio Player | Sony Yemen | Sony | 12/15 20:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0544 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/16 04:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0504 ARMSX3 brings a big performance and battery life boost to EA Sports games | Android Authority | 12/17 18:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0524 Samsung Have new launch earbuds | samsung.com | 12/17 21:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0472 Galaxy Buds Active, Galaxy Studio clear another hurdle for launch | SamMobile | 12/19 02:25 feed_published | https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch | 元の日付 2026-12-19 | 調査束 v03:44ef07855a30
 
 ## direct (7)
@@ -121,10 +121,10 @@ R0008 「CIO 人気ガジェットが選べる福袋2027」発売 限定パー�
 R0010 なぜドコモの5G SAで3度も障害が起きたのか？ 試験をすり抜けた2つのバグと、4Gへ戻せなかった理由 | ITmedia Mobile | 12/17 20:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/17/news076.html | 元の日付 2026-12-17
 R0007 ドコモ通信障害で「5G SA離れ」を防げるか 坪谷副社長「品質の向上」「丁寧な説明」を重視 | ITmedia Mobile | 12/17 18:13 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/17/news080.html | 元の日付 2026-12-17
 ### wired
-R0646 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/13 10:00 article_metadata | https://www.phileweb.com/news/hobby/202612/13/8804.html | 元の日付 2026-12-13 | 調査束 v03:16c2e59c0d4d
-R0482 【ミニレビュー】ホールトーンが精緻に広がる。〈ネオフェード〉を採用したクリプトンのターンテーブルシート「TTS-300」 | PHILE WEB | 12/18 14:03 feed_published | http://www.phileweb.com/review/article/202612/21/6783.html | 元の日付 2026-12-18
+R0647 amazon music Unlimitedが3ヶ月無料。特別キャンペーン実施中 | PHILE WEB | 12/13 10:00 article_metadata | https://www.phileweb.com/news/hobby/202612/13/8804.html | 元の日付 2026-12-13 | 調査束 v03:16c2e59c0d4d
+R0483 【ミニレビュー】ホールトーンが精緻に広がる。〈ネオフェード〉を採用したクリプトンのターンテーブルシート「TTS-300」 | PHILE WEB | 12/18 14:03 feed_published | http://www.phileweb.com/review/article/202612/21/6783.html | 元の日付 2026-12-18
 
-## discovery (546)
+## discovery (547)
 ### racing_games
 R0432 "Cesar" update McLaren F1 GTR Skinpack Wa | overtake.gg | 12/13 11:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13
 R0426 1935 - Alfa Romeo 8C-35 Grand Prix Season - Updates | overtake.gg | 12/13 07:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-13

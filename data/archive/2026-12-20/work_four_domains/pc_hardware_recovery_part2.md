@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-20 JST | 2026-12-20T21:55:20+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-20 JST | 2026-12-21T01:44:25+00:00 | 候補のみ
 ## discovery (371)
 ### pc_technology
 R0132 Lenovo Vantage - Free download and install on Windows | Microsoft Store | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:bab47e592bff

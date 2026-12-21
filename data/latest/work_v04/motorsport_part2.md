@@ -1,6 +1,9 @@
-# motorsport | 2026-12-20 JST | 2026-12-20T21:55:20+00:00 | 候補のみ
-## audit (104)
+# motorsport | 2026-12-20 JST | 2026-12-21T01:44:25+00:00 | 候補のみ
+## audit (109)
 ### WRC
+C0317 Collignon Stéphane | eWRC-results.com | 12/20 18:45 discovery_index | 見出し検索
+C0052 Collin Gérôme | eWRC-results.com | 12/20 00:14 discovery_index | 見出し検索
+C0064 Combaud | eWRC-results.com | 12/20 02:07 discovery_index | 見出し検索
 C0287 Cornet Grégory | eWRC-results.com | 12/20 18:10 discovery_index | 見出し検索
 C0269 Corrales Sara | eWRC-results.com | 12/20 09:26 discovery_index | 見出し検索
 C0135 Correa Sebastian | eWRC-results.com | 12/20 07:27 discovery_index | 見出し検索
@@ -30,6 +33,7 @@ C0056 Hughes Dave | eWRC-results.com | 12/20 00:29 discovery_index | 見出し�
 C0289 Hvam Peter | eWRC-results.com | 12/20 05:19 discovery_index | 見出し検索
 C0080 Imberdis Olivier | eWRC-results.com | 12/20 01:22 discovery_index | 見出し検索
 C0137 Isaksson Anders | eWRC-results.com | 12/20 11:40 discovery_index | 見出し検索
+C0334 Jarans Ainars | eWRC-results.com | 12/20 14:16 discovery_index | 見出し検索
 C0300 Johansson Jan-Erik | eWRC-results.com | 12/20 12:34 discovery_index | 見出し検索
 C0065 Kretschmer Gernot | eWRC-results.com | 12/20 00:51 discovery_index | 見出し検索
 C0032 Kucharczyk Tymoteusz | eWRC-results.com | 12/20 02:30 discovery_index | 見出し検索
@@ -39,6 +43,7 @@ C0311 Larson W. | eWRC-results.com | 12/20 22:54 discovery_index | 見出し検�
 C0284 Laval | eWRC-results.com | 12/20 01:27 discovery_index | 見出し検索
 C0264 Leiba - | eWRC-results.com | 12/20 05:07 discovery_index | 見出し検索
 C0322 Lieto Kari | eWRC-results.com | 12/20 14:24 discovery_index | 見出し検索
+C0333 Lucchetta Shara | eWRC-results.com | 12/20 09:16 discovery_index | 見出し検索
 C0078 López López Hector | eWRC-results.com | 12/20 07:55 discovery_index | 見出し検索
 C0316 Maas M. | eWRC-results.com | 12/20 10:10 discovery_index | 見出し検索
 C0323 Maino William | eWRC-results.com | 12/20 22:54 discovery_index | 見出し検索
@@ -47,6 +52,7 @@ C0146 Marchat Manuel | eWRC-results.com | 12/20 08:09 discovery_index | 見出�
 C0324 Marcon | eWRC-results.com | 12/20 07:57 discovery_index | 見出し検索
 C0298 Mauveaux Jean-François | eWRC-results.com | 12/20 11:05 discovery_index | 見出し検索
 C0062 Merani Edgardo | eWRC-results.com | 12/20 01:27 discovery_index | 見出し検索
+C0332 Michon Gerard | eWRC-results.com | 12/20 11:09 discovery_index | 見出し検索
 C0134 Miklau Roswita | eWRC-results.com | 12/20 04:33 discovery_index | 見出し検索
 C0310 Milonas Konstantinos | eWRC-results.com | 12/20 09:45 discovery_index | 見出し検索
 C0288 Montmasson Georges | eWRC-results.com | 12/20 08:12 discovery_index | 見出し検索
@@ -55,7 +61,9 @@ C0299 Osborn Hal | eWRC-results.com | 12/20 05:07 discovery_index | 見出し検
 C0296 Pawels M. | eWRC-results.com | 12/20 12:13 discovery_index | 見出し検索
 C0051 Perttilä Mika | eWRC-results.com | 12/20 00:47 discovery_index | 見出し検索
 C0315 Pieroni Roland | eWRC-results.com | 12/20 10:35 discovery_index | 見出し検索
+C0330 Piquerez Mathieu | eWRC-results.com | 12/20 19:47 discovery_index | 見出し検索
 C0079 Protta Paolo | eWRC-results.com | 12/20 02:07 discovery_index | 見出し検索
+C0331 Raimondi Maurice | eWRC-results.com | 12/20 14:03 discovery_index | 見出し検索
 C0274 Rajnoha František | eWRC-results.com | 12/20 08:16 discovery_index | 見出し検索
 C0144 Rettenbacher Martin | eWRC-results.com | 12/20 05:00 discovery_index | 見出し検索
 C0286 Roelens Ignace | eWRC-results.com | 12/20 10:31 discovery_index | 見出し検索

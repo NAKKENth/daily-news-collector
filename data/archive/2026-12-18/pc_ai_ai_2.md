@@ -1,5 +1,6 @@
 # ai / 2026-12-18 / 候補 51–100
 
+- [Google will pay record $1 billion to settle FTC children's privacy case over Gemini](https://www.gsmarena.com/google_will_pay_record_1_billion_to_settle_ftc_childrens_privacy_case_over_gemini-news-75961.php) — GSMArena｜要確認｜2026-12-17T22:02:02+00:00 UTC｜feed_published
 - [Google will soon let parents and schools block AI in search](https://9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search) — 9to5Google｜要確認｜2026-12-17T20:25:28+00:00 UTC｜feed_published
 - [Google ドキュメントとドライブ、モバイルアプリでも Markdown (.md) に対応。編集やプレビューが可能に](https://helentech.jp/news-google-docs-drive-mobile-adds-markdown-support-94976) — HelenTech｜要確認｜2026-12-18T05:16:06+00:00 UTC｜article_metadata
 - [Google 検索、ログインしないと 3 ページ目までの閲覧に制限。デスクトップ版のシークレットモードなどに影響](https://helentech.jp/news-google-search-desktop-requires-login-after-page-3-94992) — HelenTech｜要確認｜2026-12-18T07:35:07+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it) — TechCrunch｜要確認｜2026-12-18T01:32:25+00:00 UTC｜feed_published
 - [Thinking Machines opens Inkling Interaction playground](https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground) — TestingCatalog｜要確認｜2026-12-17T22:02:23+00:00 UTC｜feed_published
 - [TikTok fined $2 billion—largest yet under strict EU tech law](https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law) — Ars Technica｜要確認｜2026-12-17T18:46:25+00:00 UTC｜article_metadata
-- [TikTok fined $2B by EU over harmful impact of its ‘addictive design’](https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design) — TechCrunch｜要確認｜2026-12-17T15:14:50+00:00 UTC｜feed_published
