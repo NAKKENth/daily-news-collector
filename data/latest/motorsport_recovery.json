@@ -4,6 +4,72 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "fa884eee2fb1b5699243baaf",
+      "group_name": "motorsport",
+      "topic": "WRC",
+      "source_id": "motorsport-ewrc-results",
+      "source": "eWRC results",
+      "source_role": "specialist",
+      "title": "Gijsbrechts E. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aSzhwU1ZZWFhiNl9xWlRFQ0F3Q1pZYW1VdnczT21qN2VMTl9WWGRQTFdGLWhMOXNOTWpOX0poWnQ3V19WM1c3bENpQ29tSURabWhKd0llUVd3WVpLMGpqalFKUThvQQ?oc=5",
+      "publisher": "eWRC-results.com",
+      "description": "Gijsbrechts E. eWRC-results.com",
+      "published_utc": "2026-12-19T06:59:19+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-21T13:20:24+00:00",
+      "last_seen_utc": "2026-12-21T13:20:24+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aSzhwU1ZZWFhiNl9xWlRFQ0F3Q1pZYW1VdnczT21qN2VMTl9WWGRQTFdGLWhMOXNOTWpOX0poWnQ3V19WM1c3bENpQ29tSURabWhKd0llUVd3WVpLMGpqalFKUThvQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T06:59:19+00:00",
+          "title": "Gijsbrechts E. - eWRC-results.com"
+        }
+      ],
+      "recovered_at_utc": "2026-12-21T13:20:24+00:00"
+    },
+    {
+      "id": "c4a7669fb33f566cb7ac9238",
+      "group_name": "motorsport",
+      "topic": "F1",
+      "source_id": "motorsport-planetf1",
+      "source": "PlanetF1",
+      "source_role": "specialist",
+      "title": "Sam Hall - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rb01mazNZTjZEX1JIS0NCbHh2NUZfaFlfYk5vNzZDRDMwVG8tTkVzc3hMcmZ1VUF1MmtaSFV3TEVzMVZHOU8xdzdnRVp0bmdCSzZCTWRJamNUSDZu?oc=5",
+      "publisher": "PlanetF1",
+      "description": "Sam Hall PlanetF1",
+      "published_utc": "2026-12-19T13:10:52+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-21T13:20:24+00:00",
+      "last_seen_utc": "2026-12-21T13:20:24+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rb01mazNZTjZEX1JIS0NCbHh2NUZfaFlfYk5vNzZDRDMwVG8tTkVzc3hMcmZ1VUF1MmtaSFV3TEVzMVZHOU8xdzdnRVp0bmdCSzZCTWRJamNUSDZu?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T13:10:52+00:00",
+          "title": "Sam Hall - PlanetF1"
+        }
+      ],
+      "recovered_at_utc": "2026-12-21T13:20:24+00:00"
+    },
+    {
       "id": "bc870126bac92bc4afd3afed",
       "group_name": "motorsport",
       "topic": "F1",
@@ -878,7 +944,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-20T19:03:52+00:00",
-      "last_seen_utc": "2026-12-21T01:44:25+00:00",
+      "last_seen_utc": "2026-12-21T13:20:24+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -927,6 +993,72 @@
         }
       ],
       "recovered_at_utc": "2026-12-20T19:03:52+00:00"
+    },
+    {
+      "id": "15589a2d2424d6588b12d4b5",
+      "group_name": "motorsport",
+      "topic": "Super GT",
+      "source_id": "motorsport-super-gt-official",
+      "source": "Super GT Official",
+      "source_role": "official",
+      "title": "チーム &ドライバー紹介 - Super GT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52WHNtQk9NM1NvNXJuMURJU0pXXzlXSENKV2pjTWtZZVZIeFMtQjRGcjVXYXdwcjQ1X3RiSjJFTjJHNDRhREs2SlZlRF9ySnRCZlVyR2I4czNqSEl0OEVSMXBoYTI0a1VoRXd1OTFRTlU?oc=5",
+      "publisher": "Super GT",
+      "description": "チーム &ドライバー紹介 Super GT",
+      "published_utc": "2026-12-17T16:35:38+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-21T13:20:24+00:00",
+      "last_seen_utc": "2026-12-21T13:20:24+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52WHNtQk9NM1NvNXJuMURJU0pXXzlXSENKV2pjTWtZZVZIeFMtQjRGcjVXYXdwcjQ1X3RiSjJFTjJHNDRhREs2SlZlRF9ySnRCZlVyR2I4czNqSEl0OEVSMXBoYTI0a1VoRXd1OTFRTlU?oc=5",
+          "source": "Super GT Official",
+          "publisher": "Super GT",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T16:35:38+00:00",
+          "title": "チーム &ドライバー紹介 - Super GT"
+        }
+      ],
+      "recovered_at_utc": "2026-12-21T13:20:24+00:00"
+    },
+    {
+      "id": "76d760ac40642282de0f912b",
+      "group_name": "motorsport",
+      "topic": "Dakar",
+      "source_id": "motorsport-dakar-official",
+      "source": "Dakar Official",
+      "source_role": "official",
+      "title": "DEXT DAKAR STORE EN - Dakar official website",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kQ0lUMWgwVW1oTGV6RnNhaDY2OUJFQnFscUdOclljT196cWN0OUxETml5eTJsQzh3SGVWM1l0RlpXZm12SDRVWkFhckMwSjRRaGRYMTByNjBKMGFX?oc=5",
+      "publisher": "Dakar official website",
+      "description": "DEXT DAKAR STORE EN Dakar official website",
+      "published_utc": "2026-12-17T17:05:32+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-21T13:20:24+00:00",
+      "last_seen_utc": "2026-12-21T13:20:24+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kQ0lUMWgwVW1oTGV6RnNhaDY2OUJFQnFscUdOclljT196cWN0OUxETml5eTJsQzh3SGVWM1l0RlpXZm12SDRVWkFhckMwSjRRaGRYMTByNjBKMGFX?oc=5",
+          "source": "Dakar Official",
+          "publisher": "Dakar official website",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T17:05:32+00:00",
+          "title": "DEXT DAKAR STORE EN - Dakar official website"
+        }
+      ],
+      "recovered_at_utc": "2026-12-21T13:20:24+00:00"
     },
     {
       "id": "3072388178b90a72605a3d7d",
@@ -1837,7 +1969,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-20T01:13:44+00:00",
-      "last_seen_utc": "2026-12-21T01:44:25+00:00",
+      "last_seen_utc": "2026-12-21T13:20:24+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -2104,7 +2236,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-18T19:06:00+00:00",
-      "last_seen_utc": "2026-12-21T07:40:25+00:00",
+      "last_seen_utc": "2026-12-21T13:20:24+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",

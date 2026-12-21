@@ -1,4 +1,4 @@
-# Super GT / 2026-12-18 / 候補 1–6
+# Super GT / 2026-12-18 / 候補 1–7
 
 - [Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT](https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582) — Motorsport EN F1｜優先｜2026-12-18T04:25:32+00:00 UTC｜feed_published
 - [au TOM’S坪井翔の後任は福住仁嶺に！ 元F1ドライバーのドゥーハンがSARD入り｜トヨタ2027年スーパーGT・GT500体制発表](https://jp.motorsport.com/supergt/news/toyota-sgt-gt500-lineup-2027/10883573) — Motorsport JP｜優先｜2026-12-18T03:15:53+00:00 UTC｜feed_published
@@ -6,3 +6,4 @@
 - [【2027 参戦発表】GAZOO Racingが2027年のSUPER GT体制を発表。36号車は山下／福住組に！14号車は大嶋／フェネストラズ、37号車にはGT500復帰の宮田が、39号車はドゥーハンが加入!! | SUPER GT オフィシャルサイト - Super GT](https://news.google.com/rss/articles/CBMivwJBVV95cUxQRVpvVXFsaHBrd25FY2ZyelVpR2FIS0g3bUNjRm9zSXJid1NVeVBWUWtBWjd4VFN3VTc1d0pndk1HY1B6UGVnM09fMUNIT05teFg3LXp4YVVuYTU5Sl95MnpCZWdpWGh6cDZhWnBmTVdJSHNrZXAxdEJsSjg0dURWZHZ3WUs4emtVdDE2WWhLNUtIcmpsdFNtVU53OVRxcGxSSldQOTh1ZzBqckdTUzV3eXVxRDJkRlZ1ckRJNmVyblRMVnZWNDBZS3F4ZlBRVlNLSHFrQ25jVzRzeG9KQlA2TDdyLVQ2UHFGdjM2WGw2M2VrVDlUUXVQbFc3UDBCYlZseXpUaU1EWDRad3M3a1NVdlZBOXdFTXVOeERTSnd1UkdxWUNyTXhIRmdKOUxzZUtqcTRNYko1UTBLNzJZcmUw?oc=5) — Super GT Official｜優先｜2026-12-18T06:44:59+00:00 UTC｜discovery_index
 - [八乙女あんな WinG 2026年/スーパーGT - autosport web](https://news.google.com/rss/articles/CBMilAFBVV95cUxQczc2bmJ6d2l4Sm9fY3FybkNNSzNHN2dkVFJENml1Nk4xZ0dpMms5UUVPWUtSdDF5VkQzTVlGeldLUTZsZXhPOEdFVGFVbTJ5NklMY1ZLNExtQ0lRWFhxWVpObDFaRzZ6eGRnTXBuNTZuWmt5WjVqbmR4ZUp4WnVvWFhxRDRrNVpYa2luSno3NjY4OFFD?oc=5) — AUTOSPORT web｜優先｜2026-12-18T07:23:00+00:00 UTC｜discovery_index
 - [Gazoo Racing Reveals GT300 Teams &#038; Drivers For 2027 SUPER GT Series](https://www.dailysportscar.com/2026/12/18/gazoo-racing-reveals-gt300-teams-and-drivers-for-2027-super-gt-series.html) — DailySportscar｜要確認｜2026-12-18T03:15:25+00:00 UTC｜article_metadata
+- [チーム &ドライバー紹介 - Super GT](https://news.google.com/rss/articles/CBMicEFVX3lxTE52WHNtQk9NM1NvNXJuMURJU0pXXzlXSENKV2pjTWtZZVZIeFMtQjRGcjVXYXdwcjQ1X3RiSjJFTjJHNDRhREs2SlZlRF9ySnRCZlVyR2I4czNqSEl0OEVSMXBoYTI0a1VoRXd1OTFRTlU?oc=5) — Super GT Official｜要確認｜2026-12-17T16:35:38+00:00 UTC｜discovery_index

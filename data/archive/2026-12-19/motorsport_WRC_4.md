@@ -1,5 +1,6 @@
-# WRC / 2026-12-19 / 候補 151–165
+# WRC / 2026-12-19 / 候補 151–166
 
+- [Svensson Leif - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZ0hac1hmSW9PMUFBZjJnS0V4ODVCekU2c3l2TUg3YmljVURNcW1jR09qYXdLSDlzYTdLNXk0bDdzNmlGNWlhVXFLOG1PSnNoRlphWHRrdHdHbEVVYmExVk1HSUIzZw?oc=5) — eWRC results｜要確認｜2026-12-19T11:55:07+00:00 UTC｜discovery_index
 - [Swanepoel Etienne - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tV09oTWk4MEp2ck52UFZHSkRNT0hOWnZHSkVRbXFlUDdCNkhQWTRwSzJFM3dHZzJweTlvM0FVQzI0UEtOcElfaldBY1ZBMzdubThUTG9JQWFYZ0Z0ZmJGcFBrU2tpR2tf?oc=5) — eWRC results｜要確認｜2026-12-18T23:29:14+00:00 UTC｜discovery_index
 - [TOYOTA RACING - WRC.com](https://news.google.com/rss/articles/CBMia0FVX3lxTFBLeTBCU2lqdWx1T0N3TU5HeXQ5SkREZnFKZklSQVhCYWhTMS1qSGVLZ3I0ajEtT3lQUkRYUHJ1blI2LXg0eEp1SXlzRGlJNUxpY21aWHVMWXpLT1BGcTc2YUgtVm0xa002VTBz?oc=5) — WRC Official｜要確認｜2026-12-18T16:46:50+00:00 UTC｜discovery_index
 - [Tarzi Antonio - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZSkZqaXM4ZXFiVFRlNHRxdlYxdEp5TFV1M3dmaFozMUNYeXdsYjBQMTJXdlo0d1pqZUswYmVidkhCTHoyOGxZWUplNHpCZ2hUTUhZc2N4MjJkdnBLWTJQS3BEV2N1dw?oc=5) — eWRC results｜要確認｜2026-12-19T11:53:07+00:00 UTC｜discovery_index

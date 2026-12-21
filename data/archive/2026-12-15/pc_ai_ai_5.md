@@ -1,5 +1,3 @@
-# ai / 2026-12-15 / 候補 201–203
+# ai / 2026-12-15 / 候補 201–201
 
-- [What happens to a user's data when they are removed from a Team or Enterprise organization? - Claude Help Center](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ245RXdfZ2pBV2t6OXpOQmhxUnR3R0l4SmlmZDVoYmxtdkV1Smx1VzBpeFNjeHZtclV2V2ZSemxSbnhGTkZVRWRiSy05QkJLY1dFUVlGZXk5aWZDdTY1MlR1TFRqd1ZaVUluN1F2MGREMGtudE5xd1hnc1pUUkF3SkdyUzdsaFNOZkdKcXNpazN4QUtZOTl6VzZYZ3hhenF6c2c1VUhaTkhqeFJWRXR6Zklfb1g3R3lJdVY4cHJ4TGdzbEJDRXZtZ3BLSlprbGN5cGs0VA?oc=5) — Claude Help｜要確認｜2026-12-15T01:14:43+00:00 UTC｜discovery_index
-- [What is Copilot Managed Runtime - Microsoft Learn](https://news.google.com/rss/articles/CBMidEFVX3lxTFAwTFlXYm9veUdJUGstRGMybG5ZRUN1LTJLUlExY3RxRE5sckRXSjkySnlYekQzQkY0U1dMSnlLNzAyODlPenhzZkNGbVVod20zTkRfcnl6QUVQNmdBQ2pMZmZWbVJtaUVHdUxyUk1leENWT2VR?oc=5) — Microsoft Windows｜要確認｜2026-12-15T02:37:51+00:00 UTC｜discovery_index
 - [When to use desktop and web connectors | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMijwFBVV95cUxPTEZKYlA2OF9NMDJaRF8tdjlFdFdOMXZPa1Qwc2U0dE5hckVxa3BnZUs0ZFZZQXVVbEE4QnJRenlXMlg5SkQ0OE05Y29Md2RyV0dBZTZJenpadHV0bWR1MjZ3bTAzWDBPSkVIdXgzYzZTN3d6ZXhMR2o4V2lzYnhSWmNYOERJR05Oa19xaElMaw?oc=5) — Claude Help｜要確認｜2026-12-15T01:06:04+00:00 UTC｜discovery_index

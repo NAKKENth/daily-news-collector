@@ -6,33 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #2537 - nv2a: Update Conexant field counter on vblank (@abaire) * #3233 - nv2a/vk: Fix zpass pixel report on VK (@abaire) ## Issues Fixed * #1962 - DreamWorks Over the Hedge: Doesn't make it past the intro FMV's * #3232 - VK: ZPass pixel reports can be reported against a stale DMA context ## Affected Titles The following titles h",
-      "published_utc": "2026-12-18T07:35:50+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-18T07:35:50+00:00",
-          "title": "Latest Development Build"
-        }
-      ],
-      "prerelease": true
-    },
-    {
       "id": "f1947e04319404d610cba9cf",
       "topic": "racing_games",
       "title": "Setup Assistant 1.29.9 - overtake.gg",
@@ -3626,6 +3599,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T19:07:39+00:00",
           "title": "Skoda Fabia RS Rally 2 Hermann Neubauer 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "97885930e17292a09281bbb1",
+      "topic": "racing_games",
+      "title": "Need for Speed: Underground - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Bc1o1TGFwSG9lc1NGMGV6Z24ydnJpUlNyMGxuOUVCUDRPSEZQRmRlU1h5YlZ1Y3htMFE5aUpaa29Ga3dRV3F0aXpFaEI4WkMyYTlHc0ZsSEhRanFZMmpnRVdLOVY1LWNKbGtYdWJn?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Need for Speed: Underground PCGamingWiki",
+      "published_utc": "2026-12-18T08:00:00+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Bc1o1TGFwSG9lc1NGMGV6Z24ydnJpUlNyMGxuOUVCUDRPSEZQRmRlU1h5YlZ1Y3htMFE5aUpaa29Ga3dRV3F0aXpFaEI4WkMyYTlHc0ZsSEhRanFZMmpnRVdLOVY1LWNKbGtYdWJn?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T08:00:00+00:00",
+          "title": "Need for Speed: Underground - PCGamingWiki"
         }
       ]
     }
