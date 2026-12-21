@@ -1,14 +1,5 @@
 [
   {
-    "id": "e6e723bee931510a5491936b",
-    "group": "motorsport",
-    "topic": "WRC",
-    "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOa1FKZTR0MDNweklhN1daUmhPMEJENWZtTzJGN1g2SVBoTC1QWE9XVEtPRUZKeVFyWFpyR0dqNXQ0aHQ2cm9BRzcxQ05TSXdRMDRJRmFQSVdfMW1sZURYT0xmSi1nQUwzVDdxYnhBRHhOdDlTZkZFSm1ueU5Id3Z6QmFJbGhramtBemdwWEFjMEotRVdQajNWYzQ4eEozcDd3QWkwWTg5LXBKbXM4Vk9uRUhOVVk3Z0JEem5oeEp5VTR5NTROdUFNRllieFo1aF9ZNVB5aXc2LXdZM290V25DVlhxeUE1aHQ3YUtoQXdsdU1CQVcyU2VMeEU0emJFUWdVcG5yaGIzZUFSWVBxZHBEU0pYb2pwTWc2d1BNQVVDRk1xWGpwa0xreDl4eEZjTUVsN3pEQWZYNktsb1dBZzhRWnJCZUdxRndVY28yZ0ZXdFJDOWZSNmNvTVRnYjc0dWpJbGFlVWNyaFN2czRsa0VSemFyMm80dXc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "bd12ea3efb481a6afe87a0a4",
     "group": "motorsport",
     "topic": "WRC",
@@ -394,5 +385,32 @@
     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQZDIzUzdTQ19VMDdlcEl2NW5yemt1a2ZOSHZlaTVjNDVScWp1RUFnaFEwcjg2bmU3NHU2QzN1bUVacUh1NWhTcy1lNFoxb1NyUk96d0ZQMkRkNkctOUhPTnExNldzSkZzSzlnOUowVjNoY0EtOTNTM3VXbXBhbTRHYjRkRC14RVhKOEdHRWZESDRIRENFOTkyR21EWVR5QW9TZnhWN2JFTGFwLTFRVmZobUp0X0c4ZW5iejJ6YUM4cHpEOUJMNEVsME9NMjB0SVdUQ0dJQm0tcGw2QXlKMkp6TUQzSWhKX0pGb0dnUEVmclE5S1JfVWh3QS1NaU4wb2tsS0w4R0V1Z3BqWVluUHRicDJhYzc4N3BTdDV2SEpaaC1LeXVhUEdHYjg4WjZRWHp4ZmpSdkNiRm43bkszZFMyRktaSmhNRlhYVTVadnRBMFdQTGFQN19hUmFCMElKeGFueDlCNGlR?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "41d9bbe509249fffe3b6adaa",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "MotoGP2026第19戦ポルトガルGP ニュース - autosport web",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT19QRExDMVVSVEFFVDBfc1pMY1Nja2UwTW5wdGwxVklQLV9ybDVSU1Y4YjF2VnNWR2ptSHZjT05lSUVwWXJITWxMUG51bW1HMlFkcDVTbjJUS0ZURDhnWllYY0NSVG00QTdOUy1oU0h1bHVHc1ZkUVE0bnMyejhQanQ3ZVVTcEIxT1JZQWFMazJrSlVjaFNfbEh1REFuY0RRVUtNTS1B?oc=5",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "d801fd87f263b3049d281705",
+    "group": "audio",
+    "topic": "tws",
+    "title": "OnePlus Buds 3 give no audio on Wear OS 7 watches - OnePlus Community",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12a0RGemEwbEZQNFBCSnQ0cWc1eXlJSmp3cm9HUHRLdk1udmh1QnQ4b1otWjUycmtJcmdnRW1sQzBhMVdsN19zbUNHLTlzWjc3a01fNTlXLURmSDVtWjlJbG1Cc3Z1cmM?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "e9c9e63289ddfe33658799bc",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Media, PA 19063, USA - Google Maps - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xUno0SUk4UlVvM1hvNHJmSEpWb0NQT0VFejZaeThtVVpPZW5ZTnFoekxZQWtXNE1ZNkJXdnpwaWd6VXpzaDZiaGNCbElra1dXV3BaTzBWaEJKUXh4RjJiWFNOTXhBc19p?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   }
 ]

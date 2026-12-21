@@ -1,4 +1,4 @@
-# wired / 2026-12-19 / 候補 1–42
+# wired / 2026-12-19 / 候補 1–43
 
 - [BQEYZ、ダイナミック＋PZT骨伝導ドライバーによるハイブリッド型イヤホン「Vesper - 霞」](https://www.phileweb.com/news/d-av/202612/19/66670.html) — PHILE WEB｜優先｜2026-12-18T15:00:00+00:00 UTC｜article_metadata
 - [【12/19(土)発売】BQEYZより10.8mmダイナミック＋PZT骨伝導採用の有線イヤホン『Vesper – 霞』登場](https://e-earphone.blog/?p=1564999) — e earphone｜優先｜2026-12-19T02:00:00+00:00 UTC｜feed_published
@@ -18,6 +18,7 @@
 - [DH Labs Mirage USB A-B, 0.5m - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE5velVIUERBR1ViTVFZbER4aTZfTWNMT2VlWlZkUTJwa2pEaWNYQ0Q0MmFjQU10VFZUNUJNXzNHVThBOUUzcjVndTNxRzU2Uk5YNFNEZGU5NHhqZEd3ZG5telU3T0JFazVHOTVjalpUeWNKby0wZ3djUmVFSQ?oc=5) — Head-Fi｜要確認｜2026-12-19T10:51:04+00:00 UTC｜discovery_index
 - [EVOAria EVO Era - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE9NQnBqSjlxei1mYTNxSFp2SldCSXEwWmFoQUFlQy1wMExoeFp2ZERLQkowdHc0X3pSSkhxNDBTa05sSW9nd1J4VVhkUHQ3b21uSU5La3NoZTVBd0xQQTg1SFBSRnNpSnVHSURn?oc=5) — Head-Fi｜要確認｜2026-12-18T18:07:35+00:00 UTC｜discovery_index
 - [EarAcoustic Audio Spa x AudioBug - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxPay1CcVc3TVMwdkw1V1djNW9BX0xEY3d0bVJEbkJiazdyTktIMlB2Y2liTWwyTFpKeU9Ta2RNSUpNQ0tDbW1DR0UyRjB4bExWMklUSDVQSjlNQmtyWXlibDNxWktJVjRjQ210TkhUeGVsd2JSRW8xRkJ3Rno2VWFtZXBB?oc=5) — Head-Fi｜要確認｜2026-12-18T22:11:55+00:00 UTC｜discovery_index
+- [FIIO JadeAudio JM33 portable music player - Head-Fi.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcnVFZVdBeEFtbGxvaVU3dUVIcW94ajU3eHNrZVoycWtmUWlFOXhKRlczWHVYcjdNOVlWcnJ3UXB5RVdtRk1KRlNqNmtGdDVTOU1wZng4VW5GWWNZYkp2U0d4akdDZ2V5bk5MMmhGQW1rdWpkbmhiMFlCN21jRGVncmNOR2I2cEZn?oc=5) — Head-Fi｜要確認｜2026-12-19T02:07:35+00:00 UTC｜discovery_index
 - [FiiO Class A Review - Headfonics](https://news.google.com/rss/articles/CBMiVkFVX3lxTE53amJNLVlaRm9uZ3hSaFNDRHY0ci10cm42aURWQlF4aTZHc0gtM2hOcDlaVXE1MmwyaWwxZGQxYmh4cmdLaGRBdU5BZVlVQktfWkE4UEJR?oc=5) — Headfonics｜要確認｜2026-12-19T10:47:50+00:00 UTC｜discovery_index
 - [FiiO Class A Review — Page 2 of 2 - Headfonics](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jamc4NW4zaFhTTE1jY1lTVlpLXzl6d2tzcldrNXlvRXFSMncyRWlzbEV3WlotSHpybWQwNlpSVFl1SHZNbDRvdG5ZUDdWQzcyRFlrQUx6djM?oc=5) — Headfonics｜要確認｜2026-12-19T10:47:50+00:00 UTC｜discovery_index
 - [HIfiman Susvara 3.5mm - Head-Fi.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE5vd2g3NVZVRWxxWXgyakFHbHhTaWZGMlNsZXlzWUlvcEY0ZkpaLVMtTHAtOE4zRDNiRVlQR3B2ZVN3UG9KY1VEVExfMzQzNGRyYnVvVDVWc3BldXNGUzRjNWxLc3o2dzdoS2Z3MHZlWnhEMG8?oc=5) — Head-Fi｜要確認｜2026-12-19T05:28:17+00:00 UTC｜discovery_index

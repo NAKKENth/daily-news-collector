@@ -1,4 +1,4 @@
-# wired / 2026-12-20 / 候補 1–26
+# wired / 2026-12-20 / 候補 1–27
 
 - [PILIUM、自然で色付けのないダイナミックなサウンドを追求したフラグシップ・プリアンプ「OLYMPUS」](https://www.phileweb.com/news/audio/202612/20/28544.html) — PHILE WEB｜要確認｜2026-12-20T08:07:05+00:00 UTC｜article_metadata
 - [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale) — The Verge｜要確認｜2026-12-20T14:00:00+00:00 UTC｜article_metadata
@@ -6,6 +6,7 @@
 - [ラグジュアリー・オーディオの理想を求めて。角田郁雄氏、DEVIALET「ASTRA Opera de Paris」の2台目を導入！](http://www.phileweb.com/review/article/202612/21/6788.html) — PHILE WEB｜要確認｜2026-12-20T03:05:04+00:00 UTC｜feed_published
 - [Audio enhancements not working with wired headphones - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmZ2QxZ3hfQXBXdHpYZlFjQkpLVjktRjlGX1daOG54X3BVLV9uNVZFU1p3MUd4TkdOS3k0NG9PaXFkTEZPc1VmeWx0Q3pUR1B5VktHUUlEeWhfNXdPY19GOHBGSHd4Wjg?oc=5) — OnePlus Audio｜要確認｜2026-12-20T10:51:30+00:00 UTC｜discovery_index
 - [Connecting Type-C Wired Earphones to OnePlus Pad 4 - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sblFfOXZhMkZYZ2RLeWo3SzY2ZGNYMGJCNUFEYUZqVnRjcGRQaTZmZGJ1dTVpUXE3TXl3UDFBd2tjcEp5RlJBcnVpUkF3SEZsRnppN21wY05QYnNxVGthTHZBQzN2VUk?oc=5) — OnePlus Audio｜要確認｜2026-12-19T15:41:50+00:00 UTC｜discovery_index
+- [DSH-Studio Amber Lite - Reviews - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE12NHFlZEpucTlRYlVBamowWXhlSDFUSDgyWGhMSFFFeWNuNVdoQ1dxRy1Peld0NGh6aGF2anNlUnhsdVdhOVJaTy02VUxwTmY4RVpKTElkRl91NjlDaGxzbldLaXhXb3dfZXNNMFRkazZ2R3pnN1NF?oc=5) — Head-Fi｜要確認｜2026-12-19T21:11:28+00:00 UTC｜discovery_index
 - [EarAcoustic Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMicEFVX3lxTE0wc0MtSlpHYXJ4RjUtUHFRTnZyZEFvSnQ3Wk8tLTI2Yk9ud0pxenNBMGdmSkl2MUFNT29RdEM5WEtWdEVDdWM5aktBWk9MeW1yWEIwSV9tMkFZU1VvVm9jVmFTZHNCbUVhVmQ0UjFEc2U?oc=5) — Linsoul｜要確認｜2026-12-20T03:14:10+00:00 UTC｜discovery_index
 - [Eminent Ears - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWTdxeVUyVzFPbFJadnhIQktEcXZoV04zVmFVNGRtLW9pVG1wVFdxZUxWZnFaNzJyNlZoNkJjbUtrNGlPOGs4TmI4UXJQeUJKMUVuV3ZWanB3cTkyS2dtRGRITEhCd2R1WlE?oc=5) — Linsoul｜要確認｜2026-12-20T03:14:10+00:00 UTC｜discovery_index
 - [FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! - Thread Gallery - Head-Fi.org](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUGNYSUJLZ1RuaXZkbnZaLXE5T2lDNUh4MjlFOW9ISVVwUmU3bk1qRlhrckl6VlBzNFoyVlJVMURkTVNrWmQ4bzh2dF9xM0NOak5PUkdKaFJhS2NQSzZwd1hCMG9FUHJrbkkxZ2tjU2N0Z0ZYMmMyLUJLRVhtbkRsSWN6R0dGTUhuRDI2U2NWOXJDODhXX3lEUzk3Z2pLa19POWktRklEWWlERVJHYWNIdnZaNnNmaU84NWtpQ3JmTjE?oc=5) — Head-Fi｜要確認｜2026-12-20T10:42:42+00:00 UTC｜discovery_index

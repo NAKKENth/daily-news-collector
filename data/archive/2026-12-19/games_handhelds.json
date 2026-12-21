@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "acdf04ff6c81220478574159",
+      "topic": "racing_games",
+      "title": "Assetto Corsa AI Tandem Drift v1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oakRacHRuQjRXVm5PZWxCZnRsVGFHUVp5SzJtM2JuVzFqWkI2MEFZdWcxaFl6Vm9xRy16Y3FoQ0h3X011aG8yNFd3aTVqY2VxRl83U1lHVFh4WjQ3Yk1iR3JlVnNjT1ZHM1hzOEx2N3U2VmlHLXRVREpn?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa AI Tandem Drift v1.0 overtake.gg",
+      "published_utc": "2026-12-18T21:51:31+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oakRacHRuQjRXVm5PZWxCZnRsVGFHUVp5SzJtM2JuVzFqWkI2MEFZdWcxaFl6Vm9xRy16Y3FoQ0h3X011aG8yNFd3aTVqY2VxRl83U1lHVFh4WjQ3Yk1iR3JlVnNjT1ZHM1hzOEx2N3U2VmlHLXRVREpn?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T21:51:31+00:00",
+          "title": "Assetto Corsa AI Tandem Drift v1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "6b03939c1cd77a679cbdc948",
       "topic": "racing_games",
       "title": "PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.5 - overtake.gg",
@@ -106,6 +132,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T17:57:47+00:00",
           "title": "Map2Lap 0.8.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d48a95322d230a419dd49b85",
+      "topic": "racing_games",
+      "title": "EGO GameDatabases Editor - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSGJLRWthNl9oUnZpY2kxcGN2TENiY1l4OHMtU3R6VEJnMnVSOENhQzU3S0Q5WUlJMVdlUGFKTnBGU203Xzd0c0RJOGVQZDgzUGtYLXo1dXhTZGtQY3VpTU1INW5RRzlmM29aUnFtb2JGZDdRdFpOWFhxcUw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "EGO GameDatabases Editor - Reviews overtake.gg",
+      "published_utc": "2026-12-18T22:29:19+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSGJLRWthNl9oUnZpY2kxcGN2TENiY1l4OHMtU3R6VEJnMnVSOENhQzU3S0Q5WUlJMVdlUGFKTnBGU203Xzd0c0RJOGVQZDgzUGtYLXo1dXhTZGtQY3VpTU1INW5RRzlmM29aUnFtb2JGZDdRdFpOWFhxcUw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T22:29:19+00:00",
+          "title": "EGO GameDatabases Editor - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "76000747cc84c34f243c0eb3",
+      "topic": "racing_games",
+      "title": "F1 2026 Real FIA Weather For Pure Planner 1.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFl6b1ZMcHlFcmtzX3d6ZHFGNHVnYTI3Q09HMzJVU2JnYm42QTUxSTBvb2p5bjRfTlRfSGszVW1jb191SnZEUWdPMU1IWWJrRC1ra1RfWVJDaV9aSU9nbDQ1RjBPMmtYTTZpbnNIdHBBMkN2bTloZU41bUtZSzFIOU9vOFlzV3dZM2c?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 Real FIA Weather For Pure Planner 1.5 overtake.gg",
+      "published_utc": "2026-12-19T03:33:42+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFl6b1ZMcHlFcmtzX3d6ZHFGNHVnYTI3Q09HMzJVU2JnYm42QTUxSTBvb2p5bjRfTlRfSGszVW1jb191SnZEUWdPMU1IWWJrRC1ra1RfWVJDaV9aSU9nbDQ1RjBPMmtYTTZpbnNIdHBBMkN2bTloZU41bUtZSzFIOU9vOFlzV3dZM2c?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T03:33:42+00:00",
+          "title": "F1 2026 Real FIA Weather For Pure Planner 1.5 - overtake.gg"
         }
       ]
     },
@@ -2846,6 +2924,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T22:29:19+00:00",
           "title": "Nissan Skyline R33: GT-R and GTS25t - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a59948b3d34db46fb3a1e6bb",
+      "topic": "racing_games",
+      "title": "AC-X (GamepadFX) - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11TE44T2FMT3hoMGFvT1V4ekpmOHVWclRaeXRKRk9fb2dOcWNPYmI1ampha1JwdEc2aWN2Q2E1eEhrVzBSQ3R0b2JZSWZoTVRtSG1tV2dPN1JjdGRZcC1FRXMxVExMVFZIc3A2LTZKYw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AC-X (GamepadFX) - Reviews overtake.gg",
+      "published_utc": "2026-12-18T22:29:19+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11TE44T2FMT3hoMGFvT1V4ekpmOHVWclRaeXRKRk9fb2dOcWNPYmI1ampha1JwdEc2aWN2Q2E1eEhrVzBSQ3R0b2JZSWZoTVRtSG1tV2dPN1JjdGRZcC1FRXMxVExMVFZIc3A2LTZKYw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T22:29:19+00:00",
+          "title": "AC-X (GamepadFX) - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e565f2c86b7aa1aad2f59cf4",
+      "topic": "racing_games",
+      "title": "Balaton Park Circuit [Swofty Addon] 0.5.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUUVNV1dxUnBGVzhvMHVjbXJwaGUzVVZTUGRmdF9Qcm10RWMzeUFPVUNzQmdHN3BOcldyUGhpMm84M3ZUWkFOd0xVTDR3eFA5cDVHNE5CRnBGMHVicXA3TXNQVmZKNWloaVdZSGVVcjh2Xy0xN3owWEhSRE9jUTg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Balaton Park Circuit [Swofty Addon] 0.5.1 overtake.gg",
+      "published_utc": "2026-12-19T08:39:35+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RUUVNV1dxUnBGVzhvMHVjbXJwaGUzVVZTUGRmdF9Qcm10RWMzeUFPVUNzQmdHN3BOcldyUGhpMm84M3ZUWkFOd0xVTDR3eFA5cDVHNE5CRnBGMHVicXA3TXNQVmZKNWloaVdZSGVVcjh2Xy0xN3owWEhSRE9jUTg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T08:39:35+00:00",
+          "title": "Balaton Park Circuit [Swofty Addon] 0.5.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6bfa7604fa820b57550c7d03",
+      "topic": "racing_games",
+      "title": "F1 2026 AI LIVE SCENARIO — FULL SEASON - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFNJMFRMSmNkdXBFaXNZU3VBcU5vRjBOLWp2N2V0b1RRRzNNSk5RUW5zaE5VeWhwOU5SQ091YW92eFZfN3JjU0ZneGt6ZzF6N2RSbVozNmxHSm5VOTgteWg3ZW9kYVpBYlR0NzhxZHVLa3lpVWYxUUhlZVI3d3NzcTJxTTk2dWxrWlZsZ2YyNFJGMlJiRW1IMXJ3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 2026 AI LIVE SCENARIO — FULL SEASON - Updates overtake.gg",
+      "published_utc": "2026-12-19T07:09:05+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFNJMFRMSmNkdXBFaXNZU3VBcU5vRjBOLWp2N2V0b1RRRzNNSk5RUW5zaE5VeWhwOU5SQ091YW92eFZfN3JjU0ZneGt6ZzF6N2RSbVozNmxHSm5VOTgteWg3ZW9kYVpBYlR0NzhxZHVLa3lpVWYxUUhlZVI3d3NzcTJxTTk2dWxrWlZsZ2YyNFJGMlJiRW1IMXJ3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T07:09:05+00:00",
+          "title": "F1 2026 AI LIVE SCENARIO — FULL SEASON - Updates - overtake.gg"
         }
       ]
     }

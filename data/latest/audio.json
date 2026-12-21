@@ -821,6 +821,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "25c4e5a88ebd",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVZDd1JzYVF5X0FncU4tamJtcUljNExpT2J3LWszdE1zenBMS0tFcVF5RFh5MUx0cnI0ZzdEUFllbXlLNms2TkE5VURuTXZvWkZuV0d0N2JpdWs4b2JSNU1kb2hhSW8wZ3FHZGhGOG9hNVU5bEJZNGwzV1BCUVZ6UlRNbF8xQXctRjRpdVhCT3lpR0xUbVhiNHI2SW9kSEhZZTNzWTNKN3lDQQ?oc=5",
@@ -873,6 +874,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6d24e6b5d898",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXJGUHhRUHNvcFVFdEp1Q2lfUE1aZGtGM0lSOWRNaWpJSTRmNDhiSEp4M19wVlM1eDM0LUpGZXp2b0MteHhXUHZhdmdVSmNwSjlqdnZTWjRkX3o3MW0wcWJMZEVfSUxkUHF6cVN2VV9DYmlYb1lvUzFBNmg4ajdfbUNPRmJWQnFwZ2FrZjhJXzBzaGlpUVphckotYThwS0pHMUliS3Ffdmp5QQ?oc=5",
@@ -1637,6 +1639,216 @@
           "title": "Issue with 5g network after the update - OnePlus Community"
         }
       ]
+    },
+    {
+      "id": "3cb7d32fabf01dbe2ea6b6ae",
+      "topic": "portable_dac",
+      "title": "The AI hack wave is going on - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTl2WVd2SWMwcDR5SHNqUUtRNDJQN2Izd2M0TkhIeXM3bENJeXl6RkFfb3hRdzZVSFhHYVlwUDNySTByZlF1aGVmQWhCUGUzQWFNUjdGRV9sRXduaDR1M1UybWdqRkt4Q0lvSWlYMGpfT2xGVFJxQ1BRdU5Qb0JaUi1LVHE5SFpub3RDVHhOZUJ2UzdsSHFjQVpR?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "The AI hack wave is going on Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-20T10:57:09+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "25c4e5a88ebd",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTl2WVd2SWMwcDR5SHNqUUtRNDJQN2Izd2M0TkhIeXM3bENJeXl6RkFfb3hRdzZVSFhHYVlwUDNySTByZlF1aGVmQWhCUGUzQWFNUjdGRV9sRXduaDR1M1UybWdqRkt4Q0lvSWlYMGpfT2xGVFJxQ1BRdU5Qb0JaUi1LVHE5SFpub3RDVHhOZUJ2UzdsSHFjQVpR?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:57:09+00:00",
+          "title": "The AI hack wave is going on - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "658ea3b362c06eeb3e608edb",
+      "topic": "portable_dac",
+      "title": "surjray - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JS1h1R0laaHBzbDB3aUo0NTJ0enhxR0VZeVFMOVRCNU5uWGpzMFNiVENWakhGUWtRdW5jU0wyMkN1LWhoMXEzcjZoLU1PY1JjazQxbDNYSzlnbTZCVkRLTUZocld5NGUxc1dONEVBazRBRFhKMEhNZFhtbm1qUQ?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "surjray Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-20T05:28:48+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JS1h1R0laaHBzbDB3aUo0NTJ0enhxR0VZeVFMOVRCNU5uWGpzMFNiVENWakhGUWtRdW5jU0wyMkN1LWhoMXEzcjZoLU1PY1JjazQxbDNYSzlnbTZCVkRLTUZocld5NGUxc1dONEVBazRBRFhKMEhNZFhtbm1qUQ?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T05:28:48+00:00",
+          "title": "surjray - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "ee78688c0992ef6e7890b332",
+      "topic": "portable_dac",
+      "title": "Firmware improves Eversolo Sound Quality - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMVZZWW5WcElHcTlaYnBvdG15aTlPNm9VbEdlbXN6Q29OelBqUGEybVhPdlhYbXRYcHY2eWtJYk1LblVrNUF4VTZZR09vVC1NWGd3ckVKQ0N0U2dFcnVIZkJPTHotZjMzV0h0QjhEUVRJTFNpcDJrV1BZaWIzVVJBdDB1QjA0MUgtRW9hTkszOU5wWWgyWlJ2bHJFT0JhLXZpamlMaEV4UHlJVkRaTldtcEw2WWZXMFpzWHc?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Firmware improves Eversolo Sound Quality Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-20T02:16:19+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6d24e6b5d898",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMVZZWW5WcElHcTlaYnBvdG15aTlPNm9VbEdlbXN6Q29OelBqUGEybVhPdlhYbXRYcHY2eWtJYk1LblVrNUF4VTZZR09vVC1NWGd3ckVKQ0N0U2dFcnVIZkJPTHotZjMzV0h0QjhEUVRJTFNpcDJrV1BZaWIzVVJBdDB1QjA0MUgtRW9hTkszOU5wWWgyWlJ2bHJFT0JhLXZpamlMaEV4UHlJVkRaTldtcEw2WWZXMFpzWHc?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T02:16:19+00:00",
+          "title": "Firmware improves Eversolo Sound Quality - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "261abb5de2770502bc0aeba2",
+      "topic": "tws",
+      "title": "Issues with One plus Nord buds 4 - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdFlEeWIwck1lNUdtTi1NT0xMeGRWVVgtZ2lzaFQwS25iM05MOVJRRVJBOWVyUGsxMHE2NEpUd0hLSkJvUG9POHlVOGVtU0lUTUZWMllDWGdrNllNUkdCcU5JaE84UVE?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Issues with One plus Nord buds 4 OnePlus Community",
+      "published_utc": "2026-12-20T11:51:44+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzdFlEeWIwck1lNUdtTi1NT0xMeGRWVVgtZ2lzaFQwS25iM05MOVJRRVJBOWVyUGsxMHE2NEpUd0hLSkJvUG9POHlVOGVtU0lUTUZWMllDWGdrNllNUkdCcU5JaE84UVE?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T11:51:44+00:00",
+          "title": "Issues with One plus Nord buds 4 - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "6e626f2afa33bef986fb06af",
+      "topic": "tws",
+      "title": "OnePlus Buds 4 Charging Case Spare Unavailable for 4 Months – Need an Urgent Resolution - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZMzI5c3lRakR5V2pfSjRfeWh3UE1JVTZ2TVJETmR6M29nT1NOU0NHenVRUTczSXFqcnlCZm1KWDBWMEhvTmt6UnZCRkxSck9kUGlZOW82Sy1TSTFaQXNDZGZkZnR6dE0?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "OnePlus Buds 4 Charging Case Spare Unavailable for 4 Months – Need an Urgent Resolution OnePlus Community",
+      "published_utc": "2026-12-20T07:43:10+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZMzI5c3lRakR5V2pfSjRfeWh3UE1JVTZ2TVJETmR6M29nT1NOU0NHenVRUTczSXFqcnlCZm1KWDBWMEhvTmt6UnZCRkxSck9kUGlZOW82Sy1TSTFaQXNDZGZkZnR6dE0?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T07:43:10+00:00",
+          "title": "OnePlus Buds 4 Charging Case Spare Unavailable for 4 Months – Need an Urgent Resolution - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "ce01b72339b6eb5707428981",
+      "topic": "tws",
+      "title": "OnePlus Buds Pro 3 – ANC Automatically Turns On When Removing One Earbud - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oTTNWVU1zam1fbllFNUdUWU1kOFQ4VnE0eG9fRlFoSHpSdnZLVFluNTdSdWR2elFUV203cnlPTGtFeG9PTE9PS0UzZGN0WjByd21kdFBjTEhvRExCakNBbVp2ZTlLenM?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "OnePlus Buds Pro 3 – ANC Automatically Turns On When Removing One Earbud OnePlus Community",
+      "published_utc": "2026-12-20T10:22:42+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oTTNWVU1zam1fbllFNUdUWU1kOFQ4VnE0eG9fRlFoSHpSdnZLVFluNTdSdWR2elFUV203cnlPTGtFeG9PTE9PS0UzZGN0WjByd21kdFBjTEhvRExCakNBbVp2ZTlLenM?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:22:42+00:00",
+          "title": "OnePlus Buds Pro 3 – ANC Automatically Turns On When Removing One Earbud - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "1f918f144e8568268aaf656d",
+      "topic": "tws",
+      "title": "Network issue on my phone - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTaS1nWHBGM3ByNmd0Uk5yN3JITUZ3YUYyZmxOaHJmU3R1U3QxbXgtNnZ5a0xmMkxIZmQxTExWNjJSSUtMNmdzTVJkVF9SRktDSjZKY2NfT3B2ZHpOSjl2THlMNzJFT00?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "Network issue on my phone OnePlus Community",
+      "published_utc": "2026-12-20T12:45:26+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTaS1nWHBGM3ByNmd0Uk5yN3JITUZ3YUYyZmxOaHJmU3R1U3QxbXgtNnZ5a0xmMkxIZmQxTExWNjJSSUtMNmdzTVJkVF9SRktDSjZKY2NfT3B2ZHpOSjl2THlMNzJFT00?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T12:45:26+00:00",
+          "title": "Network issue on my phone - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "f1e81793fc731d7fc18232b2",
+      "topic": "wired",
+      "title": "DSH-Studio Amber Lite - Reviews - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12NHFlZEpucTlRYlVBamowWXhlSDFUSDgyWGhMSFFFeWNuNVdoQ1dxRy1Peld0NGh6aGF2anNlUnhsdVdhOVJaTy02VUxwTmY4RVpKTElkRl91NjlDaGxzbldLaXhXb3dfZXNNMFRkazZ2R3pnN1NF?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "DSH-Studio Amber Lite - Reviews Head-Fi.org",
+      "published_utc": "2026-12-19T21:11:28+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12NHFlZEpucTlRYlVBamowWXhlSDFUSDgyWGhMSFFFeWNuNVdoQ1dxRy1Peld0NGh6aGF2anNlUnhsdVdhOVJaTy02VUxwTmY4RVpKTElkRl91NjlDaGxzbldLaXhXb3dfZXNNMFRkazZ2R3pnN1NF?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T21:11:28+00:00",
+          "title": "DSH-Studio Amber Lite - Reviews - Head-Fi.org"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -1745,6 +1957,7 @@
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "66297bfb4f30",
       "sources": [
         {
           "url": "https://hifigo.com/products/softears-rsz",
@@ -2051,12 +2264,101 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "e191f9dd3540997c286c1924",
+      "topic": "wired",
+      "title": "SoftEars RSZ | 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors",
+      "url": "https://www.linsoul.com/products/softears-rsz",
+      "source": "Linsoul",
+      "publisher": "Linsoul",
+      "description": "SoftEars RSZ 2DD+2BA+1 MEMS wired earphones with direct-drive MEMS super-tweeter, 6Ω impedance, 123dB sensitivity, 40kHz extension, CNC aluminum faceplate and 4.4mm dedicated cable.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "66297bfb4f30",
+      "sources": [
+        {
+          "url": "https://www.linsoul.com/products/softears-rsz",
+          "source": "Linsoul",
+          "publisher": "Linsoul",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "SoftEars RSZ | 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "ae8f4f38eb328d17cba919aa",
+      "topic": "wired",
+      "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone",
+      "url": "https://shenzhenaudio.com/collections/new-arrivals/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone",
+      "source": "SHENZHENAUDIO",
+      "publisher": "SHENZHENAUDIO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "ded54ae195fd",
+      "sources": [
+        {
+          "url": "https://shenzhenaudio.com/collections/new-arrivals/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone",
+          "source": "SHENZHENAUDIO",
+          "publisher": "SHENZHENAUDIO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone"
+        }
+      ]
+    },
+    {
+      "id": "38dd39dee0542d7bbcdb0112",
+      "topic": "wired",
+      "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone",
+      "url": "https://shenzhenaudio.com/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone",
+      "source": "SHENZHENAUDIO",
+      "publisher": "SHENZHENAUDIO",
+      "description": "shenzhenaudio.com: professional headphone, earphone, amplifier, dac, decoder, hifi player, cable supermarket. you will find good price here.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "ded54ae195fd",
+      "sources": [
+        {
+          "url": "https://shenzhenaudio.com/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone",
+          "source": "SHENZHENAUDIO",
+          "publisher": "SHENZHENAUDIO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "partial": 14,
-    "ok": 8,
-    "deferred": 14,
+    "ok": 9,
+    "partial": 22,
+    "deferred": 5,
     "empty": 1,
     "skipped": 5,
     "manual": 2

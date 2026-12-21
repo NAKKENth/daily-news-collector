@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-20 JST
-生成: 2026-12-21T01:44:25+00:00
-候補 106行 / 見出しグループ 68 / 同一見出し整理 38行。候補のみ。
+生成: 2026-12-21T07:40:25+00:00
+候補 107行 / 見出しグループ 69 / 同一見出し整理 38行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
 
 ## priority (11)
 ### racing_games
@@ -32,7 +32,7 @@ C0028 An XXL power station on wheels: Aferiy P310 hands-on review | Notebookchec
 C0032 Merged PR #3771: SM7675: add the RG DDS gyro and accelerometer via the sensor hub | ROCKNIX/distribution | 12/20 08:39 github_event | https://github.com/ROCKNIX/distribution/pull/3771
 C0030 Merged PR #3772: Update kernel configs/device documentation | ROCKNIX/distribution | 12/20 13:58 github_event | https://github.com/ROCKNIX/distribution/pull/3772
 
-## discovery (50)
+## discovery (51)
 ### racing_games
 C0088 New Switch Sci-Fi Game Is Perfect For Project Hail Mary Fans | Steam | 12/20 10:01 discovery_index | 9候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:74dc385a3ef7
 C0058 Screen Rant - GTA 6: How To Easily Win Any Race | Steam | 12/20 15:34 discovery_index | 3候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:77a28239661f
@@ -58,6 +58,7 @@ C0026 Drive HUD v1.0 | overtake.gg | 12/20 05:26 discovery_index | 見出し検�
 C0014 Důl Barbora - Karviná 0.5 | overtake.gg | 12/20 01:19 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり
 C0097 GTA 6 Gives GTA 4 A New Ending 18 Years Later | Steam | 12/20 22:13 discovery_index | 見出し検索
 C0104 GTA 6: Should You Disarm DWNPLY Or Do Nothing In "Headliners"? | Steam | 12/20 08:31 discovery_index | 見出し検索
+C0107 Hauptstadt Racer Community Cristmas Tourist + Christmas Cars 0.1.14 | overtake.gg | 12/20 00:53 discovery_index | 見出し検索
 C0017 HRC Cristmas Tourist + Christmas Cars 0.1.14 | overtake.gg | 12/20 00:53 discovery_index | 見出し検索
 C0020 Laguna Seca for F1 25 | overtake.gg | 12/20 05:56 discovery_index | 見出し検索
 C0036 Make a realistic 3D car racing game in one HTML file with Th... | Artificial Analysis | 12/20 09:56 discovery_index | 見出し検索

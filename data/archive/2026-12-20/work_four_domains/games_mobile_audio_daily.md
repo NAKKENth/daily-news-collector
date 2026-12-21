@@ -1,13 +1,13 @@
 # games_mobile_audio | 2026-12-20 JST | v0.6.0 事前整理済み候補
-生成 2026-12-21T01:44:25+00:00 / 元候補 196件 / 確認単位 141件 / 監査退避 52件
+生成 2026-12-21T07:40:25+00:00 / 元候補 208件 / 確認単位 151件 / 監査退避 52件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は games_mobile_audio_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 Steam: 見出しだけのストア検索候補は監査退避。公式ニュース・パッチノートで新事実を確認（旧作の終了や新作発売も対象）。
-収集補完対象（関連経路のみ） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred/search=deferred_rate_limit, audio-apple-airpods:partial, audio-audio-science-review:deferred/search=deferred_rate_limit, audio-aviot:partial, audio-bluetooth-sig:deferred/search=deferred_rate_limit, audio-bose:deferred/search=deferred_rate_limit, audio-canjam:deferred/search=deferred_rate_limit, audio-dunu:partial/search=deferred_rate_limit, audio-earfun:partial/search=deferred_rate_limit, audio-fiio:partial:cap/search=deferred_rate_limit, audio-head-fi:deferred/search=deferred_rate_limit, audio-headfonia:skipped, audio-headfonics:deferred/search=deferred_rate_limit, audio-hifigo:partial/search=deferred_rate_limit, audio-ibasso:deferred/search=deferred_rate_limit, audio-jbl:deferred/search=deferred_rate_limit, audio-l7audiolab:deferred/search=deferred_rate_limit, audio-linsoul:partial:cap/search=deferred_rate_limit, audio-manufacturer-weibo:manual, audio-moondrop:deferred/search=deferred_rate_limit, audio-musicteck:partial/search=deferred_rate_limit, audio-nothing:partial, audio-oneplus-audio:deferred/search=deferred_rate_limit, audio-qualcomm-audio:deferred/search=deferred_rate_limit, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial/search=ok, audio-scarbir:skipped, audio-sennheiser:deferred/search=deferred_rate_limit, audio-shanling:partial/search=empty, audio-sony-audio:partial/search=ok, audio-technics:partial/search=empty, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-anbernic:partial/search=deferred_rate_limit, games_handhelds-android-authority-handheld:deferred/search=deferred_rate_limit, games_handhelds-ayn:partial/search=deferred_rate_limit, games_handhelds-azur-lane-jp:partial/search=empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-overtake:deferred/search=deferred_rate_limit, games_handhelds-pcgamingwiki:deferred/search=deferred_rate_limit, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial/search=empty, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred/search=deferred_rate_limit, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-wccftech:skipped
+収集補完対象（関連経路のみ） audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial/search=ok, audio-apple-airpods:partial, audio-audio-science-review:partial/search=ok, audio-aviot:partial, audio-bluetooth-sig:partial/search=ok, audio-bose:partial/search=ok, audio-canjam:partial/search=empty, audio-dunu:partial/search=empty, audio-earfun:partial/search=empty, audio-fiio:partial:cap/search=ok, audio-head-fi:partial:cap/search=ok, audio-headfonia:skipped, audio-headfonics:deferred/search=deferred_budget, audio-ibasso:partial/search=empty, audio-jbl:partial:cap/search=ok, audio-l7audiolab:partial/search=empty, audio-linsoul:ok:cap/search=ok, audio-manufacturer-weibo:manual, audio-moondrop:deferred/search=deferred_budget, audio-musicteck:partial/search=deferred_budget, audio-nothing:partial, audio-oneplus-audio:partial/search=ok, audio-qualcomm-audio:deferred/search=deferred_budget, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial/search=deferred_budget, audio-scarbir:skipped, audio-sennheiser:partial/search=ok, audio-shanling:partial/search=deferred_budget, audio-shenzhenaudio:partial/search=deferred_budget, audio-sony-audio:deferred/search=deferred_budget, audio-technics:deferred/search=deferred_budget, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-android-authority-handheld:partial/search=empty, games_handhelds-azur-lane-jp:partial/search=empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-overtake:partial:cap/search=ok, games_handhelds-pcgamingwiki:partial/search=ok, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial/search=empty, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial/search=empty, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-wccftech:skipped
 GitHub取得成功・対象期間の取得イベントなし（当該エンドポイントのみ）：games_handhelds-azahar, games_handhelds-batocera, games_handhelds-cemu, games_handhelds-dolphin, games_handhelds-eden-mirror, games_handhelds-fex, games_handhelds-gammaos-next, games_handhelds-knulli, games_handhelds-proton, games_handhelds-rocknix, games_handhelds-rpcs3
 
-## priority (34)
+## priority (38)
 ### racing_games
 C0026 All Drivers, All Teams: Automobilista 2 F1 2008 Season Pack Released | overtake.gg | 12/20 00:00 discovery_index | 見出し検索・詳細JSON参照
 C0058 Assetto Corsa Backfire & Launch Control / 2-Step Sound Mod v0.1.7 (Public Beta) | overtake.gg | 12/20 22:39 discovery_index | 見出し検索・詳細JSON参照
@@ -23,31 +23,35 @@ C0022 Retro Handhelds Weekly: Retroid Pocket Flip 3 Surprise, RG 47G1 Launch, an
 ### smartphones
 C0013 Huaweiが5年ぶりにサブブランドを復活 新ブランド「OSTA」の第1弾は横ワイドスマホ「O1 Pro」：山根康宏の海外モバイル探訪記 | ITmedia Mobile | 12/20 06:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/20/news001.html
 C0005 Huge battery Drain andDual Audio Sharing problem after coloros update in oneplus 13s | OnePlus Community | 12/20 05:07 discovery_index | 見出し検索・詳細JSON参照
+C0189 OnePlus Buds Pro 3 – ANC Automatically Turns On When Removing One Earbud | OnePlus Community | 12/20 19:22 discovery_index | 見出し検索・詳細JSON参照
 ### wired
-C0154 Audio enhancements not working with wired headphones | OnePlus Community | 12/20 19:51 discovery_index | 見出し検索・詳細JSON参照
-C0189 Campfire Audio Andromeda 5 IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-andromeda-5 | 調査束 v03:170a79e310fd
-C0194 Campfire Audio Andromeda 5 IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/campfire-audio-andromeda-5 | 調査束 v03:170a79e310fd
-C0188 Campfire Audio Solaris: Eclipse IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-solaris-eclipse | 調査束 v03:e6f59394f4b1
-C0196 Campfire Audio Solaris: Eclipse IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/campfire-audio-solaris-eclipse | 調査束 v03:e6f59394f4b1
-C0169 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! - Thread Gallery | Head-Fi.org | 12/20 19:42 discovery_index | 見出し検索・詳細JSON参照
-C0183 FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-jadeaudio-jt5-monitor
-C0170 Headphone jack is not working | samsung.com | 12/20 12:10 discovery_index | 見出し検索・詳細JSON参照
-C0124 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | shenzhenaudio | 12/20 17:19 discovery_index | 見出し検索・詳細JSON参照
-C0184 JadeAudio JT5 MONITOR Open-Back Monitor Headphones are Now Officially Available! 2026-12-18 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156393.html
-C0171 Samsung Type C headphone | samsung.com | 12/20 10:13 discovery_index | 見出し検索・詳細JSON参照
-C0132 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | shenzhenaudio | 12/20 04:54 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e7f24e5566a4
-C0192 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/softears-rsz-2dd-2ba-1mems-in-ear-headphone | 調査束 v03:e7f24e5566a4
-C0193 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/softears-rsz-2dd-2ba-1mems-in-ear-headphone | 調査束 v03:e7f24e5566a4
-C0186 Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | HiFiGo | 日時不明 unknown | https://hifigo.com/products/softears-rsz
-C0145 Sonos’ original Ace headphones are a great buy at $120 off | The Verge | 12/20 23:00 article_metadata | https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
-C0173 Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound | samsung.com | 12/20 08:31 discovery_index | 見出し検索・詳細JSON参照
+C0155 Audio enhancements not working with wired headphones | OnePlus Community | 12/20 19:51 discovery_index | 見出し検索・詳細JSON参照
+C0198 Campfire Audio Andromeda 5 IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-andromeda-5 | 調査束 v03:170a79e310fd
+C0203 Campfire Audio Andromeda 5 IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/campfire-audio-andromeda-5 | 調査束 v03:170a79e310fd
+C0197 Campfire Audio Solaris: Eclipse IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-solaris-eclipse | 調査束 v03:e6f59394f4b1
+C0205 Campfire Audio Solaris: Eclipse IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/campfire-audio-solaris-eclipse | 調査束 v03:e6f59394f4b1
+C0170 FIIO DT11 Portable High Resolution Music Transport is Now Officially Launched! - Thread Gallery | Head-Fi.org | 12/20 19:42 discovery_index | 見出し検索・詳細JSON参照
+C0192 FiiO JadeAudio JT5 MONITOR 50mm Dynamic Driver Open-Back Headphones | HiFiGo | 日時不明 unknown | https://hifigo.com/products/fiio-jadeaudio-jt5-monitor
+C0171 Headphone jack is not working | samsung.com | 12/20 12:10 discovery_index | 見出し検索・詳細JSON参照
+C0125 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | shenzhenaudio | 12/20 17:19 discovery_index | 見出し検索・詳細JSON参照
+C0193 JadeAudio JT5 MONITOR Open-Back Monitor Headphones are Now Officially Available! 2026-12-18 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156393.html
+C0207 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone | 調査束 v03:ded54ae195fd
+C0208 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone | 調査束 v03:ded54ae195fd
+C0172 Samsung Type C headphone | samsung.com | 12/20 10:13 discovery_index | 見出し検索・詳細JSON参照
+C0133 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | shenzhenaudio | 12/20 04:54 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:e7f24e5566a4
+C0201 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/collections/new-arrivals/products/softears-rsz-2dd-2ba-1mems-in-ear-headphone | 調査束 v03:e7f24e5566a4
+C0202 SOFTEARS RSZ 2DD+2BA+1MEMS In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | https://shenzhenaudio.com/products/softears-rsz-2dd-2ba-1mems-in-ear-headphone | 調査束 v03:e7f24e5566a4
+C0195 Softears RSZ 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | HiFiGo | 日時不明 unknown | https://hifigo.com/products/softears-rsz | 調査束 v03:66297bfb4f30
+C0206 SoftEars RSZ | 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/softears-rsz | 調査束 v03:66297bfb4f30
+C0146 Sonos’ original Ace headphones are a great buy at $120 off | The Verge | 12/20 23:00 article_metadata | https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
+C0174 Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound | samsung.com | 12/20 08:31 discovery_index | 見出し検索・詳細JSON参照
 ### portable_dac
-C0187 Campfire Audio Relay 2 Portable DAC/Amp | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-relay-2 | 調査束 v03:d1347b78086f
-C0195 Campfire Audio Relay 2 Portable DAC/Amp | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/campfire-audio-relay-2 | 調査束 v03:d1347b78086f
+C0196 Campfire Audio Relay 2 Portable DAC/Amp | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/campfire-audio-relay-2 | 調査束 v03:d1347b78086f
+C0204 Campfire Audio Relay 2 Portable DAC/Amp | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/campfire-audio-relay-2 | 調査束 v03:d1347b78086f
 ### tws
-C0146 Auracast explained: How to broadcast Bluetooth audio from your Android phone | Android Authority | 12/20 20:00 discovery_index | 見出し検索・詳細JSON参照
-C0156 lost one of my earbuds | OnePlus Community | 12/20 03:21 discovery_index | 見出し検索・詳細JSON参照
-C0155 WhatsApp/Instagram/Telegram calls via TWS bug - OxygenOS 16 Regression: Audio Router / Bluetooth SCO | OnePlus Community | 12/20 00:40 discovery_index | 見出し検索・詳細JSON参照
+C0147 Auracast explained: How to broadcast Bluetooth audio from your Android phone | Android Authority | 12/20 20:00 discovery_index | 見出し検索・詳細JSON参照
+C0157 lost one of my earbuds | OnePlus Community | 12/20 03:21 discovery_index | 見出し検索・詳細JSON参照
+C0156 WhatsApp/Instagram/Telegram calls via TWS bug - OxygenOS 16 Regression: Audio Router / Bluetooth SCO | OnePlus Community | 12/20 00:40 discovery_index | 見出し検索・詳細JSON参照
 
 ## direct (24)
 ### emulators
@@ -67,20 +71,20 @@ C0002 Metadados EXIF em fotos do iPhone e Android expõem coordenadas GPS: saiba
 C0011 Nokiaに育てられ、折りたたみスマホが手放せなくなった25年 世界中で海外端末を追い続けた歩み：私とモバイルの25年（1/2 ページ） | ITmedia Mobile | 12/20 11:30 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/20/news007.html
 C0009 PIN ou palavra-passe no iPhone e Android: 8 caracteres superam 200 biliões de combinações | TugaTech | VideoCardz | 12/20 19:17 feed_published | https://tugatech.com.pt/t96194-pin-ou-palavra-passe-no-iphone-e-android-8-caracteres-superam-200-bilioes-de-combinacoes
 C0001 Redmi Turbo 6 Max may not be called that after all | GSMArena | 12/20 01:09 article_metadata | https://www.gsmarena.com/redmi_turbo_6_max_may_not_be_called_that_after_all-news-75989.php
-C0010 Samsung Galaxy S27 Pro: desenhos CAD indicam ecrã de 6,48 polegadas e molduras do Ultra | VideoCardz | 12/20 23:34 feed_published | https://tugatech.com.pt/t96203-samsung-galaxy-s27-pro-desenhos-cad-indicam-ecra-de-648-polegadas-e-molduras-do-ultra
+C0010 Samsung Galaxy S27 Pro: desenhos CAD indicam ecrã de 6,48 polegadas e molduras do Ultra | TugaTech | VideoCardz | 12/20 23:34 feed_published | https://tugatech.com.pt/t96203-samsung-galaxy-s27-pro-desenhos-cad-indicam-ecra-de-648-polegadas-e-molduras-do-ultra
 C0007 Weekly poll results: the Xiaomi 18 might prove more popular than its Pro sibling | GSMArena | 12/20 18:01 article_metadata | https://www.gsmarena.com/weekly_poll_results_the_xiaomi_18_might_prove_more_popular_than_its_pro_sibling-news-75952.php
 C0006 Xiaomi Redmi Note 18 series leaks in full | GSMArena | 12/20 14:33 article_metadata | https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php
 C0012 【ワークマン】3900円の「デイクロス2wayショルダートート」 荷物量に合わせて使い分けられる | ITmedia Mobile | 12/20 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/20/news006.html
 ### wired
-C0185 Linsoul Xmas & EOY Sale 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/linsoul-xmas-eoy-sale-2026
-C0144 PILIUM、自然で色付けのないダイナミックなサウンドを追求したフラグシップ・プリアンプ「OLYMPUS」 | PHILE WEB | 12/20 17:07 article_metadata | https://www.phileweb.com/news/audio/202612/20/28544.html
-C0143 『M-1グランプリ』本日18:30から決勝戦。関連番組、ネット配信情報まとめ | PHILE WEB | 12/20 12:30 article_metadata | https://www.phileweb.com/news/hobby/202612/20/8809.html
-C0174 ラグジュアリー・オーディオの理想を求めて。角田郁雄氏、DEVIALET「ASTRA Opera de Paris」の2台目を導入！ | PHILE WEB | 12/20 12:05 feed_published | http://www.phileweb.com/review/article/202612/21/6788.html
+C0194 Linsoul Xmas & EOY Sale 2026 | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/linsoul-xmas-eoy-sale-2026
+C0145 PILIUM、自然で色付けのないダイナミックなサウンドを追求したフラグシップ・プリアンプ「OLYMPUS」 | PHILE WEB | 12/20 17:07 article_metadata | https://www.phileweb.com/news/audio/202612/20/28544.html
+C0144 『M-1グランプリ』本日18:30から決勝戦。関連番組、ネット配信情報まとめ | PHILE WEB | 12/20 12:30 article_metadata | https://www.phileweb.com/news/hobby/202612/20/8809.html
+C0175 ラグジュアリー・オーディオの理想を求めて。角田郁雄氏、DEVIALET「ASTRA Opera de Paris」の2台目を導入！ | PHILE WEB | 12/20 12:05 feed_published | http://www.phileweb.com/review/article/202612/21/6788.html
 ### portable_dac
-C0190 New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156491.html
-C0191 SNOWSKY DISC V2.73 Firmware Released — Unlock Third-Party Apps and More! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156495.html
+C0199 New firmware updates for ECHO MINI, ECHO and ECHO NANO are now available! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156491.html
+C0200 SNOWSKY DISC V2.73 Firmware Released — Unlock Third-Party Apps and More! 2026-12-19 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156495.html
 
-## discovery (83)
+## discovery (89)
 ### racing_games
 C0032 1989 McLaren MP4/5 - Season Livery 1.0 | overtake.gg | 12/20 03:45 discovery_index | 見出し検索・詳細JSON参照
 C0054 2026 24H of Nüburgring Walkenhorst #39 SP9 PRO-AM V1.0 | overtake.gg | 12/20 21:27 discovery_index | 見出し検索・詳細JSON参照
@@ -98,6 +102,7 @@ C0021 Christmas Classic F1 Saturday (1974) | overtake.gg | 12/20 14:32 discovery
 C0053 Dallara Double | overtake.gg | 12/20 14:22 discovery_index | 見出し検索・詳細JSON参照
 C0040 Drive HUD v1.0 | overtake.gg | 12/20 05:26 discovery_index | 見出し検索・詳細JSON参照
 C0028 Důl Barbora - Karviná 0.5 | overtake.gg | 12/20 01:19 discovery_index | 見出し検索・詳細JSON参照 | 同見出し検索束（別事実は監査確認） C0030
+C0121 Hauptstadt Racer Community Cristmas Tourist + Christmas Cars 0.1.14 | overtake.gg | 12/20 00:53 discovery_index | 見出し検索・詳細JSON参照
 C0031 HRC Cristmas Tourist + Christmas Cars 0.1.14 | overtake.gg | 12/20 00:53 discovery_index | 見出し検索・詳細JSON参照
 C0034 Laguna Seca for F1 25 | overtake.gg | 12/20 05:56 discovery_index | 見出し検索・詳細JSON参照
 C0050 Make a realistic 3D car racing game in one HTML file with Th... | Artificial Analysis | 12/20 09:56 discovery_index | 見出し検索・詳細JSON参照
@@ -118,57 +123,62 @@ C0064 GamingOnLinux - GE-Proton 11-13 is out now bringing lots of Windows gaming
 C0063 GamingOnLinux - GE-Proton 11-13 is out now bringing lots of Windows gaming fixes to SteamOS / Linux – Știri Steam | Steam | 12/20 05:48 discovery_index | 見出し検索・詳細JSON参照
 C0066 GE-Proton 11-13 is out now bringing lots of Windows gaming fixes to SteamOS / Linux | Steam | 12/20 06:54 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:b5e75dbb9a6f | 同見出し検索束（別事実は監査確認） C0067,C0068
 ### smartphones
-C0165 [Pending] Nearby Share Not Working Reliably on OnePlus Pad 4 | OnePlus Community | 12/20 10:11 discovery_index | 見出し検索・詳細JSON参照
-C0133 I am experiencing connectivity issues with my OnePlus 9RT, b | OnePlus Community | 12/20 02:07 discovery_index | 見出し検索・詳細JSON参照
+C0166 [Pending] Nearby Share Not Working Reliably on OnePlus Pad 4 | OnePlus Community | 12/20 10:11 discovery_index | 見出し検索・詳細JSON参照
+C0134 I am experiencing connectivity issues with my OnePlus 9RT, b | OnePlus Community | 12/20 02:07 discovery_index | 見出し検索・詳細JSON参照
 C0014 My Third Stupid Question: Will We Ever Have a Foldable Intel CPU? | Intel Community | 12/20 20:53 discovery_index | 見出し検索・詳細JSON参照
-C0167 Oneplus buds pro 2 r | OnePlus Community | 12/20 05:42 discovery_index | 見出し検索・詳細JSON参照
-C0179 Oneplus buds pro 3? | OnePlus Community | 12/20 20:54 discovery_index | 見出し検索・詳細JSON参照
-C0158 Oneplus norrd buds 4 pro auto mode switching | OnePlus Community | 12/20 00:43 discovery_index | 見出し検索・詳細JSON参照
-C0162 Title: OnePlus Nord 4 – No Service / No Network After Display and Frame Replacement. Need Help! | OnePlus Community | 12/20 12:39 discovery_index | 見出し検索・詳細JSON参照
+C0188 OnePlus Buds 4 Charging Case Spare Unavailable for 4 Months – Need an Urgent Resolution | OnePlus Community | 12/20 16:43 discovery_index | 見出し検索・詳細JSON参照
+C0168 Oneplus buds pro 2 r | OnePlus Community | 12/20 05:42 discovery_index | 見出し検索・詳細JSON参照
+C0180 Oneplus buds pro 3? | OnePlus Community | 12/20 20:54 discovery_index | 見出し検索・詳細JSON参照
+C0159 Oneplus norrd buds 4 pro auto mode switching | OnePlus Community | 12/20 00:43 discovery_index | 見出し検索・詳細JSON参照
+C0163 Title: OnePlus Nord 4 – No Service / No Network After Display and Frame Replacement. Need Help! | OnePlus Community | 12/20 12:39 discovery_index | 見出し検索・詳細JSON参照
 ### wired
-C0161 Connecting Type-C Wired Earphones to OnePlus Pad 4 | OnePlus Community | 12/20 00:41 discovery_index | 見出し検索・詳細JSON参照
-C0123 EarAcoustic Audio | Linsoul Audio | 12/20 12:14 discovery_index | 見出し検索・詳細JSON参照
-C0121 Eminent Ears - Linsoul Audio | Linsoul Audio | 12/20 12:14 discovery_index | 見出し検索・詳細JSON参照
-C0130 Fiio K13 R2R | Head-Fi.org | 12/20 01:28 discovery_index | 見出し検索・詳細JSON参照
-C0139 From Doscincos to Unocinco 🦻🪇 | Head-Fi.org | 12/20 01:42 discovery_index | 見出し検索・詳細JSON参照
-C0141 HEDDphone® DX - Head-Fi | Head-Fi.org | 12/20 03:56 discovery_index | 見出し検索・詳細JSON参照
-C0134 I/O AUDIO PITTORE - Reviews | Head-Fi.org | 12/20 11:16 discovery_index | 見出し検索・詳細JSON参照
-C0136 My first thread for a little Preamp LSYSAQ T3 | Head-Fi.org | 12/20 05:41 discovery_index | 見出し検索・詳細JSON参照
-C0138 NIPO PD ONE Impressions | Head-Fi.org | 12/20 08:15 discovery_index | 見出し検索・詳細JSON参照
-C0122 Open Audio - Linsoul Audio | Linsoul Audio | 12/20 12:14 discovery_index | 見出し検索・詳細JSON参照
-C0142 Open Box Matrix Audio Element M2 Streamer | HiFiGo | 12/20 05:27 discovery_index | 見出し検索・詳細JSON参照
-C0131 Schiit Heimdall - Discussion Thread - Head-Fi | Head-Fi.org | 12/20 02:36 discovery_index | 見出し検索・詳細JSON参照
-C0140 Sennheiser HD 600 marble | Head-Fi.org | 12/20 05:55 discovery_index | 見出し検索・詳細JSON参照
-C0137 Supra CAT 8 Ethernet Cable 0.5 m | Head-Fi.org | 12/20 05:52 discovery_index | 見出し検索・詳細JSON参照
-C0135 Ziigaat Odyssey | Head-Fi.org | 12/20 07:11 discovery_index | 見出し検索・詳細JSON参照
+C0162 Connecting Type-C Wired Earphones to OnePlus Pad 4 | OnePlus Community | 12/20 00:41 discovery_index | 見出し検索・詳細JSON参照
+C0191 DSH-Studio Amber Lite - Reviews | Head-Fi.org | 12/20 06:11 discovery_index | 見出し検索・詳細JSON参照
+C0124 EarAcoustic Audio | Linsoul Audio | 12/20 12:14 discovery_index | 見出し検索・詳細JSON参照
+C0122 Eminent Ears - Linsoul Audio | Linsoul Audio | 12/20 12:14 discovery_index | 見出し検索・詳細JSON参照
+C0131 Fiio K13 R2R | Head-Fi.org | 12/20 01:28 discovery_index | 見出し検索・詳細JSON参照
+C0140 From Doscincos to Unocinco 🦻🪇 | Head-Fi.org | 12/20 01:42 discovery_index | 見出し検索・詳細JSON参照
+C0142 HEDDphone® DX - Head-Fi | Head-Fi.org | 12/20 03:56 discovery_index | 見出し検索・詳細JSON参照
+C0135 I/O AUDIO PITTORE - Reviews | Head-Fi.org | 12/20 11:16 discovery_index | 見出し検索・詳細JSON参照
+C0137 My first thread for a little Preamp LSYSAQ T3 | Head-Fi.org | 12/20 05:41 discovery_index | 見出し検索・詳細JSON参照
+C0139 NIPO PD ONE Impressions | Head-Fi.org | 12/20 08:15 discovery_index | 見出し検索・詳細JSON参照
+C0123 Open Audio - Linsoul Audio | Linsoul Audio | 12/20 12:14 discovery_index | 見出し検索・詳細JSON参照
+C0143 Open Box Matrix Audio Element M2 Streamer | HiFiGo | 12/20 05:27 discovery_index | 見出し検索・詳細JSON参照
+C0132 Schiit Heimdall - Discussion Thread - Head-Fi | Head-Fi.org | 12/20 02:36 discovery_index | 見出し検索・詳細JSON参照
+C0141 Sennheiser HD 600 marble | Head-Fi.org | 12/20 05:55 discovery_index | 見出し検索・詳細JSON参照
+C0138 Supra CAT 8 Ethernet Cable 0.5 m | Head-Fi.org | 12/20 05:52 discovery_index | 見出し検索・詳細JSON参照
+C0136 Ziigaat Odyssey | Head-Fi.org | 12/20 07:11 discovery_index | 見出し検索・詳細JSON参照
 ### portable_dac
-C0125 4. How to use D.MODE desktop mode and Super High Gain mode? | FiiO | 12/20 00:18 discovery_index | 見出し検索・詳細JSON参照
-C0127 DonCon | Audio Science Review (ASR) Forum | 12/20 05:06 discovery_index | 見出し検索・詳細JSON参照
-C0153 Firmware improves Eversolo Sound Quality | Audio Science Review (ASR) Forum | 12/20 11:16 discovery_index | 見出し検索・詳細JSON参照
-C0150 Not a complete newbie but returning after long absence | Page 2 | Audio Science Review (ASR) Forum | 12/20 08:55 discovery_index | 見出し検索・詳細JSON参照
-C0148 Septo7 | Audio Science Review (ASR) Forum | 12/20 23:39 discovery_index | 見出し検索・詳細JSON参照
-C0149 Skabilan | Audio Science Review (ASR) Forum | 12/20 10:00 discovery_index | 見出し検索・詳細JSON参照
-C0152 SMSL PA400 GaN Amplifier Review | Audio Science Review (ASR) Forum | 12/20 20:51 discovery_index | 見出し検索・詳細JSON参照
-C0151 The AI hack wave is going on | Audio Science Review (ASR) Forum | 12/20 19:57 discovery_index | 見出し検索・詳細JSON参照
-C0128 USB connection hell on Rotel 1590 Mk II | Audio Science Review (ASR) Forum | 12/20 05:13 discovery_index | 見出し検索・詳細JSON参照
+C0126 4. How to use D.MODE desktop mode and Super High Gain mode? | FiiO | 12/20 00:18 discovery_index | 見出し検索・詳細JSON参照
+C0128 DonCon | Audio Science Review (ASR) Forum | 12/20 05:06 discovery_index | 見出し検索・詳細JSON参照
+C0154 Firmware improves Eversolo Sound Quality | Audio Science Review (ASR) Forum | 12/20 11:16 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:6d24e6b5d898 | 同見出し検索束（別事実は監査確認） C0186
+C0151 Not a complete newbie but returning after long absence | Page 2 | Audio Science Review (ASR) Forum | 12/20 08:55 discovery_index | 見出し検索・詳細JSON参照
+C0149 Septo7 | Audio Science Review (ASR) Forum | 12/20 23:39 discovery_index | 見出し検索・詳細JSON参照
+C0150 Skabilan | Audio Science Review (ASR) Forum | 12/20 10:00 discovery_index | 見出し検索・詳細JSON参照
+C0153 SMSL PA400 GaN Amplifier Review | Audio Science Review (ASR) Forum | 12/20 20:51 discovery_index | 見出し検索・詳細JSON参照
+C0185 surjray | Audio Science Review (ASR) Forum | 12/20 14:28 discovery_index | 見出し検索・詳細JSON参照
+C0152 The AI hack wave is going on | Audio Science Review (ASR) Forum | 12/20 19:57 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:25c4e5a88ebd | 同見出し検索束（別事実は監査確認） C0184
+C0129 USB connection hell on Rotel 1590 Mk II | Audio Science Review (ASR) Forum | 12/20 05:13 discovery_index | 見出し検索・詳細JSON参照
 ### tws
-C0181 after update my phone airtel both sim card showing no networ | OnePlus Community | 12/20 20:58 discovery_index | 見出し検索・詳細JSON参照
-C0164 After updating my phone, my SIM cards are not working. How c | OnePlus Community | 12/20 05:12 discovery_index | 見出し検索・詳細JSON参照
-C0176 Bluetooth audio dropouts with Galaxy Buds2 when phone is in pants pocket (post-major update) | OnePlus Community | 12/20 18:27 discovery_index | 見出し検索・詳細JSON参照
-C0157 Buds 4 | OnePlus Community | 12/20 19:11 discovery_index | 見出し検索・詳細JSON参照
-C0166 Does anyone have issues with the internet and calling With t | OnePlus Community | 12/20 05:12 discovery_index | 見出し検索・詳細JSON参照
-C0175 Dual bluetooth audio not working. if both devices paired then not able to play same time both device | OnePlus Community | 12/20 21:58 discovery_index | 見出し検索・詳細JSON参照
-C0126 Feature Suggestion: Music "Like" / Enjoyment Detection via Galaxy Buds Head Trac | samsung.com | 12/20 00:35 discovery_index | 見出し検索・詳細JSON参照
-C0172 Galaxy buds2 pro | samsung.com | 12/20 11:37 discovery_index | 見出し検索・詳細JSON参照
-C0147 Google Search can edit your photos with AI — here's how to use it | Android Authority | 12/20 21:00 discovery_index | 見出し検索・詳細JSON参照
-C0129 Is anyone else facing internet connectivity issues (mobile data +wifi) after the update ? | OnePlus Community | 12/20 01:01 discovery_index | 見出し検索・詳細JSON参照
-C0182 Issue with 5g network after the update | OnePlus Community | 12/20 22:08 discovery_index | 見出し検索・詳細JSON参照
-C0159 My one plus 3r not connected vivo mobile | OnePlus Community | 12/20 19:23 discovery_index | 見出し検索・詳細JSON参照
-C0168 OnePlus Open (CPH2551) on 17.0.0.100(EX01): Jio SMS fails on 4G and 5G because SMS over IMS never tu | OnePlus Community | 12/20 20:52 discovery_index | 見出し検索・詳細JSON参照
-C0177 Spatial Audio: | OnePlus Community | 12/20 22:39 discovery_index | 見出し検索・詳細JSON参照
-C0180 Switching 5g to 4g automatically after updating | OnePlus Community | 12/20 19:58 discovery_index | 見出し検索・詳細JSON参照
-C0178 Unable to send any file with bluetoothHi from last few days | OnePlus Community | 12/20 21:57 discovery_index | 見出し検索・詳細JSON参照
-C0163 Vonr 5g update & 5g network issue | OnePlus Community | 12/20 15:50 discovery_index | 見出し検索・詳細JSON参照
-C0160 Yesterday, I watched a 3.5-hour movie using my OnePlus Nord | OnePlus Community | 12/20 17:53 discovery_index | 見出し検索・詳細JSON参照
+C0182 after update my phone airtel both sim card showing no networ | OnePlus Community | 12/20 20:58 discovery_index | 見出し検索・詳細JSON参照
+C0165 After updating my phone, my SIM cards are not working. How c | OnePlus Community | 12/20 05:12 discovery_index | 見出し検索・詳細JSON参照
+C0177 Bluetooth audio dropouts with Galaxy Buds2 when phone is in pants pocket (post-major update) | OnePlus Community | 12/20 18:27 discovery_index | 見出し検索・詳細JSON参照
+C0158 Buds 4 | OnePlus Community | 12/20 19:11 discovery_index | 見出し検索・詳細JSON参照
+C0167 Does anyone have issues with the internet and calling With t | OnePlus Community | 12/20 05:12 discovery_index | 見出し検索・詳細JSON参照
+C0176 Dual bluetooth audio not working. if both devices paired then not able to play same time both device | OnePlus Community | 12/20 21:58 discovery_index | 見出し検索・詳細JSON参照
+C0127 Feature Suggestion: Music "Like" / Enjoyment Detection via Galaxy Buds Head Trac | samsung.com | 12/20 00:35 discovery_index | 見出し検索・詳細JSON参照
+C0173 Galaxy buds2 pro | samsung.com | 12/20 11:37 discovery_index | 見出し検索・詳細JSON参照
+C0148 Google Search can edit your photos with AI — here's how to use it | Android Authority | 12/20 21:00 discovery_index | 見出し検索・詳細JSON参照
+C0130 Is anyone else facing internet connectivity issues (mobile data +wifi) after the update ? | OnePlus Community | 12/20 01:01 discovery_index | 見出し検索・詳細JSON参照
+C0183 Issue with 5g network after the update | OnePlus Community | 12/20 22:08 discovery_index | 見出し検索・詳細JSON参照
+C0187 Issues with One plus Nord buds 4 | OnePlus Community | 12/20 20:51 discovery_index | 見出し検索・詳細JSON参照
+C0160 My one plus 3r not connected vivo mobile | OnePlus Community | 12/20 19:23 discovery_index | 見出し検索・詳細JSON参照
+C0190 Network issue on my phone | OnePlus Community | 12/20 21:45 discovery_index | 見出し検索・詳細JSON参照
+C0169 OnePlus Open (CPH2551) on 17.0.0.100(EX01): Jio SMS fails on 4G and 5G because SMS over IMS never tu | OnePlus Community | 12/20 20:52 discovery_index | 見出し検索・詳細JSON参照
+C0178 Spatial Audio: | OnePlus Community | 12/20 22:39 discovery_index | 見出し検索・詳細JSON参照
+C0181 Switching 5g to 4g automatically after updating | OnePlus Community | 12/20 19:58 discovery_index | 見出し検索・詳細JSON参照
+C0179 Unable to send any file with bluetoothHi from last few days | OnePlus Community | 12/20 21:57 discovery_index | 見出し検索・詳細JSON参照
+C0164 Vonr 5g update & 5g network issue | OnePlus Community | 12/20 15:50 discovery_index | 見出し検索・詳細JSON参照
+C0161 Yesterday, I watched a 3.5-hour movie using my OnePlus Nord | OnePlus Community | 12/20 17:53 discovery_index | 見出し検索・詳細JSON参照
 
 ## audit (0)

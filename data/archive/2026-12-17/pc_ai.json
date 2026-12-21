@@ -91,7 +91,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "OpenAI Daybreak: Set up access for your team OpenAI Help Center",
-      "published_utc": "2026-12-17T02:29:22+00:00",
+      "published_utc": "2026-12-17T11:40:36+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,7 +104,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T02:29:22+00:00",
+          "published_utc": "2026-12-17T11:40:36+00:00",
           "title": "OpenAI Daybreak: Set up access for your team - OpenAI Help Center"
         }
       ]
@@ -734,32 +734,6 @@
       ]
     },
     {
-      "id": "0c57614c3cd682dbb3c23a30",
-      "topic": "ai",
-      "title": "Setting up your Ads Manager account | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU21RWWpXNHRGWEpXUWU2aW1lNnZ4VlVjU2JldW4wam56RmV3Qm1HWnpCUEt6QjdmNGFYLVRqc3BudEtmWXp1MjdxRTI4OFdIMjRJbDdnRFpwSWFQYnQzTkcwcE1CMUFHdm4yLW5SZGpNZGVHNDk2eGxDLXBwLVpKcXBCM25FZlE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Setting up your Ads Manager account | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-16T21:19:34+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU21RWWpXNHRGWEpXUWU2aW1lNnZ4VlVjU2JldW4wam56RmV3Qm1HWnpCUEt6QjdmNGFYLVRqc3BudEtmWXp1MjdxRTI4OFdIMjRJbDdnRFpwSWFQYnQzTkcwcE1CMUFHdm4yLW5SZGpNZGVHNDk2eGxDLXBwLVpKcXBCM25FZlE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-16T21:19:34+00:00",
-          "title": "Setting up your Ads Manager account | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "b605db627903a478541fd7e1",
       "topic": "ai",
       "title": "Claiming ChatGPT Business winback credits - OpenAI Help Center",
@@ -990,32 +964,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-16T15:17:45+00:00",
           "title": "Global finance industry grapples with surge in cyberattacks - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "ba875d6679a4321762e5a133",
-      "topic": "ai",
-      "title": "Connecting Google Analytics 4 to Ads Manager | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenNUNm5zUWxGWHlNcm5tdzdFM3FIMnRHVW5BS0EzLXVVYkRTLWdlUkFuUkFDc0lKRl9pamZZSWhDQm5fSmZ6bFdyZno2ZWFXSWZKejBQM2JMbmhLZmYzRXZqeFJSanZqUnpVMGlKUFJ0Nkh5V0M2ODFua0RqaGpxTmNiOWtqdWstOFZGTHFKLWxnLWs?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Connecting Google Analytics 4 to Ads Manager | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T06:58:23+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenNUNm5zUWxGWHlNcm5tdzdFM3FIMnRHVW5BS0EzLXVVYkRTLWdlUkFuUkFDc0lKRl9pamZZSWhDQm5fSmZ6bFdyZno2ZWFXSWZKejBQM2JMbmhLZmYzRXZqeFJSanZqUnpVMGlKUFJ0Nkh5V0M2ODFua0RqaGpxTmNiOWtqdWstOFZGTHFKLWxnLWs?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T06:58:23+00:00",
-          "title": "Connecting Google Analytics 4 to Ads Manager | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -6042,32 +5990,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T13:32:10+00:00",
           "title": "Agentic tools in ChatGPT - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "985e403606bba4b9e11d16a8",
-      "topic": "ai",
-      "title": "Creating ad groups for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT3V3cUNwcThJYng5V05YcFdsanQ4eTZhOGp2azFWNUIwbVNrRmtEWXVnWnlWb1BNV3NiV3U1Z19jUzdWVWJxbk1pWXV0S0JrMVR0cEpIWXNQYkViWWYxaFJqcnhhWmdkTWV1dHpsN1dTNm90QldYdjRjbzBSTXdJTGZvSFREdw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Creating ad groups for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-17T03:24:48+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQT3V3cUNwcThJYng5V05YcFdsanQ4eTZhOGp2azFWNUIwbVNrRmtEWXVnWnlWb1BNV3NiV3U1Z19jUzdWVWJxbk1pWXV0S0JrMVR0cEpIWXNQYkViWWYxaFJqcnhhWmdkTWV1dHpsN1dTNm90QldYdjRjbzBSTXdJTGZvSFREdw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T03:24:48+00:00",
-          "title": "Creating ad groups for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -13211,32 +13133,6 @@
       ]
     },
     {
-      "id": "b5f0f2a3ea674abdc1f4621a",
-      "topic": "ai",
-      "title": "Migrating Okta SSO to use Managed Authorization for Plugins - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZUZQa0doSkE0OUwxMXNXTENRSWxfVUJQb3BaZWxwTW9aQUd5UEwzTVhrMWo5TVllcFI3UUlMWl9pdkNzYkxxV0IzeFQzazBWVnFSNWwtb1ZTLXN4aTREQzRMMXAzc1pOLXN0dWJwVkp4cXR3QzQ4NmZZOEtOcVVKQmVLX3J6cTJLVXE0WFhmcGk1enRNcllRSGhuV1JQVVcwOGhSb3RHWQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Migrating Okta SSO to use Managed Authorization for Plugins OpenAI Help Center",
-      "published_utc": "2026-12-17T00:40:18+00:00",
-      "date_jst": "2026-12-17",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZUZQa0doSkE0OUwxMXNXTENRSWxfVUJQb3BaZWxwTW9aQUd5UEwzTVhrMWo5TVllcFI3UUlMWl9pdkNzYkxxV0IzeFQzazBWVnFSNWwtb1ZTLXN4aTREQzRMMXAzc1pOLXN0dWJwVkp4cXR3QzQ4NmZZOEtOcVVKQmVLX3J6cTJLVXE0WFhmcGk1enRNcllRSGhuV1JQVVcwOGhSb3RHWQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T00:40:18+00:00",
-          "title": "Migrating Okta SSO to use Managed Authorization for Plugins - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "6db3d54db3333a4cf5cf52bb",
       "topic": "smartphones",
       "title": "Global Smartphone Production Falls 19.9% YoY in 3Q26 Amid Soaring Memory Prices, Says TrendForce - TrendForce",
@@ -13556,7 +13452,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "OpenAI Daybreak migration & org consolidation guide OpenAI Help Center",
-      "published_utc": "2026-12-17T12:43:39+00:00",
+      "published_utc": "2026-12-17T11:57:24+00:00",
       "date_jst": "2026-12-17",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -13569,7 +13465,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T12:43:39+00:00",
+          "published_utc": "2026-12-17T11:57:24+00:00",
           "title": "OpenAI Daybreak migration & org consolidation guide - OpenAI Help Center"
         }
       ]
@@ -16342,6 +16238,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-17T14:48:02+00:00",
           "title": "Vertical Aerospace partners with ITA Airways to explore Italian air taxi market - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "1f319b5415dbbc8fa69a8ec8",
+      "topic": "ai",
+      "title": "Sustainable tech funding rebounds as investors make fewer, bigger bets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnN6SDNFUDBaT0w4cVl4dTVOOFVRRDdVT0tJaHRVZzVzaG9BTHdPbWE3eVZmSk9SSVhOQU84Y2lYQ3BTeWhZQTJZTVBaNDYweVMyUmVEVVVGcHVQVWEwN0U4bDdjQ1Q0Tm9QWVpNRGtBNmpsMTB6eVpLcU1MVk1BcnRMSDRqNF83M2U0U3oyRGJzQkR3cnhkTXIzTUNFTmUtMUxHaEJuR1ZydGpiMkFJOA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Sustainable tech funding rebounds as investors make fewer, bigger bets Reuters",
+      "published_utc": "2026-12-17T11:45:23+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnN6SDNFUDBaT0w4cVl4dTVOOFVRRDdVT0tJaHRVZzVzaG9BTHdPbWE3eVZmSk9SSVhOQU84Y2lYQ3BTeWhZQTJZTVBaNDYweVMyUmVEVVVGcHVQVWEwN0U4bDdjQ1Q0Tm9QWVpNRGtBNmpsMTB6eVpLcU1MVk1BcnRMSDRqNF83M2U0U3oyRGJzQkR3cnhkTXIzTUNFTmUtMUxHaEJuR1ZydGpiMkFJOA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:45:23+00:00",
+          "title": "Sustainable tech funding rebounds as investors make fewer, bigger bets - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "db24bbbebf9b1b2a9a1bbc38",
+      "topic": "ai",
+      "title": "India's Juniper Green Energy to invest $3.5 billion in Gujarat - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjhKT29QRFZneWNPS3VwR2QyVmpiNDJVdnlOSUFjZTF2bUh5NVdSdGtYYnZVSHpibXhpQ3gwc0dKb1lURExTVlAtaG53YzhRS3A5X2N1SnZzZ0h3aHhDNjBXeTl2ZEl1cU5taE1TZ3BRTVU1U1hCLUhWM04zbWlsUUZwNGZJNGJzTzRNazNwMUtQYjFHYXptSUJUQUdqS3lKMURKWXBOeVk?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "India's Juniper Green Energy to invest $3.5 billion in Gujarat Reuters",
+      "published_utc": "2026-12-17T14:46:17+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjhKT29QRFZneWNPS3VwR2QyVmpiNDJVdnlOSUFjZTF2bUh5NVdSdGtYYnZVSHpibXhpQ3gwc0dKb1lURExTVlAtaG53YzhRS3A5X2N1SnZzZ0h3aHhDNjBXeTl2ZEl1cU5taE1TZ3BRTVU1U1hCLUhWM04zbWlsUUZwNGZJNGJzTzRNazNwMUtQYjFHYXptSUJUQUdqS3lKMURKWXBOeVk?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T14:46:17+00:00",
+          "title": "India's Juniper Green Energy to invest $3.5 billion in Gujarat - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "2dc87ebd0ad5f133b4c482e1",
+      "topic": "ai",
+      "title": "Republicans confront their Gen Z problem at conservative youth summit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkxTMS14OGIyMmpBdGJrMmtwWDZ2QVVKa3lBX3FLZF9iOGtNZ3p6d3RXN2RSbXBuZkt2V3JhN0k4bExZYjhQX0xuNmxxNDdldWFvTjNkcGx4RDdvNUtYUTdDX0Rsc2pwVlJ5TlZEUXFRZG9UOFFtNXlXeXd5Nk9xSTBqRllGaU9weFlYaWtySDZlcEdVMDRKZmx2cVZlZGRWUGFtVzlJS1pOcThtOWlPUw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Republicans confront their Gen Z problem at conservative youth summit Reuters",
+      "published_utc": "2026-12-17T11:14:00+00:00",
+      "date_jst": "2026-12-17",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkxTMS14OGIyMmpBdGJrMmtwWDZ2QVVKa3lBX3FLZF9iOGtNZ3p6d3RXN2RSbXBuZkt2V3JhN0k4bExZYjhQX0xuNmxxNDdldWFvTjNkcGx4RDdvNUtYUTdDX0Rsc2pwVlJ5TlZEUXFRZG9UOFFtNXlXeXd5Nk9xSTBqRllGaU9weFlYaWtySDZlcEdVMDRKZmx2cVZlZGRWUGFtVzlJS1pOcThtOWlPUw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-17T11:14:00+00:00",
+          "title": "Republicans confront their Gen Z problem at conservative youth summit - Reuters"
         }
       ]
     }
