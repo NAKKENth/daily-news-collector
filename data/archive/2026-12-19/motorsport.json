@@ -240,32 +240,6 @@
       ]
     },
     {
-      "id": "2385903b653eccbe452bd1fb",
-      "topic": "NASCAR",
-      "title": "John Hunter Nemechek Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54SjlJM1BvellkM0xTam1GcVVKbkZsLXkzT2lORzlhRjBTMDNpLWtYSVVEaUlpWlQycFZzR1NYaTVnZ01WT0h5WDJwc3M1MTNxbU5IY25uMjV5MG9LWWhhZ2gybms3QWNTTjZUek5rYjJYMjJmWXIwLUFXNGY?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "John Hunter Nemechek Archives NASCAR.com",
-      "published_utc": "2026-12-19T11:16:19+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54SjlJM1BvellkM0xTam1GcVVKbkZsLXkzT2lORzlhRjBTMDNpLWtYSVVEaUlpWlQycFZzR1NYaTVnZ01WT0h5WDJwc3M1MTNxbU5IY25uMjV5MG9LWWhhZ2gybms3QWNTTjZUek5rYjJYMjJmWXIwLUFXNGY?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T11:16:19+00:00",
-          "title": "John Hunter Nemechek Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "2025f1eb25cd2d95dd376d93",
       "topic": "F1",
       "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
@@ -11837,6 +11811,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T18:17:43+00:00",
           "title": "ECR - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "944507f30c71dcb884d612cf",
+      "topic": "F1",
+      "title": "'You are watching someone special' – Coulthard reveals what has impressed him most about Verstappen's run - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlBRMUtZSm9IWmxTZi1IV0p1aVVMT3YtRkMzVFF1Ykd3N3p4UURFa1NXZUNOR3RMOFJ1OVd6QWxlOEdFQTZvX3hSS2IxTWUxeWMwV2h0NHBCdGl2QXIwZG4xMGxoLS1FcWZNRHFHOVYwd2ZYRlZ0aXdzdGQyVVAtSGhmQXZ3ZVJGLTZEdGl6STNhNzdHTEx3emdzS2MwaVlXa04wSkRaOGUwRkZzQzZjTkJVZW9lWUM5dEFQeGQyc3hRVnptSFBWUGQ2NDI3Qk5udWJfWFZTYzNDZw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "'You are watching someone special' – Coulthard reveals what has impressed him most about Verstappen's run Formula 1",
+      "published_utc": "2026-12-19T11:06:02+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTlBRMUtZSm9IWmxTZi1IV0p1aVVMT3YtRkMzVFF1Ykd3N3p4UURFa1NXZUNOR3RMOFJ1OVd6QWxlOEdFQTZvX3hSS2IxTWUxeWMwV2h0NHBCdGl2QXIwZG4xMGxoLS1FcWZNRHFHOVYwd2ZYRlZ0aXdzdGQyVVAtSGhmQXZ3ZVJGLTZEdGl6STNhNzdHTEx3emdzS2MwaVlXa04wSkRaOGUwRkZzQzZjTkJVZW9lWUM5dEFQeGQyc3hRVnptSFBWUGQ2NDI3Qk5udWJfWFZTYzNDZw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T11:06:02+00:00",
+          "title": "'You are watching someone special' – Coulthard reveals what has impressed him most about Verstappen's run - Formula 1"
         }
       ]
     }

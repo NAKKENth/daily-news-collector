@@ -1701,6 +1701,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "a64b467151df",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlZoUkVybC1raG9sdHZiYjQxa0daWTAwMVhSQXV5c3R6dHFkTm9naXNUejFWaUItNVBRbzUtbC1Ja1pQMjVVY21nVHdqNjhaY2dlTGFNS0hlazNrYVBMX2tXcmNFRkl3M3o3UWlLemNaT2ZBMER2ckZCeEdvZS1RakUyZ3F4OWhrYnFNYjBn?oc=5",
@@ -2144,6 +2145,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "029b249e3fa4",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWG9MMzkzckQxVTQ2ek1SaXg5VGMxUjVKU1FFRnpabzNBM3FIRUNRLVZRYlRlaU1ROWpYZVFXd193U0FVRWttQWZ3aHdjTFNZbk5zdmh4TkkwWElzMG8wdjd2OUFJTUZ2aV9NbTV4YW85WFBNaVdVWjlDRjIxc2lGb3Y0d0pqQlJGbzAtbVlBUDRpZzJqS2c?oc=5",
@@ -2783,6 +2785,60 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T19:36:13+00:00",
           "title": "Fiio CLASS A Preamp & HPA Review (NTTY) | Page 3 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "d4a93a1df94b78219bb5650a",
+      "topic": "wired",
+      "title": "How does gain work on Cayin IHA - 8 in pre mode - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblZMRzVnN0cxX1RlSkU3ZUlNOU1YU0VSRFgyOTkyd1lBYUk0X0ZMaVhGZlVnaWZ1Yl80Umsza0Rnc1hnVTctcTYwVzNsREhkTF9VaU5HcUg2TDE5UExXV0d1VlNENXBOSzVnMHBfU2did2REVVpIMWZzMTFjbnJUYjJVSllOU1p3RWdvcjZB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "How does gain work on Cayin IHA - 8 in pre mode Head-Fi.org",
+      "published_utc": "2026-12-19T14:34:41+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "029b249e3fa4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOblZMRzVnN0cxX1RlSkU3ZUlNOU1YU0VSRFgyOTkyd1lBYUk0X0ZMaVhGZlVnaWZ1Yl80Umsza0Rnc1hnVTctcTYwVzNsREhkTF9VaU5HcUg2TDE5UExXV0d1VlNENXBOSzVnMHBfU2did2REVVpIMWZzMTFjbnJUYjJVSllOU1p3RWdvcjZB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T14:34:41+00:00",
+          "title": "How does gain work on Cayin IHA - 8 in pre mode - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "c9ea0f3ea079f80502d1865b",
+      "topic": "portable_dac",
+      "title": "should get an IEM Or a DAC FIRST? - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0OER6Wlpvb0xwY2lEeXk3UXVnSTNGZkRKaXpjU2NqSFJyRDU3RnlfTm01dmVfS09kV0ZtM3ptUmN2MzhuandDVzRZWXpjaVJTc1pXdDVIWW1VbmduMGJTSmtGeU9QRDFweEJjR1QtdXltVVpwaHVocmVLTDQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "should get an IEM Or a DAC FIRST? Head-Fi.org",
+      "published_utc": "2026-12-18T23:18:16+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "a64b467151df",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0OER6Wlpvb0xwY2lEeXk3UXVnSTNGZkRKaXpjU2NqSFJyRDU3RnlfTm01dmVfS09kV0ZtM3ptUmN2MzhuandDVzRZWXpjaVJTc1pXdDVIWW1VbmduMGJTSmtGeU9QRDFweEJjR1QtdXltVVpwaHVocmVLTDQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T23:18:16+00:00",
+          "title": "should get an IEM Or a DAC FIRST? - Head-Fi.org"
         }
       ]
     }

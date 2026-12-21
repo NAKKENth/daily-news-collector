@@ -162,6 +162,32 @@
       ]
     },
     {
+      "id": "276186595ff14c3ddd7c0e0c",
+      "topic": "NASCAR",
+      "title": "Denny Hamlin Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWldnRGlmaUl3YkZ6T1FQUVhfVkFnQmpOS1RoZzIyc2lBQ1JOcFNkT2tPbVRkRHpkV0hGUENyaGs4RW5tYTZjLUZnSDM2N0k3V0NfMW5mMVZpTjRxUk5tV2ZINUIxRFJJUkhyVEtLRk1qdw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Denny Hamlin Archives NASCAR.com",
+      "published_utc": "2026-12-20T00:46:30+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WWldnRGlmaUl3YkZ6T1FQUVhfVkFnQmpOS1RoZzIyc2lBQ1JOcFNkT2tPbVRkRHpkV0hGUENyaGs4RW5tYTZjLUZnSDM2N0k3V0NfMW5mMVZpTjRxUk5tV2ZINUIxRFJJUkhyVEtLRk1qdw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T00:46:30+00:00",
+          "title": "Denny Hamlin Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "eeb310ce9b1ac8645c1ccaae",
       "topic": "WEC",
       "title": "FIA WEC class guide - RACER - Racing News",
@@ -9901,6 +9927,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T14:33:47+00:00",
           "title": "Racing Bulls News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "17a0d8cd76f499ed91b5c14e",
+      "topic": "F1",
+      "title": "COMING SOON: Formula 1's first ever official podcast - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMUlEQXBKMW5nMXFBTDFIT2lza0NHUkJvZmFuOTA0VDFRdUNnUHpPRXdkcjBRcWZ6WmdlYV96UDhZOENlR2RndlY0WHo0R3VMbW1sVW8yOUxmVEtUckxJbkJ0VVQ3cG0yZnpQZjY1TGpNU2RKeEZTRHEzZS1fbUZSVGx6QmU1U3paZUx0ZHE4bEIwMnVycnFZS2xvOGFyMm9YV3RialZpN3RhRmZMVjV2cFA4TVBLSXhGUlpoS1V0cG5KRnc3Mm53RjZoRVJLMHZ1cmpuNnR5NXdSMUxs?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "COMING SOON: Formula 1's first ever official podcast Formula 1",
+      "published_utc": "2026-12-19T21:50:57+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMUlEQXBKMW5nMXFBTDFIT2lza0NHUkJvZmFuOTA0VDFRdUNnUHpPRXdkcjBRcWZ6WmdlYV96UDhZOENlR2RndlY0WHo0R3VMbW1sVW8yOUxmVEtUckxJbkJ0VVQ3cG0yZnpQZjY1TGpNU2RKeEZTRHEzZS1fbUZSVGx6QmU1U3paZUx0ZHE4bEIwMnVycnFZS2xvOGFyMm9YV3RialZpN3RhRmZMVjV2cFA4TVBLSXhGUlpoS1V0cG5KRnc3Mm53RjZoRVJLMHZ1cmpuNnR5NXdSMUxs?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T21:50:57+00:00",
+          "title": "COMING SOON: Formula 1's first ever official podcast - Formula 1"
         }
       ]
     }

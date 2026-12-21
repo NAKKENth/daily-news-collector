@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-21 JST | 2026-12-21T21:02:08+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-21 JST | 2026-12-21T21:51:17+00:00 | 候補のみ
 ## discovery (431)
 ### pc_technology
 R0192 SQL Management Studio index Include tab crashes on DropShadowEffect access | Microsoft | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17

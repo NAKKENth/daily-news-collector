@@ -3,7 +3,7 @@
 - [ゲームボーイ向け病院落下脱出ゲーム『Out Of The Hospital』が店頭入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166244.html) — AKIBA PC Hotline｜要確認｜2026-12-21T01:05:00+00:00 UTC｜article_metadata
 - [ホワイトのゲーミングノート+周辺機器が揃う「MSI Crosshair A16 HX」“MLG Edition”が販売中](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165728.html) — AKIBA PC Hotline｜要確認｜2026-12-20T22:30:00+00:00 UTC｜article_metadata
 - [マウス、MousePro 15周年フェアに2in1や液晶セット3モデル](https://pc.watch.impress.co.jp/docs/news/2166552.html) — PC Watch｜要確認｜2026-12-21T06:06:22+00:00 UTC｜article_metadata
-- [メモリ8GBでもタブは閉じなくていい。Edgeを1時間放置したら性能ほぼ元通り ～パソコン工房「STYLE-15FH127-C7-UCEX」で検証\[Sponsored\]](https://pc.watch.impress.co.jp/docs/topic/pckoubou_review/2166051.html) — PC Watch｜要確認｜2026-12-21T01:16:10+00:00 UTC｜feed_published
+- [メモリ8GBでもタブは閉じなくていい。Edgeを1時間放置したら性能ほぼ元通り](https://pc.watch.impress.co.jp/docs/topic/pckoubou_review/2166051.html) — PC Watch｜要確認｜2026-12-21T01:16:10+00:00 UTC｜article_metadata
 - [リンツのチョコがAmazonで最大1,574円引き！ロッテ「ラミー」もお買い得](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166388.html) — PC Watch｜要確認｜2026-12-21T01:29:13+00:00 UTC｜article_metadata
 - [手汗を気にせずゲームに熱中！あのNoctua製ファン内蔵マウスが超クールだった](https://pc.watch.impress.co.jp/docs/column/gamingdevice/2164246.html) — PC Watch｜要確認｜2026-12-20T21:21:00+00:00 UTC｜article_metadata
 - [独自ロープロ静電容量スイッチ搭載のレバーレスアケコン「VARMILO JZA1」が展示スタート、無線モデルも](https://akiba-pc.watch.impress.co.jp/docs/news/news/2164973.html) — AKIBA PC Hotline｜要確認｜2026-12-21T05:05:00+00:00 UTC｜article_metadata

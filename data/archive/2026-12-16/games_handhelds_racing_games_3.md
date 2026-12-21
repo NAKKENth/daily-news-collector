@@ -1,6 +1,5 @@
-# racing_games / 2026-12-16 / 候補 101–106
+# racing_games / 2026-12-16 / 候補 101–105
 
-- [VisorFX 0.9.0 - overtake.gg](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JanFGZzJveEN4NjNQVk1OT3N1WjlmQUlidk1wM3htQklVX0VncTBKdkFqMlVIbjVYQW1lZ3NRck1LN1VCWm9oMjFLRXd5cndPSkZuZGJKS25JRFpa?oc=5) — OverTake｜要確認｜2026-12-16T12:43:06+00:00 UTC｜discovery_index
 - [Warhammer 40,000: Speed Freeks - Steam](https://news.google.com/rss/articles/CBMifEFVX3lxTE9hY1E3cUNJLTRLNWY1b3BjZmJqbFozUkgwb183V0Ric25nOU1FcXRweWhaTTNsM1hpTUpvclhyQklGNThleGRnaWpvYWdjTXo0UHkwelhPS2YyLTFJa3dkc0dOaXJ2T2IxU1V2N1dSRWxoRTcyS1FnOC1USVA?oc=5) — Steam racing updates｜要確認｜2026-12-15T21:03:42+00:00 UTC｜discovery_index
 - [WoW Forever May Have Helped Tennis Player Taylor Fritz Win a Huge Tournament - Steam](https://news.google.com/rss/articles/CBMiekFVX3lxTFBCV0V4RzJFLUJrU1J5R2hfeUVwX3l0TnNVeTNvRnk0bi02MkEydFBtUnNfMjZ0cUtYQy1KYWFyZUZjbDZORjF0Q3dsZXEwRDNZb2dMWTdOSmhTNnpNajBkT09QRTBZekZ3dUhLNVFMWHItdkJHQzZ4a3Vn?oc=5) — Steam racing updates｜要確認｜2026-12-15T22:52:28+00:00 UTC｜discovery_index
 - [\[OUTDATED\] Game Over App ACR 1.0.9 - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTE1yQnV2Y25UaG1fc3I0QkFQbGNsZDBXY0tnd3RtZU9SLTJ0amt4cWFCSl9hUjQtRHpCbjVnQWpNYjZqUXVVaThWWE9mN1RzaWU1dTIzdlc0T3hsZjFvVDVXakVfODhSY3RObEhDZkZRUGluMFp5d0E?oc=5) — OverTake｜要確認｜2026-12-15T20:53:57+00:00 UTC｜discovery_index
