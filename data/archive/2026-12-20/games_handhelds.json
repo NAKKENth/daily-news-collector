@@ -557,32 +557,6 @@
       ]
     },
     {
-      "id": "7f8ea454c87a5455b516cd4a",
-      "topic": "handhelds",
-      "title": "Party Animals - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOWJqZEJHVnJPUnV6YnNKWV9GR2N4T3FwRjliRHp3aGM2LThNbkJmRW5OQ28ySWk0RHFyamRDdlBXWDRLYU1mMTJIeDRHLXBzY0pIb1dfbnUyM1BkTFhtTGZUaFRJYm1BaF9WNmxIVVI5Uk1MT0ZUWjVZbDlRN05xSlJzeGVnTVdEQ0VUTVNieVRoMHZLcUdMZjNMWW5WUHlaMDU2Q1VhS0ItWFRuMlMxckl5Z0xZM0FxbE1lX20tYVYwakRtNlFNaUFBZw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Party Animals Steam",
-      "published_utc": "2026-12-19T16:19:51+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOWJqZEJHVnJPUnV6YnNKWV9GR2N4T3FwRjliRHp3aGM2LThNbkJmRW5OQ28ySWk0RHFyamRDdlBXWDRLYU1mMTJIeDRHLXBzY0pIb1dfbnUyM1BkTFhtTGZUaFRJYm1BaF9WNmxIVVI5Uk1MT0ZUWjVZbDlRN05xSlJzeGVnTVdEQ0VUTVNieVRoMHZLcUdMZjNMWW5WUHlaMDU2Q1VhS0ItWFRuMlMxckl5Z0xZM0FxbE1lX20tYVYwakRtNlFNaUFBZw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T16:19:51+00:00",
-          "title": "Party Animals - Steam"
-        }
-      ]
-    },
-    {
       "id": "9fa7da7df6b187884d963770",
       "topic": "racing_games",
       "title": "All Drivers, All Teams: Automobilista 2 F1 2008 Season Pack Released - overtake.gg",
@@ -3229,6 +3203,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0ef1b492a2db",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUmhpaEp1aHJHbEdYdGd2T2V3SU9rbW9vcDRvdUZkOFJzOHI0dWxpdndNQ0FwTkFoa1oxN2Rqb2FSU1piaGVwemFlbDJYTnJlM1JXSkhnYjE5czVBNnBGQUl2cHpIZlQtQVozeHB0V0tSOG1BZk4wTDBOUDFqRmRrcXgyVUkwdw?oc=5",
@@ -4290,6 +4265,347 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T21:43:41+00:00",
           "title": "Realistic Pedal Movement​ - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1ace66b9fd9e76d73b5da7cc",
+      "topic": "handhelds",
+      "title": "Please nominate us for the Sit Back and Relax category! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQejUwNUl2TlFiZHBJM0hYUWJ6NWpydHI4QjVHbUVDdmk3ZkhEWGlETVpEQWM1dVM1WDdrUHJLX19GMHZPeTlEcGJqOG9MM0hvV1R2UnA4ZWhhc0xSbWhoLXotSXBkUHJxTkZzT2RiUTN4YWNMUk5VMzk5TG00dzB4T2lTY0JvZGs?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Please nominate us for the Sit Back and Relax category! Steam",
+      "published_utc": "2026-12-20T01:19:36+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQejUwNUl2TlFiZHBJM0hYUWJ6NWpydHI4QjVHbUVDdmk3ZkhEWGlETVpEQWM1dVM1WDdrUHJLX19GMHZPeTlEcGJqOG9MM0hvV1R2UnA4ZWhhc0xSbWhoLXotSXBkUHJxTkZzT2RiUTN4YWNMUk5VMzk5TG00dzB4T2lTY0JvZGs?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T01:19:36+00:00",
+          "title": "Please nominate us for the Sit Back and Relax category! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e43cc6abdc5c686773431c39",
+      "topic": "handhelds",
+      "title": "Capcom Clarifies Stance on AI After RE Engine Conference Comments - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2IwWWRNblo4Z1k3cnpIdkhVM3l3aEZnV1dJalBkcWhqdm0tcVh5VzZtWmNycExzTm56Q05FU2JXSmMzLUtBS05ITUVNSGZnYUkyWFFtRUxtWVZCcHp3YVpwbUdzTnNRVGVsVzZYNWlLR0NkdHAzaGhkRUpGeE5COXVfTGtVc2M?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Capcom Clarifies Stance on AI After RE Engine Conference Comments Steam",
+      "published_utc": "2026-12-20T10:22:16+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0ef1b492a2db",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2IwWWRNblo4Z1k3cnpIdkhVM3l3aEZnV1dJalBkcWhqdm0tcVh5VzZtWmNycExzTm56Q05FU2JXSmMzLUtBS05ITUVNSGZnYUkyWFFtRUxtWVZCcHp3YVpwbUdzTnNRVGVsVzZYNWlLR0NkdHAzaGhkRUpGeE5COXVfTGtVc2M?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:22:16+00:00",
+          "title": "Capcom Clarifies Stance on AI After RE Engine Conference Comments - Steam"
+        }
+      ]
+    },
+    {
+      "id": "029f4e0a2ed8ecbba02a8e2d",
+      "topic": "handhelds",
+      "title": "Capcom Clarifies Stance on AI After RE Engine Conference Comments - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlhTSVZaSDVPcEM4V2dOOHl2ZmRPN1RaWVpGN2xJX1hnajlVNDc4X3NJa1ZrSzNYbXFYTXgtUzA4c0M2QkFXWHdfQVR6UVp0X1JPM19uS1JZeno0c25SOGhfXzJsVjc4bkZoTzJrT1FSTy1QdGJDcUg0TDdqNzlnQ0swVE9FSEZ6?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Capcom Clarifies Stance on AI After RE Engine Conference Comments Steam",
+      "published_utc": "2026-12-20T10:19:31+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0ef1b492a2db",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlhTSVZaSDVPcEM4V2dOOHl2ZmRPN1RaWVpGN2xJX1hnajlVNDc4X3NJa1ZrSzNYbXFYTXgtUzA4c0M2QkFXWHdfQVR6UVp0X1JPM19uS1JZeno0c25SOGhfXzJsVjc4bkZoTzJrT1FSTy1QdGJDcUg0TDdqNzlnQ0swVE9FSEZ6?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T10:19:31+00:00",
+          "title": "Capcom Clarifies Stance on AI After RE Engine Conference Comments - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1b4592fe28a862b70ad48167",
+      "topic": "racing_games",
+      "title": "极限竞速：地平线 6 - Forza Dev Talk: Discover Okinawa, New Customization Features and More - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObDYwbTdkNUF4RzdTN3hTdXo2RzFrbVNPb2I0SmVGOGlqLTBpcmFSWllzdVJrcHBEcUF4ZWJlOGZ6Qlh2N21MNWVURmNiTWNaSkVZUldFbHAzVHJSVkJuUE80RkJiTW1tZmlyZDVmZjk5eVFRVnB5OG5lZmpSQjdRelFWYTYzaTd4cFBOdmo5aU5TUDRXempEOENfTmllZDE1RFV4eGFFNElmdzhIWEh3c0FpVHVkWlR6cko4Y1lFQU03d0N1MFd4U21BcXJOckx6RDdaWkVDZ2FobjdM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "极限竞速：地平线 6 - Forza Dev Talk: Discover Okinawa, New Customization Features and More Steam",
+      "published_utc": "2026-12-19T18:00:56+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObDYwbTdkNUF4RzdTN3hTdXo2RzFrbVNPb2I0SmVGOGlqLTBpcmFSWllzdVJrcHBEcUF4ZWJlOGZ6Qlh2N21MNWVURmNiTWNaSkVZUldFbHAzVHJSVkJuUE80RkJiTW1tZmlyZDVmZjk5eVFRVnB5OG5lZmpSQjdRelFWYTYzaTd4cFBOdmo5aU5TUDRXempEOENfTmllZDE1RFV4eGFFNElmdzhIWEh3c0FpVHVkWlR6cko4Y1lFQU03d0N1MFd4U21BcXJOckx6RDdaWkVDZ2FobjdM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T18:00:56+00:00",
+          "title": "极限竞速：地平线 6 - Forza Dev Talk: Discover Okinawa, New Customization Features and More - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8ecf549e253232d8b82d4b02",
+      "topic": "racing_games",
+      "title": "New Switch Sci-Fi Game Is Perfect For Project Hail Mary Fans - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQajZrZmZwNFJZN2RGUmtRNUdzRVl5YVBsdUhYbzZ6MTJXYkVoWFFtUVJxOWF0X1V4bzhtYmt3dHhKV2dKMG11dld2aUVXUjIweUoyYnBMeFJZeTRuU09SWDU2d01DLU8td1BRWV9WTnBXVkNVdWRBX2dGcW5Bcmo1X2FVa1YwQmhsekF5NQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "New Switch Sci-Fi Game Is Perfect For Project Hail Mary Fans Steam",
+      "published_utc": "2026-12-20T06:35:41+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "74dc385a3ef7",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQajZrZmZwNFJZN2RGUmtRNUdzRVl5YVBsdUhYbzZ6MTJXYkVoWFFtUVJxOWF0X1V4bzhtYmt3dHhKV2dKMG11dld2aUVXUjIweUoyYnBMeFJZeTRuU09SWDU2d01DLU8td1BRWV9WTnBXVkNVdWRBX2dGcW5Bcmo1X2FVa1YwQmhsekF5NQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T06:35:41+00:00",
+          "title": "New Switch Sci-Fi Game Is Perfect For Project Hail Mary Fans - Steam"
+        }
+      ]
+    },
+    {
+      "id": "dcad21a37ee02deb6e4056c5",
+      "topic": "racing_games",
+      "title": "Notícias de curadores em destaque - Steam",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHRHRklLNW92ajdwR05LRS05a2w5bksxLXhLS3VKbnFHdG1tYW56cDdYV0dNSkR5WmpIYlFzcGpqOXhTLTBRZm54bjBHcU81OWpKaTc3SkRNUFpaQjZub25JNWt1elNnVUpPcExReDk2NDNJaWVRTUpJa3lqbFdFZ3ozWWJBeG9jQjRYUldscVJJRE1Pa3NVNDVMUUI3MkVUX2dSNkpGNmJnSjFIVDNB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Notícias de curadores em destaque Steam",
+      "published_utc": "2026-12-20T12:16:40+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHRHRklLNW92ajdwR05LRS05a2w5bksxLXhLS3VKbnFHdG1tYW56cDdYV0dNSkR5WmpIYlFzcGpqOXhTLTBRZm54bjBHcU81OWpKaTc3SkRNUFpaQjZub25JNWt1elNnVUpPcExReDk2NDNJaWVRTUpJa3lqbFdFZ3ozWWJBeG9jQjRYUldscVJJRE1Pa3NVNDVMUUI3MkVUX2dSNkpGNmJnSjFIVDNB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T12:16:40+00:00",
+          "title": "Notícias de curadores em destaque - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b73e1186049c64a2d9e916ab",
+      "topic": "racing_games",
+      "title": "Untold Tales - Boti: Byteland Overclocked releases on September 15! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTc5a2ZyRE1KN0tzQWFjbEpTS2Y0U3c0ejVqNUE3dzlMVVFud3FMUkdnLVRCQVFTMmdXSncwbXdiaGoxZDc1LURlbUQ2bDA3Q3poNnBDY0g2NHQ0SU13V3JkTVlianVLaXVMME85dzZnWGM3Y1Jla2lBUE1LWHhpTXA4YWM5T0hxeXR2V0lB?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Untold Tales - Boti: Byteland Overclocked releases on September 15! Steam",
+      "published_utc": "2026-12-20T12:49:53+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUTc5a2ZyRE1KN0tzQWFjbEpTS2Y0U3c0ejVqNUE3dzlMVVFud3FMUkdnLVRCQVFTMmdXSncwbXdiaGoxZDc1LURlbUQ2bDA3Q3poNnBDY0g2NHQ0SU13V3JkTVlianVLaXVMME85dzZnWGM3Y1Jla2lBUE1LWHhpTXA4YWM5T0hxeXR2V0lB?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T12:49:53+00:00",
+          "title": "Untold Tales - Boti: Byteland Overclocked releases on September 15! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3e09ca36f0389ddf9a94849e",
+      "topic": "racing_games",
+      "title": "Best new Archetypes in Pathfinder WOTR Dance of Masks, ranked - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkFwRXN3dExoZzduY1pzYVJWX2ZFcDFQanVUcG90ZnlkT0M1ejVfazJwZTZ5ZWhERTg3aDZ4UDNuNWd2U25FQUszNXowVFEzRnR5UUVtLWNlRXFVTWE3RnRpU2tfOUgtdjhQRmJkMEUzR2tFX3luM0NhcU5KWVNRMG9mMVpZYVJS?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Best new Archetypes in Pathfinder WOTR Dance of Masks, ranked Steam",
+      "published_utc": "2026-12-19T16:31:46+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkFwRXN3dExoZzduY1pzYVJWX2ZFcDFQanVUcG90ZnlkT0M1ejVfazJwZTZ5ZWhERTg3aDZ4UDNuNWd2U25FQUszNXowVFEzRnR5UUVtLWNlRXFVTWE3RnRpU2tfOUgtdjhQRmJkMEUzR2tFX3luM0NhcU5KWVNRMG9mMVpZYVJS?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T16:31:46+00:00",
+          "title": "Best new Archetypes in Pathfinder WOTR Dance of Masks, ranked - Steam"
+        }
+      ]
+    },
+    {
+      "id": "48ca77a043a5ba324c2a5cf5",
+      "topic": "racing_games",
+      "title": "CarX Street - Live stream! We're giving away game keys! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazVld09acldTYU5NWVY0R0VPeEd4M1ZYRjFXdlp1Rks5a1RIMjdPNGU2NEU4Slg0bVk1am1TQjdKaGJiSW9JZGVUNDhtMmp6NUdDU0JjNHJ5cE43M0dEdWNXYmprMTdNOEVyYVBtVnpBa0Q5QlU4QVRkR29iZjNCNDRzXzByX3Fr?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "CarX Street - Live stream! We're giving away game keys! Steam",
+      "published_utc": "2026-12-20T12:05:40+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazVld09acldTYU5NWVY0R0VPeEd4M1ZYRjFXdlp1Rks5a1RIMjdPNGU2NEU4Slg0bVk1am1TQjdKaGJiSW9JZGVUNDhtMmp6NUdDU0JjNHJ5cE43M0dEdWNXYmprMTdNOEVyYVBtVnpBa0Q5QlU4QVRkR29iZjNCNDRzXzByX3Fr?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T12:05:40+00:00",
+          "title": "CarX Street - Live stream! We're giving away game keys! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7e314a81972cbf3f87ee8535",
+      "topic": "racing_games",
+      "title": "Expeditions: A MudRunner Game - Steam",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0FHUk9QMENSODJXZFhrWVNSY0VsV1ozcWhLVndKMm1jVFlwYUhxeU5RX1JCRDdjV3ZZcWpsMDEwTG14dkY1dzdlS0E5WEp4S3ZFeXVTRlFBaFVhQjVQOU1CbXBhNlJGUGtXR2cyQ01lM0poeXRZQ01jb2oxR3RsZVgzc2U1eTJpUXR4bFhfYVhLN3BSZXd1TVVXZzNGa1dYS3lVYnFtdF9Pekxx?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Expeditions: A MudRunner Game Steam",
+      "published_utc": "2026-12-19T16:59:03+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0FHUk9QMENSODJXZFhrWVNSY0VsV1ozcWhLVndKMm1jVFlwYUhxeU5RX1JCRDdjV3ZZcWpsMDEwTG14dkY1dzdlS0E5WEp4S3ZFeXVTRlFBaFVhQjVQOU1CbXBhNlJGUGtXR2cyQ01lM0poeXRZQ01jb2oxR3RsZVgzc2U1eTJpUXR4bFhfYVhLN3BSZXd1TVVXZzNGa1dYS3lVYnFtdF9Pekxx?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T16:59:03+00:00",
+          "title": "Expeditions: A MudRunner Game - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a24559f57566b255df13c1f6",
+      "topic": "racing_games",
+      "title": "Drift.Wav II - DW 0.6.0.8 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmlhcjJiUjRtRUVfZC1neV9jeHpMVEpjcHNVNDZTWERYOGlYenpNMENYZm5tTGlxNjJpMVJITmVxY0xXWk1INjhNTnp6T3B6ZjhaQU0zM3ZpeUN2bDBoNnQ0QzVLb3BVdl9kbU0zQm9oLW0yemZMT3hweTRTVks0dms5MEJadlRWR0xQZlF6VmZjWDZDZTgxTg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Drift.Wav II - DW 0.6.0.8 Steam",
+      "published_utc": "2026-12-19T22:22:19+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmlhcjJiUjRtRUVfZC1neV9jeHpMVEpjcHNVNDZTWERYOGlYenpNMENYZm5tTGlxNjJpMVJITmVxY0xXWk1INjhNTnp6T3B6ZjhaQU0zM3ZpeUN2bDBoNnQ0QzVLb3BVdl9kbU0zQm9oLW0yemZMT3hweTRTVks0dms5MEJadlRWR0xQZlF6VmZjWDZDZTgxTg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T22:22:19+00:00",
+          "title": "Drift.Wav II - DW 0.6.0.8 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e71b316896758c2e209fd21b",
+      "topic": "racing_games",
+      "title": "iRacing-style HUD - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45bnp2RTFwU3k3MjAyZ210c1RtSVBRRWdjUG8wWW90RG9nWmp2M2Z4aFBicXpGWUFkMjJTMjFUMGF4ZnZEMGlBV1Z5RG1vRmpOR3hNdkpXTXZNTUIxVFRCc2ZLM3M0MFV2TlE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "iRacing-style HUD overtake.gg",
+      "published_utc": "2026-12-19T19:07:57+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45bnp2RTFwU3k3MjAyZ210c1RtSVBRRWdjUG8wWW90RG9nWmp2M2Z4aFBicXpGWUFkMjJTMjFUMGF4ZnZEMGlBV1Z5RG1vRmpOR3hNdkpXTXZNTUIxVFRCc2ZLM3M0MFV2TlE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T19:07:57+00:00",
+          "title": "iRacing-style HUD - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1ec1691c0af01e5583d70093",
+      "topic": "racing_games",
+      "title": "iRacing-style HUD - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByRG5XcGtJVzV6TXo1dmhZNVBtMlJkb3pXOTZhTWdaSTczTi0wU3djMnFhZUdGbkRJQTRQU2tPZjBLUEpVd3pwN2U0a196OXVacHBDQzNNLUpqR3Y2eTFLQl9oTGJpWEJaUmVlcllHQThXMEk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "iRacing-style HUD - Updates overtake.gg",
+      "published_utc": "2026-12-19T19:07:57+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByRG5XcGtJVzV6TXo1dmhZNVBtMlJkb3pXOTZhTWdaSTczTi0wU3djMnFhZUdGbkRJQTRQU2tPZjBLUEpVd3pwN2U0a196OXVacHBDQzNNLUpqR3Y2eTFLQl9oTGJpWEJaUmVlcllHQThXMEk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T19:07:57+00:00",
+          "title": "iRacing-style HUD - Updates - overtake.gg"
         }
       ]
     }

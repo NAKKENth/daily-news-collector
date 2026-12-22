@@ -6,6 +6,58 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "136a83da35b58ef2478b63e9",
+      "topic": "NASCAR",
+      "title": "Joey Logano Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano Archives NASCAR.com",
+      "published_utc": "2026-12-21T08:20:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:20:24+00:00",
+          "title": "Joey Logano Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "a2a3c1f6b5e977d9ce519fdb",
+      "topic": "IndyCar",
+      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
+      "published_utc": "2026-12-21T14:48:58+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:48:58+00:00",
+          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "cd6f7939791830c4095104be",
       "topic": "F1",
       "title": "When is the earliest Antonelli could win the title? - Formula 1",
@@ -112,14 +164,14 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "5f15ebf2eb66f46222118892",
+      "id": "25f781dfbcbf6cee17987c7d",
       "topic": "NASCAR",
-      "title": "Chase Briscoe Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82cXBvUVQzQnNHVFNKVlc4UmpOWlZWNEo0SDN3RFVLcThGaUllV1B2MnVlVE96SGFNZkp3SmticFdCMnNwYjlIWUJqVmxVeWtwa2xINjVKQkFhYmVFZU5reHBKVmpIOWktZDUxTjA4RW9vY28?oc=5",
+      "title": "William Byron Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
-      "description": "Chase Briscoe Archives NASCAR.com",
-      "published_utc": "2026-12-21T01:32:27+00:00",
+      "description": "William Byron Archives NASCAR.com",
+      "published_utc": "2026-12-21T05:09:37+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -128,38 +180,12 @@
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82cXBvUVQzQnNHVFNKVlc4UmpOWlZWNEo0SDN3RFVLcThGaUllV1B2MnVlVE96SGFNZkp3SmticFdCMnNwYjlIWUJqVmxVeWtwa2xINjVKQkFhYmVFZU5reHBKVmpIOWktZDUxTjA4RW9vY28?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T01:32:27+00:00",
-          "title": "Chase Briscoe Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "5c578c4d40771b711dcea5e6",
-      "topic": "NASCAR",
-      "title": "NASCAR Cup Series Chase Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "NASCAR Cup Series Chase Archives NASCAR.com",
-      "published_utc": "2026-12-21T08:12:19+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T08:12:19+00:00",
-          "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
+          "published_utc": "2026-12-21T05:09:37+00:00",
+          "title": "William Byron Archives - NASCAR.com"
         }
       ]
     },
@@ -190,14 +216,14 @@
       ]
     },
     {
-      "id": "127de5d86c086daad46e3b95",
-      "topic": "NASCAR",
-      "title": "Racing Teams Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PS010ZG53RmY5Z1dvcy1jbjZ4UjJhRXFlVGluZ2REYlpMZVU5WlhvUE9UbUhpN3g3QzBVLXA3SHdzaWpMOW5UaTJGclpEemduZHlpT2ZRbWRWQnJuXzJodFNWQXpDNXhNNWRNQW5PUQ?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Racing Teams Archives NASCAR.com",
-      "published_utc": "2026-12-21T02:12:20+00:00",
+      "id": "57e6f862b940a753b72dd715",
+      "topic": "IndyCar",
+      "title": "Road courses! Street courses! Ovals! Your guide to racing's different track types - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcVNQemNkbkZ4djZJS3lfRnFzZ2VyYWlLdHVNMGUwTmVWQnFPNHVFWTVlS0FIRDJiOFcwUllqMDFJRjdSU2o5QUk4WVJiYURGdTJhNDBzQUdSWTA2VlJ6QVdrSm13V28zeXprRzVINlUtV2F2VGgzTDRFVUZjYUxjQTJBN2dBUzRsbjEyQld5d2RfS2d1UTJ2MUZuUmNvLUczTU4xOEZicC03dmMxV2w4VlFzb0k0UVhJcmc?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Road courses! Street courses! Ovals! Your guide to racing's different track types RACER - Racing News",
+      "published_utc": "2026-12-20T17:08:32+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -206,12 +232,12 @@
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PS010ZG53RmY5Z1dvcy1jbjZ4UjJhRXFlVGluZ2REYlpMZVU5WlhvUE9UbUhpN3g3QzBVLXA3SHdzaWpMOW5UaTJGclpEemduZHlpT2ZRbWRWQnJuXzJodFNWQXpDNXhNNWRNQW5PUQ?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcVNQemNkbkZ4djZJS3lfRnFzZ2VyYWlLdHVNMGUwTmVWQnFPNHVFWTVlS0FIRDJiOFcwUllqMDFJRjdSU2o5QUk4WVJiYURGdTJhNDBzQUdSWTA2VlJ6QVdrSm13V28zeXprRzVINlUtV2F2VGgzTDRFVUZjYUxjQTJBN2dBUzRsbjEyQld5d2RfS2d1UTJ2MUZuUmNvLUczTU4xOEZicC03dmMxV2w4VlFzb0k0UVhJcmc?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T02:12:20+00:00",
-          "title": "Racing Teams Archives - NASCAR.com"
+          "published_utc": "2026-12-20T17:08:32+00:00",
+          "title": "Road courses! Street courses! Ovals! Your guide to racing's different track types - RACER - Racing News"
         }
       ]
     },
@@ -290,6 +316,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T23:26:47+00:00",
           "title": "Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "87d1e2fd6621f9de37f24cfb",
+      "topic": "F1",
+      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts Sky Sports",
+      "published_utc": "2026-12-21T13:42:15+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T13:42:15+00:00",
+          "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
         }
       ]
     },
@@ -394,32 +446,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T23:06:31+00:00",
           "title": "Lewis Hamilton News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "7f0e16820084c81ccfe645e9",
-      "topic": "NASCAR",
-      "title": "nascar-competition Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sN0Y5UllQY012WlcwMS1iSTNaRFYxaDAydUNkYm5IRXJaRG0tTFk2R1l0TldOWU5HdnJnVGNOQmh6RGRINTRIV1U2WldqVDB3RnlURjVZTzAxX1htdGJHTWJsQnBUOWg4M2NUQXhqSGpycml0ZUE?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "nascar-competition Archives NASCAR.com",
-      "published_utc": "2026-12-21T00:43:21+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sN0Y5UllQY012WlcwMS1iSTNaRFYxaDAydUNkYm5IRXJaRG0tTFk2R1l0TldOWU5HdnJnVGNOQmh6RGRINTRIV1U2WldqVDB3RnlURjVZTzAxX1htdGJHTWJsQnBUOWg4M2NUQXhqSGpycml0ZUE?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T00:43:21+00:00",
-          "title": "nascar-competition Archives - NASCAR.com"
         }
       ]
     },
@@ -2950,7 +2976,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "H&R Tieferlegungsfedern für den Nissan Micra EV Auto Motor und Sport",
-      "published_utc": "2026-12-20T23:25:48+00:00",
+      "published_utc": "2026-12-21T10:26:18+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2963,7 +2989,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T23:25:48+00:00",
+          "published_utc": "2026-12-21T10:26:18+00:00",
           "title": "H&R Tieferlegungsfedern für den Nissan Micra EV - Auto Motor und Sport"
         }
       ]
@@ -6490,11 +6516,11 @@
     {
       "id": "1f725ccee16ba7a7a3a5f6e2",
       "topic": "other_motorsport",
-      "title": "ヒョンデ、次なる挑戦はカスタマーGTレース。エントリーレベルの新型レーシングカー『Project N GT』開発を発表 | 海外レース他 - autosport web",
+      "title": "ヒョンデ、次なる挑戦はカスタマーGTレース。エントリーレベルの新型レーシングカー『Project N GT』開発を発表 - autosport web",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCUFdRM0xmbzhiamFVN0tyaVE1VXp4anV3bE91Wmh2TFhkT1JiNlNuY0dHNF9QbWVCeXJHMll2cmlVdlNrZFJncVI2VjB6MXc?oc=5",
       "source": "AUTOSPORT web",
       "publisher": "autosport web",
-      "description": "ヒョンデ、次なる挑戦はカスタマーGTレース。エントリーレベルの新型レーシングカー『Project N GT』開発を発表 | 海外レース他 autosport web",
+      "description": "ヒョンデ、次なる挑戦はカスタマーGTレース。エントリーレベルの新型レーシングカー『Project N GT』開発を発表 autosport web",
       "published_utc": "2026-12-21T08:12:00+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
@@ -6509,7 +6535,7 @@
           "publisher": "autosport web",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T08:12:00+00:00",
-          "title": "ヒョンデ、次なる挑戦はカスタマーGTレース。エントリーレベルの新型レーシングカー『Project N GT』開発を発表 | 海外レース他 - autosport web"
+          "title": "ヒョンデ、次なる挑戦はカスタマーGTレース。エントリーレベルの新型レーシングカー『Project N GT』開発を発表 - autosport web"
         }
       ]
     },
@@ -7198,7 +7224,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Dodge Archives NASCAR.com",
-      "published_utc": "2026-12-21T02:10:20+00:00",
+      "published_utc": "2026-12-21T08:10:20+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7211,7 +7237,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T02:10:20+00:00",
+          "published_utc": "2026-12-21T08:10:20+00:00",
           "title": "Dodge Archives - NASCAR.com"
         }
       ]
@@ -7537,7 +7563,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Crossover für 2030 geplant: Maserati mit Quattroporte-Bezug Auto Motor und Sport",
-      "published_utc": "2026-12-21T10:40:48+00:00",
+      "published_utc": "2026-12-21T05:35:58+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7550,7 +7576,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T10:40:48+00:00",
+          "published_utc": "2026-12-21T05:35:58+00:00",
           "title": "Crossover für 2030 geplant: Maserati mit Quattroporte-Bezug - Auto Motor und Sport"
         }
       ]
@@ -8789,32 +8815,6 @@
       ]
     },
     {
-      "id": "b78e05b0327d8d191a72cfb8",
-      "topic": "F1",
-      "title": "Charles Leclerc dispels popular F1 myth after huge life change - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWkZVQVNTQWRrdlRxbmtrNjZSbzEyQnY4R01IM0hVdV9HbzE2V3M5ZXZkRXRvSTg3cGdJWjA5TlVUczk2Y242TEF6eE0yWmJUT0t3bHdnaEpxdTFfQ3Q0SExIcFV0Nk9WVzZQWUpaOG51dnBpMkRLOHdfZXFoTE9LRzE0aHdGWU0?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Charles Leclerc dispels popular F1 myth after huge life change PlanetF1",
-      "published_utc": "2026-12-21T08:28:34+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWkZVQVNTQWRrdlRxbmtrNjZSbzEyQnY4R01IM0hVdV9HbzE2V3M5ZXZkRXRvSTg3cGdJWjA5TlVUczk2Y242TEF6eE0yWmJUT0t3bHdnaEpxdTFfQ3Q0SExIcFV0Nk9WVzZQWUpaOG51dnBpMkRLOHdfZXFoTE9LRzE0aHdGWU0?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T08:28:34+00:00",
-          "title": "Charles Leclerc dispels popular F1 myth after huge life change - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "9d9c5b2df3ccf8343cfc7025",
       "topic": "F1",
       "title": "Sam Hall - PlanetF1",
@@ -8863,32 +8863,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T03:19:03+00:00",
           "title": "Rinus VeeKay Returns to Hollinger Motorsport in 2027 - INDYCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "72d885e98cbbe38e64c7a15e",
-      "topic": "IndyCar",
-      "title": "What Julian Robertson's Retirement Means for Alex Palou - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQVhJWDRsMVItWjdHaUF1X0xIdFl0YnltUjhtU2kzMUxVa2pmUGpvbzh2Vy1QbmZtR2FYaHF0cUNFZmFyYzVnd3IzUU56czdMdUZQb2gwSkc1QmlzWVFiczVCSlZoZEha?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "What Julian Robertson's Retirement Means for Alex Palou INDYCAR.com",
-      "published_utc": "2026-12-21T05:28:51+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQVhJWDRsMVItWjdHaUF1X0xIdFl0YnltUjhtU2kzMUxVa2pmUGpvbzh2Vy1QbmZtR2FYaHF0cUNFZmFyYzVnd3IzUU56czdMdUZQb2gwSkc1QmlzWVFiczVCSlZoZEha?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T05:28:51+00:00",
-          "title": "What Julian Robertson's Retirement Means for Alex Palou - INDYCAR.com"
         }
       ]
     },
@@ -9550,7 +9524,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Das braucht Ferrari für die Jagd auf den WM-Titel Auto Motor und Sport",
-      "published_utc": "2026-12-21T13:21:41+00:00",
+      "published_utc": "2026-12-21T09:04:31+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9563,7 +9537,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T13:21:41+00:00",
+          "published_utc": "2026-12-21T09:04:31+00:00",
           "title": "Das braucht Ferrari für die Jagd auf den WM-Titel - Auto Motor und Sport"
         }
       ]
@@ -9903,6 +9877,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T08:38:12+00:00",
           "title": "Scuderia Ferrari Charles LeClerc Graphic Baseball Cap - White - Unisex - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "ae5da09c38c7a01e4afd8f0a",
+      "topic": "other_motorsport",
+      "title": "【写真9】リアム・ローソン（レーシングブルズ） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zcnkzbS04aFlVNzRfMmE3S1pIdTdPTG01dFpjV3AtaUR1T2tzbGRCRjVrcEhzeHQyUUZPc280aV9aV1R5a081Y3VuVnF6WlJsWlBsNmUzYw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真9】リアム・ローソン（レーシングブルズ） autosport web",
+      "published_utc": "2026-12-20T23:07:26+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zcnkzbS04aFlVNzRfMmE3S1pIdTdPTG01dFpjV3AtaUR1T2tzbGRCRjVrcEhzeHQyUUZPc280aV9aV1R5a081Y3VuVnF6WlJsWlBsNmUzYw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T23:07:26+00:00",
+          "title": "【写真9】リアム・ローソン（レーシングブルズ） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "ecd6b72bc6b8f17ab7b9c488",
+      "topic": "other_motorsport",
+      "title": "【写真4】アイザック・ハジャー（レッドブル） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QaWZYVHFyNnBjWF9sbXFpVjBwQl94UWR4SlNXX0xkS2RxQ0YtMG1STVZKcm9vR1VQX181UTBqeFNtU1BPcmZqYTZSZ0tqRmwzS01mZTB4UQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真4】アイザック・ハジャー（レッドブル） autosport web",
+      "published_utc": "2026-12-21T04:09:47+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QaWZYVHFyNnBjWF9sbXFpVjBwQl94UWR4SlNXX0xkS2RxQ0YtMG1STVZKcm9vR1VQX181UTBqeFNtU1BPcmZqYTZSZ0tqRmwzS01mZTB4UQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T04:09:47+00:00",
+          "title": "【写真4】アイザック・ハジャー（レッドブル） - autosport web"
         }
       ]
     }

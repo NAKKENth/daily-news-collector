@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "1f2963541f0e21832241fdf1",
-      "topic": "NASCAR",
-      "title": "Chase Elliott Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Chase Elliott Archives NASCAR.com",
-      "published_utc": "2026-12-18T00:57:21+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T00:57:21+00:00",
-          "title": "Chase Elliott Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "d8477827bf68e38dc07e8afd",
       "topic": "IndyCar",
       "title": "Latest News - INDYCAR.com",
@@ -84,32 +58,6 @@
       ]
     },
     {
-      "id": "dbd91a229fa20c1db1c30950",
-      "topic": "F1",
-      "title": "Lance Stroll News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XODlpdEJrZDNHVUVPMVVlaUlXcWFXdlJCVGUtV2kwczkyY3p2bjRmZWRaeDgyVHhyQ2Jxek1sWnM3TmJPUGRicW5JdGVMREo4N0phNFkzYw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lance Stroll News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-17T15:31:09+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XODlpdEJrZDNHVUVPMVVlaUlXcWFXdlJCVGUtV2kwczkyY3p2bjRmZWRaeDgyVHhyQ2Jxek1sWnM3TmJPUGRicW5JdGVMREo4N0phNFkzYw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:31:09+00:00",
-          "title": "Lance Stroll News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "2731ba22084886c769430ac0",
       "topic": "F1",
       "title": "Pierre Gasly News, Results, Career, Biography & Standings - PlanetF1",
@@ -158,58 +106,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T01:12:13+00:00",
           "title": "Hendrick Motorsports Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "9d18ef400d7d0075cf824a9b",
-      "topic": "NASCAR",
-      "title": "AJ Allmendinger Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ODA2Y2lPWmFGN0pGdDZ4TDRzVF82MDNCOVZsakpWbUxoQVRnTGUtUEc1Z2ZBbFc4VmxYb0FaZ3pfS1JfeDJXNndZeTBJcF9xYVhuaEJ0TzVIcjdselNGNC1PXzdFQUJyWXF0YWhSbWlKR0NaV2c?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "AJ Allmendinger Archives NASCAR.com",
-      "published_utc": "2026-12-17T17:13:28+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ODA2Y2lPWmFGN0pGdDZ4TDRzVF82MDNCOVZsakpWbUxoQVRnTGUtUEc1Z2ZBbFc4VmxYb0FaZ3pfS1JfeDJXNndZeTBJcF9xYVhuaEJ0TzVIcjdselNGNC1PXzdFQUJyWXF0YWhSbWlKR0NaV2c?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T17:13:28+00:00",
-          "title": "AJ Allmendinger Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "ecc13ac771d0c5058646ef47",
-      "topic": "NASCAR",
-      "title": "Richard Childress Racing Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WWY4bmpTRlpPb0NmQUR2MS0yZ0wzVWpKbDNpUW1pM3NsS1hLSVBIRWh1OGd6RXdiVUNoTlB4N3V3Q0NJcGNQak9maWhNREZjei1UOEJIdjF3Q2xHaWR5MzlsTFdxUlFfM1Z2dFhhTjVPX0VJT093bmlQOWZlams?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Richard Childress Racing Archives NASCAR.com",
-      "published_utc": "2026-12-18T07:57:37+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WWY4bmpTRlpPb0NmQUR2MS0yZ0wzVWpKbDNpUW1pM3NsS1hLSVBIRWh1OGd6RXdiVUNoTlB4N3V3Q0NJcGNQak9maWhNREZjei1UOEJIdjF3Q2xHaWR5MzlsTFdxUlFfM1Z2dFhhTjVPX0VJT093bmlQOWZlams?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T07:57:37+00:00",
-          "title": "Richard Childress Racing Archives - NASCAR.com"
         }
       ]
     },
@@ -396,32 +292,6 @@
       ]
     },
     {
-      "id": "87d1e2fd6621f9de37f24cfb",
-      "topic": "F1",
-      "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
-      "source": "Sky Sports F1",
-      "publisher": "Sky Sports",
-      "description": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts Sky Sports",
-      "published_utc": "2026-12-18T10:10:58+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGJtOTZGdGVfY3ZIeFhlU1ZCYWQ4SzFrT3FYRlBlOXI4TEpNcFZVWnROUkM4TXk0RVdPYW9Ud0RWOXFmWF9zbjNMMzQ3NGF1QzFWT0tXX3psVjRQY05scjI5eUJReFVpU3IwLWk1QmIzN3ZEeXBnUjFwYVFleGpRQ1ZFV0ROeFNBSEt6bjlGQ3gxbnlNXzJXdHJDcUpmNE14czc5TUFEblVwTktVZlRwVjRIbXNTV3FqX2dzMGxFcW1ZcUViNGdBMzNkci1SVy14dC1BMTRsVXphVVVEbXc?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T10:10:58+00:00",
-          "title": "F1 news, rumours and gossip: Formula 1 latest updates on teams, driver transfer market and contracts - Sky Sports"
-        }
-      ]
-    },
-    {
       "id": "1e08d61646208d622add0e74",
       "topic": "F1",
       "title": "McLaren News & Rumours - PlanetF1",
@@ -600,32 +470,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T01:58:04+00:00",
           "title": "Ty Dillon - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "e2362fa1a0b1362ae50dbc79",
-      "topic": "IndyCar",
-      "title": "How dampers work - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wNFg3TW5USl84dThqQ1FmOF9CRFBmSEN6U0F6bFZ0UlRSZ1FiVHVTUkhDeUtEbjRmZHVXRFpReWJNenpXWG9sM0lMQWR2MGE5dVM1YWkySndXWWJKRHkwZDdMSHlTVW9fMmdlTlNZSGZzRktX?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "How dampers work RACER - Racing News",
-      "published_utc": "2026-12-17T15:37:14+00:00",
-      "date_jst": "2026-12-18",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wNFg3TW5USl84dThqQ1FmOF9CRFBmSEN6U0F6bFZ0UlRSZ1FiVHVTUkhDeUtEbjRmZHVXRFpReWJNenpXWG9sM0lMQWR2MGE5dVM1YWkySndXWWJKRHkwZDdMSHlTVW9fMmdlTlNZSGZzRktX?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-17T15:37:14+00:00",
-          "title": "How dampers work - RACER - Racing News"
         }
       ]
     },

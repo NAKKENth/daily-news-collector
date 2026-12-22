@@ -6,7 +6,7 @@
 - [ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch](https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing) — 9to5Mac｜優先｜2026-12-18T16:15:00+00:00 UTC｜feed_published
 - [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) — The Verge｜優先｜2026-12-18T23:04:08+00:00 UTC｜article_metadata
 - [Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen](https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option) — Ars Technica｜優先｜2026-12-18T16:33:45+00:00 UTC｜article_metadata
-- [Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen](https://9to5google.com/2026/12/18/gemini-helium) — 9to5Google｜優先｜2026-12-18T16:00:00+00:00 UTC｜feed_published
+- [Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen](https://9to5google.com/2026/12/18/gemini-helium) — 9to5Google｜優先｜2026-12-18T16:10:54+00:00 UTC｜feed_published
 - [Google introduces Gemini Helium, a faster and cheaper model for heavy workloads](https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php) — GSMArena｜優先｜2026-12-19T10:09:02+00:00 UTC｜article_metadata
 - [Google launches Gemini 4 Helium on Gemini apps and APIs](https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis) — TestingCatalog｜優先｜2026-12-18T17:08:49+00:00 UTC｜article_metadata
 - [How to enable the Gemini app’s deeper Google Messages integration on Android](https://9to5google.com/2026/12/18/gemini-integration-google-messages-android) — 9to5Google｜優先｜2026-12-18T23:41:00+00:00 UTC｜feed_published

@@ -1,4 +1,4 @@
-# handhelds / 2026-12-19 / 候補 1–25
+# handhelds / 2026-12-19 / 候補 1–26
 
 - [Acer Predator Atlas 8 Review: The best-priced Arc G3 Extreme handheld yet, but still pricey](https://www.tomshardware.com/video-games/handheld-gaming/acer-predator-atlas-8-review-the-best-priced-arc-g3-extreme-handheld-yet-but-still-pricey) — Tom’s Hardware｜優先｜2026-12-18T15:00:00+00:00 UTC｜article_metadata
 - [Merged PR #3765: rgdds: fix dual screen detection](https://github.com/ROCKNIX/distribution/pull/3765) — ROCKNIX merged PR｜優先｜2026-12-18T23:05:51+00:00 UTC｜github_event
@@ -24,4 +24,5 @@
 - [Water Crisis – A new event Is Live - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE8tMHpUQlBVNTdWN05HVEhrN3Rnb1FCNG9hMW54WFZIRjRRRzF1bVdiWURDVEpVbFBTNklSWmx1VGNfSk4wMHBjMjBhYm9mS2NPUEh1c01fRTVackVhNEpGd1VwMVFoN2NPRHF0aW5SM3pEM052dW94dDR3WQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-18T21:28:50+00:00 UTC｜discovery_index
 - [Which is the best version of Dragon's Dogma 2? PS5 Pro, Switch 2, Xbox, PC, Steam Deck, and PS5 compared - Steam](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMmhhbUhnVGxTSzBkNWltMmNYZ0JQbnljTTB5Y3c0am9aSUVrejcyaDMyc1dtMGdKUzhaTW1jSGIzMjJnQ2xYTlRXaVZOSmZrQ3VaR2pxanZlaTZJbjBlU0p1NWRwN3kyYXNkQXNjaEdNN0RzVTdrcWN5b3gxUEdTc2VfLXJfajg4V0hB?oc=5) — Valve Steam Deck｜要確認｜2026-12-19T02:51:32+00:00 UTC｜discovery_index
 - [Wish Upon A Llama - 1.0.2: New update! - Steam](https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZRzctUnB6c0FZbS1NVGxrWUcxLTM2QzZBUjNmR2xxRWpyQ2Y5TXZqb1ZWeUxSMVdZY0xZLVF4elZjMHJTaWtJY3FrN1NzOHRSSGJhMUJsaWVqMkk2amg1NEZRQUJKdFNWMXJDUEQ2aGFuaTN6bjQxLWs3QQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-19T02:53:40+00:00 UTC｜discovery_index
+- [拾荒之地- Hotfix 0.9.9 - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWx2aTBtcGtCcHpuSTdsVzdaN1hqeUN1TFI0ek9JNDdtdnQ0cDJyUENhS19mVW14aEszTTluX3dlNERSMm5TUEI3T3NXM0h3bnFQaVNQX0hmdG53MkgxdTlsaFBmZUxoWGp5X1pudkRLcXplRzZUaUxlX1QtbUJ6cldUWVU1dWZFTFE?oc=5) — Valve Steam Deck｜要確認｜2026-12-18T19:57:36+00:00 UTC｜discovery_index
 - [进击的机甲球 - GO MECHA BALL IS NOW STEAM DECK VERIFIED! ☄️ - Steam](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWmRVVEpWSDMzdnlXU2FNV1J6TTZvUWt5R2Ixb0xCSExyVm5yNWhXcWVXeTlSVHpoTkZYbWZ3U1pKT0FZZ2dOVWhValVRWmFuTHdVZXZzTmY3SGEwQzRGWVR4LURNZ0NGaUFqd3dkbWRjUWlEcmllcmNhNDV3blVSQ3FjUWd5NXAtODcw?oc=5) — Valve Steam Deck｜要確認｜2026-12-18T17:40:56+00:00 UTC｜discovery_index

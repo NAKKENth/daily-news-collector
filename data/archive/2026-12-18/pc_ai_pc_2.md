@@ -1,6 +1,5 @@
 # pc / 2026-12-18 / 候補 51–100
 
-- [Atomic Heart: The CUBE First Hands-On Impressions From The Game Awards 2026](https://wccftech.com/atomic-heart-the-cube-first-hands-on-impressions-from-the-game-awards-2026) — Wccftech｜要確認｜2026-12-17T16:00:00+00:00 UTC｜feed_published
 - [Big Medusa Point: AMDs 22-Kern-APU zeigt sich im Geekbench](https://www.computerbase.de/news/prozessoren/big-medusa-point-amds-22-kern-apu-zeigt-sich-im-geekbench.100887) — ComputerBase｜要確認｜2026-12-17T17:17:00+00:00 UTC｜feed_published
 - [Broadcom-TOPPAN venture reportedly plans glass substrate pilot line for 2027](https://www.tomshardware.com/tech-industry/manufacturing/broadcom-is-reportedly-adding-a-glass-substrate-pilot-line-to-its-ai-chip-supply-chain-toppan-joint-venture-plans-a-15-000-sheet-a-month-line-in-singapore-for-2027) — Tom’s Hardware｜要確認｜2026-12-17T16:35:00+00:00 UTC｜feed_published
 - [Browser Ladybird 2026.51.0 estreia extensões, service workers e DNS sobre HTTPS](https://tugatech.com.pt/t96154-browser-ladybird-2026-51-0-estreia-extensoes-service-workers-e-dns-sobre-https) — VideoCardz｜要確認｜2026-12-18T14:37:09+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Mark Zuckerberg e Priscilla Chan anunciam nascimento do quarto filho, o bebé Leo](https://tugatech.com.pt/t96152-mark-zuckerberg-e-priscilla-chan-anunciam-nascimento-do-quarto-filho-o-bebe-leo) — VideoCardz｜要確認｜2026-12-18T14:39:09+00:00 UTC｜feed_published
 - [Micron-Quartalszahlen: EUV-Systeme von ASML bis 2030 sichern neue Rekorde](https://www.computerbase.de/news/wirtschaft/micron-quartalszahlen-euv-systeme-von-asml-bis-2030-sichern-neue-rekorde.100894) — ComputerBase｜要確認｜2026-12-18T08:55:00+00:00 UTC｜feed_published
 - [Microsoft Rewrote the Xbox PC App in Rust, and It Skipped WinUI to Do It](https://hwbusters.com/news/microsoft-rewrote-the-xbox-pc-app-in-rust-and-it-skipped-winui-to-do-it) — Hardware Busters｜要確認｜2026-12-17T16:08:37+00:00 UTC｜article_metadata
+- [Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help](https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship) — Tom’s Hardware｜要確認｜2026-12-18T12:10:00+00:00 UTC｜feed_published

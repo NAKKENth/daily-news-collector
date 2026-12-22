@@ -1,0 +1,246 @@
+# ai | 2026-12-22 JST | 対象日と日時不明
+生成 2026-12-22T19:13:16+00:00 / 候補 249件
+priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
+検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
+原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
+収集補完対象（最新回） pc_ai-amd:ok cap, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-microsoft-windows:ok cap, pc_ai-nvidia:ok cap, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-sk-hynix:empty, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial
+ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
+ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
+ページ監視の補完候補 changed https://support.claude.com/en/articles/12138966-release-notes
+
+## priority (120)
+### services
+C0011 Advanced Account Security | OpenAI Help Center | OpenAI Help Center | 12/22 01:40 discovery_index | 見出し検索・詳細JSON参照
+C0121 AI開発に関する能力はあえて制限、Claude Opus 5.6が価格据え置きで登場 | PC Watch | 12/22 09:19 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166729.html
+C0135 Anthropic expects self-improving AI to arrive by next summer, FT reports | Reuters | 12/22 14:19 discovery_index | 見出し検索・詳細JSON参照
+C0040 Anthropic lança Rattle no GitHub para validar matematicamente código gerado por IA | VideoCardz | 12/22 00:23 feed_published | https://tugatech.com.pt/t96229-anthropic-lanca-rattle-no-github-para-validar-matematicamente-codigo-gerado-por-ia
+C0117 Anthropic launches Claude Opus 5.6 and Sonnet 5.6 | TestingCatalog | 12/22 06:22 article_metadata | https://www.testingcatalog.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6
+C0037 Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test | Reuters | 12/22 07:56 discovery_index | 見出し検索・詳細JSON参照
+C0059 Anthropic unveils new safeguards to curb AI autonomy, self-improvement | Reuters | 12/22 03:21 discovery_index | 見出し検索・詳細JSON参照
+C0152 Anthropic's new Claude Opus 5.6 and Sonnet 5.6 are smarter but cost the same | Android Authority | 12/22 14:45 discovery_index | 見出し検索・詳細JSON参照
+C0207 Anthropic’s Claude AI Built and Playtested a Final Fantasy VII Rebirth Mod That Restores Original 1997 Summoning Mechanics and Multiple Summons Per Character | Wccftech | 12/22 20:37 article_metadata | https://wccftech.com/anthropic-claude-ai-built-final-fantasy-vii-rebirth-mod-original-summoning-mechanics
+C0176 Apple asks court to pause discovery in OpenAI’s countersuit | 9to5Mac | 12/22 04:58 feed_published | https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit
+C0004 Artifacts admin guide for Team and Enterprise plans | Claude Help Center | Claude Help Center | 12/22 06:26 discovery_index | 見出し検索・詳細JSON参照
+C0016 Astra for Law | OpenAI Help Center | OpenAI Help Center | 12/22 13:08 discovery_index | 見出し検索・詳細JSON参照
+C0151 Bringing Connected Apps to AI Mode in Search and the Gemini app in India | blog.google | 12/22 12:57 discovery_index | 見出し検索・詳細JSON参照
+C0226 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0231 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0237 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0246 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0125 Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2 | Artificial Analysis | 12/22 07:02 discovery_index | 見出し検索・詳細JSON参照
+C0130 Claude Opus 5.6 vs Claude Fable 5.2 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 05:15 discovery_index | 見出し検索・詳細JSON参照
+C0129 Claude Opus 5.6 vs Claude Sonnet 5.6 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 08:48 discovery_index | 見出し検索・詳細JSON参照
+C0131 Claude Opus 5.6 vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 08:43 discovery_index | 見出し検索・詳細JSON参照
+C0222 Claude Opus 5.6 vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 08:25 discovery_index | 見出し検索・詳細JSON参照
+C0147 Claude Opus 5.6 모델: 지능, 성능 및 가격 비교 | Artificial Analysis | 12/22 05:33 discovery_index | 見出し検索・詳細JSON参照
+C0148 Claude Opus 5.6: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/22 08:26 discovery_index | 見出し検索・詳細JSON参照
+C0230 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0241 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0243 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0244 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0249 Claude Release Notes：ページ変更を観測（要差分確認） | Claude Help | 日時不明 observed_change | https://support.claude.com/en/articles/12138966-release-notes | 調査束 v03:2be941971443
+C0224 Claude Sonnet 5.6 vs. gpt-oss-20b – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/22 22:49 discovery_index | 見出し検索・詳細JSON参照
+C0223 Claude Sonnet 5.6 vs. Mistral Small 4 – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/22 22:47 discovery_index | 見出し検索・詳細JSON参照
+C0132 Claude Sonnet 5.6 vs. Qwen3.5 397B A17B: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/22 07:27 discovery_index | 見出し検索・詳細JSON参照
+C0128 Claude Sonnet 5.6: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/22 07:17 discovery_index | 見出し検索・詳細JSON参照
+C0032 Comenzar con Claude Data | Claude Help Center | 12/22 06:31 discovery_index | 見出し検索・詳細JSON参照
+C0005 Connecting and managing app accounts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/22 17:11 discovery_index | 見出し検索・詳細JSON参照
+C0008 Creating and using ChatGPT Sites | OpenAI Help Center | OpenAI Help Center | 12/22 02:00 discovery_index | 見出し検索・詳細JSON参照
+C0003 Cyber Verification Program | Claude Help Center | Claude Help Center | 12/22 07:10 discovery_index | 見出し検索・詳細JSON参照
+C0009 Daybreak Trusted Access - troubleshooting | OpenAI Help Center | OpenAI Help Center | 12/22 23:23 discovery_index | 見出し検索・詳細JSON参照
+C0055 Epic Games COO Says “Game Development Will Never Be The Same” as OpenAI GPT-Ada Builds a 3D Platformer in 2 Weeks | Wccftech | 12/22 01:03 article_metadata | https://wccftech.com/epic-games-coo-says-game-development-will-never-be-the-same-as-openai-gpt-ada-builds-a-3d-platformer-in-2-weeks
+C0217 Gemini on Android could soon let you search within chats and collapse long responses | Android Authority | 12/22 19:27 discovery_index | 見出し検索・詳細JSON参照
+C0115 Get started with Claude 3D Builds | Claude Help Center | Claude Help Center | 12/22 04:37 discovery_index | 見出し検索・詳細JSON参照
+C0007 Get started with Claude Duet | Claude Help Center | Claude Help Center | 12/22 06:06 discovery_index | 見出し検索・詳細JSON参照
+C0058 Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching | Android Authority | 12/22 05:13 discovery_index | 見出し検索・詳細JSON参照
+C0189 Google、Gemini で他人のチャットのタイトルが見える脆弱性を修正。利用の追跡も可能な状態 | HelenTech | 12/22 13:06 article_metadata | https://helentech.jp/news-google-fixes-gemini-chat-title-exposure-95168
+C0014 GPT-Rosalind for life sciences research | OpenAI Help Center | OpenAI Help Center | 12/22 09:42 discovery_index | 見出し検索・詳細JSON参照
+C0112 Holiday 2026 usage promotion | Claude Help Center | Claude Help Center | 12/22 03:30 discovery_index | 見出し検索・詳細JSON参照
+C0002 How Claude marks AI-generated content | Claude Help Center | Claude Help Center | 12/22 04:26 discovery_index | 見出し検索・詳細JSON参照
+C0039 Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes | Tom’s Hardware | 12/22 00:17 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community
+C0242 Introducing Claude Opus 5.6 and Claude Sonnet 5.6 | Anthropic | 日時不明 unknown | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+C0023 Make your own Home Screen widgets with Claude for iOS | Claude Help Center | Claude Help Center | 12/22 08:36 discovery_index | 見出し検索・詳細JSON参照
+C0030 Managed Authorization for ChatGPT plugins | OpenAI Help Center | OpenAI Help Center | 12/22 10:11 discovery_index | 見出し検索・詳細JSON参照
+C0025 Meet the new Gemini agent, built to stay steps ahead | blog.google | 12/22 22:01 discovery_index | 見出し検索・詳細JSON参照
+C0218 Morphe brings Gemini voice commands to YouTube Music on Android Auto | Android Authority | 12/22 17:25 discovery_index | 見出し検索・詳細JSON参照
+C0006 Moving to the new ChatGPT desktop app | OpenAI Help Center | OpenAI Help Center | 12/22 02:23 discovery_index | 見出し検索・詳細JSON参照
+C0010 OpenAI Daybreak - Trusted Access | OpenAI Help Center | OpenAI Help Center | 12/22 15:29 discovery_index | 見出し検索・詳細JSON参照
+C0022 OpenAI Daybreak Trusted Access requirements | OpenAI Help Center | 12/22 15:02 discovery_index | 見出し検索・詳細JSON参照
+C0123 OpenAI pausa EIM1 após agentes de IA treinarem “filha” e marcarem casamento virtual | VideoCardz | 12/22 06:52 feed_published | https://tugatech.com.pt/t96238-openai-pausa-eim1-apos-agentes-de-ia-treinarem-filha-e-marcarem-casamento-virtual
+C0169 Opening an OpenAI Office in Canada | OpenAI | 12/22 09:00 feed_published | https://openai.com/index/opening-an-openai-office-in-canada
+C0012 Plugins in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/22 07:29 discovery_index | 見出し検索・詳細JSON参照
+C0031 Save logins so Claude can sign in for you | Claude Help Center | Claude Help Center | 12/22 07:45 discovery_index | 見出し検索・詳細JSON参照
+C0018 Set up and use your dot’s email | OpenAI Help Center | OpenAI Help Center | 12/22 07:29 discovery_index | 見出し検索・詳細JSON参照
+C0019 Setting up your Ads Manager account | OpenAI Help Center | OpenAI Help Center | 12/22 11:37 discovery_index | 見出し検索・詳細JSON参照
+C0001 Setting up your business on ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/22 07:25 discovery_index | 見出し検索・詳細JSON参照
+C0107 SubQ Savant 1.5 vs Claude Fable 5.2 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0221 SubQ Savant 1.5 vs Claude Haiku 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0072 SubQ Savant 1.5 vs Claude Opus 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0088 SubQ Savant 1.5 vs Claude Sonnet 5.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0098 SubQ Savant 1.5 vs Gemini 4 Argon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0092 SubQ Savant 1.5 vs Gemini 4 Hydrogen - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0094 SubQ Savant 1.5 vs Gemini 4 Neon - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0078 SubQ Savant 1.5 vs Gemini Helium - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0150 Summary of OpenAI’s terms and policies | OpenAI Help Center | 12/22 09:00 discovery_index | 見出し検索・詳細JSON参照
+C0024 The biggest upgrade to Gemini Live yet | blog.google | 12/22 21:14 discovery_index | 見出し検索・詳細JSON参照
+C0044 This off-road Aston Martin is Fernando Alonso’s new race car | Ars Technica | 12/22 00:19 article_metadata | https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car
+C0013 Trusted contacts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/22 09:44 discovery_index | 見出し検索・詳細JSON参照
+C0015 Using cloud browser in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/22 02:04 discovery_index | 見出し検索・詳細JSON参照
+### models
+C0050 Anthropic debuts new models with controversial restrictions on AI research | The Verge | 12/22 04:00 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
+C0060 Anthropic launches Claude 5.6 models with tighter safeguards | Reuters | 12/22 04:39 discovery_index | 見出し検索・詳細JSON参照
+C0199 Anthropic releases new Sonnet and Opus models with enhanced 3D skills | TechCrunch | 12/22 04:30 article_metadata | https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills
+C0177 Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here | 9to5Mac | 12/22 04:43 feed_published | https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6
+C0069 Claude Opus 5.6 Models - Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 05:15 discovery_index | 見出し検索・詳細JSON参照
+C0127 Claude Opus 5.6 vs GPT-6.3 Astra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 08:20 discovery_index | 見出し検索・詳細JSON参照
+C0153 Claude Opus 5.6: Anthropic sperrt LLM-Pretraining – für andere | ComputerBase | 12/22 19:51 feed_published | https://www.computerbase.de/news/apps/claude-opus-5-6-anthropic-blockiert-weiterhin-llm-forschung-forciert-aber-eigene-entwicklung.100952
+C0126 Claude Sonnet 5.6 Models - Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:58 discovery_index | 見出し検索・詳細JSON参照
+C0220 Claude Sonnet 5.6 vs GPT-6.3 Astra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 13:45 discovery_index | 見出し検索・詳細JSON参照
+C0133 Claude Sonnet 5.6 vs. GPT-6.3 Astra: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/22 07:21 discovery_index | 見出し検索・詳細JSON参照
+C0020 Covered Models under a Business Associate Agreement (BAA) | Claude Help Center | Claude Help Center | 12/22 04:33 discovery_index | 見出し検索・詳細JSON参照
+C0021 Data retention practices for Covered Models | Claude Help Center | Claude Help Center | 12/22 04:33 discovery_index | 見出し検索・詳細JSON参照
+C0233 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0238 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0247 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0196 OpenAI is loosening restrictions on its models for cybersecurity pros | TechCrunch | 12/22 06:35 article_metadata | https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros
+C0056 OpenAI launches GPT-6.2 Cyber for Daybreak defenders | TestingCatalog | 12/22 05:56 article_metadata | https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders
+C0057 OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development' — AMD and Epic Games among first customers using new GPT-Ada model | Tom’s Hardware | 12/22 05:00 article_metadata | https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model
+C0046 OpenAI wants partners for GPT-Ada, a powerful unreleased AI model | TechCrunch | 12/22 03:05 feed_published | https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model
+C0038 OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly | Tom’s Hardware | 12/22 02:02 feed_published | https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further
+C0091 SubQ Savant 1.5 vs NVIDIA Nemotron 3 Nano 30B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:52 discovery_index | 見出し検索・詳細JSON参照
+C0080 SubQ Savant 1.5 vs NVIDIA Nemotron Nano 9B V2 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0113 Why Claude switched models in your conversation with Opus models | Claude Help Center | Claude Help Center | 12/22 06:34 discovery_index | 見出し検索・詳細JSON参照
+C0114 Why Claude switched models in your conversation with Sonnet models | Claude Help Center | 12/22 06:35 discovery_index | 見出し検索・詳細JSON参照
+C0208 Why Wait For An Invite? Anthropic’s Claude Opus 5.6 Turns OpenAI’s Gatekept GPT-Ada Demo Into a Playable Browser Game, While Crushing Benchmarks At A Third Of The Cost | Wccftech | 12/22 19:31 feed_published | https://wccftech.com/why-wait-for-an-invite-anthropics-claude-opus-5-6-turns-openais-gatekept-gpt-ada-demo-into-a-playable-browser-game-while-crushing-benchmarks-at-a-third-of-the-cost
+### local_ai
+C0186 Claude Opus 5.6 & Sonnet 5.6 Tested: Real Measurements vs. GPT-6.3 Astra, Gemini 4 Neon, Helium & Local AI | Hardware Busters | 12/22 07:33 feed_published | https://hwbusters.com/systems/claude-opus-5-6-sonnet-5-6-benchmarks-vs-gpt-6-3-gemini-local-ai
+### agents
+C0156 Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork | Tom’s Hardware | 12/22 21:50 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks
+C0026 Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center | OpenAI Help Center | 12/22 11:30 discovery_index | 見出し検索・詳細JSON参照
+C0175 Meta launches AI agent collaboration with Muse Network, WhatsApp support coming | 9to5Mac | 12/22 05:27 feed_published | https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans
+C0049 OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence | TechCrunch | 12/22 01:42 feed_published | https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence
+C0017 Use Codex with Amazon Bedrock | OpenAI Help Center | 12/22 15:22 discovery_index | 見出し検索・詳細JSON参照
+### plans_limits
+C0228 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0229 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0232 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0234 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0235 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0236 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0240 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0245 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0027 ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center | OpenAI Help Center | 12/22 22:21 discovery_index | 見出し検索・詳細JSON参照
+C0227 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0239 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0248 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0134 Claude Fable models on your plan | Claude Help Center | Claude Help Center | 12/22 06:56 discovery_index | 見出し検索・詳細JSON参照
+
+## direct (44)
+### services
+C0178 "Pervert glasses" are just the start of the wearable surveillance nightmare | Ars Technica | 12/22 23:12 feed_published | https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare
+C0045 Another AI employee leaves Google over frontier pacing concerns | TechCrunch | 12/22 03:13 feed_published | https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns
+C0172 Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support | 9to5Mac | 12/22 20:00 feed_published | https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support
+C0041 Apple releases macOS Golden Gate 27.3.1, alongside updates to older macOS versions [U] | 9to5Mac | 12/22 03:49 feed_published | https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions
+C0182 Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie | Ars Technica | 12/22 06:31 article_metadata | https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie
+C0200 Cheap stuff that doesn’t suck, take 4 | The Verge | 12/22 23:44 feed_published | https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers
+C0052 Coinbase customers’ identity verification data was exposed in a data breach | The Verge | 12/22 02:22 feed_published | https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix
+C0043 Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe | Ars Technica | 12/22 01:00 article_metadata | https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe
+C0180 EFF's new browser extension strips Google and Bing down to Just the Links | Ars Technica | 12/22 07:11 feed_published | https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links
+C0202 Google admits AI search is making ‘far fewer people’ visit websites | The Verge | 12/22 22:27 feed_published | https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+C0198 Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines | TechCrunch | 12/22 05:14 feed_published | https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines
+C0190 Google Home、会話しながら自動化を作成・修正できるように。Nest カメラの不具合も修正 | HelenTech | 12/22 12:47 article_metadata | https://helentech.jp/news-google-home-adds-conversational-automation-fixes-95163
+C0188 Google Pixel の不具合を AI に相談する方法。設定アプリの「Google Pixel ヘルプに質問」の使い方 | HelenTech | 12/22 14:39 article_metadata | https://helentech.jp/how-to-use-ask-pixel-help-ai-troubleshooting-95170
+C0187 Google メッセージ、「SMS と MMS メッセージのみ送信」が廃止へ。特定の相手だけ RCS をオフにできなくなる | HelenTech | 12/22 17:14 article_metadata | https://helentech.jp/news-google-messages-removes-only-send-sms-mms-setting-95175
+C0191 HP の教育向け Fortis G1m Chromebook、12 月のアップデートで充電上限が 50% に。発熱事故を受けた措置 | HelenTech | 12/22 12:26 article_metadata | https://helentech.jp/news-hp-fortis-g1m-chromebook-december-update-limits-battery-95160
+C0201 Hyrule comes to life in the first Legend of Zelda movie trailer | The Verge | 12/22 23:09 feed_published | https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer
+C0192 Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed | TechCrunch | 12/22 22:33 feed_published | https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed
+C0179 Is SpaceX's Starship finally "operational"? Yes, with a few caveats. | Ars Technica | 12/22 12:49 feed_published | https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats
+C0195 Less diligence, smaller stakes — how VC has changed in the last decade | TechCrunch | 12/22 06:41 feed_published | https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade
+C0171 Massive AT&T data breach to cost carrier $371M, customers get $177M of it | 9to5Mac | 12/22 20:57 feed_published | https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it
+C0122 Meta launches Muse Network and shared spaces | TestingCatalog | 12/22 09:13 feed_published | https://www.testingcatalog.com/meta-launches-muse-network-and-shared-spaces
+C0193 Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it | TechCrunch | 12/22 06:55 feed_published | https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it
+C0155 Moonshot AI launches Kimi K3.2 Flash with 1M context | TestingCatalog | 12/22 17:27 feed_published | https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context
+C0053 More Xbox Elite 3 controller leaks reveal customizable faceplates | The Verge | 12/22 00:45 feed_published | https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate
+C0054 Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI | The Verge | 12/22 00:00 feed_published | https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
+C0185 Private companies will land astronauts on the Moon. But who's calling the shots? | Ars Technica | 12/22 04:11 feed_published | https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots
+C0047 Proton takes on Google Translate with a privacy-focused translation service | TechCrunch | 12/22 02:42 feed_published | https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service
+C0184 Robots build solar farms as US solar power growth faces labor shortage | Ars Technica | 12/22 05:29 article_metadata | https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage
+C0197 Slate Auto starts production of its low-cost analog EV pickup truck | TechCrunch | 12/22 06:31 feed_published | https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck
+C0154 SpaceXSI testing Connected Bots for Grok Bot ahead of Grok 4.8 | TestingCatalog | 12/22 22:06 feed_published | https://www.testingcatalog.com/spacexsi-testing-connected-bots-for-grok-bot-ahead-of-grok-4-8
+C0204 The Arc browser is dead. It’s also everywhere | The Verge | 12/22 22:00 feed_published | https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy
+C0205 The danger in Surprise | The Verge | 12/22 21:30 feed_published | https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse
+C0051 The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas | The Verge | 12/22 02:57 feed_published | https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
+C0206 The smart home in 2026 was all talk | The Verge | 12/22 21:00 feed_published | https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk
+C0174 This interactive 3D recreation lets you walk through Apple’s first two offices | 9to5Mac | 12/22 06:05 feed_published | https://9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices
+C0194 This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory | TechCrunch | 12/22 06:46 feed_published | https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory
+C0181 Vibe coders take on Strava's $80 "Year in Sport" paywall | Ars Technica | 12/22 06:44 article_metadata | https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall
+C0170 Watch the Apple Music teaser video for Jay-Z’s Super Bowl Halftime Show | 9to5Mac | 12/22 23:14 feed_published | https://9to5mac.com/2026/12/22/watch-the-apple-music-teaser-video-for-jay-zs-super-bowl-halftime-show
+C0042 We may have spotted a cluster of the Universe's first stars | Ars Technica | 12/22 01:54 feed_published | https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars
+C0173 WhatsApp is testing a new way to alert you about incoming messages and calls | 9to5Mac | 12/22 08:27 feed_published | https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls
+C0183 When AI can outthink us, what still makes humans special? | Ars Technica | 12/22 06:08 article_metadata | https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special
+C0203 Xbox is down, stopping users from signing in and playing games | The Verge | 12/22 22:07 feed_published | https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues
+### models
+C0118 Mistral launches Voxtral 3.1 transcription and voice models | TestingCatalog | 12/22 06:09 feed_published | https://www.testingcatalog.com/mistral-launches-voxtral-3-1-transcription-and-voice-models
+### agents
+C0048 Earendil releases Pi Roam, an open source agentic operating system | TechCrunch | 12/22 02:00 feed_published | https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system
+
+## discovery (85)
+### services
+C0036 AI poses harder-to-predict risks for insurers in 2027 | Reuters | 12/22 01:47 discovery_index | 見出し検索・詳細JSON参照
+C0166 Amazon-backed Indian insurer Acko seeks $135 million in IPO issue | Reuters | 12/22 10:51 discovery_index | 見出し検索・詳細JSON参照
+C0034 Another record wave of borrowing could shake global markets in 2027 | Reuters | 12/22 02:02 discovery_index | 見出し検索・詳細JSON参照
+C0141 Apollo private credit fund redemption requests ease in fourth quarter | Reuters | 12/22 07:37 discovery_index | 見出し検索・詳細JSON参照
+C0144 Australia's Albanese vows to protect supply chains amid wave of cyberattacks | Reuters | 12/22 12:33 discovery_index | 見出し検索・詳細JSON参照
+C0159 Britain public finances risk huge hit from AI rollout, think tank warns | Reuters | 12/22 16:31 discovery_index | 見出し検索・詳細JSON参照
+C0116 Celebrating South Africa's AI founders to close 2026 | blog.google | 12/22 00:35 discovery_index | 見出し検索・詳細JSON参照
+C0160 China summons chipmakers over threat from new US export controls, FT reports | Reuters | 12/22 14:29 discovery_index | 見出し検索・詳細JSON参照
+C0215 China warns US to stop disrupting its ties with Latin America after visa revocations | Reuters | 12/22 17:22 discovery_index | 見出し検索・詳細JSON参照
+C0216 Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash | Reuters | 12/22 17:26 discovery_index | 見出し検索・詳細JSON参照
+C0068 COMMENTARY: The five most important market charts of 2026 | Reuters | 12/22 08:38 discovery_index | 見出し検索・詳細JSON参照
+C0065 Egyptian archaeologists find sarcophagi linked to prince who restored ancient monuments | Reuters | 12/22 05:16 discovery_index | 見出し検索・詳細JSON参照
+C0165 FTC sues Roblox, CEO over child safety and privacy | Reuters | 12/22 09:57 discovery_index | 見出し検索・詳細JSON参照
+C0161 Germany makes scant digital progress since 2021, trails EU peers, institute says | Reuters | 12/22 17:45 discovery_index | 見出し検索・詳細JSON参照
+C0142 Indian shares extend losses as investors book profits, oil stays above $90 | Reuters | 12/22 13:40 discovery_index | 見出し検索・詳細JSON参照
+C0143 Inflation, AI and debt will test central bankers' mettle in 2027 | Reuters | 12/22 22:16 discovery_index | 見出し検索・詳細JSON参照
+C0138 Italy regulator probes Google and Microsoft over AI and Xbox gaming | Reuters | 12/22 06:06 discovery_index | 見出し検索・詳細JSON参照
+C0213 Japan plans curbs on overseas access to data centre computing power | Reuters | 12/22 19:59 discovery_index | 見出し検索・詳細JSON参照
+C0145 Kimi K3.2 Flash - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/22 11:54 discovery_index | 見出し検索・詳細JSON参照
+C0219 Kimi K3.2 Flash: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/22 13:02 discovery_index | 見出し検索・詳細JSON参照
+C0212 Lawyer admits to misusing AI in challenge to law firm Fenwick’s FTX settlement | Reuters | 12/22 04:06 discovery_index | 見出し検索・詳細JSON参照
+C0162 Malaysia's safe-bet status under threat from political strains, US chip curbs | Reuters | 12/22 16:25 discovery_index | 見出し検索・詳細JSON参照
+C0163 Merry but moderate: US consumers bring wellness mindset to holidays | Reuters | 12/22 05:32 discovery_index | 見出し検索・詳細JSON参照
+C0035 Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences | Reuters | 12/22 09:09 discovery_index | 見出し検索・詳細JSON参照
+C0168 Mistral Voxtral 3.1 TTS - Quality Elo, Speed & Price Analysis | Artificial Analysis | 12/22 00:52 discovery_index | 見出し検索・詳細JSON参照
+C0136 Morning Bid: Congress turns up the heat on the AI trade | Reuters | 12/22 14:34 discovery_index | 見出し検索・詳細JSON参照
+C0066 Novartis drug ianalumab misses main goal in late-stage study | Reuters | 12/22 00:56 discovery_index | 見出し検索・詳細JSON参照
+C0067 Prio, PetroChina, TotalEnergies, ExxonMobil win Brazil oil cargo auction | Reuters | 12/22 02:13 discovery_index | 見出し検索・詳細JSON参照
+C0167 Reckitt cuts annual sales outlook again as China troubles deepen | Reuters | 12/22 19:33 discovery_index | 見出し検索・詳細JSON参照
+C0033 Singapore widens Megaspeed probe to three more companies | Reuters | 12/22 01:13 discovery_index | 見出し検索・詳細JSON参照
+C0164 Sony pulls bid for Japanese lens maker Tamron | Reuters | 12/22 10:45 discovery_index | 見出し検索・詳細JSON参照
+C0139 South Korea sees stronger economic growth next year, aims to target inequality | Reuters | 12/22 10:43 discovery_index | 見出し検索・詳細JSON参照
+C0214 SpaceX aims to cap Starship flight with unprecedented rocket recovery | Reuters | 12/22 19:27 discovery_index | 見出し検索・詳細JSON参照
+C0062 Spain's traffic authority says services hit by cyberattack | Reuters | 12/22 02:01 discovery_index | 見出し検索・詳細JSON参照
+C0070 SubQ Savant 1.5 - Intelligence, Performance & Price Analysis | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0109 SubQ Savant 1.5 vs Exaone 4.0 1.2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0106 SubQ Savant 1.5 vs EXAONE 4.5 33B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0083 SubQ Savant 1.5 vs Gemma 4 12B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0079 SubQ Savant 1.5 vs Gemma 4 26B A4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0101 SubQ Savant 1.5 vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0081 SubQ Savant 1.5 vs Gemma 4 E4B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0097 SubQ Savant 1.5 vs GLM-5.4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0100 SubQ Savant 1.5 vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0077 SubQ Savant 1.5 vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0071 SubQ Savant 1.5 vs Hermes 4 - Llama-3.1 405B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0089 SubQ Savant 1.5 vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0093 SubQ Savant 1.5 vs Inkling - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0095 SubQ Savant 1.5 vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0103 SubQ Savant 1.5 vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0084 SubQ Savant 1.5 vs Mistral 5 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:42 discovery_index | 見出し検索・詳細JSON参照
+C0085 SubQ Savant 1.5 vs Mistral 5 Nano - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0074 SubQ Savant 1.5 vs Mistral Small 4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
+C0120 SubQ Savant 1.5 vs Muse Wonder - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照
+C0096 SubQ Savant 1.5 vs Qwen3.5 0.8B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:42 discovery_index | 見出し検索・詳細JSON参照
+C0104 SubQ Savant 1.5 vs Qwen3.5 122B A10B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0105 SubQ Savant 1.5 vs Qwen3.5 2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0090 SubQ Savant 1.5 vs Qwen3.5 397B A17B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/22 04:48 discovery_index | 見出し検索・詳細JSON参照

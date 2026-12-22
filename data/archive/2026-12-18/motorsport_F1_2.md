@@ -1,6 +1,5 @@
 # F1 / 2026-12-18 / 候補 51–100
 
-- ['Ferrari's verdict exposes mismanagement in search for next puppet'](https://www.gpblog.com/en/column/ferrari-ruling-exposes-mismanagement-in-search-for-a-new-puppet) — GPblog｜要確認｜2026-12-18T09:37:00+00:00 UTC｜article_metadata
 - [6 Cilindri: Alta Definizione](https://autoracer.it/6-cilindri-alta-definizione-ferrari-team-principal-elkann-vigna) — AutoRacer｜要確認｜2026-12-18T14:21:33+00:00 UTC｜article_metadata｜同一話題候補 4d67ebb2e934
 - [Audi, nuovo SUV fuoristrada dal 2030](https://www.formulapassion.it/auto/auto-news/audi-suv-fuoristrada-produzione-progetto-modello) — FormulaPassion｜要確認｜2026-12-18T08:53:35+00:00 UTC｜article_metadata
 - [BMW iX4 M, più di un semplice allestimento sportivo](https://www.formulapassion.it/auto/auto-elettriche/bmw-ix4-versione-sportiva-prestazioni-potenza) — FormulaPassion｜要確認｜2026-12-17T16:45:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [トヨタ育成の海外カテゴリー参戦が続々発表。中村仁F3、佐野雄城FRECに継続参戦……梅垣清が新たにユーロカップ3挑戦](https://jp.motorsport.com/fia-f3/news/nakamura-sano-umegaki-2027-programs/10883570) — Motorsport JP｜要確認｜2026-12-18T01:20:25+00:00 UTC｜feed_published
 - [フェルスタッペン、相棒ランビアーゼの移籍に涙「別れは……いつだって辛いものだよ」](https://jp.motorsport.com/f1/news/max-verstappen-moved-to-tears-by-gianpiero-lambiase-farewell-video/10883571) — Motorsport JP｜要確認｜2026-12-18T02:31:54+00:00 UTC｜feed_published
 - [ラッセルの復活は間違いない？ メルセデス代表「アントネッリが速いことはもう、みんな分かっているからね」](https://jp.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10883093) — Motorsport JP｜要確認｜2026-12-17T22:30:07+00:00 UTC｜feed_published
+- [ロッシのマルケス、アゴスチーニへの辛辣な発言を受け、父グラツィアーノが反応。「いつか4人で食卓を囲めれば」](https://jp.motorsport.com/motogp/news/valentino-rossis-father-appeals-after-renewed-feud-great-champions-get-over-it/10883572) — Motorsport JP｜要確認｜2026-12-18T03:36:28+00:00 UTC｜feed_published

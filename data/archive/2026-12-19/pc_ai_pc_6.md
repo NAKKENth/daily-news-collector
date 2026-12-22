@@ -1,0 +1,5 @@
+# pc / 2026-12-19 / 候補 251–253
+
+- [src - ROCm Docs](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDZKcHpBaTV3R2ZlX3NiM1NXb243eEJ0OVVrdzR2S3dfSDJFTzBMU05IeUZEVFNuSEY4aXJIT2RSVDM4TGVBeWVCeWpsejVUZmRfbm1MZDBsQk9ZanFxRktDbXRGS3NxVTRvWEdtTUZTWFE2VlcxV2p2bEI2bTJDRVlzbzBHMTE0TnBCeUdMR19sTG1DUzFyZW0zVE1wRDlQWHpsbUFHM0U?oc=5) — AMD｜要確認｜2026-12-19T00:09:46+00:00 UTC｜discovery_index
+- [word document is not eunning - Microsoft Learn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXhrY2dWUDdWMUlaUlhlWkZsc01pVkNabzBmbmFLdllOTURvMG5rd2hjUXc1MVZUUDE0MVI1RUZ2VUtSd0JlRzl5WDM0Vk9BVDY2S0lEenVpWjFlczlEb285eWVFckNpdWtyMm11SkozX2JVQTBkXzg1cFRFeUJFZUU0UklHbnpjU2JkamRseHA0UQ?oc=5) — Microsoft Windows｜要確認｜2026-12-19T10:21:46+00:00 UTC｜discovery_index
+- [嵌入式合作伙伴名录 - AMD](https://news.google.com/rss/articles/CBMie0FVX3lxTE5fUTNtMU9hOFNvT3Q3OXZJX2pJVklmS3Z1a1FiSXlVUVY0WVRoT2t6eHlLeTllXzNOYmVINVlMRWNMMnk4bUlFeThtckh4SmhGOS04aUVNTC14akR5eW9CeFFDcWxFYXdIUHVUQmp1LVlwRDFCLUhLX0JjNA?oc=5) — AMD｜要確認｜2026-12-19T05:50:51+00:00 UTC｜discovery_index
