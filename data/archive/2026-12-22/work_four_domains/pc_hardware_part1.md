@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-22 JST | 対象日と日時不明
-生成 2026-12-22T21:04:40+00:00 / 候補 270件
+生成 2026-12-22T21:48:28+00:00 / 候補 270件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (34)
 ### processors
@@ -11,12 +11,12 @@ C0037 (PR) AAEON Releases HPC-ARSC COM-HPC Client Size C for up to 125W Intel Co
 C0032 (PR) PALIT Expands Its Mini PC Lineup with AMD Ryzen | TechPowerUp | 12/22 02:21 feed_published | https://www.techpowerup.com/356006/palit-expands-its-mini-pc-lineup-with-amd-ryzen
 C0034 (PR) QNAP Introduces 60+8-Bay 4U High-Density NAS with Dual Intel Xeon Scalable Processors | TechPowerUp | 12/22 01:57 feed_published | https://www.techpowerup.com/356004/qnap-introduces-60-8-bay-4u-high-density-nas-with-dual-intel-xeon-scalable-processors
 C0063 Adrenalin 26.12.1 macht Ärger: Radeon-Nutzer klagen über ruckelnde Videos | ComputerBase | 12/22 04:28 article_metadata | https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-macht-aerger-videos-haengen-nach-treiber-update-in-endlosschleifen.100940
-C0048 AMD Radeon RX 7900 XTX regressa com 24 GB de VRAM e visual inspirado na Radeon VII | VideoCardz | 12/22 00:33 feed_published | https://tugatech.com.pt/t96230-amd-radeon-rx-7900-xtx-regressa-com-24-gb-de-vram-e-visual-inspirado-na-radeon-vii
+C0048 AMD Radeon RX 7900 XTX regressa com 24 GB de VRAM e visual inspirado na Radeon VII | TugaTech | VideoCardz | 12/22 00:33 feed_published | https://tugatech.com.pt/t96230-amd-radeon-rx-7900-xtx-regressa-com-24-gb-de-vram-e-visual-inspirado-na-radeon-vii
 C0178 Exynos 2700 Goes Official With New SbS Packaging To Reduce Throttling, 10-Core CPU That’s 19% Faster Than Exynos 2600, 33% Faster Xclipse 970 GPU | Wccftech | 12/22 18:27 article_metadata | https://wccftech.com/samsung-announces-2nm-exynos-2700-and-4nm-exynos-modem-2700
 C0016 GeForce RTX - NVIDIA | NVIDIA | 12/22 06:50 discovery_index | 見出し検索・詳細JSON参照
 C0052 GeForce RTX 5000シリーズ卸価格、小幅ながら続落 | NichePCGamer | 12/22 02:17 feed_published | https://www.nichepcgamer.com/archives/post-135057.html
 C0172 Intel Arc B580 Is Aging Like Fine Wine, With Two Years Of Driver Updates Delivering Up To 136% Higher Gaming Performance | Wccftech | 12/22 20:41 article_metadata | https://wccftech.com/intel-arc-b580-is-aging-like-fine-wine-with-two-years-of-driver-updates-delivering-up-to-136-higher-gaming-performance
-C0049 Linux 7.4 ativa HDMI 2.1 nas AMD Radeon e adiciona suporte para Steam Frame e Switch 2 | VideoCardz | 12/22 00:22 feed_published | https://tugatech.com.pt/t96228-linux-7-4-ativa-hdmi-2-1-nas-amd-radeon-e-adiciona-suporte-para-steam-frame-e-switch-2
+C0049 Linux 7.4 ativa HDMI 2.1 nas AMD Radeon e adiciona suporte para Steam Frame e Switch 2 | TugaTech | VideoCardz | 12/22 00:22 feed_published | https://tugatech.com.pt/t96228-linux-7-4-ativa-hdmi-2-1-nas-amd-radeon-e-adiciona-suporte-para-steam-frame-e-switch-2
 C0116 Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance | GSMArena | 12/22 21:31 article_metadata | https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php
 C0194 Stop Lurking and Join the #GeForce Community | NVIDIA | 12/22 04:03 discovery_index | 見出し検索・詳細JSON参照
 C0086 Zephyr Teases Radeon RX 7900 XTX With a Radeon VII Look | TechPowerUp | 12/22 08:17 feed_published | https://www.techpowerup.com/356018/zephyr-teases-radeon-rx-7900-xtx-with-a-radeon-vii-look
@@ -85,7 +85,7 @@ C0076 1時間超の配信を約5分で字幕化！切り抜きほぼ未経験で
 C0127 36-year-old Macintosh Classic survives two years on a Canadian roof through rain, snow, and 100°F+ summers | Tom’s Hardware | 12/22 20:50 feed_published | https://www.tomshardware.com/desktops/36-year-old-macintosh-classic-survives-two-years-on-a-canadian-roof-through-rain-snow-and-100-f-summers-boots-right-where-it-sat-via-extension-cord-and-passes-full-hardware-diagnostics
 C0139 AforroNet volta a funcionar após problema técnico que impediu o acesso desde sábado | VideoCardz | 12/22 16:49 feed_published | https://tugatech.com.pt/t96239-aforronet-volta-a-funcionar-apos-problema-tecnico-que-impediu-o-acesso-desde-sabado
 C0026 AI-Hacks und Sicherheit: Wenn der Brandstifter die Feuerlöscher verkauft | ComputerBase | 12/22 01:01 feed_published | https://www.computerbase.de/news/apps/ai-hacks-und-sicherheit-wenn-der-brandstifter-die-feuerloescher-verkauft.100937
-C0047 Amazon aprova agente de IA Instinct para recomendar produtos sem automatizar compras | VideoCardz | 12/22 01:05 feed_published | https://tugatech.com.pt/t96231-amazon-aprova-agente-de-ia-instinct-para-recomendar-produtos-sem-automatizar-compras
+C0047 Amazon aprova agente de IA Instinct para recomendar produtos sem automatizar compras | TugaTech | VideoCardz | 12/22 01:05 feed_published | https://tugatech.com.pt/t96231-amazon-aprova-agente-de-ia-instinct-para-recomendar-produtos-sem-automatizar-compras
 C0019 Amazon、『クリスマスSale』を開催中！ | NichePCGamer | 12/22 02:16 feed_published | https://www.nichepcgamer.com/archives/post-134950.html
 C0164 AMD Adrenalin 26.12.1 Reportedly Loops Videos on RX 7000 Cards, but Don’t Roll Back Too Far | Hardware Busters | 12/22 19:08 article_metadata | https://hwbusters.com/news/amd-adrenalin-26-12-1-reportedly-loops-videos-on-rx-7000-cards-but-dont-roll-back-too-far
 C0030 AMD's Open-Source HDMI 2.1 Support Lands in Linux 7.4 | TechPowerUp | 12/22 02:55 feed_published | https://www.techpowerup.com/356010/amds-open-source-hdmi-2-1-support-lands-in-linux-7-4
@@ -108,7 +108,7 @@ C0156 Dominios.pt sofre ciberataque com acesso a dados pessoais e tickets desde 
 C0174 GIGABYTE AORUS 15 XE4 Owner Wakes Up To Warped And Bubbled Keycaps After Leaving Laptop In Sleep Mode; The Result Of A Failed Thermal Safety Cutoff | Wccftech | 12/22 19:57 feed_published | https://wccftech.com/gigabyte-aorus-15-xe4-warped-bubbled-keycaps-sleep-mode
 C0150 Gigabyte laptop owner wakes up to bubbled, melted keycaps after leaving laptop asleep overnight | Tom’s Hardware | 12/22 22:47 feed_published | https://www.tomshardware.com/laptops/gigabyte-laptop-owner-wakes-up-to-bubbled-melted-keycaps-after-leaving-laptop-asleep-overnight-fans-stay-off-in-modern-standby-as-pbt-keys-start-melting-at-40-c
 C0057 GIGABYTE’s AERO AION Gaming Laptop Lineup Could Receive A CES 2027 Showcase, Leaked Images Reveal A Minimalist Matte Chassis, Dual Side Speakers, USB-C Charger & More | Wccftech | 12/22 03:07 feed_published | https://wccftech.com/gigabyte-aero-aion-gaming-laptop-ces-2027-leak
-C0050 Google contradiz-se sobre Markdown e llms.txt em artigo da Cloud já removido | VideoCardz | 12/22 00:01 feed_published | https://tugatech.com.pt/t96227-google-contradiz-se-sobre-markdown-e-llms-txt-em-artigo-da-cloud-ja-removido
+C0050 Google contradiz-se sobre Markdown e llms.txt em artigo da Cloud já removido | TugaTech | VideoCardz | 12/22 00:01 feed_published | https://tugatech.com.pt/t96227-google-contradiz-se-sobre-markdown-e-llms-txt-em-artigo-da-cloud-ja-removido
 C0080 GTA 6 Mod Brings 120 FPS to PS5 Pro Using Frame Generation | TechPowerUp | 12/22 10:10 feed_published | https://www.techpowerup.com/356026/gta-6-mod-brings-120-fps-to-ps5-pro-using-frame-generation
 C0091 HHKB 30周年記念の「木製キートップセット」。価格は約5万円から | PC Watch | 12/22 15:01 feed_published | https://pc.watch.impress.co.jp/docs/news/2166902.html
 C0103 HP Joins Lenovo on RTX Spark Gaming Laptop Train with Leaked HyperX Omen Transcend 14 | TechPowerUp | 12/22 14:13 feed_published | https://www.techpowerup.com/356031/hp-joins-lenovo-on-rtx-spark-gaming-laptop-train-with-leaked-hyperx-omen-transcend-14
@@ -121,14 +121,14 @@ C0025 Mechanischer Aimbot: Roboterarm erzielt 100 Prozent Treffergenauigkeit | C
 C0083 MSI Joins the RTX 3070 Ti Comeback With Two Ventus 3X Plus Cards | TechPowerUp | 12/22 08:59 feed_published | https://www.techpowerup.com/356023/msi-joins-the-rtx-3070-ti-comeback-with-two-ventus-3x-plus-cards
 C0084 MSI Readies the MEG Z990 ACE for Intel Nova Lake-S | TechPowerUp | 12/22 08:38 feed_published | https://www.techpowerup.com/356022/msi-readies-the-meg-z990-ace-for-intel-nova-lake-s
 C0106 MSI's Doctor Doom RTX 5070 Listed in the US for $939.99 | TechPowerUp | 12/22 10:47 feed_published | https://www.techpowerup.com/356027/msis-doctor-doom-rtx-5070-listed-in-the-us-for-usd-939-99
-C0099 Museのポップアップイベントが六本木で開催。入場無料で12月23日から | PC Watch | 12/22 10:54 feed_published | https://pc.watch.impress.co.jp/docs/news/2166762.html
+C0099 Museのポップアップイベントが六本木で開催。入場無料で12月23日から | PC Watch | 12/22 10:54 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166762.html
 C0092 Muse同士がつながる「Muse Network」登場。日程調整なども自動で | PC Watch | 12/22 13:11 feed_published | https://pc.watch.impress.co.jp/docs/news/2166842.html
 C0168 NetApp EF80L Embeds Lustre in the Controllers of a 2U All-Flash Array, With No Separate Server Tier | StorageReview | 12/22 04:22 feed_published | https://www.storagereview.com/news/netapp-ef80l-embedded-lustre-santricity-12-15
 C0126 New open-source tool revives searching the shuttered Anna's Archive | Tom’s Hardware | 12/22 21:10 feed_published | https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny
 C0135 Nintendo Switch 2 desbloqueada corre inFAMOUS Second Son da PS4 até 40 fps | VideoCardz | 12/22 17:05 feed_published | https://tugatech.com.pt/t96244-nintendo-switch-2-desbloqueada-corre-infamous-second-son-da-ps4-ate-40-fps
 C0154 Notificações Eletrónicas: email com assunto “Test” terá sido enviado por engano | VideoCardz | 12/22 22:40 feed_published | https://tugatech.com.pt/t96256-notificacoes-eletronicas-email-com-assunto-test-tera-sido-enviado-por-engano
-C0166 Nvidia A30X Unlock Doubles Its Cores With a $5 Raspberry Pi Pico, Then Hits a 230W Wall | Hardware Busters | 12/22 16:08 feed_published | https://hwbusters.com/news/nvidia-a30x-unlock-doubles-its-cores-with-a-5-raspberry-pi-pico-then-hits-a-230w-wall
-C0095 PCを音声やテキストで操作できるオープンソースAIエージェント「Opensky」 | PC Watch | 12/22 11:23 feed_published | https://pc.watch.impress.co.jp/docs/news/2166780.html
+C0166 Nvidia A30X Unlock Doubles Its Cores With a $5 Raspberry Pi Pico, Then Hits a 230W Wall | Hardware Busters | 12/22 16:08 article_metadata | https://hwbusters.com/news/nvidia-a30x-unlock-doubles-its-cores-with-a-5-raspberry-pi-pico-then-hits-a-230w-wall
+C0095 PCを音声やテキストで操作できるオープンソースAIエージェント「Opensky」 | PC Watch | 12/22 11:23 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166780.html
 C0137 Perplexity vale 20 mil milhões de dólares: processos e custos testam o modelo de negócio | VideoCardz | 12/22 16:59 feed_published | https://tugatech.com.pt/t96242-perplexity-vale-20-mil-milhoes-de-dolares-processos-e-custos-testam-o-modelo-de-negocio
 C0131 PJ detém mulher na Guarda por burlas com spoofing que renderam cerca de 50.000 € | VideoCardz | 12/22 20:21 feed_published | https://tugatech.com.pt/t96248-pj-detem-mulher-na-guarda-por-burlas-com-spoofing-que-renderam-cerca-de-50-000-eur
 C0138 Portas USB sempre ligadas descarregam a bateria do portátil? Saiba como desativar | VideoCardz | 12/22 16:56 feed_published | https://tugatech.com.pt/t96241-portas-usb-sempre-ligadas-descarregam-a-bateria-do-portatil-saiba-como-desativar
@@ -137,26 +137,26 @@ C0132 Samsung traça 5 prioridades para superar ciclos de 3 anos na linha Galaxy
 C0115 ShieldBattery: Fans modernisieren StarCraft und die Spieler kommen | ComputerBase | 12/22 16:31 feed_published | https://www.computerbase.de/news/gaming/shieldbattery-fans-modernisieren-starcraft-und-die-spieler-kommen.100942
 C0130 Solo dev's open-source GIF encoder shrinks files up to 32% | Tom’s Hardware | 12/22 20:00 feed_published | https://www.tomshardware.com/software/programming/solo-devs-open-source-gif-encoder-shrinks-files-up-to-32-percent-supergif-built-from-scratch-in-rust-beats-ffmpeg-and-gifski-by-using-lzw-to-guide-intentional-color-errors
 C0175 Square Enix Has Left Chrono Trigger Without a Remaster, Yet a Fan-Made HD Recomp Brings HD-2D Style Visuals to PC in 2027 | Wccftech | 12/22 19:40 article_metadata | https://wccftech.com/square-enix-chrono-trigger-remaster-hd-2d-pc-2027
-C0093 SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化 | PC Watch | 12/22 11:50 feed_published | https://pc.watch.impress.co.jp/docs/news/2166799.html
+C0093 SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化 | PC Watch | 12/22 11:50 article_metadata | https://pc.watch.impress.co.jp/docs/news/2166799.html
 C0104 Star Wars KOTOR Was "Rewritten From Scratch" For Voiced Protagonists | TechPowerUp | 12/22 12:58 feed_published | https://www.techpowerup.com/356029/star-wars-kotor-was-rewritten-from-scratch-for-voiced-protagonists
-C0046 Steam recebe 4 novos jogos gratuitos de RPG, estratégia e terror sem prazo limite | VideoCardz | 12/22 01:06 feed_published | https://tugatech.com.pt/t96232-steam-recebe-4-novos-jogos-gratuitos-de-rpg-estrategia-e-terror-sem-prazo-limite
+C0046 Steam recebe 4 novos jogos gratuitos de RPG, estratégia e terror sem prazo limite | TugaTech | VideoCardz | 12/22 01:06 feed_published | https://tugatech.com.pt/t96232-steam-recebe-4-novos-jogos-gratuitos-de-rpg-estrategia-e-terror-sem-prazo-limite
 C0146 Stuttometer: Open-Source-Tool fahndet nach Ursachen von Mikro­rucklern | ComputerBase | 12/22 23:18 feed_published | https://www.computerbase.de/news/gaming/stuttometer-open-source-tool-fahndet-nach-ursachen-von-mikrorucklern.100954
 C0082 Thermaltake Launches Xaser II Heritage Mid-Tower Chassis | TechPowerUp | 12/22 09:03 feed_published | https://www.techpowerup.com/356019/thermaltake-launches-xaser-ii-heritage-mid-tower-chassis
 C0169 Universal MFG Unlocker 1.8.0 Brings DLSS SR, DLAA & Up To 6X Multi Frame Generation To Unsupported Games; We Tested It In Dark Souls III | Wccftech | 12/22 23:13 feed_published | https://wccftech.com/universal-mfg-unlocker-1-8-0-brings-dlss-sr-dlaa-up-to-6x-multi-frame-generation-to-unsupported-games-we-tested-it-in-dark-souls-iii
 C0102 Upcoming Xbox Elite Series 3 Controller Leak Reveals Custom Halo and Fable Faceplates | TechPowerUp | 12/22 14:32 feed_published | https://www.techpowerup.com/356032/upcoming-xbox-elite-series-3-controller-leak-reveals-custom-halo-and-fable-faceplates
 C0087 Valve Blocks Third-Party Steam Events As Alternatives to Next Fest Swamp Review Process | TechPowerUp | 12/22 07:43 feed_published | https://www.techpowerup.com/356016/valve-blocks-third-party-steam-events-as-alternatives-to-next-fest-swamp-review-process
 C0145 Xbox-Ausfall: Anmeldung und Zugriff auf viele Spiele gestört (Update) | ComputerBase | 12/22 23:38 feed_published | https://www.computerbase.de/news/gaming/xbox-ausfall-anmeldung-und-zugriff-auf-viele-spiele-gestoert.100956
-C0124 Z-EDGE AG34P | TFTCentral | 12/22 18:42 feed_published | https://tftcentral.co.uk/reviews/z-edge-ag34p
+C0124 Z-EDGE AG34P | TFTCentral | 12/22 18:42 article_metadata | https://tftcentral.co.uk/reviews/z-edge-ag34p
 C0162 「みんなのゴルフ」シリーズのキーマンが始めて手がけた エニックス『No.1ゴルフ』 | AKIBA PC Hotline | 12/22 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2156365.html
-C0077 【AIこんな感じで使ってます】コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活 | PC Watch | 12/22 06:08 feed_published | https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html
-C0075 【簡単なのにすごい! Photoshop 1分講座】一気にきれいに！「ダスト&スクラッチ」で大量のホコリを素早く消去！ | PC Watch | 12/22 06:34 feed_published | https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2166578.html
-C0078 【買い物山脈】引き戸玄関はスマート化できないと思ってた。SESAME 6 Pro 引き戸で一変 | PC Watch | 12/22 06:06 feed_published | https://pc.watch.impress.co.jp/docs/column/kaimono/2166058.html
 C0157 イオシスが2027年新春福袋を予告、「大福袋」や「闇袋」「ジャンク福袋」など全4種類 | AKIBA PC Hotline | 12/22 18:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167050.html
+C0077 コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活 | PC Watch | 12/22 06:08 article_metadata | https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html
 C0118 シリーズ初の小型モデル「Kimi K3.2 Flash」。高速で低コスト | PC Watch | 12/22 17:06 feed_published | https://pc.watch.impress.co.jp/docs/news/2166978.html
 C0117 チップ設計もこなす「GPT-Ada」、一部の企業など向けに提供 | PC Watch | 12/22 18:47 feed_published | https://pc.watch.impress.co.jp/docs/news/2167006.html
 C0161 デュアルエアフロー構造を採用したミドルタワーケース「Okinos Air Cross Starship」が登場 | AKIBA PC Hotline | 12/22 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166302.html
 C0053 バカゲー麻雀『黄泉に落ちても麻雀』が無料配布中。Epic Games Storeにて。2026年12月23日AM1時まで | NichePCGamer | 12/22 01:17 feed_published | https://www.nichepcgamer.com/archives/post-134548.html
 C0159 ビックカメラ、1月1日に「2027年福箱」を店頭販売 | AKIBA PC Hotline | 12/22 15:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166932.html
+C0075 一気にきれいに！「ダスト&スクラッチ」で大量のホコリを素早く消去！ | PC Watch | 12/22 06:34 article_metadata | https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2166578.html
+C0078 引き戸玄関はスマート化できないと思ってた。SESAME 6 Pro 引き戸で一変 | PC Watch | 12/22 06:06 article_metadata | https://pc.watch.impress.co.jp/docs/column/kaimono/2166058.html
 
 ## discovery (127)
 ### processors

@@ -1,0 +1,4 @@
+# F1 / 2026-12-21 / 候補 201–202
+
+- [Zwei Standorte in Europa – was BYD bei Racing Bulls übernehmen könnte - Auto Motor und Sport](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3Z6Y3VfTnFscXRHdV93VEhsc2NXQkZNb21OQjRMVXN4cUJ0d2NCMVJzQWF1eng4NkVaY3o0bUVMcUFHeDJVY1FzZGdfRWNxRkZNSlFxQWw3U0h6SzNzeFNTVzJ1bTlIcmEzaDVsR3ZUbjlCMGR1Ykh5YnlqZ29HRS1DNXdkcmJZMGxxQ1JTeDNFd2NrRDZOU1dCdllBOWhVdkZXd2NCZXBReWs?oc=5) — AMuS｜要確認｜2026-12-21T11:19:31+00:00 UTC｜discovery_index
+- [‘I’m not stupid’ – Isack Hadjar makes honest Red Bull promotion admission - PlanetF1](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOWJ0cnFDUTYzSDFXclNFdnRLOS1VSDhjNFRyUTlCOFRmX0YyUTV1Y1hNU3I1V2k0OVZfX3U2M0xjc2hleWFlM1QwZUtIX2ZCZWI0UGxwaFNWZWFKeHlRSFhXU0E1VmhEMUlKcDJBSl82QTlHZ0xpN0ppbUtUY3V1RUhSUS1rRU44SWdR?oc=5) — PlanetF1｜要確認｜2026-12-21T09:04:46+00:00 UTC｜discovery_index

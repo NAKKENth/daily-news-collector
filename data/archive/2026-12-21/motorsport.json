@@ -1810,6 +1810,32 @@
       "enrichment_error": "previous 403 for this host in this run"
     },
     {
+      "id": "c1d1928f6b784dd4508e203b",
+      "topic": "F1",
+      "title": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHAwQkVpTzFIc2pFZGhNLWJEUlA0ZlRsUUZ1SldXUnJVUklQUl80Yi1Rb1VFeFVSQzJ2dUVfQ1B1bzZwdDB0YmlkQWpZbFJMT2hQMDkxQzJDOXVMYmZrbVdhR1EzaXVmMUlJRWlaY2d6aXFnb0RIWHZEVEpuelBtbzl5RERTWkxZaTFJTQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites PlanetF1",
+      "published_utc": "2026-12-21T07:26:10+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHAwQkVpTzFIc2pFZGhNLWJEUlA0ZlRsUUZ1SldXUnJVUklQUl80Yi1Rb1VFeFVSQzJ2dUVfQ1B1bzZwdDB0YmlkQWpZbFJMT2hQMDkxQzJDOXVMYmZrbVdhR1EzaXVmMUlJRWlaY2d6aXFnb0RIWHZEVEpuelBtbzl5RERTWkxZaTFJTQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T07:26:10+00:00",
+          "title": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "126735d9866d03228cfd7629",
       "topic": "F1",
       "title": "Max Verstappen named best driver in F1 history as Lewis Hamilton defeated - PlanetF1",
@@ -2872,7 +2898,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "H&R Tieferlegungsfedern für den Nissan Micra EV Auto Motor und Sport",
-      "published_utc": "2026-12-21T10:26:18+00:00",
+      "published_utc": "2026-12-20T23:25:48+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2885,7 +2911,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T10:26:18+00:00",
+          "published_utc": "2026-12-20T23:25:48+00:00",
           "title": "H&R Tieferlegungsfedern für den Nissan Micra EV - Auto Motor und Sport"
         }
       ]
@@ -7217,6 +7243,32 @@
       ]
     },
     {
+      "id": "1c626a68bf60945fcb9b4f62",
+      "topic": "F1",
+      "title": "Hyundai Project N GT: Jetzt kommt ein Flügelmonster für die Rennstrecke - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMk9sOTRTYWpvV0lRSkV5dmxSWWxvb1ZEYUZRcXJHWFZrRkR6eW5lUWlQYndjYWdVR2VvSDI0S2lKZW1UR3o2eUxkelRVclFXelAzZk1xbnVNWXNaejJIUS1nVFJHMkJFaEJuNGZaVV9WbVc2Szl0ZTg1cEN1bVFESjlXWjBQOVVRMDZ4aUp1V0tjQXQtTUQxZGxmOGtsa29URWVnSTVMZEIwU2hGQjVKMUNwMFFVZ3RlZVlR?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Hyundai Project N GT: Jetzt kommt ein Flügelmonster für die Rennstrecke Auto Motor und Sport",
+      "published_utc": "2026-12-21T07:55:48+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMk9sOTRTYWpvV0lRSkV5dmxSWWxvb1ZEYUZRcXJHWFZrRkR6eW5lUWlQYndjYWdVR2VvSDI0S2lKZW1UR3o2eUxkelRVclFXelAzZk1xbnVNWXNaejJIUS1nVFJHMkJFaEJuNGZaVV9WbVc2Szl0ZTg1cEN1bVFESjlXWjBQOVVRMDZ4aUp1V0tjQXQtTUQxZGxmOGtsa29URWVnSTVMZEIwU2hGQjVKMUNwMFFVZ3RlZVlR?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T07:55:48+00:00",
+          "title": "Hyundai Project N GT: Jetzt kommt ein Flügelmonster für die Rennstrecke - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
       "id": "334c09c0fa6cb51179d87e88",
       "topic": "F1",
       "title": "Wimmer BMW Z4 (Generation) Bewertungen - Auto Motor und Sport",
@@ -9825,6 +9877,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T04:09:47+00:00",
           "title": "【写真4】アイザック・ハジャー（レッドブル） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "9b8735a400756f85b6b2a84c",
+      "topic": "other_motorsport",
+      "title": "【写真2】シモン・パジェノー（チーム・ペンスキー） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QQ0EtbW00OFM1NEg0RzVvMzJlWTVLWE43RXBKSmZ0a1ZyWmxXcmlTRzhPNXBCSnQ3QlFzNlFEWVlkLTR0aUF3emtmbXdORjhPUU8wVzZfYw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真2】シモン・パジェノー（チーム・ペンスキー） autosport web",
+      "published_utc": "2026-12-21T08:25:13+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QQ0EtbW00OFM1NEg0RzVvMzJlWTVLWE43RXBKSmZ0a1ZyWmxXcmlTRzhPNXBCSnQ3QlFzNlFEWVlkLTR0aUF3emtmbXdORjhPUU8wVzZfYw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:25:13+00:00",
+          "title": "【写真2】シモン・パジェノー（チーム・ペンスキー） - autosport web"
         }
       ]
     }

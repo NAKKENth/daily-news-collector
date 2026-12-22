@@ -459,12 +459,12 @@
     {
       "id": "5443b95dc37ebd405ccfa236",
       "topic": "racing_games",
-      "title": "2001 McLaren MP4/16 - West Livery 0.5 - overtake.gg",
+      "title": "2001 McLaren MP4/16 - West Livery 1.0 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9adUNqMUJKTXVEVWpjalNvTVNfSGVIcDhSd2daSmxONmRtalpWVWtjaWZTZE81MXRIaXJSdng0b1VUNEJCeERKQ1NXRUU5cm9CRVFtWUVCaFQ1TE5HMzBvWUY3YkVvNW5QVFRxMWZGY0tlVlF3bFhMd1FlbWM?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "2001 McLaren MP4/16 - West Livery 0.5 overtake.gg",
-      "published_utc": "2026-12-21T21:47:31+00:00",
+      "description": "2001 McLaren MP4/16 - West Livery 1.0 overtake.gg",
+      "published_utc": "2026-12-22T05:54:11+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -477,8 +477,8 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T21:47:31+00:00",
-          "title": "2001 McLaren MP4/16 - West Livery 0.5 - overtake.gg"
+          "published_utc": "2026-12-22T05:54:11+00:00",
+          "title": "2001 McLaren MP4/16 - West Livery 1.0 - overtake.gg"
         }
       ]
     },
@@ -2397,6 +2397,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T11:27:16+00:00",
           "title": "Zehntel – Telemetry Analysis & Setup Assistant for iRacing and AC EVO 3.0.3 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0fc4a3a737fcadec0547ea07",
+      "topic": "racing_games",
+      "title": "Danielkarts Topspeed Custom File 1.0 - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGwyRC1tcFJUQTEwSFNFVzkyY043YzFkVV9DQ09vck9xbkRUN282T0REelFYcHpxZnpzcVg5N3FDZ1htZ2h1UEZ0Qk9uRzZZOG43THh4ZFFpQjdjYkxNS29rZmlOMEh5aXpaa0VRN3BDaHpYUFE4SmMzdGg5ZDZDMmdRZklTQlZPYkx2ZQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Danielkarts Topspeed Custom File 1.0 - Updates overtake.gg",
+      "published_utc": "2026-12-22T13:32:43+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGwyRC1tcFJUQTEwSFNFVzkyY043YzFkVV9DQ09vck9xbkRUN282T0REelFYcHpxZnpzcVg5N3FDZ1htZ2h1UEZ0Qk9uRzZZOG43THh4ZFFpQjdjYkxNS29rZmlOMEh5aXpaa0VRN3BDaHpYUFE4SmMzdGg5ZDZDMmdRZklTQlZPYkx2ZQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T13:32:43+00:00",
+          "title": "Danielkarts Topspeed Custom File 1.0 - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8854c336c69dbdbd56b8ad46",
+      "topic": "racing_games",
+      "title": "(Nottingham) Middlebridge Trussardi for Benetton B186 robin hood v0.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRWxkNEQ0NDdKVERwcERNR2dSbjBscHNhY2xaaEVrQ3ItWjRISTNfaVJmdjlQWWRqRWJuTUdOeVg3aEJJZ0xKVzdhOTZRYXlTYVhXdXFXNUVVcVQwdFBIOXJSX0pKS0NnUnNzVTlBcDNLQnZtWnIxaEZHWXRqS1p5QVpmcTE1d08xWl9nTl81Y1UzUXRURXdR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "(Nottingham) Middlebridge Trussardi for Benetton B186 robin hood v0.1 overtake.gg",
+      "published_utc": "2026-12-21T20:22:14+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRWxkNEQ0NDdKVERwcERNR2dSbjBscHNhY2xaaEVrQ3ItWjRISTNfaVJmdjlQWWRqRWJuTUdOeVg3aEJJZ0xKVzdhOTZRYXlTYVhXdXFXNUVVcVQwdFBIOXJSX0pKS0NnUnNzVTlBcDNLQnZtWnIxaEZHWXRqS1p5QVpmcTE1d08xWl9nTl81Y1UzUXRURXdR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T20:22:14+00:00",
+          "title": "(Nottingham) Middlebridge Trussardi for Benetton B186 robin hood v0.1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "4abc44efe83637698d17c6b8",
+      "topic": "racing_games",
+      "title": "SuperGP - Benetton B195 (no sponsors) father of mevius v0.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xYjJoOGs3dWJiN0NKSGV4aFBpVERwWVEyNHBsX1o5X1ZKX2NjNUlXZEhQbVRXQUVFTkZjZEpXamhGcUo3SHF1a0twMl9neVNieUdhY1NSaFpxZlVFREk1WEpXLVFzbmFkX3ZjNUlOWHNKUGVlYmJrTkF0WGlVeEU?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "SuperGP - Benetton B195 (no sponsors) father of mevius v0.1 overtake.gg",
+      "published_utc": "2026-12-22T13:31:59+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xYjJoOGs3dWJiN0NKSGV4aFBpVERwWVEyNHBsX1o5X1ZKX2NjNUlXZEhQbVRXQUVFTkZjZEpXamhGcUo3SHF1a0twMl9neVNieUdhY1NSaFpxZlVFREk1WEpXLVFzbmFkX3ZjNUlOWHNKUGVlYmJrTkF0WGlVeEU?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T13:31:59+00:00",
+          "title": "SuperGP - Benetton B195 (no sponsors) father of mevius v0.1 - overtake.gg"
         }
       ]
     }

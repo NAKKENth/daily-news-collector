@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-22 JST
-生成: 2026-12-22T21:04:40+00:00
-候補 92行 / 見出しグループ 68 / 同一見出し整理 24行。候補のみ。
+生成: 2026-12-22T21:48:28+00:00
+候補 95行 / 見出しグループ 71 / 同一見出し整理 24行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
 
 ## priority (10)
 ### racing_games
@@ -15,7 +15,7 @@ C0078 极限竞速：地平线 6 - Share Your Thoughts in the Forza Community He
 C0012 Merged PR #20249: Update wolfssl to 5.9.6 | RPCS3/rpcs3 | 12/22 03:03 github_event | https://github.com/RPCS3/rpcs3/pull/20249
 C0015 xbased 1.4.5 | crazyriddler/xbased | 12/22 05:45 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.5
 ### handhelds
-C0091 ONEXPLAYER Custom Parts & Pricing Update | OneXPlayer | 日時不明 unknown | 2候補・直接URL 2本 | https://onexplayerstore.com/collections/all/products/onexplayer-custom-parts-pricing-update | 別候補はaudit参照 | 調査束 v03:5ef7cd42d469
+C0094 ONEXPLAYER Custom Parts & Pricing Update | OneXPlayer | 日時不明 unknown | 2候補・直接URL 2本 | https://onexplayerstore.com/collections/all/products/onexplayer-custom-parts-pricing-update | 別候補はaudit参照 | 調査束 v03:5ef7cd42d469
 C0031 Christmas Comes Early: Retroid Shows Off the Pocket Flip 3 in Four Colors | Retro Handhelds | 12/22 11:40 article_metadata | https://retrohandhelds.gg/christmas-comes-early-retroid-shows-off-the-pocket-flip-3-in-four-colors
 C0034 Merged PR #3781: azahar: rework lr patch set and unify lr/sa | ROCKNIX/distribution | 12/22 08:46 github_event | https://github.com/ROCKNIX/distribution/pull/3781
 C0007 nightly-20261221 | ROCKNIX/distribution-nightly | 12/22 01:07 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261221
@@ -40,15 +40,17 @@ C0035 Merged PR #3787: RK3566: turn the RG DS IMU frame to match the DualSense |
 C0013 Slot Advance Finally Makes its Way to the Everdrive Pro | Retro Handhelds | 12/22 04:20 article_metadata | https://retrohandhelds.gg/slot-advance-finally-makes-its-way-to-the-everdrive-pro
 C0026 The ModRetro Chromatic Gets Save States, Checkpoints and Rewind Features | Retro Dodo | 12/22 19:08 article_metadata | https://retrododo.com/the-modretro-chromatic-gets-save-states-checkpoints-and-rewind-features
 
-## discovery (45)
+## discovery (48)
 ### racing_games
+C0092 (Nottingham) Middlebridge Trussardi for Benetton B186 robin hood v0.1 | overtake.gg | 12/22 05:22 discovery_index | 見出し検索
 C0083 007 First Light | Steam | 12/22 14:25 discovery_index | 見出し検索
 C0020 1931–1936 Lake Perkolilli 0.9.5 | overtake.gg | 12/22 08:10 discovery_index | 見出し検索
 C0029 1938 Aspendale Park Speedway 0.9.5 | overtake.gg | 12/22 18:57 discovery_index | 見出し検索
-C0018 2001 McLaren MP4/16 - West Livery 0.5 | overtake.gg | 12/22 06:47 discovery_index | 見出し検索
+C0018 2001 McLaren MP4/16 - West Livery 1.0 | overtake.gg | 12/22 14:54 discovery_index | 見出し検索
 C0003 Apex Radio - Voice Race Engineer 1.2.4 | overtake.gg | 12/22 00:53 discovery_index | 見出し検索
 C0028 Cadwell Park Circuit | UK - History | overtake.gg | 12/22 17:08 discovery_index | 見出し検索
 C0082 Cerita Daripada Kurator Ditampilkan | Steam | 12/22 14:56 discovery_index | 見出し検索
+C0091 Danielkarts Topspeed Custom File 1.0 - Updates | overtake.gg | 12/22 22:32 discovery_index | 見出し検索
 C0023 F1 2006 Season Mod 1.0 | overtake.gg | 12/22 06:32 discovery_index | 見出し検索
 C0030 F1 2026 Track Sponsor REWORK - ABU DHABI GP | overtake.gg | 12/22 16:07 discovery_index | 見出し検索
 C0001 F1 26 Mods & Downloads | overtake.gg | 12/22 04:00 discovery_index | 見出し検索
@@ -63,6 +65,7 @@ C0085 Mina the Hollower Review - Refined Throwback | Steam | 12/22 12:52 discove
 C0084 New release: Futanari Have a heart too | Steam | 12/22 11:55 discovery_index | 見出し検索
 C0002 PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.5 | overtake.gg | 12/22 04:41 discovery_index | 見出し検索
 C0081 Screen Rant | Steam | 12/22 04:01 discovery_index | 見出し検索
+C0093 SuperGP - Benetton B195 (no sponsors) father of mevius v0.1 | overtake.gg | 12/22 22:31 discovery_index | 見出し検索
 C0080 Tin tức nổi bật - Trung tâm tin Steam | Steam | 12/22 01:37 discovery_index | 見出し検索
 C0022 Toyota GR GT3 0.133 | overtake.gg | 12/22 17:26 discovery_index | 見出し検索
 C0027 Xmas Freeroam | overtake.gg | 12/22 18:27 discovery_index | 見出し検索

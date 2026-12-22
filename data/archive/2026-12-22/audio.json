@@ -34,11 +34,11 @@
     {
       "id": "999194b93c9d0527d01f0821",
       "topic": "tws",
-      "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - Samsung",
+      "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5QVNHSm9iUGQ2TWJNN2hHUkUtb2M1Ynh0c05KYmItQndiZl9kSVNhUXRsUjJDUTFFelJJa1BrSl96ZjNfYm82bDU0V0VRMlhnLUlMRzNLSm1XaDByay1rVU5KR3NjMUJBaWNwdml6dUFQUQ?oc=5",
       "source": "Samsung Audio",
       "publisher": "samsung.com",
-      "description": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan Samsung",
+      "description": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan samsung.com",
       "published_utc": "2026-12-22T11:06:30+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
@@ -53,7 +53,7 @@
           "publisher": "samsung.com",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T11:06:30+00:00",
-          "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - Samsung"
+          "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com"
         }
       ]
     },
@@ -1007,7 +1007,7 @@
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
       "description": "2024 Audeze LCD-2 Head-Fi.org",
-      "published_utc": "2026-12-21T18:32:12+00:00",
+      "published_utc": "2026-12-21T23:20:04+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1020,7 +1020,7 @@
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T18:32:12+00:00",
+          "published_utc": "2026-12-21T23:20:04+00:00",
           "title": "2024 Audeze LCD-2 - Head-Fi.org"
         }
       ]
@@ -2284,8 +2284,8 @@
           "title": "In a year of Apple price hikes, AirPods 5 surprised by offering more for less"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "442d998b99984bfb631d5624",
@@ -2932,6 +2932,292 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T08:21:21+00:00",
           "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "63dd3078a30618bde7c19835",
+      "topic": "wired",
+      "title": "暮らしに寄り添うデノンのアナログプレーヤー。「DP-500BT」が音のプロから信頼されるワケ",
+      "url": "http://www.phileweb.com/review/article/202612/23/6754.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "アナログレコードの魅力を、より多くの人に届けるデノン「DP-500BT」。ベストバリュー大賞を受賞した本機は、手軽にレコード再生を楽しめる利便性に加え、オーディオ機器としての確かな実力と作りの良さを備えている。今回は、エントリークラスでも一際輝くマランツ「MCR 60n」とDAL「I SONIK 1」を組み合わせ、レコードの楽しさを存分に味わえる王道のシステムで試聴した。ビギナーからベテランまで幅広くお薦めできる、その魅力と完成度をじっくりと紐解いていこう。",
+      "published_utc": "2026-12-22T09:02:07+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/23/6754.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-22T09:02:07+00:00",
+          "title": "暮らしに寄り添うデノンのアナログプレーヤー。「DP-500BT」が音のプロから信頼されるワケ"
+        }
+      ]
+    },
+    {
+      "id": "278494f6261f79a4a22afa9f",
+      "topic": "wired",
+      "title": "ティグロンのハイコスパシリーズ「Golden Dragon」始動！最高峰の技術を踏襲したデジタル／ジャンパーケーブルは効果絶大！",
+      "url": "http://www.phileweb.com/review/article/202612/23/6773.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ティグロンのケーブルに新たな流れが加わった。ここに紹介する「金龍（Golden Dragon）」シリーズである。本年度「オーディオアクセサリー銘機賞2027」でも高く評価され、デジタルケーブル、アースケーブル、そしてジャンパーケーブルが受賞を果たした。審査委員である園田洋世氏が、Golden Dragonシリーズ全体の魅力を堪能している。",
+      "published_utc": "2026-12-22T08:40:02+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/23/6773.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-22T08:40:02+00:00",
+          "title": "ティグロンのハイコスパシリーズ「Golden Dragon」始動！最高峰の技術を踏襲したデジタル／ジャンパーケーブルは効果絶大！"
+        }
+      ]
+    },
+    {
+      "id": "308c0f3afcd332fc1413cda8",
+      "topic": "wired",
+      "title": "4K UHD BD『ザ・スーパーマリオギャラクシー・ムービー』、家族で“プレイ”したい最高のディスク！ 吹替もDolby Atmosで楽しめる",
+      "url": "http://www.phileweb.com/review/column/202612/23/3269.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "4K Ultra HD Blu-rayの注目タイトルをプロの評論家が画質と音質の評価チャート付きで紹介する連載企画。今回のタイトルは現在発売中の『ザ・スーパーマリオギャラクシー・ムービー』。画質と音質の見どころを、伊尾喜大祐氏が自宅のホームシアターで徹底的にチェックした。",
+      "published_utc": "2026-12-22T05:36:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/23/3269.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-22T05:36:00+00:00",
+          "title": "4K UHD BD『ザ・スーパーマリオギャラクシー・ムービー』、家族で“プレイ”したい最高のディスク！ 吹替もDolby Atmosで楽しめる"
+        }
+      ]
+    },
+    {
+      "id": "24b48f327d8775f80faa063e",
+      "topic": "tws",
+      "title": "AMBEO Soundbars | Immersive Home Cinema Sound | Sennheiser - Sennheiser Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43N3VrUzNvOVBJdVJPUjhWVWtacTF1TVNXZkFPNS1xSGVvamR3Ml9sMlVrVzVqUGtXSEU5b0VvbzlsN2lPWkhoY3F5REFobDlLNVA5MGJzSjJIUEUwTmlrUmQtcWUzUQ?oc=5",
+      "source": "Sennheiser",
+      "publisher": "Sennheiser Canada",
+      "description": "AMBEO Soundbars | Immersive Home Cinema Sound | Sennheiser Sennheiser Canada",
+      "published_utc": "2026-12-22T09:31:31+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43N3VrUzNvOVBJdVJPUjhWVWtacTF1TVNXZkFPNS1xSGVvamR3Ml9sMlVrVzVqUGtXSEU5b0VvbzlsN2lPWkhoY3F5REFobDlLNVA5MGJzSjJIUEUwTmlrUmQtcWUzUQ?oc=5",
+          "source": "Sennheiser",
+          "publisher": "Sennheiser Canada",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T09:31:31+00:00",
+          "title": "AMBEO Soundbars | Immersive Home Cinema Sound | Sennheiser - Sennheiser Canada"
+        }
+      ]
+    },
+    {
+      "id": "9d0dad467b62f8c66d3ff3da",
+      "topic": "wired",
+      "title": "hydbridmatrixdiaphragm - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FVDR0Y19FX3k5enUzSlVWdVFZNzNMRG44blV2N21RaDd4ZGpfbVNIQTdhRnRoSWVpOTlhSW1PU2lFSnpKMm16X1pTbDRaMGROZWUxelduYmtLYzVaSGxZNGZB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "hydbridmatrixdiaphragm Head-Fi.org",
+      "published_utc": "2026-12-21T21:05:12+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FVDR0Y19FX3k5enUzSlVWdVFZNzNMRG44blV2N21RaDd4ZGpfbVNIQTdhRnRoSWVpOTlhSW1PU2lFSnpKMm16X1pTbDRaMGROZWUxelduYmtLYzVaSGxZNGZB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T21:05:12+00:00",
+          "title": "hydbridmatrixdiaphragm - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "23d42d5fa54589a6e2cdb8ca",
+      "topic": "wired",
+      "title": "Empire Ears EVO (Bass cannons) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSXprbDFTTFBqcnlNc0VXdGtoUnJSZm14RlBVWXRpT0p5N2VuUEV2NUxaUHlpeXlIMlNTWGc1YzdWb0N3LXZtR0wzWkRkLXZPS3lvMUp5VFdVelRCaEktWlFNbmdUZUUtQ2Q3LUlaWWlTaktKOHZSU3RLZjk?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Empire Ears EVO (Bass cannons) Head-Fi.org",
+      "published_utc": "2026-12-22T14:05:15+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aSXprbDFTTFBqcnlNc0VXdGtoUnJSZm14RlBVWXRpT0p5N2VuUEV2NUxaUHlpeXlIMlNTWGc1YzdWb0N3LXZtR0wzWkRkLXZPS3lvMUp5VFdVelRCaEktWlFNbmdUZUUtQ2Q3LUlaWWlTaktKOHZSU3RLZjk?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T14:05:15+00:00",
+          "title": "Empire Ears EVO (Bass cannons) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "63017731d9a8e2f7dc0bb97e",
+      "topic": "wired",
+      "title": "Closed: Nipo A200 w/case - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5admZPOE9xbWhnUnU0Z2djUVpoTk1ZVi1XVFF4c21jcEFseHppTzFldjgwTUpyRzQ4TGdCVGFtd2dPcV9XZFRjSWRFZWRBLXl6NEFLRHFnempVY0xhOWpVNFR2bUdoZFZxc3pxRA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Closed: Nipo A200 w/case Head-Fi.org",
+      "published_utc": "2026-12-21T23:48:25+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5admZPOE9xbWhnUnU0Z2djUVpoTk1ZVi1XVFF4c21jcEFseHppTzFldjgwTUpyRzQ4TGdCVGFtd2dPcV9XZFRjSWRFZWRBLXl6NEFLRHFnempVY0xhOWpVNFR2bUdoZFZxc3pxRA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T23:48:25+00:00",
+          "title": "Closed: Nipo A200 w/case - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8bb85935e045194162db2b27",
+      "topic": "wired",
+      "title": "Newbie Using Clocks and Would Love Advice - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFJzWUIxSVI3am9UWml1b3dOblVsSGZwcWlxME9lajJmMHFZWUgtaHhWMDR1WjBMcUdtS29oMS1QS1VrUVl6X3lMX0ZRRnQ3a3BQNUk4MDJHQnlodWo1OHBENDUzTEMyZElxdkFxWHkwZnFoR3I5a3RMMmxMaWRHQWFtVkZkWFZkUGhOd2JSRFo?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Newbie Using Clocks and Would Love Advice Head-Fi.org",
+      "published_utc": "2026-12-22T06:51:29+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFJzWUIxSVI3am9UWml1b3dOblVsSGZwcWlxME9lajJmMHFZWUgtaHhWMDR1WjBMcUdtS29oMS1QS1VrUVl6X3lMX0ZRRnQ3a3BQNUk4MDJHQnlodWo1OHBENDUzTEMyZElxdkFxWHkwZnFoR3I5a3RMMmxMaWRHQWFtVkZkWFZkUGhOd2JSRFo?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T06:51:29+00:00",
+          "title": "Newbie Using Clocks and Would Love Advice - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "930ca266c69f2672797cdd9c",
+      "topic": "wired",
+      "title": "Drop + Sennheiser HD 8XX, Excellent Condition, Original Box - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaXFDNEFhS1lvQy11TDZKcmlKbUdBaklMV18yOC1EQ3hDWXI3eWhma3hiUGJKSjBiNmJSQktwT1hwN1poLTBsNEFUQkk2cnA4cHQtR1RGMWtSRE5JTG1RYUJYdHlBWnNxcTMyRnJkQml3dHA1RU1JYjNaT19XcXRiRTFfdjA2LW9ib0JmaHZSYk1NbUJoUkRWOGRvWVN6a3hs?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Drop + Sennheiser HD 8XX, Excellent Condition, Original Box Head-Fi.org",
+      "published_utc": "2026-12-21T23:19:19+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaXFDNEFhS1lvQy11TDZKcmlKbUdBaklMV18yOC1EQ3hDWXI3eWhma3hiUGJKSjBiNmJSQktwT1hwN1poLTBsNEFUQkk2cnA4cHQtR1RGMWtSRE5JTG1RYUJYdHlBWnNxcTMyRnJkQml3dHA1RU1JYjNaT19XcXRiRTFfdjA2LW9ib0JmaHZSYk1NbUJoUkRWOGRvWVN6a3hs?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T23:19:19+00:00",
+          "title": "Drop + Sennheiser HD 8XX, Excellent Condition, Original Box - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "8820124d19348b21f98d367b",
+      "topic": "wired",
+      "title": "Single DD Package (PD) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4TUQ0cWg5QWZ6U2lyQ2xMQnZLTnNRUXB5cUxjTm4tOFhOT0RPcC05WTRPNE5JV2FUMzRFaTd5cVl2dDY5WElmYlpzWWNxQ1pBUndmV0tmMVJYSlFYSEtrWXJTYWdGXzVUT0FMMlM2TUNOQQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Single DD Package (PD) Head-Fi.org",
+      "published_utc": "2026-12-21T21:45:51+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4TUQ0cWg5QWZ6U2lyQ2xMQnZLTnNRUXB5cUxjTm4tOFhOT0RPcC05WTRPNE5JV2FUMzRFaTd5cVl2dDY5WElmYlpzWWNxQ1pBUndmV0tmMVJYSlFYSEtrWXJTYWdGXzVUT0FMMlM2TUNOQQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T21:45:51+00:00",
+          "title": "Single DD Package (PD) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ca0d8724d49eb63cf06b66f1",
+      "topic": "wired",
+      "title": "HIFIMAN Edition XV – Excellent Condition – Original Owner - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPei1IUXFKS3c4UmRPaUUtdkVZT0VJWXJYeUlLRlZIUENxVm1lMnpKNHRWWDJhSkpHeHQ1aVVSeldEdktES3FuaDJHVTNIbkJ0VTlVZUxKdFE2QlZkU0h0cnBHZnIyXzY1VGtGQVBFV21OZ3JtM2I5bXl0dnBXQmFOX3NEaWRHa3M3TjYwRUtCRm9aWHN5c3o3eXVaTDZOODRBMlVVd1B3T2JoeTNHa2lTdllyU29GeHRp?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "HIFIMAN Edition XV – Excellent Condition – Original Owner Head-Fi.org",
+      "published_utc": "2026-12-21T23:21:58+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPei1IUXFKS3c4UmRPaUUtdkVZT0VJWXJYeUlLRlZIUENxVm1lMnpKNHRWWDJhSkpHeHQ1aVVSeldEdktES3FuaDJHVTNIbkJ0VTlVZUxKdFE2QlZkU0h0cnBHZnIyXzY1VGtGQVBFV21OZ3JtM2I5bXl0dnBXQmFOX3NEaWRHa3M3TjYwRUtCRm9aWHN5c3o3eXVaTDZOODRBMlVVd1B3T2JoeTNHa2lTdllyU29GeHRp?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T23:21:58+00:00",
+          "title": "HIFIMAN Edition XV – Excellent Condition – Original Owner - Head-Fi.org"
         }
       ]
     }

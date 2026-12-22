@@ -1,4 +1,4 @@
-# pc_hardware_daily | 2026-12-22 JST | 2026-12-22T21:04:40+00:00 | 候補のみ
+# pc_hardware_daily | 2026-12-22 JST | 2026-12-22T21:48:28+00:00 | 候補のみ
 ## discovery (126)
 ### pc_technology
 C0181 MANAGER, AI Engineering | Micron | 12/22 02:30 discovery_index | 見出し検索・詳細JSON参照

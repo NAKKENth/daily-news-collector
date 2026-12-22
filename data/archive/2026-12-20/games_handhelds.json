@@ -4558,32 +4558,6 @@
       ]
     },
     {
-      "id": "e71b316896758c2e209fd21b",
-      "topic": "racing_games",
-      "title": "iRacing-style HUD - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45bnp2RTFwU3k3MjAyZ210c1RtSVBRRWdjUG8wWW90RG9nWmp2M2Z4aFBicXpGWUFkMjJTMjFUMGF4ZnZEMGlBV1Z5RG1vRmpOR3hNdkpXTXZNTUIxVFRCc2ZLM3M0MFV2TlE?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "iRacing-style HUD overtake.gg",
-      "published_utc": "2026-12-19T19:07:57+00:00",
-      "date_jst": "2026-12-20",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45bnp2RTFwU3k3MjAyZ210c1RtSVBRRWdjUG8wWW90RG9nWmp2M2Z4aFBicXpGWUFkMjJTMjFUMGF4ZnZEMGlBV1Z5RG1vRmpOR3hNdkpXTXZNTUIxVFRCc2ZLM3M0MFV2TlE?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T19:07:57+00:00",
-          "title": "iRacing-style HUD - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "1ec1691c0af01e5583d70093",
       "topic": "racing_games",
       "title": "iRacing-style HUD - Updates - overtake.gg",
@@ -4606,6 +4580,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T19:07:57+00:00",
           "title": "iRacing-style HUD - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a35f4cdc605f34fdff4ac959",
+      "topic": "racing_games",
+      "title": "ESS Pass Remake 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04MHd2YXVkUzM0dVNBazdQZzA2ZHhieXNON21uRloxdld4SEVRck9pRy11cTN5a2p4Z1lkX055cFRJOVdFUDVvdDh3VE8wLWZvWTExRU1VandMRWpXWnBOTWJuZVZMdmM?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ESS Pass Remake 1.0 overtake.gg",
+      "published_utc": "2026-12-19T23:59:53+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04MHd2YXVkUzM0dVNBazdQZzA2ZHhieXNON21uRloxdld4SEVRck9pRy11cTN5a2p4Z1lkX055cFRJOVdFUDVvdDh3VE8wLWZvWTExRU1VandMRWpXWnBOTWJuZVZMdmM?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T23:59:53+00:00",
+          "title": "ESS Pass Remake 1.0 - overtake.gg"
         }
       ]
     }

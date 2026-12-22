@@ -1,5 +1,5 @@
-# games_mobile_audio_recovery | 2026-12-22 JST | 2026-12-22T21:04:40+00:00 | 候補のみ
-## discovery (560)
+# games_mobile_audio_recovery | 2026-12-22 JST | 2026-12-22T21:48:28+00:00 | 候補のみ
+## discovery (563)
 ### racing_games
 R0138 Pocket Gamer – Candy Crush Saga lets you celebrate Xbox's 25th anniversary with new Game On season – novinky | Steam | 12/19 19:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 R0152 PodiumScope 0.3.21 | overtake.gg | 12/19 02:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
@@ -18,14 +18,15 @@ R0100 Vitel Menthe – Peugeot 208 Rally4 1.0 | overtake.gg | 12/19 23:30 discov
 R0112 Zaloguj się, by uzyskać spersonalizowane aktualności | Steam | 12/19 15:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 R0052 ACR HUD Customizer​ | overtake.gg | 12/20 03:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0066 ApexRivals LITE - Race Engineer & Career Mode - Updates | overtake.gg | 12/20 04:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0043 Best new Archetypes in Pathfinder WOTR Dance of Masks, ranked | Steam | 12/20 01:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0044 Best new Archetypes in Pathfinder WOTR Dance of Masks, ranked | Steam | 12/20 01:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0090 Car Flipper | Steam | 12/20 16:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0091 Car For Sale Simulator – The New Update Is Live! | Steam | 12/20 02:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0042 CarX Street - Live stream! We're giving away game keys! | Steam | 12/20 21:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0043 CarX Street - Live stream! We're giving away game keys! | Steam | 12/20 21:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0056 Cerita dari Kurator yang Difiturkan | Steam | 12/20 15:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:d989ea6e38cf
-R0038 Drift.Wav II - DW 0.6.0.8 | Steam | 12/20 07:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0039 Drift.Wav II - DW 0.6.0.8 | Steam | 12/20 07:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0059 Esittelyssä olevien kuraattorien tarinoita | Steam | 12/20 18:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0037 Expeditions: A MudRunner Game | Steam | 12/20 01:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0036 ESS Pass Remake 1.0 | overtake.gg | 12/20 08:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0038 Expeditions: A MudRunner Game | Steam | 12/20 01:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0089 F1 26 Career Mode Companion - Reviews | overtake.gg | 12/20 00:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0070 FFB-HUB (previously called LMUFFB) for RaceRoom 0.8.302 | overtake.gg | 12/20 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0096 Game Over AMS2 2.2.6 | overtake.gg | 12/20 06:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
@@ -35,9 +36,9 @@ R0077 GTA 6: Should You Disarm DWNPLY Or Do Nothing In "Headliners"? | Steam | 1
 R0081 GTA 6: Should You Disarm DWNPLY Or Do Nothing In "Headliners"? | Steam | 12/20 08:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:50c62b26e888
 R0082 GTA 6: Should You Disarm DWNPLY Or Do Nothing In "Headliners"? | Steam | 12/20 17:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:50c62b26e888
 R0067 Microsoft events to show new slate of games—including Starfield | Steam | 12/20 19:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:1aa9c0b3bc01
-R0040 New Switch Sci-Fi Game Is Perfect For Project Hail Mary Fans | Steam | 12/20 15:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:74dc385a3ef7
+R0041 New Switch Sci-Fi Game Is Perfect For Project Hail Mary Fans | Steam | 12/20 15:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:74dc385a3ef7
 R0069 New Switch Sci-Fi Game Is Perfect For Project Hail Mary Fans | Steam | 12/20 15:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:74dc385a3ef7
-R0036 Notícias de curadores em destaque | Steam | 12/20 21:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0037 Notícias de curadores em destaque | Steam | 12/20 21:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0065 Redbull RB22 Updated chasis (still looks a bit ugly) 2.8.0 | overtake.gg | 12/20 11:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0097 Rewind GP 3.4 | overtake.gg | 12/20 01:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0086 Samsung put Dua Lipa's face on TV boxes without asking. Now she's suing for $15 million | Steam | 12/20 15:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:9af5e533c470
@@ -48,7 +49,7 @@ R0094 Sign In To Get Personalized News | Steam | 12/20 09:32 discovery_index | �
 R0061 Skin March 76B - Jochen Mass 1977 Euro Formula 2 March 772P 1.0 | overtake.gg | 12/20 22:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0083 Subsurface BETA now live | Steam | 12/20 20:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0071 TIMING TOWER, LEADERBOARD HUD MOD FOR MOTOGP21 2026-12-20 | overtake.gg | 12/20 21:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0039 Untold Tales - Boti: Byteland Overclocked releases on September 15! | Steam | 12/20 21:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0040 Untold Tales - Boti: Byteland Overclocked releases on September 15! | Steam | 12/20 21:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0053 URD AC URD Michigan C06 GT3 - Real Name and Logo (UI update) 1.0 | overtake.gg | 12/20 09:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0058 Избранные новости — Новостной центр Steam | Steam | 12/20 07:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0062 ข่าวเด่น - ศูนย์กลางข่าวสารบน Steam | Steam | 12/20 13:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
@@ -221,12 +222,12 @@ R0073 Battlefield 6 isn't a horrendous mess on ROG Ally and I refuse to believe 
 R0074 Battlefield 6 isn't a horrendous mess on ROG Ally and I refuse to believe it | Steam | 12/20 12:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:33fdd72d6622
 R0078 Battlefield 6 isn't a horrendous mess on ROG Ally and I refuse to believe it | Steam | 12/20 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:33fdd72d6622
 R0080 Battlefield 6 isn't a horrendous mess on ROG Ally and I refuse to believe it | Steam | 12/20 12:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:33fdd72d6622
-R0041 Capcom Clarifies Stance on AI After RE Engine Conference Comments | Steam | 12/20 19:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:0ef1b492a2db
-R0045 Capcom Clarifies Stance on AI After RE Engine Conference Comments | Steam | 12/20 19:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:0ef1b492a2db
+R0042 Capcom Clarifies Stance on AI After RE Engine Conference Comments | Steam | 12/20 19:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:0ef1b492a2db
+R0046 Capcom Clarifies Stance on AI After RE Engine Conference Comments | Steam | 12/20 19:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:0ef1b492a2db
 R0088 Capcom Clarifies Stance on AI After RE Engine Conference Comments | Steam | 12/20 19:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:0ef1b492a2db
 R0064 Cell Command - Announcing AUTOBRAWL ARENA: next game in series! | Steam | 12/20 21:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0093 Engagement | Steam | 12/20 04:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0044 Please nominate us for the Sit Back and Relax category! | Steam | 12/20 10:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0045 Please nominate us for the Sit Back and Relax category! | Steam | 12/20 10:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0063 Queen’s Domain | 女王魔域 | Steam | 12/20 20:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0098 Ski-E-O! Ski Resort Tycoon | Steam | 12/20 12:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0079 TechSpot – Valve is working with Intel, AMD, and Nvidia to make SteamOS run on any PC hardware – Steam-nyheter | Steam | 12/20 20:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
@@ -245,8 +246,8 @@ R0015 Email not working on iphone | Microsoft Learn | 12/16 17:00 discovery_inde
 R0005 Breakingviews - COMMENTARY: Apple’s iPhone gift will give another $2.5 trln | Reuters | 12/17 16:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0006 Britain considers advising smartphone ban for under-11s | Reuters | 12/17 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0007 Google Pixel 11 Pro Fold: Price, Pros & Cons, and Is It Worth It? | Android Authority | 12/17 01:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0543 Just now · OnePlus Nord 5 | OnePlus Community | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0542 Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8 | Android Authority | 12/18 20:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0546 Just now · OnePlus Nord 5 | OnePlus Community | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0545 Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8 | Android Authority | 12/18 20:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0004 Smartphone for AC — Your phone, your drive. 2.2.10 | overtake.gg | 12/18 23:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0001 Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery | Android Authority | 12/19 06:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 R0002 Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back | Android Authority | 12/19 03:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
@@ -262,35 +263,34 @@ R0104 Other - 1ToPad - The Controller Mod [Deleted] | overtake.gg | 12/19 08:03 
 R0049 Realistic Pedal Movement - History | overtake.gg | 12/20 06:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0050 Realistic Pedal Movement​ | overtake.gg | 12/20 06:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 ### wired
-R0614 (PD) IBasso DX180 | Head-Fi.org | 12/15 23:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0654 64 Audio Tia Trio | Head-Fi.org | 12/15 10:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0652 Andromeda 5 by Campfire Audio (Official Thread) | Head-Fi.org | 12/15 04:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0633 Aroma Fei Wan Mint | Head-Fi.org | 12/15 08:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0628 Danacable Lazuli Ultra light | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0618 FiiO Christmas Sale - Now Live at Apos | Head-Fi.org | 12/15 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0641 Gustard U26 with high quality I2S cable | Head-Fi.org | 12/15 01:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0651 Head(amame) Pro w/ 3d printed Case and Stand | Head-Fi.org | 12/15 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0615 Hello | Head-Fi.org | 12/15 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0643 Hello | Head-Fi.org | 12/15 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0640 Hifiman HE1000 V2 Non-stealth HEKv2 3.5mm | Head-Fi.org | 12/15 13:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0644 iBasso DC Elite | Head-Fi.org | 12/15 01:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0635 iBasso DC-Tonfa | Head-Fi.org | 12/15 05:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0655 Jomo Impulse Ti | Head-Fi.org | 12/15 07:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0631 Linsoul x HBB Jupiter | Head-Fi.org | 12/15 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0617 New Member Introductions thread - Head-Fi | Head-Fi.org | 12/15 07:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0636 NOS 5670 / 2C51 Tubes (1957 Sylvania JAN-CHS-5670WA Black Plate & Tesla 6CC42) – Great for Schiit Vali 3 | Head-Fi.org | 12/15 16:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0634 Quloos MUB5 R2R | Head-Fi.org | 12/15 03:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0625 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/15 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0626 Schiit Forkbeard - Head-Fi | Head-Fi.org | 12/15 12:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0620 Schiit Happened - Head-Fi | Head-Fi.org | 12/15 04:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0622 Schiit Happened - Head-Fi | Head-Fi.org | 12/15 14:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0632 Schiit Mimir black | Head-Fi.org | 12/15 10:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0642 Schiit Valhalla 2 | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0621 Sennheiser HD800 S Impressions Thread (read first post for summary) - Head-Fi | Head-Fi.org | 12/15 19:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0624 Solaris: Eclipse by Campfire Audio (Official Thread) | Head-Fi.org | 12/15 05:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0616 The Only DIGITAL HiFi Source You'll Ever Need! Technics SL-G700M2 SACD Player Review | Head-Fi.org | 12/15 05:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0630 ThieAudio Monarch MK3 | Head-Fi.org | 12/15 10:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0650 WTS Rose Technics (presently Roseselsa) Martini | Head-Fi.org | 12/15 07:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
-R0587 (PD #) Campfire Audio Clara with Time Stream Ultra Cable | Head-Fi.org | 12/16 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0612 (PD) Thieaudio Origin | Head-Fi.org | 12/16 01:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0611 Band Name Game II - Head-Fi | Head-Fi.org | 12/16 02:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0617 (PD) IBasso DX180 | Head-Fi.org | 12/15 23:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0657 64 Audio Tia Trio | Head-Fi.org | 12/15 10:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0655 Andromeda 5 by Campfire Audio (Official Thread) | Head-Fi.org | 12/15 04:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0636 Aroma Fei Wan Mint | Head-Fi.org | 12/15 08:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0631 Danacable Lazuli Ultra light | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0621 FiiO Christmas Sale - Now Live at Apos | Head-Fi.org | 12/15 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0644 Gustard U26 with high quality I2S cable | Head-Fi.org | 12/15 01:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0654 Head(amame) Pro w/ 3d printed Case and Stand | Head-Fi.org | 12/15 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0618 Hello | Head-Fi.org | 12/15 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0646 Hello | Head-Fi.org | 12/15 17:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0643 Hifiman HE1000 V2 Non-stealth HEKv2 3.5mm | Head-Fi.org | 12/15 13:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0647 iBasso DC Elite | Head-Fi.org | 12/15 01:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0638 iBasso DC-Tonfa | Head-Fi.org | 12/15 05:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0658 Jomo Impulse Ti | Head-Fi.org | 12/15 07:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0634 Linsoul x HBB Jupiter | Head-Fi.org | 12/15 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0620 New Member Introductions thread - Head-Fi | Head-Fi.org | 12/15 07:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0639 NOS 5670 / 2C51 Tubes (1957 Sylvania JAN-CHS-5670WA Black Plate & Tesla 6CC42) – Great for Schiit Vali 3 | Head-Fi.org | 12/15 16:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0637 Quloos MUB5 R2R | Head-Fi.org | 12/15 03:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0628 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/15 06:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0629 Schiit Forkbeard - Head-Fi | Head-Fi.org | 12/15 12:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0623 Schiit Happened - Head-Fi | Head-Fi.org | 12/15 04:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0625 Schiit Happened - Head-Fi | Head-Fi.org | 12/15 14:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0635 Schiit Mimir black | Head-Fi.org | 12/15 10:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0645 Schiit Valhalla 2 | Head-Fi.org | 12/15 10:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0624 Sennheiser HD800 S Impressions Thread (read first post for summary) - Head-Fi | Head-Fi.org | 12/15 19:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0627 Solaris: Eclipse by Campfire Audio (Official Thread) | Head-Fi.org | 12/15 05:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0619 The Only DIGITAL HiFi Source You'll Ever Need! Technics SL-G700M2 SACD Player Review | Head-Fi.org | 12/15 05:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0633 ThieAudio Monarch MK3 | Head-Fi.org | 12/15 10:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0653 WTS Rose Technics (presently Roseselsa) Martini | Head-Fi.org | 12/15 07:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0590 (PD #) Campfire Audio Clara with Time Stream Ultra Cable | Head-Fi.org | 12/16 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0615 (PD) Thieaudio Origin | Head-Fi.org | 12/16 01:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
