@@ -1,6 +1,6 @@
 # games_handhelds preflight v0.4 | 2026-12-21 JST
-生成: 2026-12-21T21:51:17+00:00
-候補 62行 / 見出しグループ 60 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-22T01:21:40+00:00
+候補 67行 / 見出しグループ 65 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
@@ -37,11 +37,14 @@ C0031 Merged PR #3775: iwd: move ath11k quirks to an SM7675-specific main.conf |
 C0032 Merged PR #3776: RK3399: switch u-boot to github mirror | ROCKNIX/distribution | 12/21 05:57 github_event | https://github.com/ROCKNIX/distribution/pull/3776
 C0033 Nintendo Switch 2 Homebrew Runs PS4 Exclusive inFAMOUS Second Son, Turning Nintendo’s Handheld Into the PS Vita 2 Sony Never Made | Wccftech | 12/21 21:20 article_metadata | https://wccftech.com/nintendo-switch-2-homebrew-ps4-exclusive-infamous-second-son-ps-vita-2-sony
 
-## discovery (39)
+## discovery (44)
 ### racing_games
 C0060 1939 Lobethal - Reviews | overtake.gg | 12/21 04:49 discovery_index | 見出し検索
 C0007 1939 Lobethal 0.9.5 | overtake.gg | 12/21 00:25 discovery_index | 見出し検索
-C0062 2025 Formula Winter Series v1.0 | overtake.gg | 12/21 13:15 discovery_index | 見出し検索
+C0067 2025 E4 Winter series v1.0 | overtake.gg | 12/21 12:26 discovery_index | 見出し検索
+C0066 2025 F4 Middle East Championship v1.0 | overtake.gg | 12/21 12:23 discovery_index | 見出し検索
+C0063 2025 F4 Spanish Championship v1.0 | overtake.gg | 12/21 12:27 discovery_index | 見出し検索
+C0062 2025 Formula Winter Series v1.0 | overtake.gg | 12/21 12:24 discovery_index | 見出し検索
 C0052 Asphalt Legends' latest team-up lets you get behind the wheel of Formula E's new GEN4 car | Steam | 12/21 03:31 discovery_index | 見出し検索
 C0003 Browser Game | overtake.gg | 12/21 03:01 discovery_index | 見出し検索
 C0049 Car Flipper | Steam | 12/21 04:34 discovery_index | 見出し検索
@@ -51,11 +54,13 @@ C0020 F1 Mexico 2026 - Accurate Track Overhaul [Swofty Addon] | overtake.gg | 12
 C0019 Ferrari 599XX Evo DHL unofficial livery v1.0 | overtake.gg | 12/21 04:19 discovery_index | 見出し検索
 C0056 Ghosts of the Mountain Pass - Free demo coming April 7, 2027! New trailer! Official soundtrack artist! | Steam | 12/21 23:14 discovery_index | 見出し検索
 C0027 GT3 Gen 2 - Factory Livery pack 1.0 | overtake.gg | 12/21 08:08 discovery_index | 見出し検索
-C0021 HRC World – Gravel Works | Kieswerk 0.4 | overtake.gg | 12/21 11:24 discovery_index | 見出し検索
+C0021 HRC World – Gravel Works | Kieswerk 0.4 | overtake.gg | 12/21 09:58 discovery_index | 見出し検索
 C0058 Hyperpursuit PP Filter 1.0 | overtake.gg | 12/21 23:11 discovery_index | 見出し検索
+C0065 Mclaren MCL39 ALL GRAND PRIX LIVERYS 1.0 | overtake.gg | 12/21 01:39 discovery_index | 見出し検索
 C0006 Nacon Revosim RS Lite Review: Is This the Best Beginner Direct-Drive Option? | overtake.gg | 12/21 03:01 discovery_index | 見出し検索
 C0013 Nordschleife 24h Layout for F1 25 (Swoftyaddon) 0.4.5 | overtake.gg | 12/21 03:32 discovery_index | 見出し検索
 C0054 Nvidia’s Jensen Huang reunites with Sega exec who saved the company with $5M investment | Steam | 12/21 01:10 discovery_index | 見出し検索
+C0064 Proakd - Mountain Route v1.0 Track Realistic Traffic Simulation Mod 1.0 | overtake.gg | 12/21 23:04 discovery_index | 見出し検索
 C0048 Rig'n'Roll: GOLD is Available Now! | Steam | 12/21 04:46 discovery_index | 見出し検索
 C0061 RSS Formula Hybrid 2026 Auto sound mod 1.0 | overtake.gg | 12/21 20:42 discovery_index | 見出し検索
 C0026 The V8 Ring 0.4.6 | overtake.gg | 12/21 08:15 discovery_index | 見出し検索

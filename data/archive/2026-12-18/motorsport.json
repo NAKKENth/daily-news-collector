@@ -6342,6 +6342,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "5c7bd1d38c0c",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNWENDek4zOTFRZUFQRGJPV2dwU2NHMW1zOXV5RGd0ZzhHVnM5aEl4aTVUQlpuMjlzb1l1UlZTSk9IZzhzMGVKN3dwZl82VURBT1lnSktqNDhGeVlXaWxrWnIxZm5hMmd5UWtHbmhyTlplTXJ0TUtkQWxQRzZvTXZGbDhOQXY0SzFKWGRnektHbWVQSXhZUlpMdlA4MnY4MU9HTjdzclZIdkc1SXd0N0NLbTdQck9MVFBXdmRKMDczekNaRmw4bl9ZTjI4d0tqeENfV1g2ZmRQbEdrQWR6eVpJZkZLNkZHWC10LUx6NHhUSHF5ak11dkx2NlRSYllRWDhkMmc0YV9mQXBWelA5QzVzOEYwdFc2ZGF3bnhHWm9JLTg5R3k3b0VyeVZQZzRCY0ZTb0RIRXN4N3lwaU1RTFEzUFpON1lwc01kSl9JWlFmeDR1a1BDeHc?oc=5",
@@ -9844,7 +9845,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "McLaren explains Mercedes stance as major F1 V8 rule change mooted PlanetF1",
-      "published_utc": "2026-12-18T12:04:14+00:00",
+      "published_utc": "2026-12-18T12:05:38+00:00",
       "date_jst": "2026-12-18",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9857,7 +9858,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-18T12:04:14+00:00",
+          "published_utc": "2026-12-18T12:05:38+00:00",
           "title": "McLaren explains Mercedes stance as major F1 V8 rule change mooted - PlanetF1"
         }
       ]
@@ -13559,6 +13560,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-18T08:00:00+00:00",
           "title": "Hyundai Project N GT: Jetzt kommt ein Flügelmonster für die Rennstrecke - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "7e0421fdfb1632a22819156c",
+      "topic": "F1",
+      "title": "F1 Fantasy tips: Make sure you bring in this must-have driver for your team ahead of the Belgian GP - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcTQ4QlB0MjF3X1hjbkJDT1FtWUJ6TF95NEVPcHJjRnlHZHMxV25BSG0zSVI4UFhLZVZxelUza0hyMExETnF1azdDdVphd3d4d1JoTG1GUzBRR3JYSGZzdUxIckQxa1J2bmZuLW5LRzh1Vm1rck1IZ29LUDAtNDk3UTV0aTRPYUZPOER2RWFTekI4azZyMzZSTEZnYnktejJtWXZYYXBYSkROU0dzbm54dHhiMFZmWHdSUGNMMnFZVG1uelBpYVpNd05kSWdzcDBYNlNJZkJETnJRTGxUX2J0RDJ4cjVQZFNzQjBPUEZBRHNhYXNSa0plTUt3?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "F1 Fantasy tips: Make sure you bring in this must-have driver for your team ahead of the Belgian GP Formula 1",
+      "published_utc": "2026-12-18T05:22:05+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "5c7bd1d38c0c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcTQ4QlB0MjF3X1hjbkJDT1FtWUJ6TF95NEVPcHJjRnlHZHMxV25BSG0zSVI4UFhLZVZxelUza0hyMExETnF1azdDdVphd3d4d1JoTG1GUzBRR3JYSGZzdUxIckQxa1J2bmZuLW5LRzh1Vm1rck1IZ29LUDAtNDk3UTV0aTRPYUZPOER2RWFTekI4azZyMzZSTEZnYnktejJtWXZYYXBYSkROU0dzbm54dHhiMFZmWHdSUGNMMnFZVG1uelBpYVpNd05kSWdzcDBYNlNJZkJETnJRTGxUX2J0RDJ4cjVQZFNzQjBPUEZBRHNhYXNSa0plTUt3?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T05:22:05+00:00",
+          "title": "F1 Fantasy tips: Make sure you bring in this must-have driver for your team ahead of the Belgian GP - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "a6d3d6ca9bcaadc69055c4d8",
+      "topic": "F1",
+      "title": "Leclerc ‘very happy’ with Sauber progress despite Hungary disappointment - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0xrUE9FeC03cnFOZm9rZ21lZHVrYTV4OUxYRDFFSlBxUHQ5c3BMVDdWVW1yTVdDeG1RQlhxWlpidHVhSzNJejNKb1ZxZWRheWJ4dWE4VW1keWNMNmhrOWZ4bnJPQWZyUTZsVnItaHl1Y0FsY0RxeGQ3dENPcUlPU0otYmIza0dreUwxZ2ttcnFiTkp5eHVTZVZ0NlVRVVdZb0tMZHNaY3ZIMlFUOVFjNENtS0lRampfTkx1VEw4WEJkWkNtUmI1aFhMY1RiQ01iNXNRaTVR?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Leclerc ‘very happy’ with Sauber progress despite Hungary disappointment Formula 1",
+      "published_utc": "2026-12-18T14:56:32+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0xrUE9FeC03cnFOZm9rZ21lZHVrYTV4OUxYRDFFSlBxUHQ5c3BMVDdWVW1yTVdDeG1RQlhxWlpidHVhSzNJejNKb1ZxZWRheWJ4dWE4VW1keWNMNmhrOWZ4bnJPQWZyUTZsVnItaHl1Y0FsY0RxeGQ3dENPcUlPU0otYmIza0dreUwxZ2ttcnFiTkp5eHVTZVZ0NlVRVVdZb0tMZHNaY3ZIMlFUOVFjNENtS0lRampfTkx1VEw4WEJkWkNtUmI1aFhMY1RiQ01iNXNRaTVR?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:56:32+00:00",
+          "title": "Leclerc ‘very happy’ with Sauber progress despite Hungary disappointment - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "4c4abf03222ead861617dfc8",
+      "topic": "WRC",
+      "title": "Nowak Helmer - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hdzVZa2RORU9hZHhaTkRfSGZFdmIteFV3cnlKelhLUlpKT2hxWElpZUZqQ1o5Z3hTM2QxZHBjRFVhVVlpdXA0UGkyT1JZaGlQd0lGTXRtN2ZBaWxRVHBBUTZ3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Nowak Helmer eWRC-results.com",
+      "published_utc": "2026-12-18T03:12:45+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hdzVZa2RORU9hZHhaTkRfSGZFdmIteFV3cnlKelhLUlpKT2hxWElpZUZqQ1o5Z3hTM2QxZHBjRFVhVVlpdXA0UGkyT1JZaGlQd0lGTXRtN2ZBaWxRVHBBUTZ3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T03:12:45+00:00",
+          "title": "Nowak Helmer - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a3110d6b9c78b33e85f6d5f6",
+      "topic": "WRC",
+      "title": "Kitamura Y. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoWVQ3SGU1azNxbHIxVkJsb1RPYWFxbUNHVGc0OXVpaUVGTU5YM0Vibm1CNVpfRWswbWRxUEtGNUJ3alZqUmRRYVY5OVJaandOZmJiUUZIVGRUcnJrUEd5eGNR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Kitamura Y. eWRC-results.com",
+      "published_utc": "2026-12-18T14:24:12+00:00",
+      "date_jst": "2026-12-18",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoWVQ3SGU1azNxbHIxVkJsb1RPYWFxbUNHVGc0OXVpaUVGTU5YM0Vibm1CNVpfRWswbWRxUEtGNUJ3alZqUmRRYVY5OVJaandOZmJiUUZIVGRUcnJrUEd5eGNR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T14:24:12+00:00",
+          "title": "Kitamura Y. - eWRC-results.com"
         }
       ]
     }

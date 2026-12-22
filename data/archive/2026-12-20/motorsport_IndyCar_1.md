@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-20 / 候補 1–6
+# IndyCar / 2026-12-20 / 候補 1–7
 
 - [Why IndyCar-bound F2 champion Alex Dunne could still replace Franco Colapinto at Alpine - PlanetF1](https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNEk3SVdfQXhLTF9TVEZ4T3QtOUh5bk13d0Qzc0VlcUJ0SkY3dDdyZm5PeGJVNkRNTjQ3SkZRanh3a2t6N0NoX3NJenFoWWxOaVdDZDg1dVAzRHppRnVpeEx2VDBPZU42ajdZUmVuM0FXazlEZ1BnY092MmM?oc=5) — PlanetF1｜優先｜2026-12-19T16:29:34+00:00 UTC｜discovery_index
 - [国内カテゴリー継続参戦の太田格之進、インディカー参戦の“本命”は2028年シーズン「ホンダ／HRCと共に目指していきます」](https://jp.motorsport.com/super-formula/news/ohta-targeting-2028-indycar-seat/10883985) — Motorsport JP｜要確認｜2026-12-20T06:36:34+00:00 UTC｜feed_published
@@ -6,3 +6,4 @@
 - [Gen3 season - RACER - Racing News](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CZDR5NFBuMlpKSWhfVW42MVZlMF9uZWx0VjFNR0tlYndZXzlyNk1Pd3ZKbGhNWmxKRXJSLW1uaU1nbHZFTURwRmVpTQ?oc=5) — RACER｜要確認｜2026-12-19T20:00:45+00:00 UTC｜discovery_index
 - [How Stenberg helped Cianciarulo regain his motocross groove - RACER - Racing News](https://news.google.com/rss/articles/CBMizgFBVV95cUxNSjZxNld4MFhMeTZUUDQwNjNHb0xtMWg0bnpnT0hXMzFHclhTNXpJalp0YUM0cTY0YmtJYmR2d08wdUNBWVZ0MU5ibXRLbVc1ZEk3UURjNExDMnJMSXVZTkdOa0ZxcjV6OG5jeHh5clhrTzZqNjZGeUs5Z2FZUGFzSlJaNS0xbzA0N3B2QmkwcUtOQ1lLbVI1UW9tNnpHRElSVXlJZVBDUjBGTENKclFJXzVLNkhuSVp6N2NxMEh3WjdyTDRUX3lQOWozYVB3QQ?oc=5) — RACER｜要確認｜2026-12-20T14:00:00+00:00 UTC｜discovery_index
 - [Max eddy - RACER - Racing News](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kVVZFLTRJVWNYcGMtanNoNjc2d0x5V2RSeXVJUXY5V2YzUXZDZ3BYdWl5S1d2bHNlaHc5Nzc5T2dfVHBVNE5j?oc=5) — RACER｜要確認｜2026-12-19T23:03:18+00:00 UTC｜discovery_index
+- [What is clipping and super clipping? - RACER - Racing News](https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0NZVnpPay1Oc1BYUUs0SE4tTWpPRzFneVhhU3dEYzAxNThQQklXem9QeWhOLTFPd1M3YWd5M3hxbWdGSWYxd1pwUGgwT1pIMFE4S1pUOVFZM0IyQVp1d2hEdzN6YXhubUhydS1FTWpCOWsyMnpHWVJMSDg1eTNYWi1ERHVXMXJkdnZBODdKeWJiZw?oc=5) — RACER｜要確認｜2026-12-20T14:00:23+00:00 UTC｜discovery_index

@@ -1,5 +1,7 @@
-# WRC / 2026-12-21 / 候補 51–80
+# WRC / 2026-12-21 / 候補 51–82
 
+- [Mairesse Emilie - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ONVRvVlU5elR6MWJVbFBDZ2dCaVViSkNtaVZDWkhPTWpweklsb1d2eUQ3S0hFUXdmbzcxOGJoLW0zSUlISkVzblQ2SmwyM0dXWmN0dFJlajlxQVR6Y2VqNmZ3RlNMT1Ni?oc=5) — eWRC results｜要確認｜2026-12-20T16:31:18+00:00 UTC｜discovery_index
+- [Martiarena Elosequi Artiz - eWRC-results.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE9lQTNBamR0aTA3Z2xGXzVyOFRfNDNvTmpTbEgtRy1BbXJnT2ZObHptNXA0UW1KVHdKdXZ6Qm9uZUVxU3VDeEg5RzZWaXdSM2lzSWhnVW56d2pGYktXc2RsaE5rODJkaVVDZnlJeU1iZGRBU1k?oc=5) — eWRC results｜要確認｜2026-12-20T22:35:35+00:00 UTC｜discovery_index
 - [Miani Zephirin - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE80cTJmTlAycUx0azZaTjNSOTVjbUhHUDBuaE56ZE1sSlpoYlcwaHd6ZVpvTEltNkVrODBXTlhEZFVXZGhYYVE2TEJHRlBobjBhZ2sxTDNKWVpwWlE0RXVkcE1oUHA?oc=5) — eWRC results｜要確認｜2026-12-21T10:25:28+00:00 UTC｜discovery_index
 - [Mitchell Mark - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81Umc5X2V1aFpGMEJmUE5xLW51c1dUcFc0U0l5R2NNY2NQUm9mZFJ6OEFiaU5mT2l0RjkwdEFneWtIT3N4dVJWWUJtMk9nRmR1Y1UtU3RXdWhuWFYtNWNpZ1Vnems?oc=5) — eWRC results｜要確認｜2026-12-21T04:03:22+00:00 UTC｜discovery_index
 - [Morin P. - eWRC-results.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE40TWZITFJTakt1Rll2V1pJd0pvS1VKMnhCT2tkMk1ZV29UZnlMdkl3QXQyYnIweW43RG5rY2MydTQ3cDNHbGs3TXpjY1VsaVJMWGtFSUkyLWU0VGs?oc=5) — eWRC results｜要確認｜2026-12-21T08:57:12+00:00 UTC｜discovery_index

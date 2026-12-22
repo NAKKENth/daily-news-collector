@@ -5,7 +5,7 @@
 - [Samsung might have already started working on the Galaxy S27 FE](https://www.gsmarena.com/samsung_galaxy_s27_fe_development-news-75995.php) — GSMArena｜優先｜2026-12-21T04:33:02+00:00 UTC｜article_metadata
 - [難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由](https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html) — PC Watch｜優先｜2026-12-20T21:01:00+00:00 UTC｜article_metadata
 - [Apple plans to open up three iPhone features to third-party smartwatches in Japan](https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan) — 9to5Mac｜要確認｜2026-12-20T17:44:44+00:00 UTC｜feed_published
-- [Geminiは「ジェミナイ」なのか「ジェミニ」なのか――2026年を振り返る（1月編）](https://www.itmedia.co.jp/mobile/articles/2612/21/news080.html) — ITmedia Mobile｜要確認｜2026-12-21T09:00:00+00:00 UTC｜feed_published
+- [Geminiは「ジェミナイ」なのか「ジェミニ」なのか――2026年を振り返る（1月編）：Mobile Monthly Top10](https://www.itmedia.co.jp/mobile/articles/2612/21/news080.html) — ITmedia Mobile｜要確認｜2026-12-21T09:00:00+00:00 UTC｜article_metadata
 - [Here&#039;s a quick look at the new Oppo Reno17](https://www.gsmarena.com/heres_a_quick_look_at_the_new_oppo_reno17-news-75997.php) — GSMArena｜要確認｜2026-12-21T08:31:02+00:00 UTC｜article_metadata
 - [Lava Shark 3 debuts with the same specs as its predecessor](https://www.gsmarena.com/lava_shark_3_debuts_with_the_same_specs_as_its_predecessor-news-76000.php) — GSMArena｜要確認｜2026-12-21T10:44:02+00:00 UTC｜article_metadata
 - [Nothing Phone (5a) Lite emerges in listing](https://www.gsmarena.com/nothing_phone_5a_lite_emerges_in_listing-news-75999.php) — GSMArena｜要確認｜2026-12-21T11:49:02+00:00 UTC｜article_metadata

@@ -1,5 +1,7 @@
-# WRC / 2026-12-19 / 候補 151–168
+# WRC / 2026-12-19 / 候補 151–170
 
+- [Sciandra - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yUkl2VGxvNUpYVmwxOVlRN3BiYWdNUzA0UGlScWdMQ2pyYUVyUUFOQnJUZlBVUktVdDhVSS03Z29PQnJNN0thQVdrc0lnWjJGaE1xX3ViOVdjRHNYQndB?oc=5) — eWRC results｜要確認｜2026-12-19T05:30:17+00:00 UTC｜discovery_index
+- [Sessa Macario - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE45Qkg0S044QlBSTXNxbjZyUlpBa1p4NUJhWkstSGRENUhYWlZuQWdac3RkOS1COGpDYTB2Y2N4NU9GV2F5eXdEVUtyQ2tSSEJwN1Jac0VWWjY5dnE3SDJjSzRYejY1QQ?oc=5) — eWRC results｜要確認｜2026-12-18T20:09:12+00:00 UTC｜discovery_index
 - [Stelse Michael - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jMmlGQTdMbE40dUdrSDE1UHd4c0RkV19hN1RmVnRpX3h2bEtBVEJiN0ZEczd1ZHNPRW43UmN6QlVNN3JQTHc1bFd5NEUtSlYtNHNwU0Q4SVRpcmsyUlpobXotMVdtTkU?oc=5) — eWRC results｜要確認｜2026-12-18T16:05:48+00:00 UTC｜discovery_index
 - [Stütz Lars / Schreiber Jana | 12 ADAC PROTRACK Rallye Fränkisches Weinland 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxQMXVPQVZtVlM1WjJVUHFoMnlpYVVTSlZ3bUhra2wyRlpVbGZnejN1Qk1GOGFrNTlCTTZSUGc4ZHJRNDRkTldvWllxb2FURVNnYVRUckU4SHN4dVYxNXJqcE9lSzViclZDdmFNU1U2MWRnNmp3b2ZfdFQyel9acWdzZEhCQTRVd3hiaXFqZTZsME1IRWg2OU44U2Z2Q0piWmM?oc=5) — eWRC results｜要確認｜2026-12-18T17:04:28+00:00 UTC｜discovery_index
 - [Svensson Leif - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MZ0hac1hmSW9PMUFBZjJnS0V4ODVCekU2c3l2TUg3YmljVURNcW1jR09qYXdLSDlzYTdLNXk0bDdzNmlGNWlhVXFLOG1PSnNoRlphWHRrdHdHbEVVYmExVk1HSUIzZw?oc=5) — eWRC results｜要確認｜2026-12-19T11:55:07+00:00 UTC｜discovery_index
