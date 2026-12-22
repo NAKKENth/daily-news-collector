@@ -180,6 +180,15 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "2d9ead6ae7455eef6f45e843",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTF4eG9Hd1ZTVzJRMTJTOGpKTkhWcXZtcS01SUNLcjdFU2piVy0zS2ZRWFE1amJOTXltU2lseTJFME5pY0hMTE5HeTdSSDMtQzMwQkV3bHhURHlfSVJfMzVMa0FSMkpQQUpxanM3bW8zTk9TZmNic2hTUFF3NHctY05ZRmdEcXhycTJ5UGlXNVA4TFlva1oyS19GLURRTEotVHlOcGF4MF9GZi1VN2hZdHB1cDlSTGJUM3ZkMQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "79a0b4a01867a4dd0f0b3e1b",
     "group": "motorsport",
     "topic": "Dakar",
@@ -1735,5 +1744,14 @@
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0l4XzNlYl9xTEFUQ0phYkJwaENIQ0FaQXI4ckpxLVRkZ0Z3MTZCdzQ3LXRwXzl3NkJ1b3JicjBlcHRLMjBVa1IxVFg4UGpmT1RTZHJwM0o3N0tQbXdmVm5QREVpZjkyTG9rYThoN2RvNERWakVWVXR6RG16bW5vbG10SXNudEE?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "28bcf7b910d2e480012729b2",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "- Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPcnhsSU56T3NmVzhmX3dXdkhsSWlDc3BFRzNDNFFmanphY2J4NDZPLVg0VjdYQ19iSkJMYVMxRG5SOWlhX0hHZkRVNGs3TUwzNVlLVU1ZR0cxSkVUcmtlcElVd1BRcFU0bTE4bkJidjBQR2pjMjJ5YWNCekxiVURTaTgyZzg3ZzU0d3JicW9tZUY1Y2xubWU1WXZ6aWQ1UG5JajBrVWtCN1N5Rnk4OUpEdDFTSzlhSjVMbnB6bWs5V3Y4b2o5Y0tFUzI1SlB4MFpoUjNteHVkbFhCa3MzcVlkbjNtYThFa0p2aGNUSkJWTW9ZcV81M0xPTjRzRV9XeFJZX3Z6X05TU3ZJZTB3MUlodUM4Ny1QaWdpMHdmd1NHMF9mdHNVNVdOd1FoQ01Ga2Q1RXZGUWIwQldzQWJEMldBX1hnYkwtQUZFdllZVlM1S01PcVJEdmlLNFhRWUN0RUE2aGc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

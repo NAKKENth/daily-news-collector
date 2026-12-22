@@ -1,5 +1,6 @@
 # ai / 2026-12-22 / 候補 51–100
 
+- [Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support](https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support) — 9to5Mac｜要確認｜2026-12-22T11:00:00+00:00 UTC｜feed_published
 - [Apple asks court to pause discovery in OpenAI’s countersuit](https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit) — 9to5Mac｜要確認｜2026-12-21T19:58:25+00:00 UTC｜feed_published
 - [Apple releases macOS Golden Gate 27.3.1, alongside updates to older macOS versions \[U\]](https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions) — 9to5Mac｜要確認｜2026-12-21T18:49:45+00:00 UTC｜feed_published
 - [Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie](https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie) — Ars Technica｜要確認｜2026-12-21T21:31:05+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Vibe coders take on Strava's $80 "Year in Sport" paywall](https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall) — Ars Technica｜要確認｜2026-12-21T21:44:38+00:00 UTC｜article_metadata
 - [Watch the Apple Music teaser video for Jay-Z’s Super Bowl Halftime Show](https://9to5mac.com/2026/12/22/watch-the-apple-music-teaser-video-for-jay-zs-super-bowl-halftime-show) — 9to5Mac｜要確認｜2026-12-22T14:14:17+00:00 UTC｜feed_published
 - [We may have spotted a cluster of the Universe's first stars](https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars) — Ars Technica｜要確認｜2026-12-21T16:54:31+00:00 UTC｜feed_published
-- [WhatsApp is testing a new way to alert you about incoming messages and calls](https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls) — 9to5Mac｜要確認｜2026-12-21T23:27:55+00:00 UTC｜feed_published

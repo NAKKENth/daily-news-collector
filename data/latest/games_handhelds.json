@@ -2462,10 +2462,11 @@
     }
   ],
   "health": {
-    "partial": 7,
-    "ok": 20,
-    "empty": 15,
-    "deferred": 1,
+    "deferred": 5,
+    "partial": 3,
+    "ok": 13,
+    "empty": 11,
+    "skipped": 11,
     "manual": 4
   }
 }

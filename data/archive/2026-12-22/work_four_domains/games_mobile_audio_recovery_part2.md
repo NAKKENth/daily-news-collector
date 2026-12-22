@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-22 JST | 2026-12-22T19:13:16+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-22 JST | 2026-12-22T21:04:40+00:00 | 候補のみ
 ## discovery (560)
 ### racing_games
 R0138 Pocket Gamer – Candy Crush Saga lets you celebrate Xbox's 25th anniversary with new Game On season – novinky | Steam | 12/19 19:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
