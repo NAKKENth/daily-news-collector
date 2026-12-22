@@ -330,7 +330,7 @@ def build_prepared(out, group, entries, state, context, *, recovery=False):
 
 
 def build_daily(out, group, entries, state, context):
-    if state.get('collector_version') == PREP_VERSION:
+    if state.get('collector_version') in (PREP_VERSION, '0.7.0'):
         return build_prepared(out, group, entries, state, context)
     day, generated = state['target_date_jst'], state['generated_at_utc']
     markdown, aliases = daily_rows(group, entries, generated, day, context)

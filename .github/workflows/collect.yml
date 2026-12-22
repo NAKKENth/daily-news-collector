@@ -9,8 +9,9 @@ on:
         type: choice
         options: [all, core, retry]
   schedule:
-    # UTC; JST 03:17 all, 05:27 core, 06:18 core-plus-retry.
+    # UTC; JST 01:17 search only, 03:17 all, 05:27 core, 06:18 core-plus-retry.
     - cron: '17 0,6,12 * * *'
+    - cron: '17 16 * * *'
     - cron: '17 18 * * *'
     - cron: '27 20 * * *'
     - cron: '18 21 * * *'
@@ -28,6 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
+          ref: main
           persist-credentials: true
       - uses: actions/setup-python@v6
         with:
@@ -47,7 +49,9 @@ jobs:
             # Freeze the target from the UTC cron slot, before runner queuing.
             target=$(python -c 'import os; from work_pickup import dispatch_time, scheduled_target; print(scheduled_target(dispatch_time(os.environ["GITHUB_RUN_ID"]), os.environ["SCHEDULE"]))')
             echo "Scheduled UTC: $SCHEDULE; target JST: $target"
-            if [ "$SCHEDULE" = '17 18 * * *' ]; then
+            if [ "$SCHEDULE" = '17 16 * * *' ]; then
+              python prefetch.py "$target"
+            elif [ "$SCHEDULE" = '17 18 * * *' ]; then
               python collector.py --date "$target" --scope all --search-budget 64 --enrich-limit 140
             elif [ "$SCHEDULE" = '18 21 * * *' ]; then
               python collector.py --date "$target" --scope core --search-budget 48
@@ -60,6 +64,14 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ "${{ github.event.schedule }}" = '17 16 * * *' ]; then
+            git add data/news.sqlite
+            if ! git diff --cached --quiet; then
+              git commit -m "Cache morning discovery batch"
+              git push
+            fi
+            exit 0
+          fi
           git add data
           if ! git diff --cached --quiet; then
             git commit -m "Collect news candidates $(date -u +'%Y-%m-%dT%H:%MZ')" \

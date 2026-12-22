@@ -182,11 +182,11 @@ def verify_snapshot(load, day, published):
             target[group] = rows
         # Optional in old archived snapshots; new snapshots must validate the
         # exact deterministic daily representation and every split digest.
-        if manifest.get('collector_version') in ('0.5', '0.5.1', PREP_VERSION) and 'daily' not in sections:
+        if manifest.get('collector_version') in ('0.5', '0.5.1', '0.7.0', PREP_VERSION) and 'daily' not in sections:
             raise ValueError('Missing daily candidate package')
         if 'daily' in sections:
             daily = sections['daily']
-            if manifest.get('collector_version') == PREP_VERSION:
+            if manifest.get('collector_version') in (PREP_VERSION, '0.7.0'):
                 expected, stats = prepared_rows(group, current[group], entry['generated_at_utc'], day_string, coverage)
                 if any(daily.get(key) != value for key, value in stats.items()):
                     raise ValueError('Prepared candidate package mismatch')
