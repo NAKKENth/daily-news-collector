@@ -600,7 +600,8 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
 
 def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=100,search_budget=48):
     global NEWS_BLOCKED, NEWS_RETRY_EPOCH, NEWS_LAST, NEWS_429_COUNT
-    from work_prepare import VERSION, noise_reason
+    from work_prepare import noise_reason
+    VERSION='0.7.0'
     ENRICH_BLOCKED_HOSTS.clear()
     cfg=json.loads((root/'sources.json').read_text(encoding='utf-8'));all_sources=cfg['sources']
     if target_date is None:target_date=(datetime.now(JST).date()-timedelta(days=1)).isoformat()
@@ -627,7 +628,11 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     prior_map={x['source_id']:x for x in prior}
     for h in health:
         if h['status']=='skipped' and h['source_id'] in prior_map:h['previous_status']=prior_map[h['source_id']].get('previous_status',prior_map[h['source_id']]['status'])
-    searched=search_pass(db,selected,health,results,retrieved_at,search_budget,rotation)
+    early=reused=0
+    if scoped=='all' and search_budget==64:
+        from prefetch import reuse
+        early,reused=reuse(db,target_date,datetime.fromisoformat(retrieved_at),selected,health,results)
+    searched=search_pass(db,selected,health,results,retrieved_at,search_budget-early,rotation)
     results=process_listings(db,results,health,retrieved_at)
     monitored,monitor_health=snapshot_pages(db,selected,retrieved_at)
     results.extend(monitored)
@@ -692,7 +697,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         counts[group]=write_report(group,target_date,gr,stat,report)
         audit[group]=dict(Counter(x['triage'] for x in gr))
     # Keep raw candidate database, publish short audit instead of full page content.
-    state={'schema_version':2,'collector_version':VERSION,'search_attempted':searched,'search_budget':search_budget,'search_deferred':sum(h.get('search_status','').startswith('deferred') for h in health),'pending_search_total':db.execute('SELECT count(*) FROM search_state WHERE pending=1').fetchone()[0],'google_retry_after_utc':datetime.fromtimestamp(NEWS_RETRY_EPOCH,UTC).isoformat() if NEWS_BLOCKED else None,'enrichment_errors':[{'url':x['url'],'error':x.get('enrichment_error','')} for x in enriched if x.get('enrichment')=='failed'],'generated_at_utc':retrieved_at,'target_date_jst':target_date,'scope':scoped,'catalog_sources':len(all_sources),'attempted_sources':len(selected),'status_counts':dict(Counter(x['status'] for x in health)),'new_unique_articles':added,'candidates_per_group':counts,'triage_counts':audit,'raw_target_rows':len(rows),'curated_rows':len(active),'enrichment_attempted':len(chosen),'enrichment_counts':dict(Counter(x.get('enrichment','unknown') for x in enriched+mapped)),'overall_status':'partial' if any(x['status'] in ('failed','partial','skipped','deferred') for x in health) or any(x['status']=='failed' for x in monitor_health) else 'sources_fetched_not_fact_checked','monitor_health':monitor_health,'source_health':sorted(health,key=lambda x:x['source_id'])}
+    state={'schema_version':2,'collector_version':VERSION,'search_attempted':searched,'early_attempted':early,'early_reused':reused,'total_search_attempted':early+searched,'search_budget':search_budget,'search_deferred':sum(h.get('search_status','').startswith('deferred') for h in health),'pending_search_total':db.execute('SELECT count(*) FROM search_state WHERE pending=1').fetchone()[0],'google_retry_after_utc':datetime.fromtimestamp(NEWS_RETRY_EPOCH,UTC).isoformat() if NEWS_BLOCKED else None,'enrichment_errors':[{'url':x['url'],'error':x.get('enrichment_error','')} for x in enriched if x.get('enrichment')=='failed'],'generated_at_utc':retrieved_at,'target_date_jst':target_date,'scope':scoped,'catalog_sources':len(all_sources),'attempted_sources':len(selected),'status_counts':dict(Counter(x['status'] for x in health)),'new_unique_articles':added,'candidates_per_group':counts,'triage_counts':audit,'raw_target_rows':len(rows),'curated_rows':len(active),'enrichment_attempted':len(chosen),'enrichment_counts':dict(Counter(x.get('enrichment','unknown') for x in enriched+mapped)),'overall_status':'partial' if any(x['status'] in ('failed','partial','skipped','deferred') for x in health) or any(x['status']=='failed' for x in monitor_health) else 'sources_fetched_not_fact_checked','monitor_health':monitor_health,'source_health':sorted(health,key=lambda x:x['source_id'])}
     cov=coverage(db,health,retrieved_at)
     dump(report/'coverage.json',cov)
     state['successful_route_24h']=cov['successful_route_24h']
