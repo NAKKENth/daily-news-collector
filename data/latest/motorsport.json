@@ -119,7 +119,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Chase Briscoe Archives NASCAR.com",
-      "published_utc": "2026-12-21T07:32:27+00:00",
+      "published_utc": "2026-12-21T01:32:27+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -132,7 +132,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T07:32:27+00:00",
+          "published_utc": "2026-12-21T01:32:27+00:00",
           "title": "Chase Briscoe Archives - NASCAR.com"
         }
       ]
@@ -145,7 +145,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "NASCAR Cup Series Chase Archives NASCAR.com",
-      "published_utc": "2026-12-21T00:33:19+00:00",
+      "published_utc": "2026-12-21T08:12:19+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -158,7 +158,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T00:33:19+00:00",
+          "published_utc": "2026-12-21T08:12:19+00:00",
           "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
         }
       ]
@@ -197,7 +197,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Racing Teams Archives NASCAR.com",
-      "published_utc": "2026-12-21T08:12:20+00:00",
+      "published_utc": "2026-12-21T02:12:20+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -210,7 +210,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T08:12:20+00:00",
+          "published_utc": "2026-12-21T02:12:20+00:00",
           "title": "Racing Teams Archives - NASCAR.com"
         }
       ]
@@ -379,7 +379,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Teams Archives NASCAR.com",
-      "published_utc": "2026-12-21T08:06:19+00:00",
+      "published_utc": "2026-12-21T02:06:19+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -392,7 +392,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T08:06:19+00:00",
+          "published_utc": "2026-12-21T02:06:19+00:00",
           "title": "Teams Archives - NASCAR.com"
         }
       ]
@@ -457,7 +457,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "nascar-competition Archives NASCAR.com",
-      "published_utc": "2026-12-21T06:43:21+00:00",
+      "published_utc": "2026-12-21T00:43:21+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -470,7 +470,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T06:43:21+00:00",
+          "published_utc": "2026-12-21T00:43:21+00:00",
           "title": "nascar-competition Archives - NASCAR.com"
         }
       ]
@@ -498,6 +498,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T04:56:37+00:00",
           "title": "Legacy Motor Club Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "38467996aa4667be18f267f9",
+      "topic": "F1",
+      "title": "Destination Belgium: An F1 fan’s guide - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUZDakt3d2FUUEduQ2NmenZqbXB0dDNYNmZ4MFV0ZGpnSFZEc1ZKVnhXQ3VEaUlxd3RSVWxQbHAxYjFWLUh6dVN2QklsM29mX1NZOEthWVE4NFRpTVp2alRRaHk4ZGFQcThTTFZtS2NPa2lJOHlSRlBLZkJIbGxHa2hLWGRwa0xENWNMYUJDTE45S3VJNVFkbFZjaXF6RDRkc2J3Qw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Destination Belgium: An F1 fan’s guide Formula 1",
+      "published_utc": "2026-12-21T06:53:37+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUZDakt3d2FUUEduQ2NmenZqbXB0dDNYNmZ4MFV0ZGpnSFZEc1ZKVnhXQ3VEaUlxd3RSVWxQbHAxYjFWLUh6dVN2QklsM29mX1NZOEthWVE4NFRpTVp2alRRaHk4ZGFQcThTTFZtS2NPa2lJOHlSRlBLZkJIbGxHa2hLWGRwa0xENWNMYUJDTE45S3VJNVFkbFZjaXF6RDRkc2J3Qw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T06:53:37+00:00",
+          "title": "Destination Belgium: An F1 fan’s guide - Formula 1"
         }
       ]
     },
@@ -1612,8 +1638,8 @@
           "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-ir"
     },
     {
       "id": "9e91e287fd426bf40377d386",
@@ -3644,8 +3670,8 @@
           "title": "IMSA Set for First-Ever Rookie Test at Road Atlanta"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/iwsc/imsa-set-for-first-ever-rookie-test-at-road-atlanta"
     },
     {
       "id": "09b35579a1058ed6d3d5d1b6",
@@ -4416,8 +4442,8 @@
           "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "937827ec52ad27da1b105970",
@@ -4532,8 +4558,8 @@
           "title": "Aston Martin reveals contender for Alonso’s Dakar Rally return"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/dakar/news/aston-martin-reveals-contender-for-fernando-alonsos-dakar-rally-return/10884205"
     },
     {
       "id": "9263aa02049ab363c705d7db",
@@ -7276,7 +7302,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Dodge Archives NASCAR.com",
-      "published_utc": "2026-12-21T08:10:20+00:00",
+      "published_utc": "2026-12-21T02:10:20+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7289,7 +7315,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T08:10:20+00:00",
+          "published_utc": "2026-12-21T02:10:20+00:00",
           "title": "Dodge Archives - NASCAR.com"
         }
       ]
@@ -7964,7 +7990,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Elektro-3er demütigt Rennwagen im Sprintduell: BMW M3 vs. GT4 EVO Auto Motor und Sport",
-      "published_utc": "2026-12-21T11:01:41+00:00",
+      "published_utc": "2026-12-21T10:00:14+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7977,7 +8003,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T11:01:41+00:00",
+          "published_utc": "2026-12-21T10:00:14+00:00",
           "title": "Elektro-3er demütigt Rennwagen im Sprintduell: BMW M3 vs. GT4 EVO - Auto Motor und Sport"
         }
       ]
@@ -8042,7 +8068,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Drei Milliarden Euro für eine neue Halle: Welche Jobs plant Tesla in Grünheide? Auto Motor und Sport",
-      "published_utc": "2026-12-21T11:40:14+00:00",
+      "published_utc": "2026-12-21T06:41:08+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8055,7 +8081,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T11:40:14+00:00",
+          "published_utc": "2026-12-21T06:41:08+00:00",
           "title": "Drei Milliarden Euro für eine neue Halle: Welche Jobs plant Tesla in Grünheide? - Auto Motor und Sport"
         }
       ]
@@ -8068,7 +8094,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Ladebegrenzung: Jaguar I-Pace soll bis zu 40 km Reichweite verlieren Auto Motor und Sport",
-      "published_utc": "2026-12-21T04:52:40+00:00",
+      "published_utc": "2026-12-21T14:30:56+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8081,7 +8107,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T04:52:40+00:00",
+          "published_utc": "2026-12-21T14:30:56+00:00",
           "title": "Ladebegrenzung: Jaguar I-Pace soll bis zu 40 km Reichweite verlieren - Auto Motor und Sport"
         }
       ]
@@ -8094,7 +8120,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Kommentar: Nur 2 Crashtest-Sterne für den Twingo! Geht’s noch, Euro NCAP? Auto Motor und Sport",
-      "published_utc": "2026-12-21T12:45:45+00:00",
+      "published_utc": "2026-12-21T09:45:55+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8107,7 +8133,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T12:45:45+00:00",
+          "published_utc": "2026-12-21T09:45:55+00:00",
           "title": "Kommentar: Nur 2 Crashtest-Sterne für den Twingo! Geht’s noch, Euro NCAP? - Auto Motor und Sport"
         }
       ]
@@ -8919,6 +8945,58 @@
       ]
     },
     {
+      "id": "f21c6180164035b1bb4f79da",
+      "topic": "IndyCar",
+      "title": "Rinus VeeKay Returns to Hollinger Motorsport in 2027 - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zMVFOUVphYVR4cWpNMXhvUFFsdjk3NjJSTnFyU0hkdWFGUXBsVER5eHhteC14bGc5dlo5Z1dsaUZjcmJNX194VUhqSFBscW95NWdBaGoyWEtvbENOdkVtSHUtOGdtNjNIRnc?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Rinus VeeKay Returns to Hollinger Motorsport in 2027 INDYCAR.com",
+      "published_utc": "2026-12-21T03:19:03+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zMVFOUVphYVR4cWpNMXhvUFFsdjk3NjJSTnFyU0hkdWFGUXBsVER5eHhteC14bGc5dlo5Z1dsaUZjcmJNX194VUhqSFBscW95NWdBaGoyWEtvbENOdkVtSHUtOGdtNjNIRnc?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T03:19:03+00:00",
+          "title": "Rinus VeeKay Returns to Hollinger Motorsport in 2027 - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "72d885e98cbbe38e64c7a15e",
+      "topic": "IndyCar",
+      "title": "What Julian Robertson's Retirement Means for Alex Palou - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQVhJWDRsMVItWjdHaUF1X0xIdFl0YnltUjhtU2kzMUxVa2pmUGpvbzh2Vy1QbmZtR2FYaHF0cUNFZmFyYzVnd3IzUU56czdMdUZQb2gwSkc1QmlzWVFiczVCSlZoZEha?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "What Julian Robertson's Retirement Means for Alex Palou INDYCAR.com",
+      "published_utc": "2026-12-21T05:28:51+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nQVhJWDRsMVItWjdHaUF1X0xIdFl0YnltUjhtU2kzMUxVa2pmUGpvbzh2Vy1QbmZtR2FYaHF0cUNFZmFyYzVnd3IzUU56czdMdUZQb2gwSkc1QmlzWVFiczVCSlZoZEha?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T05:28:51+00:00",
+          "title": "What Julian Robertson's Retirement Means for Alex Palou - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "0bb82c1f9337f666969f36f8",
       "topic": "F1",
       "title": "F1 Mens Bags, F1 Backpacks - F1 Store",
@@ -9420,7 +9498,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "Mercedes to begin phasing in new bodywork in performance push Formula 1",
-      "published_utc": "2026-12-20T20:43:39+00:00",
+      "published_utc": "2026-12-20T20:43:40+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9433,7 +9511,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T20:43:39+00:00",
+          "published_utc": "2026-12-20T20:43:40+00:00",
           "title": "Mercedes to begin phasing in new bodywork in performance push - Formula 1"
         }
       ]
@@ -9645,14 +9723,145 @@
           "title": "Errasti A. - eWRC-results.com"
         }
       ]
+    },
+    {
+      "id": "e68deee8a41ae39bc3d6e7d6",
+      "topic": "F1",
+      "title": "Gifting Season - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWm5wamVJUER1TU9WQ2J4S1M0TlJLdUJPOU12WXBxYmI4cDhkNFUzcHU4Wk5GUWhkRS04akdxRkY4WGZtTkFzdHNaVGNoMUVOS0gzOVNiTTRYVkpXeE0yaWVYQ1pJelN1d09IYmNTWDBwTW96a0lyTnFQczdUWlkxeDB6RkNqZTNvTGZiRDNQOVJPVWpsWEpUc19oclB3Mi1NSmtBZEdlMk0zNHl5bjVaNzF1ak52Z1M1Znh1RVlEMWFjV1p0Z1ZEanBXX01XOVhYOVE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Gifting Season F1 Store",
+      "published_utc": "2026-12-21T03:43:09+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWm5wamVJUER1TU9WQ2J4S1M0TlJLdUJPOU12WXBxYmI4cDhkNFUzcHU4Wk5GUWhkRS04akdxRkY4WGZtTkFzdHNaVGNoMUVOS0gzOVNiTTRYVkpXeE0yaWVYQ1pJelN1d09IYmNTWDBwTW96a0lyTnFQczdUWlkxeDB6RkNqZTNvTGZiRDNQOVJPVWpsWEpUc19oclB3Mi1NSmtBZEdlMk0zNHl5bjVaNzF1ak52Z1M1Znh1RVlEMWFjV1p0Z1ZEanBXX01XOVhYOVE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T03:43:09+00:00",
+          "title": "Gifting Season - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "cac1c0e4a016982b32a86158",
+      "topic": "F1",
+      "title": "Hulkenberg and Grosjean lead the way on day three - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQTNkQ2taajF3Y25NSmFGTmZkcGlvOXNfVFk0dUhiNG1qQVhTaHZZaFVadl96dkZMTzBQWWdrYzYxRDNlekhLeTc5aWlUb0xCbWNpeUJIWUdwQjY1b05wWk1HM1F6TTFDNERDeTQxYWRIalRJQVNwTzV3UnBFaXkyb09Xb1VJRlBZeW9jRXJxLXVTbUFlb1YwemZzU1U5dkZPVVhaV1ZSR1JiNl9ZU0V3N0hpYU9iX0NNclNtQlY4MnFaQTQ0R3lpX3M3bTlKbGIyd2xYT0RBRVlzVzA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Hulkenberg and Grosjean lead the way on day three Formula 1",
+      "published_utc": "2026-12-21T13:58:57+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQTNkQ2taajF3Y25NSmFGTmZkcGlvOXNfVFk0dUhiNG1qQVhTaHZZaFVadl96dkZMTzBQWWdrYzYxRDNlekhLeTc5aWlUb0xCbWNpeUJIWUdwQjY1b05wWk1HM1F6TTFDNERDeTQxYWRIalRJQVNwTzV3UnBFaXkyb09Xb1VJRlBZeW9jRXJxLXVTbUFlb1YwemZzU1U5dkZPVVhaV1ZSR1JiNl9ZU0V3N0hpYU9iX0NNclNtQlY4MnFaQTQ0R3lpX3M3bTlKbGIyd2xYT0RBRVlzVzA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T13:58:57+00:00",
+          "title": "Hulkenberg and Grosjean lead the way on day three - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "e4a26267ba8f4388fc1719b7",
+      "topic": "F1",
+      "title": "Schumacher 'is one of the founding fathers’ of Mercedes success – Wolff | Formula 1® - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRG16cE1MV1pTNjNIQlB4Tkc0TXNZb2hDNXFPYmlkV1ZfSGl4QWVNMjJGZlRBelcxVDJNYlNZSjlyOVU1ekFyZHBFeldTM1Vkend5akktSDAwdGhDTDgyb3hRSWM2TjhOTU1vOExGTWhXSU13R2VxQUgzNi1ZeHFFMklqR0hpVHFLSXVFS2twOTc4TF9ycDRZdC1QT3ZqeEhRVlZaeTAyU1hfNFZXM3gxakNRck5Sc0dCek5UZllwZFFFcFpkVEttV3pUMjFTS3dqRGpPVjZOYVBMSFJRZU54c3NjdnlqeTYtOEZ5VGgtTDNjNGx6a2FPbGN3a19tb2M?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Schumacher 'is one of the founding fathers’ of Mercedes success – Wolff | Formula 1® Formula 1",
+      "published_utc": "2026-12-20T18:08:54+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRG16cE1MV1pTNjNIQlB4Tkc0TXNZb2hDNXFPYmlkV1ZfSGl4QWVNMjJGZlRBelcxVDJNYlNZSjlyOVU1ekFyZHBFeldTM1Vkend5akktSDAwdGhDTDgyb3hRSWM2TjhOTU1vOExGTWhXSU13R2VxQUgzNi1ZeHFFMklqR0hpVHFLSXVFS2twOTc4TF9ycDRZdC1QT3ZqeEhRVlZaeTAyU1hfNFZXM3gxakNRck5Sc0dCek5UZllwZFFFcFpkVEttV3pUMjFTS3dqRGpPVjZOYVBMSFJRZU54c3NjdnlqeTYtOEZ5VGgtTDNjNGx6a2FPbGN3a19tb2M?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T18:08:54+00:00",
+          "title": "Schumacher 'is one of the founding fathers’ of Mercedes success – Wolff | Formula 1® - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "f60f559922ff6c827b51f416",
+      "topic": "other_motorsport",
+      "title": "グランプリのうわさ話：アストンマーティン、防衛関連企業とのスポンサー契約をわずか1カ月余りで解除 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NT0V5ckJXSjAzdWxWS3VwcGllUkVVakllNUhVejR1YXNVSjZqMlo2VThxbFJub1dpWHVnc1BTTHphbDZrb1k0?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "グランプリのうわさ話：アストンマーティン、防衛関連企業とのスポンサー契約をわずか1カ月余りで解除 autosport web",
+      "published_utc": "2026-12-21T10:56:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1NT0V5ckJXSjAzdWxWS3VwcGllUkVVakllNUhVejR1YXNVSjZqMlo2VThxbFJub1dpWHVnc1BTTHphbDZrb1k0?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T10:56:00+00:00",
+          "title": "グランプリのうわさ話：アストンマーティン、防衛関連企業とのスポンサー契約をわずか1カ月余りで解除 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "635afb6e9cab83b6462e9890",
+      "topic": "other_motorsport",
+      "title": "王者アントネッリが地元エミリア・ロマーニャに凱旋。イモラのデモランに2万人の観客が詰めかける - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1uMVQwRXZlSm8zZTJqLWFKYURMa3ZZMGh1ck9DOWRhOE5GdFdqQ0EtYU5kMUdMbzgtaWxDYW5DWmtnOU05Rkg0?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "王者アントネッリが地元エミリア・ロマーニャに凱旋。イモラのデモランに2万人の観客が詰めかける autosport web",
+      "published_utc": "2026-12-21T09:11:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1uMVQwRXZlSm8zZTJqLWFKYURMa3ZZMGh1ck9DOWRhOE5GdFdqQ0EtYU5kMUdMbzgtaWxDYW5DWmtnOU05Rkg0?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T09:11:00+00:00",
+          "title": "王者アントネッリが地元エミリア・ロマーニャに凱旋。イモラのデモランに2万人の観客が詰めかける - autosport web"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
     "ok": 14,
-    "partial": 9,
-    "deferred": 1,
-    "empty": 2,
+    "partial": 7,
+    "failed": 1,
+    "deferred": 3,
+    "empty": 1,
     "skipped": 7
   }
 }

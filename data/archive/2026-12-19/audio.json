@@ -1154,6 +1154,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e252e3234dd1",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaERxazdnU09Bdzlxb3dtU2lsaUtFcUVRQVdISms3eUxJNUFRUS1SNk5ZUkxXblN1cjlkTHY5T3RUaGdhcXNOQ0V1SHUwRlljUHAydTBKUWs3aTlLUTJPZGhzcEVpWWhGNU1Qa2lfNGh2UVV6Yzk4azVwTXZCSlhRZ3JpTDlzUmZ5RGNGQngtbHJHN3FXcFc1U0FqWjktZnE0YXZRRHRCVGVUS01LaHZBOXN2ODI?oc=5",
@@ -2867,6 +2868,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T06:16:02+00:00",
           "title": "Resolving the issue of sound cutting out while using an OTG-based portable DAC/amp dongle - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "00ee66d83bcabaa66bbf0517",
+      "topic": "portable_dac",
+      "title": "List of vinyl record pressing plants - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONE1HMUkwME94U0tpVHFXbFNETUZ6QlJPSGtjbXV2RVpTWk5ONE9Vb0NsdUt3MTZkMGZCMG1hWUQ0WXQ0elZwdG9BWFI1cTc5M1U2dThINVV3d2VOX29GUW5sVGVUQlFDOURxbHFDQlViSmRVd0NEUjhSWmQyaTViVG04My1wazU1UDNGRmhSRERRT3ljMDBfQWx6QU44QzFjbjVURw?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "List of vinyl record pressing plants Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-19T02:30:13+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e252e3234dd1",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONE1HMUkwME94U0tpVHFXbFNETUZ6QlJPSGtjbXV2RVpTWk5ONE9Vb0NsdUt3MTZkMGZCMG1hWUQ0WXQ0elZwdG9BWFI1cTc5M1U2dThINVV3d2VOX29GUW5sVGVUQlFDOURxbHFDQlViSmRVd0NEUjhSWmQyaTViVG04My1wazU1UDNGRmhSRERRT3ljMDBfQWx6QU44QzFjbjVURw?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T02:30:13+00:00",
+          "title": "List of vinyl record pressing plants - Audio Science Review (ASR) Forum"
         }
       ]
     }

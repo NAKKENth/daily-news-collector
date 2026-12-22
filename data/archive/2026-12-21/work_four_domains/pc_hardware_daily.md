@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-21 JST | v0.6.0 事前整理済み候補
-生成 2026-12-22T01:21:40+00:00 / 元候補 184件 / 確認単位 183件 / 監査退避 1件
+生成 2026-12-22T07:26:19+00:00 / 元候補 184件 / 確認単位 183件 / 監査退避 1件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
@@ -111,7 +111,7 @@ C0044 RAID対応の4ベイHDDケースがAmazonで6,603円引きに | PC Watch |
 C0087 Receitas de CD disparam 58,6% em 2026 e impulsionam regresso do formato físico | TugaTech | VideoCardz | 12/21 18:13 feed_published | https://tugatech.com.pt/t96217-receitas-de-cd-disparam-586-em-2026-e-impulsionam-regresso-do-formato-fisico
 C0032 Samsung pode lançar óculos Android XR com ecrã a cores em outubro de 2027 | TugaTech | VideoCardz | 12/21 04:13 feed_published | https://tugatech.com.pt/t96212-samsung-pode-lancar-oculos-android-xr-com-ecra-a-cores-em-outubro-de-2027
 C0079 South Carolina county approves three new AI data centers despite its own ban | Tom’s Hardware | 12/21 20:45 feed_published | https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects
-C0063 Souveränität: Telekom plant KI-Gigafabrik in Bayern | ComputerBase | 12/21 21:35 feed_published | https://www.computerbase.de/news/wirtschaft/souveraenitaet-telekom-plant-ki-gigafabrik-in-bayern.100936
+C0063 Souveränität: Telekom plant KI-Gigafabrik in Bayern | ComputerBase | 12/21 21:35 article_metadata | https://www.computerbase.de/news/wirtschaft/souveraenitaet-telekom-plant-ki-gigafabrik-in-bayern.100936
 C0047 Steam Players Spent Most of 2026 Playing Games From Years Ago | TechPowerUp | 12/21 08:58 feed_published | https://www.techpowerup.com/355992/steam-players-spent-most-of-2026-playing-games-from-years-ago
 C0018 Stuttometer Ranks the Likely Causes of Your Game’s Stutter, but Bin Any Report From an Older Version | Hardware Busters | 12/21 01:08 article_metadata | https://hwbusters.com/news/stuttometer-ranks-the-likely-causes-of-your-games-stutter-but-bin-any-report-from-an-older-version
 C0067 Tensordyne im Profil: Warum KI-Chips neben Mathematik auch Vitamin B brauchen | ComputerBase | 12/21 17:30 article_metadata | https://www.computerbase.de/artikel/prozessoren/tensordyne-profil-ki-hardware-chips-mathematik.100776
