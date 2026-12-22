@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "1aa098b937169650ba239d84",
-      "topic": "F1",
-      "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-19T05:38:51+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T05:38:51+00:00",
-          "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "ad73841af6cde0cec3ff8690",
       "topic": "NASCAR",
       "title": "Nathan Solomon - NASCAR.com",
@@ -7934,6 +7908,32 @@
       ]
     },
     {
+      "id": "8269c3c1b84022594f0c7add",
+      "topic": "F1",
+      "title": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GalBfZllEQlA0aTBYbV9HcXA3VU9uemZQYi1xTnV1RVFPdFpKVzF2dVdwMFh5T0lzamVsTF9YMURack1XeG56Z1ZVNlpMSEdxT0tEYTFDelRpNFhha1d1VjBKRGVGZnNBR1BYaWl1M3FaLU1LQW1JUElxcXhmazg?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli PlanetF1",
+      "published_utc": "2026-12-19T06:05:45+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GalBfZllEQlA0aTBYbV9HcXA3VU9uemZQYi1xTnV1RVFPdFpKVzF2dVdwMFh5T0lzamVsTF9YMURack1XeG56Z1ZVNlpMSEdxT0tEYTFDelRpNFhha1d1VjBKRGVGZnNBR1BYaWl1M3FaLU1LQW1JUElxcXhmazg?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T06:05:45+00:00",
+          "title": "Toto Wolff hits out at ‘absurd’ abuse in ‘harsh reminder’ for Kimi Antonelli - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "b8d5ffbfa2163708e180e68a",
       "topic": "F1",
       "title": "Lewis Hamilton 2008 title faces fresh Felipe Massa court challenge - PlanetF1",
@@ -12074,6 +12074,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T10:30:58+00:00",
           "title": "EXPLAINED: Your key questions answered as Madrid joins the F1 calendar from 2026 - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "3649f7bc4c45a819b9ce6e9d",
+      "topic": "F1",
+      "title": "Wehrlein: Sauber set for Budapest boost - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnNyVzN5dVBRV2pJT25WZUlxaGNVZjAwV080RWpmdVVFTTV1WUlncjBERUxEZy1ndU04QW9MTWhGYTVZeDNSRF9DRlRVZzlmTXRHUjZpU0ROZjdPX0xPTGFBeTA5d25ldDhuRm1RV3l3TXRRTmNaVDVuei1meEx5NWpzQVViQThhLXdGTXVFU0ktOVM3amxlX1ZyNnRnTU1EemI4SWx1UjdzOFE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Wehrlein: Sauber set for Budapest boost Formula 1",
+      "published_utc": "2026-12-18T21:38:55+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnNyVzN5dVBRV2pJT25WZUlxaGNVZjAwV080RWpmdVVFTTV1WUlncjBERUxEZy1ndU04QW9MTWhGYTVZeDNSRF9DRlRVZzlmTXRHUjZpU0ROZjdPX0xPTGFBeTA5d25ldDhuRm1RV3l3TXRRTmNaVDVuei1meEx5NWpzQVViQThhLXdGTXVFU0ktOVM3amxlX1ZyNnRnTU1EemI4SWx1UjdzOFE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T21:38:55+00:00",
+          "title": "Wehrlein: Sauber set for Budapest boost - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "bba77a118f6d8b12a744a4b3",
+      "topic": "F1",
+      "title": "‘Emotions have been sky high’ – Kimi on title triumph | F1 Beyond The Grid - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTBNWWJkNlhuUDBtaFM3NFJKNnpUbXFLck03VWFSYUpKRW05dG1La3FUZW9IenRGU0lZWUtIZzg3Z29lc3NYaElnSkhYUXdTa3FXSTA5Njl3Z0ZPMGFzZ3ozS3RaVEpoNWNiOGwxRk1LUUxSb0hvOGlvOF9IenhjRmhyWVBYdWI5Z1hVa1RLUGdUcjRicE5uSllZY1k4U2tocklkdkRORHRaV21XeXhzNF90V0p5dnYtUkg1QWt3aw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "‘Emotions have been sky high’ – Kimi on title triumph | F1 Beyond The Grid Formula 1",
+      "published_utc": "2026-12-18T16:22:00+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTBNWWJkNlhuUDBtaFM3NFJKNnpUbXFLck03VWFSYUpKRW05dG1La3FUZW9IenRGU0lZWUtIZzg3Z29lc3NYaElnSkhYUXdTa3FXSTA5Njl3Z0ZPMGFzZ3ozS3RaVEpoNWNiOGwxRk1LUUxSb0hvOGlvOF9IenhjRmhyWVBYdWI5Z1hVa1RLUGdUcjRicE5uSllZY1k4U2tocklkdkRORHRaV21XeXhzNF90V0p5dnYtUkg1QWt3aw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-18T16:22:00+00:00",
+          "title": "‘Emotions have been sky high’ – Kimi on title triumph | F1 Beyond The Grid - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "3049117df53be31f390381f5",
+      "topic": "F1",
+      "title": "Cadillac Tommy Hilfiger Replica Special Edition Silverstone GP Polo - Unisex - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQeEs2d1U2YWlKelc1Rjk5WG13VGs5OERjZ0Q0ZGw5RG5PWHY5UHZhMy1wYWJ4RmlmRjdWa3ZPYThuVW5wbWVSMkNRZjZFV2NSeUIwYWNxZWpzVjQ3Vk5Ra01kR0VCM3FRRDhkZEd5SGIzc0FUQ2FyaS1ybzJDQUlRMFpBbFpnWklUY0RCMmYyN084WXloTG1Ga1Z5Q2NxMlZzeHpEUUM3TjZzQXlJdk5HWndPRXlXc1dTMlNCc0VFck0xbkRRdFRSSG9TWlE2Q0p3ZXlfd0xIbDNLQU54X2wxXzJqNjM0WnRtaXlYY0k4cG9DSmc1d0hPUTN1Q1B3VU5lYzZ3ZV8yOXdGaWNGYVhZOWxBdFdkdS1DdE1ONU5PTzNISS0xcFYtMF9sLXVuUGU4R2lLbC1XcHR5NW5nVE41c243ZFVhTXBM?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Cadillac Tommy Hilfiger Replica Special Edition Silverstone GP Polo - Unisex F1 Store",
+      "published_utc": "2026-12-19T06:30:13+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQeEs2d1U2YWlKelc1Rjk5WG13VGs5OERjZ0Q0ZGw5RG5PWHY5UHZhMy1wYWJ4RmlmRjdWa3ZPYThuVW5wbWVSMkNRZjZFV2NSeUIwYWNxZWpzVjQ3Vk5Ra01kR0VCM3FRRDhkZEd5SGIzc0FUQ2FyaS1ybzJDQUlRMFpBbFpnWklUY0RCMmYyN084WXloTG1Ga1Z5Q2NxMlZzeHpEUUM3TjZzQXlJdk5HWndPRXlXc1dTMlNCc0VFck0xbkRRdFRSSG9TWlE2Q0p3ZXlfd0xIbDNLQU54X2wxXzJqNjM0WnRtaXlYY0k4cG9DSmc1d0hPUTN1Q1B3VU5lYzZ3ZV8yOXdGaWNGYVhZOWxBdFdkdS1DdE1ONU5PTzNISS0xcFYtMF9sLXVuUGU4R2lLbC1XcHR5NW5nVE41c243ZFVhTXBM?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T06:30:13+00:00",
+          "title": "Cadillac Tommy Hilfiger Replica Special Edition Silverstone GP Polo - Unisex - F1 Store"
         }
       ]
     }

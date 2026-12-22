@@ -1,6 +1,7 @@
-# pc_hardware_recovery | 2026-12-21 JST | 2026-12-22T07:26:19+00:00 | 候補のみ
-## discovery (432)
+# pc_hardware_recovery | 2026-12-21 JST | 2026-12-22T13:16:49+00:00 | 候補のみ
+## discovery (433)
 ### pc_technology
+R0232 Spotify - Music and Podcasts - Free download and install on Windows | Microsoft Store | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0193 SQL Management Studio index Include tab crashes on DropShadowEffect access | Microsoft | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0239 Staff Silicon Design Engineer in Penang, Malaysia | Advanced Micro Devices, Inc | AMD | 12/17 09:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0264 Staff Supply Chain Specialist in Austin, Texas | Advanced Micro Devices, Inc | AMD | 12/17 18:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17

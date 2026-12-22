@@ -1,9 +1,11 @@
-# handhelds / 2026-12-21 / 候補 1–23
+# handhelds / 2026-12-21 / 候補 1–25
 
 - [ANBERNIC RG DDS V1.6.27: Performance & Fixes](https://anbernic.com/blogs/news/rg-dds-v1-6-27-system-update) — ANBERNIC｜優先｜2026-12-21T05:56:02+00:00 UTC｜article_metadata
 - [Merged PR #3782: kwin: fix focus, keyboard icons and Drastic layout](https://github.com/ROCKNIX/distribution/pull/3782) — ROCKNIX merged PR｜優先｜2026-12-21T09:12:37+00:00 UTC｜github_event
 - [Merged PR #3783: azahar-sa: let InputPlumber devices use their IMUs](https://github.com/ROCKNIX/distribution/pull/3783) — ROCKNIX merged PR｜優先｜2026-12-21T09:14:04+00:00 UTC｜github_event
 - [“アドバンス”な見た目にAndroidを搭載した3.5インチ携帯ゲーム機「KONKR POCKET ADVANCE」に新色、22日発売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166301.html) — AKIBA PC Hotline｜優先｜2026-12-21T04:05:00+00:00 UTC｜article_metadata
+- [ONEXPLAYER Custom Parts & Pricing Update](https://onexplayerstore.com/collections/all/products/onexplayer-custom-parts-pricing-update) — OneXPlayer｜優先｜日時不明 UTC｜unknown｜同一話題候補 5ef7cd42d469
+- [ONEXPLAYER Custom Parts & Pricing Update](https://onexplayerstore.com/products/onexplayer-custom-parts-pricing-update) — OneXPlayer｜優先｜日時不明 UTC｜unknown｜同一話題候補 5ef7cd42d469
 - [2026 Was Crazy, Here Are Three Things I Want From Handhelds in 2027](https://retrohandhelds.gg/2026-was-crazy-here-are-three-things-i-want-from-handhelds-in-2027) — Retro Handhelds｜要確認｜2026-12-20T22:23:02+00:00 UTC｜article_metadata
 - [Merged PR #3775: iwd: move ath11k quirks to an SM7675-specific main.conf](https://github.com/ROCKNIX/distribution/pull/3775) — ROCKNIX merged PR｜要確認｜2026-12-20T20:09:00+00:00 UTC｜github_event
 - [Merged PR #3776: RK3399: switch u-boot to github mirror](https://github.com/ROCKNIX/distribution/pull/3776) — ROCKNIX merged PR｜要確認｜2026-12-20T20:57:14+00:00 UTC｜github_event

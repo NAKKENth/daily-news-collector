@@ -261,6 +261,24 @@
     "reason": "通常セール・販促・中古"
   },
   {
+    "id": "6c6a19166e07c4a9f1c66639",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes — two of three RX 9000 deals sold out, leaving a $929 RX 9070 XT OC",
+    "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "5b9dcbac4b7f800b55e6926a",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Score 32GB of DDR5 for $294 in this 9800X3D barebones bundle, $145 cheaper than buying it separately — Newegg deal saves $205 and comes with an Asus X870E motherboard and a free $85 MSI AIO cooler",
+    "url": "https://www.tomshardware.com/pc-components/score-32gb-of-ddr5-for-usd294-in-this-9800x3d-barebones-bundle-usd145-cheaper-than-buying-it-separately-newegg-deal-saves-usd205-and-comes-with-an-asus-x870e-motherboard-and-a-free-usd85-msi-aio-cooler",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
     "id": "c4cac5d150680842852b4a4b",
     "group": "pc_ai",
     "topic": "pc",
@@ -718,5 +736,23 @@
     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYmZBM2JTdHQwQThzZFZBeDVPZ3Mxb1ROdnBqMnNGamVIWmpodE5fMkFZTWhfdDFDNTFLVl9PTjEyRnJSN0VkN1d1UnJwU1JLR2Z5NDhYT044T2htNEZsVzdvOHItVjlJRVpRazRvZFE0N1pWcWNKV0NkWkdSeXBGeUNwakFuNjNVNjUyT2p1enFCS051VWNtQktqMEpzRVM1THFWdlIzOTcwNWc0TDcwRTkxVkR2UW1PQ3ljUGRCVzFwRnFISFZaUXlFa1BGOUNCZE5GelZ2MmpHdGJfSHh3alpzbGVzOTEwZTNzTUlvUHk3NVRaakZrY0hjSTc5Zzd3SWMyNHVNamtDR1R6Zm14OWxYX1V5SEg5SHJ0WQ?oc=5",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "e8efa12dc5e737ae2f7258a9",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: [SOLD] Zu Audio DWX Superfly bookshelf speakers (pair) in Cherry - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUxRMjl1d1ZKN1N5aHZTWk1BN3BwYTF1eGVQc0YzeXQ5X1BDMHdmVXN1OW9SbHg0VjBGclRHeEs2Yzh6SVdyTVdPZmlmYnVvalRrT1FNT05YZEV2b0RsdzNTWnJPSjkyNm5jV3JjbFRxNHNicnFnbVlhRVduOUh5b0hvbmMzMmx4RzROdmxubC1xSjVHb2ItVC16M1BhQnZURFcyMzRMMA?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "c2ff37766abb847f8dfa052d",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "- Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQOTU1bW9KNUd5dWRCc08waWs3endLVnQzd2Zjd2pIUXM0U2NueXBFY2RnUzNFd3JOVGU4bERtUUxiSHJvdFdidUh0alhZbUp4UGNlQlNZc2ZlTGVBdUp6U2ItNjlvR1JQQTRfc3h0QS1BM0daM3VzbGV5ZW15bk5UcVlGWk5uakRoZWtaR2l1SXFBZEJlQlMwNE9yQW1oLVRiVUY3Tkg4cG80ZVY4QlNTeTR6RUh1Rm5WV1l6akNhVGcyeHo1anJPTUxMdy16dnZPQWY0eUtaSDFoZ0RXTjJxUEt2X1I3MmtwYTRNZnVDZ0NYcTFEUWx0XzBheE5HMGVSWXJpblJob1ZreWh0X2JsWFpqbnBaRUx2SXVGUDVyYXl1RVdSRHZNVjlmUXp1bXF1S1dtQ1lkQjJVbUgtbHBadFBn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

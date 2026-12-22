@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-21 JST | 見逃し回収
-生成 2026-12-22T07:26:19+00:00 / 候補 448件
+生成 2026-12-22T13:16:49+00:00 / 候補 449件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -32,7 +32,7 @@ R0184 Upcoming Geekom A10 Ultra Mini PC Reportedly Packs AMD 500-Series APU and 
 ### pc_technology
 R0365 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/15 14:34 feed_published | https://www.nichepcgamer.com/archives/post-134081.html | 元の日付 2026-12-15
 
-## discovery (432)
+## discovery (433)
 ### processors
 R0446 How Much More Expensive Can GPUs Get? | Steam | 12/14 19:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 R0445 TechSpot - How Much More Expensive Can GPUs Get? | Steam | 12/14 19:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
@@ -76,8 +76,10 @@ R0282 Hosted agents in Foundry Agent Service - Microsoft Foundry | Microsoft Lea
 R0228 Wafer Process/ Product Engineer in Hsinchu, Taiwan | Advanced Micro Devices, Inc | AMD | 12/17 10:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0175 RE: RoHS Certification Micron Technology, Inc. certifies that our Pb-free die/wafer and component level products meet the requir | Micron | 12/18 11:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0063 GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice | Microsoft Community Hub | 12/19 06:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+### ai_hardware
+R0447 Sony NW-WM1ZM3 – Japanese Uncapped Ver with TPU case | Head-Fi.org | 12/20 11:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 ### windows
-R0447 DSP ASIO Bridge - open-source VST3 & auto-rate ASIO bridge for Windows 11 | Audio Science Review (ASR) Forum | 12/15 14:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
+R0448 DSP ASIO Bridge - open-source VST3 & auto-rate ASIO bridge for Windows 11 | Audio Science Review (ASR) Forum | 12/15 14:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 R0277 Windows 11 Insider Beta Preview Build 26320.10269 | Microsoft Learn | 12/16 06:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
 R0201 How to split a video into two parts in Windows 10? | Microsoft Community Hub | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0255 Need to log into windows 11 account | Microsoft Learn | 12/17 08:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
@@ -86,7 +88,7 @@ R0141 Vivado 2026.2 blocked by Windows 11 Smart App Control – Error 0xc0e90002
 R0082 Windows 11 Pro OEM license error 0xC004C060. Need technical support. | Microsoft Learn | 12/19 04:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 R0003 Error code 0xc06d007f when installing windows 11 | Microsoft Learn | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 ### displays
-R0448 Sennheiser IE 900 – Audiophile In-Ear Monitors | eu.sennheiser-hearing.com | 12/14 19:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
+R0449 Sennheiser IE 900 – Audiophile In-Ear Monitors | eu.sennheiser-hearing.com | 12/14 19:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-14
 ### pc_peripherals
 R0344 Use artifacts with a keyboard or screen reader | Claude Help Center | 12/15 09:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-15
 ### pc_technology
@@ -301,4 +303,3 @@ R0270 Senior Staff Manufacturing Technologist in Penang, Malaysia | Advanced Mic
 R0186 Set up the remote Azure DevOps MCP Server | Microsoft Learn | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0269 smara | Microsoft Store | 12/17 23:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0204 Smart City Public Safety | AMD Developer Portal | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0232 Spotify - Music and Podcasts - Free download and install on Windows | Microsoft Store | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
