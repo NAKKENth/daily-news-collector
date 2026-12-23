@@ -1,7 +1,7 @@
 """Publish a Work-only snapshot from the same inputs as the legacy digests."""
 import argparse
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, timedelta
 import json
 from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
@@ -270,13 +270,45 @@ def daily_rows(group, entries, generated, day, context):
     return '\n'.join(lines) + '\n', aliases
 
 
-def prepared_rows(group, entries, generated, day, context, *, recovery=False):
+COMPACT = '0.7.1'
+
+
+def short_line(cid, entry, target):
+    """Keep identifiers, titles, sources, date evidence and direct URLs intact."""
+    row = entry['candidate']
+    label = title(row)[:450]
+    if entry.get('change'):
+        label = label.replace('【同記事の差分・追加事実は原典で確認】', '【差分】', 1).replace('【新規候補・既報照合】', '【照合】', 1)
+    publisher = clean(row.get('publisher') or row.get('source'))[:150]
+    moment = stamp(row)
+    prefix = target.strftime('%m/%d ')
+    if row.get('date_jst') == target.isoformat() and moment.startswith(prefix):
+        moment = moment[len(prefix):]
+    time, _, quality = moment.rpartition(' ')
+    mark = {'discovery_index':'索', 'article_metadata':'記事', 'feed_published':'RSS',
+            'updated_only':'更新', 'observed_change':'観測', 'unknown':'不明',
+            'github_event':'GH'}.get(quality, quality)
+    fields = [f'{cid} {label}', publisher, mark + time]
+    url = clean(row.get('url'))
+    if direct(row) and len(url) <= 1500:
+        fields.append(url)
+    if entry.get('audit_reason'):
+        fields.append(entry['audit_reason'])
+    hint = research_hint(row, entry['legacy_group'])
+    if hint:
+        fields.append('束 ' + hint[:150])
+    return ' | '.join(fields)
+
+
+def prepared_rows(group, entries, generated, day, context, *, recovery=False, compact=False):
     """Render preselected candidates while keeping the complete raw audit."""
     selected, stats = prepare(entries)
     buckets = defaultdict(list)
+    if compact:
+        target = date.fromisoformat(day) - timedelta(days=int(recovery))
     for member in selected:
         cid = member['candidate_id']
-        line = candidate_line(cid, member)
+        line = short_line(cid, member, target) if compact else candidate_line(cid, member)
         alias_ids = stats['aliases'].get(cid, [])
         if alias_ids:
             label = '同見出し検索束（別事実は監査確認）' if stats['alias_types'][cid] == 'same_headline_search' else '同一原典候補'
@@ -290,6 +322,10 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False):
         '同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。',
         f'全元候補と退避行は {stem}_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。',
     ]
+    if compact:
+        lines.insert(1, f'対象 {target} JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。')
+        if recovery:
+            lines.insert(2, '【差分】同記事の追加事実を確認。【照合】新規候補を既報照合。')
     if stats['parked_reasons'].get('steam_title_only_needs_news_hub'):
         lines.append('Steam: 見出しだけのストア検索候補は監査退避。公式ニュース・パッチノートで新事実を確認（旧作の終了や新作発売も対象）。')
     if recovery:
@@ -318,7 +354,8 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False):
 
 def build_prepared(out, group, entries, state, context, *, recovery=False):
     day, generated = state['target_date_jst'], state['generated_at_utc']
-    markdown, stats = prepared_rows(group, entries, generated, day, context, recovery=recovery)
+    markdown, stats = prepared_rows(group, entries, generated, day, context, recovery=recovery,
+                                    compact=state.get("collector_version") == COMPACT)
     stem = group + ('_recovery_prepared' if recovery else '_daily')
     info = write_file(out, stem + '.md', markdown)
     parts = write_parts(out, {'group':stem, 'date_jst':day, 'generated_at_utc':generated,
@@ -330,7 +367,7 @@ def build_prepared(out, group, entries, state, context, *, recovery=False):
 
 
 def build_daily(out, group, entries, state, context):
-    if state.get('collector_version') in (PREP_VERSION, '0.7.0'):
+    if state.get('collector_version') in (PREP_VERSION, '0.7.0', COMPACT):
         return build_prepared(out, group, entries, state, context)
     day, generated = state['target_date_jst'], state['generated_at_utc']
     markdown, aliases = daily_rows(group, entries, generated, day, context)
