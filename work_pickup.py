@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 from work_prepare import VERSION as PREP_VERSION
 from work_four_domains import (
-    DOMAINS, READY, archive_path, build_section, build_prepared, daily_rows, prepared_rows, file_info, json_text, read_json, write_atomic, write_file,
+    COMPACT, DOMAINS, READY, archive_path, build_section, build_prepared, daily_rows, prepared_rows, file_info, json_text, read_json, write_atomic, write_file,
 )
 from work_v04 import canonical, clean, digest, direct
 
@@ -182,12 +182,13 @@ def verify_snapshot(load, day, published):
             target[group] = rows
         # Optional in old archived snapshots; new snapshots must validate the
         # exact deterministic daily representation and every split digest.
-        if manifest.get('collector_version') in ('0.5', '0.5.1', '0.7.0', PREP_VERSION) and 'daily' not in sections:
+        if manifest.get('collector_version') in ('0.5', '0.5.1', '0.7.0', COMPACT, PREP_VERSION) and 'daily' not in sections:
             raise ValueError('Missing daily candidate package')
         if 'daily' in sections:
             daily = sections['daily']
-            if manifest.get('collector_version') in (PREP_VERSION, '0.7.0'):
-                expected, stats = prepared_rows(group, current[group], entry['generated_at_utc'], day_string, coverage)
+            if manifest.get('collector_version') in (PREP_VERSION, '0.7.0', COMPACT):
+                expected, stats = prepared_rows(group, current[group], entry['generated_at_utc'], day_string, coverage,
+                                                compact=manifest['collector_version'] == COMPACT)
                 if any(daily.get(key) != value for key, value in stats.items()):
                     raise ValueError('Prepared candidate package mismatch')
                 # Assert every raw candidate belongs to one selected unit,
@@ -216,8 +217,42 @@ def verify_snapshot(load, day, published):
         'generated_at_utc': entry['generated_at_utc'],
         'manifest_sha256': digest(manifest_text), 'index': index_meta,
         'current': current, 'recovery': recovery,
+        'collector_version': manifest.get('collector_version'),
+        'delivery_parts': route_parts(index, 'current_only') if manifest.get('collector_version') == COMPACT else None,
         'daily_available': all('daily' in sections for sections in index['groups'].values()),
     }
+
+
+def route_parts(index, policy):
+    """Only copy verified paths and digests. Never include raw or rolling inputs."""
+    routes = {}
+    for group in DOMAINS:
+        section = index['groups'][group]
+        if policy == 'current_only':
+            section = section['daily']
+        if section['policy'] != policy or not section['parts']:
+            raise ValueError('Invalid delivery policy')
+        stem = group + ('_daily' if policy == 'current_only' else '_recovery_prepared')
+        parts = section['parts']
+        paths = [part['path'] for part in parts]
+        if paths != [stem + '.md'] and paths != [f'{stem}_part{i+1}.md' for i in range(len(parts))]:
+            raise ValueError('Wrong delivery group or part order')
+        routes[group] = [{k: part[k] for k in ('path', 'sha256')} for part in section['parts']]
+    return routes
+
+
+def carry_routes(root, picked, day):
+    meta = picked['carryover_index']
+    load = lambda path: (root / path).read_bytes()
+    index = json.loads(verified_text(load, meta['path'], meta))
+    if (index['date_jst'] != str(day) or index['collection_sha'] != picked['sha']
+            or index['policy'] != 'previous_day_only'
+            or index['recovery_date_jst'] != str(day - timedelta(days=1))):
+        raise ValueError('Carryover generation mismatch')
+    for section in index['groups'].values():
+        for part in section['parts']:
+            verified_text(load, str(Path(meta['path']).parent / part['path']), part)
+    return route_parts(index, 'previous_day_only')
 
 
 def select(snapshots, cutoff):
@@ -254,6 +289,9 @@ def pickup_record(day, snapshots, now, run=None, *, early=False):
             index_url=f'{RAW}/{sha}/{index["path"]}', index_sha256=index['sha256'],
             validation_status='verified', fallback='core' if selected['scope'] == 'core' else None,
         )
+        if selected.get('delivery_parts'):
+            result['delivery'] = dict(version=COMPACT, status=READY, policy='current_only',
+                                      groups=selected['delivery_parts'])
     return result
 
 
@@ -473,7 +511,8 @@ def freeze_one_day_input(root, day, selected, now):
     for owner, member, source, event in pending:
         add(owner, member, source, event)
 
-    state = {'target_date_jst': day.isoformat(), 'generated_at_utc': now.isoformat()}
+    state = {'target_date_jst': day.isoformat(), 'generated_at_utc': now.isoformat(),
+             'collector_version': selected.get('collector_version')}
     groups = {}
     for group in DOMAINS:
         section = build_section(folder, group, entries[group], state, {}, recovery=True)
@@ -517,8 +556,12 @@ def publish(root, day, by_day, mode, now, run=None, clock=None, *, snapshots=Non
             # must never prevent delivery of an otherwise verified current day.
             try:
                 picked['carryover_index'] = freeze_one_day_input(root, day, selected, now)
+                if 'delivery' in picked:
+                    picked['delivery']['carry'] = carry_routes(root, picked, day)
+                    picked['delivery']['recovery_date_jst'] = str(day - timedelta(days=1))
                 picked['carryover_status'] = 'ready'
             except Exception as exc:
+                picked.pop('carryover_index', None)
                 picked['carryover_status'] = 'unavailable'
                 picked['carryover_error'] = type(exc).__name__
                 print('One-day carryover unavailable:', type(exc).__name__)

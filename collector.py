@@ -601,7 +601,7 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
 def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=100,search_budget=48):
     global NEWS_BLOCKED, NEWS_RETRY_EPOCH, NEWS_LAST, NEWS_429_COUNT
     from work_prepare import noise_reason
-    VERSION='0.7.0'
+    VERSION='0.7.1'
     ENRICH_BLOCKED_HOSTS.clear()
     cfg=json.loads((root/'sources.json').read_text(encoding='utf-8'));all_sources=cfg['sources']
     if target_date is None:target_date=(datetime.now(JST).date()-timedelta(days=1)).isoformat()
