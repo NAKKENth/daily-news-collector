@@ -1,6 +1,8 @@
-# pc_hardware | 2026-12-22 JST | 2026-12-22T21:48:28+00:00 | 候補のみ
+# pc_hardware | 2026-12-22 JST | 2026-12-23T01:23:37+00:00 | 候補のみ
 ## discovery (127)
 ### pc_technology
+C0241 InboxNext - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/22 20:53 discovery_index | 見出し検索・詳細JSON参照
+C0074 Japan: Production Value of Electronic Components: Accumulated - Total | TrendForce | 12/22 05:17 discovery_index | 見出し検索・詳細JSON参照
 C0066 Kernel Source Mapping with TraceLens | ROCm™ Blogs | 12/22 04:12 discovery_index | 見出し検索・詳細JSON参照
 C0192 Large Writes Still ? | NVIDIA | 12/22 04:03 discovery_index | 見出し検索・詳細JSON参照
 C0261 Life Door - Journal & Habits - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/22 19:53 discovery_index | 見出し検索・詳細JSON参照
@@ -80,11 +82,10 @@ C0256 WorkHourTrack - Windows官方下载 | 微软应用商店 | Microsoft Store
 C0204 Worst-case (max process) supply currents per rail for XCVP1802-2MSELSVC4072 (Vivado -2MP-e-S) | AMD | 12/22 09:11 discovery_index | 見出し検索・詳細JSON参照
 C0186 Zero-copy CUDA → NVENC H.264/WebRTC on Arm64 / DGX Spark (Docker & k3s, nvEncGetEncodePresetConfig fallback) | NVIDIA Developer Forums | 12/22 04:32 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (6)
+## audit (5)
 ### semiconductors
 C0004 TSMC Online | TSMC | 12/22 18:56 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
 ### pc_technology
-C0088 【本日みつけたお買い得品】3万1千円引き! Dellの27型液晶一体型PCがオトク! Amazon クリスマスSale | PC Watch | 12/22 10:05 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166743.html | retail_or_referral_promotion
 C0101 【本日みつけたお買い得品】7万5千円引き! XPPenの26.9型4K液タブがAmazonクリスマスSaleでオトク | PC Watch | 12/22 10:30 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166746.html | retail_or_referral_promotion
 C0097 【本日みつけたお買い得品】UGREENのUSB PD 100W対応USB充電器が約4千円引きでオトク！AmazonクリスマスSale | PC Watch | 12/22 11:06 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166768.html | retail_or_referral_promotion
 C0100 【本日みつけたお買い得品】Wi-Fi 7ルーターが5,660円引き！AmazonクリスマスSale | PC Watch | 12/22 10:49 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2166759.html | retail_or_referral_promotion

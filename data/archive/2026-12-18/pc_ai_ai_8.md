@@ -1,6 +1,5 @@
-# ai / 2026-12-18 / 候補 351–377
+# ai / 2026-12-18 / 候補 351–376
 
-- [Use your Claude Platform account in a third-party app | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWllUWg2aFB5Z2dkSjB3QVZVeUxKUk1oUG5UaHoyTTZHWnRCREk1ZGRvU0ZyN1ppTWRtTHlnQnE5X2ZJakNReGM4c1p6TjhTVzVHVHdUNjdMbzJ6MlpfRDVaUHQtblgtYmNsYW02UGZoOHY3UlVMVVhzUWJfMk9MaTJWS0h2M1V3djdmT0tnaml1OXEzOHdUdk4xUUEwRFFreTd3?oc=5) — Claude Help｜要確認｜2026-12-17T23:05:42+00:00 UTC｜discovery_index
 - [User profiles for platforms FAQ - Claude Help Center](https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2lKRkdQUks1c2lQak02VGRpQ1M0VlQ2djhJVTJVWW54QUN6VzFDVEJobnVUU2xLaHdrTVZQbkU3TmUza1k1VzJ2QWV6SXlza3ljSzlXSXFjX1R4UUNHeXdETmx3RFp1MkpUckwtRjJMUzZMM0JXNE9oSlVWWURkd0J3ZkRfdw?oc=5) — Claude Help｜要確認｜2026-12-17T20:01:33+00:00 UTC｜discovery_index
 - [Using College Planner in ChatGPT | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRjIweXZaYVdYcFJXZUE1SHByTVF2NVNqNktxNkstTFRoelRrdFBheW1SY05lZEtOUDdvMVI4RF82TkQzQ2kzMEpzdXBkWmp4bk1FTWNKam0xejlicWJQNzZCTTh5enU4OGN6RnVldl8tTDRnUm5mSUhZNGh3RDhXMmtaNA?oc=5) — OpenAI Help｜要確認｜2026-12-18T07:24:41+00:00 UTC｜discovery_index
 - [Using Skydive on your Mac | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMiekFVX3lxTE9OclVTVFk2YzlCODNnVGxKMmctQzNlUlZ0bHRzVVRBNzJyazdwbEVTVi14UGo1aFUwS1B6X3NyWGNnSENoZXgtU3k2cWpmT3VZQnR2LXhUdWJCbnpzTm5rbFlTa3QtZWp2SXBNQXNrc2d0ZmhwSGhWYUFn?oc=5) — OpenAI Help｜要確認｜2026-12-18T14:45:45+00:00 UTC｜discovery_index

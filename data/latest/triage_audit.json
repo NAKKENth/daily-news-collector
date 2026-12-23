@@ -513,15 +513,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "f2f99fd6ed5d5f02d18618a6",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "- Formula 1",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdDBjMXdsTmJmZ2J0di0xOVBsal9GTHB1OE9Sczd3a0JOdk9MZEtnaHY5Q2ktSVZYcW9LcWpzWEhIcGExdWpPSTVRVGJ1RGgxZTR3NDR4dTc0TG95aGVpWVozMnVPVlRXdWo1ZkdrZWNjU1ZBdTFVdm8wSlVjcWZYdXp1UmEwYzUtdlg1WkVwS2owZ19MUkJDWkJDQ0FXSWRfdGMzMGZqTzdmZWloZ3VsYU4yTnNWYmRDdE1EUWJGVjM4Uk5jUWtUMGpKTUExVGdNZ01wX1M1QlFJZlJf?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "a35bc97673a572cc6da2b621",
     "group": "audio",
     "topic": "wired",
@@ -1753,5 +1744,23 @@
     "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPcnhsSU56T3NmVzhmX3dXdkhsSWlDc3BFRzNDNFFmanphY2J4NDZPLVg0VjdYQ19iSkJMYVMxRG5SOWlhX0hHZkRVNGs3TUwzNVlLVU1ZR0cxSkVUcmtlcElVd1BRcFU0bTE4bkJidjBQR2pjMjJ5YWNCekxiVURTaTgyZzg3ZzU0d3JicW9tZUY1Y2xubWU1WXZ6aWQ1UG5JajBrVWtCN1N5Rnk4OUpEdDFTSzlhSjVMbnB6bWs5V3Y4b2o5Y0tFUzI1SlB4MFpoUjNteHVkbFhCa3MzcVlkbjNtYThFa0p2aGNUSkJWTW9ZcV81M0xPTjRzRV9XeFJZX3Z6X05TU3ZJZTB3MUlodUM4Ny1QaWdpMHdmd1NHMF9mdHNVNVdOd1FoQ01Ga2Q1RXZGUWIwQldzQWJEMldBX1hnYkwtQUZFdllZVlM1S01PcVJEdmlLNFhRWUN0RUE2aGc?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "552443efbfe51c6ca2da02ae",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Spotify’s artist pages could get a design overhaul with improved filters and sorting options - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdl9PYmZOekY2bjRpR3dDSFZfN05WR2RLOWNCcVhGa1lVbURDQnVNTC1vMXRnWHByVFFUUUp2TnR2bHE4TGw2anJaMURmSXNCVXROZ2dXQURqTlAtYTJkb2NBcW1xaWxMczlQMmxIMjdUYnJIWUhvNjROUUVBQmZTYlE1RGV2RzJvd0k3MmFtZlBEeENtREZLZnczSzlRV0NjaUNjMw?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "916c68fdbede84dedc40af86",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Spotify is working on a new ‘Mix compatibility’ feature to help you pick tracks for your playlists - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNTlJbjJKWTVva2MwU1ZmbFYtWDNBN2Zob3Z6Y0dPbDVFbDNkbWZUT2tKTGJMNTlwb2dSeTliOGdaQjhUQURQdGZwajFiMGZDN09teWNQMV9zTHY4eEl2V2lQY2ZTRG90cTlmTzQ1Q1Jqb29LZmd0UDMteTczRlhUSS01TjJ6ODhwZkhR?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
   }
 ]

@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-21 / 候補 1–47
+# other_motorsport / 2026-12-21 / 候補 1–48
 
 - [Why Aprilia may live to regret letting Fernandez go](https://www.autosport.com/motogp/news/why-aprilia-may-live-to-regret-letting-fernandez-go/10884161) — Autosport all｜要確認｜2026-12-21T11:00:02+00:00 UTC｜feed_published
 - [2026第22戦バレンシアGP フォト - autosport web](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ2oyMVBUMU12ckdwM2tkQmFsclRFQncwQTFVSDhKbjllak1DTl9Ia3R5cG9VNmYyY3RVUUJDbTdZY1BTUmUySXMwbldQcW1VS2VsZlNmWTBMUmo3UV94c3V1amtpRVdsdkh4aEFha2JNeWxsc0ZqclJNUDlOeUZjNW9pNjB3UmFQdkZnQndjSUxhdDBxSjVVUklpSmFxUnF4NEsyeGlhYmZkblVu?oc=5) — AUTOSPORT web｜要確認｜2026-12-20T15:10:04+00:00 UTC｜discovery_index
@@ -8,6 +8,7 @@
 - [JRPAが2026年モータースポーツ写真コンテストの二輪／四輪部門のグランプリ、入賞作品を発表 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTFAtbWN3SnB3U241M0lSS1JDUk01VnZYMkt0OURCQVhGY3hOQW0yTkFnZE9KNDZjdlpneDNvaWZVc25RUWVYVTU1dDJn?oc=5) — AUTOSPORT web｜要確認｜2026-12-21T03:04:00+00:00 UTC｜discovery_index
 - [Project N GT ニュース - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zS243OXpPQlZzWXVONW41enBCUEtTa3JJWlZiV0NEVHFjbmFxQ0JXOGJZeEx0OXJRMU43SFJWQzRRLUlQWXhkM1J6NF84RDA?oc=5) — AUTOSPORT web｜要確認｜2026-12-21T14:33:20+00:00 UTC｜discovery_index
 - [Stock ニュース - autosport web](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5JODRvdHBXeXVDMHlvM0VkbGJmcEt3bWNhbE1zd3BWTVVZMzM4V0ZpMEVyTGkxUGduTEtKX250WmItVzRiY3c?oc=5) — AUTOSPORT web｜要確認｜2026-12-21T10:18:42+00:00 UTC｜discovery_index
+- [TOKYODRIFT ニュース - autosport web](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5DdTNjN05OektyeG8wZ0VuUndGUUpwV0FwYkNCaVpOSU0yZmQweGNZTXZfMXVVTXg0aW9WQmZqUnFfZTVSdnlBb2RoenA?oc=5) — AUTOSPORT web｜要確認｜2026-12-21T07:13:37+00:00 UTC｜discovery_index
 - [TOKYODRIFT フォト - autosport web](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlWE5MQzJsM0JRZzNSOFdZYzh4ZkppTndLcTFHYmxRZGx4a00tWFRpT0UzdlVHcVZKNGp2dmZmeXFKQnBVbk8xUkhzUUhOSUx5YzlzeUxjVFMtU0E?oc=5) — AUTOSPORT web｜要確認｜2026-12-21T01:07:35+00:00 UTC｜discovery_index
 - [TR TEAM WedsSport BANDOH ニュース - autosport web](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1Mi1RQ3NZcHVPUG83clpMT3JSSHpQc2tiQmFtQlZVZl9PN2t4SVdQMEN0WDYySUxTSU5YM3liR2UydDFlMlotOVNHZ2hqNW91cGw2b0I2VXhEQVlCaFNN?oc=5) — AUTOSPORT web｜要確認｜2026-12-21T04:06:37+00:00 UTC｜discovery_index
 - [TR TEAM WedsSport BANDOH、新たなWEDSロゴとともに『挑戦・頂点へ』のシーズンに挑む - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ySGFyWWJLVmljdjkydEVwelpXZ0tTRFlxVGdtZDZoOE1NX3lJRGpxYzd6RzMwdkoyQnN1SnpvdEJkTFpYbzB3LTdvRDVIQQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-21T03:27:00+00:00 UTC｜discovery_index

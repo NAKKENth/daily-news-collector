@@ -1,6 +1,8 @@
-# pc_hardware_daily | 2026-12-22 JST | 2026-12-22T21:48:28+00:00 | 候補のみ
+# pc_hardware_daily | 2026-12-22 JST | 2026-12-23T01:23:37+00:00 | 候補のみ
 ## discovery (126)
 ### pc_technology
+C0192 Large Writes Still ? | NVIDIA | 12/22 04:03 discovery_index | 見出し検索・詳細JSON参照
+C0261 Life Door - Journal & Habits - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/22 19:53 discovery_index | 見出し検索・詳細JSON参照
 C0181 MANAGER, AI Engineering | Micron | 12/22 02:30 discovery_index | 見出し検索・詳細JSON参照
 C0062 Manual account verification request for build.NVIDIA.com API key | NVIDIA Developer Forums | 12/22 00:01 discovery_index | 見出し検索・詳細JSON参照
 C0073 Mechafront: Scorched Zone | Microsoft Store | 12/22 04:02 discovery_index | 見出し検索・詳細JSON参照

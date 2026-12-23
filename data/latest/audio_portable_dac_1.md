@@ -1,6 +1,7 @@
-# portable_dac / 2026-12-22 / 候補 1–9
+# portable_dac / 2026-12-22 / 候補 1–14
 
 - [ORIVETI OT600 Review](https://www.headfonia.com/oriveti-ot600-review) — Headfonia｜要確認｜2026-12-22T08:00:22+00:00 UTC｜article_metadata
+- [3. DT11 Buttons and Ports Overview - FiiO](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXNmFUREtfTjkxTzFsNjFaLVBaejFxXzRqUjBNNmhTTjYxb3NOMDVJRlNZLUpiUjRoSWZjbVktZXJlS0J3SzFtT2RZdm40cUE?oc=5) — FiiO｜要確認｜2026-12-22T07:16:21+00:00 UTC｜discovery_index
 - [Adding an analog input before volume control - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNGt6Y0M3SkctcWdFSlJ6V1lrd0hEdTRCUDUtNm1zUlFiY2tlcGpoT0ZwLWpjMDRVc3NhdGUwdEtXa0hrLV9vU3J0dlVJSGRrQ09YRVg0aVlLUkFsR3c1VmdHVUpEYVJpa1Uta01tYWdKbEExalZFTGVVbVl2RDZCNXpuZGZwMVdqR2xXMnJLVWVmOGkwSFNMWFpidm5SeXhxUTZIZVZJS1FPek5fZnhR?oc=5) — Audio Science Review｜要確認｜2026-12-21T15:33:56+00:00 UTC｜discovery_index｜同一話題候補 524bd9dc8064
 - [Adding an analog input before volume control - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMitwFBVV95cUxPRGVvVmlGQUk4eW5OYzZKcTVlVHE5U2lYQkZadE83TmQ0Nk9weTR4Uk12Q3hjTENPWm1hVzA1NjdZVHp3Y1JfUmVLWGV1NXctSXR0SFlVN3FvZ0lfSmdyaTFmTjI0NElZbEY0WlQ4MEFycHhTbGE1T1U0QktyOEJzZDNGYUJHUF9tOFdnQUszblI4MFVMQ3NBRU1LVXUtaGcwNThtZ2xwNWltZXo2NW1sLVNsYTVteHc?oc=5) — Audio Science Review｜要確認｜2026-12-21T15:33:56+00:00 UTC｜discovery_index｜同一話題候補 524bd9dc8064
 - [Best budget system from my existing components, or Edifier DB2750 MKII? - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWE4tTXNUR3A0dmZnZ05nTzVQUTRCaHY2T05WLTR6ZUYtWFMyc3NkVXR5QmZLbGFyT1pTeVNxT0NMODJjbFdadDNkYlV0YTJJUXVPak01X3pmS19DLUpka2pndHMzNG5RcG9iVFhqTnVFbkd1N1lOc01xQ0c4dUE4a1RJbnA5NVZ3UFRUTkEtNGtCRjhtdWpZMTRrX2IyS2lNbGpJdzJTVlE2aFZxYmVFak9rVUVjY3dyTXNjWm1HQVBBVG4yVUFyUlpuM1pFcWhQ?oc=5) — Audio Science Review｜要確認｜2026-12-21T17:50:15+00:00 UTC｜discovery_index
@@ -9,3 +10,7 @@
 - [News About the Hifi Earphones, Music Player, DAC and Amplifier - HiFiGo](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kQVE0Znk5X2gzZG1CN2lLTHMwbDRmRTlaQlY4cEY0WDJ4eW1FTFgxRGlFX291X1RVeGFBT19lLTdJOFlfUlc5SVRKaTBKXzF2Sk1VMlNxRThpMmNqdWJXVzJEN2ZNcjRUR1E?oc=5) — HiFiGo｜要確認｜2026-12-21T15:52:45+00:00 UTC｜discovery_index
 - [SMSL PL500 R2R DAC & CD Player - shenzhenaudio](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMk9tVUdoTk1CdE1HX3JNdk45aDF0OWlWeGNZNHczaWdleFFmMTRfaGI3STJaRi1zdmdDSW9jdzZUMU9VWEtKX2tJNElmdVdJWnFGVmEzUjdZeFpCWWd6Mi1EallYcm9oODk0MFNLelI?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-22T11:48:18+00:00 UTC｜discovery_index
 - [Campfire Audio Relay 2 Portable DAC/Amp](https://shop.musicteck.com/products/campfire-audio-relay-2) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款...](https://shanling.com/article/4628) — Shanling｜要確認｜日時不明 UTC｜unknown
+- [第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 11月7日，第二届SSD蛇口音频节「山海臻音」音乐鉴赏暨新品发布会在深圳南山海上世界艺术中心圆满举办。本...](https://shanling.com/article/4629) — Shanling｜要確認｜日時不明 UTC｜unknown
+- [胆韵暖声，触动心弦 | SM3.3 R2R电子管流媒体数播一体... 当数字音频的细腻解析遇上电子管自然温润的模拟韵味，声音表达便有了更多可能。山灵全新旗舰级 R2R 电子管...](https://shanling.com/article/4630) — Shanling｜要確認｜日時不明 UTC｜unknown
+- [铜韵旗舰 润Fi新境 | M8T铜版电子管便携HiFi播放器正... 历经近两年的市场沉淀，山灵旗舰播放器M8T凭借成熟的硬件架构、独特的电子管韵味与全面的使用体验，收获了...](https://shanling.com/article/4627) — Shanling｜要確認｜日時不明 UTC｜unknown

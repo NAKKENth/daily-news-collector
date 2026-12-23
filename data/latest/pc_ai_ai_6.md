@@ -1,11 +1,21 @@
-# ai / 2026-12-22 / 候補 251–260
+# ai / 2026-12-22 / 候補 251–270
 
+- [World's top capacitor maker Murata races to meet AI data centre demand, CEO says - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHJSMjJ4NTR3dDVXYkxGMDVDUmNlUllMdzFBcXVNS08xMGtrX1JpMmYza1JMS3kxSWVLeUh5UVJDS0FzcEFaUVF2Q3ctSHd1Z3lidWg3S2xMb05NVUJ0MHFrMHFpNGdjN0d6aGhfTzN3dExwckp5LUR3NXFIM0hfbERydEFzMENIa3RReDFzdlRRZ2lQNk9RNkl3LWdNa1BBb0otQjNhbWZSQ09jQUJLS2JEMUgxSGJ6UnFWZ0ZRZV9IWjIzWXlhOExLYw?oc=5) — Reuters AI｜要確認｜2026-12-22T02:42:27+00:00 UTC｜discovery_index
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
-- [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change
+- [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
+- [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35

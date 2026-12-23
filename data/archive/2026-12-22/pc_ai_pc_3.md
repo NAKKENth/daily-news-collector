@@ -1,5 +1,6 @@
 # pc / 2026-12-22 / 候補 101–150
 
+- [Nvidia A30X Unlock Doubles Its Cores With a $5 Raspberry Pi Pico, Then Hits a 230W Wall](https://hwbusters.com/news/nvidia-a30x-unlock-doubles-its-cores-with-a-5-raspberry-pi-pico-then-hits-a-230w-wall) — Hardware Busters｜要確認｜2026-12-22T07:08:12+00:00 UTC｜article_metadata
 - [Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD](https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram) — Tom’s Hardware｜要確認｜2026-12-21T15:10:00+00:00 UTC｜feed_published
 - [PCを音声やテキストで操作できるオープンソースAIエージェント「Opensky」](https://pc.watch.impress.co.jp/docs/news/2166780.html) — PC Watch｜要確認｜2026-12-22T02:23:08+00:00 UTC｜article_metadata
 - [PJ detém mulher na Guarda por burlas com spoofing que renderam cerca de 50.000 €](https://tugatech.com.pt/t96248-pj-detem-mulher-na-guarda-por-burlas-com-spoofing-que-renderam-cerca-de-50-000-eur) — VideoCardz｜要確認｜2026-12-22T11:21:12+00:00 UTC｜feed_published
@@ -32,15 +33,14 @@
 - [Zephyr Teases Radeon RX 7900 XTX With a Radeon VII Look](https://www.techpowerup.com/356018/zephyr-teases-radeon-rx-7900-xtx-with-a-radeon-vii-look) — TechPowerUp｜要確認｜2026-12-21T23:17:56+00:00 UTC｜feed_published
 - [iOS 27.3.1: Apple schließt wohl bereits ausgenutzte Sicherheitslücke](https://www.computerbase.de/news/betriebssysteme/ios-27-3-1-apple-schliesst-wohl-bereits-ausgenutzte-sicherheitsluecke.100945) — ComputerBase｜要確認｜2026-12-22T08:30:00+00:00 UTC｜feed_published
 - [「みんなのゴルフ」シリーズのキーマンが始めて手がけた エニックス『No.1ゴルフ』](https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2156365.html) — AKIBA PC Hotline｜要確認｜2026-12-21T23:05:00+00:00 UTC｜article_metadata
-- [【本日みつけたお買い得品】3万1千円引き! Dellの27型液晶一体型PCがオトク! Amazon クリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166743.html) — PC Watch｜要確認｜2026-12-22T01:05:50+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】7万5千円引き! XPPenの26.9型4K液タブがAmazonクリスマスSaleでオトク](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166746.html) — PC Watch｜要確認｜2026-12-22T01:30:09+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】UGREENのUSB PD 100W対応USB充電器が約4千円引きでオトク！AmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166768.html) — PC Watch｜要確認｜2026-12-22T02:06:21+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】Wi-Fi 7ルーターが5,660円引き！AmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166759.html) — PC Watch｜要確認｜2026-12-22T01:49:50+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】松屋の全部盛り30食セットが約7千円引きの半額以下でオトク！AmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166796.html) — PC Watch｜要確認｜2026-12-22T02:37:03+00:00 UTC｜feed_published
 - [イオシスが2027年新春福袋を予告、「大福袋」や「闇袋」「ジャンク福袋」など全4種類](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167050.html) — AKIBA PC Hotline｜要確認｜2026-12-22T09:30:00+00:00 UTC｜article_metadata
 - [コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活](https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html) — PC Watch｜要確認｜2026-12-21T21:08:00+00:00 UTC｜article_metadata
-- [シリーズ初の小型モデル「Kimi K3.2 Flash」。高速で低コスト](https://pc.watch.impress.co.jp/docs/news/2166978.html) — PC Watch｜要確認｜2026-12-22T08:06:55+00:00 UTC｜feed_published
-- [チップ設計もこなす「GPT-Ada」、一部の企業など向けに提供](https://pc.watch.impress.co.jp/docs/news/2167006.html) — PC Watch｜要確認｜2026-12-22T09:47:41+00:00 UTC｜feed_published
+- [シリーズ初の小型モデル「Kimi K3.2 Flash」。高速で低コスト](https://pc.watch.impress.co.jp/docs/news/2166978.html) — PC Watch｜要確認｜2026-12-22T08:06:55+00:00 UTC｜article_metadata
+- [チップ設計もこなす「GPT-Ada」、一部の企業など向けに提供](https://pc.watch.impress.co.jp/docs/news/2167006.html) — PC Watch｜要確認｜2026-12-22T09:47:41+00:00 UTC｜article_metadata
 - [デュアルエアフロー構造を採用したミドルタワーケース「Okinos Air Cross Starship」が登場](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166302.html) — AKIBA PC Hotline｜要確認｜2026-12-22T05:05:00+00:00 UTC｜article_metadata
 - [バカゲー麻雀『黄泉に落ちても麻雀』が無料配布中。Epic Games Storeにて。2026年12月23日AM1時まで](https://www.nichepcgamer.com/archives/post-134548.html) — NichePCGamer｜要確認｜2026-12-21T16:17:36+00:00 UTC｜feed_published
 - [ビックカメラ、1月1日に「2027年福箱」を店頭販売](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166932.html) — AKIBA PC Hotline｜要確認｜2026-12-22T06:30:00+00:00 UTC｜article_metadata

@@ -1,4 +1,4 @@
-# smartphones / 2026-12-22 / 候補 1–41
+# smartphones / 2026-12-22 / 候補 1–42
 
 - [Apple explains how to take care of your iPhone Duo](https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo) — 9to5Mac｜優先｜2026-12-22T14:45:50+00:00 UTC｜feed_published
 - [Google releases Antigravity app on Android and iPhone](https://9to5google.com/2026/12/21/google-antigravity-android-iphone) — 9to5Google｜優先｜2026-12-21T16:52:53+00:00 UTC｜feed_published
@@ -40,4 +40,5 @@
 - [長野県のJR線における「Suica対応駅」が2027年秋に拡大 気になることをJR東日本に聞いた](https://www.itmedia.co.jp/mobile/articles/2612/22/news083.html) — ITmedia Mobile｜要確認｜2026-12-22T04:30:00+00:00 UTC｜feed_published
 - [Exynos Modem 2700 revealed, and it could bring big satellite upgrades for some Galaxy S27 phones - Android Authority](https://news.google.com/rss/articles/CBMidkFVX3lxTFBSUzVyNWdMUGlRTGVwalpjQUx4VjlsZUMzNVM4WTR3bjNlLTVLeW5pZ2FLVHJuV1Q4SjBuXzlKSkFqZUhUR3FycGRpNURhbmRieEVyWWZ6aE1fbzhfYXJKemttRnRrTzVHLXlfaW1jTzk5OExMM3c?oc=5) — Android Authority TWS｜要確認｜2026-12-22T08:31:00+00:00 UTC｜discovery_index
 - [Google Pixel 10 drops to a record-low $499 on Amazon - Android Authority](https://news.google.com/rss/articles/CBMieEFVX3lxTE9pMHU3Q1Y5VUJud042NEhtSTNraVhDRV9LUFRFQ0EwOE9Gc2xZWEQyOVJFZ0R2dkhSWlZDZm9fMGJCV3JvMkF2TmJrMmw3RkdVeTFQaFRMdUFNR2tELWdqNWxzbXpncURVMVV3QTVtbDY1R1VwVmNlYg?oc=5) — Android Authority TWS｜要確認｜2026-12-22T14:31:00+00:00 UTC｜discovery_index
+- [Samsung News has shut down, and One UI 9.5 could let you swap to Google Discover with one tap - Android Authority](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXJhWmxDQ3A1SnlTUWlFTDhzNXppR1JHS0w4bDd2RWF0bnY2bFcyRWdTMnRJc3NsbnBaRVFNTHQxVVFoRjJKRmlWY2hGNWNHMmdrUTFuOWFjTFE2ZHFxbDhFaUE4ZzliUUtBTUhhVjdiY2o3d0dFZXpJNUhGbHdIU0ZiSktGOXJHT3k1TmkxUXQzazVIN2J2dzNmUmE2T0ZFb3k3aHhvSU8wMHM?oc=5) — Android Authority TWS｜要確認｜2026-12-22T10:40:00+00:00 UTC｜discovery_index
 - [Samsung brings Galaxy Watch 9 features to the Galaxy Watch 6 with stable One UI 9 Watch - Android Authority](https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGcwUTAtRFFwcWt1Q1RBYm1FUng2czVKQUVZcnN3eElEQjBteE8wRXNDZHNHRTlwaGRqV0o5MnA4a2trNUlDejNlRm93RVhkU3hLeTFoRGZxdThmRzd5MFQtTS1FRENyV0lqWWVwMWhwc1liODJ5TXlNaENKR2N2UWM4NEk0dEdPVjlNWWl0NWhiaktYci14Q0VFSQ?oc=5) — Android Authority TWS｜要確認｜2026-12-22T07:33:00+00:00 UTC｜discovery_index
