@@ -1,6 +1,11 @@
-# games_mobile_audio | 2026-12-22 JST | 2026-12-23T01:23:37+00:00 | 候補のみ
-## discovery (153)
+# games_mobile_audio | 2026-12-22 JST | 2026-12-23T07:25:17+00:00 | 候補のみ
+## discovery (159)
 ### wired
+C0268 Single DD Package (PD) | Head-Fi.org | 12/22 06:45 discovery_index | 見出し検索・詳細JSON参照
+C0178 Singxer SU-6 USB Audio Bridge | Head-Fi.org | 12/22 03:03 discovery_index | 見出し検索・詳細JSON参照
+C0198 Sound Rhyme SR8 14BA- 2 pin 4.4 | Head-Fi.org | 12/22 08:17 discovery_index | 見出し検索・詳細JSON参照
+C0172 Soundaware MDA2 Impressions - Thread Gallery | Head-Fi.org | 12/22 01:42 discovery_index | 見出し検索・詳細JSON参照
+C0225 Wave High Fidelity STREAM premium BNC cable Single | Head-Fi.org | 12/22 11:30 discovery_index | 見出し検索・詳細JSON参照
 C0173 xd05 cpii | Head-Fi.org | 12/22 02:09 discovery_index | 見出し検索・詳細JSON参照
 C0194 ZMF Bokeh 1 of 1 | Head-Fi.org | 12/22 06:55 discovery_index | 見出し検索・詳細JSON参照
 C0177 🔥Sennheiser HD580 (Black Paper Raised Plate)🔥 | Head-Fi.org | 12/22 04:24 discovery_index | 見出し検索・詳細JSON参照
@@ -10,6 +15,8 @@ C0166 Adding an analog input before volume control | Audio Science Review (ASR) 
 C0167 Adding an analog input before volume control | Audio Science Review (ASR) Forum | 12/22 00:33 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:524bd9dc8064
 C0168 Best budget system from my existing components, or Edifier DB2750 MKII? | Audio Science Review (ASR) Forum | 12/22 02:50 discovery_index | 見出し検索・詳細JSON参照
 C0253 Can You Really Hear the Difference Between High-End and Budget Audio Equipment? | Audio Science Review (ASR) Forum | 12/22 22:41 discovery_index | 見出し検索・詳細JSON参照
+C0279 Can You Really Hear the Difference Between High-End and Budget Audio Equipment? | Page 2 | Audio Science Review (ASR) Forum | 12/22 22:41 discovery_index | 見出し検索・詳細JSON参照
+C0280 Is the $16,000 Denmark Audio Group Ansuz D-TC3 switch a repackaged D-Link? | Page 4 | Audio Science Review (ASR) Forum | 12/22 07:15 discovery_index | 見出し検索・詳細JSON参照
 C0254 LSYSAQ A7 Amplifier Review | Audio Science Review (ASR) Forum | 12/22 20:34 discovery_index | 見出し検索・詳細JSON参照
 C0180 News About the Hifi Earphones, Music Player, DAC and Amplifier | HiFiGo | 12/22 00:52 discovery_index | 見出し検索・詳細JSON参照
 C0155 SMSL PL500 R2R DAC & CD Player | shenzhenaudio | 12/22 20:48 discovery_index | 見出し検索・詳細JSON参照
@@ -39,6 +46,10 @@ C0255 Product Detail | Bose | 12/22 17:21 discovery_index | 見出し検索・�
 C0256 Product Detail | Bose | 12/22 17:23 discovery_index | 見出し検索・詳細JSON参照
 C0257 Product Detail | Bose | 12/22 17:51 discovery_index | 見出し検索・詳細JSON参照
 C0258 Product Detail | Bose | 12/22 17:21 discovery_index | 見出し検索・詳細JSON参照
+C0281 Product Detail | Bose | 12/22 17:21 discovery_index | 見出し検索・詳細JSON参照
+C0282 Product Detail | Bose | 12/22 17:19 discovery_index | 見出し検索・詳細JSON参照
+C0283 Product Detail | Bose | 12/22 17:51 discovery_index | 見出し検索・詳細JSON参照
+C0284 Product Detail | Bose | 12/22 17:51 discovery_index | 見出し検索・詳細JSON参照
 C0223 Samsung Galaxy Buds 2 Pro | Head-Fi.org | 12/22 04:09 discovery_index | 見出し検索・詳細JSON参照
 C0222 Sennheiser MOMENTUM 5 Wireless – Over-Ear-Kopfhörer mit aktiver Geräuschunterdrückung | eu.sennheiser-hearing.com | 12/22 08:26 discovery_index | 見出し検索・詳細JSON参照
 C0213 Shark Navigator 2-in-1 robot vacuum and mop is $260 off | Android Authority | 12/22 01:16 discovery_index | 見出し検索・詳細JSON参照

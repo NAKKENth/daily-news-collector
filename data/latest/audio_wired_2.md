@@ -1,4 +1,4 @@
-# wired / 2026-12-22 / 候補 51–76
+# wired / 2026-12-22 / 候補 51–77
 
 - [Newbie Using Clocks and Would Love Advice - Head-Fi.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxONFJzWUIxSVI3am9UWml1b3dOblVsSGZwcWlxME9lajJmMHFZWUgtaHhWMDR1WjBMcUdtS29oMS1QS1VrUVl6X3lMX0ZRRnQ3a3BQNUk4MDJHQnlodWo1OHBENDUzTEMyZElxdkFxWHkwZnFoR3I5a3RMMmxMaWRHQWFtVkZkWFZkUGhOd2JSRFo?oc=5) — Head-Fi｜要確認｜2026-12-22T06:51:29+00:00 UTC｜discovery_index
 - [Nostalgia Tesseract IEMs - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE9jRDhtN1VjdFNtOG5HN0JvdDc1X0NjODVQWkowdUxOZVppMkNtV0xISEU3YWZCNHJ4ck9UaEtGOEc1bGVhNXU0SFpyaFpLbWR5cjNpU0ctcTRhajZOXzYtMjc4ZUt0bnVnUV95ajBXSHpRczliSktj?oc=5) — Head-Fi｜要確認｜2026-12-21T22:06:01+00:00 UTC｜discovery_index
@@ -23,6 +23,7 @@
 - [Black](https://shop.musicteck.com/collections/new-arrivals/products/cayin-ha-3a-desktop-tube-headphone-amplifier?variant=68395481465122) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [Campfire Audio Andromeda 5 IEMs](https://shop.musicteck.com/products/campfire-audio-andromeda-5) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [Campfire Audio Solaris: Eclipse IEMs](https://shop.musicteck.com/products/campfire-audio-solaris-eclipse) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [Reviews Kiwi Ears Marcato - From 12 Drivers to ONE! How Much Hi-Fi Can $30 Buy? Published on December 23, 2026 by Linsoul Blogger](https://www.linsoul.com/blogs/reviews/kiwi-ears-marcato-from-12-drivers-to-one-how-much-hi-fi-can-30-buy) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [Silver](https://shop.musicteck.com/collections/new-arrivals/products/cayin-ha-3a-desktop-tube-headphone-amplifier?variant=68395481497890) — MusicTeck｜要確認｜日時不明 UTC｜unknown
 - [SoftEars RSZ | 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors](https://www.linsoul.com/products/softears-rsz) — Linsoul｜要確認｜日時不明 UTC｜unknown
 - [ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone](https://shenzhenaudio.com/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone) — SHENZHENAUDIO｜要確認｜日時不明 UTC｜unknown｜同一話題候補 ded54ae195fd

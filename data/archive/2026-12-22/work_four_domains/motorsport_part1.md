@@ -1,9 +1,9 @@
 # motorsport | 2026-12-22 JST | 対象日と日時不明
-生成 2026-12-23T01:23:37+00:00 / 候補 289件
+生成 2026-12-23T07:25:17+00:00 / 候補 287件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:deferred, motorsport-autoracer:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:partial cap, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:ok cap, motorsport-fia-wec:deferred, motorsport-formula-1-official:ok cap, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:partial
+収集補完対象（最新回） motorsport-amus:partial cap, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-planetf1:deferred, motorsport-racefans:partial, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
 ## priority (37)
 ### F1
@@ -17,7 +17,7 @@ C0218 F1 breaks fresh records as Antonelli meets Italian PM following controvers
 C0041 F1 presenter identifies "one person" who could restore success at Ferrari | Motorsport EN F1 | 12/22 03:00 feed_published | https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284
 C0228 Fernando Alonso offers hint over Formula 1 retirement timeline | RacingNews365 | 12/22 18:10 article_metadata | https://racingnews365.com/fernando-alonso-offers-hint-over-f1-retirement-timeline
 C0043 Ferrari "squandered an opportunity to have more success" in 2026, says former F1 driver | Motorsport EN F1 | 12/22 02:00 feed_published | https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270
-C0009 Ferrari News, Results, Standings, Schedule & History | PlanetF1 | 12/22 06:05 discovery_index | 見出し検索・詳細JSON参照
+C0010 Ferrari News, Results, Standings, Schedule & History | PlanetF1 | 12/22 06:05 discovery_index | 見出し検索・詳細JSON参照
 C0157 Gary Anderson's team-by-team F1 2026 review | The Race | 12/22 17:24 article_metadata | https://www.the-race.com/formula-1/gary-andersons-team-by-team-f1-2026-review
 C0230 George Russell handed astonishing redemption arc in F1 title verdict | RacingNews365 | 12/22 16:20 article_metadata | https://racingnews365.com/george-russell-backed-for-title-victory-redemption-in-2027
 C0020 How long do the drivers’ current contracts last? | Formula 1 | 12/22 08:39 discovery_index | 見出し検索・詳細JSON参照
@@ -43,7 +43,7 @@ C0221 ランチアは財政上の理由でWRCトップカテゴリー参戦をPH
 C0216 Jack Doohan lands factory Toyota Super GT drive as Haas reserve role looms | GPblog | 12/22 12:15 article_metadata | https://www.gpblog.com/en/news/jack-doohan-lands-factory-toyota-super-gt-drive-as-haas-reserve-role-looms
 C0121 川田明日未 WinG 2026年/スーパーGT | autosport web | 12/22 11:17 discovery_index | 見出し検索・詳細JSON参照
 ### IndyCar
-C0266 Championship 2027 | RACER - Racing News | 12/22 22:53 discovery_index | 見出し検索・詳細JSON参照
+C0264 Championship 2027 | RACER - Racing News | 12/22 22:53 discovery_index | 見出し検索・詳細JSON参照
 ### other_motorsport
 C0114 ジェネシスのIMSA“最高峰”参戦計画が進行中。TDSレーシングがパートナー有力候補に浮上 | autosport web | 12/22 12:09 discovery_index | 見出し検索・詳細JSON参照
 C0112 注目の初参戦も多数。バサースト12時間のエントリーリスト発表、40台のGT3がIGTC開幕戦へ | autosport web | 12/22 08:45 discovery_index | 見出し検索・詳細JSON参照
@@ -73,22 +73,22 @@ C0231 Ferrari refute popular belief in 'big name' team boss rejection | RacingNe
 C0189 Ferrari-Horner, un dialogo mai interrotto che parte da lontano | FormulaPassion | 12/22 18:55 article_metadata | https://www.formulapassion.it/f1/f1-news/ferrari-horner-un-dialogo-mai-interrotto-che-parte-da-lontano-elkann
 C0215 Hamilton warned Ferrari’s next boss could be ‘more on Leclerc’s side’ | GPblog | 12/22 15:01 article_metadata | https://www.gpblog.com/en/news/hamilton-warned-ferraris-next-boss-could-be-more-on-leclercs-side
 C0063 Here’s the latest on Ferrari’s search for Vasseur’s successor | GPblog | 12/22 03:00 article_metadata | https://www.gpblog.com/en/news/heres-the-latest-on-ferraris-search-for-vasseurs-successor
-C0193 Il calvario di Mir ha una definizione: percezione visiva alterata. Ed è risolvibile | FormulaPassion | 12/22 16:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/il-calvario-di-mir-ha-una-definizione-percezione-visiva-alterata-ed-e-risolvibile
+C0193 Il calvario di Mir ha una definizione: percezione visiva alterata. Ed è risolvibile | FormulaPassion | 12/22 16:00 article_metadata | https://www.formulapassion.it/motogp/motogp-news/il-calvario-di-mir-ha-una-definizione-percezione-visiva-alterata-ed-e-risolvibile
 C0191 KIA, robotica e IA protagoniste al CES 2027 | FormulaPassion | 12/22 18:14 article_metadata | https://www.formulapassion.it/auto/tech/kia-robotica-ia-ces-las-vegas
 C0227 Kimi Antonelli visits Pope as F1 title celebration tour continues | RacingNews365 | 12/22 19:05 article_metadata | https://racingnews365.com/kimi-antonelli-visits-pope-as-f1-title-celebration-tour-continues
 C0198 La prima DENZA Winter Experience apre i battenti | FormulaPassion | 12/22 15:45 article_metadata | https://www.formulapassion.it/auto/auto-news/denza-winter-experience-prima-edizione-gamma-esposizione
 C0210 Lando Norris acquires stake in fellow race team to boost LN4 | GPblog | 12/22 22:00 article_metadata | https://www.gpblog.com/en/news/lando-norris-acquires-stake-in-fellow-race-team-to-boost-ln4
 C0068 Liam Lawson has 'started conversations' over opportunities outside F1 | RacingNews365 | 12/22 03:10 article_metadata | https://racingnews365.com/liam-lawson-has-started-conversations-over-opportunites-outside-f1
 C0054 L’economia circolare dei mari, secondo Hyundai | FormulaPassion | 12/22 01:45 article_metadata | https://www.formulapassion.it/auto/ambiente/hyundai-economia-circolare-riciclo-materiali-ioniq
-C0185 Marquez: “Il test con la Ducati Gresini a Valencia nel 2023? Una liberazione” | FormulaPassion | 12/22 22:30 feed_published | https://www.formulapassion.it/motogp/motogp-news/marquez-test-ducati-valencia-2023-liberazione-gresini-honda
+C0185 Marquez: “Il test con la Ducati Gresini a Valencia nel 2023? Una liberazione” | FormulaPassion | 12/22 22:30 article_metadata | https://www.formulapassion.it/motogp/motogp-news/marquez-test-ducati-valencia-2023-liberazione-gresini-honda
 C0181 Martin Brundle wants to find out which F1 team is fastest on two legs | The Race | 12/22 23:06 article_metadata | https://www.the-race.com/extra/martin-brundle-wants-to-find-out-which-f1-team-is-fastest-on-two-legs
-C0197 Martin: “Marquez mi mancherà, ma il suo vuoto sarà presto colmato” | FormulaPassion | 12/22 16:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/martin-marquez-mi-manchera-ma-suo-vuoto-sara-presto-colmato-abbiamo-fatto-meno-di-rossi
+C0197 Martin: “Marquez mi mancherà, ma il suo vuoto sarà presto colmato” | FormulaPassion | 12/22 16:00 article_metadata | https://www.formulapassion.it/motogp/motogp-news/martin-marquez-mi-manchera-ma-suo-vuoto-sara-presto-colmato-abbiamo-fatto-meno-di-rossi
 C0184 Mazda, cinque vetture al Salone di Tokyo 2027 | FormulaPassion | 12/22 23:45 article_metadata | https://www.formulapassion.it/auto/saloni/mazda-cinque-modelli-salone-tokyo-cx5
 C0040 McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins | Motorsport EN F1 | 12/22 04:00 feed_published | https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291
 C0148 McLaren-tähti vaihtoi F1-auton vanhaan Volvoon – jääradalle Oliver Solbergin kanssa | Rallit | 12/22 21:20 article_metadata | https://www.rallit.fi/mclaren-tahti-vaihtoi-f1-auton-vanhaan-volvoon-jaaradalle-oliver-solbergin-kanssa
 C0195 Montoya: “Io team principal Ferrari? Sfida affascinante, ma la mole di lavoro sarebbe troppa, vedrei bene Nico Rosberg” | FormulaPassion | 12/22 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/montoya-team-principal-ferrari-troppo-lavoro-vedrei-bene-rosberg-sfida-affascinante
 C0065 Newey turns to former Red Bull ally as Aston Martin bid farewell to Cowell | GPblog | 12/22 01:29 article_metadata | https://www.gpblog.com/en/news/newey-reunites-with-former-red-bull-ally-as-aston-martin-confirm-key-exit
-C0194 Palle di Natale: l’analisi del 2026 e le previsioni 2027 | “I Doppiati” F1 Podcast | FormulaPassion | 12/22 16:00 feed_published | https://www.formulapassion.it/video/palle-di-natale-analisi-del-mondiale-2026-i-doppiati-f1-podcast-ferrari-hamilton-leclerc-verstappen-antonelli
+C0194 Palle di Natale: l’analisi del 2026 e le previsioni 2027 | “I Doppiati” F1 Podcast | FormulaPassion | 12/22 16:00 article_metadata | https://www.formulapassion.it/video/palle-di-natale-analisi-del-mondiale-2026-i-doppiati-f1-podcast-ferrari-hamilton-leclerc-verstappen-antonelli
 C0187 Per Renault è tutta una questione di dettagli | FormulaPassion | 12/22 21:45 article_metadata | https://www.formulapassion.it/auto/auto-news/renault-design-dettagli-nascosti-segreti-twingo
 C0070 Red Bull late-season surge raises 2027 Max Verstappen title question | RacingNews365 | 12/22 01:30 article_metadata | https://racingnews365.com/red-bull-late-season-surge-raises-2027-max-verstappen-title-question
 C0062 Renault may reopen the door to Wolff and Horner | GPblog | 12/22 03:45 article_metadata | https://www.gpblog.com/en/news/renault-may-reopen-the-door-to-wolff-and-horner
@@ -138,70 +138,69 @@ C0044 Max Verstappen sai yllättävän opettajan – 20-vuotias NASCAR-tulokas n
 ### other_motorsport
 C0182 Top five roles on Motorsport Jobs this week | Autosport all | 12/22 21:02 feed_published | https://www.autosport.com/general/news/top-five-roles-on-motorsport-jobs-this-week-10884388/10884388
 
-## discovery (140)
+## discovery (138)
 ### F1
 C0171 Arvid Lindblad News, Results, Career, Biography & Standings | PlanetF1 | 12/22 07:26 discovery_index | 見出し検索・詳細JSON参照
 C0073 ASNs, Competition Seat Manufacturers (8855 -1999) From : FIA Safety Department Ref . : FIASDH -26-01 6 Date | Federation Internationale de l'Automobile | 12/22 01:59 discovery_index | 見出し検索・詳細JSON参照
 C0024 Aston Martin News & Rumours | PlanetF1 | 12/22 03:22 discovery_index | 見出し検索・詳細JSON参照
 C0135 BMW M3 G50 ► aktuelle Artikel & Tests | Auto Motor und Sport | 12/22 12:33 discovery_index | 見出し検索・詳細JSON参照
-C0247 BMW-M3-GTR-Restomod: Petroyle P3R mit Saug-V8 und 507 PS | Auto Motor und Sport | 12/22 11:02 discovery_index | 見出し検索・詳細JSON参照
+C0247 BMW-M3-GTR-Restomod: Petroyle P3R mit Saug-V8 und 507 PS | Auto Motor und Sport | 12/22 23:55 discovery_index | 見出し検索・詳細JSON参照
 C0086 Charles Leclerc dispels popular F1 myth after huge life change | PlanetF1 | 12/22 01:34 discovery_index | 見出し検索・詳細JSON参照
 C0251 Charles Leclerc ist der inoffizielle Trainingsweltmeister 2026 | Auto Motor und Sport | 12/22 22:11 discovery_index | 見出し検索・詳細JSON参照
-C0253 Chinas neuer Carbon-Pentamaran: Warum hat die Flying Blade fünf Rümpfe? | Auto Motor und Sport | 12/22 20:09 discovery_index | 見出し検索・詳細JSON参照
-C0258 Das ist der Plan für Ferraris Aufholjagd beim Motor | Auto Motor und Sport | 12/22 17:50 discovery_index | 見出し検索・詳細JSON参照
+C0252 Chinas neuer Carbon-Pentamaran: Warum hat die Flying Blade fünf Rümpfe? | Auto Motor und Sport | 12/22 19:15 discovery_index | 見出し検索・詳細JSON参照
+C0257 Das ist der Plan für Ferraris Aufholjagd beim Motor | Auto Motor und Sport | 12/22 17:50 discovery_index | 見出し検索・詳細JSON参照
 C0105 Destination Austin: An F1 fan’s guide | Formula 1 | 12/22 06:48 discovery_index | 見出し検索・詳細JSON参照
 C0036 Destination Belgium: An F1 fan’s guide | Formula 1 | 12/22 07:30 discovery_index | 見出し検索・詳細JSON参照
 C0035 Destination Spielberg: An F1 fan’s guide | Formula 1 | 12/22 19:04 discovery_index | 見出し検索・詳細JSON参照
 C0102 Document 23 - FIA Document Management System | Federation Internationale de l'Automobile | 12/22 12:16 discovery_index | 見出し検索・詳細JSON参照
-C0259 Elektrischer BMW M3 im Duell mit dem Rennwagen BMW M4 GT4 EVO | Auto Motor und Sport | 12/22 19:57 discovery_index | 見出し検索・詳細JSON参照
+C0258 Elektrischer BMW M3 im Duell mit dem Rennwagen BMW M4 GT4 EVO | Auto Motor und Sport | 12/22 19:57 discovery_index | 見出し検索・詳細JSON参照
 C0077 END OF YEAR REPORT: Cadillac’s best and worst moments from 2026 and driver head-to-heads | Formula 1 | 12/22 01:44 discovery_index | 見出し検索・詳細JSON参照
 C0141 EU chancenlos: So wandert die Autoentwicklung nach China ab | Auto Motor und Sport | 12/22 15:20 discovery_index | 見出し検索・詳細JSON参照
 C0087 F1 2027 cars: What name has each team given its chassis for the 2027 season? | PlanetF1 | 12/22 02:51 discovery_index | 見出し検索・詳細JSON参照
-C0285 F1 F1 Las Vegas Merch, F1 Formula 1 Las Vegas Hats and Apparel | F1 Store | 12/22 13:59 discovery_index | 見出し検索・詳細JSON参照
-C0284 F1 Home Decor, F1 Office Accessories | F1 Store | 12/22 20:43 discovery_index | 見出し検索・詳細JSON参照
+C0283 F1 F1 Las Vegas Merch, F1 Formula 1 Las Vegas Hats and Apparel | F1 Store | 12/22 13:59 discovery_index | 見出し検索・詳細JSON参照
+C0282 F1 Home Decor, F1 Office Accessories | F1 Store | 12/22 20:43 discovery_index | 見出し検索・詳細JSON参照
 C0109 F1 Joburg Festival postponed as COVID-19 precaution | Formula 1 | 12/22 11:27 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:d8b634618ac4
-C0278 F1 Joburg Festival postponed as COVID-19 precaution | Formula 1 | 12/22 23:40 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:d8b634618ac4
+C0276 F1 Joburg Festival postponed as COVID-19 precaution | Formula 1 | 12/22 23:40 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:d8b634618ac4
 C0106 F1 Live - the London show as it happened | Formula 1 | 12/22 10:10 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:a9920bde2399
 C0107 F1 Live - the London show as it happened | Formula 1 | 12/22 12:49 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:a9920bde2399
 C0108 FIA press conference schedule - Austria | Formula 1 | 12/22 12:24 discovery_index | 見出し検索・詳細JSON参照
-C0287 FIA press conference schedule - Brazil | Formula 1 | 12/22 23:19 discovery_index | 見出し検索・詳細JSON参照
+C0285 FIA press conference schedule - Brazil | Formula 1 | 12/22 23:19 discovery_index | 見出し検索・詳細JSON参照
 C0175 FIA press conference schedule - United States | Formula 1 | 12/22 09:49 discovery_index | 見出し検索・詳細JSON参照
 C0074 FIA Standard 8856-2018 - standard update | Federation Internationale de l'Automobile | 12/22 01:59 discovery_index | 見出し検索・詳細JSON参照
 C0076 First Practice Session Maximum Speeds | Federation Internationale de l'Automobile | 12/22 00:00 discovery_index | 見出し検索・詳細JSON参照
-C0261 Ford meldet Mamba als neuen Fahrzeugnamen an | Auto Motor und Sport | 12/22 14:46 discovery_index | 見出し検索・詳細JSON参照
-C0288 Formula 1 Academy Hello Kitty Finish Line T-Shirt - Ivory - Unisex | F1 Store | 12/22 09:44 discovery_index | 見出し検索・詳細JSON参照
+C0260 Ford meldet Mamba als neuen Fahrzeugnamen an | Auto Motor und Sport | 12/22 20:46 discovery_index | 見出し検索・詳細JSON参照
+C0286 Formula 1 Academy Hello Kitty Finish Line T-Shirt - Ivory - Unisex | F1 Store | 12/22 09:44 discovery_index | 見出し検索・詳細JSON参照
 C0039 Formula 1 confirms 2021 Japanese Grand Prix has been cancelled | Formula 1 | 12/22 06:36 discovery_index | 見出し検索・詳細JSON参照
 C0103 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku | Federation Internationale de l'Automobile | 12/22 10:41 discovery_index | 見出し検索・詳細JSON参照
-C0005 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - full timetable | Formula 1® | Formula 1 | 12/22 20:49 discovery_index | 見出し検索・詳細JSON参照
+C0006 FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - full timetable | Formula 1® | Formula 1 | 12/22 20:49 discovery_index | 見出し検索・詳細JSON参照
 C0090 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - Lusail Third Practice Session Lap Times | Federation Internationale de l'Automobile | 12/22 02:30 discovery_index | 見出し検索・詳細JSON参照
 C0078 From a Michael Schumacher special to a Godzilla takeover – The best special liveries of the 2026 F1 season | Formula 1 | 12/22 01:38 discovery_index | 見出し検索・詳細JSON参照
-C0262 Frost macht E-Auto-Batterien kaputt - stimmt nicht! | Auto Motor und Sport | 12/22 19:55 discovery_index | 見出し検索・詳細JSON参照
+C0261 Frost macht E-Auto-Batterien kaputt - stimmt nicht! | Auto Motor und Sport | 12/22 19:55 discovery_index | 見出し検索・詳細JSON参照
 C0025 George Russell News & Rumours | PlanetF1 | 12/22 08:18 discovery_index | 見出し検索・詳細JSON参照
 C0176 Hamilton snatches pole position in British Grand Prix Sprint Qualifying from Antonelli and Verstappen | Formula 1 | 12/22 08:40 discovery_index | 見出し検索・詳細JSON参照
 C0021 Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break | Formula 1 | 12/22 21:45 discovery_index | 見出し検索・詳細JSON参照
 C0169 How Max Verstappen and GP Lambiase partnership almost never happened | PlanetF1 | 12/22 16:02 discovery_index | 見出し検索・詳細JSON参照
-C0260 Hyundai-Neuheiten 2027: Die Premieren warten auf Sie - inklusive Genesis | Auto Motor und Sport | 12/22 15:05 discovery_index | 見出し検索・詳細JSON参照
+C0259 Hyundai-Neuheiten 2027: Die Premieren warten auf Sie - inklusive Genesis | Auto Motor und Sport | 12/22 20:05 discovery_index | 見出し検索・詳細JSON参照
 C0173 IN NUMBERS: How the pecking order changed throughout 2026 | Formula 1 | 12/22 19:03 discovery_index | 見出し検索・詳細JSON参照
-C0008 Lance Stroll News, Results, Career, Biography & Standings | PlanetF1 | 12/22 09:26 discovery_index | 見出し検索・詳細JSON参照
+C0009 Lance Stroll News, Results, Career, Biography & Standings | PlanetF1 | 12/22 09:26 discovery_index | 見出し検索・詳細JSON参照
 C0032 Lando Norris News & Rumours | PlanetF1 | 12/22 08:47 discovery_index | 見出し検索・詳細JSON参照
 C0167 Lewis Hamilton names top Ferrari SF-27 ‘priority’ for F1 2027 season | PlanetF1 | 12/22 16:19 discovery_index | 見出し検索・詳細JSON参照
 C0028 Lewis Hamilton News & Rumours | PlanetF1 | 12/22 05:25 discovery_index | 見出し検索・詳細JSON参照
 C0168 Lewis Hamilton vs Charles Leclerc: Has Rosberg found Ferrari’s solution? | PlanetF1 | 12/22 23:22 discovery_index | 見出し検索・詳細JSON参照
 C0166 Lewis Hamilton's Mercedes named best F1 team as Schumacher's Ferrari defeated | PlanetF1 | 12/22 15:04 discovery_index | 見出し検索・詳細JSON参照
 C0125 Low ratings keep all 2026 F1 races out of RaceFans readers’ Top 100 | RaceFans | 12/22 16:15 discovery_index | 見出し検索・詳細JSON参照
-C0140 Mansory modelliert den Lamborghini Revuelto um - Schlimm? | Auto Motor und Sport | 12/22 14:13 discovery_index | 見出し検索・詳細JSON参照
+C0140 Mansory modelliert den Lamborghini Revuelto um - Schlimm? | Auto Motor und Sport | 12/22 21:05 discovery_index | 見出し検索・詳細JSON参照
 C0250 Marktstart 2028 geplant – Citroëns E-Ente soll einfach zu nutzen sein | Auto Motor und Sport | 12/22 22:01 discovery_index | 見出し検索・詳細JSON参照
 C0093 Marussia ‘over the moon’ with Stevens and Merhi | Formula 1 | 12/22 07:32 discovery_index | 見出し検索・詳細JSON参照
 C0081 Mercedes E 220 (W211) fährt fast 2 Mio km mit erstem Motor und erstem Getriebe | Auto Motor und Sport | 12/22 01:00 discovery_index | 見出し検索・詳細JSON参照
 C0174 Mercedes F1 Mens Collectibles, Mercedes F1 Memorabilia | F1 Store | 12/22 10:13 discovery_index | 見出し検索・詳細JSON参照
-C0252 Mercedes-AMG: Motorenplakette auch für E-Autos - was soll das? | Auto Motor und Sport | 12/22 11:02 discovery_index | 見出し検索・詳細JSON参照
-C0136 Mercedes-Vierzylinder M111: Der unkaputtbare Motor, der fast alles mitmachen musste | Auto Motor und Sport | 12/22 21:00 discovery_index | 見出し検索・詳細JSON参照
-C0257 Neue Regeln, neue Chancen – was die Formel 1 im Jahr 2026 bewegt | Auto Motor und Sport | 12/22 15:06 discovery_index | 見出し検索・詳細JSON参照
-C0265 New Ferrari team principal will retain autonomy - Vigna | RACER - Racing News | 12/22 22:21 discovery_index | 見出し検索・詳細JSON参照
-C0286 OFFICIAL RACE PROGRAMME - 2025 Sao Paulo Grand Prix | Formula 1 | 12/22 11:49 discovery_index | 見出し検索・詳細JSON参照
+C0136 Mercedes-Vierzylinder M111: Der unkaputtbare Motor, der fast alles mitmachen musste | Auto Motor und Sport | 12/22 16:00 discovery_index | 見出し検索・詳細JSON参照
+C0256 Neue Regeln, neue Chancen – was die Formel 1 im Jahr 2026 bewegt | Auto Motor und Sport | 12/22 15:06 discovery_index | 見出し検索・詳細JSON参照
+C0263 New Ferrari team principal will retain autonomy - Vigna | RACER - Racing News | 12/22 22:21 discovery_index | 見出し検索・詳細JSON参照
+C0284 OFFICIAL RACE PROGRAMME - 2025 Sao Paulo Grand Prix | Formula 1 | 12/22 11:49 discovery_index | 見出し検索・詳細JSON参照
 C0089 Qualifying 2 Classification | Federation Internationale de l'Automobile | 12/22 03:41 discovery_index | 見出し検索・詳細JSON参照
 C0104 Qualifying Session Lap Times | Federation Internationale de l'Automobile | 12/22 10:43 discovery_index | 見出し検索・詳細JSON参照
-C0007 Red Bull News, Results, Standings, Schedule & History | PlanetF1 | 12/22 06:08 discovery_index | 見出し検索・詳細JSON参照
+C0008 Red Bull News, Results, Standings, Schedule & History | PlanetF1 | 12/22 06:08 discovery_index | 見出し検索・詳細JSON参照
 C0023 Red Bull: News, Results, Standings, Schedule | PlanetF1 | 12/22 14:28 discovery_index | 見出し検索・詳細JSON参照
 C0248 Sky zeigt die Formel 1 bis Ende 2027 – worauf deutsche Fans bei Apple TV achten sollten | Auto Motor und Sport | 12/22 18:10 discovery_index | 見出し検索・詳細JSON参照
 C0129 Sternzeichen Fische: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/22 14:15 discovery_index | 見出し検索・詳細JSON参照
@@ -216,23 +215,22 @@ C0138 Sternzeichen Waage: Charakter, Stärken und Fahrstil | Auto Motor und Spor
 C0133 Sternzeichen Wassermann: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/22 14:15 discovery_index | 見出し検索・詳細JSON参照
 C0134 Sternzeichen Widder: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/22 14:15 discovery_index | 見出し検索・詳細JSON参照
 C0131 Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/22 14:15 discovery_index | 見出し検索・詳細JSON参照
-C0254 Strom aus der Radnabe: Das kleine Kraftwerk hinter der Anhängerfelge | Auto Motor und Sport | 12/22 17:46 discovery_index | 見出し検索・詳細JSON参照
+C0253 Strom aus der Radnabe: Das kleine Kraftwerk hinter der Anhängerfelge | Auto Motor und Sport | 12/22 17:46 discovery_index | 見出し検索・詳細JSON参照
 C0085 Tense Mark Webber, Helmut Marko 2010 exchange in Horner book claim | PlanetF1 | 12/22 22:34 discovery_index | 見出し検索・詳細JSON参照
-C0004 The 2026 Qualifying and race head-to-heads | Formula 1 | 12/22 05:46 discovery_index | 見出し検索・詳細JSON参照
+C0005 The 2026 Qualifying and race head-to-heads | Formula 1 | 12/22 05:46 discovery_index | 見出し検索・詳細JSON参照
 C0170 The big question Ferrari must answer before considering Christian Horner | PlanetF1 | 12/22 21:11 discovery_index | 見出し検索・詳細JSON参照
 C0075 To : All ASNs From : FIA Safety Department Ref. | Federation Internationale de l'Automobile | 12/22 02:00 discovery_index | 見出し検索・詳細JSON参照
 C0249 Trotz V8-Comeback: Stellantis patentiert mächtige E-Achse mit 3 Motoren | Auto Motor und Sport | 12/22 22:01 discovery_index | 見出し検索・詳細JSON参照
 C0027 Valtteri Bottas News, Results, Career, Biography & Standings | PlanetF1 | 12/22 04:46 discovery_index | 見出し検索・詳細JSON参照
-C0263 Was bei 12.000 Touren im Honda-V6 über nutzbare Energie entscheidet | Auto Motor und Sport | 12/22 11:35 discovery_index | 見出し検索・詳細JSON参照
-C0255 Weiterverkauf eigentlich verboten: Dieser Ford Mustang GTD steht trotzdem zum Verkauf | Auto Motor und Sport | 12/22 23:05 discovery_index | 見出し検索・詳細JSON参照
-C0003 When is the earliest Antonelli could win the title? | Formula 1 | 12/22 16:18 discovery_index | 見出し検索・詳細JSON参照
+C0254 Weiterverkauf eigentlich verboten: Dieser Ford Mustang GTD steht trotzdem zum Verkauf | Auto Motor und Sport | 12/22 23:05 discovery_index | 見出し検索・詳細JSON参照
+C0004 When is the earliest Antonelli could win the title? | Formula 1 | 12/22 16:18 discovery_index | 見出し検索・詳細JSON参照
 C0018 Why the Barcelona-Catalunya Grand Prix is special | Formula 1 | 12/22 07:50 discovery_index | 見出し検索・詳細JSON参照
 C0037 Why the Belgian Grand Prix is special | Formula 1 | 12/22 22:07 discovery_index | 見出し検索・詳細JSON参照
 C0033 Why the Dutch Grand Prix is special | Formula 1 | 12/22 04:31 discovery_index | 見出し検索・詳細JSON参照
 C0034 Why the Monaco Grand Prix is special | Formula 1 | 12/22 07:15 discovery_index | 見出し検索・詳細JSON参照
 C0038 Why the Spanish Grand Prix is special | Formula 1 | 12/22 19:24 discovery_index | 見出し検索・詳細JSON参照
-C0256 ZF schafft den Straßenlärm ab: Neue Technik für aktive Geräuschunterdrückung | Auto Motor und Sport | 12/22 21:52 discovery_index | 見出し検索・詳細JSON参照
-C0006 ‘Not ideal’ – Alex Albon reflects on ‘unfortunate’ collision with Oscar Piastri that put him out of Canadian Grand Prix | Formula 1 | 12/22 11:06 discovery_index | 見出し検索・詳細JSON参照
+C0255 ZF schafft den Straßenlärm ab: Neue Technik für aktive Geräuschunterdrückung | Auto Motor und Sport | 12/22 21:52 discovery_index | 見出し検索・詳細JSON参照
+C0007 ‘Not ideal’ – Alex Albon reflects on ‘unfortunate’ collision with Oscar Piastri that put him out of Canadian Grand Prix | Formula 1 | 12/22 11:06 discovery_index | 見出し検索・詳細JSON参照
 ### IndyCar
 C0015 Are all racing hybrid units the same? | RACER - Racing News | 12/22 00:55 discovery_index | 見出し検索・詳細JSON参照
 C0094 David george | RACER - Racing News | 12/22 03:35 discovery_index | 見出し検索・詳細JSON参照
@@ -243,7 +241,11 @@ C0142 Paul Tracy Kart to run Blake Nash at Daytona KartWeek | RACER - Racing New
 C0014 What is dirty air? | RACER - Racing News | 12/22 00:37 discovery_index | 見出し検索・詳細JSON参照
 C0022 What is downforce? | RACER - Racing News | 12/22 19:12 discovery_index | 見出し検索・詳細JSON参照
 C0088 What Julian Robertson's Retirement Means for Alex Palou | INDYCAR.com | 12/22 02:28 discovery_index | 見出し検索・詳細JSON参照
-C0264 Why I Race: Tony Stewart | RACER - Racing News | 12/22 19:00 discovery_index | 見出し検索・詳細JSON参照
+C0262 Why I Race: Tony Stewart | RACER - Racing News | 12/22 19:00 discovery_index | 見出し検索・詳細JSON参照
 ### NASCAR
 C0246 2027 season preview: Front Row Motorsports | NASCAR.com | 12/22 22:38 discovery_index | 見出し検索・詳細JSON参照
-C0011 AJ Allmendinger Archives | NASCAR.com | 12/22 06:34 discovery_index | 見出し検索・詳細JSON参照
+C0012 AJ Allmendinger Archives | NASCAR.com | 12/22 06:34 discovery_index | 見出し検索・詳細JSON参照
+C0011 Chase Briscoe Archives | NASCAR.com | 12/22 10:56 discovery_index | 見出し検索・詳細JSON参照
+C0001 Chase Elliott Archives | NASCAR.com | 12/22 15:58 discovery_index | 見出し検索・詳細JSON参照
+C0029 Daniel Suárez | NASCAR.com | 12/22 06:16 discovery_index | 見出し検索・詳細JSON参照
+C0245 Front Row Motorsports 2026 season in review | NASCAR.com | 12/22 22:48 discovery_index | 見出し検索・詳細JSON参照

@@ -2696,10 +2696,11 @@
     }
   ],
   "health": {
-    "deferred": 2,
-    "ok": 11,
-    "partial": 8,
+    "partial": 5,
     "empty": 11,
+    "deferred": 4,
+    "ok": 11,
+    "failed": 1,
     "skipped": 11,
     "manual": 4
   }

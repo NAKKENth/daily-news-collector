@@ -1,5 +1,7 @@
-# ai / 2026-12-22 / 候補 251–270
+# ai / 2026-12-22 / 候補 251–273
 
+- [Why Claude switched models in your conversation with Opus models | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVBzOHRoaHN1Rk5vazlEYkYtVlRRMmFENUJOLUlqV2FzVkh5ZzBqcDFjd21pS2FGUklDZ1lkaG5kRDVJRE5walB4QWJtY0VBZS03NXI5QmRzaEtRVkoweTRqdzhVcFcyWEdLYlhqbEJzaHRnMDdoUmZ0dF8yeXU3S2N3SjRjS1pBNmtCcHowMTJ6TVVaNE5aaWVBS0V5MzZ3RndjR0wwaXlmN0FEZ0RkNDln?oc=5) — Claude Help｜要確認｜2026-12-21T21:34:34+00:00 UTC｜discovery_index
+- [Why Claude switched models in your conversation with Sonnet models | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMitAFBVV95cUxPWl8taVZKTkdkbUNhVGJvS1Z4RkpxRjh6M3BtMmtxSHF5cFduTU0xLUgteHM2Z19XdFJkZmxGYjEtN2pWd014V0lnbWxsUV9WMnBtY1hVYUxUMnFMUHluRExzZVY4WFBfWGVTTVpLeVk2WUd6X2pRNEV0QTdRUDNUamF1ZVZOX19CUnhVeUxLTlpUZUtsODRhbGQ2UFphemI2N1VGaEFOWWlON3JNUzRaN0ZXOWo?oc=5) — Claude Help｜要確認｜2026-12-21T21:35:25+00:00 UTC｜discovery_index
 - [World's top capacitor maker Murata races to meet AI data centre demand, CEO says - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxOVHJSMjJ4NTR3dDVXYkxGMDVDUmNlUllMdzFBcXVNS08xMGtrX1JpMmYza1JMS3kxSWVLeUh5UVJDS0FzcEFaUVF2Q3ctSHd1Z3lidWg3S2xMb05NVUJ0MHFrMHFpNGdjN0d6aGhfTzN3dExwckp5LUR3NXFIM0hfbERydEFzMENIa3RReDFzdlRRZ2lQNk9RNkl3LWdNa1BBb0otQjNhbWZSQ09jQUJLS2JEMUgxSGJ6UnFWZ0ZRZV9IWjIzWXlhOExLYw?oc=5) — Reuters AI｜要確認｜2026-12-22T02:42:27+00:00 UTC｜discovery_index
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
@@ -15,6 +17,7 @@
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
 - [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35

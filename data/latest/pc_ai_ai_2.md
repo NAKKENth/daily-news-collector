@@ -1,5 +1,6 @@
 # ai / 2026-12-22 / 候補 51–100
 
+- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Anthropic｜優先｜日時不明 UTC｜unknown
 - ["Pervert glasses" are just the start of the wearable surveillance nightmare](https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare) — Ars Technica｜要確認｜2026-12-22T14:12:21+00:00 UTC｜article_metadata
 - [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) — TechCrunch｜要確認｜2026-12-21T18:13:37+00:00 UTC｜article_metadata
 - [Anthropic lança Rattle no GitHub para validar matematicamente código gerado por IA | TugaTech](https://tugatech.com.pt/t96229-anthropic-lanca-rattle-no-github-para-validar-matematicamente-codigo-gerado-por-ia) — VideoCardz｜要確認｜2026-12-21T15:23:17+00:00 UTC｜feed_published
@@ -36,7 +37,7 @@
 - [Moonshot AI launches Kimi K3.2 Flash with 1M context](https://www.testingcatalog.com/moonshot-ai-launches-kimi-k3-2-flash-with-1m-context) — TestingCatalog｜要確認｜2026-12-22T08:27:46+00:00 UTC｜feed_published
 - [More Xbox Elite 3 controller leaks reveal customizable faceplates](https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate) — The Verge｜要確認｜2026-12-21T15:45:26+00:00 UTC｜feed_published
 - [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic) — The Verge｜要確認｜2026-12-21T15:00:00+00:00 UTC｜feed_published
-- [OpenAI pausa EIM1 após agentes de IA treinarem “filha” e marcarem casamento virtual](https://tugatech.com.pt/t96238-openai-pausa-eim1-apos-agentes-de-ia-treinarem-filha-e-marcarem-casamento-virtual) — VideoCardz｜要確認｜2026-12-21T21:52:03+00:00 UTC｜feed_published
+- [OpenAI pausa EIM1 após agentes de IA treinarem "filha" e marcarem casamento virtual | TugaTech](https://tugatech.com.pt/t96238-openai-pausa-eim1-apos-agentes-de-ia-treinarem-filha-e-marcarem-casamento-virtual) — VideoCardz｜要確認｜2026-12-21T21:52:03+00:00 UTC｜feed_published
 - [OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model) — TechCrunch｜要確認｜2026-12-21T18:05:35+00:00 UTC｜article_metadata
 - [OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly](https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further) — Tom’s Hardware｜要確認｜2026-12-21T17:02:09+00:00 UTC｜feed_published
 - [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence) — TechCrunch｜要確認｜2026-12-21T16:42:11+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale) — The Verge｜要確認｜2026-12-21T17:57:29+00:00 UTC｜feed_published
 - [The danger in Surprise](https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse) — The Verge｜要確認｜2026-12-22T12:30:00+00:00 UTC｜feed_published
 - [The smart home in 2026 was all talk](https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk) — The Verge｜要確認｜2026-12-22T12:00:00+00:00 UTC｜feed_published
-- [This interactive 3D recreation lets you walk through Apple’s first two offices](https://9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices) — 9to5Mac｜要確認｜2026-12-21T21:05:40+00:00 UTC｜feed_published

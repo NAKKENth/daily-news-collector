@@ -842,32 +842,6 @@
       ]
     },
     {
-      "id": "06914d5eb9d8608b92d08a08",
-      "topic": "ai",
-      "title": "Response speed and usage resets in Work and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd05oRFhIejZONUwwVmt4Z0FHZWNUT2ppbkExSGFyMzJOZTZrTGp5ZUVCOV9JS2o0VTJRaDFoZXNHZnlndENUOGRuc2xrM1NTMTlkYmEtMVlXS2xsdG1MdmthWjFnTkRod3lnMmdpaHM3YW10LXRhY1RPTkVEVFFEZW5tdVh1OUZ2eWNtSXVVcnczYkVzQ3NwbERR?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Response speed and usage resets in Work and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-19T03:32:50+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd05oRFhIejZONUwwVmt4Z0FHZWNUT2ppbkExSGFyMzJOZTZrTGp5ZUVCOV9JS2o0VTJRaDFoZXNHZnlndENUOGRuc2xrM1NTMTlkYmEtMVlXS2xsdG1MdmthWjFnTkRod3lnMmdpaHM3YW10LXRhY1RPTkVEVFFEZW5tdVh1OUZ2eWNtSXVVcnczYkVzQ3NwbERR?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T03:32:50+00:00",
-          "title": "Response speed and usage resets in Work and Codex | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "2f95d6763639822263032273",
       "topic": "ai",
       "title": "Using the Data plugin in ChatGPT Work and Codex | OpenAI Help Center - OpenAI Help Center",
@@ -16246,6 +16220,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T08:00:00+00:00",
           "title": "Introducing Gemini Helium - blog.google"
+        }
+      ]
+    },
+    {
+      "id": "70ebc939071eb754e522d72b",
+      "topic": "ai",
+      "title": "Skydive holiday promo - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmMDZjN2JKZVhYQThuQVBzWTJweGhXTGh0WnVRTXlrRnE5cnlRS0w1dE5zSG41bjI2Yk85ZUFJUDRsVHBPMXJzYWZHdWExZVZGWHhWZnoxQUNSM0lLcDZlMzNCcG92YmJTSlBCSW5ZVW5DQW00YmNhbkt1b09ONjg?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Skydive holiday promo OpenAI Help Center",
+      "published_utc": "2026-12-19T09:29:45+00:00",
+      "date_jst": "2026-12-19",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmMDZjN2JKZVhYQThuQVBzWTJweGhXTGh0WnVRTXlrRnE5cnlRS0w1dE5zSG41bjI2Yk85ZUFJUDRsVHBPMXJzYWZHdWExZVZGWHhWZnoxQUNSM0lLcDZlMzNCcG92YmJTSlBCSW5ZVW5DQW00YmNhbkt1b09ONjg?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-19T09:29:45+00:00",
+          "title": "Skydive holiday promo - OpenAI Help Center"
         }
       ]
     }
