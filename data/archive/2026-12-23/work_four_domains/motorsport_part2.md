@@ -1,6 +1,8 @@
-# motorsport | 2026-12-23 JST | 2026-12-23T21:01:49+00:00 | 候補のみ
+# motorsport | 2026-12-23 JST | 2026-12-23T21:50:05+00:00 | 候補のみ
 ## discovery (148)
 ### other_motorsport
+C0272 【写真3】ルイス・ハミルトンとフレデリック・バスール（フェラーリ） | autosport web | 12/23 11:48 discovery_index | 見出し検索・詳細JSON参照
+C0271 【写真4】マックス・フェルスタッペン（レッドブル） | autosport web | 12/23 11:48 discovery_index | 見出し検索・詳細JSON参照
 C0263 ひとつの時代の終わり。引退を決めたのは20年前、いつも“最後の一戦”だった【織戸学インタビュー】 | autosport web | 12/23 07:25 discovery_index | 見出し検索・詳細JSON参照
 C0264 クラッシュゲートをめぐる裁判は2027年2月に審理へ。マッサは陰謀を主張「あるべき形で物事が進まないよう画策された」 | autosport web | 12/23 07:00 discovery_index | 見出し検索・詳細JSON参照
 C0268 デイビッド・ジョージ ニュース | autosport web | 12/23 05:01 discovery_index | 見出し検索・詳細JSON参照

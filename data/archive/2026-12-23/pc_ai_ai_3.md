@@ -1,7 +1,7 @@
 # ai / 2026-12-23 / 候補 101–150
 
-- [Uh-oh—Congress is no longer reaffirming support for its favorite rocket](https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system) — Ars Technica｜要確認｜2026-12-22T15:22:25+00:00 UTC｜feed_published
-- [Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws](https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws) — Ars Technica｜要確認｜2026-12-22T20:54:28+00:00 UTC｜feed_published
+- [Uh-oh—Congress is no longer reaffirming support for its favorite rocket](https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system) — Ars Technica｜要確認｜2026-12-22T15:22:25+00:00 UTC｜article_metadata
+- [Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws](https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws) — Ars Technica｜要確認｜2026-12-22T20:54:28+00:00 UTC｜article_metadata
 - [iOS 27 lets you use two iPhones with the same phone number](https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number) — 9to5Mac｜要確認｜2026-12-22T20:21:24+00:00 UTC｜feed_published
 - [iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new](https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new) — 9to5Mac｜要確認｜2026-12-22T19:15:11+00:00 UTC｜feed_published
 - [iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac](https://9to5mac.com/2026/12/22/happy-hour-622) — 9to5Mac｜要確認｜2026-12-22T15:20:55+00:00 UTC｜feed_published

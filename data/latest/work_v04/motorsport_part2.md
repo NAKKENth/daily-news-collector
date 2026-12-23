@@ -1,6 +1,9 @@
-# motorsport | 2026-12-23 JST | 2026-12-23T21:01:49+00:00 | 候補のみ
+# motorsport | 2026-12-23 JST | 2026-12-23T21:50:05+00:00 | 候補のみ
 ## audit (74)
 ### WRC
+C0311 Calleco | eWRC-results.com | 12/23 14:35 discovery_index | 見出し検索
+C0194 Chatzivassileiou Evangelos | eWRC-results.com | 12/23 00:15 discovery_index | 見出し検索
+C0303 Duplan Frédéric | eWRC-results.com | 12/23 01:35 discovery_index | 見出し検索
 C0176 Durie N. | eWRC-results.com | 12/23 06:07 discovery_index | 見出し検索
 C0173 Entry list · Inscritos – Baja Montes Alentejanos - Moto 2027 | eWRC-results.com | 12/23 16:11 discovery_index | 見出し検索
 C0170 Entry list · Inscritos – Rali da Ribeira Brava 2027 | eWRC-results.com | 12/23 16:11 discovery_index | 見出し検索

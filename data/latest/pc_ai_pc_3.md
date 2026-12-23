@@ -1,5 +1,6 @@
 # pc / 2026-12-23 / 候補 101–150
 
+- [Seagate「BarraCuda」8TB HDDが一時3万円割れ、データセンター向けのSeagate「Exos M」32TB HDDが店頭販売 \[12月後半のHDD価格\]](https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167022.html) — AKIBA PC Hotline｜要確認｜2026-12-22T23:05:00+00:00 UTC｜article_metadata
 - [Seguradora Sompo Japan pode ter exposto até 27,57 milhões de registos em fuga de dados](https://tugatech.com.pt/t96273-seguradora-sompo-japan-pode-ter-exposto-ate-2757-milhoes-de-registos-em-fuga-de-dados) — VideoCardz｜要確認｜2026-12-22T22:38:20+00:00 UTC｜feed_published
 - [Sistema híbrido Horse F20 de 252 cv encaixa em carros elétricos e chega em 2028](https://tugatech.com.pt/t96259-sistema-hibrido-horse-f20-de-252-cv-encaixa-em-carros-eletricos-e-chega-em-2028) — VideoCardz｜要確認｜2026-12-22T17:43:09+00:00 UTC｜feed_published
 - [Sony Patent Proposes Predictive AI System and Magnets To Press Controller Buttons Before You](https://www.techpowerup.com/356048/sony-patent-proposes-predictive-ai-system-and-magnets-to-press-controller-buttons-before-you) — TechPowerUp｜要確認｜2026-12-22T20:51:57+00:00 UTC｜feed_published
@@ -12,8 +13,8 @@
 - [Trackers de torrents têm até 22 de janeiro para justificar anonimato em tribunal nos EUA](https://tugatech.com.pt/t96297-trackers-de-torrents-tem-ate-22-de-janeiro-para-justificar-anonimato-em-tribunal-nos-eua) — VideoCardz｜要確認｜2026-12-23T13:47:09+00:00 UTC｜feed_published
 - [U.S. Congress Passes MATCH Act, Putting ASML's Sales and Servicing in China at Risk](https://www.techpowerup.com/356044/u-s-congress-passes-match-act-putting-asmls-sales-and-servicing-in-china-at-risk) — TechPowerUp｜要確認｜2026-12-22T16:45:06+00:00 UTC｜feed_published
 - [W3C repõe todas as palavras-passe após ataque por falha crítica 9,8 no validador HTML](https://tugatech.com.pt/t96276-w3c-repoe-todas-as-palavras-passe-apos-ataque-por-falha-critica-98-no-validador-html) — VideoCardz｜要確認｜2026-12-22T22:50:07+00:00 UTC｜feed_published
-- [WIRobotics Will Bring ALLEX-02, a Wheeled Humanoid With 15-DoF Hands, to CES 2027](https://hwbusters.com/news/wirobotics-allex-02-wheeled-humanoid-ces-2027) — Hardware Busters｜要確認｜2026-12-22T21:30:00+00:00 UTC｜feed_published
-- [What a PSU Badge Really Proves, and What It Doesn’t](https://hwbusters.com/psus/what-a-psu-badge-really-proves) — Hardware Busters｜要確認｜2026-12-23T09:41:11+00:00 UTC｜feed_published
+- [WIRobotics Will Bring ALLEX-02, a Wheeled Humanoid With 15-DoF Hands, to CES 2027](https://hwbusters.com/news/wirobotics-allex-02-wheeled-humanoid-ces-2027) — Hardware Busters｜要確認｜2026-12-22T21:30:00+00:00 UTC｜article_metadata
+- [What a PSU Badge Really Proves, and What It Doesn&#8217;t](https://hwbusters.com/psus/what-a-psu-badge-really-proves) — Hardware Busters｜要確認｜2026-12-23T09:41:11+00:00 UTC｜article_metadata
 - [WhatsApp começa a proteger conversas individuais com encriptação pós-quântica](https://tugatech.com.pt/t96300-whatsapp-comeca-a-proteger-conversas-individuais-com-encriptacao-pos-quantica) — VideoCardz｜要確認｜2026-12-23T14:14:29+00:00 UTC｜feed_published
 - [Xbox Outage Locked Some Players Out of Their Own Digital Games](https://www.techpowerup.com/356056/xbox-outage-locked-some-players-out-of-their-own-digital-games) — TechPowerUp｜要確認｜2026-12-22T23:32:59+00:00 UTC｜feed_published
 - [Xiaomi 18T pode crescer para três modelos e estrear versão Pro Max no mercado global](https://tugatech.com.pt/t96287-xiaomi-18t-pode-crescer-para-tres-modelos-e-estrear-versao-pro-max-no-mercado-global) — VideoCardz｜要確認｜2026-12-23T09:09:25+00:00 UTC｜feed_published
@@ -21,8 +22,6 @@
 - [Zuliefermarkt: Der nächste Chip-Flaschenhals verschärft sich weiter](https://www.computerbase.de/news/wirtschaft/substrate-fuer-chips-ibiden-hat-ab-2035-vielleicht-wieder-kapazitaeten-frei.100962) — ComputerBase｜要確認｜2026-12-23T08:44:00+00:00 UTC｜feed_published
 - [“フィギュアを飾れるステージ”と10.1型液晶を備えたPCケース「Elite 360 Stage LCD」がCooler Masterから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167103.html) — AKIBA PC Hotline｜要確認｜2026-12-23T02:30:00+00:00 UTC｜article_metadata
 - [『ダンジョンクロウラー幸運ウサギと魔法の爪』が無料。Epic Games Storeにて配布中。2026年12月24日AM1時まで](https://www.nichepcgamer.com/archives/post-134550.html) — NichePCGamer｜要確認｜2026-12-22T16:10:04+00:00 UTC｜feed_published
-- [【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ](https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html) — PC Watch｜要確認｜2026-12-22T21:11:00+00:00 UTC｜feed_published
-- [【PC短評】5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」](https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html) — PC Watch｜要確認｜2026-12-22T21:14:00+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】4万円引き！Ankerの4KプロジェクタがAmazonクリスマスSaleでオトク](https://pc.watch.impress.co.jp/docs/news/todays_sales/2167183.html) — PC Watch｜要確認｜2026-12-23T02:34:05+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale](https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html) — PC Watch｜要確認｜2026-12-23T01:18:35+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ](https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html) — PC Watch｜要確認｜2026-12-22T16:17:06+00:00 UTC｜feed_published
@@ -35,15 +34,16 @@
 - [ユニットコム、FFXIV「白銀のワンダラー」動作確認済みの推奨PC](https://pc.watch.impress.co.jp/docs/news/2167348.html) — PC Watch｜要確認｜2026-12-23T06:31:08+00:00 UTC｜feed_published
 - [内部が透けて見える最大85W PD給電対応の4ポートUSB Type-Cハブが登場](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167117.html) — AKIBA PC Hotline｜要確認｜2026-12-23T06:05:00+00:00 UTC｜article_metadata
 - [円形OLEDタッチ画面搭載の「M5Stack Stopwatch開発キット」が店頭入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166640.html) — AKIBA PC Hotline｜要確認｜2026-12-23T01:30:00+00:00 UTC｜article_metadata
-- [又一台 RTX Spark 筆記型電腦，GIGABYTE AERO AION 預計在 CES 2027 登場](https://benchlife.info/rtx-spark-notebook-add-gigabyte-aero-aion) — BenchLife｜要確認｜2026-12-22T23:20:32+00:00 UTC｜feed_published
-- [寝ている間に記事ネタが届いていた！ 無料のAIエージェント「Muse」を2週間使ったら“ダチ”になった](https://pc.watch.impress.co.jp/docs/news/2167120.html) — PC Watch｜要確認｜2026-12-22T23:00:00+00:00 UTC｜feed_published
-- [從超頻記憶體到 PC 散熱，Origin Code 發表鋁合金扇框高靜壓風扇 Vector 120](https://benchlife.info/from-overclocked-memory-to-pc-cooling-origin-code-unveils-the-vector-120-a-high-static-pressure-fan-featuring-an-aluminum-frame) — BenchLife｜要確認｜2026-12-23T08:15:30+00:00 UTC｜feed_published
+- [又一台 RTX Spark 筆記型電腦，GIGABYTE AERO AION 預計在 CES 2027 登場](https://benchlife.info/rtx-spark-notebook-add-gigabyte-aero-aion) — BenchLife｜要確認｜2026-12-22T23:20:32+00:00 UTC｜article_metadata
+- [寝ている間に記事ネタが届いていた！ 無料のAIエージェント「Muse」を2週間使ったら“ダチ”になった](https://pc.watch.impress.co.jp/docs/news/2167120.html) — PC Watch｜要確認｜2026-12-22T23:00:00+00:00 UTC｜article_metadata
+- [從超頻記憶體到 PC 散熱，Origin Code 發表鋁合金扇框高靜壓風扇 Vector 120](https://benchlife.info/from-overclocked-memory-to-pc-cooling-origin-code-unveils-the-vector-120-a-high-static-pressure-fan-featuring-an-aluminum-frame) — BenchLife｜要確認｜2026-12-23T08:15:30+00:00 UTC｜article_metadata
 - [急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略](https://pc.watch.impress.co.jp/docs/news/2167342.html) — PC Watch｜要確認｜2026-12-23T07:19:52+00:00 UTC｜feed_published
 - [抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？](https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html) — PC Watch｜要確認｜2026-12-22T21:03:00+00:00 UTC｜article_metadata
+- [拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ](https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html) — PC Watch｜要確認｜2026-12-22T21:11:00+00:00 UTC｜article_metadata
 - [本日最終！Audible 3か月分4500円が297円！さらに500円分のアマギフ付き](https://www.nichepcgamer.com/archives/post-134114.html) — NichePCGamer｜要確認｜2026-12-22T15:00:27+00:00 UTC｜feed_published
 - [楽天発のデバイス系ストア「Rakuten Gaming Selection」オープン記念イベントが開催、未発売デバイスも展示](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167112.html) — AKIBA PC Hotline｜要確認｜2026-12-23T00:05:00+00:00 UTC｜article_metadata
 - [温度表示付きのUSB充電式はんだごてセットが2,990円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166673.html) — AKIBA PC Hotline｜要確認｜2026-12-23T04:30:00+00:00 UTC｜article_metadata
-- [約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」](https://pc.watch.impress.co.jp/docs/news/2167138.html) — PC Watch｜要確認｜2026-12-23T02:00:00+00:00 UTC｜feed_published
+- [約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」](https://pc.watch.impress.co.jp/docs/news/2167138.html) — PC Watch｜要確認｜2026-12-23T02:00:00+00:00 UTC｜article_metadata
 - [貴重な5インチBlu-rayドライブがTSUKUMOに入荷、アイオーデータ製で価格は43,780円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167096.html) — AKIBA PC Hotline｜要確認｜2026-12-23T03:05:00+00:00 UTC｜article_metadata
 - [2027 AI Server Shipment Growth Forecast Cut to 28–29% Amid Tighter U.S. Export Controls and Component Supply Imbalances, Says TrendForce - TrendForce](https://news.google.com/rss/articles/CBMicEFVX3lxTFBOVXlsalY5WW5tOVJvT2lzcTlqNUpRR1ZkNlQ1OENPbmpIY0NCVE9wMjNEdTBpSTdnVmRHZjB0SEswc2hHWDZ2ZVJnV0V2Q3pjY0Z5MkYzMllPd3FFYmxOemhoWkU5T2NTMy1rQlpjT24?oc=5) — TrendForce｜要確認｜2026-12-23T06:01:59+00:00 UTC｜discovery_index
 - [456.71 - NVIDIA](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbEQwV3hDZm9ZdmVQWXNHaXVhUTN4TW53d0hTMHpMXzgxczVJZUhLZlNMamlvWkNuX0ZnaHJpMGIwRU1kMm5ibEhxS2JEOUZkblFJWkRkaV9Fdl9zUUxGZGVpWU0zYm1KZVBaMElJUHNzX0x3ZXlsM2hoU3ZFam85MXFJak11UQ?oc=5) — NVIDIA｜要確認｜2026-12-22T18:03:40+00:00 UTC｜discovery_index

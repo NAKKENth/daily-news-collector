@@ -1,10 +1,10 @@
 # motorsport preflight v0.4 | 2026-12-23 JST
-生成: 2026-12-23T21:01:49+00:00
+生成: 2026-12-23T21:50:05+00:00
 候補 326行 / 見出しグループ 325 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial cap, motorsport-autosport-all:skipped, motorsport-autosport-web:partial cap, motorsport-dailysportscar:skipped, motorsport-ewrc-results:partial cap, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-formula-1-official:ok cap, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:empty, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
+収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autoracer:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:failed, motorsport-wrcwings:empty
 
 ## priority (32)
 ### F1
@@ -27,14 +27,14 @@ C0199 Lewis Hamilton reveals moment he knew of Ferrari engine deficit for F1 202
 C0059 Massa's fight over Hamilton's 2008 title gets Supreme Court date | GPblog | 12/23 01:30 article_metadata | https://www.gpblog.com/en/news/massas-fight-over-hamiltons-2008-title-gets-supreme-court-date
 C0018 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | 12/23 23:35 discovery_index | 見出し検索
 C0045 Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola | Motorsport EN F1 | 12/23 04:00 feed_published | https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599
-C0248 Red Bull champion 'extraordinary' achievements: 'We all forgot that' | RacingNews365 | 12/23 15:25 feed_published | https://racingnews365.com/red-bull-champion-extraordinary-achievements-we-all-forgot-that
+C0248 Red Bull champion 'extraordinary' achievements: 'We all forgot that' | RacingNews365 | 12/23 15:25 article_metadata | https://racingnews365.com/red-bull-champion-extraordinary-achievements-we-all-forgot-that
 C0129 Why Gianpiero Lambiase is "really proud" of 2025 despite losing the F1 title | Motorsport EN F1 | 12/23 20:00 feed_published | https://www.motorsport.com/f1/news/lambiase-really-proud-of-2025-despite-losing-the-title/10883596
 ### WRC
 C0053 Ford makes major decision on powertrain for new WRC car | RallyJournal | 12/23 00:20 article_metadata | https://rallyjournal.com/ford-makes-major-decision-on-powertrain-for-new-wrc-car
 C0105 New WRC team in talks with Finnish drivers as 2027 plans take shape | RallyJournal | 12/23 15:26 article_metadata | https://rallyjournal.com/new-wrc-team-in-talks-with-finnish-drivers-as-2027-plans-take-shape
 C0139 New WRC27 car goes to privateer team – but without full power | RallyJournal | 12/23 18:10 article_metadata | https://rallyjournal.com/new-wrc27-car-goes-to-privateer-team-but-without-full-power
 C0134 Uusi WRC27-auto yksityistallin käyttöön – ei saa täysiä tehoja | Rallit | 12/23 18:10 feed_published | https://www.rallit.fi/uusi-wrc27-auto-yksityistallin-kayttoon-ei-saa-taysia-tehoja
-C0238 ドイツのモーエ・ラリーシュポルトがプロジェクト・ラリーワンのマシンでドイツ選手権に参戦 | RALLY PLUS | 12/23 20:00 feed_published | https://www.rallyplus.net/130336
+C0238 ドイツのモーエ・ラリーシュポルトがプロジェクト・ラリーワンのマシンでドイツ選手権に参戦 | RALLY PLUS | 12/23 20:00 article_metadata | https://www.rallyplus.net/130336
 ### WEC
 C0137 Team NZ Confirms Bathurst 12H Driver Lineup | Sportscar365 | 12/23 17:14 feed_published | https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers
 ### IndyCar
@@ -49,54 +49,54 @@ C0265 ドゥカティ新型モンスターが『日本バイクオブザイヤ�
 ### F1
 C0208 'Ferrari resumes talks with Horner as senior leadership is divided over the Briton' | GPblog | 12/23 19:00 feed_published | https://www.gpblog.com/en/rumors/ferrari-resumes-talks-with-horner-as-senior-leadership-is-divided-over-the-briton
 C0047 Alpine sets date to reveal new 2027 Gucci livery | Motorsport EN F1 | 12/23 00:11 feed_published | https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428
-C0057 Bottas says Cadillac's form last season made 'his performance hard to measure' | GPblog | 12/23 03:00 feed_published | https://www.gpblog.com/en/news/bottas-says-cadillacs-form-last-season-left-him-invisible
+C0057 Bottas says Cadillac's form last season made 'his performance hard to measure' | GPblog | 12/23 03:00 article_metadata | https://www.gpblog.com/en/news/bottas-says-cadillacs-form-last-season-left-him-invisible
 C0060 Cadillac set for added risk as 'big step' predicted for F1 2027 | RacingNews365 | 12/23 04:00 article_metadata | https://racingnews365.com/cadillac-set-for-added-risk-as-big-step-predicted-for-f1-2027
-C0135 Cadillacin yllättävä vahvuus – päihitti Ferrarin sen omalla moottorilla | Rallit | 12/23 16:55 feed_published | https://www.rallit.fi/cadillacin-yllattava-vahvuus-paihitti-ferrarin-sen-omalla-moottorilla
+C0135 Cadillacin yllättävä vahvuus – päihitti Ferrarin sen omalla moottorilla | Rallit | 12/23 16:55 article_metadata | https://www.rallit.fi/cadillacin-yllattava-vahvuus-paihitti-ferrarin-sen-omalla-moottorilla
 C0250 Christian Horner Ferrari talks reignite as Charles Leclerc demands F1 action – RacingNews365 Review | RacingNews365 | 12/23 06:00 article_metadata | https://racingnews365.com/christian-horner-ferrari-talks-reignite-as-charles-leclerc-demands-f1-action-racingnews365-review
 C0062 Disastrous Aston Martin start to new F1 era sprouts deep concerns | RacingNews365 | 12/23 02:15 article_metadata | https://racingnews365.com/disastrous-aston-martin-start-to-new-f1-era-sprouts-deep-concerns
-C0058 Ducati may have struck double Aprilia blow with Marc Marquez's replacement | GPblog | 12/23 02:00 feed_published | https://www.gpblog.com/en/motogp/ducati-raul-fernandez-signing-tactical-plan-weaken-aprilia
+C0058 Ducati may have struck double Aprilia blow with Marc Marquez's replacement | GPblog | 12/23 02:00 article_metadata | https://www.gpblog.com/en/motogp/ducati-raul-fernandez-signing-tactical-plan-weaken-aprilia
 C0245 Exclusive: Oliver Bearman reveals ‘unexpected drop’ in rollercoaster Haas campaign | RacingNews365 | 12/23 18:10 article_metadata | https://racingnews365.com/exclusive-oliver-bearman-reveals-unexpected-drop-in-rollercoaster-haas-campaign
 C0065 F1 driver secures seat after multi-million government backing – On This Day | RacingNews365 | 12/23 00:00 article_metadata | https://racingnews365.com/f1-driver-secures-seat-after-multi-million-government-backing-on-this-day
-C0133 F1 ei riitä Max Verstappenille – tähyilee jälleen uuteen klassikkokilpailuun | Rallit | 12/23 19:20 feed_published | https://www.rallit.fi/f1-ei-riita-max-verstappenille-tahyilee-jalleen-uuteen-klassikkokilpailuun
+C0133 F1 ei riitä Max Verstappenille – tähyilee jälleen uuteen klassikkokilpailuun | Rallit | 12/23 19:20 article_metadata | https://www.rallit.fi/f1-ei-riita-max-verstappenille-tahyilee-jalleen-uuteen-klassikkokilpailuun
 C0232 F1, ecco la entry list del Mondiale 2027: Antonelli mantiene il 12, novità per Camara | FormulaPassion | 12/23 17:20 article_metadata | https://www.formulapassion.it/f1/f1-news/f1-entry-list-ufficiale-mondiale-2027-kimi-antonelli-niente-1-tiene-12-novita-camara
-C0048 F1-sarja suositumpi kuin koskaan – yli 30 vuotta vanha ennätys rikki | Rallit | 12/23 02:30 feed_published | https://www.rallit.fi/f1-sarja-suositumpi-kuin-koskaan-yli-30-vuotta-vanha-ennatys-rikki
-C0206 Ferrari candidate Massimo Rivola recalls key lesson: 'Ferrari comes first' | GPblog | 12/23 21:30 feed_published | https://www.gpblog.com/en/motogp/massimo-rivola-ferrari-interview-team-principal-leadership-strategy
+C0048 F1-sarja suositumpi kuin koskaan – yli 30 vuotta vanha ennätys rikki | Rallit | 12/23 02:30 article_metadata | https://www.rallit.fi/f1-sarja-suositumpi-kuin-koskaan-yli-30-vuotta-vanha-ennatys-rikki
+C0206 Ferrari candidate Massimo Rivola recalls key lesson: 'Ferrari comes first' | GPblog | 12/23 21:30 article_metadata | https://www.gpblog.com/en/motogp/massimo-rivola-ferrari-interview-team-principal-leadership-strategy
 C0249 Ferrari dealt brutal ‘wasted’ criticism after latest F1 title failure | RacingNews365 | 12/23 14:30 article_metadata | https://racingnews365.com/ferrari-dealt-brutal-wasted-criticism-after-latest-f1-title-failure
 C0063 Ferrari revive talks with Christian Horner on becoming new team principal | RacingNews365 | 12/23 01:20 article_metadata | https://racingnews365.com/ferrari-revives-talks-with-christian-horner-on-becoming-new-team-principal
 C0300 Ferrari SF-26, il compromesso che è costato caro: cosa è successo nel finale di stagione? | AutoRacer | 12/23 22:50 article_metadata | https://autoracer.it/ferrari-sf-26-il-compromesso-che-e-costato-caro-cosa-e-successo-nel-finale-di-stagione
 C0225 Ferrari, Domenicali non si sbilancia sull’addio di Vasseur: “Ci sono passato, al team auguro tutto il meglio” | FormulaPassion | 12/23 22:30 article_metadata | https://www.formulapassion.it/f1/f1-news/ferrari-domenicali-non-si-sbilancia-addio-vasseur-ci-sono-passato-auguro-tutto-meglio
 C0246 George Russell told of 'worst thing' that happened in Kimi Antonelli battle | RacingNews365 | 12/23 17:15 article_metadata | https://racingnews365.com/george-russell-told-of-worst-thing-that-happened-in-kimi-antonelli-battle
-C0233 Horner-Ferrari: i soldi non sono un problema, il potere forse sì | FormulaPassion | 12/23 16:30 feed_published | https://www.formulapassion.it/f1/f1-news/horner-ferrari-soldi-non-sono-un-problema-potere-forse-si-elkann-vigna-successore-vasseur-team-principal
+C0233 Horner-Ferrari: i soldi non sono un problema, il potere forse sì | FormulaPassion | 12/23 16:30 article_metadata | https://www.formulapassion.it/f1/f1-news/horner-ferrari-soldi-non-sono-un-problema-potere-forse-si-elkann-vigna-successore-vasseur-team-principal
 C0055 Hyundai entra in una nuova fase dell’offerta in Europa | FormulaPassion | 12/23 01:45 article_metadata | https://www.formulapassion.it/auto/auto-news/hyundai-salone-bruxelles-gamma-ioniq-europa
 C0064 Jack Doohan lands new seat after lost F1 opportunity | RacingNews365 | 12/23 00:30 article_metadata | https://racingnews365.com/jack-doohan-lands-new-seat-after-lost-f1-opportunity
-C0205 Kelly Piquet shares new photos from family holiday in Brazil | GPblog | 12/23 22:30 feed_published | https://www.gpblog.com/en/lifestyle/kelly-piquet-shares-new-photos-from-family-holiday-in-brazil
+C0205 Kelly Piquet shares new photos from family holiday in Brazil | GPblog | 12/23 22:30 article_metadata | https://www.gpblog.com/en/lifestyle/kelly-piquet-shares-new-photos-from-family-holiday-in-brazil
 C0224 Lancia, accoglienza “belga” per la nuova Gamma | FormulaPassion | 12/23 23:45 article_metadata | https://www.formulapassion.it/auto/saloni/lancia-gamma-salone-bruxelles-novita-fiat
-C0211 Lawson stands out in key statistic within Red Bull family after 2026 season | GPblog | 12/23 09:00 feed_published | https://www.gpblog.com/en/news/lawson-stands-out-in-key-statistic-within-red-bull-family-after-2026-season
+C0211 Lawson stands out in key statistic within Red Bull family after 2026 season | GPblog | 12/23 09:00 article_metadata | https://www.gpblog.com/en/news/lawson-stands-out-in-key-statistic-within-red-bull-family-after-2026-season
 C0227 Le radici industriali torinesi di Fiat al Salone di Bruxelles | FormulaPassion | 12/23 19:45 article_metadata | https://www.formulapassion.it/auto/saloni/fiat-salone-bruxelles-esposizione-grizzly-produzione
-C0061 Liam Lawson stuns F1 top dogs with rare 2026 achievement | RacingNews365 | 12/23 03:10 feed_published | https://racingnews365.com/liam-lawson-stuns-f1-top-dogs-with-rare-2026-achievement
+C0061 Liam Lawson stuns F1 top dogs with rare 2026 achievement | RacingNews365 | 12/23 03:10 article_metadata | https://racingnews365.com/liam-lawson-stuns-f1-top-dogs-with-rare-2026-achievement
 C0237 Ma quale crisi: Toyota aumenta le stime di produzione | FormulaPassion | 12/23 15:45 article_metadata | https://www.formulapassion.it/auto/auto-news/toyota-stime-produzione-crescita-record-previsioni
-C0203 Max Verstappenin inhoamien sprinttikilpailujen määrä kasvaa rajusti – F1-sarjalla vakuuttavat perustelut | Rallit | 12/23 22:30 feed_published | https://www.rallit.fi/max-verstappenin-inhoamien-sprinttikilpailujen-maara-kasvaa-rajusti-f1-sarjalla-vakuuttavat-perustelut
-C0247 McLaren reveal F1 'probably not far away' from radical new reality | RacingNews365 | 12/23 16:10 feed_published | https://racingnews365.com/mclaren-reveal-f1-probably-not-far-away-from-radical-new-reality
-C0231 Montoya: “Horner perfetto per la Ferrari se vuole dominare, ma si libererebbe di metà degli italiani” | FormulaPassion | 12/23 17:30 feed_published | https://www.formulapassion.it/f1/f1-news/montoya-horner-ferrari-libererebbe-meta-degli-italiani-reset
+C0203 Max Verstappenin inhoamien sprinttikilpailujen määrä kasvaa rajusti – F1-sarjalla vakuuttavat perustelut | Rallit | 12/23 22:30 article_metadata | https://www.rallit.fi/max-verstappenin-inhoamien-sprinttikilpailujen-maara-kasvaa-rajusti-f1-sarjalla-vakuuttavat-perustelut
+C0247 McLaren reveal F1 'probably not far away' from radical new reality | RacingNews365 | 12/23 16:10 article_metadata | https://racingnews365.com/mclaren-reveal-f1-probably-not-far-away-from-radical-new-reality
+C0231 Montoya: “Horner perfetto per la Ferrari se vuole dominare, ma si libererebbe di metà degli italiani” | FormulaPassion | 12/23 17:30 article_metadata | https://www.formulapassion.it/f1/f1-news/montoya-horner-ferrari-libererebbe-meta-degli-italiani-reset
 C0128 Official 2027 F1 entry list: What's new? | Motorsport EN F1 | 12/23 20:42 feed_published | https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573
-C0228 Russell demolito da Antonelli: “Non è mai riuscito a riprendersi dalla batosta di Miami” | FormulaPassion | 12/23 19:23 feed_published | https://www.formulapassion.it/f1/f1-news/russell-demolito-da-antonelli-non-e-mai-riuscito-a-riprendersi-dalla-batosta-di-miami
+C0228 Russell demolito da Antonelli: “Non è mai riuscito a riprendersi dalla batosta di Miami” | FormulaPassion | 12/23 19:23 article_metadata | https://www.formulapassion.it/f1/f1-news/russell-demolito-da-antonelli-non-e-mai-riuscito-a-riprendersi-dalla-batosta-di-miami
 C0230 Scheckter contro Leclerc: “Licenzierei uno dei due piloti, e non sarebbe Hamilton” | FormulaPassion | 12/23 18:00 article_metadata | https://www.formulapassion.it/f1/f1-news/ferrari-scheckter-affonda-leclerc-lo-licenzierei-hamilton-villeneuve
-C0243 Sergio Pérez reveals why he is better at back-of-the-grid Cadillac than Red Bull | RacingNews365 | 12/23 20:00 feed_published | https://racingnews365.com/sergio-perez-reveals-why-he-is-better-at-back-of-the-grid-cadillac-than-red-bull
-C0244 Snubbed F1 competitor labelled 'best FP1 driver' in latest call for full-time seat | RacingNews365 | 12/23 19:05 feed_published | https://racingnews365.com/snubbed-f1-competitor-labelled-best-fp1-driver-in-latest-call-for-full-time-seat
+C0243 Sergio Pérez reveals why he is better at back-of-the-grid Cadillac than Red Bull | RacingNews365 | 12/23 20:00 article_metadata | https://racingnews365.com/sergio-perez-reveals-why-he-is-better-at-back-of-the-grid-cadillac-than-red-bull
+C0244 Snubbed F1 competitor labelled 'best FP1 driver' in latest call for full-time seat | RacingNews365 | 12/23 19:05 article_metadata | https://racingnews365.com/snubbed-f1-competitor-labelled-best-fp1-driver-in-latest-call-for-full-time-seat
 C0054 Stellantis si ferma anche in Francia: scorte in eccesso | FormulaPassion | 12/23 03:45 article_metadata | https://www.formulapassion.it/auto/auto-news/stellantis-ferma-produzione-scorte-eccesso-poissy
-C0234 Tardozzi: “Aprilia nazionale italiana? Negli ultimi 12 anni noi 18 italiani, loro solo 4” | FormulaPassion | 12/23 16:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/tardozzi-aprilia-nazionale-italiana-negli-ultimi-12-anni-noi-18-italiani-loro-solo-4
+C0234 Tardozzi: “Aprilia nazionale italiana? Negli ultimi 12 anni noi 18 italiani, loro solo 4” | FormulaPassion | 12/23 16:00 article_metadata | https://www.formulapassion.it/motogp/motogp-news/tardozzi-aprilia-nazionale-italiana-negli-ultimi-12-anni-noi-18-italiani-loro-solo-4
 C0229 Tesla citata in giudizio: Autopilot ancora nel mirino | FormulaPassion | 12/23 18:35 article_metadata | https://www.formulapassion.it/auto/auto-news/tesla-causa-legale-autopilot-incidente-mortale
 C0046 The structural disconnect that Marcin Budkowski is addressing at Cadillac | Motorsport EN F1 | 12/23 02:37 feed_published | https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304
 C0226 Toyota potrebbe entrare del capitale di Nissan | FormulaPassion | 12/23 21:45 article_metadata | https://www.formulapassion.it/auto/auto-news/toyota-quota-capitale-nissan-produzione-ibrida
-C0210 Verstappen expands racing project: Here are his drivers for 2027 | GPblog | 12/23 15:00 feed_published | https://www.gpblog.com/en/features/verstappen-expands-his-racing-project-these-are-the-drivers-for-2027
-C0236 Verstappen nega la Dakar: “Potrei costruire un castello di sabbia con mia figlia, ma non nel deserto” | FormulaPassion | 12/23 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/verstappen-nega-dakar-potrei-costruire-castello-sabbia-con-mia-figlia-ma-non-nel-deserto
+C0210 Verstappen expands racing project: Here are his drivers for 2027 | GPblog | 12/23 15:00 article_metadata | https://www.gpblog.com/en/features/verstappen-expands-his-racing-project-these-are-the-drivers-for-2027
+C0236 Verstappen nega la Dakar: “Potrei costruire un castello di sabbia con mia figlia, ma non nel deserto” | FormulaPassion | 12/23 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/verstappen-nega-dakar-potrei-costruire-castello-sabbia-con-mia-figlia-ma-non-nel-deserto
 C0209 Verstappen reveals: this is what he will miss the most about 'GP' | GPblog | 12/23 17:00 feed_published | https://www.gpblog.com/en/news/verstappen-reveals-this-is-what-he-will-miss-the-most-about-gp
 C0215 WECデビューに向けてテスト最終段階のマクラーレン、謙虚な姿勢を目指す「傲慢にはなりたくない」 | Motorsport JP | 12/23 18:34 feed_published | https://jp.motorsport.com/wec/news/mclaren-adopting-humble-approach-to-first-wec-hypercar-season-we-dont-want-to-be-arrogant/10884327
-C0140 What went wrong for Oscar Piastri - and what he's doing about it | The Race | 12/23 18:52 feed_published | https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it
+C0140 What went wrong for Oscar Piastri - and what he's doing about it | The Race | 12/23 18:52 article_metadata | https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it
 C0131 Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise | Motorsport EN F1 | 12/23 18:28 feed_published | https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407
 C0124 Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise | Autosport F1 | 12/23 18:26 feed_published | https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560
-C0240 Williams endure painful fall as weaknesses exposed in harrowing campaign | RacingNews365 | 12/23 22:45 feed_published | https://racingnews365.com/williams-endure-painful-fall-as-weaknesses-exposed-in-harrowing-campaign
-C0235 Wolff e il dilemma team order: “In passato certi piloti hanno vinto il titolo così. Noi vogliamo dare spettacolo, ma in Qatar…” | FormulaPassion | 12/23 16:00 feed_published | https://www.formulapassion.it/f1/f1-news/wolff-dilemma-team-order-in-passato-certi-piloti-hanno-vinto-il-titolo-cosi-noi-vogliamo-dare-spettacolo-ma-in-qatar
+C0240 Williams endure painful fall as weaknesses exposed in harrowing campaign | RacingNews365 | 12/23 22:45 article_metadata | https://racingnews365.com/williams-endure-painful-fall-as-weaknesses-exposed-in-harrowing-campaign
+C0235 Wolff e il dilemma team order: “In passato certi piloti hanno vinto il titolo così. Noi vogliamo dare spettacolo, ma in Qatar…” | FormulaPassion | 12/23 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/wolff-dilemma-team-order-in-passato-certi-piloti-hanno-vinto-il-titolo-cosi-noi-vogliamo-dare-spettacolo-ma-in-qatar
 C0219 いよいよ“グッチカラー”のマシンが登場へ！ アルピーヌ、2027年F1新車『A527』ローンチイベントの日程を公開 | Motorsport JP | 12/23 08:42 feed_published | https://jp.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884506
 C0217 レッドブル逆転劇の舞台裏。復調を支えた複数の要因 | Motorsport JP | 12/23 12:09 feed_published | https://jp.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10884207
 C0220 レーシングブルズにとって2026年は最高の1年に。2027年にも期待大……パルメイン代表「ドライバーも技術陣も強力だ」 | Motorsport JP | 12/23 07:45 feed_published | https://jp.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10884312
@@ -104,10 +104,10 @@ C0214 中途半端なF1チーム代表は貧乏くじ？ スメドレー「半�
 C0218 坪井翔、異例の31歳でのF2挑戦。年齢に対するネガティブな声にトヨタ加地ディレクター「挑戦に年齢制限はない。むしろかっこいい」 | Motorsport JP | 12/23 11:32 feed_published | https://jp.motorsport.com/fia-f2/news/tgr-kaji-on-tsuboi-f2-challenge/10883665
 C0216 経験者は語る……アーバイン、今のフェラーリが抱える”難題”を解説「ミハエルは、僕より明らかに速かったからね」 | Motorsport JP | 12/23 17:01 feed_published | https://jp.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884309
 ### WRC
-C0049 Fordilta iso päätös – uuden WRC-kilpurin voimanlähde on valittu | Rallit | 12/23 00:20 feed_published | https://www.rallit.fi/fordilta-iso-paatos-uuden-wrc-kilpurin-voimanlahde-on-valittu
+C0049 Fordilta iso päätös – uuden WRC-kilpurin voimanlähde on valittu | Rallit | 12/23 00:20 article_metadata | https://www.rallit.fi/fordilta-iso-paatos-uuden-wrc-kilpurin-voimanlahde-on-valittu
 C0044 Our Top 10 WRC drivers of 2026 | DirtFish | 12/23 02:10 article_metadata | https://dirtfish.com/rally/wrc/our-top-10-wrc-drivers-of-2026
 C0138 Teemu Suninen’s dream comes true: “This was the biggest reward I had hoped for” | RallyJournal | 12/23 20:30 article_metadata | https://rallyjournal.com/teemu-suninens-dream-comes-true-this-was-the-biggest-reward-i-had-hoped-for
-C0132 Teemu Sunisen unelma toteutui – ”Tämä oli se isoin palkinto, jota toivoin” | Rallit | 12/23 20:30 feed_published | https://www.rallit.fi/teemu-sunisen-unelma-toteutui-tama-oli-se-isoin-palkinto-jota-toivoin
+C0132 Teemu Sunisen unelma toteutui – ”Tämä oli se isoin palkinto, jota toivoin” | Rallit | 12/23 20:30 article_metadata | https://www.rallit.fi/teemu-sunisen-unelma-toteutui-tama-oli-se-isoin-palkinto-jota-toivoin
 C0125 The most insane title win of 2026 | DirtFish | 12/23 17:56 article_metadata | https://dirtfish.com/rally/erc/the-most-insane-title-win-of-2026
 C0103 Uusi WRC-talli havittelee suomalaiskuskeja – kiinnostava paljastus tallipomolta | Rallit | 12/23 15:26 feed_published | https://www.rallit.fi/uusi-wrc-talli-havittelee-suomalaiskuskeja-kiinnostava-paljastus-tallipomolta
 ### WEC
@@ -284,6 +284,3 @@ C0181 Beaudet Patrick | eWRC-results.com | 12/23 03:47 discovery_index | 見出�
 C0180 Blaquiere Benoit | eWRC-results.com | 12/23 06:09 discovery_index | 見出し検索
 C0092 Boissonneault Michel | eWRC-results.com | 12/23 06:02 discovery_index | 見出し検索
 C0188 Bone Roger | eWRC-results.com | 12/23 03:19 discovery_index | 見出し検索
-C0311 Calleco | eWRC-results.com | 12/23 14:35 discovery_index | 見出し検索
-C0194 Chatzivassileiou Evangelos | eWRC-results.com | 12/23 00:15 discovery_index | 見出し検索
-C0303 Duplan Frédéric | eWRC-results.com | 12/23 01:35 discovery_index | 見出し検索

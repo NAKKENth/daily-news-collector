@@ -1,8 +1,6 @@
-# pc_ai | 2026-12-23 JST | 2026-12-23T21:01:49+00:00 | 候補のみ
+# pc_ai | 2026-12-23 JST | 2026-12-23T21:50:05+00:00 | 候補のみ
 ## discovery (151)
 ### pc
-C0045 GTC - NVIDIA | NVIDIA | 12/23 21:24 discovery_index | 見出し検索
-C0033 Hela: of Mice & Magic | AMD | 12/23 03:53 discovery_index | 見出し検索
 C0454 How come new titles still launch without XeSS support in 2026? (Aion 2 and some issues with it) | Intel Community | 12/23 18:39 discovery_index | 見出し検索
 C0459 IMG: Image Object | Intel | 12/23 03:46 discovery_index | 見出し検索
 C0110 Inkshade: Lunar Horde | Microsoft Store | 12/23 02:52 discovery_index | 見出し検索

@@ -1,6 +1,7 @@
-# ai | 2026-12-23 JST | 2026-12-23T21:01:49+00:00 | 候補のみ
+# ai | 2026-12-23 JST | 2026-12-23T21:50:05+00:00 | 候補のみ
 ## discovery (54)
 ### services
+C0115 VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluation | Artificial Analysis | 12/23 07:39 discovery_index | 見出し検索・詳細JSON参照
 C0038 Wall Street lower on AI worries, Middle East attacks push up oil prices | Reuters | 12/23 06:55 discovery_index | 見出し検索・詳細JSON参照
 C0057 White House AI task force says US already has laws to protect Americans | Reuters | 12/23 07:27 discovery_index | 見出し検索・詳細JSON参照
 ### models

@@ -1,4 +1,4 @@
-# ai / 2026-12-23 / 候補 201–244
+# ai / 2026-12-23 / 候補 201–245
 
 - [Responses API support on Amazon Bedrock - OpenAI Help Center](https://news.google.com/rss/articles/CBMijAFBVV95cUxQc3BtMXd2RmExdlpkWUpTbjdXUzdSTV8yNFltY1NFOEk4M2FkX1M3MHJmY2RqZ1ZRUWVGMTY3Qi1ZOVozMkZpRjdsckZfSjZPSlVudS1wdkFTMkk5aG13TlhjeTYwYzZSQVNOQzJ0V1FOUzlFVV9pTDBobmE3bFplNWpNX2YxRlFLcEFYcg?oc=5) — OpenAI Help｜要確認｜2026-12-22T18:55:28+00:00 UTC｜discovery_index
 - [Run your endpoint detection and response (EDR) sensor in Claude Cowork on Claude Desktop | Claude Help Center - Claude Help Center](https://news.google.com/rss/articles/CBMizwFBVV95cUxOekNPUjdHbmVqRF9MTldmNEVhajFqblgzQ2FiZzZCTEVzZnlES0ZQN3oxelg1UWpxaW9xbHRuY2x4RmJFNmlJc0gtSWZTN2s4Z1FFNGVBTTlNRkQ3REQwdDZqRHZobi0yZnljOVZpODNRRmFVS1BmWUpaRlhULXRDZ2pZMTNkUGdiVk5jTF85UDlmUVlNX09ZX0RBa2tZSnQ5aktuNlMtbkQ3M3YwM19ZZnhRMWNvdllzMkJtRktqTVpEMjFSQnhEX21PdjVYdkk?oc=5) — Claude Help｜要確認｜2026-12-22T21:49:15+00:00 UTC｜discovery_index
@@ -36,6 +36,7 @@
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
 - [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35

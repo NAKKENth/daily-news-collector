@@ -1,14 +1,14 @@
 # games_mobile_audio | 2026-12-23 JST | v0.6.0 事前整理済み候補
 対象 2026-12-23 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-23T21:01:49+00:00 / 元候補 268件 / 確認単位 242件 / 監査退避 25件
+生成 2026-12-23T21:50:05+00:00 / 元候補 271件 / 確認単位 245件 / 監査退避 25件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は games_mobile_audio_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 Steam: 見出しだけのストア検索候補は監査退避。公式ニュース・パッチノートで新事実を確認（旧作の終了や新作発売も対象）。
-収集補完対象（関連経路のみ） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred/search=deferred_budget, audio-apple-airpods:partial, audio-audio-science-review:deferred/search=deferred_budget, audio-aviot:partial, audio-bluetooth-sig:partial/search=empty, audio-bose:partial:cap/search=ok, audio-canjam:partial/search=empty, audio-dunu:partial/search=empty, audio-earfun:partial/search=empty, audio-fiio:partial:cap/search=deferred_budget, audio-head-fi:partial:cap/search=ok, audio-headfonics:partial/search=ok, audio-ibasso:partial/search=deferred_budget, audio-jbl:partial:cap/search=ok, audio-l7audiolab:partial/search=empty, audio-linsoul:ok:cap/search=ok, audio-manufacturer-weibo:manual, audio-moondrop:partial/search=ok, audio-musicteck:partial:cap/search=ok, audio-nothing:partial, audio-oneplus-audio:partial/search=ok, audio-qualcomm-audio:partial/search=ok, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial/search=deferred_budget, audio-scarbir:skipped, audio-sennheiser:partial/search=ok, audio-shanling:partial/search=deferred_budget, audio-shenzhenaudio:partial/search=deferred_budget, audio-sony-audio:deferred/search=deferred_budget, audio-technics:deferred/search=deferred_budget, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-android-authority-handheld:partial/search=empty, games_handhelds-azur-lane-jp:partial/search=ok, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:empty, games_handhelds-overtake:partial:cap/search=ok, games_handhelds-pcgamingwiki:partial/search=ok, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial/search=empty, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial/search=empty, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-wccftech:skipped
+収集補完対象（関連経路のみ） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred/search=deferred_rate_limit, audio-apple-airpods:partial, audio-audio-science-review:deferred/search=deferred_rate_limit, audio-aviot:partial, audio-bluetooth-sig:deferred/search=deferred_rate_limit, audio-bose:deferred/search=deferred_rate_limit, audio-canjam:deferred/search=deferred_rate_limit, audio-dunu:partial/search=deferred_rate_limit, audio-earfun:partial/search=deferred_rate_limit, audio-fiio:partial:cap/search=deferred_rate_limit, audio-head-fi:deferred/search=deferred_rate_limit, audio-headfonia:skipped, audio-headfonics:deferred/search=deferred_rate_limit, audio-hifigo:partial/search=deferred_rate_limit, audio-ibasso:partial/search=deferred_rate_limit, audio-jbl:deferred/search=deferred_rate_limit, audio-l7audiolab:deferred/search=deferred_rate_limit, audio-linsoul:partial:cap/search=deferred_rate_limit, audio-manufacturer-weibo:manual, audio-moondrop:deferred/search=deferred_rate_limit, audio-musicteck:partial/search=deferred_rate_limit, audio-nothing:partial, audio-oneplus-audio:deferred/search=deferred_rate_limit, audio-qualcomm-audio:deferred/search=deferred_rate_limit, audio-questyle:partial, audio-sammobile:skipped, audio-samsung-audio:partial/search=ok, audio-scarbir:skipped, audio-sennheiser:deferred/search=deferred_rate_limit, audio-shanling:partial/search=deferred_rate_limit, audio-shenzhenaudio:partial/search=deferred_rate_limit, audio-sony-audio:deferred/search=deferred_rate_limit, audio-technics:deferred/search=deferred_rate_limit, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-anbernic:partial/search=deferred_rate_limit, games_handhelds-android-authority-handheld:deferred/search=deferred_rate_limit, games_handhelds-ayaneo:partial/search=deferred_rate_limit, games_handhelds-ayn:partial/search=deferred_rate_limit, games_handhelds-azur-lane-jp:deferred/search=deferred_rate_limit, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-overtake:deferred/search=deferred_rate_limit, games_handhelds-pcgamingwiki:deferred/search=deferred_rate_limit, games_handhelds-powkiddy:partial/search=deferred_rate_limit, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred/search=deferred_rate_limit, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial/search=deferred_rate_limit, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred/search=deferred_rate_limit, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-wccftech:skipped
 GitHub取得成功・対象期間の取得イベントなし（当該エンドポイントのみ）：games_handhelds-azahar, games_handhelds-batocera, games_handhelds-cemu, games_handhelds-dolphin, games_handhelds-eden-mirror, games_handhelds-fex, games_handhelds-gammaos-next, games_handhelds-knulli, games_handhelds-proton, games_handhelds-rocknix, games_handhelds-rpcs3
 
-## priority (67)
+## priority (68)
 ### racing_games
 C0095 Assetto Corsa 2026 British GT Championship Full Cars & Livery to GT3 and GT4 Test Race Gameplay ITA | overtake.gg | 索07:27
 C0075 Assetto Corsa BMW M4 GT3 Ceccato Racing Team CIGT 2025 Test First Look Autodromo Imola Gameplay ITA | overtake.gg | 索07:27
@@ -60,32 +60,33 @@ C0167 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | shenzhenaudio | 索00:24
 C0242 KZ PEX: Value Planar IEM - Gallery | Head-Fi.org | 索22:36
 C0212 MAGNETARの最上位トランスポート「ULTIMA」 、発売前体験イベントを全国5か所で開催 | PHILE WEB | 記事19:07 | https://www.phileweb.com/news/audio/202612/23/28558.html
 C0176 Nothing Headphone 1 is a great travel companion with $130 off | Android Authority | 索01:11
-C0250 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | SHENZHENAUDIO | 不明日時不明 | https://shenzhenaudio.com/collections/new-arrivals/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone | 束 v03:ded54ae195fd
-C0251 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | SHENZHENAUDIO | 不明日時不明 | https://shenzhenaudio.com/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone | 束 v03:ded54ae195fd
+C0253 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | SHENZHENAUDIO | 不明日時不明 | https://shenzhenaudio.com/collections/new-arrivals/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone | 束 v03:ded54ae195fd
+C0254 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | SHENZHENAUDIO | 不明日時不明 | https://shenzhenaudio.com/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone | 束 v03:ded54ae195fd
 C0229 Riviera Labs AIC-10 Balanced 230V - With extra tubes and Riviera factory flight case. | Head-Fi.org | 索19:27
 C0172 Save 43% on Nothing Headphone 1, which aced our battery test | SoundGuys | 記事01:14 | https://www.soundguys.com/nothing-headphone-1-amazon-deal-167794
-C0219 Sennheiser’s 56-hour Momentum 4 headphones are $122 off | SoundGuys | RSS23:31 | https://www.soundguys.com/sennheiser-momentum-4-amazon-deal-167807
-C0249 SoftEars RSZ | 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | Linsoul | 不明日時不明 | https://www.linsoul.com/products/softears-rsz
+C0219 Sennheiser’s 56-hour Momentum 4 headphones are $122 off | SoundGuys | 記事23:31 | https://www.soundguys.com/sennheiser-momentum-4-amazon-deal-167807
+C0252 SoftEars RSZ | 2DD+2BA+1MEMs Tribrid Drivers In-Ear Monitors | Linsoul | 不明日時不明 | https://www.linsoul.com/products/softears-rsz
 C0182 Violectric HP-V222 Fully Balanced Headphone Amplifier | Head-Fi.org | 索03:28
 C0189 【12/23(水)発売】intimeからMEMSマイクを採用した集音器『Hearing Sonar』が登場 | e earphone | RSS10:00 | https://e-earphone.blog/?p=1565023
 C0197 【e☆イヤホン・ラボ】Silicium Hs発売 | e earphone | RSS12:01 | https://e-earphone.blog/?p=1565161
 C0201 ファーウェイ、イヤーカフ型TWS「HUAWEI FreeClip 2」にポップな新色「カラープレイ」。専用アクセサリーを標準付属 | PHILE WEB | RSS13:16 | http://www.phileweb.com/news/d-av/202612/23/66686.html
 ### portable_dac
-C0267 Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC - MusicTeck | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac | 束 v03:0deb51b3c63a
+C0270 Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC - MusicTeck | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac | 束 v03:0deb51b3c63a
 C0166 DUNU DTC 500X Dual CS43198 Portable DAC & AMP | HiFiGo | 索23:22
 C0227 EvoAria Lume (Titanium & Copper) — Nutube 6P1 Portable USB DAC/Amp Impressions | Head-Fi.org | 索07:58
 ### tws
-C0216 (PR) HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency | TechPowerUp | RSS23:50 | https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium-wireless-headphones-featuring-patented-eight-speaker-technology-lossless-audio-and-ultra-low-latency
+C0249 AIRPULSEの新アクティブスピーカー「A80V」の実力を探る！aptX HDのワイヤレス再生もチェック | PHILE WEB | RSS21:11 | http://www.phileweb.com/review/article/202612/24/6795.html
 C0168 Bluetooth speakers with Auracast and 3D printing options - CMF Speaker S and Speaker M review | Notebookcheck Handheld | 記事01:04 | https://www.notebookcheck.net/Bluetooth-speakers-with-Auracast-and-3D-printing-options-CMF-Speaker-S-and-Speaker-M-review.1486512.0.html
 C0190 Exclusive code drops Baseus BC2s clip-on earbuds to $28.99 | Android Authority | 索04:20
-C0259 MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS) | SHENZHENAUDIO | 不明日時不明 | https://shenzhenaudio.com/collections/new-arrivals/products/moondrop-pill-2-ear-clip-wireless-headphone-ows | 束 v03:7a6f6467b6f0
-C0260 MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS) | SHENZHENAUDIO | 不明日時不明 | https://shenzhenaudio.com/products/moondrop-pill-2-ear-clip-wireless-headphone-ows | 束 v03:7a6f6467b6f0
+C0216 HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency | TechPowerUp | RSS23:50 | https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium-wireless-headphones-featuring-patented-eight-speaker-technology-lossless-audio-and-ultra-low-latency
+C0262 MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS) | SHENZHENAUDIO | 不明日時不明 | https://shenzhenaudio.com/collections/new-arrivals/products/moondrop-pill-2-ear-clip-wireless-headphone-ows | 束 v03:7a6f6467b6f0
+C0263 MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS) | SHENZHENAUDIO | 不明日時不明 | https://shenzhenaudio.com/products/moondrop-pill-2-ear-clip-wireless-headphone-ows | 束 v03:7a6f6467b6f0
 C0230 MOONDROP PILL2 OWS Ear-clip Earbuds | Moondrop | 索19:34
 C0181 Save 52% on Baseus BC2s clip-on earbuds with our exclusive code | SoundGuys | 記事04:23 | https://www.soundguys.com/baseus-bc2s-promo-code-deal-167801
 C0171 SEBO Balance A1 Vacuum Review | RTINGS Headphones | RSS01:20 | https://www.rtings.com/vacuum/reviews/sebo/balance-a1
 C0217 We said to wait for a Bose Sport Open Earbuds sale, and it’s here | SoundGuys | 記事23:56 | https://www.soundguys.com/bose-sport-open-earbuds-deal-167809
 
-## direct (85)
+## direct (87)
 ### racing_games
 C0077 Your Sim Racing Questions Answered, Q&A Special – Traxion Control Podcast | Traxion | 記事16:33 | https://traxion.gg/your-sim-racing-questions-answered-qa-special-traxion-control-podcast
 ### emulators
@@ -105,7 +106,7 @@ C0102 Merged PR #3789: puae2021-lr: switch back to the 2.6.1 branch | ROCKNIX/di
 ### smartphones
 C0021 A Meta AI bot tried to read one of our articles over 200,000 times | GSMArena | RSS21:44 | https://www.gsmarena.com/a_meta_ai_bot_tried_to_read_one_of_our_articles_over_200000_times-news-76034.php
 C0016 A surprise Nothing phone could land before the end of the year | GSMArena | RSS14:30 | https://www.gsmarena.com/a_surprise_nothing_phone_could_land_before_the_end_of_the_year-news-76029.php
-C0033 Android スマートフォンが USB 接続の印刷に対応か。Googlebook と共通のコードが Canary 2612 で見つかる | HelenTech | RSS19:35 | https://helentech.jp/news-android-usb-printing-integrated-print-service-apk-95216
+C0033 Android スマートフォンが USB 接続の印刷に対応か。Googlebook と共通のコードが Canary 2612 で見つかる | HelenTech | 記事19:35 | https://helentech.jp/news-android-usb-printing-integrated-print-service-apk-95216
 C0013 Apple lança iOS 27.3.1 para corrigir falha zero-day explorada em ataques ao iPhone | VideoCardz | RSS07:51 | https://tugatech.com.pt/t96275-apple-lanca-ios-27-3-1-para-corrigir-falha-zero-day-explorada-em-ataques-ao-iphone
 C0012 Exploits Coruna e DarkSword atacam iPhones com iOS 13 a 18 para roubar criptomoedas | VideoCardz | RSS08:03 | https://tugatech.com.pt/t96278-exploits-coruna-e-darksword-atacam-iphones-com-ios-13-a-18-para-roubar-criptomoedas
 C0025 Falha no iOS 27 anula proteção web do Microsoft Defender e expõe empresas a phishing | VideoCardz | RSS18:27 | https://tugatech.com.pt/t96291-falha-no-ios-27-anula-protecao-web-do-microsoft-defender-e-expoe-empresas-a-phishing
@@ -142,37 +143,39 @@ C0019 ATK Gear Launches RS6 Cube Aluminium HE Gaming Keyboard | TechPowerUp | RS
 C0011 Rapoo Announces VTCS Hall Effect Gaming Mouse Switches With Adjustable Audio and Tactile Feedback and Actuation | TechPowerUp | RSS08:44 | https://www.techpowerup.com/356058/rapoo-announces-vtcs-hall-effect-gaming-mouse-switches-with-adjustable-audio-and-tactile-feedback-and-actuation
 C0173 Save 42% on the wired HyperX Cloud III gaming headset | SoundGuys | 記事00:31 | https://www.soundguys.com/hyperx-cloud-iii-amazon-deal-167790
 ### wired
-C0252 Black | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-ha-3a-desktop-tube-headphone-amplifier?variant=68395481465122
-C0263 Black | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier?variant=68426416914722
+C0255 Black | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-ha-3a-desktop-tube-headphone-amplifier?variant=68395481465122
+C0266 Black | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier?variant=68426416914722
 C0198 BoseのノイキャンイヤフォンがAmazonクリスマスSaleでオトク！ | PC Watch | 記事11:56 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167214.html
 C0187 Cambridge Audio、約12万円からのUSB-DAC搭載アクティブスピーカー「L/R」。上位機はHDMI eARC付き | AV Watch Audio | 記事10:00 | https://av.watch.impress.co.jp/docs/news/2166637.html
-C0265 Cayin CS-6PH MM/MC Tube Phono Preamplifier | MusicTeck | 不明日時不明 | https://shop.musicteck.com/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier
-C0262 Cayin CS-6PH MM/MC Tube Phono Preamplifier- MusicTeck | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier
-C0261 Cayin SC-6LS MK2 Vacuum Tube Amplifier - MusicTeck | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-sc-6ls-mk2-vacuum-tube-preamplifier
-C0266 Cayin SC-6LS MK2 Vacuum Tube Preamplifier | MusicTeck | 不明日時不明 | https://shop.musicteck.com/products/cayin-sc-6ls-mk2-vacuum-tube-preamplifier
+C0268 Cayin CS-6PH MM/MC Tube Phono Preamplifier | MusicTeck | 不明日時不明 | https://shop.musicteck.com/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier
+C0265 Cayin CS-6PH MM/MC Tube Phono Preamplifier- MusicTeck | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier
+C0264 Cayin SC-6LS MK2 Vacuum Tube Amplifier - MusicTeck | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-sc-6ls-mk2-vacuum-tube-preamplifier
+C0269 Cayin SC-6LS MK2 Vacuum Tube Preamplifier | MusicTeck | 不明日時不明 | https://shop.musicteck.com/products/cayin-sc-6ls-mk2-vacuum-tube-preamplifier
 C0204 FX-AUDIO-、クロスオーバー周波数可変式の2Wayステレオチャンネルデバイダー「CD-01J」 | PHILE WEB | 記事13:04 | https://www.phileweb.com/news/audio/202612/23/28553.html
 C0188 GaN FETやR2R DACなど、新技術を取り入れながら“オーディオの王道”を突き進む、iBasso | AV Watch Audio | 記事08:00 | https://av.watch.impress.co.jp/docs/topic/special/2166626.html
 C0209 Kiwi Ears Marcato - From 12 Drivers to ONE! How Much Hi-Fi Can $30 Buy? | Linsoul | 記事10:45 | https://www.linsoul.com/blogs/reviews/kiwi-ears-marcato-from-12-drivers-to-one-how-much-hi-fi-can-30-buy
 C0213 LG、移動式32型4Kスクリーン「StanbyME 2 Max」を来年1月から一般販売 | PHILE WEB | RSS16:35 | http://www.phileweb.com/news/d-av/202612/23/66689.html
-C0253 Silver | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-ha-3a-desktop-tube-headphone-amplifier?variant=68395481497890
-C0264 Silver | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier?variant=68426416881954
+C0256 Silver | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-ha-3a-desktop-tube-headphone-amplifier?variant=68395481497890
+C0267 Silver | MusicTeck | 不明日時不明 | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier?variant=68426416881954
 C0194 「良い設計を行えば、手頃な価格で高い性能を実現できる」Cambridge Audio ジェームズCEO 特別インタビュー | PHILE WEB | 記事10:05 | https://www.phileweb.com/interview/article/202612/23/1151.html
 C0210 【12/24(木)から】Brise Audio IBUKI/FUGAKU限定展示 | e earphone | RSS17:40 | https://e-earphone.blog/?p=1565136
 C0211 【12/26(土)】オリオラスジャパン試聴会【秋葉原店試聴会情報】 | e earphone | RSS16:46 | https://e-earphone.blog/?p=1565185
 C0203 【moraアニソンランキング】2026年最後を締めるのは米津玄師「春が灯り」！豪華メンバーが歌う『STRANGER THAN HEAVEN』主題歌も2位に | PHILE WEB | RSS11:54 | http://www.phileweb.com/news/d-av/202612/23/66685.html
+C0250 【動画】田中伊佐資氏が「マジで買お」?! 名カートリッジ「SHURE V15」5種を現代オーディオで聴き比べ！ | PHILE WEB | RSS18:31 | http://www.phileweb.com/news/audio/202612/24/28557.html
 C0214 【追悼】BSテレ東、クリント・イーストウッドを偲び『荒野の用心棒〈4K復元版〉』を12/31に日本初放送 | PHILE WEB | RSS18:57 | http://www.phileweb.com/news/hobby/202612/23/8844.html
 C0202 アバック新宿本店、デノンのフラグシップAVアンプ「AVC-A1H」導入検討会を12/26開催。「AVC-A10H」との比較試聴も | PHILE WEB | 記事11:24 | https://www.phileweb.com/news/audio/202612/23/28552.html
 C0205 クリント・イーストウッド『マディソン郡の橋』『目撃』もラインナップ。BS10が1月の無料映画ラインナップを発表 | PHILE WEB | RSS13:02 | http://www.phileweb.com/news/hobby/202612/23/8840.html
 C0199 トップウイング、SFPポートを追加したオーディオ専用ルーター上位機「DATA ISO BOX EXT」 | PHILE WEB | 記事15:10 | https://www.phileweb.com/news/audio/202612/23/28555.html
 C0196 トップウイング、オーディオ専用ルータにSFP対応の上位機「DATA ISO BOX EXT」 | AV Watch Audio | 記事12:12 | https://av.watch.impress.co.jp/docs/news/2167222.html
 C0206 マイクの位置で弦楽器の音色はどう変わる？ 国内外5大学の共同研究による比較試聴サイトが公開 | PHILE WEB | 記事13:51 | https://www.phileweb.com/news/audio/202612/23/28556.html
+C0251 家電の電源入れ直しで「しばらく待つ」理由、言えますか？ | PHILE WEB | RSS18:18 | http://www.phileweb.com/review/column/202612/24/3271.html
 ### portable_dac
-C0268 Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC | MusicTeck | 不明日時不明 | https://shop.musicteck.com/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac | 束 v03:0deb51b3c63a
-C0258 FIIO SR11 V669 Firmware Update Now Available! 2026-12-23 | FiiO | 不明日時不明 | https://www.fiio.com/newsinfo/1156846.html
-C0256 大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款... | Shanling | 不明日時不明 | https://shanling.com/article/4628
-C0255 第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 11月7日，第二届SSD蛇口音频节「山海臻音」音乐鉴赏暨新品发布会在深圳南山海上世界艺术中心圆满举办。本... | Shanling | 不明日時不明 | https://shanling.com/article/4629
-C0254 胆韵暖声，触动心弦 | SM3.3 R2R电子管流媒体数播一体... 当数字音频的细腻解析遇上电子管自然温润的模拟韵味，声音表达便有了更多可能。山灵全新旗舰级 R2R 电子管... | Shanling | 不明日時不明 | https://shanling.com/article/4630
-C0257 铜韵旗舰 润Fi新境 | M8T铜版电子管便携HiFi播放器正... 历经近两年的市场沉淀，山灵旗舰播放器M8T凭借成熟的硬件架构、独特的电子管韵味与全面的使用体验，收获了... | Shanling | 不明日時不明 | https://shanling.com/article/4627
+C0271 Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC | MusicTeck | 不明日時不明 | https://shop.musicteck.com/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac | 束 v03:0deb51b3c63a
+C0261 FIIO SR11 V669 Firmware Update Now Available! 2026-12-23 | FiiO | 不明日時不明 | https://www.fiio.com/newsinfo/1156846.html
+C0259 大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款... | Shanling | 不明日時不明 | https://shanling.com/article/4628
+C0258 第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 11月7日，第二届SSD蛇口音频节「山海臻音」音乐鉴赏暨新品发布会在深圳南山海上世界艺术中心圆满举办。本... | Shanling | 不明日時不明 | https://shanling.com/article/4629
+C0257 胆韵暖声，触动心弦 | SM3.3 R2R电子管流媒体数播一体... 当数字音频的细腻解析遇上电子管自然温润的模拟韵味，声音表达便有了更多可能。山灵全新旗舰级 R2R 电子管... | Shanling | 不明日時不明 | https://shanling.com/article/4630
+C0260 铜韵旗舰 润Fi新境 | M8T铜版电子管便携HiFi播放器正... 历经近两年的市场沉淀，山灵旗舰播放器M8T凭借成熟的硬件架构、独特的电子管韵味与全面的使用体验，收获了... | Shanling | 不明日時不明 | https://shanling.com/article/4627
 ### tws
 C0180 361 Boundai 6 Running Shoe Review | RTINGS Headphones | RSS05:19 | https://www.rtings.com/running-shoes/reviews/361/boundai-6
 C0170 AllerAir AirMedic Pro 6 HD Air Purifier Review | RTINGS Headphones | RSS03:43 | https://www.rtings.com/air-purifier/reviews/allerair/airmedic-pro-6-hd

@@ -1,13 +1,14 @@
-# tws / 2026-12-23 / 候補 1–28
+# tws / 2026-12-23 / 候補 1–29
 
 - [MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS)](https://shenzhenaudio.com/collections/new-arrivals/products/moondrop-pill-2-ear-clip-wireless-headphone-ows) — SHENZHENAUDIO｜優先｜日時不明 UTC｜unknown｜同一話題候補 7a6f6467b6f0
-- [(PR) HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency](https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium-wireless-headphones-featuring-patented-eight-speaker-technology-lossless-audio-and-ultra-low-latency) — TechPowerUp｜要確認｜2026-12-23T14:50:48+00:00 UTC｜feed_published
 - [361 Boundai 6 Running Shoe Review](https://www.rtings.com/running-shoes/reviews/361/boundai-6) — RTINGS Headphones｜要確認｜2026-12-22T20:19:43+00:00 UTC｜feed_published
+- [AIRPULSEの新アクティブスピーカー「A80V」の実力を探る！aptX HDのワイヤレス再生もチェック](http://www.phileweb.com/review/article/202612/24/6795.html) — PHILE WEB｜要確認｜2026-12-23T12:11:37+00:00 UTC｜feed_published
 - [AllerAir AirMedic Pro 6 HD Air Purifier Review](https://www.rtings.com/air-purifier/reviews/allerair/airmedic-pro-6-hd) — RTINGS Headphones｜要確認｜2026-12-22T18:43:42+00:00 UTC｜feed_published
 - [Bluetooth speakers with Auracast and 3D printing options - CMF Speaker S and Speaker M review](https://www.notebookcheck.net/Bluetooth-speakers-with-Auracast-and-3D-printing-options-CMF-Speaker-S-and-Speaker-M-review.1486512.0.html) — Notebookcheck Handheld｜要確認｜2026-12-22T16:04:00+00:00 UTC｜article_metadata
 - [Dell 14S (2026) Laptop Review](https://www.rtings.com/laptop/reviews/dell/14s-2026) — RTINGS Headphones｜要確認｜2026-12-22T18:54:04+00:00 UTC｜feed_published
 - [From shower to bike ride, the $40 JBL Clip 4 fits in](https://www.soundguys.com/jbl-clip-4-amazon-deal-167789) — SoundGuys｜要確認｜2026-12-22T15:20:05+00:00 UTC｜article_metadata
 - [Get party-ready for New Year&#8217;s Eve with $100 off the JBL Xtreme 5](https://www.soundguys.com/jbl-xtreme-5-deal-167808) — SoundGuys｜要確認｜2026-12-23T14:43:15+00:00 UTC｜article_metadata
+- [HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency](https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium-wireless-headphones-featuring-patented-eight-speaker-technology-lossless-audio-and-ultra-low-latency) — TechPowerUp｜要確認｜2026-12-23T14:50:48+00:00 UTC｜feed_published
 - [SEBO Balance A1 Vacuum Review](https://www.rtings.com/vacuum/reviews/sebo/balance-a1) — RTINGS Headphones｜要確認｜2026-12-22T16:20:41+00:00 UTC｜feed_published
 - [Save 52% on Baseus BC2s clip-on earbuds with our exclusive code](https://www.soundguys.com/baseus-bc2s-promo-code-deal-167801) — SoundGuys｜要確認｜2026-12-22T19:23:56+00:00 UTC｜article_metadata
 - [We said to wait for a Bose Sport Open Earbuds sale, and it&#8217;s here](https://www.soundguys.com/bose-sport-open-earbuds-deal-167809) — SoundGuys｜要確認｜2026-12-23T14:56:43+00:00 UTC｜article_metadata

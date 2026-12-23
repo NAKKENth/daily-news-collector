@@ -1207,7 +1207,9 @@
           "published_utc": "2026-12-22T17:37:37+00:00",
           "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "bb5f8716a96b43083691b445",
@@ -1233,7 +1235,9 @@
           "published_utc": "2026-12-22T15:11:45+00:00",
           "title": "Alpine sets date to reveal new 2027 Gucci livery"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428"
     },
     {
       "id": "fcab1a3411f096bf4c27f753",
@@ -1242,12 +1246,12 @@
       "url": "https://www.rallit.fi/f1-sarja-suositumpi-kuin-koskaan-yli-30-vuotta-vanha-ennatys-rikki",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Sarja keräsi tänä vuonna ennätyksellisen katsojamäärän. Artikkeli F1-sarja suositumpi kuin koskaan – yli 30 vuotta vanha ennätys rikki julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Sarja keräsi tänä vuonna ennätyksellisen katsojamäärän.",
       "published_utc": "2026-12-22T17:30:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1255,11 +1259,15 @@
           "url": "https://www.rallit.fi/f1-sarja-suositumpi-kuin-koskaan-yli-30-vuotta-vanha-ennatys-rikki",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T17:30:00+00:00",
           "title": "F1-sarja suositumpi kuin koskaan – yli 30 vuotta vanha ennätys rikki"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T17:30:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e138f5ee31c804bdf022829f",
@@ -1268,12 +1276,12 @@
       "url": "https://www.rallit.fi/fordilta-iso-paatos-uuden-wrc-kilpurin-voimanlahde-on-valittu",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Ford on päättänyt tulla isolla ryminällä takaisin rallin MM-sarjaan. Artikkeli Fordilta iso päätös – uuden WRC-kilpurin voimanlähde on valittu julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Ford on päättänyt tulla isolla ryminällä takaisin rallin MM-sarjaan.",
       "published_utc": "2026-12-22T15:20:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1281,11 +1289,15 @@
           "url": "https://www.rallit.fi/fordilta-iso-paatos-uuden-wrc-kilpurin-voimanlahde-on-valittu",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T15:20:00+00:00",
           "title": "Fordilta iso päätös – uuden WRC-kilpurin voimanlähde on valittu"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T15:20:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "040e0498de53a2a2581f8bca",
@@ -1500,12 +1512,12 @@
       "url": "https://www.gpblog.com/en/news/bottas-says-cadillacs-form-last-season-left-him-invisible",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Valtteri Bottas says Cadillac's 2026 F1 car gave him no platform to show what he is still capable of. The 36-year-old Finn endured a gruelling season alongside Sergio Perez at the American outfit, which became the first team in F1's points era to complete an entire championship without scoring a poi...",
+      "description": "Valtteri Bottas says Cadillac's 2026 F1 car gave him no platform to show what he is still capable of. The 36-year-old Finn endured a gruelling season alongside Sergio Perez at the American outfit, whi...",
       "published_utc": "2026-12-22T18:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1513,11 +1525,15 @@
           "url": "https://www.gpblog.com/en/news/bottas-says-cadillacs-form-last-season-left-him-invisible",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T18:00:00+00:00",
           "title": "Bottas says Cadillac's form last season made 'his performance hard to measure'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T18:00:00.000Z",
+      "article_modified_raw": "2026-12-22T18:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "08ce9c631b1cbc54c6cc2f30",
@@ -1526,12 +1542,12 @@
       "url": "https://www.gpblog.com/en/motogp/ducati-raul-fernandez-signing-tactical-plan-weaken-aprilia",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Ducati have signed one of MotoGP’s brightest talents in Raul Fernandez, but they may have also had a tactical plan in mind when it comes to rivals Aprilia. Fernandez has penned a two-year deal with the Italian giants to replace Marc Marquez, joining from Aprilia's satellite squad, Trackhouse. It’s n...",
+      "description": "Ducati have signed one of MotoGP’s brightest talents in Raul Fernandez, but they may have also had a tactical plan in mind when it comes to rivals Aprilia. Fernandez has penned a two-year deal with th...",
       "published_utc": "2026-12-22T17:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1539,11 +1555,15 @@
           "url": "https://www.gpblog.com/en/motogp/ducati-raul-fernandez-signing-tactical-plan-weaken-aprilia",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T17:00:00+00:00",
           "title": "Ducati may have struck double Aprilia blow with Marc Marquez's replacement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T17:00:00.000Z",
+      "article_modified_raw": "2026-12-22T17:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "666075f00d0e98d90f7b19b1",
@@ -1615,9 +1635,9 @@
       "description": "Liam Lawson achieved a very rare feat for a midfield driver during the 2026 F1 season.",
       "published_utc": "2026-12-22T18:10:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1625,11 +1645,15 @@
           "url": "https://racingnews365.com/liam-lawson-stuns-f1-top-dogs-with-rare-2026-achievement",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T18:10:00+00:00",
           "title": "Liam Lawson stuns F1 top dogs with rare 2026 achievement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T19:10:00+01:00",
+      "article_modified_raw": "2026-12-22T22:29:51+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "104b2475196211109b7fddfa",
@@ -3409,7 +3433,9 @@
           "published_utc": "2026-12-23T11:42:12+00:00",
           "title": "Official 2027 F1 entry list: What's new?"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "46b80b4c38c8ef5ff47a5cd4",
@@ -3491,21 +3517,23 @@
           "published_utc": "2026-12-23T09:28:49+00:00",
           "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6240c45e55ca1ef5474d93e0",
       "topic": "WRC",
-      "title": "Teemu Sunisen unelma toteutui – ”Tämä oli se isoin palkinto, jota toivoin”",
+      "title": "Teemu Sunisen unelma toteutui – &#8221;Tämä oli se isoin palkinto, jota toivoin&#8221;",
       "url": "https://www.rallit.fi/teemu-sunisen-unelma-toteutui-tama-oli-se-isoin-palkinto-jota-toivoin",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Teemu Sunisen loistavat otteet sekä rallin EM- että MM-sarjassa palkittiin upealla tavalla. Artikkeli Teemu Sunisen unelma toteutui – ”Tämä oli se isoin palkinto, jota toivoin” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Teemu Sunisen loistavat otteet sekä rallin EM- että MM-sarjassa palkittiin upealla tavalla.",
       "published_utc": "2026-12-23T11:30:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3513,11 +3541,15 @@
           "url": "https://www.rallit.fi/teemu-sunisen-unelma-toteutui-tama-oli-se-isoin-palkinto-jota-toivoin",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T11:30:00+00:00",
-          "title": "Teemu Sunisen unelma toteutui – ”Tämä oli se isoin palkinto, jota toivoin”"
+          "title": "Teemu Sunisen unelma toteutui – &#8221;Tämä oli se isoin palkinto, jota toivoin&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T11:30:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80962f293237e69e00625411",
@@ -3526,12 +3558,12 @@
       "url": "https://www.rallit.fi/f1-ei-riita-max-verstappenille-tahyilee-jalleen-uuteen-klassikkokilpailuun",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Max Verstappenin managerin Raymond Vermeulenin mukaan alankomaalainen saattaa kilpailla tulevana vuonna myös Span 24 tunnin kilpailussa. Artikkeli F1 ei riitä Max Verstappenille – tähyilee jälleen uuteen klassikkokilpailuun julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Max Verstappenin managerin Raymond Vermeulenin mukaan alankomaalainen saattaa kilpailla tulevana vuonna myös Span 24 tunnin kilpailussa.",
       "published_utc": "2026-12-23T10:20:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3539,11 +3571,15 @@
           "url": "https://www.rallit.fi/f1-ei-riita-max-verstappenille-tahyilee-jalleen-uuteen-klassikkokilpailuun",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T10:20:00+00:00",
           "title": "F1 ei riitä Max Verstappenille – tähyilee jälleen uuteen klassikkokilpailuun"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T10:20:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "70269401345b61f0b16d2099",
@@ -3578,12 +3614,12 @@
       "url": "https://www.rallit.fi/cadillacin-yllattava-vahvuus-paihitti-ferrarin-sen-omalla-moottorilla",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Sergio Pérez ja Valtteri Bottas sijoittuivat kolmen nopeimman joukkoon kauden lähdöistä kootussa kiihtyvyysvertailussa. Artikkeli Cadillacin yllättävä vahvuus – päihitti Ferrarin sen omalla moottorilla julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Sergio Pérez ja Valtteri Bottas sijoittuivat kolmen nopeimman joukkoon kauden lähdöistä kootussa kiihtyvyysvertailussa.",
       "published_utc": "2026-12-23T07:55:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3591,11 +3627,15 @@
           "url": "https://www.rallit.fi/cadillacin-yllattava-vahvuus-paihitti-ferrarin-sen-omalla-moottorilla",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T07:55:00+00:00",
           "title": "Cadillacin yllättävä vahvuus – päihitti Ferrarin sen omalla moottorilla"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T07:55:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "24e913e3eff575b368c6d639",
@@ -3723,9 +3763,9 @@
       "description": "Why did Oscar Piastri go from title challenger in 2025 to well behind his team-mate in 2026?",
       "published_utc": "2026-12-23T09:52:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3733,11 +3773,15 @@
           "url": "https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T09:52:00+00:00",
           "title": "What went wrong for Oscar Piastri - and what he's doing about it"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T09:52:00.000Z",
+      "article_modified_raw": "2026-12-23T09:52:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8eb08fb40b727c71fcc25b03",
@@ -5358,12 +5402,12 @@
       "url": "https://www.rallit.fi/max-verstappenin-inhoamien-sprinttikilpailujen-maara-kasvaa-rajusti-f1-sarjalla-vakuuttavat-perustelut",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Sprinttiviikonloput keräsivät selvästi muita viikonloppuja enemmän katsojia. Artikkeli Max Verstappenin inhoamien sprinttikilpailujen määrä kasvaa rajusti – F1-sarjalla vakuuttavat perustelut julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Sprinttiviikonloput keräsivät selvästi muita viikonloppuja enemmän katsojia.",
       "published_utc": "2026-12-23T13:30:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5371,11 +5415,15 @@
           "url": "https://www.rallit.fi/max-verstappenin-inhoamien-sprinttikilpailujen-maara-kasvaa-rajusti-f1-sarjalla-vakuuttavat-perustelut",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T13:30:00+00:00",
           "title": "Max Verstappenin inhoamien sprinttikilpailujen määrä kasvaa rajusti – F1-sarjalla vakuuttavat perustelut"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T13:30:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "100f51a595cbd2ea92191405",
@@ -5412,12 +5460,12 @@
       "url": "https://www.gpblog.com/en/lifestyle/kelly-piquet-shares-new-photos-from-family-holiday-in-brazil",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Kelly Piquet, Max Verstappen and their family are spending the holidays in Brazil. The Red Bull Racing driver's partner has shared new images of their trip on social media. After a long season, it is time for Formula 1 drivers to switch off. Verstappen is doing the same before returning to racing at...",
+      "description": "Kelly Piquet, Max Verstappen and their family are spending the holidays in Brazil. The Red Bull Racing driver's partner has shared new images of their trip on social media. After a long season, it is...",
       "published_utc": "2026-12-23T13:30:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5425,11 +5473,15 @@
           "url": "https://www.gpblog.com/en/lifestyle/kelly-piquet-shares-new-photos-from-family-holiday-in-brazil",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T13:30:00+00:00",
           "title": "Kelly Piquet shares new photos from family holiday in Brazil"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T13:30:00.000Z",
+      "article_modified_raw": "2026-12-23T13:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ea117925aa7d4f2f162f04f9",
@@ -5438,12 +5490,12 @@
       "url": "https://www.gpblog.com/en/motogp/massimo-rivola-ferrari-interview-team-principal-leadership-strategy",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Aprilia CEO Massimo Rivola has spoken in an interview for the first time since his links to the Ferrari team principal vacancy emerged. Rivola is one of the names in the frame to replace Fred Vasseur, who stepped down from his role after another frustrating season for the Scuderia. Rivola quickly em...",
+      "description": "Aprilia CEO Massimo Rivola has spoken in an interview for the first time since his links to the Ferrari team principal vacancy emerged. Rivola is one of the names in the frame to replace Fred Vasseur,...",
       "published_utc": "2026-12-23T12:30:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5451,11 +5503,15 @@
           "url": "https://www.gpblog.com/en/motogp/massimo-rivola-ferrari-interview-team-principal-leadership-strategy",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T12:30:00+00:00",
           "title": "Ferrari candidate Massimo Rivola recalls key lesson: 'Ferrari comes first'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T12:30:00.000Z",
+      "article_modified_raw": "2026-12-23T12:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0691703ab45fb070ea04ce1e",
@@ -5546,12 +5602,12 @@
       "url": "https://www.gpblog.com/en/features/verstappen-expands-his-racing-project-these-are-the-drivers-for-2027",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Max Verstappen also has big plans for his own racing team in 2027. For some of his drivers, the season gets underway as early as January, while others have yet to clarify their racing plans for the coming year. The first season of the partnership between Verstappen Racing and Mercedes-AMG Motorsport...",
+      "description": "Max Verstappen also has big plans for his own racing team in 2027. For some of his drivers, the season gets underway as early as January, while others have yet to clarify their racing plans for the co...",
       "published_utc": "2026-12-23T06:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5559,11 +5615,15 @@
           "url": "https://www.gpblog.com/en/features/verstappen-expands-his-racing-project-these-are-the-drivers-for-2027",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T06:00:00+00:00",
           "title": "Verstappen expands racing project: Here are his drivers for 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T06:00:00.000Z",
+      "article_modified_raw": "2026-12-23T06:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4c9905da27d72c7fbe4f19af",
@@ -5572,12 +5632,12 @@
       "url": "https://www.gpblog.com/en/news/lawson-stands-out-in-key-statistic-within-red-bull-family-after-2026-season",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "World champion Kimi Antonelli completed the most laps in the 2026 Formula 1 season. Although both Red Bull Ford-powered teams lagged behind their rivals, Liam Lawson still managed to stand out. When entering a new regulatory era, there is always uncertainty surrounding the new power units and cars i...",
+      "description": "World champion Kimi Antonelli completed the most laps in the 2026 Formula 1 season. Although both Red Bull Ford-powered teams lagged behind their rivals, Liam Lawson still managed to stand out. When e...",
       "published_utc": "2026-12-23T00:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5585,11 +5645,15 @@
           "url": "https://www.gpblog.com/en/news/lawson-stands-out-in-key-statistic-within-red-bull-family-after-2026-season",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T00:00:00+00:00",
           "title": "Lawson stands out in key statistic within Red Bull family after 2026 season"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T00:00:00.000Z",
+      "article_modified_raw": "2026-12-23T00:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c667f2411fb731ec18e4378a",
@@ -6060,16 +6124,16 @@
     {
       "id": "051503381752b4810eab70af",
       "topic": "F1",
-      "title": "Russell demolito da Antonelli: “Non è mai riuscito a riprendersi dalla batosta di Miami”",
+      "title": "Russell demolito da Antonelli: &#8220;Non è mai riuscito a riprendersi dalla batosta di Miami&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/russell-demolito-da-antonelli-non-e-mai-riuscito-a-riprendersi-dalla-batosta-di-miami",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'ex pilota Karun Chandhok, oggi opinionista tv, ha indicato quello che è stato il momento di svolta - in negativo - della stagione di George Russell",
+      "description": "L'ex pilota Karun Chandhok, oggi opinionista tv, ha indicato quello che è stato il momento di svolta della stagione di George Russell",
       "published_utc": "2026-12-23T10:23:34+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6077,11 +6141,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/russell-demolito-da-antonelli-non-e-mai-riuscito-a-riprendersi-dalla-batosta-di-miami",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T10:23:34+00:00",
-          "title": "Russell demolito da Antonelli: “Non è mai riuscito a riprendersi dalla batosta di Miami”"
+          "title": "Russell demolito da Antonelli: &#8220;Non è mai riuscito a riprendersi dalla batosta di Miami&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T10:23:34+00:00",
+      "article_modified_raw": "2026-12-23T10:39:57+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6ae0f7742e4d6382d573e827",
@@ -6146,16 +6214,16 @@
     {
       "id": "91a6a3993ab479fde283a4c2",
       "topic": "F1",
-      "title": "Montoya: “Horner perfetto per la Ferrari se vuole dominare, ma si libererebbe di metà degli italiani”",
+      "title": "Montoya: &#8220;Horner perfetto per la Ferrari se vuole dominare, ma si libererebbe di metà degli italiani&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/montoya-horner-ferrari-libererebbe-meta-degli-italiani-reset",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "L'ex pilota si aspetta una rivoluzione se il manager britannico dovesse effettivamente approdare a Maranello",
+      "description": "Secondo Juan Pablo Montoya Christian Horner in Ferrari si libererebbe di metà degli italiani, un reset totale",
       "published_utc": "2026-12-23T08:30:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6163,11 +6231,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/montoya-horner-ferrari-libererebbe-meta-degli-italiani-reset",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T08:30:00+00:00",
-          "title": "Montoya: “Horner perfetto per la Ferrari se vuole dominare, ma si libererebbe di metà degli italiani”"
+          "title": "Montoya: &#8220;Horner perfetto per la Ferrari se vuole dominare, ma si libererebbe di metà degli italiani&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T08:30:00+00:00",
+      "article_modified_raw": "2026-12-23T08:34:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c751ab0127505b988ad32723",
@@ -6209,9 +6281,9 @@
       "description": "L'edizione odierna del Corriere della Sera traccia un dettagliato 'borsino' delle quotazioni dei potenziali successori di Frederic Vasseur",
       "published_utc": "2026-12-23T07:30:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6219,25 +6291,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/horner-ferrari-soldi-non-sono-un-problema-potere-forse-si-elkann-vigna-successore-vasseur-team-principal",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T07:30:00+00:00",
           "title": "Horner-Ferrari: i soldi non sono un problema, il potere forse sì"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T07:30:00+00:00",
+      "article_modified_raw": "2026-12-23T07:43:10+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "52fe566f6bf5d224a7bfe810",
       "topic": "F1",
-      "title": "Tardozzi: “Aprilia nazionale italiana? Negli ultimi 12 anni noi 18 italiani, loro solo 4”",
+      "title": "Tardozzi: &#8220;Aprilia nazionale italiana? Negli ultimi 12 anni noi 18 italiani, loro solo 4&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/tardozzi-aprilia-nazionale-italiana-negli-ultimi-12-anni-noi-18-italiani-loro-solo-4",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il team manager Ducati non ha gradito l'autoproclamazione di Aprilia a \"nazionale italiana\"",
+      "description": "Davide Tardozzi, team manager Ducati, non ha gradito l'autoproclamazione di Aprilia a \"nazionale italiana\"",
       "published_utc": "2026-12-23T07:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6245,25 +6321,29 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/tardozzi-aprilia-nazionale-italiana-negli-ultimi-12-anni-noi-18-italiani-loro-solo-4",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T07:00:00+00:00",
-          "title": "Tardozzi: “Aprilia nazionale italiana? Negli ultimi 12 anni noi 18 italiani, loro solo 4”"
+          "title": "Tardozzi: &#8220;Aprilia nazionale italiana? Negli ultimi 12 anni noi 18 italiani, loro solo 4&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T07:00:00+00:00",
+      "article_modified_raw": "2026-12-23T07:00:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9d7fe1ad9c1febac6abc5994",
       "topic": "F1",
-      "title": "Wolff e il dilemma team order: “In passato certi piloti hanno vinto il titolo così. Noi vogliamo dare spettacolo, ma in Qatar…”",
+      "title": "Wolff e il dilemma team order: &#8220;In passato certi piloti hanno vinto il titolo così. Noi vogliamo dare spettacolo, ma in Qatar&#8230;&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/wolff-dilemma-team-order-in-passato-certi-piloti-hanno-vinto-il-titolo-cosi-noi-vogliamo-dare-spettacolo-ma-in-qatar",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Il team principal della Mercedes ha parlato della delicata gestione degli ordini di scuderia all'interno di un team di vertice",
       "published_utc": "2026-12-23T07:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6271,25 +6351,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/wolff-dilemma-team-order-in-passato-certi-piloti-hanno-vinto-il-titolo-cosi-noi-vogliamo-dare-spettacolo-ma-in-qatar",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T07:00:00+00:00",
-          "title": "Wolff e il dilemma team order: “In passato certi piloti hanno vinto il titolo così. Noi vogliamo dare spettacolo, ma in Qatar…”"
+          "title": "Wolff e il dilemma team order: &#8220;In passato certi piloti hanno vinto il titolo così. Noi vogliamo dare spettacolo, ma in Qatar&#8230;&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T07:00:00+00:00",
+      "article_modified_raw": "2026-12-23T07:00:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5b8e38a43c584d03f4b03825",
       "topic": "Dakar",
-      "title": "Verstappen nega la Dakar: “Potrei costruire un castello di sabbia con mia figlia, ma non nel deserto”",
+      "title": "Verstappen nega la Dakar: &#8220;Potrei costruire un castello di sabbia con mia figlia, ma non nel deserto&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/verstappen-nega-dakar-potrei-costruire-castello-sabbia-con-mia-figlia-ma-non-nel-deserto",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Oltre alla 500 Miglia di Indianapolis, l'olandese ha negato la volontà di partecipare al rally-raid più famoso del mondo",
+      "description": "L'olandese ha escluso dai suoi piani il rally-raid, ritenuto pericoloso così come la 500 Miglia di Indianapolis",
       "published_utc": "2026-12-23T07:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6297,11 +6381,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/verstappen-nega-dakar-potrei-costruire-castello-sabbia-con-mia-figlia-ma-non-nel-deserto",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T07:00:00+00:00",
-          "title": "Verstappen nega la Dakar: “Potrei costruire un castello di sabbia con mia figlia, ma non nel deserto”"
+          "title": "Verstappen nega la Dakar: &#8220;Potrei costruire un castello di sabbia con mia figlia, ma non nel deserto&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T07:00:00+00:00",
+      "article_modified_raw": "2026-12-23T07:00:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6886590e32622884ff7c3c4b",
@@ -6340,12 +6428,12 @@
       "url": "https://www.rallyplus.net/130336",
       "source": "RALLY PLUS",
       "publisher": "RALLY PLUS",
-      "description": "ドイツを拠点とするモーエ・ラリーシュポルトが、プロジェクト・ラリーワンが製作するラリー1マシンで2027年のドイ... The post ドイツのモーエ・ラリーシュポルトがプロジェクト・ラリーワンのマシンでドイツ選手権に参戦 first appeared on RALLYPLUS.NET ラリープラス .",
+      "description": "ドイツを拠点とするモーエ・ラリーシュポルトが、プロジェクト・ラリーワンが製作するラリー1マシンで2027年のド",
       "published_utc": "2026-12-23T11:00:43+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6353,11 +6441,15 @@
           "url": "https://www.rallyplus.net/130336",
           "source": "RALLY PLUS",
           "publisher": "RALLY PLUS",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T11:00:43+00:00",
           "title": "ドイツのモーエ・ラリーシュポルトがプロジェクト・ラリーワンのマシンでドイツ選手権に参戦"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T20:00:43+09:00",
+      "article_modified_raw": "2026-12-23T19:35:34+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e7aba6798947d816ecb81299",
@@ -6399,9 +6491,9 @@
       "description": "Williams entered the 2026 season with high hopes but fell well short of expectations in a troubling campaign.",
       "published_utc": "2026-12-23T13:45:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6409,11 +6501,15 @@
           "url": "https://racingnews365.com/williams-endure-painful-fall-as-weaknesses-exposed-in-harrowing-campaign",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T13:45:00+00:00",
           "title": "Williams endure painful fall as weaknesses exposed in harrowing campaign"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T14:45:00+01:00",
+      "article_modified_raw": "2026-12-23T16:07:32+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f7e3408d109a7f3aa70c81a5",
@@ -6485,9 +6581,9 @@
       "description": "It was a tough first season at Cadillac for Sérgio Perez, but the Mexican feels he was a much better driver than during his time with Red Bull.",
       "published_utc": "2026-12-23T11:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6495,11 +6591,15 @@
           "url": "https://racingnews365.com/sergio-perez-reveals-why-he-is-better-at-back-of-the-grid-cadillac-than-red-bull",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T11:00:00+00:00",
           "title": "Sergio Pérez reveals why he is better at back-of-the-grid Cadillac than Red Bull"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T12:00:00+01:00",
+      "article_modified_raw": "2026-12-23T16:07:35+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f4b1728f77b5380f9172efe2",
@@ -6511,9 +6611,9 @@
       "description": "Gabriel Bortoleto has thrown his support behind a fellow Brazilian, insisting he still deserves a full-time seat on the F1 grid.",
       "published_utc": "2026-12-23T10:05:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6521,11 +6621,15 @@
           "url": "https://racingnews365.com/snubbed-f1-competitor-labelled-best-fp1-driver-in-latest-call-for-full-time-seat",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T10:05:00+00:00",
           "title": "Snubbed F1 competitor labelled 'best FP1 driver' in latest call for full-time seat"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T11:05:00+01:00",
+      "article_modified_raw": "2026-12-23T16:07:39+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "35af1336545f14bb83dce603",
@@ -6597,9 +6701,9 @@
       "description": "McLaren CEO Zak Brown has shut down the idea of teams racing a third car, pointing out that F1 is \"probably not far away\" from having 12 cars in contention for victories anyway.",
       "published_utc": "2026-12-23T07:10:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6607,11 +6711,15 @@
           "url": "https://racingnews365.com/mclaren-reveal-f1-probably-not-far-away-from-radical-new-reality",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T07:10:00+00:00",
           "title": "McLaren reveal F1 'probably not far away' from radical new reality"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T08:10:00+01:00",
+      "article_modified_raw": "2026-12-23T12:01:50+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ded2e2b10913757ad2aac7af",
@@ -6623,9 +6731,9 @@
       "description": "Laurent Mekies has ranked his happiness with Red Bull's 2026 F1 season out of 10 when speaking to RacingNews365, and he was keen to point out many overlooked factors.",
       "published_utc": "2026-12-23T06:25:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6633,11 +6741,15 @@
           "url": "https://racingnews365.com/red-bull-champion-extraordinary-achievements-we-all-forgot-that",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T06:25:00+00:00",
           "title": "Red Bull champion 'extraordinary' achievements: 'We all forgot that'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T07:25:00+01:00",
+      "article_modified_raw": "2026-12-23T08:18:32+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2673c331e7d51912b46ff026",
@@ -8682,10 +8794,10 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 13,
-    "partial": 9,
-    "empty": 2,
-    "deferred": 2,
+    "ok": 7,
+    "deferred": 17,
+    "failed": 1,
+    "empty": 1,
     "skipped": 7
   }
 }

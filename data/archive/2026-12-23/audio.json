@@ -1493,11 +1493,11 @@
     {
       "id": "d2a447501835c2cef6f44ab4",
       "topic": "tws",
-      "title": "(PR) HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency",
+      "title": "HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency",
       "url": "https://www.techpowerup.com/356072/heavys-launches-h-pro-next-generation-premium-wireless-headphones-featuring-patented-eight-speaker-technology-lossless-audio-and-ultra-low-latency",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "HEAVYS, the global audio technology company serving more than 200,000 customers worldwide, today announced the launch of H PRO, its next-generation premium wireless headphones engineered to deliver a more immersive, powerful and personalized audio experience. Officially launched on December 21, 2026, H PRO builds on the success of the flagship H1H ",
+      "description": "HEAVYS, the global audio technology company serving more than 200,000 customers worldwide, today announced the launch of H PRO, its next-generation premium wireless headphones engineered to deliver a more immersive, powerful and personalized audio experience. Officially launched on December...",
       "published_utc": "2026-12-23T14:50:48+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "source_feed_published",
@@ -1512,9 +1512,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-23T14:50:48+00:00",
-          "title": "(PR) HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency"
+          "title": "HEAVYS Launches H PRO, Next-Generation Premium Wireless Headphones Featuring Patented Eight-Speaker Technology, Lossless Audio and Ultra-Low-Latency"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0a5e2d677a7fcd97b69d86d9",
@@ -1579,16 +1583,16 @@
     {
       "id": "d38adc3b5ce3a0e5c60de9d0",
       "topic": "wired",
-      "title": "Sennheiser’s 56-hour Momentum 4 headphones are $122 off",
+      "title": "Sennheiser&#8217;s 56-hour Momentum 4 headphones are $122 off",
       "url": "https://www.soundguys.com/sennheiser-momentum-4-amazon-deal-167807",
       "source": "SoundGuys",
       "publisher": "SoundGuys",
-      "description": "Our Editor's Choice ANC headphones are down to $178 on Amazon.",
+      "description": "Sennheiser's Momentum 4 Wireless are 41% off on Amazon. They ran for over 56 hours with noise canceling on in our standard battery test.",
       "published_utc": "2026-12-23T14:31:41+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
       "sources": [
@@ -1596,11 +1600,15 @@
           "url": "https://www.soundguys.com/sennheiser-momentum-4-amazon-deal-167807",
           "source": "SoundGuys",
           "publisher": "SoundGuys",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T14:31:41+00:00",
-          "title": "Sennheiser’s 56-hour Momentum 4 headphones are $122 off"
+          "title": "Sennheiser&#8217;s 56-hour Momentum 4 headphones are $122 off"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T14:31:41+00:00",
+      "article_modified_raw": "2026-12-23T14:31:41+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a14723711201918e17635813",
@@ -2380,6 +2388,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T19:20:32+00:00",
           "title": "Apple Airpods Max 2 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a22ee490618ed4c82f339779",
+      "topic": "tws",
+      "title": "AIRPULSEの新アクティブスピーカー「A80V」の実力を探る！aptX HDのワイヤレス再生もチェック",
+      "url": "http://www.phileweb.com/review/article/202612/24/6795.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "その機能性の高さと音質で、日本でもヒットを飛ばしているアクティブスピーカーAIRPULSE（エアパルス）。Bluetoothに対応したワイヤレススピーカーとしても活用できるその最新モデル「A80V」の音質を海上忍氏が検証した。",
+      "published_utc": "2026-12-23T12:11:37+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/24/6795.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-23T12:11:37+00:00",
+          "title": "AIRPULSEの新アクティブスピーカー「A80V」の実力を探る！aptX HDのワイヤレス再生もチェック"
+        }
+      ]
+    },
+    {
+      "id": "a16c16a2755a85871c1e279d",
+      "topic": "wired",
+      "title": "【動画】田中伊佐資氏が「マジで買お」?! 名カートリッジ「SHURE V15」5種を現代オーディオで聴き比べ！",
+      "url": "http://www.phileweb.com/news/audio/202612/24/28557.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "1970年代に登場し、今なお多くのレコード愛好家に親しまれているSHURE（シュア）の名カートリッジ「V15 Type III」。この動画では、レコードライターの田中伊佐資さんが、『stereo』誌（音楽之友社）編集長の吉野俊介さんと一緒に私物のレコードコレクションを携えて、さまざまな時期の「V15 Type III」を聴き比べます！",
+      "published_utc": "2026-12-23T09:31:13+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/24/28557.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-23T09:31:13+00:00",
+          "title": "【動画】田中伊佐資氏が「マジで買お」?! 名カートリッジ「SHURE V15」5種を現代オーディオで聴き比べ！"
+        }
+      ]
+    },
+    {
+      "id": "ea7e5f38b3c2ac720549bdec",
+      "topic": "wired",
+      "title": "家電の電源入れ直しで「しばらく待つ」理由、言えますか？",
+      "url": "http://www.phileweb.com/review/column/202612/24/3271.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "家電製品の動作になんらかの問題があるとき、とりあえず電源をオフにすることがありますよね？ そのとき、すぐには電源をオンにせず、しばらく待つことにしている人は多いはず。でも、その理由は？ 決しておまじないではありませんよ。",
+      "published_utc": "2026-12-23T09:18:22+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/24/3271.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-23T09:18:22+00:00",
+          "title": "家電の電源入れ直しで「しばらく待つ」理由、言えますか？"
         }
       ]
     }

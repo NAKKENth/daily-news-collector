@@ -599,6 +599,39 @@
       "recovered_at_utc": "2026-12-23T19:13:12+00:00"
     },
     {
+      "id": "58e80c28b6c699d68c2efceb",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-phile-web",
+      "source": "PHILE WEB",
+      "source_role": "specialist",
+      "title": "音楽再生はネットワークスイッチで変わるのか？トップウイング「OPT REF SW」を評論家が自宅で検証【後編】",
+      "url": "http://www.phileweb.com/review/article/202612/24/6793.html",
+      "publisher": "PHILE WEB",
+      "description": "未来を見据えたポート構成に加え、優れた音質追求設計が施されたネットワークスイッチ、トップウイング「OPT REF SW」が、オーディオアクセサリー銘機賞2027にて見事「グランプリ」に輝いた。その効果を検証するために、自宅環境に同機を導入した5人の評論家によるレポートを全2回にわたりお届けする。後編では、オーディオ評論家の炭山アキラ氏、生形三郎氏、園田洋生氏によるレポートをご紹介しよう。",
+      "published_utc": "2026-12-21T06:12:21+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "first_seen_utc": "2026-12-23T21:50:05+00:00",
+      "last_seen_utc": "2026-12-23T21:50:05+00:00",
+      "group": "audio",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/24/6793.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-21T06:12:21+00:00",
+          "title": "音楽再生はネットワークスイッチで変わるのか？トップウイング「OPT REF SW」を評論家が自宅で検証【後編】"
+        }
+      ],
+      "recovered_at_utc": "2026-12-23T21:50:05+00:00"
+    },
+    {
       "id": "b5b6212876f1e8e29fe074a6",
       "group_name": "audio",
       "topic": "wired",
@@ -913,7 +946,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-22T19:13:16+00:00",
-      "last_seen_utc": "2026-12-23T19:13:12+00:00",
+      "last_seen_utc": "2026-12-23T21:50:05+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -965,6 +998,39 @@
       "recovered_at_utc": "2026-12-22T19:13:16+00:00"
     },
     {
+      "id": "2d433ce4d2663fc2208d84e9",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-samsung-audio",
+      "source": "Samsung Audio",
+      "source_role": "official",
+      "title": "What to do when there is no sound in my wired headphones - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTdLSk5JQkFxVWFSQ2pWSTV6dmhSRFZsTjZzYUszd21qQi1WMEs2T2NkMHNxVmJYbnE0TGNxYU8tV0FOWGxIaHI2RHpfLTNCMFU1VWl0QjZsMlpKbXh4SU5Zd3ptNTR0cXVTMzZiQlk5LWJ6RWllYVRCR29tTGxJTUtOOE5TbHBNWFZyUTA4bXh5NjhMajIxRVd3OHNuYWtEM3E5d3plczZSS0RVdGRVdS01RjA?oc=5",
+      "publisher": "samsung.com",
+      "description": "What to do when there is no sound in my wired headphones samsung.com",
+      "published_utc": "2026-12-20T08:00:00+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-23T21:50:05+00:00",
+      "last_seen_utc": "2026-12-23T21:50:05+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTdLSk5JQkFxVWFSQ2pWSTV6dmhSRFZsTjZzYUszd21qQi1WMEs2T2NkMHNxVmJYbnE0TGNxYU8tV0FOWGxIaHI2RHpfLTNCMFU1VWl0QjZsMlpKbXh4SU5Zd3ptNTR0cXVTMzZiQlk5LWJ6RWllYVRCR29tTGxJTUtOOE5TbHBNWFZyUTA4bXh5NjhMajIxRVd3OHNuYWtEM3E5d3plczZSS0RVdGRVdS01RjA?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T08:00:00+00:00",
+          "title": "What to do when there is no sound in my wired headphones - samsung.com"
+        }
+      ],
+      "recovered_at_utc": "2026-12-23T21:50:05+00:00"
+    },
+    {
       "id": "21ad570496f5872106d8f1cc",
       "group_name": "audio",
       "topic": "wired",
@@ -1013,7 +1079,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-22T21:48:28+00:00",
-      "last_seen_utc": "2026-12-23T19:13:12+00:00",
+      "last_seen_utc": "2026-12-23T21:50:05+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",

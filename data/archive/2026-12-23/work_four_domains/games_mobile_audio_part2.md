@@ -1,6 +1,13 @@
-# games_mobile_audio | 2026-12-23 JST | 2026-12-23T21:01:49+00:00 | 候補のみ
+# games_mobile_audio | 2026-12-23 JST | 2026-12-23T21:50:05+00:00 | 候補のみ
 ## discovery (115)
+### smartphones
+C0208 [new release] CFW for kt02h20 dongles - manage EQ on iOS, live! | Audio Science Review (ASR) Forum | 12/23 05:54 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:9fc2e24b16b5
+C0240 [new release] CFW for kt02h20 dongles - manage EQ on iOS, live! | Audio Science Review (ASR) Forum | 12/23 05:54 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:9fc2e24b16b5
+C0049 Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle | Android Authority | 12/23 06:42 discovery_index | 見出し検索・詳細JSON参照
+C0008 Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video | Android Authority | 12/23 03:58 discovery_index | 見出し検索・詳細JSON参照
 ### wired
+C0244 Accuphase DP-65 CD player (230V) | Head-Fi.org | 12/23 04:18 discovery_index | 見出し検索・詳細JSON参照
+C0222 Audio Technica ATH-ADX3000 | Head-Fi.org | 12/23 09:53 discovery_index | 見出し検索・詳細JSON参照
 C0226 Canpur CP54E 9-Driver Electrostatic Hybrid 4.4mm | Head-Fi.org | 12/23 09:43 discovery_index | 見出し検索・詳細JSON参照
 C0185 Empire Ears Legend X + EA Ares S Lite 4.4mm | Head-Fi.org | 12/23 03:28 discovery_index | 見出し検索・詳細JSON参照
 C0221 Feedback | Head-Fi.org | 12/23 00:39 discovery_index | 見出し検索・詳細JSON参照

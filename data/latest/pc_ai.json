@@ -2279,7 +2279,9 @@
           "published_utc": "2026-12-22T17:13:18+00:00",
           "title": "Security Bite Podcast: A peak into today’s infostealers and DADBOD with Stuart Ashenbrenner (Part 1)"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "27b1878ba6b70669ec14c122",
@@ -2333,7 +2335,9 @@
           "published_utc": "2026-12-22T15:20:55+00:00",
           "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/22/happy-hour-622"
     },
     {
       "id": "7066a923a8decef7ab204416",
@@ -2371,9 +2375,9 @@
       "description": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
       "published_utc": "2026-12-22T15:22:25+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2381,11 +2385,15 @@
           "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T15:22:25+00:00",
           "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T15:22:25+00:00",
+      "article_modified_raw": "2026-12-22T15:33:16+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0c71d1e860ff53d608f73433",
@@ -2394,12 +2402,12 @@
       "url": "https://hwbusters.com/news/iss-cooling-loop-b-shuts-down-and-its-pump-wont-restart-13-years-after-the-last-christmas-swap",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "The International Space Station lost one of its two external cooling loops on Monday, and the pump that drives it refuses to restart. The crew The post ISS Cooling Loop B Shuts Down and Its Pump Won’t Restart, 13 Years After the Last Christmas Swap appeared first on Hardware Busters .",
+      "description": "An ISS cooling loop shut down on 21 December and its pump won't restart. The crew is safe, but NASA is weighing spacewalks to fit a spare.",
       "published_utc": "2026-12-22T16:08:15+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2407,11 +2415,15 @@
           "url": "https://hwbusters.com/news/iss-cooling-loop-b-shuts-down-and-its-pump-wont-restart-13-years-after-the-last-christmas-swap",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T16:08:15+00:00",
           "title": "ISS Cooling Loop B Shuts Down and Its Pump Won’t Restart, 13 Years After the Last Christmas Swap"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T16:08:15+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "879f892ee8d36d3fba02db86",
@@ -4650,16 +4662,16 @@
     {
       "id": "e54259fc3f2407ddc38162f7",
       "topic": "pc",
-      "title": "【PC短評】5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」",
+      "title": "5.5型タッチ液晶&amp;バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」",
       "url": "https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "天空が12月4日に発表した「TENKU PICO 5」は、5.5型フルHDタッチ液晶と4,000mAhバッテリを内蔵したタブレットタイプの超小型Windows PCだ。CPUには、Eコアのみで8コア/8スレッドを構成するAlder Lake-Nの「Core i3-N300」を搭載する。",
       "published_utc": "2026-12-22T21:14:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4667,25 +4679,29 @@
           "url": "https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T21:14:00+00:00",
-          "title": "【PC短評】5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」"
+          "title": "5.5型タッチ液晶&amp;バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T06:14:00+09:00",
+      "article_modified_raw": "2026-12-23T14:03:06+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "08c9dde67a7de310034b2d2f",
       "topic": "pc",
-      "title": "【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ",
+      "title": "拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ",
       "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "12月半ば、在宅勤務をいいことに、昼休みにソファでスヤスヤ寝ていた筆者の携帯にPC Watchのリューさんから連絡が入った。",
       "published_utc": "2026-12-22T21:11:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4693,11 +4709,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T21:11:00+00:00",
-          "title": "【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ"
+          "title": "拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T06:11:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "82c678a5f40bb6ee1d2e1552",
@@ -5175,9 +5195,9 @@
       "description": "AIに何かを頼むとき、用件ごとに新しいチャットを立てて、一から説明し直していないでしょうか？気づけばサイドバーは過去のチャットで埋まり、しかもAIのほうは、こちらが話しかけるまで何もしてくれません。",
       "published_utc": "2026-12-22T23:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5185,11 +5205,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2167120.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T23:00:00+00:00",
           "title": "寝ている間に記事ネタが届いていた！ 無料のAIエージェント「Muse」を2週間使ったら“ダチ”になった"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T08:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "818ace2a6383a66a4649f0b5",
@@ -6249,9 +6273,9 @@
       "description": "約1.38kgの軽さで、単体GPUのGeForce RTX 5060 Laptop GPUを搭載した14型ノートPCが登場した。マウスコンピューターは12月23日、クリエイター向けブランド「DAIV」の新モデル「DAIV Z4-I7G60SR-C」を発売した。価格は42万4,800円から。",
       "published_utc": "2026-12-23T02:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6259,11 +6283,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2167138.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T02:00:00+00:00",
           "title": "約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T11:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "af7c82a56f908aec30df6d78",
@@ -8207,7 +8235,11 @@
           "published_utc": "2026-12-23T00:00:00+00:00",
           "title": "Animating worlds"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "ef8f0b095654120e223e0550",
@@ -8601,7 +8633,9 @@
           "published_utc": "2026-12-23T13:16:40+00:00",
           "title": "Are you wasting money on subscriptions? Make these three checks"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "51a53da16e71fed4723dc0df",
@@ -8793,7 +8827,9 @@
           "published_utc": "2026-12-22T21:21:35+00:00",
           "title": "Siri AI on HomePod comes with a catch for some smart home accessories"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d3d18690d515e11f8243d925",
@@ -8847,7 +8883,9 @@
           "published_utc": "2026-12-22T20:21:24+00:00",
           "title": "iOS 27 lets you use two iPhones with the same phone number"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "af1379abcb1bc7bafb8f0319",
@@ -8957,7 +8995,9 @@
           "published_utc": "2026-12-22T19:15:11+00:00",
           "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "77ccaa728256808c1ff5ce40",
@@ -9322,12 +9362,12 @@
       "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026",
       "source": "Ars Technica",
       "publisher": "Ars Technica",
-      "description": "Wait, were there games released this year that weren't GTA VI ?",
+      "description": "Wait, were there games released this year that weren't GTA VI?",
       "published_utc": "2026-12-23T12:00:48+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9335,11 +9375,15 @@
           "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T12:00:48+00:00",
           "title": "Ars Technica's top video games of 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T12:00:48+00:00",
+      "article_modified_raw": "2026-12-22T23:18:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3b4450b939ca90a374b7ea14",
@@ -9351,9 +9395,9 @@
       "description": "Historically, NASA has moved quickly to address issues with the cooling system.",
       "published_utc": "2026-12-22T23:14:44+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9361,11 +9405,15 @@
           "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T23:14:44+00:00",
           "title": "NASA schedules emergency spacewalks for space station due to thermal issue"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T23:14:44+00:00",
+      "article_modified_raw": "2026-12-23T13:06:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8406bd713ac0b0601db692e6",
@@ -9377,9 +9425,9 @@
       "description": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
       "published_utc": "2026-12-22T22:30:19+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9387,11 +9435,15 @@
           "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T22:30:19+00:00",
           "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T22:30:19+00:00",
+      "article_modified_raw": "2026-12-23T13:11:48+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c9c03b4a314601e5368aea37",
@@ -9403,9 +9455,9 @@
       "description": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
       "published_utc": "2026-12-22T20:54:28+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9413,11 +9465,15 @@
           "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T20:54:28+00:00",
           "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T20:54:28+00:00",
+      "article_modified_raw": "2026-12-22T20:54:28+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d6440f8cca88e5bb0d953ab0",
@@ -9429,9 +9485,9 @@
       "description": "The privilege escalation flaw dates back to December 2018.",
       "published_utc": "2026-12-22T20:30:45+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9439,11 +9495,15 @@
           "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T20:30:45+00:00",
           "title": "An 8-year-old Linux kernel flaw gives attackers root access"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T20:30:45+00:00",
+      "article_modified_raw": "2026-12-22T20:41:40+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "86eb2b543f63ceb2c38779d2",
@@ -9542,12 +9602,12 @@
       "url": "https://benchlife.info/from-overclocked-memory-to-pc-cooling-origin-code-unveils-the-vector-120-a-high-static-pressure-fan-featuring-an-aluminum-frame",
       "source": "BenchLife",
       "publisher": "BenchLife",
-      "description": "CES 2027前夕，旗艦風扇Vector 120與曲面螢幕一體式水冷Stella 360 雙雙亮相 […] 這篇文章 從超頻記憶體到 PC 散熱，Origin Code 發表鋁合金扇框高靜壓風扇 Vector 120 最早出現於 BenchLife.info 。",
+      "description": "CES 2027前夕，旗艦風扇Vector 120與曲面螢幕一體式水冷Stella 360 雙雙亮相 […]",
       "published_utc": "2026-12-23T08:15:30+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -9555,11 +9615,15 @@
           "url": "https://benchlife.info/from-overclocked-memory-to-pc-cooling-origin-code-unveils-the-vector-120-a-high-static-pressure-fan-featuring-an-aluminum-frame",
           "source": "BenchLife",
           "publisher": "BenchLife",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T08:15:30+00:00",
           "title": "從超頻記憶體到 PC 散熱，Origin Code 發表鋁合金扇框高靜壓風扇 Vector 120"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T08:15:30+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c6fbb1512c82e6fda042a164",
@@ -9568,12 +9632,12 @@
       "url": "https://benchlife.info/rtx-spark-notebook-add-gigabyte-aero-aion",
       "source": "BenchLife",
       "publisher": "BenchLife",
-      "description": "除了 RTX Spark 的迷你電腦外，GIGABYTE 也在準備 RTX Spark 的筆記型電腦 […] 這篇文章 又一台 RTX Spark 筆記型電腦，GIGABYTE AERO AION 預計在 CES 2027 登場 最早出現於 BenchLife.info 。",
+      "description": "除了 RTX Spark 的迷你電腦外，GIGABYTE 也在準備 RTX Spark 的筆記型電腦 […]",
       "published_utc": "2026-12-22T23:20:32+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9581,11 +9645,15 @@
           "url": "https://benchlife.info/rtx-spark-notebook-add-gigabyte-aero-aion",
           "source": "BenchLife",
           "publisher": "BenchLife",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T23:20:32+00:00",
           "title": "又一台 RTX Spark 筆記型電腦，GIGABYTE AERO AION 預計在 CES 2027 登場"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T23:20:32+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "14e349607af5150753ce0c3c",
@@ -9624,12 +9692,12 @@
       "url": "https://hwbusters.com/news/a-linux-code-cleanup-cut-nvme-speeds-by-75-on-a-gen5-test-rig-and-the-fix-is-finally-merged",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "A tidy-up patch merged for Linux 7.3 quietly took a PCIe 5.0 SSD from 11.9 GiB/s down to about 2.7 GiB/s on a Qualcomm test The post A Linux Code Cleanup Cut NVMe Speeds by 75% on a Gen5 Test Rig, and the Fix Is Finally Merged appeared first on Hardware Busters .",
+      "description": "A Linux NVMe regression in kernel 7.3 cut a Gen5 SSD from 11.9 to 2.7 GiB/s. The fix is merged for Linux 7.5 and is headed to 7.3 and 7.4.",
       "published_utc": "2026-12-23T13:08:50+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9637,11 +9705,15 @@
           "url": "https://hwbusters.com/news/a-linux-code-cleanup-cut-nvme-speeds-by-75-on-a-gen5-test-rig-and-the-fix-is-finally-merged",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T13:08:50+00:00",
           "title": "A Linux Code Cleanup Cut NVMe Speeds by 75% on a Gen5 Test Rig, and the Fix Is Finally Merged"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T13:08:50+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8b4fabd029dd5c828084bc0e",
@@ -9650,12 +9722,12 @@
       "url": "https://hwbusters.com/news/cybenetics-free-12v-crps-server-psu-testing-initiative",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Cybenetics opens Phase 1 of its free 12V CRPS server PSU testing initiative for active 1600W-3200W 230V modules — first 10 qualifying brands, up to 2 models each. The post PRESS RELEASE: Cybenetics Launches Free 12V CRPS Server PSU Testing Initiative appeared first on Hardware Busters .",
+      "description": "Cybenetics opens free 12V CRPS server PSU testing for active 1600W-3200W 230V modules. First 10 qualifying brands, up to 2 models each; apply by Jan 31, 2027.",
       "published_utc": "2026-12-23T11:49:04+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9663,11 +9735,15 @@
           "url": "https://hwbusters.com/news/cybenetics-free-12v-crps-server-psu-testing-initiative",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T11:49:04+00:00",
           "title": "PRESS RELEASE: Cybenetics Launches Free 12V CRPS Server PSU Testing Initiative"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T11:49:04+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "44c6cedaa2dfa187f540818c",
@@ -9706,12 +9782,12 @@
       "url": "https://hwbusters.com/news/exynos-2700-moves-the-ram-off-the-processor-to-fight-heat-and-samsung-claims-a-20-thermal-win",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Samsung’s Exynos 2700 stops stacking memory on top of the processor and sets the two side by side instead, which the company says cuts thermal The post Exynos 2700 Moves the RAM Off the Processor to Fight Heat, and Samsung Claims a 20% Thermal Win appeared first on Hardware Busters .",
+      "description": "Samsung's Exynos 2700 puts the RAM beside the 2nm processor instead of on top, claiming up to 20% lower thermal resistance and a 33% faster GPU.",
       "published_utc": "2026-12-23T10:08:43+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -9719,25 +9795,29 @@
           "url": "https://hwbusters.com/news/exynos-2700-moves-the-ram-off-the-processor-to-fight-heat-and-samsung-claims-a-20-thermal-win",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T10:08:43+00:00",
           "title": "Exynos 2700 Moves the RAM Off the Processor to Fight Heat, and Samsung Claims a 20% Thermal Win"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T10:08:43+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "29771aee0bb9a4840a9ed383",
       "topic": "pc",
-      "title": "What a PSU Badge Really Proves, and What It Doesn’t",
+      "title": "What a PSU Badge Really Proves, and What It Doesn&#8217;t",
       "url": "https://hwbusters.com/psus/what-a-psu-badge-really-proves",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Two of our own PSU reports got it wrong. What a certification badge proves, what a proper test report must show, and how to check the badge on your power supply. The post What a PSU Badge Really Proves, and What It Doesn’t appeared first on Hardware Busters .",
+      "description": "Two of our own PSU reports got it wrong. What a PSU badge really proves, what a proper test report must show, and how to check the one on your power supply.",
       "published_utc": "2026-12-23T09:41:11+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9745,11 +9825,15 @@
           "url": "https://hwbusters.com/psus/what-a-psu-badge-really-proves",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T09:41:11+00:00",
-          "title": "What a PSU Badge Really Proves, and What It Doesn’t"
+          "title": "What a PSU Badge Really Proves, and What It Doesn&#8217;t"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T09:41:11+00:00",
+      "article_modified_raw": "2026-12-23T09:51:20+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "78978aaf0f3af8726a7ee094",
@@ -9788,12 +9872,12 @@
       "url": "https://hwbusters.com/news/wirobotics-allex-02-wheeled-humanoid-ces-2027",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "WIRobotics will unveil ALLEX-02, a humanoid with two 15-DoF hands that rides on a four-wheel base, at CES 2027. The company plans to start supplying The post WIRobotics Will Bring ALLEX-02, a Wheeled Humanoid With 15-DoF Hands, to CES 2027 appeared first on Hardware Busters .",
+      "description": "WIRobotics will unveil ALLEX-02 at CES 2027: a 52-DoF humanoid on a four-wheel base, with 15-DoF hands and research supply planned from 2027.",
       "published_utc": "2026-12-22T21:30:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9801,11 +9885,15 @@
           "url": "https://hwbusters.com/news/wirobotics-allex-02-wheeled-humanoid-ces-2027",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T21:30:00+00:00",
           "title": "WIRobotics Will Bring ALLEX-02, a Wheeled Humanoid With 15-DoF Hands, to CES 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T21:30:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cc076f22119822073e9d3589",
@@ -9814,12 +9902,12 @@
       "url": "https://helentech.jp/news-android-usb-printing-integrated-print-service-apk-95216",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google が、Android スマートフォンとプリンターを USB ケーブルで直接つないで印刷できる、新しい印刷サービスの開発を進めている可能性が報告されました。 これは Android Authority によるも […]",
+      "description": "Android Canary 2612 のコードから、USB 接続のプリンターで印刷するための「Integrated Print Service」が見つかりました。Googlebook の印刷サービスと多くのコードを共有し、消耗品の残量表示やテストページの印刷も含まれています。",
       "published_utc": "2026-12-23T10:35:09+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -9827,11 +9915,15 @@
           "url": "https://helentech.jp/news-android-usb-printing-integrated-print-service-apk-95216",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T10:35:09+00:00",
           "title": "Android スマートフォンが USB 接続の印刷に対応か。Googlebook と共通のコードが Canary 2612 で見つかる"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T19:35:09+09:00",
+      "article_modified_raw": "2026-12-23T19:35:13+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fcb3c8c937e2371cb32e328f",
@@ -9840,12 +9932,12 @@
       "url": "https://helentech.jp/issue-gemini-app-model-thinking-level-keeps-resetting-95209",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Google AI Plus、Pro、Ultra の一部ユーザーから、Gemini アプリで手動で選んだ AI モデルや思考レベルが「自動モード」や「低」に戻ってしまう問題が報告されました。 影響を受けたユーザーは、プロ […]",
+      "description": "Gemini アプリで、手動で選んだ AI モデルや思考レベルが「自動モード」や「低」に戻る問題が、Google AI Plus、Pro、Ultra の一部ユーザーから報告されました。履歴をオンにした通常のチャットでは、選択が維持されたとの報告もあります。",
       "published_utc": "2026-12-23T08:40:10+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -9853,11 +9945,15 @@
           "url": "https://helentech.jp/issue-gemini-app-model-thinking-level-keeps-resetting-95209",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T08:40:10+00:00",
           "title": "Gemini アプリで選んだモデルや思考レベルが勝手に戻る問題が報告。有料プランの一部ユーザーで発生"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T17:40:10+09:00",
+      "article_modified_raw": "2026-12-23T17:40:11+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a5cada8c0da9dadd2e398909",
@@ -9866,12 +9962,12 @@
       "url": "https://helentech.jp/issue-pixel-tap-to-pay-not-working-again-95205",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "一部の Pixel ユーザーから、ロックを解除して決済リーダーにかざしても NFC のタッチ決済が反応しない問題が報告されています。 Pixel 11 では Google ウォレットアプリを開いて初めて支払えたという例が […]",
+      "description": "Google Pixel でロックを解除しても NFC のタッチ決済が反応しない問題が報告。Google ウォレットを開くと支払えた例や、NFC のオフとオンで復旧した例も。",
       "published_utc": "2026-12-23T02:40:24+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9879,11 +9975,15 @@
           "url": "https://helentech.jp/issue-pixel-tap-to-pay-not-working-again-95205",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T02:40:24+00:00",
           "title": "Google Pixel のタッチ決済が反応しない問題が再び報告。ウォレットを開くと支払える場合も"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T11:40:24+09:00",
+      "article_modified_raw": "2026-12-23T11:40:27+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e4efabe3894875a5d1ea4c98",
@@ -9892,12 +9992,12 @@
       "url": "https://helentech.jp/issue-chromecast-google-tv-volume-control-resets-95199",
       "source": "HelenTech",
       "publisher": "HelenTech",
-      "description": "Chromecast with Google TV の 4K モデルと HD モデルで、音量の操作に関する設定が保存されず、元に戻ってしまう問題が報告されました。 この影響を受けたユーザーは、音量の操作先を Chrome […]",
+      "description": "Chromecast with Google TV の 4K と HD モデルで、スリープからの復帰後や再起動後に音量の操作先がテレビに戻る問題が報告されています。音声出力の切り替え方や、リモコンの音量調整で解消する手順も掲載。",
       "published_utc": "2026-12-23T00:59:05+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9905,11 +10005,15 @@
           "url": "https://helentech.jp/issue-chromecast-google-tv-volume-control-resets-95199",
           "source": "HelenTech",
           "publisher": "HelenTech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T00:59:05+00:00",
           "title": "Chromecast with Google TV の音声出力がスリープ後に戻る問題が報告。4K と HD の両モデルで発生"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T09:59:05+09:00",
+      "article_modified_raw": "2026-12-23T09:59:42+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "84b0549578e75eea54ade3f4",
@@ -14134,11 +14238,39 @@
           "title": "Model Release Notes：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "6c6c8c02fd7ed6de6463aa3d",
+      "topic": "ai",
+      "title": "Model Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-23T21:01:49+00:00 → 今回観測 2026-12-23T21:50:05+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d4e216700c35",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Model Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 13,
-    "partial": 6,
+    "ok": 11,
+    "deferred": 6,
+    "partial": 2,
     "skipped": 24,
     "manual": 3
   }

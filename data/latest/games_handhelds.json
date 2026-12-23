@@ -3025,10 +3025,11 @@
     }
   ],
   "health": {
-    "partial": 6,
-    "ok": 15,
-    "empty": 12,
-    "skipped": 10,
+    "deferred": 6,
+    "partial": 5,
+    "empty": 11,
+    "ok": 10,
+    "skipped": 11,
     "manual": 4
   }
 }

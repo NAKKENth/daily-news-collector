@@ -1,4 +1,4 @@
-# wired / 2026-12-20 / 候補 1–45
+# wired / 2026-12-20 / 候補 1–46
 
 - [PILIUM、自然で色付けのないダイナミックなサウンドを追求したフラグシップ・プリアンプ「OLYMPUS」](https://www.phileweb.com/news/audio/202612/20/28544.html) — PHILE WEB｜要確認｜2026-12-20T08:07:05+00:00 UTC｜article_metadata
 - [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale) — The Verge｜要確認｜2026-12-20T14:00:00+00:00 UTC｜article_metadata
@@ -44,4 +44,5 @@
 - [Upgrade from XENNS Top Pro - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE55OEw1d0YzelVPQ3FPTEhhMm5WTkNNakJzS1g4YkZ1UHRNR3RQdkp4ZFBmNDF4cElqR3duLXpsZEdSMFEwSmRSZDBrdkV6RjFISE10c2dNaDEzUHUtLW54eXd1UkxFVzNvcmt5aGpBWmhlZ1FL?oc=5) — Head-Fi｜要確認｜2026-12-20T08:52:46+00:00 UTC｜discovery_index
 - [Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVRSLXJsc2VlcmNFVDRpdWhNVUtQODVyNWgwOFZTQ2Y3UUJLSzlOS3ZJTW8xTTR1aEVERUZhY1dZczRNR0FrNkpjbUNkNjFtQzYwdEZmWjNWYXF1X3lQQnl2RHl3SWpjbndYQkIyVTYwRWJpaUM3S3FrcGpXRXF1cjZrMA?oc=5) — Samsung Audio｜要確認｜2026-12-19T23:31:29+00:00 UTC｜discovery_index
 - [What to do when there is no sound in my wired headphones - samsung.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEptNHNFNGNFSDJkNS1sWUUtaTdBZWZZZVBRQnVQdXpQMDlsUy1UR1UzaUt1czV1UEtEUEtIYlhpY3MyN1ZPdmE0dmVMUWpqY2MzLXNWa21EbVJvNUVHTHdreXdiOC1KcndUcldPVGhNbm1RZnFfWlJOTjEzVXBSQk9CNGlvQU00Q081V05vcFhSYlREVWRxNU5td0dEWjE0WDdxWVlZTDhaa2s?oc=5) — Samsung Audio｜要確認｜2026-12-20T08:00:00+00:00 UTC｜discovery_index
+- [What to do when there is no sound in my wired headphones - samsung.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTdLSk5JQkFxVWFSQ2pWSTV6dmhSRFZsTjZzYUszd21qQi1WMEs2T2NkMHNxVmJYbnE0TGNxYU8tV0FOWGxIaHI2RHpfLTNCMFU1VWl0QjZsMlpKbXh4SU5Zd3ptNTR0cXVTMzZiQlk5LWJ6RWllYVRCR29tTGxJTUtOOE5TbHBNWFZyUTA4bXh5NjhMajIxRVd3OHNuYWtEM3E5d3plczZSS0RVdGRVdS01RjA?oc=5) — Samsung Audio｜要確認｜2026-12-20T08:00:00+00:00 UTC｜discovery_index
 - [Ziigaat Odyssey - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE92bFVUWmkwY3Q0cW1sc2x1ZVg2dHh5Mmt1REZVclBZTW0zSDlTaWZqd243U2pNVnpsWTRRWjlTaXRHTDRZbmlqaFN2NUxCaXlTUjBGWGxBY29neld3d3QxMWttejJ3OFh3bkxF?oc=5) — Head-Fi｜要確認｜2026-12-19T22:11:28+00:00 UTC｜discovery_index

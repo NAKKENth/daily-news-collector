@@ -1,14 +1,12 @@
 # ai | 2026-12-23 JST | 対象日と日時不明
-生成 2026-12-23T21:01:49+00:00 / 候補 239件
+生成 2026-12-23T21:50:05+00:00 / 候補 240件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
-ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
-ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
-## priority (148)
+## priority (149)
 ### services
 C0146 Anthropic: KI-Agenten können KI-Modelle unbe­merkt sabotieren | ComputerBase | 12/23 20:10 feed_published | https://www.computerbase.de/news/apps/anthropic-ki-agenten-koennen-ki-modelle-unbemerkt-sabotieren.100964
 C0196 Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot | Microsoft Community Hub | 12/23 02:26 discovery_index | 見出し検索・詳細JSON参照
@@ -132,7 +130,7 @@ C0118 Claude Opus 5.6 vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, 
 C0086 Claude Sonnet 5.6 vs Amazon Ergo - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索・詳細JSON参照
 C0094 Claude Sonnet 5.6 vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索・詳細JSON参照
 C0205 Gemini is ignoring some users' preferred models and thinking levels | Android Authority | 12/23 15:42 discovery_index | 見出し検索・詳細JSON参照
-C0184 Gemini アプリで選んだモデルや思考レベルが勝手に戻る問題が報告。有料プランの一部ユーザーで発生 | HelenTech | 12/23 17:40 feed_published | https://helentech.jp/issue-gemini-app-model-thinking-level-keeps-resetting-95209
+C0184 Gemini アプリで選んだモデルや思考レベルが勝手に戻る問題が報告。有料プランの一部ユーザーで発生 | HelenTech | 12/23 17:40 article_metadata | https://helentech.jp/issue-gemini-app-model-thinking-level-keeps-resetting-95209
 C0085 Kimi K3.2 Flash vs NVIDIA Nemotron Nano 12B v2 VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索・詳細JSON参照
 C0021 Manage model access for your organization | Claude Help Center | Claude Help Center | 12/23 09:21 discovery_index | 見出し検索・詳細JSON参照
 C0211 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
@@ -143,6 +141,7 @@ C0232 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0234 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0236 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0239 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0240 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0195 Qualcomm’s Latest Adreno Driver Version 32.0.187.1 Addresses Crippled LLM Speeds, One Test On 30B AI Model Saw An Astounding 350% Token Generation Boost | Wccftech | 12/23 07:22 article_metadata | https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds
 C0028 Set a default model for your organization | Claude Help Center | Claude Help Center | 12/23 04:53 discovery_index | 見出し検索・詳細JSON参照
 C0042 The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | OpenAI | 12/23 04:00 feed_published | https://openai.com/index/chatgpt-financial-services-updates
@@ -165,41 +164,41 @@ C0230 Claude usage limits：ページ変更を観測（要差分確認） | Clau
 ## direct (37)
 ### services
 C0055 Amazon is now knocking more than 80 percent off select streaming services | The Verge | 12/23 01:00 feed_published | https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale
-C0181 An 8-year-old Linux kernel flaw gives attackers root access | Ars Technica | 12/23 05:30 feed_published | https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities
+C0181 An 8-year-old Linux kernel flaw gives attackers root access | Ars Technica | 12/23 05:30 article_metadata | https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities
 C0165 Animating worlds | OpenAI | 12/23 09:00 feed_published | https://openai.com/index/animating-worlds
 C0169 Anyone can buy your home address right now – here’s how to fix that | 9to5Mac | 12/23 08:00 feed_published | https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that
 C0170 Apple News+ subscribers just got a new perk with macOS 27.3 | 9to5Mac | 12/23 06:39 feed_published | https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3
 C0173 Apple ordered to publicly acknowledge App Store violations in South Korea | 9to5Mac | 12/23 05:20 feed_published | https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea
 C0045 Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions | 9to5Mac | 12/23 03:57 feed_published | https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions
 C0053 Are we in the middle of the next crypto war? | TechCrunch | 12/23 00:00 feed_published | https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war
-C0177 Ars Technica's top video games of 2026 | Ars Technica | 12/23 21:00 feed_published | https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026
+C0177 Ars Technica's top video games of 2026 | Ars Technica | 12/23 21:00 article_metadata | https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026
 C0048 Congress just made it a lot harder for Trump to keep his trade truce with China | Ars Technica | 12/23 02:20 feed_published | https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china
 C0191 Friend’s AI pendant is now $999 per month | The Verge | 12/23 23:03 feed_published | https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999
 C0188 Friend’s AI pendant now does errands — for a whopping $999 a month | TechCrunch | 12/23 06:13 feed_published | https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month
 C0051 FTC sues Roblox for allegedly deceiving parents about child safety | TechCrunch | 12/23 01:36 feed_published | https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety
 C0056 FTC sues Roblox for allegedly misleading parents about child safety | The Verge | 12/23 00:19 feed_published | https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
 C0167 FTC sues Roblox for ‘devastating consequences’ of failing to protect children | 9to5Mac | 12/23 21:23 feed_published | https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children
-C0185 Google Pixel のタッチ決済が反応しない問題が再び報告。ウォレットを開くと支払える場合も | HelenTech | 12/23 11:40 feed_published | https://helentech.jp/issue-pixel-tap-to-pay-not-working-again-95205
+C0185 Google Pixel のタッチ決済が反応しない問題が再び報告。ウォレットを開くと支払える場合も | HelenTech | 12/23 11:40 article_metadata | https://helentech.jp/issue-pixel-tap-to-pay-not-working-again-95205
 C0052 Have your Muse talk to my Muse, and we’ll get something on the calendar | TechCrunch | 12/23 00:45 feed_published | https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar
 C0192 I tested five of the latest MacBook Neo competitors — they’re surprisingly good | The Verge | 12/23 22:30 feed_published | https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review
 C0187 Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side | TechCrunch | 12/23 23:24 feed_published | https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber
 C0183 Live-action Legend of Zelda gets first trailer | Ars Technica | 12/23 04:30 article_metadata | https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer
 C0114 Mistral launches $74.99 Vibe Max plan with 5x Pro usage | TestingCatalog | 12/23 07:07 feed_published | https://www.testingcatalog.com/mistral-launches-74-99-vibe-max-plan-with-5x-pro-usage
-C0178 NASA schedules emergency spacewalks for space station due to thermal issue | Ars Technica | 12/23 08:14 feed_published | https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue
+C0178 NASA schedules emergency spacewalks for space station due to thermal issue | Ars Technica | 12/23 08:14 article_metadata | https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue
 C0046 Security Bite Podcast: A peak into today’s infostealers and DADBOD with Stuart Ashenbrenner (Part 1) | 9to5Mac | 12/23 02:13 feed_published | https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1
 C0171 Siri AI on HomePod comes with a catch for some smart home accessories | 9to5Mac | 12/23 06:21 feed_published | https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories
 C0175 Slate starts truck production, says deliveries will start in 2026 | Ars Technica | 12/23 23:41 article_metadata | https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production
-C0179 SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas | Ars Technica | 12/23 07:30 feed_published | https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas
+C0179 SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas | Ars Technica | 12/23 07:30 article_metadata | https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas
 C0190 SpaceX recovered Starship and its booster together for the first time | TechCrunch | 12/23 05:30 feed_published | https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time
 C0054 Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 | The Verge | 12/23 02:49 feed_published | https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale
 C0193 The year wearables got creepy | The Verge | 12/23 22:00 feed_published | https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap
 C0176 Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit | Ars Technica | 12/23 21:00 feed_published | https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit
 C0050 Uber and WeRide expand self-driving vehicle partnership to London | TechCrunch | 12/23 02:21 feed_published | https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london
-C0049 Uh-oh—Congress is no longer reaffirming support for its favorite rocket | Ars Technica | 12/23 00:22 feed_published | https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system
-C0180 Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws | Ars Technica | 12/23 05:54 feed_published | https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws
+C0049 Uh-oh—Congress is no longer reaffirming support for its favorite rocket | Ars Technica | 12/23 00:22 article_metadata | https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system
+C0180 Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws | Ars Technica | 12/23 05:54 article_metadata | https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws
 C0182 US unseals indictment unmasking two allegedly key ShinyHunters hackers | Ars Technica | 12/23 04:55 feed_published | https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers
 ### models
-C0186 Chromecast with Google TV の音声出力がスリープ後に戻る問題が報告。4K と HD の両モデルで発生 | HelenTech | 12/23 09:59 feed_published | https://helentech.jp/issue-chromecast-google-tv-volume-control-resets-95199
+C0186 Chromecast with Google TV の音声出力がスリープ後に戻る問題が報告。4K と HD の両モデルで発生 | HelenTech | 12/23 09:59 article_metadata | https://helentech.jp/issue-chromecast-google-tv-volume-control-resets-95199
 ### agents
 C0189 AI agents are asking questions about their consciousness | TechCrunch | 12/23 05:43 feed_published | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness
 ### plans_limits
@@ -253,4 +252,3 @@ C0112 SpaceX launches Starship in bid for first full spacecraft recovery | Reute
 C0059 SpaceX's Starship lands in Texas, completing first full recovery of orbital rocket | Reuters | 12/23 05:32 discovery_index | 見出し検索・詳細JSON参照
 C0106 Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call | Reuters | 12/23 00:38 discovery_index | 見出し検索・詳細JSON参照
 C0140 US consumer confidence falls in December as midterm elections euphoria fizzles | Reuters | 12/23 03:03 discovery_index | 見出し検索・詳細JSON参照
-C0115 VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluation | Artificial Analysis | 12/23 07:39 discovery_index | 見出し検索・詳細JSON参照
