@@ -1,16 +1,13 @@
-# WEC / 2026-12-22 / 候補 1–14
+# WEC / 2026-12-23 / 候補 1–11
 
-- [2026 DSC Awards: Prototype Of The Year](https://www.dailysportscar.com/2026/12/22/dscs-2026-prototype-of-the-year.html) — DailySportscar｜要確認｜2026-12-22T13:26:30+00:00 UTC｜article_metadata
-- [2026 Goodbyes&#8230; Paul Miller &#038; DXDT Racing](https://www.dailysportscar.com/2026/12/21/2026-goodbyes-paul-miller-racing-dxdt-racing.html) — DailySportscar｜要確認｜2026-12-21T17:02:04+00:00 UTC｜article_metadata
-- [40-Car Entry For GT3-Only Bathurst 12 Hour](https://www.dailysportscar.com/2026/12/21/40-car-entry-for-gt3-only-bathurst-12-hour.html) — DailySportscar｜要確認｜2026-12-21T19:01:43+00:00 UTC｜article_metadata
-- [AO Racing Announces Two-Car, Two-Manufacturer Bathurst 12H Debut](https://www.dailysportscar.com/2026/12/21/ao-racing-announces-two-car-two-manufacturer-bathurst-12h-debut.html) — DailySportscar｜要確認｜2026-12-21T15:30:20+00:00 UTC｜article_metadata
-- [AO Teams Up With Absolute, Craft-Bamboo for Bathurst 12H](https://sportscar365.com/sro/igtc/ao-to-partner-with-absolute-craft-bamboo-for-two-car-bathurst-entry) — Sportscar365｜要確認｜2026-12-21T15:05:41+00:00 UTC｜feed_published
-- [Aitken: Dual Season Program “Paid Off” for Cadillac](https://sportscar365.com/lemans/wec/aitken-dual-season-program-paid-off-for-cadillac) — Sportscar365｜要確認｜2026-12-22T13:25:36+00:00 UTC｜feed_published
-- [Au Out of WEC After Losing Garage 59 McLaren Seat](https://sportscar365.com/lemans/wec/au-out-of-wec-after-losing-garage-59-seat) — Sportscar365｜要確認｜2026-12-21T16:22:56+00:00 UTC｜feed_published
-- [Dyszelski to Make Carrera Cup Debut With Topp](https://sportscar365.com/imsa/porsche-carrera-cup-na/dyszelski-to-make-carrera-cup-debut-with-topp) — Sportscar365｜要確認｜2026-12-21T16:24:17+00:00 UTC｜feed_published
-- [Estep, Patten to Continue in YRB Aston Martin Vantage GT4 Evo](https://sportscar365.com/imsa/impc/estep-patten-to-continue-in-yrb-aston-martin-vantage-gt4-evo) — Sportscar365｜要確認｜2026-12-22T13:00:00+00:00 UTC｜feed_published
-- [Lineup Set for Forbush w/R-ace GP LMP3 Entry](https://sportscar365.com/imsa/vp-racing-sportscar-challenge/lineup-set-for-forbush-performance-w-r-ace-gp-lmp3-entry) — Sportscar365｜要確認｜2026-12-22T12:30:22+00:00 UTC｜feed_published
-- [Proton ELMS Effort &#8220;Worthwhile&#8221; For Ford Racing](https://www.dailysportscar.com/2026/12/22/proton-elms-effort-worthwhile-for-ford-racing.html) — DailySportscar｜要確認｜2026-12-22T09:26:31+00:00 UTC｜article_metadata
-- [Record 40-Car GT3 Entry Confirmed for Bathurst 12H](https://sportscar365.com/sro/igtc/record-breaking-40-car-gt3-entry-confirmed-for-bathurst) — Sportscar365｜要確認｜2026-12-21T19:00:09+00:00 UTC｜feed_published
-- [Watch the Season Recap of Mustang Challenge](https://sportscar365.com/videos/watch-the-season-recap-of-mustang-challenge) — Sportscar365｜要確認｜2026-12-22T05:04:55+00:00 UTC｜feed_published
-- [Yoluc, Ghiretti, Denning Set for Endurance Cup With RS1](https://sportscar365.com/imsa/iwsc/yoluc-ghiretti-denning-confirmed-for-endurance-cup-with-rs1) — Sportscar365｜要確認｜2026-12-22T13:46:16+00:00 UTC｜feed_published
+- [2026 Pictures Of The Year: Paul Foster](https://www.dailysportscar.com/2026/12/23/2026-pictures-of-the-year-paul-foster.html) — DailySportscar｜要確認｜2026-12-23T09:49:26+00:00 UTC｜article_metadata
+- [ASP Targeting Prototype Future in LMP2, Hypercar](https://sportscar365.com/lemans/wec/asp-targets-prototype-future-in-lmp2-hypercar) — Sportscar365｜要確認｜2026-12-23T09:00:16+00:00 UTC｜feed_published
+- [DFYNE Racing Team &#8220;Aiming To Win Wherever We Race&#8221; After Promising Debut](https://www.dailysportscar.com/2026/12/23/dfyne-racing-team-aiming-to-win-wherever-we-race-after-promising-debut.html) — DailySportscar｜要確認｜2026-12-23T12:31:29+00:00 UTC｜article_metadata
+- [Hartog Completes Kellymoss Porsche Lineup for Daytona](https://sportscar365.com/imsa/iwsc/hartog-completes-kellymoss-porsche-lineup-for-daytona) — Sportscar365｜要確認｜2026-12-22T16:00:55+00:00 UTC｜feed_published
+- [Hartog To Make Daytona 24H Debut With Kellymoss](https://www.dailysportscar.com/2026/12/22/hartog-to-make-daytona-24h-debut-with-kellymoss.html) — DailySportscar｜要確認｜2026-12-22T16:00:01+00:00 UTC｜article_metadata
+- [New Customers Confirmed For Porsche 911 GT4 R](https://www.dailysportscar.com/2026/12/23/new-customers-confirmed-for-porsche-911-gt4-r.html) — DailySportscar｜要確認｜2026-12-23T14:22:13+00:00 UTC｜article_metadata
+- [Papasavvas to Make Sports Car Debut With Topp](https://sportscar365.com/imsa/porsche-carrera-cup-na/papasavvas-to-make-sports-car-debut-with-topp) — Sportscar365｜要確認｜2026-12-22T16:16:52+00:00 UTC｜feed_published
+- [Rahal Launches GRP Competition Ahead of Series Debut](https://sportscar365.com/imsa/mclaren-trophy-america/rahal-launches-grp-competition-for-mclaren-trophy-america-debut) — Sportscar365｜要確認｜2026-12-22T18:03:07+00:00 UTC｜feed_published
+- [Sportscar365’s Story of the Year](https://sportscar365.com/review/sportscar365s-story-of-the-year-6) — Sportscar365｜要確認｜2026-12-23T13:40:53+00:00 UTC｜feed_published
+- [Team NZ Confirms Bathurst 12H Driver Lineup](https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers) — Sportscar365｜要確認｜2026-12-23T08:14:21+00:00 UTC｜feed_published
+- [Watch the Season Recap of Carrera Cup North America](https://sportscar365.com/videos/watch-the-season-recap-of-carrera-cup-north-america) — Sportscar365｜要確認｜2026-12-23T05:01:10+00:00 UTC｜feed_published

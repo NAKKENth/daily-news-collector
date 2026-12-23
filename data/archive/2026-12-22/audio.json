@@ -39,7 +39,7 @@
       "source": "Samsung Audio",
       "publisher": "samsung.com",
       "description": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan samsung.com",
-      "published_utc": "2026-12-22T11:06:30+00:00",
+      "published_utc": "2026-12-22T08:00:00+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -52,7 +52,7 @@
           "source": "Samsung Audio",
           "publisher": "samsung.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T11:06:30+00:00",
+          "published_utc": "2026-12-22T08:00:00+00:00",
           "title": "Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan - samsung.com"
         }
       ]
@@ -2129,7 +2129,7 @@
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
       "description": "WTB Headphone Stand for Abyss 1266 Head-Fi.org",
-      "published_utc": "2026-12-22T12:56:49+00:00",
+      "published_utc": "2026-12-22T12:56:50+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2142,7 +2142,7 @@
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T12:56:49+00:00",
+          "published_utc": "2026-12-22T12:56:50+00:00",
           "title": "WTB Headphone Stand for Abyss 1266 - Head-Fi.org"
         }
       ]
@@ -3444,6 +3444,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "508662181eec",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDlPc2lCQmt1NndKbGMxY1ZoN0JXUFZ2cmVPNDZXd25ncHByZVRaSWZqSUwxMVpNa0N4QzB5aHlRZUkzdGNXczV2VlRqQ3pLbm9YV0s1YVZVQmZDZTV3Y2Y4WWg3OW1BaWR5RS00eF9fa2Y3SUZqLUp0RUZBclN0MU9TczNjTFZpdEtEUGJxLWFOX3IwV0Yxam9uQk5Dc1pGcE1Ic0tKdFI2bGxTMDI2WGl2NklqbXdZSThPVElwNTBZT19wY3FB?oc=5",
@@ -3608,6 +3609,397 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T08:51:16+00:00",
           "title": "Product Detail - Bose"
+        }
+      ]
+    },
+    {
+      "id": "e836b64fc5ac695897a414fb",
+      "topic": "wired",
+      "title": "Effect Audio ConX MMCX connector - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSm00RUdKYk5QdXJpcGk5SUMxeUo5NGZLQWEwcmJTNDB4c2JqZ1NNTUlBaHh2Z3B1Q3QyVXJmaHliaXMzWFlmSzhfaUJxQkZpR0V2OHBWN2lPRkpQNG14X1BUZk5CcXFnc2tLVVRVNWNLS3haLU1fSTBUZlk4OURLZHZB?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Effect Audio ConX MMCX connector Head-Fi.org",
+      "published_utc": "2026-12-22T00:52:16+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSm00RUdKYk5QdXJpcGk5SUMxeUo5NGZLQWEwcmJTNDB4c2JqZ1NNTUlBaHh2Z3B1Q3QyVXJmaHliaXMzWFlmSzhfaUJxQkZpR0V2OHBWN2lPRkpQNG14X1BUZk5CcXFnc2tLVVRVNWNLS3haLU1fSTBUZlk4OURLZHZB?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T00:52:16+00:00",
+          "title": "Effect Audio ConX MMCX connector - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "658206a0aa6785b1976775c7",
+      "topic": "wired",
+      "title": "Viking Forge Draupnir - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZTGQtdWxFNFBoRFhlUVlKXzZxZU9OUGxtUmxUVVdpN3V6UXNjU2hmUVZ2U1VPQVhQendnRHdiY3NrSnd2R2F3eEI1MEQ0Mm43bkJHT0Zxd1M0UUdwVXdaYjRZT29JcWVZX2FJbGtuSC1BMmc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Viking Forge Draupnir Head-Fi.org",
+      "published_utc": "2026-12-22T02:50:01+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZTGQtdWxFNFBoRFhlUVlKXzZxZU9OUGxtUmxUVVdpN3V6UXNjU2hmUVZ2U1VPQVhQendnRHdiY3NrSnd2R2F3eEI1MEQ0Mm43bkJHT0Zxd1M0UUdwVXdaYjRZT29JcWVZX2FJbGtuSC1BMmc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T02:50:01+00:00",
+          "title": "Viking Forge Draupnir - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e1305d235b37a1ea465a7b8a",
+      "topic": "wired",
+      "title": "(WTB)ATH-L3000 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWkNCV3pHWkFfUkloY0FKWktEN0R2WGw5cWVsR3lrc2h5bEJrcUNjNGJrQUxGcmhqMmVVRVRrY1RhRE8xQzRYUXV4OFZzX2VtQmMtNjR4a3RpbW9HMU1wQlg3YjlaYUst?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "(WTB)ATH-L3000 Head-Fi.org",
+      "published_utc": "2026-12-22T08:47:46+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWkNCV3pHWkFfUkloY0FKWktEN0R2WGw5cWVsR3lrc2h5bEJrcUNjNGJrQUxGcmhqMmVVRVRrY1RhRE8xQzRYUXV4OFZzX2VtQmMtNjR4a3RpbW9HMU1wQlg3YjlaYUst?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:47:46+00:00",
+          "title": "(WTB)ATH-L3000 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "37654bd26cff7d8fbe081bea",
+      "topic": "wired",
+      "title": "IBasso AMP12EXN-S (NP Audio upgraded) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUzJ3bXU0dHRvVURPNGZJajQ2S0l1MEY1YXhFRlZIODNUYUlMcXM4b19mem51d3NRdEw1blpsa0ZjSERiV1R2cHFsMHVIV3lQTjB4d1lzUGxmM1dQM0RWYktFSzJmaUJQLWtqR2prRUR5dmpYbG1rcGlGWHIzU1R2a2N4cDlFZw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "IBasso AMP12EXN-S (NP Audio upgraded) Head-Fi.org",
+      "published_utc": "2026-12-22T08:46:48+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUzJ3bXU0dHRvVURPNGZJajQ2S0l1MEY1YXhFRlZIODNUYUlMcXM4b19mem51d3NRdEw1blpsa0ZjSERiV1R2cHFsMHVIV3lQTjB4d1lzUGxmM1dQM0RWYktFSzJmaUJQLWtqR2prRUR5dmpYbG1rcGlGWHIzU1R2a2N4cDlFZw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:46:48+00:00",
+          "title": "IBasso AMP12EXN-S (NP Audio upgraded) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "cd2cc60a330adf2e0b7951e7",
+      "topic": "wired",
+      "title": "Penon Vocal IEM Cable 2 pin 4.4 Balanced - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbU1XVWlHV04zbDZTemRHYUpuQnF1QlN2VnJyV0VoVlNCcGYxZ2p3LU5pNllFOEd6SThSVnhzQ1VXLVdBNklJcnFzWlVFbUd0YUFrYnB0eExTQWtvcC1VOHR3MUVZQzVwdm5OdVJjR0VjRHZodUdVTnh4S2VoeVVJY0hnSGs1Ums0MG03Rg?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Penon Vocal IEM Cable 2 pin 4.4 Balanced Head-Fi.org",
+      "published_utc": "2026-12-22T06:49:22+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbU1XVWlHV04zbDZTemRHYUpuQnF1QlN2VnJyV0VoVlNCcGYxZ2p3LU5pNllFOEd6SThSVnhzQ1VXLVdBNklJcnFzWlVFbUd0YUFrYnB0eExTQWtvcC1VOHR3MUVZQzVwdm5OdVJjR0VjRHZodUdVTnh4S2VoeVVJY0hnSGs1Ums0MG03Rg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T06:49:22+00:00",
+          "title": "Penon Vocal IEM Cable 2 pin 4.4 Balanced - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e3466dbf18faa81df7b1c32c",
+      "topic": "wired",
+      "title": "ILavri Grand [4.4mm->3.5mm/1.5m] - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WNExUajJqVHRXV0pTQnNJeVNPR2RiNWtfYlJFeFU3WXpoWkxVRTlaaGxwb1lhejFMeWI0ekFwV2hqcHNMVnozazU0MEhydnlsM28xSEJJRE56OUs3ZEJjaGVIMTVSeFppX05kVG9SQ19ZWmp6UVIwZEY1MTU4dw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "ILavri Grand [4.4mm->3.5mm/1.5m] Head-Fi.org",
+      "published_utc": "2026-12-22T14:51:42+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WNExUajJqVHRXV0pTQnNJeVNPR2RiNWtfYlJFeFU3WXpoWkxVRTlaaGxwb1lhejFMeWI0ekFwV2hqcHNMVnozazU0MEhydnlsM28xSEJJRE56OUs3ZEJjaGVIMTVSeFppX05kVG9SQ19ZWmp6UVIwZEY1MTU4dw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T14:51:42+00:00",
+          "title": "ILavri Grand [4.4mm->3.5mm/1.5m] - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6ec3b456e3988da62d738070",
+      "topic": "wired",
+      "title": "Focal Elex (Includes original packaging/cables/box) - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREFrSkIzdlI2b0VzLUF1eDlVaXByS0FXSE9MbHVyODR5RmRIRUZPYnV6MHBKNkRiRVRXU05IbFMtS2NQRlp5cFcyOG1lRXM4cDBFbTFsTThsLXVVQkJ3eXNiZTMxVXNkQW1nSFdtQ0VvTTVGdno4dU9ZYVNMRFRjc3FHQjltS1poOTBNSjZhYl84MmhIaWVSdQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Focal Elex (Includes original packaging/cables/box) Head-Fi.org",
+      "published_utc": "2026-12-22T08:49:53+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREFrSkIzdlI2b0VzLUF1eDlVaXByS0FXSE9MbHVyODR5RmRIRUZPYnV6MHBKNkRiRVRXU05IbFMtS2NQRlp5cFcyOG1lRXM4cDBFbTFsTThsLXVVQkJ3eXNiZTMxVXNkQW1nSFdtQ0VvTTVGdno4dU9ZYVNMRFRjc3FHQjltS1poOTBNSjZhYl84MmhIaWVSdQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:49:53+00:00",
+          "title": "Focal Elex (Includes original packaging/cables/box) - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d544173453cb4f56098a41b1",
+      "topic": "wired",
+      "title": "Ibasso DX320 with Stock MKII Amp 11 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmluMXdfNUU3OTRmdV85NHd1dUcyLVlYZkplSGx4eXNKS3J6MFZRYTVjd2ozeXF4X1hKaHJqak9IMXRSTTdTNEFoTnVJQm9vRnpoNE9ZajlsMUxvUFZlZEtpQkt6cWJQT3AtcFlVc05RWHNQQ0tNSkQ2clo5amRuazAtdFFGUQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Ibasso DX320 with Stock MKII Amp 11 Head-Fi.org",
+      "published_utc": "2026-12-22T08:49:44+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmluMXdfNUU3OTRmdV85NHd1dUcyLVlYZkplSGx4eXNKS3J6MFZRYTVjd2ozeXF4X1hKaHJqak9IMXRSTTdTNEFoTnVJQm9vRnpoNE9ZajlsMUxvUFZlZEtpQkt6cWJQT3AtcFlVc05RWHNQQ0tNSkQ2clo5amRuazAtdFFGUQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:49:44+00:00",
+          "title": "Ibasso DX320 with Stock MKII Amp 11 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "cac64f3da2895e8a33ce33fd",
+      "topic": "wired",
+      "title": "HeadAmp contact - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSnY2N0huSF90bm1rRmZvZ3M5OHdJUE9pZHpaOExtZ21qRXhBZ0RIUmZBTWxyWVNlOEpURzVubXlJV3p0XzVnY1puQmlkbmo4dzFWYXlsTW5ncThadVpTbUVYWTBhZw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "HeadAmp contact Head-Fi.org",
+      "published_utc": "2026-12-21T17:21:04+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSnY2N0huSF90bm1rRmZvZ3M5OHdJUE9pZHpaOExtZ21qRXhBZ0RIUmZBTWxyWVNlOEpURzVubXlJV3p0XzVnY1puQmlkbmo4dzFWYXlsTW5ncThadVpTbUVYWTBhZw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T17:21:04+00:00",
+          "title": "HeadAmp contact - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "fef92130edd349f79884e577",
+      "topic": "wired",
+      "title": "Sennheiser HD650 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TSkV3RTR5cmFVbEpEdU5jTFhxQVVCMjN5bXcybFdJVDE2SnZ5SFJmLWZXc1FmZUFjb0ZXVGM3QU90TzY4U0ZJOV9OTnk5Ml9jRkhZd3BpVnBQQXRQWGJsdzY4U0diMW5wWEVabA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Sennheiser HD650 Head-Fi.org",
+      "published_utc": "2026-12-22T08:54:20+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TSkV3RTR5cmFVbEpEdU5jTFhxQVVCMjN5bXcybFdJVDE2SnZ5SFJmLWZXc1FmZUFjb0ZXVGM3QU90TzY4U0ZJOV9OTnk5Ml9jRkhZd3BpVnBQQXRQWGJsdzY4U0diMW5wWEVabA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:54:20+00:00",
+          "title": "Sennheiser HD650 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "41a292cd40b9da9239228b02",
+      "topic": "wired",
+      "title": "6 IEM Cables, all unused, all 2pin, 4.4 balanced. - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0k5MW0zaER1Uk5lWVRid21EcVZxTHlfS2ZHM3hsdnNCbnlZUC1Oa0IzVmdmLWNJSEVuNHZuclZVa05TMy1zQUlOa3VuWXVfX2V0emtxVFJaT3MxbXZCeWJTV2lYbUJZNnQ2UTlFZW1CTHgtS3FVaXRnVWt4RHlma2JDa2JsQi1hSVdSVEdmTU1Gc2c?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "6 IEM Cables, all unused, all 2pin, 4.4 balanced. Head-Fi.org",
+      "published_utc": "2026-12-22T01:05:34+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0k5MW0zaER1Uk5lWVRid21EcVZxTHlfS2ZHM3hsdnNCbnlZUC1Oa0IzVmdmLWNJSEVuNHZuclZVa05TMy1zQUlOa3VuWXVfX2V0emtxVFJaT3MxbXZCeWJTV2lYbUJZNnQ2UTlFZW1CTHgtS3FVaXRnVWt4RHlma2JDa2JsQi1hSVdSVEdmTU1Gc2c?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T01:05:34+00:00",
+          "title": "6 IEM Cables, all unused, all 2pin, 4.4 balanced. - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "3d787aae2e7d043acd611302",
+      "topic": "wired",
+      "title": "Lotoo Paw Gold Touch2 with WT-1 LTTP module - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc1I5c3VYbTdoMWRjMWFxazlSVy1fSmRnY29pa0JhR0pvc1o0eGZERU9EcnVSanFYb0Y0UFo3TWpWeGoxb2d4aWl0SS1rMTV3QXo5WnNPdnpUZFZKODYzblBnMWVTU21XbzFtbUhZSjNyZHk5akZsaFJXQnFKYTVfRE5fNE01UGM5TVlHNk5rdUY?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Lotoo Paw Gold Touch2 with WT-1 LTTP module Head-Fi.org",
+      "published_utc": "2026-12-21T20:40:10+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc1I5c3VYbTdoMWRjMWFxazlSVy1fSmRnY29pa0JhR0pvc1o0eGZERU9EcnVSanFYb0Y0UFo3TWpWeGoxb2d4aWl0SS1rMTV3QXo5WnNPdnpUZFZKODYzblBnMWVTU21XbzFtbUhZSjNyZHk5akZsaFJXQnFKYTVfRE5fNE01UGM5TVlHNk5rdUY?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T20:40:10+00:00",
+          "title": "Lotoo Paw Gold Touch2 with WT-1 LTTP module - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "ee4f01baf71801f1455a0666",
+      "topic": "tws",
+      "title": "Android 18 reveals how Fast Switch could handle switching between devices - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzZZZjZ2UkI5cDVKT2hmR2JLdTN4Z2hHbDVHdTNQYThUczNkM2ZKQVljVFQwSnZQTm5sNmpYeWd3SF9ROGsxczhMYm5URTVCeEw1ZE4yTUtIZnVoWmJnU1V1RU1VRkZ2cjhLSk5iaUdpZVhzNWVHai1LckN6QXNLcTVmZkVWMU5QTjk5VWtwMF9JWGRRYXZXQlZUcw?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Android 18 reveals how Fast Switch could handle switching between devices Android Authority",
+      "published_utc": "2026-12-22T14:18:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZzZZZjZ2UkI5cDVKT2hmR2JLdTN4Z2hHbDVHdTNQYThUczNkM2ZKQVljVFQwSnZQTm5sNmpYeWd3SF9ROGsxczhMYm5URTVCeEw1ZE4yTUtIZnVoWmJnU1V1RU1VRkZ2cjhLSk5iaUdpZVhzNWVHai1LckN6QXNLcTVmZkVWMU5QTjk5VWtwMF9JWGRRYXZXQlZUcw?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T14:18:00+00:00",
+          "title": "Android 18 reveals how Fast Switch could handle switching between devices - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "0682cfc97be6d146a221cb6f",
+      "topic": "portable_dac",
+      "title": "Is the $16,000 Denmark Audio Group Ansuz D-TC3 switch a repackaged D-Link? - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0RjazR3Y1luX2VQQnh0SkY4NmtMZ2lUSjlnVlBlYXVvUU9wWXJNVGpLMWJMcmt4X2pCMlFMMU9NRjd4bWJuTHFQempacWxadXVXSWQzX05UWHQzX2JUeHJxNmRZRnU0U0Z1VEVNbGN3YXdNV0xQd2p3WUxtcVNxWU5pbmtPeEwwUU5Ra3VGQUN0ekU5MzU5MGhrUDJkRWItblQ3TVhONG1rSGI1SG9qSUVtSVZGMGV4cGIwVU9WT2tZdktjMEt0NkhFSzdQUzU1Rkh6eFFfeldjcmt2?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Is the $16,000 Denmark Audio Group Ansuz D-TC3 switch a repackaged D-Link? Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-21T22:15:45+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0RjazR3Y1luX2VQQnh0SkY4NmtMZ2lUSjlnVlBlYXVvUU9wWXJNVGpLMWJMcmt4X2pCMlFMMU9NRjd4bWJuTHFQempacWxadXVXSWQzX05UWHQzX2JUeHJxNmRZRnU0U0Z1VEVNbGN3YXdNV0xQd2p3WUxtcVNxWU5pbmtPeEwwUU5Ra3VGQUN0ekU5MzU5MGhrUDJkRWItblQ3TVhONG1rSGI1SG9qSUVtSVZGMGV4cGIwVU9WT2tZdktjMEt0NkhFSzdQUzU1Rkh6eFFfeldjcmt2?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T22:15:45+00:00",
+          "title": "Is the $16,000 Denmark Audio Group Ansuz D-TC3 switch a repackaged D-Link? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "9fd01f48ba373b29a149ac7f",
+      "topic": "portable_dac",
+      "title": "Out of curiousity: USB Battery Bank powering a DAC measurements - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3hNZmZCd09vZFcxVnpfU0RjclhfZU9ZakdtRkYwYVp1Ui00eTQxc045ZGpkZ2lGMHk2QUpJRW1Xd0UtS05zeTd2S21zanlPQ0Jib2Y5Y2R6YW5RVzMxWXlRdThqVWxvVW8yVjU3dDM2d1RLYW5Yckh1a0JUM0dIaHJ5SWhDMGdEUDFQX0xMVDhsc0l1YlBxNWFFcWhoNjdTcmEtcE9IeUJ5ODJ6TklpWUZRX3Q5akRMQVVBdEx2U01iY05tVGNHOGt1b3JXTms?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Out of curiousity: USB Battery Bank powering a DAC measurements Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-22T13:43:40+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "508662181eec",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb3hNZmZCd09vZFcxVnpfU0RjclhfZU9ZakdtRkYwYVp1Ui00eTQxc045ZGpkZ2lGMHk2QUpJRW1Xd0UtS05zeTd2S21zanlPQ0Jib2Y5Y2R6YW5RVzMxWXlRdThqVWxvVW8yVjU3dDM2d1RLYW5Yckh1a0JUM0dIaHJ5SWhDMGdEUDFQX0xMVDhsc0l1YlBxNWFFcWhoNjdTcmEtcE9IeUJ5ODJ6TklpWUZRX3Q5akRMQVVBdEx2U01iY05tVGNHOGt1b3JXTms?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T13:43:40+00:00",
+          "title": "Out of curiousity: USB Battery Bank powering a DAC measurements - Audio Science Review (ASR) Forum"
         }
       ]
     }

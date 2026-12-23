@@ -1,5 +1,0 @@
-# handhelds / 2026-12-22 / 候補 51–53
-
-- [Winter Sale, OST Release, v2.0, and more! - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxNSU9Hb0ZVSW1LNHozTVpKTjFTOUxVeXNtZjZLYXhzQTdKRjI0bzZZMzBZam41MjlrU000WUpQZklyNEItOVBHU3I4Z0lMNjNvX1lROXU4N196RWk1UG5GV25tWW1oQnpmMmExLTdhazRFOFRPMGpWdnVPQ01KUUpmajdhUGRNRFk?oc=5) — Valve Steam Deck｜要確認｜2026-12-22T09:29:06+00:00 UTC｜discovery_index｜同一話題候補 b7c4abceabf2
-- [Winter Sale, OST Release, v2.0, and more! - Steam](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjFXQWRaY1BETU5IRXZXWTRmS2pQMzRuazBVM3cyamF1Y3NIUm96UDNpX0RucEE2OFV4UGRhQ1Q5SVgtNWlBNXcybkY4NkZqR0pjWjQ2WGtGMl9ya2xQMGcxVi1vazExdU5Bb0FBZ29fb1ItZDY3LTdJQXM3YUdZTEJ5dkZVYWtMdGNF?oc=5) — Valve Steam Deck｜要確認｜2026-12-22T09:29:06+00:00 UTC｜discovery_index｜同一話題候補 b7c4abceabf2
-- [여우 퇴마사는 존중받고 싶었다. - Version 1.4.3 - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxQRmMxcXhyVF9fMHRuRENhWWRrSS1qTUx3a1hIdTBGU0g1N1ZQXy1GNU1jbkJpRks5VzZTNzNEM1JTWWdQU3l5bl9oZ2wzQmtka1VUTEp6MzFMdEw0MnBIZXpOUUpFQm1nU0ZjdDFCWFUxY0IwTnkxT2kzQVRWTS0ybkE4VXBFSmp5UEE?oc=5) — Valve Steam Deck｜要確認｜2026-12-22T05:05:11+00:00 UTC｜discovery_index

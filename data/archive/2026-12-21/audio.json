@@ -509,7 +509,7 @@
       "source": "Android Authority TWS",
       "publisher": "Android Authority",
       "description": "Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch (Update: Another one) Android Authority",
-      "published_utc": "2026-12-21T03:29:00+00:00",
+      "published_utc": "2026-12-21T06:30:00+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -522,7 +522,7 @@
           "source": "Android Authority TWS",
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T03:29:00+00:00",
+          "published_utc": "2026-12-21T06:30:00+00:00",
           "title": "Motorola Razr Flex 27 looks stunning in new hands-on video ahead of CES launch (Update: Another one) - Android Authority"
         }
       ]
@@ -862,6 +862,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "ded54ae195fd",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaExuelRGbHBJWVhEdVZYOW5oTFVaTE0temtOcEMzd0RHTXE5RVhFdUVzeXFFYS1mQ25va09kT1hRZUNvRzAtd3VoWUFYTWRNbkg0ZWxlTlJBaG9vOEVNcXk4Rnc4dWN2cVoyS3hKTkVFcmdmT1A2TzBZazZrajhtR1M1enRISURNQXUyamFRclI?oc=5",
@@ -1089,7 +1090,7 @@
       "source": "Audio Science Review",
       "publisher": "Audio Science Review (ASR) Forum",
       "description": "Joey33 Audio Science Review (ASR) Forum",
-      "published_utc": "2026-12-21T09:28:02+00:00",
+      "published_utc": "2026-12-21T09:00:40+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1102,7 +1103,7 @@
           "source": "Audio Science Review",
           "publisher": "Audio Science Review (ASR) Forum",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T09:28:02+00:00",
+          "published_utc": "2026-12-21T09:00:40+00:00",
           "title": "Joey33 - Audio Science Review (ASR) Forum"
         }
       ]
@@ -2722,6 +2723,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T02:59:01+00:00",
           "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones - eu.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "d31eba95b9c067084bc12bf2",
+      "topic": "wired",
+      "title": "Audeze LCD-X Planar Magnetic Headphones with Hard Case - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmxkd3hpeE42NGh4aE5WamxMWUVvUzhtQjdDTE16YkhKbTlMWmIwYWZSNUFlZGVHNVJVNUNRaVBOeGQydHdGZ29JejZMSWsxVnJDTldhbF9NT2hrT2Y3MmRIY1ZxMWZpR0k2cUJBM2taYUg4NjBXX0pyTVlSSGFVRXBEb19ZVzRnd2wxcmI4QjFldEthZEhPaEtCUFhuNGs?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Audeze LCD-X Planar Magnetic Headphones with Hard Case Head-Fi.org",
+      "published_utc": "2026-12-21T08:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmxkd3hpeE42NGh4aE5WamxMWUVvUzhtQjdDTE16YkhKbTlMWmIwYWZSNUFlZGVHNVJVNUNRaVBOeGQydHdGZ29JejZMSWsxVnJDTldhbF9NT2hrT2Y3MmRIY1ZxMWZpR0k2cUJBM2taYUg4NjBXX0pyTVlSSGFVRXBEb19ZVzRnd2wxcmI4QjFldEthZEhPaEtCUFhuNGs?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:00:00+00:00",
+          "title": "Audeze LCD-X Planar Magnetic Headphones with Hard Case - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "38519a449912e7632c4d90da",
+      "topic": "wired",
+      "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1haT081MTJEZWxZMmZrLThVaC1SV0dHc0lfVjR4YWRSUU8zSlVKWlBCakVMLUNncW1KSTI0Zy04TUFfSFk5OGhrc0hJZUR6bzI5QjZyZHVVYnhkNWVHSl9FREFpbGFmaW95ZUlyVTVrcXNjNU0yU0NibnhhTmJtVVNTRHBGU2pWSi1ocGhKeC1Ycnc4Ul9fcnN1Nmk2cWlkbmQ5MGMzUnRzUTNzM1VlV2JR?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone shenzhenaudio",
+      "published_utc": "2026-12-21T03:01:54+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "ded54ae195fd",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1haT081MTJEZWxZMmZrLThVaC1SV0dHc0lfVjR4YWRSUU8zSlVKWlBCakVMLUNncW1KSTI0Zy04TUFfSFk5OGhrc0hJZUR6bzI5QjZyZHVVYnhkNWVHSl9FREFpbGFmaW95ZUlyVTVrcXNjNU0yU0NibnhhTmJtVVNTRHBGU2pWSi1ocGhKeC1Ycnc4Ul9fcnN1Nmk2cWlkbmQ5MGMzUnRzUTNzM1VlV2JR?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T03:01:54+00:00",
+          "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone - shenzhenaudio"
         }
       ]
     }

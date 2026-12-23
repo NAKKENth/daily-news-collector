@@ -136,6 +136,32 @@
       ]
     },
     {
+      "id": "bb81dca4ed25d64c0ab8b568",
+      "topic": "racing_games",
+      "title": "Track Line Editor 1.1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42cHFIUk9USEx0NHBUVWdzcnVZMzZKX2t4NEQwQmVPMGE2amhDbk9mbjBqdmNFdk9uQVhCX1BLRE91YmIwQXdwbUFZWDZ2Vm9xXzhNYy1nb2JEU2dEXzlmNmxLbUtoSXBjQWc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Track Line Editor 1.1.0 overtake.gg",
+      "published_utc": "2026-12-21T16:07:14+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42cHFIUk9USEx0NHBUVWdzcnVZMzZKX2t4NEQwQmVPMGE2amhDbk9mbjBqdmNFdk9uQVhCX1BLRE91YmIwQXdwbUFZWDZ2Vm9xXzhNYy1nb2JEU2dEXzlmNmxLbUtoSXBjQWc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T16:07:14+00:00",
+          "title": "Track Line Editor 1.1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "cac2e5423fa8eb059ba6ae5c",
       "topic": "racing_games",
       "title": "Fenwick International Raceway - overtake.gg",
@@ -184,6 +210,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T19:05:01+00:00",
           "title": "Party Animals - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3ecfff9e8d074375197bcf52",
+      "topic": "racing_games",
+      "title": "Hardpack Rally - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZDdxQ0RPYUNSXzBjZEhRR3hzcjVib20xRVZxYzFibDZ3MXJYYmpDbzI0dDNSZElNQnc1bUtuM2RVYURPZU12OUpZWDZlSjlNeEVWa2RqRDJmelk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Hardpack Rally Steam",
+      "published_utc": "2026-12-21T18:49:25+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZDdxQ0RPYUNSXzBjZEhRR3hzcjVib20xRVZxYzFibDZ3MXJYYmpDbzI0dDNSZElNQnc1bUtuM2RVYURPZU12OUpZWDZlSjlNeEVWa2RqRDJmelk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T18:49:25+00:00",
+          "title": "Hardpack Rally - Steam"
         }
       ]
     },
@@ -398,6 +450,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T17:52:53+00:00",
           "title": "Farm to Table - Patch EA 1.4.220 - Update Notes: Happy Holidays - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1c03f0b97c240aaa81c83c8f",
+      "topic": "racing_games",
+      "title": "Car Flipper - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qSDJWejFiNnVyMXZOQ3UtZWFVNGtlRnlCamY4dXVYOWJ6WG4tX0htQ3ZTbWdCUC1jTHVucHdSRjN5czQ4TDBVMTFpRG9YenFBX0pITXp0Rm8xVVk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Car Flipper Steam",
+      "published_utc": "2026-12-22T13:35:09+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qSDJWejFiNnVyMXZOQ3UtZWFVNGtlRnlCamY4dXVYOWJ6WG4tX0htQ3ZTbWdCUC1jTHVucHdSRjN5czQ4TDBVMTFpRG9YenFBX0pITXp0Rm8xVVk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T13:35:09+00:00",
+          "title": "Car Flipper - Steam"
         }
       ]
     },
@@ -1584,11 +1662,11 @@
     {
       "id": "15b88edcfa68468c6c6c5a6d",
       "topic": "handhelds",
-      "title": "What a Year! - Steam",
+      "title": "Star Birds - What a Year! - Steam",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uN3lQZWhZX2d2blFPc0I0RnhxSEh0WkI2V2lpOEZQUDBDZWJlNmJQaE80Q2NpbU9EZWN3TS04SXBnN3c1TXF5ZHk0Y0pkcl9qUXVhNkhGc1ZFVUpRNFdkSzhXSDNIcVc5bEg5cnhnWDJ4Unc3N1UtMHZZWQ?oc=5",
       "source": "Valve Steam Deck",
       "publisher": "Steam",
-      "description": "What a Year! Steam",
+      "description": "Star Birds - What a Year! Steam",
       "published_utc": "2026-12-22T09:18:51+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
@@ -1603,7 +1681,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T09:18:51+00:00",
-          "title": "What a Year! - Steam"
+          "title": "Star Birds - What a Year! - Steam"
         }
       ]
     },
@@ -1615,7 +1693,7 @@
       "source": "Valve Steam Deck",
       "publisher": "Steam",
       "description": "Impressive automation game Sandustry adds an experimental lighting engine Steam",
-      "published_utc": "2026-12-22T11:18:45+00:00",
+      "published_utc": "2026-12-22T12:26:40+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1629,7 +1707,7 @@
           "source": "Valve Steam Deck",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T11:18:45+00:00",
+          "published_utc": "2026-12-22T12:26:40+00:00",
           "title": "Impressive automation game Sandustry adds an experimental lighting engine - Steam"
         }
       ]
@@ -2167,32 +2245,6 @@
       ]
     },
     {
-      "id": "b276911e76ac3443417fa825",
-      "topic": "racing_games",
-      "title": "Screen Rant - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Screen Rant Steam",
-      "published_utc": "2026-12-21T19:01:00+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T19:01:00+00:00",
-          "title": "Screen Rant - Steam"
-        }
-      ]
-    },
-    {
       "id": "3a48a04fb7a06f22725d13b2",
       "topic": "racing_games",
       "title": "Cerita Daripada Kurator Ditampilkan - Steam",
@@ -2285,6 +2337,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b74283af76d5",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkxoOXlaUXpyTmI2QUpvc0g4VW1JejhoZnRQMTFQdE5DenlfVW1yX29FU0FmY3h4ZUxOMzN3WEd1dXE0WWJtZlFfRTNFNHM4bldVMXBDSUpCUy1WUTJ1TXBuSnNpMGx4a2lFN05rUkN0TFl4M2h0WXhVeExpako3dGF4UTN5NHkwSEE?oc=5",
@@ -2891,6 +2944,371 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T13:11:55+00:00",
           "title": "2015 Le Mans Zengo Motorsport Proton 89 (Fictional Livery) 2026-12-22 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5798c0b742d2fe99ed58672b",
+      "topic": "handhelds",
+      "title": "Steam Client Beta - Steam Client Beta - December 21st - Steam News - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WZlZSR1lMWDB4MGpPVUx6bGZsWnVQb3EzYkgyYzBiTFZtOGlWSm4yNjNmaXREenNMaGpGSGZXOGNWUG1lUno3SmhIY0lpWURGUnBhUHFfMVJDYmZZMm8yQmx6bE4zdkt1eW9uZTZTV09rc0RSVkV4SmdLVnVfQQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Steam Client Beta - Steam Client Beta - December 21st - Steam News Steam",
+      "published_utc": "2026-12-22T04:37:02+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WZlZSR1lMWDB4MGpPVUx6bGZsWnVQb3EzYkgyYzBiTFZtOGlWSm4yNjNmaXREenNMaGpGSGZXOGNWUG1lUno3SmhIY0lpWURGUnBhUHFfMVJDYmZZMm8yQmx6bE4zdkt1eW9uZTZTV09rc0RSVkV4SmdLVnVfQQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T04:37:02+00:00",
+          "title": "Steam Client Beta - Steam Client Beta - December 21st - Steam News - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e2e72e2c918b3ce194669166",
+      "topic": "handhelds",
+      "title": "GamingOnLinux - DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXdab2xfdndsbzF5R0pYODcxaGt1OWRNNlNsTEJXMWNfSzFRQnVvZ2Q5M3JOTk03Zko4SXlkTDZwNE5HalpxdUpQZmRHRlhKZjhWeHdoMndGMWRuQTZSREc1dXpqZmYxUk95TDNIMkNSdXJnbXNKWFo5SWZ5NHhUcUp2X0ItdG5EZ0hRaQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update Steam",
+      "published_utc": "2026-12-22T10:48:43+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZXdab2xfdndsbzF5R0pYODcxaGt1OWRNNlNsTEJXMWNfSzFRQnVvZ2Q5M3JOTk03Zko4SXlkTDZwNE5HalpxdUpQZmRHRlhKZjhWeHdoMndGMWRuQTZSREc1dXpqZmYxUk95TDNIMkNSdXJnbXNKWFo5SWZ5NHhUcUp2X0ItdG5EZ0hRaQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T10:48:43+00:00",
+          "title": "GamingOnLinux - DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ebc4a713c6120bd18cf03a46",
+      "topic": "handhelds",
+      "title": "Drift Legends 2 - Daily Events Phase 4 – Win the Raven Katsuo RS2000! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDUybUVNUkVLWEFrRWxuaFZvdExFcWNBSUlocTdfcGJDYzdqVHc1dkJEMDBxbjJHTURsbzhNUDg1bmFkcTRQbTYwdUFoNndWQi1nYlR0c1VxNUhydFZuUnFzdnc2N1ZaUHp6TkoyRHRWQlpCOHpZNE0tcGpoVFpaeXdYOXhlb3RQeHhjdUluMS1tVjFiaTlqMg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Drift Legends 2 - Daily Events Phase 4 – Win the Raven Katsuo RS2000! Steam",
+      "published_utc": "2026-12-22T08:55:24+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDUybUVNUkVLWEFrRWxuaFZvdExFcWNBSUlocTdfcGJDYzdqVHc1dkJEMDBxbjJHTURsbzhNUDg1bmFkcTRQbTYwdUFoNndWQi1nYlR0c1VxNUhydFZuUnFzdnc2N1ZaUHp6TkoyRHRWQlpCOHpZNE0tcGpoVFpaeXdYOXhlb3RQeHhjdUluMS1tVjFiaTlqMg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:55:24+00:00",
+          "title": "Drift Legends 2 - Daily Events Phase 4 – Win the Raven Katsuo RS2000! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "276fd4244ebd3d9db619fa7a",
+      "topic": "racing_games",
+      "title": "Öne Çıkan Küratörlerden Hikâyeler - Steam",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzRxMnNCdmtVaGM1dklsYlMwMmVTMUMxUnRseExVWHphZkt1RjcwRWRRa3JnVmJfWEtGVjRPaVZKQ3RkbDZzaFFzWTFfdmFxNDVsQjh5Sm03eHlqMVhQekNManVrMHhXZzhfRUMxZEJZMHlzUzJYNUluVFlmMlU2VlhpY1FHUkE0TXZHTUxfVVNYVW9RU1A1S3d5WFVCaTRCdXJra3E3UVRZNm0yVVd3NA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Öne Çıkan Küratörlerden Hikâyeler Steam",
+      "published_utc": "2026-12-22T02:54:57+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzRxMnNCdmtVaGM1dklsYlMwMmVTMUMxUnRseExVWHphZkt1RjcwRWRRa3JnVmJfWEtGVjRPaVZKQ3RkbDZzaFFzWTFfdmFxNDVsQjh5Sm03eHlqMVhQekNManVrMHhXZzhfRUMxZEJZMHlzUzJYNUluVFlmMlU2VlhpY1FHUkE0TXZHTUxfVVNYVW9RU1A1S3d5WFVCaTRCdXJra3E3UVRZNm0yVVd3NA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T02:54:57+00:00",
+          "title": "Öne Çıkan Küratörlerden Hikâyeler - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6e00b7eb38a605fbc8677a68",
+      "topic": "racing_games",
+      "title": "Stories From Featured Curators - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWdWRjVOUGZvcTBjN2NjYlBudkQ5X2FWZ1pzZkFYUDVrMGVwZTRES3F1RVVvWi1xaW1LWXp4THdjcFJockQ2d19UNUQtVm5kdzFEb05haE9JNWNJS2RJcThFOEFUa2taSlZsVVBVcmltcHZteVJRc3lyaXFESGE3ZVFYUGgzc2ljTUZncUJiTkM3UVRJ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Stories From Featured Curators Steam",
+      "published_utc": "2026-12-22T07:49:22+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeWdWRjVOUGZvcTBjN2NjYlBudkQ5X2FWZ1pzZkFYUDVrMGVwZTRES3F1RVVvWi1xaW1LWXp4THdjcFJockQ2d19UNUQtVm5kdzFEb05haE9JNWNJS2RJcThFOEFUa2taSlZsVVBVcmltcHZteVJRc3lyaXFESGE3ZVFYUGgzc2ljTUZncUJiTkM3UVRJ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T07:49:22+00:00",
+          "title": "Stories From Featured Curators - Steam"
+        }
+      ]
+    },
+    {
+      "id": "37c798e5b4a4c0e3cc58a85d",
+      "topic": "racing_games",
+      "title": "Истории от отличени куратори - Steam",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTFnV1Y2U29nb2w0NThxZjNRM1doUDRLTGFfTVMwNktkbXctUkx4YVdMek9obm9YU3FBeUJzWkxrM3AzcjJHVzdDODA5d01qbDJCdTM4NERWbkY1NzVYZkxFZk5yR0VuOFFCTmlsQjRQczlDaTJPZmJFdjloX1ZDaUtua0syUVpnQl9kWVJYTGRvQnJxbjdkWmdZR3d0ODZGb2dlZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Истории от отличени куратори Steam",
+      "published_utc": "2026-12-22T11:35:22+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLTFnV1Y2U29nb2w0NThxZjNRM1doUDRLTGFfTVMwNktkbXctUkx4YVdMek9obm9YU3FBeUJzWkxrM3AzcjJHVzdDODA5d01qbDJCdTM4NERWbkY1NzVYZkxFZk5yR0VuOFFCTmlsQjRQczlDaTJPZmJFdjloX1ZDaUtua0syUVpnQl9kWVJYTGRvQnJxbjdkWmdZR3d0ODZGb2dlZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T11:35:22+00:00",
+          "title": "Истории от отличени куратори - Steam"
+        }
+      ]
+    },
+    {
+      "id": "38ed4549e2b688dd4cf364f9",
+      "topic": "racing_games",
+      "title": "Nickelodeon Cozy Adventures Is A Nicktoons-Themed Spin On Animal Crossing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYS1VRXZKT3FXZ29ld0V4ZnBtODN5UGJZY3hmekdNbnZGUXNPRTB6UEJsS25QYUQ2VVR0REE1ZjNjZFNVUWJDYzl4Z1ptUnpoUlNFM04tMGFER1B1aHVCakN1MXZ5NkxPbWk1R0hyYWItalJuRGREbmlvR1dZUUFEQnY4Mmp0bXdtV2t1dndQem4?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Nickelodeon Cozy Adventures Is A Nicktoons-Themed Spin On Animal Crossing Steam",
+      "published_utc": "2026-12-22T10:10:30+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYS1VRXZKT3FXZ29ld0V4ZnBtODN5UGJZY3hmekdNbnZGUXNPRTB6UEJsS25QYUQ2VVR0REE1ZjNjZFNVUWJDYzl4Z1ptUnpoUlNFM04tMGFER1B1aHVCakN1MXZ5NkxPbWk1R0hyYWItalJuRGREbmlvR1dZUUFEQnY4Mmp0bXdtV2t1dndQem4?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T10:10:30+00:00",
+          "title": "Nickelodeon Cozy Adventures Is A Nicktoons-Themed Spin On Animal Crossing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "24b281338b908ea2323ac9e8",
+      "topic": "racing_games",
+      "title": "Star Wars: Galactic Racer Speed Legends Update Brings New Podracers, Scenarios, Purchasable Vehicles, And More Next Month - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2xmdVNWLWRBRC1qUDBmcTR5czZXSGYzcTBsU2s2YmZSMXZVc0dlUVFad3VVQUFuYXZGVlJ3eUtOdXZBRG8zMUlXNjBDUEh1cWlPalVSbnhoajVfZEgxajhBRnZLdWZGbUgwcXBYQ1I3c3BmMG9IOE5aQTRIM1FGek1lSWRaRU5S?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Star Wars: Galactic Racer Speed Legends Update Brings New Podracers, Scenarios, Purchasable Vehicles, And More Next Month Steam",
+      "published_utc": "2026-12-22T04:04:33+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2xmdVNWLWRBRC1qUDBmcTR5czZXSGYzcTBsU2s2YmZSMXZVc0dlUVFad3VVQUFuYXZGVlJ3eUtOdXZBRG8zMUlXNjBDUEh1cWlPalVSbnhoajVfZEgxajhBRnZLdWZGbUgwcXBYQ1I3c3BmMG9IOE5aQTRIM1FGek1lSWRaRU5S?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T04:04:33+00:00",
+          "title": "Star Wars: Galactic Racer Speed Legends Update Brings New Podracers, Scenarios, Purchasable Vehicles, And More Next Month - Steam"
+        }
+      ]
+    },
+    {
+      "id": "76ae20df624f3c83424adc32",
+      "topic": "racing_games",
+      "title": "Game Informer Magazine - Steam",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56UXJSX2tpS0RIOWZZVG9rVHdNSHhDeU5LSUhWd19PaXUyWWxHRVd2RVdIU21vMjhNOThEWGNpeW1Lc0pUYXVlU3Ztb3RMdTVTU1JHRG1mLW9waWdoSG5DY0trb0pwSDktN2lUdk9MOXZfRTNVNERDcExuelA5eVk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Game Informer Magazine Steam",
+      "published_utc": "2026-12-22T06:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56UXJSX2tpS0RIOWZZVG9rVHdNSHhDeU5LSUhWd19PaXUyWWxHRVd2RVdIU21vMjhNOThEWGNpeW1Lc0pUYXVlU3Ztb3RMdTVTU1JHRG1mLW9waWdoSG5DY0trb0pwSDktN2lUdk9MOXZfRTNVNERDcExuelA5eVk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T06:00:00+00:00",
+          "title": "Game Informer Magazine - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b09e642ebfbcd98bfd3e8456",
+      "topic": "racing_games",
+      "title": "CarX Rally FAQ #1 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkM0Mm5QbVI4Tk1kb0VvdTB0TVRTRWM1OGVPZG9TcUpqWjNnY3d3eWQ0TTdTdzdreHpHYkhFcHBDOHJBSXp2SmpOeVhEekY2V0I2S0N1eWlOZHhWbEs2ekFfRlptRmtRUnNXaERIdFkwRDJ4TEtnY2R3YXAwSFFTeElpRS1jMnAwdXc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "CarX Rally FAQ #1 Steam",
+      "published_utc": "2026-12-22T02:51:23+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkM0Mm5QbVI4Tk1kb0VvdTB0TVRTRWM1OGVPZG9TcUpqWjNnY3d3eWQ0TTdTdzdreHpHYkhFcHBDOHJBSXp2SmpOeVhEekY2V0I2S0N1eWlOZHhWbEs2ekFfRlptRmtRUnNXaERIdFkwRDJ4TEtnY2R3YXAwSFFTeElpRS1jMnAwdXc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T02:51:23+00:00",
+          "title": "CarX Rally FAQ #1 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "122c3313d40b38eca29d581e",
+      "topic": "racing_games",
+      "title": "American Truck Simulator - Road Trip: Upcoming Future - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uaWJvN0lxd2lGRTM2dUh4V1dIbWtCc3RVR3VRa2FVYUJnYXZTVWNMTUl1R2lMdHc4dHNINmtpMGtLZWZJajJCbllQcVFUVExUNzhPVlIxd2VoaFFvQXNXNVlaTVY4VnZITmpFQTk1SGl0ZEhhSmFuRXdMcml3Zw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "American Truck Simulator - Road Trip: Upcoming Future Steam",
+      "published_utc": "2026-12-21T16:00:18+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uaWJvN0lxd2lGRTM2dUh4V1dIbWtCc3RVR3VRa2FVYUJnYXZTVWNMTUl1R2lMdHc4dHNINmtpMGtLZWZJajJCbllQcVFUVExUNzhPVlIxd2VoaFFvQXNXNVlaTVY4VnZITmpFQTk1SGl0ZEhhSmFuRXdMcml3Zw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T16:00:18+00:00",
+          "title": "American Truck Simulator - Road Trip: Upcoming Future - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3732f95969bd1487cec78437",
+      "topic": "racing_games",
+      "title": "Mina the Hollower Review - Refined Throwback - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaTdXekllNWVwVHJHMVVEYjBhVmRVT0xGRU1Xdm9fMlktQXB2ZktWa3pZNGlhQ2hVdXFHTTk5Y1RTVjR4TlhKT1JRUDZMaVQzcFgxMWxiRzRIVFBvamx3R19xRXV6MlRuS3BTUVNwcU1obXh4Mm12Nkx5WE9KbHRKMWdHZHRhUW5uVGc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Mina the Hollower Review - Refined Throwback Steam",
+      "published_utc": "2026-12-22T02:40:08+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "b74283af76d5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaTdXekllNWVwVHJHMVVEYjBhVmRVT0xGRU1Xdm9fMlktQXB2ZktWa3pZNGlhQ2hVdXFHTTk5Y1RTVjR4TlhKT1JRUDZMaVQzcFgxMWxiRzRIVFBvamx3R19xRXV6MlRuS3BTUVNwcU1obXh4Mm12Nkx5WE9KbHRKMWdHZHRhUW5uVGc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T02:40:08+00:00",
+          "title": "Mina the Hollower Review - Refined Throwback - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fe84f264104a1866bf8d335b",
+      "topic": "racing_games",
+      "title": "The Ultimate Automobilista 2 F1 Season Guide - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3hxOTI0d1cwNU56ZVlXaHU0alliWWdDSzlzMy1SY09rNllCOU5mMlFQQVVRZGhKVVNRTVBfWGNtakM4MXU1T2ZaWG1rWlRzM3V2SVU3QXJJQTBmdF94WlM0d290VGduZHMyMm9zdEE2YmRPN2daV0x1akdua0dBX1B1LU05MEtpVkZSa3h6bnA5cTFKZnBKRUdvbmxKUXp2Wl83cTl4SlJyaGhhcVE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "The Ultimate Automobilista 2 F1 Season Guide overtake.gg",
+      "published_utc": "2026-12-21T15:21:39+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3hxOTI0d1cwNU56ZVlXaHU0alliWWdDSzlzMy1SY09rNllCOU5mMlFQQVVRZGhKVVNRTVBfWGNtakM4MXU1T2ZaWG1rWlRzM3V2SVU3QXJJQTBmdF94WlM0d290VGduZHMyMm9zdEE2YmRPN2daV0x1akdua0dBX1B1LU05MEtpVkZSa3h6bnA5cTFKZnBKRUdvbmxKUXp2Wl83cTl4SlJyaGhhcVE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T15:21:39+00:00",
+          "title": "The Ultimate Automobilista 2 F1 Season Guide - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9b562ef7674979a6f8f1fc98",
+      "topic": "racing_games",
+      "title": "EK Tsubaki Line Skin – Enhanced Texture, 3D Trees & More! 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnBVWlR0WnZJU3RYNk85Z19CSDJnRWdkc3Bhb1VYaXFuVjNYRDB3NHc5Z0VWUndRblRZaW01d3o1YVhpSHVHcF9vcFUwS2VOX3hKY0RmcDN4M21GWGZadWJlbEd0aHZGQzY0UEdjUXJMck1BQS01T1V1WXQxdldMU0s0d0dJWWROekJoRkd1amlHOURKT1RNUGpZNnlab2x1UEg4dg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "EK Tsubaki Line Skin – Enhanced Texture, 3D Trees & More! 1.0 overtake.gg",
+      "published_utc": "2026-12-21T17:38:52+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnBVWlR0WnZJU3RYNk85Z19CSDJnRWdkc3Bhb1VYaXFuVjNYRDB3NHc5Z0VWUndRblRZaW01d3o1YVhpSHVHcF9vcFUwS2VOX3hKY0RmcDN4M21GWGZadWJlbEd0aHZGQzY0UEdjUXJMck1BQS01T1V1WXQxdldMU0s0d0dJWWROekJoRkd1amlHOURKT1RNUGpZNnlab2x1UEg4dg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T17:38:52+00:00",
+          "title": "EK Tsubaki Line Skin – Enhanced Texture, 3D Trees & More! 1.0 - overtake.gg"
         }
       ]
     }

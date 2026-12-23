@@ -1,6 +1,5 @@
-# racing_games / 2026-12-19 / 候補 51–97
+# racing_games / 2026-12-19 / 候補 51–96
 
-- [Hyundai i20n Rally2 Shards 1.2 - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTE1YX0NyZ08wOTBrbGNNMWZBaGZFU2JTMFIwUDE1Sm1DalJlZDdlb3BaeVl6NE9ld2hheUFESnpFc3l1emJpclk5NG1xa2dNTDZVeG04eXo0YmJrdnRMN3NOWDZGS29CTnpXeElNeTZ3ZHVMcTlESGc?oc=5) — OverTake｜要確認｜2026-12-18T15:44:21+00:00 UTC｜discovery_index
 - [Kaikyo_line_super_wide_VR46kazu 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMifEFVX3lxTFBCUDBQVWVWVEhCaEhhdzVNREdxczU0VXZXdW5pM0Z1YVA5YUhvS2VpNnl2VFdnaGQ5OHZhZFh3ekFPRnNybWFfRkhmbUpaYXRENEZ2S29oQVVKcWJjeV9ZZ2V5TmliQUVQcHVUU0xkRThOUjNEcnlxN2NNcDg?oc=5) — OverTake｜要確認｜2026-12-18T22:26:22+00:00 UTC｜discovery_index
 - [Kolping livery for Peugeot 206 WRC 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcjRJSjJKVXBpVDlpLW0zNE9HbnZUbURFSVo2TzByT0NUdklIelNkcG5wQ2lrVlQ1M01YSjVSUl93UXlWb1BLemZ4bXhSVVMyRGhRSGhmRzFVY3czbFAza3lTNGNPTEVEWENudlhMVTRfR2FNdnRUbk9ZcEhxWDlyQw?oc=5) — OverTake｜要確認｜2026-12-18T15:37:10+00:00 UTC｜discovery_index
 - [LMU Ghost Hunter 0.9.9.19 for LMU 1.5 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCM0d5UlRCbi15RGFwTmRBc2hhNjlFbS1iUFdPWU9ZRExTQk9QYjM0X2NPa09yeVEya2Q5eVZzTk9JQ1hFUnVqYTlvN2pucXVWU0k3TnBiOFp1cVVnOU1ycG5FWlBwN3A4?oc=5) — OverTake｜要確認｜2026-12-19T09:21:24+00:00 UTC｜discovery_index

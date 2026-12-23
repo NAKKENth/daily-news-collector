@@ -1,6 +1,5 @@
 # pc / 2026-12-21 / 候補 51–100
 
-- [HDMIもDisplayPortも同じポートに挿せる！出先で便利なサンワのドックを試す](https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2166346.html) — PC Watch｜要確認｜2026-12-20T21:14:00+00:00 UTC｜article_metadata
 - [Halo and Warcraft Swap Formats for Their Next Adaptations — Halo Film and Warcraft TV Series (Produced by Fallout&#8217;s Jonathan Nolan) in the Works at Skydance](https://wccftech.com/halo-movie-warcraft-tv-series-skydance-jonathan-nolan) — Wccftech｜要確認｜2026-12-21T13:15:00+00:00 UTC｜article_metadata
 - [In The Witcher IV, Ciri&#8217;s Reading of the Clues Will Shape How Quests End, as CD Projekt Red Moves Past Click-Every-Clue Investigations](https://wccftech.com/the-witcher-iv-ciri-clues-shape-quests-end) — Wccftech｜要確認｜2026-12-21T11:17:57+00:00 UTC｜article_metadata
 - [Insane AI Compression: Developer Fits An Entire 8,979-Parameter Neural TTS Model Inside One 2.8 kB QR Code, Unlocking Real-Time Offline Voice AI On $3 ESP32 Microcontrollers](https://wccftech.com/insane-ai-compression-developer-fits-an-entire-8979-parameter-neural-tts-model-inside-one-2-8-kb-qr-code-unlocking-real-time-offline-voice-ai-on-3-esp32-microcontrollers) — Wccftech｜要確認｜2026-12-21T09:17:09+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [さらに熱伝導率が向上したPCM熱伝導シート「PhaseSheet PTM PRO」がThermal Grizzlyから](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165829.html) — AKIBA PC Hotline｜要確認｜2026-12-21T06:05:00+00:00 UTC｜article_metadata
 - [ゲームボーイ向け病院落下脱出ゲーム『Out Of The Hospital』が店頭入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166244.html) — AKIBA PC Hotline｜要確認｜2026-12-21T01:05:00+00:00 UTC｜article_metadata
 - [ホワイトのゲーミングノート+周辺機器が揃う「MSI Crosshair A16 HX」“MLG Edition”が販売中](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165728.html) — AKIBA PC Hotline｜要確認｜2026-12-20T22:30:00+00:00 UTC｜article_metadata
+- [マウス、MousePro 15周年フェアに2in1や液晶セット3モデル](https://pc.watch.impress.co.jp/docs/news/2166552.html) — PC Watch｜要確認｜2026-12-21T06:06:22+00:00 UTC｜article_metadata

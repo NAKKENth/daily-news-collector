@@ -85,6 +85,32 @@
       ]
     },
     {
+      "id": "9d4b061e075d00052ab11058",
+      "topic": "racing_games",
+      "title": "Need for Speed: Underground 2 - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iaDhEdXFoNzFmSTlDNVRxYUhTbXlKLWdwYWlQOGtRV2lxdG5UQkREMm5UbjdYWFFHRndPZVd0ZTB6TFEwWHVuUXRLUk5nZXhKbnJNUmJaeTduNnpBNTZsTWhmTlpvSlJtWlFBa2JXMm4?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Need for Speed: Underground 2 PCGamingWiki",
+      "published_utc": "2026-12-21T08:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iaDhEdXFoNzFmSTlDNVRxYUhTbXlKLWdwYWlQOGtRV2lxdG5UQkREMm5UbjdYWFFHRndPZVd0ZTB6TFEwWHVuUXRLUk5nZXhKbnJNUmJaeTduNnpBNTZsTWhmTlpvSlJtWlFBa2JXMm4?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:00:00+00:00",
+          "title": "Need for Speed: Underground 2 - PCGamingWiki"
+        }
+      ]
+    },
+    {
       "id": "90603d8e91c91d3a34d86124",
       "topic": "racing_games",
       "title": "Liveries & Number Plates 2.4 - overtake.gg",
@@ -1397,32 +1423,6 @@
       ]
     },
     {
-      "id": "1c03f0b97c240aaa81c83c8f",
-      "topic": "racing_games",
-      "title": "Car Flipper - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qSDJWejFiNnVyMXZOQ3UtZWFVNGtlRnlCamY4dXVYOWJ6WG4tX0htQ3ZTbWdCUC1jTHVucHdSRjN5czQ4TDBVMTFpRG9YenFBX0pITXp0Rm8xVVk?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Car Flipper Steam",
-      "published_utc": "2026-12-20T19:34:06+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qSDJWejFiNnVyMXZOQ3UtZWFVNGtlRnlCamY4dXVYOWJ6WG4tX0htQ3ZTbWdCUC1jTHVucHdSRjN5czQ4TDBVMTFpRG9YenFBX0pITXp0Rm8xVVk?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T19:34:06+00:00",
-          "title": "Car Flipper - Steam"
-        }
-      ]
-    },
-    {
       "id": "31f80d9b9eb8cd638b40cf1f",
       "topic": "racing_games",
       "title": "추천 뉴스 - Steam 뉴스 허브 - Steam",
@@ -2538,6 +2538,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T11:58:59+00:00",
           "title": "RB21 AND W16 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5da0dad3a6cf4d23a4d5f3a5",
+      "topic": "handhelds",
+      "title": "Queen's Domain - Steam",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGh0bWYweFBGbzdTOXBjUFZYeVBLeFc3cnZIU1lsZ1BTNFk0VVoxaDhwZXVsY0dnYUxyaGJLamh0bGxjM0poX2NhRWRLQ1U5OW1OLWFfWldYUFVJanE1NFp4S05udmxHVTRlRFRHaWFPRDRnWWdkOUJkZlk0OWR0ZEI2OE5BdzYzVzZieVUwNExibjBOSWZ5MlpiUnpteE0?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Queen's Domain Steam",
+      "published_utc": "2026-12-21T12:58:25+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGh0bWYweFBGbzdTOXBjUFZYeVBLeFc3cnZIU1lsZ1BTNFk0VVoxaDhwZXVsY0dnYUxyaGJLamh0bGxjM0poX2NhRWRLQ1U5OW1OLWFfWldYUFVJanE1NFp4S05udmxHVTRlRFRHaWFPRDRnWWdkOUJkZlk0OWR0ZEI2OE5BdzYzVzZieVUwNExibjBOSWZ5MlpiUnpteE0?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T12:58:25+00:00",
+          "title": "Queen's Domain - Steam"
+        }
+      ]
+    },
+    {
+      "id": "65e4d6e3a5bbfe7fc02883cc",
+      "topic": "handhelds",
+      "title": "SteamOS 0.5.12 Beta for Steam Frame brings improved eye tracking accuracy/noise and latency - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3U4RUZmZzF5aVVXUmRSX2czaUJtcGRBcDhkbDl6MWJXNkkwZnJYYjhfdnc0MVgteW10MzB2dnBzaTZqcG9wWDc5VXZuWm1ndGZNWGFFNWlzSndVX3cza0MzQVhJYVliM3E0YkkweDk2NEl6ZEVDUmNWR2dmNGZHTENELS1QUl82dzN5b3Zn?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "SteamOS 0.5.12 Beta for Steam Frame brings improved eye tracking accuracy/noise and latency Steam",
+      "published_utc": "2026-12-20T23:28:29+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb3U4RUZmZzF5aVVXUmRSX2czaUJtcGRBcDhkbDl6MWJXNkkwZnJYYjhfdnc0MVgteW10MzB2dnBzaTZqcG9wWDc5VXZuWm1ndGZNWGFFNWlzSndVX3cza0MzQVhJYVliM3E0YkkweDk2NEl6ZEVDUmNWR2dmNGZHTENELS1QUl82dzN5b3Zn?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T23:28:29+00:00",
+          "title": "SteamOS 0.5.12 Beta for Steam Frame brings improved eye tracking accuracy/noise and latency - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2dbb452698421ea1efb104fe",
+      "topic": "handhelds",
+      "title": "More Ways to Play Aniimo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10MFUtOEtqTl9oMzV6UThSTUpYOTZ1elVXZGxLRm9DR3FzNHBFNTluaFZIMmF5WC1CUGltU20zYVViS2V0QXBtWmUxVXVoaUpaeGZDTnJPRnBzZmU5WWtaN3dVQ3BhQ1VkN2ZfVWVtUWVmLU1feTlYM21DZw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "More Ways to Play Aniimo Steam",
+      "published_utc": "2026-12-21T08:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10MFUtOEtqTl9oMzV6UThSTUpYOTZ1elVXZGxLRm9DR3FzNHBFNTluaFZIMmF5WC1CUGltU20zYVViS2V0QXBtWmUxVXVoaUpaeGZDTnJPRnBzZmU5WWtaN3dVQ3BhQ1VkN2ZfVWVtUWVmLU1feTlYM21DZw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:00:00+00:00",
+          "title": "More Ways to Play Aniimo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8a75049a91dc4a77cff6c320",
+      "topic": "handhelds",
+      "title": "Vibe Coding Master - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1ljZ1p1TVhmbUpObXhPYVpCTTNZUW1UVnlmSFA2ZExtdlBSd3k5SG5yV2stS0NUbTBIbFdpLUxiWUgwV3lBQnJhX0tudnFydlo3NThYZzk1d1ZkLVFqTTE0bF9TOVdsZldteHVsU25zeVVqMEwySkJyUVozN3VMWlE3RFJPMjk5ZGJiVEpKZERYMnZfOWxFMQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Vibe Coding Master Steam",
+      "published_utc": "2026-12-21T08:21:31+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1ljZ1p1TVhmbUpObXhPYVpCTTNZUW1UVnlmSFA2ZExtdlBSd3k5SG5yV2stS0NUbTBIbFdpLUxiWUgwV3lBQnJhX0tudnFydlo3NThYZzk1d1ZkLVFqTTE0bF9TOVdsZldteHVsU25zeVVqMEwySkJyUVozN3VMWlE3RFJPMjk5ZGJiVEpKZERYMnZfOWxFMQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:21:31+00:00",
+          "title": "Vibe Coding Master - Steam"
+        }
+      ]
+    },
+    {
+      "id": "151d5c3ea1055bc7e22b614c",
+      "topic": "racing_games",
+      "title": "🚗 The Cabrio DLC for Car Mechanic Simulator 2021 is OUT NOW! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RYTBTVVJndnVmSnF2a1FOdV80dk01MF8yWVZlZ1NKNVFwZi1SRTlvbk9IQnktMlZYeU1LRF8xWDZfYzVqRUpxTmgtN2pSUWpYdGk1aklTUHUxOE1nZXZmTXdZcnRjcjduZVd2cnd4YWg2bjYtb2YwSk9Gcw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "🚗 The Cabrio DLC for Car Mechanic Simulator 2021 is OUT NOW! Steam",
+      "published_utc": "2026-12-21T11:16:03+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RYTBTVVJndnVmSnF2a1FOdV80dk01MF8yWVZlZ1NKNVFwZi1SRTlvbk9IQnktMlZYeU1LRF8xWDZfYzVqRUpxTmgtN2pSUWpYdGk1aklTUHUxOE1nZXZmTXdZcnRjcjduZVd2cnd4YWg2bjYtb2YwSk9Gcw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T11:16:03+00:00",
+          "title": "🚗 The Cabrio DLC for Car Mechanic Simulator 2021 is OUT NOW! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f4b30b5ca2d8202580ec9f20",
+      "topic": "racing_games",
+      "title": "Car Mechanic Simulator 2021 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2T2dhTlpJTnJZS2FuVzdISVFfUzJSUDd2Qlk3blBtZWczRXpDZVd6YWl5bFVQcU5iUFhuMzRVT1ZGNXg4Sjc0ZVpXZWk4ZkxtT3I1OTdBa19rX3QxekgxZ0xCV1VpbWdpOC1vREQzVlRhcy1sZXRRa2V2aw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Car Mechanic Simulator 2021 Steam",
+      "published_utc": "2026-12-21T10:47:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2T2dhTlpJTnJZS2FuVzdISVFfUzJSUDd2Qlk3blBtZWczRXpDZVd6YWl5bFVQcU5iUFhuMzRVT1ZGNXg4Sjc0ZVpXZWk4ZkxtT3I1OTdBa19rX3QxekgxZ0xCV1VpbWdpOC1vREQzVlRhcy1sZXRRa2V2aw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T10:47:00+00:00",
+          "title": "Car Mechanic Simulator 2021 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9e6620e633fc72692ca15170",
+      "topic": "racing_games",
+      "title": "GamingOnLinux - Fans of arcade racers should keep NO PLATES on their radar - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUE0SDY2azFGSFFjYWNlZDltaXQ2R0hHLWdpMnlZeWEtV1JHbGVRMjgtU3NpUk5EVEpGYWlaRGlVQ1NKZ19zZXFjRHdfdzV1aXRUU0RmU2VQakFMTGhBdXh4MU1xOG1oZjQ3bVJZck5uWTdCakFURW5ld0xOXzkySEo3RWYzcS1RbUxfQg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - Fans of arcade racers should keep NO PLATES on their radar Steam",
+      "published_utc": "2026-12-21T08:26:48+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNUE0SDY2azFGSFFjYWNlZDltaXQ2R0hHLWdpMnlZeWEtV1JHbGVRMjgtU3NpUk5EVEpGYWlaRGlVQ1NKZ19zZXFjRHdfdzV1aXRUU0RmU2VQakFMTGhBdXh4MU1xOG1oZjQ3bVJZck5uWTdCakFURW5ld0xOXzkySEo3RWYzcS1RbUxfQg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:26:48+00:00",
+          "title": "GamingOnLinux - Fans of arcade racers should keep NO PLATES on their radar - Steam"
+        }
+      ]
+    },
+    {
+      "id": "96ce8482c39dcfedb571b605",
+      "topic": "racing_games",
+      "title": "GamingOnLinux - Game store itch.io revealed a security incident - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG05U2pNMDNvclJHYTdwcVhfelh1d2NkdE1Sdl9VN2NCUkpaV1Q4dWh6TENJQkNJaTU2bTFPXzRnZTU1QUxXV2wwLTdtTXNCUnFmcFg2Q2JVTmFueEtSV2dTOFZzaDVWeXdoOElOOUsxU3RwcXpqT1k5SzQ5UzJ6cE9abjJINl93blZEYw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - Game store itch.io revealed a security incident Steam",
+      "published_utc": "2026-12-21T08:06:46+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG05U2pNMDNvclJHYTdwcVhfelh1d2NkdE1Sdl9VN2NCUkpaV1Q4dWh6TENJQkNJaTU2bTFPXzRnZTU1QUxXV2wwLTdtTXNCUnFmcFg2Q2JVTmFueEtSV2dTOFZzaDVWeXdoOElOOUsxU3RwcXpqT1k5SzQ5UzJ6cE9abjJINl93blZEYw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:06:46+00:00",
+          "title": "GamingOnLinux - Game store itch.io revealed a security incident - Steam"
         }
       ]
     }

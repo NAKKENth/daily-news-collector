@@ -2426,11 +2426,11 @@
     {
       "id": "dd5e0742f4f4c59d64c7f39b",
       "topic": "wired",
-      "title": "What to do when there is no sound in my wired headphones - Samsung",
+      "title": "What to do when there is no sound in my wired headphones - samsung.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEptNHNFNGNFSDJkNS1sWUUtaTdBZWZZZVBRQnVQdXpQMDlsUy1UR1UzaUt1czV1UEtEUEtIYlhpY3MyN1ZPdmE0dmVMUWpqY2MzLXNWa21EbVJvNUVHTHdreXdiOC1KcndUcldPVGhNbm1RZnFfWlJOTjEzVXBSQk9CNGlvQU00Q081V05vcFhSYlREVWRxNU5td0dEWjE0WDdxWVlZTDhaa2s?oc=5",
       "source": "Samsung Audio",
       "publisher": "Samsung",
-      "description": "What to do when there is no sound in my wired headphones Samsung",
+      "description": "What to do when there is no sound in my wired headphones samsung.com",
       "published_utc": "2026-12-20T08:00:00+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
@@ -2445,7 +2445,33 @@
           "publisher": "Samsung",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T08:00:00+00:00",
-          "title": "What to do when there is no sound in my wired headphones - Samsung"
+          "title": "What to do when there is no sound in my wired headphones - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "21ad570496f5872106d8f1cc",
+      "topic": "wired",
+      "title": "There is no sound, low sound, or sound is only heard from one side of the headphones (WF-1000XM6) - Sony",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GdHJ1dDkteE43cmdtd1ZVR3Y4cWRtTEdLWG41cUptZHNSMTlnTEw2TXh2WVVGZV9mUndQb1l4VDd6bU5remQ5bVBYamZYZjJzY21WY3Z5a0FtekF5cUMwMXkyaDFSbmJZQWc?oc=5",
+      "source": "Sony Audio",
+      "publisher": "Sony",
+      "description": "There is no sound, low sound, or sound is only heard from one side of the headphones (WF-1000XM6) Sony",
+      "published_utc": "2026-12-20T08:00:00+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GdHJ1dDkteE43cmdtd1ZVR3Y4cWRtTEdLWG41cUptZHNSMTlnTEw2TXh2WVVGZV9mUndQb1l4VDd6bU5remQ5bVBYamZYZjJzY21WY3Z5a0FtekF5cUMwMXkyaDFSbmJZQWc?oc=5",
+          "source": "Sony Audio",
+          "publisher": "Sony",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T08:00:00+00:00",
+          "title": "There is no sound, low sound, or sound is only heard from one side of the headphones (WF-1000XM6) - Sony"
         }
       ]
     }

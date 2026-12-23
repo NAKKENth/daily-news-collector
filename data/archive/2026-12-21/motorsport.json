@@ -1257,7 +1257,7 @@
       "source": "WRC Official",
       "publisher": "WRC.com",
       "description": "WRT Rally1 Spain unveils coupé design for 2027 WRC challenger WRC.com",
-      "published_utc": "2026-12-20T18:00:23+00:00",
+      "published_utc": "2026-12-20T18:28:16+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1270,7 +1270,7 @@
           "source": "WRC Official",
           "publisher": "WRC.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T18:00:23+00:00",
+          "published_utc": "2026-12-20T18:28:16+00:00",
           "title": "WRT Rally1 Spain unveils coupé design for 2027 WRC challenger - WRC.com"
         }
       ]
@@ -6541,32 +6541,6 @@
       ]
     },
     {
-      "id": "89881c523bffeb1cb4c6beba",
-      "topic": "other_motorsport",
-      "title": "【写真7】ミツオカ、10台限定6MTモデル『M55 RSタイプB』発売。年明け1月には東京オートサロンに初出展 - autosport web",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLXl0czVNRVpJcVNZbTk1RVd4bWxJcGQ1dTZmN2k3UGNGX2hwaXVLTk9TQklKaFVaSEFuaGxjaTZPS3JOVW1nUDY1eXBYemo3TEtnY3JGNVJBRXltTmtIMFpkUjNETzFpS1h4MFZ5c3VieThfd2hPUnVkUHhoa1BwWWNn?oc=5",
-      "source": "AUTOSPORT web",
-      "publisher": "autosport web",
-      "description": "【写真7】ミツオカ、10台限定6MTモデル『M55 RSタイプB』発売。年明け1月には東京オートサロンに初出展 autosport web",
-      "published_utc": "2026-12-21T06:50:00+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLXl0czVNRVpJcVNZbTk1RVd4bWxJcGQ1dTZmN2k3UGNGX2hwaXVLTk9TQklKaFVaSEFuaGxjaTZPS3JOVW1nUDY1eXBYemo3TEtnY3JGNVJBRXltTmtIMFpkUjNETzFpS1h4MFZ5c3VieThfd2hPUnVkUHhoa1BwWWNn?oc=5",
-          "source": "AUTOSPORT web",
-          "publisher": "autosport web",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T06:50:00+00:00",
-          "title": "【写真7】ミツオカ、10台限定6MTモデル『M55 RSタイプB』発売。年明け1月には東京オートサロンに初出展 - autosport web"
-        }
-      ]
-    },
-    {
       "id": "e00a1fbfc6b8a2b7ea07969f",
       "topic": "other_motorsport",
       "title": "【写真3】ミツオカ、10台限定6MTモデル『M55 RSタイプB』発売。年明け1月には東京オートサロンに初出展 - autosport web",
@@ -9852,6 +9826,137 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T07:13:37+00:00",
           "title": "TOKYODRIFT ニュース - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "8b430709155ab8c01df52597",
+      "topic": "F1",
+      "title": "F1 Unlocked: 2026 Season Highlights - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzIzX1Y1Ym9wRkg3UkpRN012MGZONUt3aWxSNUVXM1V1ZmR4c1JHNWpIT1phUENfRENzQmtiZTFoQ3l1blpNTXZKQzlJcThLYUQ2aUQwUWNLRHd3dy1mR3NzZUhkYXlUVmwyb005eXpTcmphd0Y5b2YxU2JKbzlEcEszU016QXVaU01BbngwY3N0dw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "F1 Unlocked: 2026 Season Highlights Formula 1",
+      "published_utc": "2026-12-21T10:38:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYzIzX1Y1Ym9wRkg3UkpRN012MGZONUt3aWxSNUVXM1V1ZmR4c1JHNWpIT1phUENfRENzQmtiZTFoQ3l1blpNTXZKQzlJcThLYUQ2aUQwUWNLRHd3dy1mR3NzZUhkYXlUVmwyb005eXpTcmphd0Y5b2YxU2JKbzlEcEszU016QXVaU01BbngwY3N0dw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T10:38:00+00:00",
+          "title": "F1 Unlocked: 2026 Season Highlights - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "2c351dd12838c0c8f5999451",
+      "topic": "F1",
+      "title": "Session Classifications - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzllN0VNWlkxVGRKQ2ZLQnF2dHl0aFhpUnFZZG1CZWJrY3dtbDdnVVd1bUhqeXFac1kzR2sxMHZ0b3VyWkQ2LVhHdTRBOW1hS3N1MFNGcVV2bWptd0JOS1ZkRkRfMHI4b0Z6LUpWdnhzcUZmbDNIZV9sVjlvZDhQMGxsZ3E2ZnN2U2doejY1RXF2RXoxQ2l1enB6ZnU?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "Session Classifications Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-21T02:03:18+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzllN0VNWlkxVGRKQ2ZLQnF2dHl0aFhpUnFZZG1CZWJrY3dtbDdnVVd1bUhqeXFac1kzR2sxMHZ0b3VyWkQ2LVhHdTRBOW1hS3N1MFNGcVV2bWptd0JOS1ZkRkRfMHI4b0Z6LUpWdnhzcUZmbDNIZV9sVjlvZDhQMGxsZ3E2ZnN2U2doejY1RXF2RXoxQ2l1enB6ZnU?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T02:03:18+00:00",
+          "title": "Session Classifications - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "c79fa7afb6dafea3d42c6cbe",
+      "topic": "F1",
+      "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRzg5Vi1uOXlRMHRFV1Z6N0UyQ0Rma2NtbFlsb0duV2NDSFFaVDRLa2p4MWFJeUxWSkdJbEFaSUxTRHp4MmQ2enhaV09VYWZpcXo3bmY4LWZZRV96WFVER1I4anlPVjZMX2NfWnVlMDBvWHJid3Y0Rl9CMjJRR2xacXpnd2czR1I3M19UZnVJUUY3NEtER1A4UE8yOHA?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-21T02:57:48+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "8546c5a5b4d0",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRzg5Vi1uOXlRMHRFV1Z6N0UyQ0Rma2NtbFlsb0duV2NDSFFaVDRLa2p4MWFJeUxWSkdJbEFaSUxTRHp4MmQ2enhaV09VYWZpcXo3bmY4LWZZRV96WFVER1I4anlPVjZMX2NfWnVlMDBvWHJid3Y0Rl9CMjJRR2xacXpnd2czR1I3M19UZnVJUUY3NEtER1A4UE8yOHA?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T02:57:48+00:00",
+          "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "814e4c582f6a7b4b0a45c345",
+      "topic": "other_motorsport",
+      "title": "【写真2】ジェレミー・クラークソン - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WaGp1dlQwRHdtbU1sSjNGWmFBbGZ0NC1nU29LRUVsamZZRWpleTBHcEJreWp6RnNvbUpTc1M2elVfcWV3ZDhFajV6eFFMMGozZVpqcE5Vdw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真2】ジェレミー・クラークソン autosport web",
+      "published_utc": "2026-12-21T11:05:59+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WaGp1dlQwRHdtbU1sSjNGWmFBbGZ0NC1nU29LRUVsamZZRWpleTBHcEJreWp6RnNvbUpTc1M2elVfcWV3ZDhFajV6eFFMMGozZVpqcE5Vdw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T11:05:59+00:00",
+          "title": "【写真2】ジェレミー・クラークソン - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "8244ad1fcc7f74ebc349334f",
+      "topic": "F1",
+      "title": "Geiger Chrysler Corvette (Generation) Bewertungen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSW5QVnZYNzBlNjNncm9QQ1E0bWJxUXlUQTFLenRUOGFmdFJpYlhVcS01cThIemFVUTFlemgwbE5iLU9wVy0zMkZMdG12akF4V2hXdDJJX3Zvb1lGM1JEQWxnaThiZ2JYNE1sWjBZZ0FoWmR6a1N5Qmdxck9Vcm13U1pVRWpCQ2ktUEY1bzF6SjU?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Geiger Chrysler Corvette (Generation) Bewertungen Auto Motor und Sport",
+      "published_utc": "2026-12-21T11:54:49+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSW5QVnZYNzBlNjNncm9QQ1E0bWJxUXlUQTFLenRUOGFmdFJpYlhVcS01cThIemFVUTFlemgwbE5iLU9wVy0zMkZMdG12akF4V2hXdDJJX3Zvb1lGM1JEQWxnaThiZ2JYNE1sWjBZZ0FoWmR6a1N5Qmdxck9Vcm13U1pVRWpCQ2ktUEY1bzF6SjU?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T11:54:49+00:00",
+          "title": "Geiger Chrysler Corvette (Generation) Bewertungen - Auto Motor und Sport"
         }
       ]
     }

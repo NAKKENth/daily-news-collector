@@ -1,6 +1,5 @@
 # pc / 2026-12-19 / 候補 101–150
 
-- [インク不要のBluetooth対応ラベルプリンタがHIDISCから、手のひらサイズで価格は3,400円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165816.html) — AKIBA PC Hotline｜要確認｜2026-12-18T23:05:00+00:00 UTC｜article_metadata
 - [ノートPCにもう1画面！アイリスオーヤマの15.6型モニターが5千円引き](https://pc.watch.impress.co.jp/docs/news/todays_sales/2166285.html) — PC Watch｜要確認｜2026-12-19T00:56:36+00:00 UTC｜article_metadata
 - [ノートPCの電池劣化を抑える100W充電器、Ankerから登場](https://pc.watch.impress.co.jp/docs/news/2166067.html) — PC Watch｜要確認｜2026-12-18T21:01:00+00:00 UTC｜article_metadata
 - [パソコン工房で「超 歳末大売り出し」が19日からスタート](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166156.html) — AKIBA PC Hotline｜要確認｜2026-12-18T15:01:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [Can't change old phone# from 2012 - Microsoft Learn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZWdtQ2RidEJTQ29tTkRmSVc2S3hycXYydExzMFhJblBNeEg3V09FMlk0N0dwZ0pvVE1ORmxFNVk2TXpvZUtTb0ttSmRkVmFKYUVMLXAtYkN3NUNzZnBYSFd1dTgxcVNNeFNkbzhGc0pXLVJDNUpwcmlzYTBlVEkzTjNtUEpJNzJmQWVHaGFpQVF0TWd5Qnc?oc=5) — Microsoft Windows｜要確認｜2026-12-18T22:13:22+00:00 UTC｜discovery_index
 - [Client - intel (thailand) - Intel](https://news.google.com/rss/articles/CBMinAFBVV95cUxQU1dXemVmeDN5U01GZGYxNktZNnlYY3UtWjJ1VmtGTFRLOGY1cWhjRkxxRWJacWdMNWhJcUgxZUs4M1VPVXVBU3lEX0NzbnZBNzVWLWRQVlAxZDMxdG44Y3NtT0xIS1JvalljcEpKRVB0NDVVTVUwUVNuOHdwYmVOZzVWT29vR3NRRkRhaGtwRGlWX3ZBNHVSLVhFbEk?oc=5) — Intel｜要確認｜2026-12-19T07:30:50+00:00 UTC｜discovery_index
 - [Create New Tab - NVIDIA Docs](https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVE4b252SHFfN3pCMlo2cVlxcl9lVUc2Y3ZrWUllQmNXdk8wd0NHaXJ6UlFWMzVueVhxelQ2ZlRSRnFaenhJOS0tTkVnWnRxMU5DTW5rdk02UVprMV9ZaEpybVJpYW5yVUFCdGh3NUpYb0NZMzVrSE14cGc0Y3lmWUxsUW1DeGVxaFFHOEhIQWI4Q3d3T0VlcmZUa3pxcWhWZkV0VTBveTFFRWxBVHpxOXZ3Z0dRdw?oc=5) — NVIDIA｜要確認｜2026-12-19T01:45:01+00:00 UTC｜discovery_index
+- [Cunjun Yu - NVIDIA](https://news.google.com/rss/articles/CBMiigFBVV95cUxNUWpvY1N0Z1hyUlF4cFhlWkplSUdXRTFVTjY1d241eHFQbUtSUWZ2ZnZyVUh5clB6cUI4QkZpQVh3THN2bFRPaU9DVlBvOW9mQXJCdW5Zcm1MZE00RmFoaWEzcDIzNzRyNlVvRUxDYmdvRnRvNkJkckFVY24yRXZnekFCa1ExdlhoTWc?oc=5) — NVIDIA｜要確認｜2026-12-18T20:49:33+00:00 UTC｜discovery_index
