@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-22 / 候補 1–17
+# portable_dac / 2026-12-22 / 候補 1–18
 
 - [Out of curiousity: USB Battery Bank powering a DAC measurements - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDlPc2lCQmt1NndKbGMxY1ZoN0JXUFZ2cmVPNDZXd25ncHByZVRaSWZqSUwxMVpNa0N4QzB5aHlRZUkzdGNXczV2VlRqQ3pLbm9YV0s1YVZVQmZDZTV3Y2Y4WWg3OW1BaWR5RS00eF9fa2Y3SUZqLUp0RUZBclN0MU9TczNjTFZpdEtEUGJxLWFOX3IwV0Yxam9uQk5Dc1pGcE1Ic0tKdFI2bGxTMDI2WGl2NklqbXdZSThPVElwNTBZT19wY3FB?oc=5) — Audio Science Review｜優先｜2026-12-22T13:43:40+00:00 UTC｜discovery_index
 - [ORIVETI OT600 Review](https://www.headfonia.com/oriveti-ot600-review) — Headfonia｜要確認｜2026-12-22T08:00:22+00:00 UTC｜article_metadata
@@ -13,6 +13,7 @@
 - [News About the Hifi Earphones, Music Player, DAC and Amplifier - HiFiGo](https://news.google.com/rss/articles/CBMiakFVX3lxTE9kQVE0Znk5X2gzZG1CN2lLTHMwbDRmRTlaQlY4cEY0WDJ4eW1FTFgxRGlFX291X1RVeGFBT19lLTdJOFlfUlc5SVRKaTBKXzF2Sk1VMlNxRThpMmNqdWJXVzJEN2ZNcjRUR1E?oc=5) — HiFiGo｜要確認｜2026-12-21T15:52:45+00:00 UTC｜discovery_index
 - [SMSL PL500 R2R DAC & CD Player - shenzhenaudio](https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMk9tVUdoTk1CdE1HX3JNdk45aDF0OWlWeGNZNHczaWdleFFmMTRfaGI3STJaRi1zdmdDSW9jdzZUMU9VWEtKX2tJNElmdVdJWnFGVmEzUjdZeFpCWWd6Mi1EallYcm9oODk0MFNLelI?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-22T11:48:18+00:00 UTC｜discovery_index
 - [Campfire Audio Relay 2 Portable DAC/Amp](https://shop.musicteck.com/products/campfire-audio-relay-2) — MusicTeck｜要確認｜日時不明 UTC｜unknown
+- [FIIO SR11 V669 Firmware Update Now Available! 2026-12-23](https://www.fiio.com/newsinfo/1156846.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款...](https://shanling.com/article/4628) — Shanling｜要確認｜日時不明 UTC｜unknown
 - [第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 11月7日，第二届SSD蛇口音频节「山海臻音」音乐鉴赏暨新品发布会在深圳南山海上世界艺术中心圆满举办。本...](https://shanling.com/article/4629) — Shanling｜要確認｜日時不明 UTC｜unknown
 - [胆韵暖声，触动心弦 | SM3.3 R2R电子管流媒体数播一体... 当数字音频的细腻解析遇上电子管自然温润的模拟韵味，声音表达便有了更多可能。山灵全新旗舰级 R2R 电子管...](https://shanling.com/article/4630) — Shanling｜要確認｜日時不明 UTC｜unknown

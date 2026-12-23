@@ -1,5 +1,6 @@
 # pc / 2026-12-22 / 候補 201–250
 
+- [Most popular apps - Microsoft](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUnVMVHdLYVhuRmVzME5DZXZWdnQ0cklvYjh6OWozTlYyb2RaSTk5bTBPLTVpQnlMUDdhZVNBbGhjN0RUQXF4VVA3Zk5DRm5telhLQTFpVkIwbmlwVmJBTkFFRy0wZmN2NUdGNzVuWWpSaFBlQnZ0ZGlCTXFHQVpHSVVaMFJGZVdBTEJRVGQxUWhJeU1yUllN?oc=5) — Microsoft Windows｜要確認｜2026-12-22T05:55:08+00:00 UTC｜discovery_index
 - [NVFP4 4-Bit Quantization - NVIDIA Developer](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDbEpjS0tDNW5RZGFmMkJISmM4RjY4X056ODRVWDZLeTZEMHNHYmtuNnFiVVVZeHM0SkZGR2RnMkVtZVNTNkhhaU9B?oc=5) — NVIDIA｜要確認｜2026-12-22T05:15:47+00:00 UTC｜discovery_index
 - [NVIDIA Holiday - NVIDIA](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSVNGUDk1MlpOa195LWhRS2VTREU1eEZySHM4Y3I4T19KUkxleGNJZHZqR0N5UDRENW9LS1U4dnRKdnRvck9CQ3hzTkRYdTdNaFBQVktkNENCLWdqSVMzT2pNVnBCT3Fp?oc=5) — NVIDIA｜要確認｜2026-12-21T21:50:14+00:00 UTC｜discovery_index
 - [NVIDIA Holiday - NVIDIA](https://news.google.com/rss/articles/CBMia0FVX3lxTE1YTTVsWHU2cy16VlRZdXQyTUJocjd4MzgteVRiRlpLdkJvbmVPWXc3WmRGSExueUNqc292eXo2MW5OSWl1aWgzYTE5WVJXeGpzNFFSb0x3WjNqMExyOF9zbjJKVER6NnYtX3U4?oc=5) — NVIDIA｜要確認｜2026-12-21T20:07:58+00:00 UTC｜discovery_index
@@ -49,4 +50,3 @@
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE4wWWFZZlpiMlJIZlVWWm0yUnVrTHNyVWx2TEtUdmI0bHR5MkJoYU81dFFLTlo1RjJSWUw5U3hQem1WdmN3VlNkUFBvdDlFX1ZUam1lUDh1anJ3bVNzZUhvT1YyQVVUVUIwTUhPV2RRLWxzREtreWZ4LW53eUs?oc=5) — AMD｜要確認｜2026-12-21T23:34:12+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE5YVGNWZUlrWlFSMzltMk92Z0MyX0JERS1LaDJSTGd2VG80R19kb3BtRFJ4SlNRaHJVQ2RNMk1jUDBfVWdfU0d6YjYxREFzclFndWxTMEVhMGEwY3QySzdKOVFDS1l0YVFWcU82V1Y2cGtldHFmTUVaUnRRMHQ?oc=5) — AMD｜要確認｜2026-12-22T01:35:42+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE5ydWRXQXFEYjl1cW1YYmVHYkVYVXFSeGo1bHp3ZzMyNkFWRUxFYUEtdjM5eUlZNWdIbjRQcjh6OGJzRUFvYXAyX3pRMjdNbFVSenB3cWk3bGpRbzZxeTZlZkN1UjBuUnJhaG5FVDhTQUU1Sl92TENWVVlJczM?oc=5) — AMD｜要確認｜2026-12-21T21:51:02+00:00 UTC｜discovery_index
-- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE9OUkV6ZDBTQVNBRDBYYy02THFOZElrbjM3eHp4UVZBUXdMU0d3aEtyWjdwNGNtSmp2LU1nUEV5dDNnUjRucmpuclRyODRyVllFUklTLURoZHNMMUJyeW5sRUJjVVRFVVRFZ1lNZ2xnQ0RBMWRjYVdmT3JXdS0?oc=5) — AMD｜要確認｜2026-12-22T01:58:39+00:00 UTC｜discovery_index

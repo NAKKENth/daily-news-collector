@@ -1,12 +1,12 @@
 # audio preflight v0.4 | 2026-12-22 JST
-生成: 2026-12-23T07:25:17+00:00
-候補 145行 / 見出しグループ 143 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-23T13:17:04+00:00
+候補 148行 / 見出しグループ 145 / 同一見出し整理 3行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-macrumors:empty, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-macrumors:empty, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (30)
+## priority (31)
 ### wired
 C0137 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/new-arrivals/products/ooopusx-op-20-10mm-8mm-dual-dynamic-in-ear-headphone | 別候補はaudit参照 | 調査束 v03:ded54ae195fd
 C0078 3m Apos Flow headphone cable for Dan Clark Audio 6.3TRS | Head-Fi.org | 12/22 11:30 discovery_index | 見出し検索
@@ -35,13 +35,14 @@ C0034 モバイルバッテリでも動作する約12万円の静電型ヘッド
 C0134 Campfire Audio Relay 2 Portable DAC/Amp | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/campfire-audio-relay-2
 C0126 Out of curiousity: USB Battery Bank powering a DAC measurements | Audio Science Review (ASR) Forum | 12/22 22:43 discovery_index | 見出し検索
 ### tws
+C0147 MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS) | SHENZHENAUDIO | 日時不明 unknown | 2候補・直接URL 2本 | https://shenzhenaudio.com/collections/new-arrivals/products/moondrop-pill-2-ear-clip-wireless-headphone-ows | 別候補はaudit参照 | 調査束 v03:7a6f6467b6f0
 C0084 AirPods Pro 3, our top noise-canceling earbuds, are still $100 off | SoundGuys | 12/22 23:48 article_metadata | https://www.soundguys.com/airpods-pro-3-amazon-offer-167786
 C0090 Galaxy Buds 3 Pro, Buds 4 Pro get second December update | SamMobile | 12/22 18:12 discovery_index | 見出し検索
 C0002 Galaxy Buds4 & 4 Pro - Wireless earbuds | Samsung Jordan | samsung.com | 12/22 20:06 discovery_index | 見出し検索
 C0082 In a year of Apple price hikes, AirPods 5 surprised by offering more for less | 9to5Mac AirPods | 12/22 21:59 feed_published | https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less
 C0098 Last-minute digital gifts that skip shipping and start at $12 | Android Authority | 12/22 23:04 discovery_index | 見出し検索
 
-## direct (35)
+## direct (36)
 ### wired
 C0049 2040年までに全地デジ番組をネット同時配信へ、総務省有識者会議が方針案 | PHILE WEB | 12/22 13:57 article_metadata | https://www.phileweb.com/news/d-av/202612/22/66679.html
 C0109 4K UHD BD『ザ・スーパーマリオギャラクシー・ムービー』、家族で“プレイ”したい最高のディスク！ 吹替もDolby Atmosで楽しめる | PHILE WEB | 12/22 14:36 feed_published | http://www.phileweb.com/review/column/202612/23/3269.html
@@ -69,6 +70,7 @@ C0066 朝ドラ＆大河、『片想い』『お別れホスピタル』に新�
 C0067 水月雨、ブランド初となるアクティブHiFiスピーカー「MM3A」 | PHILE WEB | 12/22 16:48 article_metadata | https://www.phileweb.com/news/d-av/202612/22/66680.html
 C0064 水月雨、初のスピーカー「MM3A」。USB、Bluetoothなど5つの入力に対応 | AV Watch Audio | 12/22 17:00 article_metadata | https://av.watch.impress.co.jp/docs/news/2166952.html
 ### portable_dac
+C0146 FIIO SR11 V669 Firmware Update Now Available! 2026-12-23 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156846.html
 C0086 ORIVETI OT600 Review | Headfonia | 12/22 17:00 article_metadata | https://www.headfonia.com/oriveti-ot600-review
 C0143 大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款... | Shanling | 日時不明 unknown | https://shanling.com/article/4628
 C0142 第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 11月7日，第二届SSD蛇口音频节「山海臻音」音乐鉴赏暨新品发布会在深圳南山海上世界艺术中心圆满举办。本... | Shanling | 日時不明 unknown | https://shanling.com/article/4629

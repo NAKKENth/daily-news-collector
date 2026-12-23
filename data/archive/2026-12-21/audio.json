@@ -176,6 +176,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e02754602bb1",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMTnZUYmZVWmpxQldGMlJDcUp6RXZUR2ZCOWJWN0NZV0NKNk9qUmpHQkY5bEJkZ0JZUzgxcDkwOTFjRmR5RmdZWnVEOVpqSHlTY0hfXzA2OUFlOFJicFN1eUZRX1R4al81dE5ja19qR250SnN6cC1B?oc=5",
@@ -2694,6 +2695,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T06:08:39+00:00",
           "title": "How loud do you listen and what distortion can you hear? - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "5658c14aaa93ea8f622fd907",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVckFNQzNUcW5JREJoNnY0cDdGM3JacDQxQTBlRjhjRXYxRFpxZkZ5b1lpbjFTc2NyeVh0MEZzZjBCQkRZZWFFWEx5eWV2QU43RWhlQkQ2dmpHeXNoV1RqSGxxRWJZQ0p4WlFvWEh1SW56SnpQR0NB?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones eu.sennheiser-hearing.com",
+      "published_utc": "2026-12-21T02:59:01+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "e02754602bb1",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVckFNQzNUcW5JREJoNnY0cDdGM3JacDQxQTBlRjhjRXYxRFpxZkZ5b1lpbjFTc2NyeVh0MEZzZjBCQkRZZWFFWEx5eWV2QU43RWhlQkQ2dmpHeXNoV1RqSGxxRWJZQ0p4WlFvWEh1SW56SnpQR0NB?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T02:59:01+00:00",
+          "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones - eu.sennheiser-hearing.com"
         }
       ]
     }

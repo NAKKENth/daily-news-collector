@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-22 JST | 2026-12-23T07:25:17+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-22 JST | 2026-12-23T13:17:04+00:00 | 候補のみ
 ## discovery (450)
 ### pc_technology
 R0201 KDE Connect - Free download and install on Windows | Microsoft Store | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18

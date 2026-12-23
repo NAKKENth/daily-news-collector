@@ -3906,7 +3906,7 @@
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "listing_seen",
-      "link_role": "listing_candidate",
+      "link_role": "source_article",
       "date_quality": "unknown",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
@@ -3919,7 +3919,11 @@
           "published_utc": null,
           "title": "大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款..."
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "e4538327030762e631dd79cf",
@@ -3976,12 +3980,96 @@
           "title": "Reviews Kiwi Ears Marcato - From 12 Drivers to ONE! How Much Hi-Fi Can $30 Buy? Published on December 23, 2026 by Linsoul Blogger"
         }
       ]
+    },
+    {
+      "id": "965df17cacdc35d99f3066e2",
+      "topic": "portable_dac",
+      "title": "FIIO SR11 V669 Firmware Update Now Available! 2026-12-23",
+      "url": "https://www.fiio.com/newsinfo/1156846.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1156846.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "FIIO SR11 V669 Firmware Update Now Available! 2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "b7b0e8d3ad67a20d939bba58",
+      "topic": "tws",
+      "title": "MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS)",
+      "url": "https://shenzhenaudio.com/collections/new-arrivals/products/moondrop-pill-2-ear-clip-wireless-headphone-ows",
+      "source": "SHENZHENAUDIO",
+      "publisher": "SHENZHENAUDIO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "7a6f6467b6f0",
+      "sources": [
+        {
+          "url": "https://shenzhenaudio.com/collections/new-arrivals/products/moondrop-pill-2-ear-clip-wireless-headphone-ows",
+          "source": "SHENZHENAUDIO",
+          "publisher": "SHENZHENAUDIO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS)"
+        }
+      ]
+    },
+    {
+      "id": "d1ba616c11b4a225e58c17ec",
+      "topic": "tws",
+      "title": "MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS)",
+      "url": "https://shenzhenaudio.com/products/moondrop-pill-2-ear-clip-wireless-headphone-ows",
+      "source": "SHENZHENAUDIO",
+      "publisher": "SHENZHENAUDIO",
+      "description": "shenzhenaudio.com: professional headphone, earphone, amplifier, dac, decoder, hifi player, cable supermarket. you will find good price here.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "7a6f6467b6f0",
+      "sources": [
+        {
+          "url": "https://shenzhenaudio.com/products/moondrop-pill-2-ear-clip-wireless-headphone-ows",
+          "source": "SHENZHENAUDIO",
+          "publisher": "SHENZHENAUDIO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS)"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "partial": 17,
+    "partial": 19,
     "ok": 6,
-    "deferred": 13,
+    "deferred": 11,
     "empty": 2,
     "skipped": 4,
     "manual": 2

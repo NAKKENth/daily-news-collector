@@ -1,5 +1,6 @@
 # ai / 2026-12-22 / 候補 51–100
 
+- [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Anthropic｜優先｜日時不明 UTC｜unknown
 - ["Pervert glasses" are just the start of the wearable surveillance nightmare](https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare) — Ars Technica｜要確認｜2026-12-22T14:12:21+00:00 UTC｜article_metadata
 - [Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns) — TechCrunch｜要確認｜2026-12-21T18:13:37+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [The Arc browser is dead. It’s also everywhere](https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy) — The Verge｜要確認｜2026-12-22T13:00:00+00:00 UTC｜feed_published
 - [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale) — The Verge｜要確認｜2026-12-21T17:57:29+00:00 UTC｜feed_published
 - [The danger in Surprise](https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse) — The Verge｜要確認｜2026-12-22T12:30:00+00:00 UTC｜feed_published
-- [The smart home in 2026 was all talk](https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk) — The Verge｜要確認｜2026-12-22T12:00:00+00:00 UTC｜feed_published

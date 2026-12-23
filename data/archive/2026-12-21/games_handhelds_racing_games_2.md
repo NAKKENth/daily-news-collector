@@ -1,5 +1,6 @@
-# racing_games / 2026-12-21 / 候補 51–59
+# racing_games / 2026-12-21 / 候補 51–60
 
+- [SpotterEngineer – Voice spotter and race engineer for Assetto Corsa beta.2.3.2 - overtake.gg](https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDRObUpGdVhsSkpNSTRyMXYxLWRyUURlY2MxODEwWnpDVHNRUTYwRU9qeTdYcWs1VG03Y3p4SmJoNGhfWW8tYUhlNlQ3cE5ETHdJc3VUVi1ZRnA2NXNDVkxnSnFDNkZsUHBteTRBdzdSOE9Hbi03Ui13dHBpZWJhcDYtMFJNV2FxT2RiSHdNVFpZaHZqX2c3eFczeHZndjFEaVV3V1V1U2p6OEtMc2Q5bnAxVjdpelE?oc=5) — OverTake｜要確認｜2026-12-21T14:12:13+00:00 UTC｜discovery_index
 - [The V8 Ring 0.4.6 - overtake.gg](https://news.google.com/rss/articles/CBMia0FVX3lxTE1jWVFDZ2tWSUxBclhXSl9oajdPUTBXcmdKRFhwRmE1RVJCZzNGY0VQZXdCcHBDNnI5S0JJMWdXdC0zb0hfQ2U3QUhwaEl1QWJRWkF5NTdud0o3cTJRNTNkM09MRldNNXdIX3dV?oc=5) — OverTake｜要確認｜2026-12-20T23:15:53+00:00 UTC｜discovery_index
 - [The Witcher 3: Songs Of The Past Is A New Expansion Starring Geralt And It Launches Next Year - Steam](https://news.google.com/rss/articles/CBMijwFBVV95cUxNR1N3dkNHdWd0Z1EwT3NFRTQwRWl0RHBxSEg2V2c5RTdlVWdnOFJVaVZPQjB3aUtlaWZNQzVGOHNmaElZVnFvUEN1WXp2SHN2LWFlNEVDSU1XUW1wVXBYYVFldnR3TVphV0VwcjBfRkZnTmdjRVVTZGtfY01WX0ZrcklySFh1Skg2TElNR2NZWQ?oc=5) — Steam racing updates｜要確認｜2026-12-20T18:05:16+00:00 UTC｜discovery_index
 - [Vita Corsa – Career Mod 0.7.4 - overtake.gg](https://news.google.com/rss/articles/CBMifEFVX3lxTE44X21XNi1sUzJNSjZUc1R6ZmVwWGhhOTQ0a29jYld4alRjbk1FQTdEYm9FSUtGaDlVdVZ5RkI1eWM1TUk2aHlsMGpsZkh6Y2d2b3VQV0F0ZUpOZjZaOUdwLThRTkVLdVlVYVBfN085QXlPS3VPb1RZb1Vob1I?oc=5) — OverTake｜要確認｜2026-12-21T04:52:44+00:00 UTC｜discovery_index

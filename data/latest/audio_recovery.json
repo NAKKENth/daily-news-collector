@@ -4,6 +4,40 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "5658c14aaa93ea8f622fd907",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-sennheiser",
+      "source": "Sennheiser",
+      "source_role": "official",
+      "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVckFNQzNUcW5JREJoNnY0cDdGM3JacDQxQTBlRjhjRXYxRFpxZkZ5b1lpbjFTc2NyeVh0MEZzZjBCQkRZZWFFWEx5eWV2QU43RWhlQkQ2dmpHeXNoV1RqSGxxRWJZQ0p4WlFvWEh1SW56SnpQR0NB?oc=5",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones eu.sennheiser-hearing.com",
+      "published_utc": "2026-12-21T02:59:01+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-23T13:17:04+00:00",
+      "last_seen_utc": "2026-12-23T13:17:04+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBVckFNQzNUcW5JREJoNnY0cDdGM3JacDQxQTBlRjhjRXYxRFpxZkZ5b1lpbjFTc2NyeVh0MEZzZjBCQkRZZWFFWEx5eWV2QU43RWhlQkQ2dmpHeXNoV1RqSGxxRWJZQ0p4WlFvWEh1SW56SnpQR0NB?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T02:59:01+00:00",
+          "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones - eu.sennheiser-hearing.com"
+        }
+      ],
+      "possible_event_id": "e02754602bb1",
+      "recovered_at_utc": "2026-12-23T13:17:04+00:00"
+    },
+    {
       "id": "6cbfbf5ce1041153fb6a811d",
       "group_name": "audio",
       "topic": "portable_dac",
@@ -201,6 +235,39 @@
       ],
       "possible_event_id": "00bab271656a",
       "recovered_at_utc": "2026-12-22T19:13:16+00:00"
+    },
+    {
+      "id": "ac732f5e76f3eb4fdc970c72",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-sennheiser",
+      "source": "Sennheiser",
+      "source_role": "official",
+      "title": "Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones - uk.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lT0haVUlQSER2NU1OYk5RdjB6ZXpocnpKYkJlazJCZTc3c0trZmFDLTUyeC1aU1NFVFpqVDBaWGpnTkdRelBwREZFVjE1b3c5dGNFUVB5cTNXNjdfVHZvSEVZYXp1VzJ6SnJv?oc=5",
+      "publisher": "uk.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones uk.sennheiser-hearing.com",
+      "published_utc": "2026-12-20T06:54:03+00:00",
+      "date_jst": "2026-12-20",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-05T19:15:33+00:00",
+      "last_seen_utc": "2026-12-23T13:17:04+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lT0haVUlQSER2NU1OYk5RdjB6ZXpocnpKYkJlazJCZTc3c0trZmFDLTUyeC1aU1NFVFpqVDBaWGpnTkdRelBwREZFVjE1b3c5dGNFUVB5cTNXNjdfVHZvSEVZYXp1VzJ6SnJv?oc=5",
+          "source": "Sennheiser",
+          "publisher": "uk.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T06:54:03+00:00",
+          "title": "Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones - uk.sennheiser-hearing.com"
+        }
+      ],
+      "recovered_at_utc": "2026-12-23T13:17:04+00:00"
     },
     {
       "id": "dd5e0742f4f4c59d64c7f39b",
@@ -576,12 +643,12 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CZ1I2NGdIcEUtRElHT2paVHVadHctSnBPeDRkejA4SWhJUEZKZkpYekhwX2dHbmx0eG1HTFFybHBQbncwTGxfVlVMbkU0UzlwQThyb0NnRUlMdkgwalhWcW1xbXAzQVJRUzNaQnNCbXdRSkZvZEhN?oc=5",
       "publisher": "eu.sennheiser-hearing.com",
       "description": "Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery eu.sennheiser-hearing.com",
-      "published_utc": "2026-12-20T02:57:47+00:00",
+      "published_utc": "2026-12-20T02:07:32+00:00",
       "date_jst": "2026-12-20",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-07T19:47:22+00:00",
-      "last_seen_utc": "2026-12-22T21:48:28+00:00",
+      "last_seen_utc": "2026-12-23T13:17:04+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -592,7 +659,7 @@
           "source": "Sennheiser",
           "publisher": "eu.sennheiser-hearing.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T02:57:47+00:00",
+          "published_utc": "2026-12-20T02:07:32+00:00",
           "title": "Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery - eu.sennheiser-hearing.com"
         }
       ],
@@ -1813,7 +1880,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-20T19:03:52+00:00",
-      "last_seen_utc": "2026-12-22T21:48:28+00:00",
+      "last_seen_utc": "2026-12-23T13:17:04+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
