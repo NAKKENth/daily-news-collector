@@ -1,16 +1,17 @@
 # games_handhelds preflight v0.4 | 2026-12-23 JST
-生成: 2026-12-23T19:13:12+00:00
-候補 110行 / 見出しグループ 103 / 同一見出し整理 7行。候補のみ。
+生成: 2026-12-23T21:01:49+00:00
+候補 115行 / 見出しグループ 108 / 同一見出し整理 7行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:partial, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-steam-racing-updates:ok cap, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:ok cap, games_handhelds-xbased-merged-pr:empty, games_handhelds-yostar-jp:empty
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
 
-## priority (23)
+## priority (24)
 ### racing_games
 C0045 Assetto Corsa 2026 British GT Championship Full Cars & Livery to GT3 and GT4 Test Race Gameplay ITA | overtake.gg | 12/23 07:27 discovery_index | 見出し検索
 C0025 Assetto Corsa BMW M4 GT3 Ceccato Racing Team CIGT 2025 Test First Look Autodromo Imola Gameplay ITA | overtake.gg | 12/23 07:27 discovery_index | 見出し検索
 C0046 Assetto Corsa BMW M4 GT3 Ceccato Racing Team CIGT 2026 Test First Look Autodromo Imola Gameplay ITA | overtake.gg | 12/23 07:28 discovery_index | 見出し検索
+C0110 Assetto Corsa Livery Editor 0.8 | overtake.gg | 12/23 20:02 discovery_index | 見出し検索
 C0017 iRacing Chase - chase camera 1.0 | overtake.gg | 12/23 02:25 discovery_index | 見出し検索
 C0008 iRacing-style HUD | overtake.gg | 12/23 02:30 discovery_index | 見出し検索
 C0037 New Lamborghini Temerario GT3 – Realistic SimHub Dashboard | iRacing 5.4 | overtake.gg | 12/23 08:53 discovery_index | 見出し検索
@@ -20,7 +21,7 @@ C0069 Merged PR #20252: VS: Fix emucore filters | RPCS3/rpcs3 | 12/23 20:31 gith
 C0012 xbased 1.4.6 | crazyriddler/xbased | 12/23 05:44 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.6
 C0028 xbased 1.4.7 | crazyriddler/xbased | 12/23 17:56 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.7
 ### handhelds
-C0110 ONEXPLAYER Custom Parts & Pricing Update | OneXPlayer | 日時不明 unknown | 2候補・直接URL 2本 | https://onexplayerstore.com/products/onexplayer-custom-parts-pricing-update | 別候補はaudit参照 | 調査束 v03:5ef7cd42d469
+C0115 ONEXPLAYER Custom Parts & Pricing Update | OneXPlayer | 日時不明 unknown | 2候補・直接URL 2本 | https://onexplayerstore.com/products/onexplayer-custom-parts-pricing-update | 別候補はaudit参照 | 調査束 v03:5ef7cd42d469
 C0026 MANGMI Pocket Max Update Adds Virtual Memory and Fixes Controller Issues | Retro Handhelds | 12/23 09:02 article_metadata | https://retrohandhelds.gg/mangmi-pocket-max-update-adds-virtual-memory-and-fixes-controller-issues
 C0068 Merged PR #3291: es: use enhance power saver mode by default | ROCKNIX/distribution | 12/23 07:32 github_event | https://github.com/ROCKNIX/distribution/pull/3291
 C0058 Merged PR #3506: rocknix-memory-manager: support the ES swap file menu | ROCKNIX/distribution | 12/23 12:30 github_event | https://github.com/ROCKNIX/distribution/pull/3506
@@ -53,7 +54,7 @@ C0062 Merged PR #3770: retroarch: set the drmMode resolution after the encoder i
 C0051 Merged PR #3784: steam: create missing sdk64, sdk32 symlinks | ROCKNIX/distribution | 12/23 10:46 github_event | https://github.com/ROCKNIX/distribution/pull/3784
 C0052 Merged PR #3789: puae2021-lr: switch back to the 2.6.1 branch | ROCKNIX/distribution | 12/23 15:26 github_event | https://github.com/ROCKNIX/distribution/pull/3789
 
-## discovery (67)
+## discovery (71)
 ### racing_games
 C0034 1936 Victor Harbor 0.9.5 | overtake.gg | 12/23 16:46 discovery_index | 見出し検索
 C0024 5ZIGEN C-WEST Honda Integra DC5 – Super Taikyu 1.0 | overtake.gg | 12/23 00:32 discovery_index | 見出し検索
@@ -64,6 +65,7 @@ C0029 Automobilista 2 Racing Club Ends Year in Style With The Boxing Day Bash | 
 C0036 AVUS for AC Evo 26.12.08 | overtake.gg | 12/23 18:19 discovery_index | 見出し検索
 C0035 Campolongo Racing - Galicia 4.1 | overtake.gg | 12/23 10:35 discovery_index | 見出し検索
 C0039 cape ring periphery camtool replay 1.0 | overtake.gg | 12/23 19:49 discovery_index | 見出し検索
+C0109 Career mode fully automated, no race setup needed: Zero to Apex 0.8.3 | overtake.gg | 12/23 02:01 discovery_index | 見出し検索
 C0015 CarX Rally's Physics: Surface Conditions, Water and Vehicle Damage | overtake.gg | 12/23 00:16 discovery_index | 見出し検索
 C0093 Cerita Daripada Kurator Ditampilkan | Steam | 12/23 04:29 discovery_index | 見出し検索
 C0096 Chained Wheels - Steam News Hub | Steam | 12/23 11:23 discovery_index | 見出し検索
@@ -81,6 +83,7 @@ C0102 F1 King Of The Hill 0.3.1 | overtake.gg | 12/23 22:42 discovery_index | �
 C0107 FP1 Skip 1.0.0 | overtake.gg | 12/23 07:48 discovery_index | 見出し検索
 C0095 FPV SkyDive : FPV Drone Simulator - February Contests on Japanese Garden | Steam | 12/23 09:18 discovery_index | 見出し検索
 C0033 Gabon International Circuit 1.0 | overtake.gg | 12/23 20:03 discovery_index | 見出し検索
+C0111 Ginetta GT5 Cup | overtake.gg | 12/23 23:46 discovery_index | 見出し検索
 C0094 IGN | Steam | 12/23 18:19 discovery_index | 見出し検索
 C0018 Las Vegas Infield Road Course 1.0 | overtake.gg | 12/23 06:52 discovery_index | 見出し検索
 C0038 Leonida Hot Skidz Go-Karting | GTA VI 0.9.0 | overtake.gg | 12/23 11:05 discovery_index | 見出し検索
@@ -88,6 +91,7 @@ C0009 Mercedes W17 | Abu Dhabi Aero & Sidepod Update HOT FIX | overtake.gg | 12/
 C0097 Mina the Hollower Review - Refined Throwback | Steam | 12/23 08:36 discovery_index | 見出し検索
 C0032 My Team Backgrounds & Emblems Editor (Swofty Launcher addon) 1.1.0 | overtake.gg | 12/23 10:07 discovery_index | 見出し検索
 C0088 New Discoveries Awaits on Legend Island | Steam | 12/23 03:00 discovery_index | 見出し検索
+C0112 Pedido | overtake.gg | 12/23 02:29 discovery_index | 見出し検索
 C0042 Porsche Motorsports F1 Team 1 | overtake.gg | 12/23 13:02 discovery_index | 見出し検索
 C0108 Qualifying time editor v 1.0.0 | overtake.gg | 12/23 20:38 discovery_index | 見出し検索
 C0104 Race Director/Spectator Mod - watch AI races like on TV (UE4SS) 1.0.1 | overtake.gg | 12/23 21:00 discovery_index | 見出し検索
@@ -101,6 +105,7 @@ C0021 Silverstone (2009) for Swofty Launcher 1.01 | overtake.gg | 12/23 05:26 di
 C0040 Softbody crashes 1.1 | overtake.gg | 12/23 17:55 discovery_index | 見出し検索
 C0047 Stage- ( 0.2 update) Plaine des Vosges France 10.4 km 0.2 | overtake.gg | 12/23 08:49 discovery_index | 見出し検索
 C0014 Stage- Plaine des Vosges France 10.4 km ( First Release ) 0.1 | overtake.gg | 12/23 01:17 discovery_index | 見出し検索
+C0113 The Temple of Speed | overtake.gg | 12/23 20:30 discovery_index | 見出し検索
 C0041 ThermalCam - Thermal Onboard Camera (UE4SS) 1.0 | overtake.gg | 12/23 17:36 discovery_index | 見出し検索
 C0022 Toca2 Remaster 0.5 | overtake.gg | 12/23 02:26 discovery_index | 見出し検索
 C0091 Trackmania² Lagoon | Steam | 12/23 02:08 discovery_index | 見出し検索

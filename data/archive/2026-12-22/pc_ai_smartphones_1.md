@@ -1,7 +1,7 @@
 # smartphones / 2026-12-22 / 候補 1–42
 
 - [Apple explains how to take care of your iPhone Duo](https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo) — 9to5Mac｜優先｜2026-12-22T14:45:50+00:00 UTC｜feed_published
-- [Google releases Antigravity app on Android and iPhone](https://9to5google.com/2026/12/21/google-antigravity-android-iphone) — 9to5Google｜優先｜2026-12-21T16:53:06+00:00 UTC｜feed_published
+- [Google releases Antigravity app on Android and iPhone](https://9to5google.com/2026/12/21/google-antigravity-android-iphone) — 9to5Google｜優先｜2026-12-21T16:52:53+00:00 UTC｜feed_published
 - [Here&#039;s when you can buy the Huawei Mate X8 with the teleconverter kit](https://www.gsmarena.com/heres_when_you_can_buy_the_huawei_mate_x8_teleconverter_kit-news-76008.php) — GSMArena｜優先｜2026-12-21T16:13:02+00:00 UTC｜article_metadata
 - [Leak says the iPhone 18 will ditch the sculpted rear glass design](https://www.gsmarena.com/leak_says_the_iphone_18_will_ditch_the_sculpted_rear_glass_design-news-76016.php) — GSMArena｜優先｜2026-12-22T09:50:02+00:00 UTC｜article_metadata
 - [One UI 9: Samsung-Update für Galaxy Watch 6 bringt Wear OS 7](https://www.computerbase.de/news/wearables/one-ui-9-samsung-update-fuer-galaxy-watch-6-bringt-wear-os-7.100949) — ComputerBase｜優先｜2026-12-22T09:18:00+00:00 UTC｜article_metadata

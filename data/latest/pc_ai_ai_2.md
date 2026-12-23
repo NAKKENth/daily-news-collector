@@ -13,6 +13,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -48,5 +49,4 @@
 - [I tested five of the latest MacBook Neo competitors — they’re surprisingly good](https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review) — The Verge｜要確認｜2026-12-23T13:30:00+00:00 UTC｜feed_published
 - [Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber) — TechCrunch｜要確認｜2026-12-23T14:24:32+00:00 UTC｜feed_published
 - [Jogo de 5 anos replicado no ChatGPT em 20 minutos leva autor a abandonar a indústria](https://tugatech.com.pt/t96258-jogo-de-5-anos-replicado-no-chatgpt-em-20-minutos-leva-autor-a-abandonar-a-industria) — VideoCardz｜要確認｜2026-12-22T17:44:08+00:00 UTC｜feed_published
-- [Live-action Legend of Zelda gets first trailer](https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer) — Ars Technica｜要確認｜2026-12-22T19:30:18+00:00 UTC｜feed_published
-- [Mistral launches $74.99 Vibe Max plan with 5x Pro usage](https://www.testingcatalog.com/mistral-launches-74-99-vibe-max-plan-with-5x-pro-usage) — TestingCatalog｜要確認｜2026-12-22T22:07:51+00:00 UTC｜feed_published
+- [Live-action Legend of Zelda gets first trailer](https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer) — Ars Technica｜要確認｜2026-12-22T19:30:18+00:00 UTC｜article_metadata

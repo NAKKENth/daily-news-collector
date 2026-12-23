@@ -1,6 +1,5 @@
 # pc / 2026-12-23 / 候補 51–100
 
-- [Crimson Desert Developer Pearl Abyss Has 3-4 Unannounced Games in the Works, Including a New Project in the So-Called ‘Desert Series MMO’](https://wccftech.com/crimson-desert-dev-pearl-abyss-3-4-unannounced-games-mmo) — Wccftech｜要確認｜2026-12-23T13:00:00+00:00 UTC｜feed_published
 - [Deezer ativa filtro que exclui música gerada por IA face a 90.000 faixas por dia](https://tugatech.com.pt/t96290-deezer-ativa-filtro-que-exclui-musica-gerada-por-ia-face-a-90-000-faixas-por-dia) — VideoCardz｜要確認｜2026-12-23T09:21:15+00:00 UTC｜feed_published
 - [Dell Pro Rugged 13 Extreme and Pro Rugged 14 Review: IP66 and IP53 Field Laptops With Up to 28 Hours of Battery](https://www.storagereview.com/review/dell-pro-rugged-13-extreme-pro-rugged-14-review) — StorageReview｜要確認｜2026-12-22T19:08:20+00:00 UTC｜feed_published
 - [DigiCert sofre ataque no carrinho de compras com skimmer que rouba cartões bancários](https://tugatech.com.pt/t96295-digicert-sofre-ataque-no-carrinho-de-compras-com-skimmer-que-rouba-cartoes-bancarios) — VideoCardz｜要確認｜2026-12-23T12:21:16+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years](https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years) — TechPowerUp｜要確認｜2026-12-23T09:57:02+00:00 UTC｜feed_published
 - [Samsung revela soundbar HW-Q1000J de 13.2.4 canais com dois subwoofers para a CES 2027](https://tugatech.com.pt/t96294-samsung-revela-soundbar-hw-q1000j-de-13-2-4-canais-com-dois-subwoofers-para-a-ces-2027) — VideoCardz｜要確認｜2026-12-23T11:53:08+00:00 UTC｜feed_published
 - [Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts](https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions) — Tom’s Hardware｜要確認｜2026-12-23T14:00:00+00:00 UTC｜feed_published
+- [Seagate「BarraCuda」8TB HDDが一時3万円割れ、データセンター向けのSeagate「Exos M」32TB HDDが店頭販売 \[12月後半のHDD価格\]](https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167022.html) — AKIBA PC Hotline｜要確認｜2026-12-22T23:05:00+00:00 UTC｜article_metadata

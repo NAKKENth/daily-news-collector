@@ -1,6 +1,5 @@
 # pc / 2026-12-23 / 候補 101–150
 
-- [Seagate「BarraCuda」8TB HDDが一時3万円割れ、データセンター向けのSeagate「Exos M」32TB HDDが店頭販売 \[12月後半のHDD価格\]](https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167022.html) — AKIBA PC Hotline｜要確認｜2026-12-22T23:05:00+00:00 UTC｜feed_published
 - [Seguradora Sompo Japan pode ter exposto até 27,57 milhões de registos em fuga de dados](https://tugatech.com.pt/t96273-seguradora-sompo-japan-pode-ter-exposto-ate-2757-milhoes-de-registos-em-fuga-de-dados) — VideoCardz｜要確認｜2026-12-22T22:38:20+00:00 UTC｜feed_published
 - [Sistema híbrido Horse F20 de 252 cv encaixa em carros elétricos e chega em 2028](https://tugatech.com.pt/t96259-sistema-hibrido-horse-f20-de-252-cv-encaixa-em-carros-eletricos-e-chega-em-2028) — VideoCardz｜要確認｜2026-12-22T17:43:09+00:00 UTC｜feed_published
 - [Sony Patent Proposes Predictive AI System and Magnets To Press Controller Buttons Before You](https://www.techpowerup.com/356048/sony-patent-proposes-predictive-ai-system-and-magnets-to-press-controller-buttons-before-you) — TechPowerUp｜要確認｜2026-12-22T20:51:57+00:00 UTC｜feed_published
@@ -31,10 +30,10 @@
 - [【本日みつけたお買い得品】伊藤園のむぎ茶24本がAmazonクリスマスSaleでオトク](https://pc.watch.impress.co.jp/docs/news/todays_sales/2167234.html) — PC Watch｜要確認｜2026-12-23T03:15:08+00:00 UTC｜feed_published
 - [【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア](https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html) — PC Watch｜要確認｜2026-12-22T16:30:13+00:00 UTC｜feed_published
 - [あなたが買ったPC、本当にメーカーから届いてますか？デルなら安心の理由 ～頭を悩ませるIT担当者にDell Proシリーズの高セキュリティと対策を解説\[Sponsored\]](https://pc.watch.impress.co.jp/docs/topic/special/2164485.html) — PC Watch｜要確認｜2026-12-22T21:30:00+00:00 UTC｜feed_published
-- [じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html) — AKIBA PC Hotline｜要確認｜2026-12-23T12:15:00+00:00 UTC｜feed_published
+- [じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html) — AKIBA PC Hotline｜要確認｜2026-12-23T12:15:00+00:00 UTC｜article_metadata
 - [フルHD/60Hz対応のHDMIワイヤレスアダプタが予約受付中、価格は9,990円から](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167106.html) — AKIBA PC Hotline｜要確認｜2026-12-23T01:05:00+00:00 UTC｜article_metadata
 - [ユニットコム、FFXIV「白銀のワンダラー」動作確認済みの推奨PC](https://pc.watch.impress.co.jp/docs/news/2167348.html) — PC Watch｜要確認｜2026-12-23T06:31:08+00:00 UTC｜feed_published
-- [内部が透けて見える最大85W PD給電対応の4ポートUSB Type-Cハブが登場](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167117.html) — AKIBA PC Hotline｜要確認｜2026-12-23T06:05:00+00:00 UTC｜feed_published
+- [内部が透けて見える最大85W PD給電対応の4ポートUSB Type-Cハブが登場](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167117.html) — AKIBA PC Hotline｜要確認｜2026-12-23T06:05:00+00:00 UTC｜article_metadata
 - [円形OLEDタッチ画面搭載の「M5Stack Stopwatch開発キット」が店頭入荷](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166640.html) — AKIBA PC Hotline｜要確認｜2026-12-23T01:30:00+00:00 UTC｜article_metadata
 - [又一台 RTX Spark 筆記型電腦，GIGABYTE AERO AION 預計在 CES 2027 登場](https://benchlife.info/rtx-spark-notebook-add-gigabyte-aero-aion) — BenchLife｜要確認｜2026-12-22T23:20:32+00:00 UTC｜feed_published
 - [寝ている間に記事ネタが届いていた！ 無料のAIエージェント「Muse」を2週間使ったら“ダチ”になった](https://pc.watch.impress.co.jp/docs/news/2167120.html) — PC Watch｜要確認｜2026-12-22T23:00:00+00:00 UTC｜feed_published
@@ -42,7 +41,7 @@
 - [急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略](https://pc.watch.impress.co.jp/docs/news/2167342.html) — PC Watch｜要確認｜2026-12-23T07:19:52+00:00 UTC｜feed_published
 - [抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？](https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html) — PC Watch｜要確認｜2026-12-22T21:03:00+00:00 UTC｜article_metadata
 - [本日最終！Audible 3か月分4500円が297円！さらに500円分のアマギフ付き](https://www.nichepcgamer.com/archives/post-134114.html) — NichePCGamer｜要確認｜2026-12-22T15:00:27+00:00 UTC｜feed_published
-- [楽天発のデバイス系ストア「Rakuten Gaming Selection」オープン記念イベントが開催、未発売デバイスも展示](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167112.html) — AKIBA PC Hotline｜要確認｜2026-12-23T00:05:00+00:00 UTC｜feed_published
+- [楽天発のデバイス系ストア「Rakuten Gaming Selection」オープン記念イベントが開催、未発売デバイスも展示](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167112.html) — AKIBA PC Hotline｜要確認｜2026-12-23T00:05:00+00:00 UTC｜article_metadata
 - [温度表示付きのUSB充電式はんだごてセットが2,990円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2166673.html) — AKIBA PC Hotline｜要確認｜2026-12-23T04:30:00+00:00 UTC｜article_metadata
 - [約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」](https://pc.watch.impress.co.jp/docs/news/2167138.html) — PC Watch｜要確認｜2026-12-23T02:00:00+00:00 UTC｜feed_published
 - [貴重な5インチBlu-rayドライブがTSUKUMOに入荷、アイオーデータ製で価格は43,780円](https://akiba-pc.watch.impress.co.jp/docs/news/news/2167096.html) — AKIBA PC Hotline｜要確認｜2026-12-23T03:05:00+00:00 UTC｜article_metadata
@@ -50,3 +49,4 @@
 - [456.71 - NVIDIA](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbEQwV3hDZm9ZdmVQWXNHaXVhUTN4TW53d0hTMHpMXzgxczVJZUhLZlNMamlvWkNuX0ZnaHJpMGIwRU1kMm5ibEhxS2JEOUZkblFJWkRkaV9Fdl9zUUxGZGVpWU0zYm1KZVBaMElJUHNzX0x3ZXlsM2hoU3ZFam85MXFJak11UQ?oc=5) — NVIDIA｜要確認｜2026-12-22T18:03:40+00:00 UTC｜discovery_index
 - [AIMs Overview - AMD Enterprise AI Documentation](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTUh5V3lCbUg3bHk5LWpXZUE4aUJoWERsRm85d3JSVThnNXVUZGlIUnRiQjZleDZhb2gzS1d1TUEzdFBOdVlEWU5ocXZ1V2J2VVU5NHdQOUQxcmpQdDJkWDc4Z3FndU5ldzZnZjdZV3pjNkpVWmdYSjhaMzc0WGwxajRRd3cwd2tTbHdPWURhVDhsQTlnZjdQd1oxdHU?oc=5) — AMD｜要確認｜2026-12-22T16:50:07+00:00 UTC｜discovery_index
 - [AMD Finance 26.01 release notes - ROCm Docs](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVB6c1pyVzN5QTBJTjg0ZmdSMGV6X1NXQ3RiUGNGLW1PLThId24xVmRfRGRkWlFmNVJEVWRNSEFpSUJXOUhLak5vQjRfWERmMzd6WW9vTkh5MnI0NElkcEJEb1JHczBuNGVfTW9YX1FPblFhWkFMbEZabmJ5dEdLMjhEZU1KMy1m?oc=5) — AMD｜要確認｜2026-12-23T00:13:36+00:00 UTC｜discovery_index
+- [AMD Ryzen Embedded V3000 CPU Series Technical Brief (73959e) - 73959e - AMD Technical Information Portal](https://news.google.com/rss/articles/CBMiggFBVV95cUxPUk83NHFKR1BYb0xzWmhRaUF5SlZFX1d0cm5JWEJ2NU1PWHkzYzJFaE5OUFRZN1Q3SEo2NzFGRjNYbjJiTlJwRzNHQ2ZVd3hfRkkteUx1RXpJSGxOVDRaYXZtd3BmOTh4X0d6d2d2aVFWa3RRT2tUV0FxODNORFdDWFdn?oc=5) — AMD｜要確認｜2026-12-22T17:56:00+00:00 UTC｜discovery_index

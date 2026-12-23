@@ -86,32 +86,6 @@
       "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
     },
     {
-      "id": "25f781dfbcbf6cee17987c7d",
-      "topic": "NASCAR",
-      "title": "William Byron Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "William Byron Archives NASCAR.com",
-      "published_utc": "2026-12-21T05:09:37+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T05:09:37+00:00",
-          "title": "William Byron Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "57e6f862b940a753b72dd715",
       "topic": "IndyCar",
       "title": "Road courses! Street courses! Ovals! Your guide to racing's different track types - RACER - Racing News",
@@ -9957,6 +9931,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T11:54:49+00:00",
           "title": "Geiger Chrysler Corvette (Generation) Bewertungen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "b17ca0c4ac72a5c5af1daf40",
+      "topic": "IndyCar",
+      "title": "From Race Industry Week: Legacy Motor Club’s Michael Guttilla - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTS13TXkyaFNHSFFSMVFYMUNTWnZzOFo4ckoydHJ6Z1JhSDdYcnN5RXRuZXVYS2tEU3ZlYlA1a2w5WEVZUjZheHZJUHFsXy1QbWMwY1ZPZmEtZTJVR2kyT1M2U2g1UWFWZTRITEVrMW80SUVicjVILVQyeDM5bWZ3bWZtc2JhOXJOWm9ab29UNkdBX01aM3NCVjJNdzlJb1JGYk5XYlJNS0dXMmd2UVlnTWkybw?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "From Race Industry Week: Legacy Motor Club’s Michael Guttilla RACER - Racing News",
+      "published_utc": "2026-12-21T13:22:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTS13TXkyaFNHSFFSMVFYMUNTWnZzOFo4ckoydHJ6Z1JhSDdYcnN5RXRuZXVYS2tEU3ZlYlA1a2w5WEVZUjZheHZJUHFsXy1QbWMwY1ZPZmEtZTJVR2kyT1M2U2g1UWFWZTRITEVrMW80SUVicjVILVQyeDM5bWZ3bWZtc2JhOXJOWm9ab29UNkdBX01aM3NCVjJNdzlJb1JGYk5XYlJNS0dXMmd2UVlnTWkybw?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T13:22:00+00:00",
+          "title": "From Race Industry Week: Legacy Motor Club’s Michael Guttilla - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "13d5644e6f7cb3a78491cb06",
+      "topic": "WRC",
+      "title": "Hernandez Jose Miguel - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YQWRaZ2tuQUYzUVdvRnJnemYyZlBsV0VRQnZzWVdNckJ5NTNCVGFBZEZocEJyRHFGa3lZclJqcVhjRHpaeUJjM0kzRU5qdFNRSjRQTnFBWVJ2YlAzQjA4M2VHcF9GM3RDaVRBU093?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Hernandez Jose Miguel eWRC-results.com",
+      "published_utc": "2026-12-21T05:44:42+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YQWRaZ2tuQUYzUVdvRnJnemYyZlBsV0VRQnZzWVdNckJ5NTNCVGFBZEZocEJyRHFGa3lZclJqcVhjRHpaeUJjM0kzRU5qdFNRSjRQTnFBWVJ2YlAzQjA4M2VHcF9GM3RDaVRBU093?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T05:44:42+00:00",
+          "title": "Hernandez Jose Miguel - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7191adaf7cfca5146f01637d",
+      "topic": "WRC",
+      "title": "Pfeiffer Klaus - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsNjVTalNyZDFaRjJfU2syTjZIc3NRcEF4QVBFOExiN2NmTjNIS0hqVlNIT0Q5aDBjbTAzdElJU1J1VTBsZkZOS2lNUmhrR0REWDR5WTdUWVhwcE5jTUxuNm0tYlU?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Pfeiffer Klaus eWRC-results.com",
+      "published_utc": "2026-12-21T14:29:25+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsNjVTalNyZDFaRjJfU2syTjZIc3NRcEF4QVBFOExiN2NmTjNIS0hqVlNIT0Q5aDBjbTAzdElJU1J1VTBsZkZOS2lNUmhrR0REWDR5WTdUWVhwcE5jTUxuNm0tYlU?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:29:25+00:00",
+          "title": "Pfeiffer Klaus - eWRC-results.com"
         }
       ]
     }

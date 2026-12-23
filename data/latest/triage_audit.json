@@ -81,6 +81,15 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "99a3c66f9e98e1a80edc71c0",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "News - PlanetF1",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxLUx1cS1XR2dpNGFMZ0cxQ0k3OUFhYmhScHNMM1JjV21zUHpSTUhPUXdRajZHWDlHcTMyVHJ4Qm9zS3pNeFNTMDV6cGs?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "4a80740bde332def87ef8f09",
     "group": "audio",
     "topic": "wired",
@@ -1060,5 +1069,77 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXprSFgwcnpkdGxPMTZNS0NhT0NOTDRxOGtvN3FLMWJjMnhTdUlhaTVQZWxuQXRFUUNzRUlsd251bDktWXpkU3FJeG51Nkt4RDlqdDlIcnVMcWpDMjBlUWhMd3doVm1sYi0zUUpNeFZ0TzZ6eW1GR0hPT1FlcGw4U19Wc3B1U1U5TVkzSlgtVUEtU19jb3Z1Mm9R?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "5e4bb10c09a28c0e37d06939",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Clearance Clothing, Deals, Apparel On Sale - Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS3M3eGxvMUVkSWlpLUtjRWRPbG5Lc1N2YWJQSFFZY2ZVZjdxeUp2dy1ZQlJja19VLVRCWWh4Q01ST192b0JCYnh5bjdaN0lMWEdhSzlLa2hyQ1lTLTZaSWRPUTBRMlVmWXpJd2RTQ293RkpDcno4cjUybnppZHRwdm5nTV9FeVFvdHM3cUpFUUZldjVWRThFTw?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "ab10b9017fc3dfb8d132dab4",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Clearance Carlos Sainz Clothing, Carlos Sainz Deals, Apparel On Sale - Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPa0E4U1AzTE9STEtJUFR6WEFlQWpjb0NBLUk1SzB6Y1JySF96WXd3VkFhOUZxMzlrS1ZoazdKYVlPXzRncUZDSVFnZ3lrM3NBWDdyTDFCaGdjd0lhaUE5eksyTXZvWXZYM1RzMXVIMHBwRFUzd0hYUVZTeEkwVXpJV3ZvTlU2LUMzMkJQLWJPT3I4SVFINlR6cGFlZ09zd203QzN4SkJDbnJ2dTJjLUM3QlItZFRoWmFIY09ob1lRWEY2bWc0a002bVowMHJXT21hdXVmb1kyN0hnWS1rNy05bFRmenhRQ0Z1djZBaW9tbHQ?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9f78a6286ecada69a955da7f",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Clearance Ferrari F1 Clothing, Scuderia Ferrari Deals, Apparel On Sale - Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRzVFN0QtdUxVaGRhQ3FBWkJROFVmZDBlOGRBSVRvX2p3R2ozblBrMDZEODZGaUlrNkRmUU5jWmpoMS0tLTlJaDR4a0xvNWlXajRwNlJWUDRsemhtLW5YV1VhdWFQRExDODYxbDdReHVxQ1ZUcjgtQmJZbzdDWDBjMHNLQ3QwVklmTFc4UWh1MVhma3d0ZHFQSTF1dkMtYi1pTy1tbUVHRjA0bmd0cHZNZE0yWG1CMzk4a1MtenRoRGNfMUFfbEZFclhaT2JCN0YtbGVIRDJHSjUwcmhkMTk3ZWdrenNWNTRDbHNIYTRERXZmNzdrOTRF?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "11a7df60e7e96bd0e5b4d8c3",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Clearance Haas F1 Racing Clothing, Haas F1 Deals, Apparel On Sale - Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY1dVX3lmT0VvNlZKeGtpRGlWUGFhZHBKV2hLM1M2cmJHME5WMUpRWXZpdW9FdmZTWnd6WDB2OVF0WXdzSlBRdXp6dTFiZ3c5YTBhTE5nbGc5T0JYQl9jUHFGeDZUVEU0VDBqZzNSejRZRUlUUlBIX3pTUGVuZXhQNjJkWGl3LXNVNjNpeEdWSmQyV2gxMGtFX05nSUVLeTNUVzMwZE83bzNneW5Lc2hKLWNkN0hEVExkOTNwSkJReTdYbmhUU0ZBUklVVVZXTWwtREt3?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "97f4dfbb3baa12b38fd6f825",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Clearance Formula 1 Kids Clothing, F1 Deals, Kids Apparel On Sale - Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUC1VMjdYbXhfZjM1U2VmRTBKanV5cEthSHFUUjNsLXpNbnROZTE5dDBwZVE3RUpHQWVmRVA1V2JQX0ZKZDkwS2NYR002RlM2aXF6YTk4cHVwRXY0eVZjcDJ6bHVkVUM4dGxxem9Ya21DQjdPMmJkcGpIZ0lUWjFrNUszbUt4d2JxU1hIOFZRYmhubXUzY0VmU0JmbWRwdWYxUXRxTFN3bUhOSzZL?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "211d5713b4cca613bc2e05d5",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: Penon Fan 4 - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB2R0tTbnJxRTdNeXZ2NkkyOFVGOTM0SGpleTJUc2ZFTTZKdzhOM0ZpbDh6d0NvMXJudzhsb2xtOE1xZlZHRDgxMGNUTXNtX0I0OVlPMnp5OXhHcGs0Y09PNGR1LS1xQQ?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "30f660b4d412e5205acd4da9",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQOV9LRjJfcURENVRhT3FBaGVpTGItLVNLbUpVSUo2cE5raEVpOTF4UndvRmxtZmMwaVVKbVYwOXRMX1FNcVVnOHE1d2xUMGZyVHA0anpkRjVtTGFBN0hMd0JzSHFvWTFBSVgxSDA4b0pJMHVxRXFkUHk0S3B5ZzA4REkzRXdxeGJvaENDbHBReENwR1lxanEwUVJadmFSNVZ5WjduTUx3aHMtRXpmUGNMajl0ZWpnbUZtbjk0ZlkyZXRoa3ZPQTNJOE9nN3BOZGV5UFZfUVZ3ZHpMSUlsekxYUXU3emZXckpxNFNJeE5jNEZEeG1MZ0VnTDQwdDN0STIxZUxCVlM2OWRzcnZFMnkwb1RNZjdzazBnRFdBUkdULTMwWnd2cDhjVGJ5a05VdUxGR2FSRjhuLW5xdm4zT1BienhPc1BfblczUjFzMHc5MnBuQjhxcVVjSDZXcVJZVlhNVUJNXw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "45847795d0ab86784389fe72",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPOWFnMWJlbXJMQjhaalFhSzJFRmJjSlh5bFJveVBqWWh2aDJIeXdvQ1dXZy1qdm1FcWx2ZlNfZWkwN0ZWVENuOUFNcl9KYWtQeG5vTTRuZ2w1UTZWM3hrVFhJMjFkUVltZlJRX3hSczlsRFg5Nmg2bEF5eEJvanA5dXdybTBzMk5ZSTBoYVRxSUppemd4eTVmTTlfdm43OVF1WVRPdnliNFBqa2ZTWDdGWnNxMDFzNkZ4bnlBVDJ0TG5EZjZnU2hqcVJkYkswVnc3S3Z0LVFIakJnMzFQQVctenBlcXB1U3MzelBWSXRaSHJ0YWY1Y1B5aW5tUW5FLUF6bmxPR0lvWi1DNTRoVHVlbjBnZ09tdmc0aDJRaDJQX0E1SEhUZW9wTC0zaFVLWllIX1pacURoeWdxclJ4RkJlWXM5TUxyQ0VLMnBlbEdpTGhlX3M2UDEzcFdSOU1NcE9ra2FocFRn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   }
 ]

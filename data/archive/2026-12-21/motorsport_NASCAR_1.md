@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-21 / 候補 1–9
+# NASCAR / 2026-12-21 / 候補 1–8
 
 - [NASCAR driver gives Verstappen tips for racing in the rain](https://www.gpblog.com/en/news/nascar-driver-gives-verstappen-tips-for-racing-in-the-rain) — GPblog｜優先｜2026-12-20T18:00:00+00:00 UTC｜article_metadata
 - [Dodge Archives - NASCAR.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE5XUjJBSUluby04VldsMndjVGNNSHFfWXNlR2JiWElOeVBGeGFFeXVTdzFMSWdjanJDRWxYQWh1MmFkNUI5Nld5ejlvcUQ0dHpnLXNweFQ1WFF6Q3ZfZVVLclQ4NHdRSkNYbWkyMkVwaw?oc=5) — NASCAR Official｜要確認｜2026-12-21T08:10:20+00:00 UTC｜discovery_index
@@ -8,4 +8,3 @@
 - [John Hunter Nemechek Archives - NASCAR.com](https://news.google.com/rss/articles/CBMifEFVX3lxTE54SjlJM1BvellkM0xTam1GcVVKbkZsLXkzT2lORzlhRjBTMDNpLWtYSVVEaUlpWlQycFZzR1NYaTVnZ01WT0h5WDJwc3M1MTNxbU5IY25uMjV5MG9LWWhhZ2gybms3QWNTTjZUek5rYjJYMjJmWXIwLUFXNGY?oc=5) — NASCAR Official｜要確認｜2026-12-21T00:22:45+00:00 UTC｜discovery_index
 - [Legacy Motor Club Archives - NASCAR.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LQS1pZVRNRko2WDBPRUJ1eV85bml1WFJPN20wcVhLb01pLUpkaVpkX2dfR19mZ0xtNGlCLVkweXktUXJyVG9MMGN5TUp0N0h4a2s1aXJXWWkwYXFfWUhqczRlSWxORTkxQ2RUUnJvb0s5VTA2WUd5bkpmRk1vUQ?oc=5) — NASCAR Official｜要確認｜2026-12-21T04:56:37+00:00 UTC｜discovery_index
 - [Teams Archives - NASCAR.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAybnV1T0VrYUgtYl81eFJtbzlXSjQ0OEgzbGptbzlUdGNpZENHLXZtc0hEMkcwcVNqVDNBN3VQZnNza2M1TG1VLVB1bjUxNHNnZTB0b1Jwcmc5SnUwclE?oc=5) — NASCAR Official｜要確認｜2026-12-21T02:06:19+00:00 UTC｜discovery_index
-- [William Byron Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5) — NASCAR Official｜要確認｜2026-12-21T05:09:37+00:00 UTC｜discovery_index

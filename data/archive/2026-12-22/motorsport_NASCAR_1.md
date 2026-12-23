@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-22 / 候補 1–11
+# NASCAR / 2026-12-22 / 候補 1–12
 
 - [Max Verstappen sai yllättävän opettajan – 20-vuotias NASCAR-tulokas neuvoi sadekelillä ajamisessa](https://www.rallit.fi/max-verstappen-sai-yllattavan-opettajan-20-vuotias-nascar-tulokas-neuvoi-sadekelilla-ajamisessa) — Rallit｜要確認｜2026-12-21T16:50:00+00:00 UTC｜article_metadata
 - [2027 season preview: Front Row Motorsports - NASCAR.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHhYZzdrbXFMMl9hSk9HVnFYT25tQzg5U1htRThPZnlRSjJqR2xfM1Y4T0xTRm5XVy1Ba0NiV0Y0UDJsQjR6VkZqMWFfTTVZSEphWXUzUWpkczlNbVZ2ZlJsSGZ5UUp4S2RYandxY3Q1RjhNRF9nRlcwNzhvRVZoOGM1bFRaRmlYbDJHMWFrTEs?oc=5) — NASCAR Official｜要確認｜2026-12-22T13:38:22+00:00 UTC｜discovery_index
@@ -11,3 +11,4 @@
 - [Noah Gragson Archives - NASCAR.com](https://news.google.com/rss/articles/CBMickFVX3lxTE81cnhPMWs0bFlmM2dibG1BS1FVN1RDSHdiRldvTDcwVWdUdkg5UlktYmhEVmd2R3Q5VFNYU2hLQ016T3pWZk1zV2U3dVY4bHNzQlFTYW1kazA2RnpMekkxbmMzVm5RbU9QemhSNFpFek5odw?oc=5) — NASCAR Official｜要確認｜2026-12-21T20:03:52+00:00 UTC｜discovery_index
 - [Our grades are in: the 2026 NASCAR Cup Series report cards - RACER - Racing News](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmJuSmktRk9hR1hRamZfUVZHYm1YN0JLdEQ5ckhlMHVpSkR4c0kyenBTRFVMMnp1ZjZSbk5yc3hqUEMxdU1mRElIQzIzSE8xZi0xVFV5dVpwLUFvUWhlTTVtVmw1Y3NhWmYwQjFDWlNnZjlKR2F0Mkw5QTRObXVreW1vbUFIUmMzS053b1J1NA?oc=5) — RACER｜要確認｜2026-12-21T20:48:00+00:00 UTC｜discovery_index
 - [Ross Chastain Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE5BM1RSQzd1Q0p1Z0Q1Xy12UFhmLXhDVjFXek82Z3lQbExKZkJBcHNfVlZoNFhGTGh3T0JSemxMcFFVZ1FFZTFDTEhzOS0zRGp6US0yb1puZ2cxSHRGVWszS1doUndNOUt4ZXA2ZGk5T04wUWs?oc=5) — NASCAR Official｜要確認｜2026-12-22T04:23:24+00:00 UTC｜discovery_index
+- [William Byron Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE1WMGtldzVwT05vNS1QbTh1ZUNaYVVON2NYWExBMU0yZXRyVnhXcjE4UE5nbjVac0J6eWkxYURVNVdIYnE3TW9pUnVHYk4za1FocDE5am0xX3pSU29XbGRTVXhrUm5TbzBYbW45VV9RTHRkbW8?oc=5) — NASCAR Official｜要確認｜2026-12-22T11:44:46+00:00 UTC｜discovery_index

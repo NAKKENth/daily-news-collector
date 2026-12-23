@@ -1,6 +1,9 @@
-# pc_hardware | 2026-12-23 JST | 2026-12-23T19:13:12+00:00 | 候補のみ
-## discovery (98)
+# pc_hardware | 2026-12-23 JST | 2026-12-23T21:01:49+00:00 | 候補のみ
+## discovery (99)
 ### pc_technology
+C0002 LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps | Microsoft | 12/23 23:45 discovery_index | 見出し検索・詳細JSON参照
+C0226 Look for the best Spotify song downloader app 2027 | Microsoft Community Hub | 12/23 00:09 discovery_index | 見出し検索・詳細JSON参照
+C0192 Manual Account Verification Request - Belarus (+375) | NVIDIA Developer Forums | 12/23 23:20 discovery_index | 見出し検索・詳細JSON参照
 C0214 MEDHA SERVO DRIVES PRIVATE LIMITED | Intel | 12/23 05:42 discovery_index | 見出し検索・詳細JSON参照
 C0223 media player cant find it to reload, have download .exe file from shop | Microsoft Community Hub | 12/23 06:58 discovery_index | 見出し検索・詳細JSON参照
 C0013 Micron to invest $25 billion in Marcy, New York | Micron | 12/23 05:11 discovery_index | 見出し検索・詳細JSON参照

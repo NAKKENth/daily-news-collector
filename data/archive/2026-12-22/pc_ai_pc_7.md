@@ -1,6 +1,5 @@
-# pc / 2026-12-22 / 候補 301–315
+# pc / 2026-12-22 / 候補 301–314
 
-- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZWno0dGxGN0k2d1VKWVhVdl8yN19MTmRuMnJmNU02NVEzVTR0cWRiTWdXZ1AyZDluSmJWUUlDb3hMcndXSTlCbnROa1pXbHlPQVFGUmpHT3VXRHRrbW5WSHNhZ3I1dVFSY3NEMVFOa3NsNmFRVnlYYUtIZWg?oc=5) — AMD｜要確認｜2026-12-22T08:25:05+00:00 UTC｜discovery_index
 - [Windows 11 Insider Experimental (26H1) Preview Build 28120.3816 - Microsoft Learn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEZWMG5OSkxzSHVKM1VBR3ExVmJUYUhmQWtjTnp3VDE3SlNCeDBmNWdVbTJwbzd4djluTFdzUFFWRDkzQWdfWklRanZOODBxWHEzSEZFanZBY0FSUXFXRXRTZnpyQzE1UlBrb0dxWVpHLTVCRkZOZFRpMHFMZ1A0S1JhYTl0cURmZy1vRk1nTlpKY1otb1BVYXZ3ZFE4aDBQM3BsQXFVWExuUVk?oc=5) — Microsoft Windows｜要確認｜2026-12-21T18:20:28+00:00 UTC｜discovery_index
 - [Windows Insider Horizon Theme, daylight - Free download and install on Windows - Microsoft Store](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMUI4Q3ZYVnVwdnc5VUdyV3N0SUZTbkdvVXFqQkxpM291RjJrLW14M21Qa2hRczVRQ3dVUUdVUkJza1BlUmdYMzdHbXN5RmZ4NGhNXzgyS2JqZw?oc=5) — Microsoft Windows｜要確認｜2026-12-21T20:32:40+00:00 UTC｜discovery_index
 - [Windows Insider Horizon Theme, daylight - Microsoft](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWhSTTJaQXV5V1BxalBFMUxnSWQwN1VwNzNWbVVmN1N1cy0xbU5IYWk1NDh0ajJUSm9TMkpfZ21Gd0xjV283Z0FSdVMzOFlrcl9KVjB1VHJMSzFYY3A3TGk4WWpFSDBiLWdiaW9NUFNIRE9GbUxTd0kyOU5zNWZIeWV6a3czdnhGMFVkdFBR?oc=5) — Microsoft Windows｜要確認｜2026-12-21T22:03:33+00:00 UTC｜discovery_index｜同一話題候補 847a8bc9ec8d

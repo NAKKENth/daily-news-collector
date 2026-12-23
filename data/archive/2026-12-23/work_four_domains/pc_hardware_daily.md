@@ -1,10 +1,10 @@
 # pc_hardware | 2026-12-23 JST | v0.6.0 事前整理済み候補
 対象 2026-12-23 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-23T19:13:12+00:00 / 元候補 245件 / 確認単位 235件 / 監査退避 6件
+生成 2026-12-23T21:01:49+00:00 / 元候補 245件 / 確認単位 235件 / 監査退避 6件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-amd:ok:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-gamers-nexus:empty, pc_ai-jedec:empty/search=empty, pc_ai-microsoft-windows:ok:cap/search=ok, pc_ai-nvidia:ok:cap/search=ok, pc_ai-sk-hynix:empty/search=empty, pc_ai-trendforce:partial/search=ok
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-trendforce:partial/search=ok, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (40)
 ### processors
@@ -54,7 +54,7 @@ C0168 Fable – Everything We Know About the Open-World Reboot RPG Where You Can
 C0070 SteamOS 3.10 Update Enables NVIDIA Support with "No Hacky Workarounds" | TechPowerUp | RSS07:12 | https://www.techpowerup.com/356051/steamos-3-10-update-enables-nvidia-support-with-no-hacky-workarounds
 C0140 円形OLEDタッチ画面搭載の「M5Stack Stopwatch開発キット」が店頭入荷 | AKIBA PC Hotline | 記事10:30 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166640.html
 
-## direct (101)
+## direct (100)
 ### processors
 C0159 AMD & Panmnesia Team Up To Shatter the AI Memory Wall With Multi-Rack CXL 3.2 Pooling That Links EPYC CPUs Across Different Server Racks | Wccftech | RSS20:52 | https://wccftech.com/amd-panmnesia-cxl-3-2-multi-rack-memory-pooling
 C0039 AMD EPYC 9006 SP8 Enters Production With a 50% Performance-per-Dollar Claim That Rests Mostly on Eight Fewer DIMMs | StorageReview | RSS02:40 | https://www.storagereview.com/news/amd-epyc-9006-sp8-production-50-percent-performance-per-server-dollar
@@ -80,7 +80,7 @@ C0121 (PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes i
 C0031 (PR) JSAUX GAMING to Showcase VOIDJOY Modular Controller and Steam Machine Chargeplate at CES 2027 | TechPowerUp | RSS00:16 | https://www.techpowerup.com/356042/jsaux-gaming-to-showcase-voidjoy-modular-controller-and-steam-machine-chargeplate-at-ces-2027
 C0120 5 Jahre sind nicht genug: Speicherhersteller schließen Langzeitverträge über 7 Jahre ab | ComputerBase | RSS22:35 | https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967
 C0076 Adolescente suspeito de usar agentes de IA para criar mercado de 600.000 € na dark web | VideoCardz | RSS07:49 | https://tugatech.com.pt/t96274-adolescente-suspeito-de-usar-agentes-de-ia-para-criar-mercado-de-600-000-eur-na-dark-web
-C0136 ASUS ROGのパーツで構成された自作PのCデモ機がパソコン工房で展示中 | AKIBA PC Hotline | RSS14:05 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167111.html
+C0136 ASUS ROGのパーツで構成された自作PのCデモ機がパソコン工房で展示中 | AKIBA PC Hotline | 記事14:05 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167111.html
 C0080 Ataque na Vercel usa 9.100 skills maliciosas de IA para instalar malware no Windows | VideoCardz | RSS07:10 | https://tugatech.com.pt/t96270-ataque-na-vercel-usa-9-100-skills-maliciosas-de-ia-para-instalar-malware-no-windows
 C0033 Ataques.pt reúne ciberataques confirmados em Portugal | VideoCardz | RSS03:04 | https://tugatech.com.pt/t96261-ataques-pt-reune-ciberataques-confirmados-em-portugal
 C0020 AV1-Nachfolger: Kostenloser AV2-Encoder SVT-AV2 verfügbar | ComputerBase | RSS00:15 | https://www.computerbase.de/news/audio-video-foto/svt-av2-erster-quelloffener-av2-encoder-verfuegbar.100955
@@ -90,7 +90,6 @@ C0124 China-aligned hacking group reportedly deploys agentic AI attacks against 
 C0078 Ciberataque à CGD: Governo adia pagamentos ao fisco até 24 de dezembro sem coimas | VideoCardz | RSS07:29 | https://tugatech.com.pt/t96272-ciberataque-a-cgd-governo-adia-pagamentos-ao-fisco-ate-24-de-dezembro-sem-coimas
 C0132 Ciberataques a bancos duplicam para 90 em 2026 e BCE recomenda dinheiro físico em casa | VideoCardz | RSS22:46 | https://tugatech.com.pt/t96296-ciberataques-a-bancos-duplicam-para-90-em-2026-e-bce-recomenda-dinheiro-fisico-em-casa
 C0019 Comeback für 2000er-Gehäuse: Thermaltake remastered Gaming-Tower Xaser II | ComputerBase | RSS01:24 | https://www.computerbase.de/news/gehaeuse/comeback-fuer-2000er-gehaeuse-thermaltake-remastered-gaming-tower-xaser-ii.100947
-C0016 Compare Up to Six AI Answers Side by Side for a One-Time $39.99 | TechPowerUp | RSS23:46 | https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99
 C0158 Crimson Desert Developer Pearl Abyss Has 3-4 Unannounced Games in the Works, Including a New Project in the So-Called ‘Desert Series MMO’ | Wccftech | RSS22:00 | https://wccftech.com/crimson-desert-dev-pearl-abyss-3-4-unannounced-games-mmo
 C0108 Deezer ativa filtro que exclui música gerada por IA face a 90.000 faixas por dia | VideoCardz | RSS18:21 | https://tugatech.com.pt/t96290-deezer-ativa-filtro-que-exclui-musica-gerada-por-ia-face-a-90-000-faixas-por-dia
 C0038 Dell Pro Rugged 13 Extreme and Pro Rugged 14 Review: IP66 and IP53 Field Laptops With Up to 28 Hours of Battery | StorageReview | RSS04:08 | https://www.storagereview.com/review/dell-pro-rugged-13-extreme-pro-rugged-14-review
@@ -125,7 +124,7 @@ C0129 Redis confirma acessos não autorizados com credenciais roubadas em dezemb
 C0104 Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' | Tom’s Hardware | RSS20:30 | https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic
 C0099 Samsung and SK hynix Extend Maximum Memory Contract Terms to Seven Years | TechPowerUp | RSS18:57 | https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years
 C0105 Samsung revela soundbar HW-Q1000J de 13.2.4 canais com dois subwoofers para a CES 2027 | VideoCardz | RSS20:53 | https://tugatech.com.pt/t96294-samsung-revela-soundbar-hw-q1000j-de-13-2-4-canais-com-dois-subwoofers-para-a-ces-2027
-C0143 Seagate「BarraCuda」8TB HDDが一時3万円割れ、データセンター向けのSeagate「Exos M」32TB HDDが店頭販売 [12月後半のHDD価格] | AKIBA PC Hotline | RSS08:05 | https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167022.html
+C0143 Seagate「BarraCuda」8TB HDDが一時3万円割れ、データセンター向けのSeagate「Exos M」32TB HDDが店頭販売 [12月後半のHDD価格] | AKIBA PC Hotline | 記事08:05 | https://akiba-pc.watch.impress.co.jp/docs/price/monthly_repo/2167022.html
 C0077 Seguradora Sompo Japan pode ter exposto até 27,57 milhões de registos em fuga de dados | VideoCardz | RSS07:38 | https://tugatech.com.pt/t96273-seguradora-sompo-japan-pode-ter-exposto-ate-2757-milhoes-de-registos-em-fuga-de-dados
 C0035 Sistema híbrido Horse F20 de 252 cv encaixa em carros elétricos e chega em 2028 | VideoCardz | RSS02:43 | https://tugatech.com.pt/t96259-sistema-hibrido-horse-f20-de-252-cv-encaixa-em-carros-eletricos-e-chega-em-2028
 C0053 Sony Patent Proposes Predictive AI System and Magnets To Press Controller Buttons Before You | TechPowerUp | RSS05:51 | https://www.techpowerup.com/356048/sony-patent-proposes-predictive-ai-system-and-magnets-to-press-controller-buttons-before-you
@@ -149,26 +148,27 @@ C0037 『ダンジョンクロウラー幸運ウサギと魔法の爪』が無�
 C0060 【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ | PC Watch | RSS06:11 | https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html
 C0059 【PC短評】5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」 | PC Watch | RSS06:14 | https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html
 C0057 あなたが買ったPC、本当にメーカーから届いてますか？デルなら安心の理由 ～頭を悩ませるIT担当者にDell Proシリーズの高セキュリティと対策を解説[Sponsored] | PC Watch | RSS06:30 | https://pc.watch.impress.co.jp/docs/topic/special/2164485.html
-C0134 じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで | AKIBA PC Hotline | RSS21:15 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html
+C0134 じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで | AKIBA PC Hotline | 記事21:15 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html
 C0141 フルHD/60Hz対応のHDMIワイヤレスアダプタが予約受付中、価格は9,990円から | AKIBA PC Hotline | 記事10:05 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167106.html
 C0084 ユニットコム、FFXIV「白銀のワンダラー」動作確認済みの推奨PC | PC Watch | RSS15:31 | https://pc.watch.impress.co.jp/docs/news/2167348.html
-C0135 内部が透けて見える最大85W PD給電対応の4ポートUSB Type-Cハブが登場 | AKIBA PC Hotline | RSS15:05 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167117.html
+C0135 内部が透けて見える最大85W PD給電対応の4ポートUSB Type-Cハブが登場 | AKIBA PC Hotline | 記事15:05 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167117.html
 C0146 又一台 RTX Spark 筆記型電腦，GIGABYTE AERO AION 預計在 CES 2027 登場 | BenchLife | RSS08:20 | https://benchlife.info/rtx-spark-notebook-add-gigabyte-aero-aion
 C0072 寝ている間に記事ネタが届いていた！ 無料のAIエージェント「Muse」を2週間使ったら“ダチ”になった | PC Watch | RSS08:00 | https://pc.watch.impress.co.jp/docs/news/2167120.html
 C0145 從超頻記憶體到 PC 散熱，Origin Code 發表鋁合金扇框高靜壓風扇 Vector 120 | BenchLife | RSS17:15 | https://benchlife.info/from-overclocked-memory-to-pc-cooling-origin-code-unveils-the-vector-120-a-high-static-pressure-fan-featuring-an-aluminum-frame
 C0083 急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略 | PC Watch | RSS16:19 | https://pc.watch.impress.co.jp/docs/news/2167342.html
 C0061 抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？ | PC Watch | 記事06:03 | https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html
 C0004 本日最終！Audible 3か月分4500円が297円！さらに500円分のアマギフ付き | NichePCGamer | RSS00:00 | https://www.nichepcgamer.com/archives/post-134114.html
-C0142 楽天発のデバイス系ストア「Rakuten Gaming Selection」オープン記念イベントが開催、未発売デバイスも展示 | AKIBA PC Hotline | RSS09:05 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167112.html
+C0142 楽天発のデバイス系ストア「Rakuten Gaming Selection」オープン記念イベントが開催、未発売デバイスも展示 | AKIBA PC Hotline | 記事09:05 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167112.html
 C0137 温度表示付きのUSB充電式はんだごてセットが2,990円 | AKIBA PC Hotline | 記事13:30 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166673.html
 C0088 約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」 | PC Watch | RSS11:00 | https://pc.watch.impress.co.jp/docs/news/2167138.html
 C0138 貴重な5インチBlu-rayドライブがTSUKUMOに入荷、アイオーデータ製で価格は43,780円 | AKIBA PC Hotline | 記事12:05 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167096.html
 
-## discovery (94)
+## discovery (95)
 ### processors
 C0118 [News] NVIDIA Jensen Huang Sees Huge Recurring Revenue Potential in GPU Rentals, but Utilization Risks Remain | TrendForce | 索16:33
 C0184 GPU Memory Service | NVIDIA Docs | 索07:12
 ### ai_hardware
+C0016 EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters | Reuters | 索12:08
 C0245 iBasso DX300 with AMP11MKII + TPU & leather case | Head-Fi.org | 索22:36
 C0044 TLX on AMD Instinct MI350 GPUs: Production-Driven Compiler and Kernels | AMD | 索03:06
 C0093 Trump says, 'We'll see' when asked if he will sign AI chips export control bill | Reuters | 索19:10
