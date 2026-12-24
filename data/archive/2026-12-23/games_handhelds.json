@@ -46,6 +46,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e34148781f2d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUjhVNl9zRFhiemk1MDJ3ekVYZVpSSERFWktFLUZJdHdXQXB5Q0NaU3dGT0pqUy1TMk9ta1lZbEI4bDJhMGY2d3FySG5SMHNnYzBuMnBCTHdRdw?oc=5",
@@ -211,32 +212,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T16:39:53+00:00",
           "title": "放置大陸 - Patch 0.7.7.1 - Steam"
-        }
-      ]
-    },
-    {
-      "id": "b276911e76ac3443417fa825",
-      "topic": "racing_games",
-      "title": "Screen Rant - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Screen Rant Steam",
-      "published_utc": "2026-12-22T18:24:15+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T18:24:15+00:00",
-          "title": "Screen Rant - Steam"
         }
       ]
     },
@@ -2432,6 +2407,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "10fd621778c8",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYU8xOUpVa2oyamJ2WW16S3liUmNsYmVCWWk1dzF0VjhsNFVpQjFqdjU5YmNucmNfdTNXQXowaUZpMktMdTR5RWlJNzZFcFBXRUtYM1lINmpYd1pEOFc5ckY0LWZfa0JzTkdxZ0pCbElpM010bWF4MjcwRmRmdDhsZV9fMlA5eU0xczF5VzNxTUppQkJzTzZ4eUczcUVkeTBY?oc=5",
@@ -3272,6 +3248,216 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T14:04:37+00:00",
           "title": "Leaf it Alone - Steam"
+        }
+      ]
+    },
+    {
+      "id": "290c63fb258b6163b674f357",
+      "topic": "racing_games",
+      "title": "Öne Çıkan Küratörlerden Hikâyeler - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16TW16XzhERklLd1czeHZNMEpBTDJpQm4zVi1NUGIwcUt4VFE0OEI0RnZRNDQtc1JqX01Oa2hBZnBUTnBqTFVVNU9zWFpZQTIyWjctbnVXMW9PNERTY0NKdnkwQjQxZ0Y1NXY1UU5neTNlR2wtbnViTg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Öne Çıkan Küratörlerden Hikâyeler Steam",
+      "published_utc": "2026-12-23T14:13:22+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16TW16XzhERklLd1czeHZNMEpBTDJpQm4zVi1NUGIwcUt4VFE0OEI0RnZRNDQtc1JqX01Oa2hBZnBUTnBqTFVVNU9zWFpZQTIyWjctbnVXMW9PNERTY0NKdnkwQjQxZ0Y1NXY1UU5neTNlR2wtbnViTg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:13:22+00:00",
+          "title": "Öne Çıkan Küratörlerden Hikâyeler - Steam"
+        }
+      ]
+    },
+    {
+      "id": "611313be16cf941eda82343c",
+      "topic": "racing_games",
+      "title": "Истории от отличени куратори - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGt2R1B5OFNsRGJlZW5NZVpxdEJSUzFfV1Ezck5XSDdzci1ZMEVMcnRVZGJQbjBhRnJxN2xxWTFiaDZ0dUZfU1k5VF9LYTJYOVgybnBGdDU1WkppRU5wX29tY0tmNHVIUUp1TjlPMzJXdXlBa1VBbzJWN0hCVTVYaTBZNVN5a2xMbHhxR3VtT09MMm9BYThqSTQ5blZYSzZZNF9qS0RncDdseWM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Истории от отличени куратори Steam",
+      "published_utc": "2026-12-23T13:06:40+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGt2R1B5OFNsRGJlZW5NZVpxdEJSUzFfV1Ezck5XSDdzci1ZMEVMcnRVZGJQbjBhRnJxN2xxWTFiaDZ0dUZfU1k5VF9LYTJYOVgybnBGdDU1WkppRU5wX29tY0tmNHVIUUp1TjlPMzJXdXlBa1VBbzJWN0hCVTVYaTBZNVN5a2xMbHhxR3VtT09MMm9BYThqSTQ5blZYSzZZNF9qS0RncDdseWM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T13:06:40+00:00",
+          "title": "Истории от отличени куратори - Steam"
+        }
+      ]
+    },
+    {
+      "id": "94ccdbb38474548b7a10c4d6",
+      "topic": "racing_games",
+      "title": "Noticias destacadas - Centro de noticias de Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SY3NGcE42X2lFaTJWdGw2YXo0QmMyT1Z0QWlXaUxaLWZWU2p3eVBnTXNHdWJGeDBTVTlvb0l3cWgwRnRqaDVLaGdwSFhlVmZrX1lIWDdwejQ1RWF1OHM1TGo5UTN5U0h4NUJZNkVmdTJZbUl3XzE0?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Noticias destacadas - Centro de noticias de Steam Steam",
+      "published_utc": "2026-12-23T14:11:29+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SY3NGcE42X2lFaTJWdGw2YXo0QmMyT1Z0QWlXaUxaLWZWU2p3eVBnTXNHdWJGeDBTVTlvb0l3cWgwRnRqaDVLaGdwSFhlVmZrX1lIWDdwejQ1RWF1OHM1TGo5UTN5U0h4NUJZNkVmdTJZbUl3XzE0?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:11:29+00:00",
+          "title": "Noticias destacadas - Centro de noticias de Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "98a36da00c6dbd013350e63b",
+      "topic": "racing_games",
+      "title": "Zaloguj się, by uzyskać spersonalizowane aktualności - Steam",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORXVUWTViVWdDSHl5MDVIOUVmc1dOT1o3VDlwREZ0TzBBRmdXQ2h3X3gzS2VRRzRIcVU2YWp2MjV5MllpRk1nWXp4MVRoYmdMRjJLczlpQnBPYWc5UjgwZkFYREVfMHhJX1NwZGFxQVVRb2dFUmNDS0UtdHFUX2JVZkZLZmlUVjZIalhBeFNVLXRpMnJkSG52VlBjSHo3WGNQdHY5Ui1BbzUyV2lLM2NJ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Zaloguj się, by uzyskać spersonalizowane aktualności Steam",
+      "published_utc": "2026-12-23T11:50:31+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORXVUWTViVWdDSHl5MDVIOUVmc1dOT1o3VDlwREZ0TzBBRmdXQ2h3X3gzS2VRRzRIcVU2YWp2MjV5MllpRk1nWXp4MVRoYmdMRjJLczlpQnBPYWc5UjgwZkFYREVfMHhJX1NwZGFxQVVRb2dFUmNDS0UtdHFUX2JVZkZLZmlUVjZIalhBeFNVLXRpMnJkSG52VlBjSHo3WGNQdHY5Ui1BbzUyV2lLM2NJ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T11:50:31+00:00",
+          "title": "Zaloguj się, by uzyskać spersonalizowane aktualności - Steam"
+        }
+      ]
+    },
+    {
+      "id": "684dd843e33769735db1e6e2",
+      "topic": "racing_games",
+      "title": "Избранные новости — Новостной центр Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWhOMGNDMTh4Smw5bHp5cGktQzVMY05BbGVxdFB4dWR0dEc1NUVyd3hKOXc0ZXluN2hSQ3NOWi16aDc0MnBDREZkaXV1ZVhkOFBRT3FHdldub1I0c0N1Y0xMMTk2NmszSEFIdHN2WDFJX3VKTml3SEw2aFk0ZC1xdjNuZ0JtbThScjZXQ3FVZWV5OXhUeEtRclhtbVVES1ZKMWY0?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Избранные новости — Новостной центр Steam Steam",
+      "published_utc": "2026-12-22T16:12:08+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e34148781f2d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWhOMGNDMTh4Smw5bHp5cGktQzVMY05BbGVxdFB4dWR0dEc1NUVyd3hKOXc0ZXluN2hSQ3NOWi16aDc0MnBDREZkaXV1ZVhkOFBRT3FHdldub1I0c0N1Y0xMMTk2NmszSEFIdHN2WDFJX3VKTml3SEw2aFk0ZC1xdjNuZ0JtbThScjZXQ3FVZWV5OXhUeEtRclhtbVVES1ZKMWY0?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T16:12:08+00:00",
+          "title": "Избранные новости — Новостной центр Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c9ad3ffe856195a85370c922",
+      "topic": "racing_games",
+      "title": "Cerita Daripada Kurator Ditampilkan - Steam",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVljVTBxQTlZZnJZY2dhMWxoSTFuY0pFd1JmQjVrTl9MYnZ0Y1FUWXp0RHZvNFpJQ1NubXkwVU1FWmUwTUVkMGNvSVVacm5odFNGblpJRzQzV0lLVTFVMGVIdTBOTFdRVk9adjg1VUVaa2NuRkpYS3g3UkRDby1xdjltbnc1TFViLW95SUFZbEZ5UVN5SklpWFdfaFNPZjl3UURwY3NMaDdwUE5xZUtpeA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Cerita Daripada Kurator Ditampilkan Steam",
+      "published_utc": "2026-12-22T16:11:28+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "10fd621778c8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVljVTBxQTlZZnJZY2dhMWxoSTFuY0pFd1JmQjVrTl9MYnZ0Y1FUWXp0RHZvNFpJQ1NubXkwVU1FWmUwTUVkMGNvSVVacm5odFNGblpJRzQzV0lLVTFVMGVIdTBOTFdRVk9adjg1VUVaa2NuRkpYS3g3UkRDby1xdjltbnc1TFViLW95SUFZbEZ5UVN5SklpWFdfaFNPZjl3UURwY3NMaDdwUE5xZUtpeA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T16:11:28+00:00",
+          "title": "Cerita Daripada Kurator Ditampilkan - Steam"
+        }
+      ]
+    },
+    {
+      "id": "73cdef2b1cd02c13dd3553a9",
+      "topic": "racing_games",
+      "title": "[Aviso] Entrega de títulos de Caza de Ludra - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TMVZJMmFUaUpyUEJZWkJGejhuRlY5TTM5emhtVXY0R3d4LTk2ZXo2cWlOZzFHckdDX0Vhei11Yl90OXFqUk82aUtRajlOVGNlQ3MtZEFCLXBxTWJJREpiQXhpQ3ZSSDhkMGRKbU1tNFd0S1JWVkozSGR3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "[Aviso] Entrega de títulos de Caza de Ludra Steam",
+      "published_utc": "2026-12-23T14:18:41+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TMVZJMmFUaUpyUEJZWkJGejhuRlY5TTM5emhtVXY0R3d4LTk2ZXo2cWlOZzFHckdDX0Vhei11Yl90OXFqUk82aUtRajlOVGNlQ3MtZEFCLXBxTWJJREpiQXhpQ3ZSSDhkMGRKbU1tNFd0S1JWVkozSGR3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:18:41+00:00",
+          "title": "[Aviso] Entrega de títulos de Caza de Ludra - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bb61d7a3e999a3846854b0bd",
+      "topic": "racing_games",
+      "title": "Twoje aktualności - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JVnFkdUZKMnFTMzBoRktfZDY3eF9aaHFfM2tlSG41T3Y1blJsMUtVdU5rMGZ1QjhoZDY0TGhMUFBaRTFhV243UWdqeVlyWmFiQnNDN3RkcXRRYXNXQllTeFFqUDdRTTg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Twoje aktualności Steam",
+      "published_utc": "2026-12-22T20:30:07+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JVnFkdUZKMnFTMzBoRktfZDY3eF9aaHFfM2tlSG41T3Y1blJsMUtVdU5rMGZ1QjhoZDY0TGhMUFBaRTFhV243UWdqeVlyWmFiQnNDN3RkcXRRYXNXQllTeFFqUDdRTTg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T20:30:07+00:00",
+          "title": "Twoje aktualności - Steam"
         }
       ]
     }

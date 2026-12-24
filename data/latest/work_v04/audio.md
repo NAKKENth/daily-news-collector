@@ -1,10 +1,10 @@
 # audio preflight v0.4 | 2026-12-24 JST
-生成: 2026-12-24T19:06:32+00:00
+生成: 2026-12-24T21:00:33+00:00
 候補 67行 / 見出しグループ 66 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonics:deferred, audio-hifigo:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-macrumors:empty, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:empty
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-macrumors:empty, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (10)
 ### wired
@@ -48,9 +48,9 @@ C0052 第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 
 C0051 胆韵暖声，触动心弦 | SM3.3 R2R电子管流媒体数播一体... 当数字音频的细腻解析遇上电子管自然温润的模拟韵味，声音表达便有了更多可能。山灵全新旗舰级 R2R 电子管... | Shanling | 日時不明 unknown | https://shanling.com/article/4630
 C0054 铜韵旗舰 润Fi新境 | M8T铜版电子管便携HiFi播放器正... 历经近两年的市场沉淀，山灵旗舰播放器M8T凭借成熟的硬件架构、独特的电子管韵味与全面的使用体验，收获了... | Shanling | 日時不明 unknown | https://shanling.com/article/4627
 ### tws
+C0005 (PR) Dark Project Announces the Eteron Wireless Gaming Headset | TechPowerUp | 12/24 00:50 feed_published | https://www.techpowerup.com/356074/dark-project-announces-the-eteron-wireless-gaming-headset
 C0004 AirPods With Cameras Could Be Apple's 'Flagship AI Device' | MacRumors | 12/24 01:00 article_metadata | https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device
-C0005 Dark Project Announces the Eteron Wireless Gaming Headset | TechPowerUp | 12/24 00:50 feed_published | https://www.techpowerup.com/356074/dark-project-announces-the-eteron-wireless-gaming-headset
-C0011 GL.iNet Flint 4 (GL-BE14000) Review | RTINGS Headphones | 12/24 04:24 feed_published | https://www.rtings.com/router/reviews/gl-inet/flint-4-gl-be14000
+C0011 GL.iNet Flint 4 (GL-BE14000) Router Review | RTINGS Headphones | 12/24 04:24 feed_published | https://www.rtings.com/router/reviews/gl-inet/flint-4-gl-be14000
 
 ## discovery (30)
 ### wired

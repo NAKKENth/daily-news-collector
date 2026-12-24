@@ -3196,6 +3196,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "256b85222fcf",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uaWJvN0lxd2lGRTM2dUh4V1dIbWtCc3RVR3VRa2FVYUJnYXZTVWNMTUl1R2lMdHc4dHNINmtpMGtLZWZJajJCbllQcVFUVExUNzhPVlIxd2VoaFFvQXNXNVlaTVY4VnZITmpFQTk1SGl0ZEhhSmFuRXdMcml3Zw?oc=5",
@@ -3518,6 +3519,215 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T10:48:43+00:00",
           "title": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update - Steam"
+        }
+      ]
+    },
+    {
+      "id": "46e8e1804f2dad142af5ab8d",
+      "topic": "racing_games",
+      "title": "American Truck Simulator - Road Trip: Upcoming Future - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wNjZPR3BnU3lEY0ZCSVZpeW5RWl9NdVNlRl9uM0dLWWZRYjViMkJwb0FGWVE1Rlp4VGRFTnhaQ2R5SE9rVks3NERndWhnX0RZanpNMG5mQ2FGZGtwZm5RNGRxamxhVWU2ZjRsYzdMa2tCVm82SFZrWnJn?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "American Truck Simulator - Road Trip: Upcoming Future Steam",
+      "published_utc": "2026-12-21T16:00:16+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "256b85222fcf",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wNjZPR3BnU3lEY0ZCSVZpeW5RWl9NdVNlRl9uM0dLWWZRYjViMkJwb0FGWVE1Rlp4VGRFTnhaQ2R5SE9rVks3NERndWhnX0RZanpNMG5mQ2FGZGtwZm5RNGRxamxhVWU2ZjRsYzdMa2tCVm82SFZrWnJn?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T16:00:16+00:00",
+          "title": "American Truck Simulator - Road Trip: Upcoming Future - Steam"
+        }
+      ]
+    },
+    {
+      "id": "86feb61980666dd08ea78c8b",
+      "topic": "racing_games",
+      "title": "Share Your Thoughts in the Forza Community Health Survey - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTUN4ZDJpdmtWMUVzQlhib3FiUXZEWFNsQ3RfRmxnNENSdFV3dzhSR3FmOVNUOThhMF9CTnpPSS1GRTFtendRR3V2TFdja2NZaS1sMm9WOWtXLUo0RkNtZk5ocDBwbWJBSVFvM2dRNXFEYzZXTl9fdm5mM01rZDdXMjZYcU41ckdPYnc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Share Your Thoughts in the Forza Community Health Survey Steam",
+      "published_utc": "2026-12-21T16:00:15+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTUN4ZDJpdmtWMUVzQlhib3FiUXZEWFNsQ3RfRmxnNENSdFV3dzhSR3FmOVNUOThhMF9CTnpPSS1GRTFtendRR3V2TFdja2NZaS1sMm9WOWtXLUo0RkNtZk5ocDBwbWJBSVFvM2dRNXFEYzZXTl9fdm5mM01rZDdXMjZYcU41ckdPYnc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T16:00:15+00:00",
+          "title": "Share Your Thoughts in the Forza Community Health Survey - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b1029044795fad4b89d43ad4",
+      "topic": "racing_games",
+      "title": "추천 뉴스 - Steam 뉴스 허브 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSG9CWV93MWNPSFcySlFlVkE1bDBsT1h5Y3Bib09yNHZuNDlEaVQ2eFN0a3ExREt3b1c5LVB2UkxPWDRHZzFPSHlTYW1sU1NLTWd4NTRUUlFqaWJVWUJqMDZkd0VoQkoxdEYtMU44LVp0V3hUYU85YWc2enIzQ1hvdnFyVGRQSVdLbUcyclpfZjljSTNzLWFiRkpCNUQxN2tSZ3FfNUdoaGM?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "추천 뉴스 - Steam 뉴스 허브 Steam",
+      "published_utc": "2026-12-22T08:28:33+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSG9CWV93MWNPSFcySlFlVkE1bDBsT1h5Y3Bib09yNHZuNDlEaVQ2eFN0a3ExREt3b1c5LVB2UkxPWDRHZzFPSHlTYW1sU1NLTWd4NTRUUlFqaWJVWUJqMDZkd0VoQkoxdEYtMU44LVp0V3hUYU85YWc2enIzQ1hvdnFyVGRQSVdLbUcyclpfZjljSTNzLWFiRkpCNUQxN2tSZ3FfNUdoaGM?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:28:33+00:00",
+          "title": "추천 뉴스 - Steam 뉴스 허브 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e60a5a8c9f09f55ee068cf5d",
+      "topic": "racing_games",
+      "title": "Noticias destacadas - Centro de noticias de Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVNxWUtGTlh5MVI3RUZCdTdLdkgwZjJFVWFKYWxwM3BObHB0QV9jNFJxbmlHRU9iLWhMZmZIcXdvWWhaTThPbzBMOUVENVQ5TTVEQjZFUVNiUmFHM2pCTGhYZ3ByMlY2YzhiS21Fb1MxWGlnY1RPeGNQend6d3hPam1sb0ZXS2FhMWRqc0RQaUZnVTBua25GUHNxbFgzWjFuZGc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Noticias destacadas - Centro de noticias de Steam Steam",
+      "published_utc": "2026-12-22T13:51:20+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVNxWUtGTlh5MVI3RUZCdTdLdkgwZjJFVWFKYWxwM3BObHB0QV9jNFJxbmlHRU9iLWhMZmZIcXdvWWhaTThPbzBMOUVENVQ5TTVEQjZFUVNiUmFHM2pCTGhYZ3ByMlY2YzhiS21Fb1MxWGlnY1RPeGNQend6d3hPam1sb0ZXS2FhMWRqc0RQaUZnVTBua25GUHNxbFgzWjFuZGc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T13:51:20+00:00",
+          "title": "Noticias destacadas - Centro de noticias de Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7d61ee67c38bb21c96efc059",
+      "topic": "racing_games",
+      "title": "추천 뉴스 - Steam 뉴스 허브 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnY3ZWFPU1hoWVdjamFSc19xcElnVWNuUDUtOElPTEMtQkJtblNVaGoyQ2pSM3Z2WjNYcVBpSGFnRWZ6NFcxWWlIY2lzN0lTcG5NSkd2cGFBbTBQOGJoQk93UE1ZU0NjWU9UODM0U254b0tzUm1iOHNGbFpkQnE5d2lHYmVmMHdrQVBQY0puSjlQckpRRF94YVU0ZFl0cC1BY0pJ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "추천 뉴스 - Steam 뉴스 허브 Steam",
+      "published_utc": "2026-12-22T06:45:40+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnY3ZWFPU1hoWVdjamFSc19xcElnVWNuUDUtOElPTEMtQkJtblNVaGoyQ2pSM3Z2WjNYcVBpSGFnRWZ6NFcxWWlIY2lzN0lTcG5NSkd2cGFBbTBQOGJoQk93UE1ZU0NjWU9UODM0U254b0tzUm1iOHNGbFpkQnE5d2lHYmVmMHdrQVBQY0puSjlQckpRRF94YVU0ZFl0cC1BY0pJ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T06:45:40+00:00",
+          "title": "추천 뉴스 - Steam 뉴스 허브 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "278f7a7f3b22fa7f35809546",
+      "topic": "racing_games",
+      "title": "Faaast Penguin - Check Out Our Holiday and New Year Events! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2ZTdnR08yRWVQNHBJSzhBZGE2dk03OUhHZjJHSGp3VTZHb3hmclZCZjlXRTNlRnhnaDBlWUdvMW5La0FNb0xTdmhPTGhSR21ET0p2MzJiWEtpSEotWWVoSm92V214dGFlYVk5d0h5SFctalVCUy1zQVlUdw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Faaast Penguin - Check Out Our Holiday and New Year Events! Steam",
+      "published_utc": "2026-12-22T12:17:37+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2ZTdnR08yRWVQNHBJSzhBZGE2dk03OUhHZjJHSGp3VTZHb3hmclZCZjlXRTNlRnhnaDBlWUdvMW5La0FNb0xTdmhPTGhSR21ET0p2MzJiWEtpSEotWWVoSm92V214dGFlYVk5d0h5SFctalVCUy1zQVlUdw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T12:17:37+00:00",
+          "title": "Faaast Penguin - Check Out Our Holiday and New Year Events! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5b3da8dd72d7f3d1c40b35fa",
+      "topic": "racing_games",
+      "title": "HIROTONFA’s American Revolution Smuggler - Steam",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUW5oT2dhTk5vUmdOcUthQU1md2VLZDlMblp3MVBrc2VMLTNIOVlEOFdjZnJKcXlJZnpLNGpxZmJRNndiME5tYkwtU0RMYVg3cVVQLWFydUFhUnA0NElZdEN4OVVZbERsQVpiaURLNmRnWDladWpPeWR5VC1qUVdHN3lEck9DSkhyWFBpeTBBbWc2cEUtUDhBb2hBMVZ0bzh3WmdpWWxYdDQxM1E0Y2c?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "HIROTONFA’s American Revolution Smuggler Steam",
+      "published_utc": "2026-12-22T03:11:07+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUW5oT2dhTk5vUmdOcUthQU1md2VLZDlMblp3MVBrc2VMLTNIOVlEOFdjZnJKcXlJZnpLNGpxZmJRNndiME5tYkwtU0RMYVg3cVVQLWFydUFhUnA0NElZdEN4OVVZbERsQVpiaURLNmRnWDladWpPeWR5VC1qUVdHN3lEck9DSkhyWFBpeTBBbWc2cEUtUDhBb2hBMVZ0bzh3WmdpWWxYdDQxM1E0Y2c?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T03:11:07+00:00",
+          "title": "HIROTONFA’s American Revolution Smuggler - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c7a840a2693a4afc8c50d412",
+      "topic": "racing_games",
+      "title": "STAR WARS™: Bounty Hunter™ - Available Now: D&D Neverwinter Nights 2: Enhanced Edition! Play Today! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS3dLVGFhM0ZkSXAxdlNLM0pobjA3eUdHQU5qUVY0M2JOU29sdkJKbG55VjkyNlRCSFRQaFNDdUczSldnTXhDT0lwelJqQ0U2OGZQNlE2X2Z5ZjhPNDhmV0ZxWFhBOGFxbWJmbzNMb2x1NFo1UkFOV2pleF83aEJUZHZSXzhRb0o4?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "STAR WARS™: Bounty Hunter™ - Available Now: D&D Neverwinter Nights 2: Enhanced Edition! Play Today! Steam",
+      "published_utc": "2026-12-22T12:35:37+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS3dLVGFhM0ZkSXAxdlNLM0pobjA3eUdHQU5qUVY0M2JOU29sdkJKbG55VjkyNlRCSFRQaFNDdUczSldnTXhDT0lwelJqQ0U2OGZQNlE2X2Z5ZjhPNDhmV0ZxWFhBOGFxbWJmbzNMb2x1NFo1UkFOV2pleF83aEJUZHZSXzhRb0o4?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T12:35:37+00:00",
+          "title": "STAR WARS™: Bounty Hunter™ - Available Now: D&D Neverwinter Nights 2: Enhanced Edition! Play Today! - Steam"
         }
       ]
     }

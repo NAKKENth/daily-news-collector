@@ -3061,7 +3061,7 @@
       "source": "AMD",
       "publisher": "AMD",
       "description": "TLX on AMD Instinct MI350 GPUs: Production-Driven Compiler and Kernels AMD",
-      "published_utc": "2026-12-22T18:06:42+00:00",
+      "published_utc": "2026-12-22T15:45:00+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3074,7 +3074,7 @@
           "source": "AMD",
           "publisher": "AMD",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T18:06:42+00:00",
+          "published_utc": "2026-12-22T15:45:00+00:00",
           "title": "TLX on AMD Instinct MI350 GPUs: Production-Driven Compiler and Kernels - AMD"
         }
       ]
@@ -14154,6 +14154,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T11:12:09+00:00",
           "title": "matcha-xs reviews - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "1650be2a3ed1f6296bcd91a5",
+      "topic": "pc",
+      "title": "BM1773 | Enterprise SSD | Samsung Semiconductor Global - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10NmFIMlZMYjl1V0VSem5ZZ0ZuaDhCMFphSllWRmVKUGhiZnNZWUtzYjVjMnhEX2EzZmV2UTJnRDBKeE9lem1Kb0t2QXBzUVVBZW9TanVhWExrQTRyNU9obWpFOWZoSXNyaDRCRg?oc=5",
+      "source": "Samsung Semiconductor",
+      "publisher": "samsung.com",
+      "description": "BM1773 | Enterprise SSD | Samsung Semiconductor Global samsung.com",
+      "published_utc": "2026-12-23T04:09:44+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10NmFIMlZMYjl1V0VSem5ZZ0ZuaDhCMFphSllWRmVKUGhiZnNZWUtzYjVjMnhEX2EzZmV2UTJnRDBKeE9lem1Kb0t2QXBzUVVBZW9TanVhWExrQTRyNU9obWpFOWZoSXNyaDRCRg?oc=5",
+          "source": "Samsung Semiconductor",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T04:09:44+00:00",
+          "title": "BM1773 | Enterprise SSD | Samsung Semiconductor Global - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "157757ada41accb811f557bb",
+      "topic": "pc",
+      "title": "ssrc - ROCm Docs",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVGRGckVCRVJuUkdTOW41SGVmS0NzS0hCTGU4RndoOW0tdVBQRzNYYnk3aFJYZ3ZXdzFfQWNZaFJTcjJqd1A5Yk9PUHZOREpwYm5LMXJTOEpacGdwOGMzSHlaV0JZa2J2bTVpSEdMMXJuQm5lREtSNDNmQU9ib3c0eTZLQTdLWmJWOE1EUm9SYkFxUVlDakJmd0U3YUx5QU9SSE1ncXZtSXdjdw?oc=5",
+      "source": "AMD",
+      "publisher": "ROCm Docs",
+      "description": "ssrc ROCm Docs",
+      "published_utc": "2026-12-23T00:58:13+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVGRGckVCRVJuUkdTOW41SGVmS0NzS0hCTGU4RndoOW0tdVBQRzNYYnk3aFJYZ3ZXdzFfQWNZaFJTcjJqd1A5Yk9PUHZOREpwYm5LMXJTOEpacGdwOGMzSHlaV0JZa2J2bTVpSEdMMXJuQm5lREtSNDNmQU9ib3c0eTZLQTdLWmJWOE1EUm9SYkFxUVlDakJmd0U3YUx5QU9SSE1ncXZtSXdjdw?oc=5",
+          "source": "AMD",
+          "publisher": "ROCm Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T00:58:13+00:00",
+          "title": "ssrc - ROCm Docs"
+        }
+      ]
+    },
+    {
+      "id": "85628f16ff0093fd606c3c44",
+      "topic": "pc",
+      "title": "Vivado 2024.1.2 Update installer rejects valid Vivado 2024.1 installation - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZXZTMGgzeDFlYUtCMTd0TlRhZzVTZDhyN3p4eE9Mbm03LXRzUldyaXd6VHgyM1FqZEt3dU5xYkZveER5ZHZ5NGk1WnlfMUlONF9NWkZSd2REcVZ6RVN5NF9zRzlEei11ZU5fQjdaNzlFaGQ3YmxLZmtMU3Q1ZXE5OWpERVkwQlB2bkxCUVlNdkZRWVdZYkZxcHVPYnVlSklScnkwaTFXU1I4Y3BmUjJNVDdJLUhLazRjZ2p6a0pRdXowZlA0MHFrWjhCQkE1VjFUZUtGVzc1NUVzWktUd05Icw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Vivado 2024.1.2 Update installer rejects valid Vivado 2024.1 installation AMD",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZXZTMGgzeDFlYUtCMTd0TlRhZzVTZDhyN3p4eE9Mbm03LXRzUldyaXd6VHgyM1FqZEt3dU5xYkZveER5ZHZ5NGk1WnlfMUlONF9NWkZSd2REcVZ6RVN5NF9zRzlEei11ZU5fQjdaNzlFaGQ3YmxLZmtMU3Q1ZXE5OWpERVkwQlB2bkxCUVlNdkZRWVdZYkZxcHVPYnVlSklScnkwaTFXU1I4Y3BmUjJNVDdJLUhLazRjZ2p6a0pRdXowZlA0MHFrWjhCQkE1VjFUZUtGVzc1NUVzWktUd05Icw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "Vivado 2024.1.2 Update installer rejects valid Vivado 2024.1 installation - AMD"
         }
       ]
     }

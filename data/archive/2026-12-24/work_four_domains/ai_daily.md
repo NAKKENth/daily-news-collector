@@ -1,15 +1,15 @@
 # ai | 2026-12-24 JST | v0.6.0 事前整理済み候補
 対象 2026-12-24 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-24T19:06:32+00:00 / 元候補 150件 / 確認単位 149件 / 監査退避 0件
+生成 2026-12-24T21:00:33+00:00 / 元候補 153件 / 確認単位 152件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-amd:deferred/search=deferred_rate_limit, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:deferred/search=deferred_rate_limit, pc_ai-google-deepmind:partial, pc_ai-microsoft-windows:deferred/search=deferred_rate_limit, pc_ai-nvidia:ok:cap/search=ok, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:deferred/search=deferred_rate_limit, pc_ai-tibor-blaho:manual
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:ok:cap/search=ok, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:deferred/search=deferred_rate_limit, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:deferred/search=deferred_rate_limit, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:deferred/search=deferred_rate_limit, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
-ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
-## priority (85)
+## priority (88)
 ### services
 C0088 Anthropic duplica limites do Claude até 3 de janeiro e trava pré-treino de IA rival | VideoCardz | RSS21:24 | https://tugatech.com.pt/t96319-anthropic-duplica-limites-do-claude-ate-3-de-janeiro-e-trava-pre-treino-de-ia-rival
 C0011 Buying and redeeming OpenAI gift cards | OpenAI Help Center | 索19:16
@@ -27,6 +27,7 @@ C0142 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0144 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0146 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0148 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0151 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0070 ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center | 索03:07 | 束 v03:bc5543a0885b | 同見出し検索束（別事実は監査確認） C0083
 C0049 Claude is refusing to do a ton of math now | The Verge | 記事00:13 | https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
 C0067 Claude Opus 5.6 vs Muse Glimmer 1.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 索00:31
@@ -75,6 +76,7 @@ C0143 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0145 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0147 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0149 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0152 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0110 OpenAI resumes testing model that wrote poetry and held a wedding | The Verge | RSS19:50 | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
 C0075 OpenAI to resume internal use of AI model whose agents planned wedding | Reuters | 索14:08
 ### local_ai
@@ -94,6 +96,7 @@ C0015 Using Codex Cloud | OpenAI Help Center | OpenAI Help Center | 索06:28
 ### plans_limits
 C0119 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 束 v03:b0982c6aa970
 C0125 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 束 v03:b0982c6aa970
+C0153 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 束 v03:b0982c6aa970
 C0122 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
 C0138 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
 C0150 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
@@ -107,17 +110,17 @@ C0034 "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better 
 C0047 2026, shipped | The Verge | RSS01:00 | https://www.theverge.com/verge-product-updates/1060629/2026-shipped
 C0094 Apple details age assurance requirements for California, Alabama rollout paused | 9to5Mac | RSS06:11 | https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused
 C0095 Apple says Epic’s document review fails to prove it withheld key records | 9to5Mac | RSS05:19 | https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records
-C0036 Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” | Ars Technica | RSS02:22 | https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war
+C0036 Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” | Ars Technica | 記事02:22 | https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war
 C0043 Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off | TechCrunch | RSS01:43 | https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off
 C0030 Cohere and Aleph Alpha complete business unification | TestingCatalog | RSS01:13 | https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification
 C0102 Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks | TechCrunch | RSS22:45 | https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks
-C0099 Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine | Ars Technica | RSS06:00 | https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine
+C0099 Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine | Ars Technica | 記事06:00 | https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine
 C0106 Here are 25 thoughtful digital gifts you can still pick up before Christmas | The Verge | RSS22:00 | https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026
 C0035 Hundreds of papers include randomly generated data | Ars Technica | 記事02:50 | https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data
 C0098 In Memoriam: Our top 12 Clint Eastwood films | Ars Technica | 記事08:10 | https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood
 C0105 Meta employees knew AI answers might ‘drive traffic away from publishers’ | The Verge | RSS22:08 | https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes
 C0107 Meta ordered to stop selling smart glasses in the Netherlands | The Verge | RSS21:34 | https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands
-C0033 One of the most intricate planetary missions ever stung by its own complexity | Ars Technica | RSS04:00 | https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury
+C0033 One of the most intricate planetary missions ever stung by its own complexity | Ars Technica | 記事04:00 | https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury
 C0042 Palo Alto Networks to acquire Terra Security to tackle AI security threats | TechCrunch | RSS03:12 | https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats
 C0048 Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off | The Verge | RSS00:15 | https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale
 C0037 Roku's home screen is recommending Fox apps following acquisition | Ars Technica | 記事02:20 | https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition
@@ -127,7 +130,7 @@ C0032 Security Bite Podcast: Breaking into macOS security in 2027, with Stuart A
 C0092 Smart glasses backlash continues, with ban ahead of Apple Glasses launch | 9to5Mac | RSS22:22 | https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch
 C0111 SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’ | The Verge | RSS06:40 | https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
 C0029 SpaceXSI testing Linear Bots support for Grok Bot | TestingCatalog | RSS01:21 | https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot
-C0039 Starship’s triumph in Texas this week is a victory for NASA, too | Ars Technica | RSS00:34 | https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too
+C0039 Starship’s triumph in Texas this week is a victory for NASA, too | Ars Technica | 記事00:34 | https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too
 C0112 Tesla delivers first steering-wheel-less Cybercab to private buyer | The Verge | RSS06:09 | https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
 C0104 Tesla delivers its first Cybercab to a private customer | TechCrunch | RSS04:27 | https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer
 C0096 The best tech of 2026 wasn't the stuff companies wanted me to buy | Ars Technica | 記事22:00 | https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less
@@ -135,8 +138,8 @@ C0109 The FCC is retroactively banning ‘DJI white-label’ products | The Verg
 C0044 The Kobo Libra Colour is a great Kindle alternative that’s $30 off today | The Verge | RSS03:47 | https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale
 C0108 The night sky is not your server farm | The Verge | RSS21:00 | https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky
 C0038 US AI regulations, from principles to (a lack of) actions | Ars Technica | 記事01:01 | https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action
-C0040 We found the crypto wallets used to funnel hundreds of millions to Trump and his sons | Ars Technica | RSS00:30 | https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons
-C0097 We made some big predictions for 2026 in spaceflight. How did we do? | Ars Technica | RSS21:00 | https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do
+C0040 We found the crypto wallets used to funnel hundreds of millions to Trump and his sons | Ars Technica | 記事00:30 | https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons
+C0097 We made some big predictions for 2026 in spaceflight. How did we do? | Ars Technica | 記事21:00 | https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do
 C0050 Werwulf is Robert Eggers’ nastiest nightmare yet | The Verge | RSS00:00 | https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers
 C0100 YouTube Music に「ライブラリに固定」が追加。プレイリストなどを上部に表示、カバーアートの全画面表示も | HelenTech | 記事11:18 | https://helentech.jp/youtube-music-adds-library-pin-fullscreen-cover-art-95224
 ### agents

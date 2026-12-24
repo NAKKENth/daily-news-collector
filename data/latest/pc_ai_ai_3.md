@@ -1,5 +1,6 @@
-# ai / 2026-12-24 / 候補 101–146
+# ai / 2026-12-24 / 候補 101–149
 
+- [Muse Glimmer 1.5 vs GPT-6.1 Terra - Release Intelligence, Performance & Price Comparison - Artificial Analysis](https://news.google.com/rss/articles/CBMiigFBVV95cUxQV1hWWTYxU2lpXzJrcTVZbkg3T2VCZzhxVVlBM01hZG9DY1hHNFlPcU0taFUxaVlaaVhlSm1sNHc4ZGtuLS1icTdSS1VYVU1vNFBBb0R2THFYNkVwZkVGV3d3Z01QdU9oc1IxT0l0bV93UkNoQVF3bi1CNGR1MGUxbExXSUVmWEtFVlE?oc=5) — Artificial Analysis｜要確認｜2026-12-23T15:31:01+00:00 UTC｜discovery_index
 - [Muse Glimmer 1.5 vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison - Artificial Analysis](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlU3Qm1lQllGeEJGb1AtTzlZc0ZaOEluQVl0M3pNYUxPSGxEaEJvLTgzcGdvYkN0czJfOXBLQmFfbG9BSk5OaHRvVlU4YmlodVVyMXdyZ0ZnSkktVlkxMVJObnlxRW93dmJmalBuMTRHM2p3alVEQlNzMy1feTRzVU54Mm0xMjg?oc=5) — Artificial Analysis｜要確認｜2026-12-23T15:28:48+00:00 UTC｜discovery_index
 - [Muse Glimmer 1.5 vs GPT-6.3 Astra - Release Intelligence, Performance & Price Comparison - Artificial Analysis](https://news.google.com/rss/articles/CBMiigFBVV95cUxQQmdsbHhUdmlfZF91ZEhzbFJicktiUmRMY2FjU210b1ZnYkVvTGFSZFpaMXZ6enp5NVJfZWl2cDlMWWJNTUdEVTVQU1pNN2FzXzNNWFRnRGxsUy0zZEhzcjlsZERFSENYT3RUaHQxTWFiTFFqbndNRTlmQktJVjFZOC15eHFheVJXa3c?oc=5) — Artificial Analysis｜要確認｜2026-12-23T15:28:48+00:00 UTC｜discovery_index
 - [OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlY4VW93c1VEdVpEdlJyckNiaTJfaVBrYVltWC1EUzlpUDRKc1FNanJCS0NBcS1xdk5BUUJYYjRrWjRhdU1EX2dVc3dKV1ZWT2JsdE9BVENaaG45ZEJTNDN4NXpfaE5aNGw2cG1zTi11TWF4N0dZbk91SXNUdkpZUQ?oc=5) — OpenAI Help｜要確認｜2026-12-23T23:51:39+00:00 UTC｜discovery_index
@@ -29,11 +30,13 @@
 - [Wall Street gains, oil dips after US inflation report - Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5) — Reuters AI｜要確認｜2026-12-23T21:43:38+00:00 UTC｜discovery_index
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
 - [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35

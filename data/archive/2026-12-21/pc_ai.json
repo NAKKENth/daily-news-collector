@@ -8177,11 +8177,11 @@
     {
       "id": "d9a734431e6bb70a3ff69949",
       "topic": "pc",
-      "title": "Optimization to the Linux Kernel I/O Stack - Samsung Semiconductor",
+      "title": "Optimization to the Linux Kernel I/O Stack - samsung.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTBFQ1VqbkxXcGJER2JNempGYUEzWGY4SUVBeXFQMnh1YVJnUjB2RXYwVFJFTkI5bTRKZFhBU0NRWkhHLWpCWEZ6T0I5VGwzLWNra28xNHBUV2U0LXNyc3Y0Z0k3Q091VzRTRnE0ejBLaWN1eUVfa2hIVEEzY21wcDRadWR0anRUMk5hSXNJU3BPcWFLd1d1eHczQ0ZYaEE?oc=5",
       "source": "Samsung Semiconductor",
       "publisher": "Samsung Semiconductor",
-      "description": "Optimization to the Linux Kernel I/O Stack Samsung Semiconductor",
+      "description": "Optimization to the Linux Kernel I/O Stack samsung.com",
       "published_utc": "2026-12-20T23:32:40+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
@@ -8196,7 +8196,7 @@
           "publisher": "Samsung Semiconductor",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T23:32:40+00:00",
-          "title": "Optimization to the Linux Kernel I/O Stack - Samsung Semiconductor"
+          "title": "Optimization to the Linux Kernel I/O Stack - samsung.com"
         }
       ]
     },
@@ -9888,6 +9888,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T11:48:52+00:00",
           "title": "Topic: Feature request: 4K / HEVC - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "0f9d373a6be10f7d30781b0d",
+      "topic": "pc",
+      "title": "Samsung's Power, Communication, and Thermal Chip Solutions for Server DDR5 DIMM: PMIC, SPD, TS - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeGdUT3QtbzB4bjJScDhoM3Y0aG90dThYcy11VHBoVm8zVktNbXNmRXhqNVRweFo5RjBvSHRDUEtUWU40M1c3ejRzamJybU44bXRtRm16UUEzS3dkZXVIa05Ic2VPMkVXRXpFdmR3ZHUxOG8wT1M2OFNvS3ZVb2M5bUhUeGQzdUp4WDNVd25BSkd5Y09xUEZVSXNsSGNBQnU4aHBFWmJCbEVqSURsbXpmRVlkdVNja1pJazk2d2JVcTNBWEJPTE9zMFVyTV9LUzBrUnFCWGZWRnRhYnNWLUE?oc=5",
+      "source": "Samsung Semiconductor",
+      "publisher": "samsung.com",
+      "description": "Samsung's Power, Communication, and Thermal Chip Solutions for Server DDR5 DIMM: PMIC, SPD, TS samsung.com",
+      "published_utc": "2026-12-21T08:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeGdUT3QtbzB4bjJScDhoM3Y0aG90dThYcy11VHBoVm8zVktNbXNmRXhqNVRweFo5RjBvSHRDUEtUWU40M1c3ejRzamJybU44bXRtRm16UUEzS3dkZXVIa05Ic2VPMkVXRXpFdmR3ZHUxOG8wT1M2OFNvS3ZVb2M5bUhUeGQzdUp4WDNVd25BSkd5Y09xUEZVSXNsSGNBQnU4aHBFWmJCbEVqSURsbXpmRVlkdVNja1pJazk2d2JVcTNBWEJPTE9zMFVyTV9LUzBrUnFCWGZWRnRhYnNWLUE?oc=5",
+          "source": "Samsung Semiconductor",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:00:00+00:00",
+          "title": "Samsung's Power, Communication, and Thermal Chip Solutions for Server DDR5 DIMM: PMIC, SPD, TS - samsung.com"
         }
       ]
     }

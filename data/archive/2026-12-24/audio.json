@@ -120,11 +120,11 @@
     {
       "id": "8e90802dc1c7b475d53e77fa",
       "topic": "tws",
-      "title": "Dark Project Announces the Eteron Wireless Gaming Headset",
+      "title": "(PR) Dark Project Announces the Eteron Wireless Gaming Headset",
       "url": "https://www.techpowerup.com/356074/dark-project-announces-the-eteron-wireless-gaming-headset",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Dark Project, a premium gaming hardware brand based in Europe and dedicated to improving gamer's digital lives, announced today the Eteron Wireless Gaming Headset, a premium quality headset offering continuous power at an unprecedented price. Expected to begin shipping across the EU and North...",
+      "description": "Dark Project, a premium gaming hardware brand based in Europe and dedicated to improving gamer's digital lives, announced today the Eteron Wireless Gaming Headset, a premium quality headset offering continuous power at an unprecedented price. Expected to begin shipping across the EU and North America in early 2027, the Eteron features an innovative",
       "published_utc": "2026-12-23T15:50:02+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "source_feed_published",
@@ -139,7 +139,7 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-23T15:50:02+00:00",
-          "title": "Dark Project Announces the Eteron Wireless Gaming Headset"
+          "title": "(PR) Dark Project Announces the Eteron Wireless Gaming Headset"
         }
       ],
       "discovery_url": null,
@@ -180,8 +180,8 @@
           "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "ad799ddb867d44325c33d395",
@@ -294,7 +294,7 @@
     {
       "id": "9469fe7c957238b5a042df89",
       "topic": "tws",
-      "title": "GL.iNet Flint 4 (GL-BE14000) Review",
+      "title": "GL.iNet Flint 4 (GL-BE14000) Router Review",
       "url": "https://www.rtings.com/router/reviews/gl-inet/flint-4-gl-be14000",
       "source": "RTINGS Headphones",
       "publisher": "RTINGS Headphones",
@@ -313,7 +313,7 @@
           "publisher": "RTINGS Headphones",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-23T19:24:45+00:00",
-          "title": "GL.iNet Flint 4 (GL-BE14000) Review"
+          "title": "GL.iNet Flint 4 (GL-BE14000) Router Review"
         },
         {
           "url": "https://www.rtings.com/router/reviews/gl-inet/flint-4-gl-be14000",

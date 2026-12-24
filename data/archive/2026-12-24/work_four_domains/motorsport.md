@@ -1,9 +1,9 @@
 # motorsport | 2026-12-24 JST | 対象日と日時不明
-生成 2026-12-24T19:06:32+00:00 / 候補 200件
+生成 2026-12-24T21:00:33+00:00 / 候補 205件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:deferred, motorsport-autosport-web:partial cap, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:ok cap, motorsport-indycar-official:deferred, motorsport-nascar-official:failed, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
+収集補完対象（最新回） motorsport-amus:partial cap, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:partial, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
 ## priority (28)
 ### F1
@@ -25,7 +25,7 @@ C0177 New Alpine F1 team name confirmed as Ferrari icon makes brutal 'fired' com
 C0046 On This Day: Michael Schumacher announces sensational F1 return with Mercedes | RacingNews365 | 12/24 00:35 article_metadata | https://racingnews365.com/on-this-day-michael-schumacher-announces-sensational-f1-return-with-mercedes
 C0027 Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break | Motorsport EN F1 | 12/24 02:04 feed_published | https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662
 C0163 Oscar Piastri swaps Formula 1 for a Subaru rally car during winter break | GPblog | 12/24 09:00 article_metadata | https://www.gpblog.com/en/news/oscar-piastri-swaps-formula-1-for-a-subaru-rally-car-during-winter-break
-C0161 Scheckter defends Hamilton after infamous crash with Verstappen at Silverstone | GPblog | 12/24 15:00 feed_published | https://www.gpblog.com/en/news/scheckter-defends-hamilton-after-infamous-crash-with-verstappen-at-silverstone
+C0161 Scheckter defends Hamilton after infamous crash with Verstappen at Silverstone | GPblog | 12/24 15:00 article_metadata | https://www.gpblog.com/en/news/scheckter-defends-hamilton-after-infamous-crash-with-verstappen-at-silverstone
 C0063 Sergio Perez reveals Max Verstappen reunion wish amid F1 retirement decision | PlanetF1 | 12/24 17:02 discovery_index | 見出し検索・詳細JSON参照
 C0166 Top 10 most points scored in F1 history after the 2026 season | RacingNews365 | 12/24 23:40 article_metadata | https://racingnews365.com/top-10-most-points-scored-in-f1-history-after-the-2026-season
 C0107 What Formula 1 teams are still allowed to do between Christmas and New Year | Motorsport EN F1 | 12/24 17:39 feed_published | https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716
@@ -49,14 +49,14 @@ C0105 Charles Leclerc’s Maranello move gets a reality check from Guenther Stei
 C0181 Domenicali, la Ferrari come palestra di vita: “Todt? Un duro, ti metteva alla prova. Il più vincente è Montezemolo” | FormulaPassion | 12/24 17:20 feed_published | https://www.formulapassion.it/f1/f1-news/domenicali-ferrari-palestra-vita-jean-todt-duro-metteva-alla-prova-piu-vincente-montezemolo
 C0144 Doonan: IMSA Embracing ‘Rocket Booster’ Verstappen for Rolex 24 | Sportscar365 | 12/24 22:30 feed_published | https://sportscar365.com/imsa/iwsc/doonan-imsa-embracing-rocket-booster-verstappen-for-rolex-24
 C0142 Ex-Ferrarikuski näkee ison ongelman tallin kuljettajakaksikossa – ”Kumpikaan ei ansaitse” | Rallit | 12/24 23:00 feed_published | https://www.rallit.fi/ex-ferrarikuski-nakee-ison-ongelman-tallin-kuljettajakaksikossa-kumpikaan-ei-ansaitse
-C0167 Exclusive: Gabriel Bortoleto reveals what it would take to ‘be happy’ in F1 | RacingNews365 | 12/24 22:45 feed_published | https://racingnews365.com/exclusive-gabriel-bortoleto-reveals-what-it-would-take-to-be-happy-in-f1
+C0167 Exclusive: Gabriel Bortoleto reveals what it would take to ‘be happy’ in F1 | RacingNews365 | 12/24 22:45 article_metadata | https://racingnews365.com/exclusive-gabriel-bortoleto-reveals-what-it-would-take-to-be-happy-in-f1
 C0109 F1-sarjan suosio räjähti Kiinassa – hurjia kasvulukuja | Rallit | 12/24 20:40 feed_published | https://www.rallit.fi/f1-sarjan-suosio-rajahti-kiinassa-hurjia-kasvulukuja
 C0158 F1’s worst-kept secret made official as FIA reveals 2027 entry list | GPblog | 12/24 21:00 article_metadata | https://www.gpblog.com/en/news/f1s-worst-kept-secret-made-official-as-fia-reveals-2027-entry-list
 C0146 F1にもサンタが来た！ 恒例のプレゼント交換企画、アロンソが最優秀賞？ | Motorsport JP | 12/24 20:18 feed_published | https://jp.motorsport.com/f1/news/alonso-trolea-a-norris-y-piastri-le-sorprende-con-un-regalo-para-su-hijo-el-amigo-invisible-de-f1/10884713
 C0150 F1の2027年エントリーリスト公開。アルピーヌはグッチがチーム名に加わる | Motorsport JP | 12/24 12:42 feed_published | https://jp.motorsport.com/f1/news/official-2027-f1-entry-list-what-new/10884693
 C0152 F1ドライバーたるもの息抜きもクルマだ！ ピアストリ、スバル・インプレッサWRCで雪道を満喫 | Motorsport JP | 12/24 12:00 feed_published | https://jp.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884694
-C0172 Ferrari sounding out new candidate for F1 team principal as crucial question lingers | RacingNews365 | 12/24 18:10 feed_published | https://racingnews365.com/ferrari-sounding-out-new-candidate-for-f1-team-principal-as-crucial-question-lingers
-C0170 Fred Vasseur surprisingly only worked part-time at Ferrari - report | RacingNews365 | 12/24 20:00 feed_published | https://racingnews365.com/fred-vasseur-surprisingly-only-worked-part-time-at-ferrari---report
+C0172 Ferrari sounding out new candidate for F1 team principal as crucial question lingers | RacingNews365 | 12/24 18:10 article_metadata | https://racingnews365.com/ferrari-sounding-out-new-candidate-for-f1-team-principal-as-crucial-question-lingers
+C0170 Fred Vasseur surprisingly only worked part-time at Ferrari - report | RacingNews365 | 12/24 20:00 article_metadata | https://racingnews365.com/fred-vasseur-surprisingly-only-worked-part-time-at-ferrari---report
 C0040 Geely non aspetta che il mercato svolti verso l’elettrico | FormulaPassion | 12/24 01:45 article_metadata | https://www.formulapassion.it/auto/auto-news/geely-mercato-elettrico-futuro-investimenti-italia
 C0034 GP will miss this about working with Verstappen: 'He does it the same way I do' | GPblog | 12/24 03:00 article_metadata | https://www.gpblog.com/en/news/gp-will-miss-this-about-working-with-verstappen-he-does-it-the-same-way-i-do
 C0178 Honda Civic Type R HRC vede la produzione | FormulaPassion | 12/24 22:45 article_metadata | https://www.formulapassion.it/auto/auto-news/honda-civic-type-r-hrc-produzione-serie
@@ -67,10 +67,10 @@ C0168 Kimi Antonelli edges out George Russell as Arvid Lindblad surprises | Raci
 C0179 La prima Tesla Cybercab consegnata ad un privato | FormulaPassion | 12/24 20:45 article_metadata | https://www.formulapassion.it/auto/auto-news/tesla-cybercab-consegna-cliente-privato-musk
 C0039 La saga delle ali flessibili continua: test più severi nel 2027 | FormulaPassion | 12/24 02:00 article_metadata | https://www.formulapassion.it/f1/f1-analisi-tecnica/saga-ali-flessibili-continua-test-severi-2027
 C0072 Lando Norris shocked at Oscar Piastri’s seafood Christmas meal | Motorsport EN F1 | 12/24 06:00 feed_published | https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676
-C0175 Lewis Hamilton defended in infamous Max Verstappen clash: 'I would have done the same' | RacingNews365 | 12/24 15:25 feed_published | https://racingnews365.com/lewis-hamilton-defended-in-infamous-max-verstappen-clash-i-would-have-done-the-same
-C0043 Liam Lawson names biggest desire for Racing Bulls car improvement | RacingNews365 | 12/24 03:10 feed_published | https://racingnews365.com/liam-lawson-names-biggest-desire-for-racing-bulls-car-improvement
+C0175 Lewis Hamilton defended in infamous Max Verstappen clash: 'I would have done the same' | RacingNews365 | 12/24 15:25 article_metadata | https://racingnews365.com/lewis-hamilton-defended-in-infamous-max-verstappen-clash-i-would-have-done-the-same
+C0043 Liam Lawson names biggest desire for Racing Bulls car improvement | RacingNews365 | 12/24 03:10 article_metadata | https://racingnews365.com/liam-lawson-names-biggest-desire-for-racing-bulls-car-improvement
 C0159 Marquez 'deserved' his emotional farewell: 'I really respect his decision' | GPblog | 12/24 20:30 feed_published | https://www.gpblog.com/en/interview/marquez-deserved-his-emotional-farewell-i-really-respect-his-decision
-C0044 Max Verstappen handed Daytona 24 Hours compliment: 'It's big words' | RacingNews365 | 12/24 02:20 feed_published | https://racingnews365.com/max-verstappen-handed-daytona-24-hours-compliment-its-big-words
+C0044 Max Verstappen handed Daytona 24 Hours compliment: 'It's big words' | RacingNews365 | 12/24 02:20 article_metadata | https://racingnews365.com/max-verstappen-handed-daytona-24-hours-compliment-its-big-words
 C0176 Oscar Piastri makes surprising declaration after McLaren ‘navigation’ trouble | RacingNews365 | 12/24 14:30 feed_published | https://racingnews365.com/oscar-piastri-makes-surprising-declaration-after-mclaren-navigation-trouble
 C0029 Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner | Motorsport EN F1 | 12/24 00:00 feed_published | https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293
 C0110 Rallin MM-sarjan johto vahvistuu jälleen F1-osaajalla | Rallit | 12/24 18:30 feed_published | https://www.rallit.fi/rallin-mm-sarjan-johto-vahvistuu-jalleen-f1-osaajalla
@@ -108,10 +108,12 @@ C0143 Thomas Didn’t Think He’d Be Back in IMSA Again | Sportscar365 | 12/24 
 C0037 United Autosports Confirms Pin For Rolex 24 | DailySportscar | 12/24 04:10 article_metadata | https://www.dailysportscar.com/2026/12/23/united-autosports-confirms-pin-for-rolex-24.html
 C0076 Watch ‘Build to Win’ S1 E8: Year One With Genesis | Sportscar365 | 12/24 14:01 feed_published | https://sportscar365.com/lemans/wec/watch-build-to-win-s1-e8-year-one-with-genesis
 
-## discovery (93)
+## discovery (98)
 ### F1
+C0202 "Die Zeit des Weltautos ist definitiv vorbei": Audi-Chef Döllner im Interview | Auto Motor und Sport | 12/24 13:16 discovery_index | 見出し検索・詳細JSON参照
 C0087 2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more | RaceFans | 12/24 16:15 discovery_index | 見出し検索・詳細JSON参照
-C0102 5.200 Euro für den Führerschein: Dank ams-Zuschuss in die mobile Freiheit | Auto Motor und Sport | 12/24 09:11 discovery_index | 見出し検索・詳細JSON参照
+C0203 4 neue Modelle: Nach dem Tesla-Prinzip - so will Lucid wachsen | Auto Motor und Sport | 12/24 22:09 discovery_index | 見出し検索・詳細JSON参照
+C0102 5.200 Euro für den Führerschein: Dank ams-Zuschuss in die mobile Freiheit | Auto Motor und Sport | 12/24 16:11 discovery_index | 見出し検索・詳細JSON参照
 C0079 ASNs, Competition seat manufacturers, test houses From : FIA Safety Department Ref. : FIASDH-26-019 Date | Federation Internationale de l'Automobile | 12/24 07:09 discovery_index | 見出し検索・詳細JSON参照
 C0078 ASNs, Debris Fences manufacturers and test houses From : FIA Safety Department Ref. : FIASDH-26-017 Date | Federation Internationale de l'Automobile | 12/24 07:09 discovery_index | 見出し検索・詳細JSON参照
 C0101 BMW plant die nächste iX1-Generation: Was kommt? Dazu Waymo gegen Tesla | Auto Motor und Sport | 12/24 11:39 discovery_index | 見出し検索・詳細JSON参照
@@ -121,12 +123,15 @@ C0021 Destination Baku: An F1 fan’s guide | Formula 1 | 12/24 03:21 discovery_
 C0022 Destination Britain: An F1 fan’s guide | Formula 1 | 12/24 07:51 discovery_index | 見出し検索・詳細JSON参照
 C0020 Destination Milan: An F1 fan’s guide | Formula 1 | 12/24 00:20 discovery_index | 見出し検索・詳細JSON参照
 C0068 Did pole position prove profitable for bettors in 2026? | Formula 1 | 12/24 01:03 discovery_index | 見出し検索・詳細JSON参照
-C0088 Diese Ikonen prägen das Autojahr 2027 | Auto Motor und Sport | 12/24 15:03 discovery_index | 見出し検索・詳細JSON参照
+C0088 Diese Ikonen prägen das Autojahr 2027 | Auto Motor und Sport | 12/24 15:15 discovery_index | 見出し検索・詳細JSON参照
+C0205 Diesen 120.000-Euro-Oldtimer kennt keiner: Rosengart Supertraction Cabriolet | Auto Motor und Sport | 12/24 18:35 discovery_index | 見出し検索・詳細JSON参照
+C0201 E-Auto-Tipps im Winter: Dieser Heiztrick spart im E-Auto Strom | Auto Motor und Sport | 12/24 18:16 discovery_index | 見出し検索・詳細JSON参照
 C0186 END OF YEAR REPORT: Audi’s best and worst moments from 2026 and driver head-to-heads | Formula 1 | 12/24 20:40 discovery_index | 見出し検索・詳細JSON参照
 C0067 END OF YEAR REPORT: Williams’ best and worst moments from 2026 and driver head-to-heads | Formula 1 | 12/24 01:22 discovery_index | 見出し検索・詳細JSON参照
 C0080 FIA Standard 8875-2025 - Safety Fuel Tanks - foam requirement update | Federation Internationale de l'Automobile | 12/24 07:09 discovery_index | 見出し検索・詳細JSON参照
 C0053 Formel 1: Kann Antonelli 2027 den Titel gegen Verstappen verteidigen? | Auto Motor und Sport | 12/24 00:05 discovery_index | 見出し検索・詳細JSON参照
 C0077 Fred Vasseur reveals critical mistake that harmed final Ferrari season | PlanetF1 | 12/24 15:05 discovery_index | 見出し検索・詳細JSON参照
+C0204 Hier gibt es viel mehr fürs Geld: Gebraucht-Alternativen zum BMW X1 | Auto Motor und Sport | 12/24 20:55 discovery_index | 見出し検索・詳細JSON参照
 C0013 Hitting the links, movie premieres and two-wheel racing – what F1 drivers have been up to during the summer break | Formula 1 | 12/24 10:27 discovery_index | 見出し検索・詳細JSON参照
 C0014 Latest F1 News | PlanetF1 | 12/24 19:28 discovery_index | 見出し検索・詳細JSON参照
 C0135 Lewis Hamilton reversed age as Rosberg ‘not as good’ comment in spotlight | PlanetF1 | 12/24 18:35 discovery_index | 見出し検索・詳細JSON参照

@@ -739,7 +739,9 @@
           "published_utc": "2026-12-23T16:00:02+00:00",
           "title": "Max Verstappen's sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606"
     },
     {
       "id": "b807eb6b5e4fcf7d0619ea0c",
@@ -1145,9 +1147,9 @@
       "description": "A positive F1 season was enjoyed by Liam Lawson and Racing Bulls, but there is one element of the car it feels can be improved for 2027.",
       "published_utc": "2026-12-23T18:10:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1155,11 +1157,15 @@
           "url": "https://racingnews365.com/liam-lawson-names-biggest-desire-for-racing-bulls-car-improvement",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T18:10:00+00:00",
           "title": "Liam Lawson names biggest desire for Racing Bulls car improvement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T19:10:00+01:00",
+      "article_modified_raw": "2026-12-24T08:30:10+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2b212151af3d2908cf37c04d",
@@ -1171,9 +1177,9 @@
       "description": "They were certainly 'big words' indeed from Dale Earnhardt Jr.",
       "published_utc": "2026-12-23T17:20:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1181,11 +1187,15 @@
           "url": "https://racingnews365.com/max-verstappen-handed-daytona-24-hours-compliment-its-big-words",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T17:20:00+00:00",
           "title": "Max Verstappen handed Daytona 24 Hours compliment: 'It's big words'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T18:20:00+01:00",
+      "article_modified_raw": "2026-12-24T12:48:43+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a760a5d3de8c7b314f498590",
@@ -2330,7 +2340,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Diese Ikonen prägen das Autojahr 2027 Auto Motor und Sport",
-      "published_utc": "2026-12-24T06:03:48+00:00",
+      "published_utc": "2026-12-24T06:15:23+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2343,7 +2353,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T06:03:48+00:00",
+          "published_utc": "2026-12-24T06:15:23+00:00",
           "title": "Diese Ikonen prägen das Autojahr 2027 - Auto Motor und Sport"
         }
       ]
@@ -2695,7 +2705,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "5.200 Euro für den Führerschein: Dank ams-Zuschuss in die mobile Freiheit Auto Motor und Sport",
-      "published_utc": "2026-12-24T00:11:09+00:00",
+      "published_utc": "2026-12-24T07:11:48+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2708,7 +2718,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T00:11:09+00:00",
+          "published_utc": "2026-12-24T07:11:48+00:00",
           "title": "5.200 Euro für den Führerschein: Dank ams-Zuschuss in die mobile Freiheit - Auto Motor und Sport"
         }
       ]
@@ -2847,7 +2857,9 @@
           "published_utc": "2026-12-24T08:39:51+00:00",
           "title": "What Formula 1 teams are still allowed to do between Christmas and New Year"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "eb2d8f605ec6fc7cccbce97c",
@@ -3909,7 +3921,9 @@
           "published_utc": "2026-12-24T09:28:05+00:00",
           "title": "ラウル・フェルナンデス、ドゥカティファクトリー入りで真価を示すチャンス。アプリリアを後悔させられるか？"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f0d2060391433506798a4aca",
@@ -4075,7 +4089,9 @@
           "published_utc": "2026-12-24T00:15:33+00:00",
           "title": "Moto2王者ゴンザレス、トラックハウスと契約。2027年のラインアップ出揃う"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "548b89b723fd97e48a40bf80",
@@ -4101,7 +4117,9 @@
           "published_utc": "2026-12-23T23:36:42+00:00",
           "title": "このマシン、乗りにくいぞ……？ 今季苦戦のピアストリが連続表彰台獲得の鈴鹿、マイアミで覚えた“違和感”"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884507"
     },
     {
       "id": "f8d46d7cba6333fd24fc30fd",
@@ -4278,12 +4296,12 @@
       "url": "https://www.gpblog.com/en/news/scheckter-defends-hamilton-after-infamous-crash-with-verstappen-at-silverstone",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "More than five years after the much-discussed collision between Max Verstappen and Lewis Hamilton at the British Grand Prix, Jody Scheckter has spoken out about the incident. The former Formula 1 world champion sees Hamilton's move differently from the way many others did at the time. The title batt...",
+      "description": "More than five years after the much-discussed collision between Max Verstappen and Lewis Hamilton at the British Grand Prix, Jody Scheckter has spoken out about the incident. The former Formula 1 worl...",
       "published_utc": "2026-12-24T06:00:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4291,11 +4309,15 @@
           "url": "https://www.gpblog.com/en/news/scheckter-defends-hamilton-after-infamous-crash-with-verstappen-at-silverstone",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T06:00:00+00:00",
           "title": "Scheckter defends Hamilton after infamous crash with Verstappen at Silverstone"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T06:00:00.000Z",
+      "article_modified_raw": "2026-12-24T06:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e1c101eb8237fd4c29ea7637",
@@ -4453,9 +4475,9 @@
       "description": "Gabriel Bortoleto has set the bar very high for what he wants to be doing in F1.",
       "published_utc": "2026-12-24T13:45:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4463,11 +4485,15 @@
           "url": "https://racingnews365.com/exclusive-gabriel-bortoleto-reveals-what-it-would-take-to-be-happy-in-f1",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T13:45:00+00:00",
           "title": "Exclusive: Gabriel Bortoleto reveals what it would take to ‘be happy’ in F1"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T14:45:00+01:00",
+      "article_modified_raw": "2026-12-24T21:14:34+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f5d3565dcd16943898b32d61",
@@ -4539,9 +4565,9 @@
       "description": "According to reports, former Ferrari team principal Fred Vasseur only worked for the Scuderia as a consultant three days a week.",
       "published_utc": "2026-12-24T11:00:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4549,11 +4575,15 @@
           "url": "https://racingnews365.com/fred-vasseur-surprisingly-only-worked-part-time-at-ferrari---report",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T11:00:00+00:00",
           "title": "Fred Vasseur surprisingly only worked part-time at Ferrari - report"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T12:00:00+01:00",
+      "article_modified_raw": "2026-12-24T11:56:20+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "21b33a86a72bf3827bc3f6dd",
@@ -4595,9 +4625,9 @@
       "description": "As the search goes on for a new team principal of the Ferrari F1 team, it seems a new candidate has been sounded out by Ferrari CEO Benedetto Vigna.",
       "published_utc": "2026-12-24T09:10:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4605,11 +4635,15 @@
           "url": "https://racingnews365.com/ferrari-sounding-out-new-candidate-for-f1-team-principal-as-crucial-question-lingers",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T09:10:00+00:00",
           "title": "Ferrari sounding out new candidate for F1 team principal as crucial question lingers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T10:10:00+01:00",
+      "article_modified_raw": "2026-12-24T09:00:54+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "aff848dceb85fd72f9cda354",
@@ -4673,9 +4707,9 @@
       "description": "One of the most dramatic clashes between Lewis Hamilton and Max Verstappen came at the 2021 British Grand Prix.",
       "published_utc": "2026-12-24T06:25:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4683,11 +4717,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-defended-in-infamous-max-verstappen-clash-i-would-have-done-the-same",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T06:25:00+00:00",
           "title": "Lewis Hamilton defended in infamous Max Verstappen clash: 'I would have done the same'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T07:25:00+01:00",
+      "article_modified_raw": "2026-12-24T12:49:14+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5663904b8a51b6ac5ff330f4",
@@ -5356,6 +5394,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T16:16:00+00:00",
           "title": "【写真1】スズキ『Hayabusa Tuned by JURI（スパークルブラック／ブリリアントホワイト）』 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "9be867419542047c81a929d3",
+      "topic": "F1",
+      "title": "E-Auto-Tipps im Winter: Dieser Heiztrick spart im E-Auto Strom - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONElNd0gzSGZlTVlXdnpaaEI2d0pCQnZwS3otajRicWdaVFBfRVc5THBtOGNDbnBYYXNLTmUydjd3WFNpcFlZMUxha0Y0alRzN1J6SGJXR1NjR0tQV3FJM0hZTmMxNGZQbTY2dm9zQ09kWjRTRTBRd3JKSDNWa2owUnhRZjlrZm5KTWlnTmF4Y25KQ3ZIZEVPTlBtbkVnTmdGc3ZwWG1yUUN0QzNZX1JiTXRaUQ?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "E-Auto-Tipps im Winter: Dieser Heiztrick spart im E-Auto Strom Auto Motor und Sport",
+      "published_utc": "2026-12-24T09:16:23+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONElNd0gzSGZlTVlXdnpaaEI2d0pCQnZwS3otajRicWdaVFBfRVc5THBtOGNDbnBYYXNLTmUydjd3WFNpcFlZMUxha0Y0alRzN1J6SGJXR1NjR0tQV3FJM0hZTmMxNGZQbTY2dm9zQ09kWjRTRTBRd3JKSDNWa2owUnhRZjlrZm5KTWlnTmF4Y25KQ3ZIZEVPTlBtbkVnTmdGc3ZwWG1yUUN0QzNZX1JiTXRaUQ?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T09:16:23+00:00",
+          "title": "E-Auto-Tipps im Winter: Dieser Heiztrick spart im E-Auto Strom - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "0681438c9d942c0ce18d8eda",
+      "topic": "F1",
+      "title": "\"Die Zeit des Weltautos ist definitiv vorbei\": Audi-Chef Döllner im Interview - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHN3ZHJWbzZuZ3UyYUIwSkJ2X19sTXgxNk05eEhFWVlrSjI3YnRGYmJja1N1VWxHekxudEdkRlYzaWVZMy1kWm5UbXpYWEtpQjdydkY0MTdDY3lTY2RKLXdtLVJPS1FOemtyTE85bEpGTzRPSEFXQUdyclZ6MUZibnMzZ0tzTmpydVF6dXVLMTdjbTVxeDlIalVVaEhLOXN4QUtzamRpaGVaa0E?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "\"Die Zeit des Weltautos ist definitiv vorbei\": Audi-Chef Döllner im Interview Auto Motor und Sport",
+      "published_utc": "2026-12-24T04:16:32+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHN3ZHJWbzZuZ3UyYUIwSkJ2X19sTXgxNk05eEhFWVlrSjI3YnRGYmJja1N1VWxHekxudEdkRlYzaWVZMy1kWm5UbXpYWEtpQjdydkY0MTdDY3lTY2RKLXdtLVJPS1FOemtyTE85bEpGTzRPSEFXQUdyclZ6MUZibnMzZ0tzTmpydVF6dXVLMTdjbTVxeDlIalVVaEhLOXN4QUtzamRpaGVaa0E?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T04:16:32+00:00",
+          "title": "\"Die Zeit des Weltautos ist definitiv vorbei\": Audi-Chef Döllner im Interview - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "96f77797009771dbe6791246",
+      "topic": "F1",
+      "title": "4 neue Modelle: Nach dem Tesla-Prinzip - so will Lucid wachsen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQXZMLUVHRnVxZWZjYlBBZFJ6RnFNYjZCZDcza3hPcEdDMl90T2YwbTAtSVZCZW41Z0NRTVoyRnB0djZDdnBiN3lWOGwwbVBGcG41Z1lKeFJWRHZuS1doLVNQTnNDYmJIUnRaMWVGUE55dy15U2EwZ1RaY3NpYVVaWVRXVUNtbXRia0VRbWNWc1pFWUlReGsxNWR3VXJSN0QxRlZyeHM5UFl5X3lJVVZ5d1VkT0MtOHhTdDFuYlRMVFJ4RjNPODgzemhhcUI?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "4 neue Modelle: Nach dem Tesla-Prinzip - so will Lucid wachsen Auto Motor und Sport",
+      "published_utc": "2026-12-24T13:09:09+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQXZMLUVHRnVxZWZjYlBBZFJ6RnFNYjZCZDcza3hPcEdDMl90T2YwbTAtSVZCZW41Z0NRTVoyRnB0djZDdnBiN3lWOGwwbVBGcG41Z1lKeFJWRHZuS1doLVNQTnNDYmJIUnRaMWVGUE55dy15U2EwZ1RaY3NpYVVaWVRXVUNtbXRia0VRbWNWc1pFWUlReGsxNWR3VXJSN0QxRlZyeHM5UFl5X3lJVVZ5d1VkT0MtOHhTdDFuYlRMVFJ4RjNPODgzemhhcUI?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T13:09:09+00:00",
+          "title": "4 neue Modelle: Nach dem Tesla-Prinzip - so will Lucid wachsen - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "91658cf7ef63fc6190654b81",
+      "topic": "F1",
+      "title": "Hier gibt es viel mehr fürs Geld: Gebraucht-Alternativen zum BMW X1 - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnRjeW4xQnhTa2lvWFlmbFdLSDRtcThqYTFZODJlLWxCNm9sTUFFZnl4YzZMNGM4TDFlZmRfZ0daQ28zRGR3UzBJMER5UTdldWRNS3FaSUZkUDBmX3RjbUE0am9xSm5zM1BjdVlCdk02YVBrRE5pckRkd0duMEJrUEJfSU93WUNVNjFGUjhtTWFWdUN2QzZHY1ZJekRSaW8tSGIwVDA2djZlVFlINVRBcVluNUlIYUx5NnNyTmV6ZnI?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Hier gibt es viel mehr fürs Geld: Gebraucht-Alternativen zum BMW X1 Auto Motor und Sport",
+      "published_utc": "2026-12-24T11:55:23+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnRjeW4xQnhTa2lvWFlmbFdLSDRtcThqYTFZODJlLWxCNm9sTUFFZnl4YzZMNGM4TDFlZmRfZ0daQ28zRGR3UzBJMER5UTdldWRNS3FaSUZkUDBmX3RjbUE0am9xSm5zM1BjdVlCdk02YVBrRE5pckRkd0duMEJrUEJfSU93WUNVNjFGUjhtTWFWdUN2QzZHY1ZJekRSaW8tSGIwVDA2djZlVFlINVRBcVluNUlIYUx5NnNyTmV6ZnI?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T11:55:23+00:00",
+          "title": "Hier gibt es viel mehr fürs Geld: Gebraucht-Alternativen zum BMW X1 - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "bde7f231d49101c464a8a20e",
+      "topic": "F1",
+      "title": "Diesen 120.000-Euro-Oldtimer kennt keiner: Rosengart Supertraction Cabriolet - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQUhaVjBkZjY5YjJ0UEluUVhPbW04aVBNQVFaMlhnMVVTdzd5NUJPYmk1dWRsN0lOTUJPOXpldHBSMlFJbktYRTU4WHdUYU5MVk40MkRXYzJENUVaNEhNVjkyU1MxSDhtVTJSdHlucVk5MjZfMDdBYlhhYUs3ZUtjM0JKb3BIQ2JUVmVlTHZzRkg5cXVNUjFSNGx2bkxNZWFWYkNN?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Diesen 120.000-Euro-Oldtimer kennt keiner: Rosengart Supertraction Cabriolet Auto Motor und Sport",
+      "published_utc": "2026-12-24T09:35:46+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQUhaVjBkZjY5YjJ0UEluUVhPbW04aVBNQVFaMlhnMVVTdzd5NUJPYmk1dWRsN0lOTUJPOXpldHBSMlFJbktYRTU4WHdUYU5MVk40MkRXYzJENUVaNEhNVjkyU1MxSDhtVTJSdHlucVk5MjZfMDdBYlhhYUs3ZUtjM0JKb3BIQ2JUVmVlTHZzRkg5cXVNUjFSNGx2bkxNZWFWYkNN?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T09:35:46+00:00",
+          "title": "Diesen 120.000-Euro-Oldtimer kennt keiner: Rosengart Supertraction Cabriolet - Auto Motor und Sport"
         }
       ]
     }

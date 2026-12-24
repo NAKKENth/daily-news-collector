@@ -1888,39 +1888,6 @@
       "recovered_at_utc": "2026-12-24T07:25:27+00:00"
     },
     {
-      "id": "aeae07c4fa57ee64ee323128",
-      "group_name": "motorsport",
-      "topic": "F1",
-      "source_id": "motorsport-sky-sports-f1",
-      "source": "Sky Sports F1",
-      "source_role": "specialist",
-      "title": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmNqYU5xWk9qQWtKaUtEbDQwdmdqbEhtN1JodFpZWDNZQUE3SEVWbEtWU01GemJZWFFGa090U2FBVFRHREpMXzVQbzgtU2pYU01EZmhlR2pEc2NOUC1FN3M5UWkyOURLMFB5SDJGNTZwZVdjVFY3YkJ1eER5V0lXb1VTakFoeUxlTy1PUnVtRnVSMDdKekVYdXhsNXZxY2pabk5PalFmeGhUXzBpaE1sQ0hZVERfeGRRNUhZbTJZQjZwTklqcWYwTE5DdmZPWjQyRmVoNEpvXzJ6TTVvZnJmUm9ieTBNUVI1?oc=5",
-      "publisher": "Sky Sports",
-      "description": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 Sky Sports",
-      "published_utc": "2026-12-21T08:00:00+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-24T07:25:27+00:00",
-      "last_seen_utc": "2026-12-24T07:25:27+00:00",
-      "group": "motorsport",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmNqYU5xWk9qQWtKaUtEbDQwdmdqbEhtN1JodFpZWDNZQUE3SEVWbEtWU01GemJZWFFGa090U2FBVFRHREpMXzVQbzgtU2pYU01EZmhlR2pEc2NOUC1FN3M5UWkyOURLMFB5SDJGNTZwZVdjVFY3YkJ1eER5V0lXb1VTakFoeUxlTy1PUnVtRnVSMDdKekVYdXhsNXZxY2pabk5PalFmeGhUXzBpaE1sQ0hZVERfeGRRNUhZbTJZQjZwTklqcWYwTE5DdmZPWjQyRmVoNEpvXzJ6TTVvZnJmUm9ieTBNUVI1?oc=5",
-          "source": "Sky Sports F1",
-          "publisher": "Sky Sports",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T08:00:00+00:00",
-          "title": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports"
-        }
-      ],
-      "recovered_at_utc": "2026-12-24T07:25:27+00:00"
-    },
-    {
       "id": "b17ca0c4ac72a5c5af1daf40",
       "group_name": "motorsport",
       "topic": "IndyCar",
@@ -2532,7 +2499,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-26T19:18:36+00:00",
-      "last_seen_utc": "2026-12-24T07:25:27+00:00",
+      "last_seen_utc": "2026-12-24T21:00:33+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "priority",
