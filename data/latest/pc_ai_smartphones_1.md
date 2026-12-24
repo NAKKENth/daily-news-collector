@@ -1,4 +1,4 @@
-# smartphones / 2026-12-23 / 候補 1–38
+# smartphones / 2026-12-23 / 候補 1–39
 
 - [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad) — TechCrunch｜優先｜2026-12-22T16:41:50+00:00 UTC｜article_metadata
 - [LM Studio brings its agentic AI app Bionic to the iPhone and iPad](https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad) — 9to5Mac｜優先｜2026-12-22T19:55:35+00:00 UTC｜feed_published
@@ -38,3 +38,4 @@
 - [約29.6万円のフォルダブルスマホ「Galaxy Z Fold7（512GB）」がAmazonで最大11％オフ](https://www.itmedia.co.jp/mobile/articles/2612/23/news052.html) — ITmedia Mobile｜要確認｜2026-12-23T01:00:00+00:00 UTC｜feed_published
 - [Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle - Android Authority](https://news.google.com/rss/articles/CBMihwFBVV95cUxPODBsV2E4VkNNOXRKX1RESF9GZUt4UGRCLTlSUC1sQlFUaXFSOWl0c09TREFVcE5LVUJPVk9IMlJ5dXkwd2I0QnB0RE5sbFZ4TVZnalczaVZvSmRsZi1BR1d3VGVHQXJDN1p4eEVTenFTUjN5Rk5CUnVwU010azl5aURiYVByMVU?oc=5) — Android Authority TWS｜要確認｜2026-12-22T21:42:00+00:00 UTC｜discovery_index
 - [Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video - Android Authority](https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEpkanlGMlFJYjBfdERUWVJkeDNkb3hCRGNXMHhUS0xjU2dHa3NrMTZTa3hVbHp5RTlYTVYzeF9TVVpNR3FMNEhwQlQxMWpCNVJvYTRHN2dDNzgxeXpmNlJsM2s1czk3QXNaTEZOVHpOYjR2OHA3dWZoMl8ydUZfTWxObnNsSW1xQUZKOHJrNXBMUFlq?oc=5) — Android Authority TWS｜要確認｜2026-12-22T18:58:00+00:00 UTC｜discovery_index
+- [vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra - Android Authority](https://news.google.com/rss/articles/CBMif0FVX3lxTFBIVzl5dGtCMjd2Vmx6eWpZRnI3WF9oNUs2SDBmNTVUcGR2c3IwejI0ZFlZZ1FSbjRvZGZXVlZUcW84ckEyWlVMOWJnS2Fyb3VzN0x0a3RsVjlMYXF5LVJTb3ZPdHA0bWt4bDRmRkZlTDZqczlsX0NjR2E2TTlBQVE?oc=5) — Android Authority TWS｜要確認｜2026-12-23T10:32:00+00:00 UTC｜discovery_index

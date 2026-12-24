@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "136a83da35b58ef2478b63e9",
+      "topic": "NASCAR",
+      "title": "Joey Logano Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano Archives NASCAR.com",
+      "published_utc": "2026-12-23T02:37:07+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T02:37:07+00:00",
+          "title": "Joey Logano Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "d426940256d98cdfad84c081",
       "topic": "F1",
       "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1",
@@ -136,6 +162,32 @@
       ]
     },
     {
+      "id": "797d00db282c8e995314203e",
+      "topic": "F1",
+      "title": "Sergio Perez News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Bb3gwdEpWaTZpaEdZczVvYkJVbldJZ290TW90T2hOY2F5emZRWURDeVA1N1NPS3BRVktyYkRjRDcwcmFKYUpvWW53WTRESUg0bU11MzBQOA?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Sergio Perez News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-12-23T14:56:17+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Bb3gwdEpWaTZpaEdZczVvYkJVbldJZ290TW90T2hOY2F5emZRWURDeVA1N1NPS3BRVktyYkRjRDcwcmFKYUpvWW53WTRESUg0bU11MzBQOA?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:56:17+00:00",
+          "title": "Sergio Perez News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "539babba8103fc51bf0079ae",
       "topic": "F1",
       "title": "Mercedes: News, Results, Standings, Schedule - PlanetF1",
@@ -188,6 +240,32 @@
       ]
     },
     {
+      "id": "fcafc8a614a9780027adeb46",
+      "topic": "F1",
+      "title": "Alpine: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xcVQyejhjMFRpdjZJOE9SM2dRNThoQ3FieFRtT2pLQXBaeGVpUEQ1eWZuUE9XRWUyOEh2cmtCd2p1SkxuekE?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Alpine: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-23T12:39:11+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xcVQyejhjMFRpdjZJOE9SM2dRNThoQ3FieFRtT2pLQXBaeGVpUEQ1eWZuUE9XRWUyOEh2cmtCd2p1SkxuekE?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T12:39:11+00:00",
+          "title": "Alpine: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "fffe0a3bec60ba0ef12ff712",
       "topic": "F1",
       "title": "F1 Race News - PlanetF1",
@@ -195,7 +273,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "F1 Race News PlanetF1",
-      "published_utc": "2026-12-23T00:23:19+00:00",
+      "published_utc": "2026-12-23T13:21:57+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -208,34 +286,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T00:23:19+00:00",
+          "published_utc": "2026-12-23T13:21:57+00:00",
           "title": "F1 Race News - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "b44ddfb7a024762ef8f0543a",
-      "topic": "F1",
-      "title": "Oscar Piastri News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nV01MY3pmdExydXlXcy1XaDdJaHpRUl9UaG9rWXN6Tm8taWlfLXlSbVNOYmdqcFN5dWNFQ2VRRlV4QVFDUk01Rk9NOWJCX1duSmo3d2hpblI?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Oscar Piastri News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-23T04:46:12+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nV01MY3pmdExydXlXcy1XaDdJaHpRUl9UaG9rWXN6Tm8taWlfLXlSbVNOYmdqcFN5dWNFQ2VRRlV4QVFDUk01Rk9NOWJCX1duSmo3d2hpblI?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T04:46:12+00:00",
-          "title": "Oscar Piastri News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
     },
@@ -247,7 +299,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Chase Briscoe Archives NASCAR.com",
-      "published_utc": "2026-12-23T09:21:48+00:00",
+      "published_utc": "2026-12-22T23:21:48+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -260,7 +312,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T09:21:48+00:00",
+          "published_utc": "2026-12-22T23:21:48+00:00",
           "title": "Chase Briscoe Archives - NASCAR.com"
         }
       ]
@@ -325,7 +377,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "NASCAR Cup Series Chase Archives NASCAR.com",
-      "published_utc": "2026-12-23T02:12:57+00:00",
+      "published_utc": "2026-12-23T05:51:57+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -338,7 +390,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T02:12:57+00:00",
+          "published_utc": "2026-12-23T05:51:57+00:00",
           "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
         }
       ]
@@ -396,6 +448,32 @@
       ]
     },
     {
+      "id": "ad73841af6cde0cec3ff8690",
+      "topic": "NASCAR",
+      "title": "Nathan Solomon - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iMlB3WmJ1NUJiUEQzMzNxdEJfUEc2SzREX2pubUgwSmFnN1hHSk1RU0tTRDBrRmpmMTNnSG1qeFR3S3lGc0NmSHFKdF9DUWR6XzZlbHVIeWs4a2hKWWNkMg?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Nathan Solomon NASCAR.com",
+      "published_utc": "2026-12-22T22:39:20+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iMlB3WmJ1NUJiUEQzMzNxdEJfUEc2SzREX2pubUgwSmFnN1hHSk1RU0tTRDBrRmpmMTNnSG1qeFR3S3lGc0NmSHFKdF9DUWR6XzZlbHVIeWs4a2hKWWNkMg?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T22:39:20+00:00",
+          "title": "Nathan Solomon - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "127de5d86c086daad46e3b95",
       "topic": "NASCAR",
       "title": "Racing Teams Archives - NASCAR.com",
@@ -403,7 +481,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Racing Teams Archives NASCAR.com",
-      "published_utc": "2026-12-23T09:01:39+00:00",
+      "published_utc": "2026-12-23T05:01:39+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -416,7 +494,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T09:01:39+00:00",
+          "published_utc": "2026-12-23T05:01:39+00:00",
           "title": "Racing Teams Archives - NASCAR.com"
         }
       ]
@@ -526,32 +604,6 @@
       ]
     },
     {
-      "id": "44b963907c443ceb07de46ac",
-      "topic": "F1",
-      "title": "Latest F1 News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Latest F1 News PlanetF1",
-      "published_utc": "2026-12-23T11:16:02+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T11:16:02+00:00",
-          "title": "Latest F1 News - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "8064ab8a81794f0b056a44af",
       "topic": "F1",
       "title": "Aston Martin News & Rumours - PlanetF1",
@@ -630,32 +682,6 @@
       ]
     },
     {
-      "id": "c63e877a59d619337e59c74c",
-      "topic": "F1",
-      "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Verstappen reflects on ‘painful’ Monaco DNF Formula 1",
-      "published_utc": "2026-12-23T01:47:42+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T01:47:42+00:00",
-          "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "4fd9be08ec41049cf7efb8d1",
       "topic": "F1",
       "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1",
@@ -678,6 +704,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T23:34:26+00:00",
           "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "2025f1eb25cd2d95dd376d93",
+      "topic": "F1",
+      "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-22T20:58:25+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T20:58:25+00:00",
+          "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
         }
       ]
     },
@@ -786,6 +838,85 @@
       ]
     },
     {
+      "id": "253bd2925a200bc1c0f3e881",
+      "topic": "F1",
+      "title": "Oscar Piastri News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbkluZnVJR195UUg0c3hsUDZQUGU1Q3JMbTljcUpFTklpMWp3SE83V0pNd0pDaDY4WW9XZnJLMVlkamtVNTZFajZmaFRuZTd5bUNHVHNJa2JicDVKNnBF?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Oscar Piastri News & Rumours PlanetF1",
+      "published_utc": "2026-12-22T17:28:19+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "bbac9b6e3a24",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbkluZnVJR195UUg0c3hsUDZQUGU1Q3JMbTljcUpFTklpMWp3SE83V0pNd0pDaDY4WW9XZnJLMVlkamtVNTZFajZmaFRuZTd5bUNHVHNJa2JicDVKNnBF?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T17:28:19+00:00",
+          "title": "Oscar Piastri News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "82923c236d70298818d57012",
+      "topic": "F1",
+      "title": "Valtteri Bottas News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkaUZUbWVLVTV1SzJzaHB1MnZrU3dJYmdwbW9ENDZuajZCQ1lOLW9vd29zYjZOSmNjMTVRQjhMR1VGZ3VPX2YtbFE5S1BqVDAzTjZKXzRvSzZBVTA?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Valtteri Bottas News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-12-23T12:38:58+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkaUZUbWVLVTV1SzJzaHB1MnZrU3dJYmdwbW9ENDZuajZCQ1lOLW9vd29zYjZOSmNjMTVRQjhMR1VGZ3VPX2YtbFE5S1BqVDAzTjZKXzRvSzZBVTA?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T12:38:58+00:00",
+          "title": "Valtteri Bottas News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "02bd333d58d80221523abd25",
+      "topic": "F1",
+      "title": "Alex Albon News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyWkExbkpZVEt0WE1ibklFYmZEZ2pGalp3dUxfeDJZY3RsUUE4ZGszZ1RwcmVvOG9mUlJuTkxxVUdPN1pCU2lGMmlidnR3b3kxbDJwUw?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Alex Albon News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-12-23T13:12:46+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyWkExbkpZVEt0WE1ibklFYmZEZ2pGalp3dUxfeDJZY3RsUUE4ZGszZ1RwcmVvOG9mUlJuTkxxVUdPN1pCU2lGMmlidnR3b3kxbDJwUw?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T13:12:46+00:00",
+          "title": "Alex Albon News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "0282d40907a40bba429d2654",
       "topic": "NASCAR",
       "title": "Shane van Gisbergen - NASCAR.com",
@@ -793,7 +924,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "Shane van Gisbergen NASCAR.com",
-      "published_utc": "2026-12-23T07:10:41+00:00",
+      "published_utc": "2026-12-22T15:10:41+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -806,8 +937,34 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T07:10:41+00:00",
+          "published_utc": "2026-12-22T15:10:41+00:00",
           "title": "Shane van Gisbergen - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "81c4c3e7d7c821beebc63b40",
+      "topic": "F1",
+      "title": "F1 Features - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTaGRCSXVqQW5aQ3RLRTJHR0dQSk94dVVXNG5ET0wweUZiRWQyWlZaYXJ4NkUxY1N6US1Ca0hIdS1fWmtiQ3ZlYk1aWU5SdjI1dWc?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "F1 Features PlanetF1",
+      "published_utc": "2026-12-23T04:25:21+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTaGRCSXVqQW5aQ3RLRTJHR0dQSk94dVVXNG5ET0wweUZiRWQyWlZaYXJ4NkUxY1N6US1Ca0hIdS1fWmtiQ3ZlYk1aWU5SdjI1dWc?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T04:25:21+00:00",
+          "title": "F1 Features - PlanetF1"
         }
       ]
     },
@@ -871,7 +1028,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "nascar-competition Archives NASCAR.com",
-      "published_utc": "2026-12-23T08:58:25+00:00",
+      "published_utc": "2026-12-22T22:58:25+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -884,7 +1041,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T08:58:25+00:00",
+          "published_utc": "2026-12-22T22:58:25+00:00",
           "title": "nascar-competition Archives - NASCAR.com"
         }
       ]
@@ -916,6 +1073,32 @@
       ]
     },
     {
+      "id": "88e209729612e8276cbbefeb",
+      "topic": "NASCAR",
+      "title": "Zane Smith - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aUDkyS25qNktMUEdyV21jc2g2VlI2WlVIcFZqOUhMT011ay0wU2JxbEVEWUlpT0dMOHJGdDNZT3YyLVZtRGFQMXFsb3Q3cVM5UWp4WA?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Zane Smith NASCAR.com",
+      "published_utc": "2026-12-23T02:57:58+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aUDkyS25qNktMUEdyV21jc2g2VlI2WlVIcFZqOUhMT011ay0wU2JxbEVEWUlpT0dMOHJGdDNZT3YyLVZtRGFQMXFsb3Q3cVM5UWp4WA?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T02:57:58+00:00",
+          "title": "Zane Smith - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "1d2c1b8011350e04d122b3e2",
       "topic": "F1",
       "title": "Esteban Ocon News, Results, Career, Biography & Standings - PlanetF1",
@@ -938,6 +1121,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T06:05:25+00:00",
           "title": "Esteban Ocon News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "6f0eb8d54b18a1826d3af64f",
+      "topic": "F1",
+      "title": "Singapore Grand Prix: Latest news, results, standings and schedules - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRWlNrem1LeE5vUHliNXlzbFBodUdZUndrZ2x3NllWS0VCSXFnOVVFekZrMkdFc0JncEJjQ1RDS1U5dDFPWWliVWdKZ0FrTkZrQUFrNzFnU2otNGlTdUNuWm1EMFY?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Singapore Grand Prix: Latest news, results, standings and schedules PlanetF1",
+      "published_utc": "2026-12-23T07:23:56+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRWlNrem1LeE5vUHliNXlzbFBodUdZUndrZ2x3NllWS0VCSXFnOVVFekZrMkdFc0JncEJjQ1RDS1U5dDFPWWliVWdKZ0FrTkZrQUFrNzFnU2otNGlTdUNuWm1EMFY?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T07:23:56+00:00",
+          "title": "Singapore Grand Prix: Latest news, results, standings and schedules - PlanetF1"
         }
       ]
     },
@@ -994,6 +1203,32 @@
       ]
     },
     {
+      "id": "fbf87573d1729b831cfd4766",
+      "topic": "F1",
+      "title": "Why the Belgian Grand Prix is special - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlh1cEtiVDZMLWd3MmFGV0dmUVJYMk42OXdnYnJiSzB3RU1LVDloSzd4TTFVX0VmZXB1M3VFMXpwQVpQRW5aLTZXR01zYXYtWjN0X2pROGZzcjZ5VlpxWTZzUm4yeU9QQzF0dWI4SXlfLVZaQXMwN0VjZXZfTlAtNm5fNjFEVGxYRlNuZlVSZFJ3bWFoZEhWclltTUxYS2FjZGYweGdHUVhRc2JaQVNNenBQN01uQXZ1SDJJQ244R0UwMlM3VzBCNzdZNXZtdw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Why the Belgian Grand Prix is special Formula 1",
+      "published_utc": "2026-12-23T13:04:18+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlh1cEtiVDZMLWd3MmFGV0dmUVJYMk42OXdnYnJiSzB3RU1LVDloSzd4TTFVX0VmZXB1M3VFMXpwQVpQRW5aLTZXR01zYXYtWjN0X2pROGZzcjZ5VlpxWTZzUm4yeU9QQzF0dWI4SXlfLVZaQXMwN0VjZXZfTlAtNm5fNjFEVGxYRlNuZlVSZFJ3bWFoZEhWclltTUxYS2FjZGYweGdHUVhRc2JaQVNNenBQN01uQXZ1SDJJQ244R0UwMlM3VzBCNzdZNXZtdw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T13:04:18+00:00",
+          "title": "Why the Belgian Grand Prix is special - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "4553549df2c1b516debc1d7e",
       "topic": "F1",
       "title": "F1 2027 car launch dates: Full schedule, Milan livery event and pre-season testing - PlanetF1",
@@ -1020,6 +1255,32 @@
       ]
     },
     {
+      "id": "0b4c49da81cc714caa9f9e41",
+      "topic": "F1",
+      "title": "Why the Spanish Grand Prix is special - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWd3amdtQURlVjZvMFZ5MXNyR0lWM2x6djJ1WkY2cWRPV1JsaTFRcU9laVhONV91ZzN1d0htVHZwM01EdGd6QTNRQUJGT1k5OER4cmpUekFHWnR4emRPanhaUXZZYktnbDgyN2JiSC11Z1B0VldHV2J2RjBmUDFrM0ZUVTl3YXFmOGtLamdjRm5fNDVWNURFNVhROWpHcXQxVHpWM2lYUkNsdTloUnJzekZFWmUwMEM3TmRvd3BmVDhCUmVnYUJGcDVvRWdKdw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Why the Spanish Grand Prix is special Formula 1",
+      "published_utc": "2026-12-23T13:14:14+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWd3amdtQURlVjZvMFZ5MXNyR0lWM2x6djJ1WkY2cWRPV1JsaTFRcU9laVhONV91ZzN1d0htVHZwM01EdGd6QTNRQUJGT1k5OER4cmpUekFHWnR4emRPanhaUXZZYktnbDgyN2JiSC11Z1B0VldHV2J2RjBmUDFrM0ZUVTl3YXFmOGtLamdjRm5fNDVWNURFNVhROWpHcXQxVHpWM2lYUkNsdTloUnJzekZFWmUwMEM3TmRvd3BmVDhCUmVnYUJGcDVvRWdKdw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T13:14:14+00:00",
+          "title": "Why the Spanish Grand Prix is special - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "ef2bf3850129463c76753a4c",
       "topic": "F1",
       "title": "Cadillac – F1 Racing Team – Bottas, Perez - Formula 1",
@@ -1042,32 +1303,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T15:36:45+00:00",
           "title": "Cadillac – F1 Racing Team – Bottas, Perez - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "a34c3c281265fd58101f44a4",
-      "topic": "F1",
-      "title": "Lewis Hamilton names top Ferrari SF-27 ‘priority’ for F1 2027 season - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Qy1OMEFfMUdlV2lCZ0xXaWRrWWxHUEFKVy1UT1RhbmpSRnZYVXJCUm9lajVrakFWT19fYk9RTGhsbDdIbkhjbjZjZURoUl9wVDh3TXR6bUI3d3FIdU9YSFZ5YkFkMDNidkEwSS1VUFAxSF8wTnc?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton names top Ferrari SF-27 ‘priority’ for F1 2027 season PlanetF1",
-      "published_utc": "2026-12-23T06:08:29+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Qy1OMEFfMUdlV2lCZ0xXaWRrWWxHUEFKVy1UT1RhbmpSRnZYVXJCUm9lajVrakFWT19fYk9RTGhsbDdIbkhjbjZjZURoUl9wVDh3TXR6bUI3d3FIdU9YSFZ5YkFkMDNidkEwSS1VUFAxSF8wTnc?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T06:08:29+00:00",
-          "title": "Lewis Hamilton names top Ferrari SF-27 ‘priority’ for F1 2027 season - PlanetF1"
         }
       ]
     },
@@ -1122,8 +1357,8 @@
           "title": "Alpine sets date to reveal new 2027 F1 Gucci livery"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d48f38fb4365ad5dbaf7e5e5",
@@ -2095,7 +2330,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Double Aston Martin announcement as Sky F1 pundit finds Ferrari solution PlanetF1",
-      "published_utc": "2026-12-23T05:46:18+00:00",
+      "published_utc": "2026-12-22T18:18:52+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2108,7 +2343,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T05:46:18+00:00",
+          "published_utc": "2026-12-22T18:18:52+00:00",
           "title": "Double Aston Martin announcement as Sky F1 pundit finds Ferrari solution - PlanetF1"
         }
       ]
@@ -2121,7 +2356,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Liam Lawson decision under heavy scrutiny as Christian Horner left 'uncomfortable' PlanetF1",
-      "published_utc": "2026-12-23T08:42:29+00:00",
+      "published_utc": "2026-12-22T19:11:50+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2134,7 +2369,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T08:42:29+00:00",
+          "published_utc": "2026-12-22T19:11:50+00:00",
           "title": "Liam Lawson decision under heavy scrutiny as Christian Horner left 'uncomfortable' - PlanetF1"
         }
       ]
@@ -2191,8 +2426,8 @@
           "title": "Guenther Steiner warns Christian Horner and Ferrari could clash"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-a"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c62513dba3598728826136cc",
@@ -3099,7 +3334,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Panzer-SUV Panther und Thor: Wer steckt hinter diesen Allrad-Monstern? Auto Motor und Sport",
-      "published_utc": "2026-12-23T05:03:35+00:00",
+      "published_utc": "2026-12-23T12:05:30+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3112,7 +3347,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T05:03:35+00:00",
+          "published_utc": "2026-12-23T12:05:30+00:00",
           "title": "Panzer-SUV Panther und Thor: Wer steckt hinter diesen Allrad-Monstern? - Auto Motor und Sport"
         }
       ]
@@ -3281,7 +3516,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "BMW iX1 Neue Klasse: So kommt der neue Elektro-SUV 2028 Auto Motor und Sport",
-      "published_utc": "2026-12-23T12:00:33+00:00",
+      "published_utc": "2026-12-23T07:00:14+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3294,7 +3529,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T12:00:33+00:00",
+          "published_utc": "2026-12-23T07:00:14+00:00",
           "title": "BMW iX1 Neue Klasse: So kommt der neue Elektro-SUV 2028 - Auto Motor und Sport"
         }
       ]
@@ -3324,8 +3559,8 @@
           "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/1088"
     },
     {
       "id": "6d56ce877e041fb2a1f73b13",
@@ -5296,32 +5531,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T11:53:16+00:00",
           "title": "Christian Horner receives Ferrari boost after demands of rival candidate emerge – report - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "4c37238a5fac99771d7c34c7",
-      "topic": "F1",
-      "title": "Lewis Hamilton reveals moment he knew of Ferrari engine deficit for F1 2026 - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWw2Y2pLYWRHWVhHbFY3NUgxa0ZkVWtoVDdmTHpYQW05dHBKU2tzY0drcWhhYUkxbVZTX0taZEV4RWpidmwwMWE5UDBQYzN5TTgyUEo4cnRqOTVQNkplS0p1OW5JMUNkekxiQ2ZzU0hXYzE4UHRva1o3aGJYQTNpUzZFMVBjMnlkR1o4?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Lewis Hamilton reveals moment he knew of Ferrari engine deficit for F1 2026 PlanetF1",
-      "published_utc": "2026-12-23T07:15:16+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVWw2Y2pLYWRHWVhHbFY3NUgxa0ZkVWtoVDdmTHpYQW05dHBKU2tzY0drcWhhYUkxbVZTX0taZEV4RWpidmwwMWE5UDBQYzN5TTgyUEo4cnRqOTVQNkplS0p1OW5JMUNkekxiQ2ZzU0hXYzE4UHRva1o3aGJYQTNpUzZFMVBjMnlkR1o4?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T07:15:16+00:00",
-          "title": "Lewis Hamilton reveals moment he knew of Ferrari engine deficit for F1 2026 - PlanetF1"
         }
       ]
     },
@@ -7426,6 +7635,32 @@
       ]
     },
     {
+      "id": "75d1bf5bd0018a51c235c48c",
+      "topic": "IndyCar",
+      "title": "INDYCAR Top 10 Stories of 2026: NTT Extends Commitment to INDYCAR SERIES – Again - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IUVhvTEs5UmFWVDBLVjIxeHNBTVZPZV91ckhyMnlaSkhNRjRsYzg5WDFPVnNjbXBXRVFpdWxObFBib0JFbTRyNXJZSGFzU0JWcFI3LW1aWVBPajR6NHVVWm93UVVCeUE4Q1JObA?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "INDYCAR Top 10 Stories of 2026: NTT Extends Commitment to INDYCAR SERIES – Again INDYCAR.com",
+      "published_utc": "2026-12-23T03:09:08+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IUVhvTEs5UmFWVDBLVjIxeHNBTVZPZV91ckhyMnlaSkhNRjRsYzg5WDFPVnNjbXBXRVFpdWxObFBib0JFbTRyNXJZSGFzU0JWcFI3LW1aWVBPajR6NHVVWm93UVVCeUE4Q1JObA?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T03:09:08+00:00",
+          "title": "INDYCAR Top 10 Stories of 2026: NTT Extends Commitment to INDYCAR SERIES – Again - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "c6bfa56fa666f0455aaee9d4",
       "topic": "NASCAR",
       "title": "Richard Childress Racing 2026 Season in Review - NASCAR.com",
@@ -7459,7 +7694,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Clint Eastwood ist tot: Der grimmige Mann und sein geliebter grüner Ford Auto Motor und Sport",
-      "published_utc": "2026-12-23T05:45:38+00:00",
+      "published_utc": "2026-12-23T12:45:14+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7472,7 +7707,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T05:45:38+00:00",
+          "published_utc": "2026-12-23T12:45:14+00:00",
           "title": "Clint Eastwood ist tot: Der grimmige Mann und sein geliebter grüner Ford - Auto Motor und Sport"
         }
       ]
@@ -7563,7 +7798,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Auto flieht selbstständig vor Feuer - im Patent von GM Auto Motor und Sport",
-      "published_utc": "2026-12-23T06:16:33+00:00",
+      "published_utc": "2026-12-23T09:16:20+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7576,7 +7811,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T06:16:33+00:00",
+          "published_utc": "2026-12-23T09:16:20+00:00",
           "title": "Auto flieht selbstständig vor Feuer - im Patent von GM - Auto Motor und Sport"
         }
       ]
@@ -7641,7 +7876,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Bürstenlose E-Motoren: So bringen sie den Strom kontaktlos zum Rotor Auto Motor und Sport",
-      "published_utc": "2026-12-23T05:58:32+00:00",
+      "published_utc": "2026-12-23T13:05:14+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7654,7 +7889,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T05:58:32+00:00",
+          "published_utc": "2026-12-23T13:05:14+00:00",
           "title": "Bürstenlose E-Motoren: So bringen sie den Strom kontaktlos zum Rotor - Auto Motor und Sport"
         }
       ]
@@ -7693,7 +7928,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Was macht diesen McLaren Speedtail so besonders? Auto Motor und Sport",
-      "published_utc": "2026-12-23T10:49:53+00:00",
+      "published_utc": "2026-12-23T07:45:10+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7706,7 +7941,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T10:49:53+00:00",
+          "published_utc": "2026-12-23T07:45:10+00:00",
           "title": "Was macht diesen McLaren Speedtail so besonders? - Auto Motor und Sport"
         }
       ]
@@ -7734,32 +7969,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T12:12:24+00:00",
           "title": "Elektro-AMG: Was steckt hinter der neuen Plakette? - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
-      "id": "4cbf48a5de32091c03dd543a",
-      "topic": "F1",
-      "title": "Sein 900-PS-Porsche kostet jetzt 279.890 Euro: JP Kraemer verkauft weitere Autos - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORHQ0NFpWS3plUlBwSDEtY2NPN1pwSXFSS3hkYjRnSFJzZEFEazVHYWVoS3pxUFk5d196VzVldm9qVFdpYVk2Q2xybzFOSHdNUkVzOEZGbEF1ZEFLZzBnb04zTnhVY3R5N1FIN0ZvdWN0cnNzcEV1UGxGWk9SRHJYN0lxeUJBRGhuMVJ3d192WS1OMVZfYVdzZzBNM1dCZklLb2xGQTZoQzVseUJOdDVRRUp3bGhlS1k?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Sein 900-PS-Porsche kostet jetzt 279.890 Euro: JP Kraemer verkauft weitere Autos Auto Motor und Sport",
-      "published_utc": "2026-12-23T13:20:30+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORHQ0NFpWS3plUlBwSDEtY2NPN1pwSXFSS3hkYjRnSFJzZEFEazVHYWVoS3pxUFk5d196VzVldm9qVFdpYVk2Q2xybzFOSHdNUkVzOEZGbEF1ZEFLZzBnb04zTnhVY3R5N1FIN0ZvdWN0cnNzcEV1UGxGWk9SRHJYN0lxeUJBRGhuMVJ3d192WS1OMVZfYVdzZzBNM1dCZklLb2xGQTZoQzVseUJOdDVRRUp3bGhlS1k?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T13:20:30+00:00",
-          "title": "Sein 900-PS-Porsche kostet jetzt 279.890 Euro: JP Kraemer verkauft weitere Autos - Auto Motor und Sport"
         }
       ]
     },
@@ -7901,7 +8110,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Wie viele Millionen bringt der Schumi-Bugatti EB110? Auto Motor und Sport",
-      "published_utc": "2026-12-23T08:54:49+00:00",
+      "published_utc": "2026-12-23T12:03:43+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7914,7 +8123,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T08:54:49+00:00",
+          "published_utc": "2026-12-23T12:03:43+00:00",
           "title": "Wie viele Millionen bringt der Schumi-Bugatti EB110? - Auto Motor und Sport"
         }
       ]
@@ -8522,28 +8731,28 @@
       ]
     },
     {
-      "id": "4cab378b18f55e6b25dd88f2",
+      "id": "52977e5a695a18d298de05fd",
       "topic": "F1",
-      "title": "Charles Leclerc fired by Ferrari if F1 icon had his way - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHFNYk9DNUlGUC05UkExZGtxR092TC1HOTVaUUgxbmYzM19lcHJMbHZxeXZhbWdpR0FsNEo4VWpnQzgtTnRKMWZvVjJRM1l3RF9TSkx2Z1ZleUo2X2lTUFBlcVZTUmlCS2FjbXhHYkxqNUM0bDU0OVZxWTFMWGhCM1BiM0VLbXFJekplVFJpTmYwWFhjejlhTG81Zw?oc=5",
+      "title": "Sergio Perez reveals Max Verstappen reunion wish amid F1 retirement decision - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUdfOUhMZTFkaEtLMERrb1RsX0VHaGlCcF9zdnU0NGpQSzZTSk51Yng4US1JMXV6V3JiRlhMUHl6UTl6a0ljRnVzLWpOaEdkcExJMHhkSjgzTTdETEFueVhKVDdtdW9CbG1sSC1zbExFQlppamc2ejMyRmdEcWhmUmlsWUhWVGYy?oc=5",
       "source": "PlanetF1",
       "publisher": "PlanetF1",
-      "description": "Charles Leclerc fired by Ferrari if F1 icon had his way PlanetF1",
-      "published_utc": "2026-12-23T13:59:34+00:00",
+      "description": "Sergio Perez reveals Max Verstappen reunion wish amid F1 retirement decision PlanetF1",
+      "published_utc": "2026-12-23T14:20:23+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHFNYk9DNUlGUC05UkExZGtxR092TC1HOTVaUUgxbmYzM19lcHJMbHZxeXZhbWdpR0FsNEo4VWpnQzgtTnRKMWZvVjJRM1l3RF9TSkx2Z1ZleUo2X2lTUFBlcVZTUmlCS2FjbXhHYkxqNUM0bDU0OVZxWTFMWGhCM1BiM0VLbXFJekplVFJpTmYwWFhjejlhTG81Zw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUUdfOUhMZTFkaEtLMERrb1RsX0VHaGlCcF9zdnU0NGpQSzZTSk51Yng4US1JMXV6V3JiRlhMUHl6UTl6a0ljRnVzLWpOaEdkcExJMHhkSjgzTTdETEFueVhKVDdtdW9CbG1sSC1zbExFQlppamc2ejMyRmdEcWhmUmlsWUhWVGYy?oc=5",
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T13:59:34+00:00",
-          "title": "Charles Leclerc fired by Ferrari if F1 icon had his way - PlanetF1"
+          "published_utc": "2026-12-23T14:20:23+00:00",
+          "title": "Sergio Perez reveals Max Verstappen reunion wish amid F1 retirement decision - PlanetF1"
         }
       ]
     },
@@ -8574,32 +8783,6 @@
       ]
     },
     {
-      "id": "97c255a080e3a17dd622f136",
-      "topic": "F1",
-      "title": "Oscar Piastri rejects Lewis Hamilton comparison over F1 2026 struggles - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSE5uUDhYRzhjQjUtN0dOSTl0NVdDR1I3VktxUDQ2M3ZOXzFpMTRId0lMeUs0a2Vua252QTE3c0lOd3c3ZkI4TGlfVTljMWRUWTdNWm9VVWRsaTJITEptT01TYW85NDBWQV9aaTkwTkkxT2t0Vm9VTjFrb2pmQ09ickVJWVBYck9RaDNyY0FPRkFGMjJvX2tHS1BNUQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Oscar Piastri rejects Lewis Hamilton comparison over F1 2026 struggles PlanetF1",
-      "published_utc": "2026-12-23T06:34:25+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSE5uUDhYRzhjQjUtN0dOSTl0NVdDR1I3VktxUDQ2M3ZOXzFpMTRId0lMeUs0a2Vua252QTE3c0lOd3c3ZkI4TGlfVTljMWRUWTdNWm9VVWRsaTJITEptT01TYW85NDBWQV9aaTkwTkkxT2t0Vm9VTjFrb2pmQ09ickVJWVBYck9RaDNyY0FPRkFGMjJvX2tHS1BNUQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T06:34:25+00:00",
-          "title": "Oscar Piastri rejects Lewis Hamilton comparison over F1 2026 struggles - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "beef8493475949cf5ee07701",
       "topic": "F1",
       "title": "Oscar Piastri News & Rumours - PlanetF1",
@@ -8614,6 +8797,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "bbac9b6e3a24",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNZjZZMVlIdzNub2hhVTNQU2l6MDFDQkwzRzBjMDcyNWhhTzdKSkNPWkV1OV9vN3NuRTFvdkd3cVE0RTM1VWtRMDBIT3VYdWozMkpJUk9URVY1WnVoQmNrUE9oOTBVemVOT0E?oc=5",
@@ -8806,14 +8990,275 @@
           "title": "【写真2】【ギョロ目でチェック／第21回】 - autosport web"
         }
       ]
+    },
+    {
+      "id": "11a976bb92749b5c78c953ec",
+      "topic": "F1",
+      "title": "Williams: News, Results, Standings, Schedule | Page 33 of 84 - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKZ1d6MVZ0R0dURS1fd0wzVmhWLVFsOWszVGE4MTJlY0o0YXFUd0ZVVlZDQjdCOHBjODhLdU9USHFNaFZ1S09nd1FSMFFPNng4QzVF?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Williams: News, Results, Standings, Schedule | Page 33 of 84 PlanetF1",
+      "published_utc": "2026-12-23T09:14:03+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKZ1d6MVZ0R0dURS1fd0wzVmhWLVFsOWszVGE4MTJlY0o0YXFUd0ZVVlZDQjdCOHBjODhLdU9USHFNaFZ1S09nd1FSMFFPNng4QzVF?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T09:14:03+00:00",
+          "title": "Williams: News, Results, Standings, Schedule | Page 33 of 84 - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "fa841600593624ed250fb1e9",
+      "topic": "F1",
+      "title": "Dutch Grand Prix: Latest news, results, standings and schedules - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMLXFmZmJscl9jbHJ6Z0EzdW1IRnJ6N1V5cHRzWXJPa3ZjRE5vNDQ3dHRpbW9tZlBmQWhjUVkyZTh4WVh6cjJnVjBqbHFEcGdiVDVhMkJZQ0I4WVJsdWRN?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Dutch Grand Prix: Latest news, results, standings and schedules PlanetF1",
+      "published_utc": "2026-12-23T06:59:09+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMLXFmZmJscl9jbHJ6Z0EzdW1IRnJ6N1V5cHRzWXJPa3ZjRE5vNDQ3dHRpbW9tZlBmQWhjUVkyZTh4WVh6cjJnVjBqbHFEcGdiVDVhMkJZQ0I4WVJsdWRN?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T06:59:09+00:00",
+          "title": "Dutch Grand Prix: Latest news, results, standings and schedules - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "6111697ce1de9f6acfe514ca",
+      "topic": "F1",
+      "title": "Haas F1 Team Yes Short Sleeve Polos - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeWlxTlFGbEdVWDl2VUhTempKNVVMWVJHSHBUWGZfT3ZocXcxYWpWdmRPUXRMM1ZaMzFZdXo1OG12MERTRllMQmI4ZWRCRHRFYXNtRXlFcFVvZHFIMVp1UHpkeFltS2JVS3pwZ0p4TTRLVWRUM3ZUcFhZaUdHbnJLVTNiTnRNV2UxdGppZ3RLMGJKQTJJemRuNUhZZTZXT1hKTkdVUG5RTUN4TUVERmtBM1drUkQ4R2tTQ3ZRNGpXRzZOZGJGNlNQZ2Y4bDhvYWxiM1hfdXdIQ1VqRXJFcG1IX3FuQXM2dUl3RnktcmVTdjVKZzhvWmc?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Haas F1 Team Yes Short Sleeve Polos Formula 1",
+      "published_utc": "2026-12-22T18:21:06+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeWlxTlFGbEdVWDl2VUhTempKNVVMWVJHSHBUWGZfT3ZocXcxYWpWdmRPUXRMM1ZaMzFZdXo1OG12MERTRllMQmI4ZWRCRHRFYXNtRXlFcFVvZHFIMVp1UHpkeFltS2JVS3pwZ0p4TTRLVWRUM3ZUcFhZaUdHbnJLVTNiTnRNV2UxdGppZ3RLMGJKQTJJemRuNUhZZTZXT1hKTkdVUG5RTUN4TUVERmtBM1drUkQ4R2tTQ3ZRNGpXRzZOZGJGNlNQZ2Y4bDhvYWxiM1hfdXdIQ1VqRXJFcG1IX3FuQXM2dUl3RnktcmVTdjVKZzhvWmc?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T18:21:06+00:00",
+          "title": "Haas F1 Team Yes Short Sleeve Polos - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "50dbb4741524afc5f923fb34",
+      "topic": "F1",
+      "title": "Kimi Antonelli Yes Sweatshirts - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdlhxaWxkdTViTkNlV2FMOWJqdzI2djNHdHRFT29tb3FTUWE1cDJMQ1pDNTlRMWRQRzFVSnp6SlV2ek9wV1A0cFlXN19xYk9YTVc2VEZqa3FDSk4wbWJQdkhXeld6UUcwSzdpazE1YnlMc1hoc3EtdlBBaElEN0VxQnBCZzJXU1VidHpYUE9KWURsWW15c1BzdEh1OER6bVZpSFFGdWY4UE9pSHUySHk4VVJUZVNuZXRqZHhvMkUwNmVjaW5TUXdNanAxMFgtUU9Kc2E0WUd4Q0w0Sjg?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Kimi Antonelli Yes Sweatshirts Formula 1",
+      "published_utc": "2026-12-23T06:37:53+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdlhxaWxkdTViTkNlV2FMOWJqdzI2djNHdHRFT29tb3FTUWE1cDJMQ1pDNTlRMWRQRzFVSnp6SlV2ek9wV1A0cFlXN19xYk9YTVc2VEZqa3FDSk4wbWJQdkhXeld6UUcwSzdpazE1YnlMc1hoc3EtdlBBaElEN0VxQnBCZzJXU1VidHpYUE9KWURsWW15c1BzdEh1OER6bVZpSFFGdWY4UE9pSHUySHk4VVJUZVNuZXRqZHhvMkUwNmVjaW5TUXdNanAxMFgtUU9Kc2E0WUd4Q0w0Sjg?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T06:37:53+00:00",
+          "title": "Kimi Antonelli Yes Sweatshirts - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "aba2f913e52e973a31275444",
+      "topic": "F1",
+      "title": "Haas F1 Racing Collectibles, Haas F1 Racing Memorabilia - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczl0cTRmZzZMQlRoRDBWRU5HYjdJZjE0Nmd2eWZCeUx1TGM1STVVZk5WSWxNcTYyRV9vUTFkTzhuVHRqNWppOTktRTlyZXJxTkNSZE1OaXI5a092SWdCNkRWVkd0X0dNSEdDM3NXMkpNSWJwNDJveEFHQlBQcmRRVmRqY3ZNYXI5YkVGVEVKcUpCaFB1VVNQUnhrSWc4X3RmOW54ejllX2pYQlVJd1N4LXlwcjRMeVdHY0NSUHZ3T01SSmVzVGFFczFGcEI?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Haas F1 Racing Collectibles, Haas F1 Racing Memorabilia Formula 1",
+      "published_utc": "2026-12-23T11:19:20+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNczl0cTRmZzZMQlRoRDBWRU5HYjdJZjE0Nmd2eWZCeUx1TGM1STVVZk5WSWxNcTYyRV9vUTFkTzhuVHRqNWppOTktRTlyZXJxTkNSZE1OaXI5a092SWdCNkRWVkd0X0dNSEdDM3NXMkpNSWJwNDJveEFHQlBQcmRRVmRqY3ZNYXI5YkVGVEVKcUpCaFB1VVNQUnhrSWc4X3RmOW54ejllX2pYQlVJd1N4LXlwcjRMeVdHY0NSUHZ3T01SSmVzVGFFczFGcEI?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T11:19:20+00:00",
+          "title": "Haas F1 Racing Collectibles, Haas F1 Racing Memorabilia - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "91a65f7ee256b21e73184204",
+      "topic": "F1",
+      "title": "‘It was a desperate move’ – Furious Horner hits out at Hamilton after Verstappen crash - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaUpsT1V4cmtlZE1vTDNCOFNrZVo0N05QMlQzTVhuY191VW4xVUxCcm9NNkhmd1pkb3NqbFFsY2h1RFZWWTZTYXd1WVNPdEo0RU5FUV9SN2d6YWk4cFJvWUszMm1EeFJpdy0zMXVBak5rTmJrMXZzUS1MdmFYalowWkpkUmN4MzgtYzlWWExQUGZrWTlOWXZRM3N6enVSVThpNXBDWGlfcm5vNVN1RXp6SFlvU2J1dTN6S1JxaEVFNDNMVG14cm9OTEl6Z0htNzlRMGFNQ1RJRm02UnlIWlE?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "‘It was a desperate move’ – Furious Horner hits out at Hamilton after Verstappen crash Formula 1",
+      "published_utc": "2026-12-23T07:58:32+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaUpsT1V4cmtlZE1vTDNCOFNrZVo0N05QMlQzTVhuY191VW4xVUxCcm9NNkhmd1pkb3NqbFFsY2h1RFZWWTZTYXd1WVNPdEo0RU5FUV9SN2d6YWk4cFJvWUszMm1EeFJpdy0zMXVBak5rTmJrMXZzUS1MdmFYalowWkpkUmN4MzgtYzlWWExQUGZrWTlOWXZRM3N6enVSVThpNXBDWGlfcm5vNVN1RXp6SFlvU2J1dTN6S1JxaEVFNDNMVG14cm9OTEl6Z0htNzlRMGFNQ1RJRm02UnlIWlE?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T07:58:32+00:00",
+          "title": "‘It was a desperate move’ – Furious Horner hits out at Hamilton after Verstappen crash - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "ea70654d6bfa549e8efe1ecc",
+      "topic": "F1",
+      "title": "Scuderia Ferrari 2026 Team Reversible Jacket - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdG5vRVNnQTlPdzNYR0tlVWZDRU9BXzd5WVJRV3FSa0VjREZnOFRYODhkeF9WODJhQ0dsWnBpWVZ0Nk9QVndRV0RWRkp4cUNISXhJZXpfdWJ1a21WVnBpNkVjZ1BjWmpDeGhCQTI5WVZsVzJJSUpSUkpUUlAtZEpGSUxWRVVBRnJqVVJuanlYTHJMRHJKc0VocjMwQkpubmVKTU51WWVVbV95dkc1RkFld1VkcWNSY056bVBHdUhlVUZRZ2JNcjcxMzVwNktlbDhxbkNTTzVfTEI5Wk1qa1pUclNBX0tmdw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Scuderia Ferrari 2026 Team Reversible Jacket Formula 1",
+      "published_utc": "2026-12-23T07:37:05+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdG5vRVNnQTlPdzNYR0tlVWZDRU9BXzd5WVJRV3FSa0VjREZnOFRYODhkeF9WODJhQ0dsWnBpWVZ0Nk9QVndRV0RWRkp4cUNISXhJZXpfdWJ1a21WVnBpNkVjZ1BjWmpDeGhCQTI5WVZsVzJJSUpSUkpUUlAtZEpGSUxWRVVBRnJqVVJuanlYTHJMRHJKc0VocjMwQkpubmVKTU51WWVVbV95dkc1RkFld1VkcWNSY056bVBHdUhlVUZRZ2JNcjcxMzVwNktlbDhxbkNTTzVfTEI5Wk1qa1pUclNBX0tmdw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T07:37:05+00:00",
+          "title": "Scuderia Ferrari 2026 Team Reversible Jacket - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "5a53e3ce4e342b001a5ed2f1",
+      "topic": "other_motorsport",
+      "title": "【写真1】2025年F1イタリアGP - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FQlhGdkRUUmx4VjdTdkFNcmo0RmxKNnEzazdfOXFraFd4akdKcnBCTUtEMTNEMTdUcmlkbXpGUEdCYURaVUhzZzJ2dExDSFdqYTVRQlZJR25za2EwbGlVSlJNd2dXck9hX083LVhB?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真1】2025年F1イタリアGP autosport web",
+      "published_utc": "2026-12-23T08:45:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FQlhGdkRUUmx4VjdTdkFNcmo0RmxKNnEzazdfOXFraFd4akdKcnBCTUtEMTNEMTdUcmlkbXpGUEdCYURaVUhzZzJ2dExDSFdqYTVRQlZJR25za2EwbGlVSlJNd2dXck9hX083LVhB?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:45:00+00:00",
+          "title": "【写真1】2025年F1イタリアGP - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "7b75240ca51f68d5b46606dd",
+      "topic": "NASCAR",
+      "title": "John Hunter Nemechek Outerwear, John Hunter Nemechek Collection, John Hunter Nemechek Outerwear Gear - NASCAR Shop",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdkVReWFtT0RJWk9jUGlHdFdqZzhvWTdJM0V5RWh3dzU5aEg1OGRHWGo4LVRPbDJUYXpOeXpmaXlpYTJ3bk9iT1l6dkp4MXhoSGg1VkpCVHQ2TjdOZkM3NGtDNXdSNmVHUDg4d1NLWXFUZEl0Q0w2OUFqX25WZ3JseTJ3RnhnenlXSTFsQzNZTWVBUzY1ZldyMw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR Shop",
+      "description": "John Hunter Nemechek Outerwear, John Hunter Nemechek Collection, John Hunter Nemechek Outerwear Gear NASCAR Shop",
+      "published_utc": "2026-12-23T01:49:40+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdkVReWFtT0RJWk9jUGlHdFdqZzhvWTdJM0V5RWh3dzU5aEg1OGRHWGo4LVRPbDJUYXpOeXpmaXlpYTJ3bk9iT1l6dkp4MXhoSGg1VkpCVHQ2TjdOZkM3NGtDNXdSNmVHUDg4d1NLWXFUZEl0Q0w2OUFqX25WZ3JseTJ3RnhnenlXSTFsQzNZTWVBUzY1ZldyMw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR Shop",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T01:49:40+00:00",
+          "title": "John Hunter Nemechek Outerwear, John Hunter Nemechek Collection, John Hunter Nemechek Outerwear Gear - NASCAR Shop"
+        }
+      ]
+    },
+    {
+      "id": "38cadd5e9880022c596800bb",
+      "topic": "NASCAR",
+      "title": "Connor Zilisch Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qNzlHanhLRkwxeVhVMTRLU2ZxSXRpOHNsRURHQzdkWVdDLXBVVU42NHpFaDZ6WnpRVkw0bEphRXJ6bktGMmR6ZUVrMDhUN09ybFM0WWlFc1FXZXhEX2VXNHB3RG9MS29NQnZGZHhKN3pOTHF6?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Connor Zilisch Archives NASCAR.com",
+      "published_utc": "2026-12-23T07:14:23+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qNzlHanhLRkwxeVhVMTRLU2ZxSXRpOHNsRURHQzdkWVdDLXBVVU42NHpFaDZ6WnpRVkw0bEphRXJ6bktGMmR6ZUVrMDhUN09ybFM0WWlFc1FXZXhEX2VXNHB3RG9MS29NQnZGZHhKN3pOTHF6?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T07:14:23+00:00",
+          "title": "Connor Zilisch Archives - NASCAR.com"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 9,
-    "deferred": 15,
+    "ok": 12,
+    "partial": 7,
     "failed": 1,
-    "empty": 1,
+    "deferred": 4,
+    "empty": 2,
     "skipped": 7
   }
 }

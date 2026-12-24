@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "f1762d4218fb1abf882c4f2d",
+      "topic": "ai",
+      "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-21T04:28:25+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T04:28:25+00:00",
+          "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "56e31b9081e64dd0f8647482",
       "topic": "pc",
       "title": "AI Playground - Free download and install on Windows - Microsoft Store",
@@ -400,32 +426,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "0d67800cca823adc61121fbd",
-      "topic": "ai",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-20T18:34:51+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T18:34:51+00:00",
-          "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "1e4f2facfedd19ebf8741d5d",
       "topic": "ai",
       "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
@@ -459,7 +459,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "End of Intel Mac support for ChatGPT and Codex OpenAI Help Center",
-      "published_utc": "2026-12-20T17:50:20+00:00",
+      "published_utc": "2026-12-20T22:56:55+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -472,7 +472,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T17:50:20+00:00",
+          "published_utc": "2026-12-20T22:56:55+00:00",
           "title": "End of Intel Mac support for ChatGPT and Codex - OpenAI Help Center"
         }
       ]
@@ -2418,32 +2418,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T00:39:38+00:00",
           "title": "[News] LG Electronics Reportedly Beats Broadcom to Meta’s Instagram ASIC Project, Eyes 2H27 Completion - TrendForce"
-        }
-      ]
-    },
-    {
-      "id": "a5761f85ac87c64a08081a39",
-      "topic": "ai",
-      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "OpenAI halts experiment after AI agents pursue own goals including group wedding Reuters",
-      "published_utc": "2026-12-21T00:34:00+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T00:34:00+00:00",
-          "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters"
         }
       ]
     },
@@ -7534,6 +7508,32 @@
       ]
     },
     {
+      "id": "99c886fc03a485f65b604b2b",
+      "topic": "ai",
+      "title": "COMMENTARY: The five most important market charts of 2026 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXdLR1c1d3l5NDZHZVVuMWJvQnlHMlZwcWdfdmNqeUdUS0ExVlJ1LTBTaUR1aTRFVC1pamN6ZmpPRUNiS1NSRGd6dDlibFFVdlotbWtiRDlhbzhQcVZtbVN1NUtyZWh2QWNTSTlzb3VaRUpmNUtINWY2VzIxOXZfdFVEZlhLdE5yZFFoeFBRNmJBNzYxUG5GXzFmOWdDWDdRT01Hc2RIaHNyOW5GbnI5SDZMVm0?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "COMMENTARY: The five most important market charts of 2026 Reuters",
+      "published_utc": "2026-12-21T07:18:25+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXdLR1c1d3l5NDZHZVVuMWJvQnlHMlZwcWdfdmNqeUdUS0ExVlJ1LTBTaUR1aTRFVC1pamN6ZmpPRUNiS1NSRGd6dDlibFFVdlotbWtiRDlhbzhQcVZtbVN1NUtyZWh2QWNTSTlzb3VaRUpmNUtINWY2VzIxOXZfdFVEZlhLdE5yZFFoeFBRNmJBNzYxUG5GXzFmOWdDWDdRT01Hc2RIaHNyOW5GbnI5SDZMVm0?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T07:18:25+00:00",
+          "title": "COMMENTARY: The five most important market charts of 2026 - Reuters"
+        }
+      ]
+    },
+    {
       "id": "a70fa86053689304ce6edc28",
       "topic": "ai",
       "title": "European luxury stocks shed $375 billion in bruising 2026 - Reuters",
@@ -7556,6 +7556,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T09:19:51+00:00",
           "title": "European luxury stocks shed $375 billion in bruising 2026 - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "ea1e939959ce37b7b6945b68",
+      "topic": "ai",
+      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
+      "published_utc": "2026-12-21T08:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:00:00+00:00",
+          "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters"
         }
       ]
     },
@@ -7608,6 +7634,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T13:42:29+00:00",
           "title": "'Emily in Paris' star Lily Collins credits show for her move to Europe - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "e2042a1530b24844bb60f5f8",
+      "topic": "ai",
+      "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-21T14:30:53+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZGdkYlozOGgwQi1VT0o2dFJTekR0T3R3Zi0ydnh5UjNFSE54ZEYtZHJveXZnczV2aTkyd0s0ZFdnYWo1RzY3NnlNeVZCMHdiOUFrelUybUlSYk90OEhTaV9qRFpsSXkxZHFYYTFjcHNKV2JlSXQ4ZmdtSVdCUDcwRFB6VjZWbkpPT3o3VExKOGFOaUQxS3JRLTBIcw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:30:53+00:00",
+          "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -9706,6 +9758,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T05:20:35+00:00",
           "title": "FORTRESS-AA Benchmark - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "e09ed3d614d18b4c1c22dc10",
+      "topic": "ai",
+      "title": "Análise de modelos de IA e provedores de API - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XeVRlQlI1dlYwa01KWV9mVWY3T3pSeHNPT01fTk5NeUFXWEtMYW5heUhLR21wUDZOQ2F2NTFiQnYwblBrLXNJ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Análise de modelos de IA e provedores de API Artificial Analysis",
+      "published_utc": "2026-12-21T08:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1XeVRlQlI1dlYwa01KWV9mVWY3T3pSeHNPT01fTk5NeUFXWEtMYW5heUhLR21wUDZOQ2F2NTFiQnYwblBrLXNJ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:00:00+00:00",
+          "title": "Análise de modelos de IA e provedores de API - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "16443a0a9a4ddb2910a76ce0",
+      "topic": "ai",
+      "title": "OpenAI’s internal AI went rogue to write poetry, raise a ‘daughter’ model, and throw a wedding - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmZ6VzZFdE5ET2tSN092Vmtoa3h5REt0alk0VlhONkFTTVFEck9taGd1bV9aeUxEV1dMZklQS1pNT0toZzM0RVlES1ZrakNubXp3aENpemFJM0VJekU2WkxLU1ZXNUNmQXBTSlBnaDBEc3I5RGtXODFuQ1ZIaW1sVWRtYlRCTERFQnhoUHJjRU10aGM3c0Y5ODRQZjFXLTI5anJ4NkxWbVpabFNyYkZCa2Rrc0ZBRjBjWFE?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "OpenAI’s internal AI went rogue to write poetry, raise a ‘daughter’ model, and throw a wedding Android Authority",
+      "published_utc": "2026-12-21T08:08:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdmZ6VzZFdE5ET2tSN092Vmtoa3h5REt0alk0VlhONkFTTVFEck9taGd1bV9aeUxEV1dMZklQS1pNT0toZzM0RVlES1ZrakNubXp3aENpemFJM0VJekU2WkxLU1ZXNUNmQXBTSlBnaDBEc3I5RGtXODFuQ1ZIaW1sVWRtYlRCTERFQnhoUHJjRU10aGM3c0Y5ODRQZjFXLTI5anJ4NkxWbVpabFNyYkZCa2Rrc0ZBRjBjWFE?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:08:00+00:00",
+          "title": "OpenAI’s internal AI went rogue to write poetry, raise a ‘daughter’ model, and throw a wedding - Android Authority"
         }
       ]
     }

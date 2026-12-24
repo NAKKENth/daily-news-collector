@@ -1,6 +1,5 @@
-# racing_games / 2026-12-23 / 候補 51–64
+# racing_games / 2026-12-23 / 候補 51–63
 
-- [Silverstone (2009) for Swofty Launcher 1.01 - overtake.gg](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdmFJcHdENFRqNldMWEtNOXpOc1ZQd0NVLUlPTjZzbmlEemJPRjZjWnI1bDFCVEp4VV9SaTlqRy1IeElKQ2RfUjR5bVloemNNbUJqeWd5dVlxV2JhbjItd28xbDFNQkEzc0xrNFNVa2RIYVBLay1GeC12ZGtxMVdFNFl1bw?oc=5) — OverTake｜要確認｜2026-12-22T20:26:59+00:00 UTC｜discovery_index
 - [Softbody crashes 1.1 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KY1VuS2RMb2ZTVUJEREZvT1pnXzV5VmlELXhabW1qM1Y1TW81RVBFd3V1ajB5NU9pZjYxRFZmbFFZeTZLajkzZzNPR2VRTjB6WGJPQnNFTWZZVS04LVd3bEJ2VzdWcVFP?oc=5) — OverTake｜要確認｜2026-12-23T08:55:27+00:00 UTC｜discovery_index
 - [Stage- ( 0.2 update) Plaine des Vosges France 10.4 km 0.2 - overtake.gg](https://news.google.com/rss/articles/CBMilAFBVV95cUxPYnRzd0owY2lsQVdQRlhkZXJ4Y1c5TTkxcnc1TDkzLUVWZWM5eDEyNmdLLUpXdlFHcE1JY1V2LWdxZmtSRWFRZFA1UkFraHJqMVl3ZDc4YkxuN1Q0dW5COGZJalRwdXVHa3NYZDRCWWxxb3UzWkJnbk1CSzE2c3pLNGpKcTZCcm1QM1FrdVFyc1BZclVF?oc=5) — OverTake｜要確認｜2026-12-22T23:49:55+00:00 UTC｜discovery_index
 - [Stage- Plaine des Vosges France 10.4 km ( First Release ) 0.1 - overtake.gg](https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVhZVWFPdExrTm85VV9PYmVmR0VESEtNb1NON3NkeE82UzAxaVY2TDkycnEteHExZkVQNVBxNWw4Z2NGcXBfNmd0MTRLT1NBVmJDYWI2MVZNcEhEY05IdWhXbnZoeGpqZ1J4elJhTlVjQ0h3Qkh4cTVWMWQtMnZfVmhTNlBXSGlrbGRHdDN0RlJCb3ZtNko1SQ?oc=5) — OverTake｜要確認｜2026-12-22T16:17:22+00:00 UTC｜discovery_index

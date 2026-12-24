@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-23 JST | 見逃し回収
-生成 2026-12-24T01:20:58+00:00 / 候補 464件
+生成 2026-12-24T07:25:27+00:00 / 候補 464件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -13,8 +13,8 @@ R0351 Release Notes Intel® NPU Driver | Intel | 12/17 17:00 discovery_index | �
 R0309 GPU Hang When Using WebGPU Applications with MSAA Enabled on Select AMD Ryzen™ PRO 5000 Series Processors | AMD | 12/18 06:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0163 Stop Lurking and Join the #GeForce Community | NVIDIA | 12/20 04:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0050 AMD Ryzen Embedded V3000 CPU Series Technical Brief (73959e) | AMD Technical Information Portal | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0007 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/22 21:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0016 Web Video Looping May Be Observed on AMD Radeon RX 7000 Series Graphics Products | AMD | 12/22 04:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0008 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/22 21:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0017 Web Video Looping May Be Observed on AMD Radeon RX 7000 Series Graphics Products | AMD | 12/22 04:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 ### semiconductors
 R0373 TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas | TSMC | 12/17 11:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:4d1ab964b954
 ### windows
@@ -59,8 +59,8 @@ R0187 AMD EPYC™ Embedded 9655P | AMD | 12/19 21:20 discovery_index | 見出し
 R0172 AMD EPYC™ Embedded 9845 | AMD | 12/19 22:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 R0229 Ericsson Boosts 5G Core Performance with AMD EPYC™ Server CPUs | AMD | 12/19 19:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 R0167 When to Share a GPU | NVIDIA Docs | 12/20 07:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0027 Revision Guide for AMD Family 1Ah Models 50h-57h and Models 90h-9Bh Processors (PUB) (63875) - 63875 | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0028 Revision Guide for AMD Family 1Ah Models C0h–C7h Processors (PUB) (63876) - 63876 | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0028 Revision Guide for AMD Family 1Ah Models 50h-57h and Models 90h-9Bh Processors (PUB) (63875) - 63875 | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0029 Revision Guide for AMD Family 1Ah Models C0h–C7h Processors (PUB) (63876) - 63876 | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 ### semiconductors
 R0412 CI/CD for prompt agents in Microsoft Foundry | Microsoft Dev Blogs | 12/16 05:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
 R0426 Fireworks on Foundry | Microsoft Azure | 12/16 18:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
@@ -81,8 +81,8 @@ R0122 Error code 0xc06d007f when installing windows 11 | Microsoft Learn | 12/20
 R0067 Best adobe acrobat alternative for pdf editing in Windows 11? | Microsoft Community Hub | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0039 Question about low disk space warning in Windows 11 | Microsoft Community Hub | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0063 Windows snipping tool download for taking screenshots in Windows 10? | Microsoft Community Hub | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0009 Windows Insider Horizon Theme, daylight | Microsoft | 12/22 07:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:847a8bc9ec8d
-R0022 Windows Insider Horizon Theme, daylight | Microsoft Store | 12/22 07:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:847a8bc9ec8d
+R0010 Windows Insider Horizon Theme, daylight | Microsoft | 12/22 07:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:847a8bc9ec8d
+R0023 Windows Insider Horizon Theme, daylight | Microsoft Store | 12/22 07:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:847a8bc9ec8d
 ### pc_technology
 R0461 2026 in review: The Microsoft Fabric and Power BI stories that defined the year | Microsoft Fabric Community | 12/16 12:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
 R0424 Apps specials | Microsoft | 12/16 08:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16

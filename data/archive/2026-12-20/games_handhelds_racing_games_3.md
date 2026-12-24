@@ -1,6 +1,5 @@
-# racing_games / 2026-12-20 / 候補 101–138
+# racing_games / 2026-12-20 / 候補 101–137
 
-- [New Switch Sci-Fi Game Is Perfect For Project Hail Mary Fans - Steam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQajZrZmZwNFJZN2RGUmtRNUdzRVl5YVBsdUhYbzZ6MTJXYkVoWFFtUVJxOWF0X1V4bzhtYmt3dHhKV2dKMG11dld2aUVXUjIweUoyYnBMeFJZeTRuU09SWDU2d01DLU8td1BRWV9WTnBXVkNVdWRBX2dGcW5Bcmo1X2FVa1YwQmhsekF5NQ?oc=5) — Steam racing updates｜要確認｜2026-12-20T06:35:41+00:00 UTC｜discovery_index｜同一話題候補 74dc385a3ef7
 - [Notícias de curadores em destaque - Steam](https://news.google.com/rss/articles/CBMirwFBVV95cUxQUHRHRklLNW92ajdwR05LRS05a2w5bksxLXhLS3VKbnFHdG1tYW56cDdYV0dNSkR5WmpIYlFzcGpqOXhTLTBRZm54bjBHcU81OWpKaTc3SkRNUFpaQjZub25JNWt1elNnVUpPcExReDk2NDNJaWVRTUpJa3lqbFdFZ3ozWWJBeG9jQjRYUldscVJJRE1Pa3NVNDVMUUI3MkVUX2dSNkpGNmJnSjFIVDNB?oc=5) — Steam racing updates｜要確認｜2026-12-20T12:16:40+00:00 UTC｜discovery_index
 - [PitWall v1.5 - overtake.gg](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xVm5Lck1TR0xVTHhOU0NlcDZlZ0pQaXg1R3pXVWxLZlNLZ3JQVlJ4VWxMUmNsUG5SeEwyUVhaX0VUdkZZcHNjbTNfQmhlLTA2bE5CR1lPaWlpZXBD?oc=5) — OverTake｜要確認｜2026-12-19T21:34:32+00:00 UTC｜discovery_index
 - [RDAS STAGE 1 Sim 1.3 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1THIwUDZZeW4xclE5NHo0TW9fQVdYNVlPeGgwbW1NUkFtNjVaVC1wUWVFZDVLam5RNmwtTVFJUkxfeF9QWHU2Z3RHZWQ3MG8yNG1icjJ3anMyWUZBS2ZJUXJSVVd2NXhS?oc=5) — OverTake｜要確認｜2026-12-19T19:46:39+00:00 UTC｜discovery_index

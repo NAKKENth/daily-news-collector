@@ -45,15 +45,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "e8cdbefddeb2390ce779953b",
-    "group": "motorsport",
-    "topic": "NASCAR",
-    "title": "- NASCAR.com",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fRThiZDk3eGVlQl8xYU5BRzBiTmFFTEFRRVZmdlNNTnRSNVF3QzJ0eHZkXy1wbDJ0UklkcXROWm5BS0FVd3NOVw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "aef61b7428f46ca5e0345d46",
     "group": "pc_ai",
     "topic": "pc",
@@ -167,6 +158,15 @@
     "topic": "WRC",
     "title": "- WRC.com",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT0o4Y3dlNWcxdWVfVXBzRmJUZHV6bnhLLUxpd0ZLY1VFYXdGNDVfTjBlT21kaWN4NWdmVmJOTVd5N0VMaGZSY2hBak41azhJS2NJejBoeU8wdXQ0TkhTOTBvS0xlajRueUU2akpBNm1OX2hhNTVCN2lPeVIwelBvQlBHZnlWYlp4Qm45M1FnWFFUdHAtN2RieXgzUzNoR0RZQk13bmJfOUlIdTFYdmtsb08zejZLWWdka1VFbHl3Vy10LVJNSzRPLUFsX2xpQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b3a2e5f63281557c4dbc9677",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlhfTm4yeG9FbTlvbVBsVG1INHFuZG5KUV8wWk5NUjZNbmR3b0RBVXdQMUZTZXV3N3hWajhTNmRTYlZDY2Y0VkxLejV5dUUyR05XX0FaY3lmRkctd2E5WGhZaHVTeVl3Q09ha0RuLVUwWlgxR0dsUlpzUXZySlNRaFdwVFpOS2d1R2J0eHFMYlhKVlRzOWptcGJEc20tT0p2REo5dnVPWjVBMy02Wk8xUVNMM0MycGJQN1FhdTd5N0c2UXJ4OHdJdHpWeXJaVFd1NEEySw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -1141,5 +1141,50 @@
     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPOWFnMWJlbXJMQjhaalFhSzJFRmJjSlh5bFJveVBqWWh2aDJIeXdvQ1dXZy1qdm1FcWx2ZlNfZWkwN0ZWVENuOUFNcl9KYWtQeG5vTTRuZ2w1UTZWM3hrVFhJMjFkUVltZlJRX3hSczlsRFg5Nmg2bEF5eEJvanA5dXdybTBzMk5ZSTBoYVRxSUppemd4eTVmTTlfdm43OVF1WVRPdnliNFBqa2ZTWDdGWnNxMDFzNkZ4bnlBVDJ0TG5EZjZnU2hqcVJkYkswVnc3S3Z0LVFIakJnMzFQQVctenBlcXB1U3MzelBWSXRaSHJ0YWY1Y1B5aW5tUW5FLUF6bmxPR0lvWi1DNTRoVHVlbjBnZ09tdmc0aDJRaDJQX0E1SEhUZW9wTC0zaFVLWllIX1pacURoeWdxclJ4RkJlWXM5TUxyQ0VLMnBlbEdpTGhlX3M2UDEzcFdSOU1NcE9ra2FocFRn?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "6005502a2253052fa54c1ab2",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Save $400 on the Galaxy S26 Ultra as it dips below $1,000 - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MMVJOQUZfSzdPeFlHVXFVYVUzVEdQRGZWeEVqLWVKOEN0cFFvOGcyeUhyY1FMMUN3azN6c3F3bTE2Y0pEVjJRMUZSd2tMTnhKNzMwOHA5Q0dBaDlBamFfOFBqSEVyY3poakMwazF0bldGNXJfU1l3XzljRV9WRzg?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "1008f1c0728ff13c5101ceda",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Kindle's Android app gets spoiler-free Recaps and a new reading assistant - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YVnRKOGE2dzB5M1dmb2xIcnY2dGdJYUp2ZENuUk5qX05BdzUxNkVEbVBYQ0pSTGxnd2hMUlZmODlycnd5QzhYaGt1RW42anA2NWNidDZyaFRINVlDZ0NuRmNxN0FVMUV6bFVmQjZtQ0dDUnF6NXBLU1Nn?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "b1c16323c68517c2b1f1280f",
+    "group": "audio",
+    "topic": "tws",
+    "title": "Samsung's rotating-bezel Galaxy Watch 8 Classic is 27% off - Android Authority",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWRpQjRsYVBMcDVQblhBV05SOUhTOTJJRTJic1NlZTU3dUZzYXluSlJEMlBLTVRLbFBwbEF5Y1lFYk1nbHdoTU9uVkJZQm1VOVNyRWF6NmViaGhXX0xDdEJQdkhOVjIyZE94U0dWeUl1TllKNHBCcFFUejJkQVNBRVBn?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "d378002c0e50290ebd6c297e",
+    "group": "audio",
+    "topic": "portable_dac",
+    "title": "Eliminate hum in subwoofer cable - Audio Science Review (ASR) Forum",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYlM0MEVrOTAxNmtTTGdCWi02TDNKU0ZjUWJkN1Mtc1IxVzI1UTlCenFuMmFGZEdic1I5MnlKQkUzSHp0R1BCQ1dtVE9ndVZnRDFpMFdtWVJ3UzQtbERLa2ZfdnI0NUt5SzRLTDBYanJVR1ltS3pjdFhrLUpzWU44WWFLUlUyQUpOS1hldjVDWExlcFItNFJvRkJuOXNvVWc?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器"
+  },
+  {
+    "id": "6de31bdd5cd11c58ef839d8b",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Clearance Lando Norris Formula 1 Clothing, Lando Norris F1 Deals, Apparel On Sale - Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOXzlVMEs0cW9BYTNFb3VFSzhWZ0RUcEJRamdFeFRhclVobGdhbm5mRXhmZUpZbFY0XzliRjRiTXNTdlRJLXM3Qy1xaWdHUFlneUtiZnlydXpiUnBtNXdYT1RNdUo0RXRTZkdZbEN3NGoweEdMc2hEQ2RsNWtyZTNzak1lNWJ5WXMycjVfS3NOaVQ5eC1iOUxUcXQ3Wjg0V1ZkdjJLejRPV1QzaXYxZlVKaUJRRjdWLVpX?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
   }
 ]

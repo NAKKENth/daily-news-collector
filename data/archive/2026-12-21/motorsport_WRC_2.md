@@ -1,5 +1,6 @@
-# WRC / 2026-12-21 / 候補 51–88
+# WRC / 2026-12-21 / 候補 51–89
 
+- [Kunhn H - eWRC-results.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YRmV0OGNfRnF0VGNhUUM0WU90RF8zZnA4a1l0OWRWcnhSTFRmckVJUkc2clVZTXpWcDFjbVVTV2hOMVRHTzlxNHpoVWh4QXdiMGNsMTJJNkN6Z00?oc=5) — eWRC results｜要確認｜2026-12-20T20:16:36+00:00 UTC｜discovery_index
 - [Lasry Stephen - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aX1FqTUFpX3RydkVGejZ3d1c2NWZQZ29nUW0xTUQyVkd5M0o1Y3F4dEVDZ3JjdENxRGEtUkVoVlNBdTFxajFqOUx4QkdpQ1NvNGhRQkVlbVpTZGtrdU1hWFpuSQ?oc=5) — eWRC results｜要確認｜2026-12-21T01:48:54+00:00 UTC｜discovery_index
 - [Lubois Geneviève - eWRC-results.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE9TNW9Gc3oxenM4TW84bHdpTHJUQWsyTk9SVUZ6d3gzZHJJbGlQNXpsQjlDT1FYNVZ5WGwzcVQ1enA3TllZSVlROG5nU2lZSmd2MDVEcWNvOEVZQ2lweS13NWZQaWJHMmNhU3c?oc=5) — eWRC results｜要確認｜2026-12-20T20:01:14+00:00 UTC｜discovery_index
 - [Machi Hélène - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CQlB5ZWRKaW1DVFJGclY3bkxLYXBJS3VOUGhGbEhhTDdNTWFIWjE2NVFPQnJaWG1oc3lMRlVBbl9jTWhMbVpIRkZRdVNyQmxSSko5UVRoRG9EQkN1ZnBFWUFBdUQ?oc=5) — eWRC results｜要確認｜2026-12-20T16:34:55+00:00 UTC｜discovery_index

@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-23 JST | 2026-12-24T01:20:58+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-23 JST | 2026-12-24T07:25:27+00:00 | 候補のみ
 ## discovery (451)
 ### pc_technology
 R0200 Modern Auth and Unattended Scripts in Exchange Online PowerShell V2 | Microsoft Community Hub | 12/19 20:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
@@ -146,37 +146,37 @@ R0070 vllm-runtime-nightly | NVIDIA | 12/21 07:52 discovery_index | 見出し検
 R0049 Widget | AMD | 12/21 23:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0062 Worst-case (max process) supply currents per rail for XCVP1802-2MSELSVC4072 (Vivado -2MP-e-S) | AMD | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0089 المحول العائم - Floating File Converter - Windows官方下载 | 微软应用商店 | Microsoft | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0015 AMD Random Number Generator (PUB) (73610pub) - 73610pub | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0026 AOF News and Insights | Microsoft Security Blog | Microsoft | 12/22 03:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0017 Assets, Pre-Flight & CLI Wiring | NVIDIA Docs | 12/22 18:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0016 AMD Random Number Generator (PUB) (73610pub) - 73610pub | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0027 AOF News and Insights | Microsoft Security Blog | Microsoft | 12/22 03:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0018 Assets, Pre-Flight & CLI Wiring | NVIDIA Docs | 12/22 18:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0036 Be aware of debug/ILA limitations in Basic Tier Vivado 2026.x | AMD | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0030 Blazor app hangs on launch with Chrome “Aw, Snap!” error | Microsoft | 12/22 14:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0034 Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase | Reuters | 12/22 11:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0006 Does installing Vitis Embedded Development 2024.2 as a stand-alone package create any functional limitations compared to installing Embedded Development through the AMD Unified Installer with Vivado 2024.2? | AMD | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:71acb3b07fa7
-R0008 Does installing Vitis Embedded Development 2024.2 as a stand-alone package create any functional limitations compared to installing Embedded Development through the AMD Unified Installer with Vivado 2024.2? | AMD | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:71acb3b07fa7
-R0011 Evaluator, Reporting & Selection | NVIDIA Docs | 12/22 17:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0031 Blazor app hangs on launch with Chrome “Aw, Snap!” error | Microsoft | 12/22 14:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0007 Does installing Vitis Embedded Development 2024.2 as a stand-alone package create any functional limitations compared to installing Embedded Development through the AMD Unified Installer with Vivado 2024.2? | AMD | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:71acb3b07fa7
+R0009 Does installing Vitis Embedded Development 2024.2 as a stand-alone package create any functional limitations compared to installing Embedded Development through the AMD Unified Installer with Vivado 2024.2? | AMD | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:71acb3b07fa7
+R0012 Evaluator, Reporting & Selection | NVIDIA Docs | 12/22 17:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0038 Hello, Could someone please tell me how to request a Kintex UltraScale PDN (Power Delivery Network) model from AMD? We are a design contractor and do not have a distributor. Thank you in advance. | AMD | 12/22 16:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0020 Identity Disclosure | NVIDIA Docs | 12/22 17:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0032 Improving RAG Accuracy and Relevance with Advanced Ingestion and Retrieval Techniques | Intel | 12/22 15:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0024 Installation — nvCOMP | NVIDIA Docs | 12/22 12:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0033 Intel® AI Edge Systems Verified Reference Blueprint with Dell-Live Meeting Interpreter | Intel | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0003 Intel® Distribution for GDB* Cheat Sheet | Intel | 12/22 20:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0018 Licenses & Citation | NVIDIA Docs | 12/22 18:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0002 Metus Media Asset Manager Partner Brief | Intel | 12/22 15:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0021 Models, Providers & Agents | NVIDIA Docs | 12/22 18:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0004 Nervexa Kapseln Erfahrungen | NVIDIA | 12/22 21:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0025 Posts by Minchao Sun | ROCm™ Blogs | 12/22 04:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0029 Probe Overview & Coverage | NVIDIA Docs | 12/22 17:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0014 Python API samples — nvCOMP | NVIDIA Docs | 12/22 18:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0031 Rimevale: Frozen Frontier | Microsoft Store | 12/22 19:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0019 Running Simulations | NVIDIA Docs | 12/22 18:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0001 Taking a screenshot leaves a stale folderCRC, causing a full gallery re-index on the next launch | NVIDIA | 12/22 12:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0023 Training Data & NeMo Gym | NVIDIA Docs | 12/22 18:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0010 Urgent help with missing course progress on Microsoft Learn for Educators | Microsoft Community Hub | 12/22 08:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0021 Identity Disclosure | NVIDIA Docs | 12/22 17:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0033 Improving RAG Accuracy and Relevance with Advanced Ingestion and Retrieval Techniques | Intel | 12/22 15:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0025 Installation — nvCOMP | NVIDIA Docs | 12/22 12:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0034 Intel® AI Edge Systems Verified Reference Blueprint with Dell-Live Meeting Interpreter | Intel | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0004 Intel® Distribution for GDB* Cheat Sheet | Intel | 12/22 20:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0019 Licenses & Citation | NVIDIA Docs | 12/22 18:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0003 Metus Media Asset Manager Partner Brief | Intel | 12/22 15:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0022 Models, Providers & Agents | NVIDIA Docs | 12/22 18:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0005 Nervexa Kapseln Erfahrungen | NVIDIA | 12/22 21:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0026 Posts by Minchao Sun | ROCm™ Blogs | 12/22 04:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0030 Probe Overview & Coverage | NVIDIA Docs | 12/22 17:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0015 Python API samples — nvCOMP | NVIDIA Docs | 12/22 18:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0032 Rimevale: Frozen Frontier | Microsoft Store | 12/22 19:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0020 Running Simulations | NVIDIA Docs | 12/22 18:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0001 S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade | Reuters | 12/22 19:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0002 Taking a screenshot leaves a stale folderCRC, causing a full gallery re-index on the next launch | NVIDIA | 12/22 12:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0024 Training Data & NeMo Gym | NVIDIA Docs | 12/22 18:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0011 Urgent help with missing course progress on Microsoft Learn for Educators | Microsoft Community Hub | 12/22 08:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0037 Users may be prompted to sign in each time Microsoft Office apps are restarted | Microsoft Support | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0035 Using an RFDC IP Example Design on the ZCU670 board, and having the AMD constraint file for the ZCU670 board, how can I assign the correct pins on the example design constraint file even after I specified the correct development board? | AMD | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0005 Why you should stop caring about tool-eval-bench score | NVIDIA Developer Forums | 12/22 19:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0012 Widget | AMD | 12/22 17:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0013 Widget | AMD | 12/22 17:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0006 Why you should stop caring about tool-eval-bench score | NVIDIA Developer Forums | 12/22 19:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0013 Widget | AMD | 12/22 17:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0014 Widget | AMD | 12/22 17:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 
 ## audit (0)

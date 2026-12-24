@@ -1,6 +1,7 @@
-# other_motorsport / 2026-12-23 / 候補 1–15
+# other_motorsport / 2026-12-23 / 候補 1–16
 
 - [F1に残るため、日本の“不文律”を破ろうとした佐藤琢磨と容認したホンダ【ギョロ目でチェック／第21回】 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaUo0SU9NdjR2UFNoQXltMGp5RHJjdjlTa0ZPNXpZSUNqTmRnZTI4M1JOMndjejB6dnBOS0pEZG5zd2xpd3d3?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T09:00:00+00:00 UTC｜discovery_index
+- [【写真1】2025年F1イタリアGP - autosport web](https://news.google.com/rss/articles/CBMibkFVX3lxTE5FQlhGdkRUUmx4VjdTdkFNcmo0RmxKNnEzazdfOXFraFd4akdKcnBCTUtEMTNEMTdUcmlkbXpGUEdCYURaVUhzZzJ2dExDSFdqYTVRQlZJR25za2EwbGlVSlJNd2dXck9hX083LVhB?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T08:45:00+00:00 UTC｜discovery_index
 - [【写真1】【ギョロ目でチェック／第21回】 - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6SDYxQ2tRVTRTOF9XSnctUk5nYU9SZ1BnRVYyMHVDRFJ0LTZkQmdlWkI1ZjNlMkZSNE5QZUxHWDM3ai1lejZqalBKVmdzNUc2cWIxOG1aTDFCSUU2LVl3X1N3?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T04:12:00+00:00 UTC｜discovery_index
 - [【写真2】【ギョロ目でチェック／第21回】 - autosport web](https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2QXN6MThEYWJvbnJ0YTU2OGdleWVpU09mUkd4T3JZNHR4ZHBMRy1aOHRTVjJBM0NYeFlPNVdkUlcxazRhbEVRcXZ0RTk4Yk9ma05ZRDh4Tko0bDRFU3R6aUF3?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T04:12:00+00:00 UTC｜discovery_index
 - [【写真3】【ギョロ目でチェック／第21回】 - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aZlBBS2dfdXducWRJUUdYVWU1S01sMWRWaVpSVHVoUHNFQmpjSlplSjlmMFdjc016b012RlNlTFdlaWxrYmtQbGg0QWtFdlZQeWI3dTFtbw?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T04:12:00+00:00 UTC｜discovery_index

@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c590d3b17ef48028b680f548",
-      "topic": "F1",
-      "title": "What makes the Abu Dhabi Grand Prix special – and why you should see it - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVF6cE1zOE1laXlkd3NibEpZWjFic3ZvMm9GUFZjQkdKbGlqM0haMVNEVklfTXEyZzhsczNKdnFyd0dxVTB1OFpCUXR0V25Leno0SU1jTWlLTWJXeE1IYm1TdHRqcGs4d3hXUkRsS3V1RzEwcm84NXJaUGM1Szk5TWIyMUZyTXExMHJDV1QxUDdjYVlBX1pGSlFRbjBaWFZfRThjZnROOEVQdWk4bFJvakZpbDhSSk12b0RHTUx1RWYwTVpoMmpmcUUzRjA5RlNI?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "What makes the Abu Dhabi Grand Prix special – and why you should see it Formula 1",
-      "published_utc": "2026-12-19T01:23:36+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYVF6cE1zOE1laXlkd3NibEpZWjFic3ZvMm9GUFZjQkdKbGlqM0haMVNEVklfTXEyZzhsczNKdnFyd0dxVTB1OFpCUXR0V25Leno0SU1jTWlLTWJXeE1IYm1TdHRqcGs4d3hXUkRsS3V1RzEwcm84NXJaUGM1Szk5TWIyMUZyTXExMHJDV1QxUDdjYVlBX1pGSlFRbjBaWFZfRThjZnROOEVQdWk4bFJvakZpbDhSSk12b0RHTUx1RWYwTVpoMmpmcUUzRjA5RlNI?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T01:23:36+00:00",
-          "title": "What makes the Abu Dhabi Grand Prix special – and why you should see it - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "20bad5944ad43351a069e297",
       "topic": "IndyCar",
       "title": "What is the difference between a battery and a supercapacitor? - RACER - Racing News",
@@ -106,32 +80,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-19T10:40:57+00:00",
           "title": "Andrea Stella - F1 - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "2025f1eb25cd2d95dd376d93",
-      "topic": "F1",
-      "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari: News, Results, Standings, Schedule PlanetF1",
-      "published_utc": "2026-12-19T10:22:07+00:00",
-      "date_jst": "2026-12-19",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-19T10:22:07+00:00",
-          "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
         }
       ]
     },

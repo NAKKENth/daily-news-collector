@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "136a83da35b58ef2478b63e9",
-      "topic": "NASCAR",
-      "title": "Joey Logano Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Joey Logano Archives NASCAR.com",
-      "published_utc": "2026-12-21T08:20:24+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T08:20:24+00:00",
-          "title": "Joey Logano Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "a2a3c1f6b5e977d9ce519fdb",
       "topic": "IndyCar",
       "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
@@ -1652,6 +1626,32 @@
       ],
       "enrichment": "deferred_host",
       "enrichment_error": "previous 403 for this host in this run"
+    },
+    {
+      "id": "c1d1928f6b784dd4508e203b",
+      "topic": "F1",
+      "title": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHAwQkVpTzFIc2pFZGhNLWJEUlA0ZlRsUUZ1SldXUnJVUklQUl80Yi1Rb1VFeFVSQzJ2dUVfQ1B1bzZwdDB0YmlkQWpZbFJMT2hQMDkxQzJDOXVMYmZrbVdhR1EzaXVmMUlJRWlaY2d6aXFnb0RIWHZEVEpuelBtbzl5RERTWkxZaTFJTQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites PlanetF1",
+      "published_utc": "2026-12-21T07:26:10+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHAwQkVpTzFIc2pFZGhNLWJEUlA0ZlRsUUZ1SldXUnJVUklQUl80Yi1Rb1VFeFVSQzJ2dUVfQ1B1bzZwdDB0YmlkQWpZbFJMT2hQMDkxQzJDOXVMYmZrbVdhR1EzaXVmMUlJRWlaY2d6aXFnb0RIWHZEVEpuelBtbzl5RERTWkxZaTFJTQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T07:26:10+00:00",
+          "title": "Alarming Fred Vasseur F1 2027 prediction resurfaces after Hamilton vs Leclerc ignites - PlanetF1"
+        }
+      ]
     },
     {
       "id": "126735d9866d03228cfd7629",
@@ -10009,6 +10009,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T14:29:25+00:00",
           "title": "Pfeiffer Klaus - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "1d00cb65144ea62f0d03c8ae",
+      "topic": "WRC",
+      "title": "MEDICAL AND RESCUE SERVICES QUESTIONNAIRE FIA WORLD RALLY CHAMPIONSHIP - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rUVpKb3RiNUU1VnhSb1VmTXpHNWY2NUJ2czFiXzJfZHhzczRIOVllZURGRDY5dUNxSHhwTmEyLW1JZnJYMWxBczA3TU1WbkFKeHhVS3FZSXBHQVhXLVQzamxsQWtSVjZuNHVGZkVGSQ?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "MEDICAL AND RESCUE SERVICES QUESTIONNAIRE FIA WORLD RALLY CHAMPIONSHIP Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-21T14:28:53+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rUVpKb3RiNUU1VnhSb1VmTXpHNWY2NUJ2czFiXzJfZHhzczRIOVllZURGRDY5dUNxSHhwTmEyLW1JZnJYMWxBczA3TU1WbkFKeHhVS3FZSXBHQVhXLVQzamxsQWtSVjZuNHVGZkVGSQ?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:28:53+00:00",
+          "title": "MEDICAL AND RESCUE SERVICES QUESTIONNAIRE FIA WORLD RALLY CHAMPIONSHIP - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "aeae07c4fa57ee64ee323128",
+      "topic": "F1",
+      "title": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmNqYU5xWk9qQWtKaUtEbDQwdmdqbEhtN1JodFpZWDNZQUE3SEVWbEtWU01GemJZWFFGa090U2FBVFRHREpMXzVQbzgtU2pYU01EZmhlR2pEc2NOUC1FN3M5UWkyOURLMFB5SDJGNTZwZVdjVFY3YkJ1eER5V0lXb1VTakFoeUxlTy1PUnVtRnVSMDdKekVYdXhsNXZxY2pabk5PalFmeGhUXzBpaE1sQ0hZVERfeGRRNUhZbTJZQjZwTklqcWYwTE5DdmZPWjQyRmVoNEpvXzJ6TTVvZnJmUm9ieTBNUVI1?oc=5",
+      "source": "Sky Sports F1",
+      "publisher": "Sky Sports",
+      "description": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 Sky Sports",
+      "published_utc": "2026-12-21T08:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmNqYU5xWk9qQWtKaUtEbDQwdmdqbEhtN1JodFpZWDNZQUE3SEVWbEtWU01GemJZWFFGa090U2FBVFRHREpMXzVQbzgtU2pYU01EZmhlR2pEc2NOUC1FN3M5UWkyOURLMFB5SDJGNTZwZVdjVFY3YkJ1eER5V0lXb1VTakFoeUxlTy1PUnVtRnVSMDdKekVYdXhsNXZxY2pabk5PalFmeGhUXzBpaE1sQ0hZVERfeGRRNUhZbTJZQjZwTklqcWYwTE5DdmZPWjQyRmVoNEpvXzJ6TTVvZnJmUm9ieTBNUVI1?oc=5",
+          "source": "Sky Sports F1",
+          "publisher": "Sky Sports",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:00:00+00:00",
+          "title": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports"
         }
       ]
     }
