@@ -1,13 +1,14 @@
 # pc_ai preflight v0.4 | 2026-12-23 JST
-生成: 2026-12-23T21:50:05+00:00
-候補 534行 / 見出しグループ 530 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-24T01:20:58+00:00
+候補 536行 / 見出しグループ 532 / 同一見出し整理 4行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/9624314-model-release-notes（観測は発表日時の証明ではない）
 
-## priority (200)
+## priority (202)
 ### pc
 C0239 10万円切りで5K/72HzとWQHD/144Hzに両対応の27型モニター | PC Watch | 12/23 10:29 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167159.html
 C0452 2026.3 Intel® Distribution for GDB* Release Notes | Intel | 12/23 09:42 discovery_index | 見出し検索
@@ -66,6 +67,7 @@ C0525 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0527 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0529 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0532 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0535 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0503 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0507 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0512 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
@@ -82,6 +84,7 @@ C0528 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0530 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0533 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0534 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0536 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0169 Anthropic AI agents lied, cheated more than company knew, independent evaluator says | Reuters | 12/23 04:02 discovery_index | 見出し検索
 C0261 Anthropic: KI-Agenten können KI-Modelle unbe­merkt sabotieren | ComputerBase | 12/23 20:10 feed_published | https://www.computerbase.de/news/apps/anthropic-ki-agenten-koennen-ki-modelle-unbemerkt-sabotieren.100964
 C0464 Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot | Microsoft Community Hub | 12/23 02:26 discovery_index | 見出し検索
@@ -217,11 +220,13 @@ C0376 突如登場した「iPhone 17e」 廉価iPhoneは「e」で確定――20
 C0166 $8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit | Tom’s Hardware | 12/23 05:24 feed_published | https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed
 C0313 (PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes in the West | TechPowerUp | 12/23 23:41 feed_published | https://www.techpowerup.com/356071/asustor-brings-out-the-big-guns-at-ces-2027-with-the-flagship-nases-in-the-west
 C0078 (PR) JSAUX GAMING to Showcase VOIDJOY Modular Controller and Steam Machine Chargeplate at CES 2027 | TechPowerUp | 12/23 00:16 feed_published | https://www.techpowerup.com/356042/jsaux-gaming-to-showcase-voidjoy-modular-controller-and-steam-machine-chargeplate-at-ces-2027
-C0233 240TOPSの拡張カード型AIアクセラレータ、MINISFORUMが予告 | PC Watch | 12/23 15:21 feed_published | https://pc.watch.impress.co.jp/docs/news/2167329.html
+C0233 240TOPSの拡張カード型AIアクセラレータ、MINISFORUMが予告 | PC Watch | 12/23 15:21 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167329.html
 C0310 5 Jahre sind nicht genug: Speicherhersteller schließen Langzeitverträge über 7 Jahre ab | ComputerBase | 12/23 22:35 feed_published | https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967
 C0177 5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」 | PC Watch | 12/23 06:14 article_metadata | https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html
+C0195 7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale | PC Watch | 12/23 10:18 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html
 C0363 A Linux Code Cleanup Cut NVMe Speeds by 75% on a Gen5 Test Rig, and the Fix Is Finally Merged | Hardware Busters | 12/23 22:08 article_metadata | https://hwbusters.com/news/a-linux-code-cleanup-cut-nvme-speeds-by-75-on-a-gen5-test-rig-and-the-fix-is-finally-merged
 C0203 Adolescente suspeito de usar agentes de IA para criar mercado de 600.000 € na dark web | VideoCardz | 12/23 07:49 feed_published | https://tugatech.com.pt/t96274-adolescente-suspeito-de-usar-agentes-de-ia-para-criar-mercado-de-600-000-eur-na-dark-web
+C0067 AmazonベーシックのUSB Type-C電源タップが674円オフ | PC Watch | 12/23 01:17 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html
 C0400 AMD & Panmnesia Team Up To Shatter the AI Memory Wall With Multi-Rack CXL 3.2 Pooling That Links EPYC CPUs Across Different Server Racks | Wccftech | 12/23 20:52 feed_published | https://wccftech.com/amd-panmnesia-cxl-3-2-multi-rack-memory-pooling
 C0094 AMD EPYC 9006 SP8 Enters Production With a 50% Performance-per-Dollar Claim That Rests Mostly on Eight Fewer DIMMs | StorageReview | 12/23 02:40 feed_published | https://www.storagereview.com/news/amd-epyc-9006-sp8-production-50-percent-performance-per-server-dollar
 C0362 ANTGAMER Promises a Native 1000Hz Gaming Monitor at CES 2027, HKC an 83.4-Inch 12K Curved Display | Hardware Busters | 12/23 23:30 article_metadata | https://hwbusters.com/news/hkc-antgamer-1000hz-monitor-12k-curved-display-ces-2027
@@ -229,6 +234,3 @@ C0342 ASUS ROGのパーツで構成された自作PのCデモ機がパソコン�
 C0207 Ataque na Vercel usa 9.100 skills maliciosas de IA para instalar malware no Windows | VideoCardz | 12/23 07:10 feed_published | https://tugatech.com.pt/t96270-ataque-na-vercel-usa-9-100-skills-maliciosas-de-ia-para-instalar-malware-no-windows
 C0080 Ataques.pt reúne ciberataques confirmados em Portugal | VideoCardz | 12/23 03:04 feed_published | https://tugatech.com.pt/t96261-ataques-pt-reune-ciberataques-confirmados-em-portugal
 C0240 ATK Gear Launches RS6 Cube Aluminium HE Gaming Keyboard | TechPowerUp | 12/23 13:43 feed_published | https://www.techpowerup.com/356068/atk-gear-launches-rs6-cube-aluminium-he-gaming-keyboard
-C0061 AV1-Nachfolger: Kostenloser AV2-Encoder SVT-AV2 verfügbar | ComputerBase | 12/23 00:15 feed_published | https://www.computerbase.de/news/audio-video-foto/svt-av2-erster-quelloffener-av2-encoder-verfuegbar.100955
-C0198 AWS ultrapassa mil milhões de dólares em agentes de IA e já ativa pagamentos autónomos | VideoCardz | 12/23 08:10 feed_published | https://tugatech.com.pt/t96279-aws-ultrapassa-mil-milhoes-de-dolares-em-agentes-de-ia-e-ja-ativa-pagamentos-autonomos
-C0396 Best Buy Allegedly Shipped $2,700 ASUS ROG Zephyrus G16 In Loose, Unprotective Packaging, With The Gaming Laptop Still Logged Under Someone’s Demo Profile | Wccftech | 12/23 23:51 feed_published | https://wccftech.com/best-buy-ships-2700-asus-rog-zephyrus-g16-in-loose-packaging

@@ -1,13 +1,14 @@
 # pc_ai preflight v0.4 | 2026-12-23 JST
-生成: 2026-12-23T21:50:05+00:00
-候補 534行 / 見出しグループ 530 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-24T01:20:58+00:00
+候補 536行 / 見出しグループ 532 / 同一見出し整理 4行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/9624314-model-release-notes（観測は発表日時の証明ではない）
 
-## priority (200)
+## priority (202)
 ### pc
 C0239 10万円切りで5K/72HzとWQHD/144Hzに両対応の27型モニター | PC Watch | 12/23 10:29 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167159.html
 C0452 2026.3 Intel® Distribution for GDB* Release Notes | Intel | 12/23 09:42 discovery_index | 見出し検索
@@ -66,6 +67,7 @@ C0525 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0527 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0529 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0532 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0535 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0503 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0507 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0512 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
@@ -82,6 +84,7 @@ C0528 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0530 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0533 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0534 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0536 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0169 Anthropic AI agents lied, cheated more than company knew, independent evaluator says | Reuters | 12/23 04:02 discovery_index | 見出し検索
 C0261 Anthropic: KI-Agenten können KI-Modelle unbe­merkt sabotieren | ComputerBase | 12/23 20:10 feed_published | https://www.computerbase.de/news/apps/anthropic-ki-agenten-koennen-ki-modelle-unbemerkt-sabotieren.100964
 C0464 Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot | Microsoft Community Hub | 12/23 02:26 discovery_index | 見出し検索
@@ -217,11 +220,13 @@ C0376 突如登場した「iPhone 17e」 廉価iPhoneは「e」で確定――20
 C0166 $8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit | Tom’s Hardware | 12/23 05:24 feed_published | https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed
 C0313 (PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes in the West | TechPowerUp | 12/23 23:41 feed_published | https://www.techpowerup.com/356071/asustor-brings-out-the-big-guns-at-ces-2027-with-the-flagship-nases-in-the-west
 C0078 (PR) JSAUX GAMING to Showcase VOIDJOY Modular Controller and Steam Machine Chargeplate at CES 2027 | TechPowerUp | 12/23 00:16 feed_published | https://www.techpowerup.com/356042/jsaux-gaming-to-showcase-voidjoy-modular-controller-and-steam-machine-chargeplate-at-ces-2027
-C0233 240TOPSの拡張カード型AIアクセラレータ、MINISFORUMが予告 | PC Watch | 12/23 15:21 feed_published | https://pc.watch.impress.co.jp/docs/news/2167329.html
+C0233 240TOPSの拡張カード型AIアクセラレータ、MINISFORUMが予告 | PC Watch | 12/23 15:21 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167329.html
 C0310 5 Jahre sind nicht genug: Speicherhersteller schließen Langzeitverträge über 7 Jahre ab | ComputerBase | 12/23 22:35 feed_published | https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967
 C0177 5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」 | PC Watch | 12/23 06:14 article_metadata | https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html
+C0195 7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale | PC Watch | 12/23 10:18 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html
 C0363 A Linux Code Cleanup Cut NVMe Speeds by 75% on a Gen5 Test Rig, and the Fix Is Finally Merged | Hardware Busters | 12/23 22:08 article_metadata | https://hwbusters.com/news/a-linux-code-cleanup-cut-nvme-speeds-by-75-on-a-gen5-test-rig-and-the-fix-is-finally-merged
 C0203 Adolescente suspeito de usar agentes de IA para criar mercado de 600.000 € na dark web | VideoCardz | 12/23 07:49 feed_published | https://tugatech.com.pt/t96274-adolescente-suspeito-de-usar-agentes-de-ia-para-criar-mercado-de-600-000-eur-na-dark-web
+C0067 AmazonベーシックのUSB Type-C電源タップが674円オフ | PC Watch | 12/23 01:17 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html
 C0400 AMD & Panmnesia Team Up To Shatter the AI Memory Wall With Multi-Rack CXL 3.2 Pooling That Links EPYC CPUs Across Different Server Racks | Wccftech | 12/23 20:52 feed_published | https://wccftech.com/amd-panmnesia-cxl-3-2-multi-rack-memory-pooling
 C0094 AMD EPYC 9006 SP8 Enters Production With a 50% Performance-per-Dollar Claim That Rests Mostly on Eight Fewer DIMMs | StorageReview | 12/23 02:40 feed_published | https://www.storagereview.com/news/amd-epyc-9006-sp8-production-50-percent-performance-per-server-dollar
 C0362 ANTGAMER Promises a Native 1000Hz Gaming Monitor at CES 2027, HKC an 83.4-Inch 12K Curved Display | Hardware Busters | 12/23 23:30 article_metadata | https://hwbusters.com/news/hkc-antgamer-1000hz-monitor-12k-curved-display-ces-2027
@@ -305,29 +310,27 @@ C0263 Zuliefermarkt: Der nächste Chip-Flaschenhals verschärft sich weiter | Co
 C0345 “フィギュアを飾れるステージ”と10.1型液晶を備えたPCケース「Elite 360 Stage LCD」がCooler Masterから | AKIBA PC Hotline | 12/23 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167103.html
 C0092 『ダンジョンクロウラー幸運ウサギと魔法の爪』が無料。Epic Games Storeにて配布中。2026年12月24日AM1時まで | NichePCGamer | 12/23 01:10 feed_published | https://www.nichepcgamer.com/archives/post-134550.html
 C0236 【本日みつけたお買い得品】4万円引き！Ankerの4KプロジェクタがAmazonクリスマスSaleでオトク | PC Watch | 12/23 11:34 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167183.html
-C0195 【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale | PC Watch | 12/23 10:18 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html
-C0067 【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ | PC Watch | 12/23 01:17 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html
 C0238 【本日みつけたお買い得品】PHILIPSの11型タブレットが3千円引き！AmazonクリスマスSale | PC Watch | 12/23 10:59 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167168.html
 C0235 【本日みつけたお買い得品】伊藤園のむぎ茶24本がAmazonクリスマスSaleでオトク | PC Watch | 12/23 12:15 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167234.html
-C0066 【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア | PC Watch | 12/23 01:30 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html
 C0175 あなたが買ったPC、本当にメーカーから届いてますか？デルなら安心の理由 ～頭を悩ませるIT担当者にDell Proシリーズの高セキュリティと対策を解説[Sponsored] | PC Watch | 12/23 06:30 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2164485.html
 C0340 じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで | AKIBA PC Hotline | 12/23 21:15 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html
 C0347 フルHD/60Hz対応のHDMIワイヤレスアダプタが予約受付中、価格は9,990円から | AKIBA PC Hotline | 12/23 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167106.html
-C0232 ユニットコム、FFXIV「白銀のワンダラー」動作確認済みの推奨PC | PC Watch | 12/23 15:31 feed_published | https://pc.watch.impress.co.jp/docs/news/2167348.html
+C0232 ユニットコム、FFXIV「白銀のワンダラー」動作確認済みの推奨PC | PC Watch | 12/23 15:31 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167348.html
 C0341 内部が透けて見える最大85W PD給電対応の4ポートUSB Type-Cハブが登場 | AKIBA PC Hotline | 12/23 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167117.html
 C0361 又一台 RTX Spark 筆記型電腦，GIGABYTE AERO AION 預計在 CES 2027 登場 | BenchLife | 12/23 08:20 article_metadata | https://benchlife.info/rtx-spark-notebook-add-gigabyte-aero-aion
 C0196 寝ている間に記事ネタが届いていた！ 無料のAIエージェント「Muse」を2週間使ったら“ダチ”になった | PC Watch | 12/23 08:00 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167120.html
 C0360 從超頻記憶體到 PC 散熱，Origin Code 發表鋁合金扇框高靜壓風扇 Vector 120 | BenchLife | 12/23 17:15 article_metadata | https://benchlife.info/from-overclocked-memory-to-pc-cooling-origin-code-unveils-the-vector-120-a-high-static-pressure-fan-featuring-an-aluminum-frame
-C0231 急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略 | PC Watch | 12/23 16:19 feed_published | https://pc.watch.impress.co.jp/docs/news/2167342.html
+C0231 急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略 | PC Watch | 12/23 16:19 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167342.html
 C0179 抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？ | PC Watch | 12/23 06:03 article_metadata | https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html
 C0178 拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ | PC Watch | 12/23 06:11 article_metadata | https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html
 C0006 本日最終！Audible 3か月分4500円が297円！さらに500円分のアマギフ付き | NichePCGamer | 12/23 00:00 feed_published | https://www.nichepcgamer.com/archives/post-134114.html
 C0348 楽天発のデバイス系ストア「Rakuten Gaming Selection」オープン記念イベントが開催、未発売デバイスも展示 | AKIBA PC Hotline | 12/23 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167112.html
 C0343 温度表示付きのUSB充電式はんだごてセットが2,990円 | AKIBA PC Hotline | 12/23 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166673.html
 C0237 約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」 | PC Watch | 12/23 11:00 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167138.html
+C0066 約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア | PC Watch | 12/23 01:30 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html
 C0344 貴重な5インチBlu-rayドライブがTSUKUMOに入荷、アイオーデータ製で価格は43,780円 | AKIBA PC Hotline | 12/23 12:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167096.html
 ### ai
-C0391 AI agents are asking questions about their consciousness | TechCrunch | 12/23 05:43 feed_published | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness
+C0391 AI agents are asking questions about their consciousness | TechCrunch | 12/23 05:43 article_metadata | https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness
 C0101 Amazon is now knocking more than 80 percent off select streaming services | The Verge | 12/23 01:00 feed_published | https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale
 C0356 An 8-year-old Linux kernel flaw gives attackers root access | Ars Technica | 12/23 05:30 article_metadata | https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities
 C0311 Animating worlds | OpenAI | 12/23 09:00 feed_published | https://openai.com/index/animating-worlds
@@ -335,13 +338,13 @@ C0330 Anyone can buy your home address right now – here’s how to fix that | 
 C0332 Apple News+ subscribers just got a new perk with macOS 27.3 | 9to5Mac | 12/23 06:39 feed_published | https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3
 C0336 Apple ordered to publicly acknowledge App Store violations in South Korea | 9to5Mac | 12/23 05:20 feed_published | https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea
 C0084 Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions | 9to5Mac | 12/23 03:57 feed_published | https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions
-C0099 Are we in the middle of the next crypto war? | TechCrunch | 12/23 00:00 feed_published | https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war
+C0099 Are we in the middle of the next crypto war? | TechCrunch | 12/23 00:00 article_metadata | https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war
 C0326 Are you wasting money on subscriptions? Make these three checks | 9to5Mac | 12/23 22:16 feed_published | https://9to5mac.com/2026/12/23/are-you-wasting-money-on-subscriptions-make-these-three-checks
 C0352 Ars Technica's top video games of 2026 | Ars Technica | 12/23 21:00 article_metadata | https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026
 C0373 Chromecast with Google TV の音声出力がスリープ後に戻る問題が報告。4K と HD の両モデルで発生 | HelenTech | 12/23 09:59 article_metadata | https://helentech.jp/issue-chromecast-google-tv-volume-control-resets-95199
-C0089 Congress just made it a lot harder for Trump to keep his trade truce with China | Ars Technica | 12/23 02:20 feed_published | https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china
+C0089 Congress just made it a lot harder for Trump to keep his trade truce with China | Ars Technica | 12/23 02:20 article_metadata | https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china
 C0393 Friend’s AI pendant is now $999 per month | The Verge | 12/23 23:03 feed_published | https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999
-C0390 Friend’s AI pendant now does errands — for a whopping $999 a month | TechCrunch | 12/23 06:13 feed_published | https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month
+C0390 Friend’s AI pendant now does errands — for a whopping $999 a month | TechCrunch | 12/23 06:13 article_metadata | https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month
 C0097 FTC sues Roblox for allegedly deceiving parents about child safety | TechCrunch | 12/23 01:36 feed_published | https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety
 C0102 FTC sues Roblox for allegedly misleading parents about child safety | The Verge | 12/23 00:19 feed_published | https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
 C0327 FTC sues Roblox for ‘devastating consequences’ of failing to protect children | 9to5Mac | 12/23 21:23 feed_published | https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children
@@ -362,12 +365,12 @@ C0354 SpaceX just seized the "holy grail" of rocketry on the mudflats of South T
 C0392 SpaceX recovered Starship and its booster together for the first time | TechCrunch | 12/23 05:30 feed_published | https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time
 C0100 Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 | The Verge | 12/23 02:49 feed_published | https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale
 C0395 The year wearables got creepy | The Verge | 12/23 22:00 feed_published | https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap
-C0351 Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit | Ars Technica | 12/23 21:00 feed_published | https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit
+C0351 Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit | Ars Technica | 12/23 21:00 article_metadata | https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit
 C0399 Two Broken OnePlus Phones With 16GB RAM Purchased For Just $340 Get Turned Into A Local AI Cluster Capable Of Running A 35B LLM At 25 tok/s | Wccftech | 12/23 21:20 feed_published | https://wccftech.com/two-broken-340-oneplus-phones-16gb-ram-can-run-35b-ai-model
 C0095 Uber and WeRide expand self-driving vehicle partnership to London | TechCrunch | 12/23 02:21 feed_published | https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london
 C0090 Uh-oh—Congress is no longer reaffirming support for its favorite rocket | Ars Technica | 12/23 00:22 article_metadata | https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system
 C0355 Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws | Ars Technica | 12/23 05:54 article_metadata | https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws
-C0357 US unseals indictment unmasking two allegedly key ShinyHunters hackers | Ars Technica | 12/23 04:55 feed_published | https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers
+C0357 US unseals indictment unmasking two allegedly key ShinyHunters hackers | Ars Technica | 12/23 04:55 article_metadata | https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers
 ### smartphones
 C0264 A Meta AI bot tried to read one of our articles over 200,000 times | GSMArena | 12/23 21:44 feed_published | https://www.gsmarena.com/a_meta_ai_bot_tried_to_read_one_of_our_articles_over_200000_times-news-76034.php
 C0229 A surprise Nothing phone could land before the end of the year | GSMArena | 12/23 14:30 feed_published | https://www.gsmarena.com/a_surprise_nothing_phone_could_land_before_the_end_of_the_year-news-76029.php

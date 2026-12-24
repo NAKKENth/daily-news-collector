@@ -2748,12 +2748,12 @@
       "url": "https://www.rallit.fi/uusi-wrc-talli-havittelee-suomalaiskuskeja-kiinnostava-paljastus-tallipomolta",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Rallin MM-sarjan pääluokkaan ensi vuonna liittyvä espanjalaistalli käy kiinnostavia kuljettajaneuvotteluja. Artikkeli Uusi WRC-talli havittelee suomalaiskuskeja – kiinnostava paljastus tallipomolta julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Rallin MM-sarjan pääluokkaan ensi vuonna liittyvä espanjalaistalli käy kiinnostavia kuljettajaneuvotteluja.",
       "published_utc": "2026-12-23T06:26:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2761,11 +2761,15 @@
           "url": "https://www.rallit.fi/uusi-wrc-talli-havittelee-suomalaiskuskeja-kiinnostava-paljastus-tallipomolta",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T06:26:00+00:00",
           "title": "Uusi WRC-talli havittelee suomalaiskuskeja – kiinnostava paljastus tallipomolta"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T06:26:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "25ba02dce1b5412f1d83d2f7",
@@ -3588,12 +3592,12 @@
       "url": "https://www.rallit.fi/uusi-wrc27-auto-yksityistallin-kayttoon-ei-saa-taysia-tehoja",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Saksalainen Carsten Mohe ajaa Project Rally One -tallin auton pienempitehoisella versiolla Saksan rallimestaruussarjassa 2027. Artikkeli Uusi WRC27-auto yksityistallin käyttöön – ei saa täysiä tehoja julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Saksalainen Carsten Mohe ajaa Project Rally One -tallin auton pienempitehoisella versiolla Saksan rallimestaruussarjassa 2027.",
       "published_utc": "2026-12-23T09:10:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3601,11 +3605,15 @@
           "url": "https://www.rallit.fi/uusi-wrc27-auto-yksityistallin-kayttoon-ei-saa-taysia-tehoja",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T09:10:00+00:00",
           "title": "Uusi WRC27-auto yksityistallin käyttöön – ei saa täysiä tehoja"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T09:10:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c8ef91d796662a6d6d828b98",
@@ -5550,12 +5558,12 @@
       "url": "https://www.gpblog.com/en/rumors/ferrari-resumes-talks-with-horner-as-senior-leadership-is-divided-over-the-briton",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Christian Horner is still reportedly a serious contender to replace Frederic Vasseur at Ferrari. The former Red Bull Racing team principal is said to have support from the highest levels of the Italian team, although opinions on his potential arrival are reportedly divided. Although Massimo Rivola...",
+      "description": "Christian Horner is still reportedly a serious contender to replace Frederic Vasseur at Ferrari. The former Red Bull Racing team principal is said to have support from the highest levels of the Italia...",
       "published_utc": "2026-12-23T10:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5563,11 +5571,15 @@
           "url": "https://www.gpblog.com/en/rumors/ferrari-resumes-talks-with-horner-as-senior-leadership-is-divided-over-the-briton",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T10:00:00+00:00",
           "title": "'Ferrari resumes talks with Horner as senior leadership is divided over the Briton'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T10:00:00.000Z",
+      "article_modified_raw": "2026-12-23T10:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "35b3cda724fd370d3948c55a",
@@ -5576,12 +5588,12 @@
       "url": "https://www.gpblog.com/en/news/verstappen-reveals-this-is-what-he-will-miss-the-most-about-gp",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Max Verstappen has revealed what he will miss most about working with Gianpiero Lambiase as the famous duo prepare to part ways ahead of the 2027 F1 season. After a decade of working together, Verstappen and Lambiase will no longer be partners in Formula 1. Red Bull's former Head of Racing, who has...",
+      "description": "Max Verstappen has revealed what he will miss most about working with Gianpiero Lambiase as the famous duo prepare to part ways ahead of the 2027 F1 season. After a decade of working together, Verstap...",
       "published_utc": "2026-12-23T08:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5589,11 +5601,15 @@
           "url": "https://www.gpblog.com/en/news/verstappen-reveals-this-is-what-he-will-miss-the-most-about-gp",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T08:00:00+00:00",
           "title": "Verstappen reveals: this is what he will miss the most about 'GP'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T08:00:00.000Z",
+      "article_modified_raw": "2026-12-23T08:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "96553f6ef3c00cbf3548f70e",
@@ -8794,8 +8810,8 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 7,
-    "deferred": 17,
+    "ok": 9,
+    "deferred": 15,
     "failed": 1,
     "empty": 1,
     "skipped": 7

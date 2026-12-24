@@ -1,9 +1,9 @@
 # motorsport | 2026-12-23 JST | 対象日と日時不明
-生成 2026-12-23T21:50:05+00:00 / 候補 326件
+生成 2026-12-24T01:20:58+00:00 / 候補 326件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:deferred, motorsport-autoracer:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:failed, motorsport-wrcwings:empty
+収集補完対象（最新回） motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:failed, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
 ## priority (32)
 ### F1
@@ -32,7 +32,7 @@ C0129 Why Gianpiero Lambiase is "really proud" of 2025 despite losing the F1 tit
 C0053 Ford makes major decision on powertrain for new WRC car | RallyJournal | 12/23 00:20 article_metadata | https://rallyjournal.com/ford-makes-major-decision-on-powertrain-for-new-wrc-car
 C0105 New WRC team in talks with Finnish drivers as 2027 plans take shape | RallyJournal | 12/23 15:26 article_metadata | https://rallyjournal.com/new-wrc-team-in-talks-with-finnish-drivers-as-2027-plans-take-shape
 C0139 New WRC27 car goes to privateer team – but without full power | RallyJournal | 12/23 18:10 article_metadata | https://rallyjournal.com/new-wrc27-car-goes-to-privateer-team-but-without-full-power
-C0134 Uusi WRC27-auto yksityistallin käyttöön – ei saa täysiä tehoja | Rallit | 12/23 18:10 feed_published | https://www.rallit.fi/uusi-wrc27-auto-yksityistallin-kayttoon-ei-saa-taysia-tehoja
+C0134 Uusi WRC27-auto yksityistallin käyttöön – ei saa täysiä tehoja | Rallit | 12/23 18:10 article_metadata | https://www.rallit.fi/uusi-wrc27-auto-yksityistallin-kayttoon-ei-saa-taysia-tehoja
 C0238 ドイツのモーエ・ラリーシュポルトがプロジェクト・ラリーワンのマシンでドイツ選手権に参戦 | RALLY PLUS | 12/23 20:00 article_metadata | https://www.rallyplus.net/130336
 ### WEC
 C0137 Team NZ Confirms Bathurst 12H Driver Lineup | Sportscar365 | 12/23 17:14 feed_published | https://sportscar365.com/sro/igtc/team-nz-confirms-bathurst-12h-drivers
@@ -46,7 +46,7 @@ C0265 ドゥカティ新型モンスターが『日本バイクオブザイヤ�
 
 ## direct (72)
 ### F1
-C0208 'Ferrari resumes talks with Horner as senior leadership is divided over the Briton' | GPblog | 12/23 19:00 feed_published | https://www.gpblog.com/en/rumors/ferrari-resumes-talks-with-horner-as-senior-leadership-is-divided-over-the-briton
+C0208 'Ferrari resumes talks with Horner as senior leadership is divided over the Briton' | GPblog | 12/23 19:00 article_metadata | https://www.gpblog.com/en/rumors/ferrari-resumes-talks-with-horner-as-senior-leadership-is-divided-over-the-briton
 C0047 Alpine sets date to reveal new 2027 Gucci livery | Motorsport EN F1 | 12/23 00:11 feed_published | https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428
 C0057 Bottas says Cadillac's form last season made 'his performance hard to measure' | GPblog | 12/23 03:00 article_metadata | https://www.gpblog.com/en/news/bottas-says-cadillacs-form-last-season-left-him-invisible
 C0060 Cadillac set for added risk as 'big step' predicted for F1 2027 | RacingNews365 | 12/23 04:00 article_metadata | https://racingnews365.com/cadillac-set-for-added-risk-as-big-step-predicted-for-f1-2027
@@ -89,7 +89,7 @@ C0046 The structural disconnect that Marcin Budkowski is addressing at Cadillac 
 C0226 Toyota potrebbe entrare del capitale di Nissan | FormulaPassion | 12/23 21:45 article_metadata | https://www.formulapassion.it/auto/auto-news/toyota-quota-capitale-nissan-produzione-ibrida
 C0210 Verstappen expands racing project: Here are his drivers for 2027 | GPblog | 12/23 15:00 article_metadata | https://www.gpblog.com/en/features/verstappen-expands-his-racing-project-these-are-the-drivers-for-2027
 C0236 Verstappen nega la Dakar: “Potrei costruire un castello di sabbia con mia figlia, ma non nel deserto” | FormulaPassion | 12/23 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/verstappen-nega-dakar-potrei-costruire-castello-sabbia-con-mia-figlia-ma-non-nel-deserto
-C0209 Verstappen reveals: this is what he will miss the most about 'GP' | GPblog | 12/23 17:00 feed_published | https://www.gpblog.com/en/news/verstappen-reveals-this-is-what-he-will-miss-the-most-about-gp
+C0209 Verstappen reveals: this is what he will miss the most about 'GP' | GPblog | 12/23 17:00 article_metadata | https://www.gpblog.com/en/news/verstappen-reveals-this-is-what-he-will-miss-the-most-about-gp
 C0215 WECデビューに向けてテスト最終段階のマクラーレン、謙虚な姿勢を目指す「傲慢にはなりたくない」 | Motorsport JP | 12/23 18:34 feed_published | https://jp.motorsport.com/wec/news/mclaren-adopting-humble-approach-to-first-wec-hypercar-season-we-dont-want-to-be-arrogant/10884327
 C0140 What went wrong for Oscar Piastri - and what he's doing about it | The Race | 12/23 18:52 article_metadata | https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it
 C0131 Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise | Motorsport EN F1 | 12/23 18:28 feed_published | https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407
@@ -108,7 +108,7 @@ C0044 Our Top 10 WRC drivers of 2026 | DirtFish | 12/23 02:10 article_metadata |
 C0138 Teemu Suninen’s dream comes true: “This was the biggest reward I had hoped for” | RallyJournal | 12/23 20:30 article_metadata | https://rallyjournal.com/teemu-suninens-dream-comes-true-this-was-the-biggest-reward-i-had-hoped-for
 C0132 Teemu Sunisen unelma toteutui – ”Tämä oli se isoin palkinto, jota toivoin” | Rallit | 12/23 20:30 article_metadata | https://www.rallit.fi/teemu-sunisen-unelma-toteutui-tama-oli-se-isoin-palkinto-jota-toivoin
 C0125 The most insane title win of 2026 | DirtFish | 12/23 17:56 article_metadata | https://dirtfish.com/rally/erc/the-most-insane-title-win-of-2026
-C0103 Uusi WRC-talli havittelee suomalaiskuskeja – kiinnostava paljastus tallipomolta | Rallit | 12/23 15:26 feed_published | https://www.rallit.fi/uusi-wrc-talli-havittelee-suomalaiskuskeja-kiinnostava-paljastus-tallipomolta
+C0103 Uusi WRC-talli havittelee suomalaiskuskeja – kiinnostava paljastus tallipomolta | Rallit | 12/23 15:26 article_metadata | https://www.rallit.fi/uusi-wrc-talli-havittelee-suomalaiskuskeja-kiinnostava-paljastus-tallipomolta
 ### WEC
 C0223 2026 Pictures Of The Year: Paul Foster | DailySportscar | 12/23 18:49 article_metadata | https://www.dailysportscar.com/2026/12/23/2026-pictures-of-the-year-paul-foster.html
 C0136 ASP Targeting Prototype Future in LMP2, Hypercar | Sportscar365 | 12/23 18:00 feed_published | https://sportscar365.com/lemans/wec/asp-targets-prototype-future-in-lmp2-hypercar

@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-23 JST | 対象日と日時不明
-生成 2026-12-23T21:50:05+00:00 / 候補 245件
+生成 2026-12-24T01:20:58+00:00 / 候補 245件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (40)
 ### processors
@@ -53,7 +53,7 @@ C0168 Fable – Everything We Know About the Open-World Reboot RPG Where You Can
 C0070 SteamOS 3.10 Update Enables NVIDIA Support with "No Hacky Workarounds" | TechPowerUp | 12/23 07:12 feed_published | https://www.techpowerup.com/356051/steamos-3-10-update-enables-nvidia-support-with-no-hacky-workarounds
 C0140 円形OLEDタッチ画面搭載の「M5Stack Stopwatch開発キット」が店頭入荷 | AKIBA PC Hotline | 12/23 10:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166640.html
 
-## direct (100)
+## direct (103)
 ### processors
 C0159 AMD & Panmnesia Team Up To Shatter the AI Memory Wall With Multi-Rack CXL 3.2 Pooling That Links EPYC CPUs Across Different Server Racks | Wccftech | 12/23 20:52 feed_published | https://wccftech.com/amd-panmnesia-cxl-3-2-multi-rack-memory-pooling
 C0039 AMD EPYC 9006 SP8 Enters Production With a 50% Performance-per-Dollar Claim That Rests Mostly on Eight Fewer DIMMs | StorageReview | 12/23 02:40 feed_published | https://www.storagereview.com/news/amd-epyc-9006-sp8-production-50-percent-performance-per-server-dollar
@@ -68,7 +68,7 @@ C0166 NVIDIA App Bug Seemingly Re-Indexes Thousands Of Screenshots At Startup, C
 C0123 Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts | Tom’s Hardware | 12/23 23:00 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions
 C0030 U.S. Congress Passes MATCH Act, Putting ASML's Sales and Servicing in China at Risk | TechPowerUp | 12/23 01:45 feed_published | https://www.techpowerup.com/356044/u-s-congress-passes-match-act-putting-asmls-sales-and-servicing-in-china-at-risk
 ### ai_hardware
-C0085 240TOPSの拡張カード型AIアクセラレータ、MINISFORUMが予告 | PC Watch | 12/23 15:21 feed_published | https://pc.watch.impress.co.jp/docs/news/2167329.html
+C0085 240TOPSの拡張カード型AIアクセラレータ、MINISFORUMが予告 | PC Watch | 12/23 15:21 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167329.html
 ### displays
 C0147 ANTGAMER Promises a Native 1000Hz Gaming Monitor at CES 2027, HKC an 83.4-Inch 12K Curved Display | Hardware Busters | 12/23 23:30 article_metadata | https://hwbusters.com/news/hkc-antgamer-1000hz-monitor-12k-curved-display-ces-2027
 ### pc_peripherals
@@ -79,7 +79,9 @@ C0121 (PR) ASUSTOR Brings Out the Big Guns at CES 2027 with the Flagship NASes i
 C0031 (PR) JSAUX GAMING to Showcase VOIDJOY Modular Controller and Steam Machine Chargeplate at CES 2027 | TechPowerUp | 12/23 00:16 feed_published | https://www.techpowerup.com/356042/jsaux-gaming-to-showcase-voidjoy-modular-controller-and-steam-machine-chargeplate-at-ces-2027
 C0120 5 Jahre sind nicht genug: Speicherhersteller schließen Langzeitverträge über 7 Jahre ab | ComputerBase | 12/23 22:35 feed_published | https://www.computerbase.de/news/arbeitsspeicher/5-jahre-sind-nicht-genug-speicherhersteller-schliessen-langzeitvertraege-ueber-7-jahre-ab.100967
 C0059 5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」 | PC Watch | 12/23 06:14 article_metadata | https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html
+C0071 7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale | PC Watch | 12/23 10:18 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html
 C0076 Adolescente suspeito de usar agentes de IA para criar mercado de 600.000 € na dark web | VideoCardz | 12/23 07:49 feed_published | https://tugatech.com.pt/t96274-adolescente-suspeito-de-usar-agentes-de-ia-para-criar-mercado-de-600-000-eur-na-dark-web
+C0022 AmazonベーシックのUSB Type-C電源タップが674円オフ | PC Watch | 12/23 01:17 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html
 C0136 ASUS ROGのパーツで構成された自作PのCデモ機がパソコン工房で展示中 | AKIBA PC Hotline | 12/23 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167111.html
 C0080 Ataque na Vercel usa 9.100 skills maliciosas de IA para instalar malware no Windows | VideoCardz | 12/23 07:10 feed_published | https://tugatech.com.pt/t96270-ataque-na-vercel-usa-9-100-skills-maliciosas-de-ia-para-instalar-malware-no-windows
 C0033 Ataques.pt reúne ciberataques confirmados em Portugal | VideoCardz | 12/23 03:04 feed_published | https://tugatech.com.pt/t96261-ataques-pt-reune-ciberataques-confirmados-em-portugal
@@ -148,18 +150,19 @@ C0037 『ダンジョンクロウラー幸運ウサギと魔法の爪』が無�
 C0057 あなたが買ったPC、本当にメーカーから届いてますか？デルなら安心の理由 ～頭を悩ませるIT担当者にDell Proシリーズの高セキュリティと対策を解説[Sponsored] | PC Watch | 12/23 06:30 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2164485.html
 C0134 じゃんぱらで78万件超の個人情報が漏えい、業務委託先を経由した不正アクセスで | AKIBA PC Hotline | 12/23 21:15 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167483.html
 C0141 フルHD/60Hz対応のHDMIワイヤレスアダプタが予約受付中、価格は9,990円から | AKIBA PC Hotline | 12/23 10:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167106.html
-C0084 ユニットコム、FFXIV「白銀のワンダラー」動作確認済みの推奨PC | PC Watch | 12/23 15:31 feed_published | https://pc.watch.impress.co.jp/docs/news/2167348.html
+C0084 ユニットコム、FFXIV「白銀のワンダラー」動作確認済みの推奨PC | PC Watch | 12/23 15:31 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167348.html
 C0135 内部が透けて見える最大85W PD給電対応の4ポートUSB Type-Cハブが登場 | AKIBA PC Hotline | 12/23 15:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167117.html
 C0146 又一台 RTX Spark 筆記型電腦，GIGABYTE AERO AION 預計在 CES 2027 登場 | BenchLife | 12/23 08:20 article_metadata | https://benchlife.info/rtx-spark-notebook-add-gigabyte-aero-aion
 C0072 寝ている間に記事ネタが届いていた！ 無料のAIエージェント「Muse」を2週間使ったら“ダチ”になった | PC Watch | 12/23 08:00 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167120.html
 C0145 從超頻記憶體到 PC 散熱，Origin Code 發表鋁合金扇框高靜壓風扇 Vector 120 | BenchLife | 12/23 17:15 article_metadata | https://benchlife.info/from-overclocked-memory-to-pc-cooling-origin-code-unveils-the-vector-120-a-high-static-pressure-fan-featuring-an-aluminum-frame
-C0083 急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略 | PC Watch | 12/23 16:19 feed_published | https://pc.watch.impress.co.jp/docs/news/2167342.html
+C0083 急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略 | PC Watch | 12/23 16:19 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167342.html
 C0061 抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？ | PC Watch | 12/23 06:03 article_metadata | https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html
 C0060 拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ | PC Watch | 12/23 06:11 article_metadata | https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html
 C0004 本日最終！Audible 3か月分4500円が297円！さらに500円分のアマギフ付き | NichePCGamer | 12/23 00:00 feed_published | https://www.nichepcgamer.com/archives/post-134114.html
 C0142 楽天発のデバイス系ストア「Rakuten Gaming Selection」オープン記念イベントが開催、未発売デバイスも展示 | AKIBA PC Hotline | 12/23 09:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167112.html
 C0137 温度表示付きのUSB充電式はんだごてセットが2,990円 | AKIBA PC Hotline | 12/23 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2166673.html
 C0088 約1.38kgでRTX 5060搭載の14型クリエイター向けノート「DAIV Z4」 | PC Watch | 12/23 11:00 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167138.html
+C0021 約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア | PC Watch | 12/23 01:30 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html
 C0138 貴重な5インチBlu-rayドライブがTSUKUMOに入荷、アイオーデータ製で価格は43,780円 | AKIBA PC Hotline | 12/23 12:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167096.html
 
 ## discovery (99)
@@ -268,12 +271,9 @@ C0221 When agents write the code: Lessons from rebuilding Microsoft Photos | Mic
 C0010 Workforce | Micron | 12/23 03:24 discovery_index | 見出し検索・詳細JSON参照
 C0187 You guys complain a lot for freeloaders | NVIDIA Developer Forums | 12/23 10:04 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (6)
+## audit (3)
 ### semiconductors
 C0003 TSMC Online | TSMC | 12/23 19:16 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
 ### pc_technology
 C0087 【本日みつけたお買い得品】4万円引き！Ankerの4KプロジェクタがAmazonクリスマスSaleでオトク | PC Watch | 12/23 11:34 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167183.html | retail_or_referral_promotion
-C0071 【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale | PC Watch | 12/23 10:18 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html | retail_or_referral_promotion
-C0022 【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ | PC Watch | 12/23 01:17 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html | retail_or_referral_promotion
 C0086 【本日みつけたお買い得品】伊藤園のむぎ茶24本がAmazonクリスマスSaleでオトク | PC Watch | 12/23 12:15 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167234.html | retail_or_referral_promotion
-C0021 【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア | PC Watch | 12/23 01:30 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html | retail_or_referral_promotion

@@ -1,6 +1,8 @@
-# games_mobile_audio_recovery | 2026-12-23 JST | 2026-12-23T21:50:05+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-23 JST | 2026-12-24T01:20:58+00:00 | 候補のみ
 ## discovery (503)
 ### racing_games
+R0121 Screen Rant – GTA 6: How To Easily Win Any Race – novinky | Steam | 12/20 15:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0131 Sign In To Get Personalized News | Steam | 12/20 09:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0098 Skin March 76B - Jochen Mass 1977 Euro Formula 2 March 772P 1.0 | overtake.gg | 12/20 22:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0120 Subsurface BETA now live | Steam | 12/20 20:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0108 TIMING TOWER, LEADERBOARD HUD MOD FOR MOTOGP21 2026-12-20 | overtake.gg | 12/20 21:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
@@ -209,8 +211,8 @@ R0015 Email not working on iphone | Microsoft Learn | 12/16 17:00 discovery_inde
 R0005 Breakingviews - COMMENTARY: Apple’s iPhone gift will give another $2.5 trln | Reuters | 12/17 16:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0006 Britain considers advising smartphone ban for under-11s | Reuters | 12/17 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
 R0007 Google Pixel 11 Pro Fold: Price, Pros & Cons, and Is It Worth It? | Android Authority | 12/17 01:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0528 Just now · OnePlus Nord 5 | OnePlus Community | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0527 Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8 | Android Authority | 12/18 20:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0529 Just now · OnePlus Nord 5 | OnePlus Community | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0528 Motorola Razr Flex 27 US pricing leaks, and it’s $100 cheaper than Z Fold 8 | Android Authority | 12/18 20:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0004 Smartphone for AC — Your phone, your drive. 2.2.10 | overtake.gg | 12/18 23:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0001 Possible Samsung Galaxy S27 FE evidence surfaces, but details are still a mystery | Android Authority | 12/19 06:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 R0002 Samsung skipped Flex Mode on the Galaxy Z Fold 8, but this unofficial app brings it back | Android Authority | 12/19 03:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
@@ -223,60 +225,60 @@ R0141 Other - 1ToPad - The Controller Mod [Deleted] | overtake.gg | 12/19 08:03 
 R0086 Realistic Pedal Movement - History | overtake.gg | 12/20 06:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0087 Realistic Pedal Movement​ | overtake.gg | 12/20 06:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 ### wired
-R0572 (PD #) Campfire Audio Clara with Time Stream Ultra Cable | Head-Fi.org | 12/16 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0597 (PD) Thieaudio Origin | Head-Fi.org | 12/16 01:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0596 Band Name Game II - Head-Fi | Head-Fi.org | 12/16 02:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0592 Bass head, over ear recommendations for around €200 | Head-Fi.org | 12/16 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0581 EvoAria Evo Era CD Player - Head-Fi | Head-Fi.org | 12/16 22:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0579 Interesting machine from Luxury n Precision - Head-Fi | Head-Fi.org | 12/16 19:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0593 Introducing YBA VIBE W1 - Compact Desktop Streamer | Head-Fi.org | 12/16 15:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16 | 調査束 v03:1acfad0a1dbf
-R0595 Ken-Rad 6SN7GT VT-231 Black Glass Pair | Head-Fi.org | 12/16 16:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0586 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/16 06:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16 | 調査束 v03:faddf7843815
-R0587 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/16 22:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16 | 調査束 v03:faddf7843815
-R0584 Schiit Happened - Head-Fi | Head-Fi.org | 12/16 19:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0591 Schiit Happened - Head-Fi | Head-Fi.org | 12/16 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0585 Schiit Heimdall - Discussion Thread - Head-Fi | Head-Fi.org | 12/16 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
-R0560 1st Post - Cable Question | Head-Fi.org | 12/17 23:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0561 Hello | Head-Fi.org | 12/17 03:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0562 Introducing YBA VIBE W1 - Compact Desktop Streamer - Head-Fi | Head-Fi.org | 12/17 22:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:924bdd641387
-R0567 Introducing YBA VIBE W1 - Compact Desktop Streamer - Head-Fi | Head-Fi.org | 12/17 09:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:924bdd641387
-R0565 Kiwi Ears x ふぐみかん Ember - Reviews | Head-Fi.org | 12/17 03:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0554 Reviews | Linsoul Audio | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0569 What Are You Listening To Right Now? - Head-Fi | Head-Fi.org | 12/17 04:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0539 [PD] Chord 2Yu | Head-Fi.org | 12/18 17:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0536 DIY software - JSMusicDB | Head-Fi.org | 12/18 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0538 he560 v3 modded | Head-Fi.org | 12/18 19:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0540 Hedd DX | Head-Fi.org | 12/18 22:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0541 HEDD DX | Head-Fi.org | 12/18 22:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0532 HiFiMAN Direct – Customer Service, Missing Orders and Return Experiences | Head-Fi.org | 12/18 08:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0543 iFi iDSD Valkyrie – Excellent Condition – Complete Package + MITER Leather Case | Head-Fi.org | 12/18 19:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0535 Letshuoer/Shuoer EJ07 OG | Head-Fi.org | 12/18 15:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0534 Mac Mini M4 - lower price | Head-Fi.org | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0542 ZMF Ori 3 | Head-Fi.org | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0497 Chord Hugo TT2/Mscaler | Head-Fi.org | 12/19 11:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0498 Closed: Close | Head-Fi.org | 12/19 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0509 FiiO Class A Review | Headfonics | 12/19 19:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0507 FIIO JadeAudio JM33 portable music player | Head-Fi.org | 12/19 11:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0496 Fir Audio XS Atom Modules | Head-Fi.org | 12/19 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0501 How does gain work on Cayin IHA - 8 in pre mode | Head-Fi.org | 12/19 23:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:029b249e3fa4
-R0495 ZMF Verite Closed LTD - blue resin stabilised (incl perf Lambskin spare pads) | Head-Fi.org | 12/19 16:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0477 Audeze CRBN2 + KGSSHV Carbon | Head-Fi.org | 12/20 19:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0478 Audio-Technica ATH-W3000ANV | Head-Fi.org | 12/20 21:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0482 Closed: IBasso DX340 AMP 15 | Head-Fi.org | 12/20 11:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0483 DSH-Studio Amber Lite | Head-Fi.org | 12/20 06:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0474 Flash Acoustics Venom 4,4 Pentaconn + ConX (EU only) | Head-Fi.org | 12/20 21:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0490 LAiV uDDC (Black) | Head-Fi.org | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0473 Neotech 3200 power cable with Furutech FI-50 connectors 1.5 meters | Head-Fi.org | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0475 Piece Unique Brise Yatono 8 Wire (Yatono OG) | Head-Fi.org | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0487 Pragmatic Audio Lossless Application Discussion | Head-Fi.org | 12/20 23:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0488 Pragmatic Audio System Wide PEQ Discussion | Head-Fi.org | 12/20 20:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0476 Reviews by audiophilesociety | Head-Fi.org | 12/20 01:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0479 Reviews by Galvarino47 | Head-Fi.org | 12/20 17:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0480 STAX L300 + SRM 252 combo | Head-Fi.org | 12/20 07:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0489 Upgrade from XENNS Top Pro | Head-Fi.org | 12/20 17:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0465 2022 Focal Utopia | Head-Fi.org | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0458 DUNU S&S Pro Silicone Eartips For 4.6mm-6.5mm Nozzle | HiFiGo | 12/21 02:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0464 🔥PD -SPL Performer s800 🔥 | Head-Fi.org | 12/21 15:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0573 (PD #) Campfire Audio Clara with Time Stream Ultra Cable | Head-Fi.org | 12/16 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0598 (PD) Thieaudio Origin | Head-Fi.org | 12/16 01:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0597 Band Name Game II - Head-Fi | Head-Fi.org | 12/16 02:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0593 Bass head, over ear recommendations for around €200 | Head-Fi.org | 12/16 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0582 EvoAria Evo Era CD Player - Head-Fi | Head-Fi.org | 12/16 22:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0580 Interesting machine from Luxury n Precision - Head-Fi | Head-Fi.org | 12/16 19:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0594 Introducing YBA VIBE W1 - Compact Desktop Streamer | Head-Fi.org | 12/16 15:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16 | 調査束 v03:1acfad0a1dbf
+R0596 Ken-Rad 6SN7GT VT-231 Black Glass Pair | Head-Fi.org | 12/16 16:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0587 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/16 06:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16 | 調査束 v03:faddf7843815
+R0588 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/16 22:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16 | 調査束 v03:faddf7843815
+R0585 Schiit Happened - Head-Fi | Head-Fi.org | 12/16 19:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0592 Schiit Happened - Head-Fi | Head-Fi.org | 12/16 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0586 Schiit Heimdall - Discussion Thread - Head-Fi | Head-Fi.org | 12/16 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-16
+R0561 1st Post - Cable Question | Head-Fi.org | 12/17 23:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0562 Hello | Head-Fi.org | 12/17 03:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0563 Introducing YBA VIBE W1 - Compact Desktop Streamer - Head-Fi | Head-Fi.org | 12/17 22:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:924bdd641387
+R0568 Introducing YBA VIBE W1 - Compact Desktop Streamer - Head-Fi | Head-Fi.org | 12/17 09:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17 | 調査束 v03:924bdd641387
+R0566 Kiwi Ears x ふぐみかん Ember - Reviews | Head-Fi.org | 12/17 03:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0555 Reviews | Linsoul Audio | 12/17 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0570 What Are You Listening To Right Now? - Head-Fi | Head-Fi.org | 12/17 04:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0540 [PD] Chord 2Yu | Head-Fi.org | 12/18 17:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0537 DIY software - JSMusicDB | Head-Fi.org | 12/18 07:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0539 he560 v3 modded | Head-Fi.org | 12/18 19:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0541 Hedd DX | Head-Fi.org | 12/18 22:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0542 HEDD DX | Head-Fi.org | 12/18 22:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0533 HiFiMAN Direct – Customer Service, Missing Orders and Return Experiences | Head-Fi.org | 12/18 08:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0544 iFi iDSD Valkyrie – Excellent Condition – Complete Package + MITER Leather Case | Head-Fi.org | 12/18 19:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0536 Letshuoer/Shuoer EJ07 OG | Head-Fi.org | 12/18 15:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0535 Mac Mini M4 - lower price | Head-Fi.org | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0543 ZMF Ori 3 | Head-Fi.org | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0498 Chord Hugo TT2/Mscaler | Head-Fi.org | 12/19 11:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0499 Closed: Close | Head-Fi.org | 12/19 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0510 FiiO Class A Review | Headfonics | 12/19 19:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0508 FIIO JadeAudio JM33 portable music player | Head-Fi.org | 12/19 11:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0497 Fir Audio XS Atom Modules | Head-Fi.org | 12/19 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0502 How does gain work on Cayin IHA - 8 in pre mode | Head-Fi.org | 12/19 23:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:029b249e3fa4
+R0496 ZMF Verite Closed LTD - blue resin stabilised (incl perf Lambskin spare pads) | Head-Fi.org | 12/19 16:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0478 Audeze CRBN2 + KGSSHV Carbon | Head-Fi.org | 12/20 19:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0479 Audio-Technica ATH-W3000ANV | Head-Fi.org | 12/20 21:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0483 Closed: IBasso DX340 AMP 15 | Head-Fi.org | 12/20 11:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0484 DSH-Studio Amber Lite | Head-Fi.org | 12/20 06:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0475 Flash Acoustics Venom 4,4 Pentaconn + ConX (EU only) | Head-Fi.org | 12/20 21:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0491 LAiV uDDC (Black) | Head-Fi.org | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0474 Neotech 3200 power cable with Furutech FI-50 connectors 1.5 meters | Head-Fi.org | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0476 Piece Unique Brise Yatono 8 Wire (Yatono OG) | Head-Fi.org | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0488 Pragmatic Audio Lossless Application Discussion | Head-Fi.org | 12/20 23:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0489 Pragmatic Audio System Wide PEQ Discussion | Head-Fi.org | 12/20 20:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0477 Reviews by audiophilesociety | Head-Fi.org | 12/20 01:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0480 Reviews by Galvarino47 | Head-Fi.org | 12/20 17:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0481 STAX L300 + SRM 252 combo | Head-Fi.org | 12/20 07:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0490 Upgrade from XENNS Top Pro | Head-Fi.org | 12/20 17:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0466 2022 Focal Utopia | Head-Fi.org | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0459 DUNU S&S Pro Silicone Eartips For 4.6mm-6.5mm Nozzle | HiFiGo | 12/21 02:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0465 🔥PD -SPL Performer s800 🔥 | Head-Fi.org | 12/21 15:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0454 (WTB)ATH-L3000 | Head-Fi.org | 12/22 17:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0450 Effect Audio ConX MMCX connector | Head-Fi.org | 12/22 09:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0444 Focal Elex (Includes original packaging/cables/box) | Head-Fi.org | 12/22 17:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
@@ -290,9 +292,8 @@ R0453 Sennheiser HD650 | Head-Fi.org | 12/22 17:54 discovery_index | 見出し�
 R0439 Shop New Arrivals | MusicTeck | 12/22 16:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0452 Viking Forge Draupnir | Head-Fi.org | 12/22 11:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 ### portable_dac
-R0552 Nobody Can COPY This DAC! dCS Insider Andrew Szelke Reveals the SCIENCE | Head-Fi.org | 12/17 05:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0549 pcbuilder | Audio Science Review (ASR) Forum | 12/17 19:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
-R0531 Closed: (sold somewhere else) Aune Yuki SE DAC (can ship to UK from UK and to EU from within EU) | Head-Fi.org | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0529 Topping Groove is here | Audio Science Review (ASR) Forum | 12/18 22:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0519 12. How to connect an external DAC via USB Audio output? | FiiO | 12/19 14:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0506 Fiio CLASS A Preamp & HPA Review (NTTY) | Audio Science Review (ASR) Forum | 12/19 04:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:1fb30bee708d
+R0553 Nobody Can COPY This DAC! dCS Insider Andrew Szelke Reveals the SCIENCE | Head-Fi.org | 12/17 05:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0550 pcbuilder | Audio Science Review (ASR) Forum | 12/17 19:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-17
+R0532 Closed: (sold somewhere else) Aune Yuki SE DAC (can ship to UK from UK and to EU from within EU) | Head-Fi.org | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0530 Topping Groove is here | Audio Science Review (ASR) Forum | 12/18 22:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0520 12. How to connect an external DAC via USB Audio output? | FiiO | 12/19 14:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19

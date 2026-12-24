@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-23 JST | 2026-12-23T21:50:05+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-23 JST | 2026-12-24T01:20:58+00:00 | 候補のみ
 ## discovery (451)
 ### pc_technology
 R0200 Modern Auth and Unattended Scripts in Exchange Online PowerShell V2 | Microsoft Community Hub | 12/19 20:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19

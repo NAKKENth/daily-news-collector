@@ -14,12 +14,13 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Anthropic｜優先｜日時不明 UTC｜unknown
-- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness) — TechCrunch｜要確認｜2026-12-22T20:43:51+00:00 UTC｜feed_published
+- [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness) — TechCrunch｜要確認｜2026-12-22T20:43:51+00:00 UTC｜article_metadata
 - [Amazon is now knocking more than 80 percent off select streaming services](https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale) — The Verge｜要確認｜2026-12-22T16:00:00+00:00 UTC｜feed_published
 - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities) — Ars Technica｜要確認｜2026-12-22T20:30:45+00:00 UTC｜article_metadata
 - [Animating worlds](https://openai.com/index/animating-worlds) — OpenAI｜要確認｜2026-12-23T00:00:00+00:00 UTC｜feed_published
@@ -28,7 +29,7 @@
 - [Apple News+ subscribers just got a new perk with macOS 27.3](https://9to5mac.com/2026/12/22/apple-news-subscribers-just-got-a-new-perk-with-macos-27-3) — 9to5Mac｜要確認｜2026-12-22T21:39:27+00:00 UTC｜feed_published
 - [Apple ordered to publicly acknowledge App Store violations in South Korea](https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea) — 9to5Mac｜要確認｜2026-12-22T20:20:17+00:00 UTC｜feed_published
 - [Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions](https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions) — 9to5Mac｜要確認｜2026-12-22T18:57:02+00:00 UTC｜feed_published
-- [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war) — TechCrunch｜要確認｜2026-12-22T15:00:00+00:00 UTC｜feed_published
+- [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war) — TechCrunch｜要確認｜2026-12-22T15:00:00+00:00 UTC｜article_metadata
 - [Are you wasting money on subscriptions? Make these three checks](https://9to5mac.com/2026/12/23/are-you-wasting-money-on-subscriptions-make-these-three-checks) — 9to5Mac｜要確認｜2026-12-23T13:16:40+00:00 UTC｜feed_published
 - [Ars Technica's top video games of 2026](https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026) — Ars Technica｜要確認｜2026-12-23T12:00:48+00:00 UTC｜article_metadata
 - [Carnegie Mellon’s FlashCUA Turns Qwen4-35B Into A Real-Time Computer-Use Agent On A Single NVIDIA B300, Up To 2x Faster Than OpenAI’s Skydive](https://wccftech.com/cmu-flashcua-qwen4-35b-real-time-computer-use-agent-openai-skydive) — Wccftech｜要確認｜2026-12-23T14:43:21+00:00 UTC｜feed_published
@@ -36,12 +37,12 @@
 - [ChatGPT Skydive has a Christmas lights Easter egg](https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg) — 9to5Mac｜要確認｜2026-12-23T00:53:40+00:00 UTC｜feed_published
 - [Chromecast with Google TV の音声出力がスリープ後に戻る問題が報告。4K と HD の両モデルで発生](https://helentech.jp/issue-chromecast-google-tv-volume-control-resets-95199) — HelenTech｜要確認｜2026-12-23T00:59:05+00:00 UTC｜article_metadata
 - [Claude can now sign in to websites for you on iPhone and Mac](https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac) — 9to5Mac｜要確認｜2026-12-22T20:07:05+00:00 UTC｜feed_published
-- [Congress just made it a lot harder for Trump to keep his trade truce with China](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china) — Ars Technica｜要確認｜2026-12-22T17:20:26+00:00 UTC｜feed_published
+- [Congress just made it a lot harder for Trump to keep his trade truce with China](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china) — Ars Technica｜要確認｜2026-12-22T17:20:26+00:00 UTC｜article_metadata
 - [FTC sues Roblox for allegedly deceiving parents about child safety](https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety) — TechCrunch｜要確認｜2026-12-22T16:36:21+00:00 UTC｜feed_published
 - [FTC sues Roblox for allegedly misleading parents about child safety](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit) — The Verge｜要確認｜2026-12-22T15:19:40+00:00 UTC｜feed_published
 - [FTC sues Roblox for ‘devastating consequences’ of failing to protect children](https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children) — 9to5Mac｜要確認｜2026-12-23T12:23:16+00:00 UTC｜feed_published
 - [Friend’s AI pendant is now $999 per month](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999) — The Verge｜要確認｜2026-12-23T14:03:21+00:00 UTC｜feed_published
-- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month) — TechCrunch｜要確認｜2026-12-22T21:13:30+00:00 UTC｜feed_published
+- [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month) — TechCrunch｜要確認｜2026-12-22T21:13:30+00:00 UTC｜article_metadata
 - [Gemini アプリで選んだモデルや思考レベルが勝手に戻る問題が報告。有料プランの一部ユーザーで発生](https://helentech.jp/issue-gemini-app-model-thinking-level-keeps-resetting-95209) — HelenTech｜要確認｜2026-12-23T08:40:10+00:00 UTC｜article_metadata
 - [Google Pixel のタッチ決済が反応しない問題が再び報告。ウォレットを開くと支払える場合も](https://helentech.jp/issue-pixel-tap-to-pay-not-working-again-95205) — HelenTech｜要確認｜2026-12-23T02:40:24+00:00 UTC｜article_metadata
 - [Harvard Researcher Demolishes Anthropic’s Claude Conjecture #163 Over Basic Cell Biology Flaws](https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws) — Wccftech｜要確認｜2026-12-22T22:23:07+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [I tested five of the latest MacBook Neo competitors — they’re surprisingly good](https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review) — The Verge｜要確認｜2026-12-23T13:30:00+00:00 UTC｜feed_published
 - [Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber) — TechCrunch｜要確認｜2026-12-23T14:24:32+00:00 UTC｜feed_published
 - [Jogo de 5 anos replicado no ChatGPT em 20 minutos leva autor a abandonar a indústria](https://tugatech.com.pt/t96258-jogo-de-5-anos-replicado-no-chatgpt-em-20-minutos-leva-autor-a-abandonar-a-industria) — VideoCardz｜要確認｜2026-12-22T17:44:08+00:00 UTC｜feed_published
-- [Live-action Legend of Zelda gets first trailer](https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer) — Ars Technica｜要確認｜2026-12-22T19:30:18+00:00 UTC｜article_metadata

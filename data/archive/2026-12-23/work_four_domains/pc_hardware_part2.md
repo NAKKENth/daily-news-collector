@@ -1,6 +1,10 @@
-# pc_hardware | 2026-12-23 JST | 2026-12-23T21:50:05+00:00 | 候補のみ
+# pc_hardware | 2026-12-23 JST | 2026-12-24T01:20:58+00:00 | 候補のみ
 ## discovery (99)
 ### pc_technology
+C0216 IMG: Image Object | Intel | 12/23 03:46 discovery_index | 見出し検索・詳細JSON参照
+C0047 Inkshade: Lunar Horde | Microsoft Store | 12/23 02:52 discovery_index | 見出し検索・詳細JSON参照
+C0215 INS: Instruction Object | Intel | 12/23 03:45 discovery_index | 見出し検索・詳細JSON参照
+C0207 Intel® Ethernet 800 Series Dynamic Device Personalization (DDP) for LAG Package | Intel | 12/23 23:14 discovery_index | 見出し検索・詳細JSON参照
 C0196 Intro: 2nd-year B.Tech CSE (Data Science) student exploring 6G & NVIDIA Sionna | NVIDIA Developer Forums | 12/23 12:10 discovery_index | 見出し検索・詳細JSON参照
 C0002 LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps | Microsoft | 12/23 23:45 discovery_index | 見出し検索・詳細JSON参照
 C0226 Look for the best Spotify song downloader app 2027 | Microsoft Community Hub | 12/23 00:09 discovery_index | 見出し検索・詳細JSON参照
@@ -54,12 +58,9 @@ C0221 When agents write the code: Lessons from rebuilding Microsoft Photos | Mic
 C0010 Workforce | Micron | 12/23 03:24 discovery_index | 見出し検索・詳細JSON参照
 C0187 You guys complain a lot for freeloaders | NVIDIA Developer Forums | 12/23 10:04 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (6)
+## audit (3)
 ### semiconductors
 C0003 TSMC Online | TSMC | 12/23 19:16 discovery_index | 見出し検索・詳細JSON参照 | index_or_navigation
 ### pc_technology
 C0087 【本日みつけたお買い得品】4万円引き！Ankerの4KプロジェクタがAmazonクリスマスSaleでオトク | PC Watch | 12/23 11:34 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167183.html | retail_or_referral_promotion
-C0071 【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale | PC Watch | 12/23 10:18 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html | retail_or_referral_promotion
-C0022 【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ | PC Watch | 12/23 01:17 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html | retail_or_referral_promotion
 C0086 【本日みつけたお買い得品】伊藤園のむぎ茶24本がAmazonクリスマスSaleでオトク | PC Watch | 12/23 12:15 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167234.html | retail_or_referral_promotion
-C0021 【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア | PC Watch | 12/23 01:30 feed_published | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html | retail_or_referral_promotion

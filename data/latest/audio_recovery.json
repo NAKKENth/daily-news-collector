@@ -599,6 +599,39 @@
       "recovered_at_utc": "2026-12-23T19:13:12+00:00"
     },
     {
+      "id": "7a5ef2bcc2e0d7fb70ba420a",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-phile-web",
+      "source": "PHILE WEB",
+      "source_role": "specialist",
+      "title": "ゼンハイザー「MOMENTUM True Wireless 5」｜バッテリー交換できて長く使える音質最優先の完全ワイヤレス",
+      "url": "https://headphone.phileweb.com/2026/12/24/sennheiser-_momentum_true_wireless_5",
+      "publisher": "PHILE WEB",
+      "description": "パーフェクトサウンドの求道者、ゼンハイザー。伝統のTrue Responseトランスデューサーの真価を引き出すために細部まで磨き上げられた完全ワイヤレスイヤホンが、VGPアワードで審査員特別賞を獲得しました。よりスリムなボディで装着性を向上させつつ、バッテリー交換できる構造も獲得した意欲作を野村ケンジがレビューします。",
+      "published_utc": "2026-12-21T03:21:25+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "first_seen_utc": "2026-12-24T01:20:58+00:00",
+      "last_seen_utc": "2026-12-24T01:20:58+00:00",
+      "group": "audio",
+      "date_quality": "feed_published",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://headphone.phileweb.com/2026/12/24/sennheiser-_momentum_true_wireless_5",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-21T03:21:25+00:00",
+          "title": "ゼンハイザー「MOMENTUM True Wireless 5」｜バッテリー交換できて長く使える音質最優先の完全ワイヤレス"
+        }
+      ],
+      "recovered_at_utc": "2026-12-24T01:20:58+00:00"
+    },
+    {
       "id": "58e80c28b6c699d68c2efceb",
       "group_name": "audio",
       "topic": "wired",
@@ -614,7 +647,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-23T21:50:05+00:00",
-      "last_seen_utc": "2026-12-23T21:50:05+00:00",
+      "last_seen_utc": "2026-12-24T01:20:58+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "review",

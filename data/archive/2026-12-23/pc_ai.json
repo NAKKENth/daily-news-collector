@@ -1706,16 +1706,16 @@
     {
       "id": "ec54e32ff6fa74a2628b4018",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア",
+      "title": "約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonにおいて、LiberNovoのオフィスチェアがタイムセール中。8枚のフレキシブルパネルを背もたれに搭載する「Omni Pro AirFlow」は 直近価格から2万9,559円引きの16万7,200円 で購入できる。",
       "published_utc": "2026-12-22T16:30:13+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1723,25 +1723,29 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T16:30:13+00:00",
-          "title": "【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア"
+          "title": "約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T01:30:13+09:00",
+      "article_modified_raw": "2026-12-23T01:30:13+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ab3f5b4d35b52a1b013aeeb4",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ",
+      "title": "AmazonベーシックのUSB Type-C電源タップが674円オフ",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonにて電源タップがタイムセール中。Amazonベーシック製で、コンセント4口、USB Type-C 2基、USB Type-Aを搭載した「ASPD-20UXC-D00」は 12月14日付近の価格から674円引きの1,893円 で購入できる。",
       "published_utc": "2026-12-22T16:17:06+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1749,11 +1753,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T16:17:06+00:00",
-          "title": "【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ"
+          "title": "AmazonベーシックのUSB Type-C電源タップが674円オフ"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T01:17:06+09:00",
+      "article_modified_raw": "2026-12-23T01:17:06+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "55f8e47f437f1b7e10d7ea97",
@@ -2349,9 +2357,9 @@
       "description": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
       "published_utc": "2026-12-22T17:20:26+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2359,11 +2367,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T17:20:26+00:00",
           "title": "Congress just made it a lot harder for Trump to keep his trade truce with China"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T17:20:26+00:00",
+      "article_modified_raw": "2026-12-22T18:27:50+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3444b1d9eb2e96674f51aba3",
@@ -2621,9 +2633,9 @@
       "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "published_utc": "2026-12-22T15:00:00+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2631,11 +2643,15 @@
           "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T15:00:00+00:00",
           "title": "Are we in the middle of the next crypto war?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T15:00:00+00:00",
+      "article_modified_raw": "2026-12-22T19:47:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8715792b3747229f16d5b436",
@@ -5162,16 +5178,16 @@
     {
       "id": "235cf7f69599c83f55822e6a",
       "topic": "pc",
-      "title": "【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale",
+      "title": "7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale",
       "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html",
       "source": "PC Watch",
       "publisher": "PC Watch",
       "description": "Amazonでは12月17日から23日までクリスマスSaleを開催中だ。セールでは、NECの15.6型ノートPC「2026年春モデル LAVIE Direct N15(PC-GE27BADA3)」が、 直近価格から7万6,177円引きの15万1,800円 で販売中だ。なお、こちらは12月11日から現在の価格となっており、セール価格で販売している期間が長めの製品となる。",
       "published_utc": "2026-12-23T01:18:35+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5179,11 +5195,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2167155.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T01:18:35+00:00",
-          "title": "【本日みつけたお買い得品】7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale"
+          "title": "7万6千円引き！NECの15.6型ノートPCがAmazonクリスマスSale"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T10:18:35+09:00",
+      "article_modified_raw": "2026-12-23T10:18:35+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "46cf5fea21029afabcef7a76",
@@ -6113,9 +6133,9 @@
       "description": "日本上陸から2カ月で、米MetaのAIエージェント「Muse」が利用者を急速に増やしている。Metaの日本法人Facebook Japanは12月23日、都内でMuseの説明会を開催。同社代表取締役の味澤将宏氏が、国内の利用状況と今後の戦略を明らかにした。同氏は、新たに7社のサービスとコネクタで連携するほか、B2Bのパートナー拡大とマーケティングの強化を図ると説明した。",
       "published_utc": "2026-12-23T07:19:52+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6123,11 +6143,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T07:19:52+00:00",
           "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T16:19:52+09:00",
+      "article_modified_raw": "2026-12-23T16:19:54+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9959833f4773e580174d6f91",
@@ -6139,9 +6163,9 @@
       "description": "ユニットコムは12月22日、iiyama PCのLEVEL∞ブランドから、「ファイナルファンタジーXIV: 白銀のワンダラー」推奨PCを発売した。",
       "published_utc": "2026-12-23T06:31:08+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6149,11 +6173,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2167348.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T06:31:08+00:00",
           "title": "ユニットコム、FFXIV「白銀のワンダラー」動作確認済みの推奨PC"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T15:31:08+09:00",
+      "article_modified_raw": "2026-12-23T15:31:11+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ce33beffc58abc769ebdb5f1",
@@ -6165,9 +6193,9 @@
       "description": "MINISFORUMは、CES 2027で発表予定の新製品を複数予告した。このうちAIアクセラレータの「AI 6000」は、1スロット厚でハーフハイトの拡張カードで、コンパクトながら240TOPSのAI性能を発揮する。",
       "published_utc": "2026-12-23T06:21:12+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6175,11 +6203,15 @@
           "url": "https://pc.watch.impress.co.jp/docs/news/2167329.html",
           "source": "PC Watch",
           "publisher": "PC Watch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T06:21:12+00:00",
           "title": "240TOPSの拡張カード型AIアクセラレータ、MINISFORUMが予告"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T15:21:12+09:00",
+      "article_modified_raw": "2026-12-23T15:21:16+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d2c91af08a164789dfb0d964",
@@ -8661,7 +8693,9 @@
           "published_utc": "2026-12-23T12:23:16+00:00",
           "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children"
     },
     {
       "id": "04398645459e9c2d92b512fc",
@@ -9339,9 +9373,9 @@
       "description": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
       "published_utc": "2026-12-23T12:00:55+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9349,11 +9383,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T12:00:55+00:00",
           "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T12:00:55+00:00",
+      "article_modified_raw": "2026-12-22T15:36:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "192b7752792e72a0fe115331",
@@ -9515,9 +9553,9 @@
       "description": "Accused ShinyHunters hackers face decades in prison if convicted.",
       "published_utc": "2026-12-22T19:55:05+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9525,11 +9563,15 @@
           "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers",
           "source": "Ars Technica",
           "publisher": "Ars Technica",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T19:55:05+00:00",
           "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T19:55:05+00:00",
+      "article_modified_raw": "2026-12-22T19:55:05+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e273af34a656e4fe877bb41a",
@@ -10442,16 +10484,16 @@
     {
       "id": "2f3f68170cfa1aa014f66dd3",
       "topic": "ai",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
       "source": "TechCrunch",
       "publisher": "TechCrunch",
       "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
       "published_utc": "2026-12-22T21:13:30+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10459,11 +10501,15 @@
           "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T21:13:30+00:00",
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T21:13:30+00:00",
+      "article_modified_raw": "2026-12-23T03:04:41+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ab1a1f3de60976a8b1448c2b",
@@ -10475,9 +10521,9 @@
       "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "published_utc": "2026-12-22T20:43:51+00:00",
       "date_jst": "2026-12-23",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10485,11 +10531,15 @@
           "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
           "source": "TechCrunch",
           "publisher": "TechCrunch",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-22T20:43:51+00:00",
           "title": "AI agents are asking questions about their consciousness"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-22T20:43:51+00:00",
+      "article_modified_raw": "2026-12-23T01:50:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3d349de43f8be798b1205d36",
