@@ -241,6 +241,32 @@
       ]
     },
     {
+      "id": "aa827a5cf2836d7b3711c873",
+      "topic": "racing_games",
+      "title": "SteadyState (LMU) - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EX3pOcDM0ZW5KS2gwVkN0cTBTZ1A0elNKTU80WmtRVnZoazRIdHEtZ3loSWdCWDZvb0FUOWQ0RHFaN3pMY05Lc3BoZVo0alBUbVphOFdWYTlMRU9Na1JQNmJESWtVSjA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "SteadyState (LMU) overtake.gg",
+      "published_utc": "2026-12-20T22:44:06+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EX3pOcDM0ZW5KS2gwVkN0cTBTZ1A0elNKTU80WmtRVnZoazRIdHEtZ3loSWdCWDZvb0FUOWQ0RHFaN3pMY05Lc3BoZVo0alBUbVphOFdWYTlMRU9Na1JQNmJESWtVSjA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T22:44:06+00:00",
+          "title": "SteadyState (LMU) - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "ded3c6bcdaf8ecd8a81d3144",
       "topic": "emulators",
       "title": "xbased 1.4.1",
@@ -2804,11 +2830,11 @@
     {
       "id": "ed8f4436cfe0824e61b61cd5",
       "topic": "racing_games",
-      "title": "V8 Ring (Swofty Addon) 0.4.7 - overtake.gg",
+      "title": "V8 Ring (Swofty Addon) 0.4.9 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UVHZ5MDdqQVZ6S0ZGRkMxTjF5ODJQUlBoSDVacFRjVUk1bW0wZ2Q2S1k2LXc0dlNYc1VSYXJialByVjZRWkMyUFdGZFlIcnRZOGh2X0g1c2ZnUTdRcXVSUWtqdWtaS2laZWVBaEdB?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "V8 Ring (Swofty Addon) 0.4.7 overtake.gg",
+      "description": "V8 Ring (Swofty Addon) 0.4.9 overtake.gg",
       "published_utc": "2026-12-20T23:29:45+00:00",
       "date_jst": "2026-12-21",
       "timestamp_basis": "google_news_index",
@@ -2823,7 +2849,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-20T23:29:45+00:00",
-          "title": "V8 Ring (Swofty Addon) 0.4.7 - overtake.gg"
+          "title": "V8 Ring (Swofty Addon) 0.4.9 - overtake.gg"
         }
       ]
     },

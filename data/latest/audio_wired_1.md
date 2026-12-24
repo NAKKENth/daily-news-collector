@@ -1,6 +1,7 @@
-# wired / 2026-12-24 / 候補 1–32
+# wired / 2026-12-24 / 候補 1–33
 
 - [How SLAM and ANC are reshaping Audeze&#8217;s headphones, from gaming headsets to studio flagships](https://www.soundguys.com/audeze-slam-anc-headphone-lineup-166442) — SoundGuys｜優先｜2026-12-23T19:53:20+00:00 UTC｜article_metadata
+- [MADOO有線イヤホン「Typ831」を徹底レビュー。平面磁界型ドライバーで高解像度とナチュラルさを追求](http://www.phileweb.com/review/article/202612/25/6797.html) — PHILE WEB｜優先｜2026-12-24T00:46:59+00:00 UTC｜feed_published
 - [JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! 2026-12-24](https://www.fiio.com/newsinfo/1156868.html) — FiiO｜優先｜日時不明 UTC｜unknown
 - [Half-price SoundPEATS Cove Pro ANC headphones hit an all-time low](https://www.soundguys.com/soundpeats-cove-pro-deal-167813) — SoundGuys｜要確認｜2026-12-23T15:20:30+00:00 UTC｜article_metadata
 - [LG、Thunderbolt 5＆AIワークスペース対応の39.7型5K2K曲面ウルトラワイドモニター「40U990C-W」](https://www.phileweb.com/news/d-av/202612/24/66694.html) — PHILE WEB｜要確認｜2026-12-24T04:05:33+00:00 UTC｜article_metadata

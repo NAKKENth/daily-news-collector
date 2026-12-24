@@ -344,28 +344,28 @@
       ]
     },
     {
-      "id": "44b963907c443ceb07de46ac",
-      "topic": "F1",
-      "title": "Latest F1 News - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Latest F1 News PlanetF1",
-      "published_utc": "2026-12-24T10:28:47+00:00",
+      "id": "20bad5944ad43351a069e297",
+      "topic": "IndyCar",
+      "title": "What is the difference between a battery and a supercapacitor? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdm1OY1JpZ1RDR090MU9LeW1Td0hKYWk3WXE4eFo5S2FYU25ieWc1aXl2d0ZkRThhMmFnMjVMNExtTlpVQWVNQlU5bWJlaWwza1BjLW5yQUVPdTQ3VWJCanF0SUNwd2MyY256WFBOalQzUGJxVE1ocTBKTWQ1cEgyWVJGcUtuSndTa0xFX2VPWkVaSGFNaW40amxNSVpkMTBuUTVwRTBiMEZBcmk5MHJQaA?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "What is the difference between a battery and a supercapacitor? RACER - Racing News",
+      "published_utc": "2026-12-24T10:04:59+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
+      "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdm1OY1JpZ1RDR090MU9LeW1Td0hKYWk3WXE4eFo5S2FYU25ieWc1aXl2d0ZkRThhMmFnMjVMNExtTlpVQWVNQlU5bWJlaWwza1BjLW5yQUVPdTQ3VWJCanF0SUNwd2MyY256WFBOalQzUGJxVE1ocTBKTWQ1cEgyWVJGcUtuSndTa0xFX2VPWkVaSGFNaW40amxNSVpkMTBuUTVwRTBiMEZBcmk5MHJQaA?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T10:28:47+00:00",
-          "title": "Latest F1 News - PlanetF1"
+          "published_utc": "2026-12-24T10:04:59+00:00",
+          "title": "What is the difference between a battery and a supercapacitor? - RACER - Racing News"
         }
       ]
     },
@@ -444,6 +444,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T06:35:24+00:00",
           "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "2025f1eb25cd2d95dd376d93",
+      "topic": "F1",
+      "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-23T23:53:32+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T23:53:32+00:00",
+          "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
         }
       ]
     },
@@ -578,32 +604,6 @@
       ]
     },
     {
-      "id": "0f9d3c94241010208623b055",
-      "topic": "F1",
-      "title": "Max Verstappen gives Red Bull ‘massive competitive advantage’ beyond speed - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFZ0c0tWNG9PMVBFYThTUXNMMWxZV0NSeGxZM21JY2JSclpFNlB4SWs3ZWlMYXBLWHpYWkZIV0hwUVFLYTZmZXJqVFI4Y0VreTBEZ3lwalh6cE5RelhjTHBGU1hNUzBVcnNjeU1IT0FvRGlfZHZpdmhNZ1lmRUtCeFJtSFlyUzljMXR3Z2Q1ZmJFZV8w?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Max Verstappen gives Red Bull ‘massive competitive advantage’ beyond speed PlanetF1",
-      "published_utc": "2026-12-24T05:28:47+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFZ0c0tWNG9PMVBFYThTUXNMMWxZV0NSeGxZM21JY2JSclpFNlB4SWs3ZWlMYXBLWHpYWkZIV0hwUVFLYTZmZXJqVFI4Y0VreTBEZ3lwalh6cE5RelhjTHBGU1hNUzBVcnNjeU1IT0FvRGlfZHZpdmhNZ1lmRUtCeFJtSFlyUzljMXR3Z2Q1ZmJFZV8w?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T05:28:47+00:00",
-          "title": "Max Verstappen gives Red Bull ‘massive competitive advantage’ beyond speed - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "a86b93fe88b2bd372863101e",
       "topic": "WRC",
       "title": "How a Rally2 car becomes a Rally1 WRC Kit",
@@ -657,7 +657,9 @@
           "published_utc": "2026-12-23T19:00:04+00:00",
           "title": "Arvid Lindblad and family volunteer at London homelessness charity"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666"
     },
     {
       "id": "c229fa36c411c1216c28ce1b",
@@ -767,7 +769,9 @@
           "published_utc": "2026-12-23T15:00:03+00:00",
           "title": "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "dc0a8855371a00e7468dd77f",
@@ -776,12 +780,12 @@
       "url": "https://www.rallit.fi/george-russellille-raju-neuvo-hanen-pitaa-pilata-antonellin-elama",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Entinen F1-kuljettaja Eddie Irvine sanoo, että George Russellin tulisi ottaa mallia Nico Rosbergista. Artikkeli George Russellille raju neuvo – ”Hänen pitää pilata Antonellin elämä” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Entinen F1-kuljettaja Eddie Irvine sanoo, että George Russellin tulisi ottaa mallia Nico Rosbergista.",
       "published_utc": "2026-12-23T16:10:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -789,11 +793,15 @@
           "url": "https://www.rallit.fi/george-russellille-raju-neuvo-hanen-pitaa-pilata-antonellin-elama",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T16:10:00+00:00",
           "title": "George Russellille raju neuvo – ”Hänen pitää pilata Antonellin elämä”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T16:10:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fa8a8eaf6444d4afc48dd902",
@@ -802,12 +810,12 @@
       "url": "https://www.rallit.fi/rallimestari-vaihtaa-leiria-kova-tavoite-ensi-kaudelle",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Kahden viime kauden ajan Skoda Fabia RS Rally2 -autolla kilpaillut italialainen Roberto Daprà vaihtaa automerkkiä kaudeksi 2027. Artikkeli Rallimestari vaihtaa leiriä – kova tavoite ensi kaudelle julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Kahden viime kauden ajan Skoda Fabia RS Rally2 -autolla kilpaillut italialainen Roberto Daprà vaihtaa automerkkiä kaudeksi 2027.",
       "published_utc": "2026-12-23T15:20:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -815,11 +823,15 @@
           "url": "https://www.rallit.fi/rallimestari-vaihtaa-leiria-kova-tavoite-ensi-kaudelle",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T15:20:00+00:00",
           "title": "Rallimestari vaihtaa leiriä – kova tavoite ensi kaudelle"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T15:20:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "38a7fe8248bae6d1a39e73e7",
@@ -916,12 +928,12 @@
       "url": "https://www.gpblog.com/en/news/i-learned-more-in-a-year-alongside-verstappen-than-in-any-other-season",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Isack Hadjar explained that he learned a lot from Max Verstappen during his first year as the Dutchman's teammate at Red Bull Racing in Formula 1. At the end of the 2025 season, Red Bull decided to replace Yuki Tsunoda with Hadjar for 2026. For the first time in three years, Verstappen is set to hav...",
+      "description": "Isack Hadjar explained that he learned a lot from Max Verstappen during his first year as the Dutchman's teammate at Red Bull Racing in Formula 1. At the end of the 2025 season, Red Bull decided to re...",
       "published_utc": "2026-12-23T16:30:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -929,11 +941,15 @@
           "url": "https://www.gpblog.com/en/news/i-learned-more-in-a-year-alongside-verstappen-than-in-any-other-season",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T16:30:00+00:00",
           "title": "'I learned more in a year alongside Verstappen than in any other season'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T16:30:00.000Z",
+      "article_modified_raw": "2026-12-23T16:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "361b803ac46a81901c73581f",
@@ -1092,12 +1108,12 @@
       "url": "https://www.formulapassion.it/motogp/motogp-news/ufficiale-trackhouse-sceglie-manu-gonzalez-per-sostituire-fernandez",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il campione della Moto2 esordirà in MotoGP nel 2027 guidando per la Trackhouse: sostituisce Raul Fernandez, passato in Ducati",
+      "description": "Il campione della Moto2 Manu Gonzalez esordirà in MotoGP nel 2027 guidando per la Trackhouse: sostituisce Raul Fernandez, passato in Ducati",
       "published_utc": "2026-12-23T16:07:18+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1105,11 +1121,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/ufficiale-trackhouse-sceglie-manu-gonzalez-per-sostituire-fernandez",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T16:07:18+00:00",
           "title": "Ufficiale, Trackhouse sceglie Manu Gonzalez per sostituire Fernandez"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T16:07:18+00:00",
+      "article_modified_raw": "2026-12-23T16:07:22+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9147ec0245d9a8b6eb830ced",
@@ -1121,9 +1141,9 @@
       "description": "Toto Wolff has outlined why he is reluctant to use team orders in F1, from \"suffocating\" the entertainment with a \"restrictive\" approach to tarnishing Kimi Antonelli's maiden F1 drivers' championship.",
       "published_utc": "2026-12-23T19:00:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1131,11 +1151,15 @@
           "url": "https://racingnews365.com/toto-wolff-shares-fear-of-casting-a-shadow-over-kimi-antonelli-heroics",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T19:00:00+00:00",
           "title": "Toto Wolff shares fear of 'casting a shadow' over Kimi Antonelli heroics"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T20:00:00+01:00",
+      "article_modified_raw": "2026-12-24T08:30:13+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7e4ee6f8a216c8d34c3f0a12",
@@ -1207,9 +1231,9 @@
       "description": "Brands Hatch is facing a battle to get approval to build a new circuit layout for Formula E's arrival on May 29-30 2027.",
       "published_utc": "2026-12-23T16:30:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1217,11 +1241,15 @@
           "url": "https://racingnews365.com/why-brands-hatch-faces-government-threat-over-proposed-formula-e-changes",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-23T16:30:00+00:00",
           "title": "Why Brands Hatch faces government threat over proposed Formula E changes"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-23T17:30:00+01:00",
+      "article_modified_raw": "2026-12-24T08:30:07+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "efa27bd8adbd5d5fe1269ea2",
@@ -1380,6 +1408,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T15:29:00+00:00",
           "title": "宮越愛恵 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "75d1bf5bd0018a51c235c48c",
+      "topic": "IndyCar",
+      "title": "INDYCAR Top 10 Stories of 2026: NTT Extends Commitment to INDYCAR SERIES – Again - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IUVhvTEs5UmFWVDBLVjIxeHNBTVZPZV91ckhyMnlaSkhNRjRsYzg5WDFPVnNjbXBXRVFpdWxObFBib0JFbTRyNXJZSGFzU0JWcFI3LW1aWVBPajR6NHVVWm93UVVCeUE4Q1JObA?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "INDYCAR Top 10 Stories of 2026: NTT Extends Commitment to INDYCAR SERIES – Again INDYCAR.com",
+      "published_utc": "2026-12-23T15:29:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IUVhvTEs5UmFWVDBLVjIxeHNBTVZPZV91ckhyMnlaSkhNRjRsYzg5WDFPVnNjbXBXRVFpdWxObFBib0JFbTRyNXJZSGFzU0JWcFI3LW1aWVBPajR6NHVVWm93UVVCeUE4Q1JObA?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T15:29:00+00:00",
+          "title": "INDYCAR Top 10 Stories of 2026: NTT Extends Commitment to INDYCAR SERIES – Again - INDYCAR.com"
         }
       ]
     },
@@ -1681,7 +1735,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Sergio Perez reveals Max Verstappen reunion wish amid F1 retirement decision PlanetF1",
-      "published_utc": "2026-12-24T08:02:38+00:00",
+      "published_utc": "2026-12-23T16:34:47+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1694,34 +1748,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T08:02:38+00:00",
+          "published_utc": "2026-12-23T16:34:47+00:00",
           "title": "Sergio Perez reveals Max Verstappen reunion wish amid F1 retirement decision - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "4cab378b18f55e6b25dd88f2",
-      "topic": "F1",
-      "title": "Charles Leclerc fired by Ferrari if F1 icon had his way - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHFNYk9DNUlGUC05UkExZGtxR092TC1HOTVaUUgxbmYzM19lcHJMbHZxeXZhbWdpR0FsNEo4VWpnQzgtTnRKMWZvVjJRM1l3RF9TSkx2Z1ZleUo2X2lTUFBlcVZTUmlCS2FjbXhHYkxqNUM0bDU0OVZxWTFMWGhCM1BiM0VLbXFJekplVFJpTmYwWFhjejlhTG81Zw?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Charles Leclerc fired by Ferrari if F1 icon had his way PlanetF1",
-      "published_utc": "2026-12-24T08:28:41+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHFNYk9DNUlGUC05UkExZGtxR092TC1HOTVaUUgxbmYzM19lcHJMbHZxeXZhbWdpR0FsNEo4VWpnQzgtTnRKMWZvVjJRM1l3RF9TSkx2Z1ZleUo2X2lTUFBlcVZTUmlCS2FjbXhHYkxqNUM0bDU0OVZxWTFMWGhCM1BiM0VLbXFJekplVFJpTmYwWFhjejlhTG81Zw?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T08:28:41+00:00",
-          "title": "Charles Leclerc fired by Ferrari if F1 icon had his way - PlanetF1"
         }
       ]
     },
@@ -1932,7 +1960,9 @@
           "published_utc": "2026-12-23T21:00:02+00:00",
           "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b5c5162de0d0d593014cecd8",
@@ -1969,12 +1999,12 @@
       "url": "https://www.rallit.fi/jari-matti-latvalalta-raju-tunnustus-oma-typeryys-maksoi-maailmanmestaruuden",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Jari-Matti Latvala nosti MM-ralliuransa varrelta esiin erityisesti yhden kauden, jolloin hänellä olisi ollut mahdollisuus napata himoitsemansa MM-titteli. Artikkeli Jari-Matti Latvalalta raju tunnustus – oma typeryys maksoi maailmanmestaruuden? julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Jari-Matti Latvala nosti MM-ralliuransa varrelta esiin erityisesti yhden kauden, jolloin hänellä olisi ollut mahdollisuus napata himoitsemansa MM-titteli.",
       "published_utc": "2026-12-24T06:53:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -1982,11 +2012,15 @@
           "url": "https://www.rallit.fi/jari-matti-latvalalta-raju-tunnustus-oma-typeryys-maksoi-maailmanmestaruuden",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T06:53:00+00:00",
           "title": "Jari-Matti Latvalalta raju tunnustus – oma typeryys maksoi maailmanmestaruuden?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T06:53:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ea0a0b4a08f875d12f7ca578",
@@ -2777,7 +2811,9 @@
           "published_utc": "2026-12-24T13:00:03+00:00",
           "title": "Why Haas's seventh place tells only half the story of its 2026 season"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "fa526ef329f8b7f53d9fe85a",
@@ -2803,7 +2839,9 @@
           "published_utc": "2026-12-24T11:00:02+00:00",
           "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "abac80e7f4e796decb7c1a56",
@@ -2864,16 +2902,16 @@
     {
       "id": "eb2d8f605ec6fc7cccbce97c",
       "topic": "WRC",
-      "title": "Kalle Rovanperä teki selvän linjauksen MM-paluustaan – ”Se ei kuulu suunnitelmiini”",
+      "title": "Kalle Rovanperä teki selvän linjauksen MM-paluustaan – &#8221;Se ei kuulu suunnitelmiini&#8221;",
       "url": "https://www.rallit.fi/kalle-rovanpera-teki-selvan-linjauksen-mm-paluustaan-se-ei-kuulu-suunnitelmiini",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Suomalaistähti Kalle Rovanperä palaa rallin MM-sarjaan kaudella 2027. Artikkeli Kalle Rovanperä teki selvän linjauksen MM-paluustaan – ”Se ei kuulu suunnitelmiini” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Suomalaistähti Kalle Rovanperä palaa rallin MM-sarjaan kaudella 2027.",
       "published_utc": "2026-12-24T12:38:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2881,11 +2919,15 @@
           "url": "https://www.rallit.fi/kalle-rovanpera-teki-selvan-linjauksen-mm-paluustaan-se-ei-kuulu-suunnitelmiini",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T12:38:00+00:00",
-          "title": "Kalle Rovanperä teki selvän linjauksen MM-paluustaan – ”Se ei kuulu suunnitelmiini”"
+          "title": "Kalle Rovanperä teki selvän linjauksen MM-paluustaan – &#8221;Se ei kuulu suunnitelmiini&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T12:38:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "08ae9571f267614b74d20c89",
@@ -2894,12 +2936,12 @@
       "url": "https://www.rallit.fi/f1-sarjan-suosio-rajahti-kiinassa-hurjia-kasvulukuja",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Sarjan seuraajamäärät ovat voimakkaassa kasvussa Kiinassa. Artikkeli F1-sarjan suosio räjähti Kiinassa – hurjia kasvulukuja julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Sarjan seuraajamäärät ovat voimakkaassa kasvussa Kiinassa.",
       "published_utc": "2026-12-24T11:40:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2907,11 +2949,15 @@
           "url": "https://www.rallit.fi/f1-sarjan-suosio-rajahti-kiinassa-hurjia-kasvulukuja",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T11:40:00+00:00",
           "title": "F1-sarjan suosio räjähti Kiinassa – hurjia kasvulukuja"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T11:40:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "61519034d1cefe7dd0f9c88f",
@@ -3035,9 +3081,9 @@
       "description": "No team has finished lower than it should've done than Red Bull's junior squad since it joined F1. One figure was key to preventing that from happening in 2026",
       "published_utc": "2026-12-24T11:03:13+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3045,11 +3091,15 @@
           "url": "https://www.the-race.com/formula-1/what-finally-ended-second-red-bull-teams-historic-underachievement",
           "source": "The Race",
           "publisher": "The Race",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T11:03:13+00:00",
           "title": "What finally ended second Red Bull team's historic underachievement"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T11:03:13.000Z",
+      "article_modified_raw": "2026-12-24T11:03:13.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "203c46a3e8154c1927b0c651",
@@ -3527,7 +3577,7 @@
       "source": "RACER",
       "publisher": "RACER - Racing News",
       "description": "Andretti Global mulls new strategist for Kirkwood after Herta’s exit RACER - Racing News",
-      "published_utc": "2026-12-24T13:00:15+00:00",
+      "published_utc": "2026-12-24T13:21:00+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3540,7 +3590,7 @@
           "source": "RACER",
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T13:00:15+00:00",
+          "published_utc": "2026-12-24T13:21:00+00:00",
           "title": "Andretti Global mulls new strategist for Kirkwood after Herta’s exit - RACER - Racing News"
         }
       ]
@@ -3631,7 +3681,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Christian Horner given stark Ferrari job warning after talks re-open with F1 giants PlanetF1",
-      "published_utc": "2026-12-24T00:11:17+00:00",
+      "published_utc": "2026-12-24T08:30:04+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3644,34 +3694,8 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T00:11:17+00:00",
+          "published_utc": "2026-12-24T08:30:04+00:00",
           "title": "Christian Horner given stark Ferrari job warning after talks re-open with F1 giants - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "762b98efef8de14e002e6647",
-      "topic": "F1",
-      "title": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDZNYzJJcWhMZGRFUENxSkRpc09WTzRDTXczVnFfRUhiS1RPNjd0WjkzdVZWcFRlX1VXT2hvMU5EeHdDWXc3b21FUl8tXzZIeTFsS0ZFOF9kU3UzSV9wT3dSeW1zZXRUM0pybks4VDFoY1dWaFk4UnFEdDVBRDdqOTZpc3JGZm4tVngxeg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era PlanetF1",
-      "published_utc": "2026-12-24T13:00:08+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDZNYzJJcWhMZGRFUENxSkRpc09WTzRDTXczVnFfRUhiS1RPNjd0WjkzdVZWcFRlX1VXT2hvMU5EeHdDWXc3b21FUl8tXzZIeTFsS0ZFOF9kU3UzSV9wT3dSeW1zZXRUM0pybks4VDFoY1dWaFk4UnFEdDVBRDdqOTZpc3JGZm4tVngxeg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T13:00:08+00:00",
-          "title": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era - PlanetF1"
         }
       ]
     },
@@ -3757,21 +3781,23 @@
           "published_utc": "2026-12-24T13:30:02+00:00",
           "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "37c16e1f3361487a1d89a03c",
       "topic": "F1",
-      "title": "Ex-Ferrarikuski näkee ison ongelman tallin kuljettajakaksikossa – ”Kumpikaan ei ansaitse”",
+      "title": "Ex-Ferrarikuski näkee ison ongelman tallin kuljettajakaksikossa – ”Kumpikaan ei ansaitse&#8221;",
       "url": "https://www.rallit.fi/ex-ferrarikuski-nakee-ison-ongelman-tallin-kuljettajakaksikossa-kumpikaan-ei-ansaitse",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Eddie Irvine näkee kahden tähtikuljettajan yhdistelmän ongelmallisena. Artikkeli Ex-Ferrarikuski näkee ison ongelman tallin kuljettajakaksikossa – ”Kumpikaan ei ansaitse” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Eddie Irvine näkee kahden tähtikuljettajan yhdistelmän ongelmallisena.",
       "published_utc": "2026-12-24T14:00:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3779,11 +3805,15 @@
           "url": "https://www.rallit.fi/ex-ferrarikuski-nakee-ison-ongelman-tallin-kuljettajakaksikossa-kumpikaan-ei-ansaitse",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T14:00:00+00:00",
-          "title": "Ex-Ferrarikuski näkee ison ongelman tallin kuljettajakaksikossa – ”Kumpikaan ei ansaitse”"
+          "title": "Ex-Ferrarikuski näkee ison ongelman tallin kuljettajakaksikossa – ”Kumpikaan ei ansaitse&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T14:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "34a12aefe5922d6bd25867a3",
@@ -4188,12 +4218,12 @@
       "url": "https://www.gpblog.com/en/news/russell-vows-payback-at-albons-wedding-after-cheeky-secret-santa-gift",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "George Russell has once again been treated to a rather unusual Secret Santa gift by one of his fellow drivers. Last year it was Charles Leclerc's turn, while this time around the Briton received two presents from Alex Albon, one serious and the other slightly cheekier. As is tradition every year aro...",
+      "description": "George Russell has once again been treated to a rather unusual Secret Santa gift by one of his fellow drivers. Last year it was Charles Leclerc's turn, while this time around the Briton received two p...",
       "published_utc": "2026-12-24T13:30:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4201,11 +4231,15 @@
           "url": "https://www.gpblog.com/en/news/russell-vows-payback-at-albons-wedding-after-cheeky-secret-santa-gift",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T13:30:00+00:00",
           "title": "Why Albon may soon regret inviting George Russell to his wedding"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T13:30:00.000Z",
+      "article_modified_raw": "2026-12-24T13:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a6c1b3632f13ceae651f60d7",
@@ -4244,12 +4278,12 @@
       "url": "https://www.gpblog.com/en/interview/marquez-deserved-his-emotional-farewell-i-really-respect-his-decision",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Collin Veijer has nothing but respect for Marc Marquez’s decision to bring his MotoGP career to an end. The Dutch Moto2 rider also explains the impact the ten-time world champion has had on him. Just a week after claiming his tenth world title in Portugal, Marquez said goodbye to MotoGP in Valencia....",
+      "description": "Collin Veijer has nothing but respect for Marc Marquez’s decision to bring his MotoGP career to an end. The Dutch Moto2 rider also explains the impact the ten-time world champion has had on him. Just...",
       "published_utc": "2026-12-24T11:30:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4257,11 +4291,15 @@
           "url": "https://www.gpblog.com/en/interview/marquez-deserved-his-emotional-farewell-i-really-respect-his-decision",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T11:30:00+00:00",
           "title": "Marquez 'deserved' his emotional farewell: 'I really respect his decision'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T11:30:00.000Z",
+      "article_modified_raw": "2026-12-24T11:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9924a802245780144a8d4657",
@@ -4270,12 +4308,12 @@
       "url": "https://www.gpblog.com/en/news/you-read-that-right-perez-is-adding-acting-to-his-cv-this-christmas-eve",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Sergio Perez will be making headlines today, although not so much for his skills behind the wheel. Well, perhaps he will, just not for anything he has achieved in F1. The Mexican will in fact feature in the popular Netflix series Emily in Paris, the sixth season of which drops today, with a cameo th...",
+      "description": "Sergio Perez will be making headlines today, although not so much for his skills behind the wheel. Well, perhaps he will, just not for anything he has achieved in F1. The Mexican will in fact feature...",
       "published_utc": "2026-12-24T10:00:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4283,11 +4321,15 @@
           "url": "https://www.gpblog.com/en/news/you-read-that-right-perez-is-adding-acting-to-his-cv-this-christmas-eve",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T10:00:00+00:00",
           "title": "You read that right: Perez is adding acting to his CV this Christmas Eve"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T10:00:00.000Z",
+      "article_modified_raw": "2026-12-24T10:31:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b9ea9a6d659821ca5596a2c5",
@@ -4416,12 +4458,12 @@
       "url": "https://www.rallyplus.net/130345",
       "source": "RALLY PLUS",
       "publisher": "RALLY PLUS",
-      "description": "ガズーレーシングは、2027年1月15日〜17日に千葉県の幕張メッセで開催される東京オートサロン2027年の出展... The post ガズーレーシングが東京オートサロン2027でGRセリカ・ラリー1を世界初公開 first appeared on RALLYPLUS.NET ラリープラス .",
+      "description": "ガズーレーシングは、2027年1月15日〜17日に千葉県の幕張メッセで開催される東京オートサロン2027年の出",
       "published_utc": "2026-12-24T08:05:36+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4429,11 +4471,15 @@
           "url": "https://www.rallyplus.net/130345",
           "source": "RALLY PLUS",
           "publisher": "RALLY PLUS",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T08:05:36+00:00",
           "title": "ガズーレーシングが東京オートサロン2027でGRセリカ・ラリー1を世界初公開"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T17:05:36+09:00",
+      "article_modified_raw": "2026-12-24T17:03:27+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4e51621f2936fdf191e24f9a",
@@ -4655,9 +4701,9 @@
       "description": "Based on F1's grand prix points-scoring system, the RacingNews365 team of writers gives you their verdict on the top 10 F1 drivers of 2026.",
       "published_utc": "2026-12-24T08:15:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4665,11 +4711,15 @@
           "url": "https://racingnews365.com/top-10-f1-drivers-of-2026",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T08:15:00+00:00",
           "title": "Top 10 F1 drivers of 2026 - Part 1: Who has made the all-important list?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T09:15:00+01:00",
+      "article_modified_raw": "2026-12-24T12:49:51+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a28009932b43e7cca03decea",
@@ -4681,9 +4731,9 @@
       "description": "Toto Wolff took matters into his own hands during Kimi Antonelli and George Russell's early-race fight at the Qatar Grand Prix, and the Mercedes boss has explained why.",
       "published_utc": "2026-12-24T07:20:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4691,11 +4741,15 @@
           "url": "https://racingnews365.com/toto-wolff-reveals-why-he-broke-protocol-in-tense-antonelli-russell-scrap",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T07:20:00+00:00",
           "title": "Toto Wolff reveals why he broke protocol in tense Antonelli-Russell scrap"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T08:20:00+01:00",
+      "article_modified_raw": "2026-12-24T12:49:25+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a534ed22af91afe0c0bca3ec",
@@ -4737,9 +4791,9 @@
       "description": "It was a difficult 2026 F1 season for Oscar Piastri after coming so close to the drivers' title the year before. Surprisingly, he would not change a thing.",
       "published_utc": "2026-12-24T05:30:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4747,11 +4801,15 @@
           "url": "https://racingnews365.com/oscar-piastri-makes-surprising-declaration-after-mclaren-navigation-trouble",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T05:30:00+00:00",
           "title": "Oscar Piastri makes surprising declaration after McLaren ‘navigation’ trouble"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T06:30:00+01:00",
+      "article_modified_raw": "2026-12-24T12:48:53+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b6c9c0bec39e3e308843a17d",
@@ -4876,16 +4934,16 @@
     {
       "id": "54e64727566d97f2c4146f96",
       "topic": "F1",
-      "title": "Domenicali, la Ferrari come palestra di vita: “Todt? Un duro, ti metteva alla prova. Il più vincente è Montezemolo”",
+      "title": "Domenicali, la Ferrari come palestra di vita: &#8220;Todt? Un duro, ti metteva alla prova. Il più vincente è Montezemolo&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/domenicali-ferrari-palestra-vita-jean-todt-duro-metteva-alla-prova-piu-vincente-montezemolo",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Il presidente della F1 ricorda i 23 anni irripetibili a Maranello, che lo hanno forgiato per le sfide del presente",
+      "description": "L'attuale presidente e CEO della Formula 1, Stefano Domenicali, ricorda i suoi 23 anni in Ferrari: un periodo formativo e irripetibile",
       "published_utc": "2026-12-24T08:20:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4893,25 +4951,29 @@
           "url": "https://www.formulapassion.it/f1/f1-news/domenicali-ferrari-palestra-vita-jean-todt-duro-metteva-alla-prova-piu-vincente-montezemolo",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T08:20:00+00:00",
-          "title": "Domenicali, la Ferrari come palestra di vita: “Todt? Un duro, ti metteva alla prova. Il più vincente è Montezemolo”"
+          "title": "Domenicali, la Ferrari come palestra di vita: &#8220;Todt? Un duro, ti metteva alla prova. Il più vincente è Montezemolo&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T08:20:00+00:00",
+      "article_modified_raw": "2026-12-24T08:23:42+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "21a1f5dccac356c099e6e94c",
       "topic": "F1",
-      "title": "Irvine: “Russell chiami Rosberg. Deve ‘rovinare la vita’ ad Antonelli”",
+      "title": "Irvine: &#8220;Russell chiami Rosberg. Deve &#8216;rovinare la vita&#8217; ad Antonelli&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/irvine-russell-antonelli-rosberg-deve-rovinare-la-vita-a-kimi-mercedes-hamilton",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Eddie Irvine consiglia a George Russell di studiare il modo in cui Nico Rosberg ha battuto Lewis Hamilton in Mercedes",
       "published_utc": "2026-12-24T07:00:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -4919,11 +4981,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/irvine-russell-antonelli-rosberg-deve-rovinare-la-vita-a-kimi-mercedes-hamilton",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T07:00:00+00:00",
-          "title": "Irvine: “Russell chiami Rosberg. Deve ‘rovinare la vita’ ad Antonelli”"
+          "title": "Irvine: &#8220;Russell chiami Rosberg. Deve &#8216;rovinare la vita&#8217; ad Antonelli&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T07:00:00+00:00",
+      "article_modified_raw": "2026-12-24T07:00:03+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0577199515564e2139589702",
@@ -4958,16 +5024,16 @@
     {
       "id": "3c12904a4053d4cc6b5eb4a3",
       "topic": "F1",
-      "title": "Steiner: “Vasseur pentito di aver portato Hamilton a Maranello. Pensava fosse il suo Schumacher, invece…”",
+      "title": "Steiner: &#8220;Vasseur pentito di aver portato Hamilton a Maranello. Pensava fosse il suo Schumacher, invece&#8230;&#8221;",
       "url": "https://www.formulapassion.it/f1/f1-news/steiner-vasseur-pentito-di-aver-portato-hamilton-a-maranello-pensava-fosse-il-suo-schumacher-invece",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "Secondo l'ex team principal della Haas il manager francese non avrebbe ottenuto da Lewis quello che si aspettava",
       "published_utc": "2026-12-24T07:00:00+00:00",
       "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -4975,11 +5041,15 @@
           "url": "https://www.formulapassion.it/f1/f1-news/steiner-vasseur-pentito-di-aver-portato-hamilton-a-maranello-pensava-fosse-il-suo-schumacher-invece",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T07:00:00+00:00",
-          "title": "Steiner: “Vasseur pentito di aver portato Hamilton a Maranello. Pensava fosse il suo Schumacher, invece…”"
+          "title": "Steiner: &#8220;Vasseur pentito di aver portato Hamilton a Maranello. Pensava fosse il suo Schumacher, invece&#8230;&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T07:00:00+00:00",
+      "article_modified_raw": "2026-12-24T07:00:04+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e3ae56cbf75f4e6f2da95fa4",
@@ -5526,14 +5596,379 @@
           "title": "Diesen 120.000-Euro-Oldtimer kennt keiner: Rosengart Supertraction Cabriolet - Auto Motor und Sport"
         }
       ]
+    },
+    {
+      "id": "06e0ffe8d5f4c20cee71fa38",
+      "topic": "WRC",
+      "title": "Powell Robin - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50NlVLY1U5dU9uQTljQnFsdC1qakswbXN1N09lM29uTnYzTVFfMUpwNmN3elVXRkk0SFBEeXFYN2pJVmNfTzFrdzZHVnM4TjZxSnRoOUUzQ0lvdDNOcFJYR3Vn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Powell Robin eWRC-results.com",
+      "published_utc": "2026-12-24T06:42:03+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50NlVLY1U5dU9uQTljQnFsdC1qakswbXN1N09lM29uTnYzTVFfMUpwNmN3elVXRkk0SFBEeXFYN2pJVmNfTzFrdzZHVnM4TjZxSnRoOUUzQ0lvdDNOcFJYR3Vn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:42:03+00:00",
+          "title": "Powell Robin - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "701fd69ab6f7cdf4133a9da3",
+      "topic": "WRC",
+      "title": "McEwan Ian - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yTjAzWG5Ub0JDalMwQTE5RkRHS1ZxRW5RaVcycnV3Nl9JeTlXblAzVDI1NmtTTWxHcmsxYU5XMGJzaFJ4Tlk3RmNqamtIYnIyN0NuQzRpdjI5WTF3YW93?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "McEwan Ian eWRC-results.com",
+      "published_utc": "2026-12-23T15:06:05+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yTjAzWG5Ub0JDalMwQTE5RkRHS1ZxRW5RaVcycnV3Nl9JeTlXblAzVDI1NmtTTWxHcmsxYU5XMGJzaFJ4Tlk3RmNqamtIYnIyN0NuQzRpdjI5WTF3YW93?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T15:06:05+00:00",
+          "title": "McEwan Ian - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "dce572718e69b11d93c87e69",
+      "topic": "WRC",
+      "title": "Rodríguez Bolaños Abián - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xMWtLODk1UUNlbVZlaXVJOS11QXVLTFhPTkZod2hOU3BYNDJoeTFpWjFxSzBlLXV2RXE4T0hvc2tsa3Q4LUJRX0MzaGFqdE5IUGR2eW5ra01vMjRldHFVX1J6Y0dvSUxqLUZIaFB5OWw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Rodríguez Bolaños Abián eWRC-results.com",
+      "published_utc": "2026-12-24T06:42:05+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xMWtLODk1UUNlbVZlaXVJOS11QXVLTFhPTkZod2hOU3BYNDJoeTFpWjFxSzBlLXV2RXE4T0hvc2tsa3Q4LUJRX0MzaGFqdE5IUGR2eW5ra01vMjRldHFVX1J6Y0dvSUxqLUZIaFB5OWw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:42:05+00:00",
+          "title": "Rodríguez Bolaños Abián - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "48ad1d4488057dadaea11d81",
+      "topic": "WRC",
+      "title": "Herwerth Andreas - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBVnEzTDM3bnVvQ2M5YzgxRDNVSXJ0bzlrVjljSkpMUTYyOHdlMlU3SlRvbHFsdkZjS2g5ZEVsWFg3QlBHN1BsLUtma2VpZWVobHVCWHRVNHBoLWw1RHBSSWZsXzFEYW9Ha1E?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Herwerth Andreas eWRC-results.com",
+      "published_utc": "2026-12-24T02:42:25+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBVnEzTDM3bnVvQ2M5YzgxRDNVSXJ0bzlrVjljSkpMUTYyOHdlMlU3SlRvbHFsdkZjS2g5ZEVsWFg3QlBHN1BsLUtma2VpZWVobHVCWHRVNHBoLWw1RHBSSWZsXzFEYW9Ha1E?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T02:42:25+00:00",
+          "title": "Herwerth Andreas - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8d3927c7423029e8e5225b6b",
+      "topic": "WRC",
+      "title": "García Pérez Andrés - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWRFpidmlzOW95cWcxdkpFLW4xQnFWZDhWeGpUN2JQaTkzMmxOWGtlbzJGUUtHNzNyMGNnZHNBaXZQRklQTTk3aTA3Q0lzODVBVmQtR3JQUlE4ZzFWd1NQdDJkWHloQUJNcktV?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "García Pérez Andrés eWRC-results.com",
+      "published_utc": "2026-12-24T06:46:05+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWRFpidmlzOW95cWcxdkpFLW4xQnFWZDhWeGpUN2JQaTkzMmxOWGtlbzJGUUtHNzNyMGNnZHNBaXZQRklQTTk3aTA3Q0lzODVBVmQtR3JQUlE4ZzFWd1NQdDJkWHloQUJNcktV?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:46:05+00:00",
+          "title": "García Pérez Andrés - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8ecd1241bbb771501549eaec",
+      "topic": "WRC",
+      "title": "Santana Hernández Roberto - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vRi1zTzdxZDdZc3dHcC0yODRqcnpLNHZDSjNJek1Cakt6S1dMT2pIZ2dPMkxlLXpyVUFGdEkwZWVDSjdYWjU1TmxGaHd3ZnpyRWQ2X3J1Wk5EM3BQb3VRams5RWc0SXlfX01ZUDFXZnRKNlU?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Santana Hernández Roberto eWRC-results.com",
+      "published_utc": "2026-12-24T06:42:03+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vRi1zTzdxZDdZc3dHcC0yODRqcnpLNHZDSjNJek1Cakt6S1dMT2pIZ2dPMkxlLXpyVUFGdEkwZWVDSjdYWjU1TmxGaHd3ZnpyRWQ2X3J1Wk5EM3BQb3VRams5RWc0SXlfX01ZUDFXZnRKNlU?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:42:03+00:00",
+          "title": "Santana Hernández Roberto - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d3a0260e449c7b55eff944fb",
+      "topic": "WRC",
+      "title": "Eriksson Per - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tZ0VMb0tMNURtRklhVGVRUXZRREViOGtOVFpNRXFYR2lRbGc2VGg3TktHV2hTc0NEc3FNVERkMGVZZy1jNzRDc0lHdlZPaDNfX1BEd2RjQXBiQjJZU0YzRWdn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Eriksson Per eWRC-results.com",
+      "published_utc": "2026-12-24T08:34:51+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tZ0VMb0tMNURtRklhVGVRUXZRREViOGtOVFpNRXFYR2lRbGc2VGg3TktHV2hTc0NEc3FNVERkMGVZZy1jNzRDc0lHdlZPaDNfX1BEd2RjQXBiQjJZU0YzRWdn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T08:34:51+00:00",
+          "title": "Eriksson Per - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6e1868153c909659d675c9f4",
+      "topic": "WRC",
+      "title": "Tron Gerhard - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBibmhLUnVSZ1BlbkVMZWN6Q0xKbWxUc0xDX1hHR2xwOTZMQ0ZfdVhTdG5LVEN1ZlFvSzExVHJXYm4wRGxmZy1VdElxMzFLS2F3dzBfeUcwVjFyWEtiREtQbG9RcDA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Tron Gerhard eWRC-results.com",
+      "published_utc": "2026-12-24T14:57:45+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBibmhLUnVSZ1BlbkVMZWN6Q0xKbWxUc0xDX1hHR2xwOTZMQ0ZfdVhTdG5LVEN1ZlFvSzExVHJXYm4wRGxmZy1VdElxMzFLS2F3dzBfeUcwVjFyWEtiREtQbG9RcDA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:57:45+00:00",
+          "title": "Tron Gerhard - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8936fdbed55414390890e280",
+      "topic": "Dakar",
+      "title": "Dakar Rally - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qMVpKUWhCVnVhcExua3R2cUR0VEc2WnQ3SkdJaFhieDRfdkMwYWZzY3pSQXB6Zjd6SktIYmVEdjl6cTZKNndTdGhNV0w3dUk?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Dakar Rally RACER - Racing News",
+      "published_utc": "2026-12-24T12:44:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qMVpKUWhCVnVhcExua3R2cUR0VEc2WnQ3SkdJaFhieDRfdkMwYWZzY3pSQXB6Zjd6SktIYmVEdjl6cTZKNndTdGhNV0w3dUk?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T12:44:00+00:00",
+          "title": "Dakar Rally - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "8f27faa428aa752b3b4dcf65",
+      "topic": "IndyCar",
+      "title": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjB6cDVMVVhMNG84ak1WZFpMdEJSZVFOeEtnREpWYjYtSnZQWVNOT2RwQVpZUGswVmVKeU1fWXlGeXZnQ1lNSmo0a0NxREVDRW1SUmdiY3praTJuWG5abTNONjZINVVxR2hQaHNHZk50bzZTSW54aVRkckpmbnRYNXZNcWpSblBQLWtRMlBhNlFtcW5XZnEzMU5tLVhoQQ?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages RACER - Racing News",
+      "published_utc": "2026-12-24T14:10:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjB6cDVMVVhMNG84ak1WZFpMdEJSZVFOeEtnREpWYjYtSnZQWVNOT2RwQVpZUGswVmVKeU1fWXlGeXZnQ1lNSmo0a0NxREVDRW1SUmdiY3praTJuWG5abTNONjZINVVxR2hQaHNHZk50bzZTSW54aVRkckpmbnRYNXZNcWpSblBQLWtRMlBhNlFtcW5XZnEzMU5tLVhoQQ?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:10:00+00:00",
+          "title": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "1492cd7ad986a5a02be221b7",
+      "topic": "IndyCar",
+      "title": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUxoUVg0WkxQU1NZLW80OWVhQlc5XzZ6dzA3ZlA2aTh1Z2R6cTNzNEJLZFdDa0xTMG9BYVlPeGhMRldCZXJETWNYazN4dVQtdmtnLTJMREx6M1dyeHgxN3VKWlJfSm1mNV9EdXRuU0JEZzBGQnF6SWFBMzJHZGVCX3NXQ0xUT3pvOTJYQjlId0Q1YUhtZlFv?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more RACER - Racing News",
+      "published_utc": "2026-12-24T10:50:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUxoUVg0WkxQU1NZLW80OWVhQlc5XzZ6dzA3ZlA2aTh1Z2R6cTNzNEJLZFdDa0xTMG9BYVlPeGhMRldCZXJETWNYazN4dVQtdmtnLTJMREx6M1dyeHgxN3VKWlJfSm1mNV9EdXRuU0JEZzBGQnF6SWFBMzJHZGVCX3NXQ0xUT3pvOTJYQjlId0Q1YUhtZlFv?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T10:50:00+00:00",
+          "title": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "14c211891d4e69886d2edc4f",
+      "topic": "IndyCar",
+      "title": "Amr dreadnought - Racer",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56Q0lOQ1lRUXJKSnIzZExLOFR6LVNmR284S0kzMHJiY1ZSXzBjZEV6a0Z3eUZlYU9fSnVJckpqRTF3c29WUTBEQUlhaER0Ulla?oc=5",
+      "source": "RACER",
+      "publisher": "Racer",
+      "description": "Amr dreadnought Racer",
+      "published_utc": "2026-12-24T14:19:39+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56Q0lOQ1lRUXJKSnIzZExLOFR6LVNmR284S0kzMHJiY1ZSXzBjZEV6a0Z3eUZlYU9fSnVJckpqRTF3c29WUTBEQUlhaER0Ulla?oc=5",
+          "source": "RACER",
+          "publisher": "Racer",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:19:39+00:00",
+          "title": "Amr dreadnought - Racer"
+        }
+      ]
+    },
+    {
+      "id": "5010325af41ad5eac425803e",
+      "topic": "F1",
+      "title": "Lando Norris airs true thoughts on failed F1 title defence in 2026 - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjJUV19STl9GUEZxT0w4aTBUa3hDbk5xZ0hZbUkwOHN3TE1nTU1OTHhtY2xqcHV4RmhRb3lYeXRuVjNNc2VRam9NUEp5SG5udDZWQVZMb2tFMThTdk5ZSWFOZ0Rpc1d0X1BYeXNlRHdBaTRaUm1OV1VDZnZPOENmNFFvWEw1ZVk?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lando Norris airs true thoughts on failed F1 title defence in 2026 PlanetF1",
+      "published_utc": "2026-12-24T14:44:12+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjJUV19STl9GUEZxT0w4aTBUa3hDbk5xZ0hZbUkwOHN3TE1nTU1OTHhtY2xqcHV4RmhRb3lYeXRuVjNNc2VRam9NUEp5SG5udDZWQVZMb2tFMThTdk5ZSWFOZ0Rpc1d0X1BYeXNlRHdBaTRaUm1OV1VDZnZPOENmNFFvWEw1ZVk?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:44:12+00:00",
+          "title": "Lando Norris airs true thoughts on failed F1 title defence in 2026 - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "4df3ae174319c8448a3674f3",
+      "topic": "IndyCar",
+      "title": "INDYCAR Top 10 Stories of 2026: Arlington, Markham Raise Bar for Exciting New Street Races - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96S185QzFGSXRDd3BCaUY2Z2tuT0VLeDFuT1R2MVZzbEhKd19xT1RqM0QzNjBuWlBBa3NUTDhTNzNYMTh3QlhsWHgzTEc2b3NHaTdoVGJkNFQ3VmNCLXNUSUJ0S2lCVVBET0lrSA?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "INDYCAR Top 10 Stories of 2026: Arlington, Markham Raise Bar for Exciting New Street Races INDYCAR.com",
+      "published_utc": "2026-12-24T14:24:05+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96S185QzFGSXRDd3BCaUY2Z2tuT0VLeDFuT1R2MVZzbEhKd19xT1RqM0QzNjBuWlBBa3NUTDhTNzNYMTh3QlhsWHgzTEc2b3NHaTdoVGJkNFQ3VmNCLXNUSUJ0S2lCVVBET0lrSA?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:24:05+00:00",
+          "title": "INDYCAR Top 10 Stories of 2026: Arlington, Markham Raise Bar for Exciting New Street Races - INDYCAR.com"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 8,
-    "deferred": 14,
+    "ok": 10,
+    "deferred": 10,
     "partial": 3,
-    "empty": 1,
+    "empty": 2,
+    "failed": 1,
     "skipped": 7
   }
 }

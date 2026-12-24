@@ -59,6 +59,32 @@
       ]
     },
     {
+      "id": "c9d24af91a1f7d585260a699",
+      "topic": "racing_games",
+      "title": "AMS2 Custom FFB - rFuktor - Reallife focused Force-Feedback by Thirty-Four - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0tkX09QYk5iV3R1S3FDTkJvWmhYYS1lZWdIU2doLUxYTE5iMkJFYlJqWEZnZXdxYzM3UkZZSHp5a3VkQzR6QVczWlE3MjU4NTFUTi00cDNyYWp5bTZBTjlzaTFxcFQ3a3BCblBCNW9CSG5XZzFwZ1NZV04wbE16NWQtNE5WTGxfZlJzV3ZqSFZpWGVYZ3A4eHQ0NU5TeHpKQXZyV1JYYUpid2V1QmY1OUhSVnhPNy1wUFE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AMS2 Custom FFB - rFuktor - Reallife focused Force-Feedback by Thirty-Four - Reviews overtake.gg",
+      "published_utc": "2026-12-22T20:00:17+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX0tkX09QYk5iV3R1S3FDTkJvWmhYYS1lZWdIU2doLUxYTE5iMkJFYlJqWEZnZXdxYzM3UkZZSHp5a3VkQzR6QVczWlE3MjU4NTFUTi00cDNyYWp5bTZBTjlzaTFxcFQ3a3BCblBCNW9CSG5XZzFwZ1NZV04wbE16NWQtNE5WTGxfZlJzV3ZqSFZpWGVYZ3A4eHQ0NU5TeHpKQXZyV1JYYUpid2V1QmY1OUhSVnhPNy1wUFE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T20:00:17+00:00",
+          "title": "AMS2 Custom FFB - rFuktor - Reallife focused Force-Feedback by Thirty-Four - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "566127425c8d473828441686",
       "topic": "racing_games",
       "title": "Rallye du Touquet - 5 stages (Pas-de-Calais, France) 0.3.8 - overtake.gg",
@@ -81,32 +107,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T15:41:37+00:00",
           "title": "Rallye du Touquet - 5 stages (Pas-de-Calais, France) 0.3.8 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "358efa63f373715713615314",
-      "topic": "racing_games",
-      "title": "Xmas Freeroam - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVHJrdUdUOWNoWEVMcmRPdGdsYzg2aVZuUlhwUUFaNFpJYlVmUlFNejBrcXpRLUFrVVZwMURsTmw4QWtBdjQxV1dQQVdBWmhQWXU3NXpESnBtYXRtcFI2RUVVYw?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Xmas Freeroam overtake.gg",
-      "published_utc": "2026-12-23T07:59:59+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVVHJrdUdUOWNoWEVMcmRPdGdsYzg2aVZuUlhwUUFaNFpJYlVmUlFNejBrcXpRLUFrVVZwMURsTmw4QWtBdjQxV1dQQVdBWmhQWXU3NXpESnBtYXRtcFI2RUVVYw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T07:59:59+00:00",
-          "title": "Xmas Freeroam - overtake.gg"
         }
       ]
     },
@@ -500,32 +500,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T18:12:51+00:00",
           "title": "Edgerunners [Night City] - Cadillac 1 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "59502b6036ac6857c43c5453",
-      "topic": "racing_games",
-      "title": "Curb & Apex (was AC EVO Paddock) - Telemetry, Lap Analysis, Delta HUD & Leaderboards 0.14.0-beta.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUkzeUdDNXFhaDg3ZzlLcWxLeG1NYzhWalJ2Q2UtMFpkdEFEWE9xRHQ0TU5lakZzU01IT091cS1PbV93akQxMno4aG9nZFJQYzNkNnA4Wjk5bVJGWEoycW5PYVBwSWQ5eXFCOTFBYVo5YmpWazZETHVvWkJrV1JWcjBFNzFmYU4tR01XTG1qZnlOVW50a3kzbi1wZWFXX1J2djh6MGRUQ2FrQU1wQlhIb2NGcUlFQQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Curb & Apex (was AC EVO Paddock) - Telemetry, Lap Analysis, Delta HUD & Leaderboards 0.14.0-beta.1 overtake.gg",
-      "published_utc": "2026-12-22T20:50:19+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUkzeUdDNXFhaDg3ZzlLcWxLeG1NYzhWalJ2Q2UtMFpkdEFEWE9xRHQ0TU5lakZzU01IT091cS1PbV93akQxMno4aG9nZFJQYzNkNnA4Wjk5bVJGWEoycW5PYVBwSWQ5eXFCOTFBYVo5YmpWazZETHVvWkJrV1JWcjBFNzFmYU4tR01XTG1qZnlOVW50a3kzbi1wZWFXX1J2djh6MGRUQ2FrQU1wQlhIb2NGcUlFQQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T20:50:19+00:00",
-          "title": "Curb & Apex (was AC EVO Paddock) - Telemetry, Lap Analysis, Delta HUD & Leaderboards 0.14.0-beta.1 - overtake.gg"
         }
       ]
     },
@@ -2526,11 +2500,11 @@
     {
       "id": "88f88e2ce1ec1d17999fb98a",
       "topic": "racing_games",
-      "title": "Rodenstock skin for the BMW 325 E21 1.0 - overtake.gg",
+      "title": "Rodenstock skin for the BMW 325 E21 1.1 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUxyemFMd2RsWG9Oc0RkcEhyRFc4RE1Sd0hpWG1Bd0FKSGIySW1zZjRDNHJVc3hnWjdZV2treEhQYmFUVGowdUZSLXl1UHVnNjFrZWlQV1diTm9aazFxT3JtZGtDbGtucHh6Z3FNQ2RRRjNUS0hsalh6TmZZSWpSU2Rn?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Rodenstock skin for the BMW 325 E21 1.0 overtake.gg",
+      "description": "Rodenstock skin for the BMW 325 E21 1.1 overtake.gg",
       "published_utc": "2026-12-23T14:32:47+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
@@ -2545,7 +2519,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T14:32:47+00:00",
-          "title": "Rodenstock skin for the BMW 325 E21 1.0 - overtake.gg"
+          "title": "Rodenstock skin for the BMW 325 E21 1.1 - overtake.gg"
         }
       ]
     },
@@ -2598,32 +2572,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T14:18:39+00:00",
           "title": "Circuit du Laquais, replay cameras (race and trackday) .90 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "b259c07373b5d1f73c7fda25",
-      "topic": "racing_games",
-      "title": "EK Tsuchisaka Skin – Enhanced Texture, 3D Trees & More! 1.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0VqbzZTMkJ3TG8zRWN5Y1JCMXZwWVVvZ0FoVmIzaEc3WU1YWV80WmJkTzNRVmZsdVROM0NkdTB2MnZTbDg0UGJKbk1UNTlDUVRUSGJ3OEpxeV9Rb3k0UlV4VEE2ZS01RmZ3aEw1Yk1iNXpsaE9QUjZNYjNONHFTbklzckUyUHYwa04xOFhYTU9pVDU2UFFNSEw1N3JhVXVKaVE?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "EK Tsuchisaka Skin – Enhanced Texture, 3D Trees & More! 1.0 overtake.gg",
-      "published_utc": "2026-12-23T12:47:46+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0VqbzZTMkJ3TG8zRWN5Y1JCMXZwWVVvZ0FoVmIzaEc3WU1YWV80WmJkTzNRVmZsdVROM0NkdTB2MnZTbDg0UGJKbk1UNTlDUVRUSGJ3OEpxeV9Rb3k0UlV4VEE2ZS01RmZ3aEw1Yk1iNXpsaE9QUjZNYjNONHFTbklzckUyUHYwa04xOFhYTU9pVDU2UFFNSEw1N3JhVXVKaVE?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T12:47:46+00:00",
-          "title": "EK Tsuchisaka Skin – Enhanced Texture, 3D Trees & More! 1.0 - overtake.gg"
         }
       ]
     },
@@ -3458,6 +3406,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T20:30:07+00:00",
           "title": "Twoje aktualności - Steam"
+        }
+      ]
+    },
+    {
+      "id": "60953758d9c972bcebe05e3b",
+      "topic": "racing_games",
+      "title": "Ford GT40 Mk1 – Realistic Physics Update (Kunos Edit) 1.4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdDl0QU82S3Y3Q053QmdybHNQQ0RmZ2RYckNvb3JzZjFudlpWY2pCTmxOMmlHWUZlM09rRzhKcTVTdHAtd1Q3NmV3bTB2YnRjaWItX1c4aTdiaHo4LXV5b181ZDRDVEo5MGtua3lYd2dhYnQwR0syM3hJak1YSVdRd2s2RlBJcldrVl9BZ1ZTSTBqQXNBc29KcmtDNGpJM19RZ3c?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Ford GT40 Mk1 – Realistic Physics Update (Kunos Edit) 1.4 overtake.gg",
+      "published_utc": "2026-12-23T14:46:41+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdDl0QU82S3Y3Q053QmdybHNQQ0RmZ2RYckNvb3JzZjFudlpWY2pCTmxOMmlHWUZlM09rRzhKcTVTdHAtd1Q3NmV3bTB2YnRjaWItX1c4aTdiaHo4LXV5b181ZDRDVEo5MGtua3lYd2dhYnQwR0syM3hJak1YSVdRd2s2RlBJcldrVl9BZ1ZTSTBqQXNBc29KcmtDNGpJM19RZ3c?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:46:41+00:00",
+          "title": "Ford GT40 Mk1 – Realistic Physics Update (Kunos Edit) 1.4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "12f03ee352c149a15931cf0c",
+      "topic": "racing_games",
+      "title": "Campolongo Oficial - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SLWR6Z29Za3Q0cnRuU1VrNGF4WWRWLWpBTUY4d2REN3JYdzVES0JKUTh0VzBjcmVWWjNZNlFBRUJxc1BEdFd5RERmRmxYNkdJazFfeU4wbHViM2R4dE5lTUFKYWR4aXQ1YktERU5pNGdTR2pj?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Campolongo Oficial - Updates overtake.gg",
+      "published_utc": "2026-12-23T00:57:19+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SLWR6Z29Za3Q0cnRuU1VrNGF4WWRWLWpBTUY4d2REN3JYdzVES0JKUTh0VzBjcmVWWjNZNlFBRUJxc1BEdFd5RERmRmxYNkdJazFfeU4wbHViM2R4dE5lTUFKYWR4aXQ1YktERU5pNGdTR2pj?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T00:57:19+00:00",
+          "title": "Campolongo Oficial - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "c6bcb2705d1a78052f2725d0",
+      "topic": "racing_games",
+      "title": "The Bend Kartdrome (unofficial) 1.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lTVFiYjhLZmdOOEpOT0Zfdm04S1hmbGs1SExYUF9kSUctMzB2b0F1UW16RWo0NHpHUjlaTVZHMDlhZFVUMVdnSWZoUy1sd3FuU1I3RTdIdDU5Q2ItVlZIYWtTd3d2ZTB2YlRldl96NVJ5dUUyRkJTeGRB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "The Bend Kartdrome (unofficial) 1.2 overtake.gg",
+      "published_utc": "2026-12-23T11:34:48+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lTVFiYjhLZmdOOEpOT0Zfdm04S1hmbGs1SExYUF9kSUctMzB2b0F1UW16RWo0NHpHUjlaTVZHMDlhZFVUMVdnSWZoUy1sd3FuU1I3RTdIdDU5Q2ItVlZIYWtTd3d2ZTB2YlRldl96NVJ5dUUyRkJTeGRB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T11:34:48+00:00",
+          "title": "The Bend Kartdrome (unofficial) 1.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5b14f2df98f9fc91ab77d10d",
+      "topic": "racing_games",
+      "title": "2016 Season Mod - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZWFp0WWhyQ3UwTWs5SW5ZUEdKWThjTlZMVDNNODVoZEVENGZNMFN3WDN5RG04b3B2ZkV2dFRMNExvR2w5bmwyQk9WeUhIclUxRVVLUE5HVzdSWEVyVU40TlBXV2NNOTA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "2016 Season Mod overtake.gg",
+      "published_utc": "2026-12-23T14:15:09+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZWFp0WWhyQ3UwTWs5SW5ZUEdKWThjTlZMVDNNODVoZEVENGZNMFN3WDN5RG04b3B2ZkV2dFRMNExvR2w5bmwyQk9WeUhIclUxRVVLUE5HVzdSWEVyVU40TlBXV2NNOTA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:15:09+00:00",
+          "title": "2016 Season Mod - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "cf15b084192e241446312df0",
+      "topic": "racing_games",
+      "title": "Korea International Circuit for F1 25 1.0.6 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjl2MUVZNFNmQnhacVJpaExwRnJSc3NiMTVLVU1VUHNvLXlsVnkxejhKSGsyOENDWlhJc0VzbW5ranhhZ3F6T3A1bEZpU0tnM1Uyem9OZ2YyYjlqN1hWYlNmWHlTZ25fRGtxUzZBRmFkaERNc2ZMVVJYWnNpY2ZZT0F4M2E?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Korea International Circuit for F1 25 1.0.6 overtake.gg",
+      "published_utc": "2026-12-22T22:33:38+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjl2MUVZNFNmQnhacVJpaExwRnJSc3NiMTVLVU1VUHNvLXlsVnkxejhKSGsyOENDWlhJc0VzbW5ranhhZ3F6T3A1bEZpU0tnM1Uyem9OZ2YyYjlqN1hWYlNmWHlTZ25fRGtxUzZBRmFkaERNc2ZMVVJYWnNpY2ZZT0F4M2E?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T22:33:38+00:00",
+          "title": "Korea International Circuit for F1 25 1.0.6 - overtake.gg"
         }
       ]
     }

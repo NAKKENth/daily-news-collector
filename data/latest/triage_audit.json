@@ -1,14 +1,5 @@
 [
   {
-    "id": "e6e723bee931510a5491936b",
-    "group": "motorsport",
-    "topic": "WRC",
-    "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOa1FKZTR0MDNweklhN1daUmhPMEJENWZtTzJGN1g2SVBoTC1QWE9XVEtPRUZKeVFyWFpyR0dqNXQ0aHQ2cm9BRzcxQ05TSXdRMDRJRmFQSVdfMW1sZURYT0xmSi1nQUwzVDdxYnhBRHhOdDlTZkZFSm1ueU5Id3Z6QmFJbGhramtBemdwWEFjMEotRVdQajNWYzQ4eEozcDd3QWkwWTg5LXBKbXM4Vk9uRUhOVVk3Z0JEem5oeEp5VTR5NTROdUFNRllieFo1aF9ZNVB5aXc2LXdZM290V25DVlhxeUE1aHQ3YUtoQXdsdU1CQVcyU2VMeEU0emJFUWdVcG5yaGIzZUFSWVBxZHBEU0pYb2pwTWc2d1BNQVVDRk1xWGpwa0xreDl4eEZjTUVsN3pEQWZYNktsb1dBZzhRWnJCZUdxRndVY28yZ0ZXdFJDOWZSNmNvTVRnYjc0dWpJbGFlVWNyaFN2czRsa0VSemFyMm80dXc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "bd12ea3efb481a6afe87a0a4",
     "group": "motorsport",
     "topic": "WRC",
@@ -23,15 +14,6 @@
     "topic": "pc",
     "title": "- AMD",
     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "10ad9e4d58319a96f5c3d23b",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- TSMC",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXhSSVByZXpJSVBJNXd5M3FINmtqemdubjltaE0wUWRnM3NTNkVoajMwb2lEcnJPTjdITVpuZWJOQU9yOXNabjBFUjRXeHRIcVI1eUlZZGpDLWdlWEt6RGk2NTNFTk5hUGFMenNVX3pPZXM5M1FZdDNRR3V1bHFjN3laQmxtOFNPRUU1bkpUWF9zVzNmZDdtamFiNC1Vd3pKd25BZQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -72,11 +54,29 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "012aba24fe09d994f302fac9",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HR1NTYVFxb29kT3FtVGFBYWlxRGhxR0xob1ZhNTVEX1ZnaUlib1JmM0ZoS09YeHdpbmR5bDRDVWVmTXJ5cTJVXzVtaFlzWjVZeV9kdDZVbHVVbTg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "821535b378b9c94a3aa21a8f",
     "group": "motorsport",
     "topic": "WRC",
     "title": "- WRC.com",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjB1cVNQZjFlRFRfWm9vcmxxODhqZXhOUFFXRXVaNk9WY3BQWkR5cU9aZHRqWFFwWDFHMWZOMWFROFd5aG5RM19TbXFHUHdXWWc2Wm1TREppT2JCMUM1NFg0aDAwem9tVTNfRkVsdkU5LWYycHM5V0MyeVNrY19HYlZqcndrUW9XSEt4YlY2ZHU5RTBFNlE?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ac435faa391ffb490cee58aa",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnUmpxZEpYTTFCME5MS0cwTnhzeFF3M2V1UkIyeVNqb0Z3RUFCZEVWQ0k1NDhuSTFQaUJvdDBoWlhOUUY1al9pTWZWOFZRZw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },

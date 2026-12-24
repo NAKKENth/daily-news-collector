@@ -32,58 +32,6 @@
       ]
     },
     {
-      "id": "63edffaa0faf08706e91fde4",
-      "topic": "pc",
-      "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "LOGIN to Viking Portal - My Apps - Microsoft Microsoft MyApps",
-      "published_utc": "2026-12-23T14:45:25+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T14:45:25+00:00",
-          "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps"
-        }
-      ]
-    },
-    {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-23T10:16:54+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T10:16:54+00:00",
-          "title": "TSMC Online - TSMC"
-        }
-      ]
-    },
-    {
       "id": "cb2d826ba0569910b690e442",
       "topic": "ai",
       "title": "Install an artifact as an app | Claude Help Center - Claude Help Center",
@@ -433,7 +381,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "The Meetings plugin in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-23T06:07:25+00:00",
+      "published_utc": "2026-12-23T12:56:29+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -446,8 +394,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T06:07:25+00:00",
+          "published_utc": "2026-12-23T12:56:29+00:00",
           "title": "The Meetings plugin in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "d91b2418ae600e9cf902811b",
+      "topic": "ai",
+      "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-22T20:27:35+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T20:27:35+00:00",
+          "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -500,6 +474,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T18:35:13+00:00",
           "title": "Microsoft Store - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "54094cdad12ed663bddfe1c7",
+      "topic": "ai",
+      "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Advanced Account Security | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-22T17:06:16+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XMml1VmNsSWVteVRiR1FBS1ZhV0FBUEk1WWFjTnNwMG1teUp1TDJ6UDBUUmZRSXpvZFVHMlV1MTI1V0xnUUhzTTJsbzduMUlrcXM5WjVEcGVyVzlpU0M4d0w5M3lPd05jcHpUTmFkTV93SVNrSEVZczN3?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T17:06:16+00:00",
+          "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "db5f01a34d3192d1ed2e308a",
+      "topic": "ai",
+      "title": "Buying and redeeming OpenAI gift cards - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1ZGbUJBYWh2aHNYRmM5R1FtMTBRR0ZQUDNzTktucVJsNGJFWDRreFFlVEJmcGRQMEhpdnc5Q3B1dHpWYi1RdERkVzRLZkVnNjlyYlByd1ZzN3JEdlZzNEJUVm5VMTV4endDOF9mZ2w3RkVOZWhyVHZ0cTc3VmZ4TnFLM25mUHV6VXJB?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Buying and redeeming OpenAI gift cards OpenAI Help Center",
+      "published_utc": "2026-12-22T19:21:19+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1ZGbUJBYWh2aHNYRmM5R1FtMTBRR0ZQUDNzTktucVJsNGJFWDRreFFlVEJmcGRQMEhpdnc5Q3B1dHpWYi1RdERkVzRLZkVnNjlyYlByd1ZzN3JEdlZzNEJUVm5VMTV4endDOF9mZ2w3RkVOZWhyVHZ0cTc3VmZ4TnFLM25mUHV6VXJB?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T19:21:19+00:00",
+          "title": "Buying and redeeming OpenAI gift cards - OpenAI Help Center"
         }
       ]
     },
@@ -589,7 +615,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Creating campaigns for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-23T09:53:49+00:00",
+      "published_utc": "2026-12-22T15:16:43+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -602,7 +628,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T09:53:49+00:00",
+          "published_utc": "2026-12-22T15:16:43+00:00",
           "title": "Creating campaigns for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -630,6 +656,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T17:53:02+00:00",
           "title": "What are projects? | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "662da95a8140ee9e81006a06",
+      "topic": "ai",
+      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-22T19:05:13+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T19:05:13+00:00",
+          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1414,32 +1466,6 @@
       ]
     },
     {
-      "id": "37d0cb2fedd3e0e4b981bcff",
-      "topic": "ai",
-      "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWVxZDRoaFB5eHZURTZKX1IyX0puY25UQlFTR0JOOTM5R3UxYkN0Tnp0MDl4VWt1c3ppcnpIQmZ4b1gtQUhzV0k1azFiNFJNcEJmS1MwQXd1Rzhib1NyUHU2bUNMZldReGNSRDhtbHFQVTlpMTdtSE15dVAwUTNmQlYxOS1CblBKd1VDb1Ezck85OVVGNGFDX0I0ZkhuRVlVQWF2bEZHck9tWjhpYW1Pb2VxMjV5YnJQY3M0?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-23T02:37:34+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWVxZDRoaFB5eHZURTZKX1IyX0puY25UQlFTR0JOOTM5R3UxYkN0Tnp0MDl4VWt1c3ppcnpIQmZ4b1gtQUhzV0k1azFiNFJNcEJmS1MwQXd1Rzhib1NyUHU2bUNMZldReGNSRDhtbHFQVTlpMTdtSE15dVAwUTNmQlYxOS1CblBKd1VDb1Ezck85OVVGNGFDX0I0ZkhuRVlVQWF2bEZHck9tWjhpYW1Pb2VxMjV5YnJQY3M0?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T02:37:34+00:00",
-          "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "347ddad1fd5d0ce8ae7a2938",
       "topic": "ai",
       "title": "Get started with Claude in Chrome | Claude Help Center - Claude Help Center",
@@ -1488,6 +1514,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T22:33:56+00:00",
           "title": "Use the cloud browser in Claude - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "f1b7c60c229d7eda0172cc44",
+      "topic": "pc",
+      "title": "Muse from Meta - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBudEhhOFQwT3IyMkRvSE5LbjEyMENFeUdmakhxRXpqUU5SRGpYZ1c4MTkwRTVrWnJkWk9hNWNzWWl3a1ZIandOTzlpRDlibmVIN2RfLXNuRS1qQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Muse from Meta - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBudEhhOFQwT3IyMkRvSE5LbjEyMENFeUdmakhxRXpqUU5SRGpYZ1c4MTkwRTVrWnJkWk9hNWNzWWl3a1ZIandOTzlpRDlibmVIN2RfLXNuRS1qQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "Muse from Meta - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "2a5599a26d6e793627760006",
+      "topic": "pc",
+      "title": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJ2Y0Jrb3JBaGdNS0JOQmpVYkZjM19PT09Jb2NFMkpqbUVvQVd0Vi1WYjZKaHJId2EwV1JHZWp0eU4xTElMNzR6ejJsNTVWSnhXN2xPQzhwRHc3NmJLYU1iZTZyMU1uQ0JFSmV4MHM2LVZfYVYxMzhCT2I4TURJSHNDMmwtclJKSXFRV3M1WTE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center Microsoft",
+      "published_utc": "2026-12-23T07:18:01+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJ2Y0Jrb3JBaGdNS0JOQmpVYkZjM19PT09Jb2NFMkpqbUVvQVd0Vi1WYjZKaHJId2EwV1JHZWp0eU4xTElMNzR6ejJsNTVWSnhXN2xPQzhwRHc3NmJLYU1iZTZyMU1uQ0JFSmV4MHM2LVZfYVYxMzhCT2I4TURJSHNDMmwtclJKSXFRV3M1WTE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T07:18:01+00:00",
+          "title": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center - Microsoft"
         }
       ]
     },
@@ -1544,6 +1622,32 @@
       ]
     },
     {
+      "id": "42e5827f1baf6f6d2a30387d",
+      "topic": "ai",
+      "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Wall St closes higher for fourth straight day as Alphabet, Meta climb Reuters",
+      "published_utc": "2026-12-23T10:58:25+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T10:58:25+00:00",
+          "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb - Reuters"
+        }
+      ]
+    },
+    {
       "id": "8ca70061a6f546d23b292fcb",
       "topic": "ai",
       "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
@@ -1566,32 +1670,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T22:26:20+00:00",
           "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "c65bda8c1665e74c4c33d909",
-      "topic": "ai",
-      "title": "Megadeals to drive global M&A surge into 2027, bankers say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Megadeals to drive global M&A surge into 2027, bankers say Reuters",
-      "published_utc": "2026-12-22T20:54:28+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T20:54:28+00:00",
-          "title": "Megadeals to drive global M&A surge into 2027, bankers say - Reuters"
         }
       ]
     },
@@ -6792,32 +6870,6 @@
       ]
     },
     {
-      "id": "a30bd77a76948b330a8fb410",
-      "topic": "ai",
-      "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "China's securities regulator vows to step up efforts against AI risks, state media says Reuters",
-      "published_utc": "2026-12-22T15:49:07+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T15:49:07+00:00",
-          "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters"
-        }
-      ]
-    },
-    {
       "id": "15ca71db4a4d8f36b9f816b9",
       "topic": "ai",
       "title": "Apple says security flaw exploited in 'extremely sophisticated attack' - Reuters",
@@ -6825,7 +6877,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Apple says security flaw exploited in 'extremely sophisticated attack' Reuters",
-      "published_utc": "2026-12-22T20:37:00+00:00",
+      "published_utc": "2026-12-22T20:48:54+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6838,7 +6890,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T20:37:00+00:00",
+          "published_utc": "2026-12-22T20:48:54+00:00",
           "title": "Apple says security flaw exploited in 'extremely sophisticated attack' - Reuters"
         }
       ]
@@ -6892,32 +6944,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T21:17:06+00:00",
           "title": "Andrew Garfield says the film 'Artificial' almost didn't have a studio home - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "674fbf5c8ff0d77e38e4a3b3",
-      "topic": "ai",
-      "title": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) Reuters",
-      "published_utc": "2026-12-23T07:46:29+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzB4U0JzdDB4Qkh2cEYxTVg1aE4yUVpyck9BNGtkakswRXgyeEctYW9aam5SbnpscHZDVjdNY3ZOU0VHbE5sN0wyZVpRb2MzdGNZbGJRcGY1ZElsRkF1aVlOYkxjcko2WGlzNGh2Rk5rWkFrVzk4TURQbFE2MHZRVVZ4N3NNY3QwZmw2Y0tweWRiU3ZBaHN4UWphTWRLV0tOMW1EZw?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T07:46:29+00:00",
-          "title": "PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) - Reuters"
         }
       ]
     },
@@ -8234,6 +8260,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T22:11:43+00:00",
           "title": "Bitcoin rises 6% to $47,580 - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "fc0b7e104bac068c40bd8a7e",
+      "topic": "ai",
+      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say Reuters",
+      "published_utc": "2026-12-23T08:40:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:40:00+00:00",
+          "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters"
         }
       ]
     },
@@ -14232,6 +14284,422 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T08:00:00+00:00",
           "title": "Vivado 2024.1.2 Update installer rejects valid Vivado 2024.1 installation - AMD"
+        }
+      ]
+    },
+    {
+      "id": "8fd7a728c17bb9c3583234c0",
+      "topic": "pc",
+      "title": "Intel® Core™ Ultra (Series 3) and Intel® Arc™ G3 Processors Specification Update - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJWndMalpiVnhzWTJMc2JGMks5YUtLOVR2dVhldnZXRTR5VlpoN0JoYndIaERHZWhUdzF0bDRlNFFCaG1YQXctNTAyYnVxSUpQZ2dBZmhGWk5uRVg1OUMyM1RHWQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Intel® Core™ Ultra (Series 3) and Intel® Arc™ G3 Processors Specification Update Intel",
+      "published_utc": "2026-12-23T02:34:15+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJWndMalpiVnhzWTJMc2JGMks5YUtLOVR2dVhldnZXRTR5VlpoN0JoYndIaERHZWhUdzF0bDRlNFFCaG1YQXctNTAyYnVxSUpQZ2dBZmhGWk5uRVg1OUMyM1RHWQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T02:34:15+00:00",
+          "title": "Intel® Core™ Ultra (Series 3) and Intel® Arc™ G3 Processors Specification Update - Intel"
+        }
+      ]
+    },
+    {
+      "id": "64601df079b28857455c023e",
+      "topic": "pc",
+      "title": "Digilan AG - Intel",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXg3TkkzY2RrcFlTQkVhd2kwRV9oVW5kS0o0c2VRTG9KbEtiUllacTE0VHVPMlNoZHpyTFh4NEJYeGgxYjUxdU9faElETWp5UmZwaldoNWFFUzBoN1U2RU5tcVlNb2hTSWd2TXlOYTRhOXcyU3M3X2pBZEZxTnh0R2NkWnRIblRDWDVWN0YtdmpTUnVUMlZIQmI5N3h1a2R5ejE3cg?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Digilan AG Intel",
+      "published_utc": "2026-12-22T20:29:36+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXg3TkkzY2RrcFlTQkVhd2kwRV9oVW5kS0o0c2VRTG9KbEtiUllacTE0VHVPMlNoZHpyTFh4NEJYeGgxYjUxdU9faElETWp5UmZwaldoNWFFUzBoN1U2RU5tcVlNb2hTSWd2TXlOYTRhOXcyU3M3X2pBZEZxTnh0R2NkWnRIblRDWDVWN0YtdmpTUnVUMlZIQmI5N3h1a2R5ejE3cg?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T20:29:36+00:00",
+          "title": "Digilan AG - Intel"
+        }
+      ]
+    },
+    {
+      "id": "be3d9435b0ddf96a738e45e1",
+      "topic": "pc",
+      "title": "The Workaround That Outlived the Problem - Microsoft Dev Blogs",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjVyMFR3SFYtYmZkZmpCMVRncDhwTGE0NEJXQmRSWkxyOXphQ2JEY3g0QVRmcVVOMDZ6LUttdkxJRGdJWWc2bFBNOTBFNTJmTkFYdXlwcmxoZlJjVWdPTGpLTXFCNkRPYWQ5R2ptQTJyTzV4dWEtZlVUYmY4Zk9aVDc5OUk2d1ptdjFCUmJn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Dev Blogs",
+      "description": "The Workaround That Outlived the Problem Microsoft Dev Blogs",
+      "published_utc": "2026-12-22T23:07:23+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjVyMFR3SFYtYmZkZmpCMVRncDhwTGE0NEJXQmRSWkxyOXphQ2JEY3g0QVRmcVVOMDZ6LUttdkxJRGdJWWc2bFBNOTBFNTJmTkFYdXlwcmxoZlJjVWdPTGpLTXFCNkRPYWQ5R2ptQTJyTzV4dWEtZlVUYmY4Zk9aVDc5OUk2d1ptdjFCUmJn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Dev Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T23:07:23+00:00",
+          "title": "The Workaround That Outlived the Problem - Microsoft Dev Blogs"
+        }
+      ]
+    },
+    {
+      "id": "909b14dd1429e3ec9e7062bc",
+      "topic": "pc",
+      "title": "WinAppCLI 0.9 is here: DevTools and Hot Reload for Microsoft.UI.Reactor (and more) - Microsoft Dev Blogs",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW40UXVVMkpzajJ1Ynk1UmZncmZmelMwQlZQZzNRbV91a0w2Q2pxOGdmSWJteUpERkc5Q296T1c5Y3gwa2xodXZRWWlhVmRHODdBWmctdk9nSWRZcm1FS3ZyNTZYcmZVekFxSmhOVDJZenotWWxVWU5jNlFUWWduLWhYQ2dlN0xOa3VEcw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Dev Blogs",
+      "description": "WinAppCLI 0.9 is here: DevTools and Hot Reload for Microsoft.UI.Reactor (and more) Microsoft Dev Blogs",
+      "published_utc": "2026-12-22T22:56:39+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW40UXVVMkpzajJ1Ynk1UmZncmZmelMwQlZQZzNRbV91a0w2Q2pxOGdmSWJteUpERkc5Q296T1c5Y3gwa2xodXZRWWlhVmRHODdBWmctdk9nSWRZcm1FS3ZyNTZYcmZVekFxSmhOVDJZenotWWxVWU5jNlFUWWduLWhYQ2dlN0xOa3VEcw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Dev Blogs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T22:56:39+00:00",
+          "title": "WinAppCLI 0.9 is here: DevTools and Hot Reload for Microsoft.UI.Reactor (and more) - Microsoft Dev Blogs"
+        }
+      ]
+    },
+    {
+      "id": "1fb9e5896e8565d7055e8878",
+      "topic": "pc",
+      "title": "Block Puzzle Torture - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMXN0aGo4VzhDUEV3N3kyRk41QUlyOUZUU0NuMGdvQXJZLTRjWVBEMjBwNk5ocHEzZUEzSDB3WmtaTVRQSG51X3N4bGUzR3F3eUxYazdaaHd1ZndXVTU2b2V6cjNGOThGbWI5YnR3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Block Puzzle Torture Microsoft Store",
+      "published_utc": "2026-12-23T00:35:05+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMMXN0aGo4VzhDUEV3N3kyRk41QUlyOUZUU0NuMGdvQXJZLTRjWVBEMjBwNk5ocHEzZUEzSDB3WmtaTVRQSG51X3N4bGUzR3F3eUxYazdaaHd1ZndXVTU2b2V6cjNGOThGbWI5YnR3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T00:35:05+00:00",
+          "title": "Block Puzzle Torture - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "fab342a03d1819989a3b6efc",
+      "topic": "pc",
+      "title": "KuroCat Desktop (MSIX) - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZbVpSeXNBTmJ4T3lwbFNmWWlGbmFWVV9BQ3JVNlJWUVJBbUhvNFhZYmZMZjVXdGpDRDJfcDBnV0h5SDlhMS1Ebk1TSUg4WU4zOHlIa2pBU0hGS1RCUDBxSmd3S2M4bHlwTmRNRFJ5X0toejFHc2c?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "KuroCat Desktop (MSIX) Microsoft",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZbVpSeXNBTmJ4T3lwbFNmWWlGbmFWVV9BQ3JVNlJWUVJBbUhvNFhZYmZMZjVXdGpDRDJfcDBnV0h5SDlhMS1Ebk1TSUg4WU4zOHlIa2pBU0hGS1RCUDBxSmd3S2M4bHlwTmRNRFJ5X0toejFHc2c?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "KuroCat Desktop (MSIX) - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "3c11fec5c15c7be157ccde82",
+      "topic": "pc",
+      "title": "Teamux - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NbGpUTWZEa0VFbXNfZmxibUd6bGlXSjRjblpWRldiUlRVa2wzUUsyVmtLcFZHdl8zTWdhYVQ4Q2VFRzlsTkZaMHYwSHdYZG0xUkVIOENRdzhHdUZXajFOWnZlZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Teamux - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NbGpUTWZEa0VFbXNfZmxibUd6bGlXSjRjblpWRldiUlRVa2wzUUsyVmtLcFZHdl8zTWdhYVQ4Q2VFRzlsTkZaMHYwSHdYZG0xUkVIOENRdzhHdUZXajFOWnZlZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "Teamux - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "bc784a35c315a1ea32f037e0",
+      "topic": "pc",
+      "title": "AirMesh - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80MFJGdzFWbUstQ3k5Z25EajNNR1VkZE85MGo0YVlqcV9Kc1Z2MjZXS2lkNXV2N2dxUFMwckl3QVF2X1hlWE9qZWRHakNNSjd5b2Y5eWh5eHd0SmZSRlY0bmtTSXRXS1JYUFFGWUtR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "AirMesh - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80MFJGdzFWbUstQ3k5Z25EajNNR1VkZE85MGo0YVlqcV9Kc1Z2MjZXS2lkNXV2N2dxUFMwckl3QVF2X1hlWE9qZWRHakNNSjd5b2Y5eWh5eHd0SmZSRlY0bmtTSXRXS1JYUFFGWUtR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "AirMesh - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "d6878070358ddfe66706d61e",
+      "topic": "pc",
+      "title": "Lumeveil: Desktop Snow & Seasonal Effects - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92SnFPclh5Z01jN05YOU8yQUNrLVk0RzMzNTEwWndqUXNIbVVyMk5CbDA2RDVRVkpPLWdVU2F2ZHdzbVFROTk4dzNsd1VWYm9jdXJITzk5dng0QjEyY2lzN1JBbFBNQ0pRRm03OHpn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Lumeveil: Desktop Snow & Seasonal Effects - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92SnFPclh5Z01jN05YOU8yQUNrLVk0RzMzNTEwWndqUXNIbVVyMk5CbDA2RDVRVkpPLWdVU2F2ZHdzbVFROTk4dzNsd1VWYm9jdXJITzk5dng0QjEyY2lzN1JBbFBNQ0pRRm03OHpn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "Lumeveil: Desktop Snow & Seasonal Effects - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "c5fe027117a5384e9ae7c691",
+      "topic": "pc",
+      "title": "CalmDesk: Focus, Brain Dump & Bills - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZDNWS2ZMd1M3Vi1BbjRQdk9wV3d1cnkwa0l4UkNNeEVnYkpiZzQ2cTA2R2drcTN4QlhwUm5iVHdpOFhuWFlLTEJYbmJ5RW1fWFp4QW5DSk44VnozaDVTd085OEUwU1J4YUNTcF9B?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "CalmDesk: Focus, Brain Dump & Bills Microsoft Store",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPZDNWS2ZMd1M3Vi1BbjRQdk9wV3d1cnkwa0l4UkNNeEVnYkpiZzQ2cTA2R2drcTN4QlhwUm5iVHdpOFhuWFlLTEJYbmJ5RW1fWFp4QW5DSk44VnozaDVTd085OEUwU1J4YUNTcF9B?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "CalmDesk: Focus, Brain Dump & Bills - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "051e45656215cb6846ceea61",
+      "topic": "pc",
+      "title": "Convertly Desk - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzMUxMQWk5WC1JUWJlZ0d5T3htdmZzMWJNUm9wZ09NSm9wRzZZU19BR3RhWnFsVEx1b1FrTzJBVi1LR3Fid1lYRlpEZFF5MFdZc0xqQm1kR2RETEhHczFFN3luRXg5RGtxZnVWOG1n?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Convertly Desk Microsoft",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzMUxMQWk5WC1JUWJlZ0d5T3htdmZzMWJNUm9wZ09NSm9wRzZZU19BR3RhWnFsVEx1b1FrTzJBVi1LR3Fid1lYRlpEZFF5MFdZc0xqQm1kR2RETEhHczFFN3luRXg5RGtxZnVWOG1n?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "Convertly Desk - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "91f88fcb26f460ea1c453e15",
+      "topic": "pc",
+      "title": "Block Puzzle Torture - Téléchargement et lecture gratuits sur Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52c1ZjU3JhVVBoWGVNU0xyX01kM0sydEpJMDhTaWlZMktiaW1yaUVPa2lBNTlhQUYxX0pmV3JyS21GamF1WEVWUllsM1RMbWZEVkpsNzJQMzlwd0xvQTFnRVZrd3ZsSU5TVk9Ga0FR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Block Puzzle Torture - Téléchargement et lecture gratuits sur Windows Microsoft Store",
+      "published_utc": "2026-12-23T06:43:36+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52c1ZjU3JhVVBoWGVNU0xyX01kM0sydEpJMDhTaWlZMktiaW1yaUVPa2lBNTlhQUYxX0pmV3JyS21GamF1WEVWUllsM1RMbWZEVkpsNzJQMzlwd0xvQTFnRVZrd3ZsSU5TVk9Ga0FR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T06:43:36+00:00",
+          "title": "Block Puzzle Torture - Téléchargement et lecture gratuits sur Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "99f614301476ee1b80cb18f2",
+      "topic": "pc",
+      "title": "Protect Them Demo - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WMEJoMlg5MWI2SkFuSk14aTFuZGZUVTZHVnNWd1RDMmxNcGNEZ1VLTVZSRXoxSkltMWs1NG5FTnpjaGVjdVhsQ3JGczltczl0T0lyVm0xVktNZ3ZQdk43a3B1dy1oR1pvRkExRDRzRG9FUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Protect Them Demo - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-22T22:29:56+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WMEJoMlg5MWI2SkFuSk14aTFuZGZUVTZHVnNWd1RDMmxNcGNEZ1VLTVZSRXoxSkltMWs1NG5FTnpjaGVjdVhsQ3JGczltczl0T0lyVm0xVktNZ3ZQdk43a3B1dy1oR1pvRkExRDRzRG9FUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T22:29:56+00:00",
+          "title": "Protect Them Demo - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "90cef39e72550815210e1c4c",
+      "topic": "pc",
+      "title": "LoosePDF - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xRkVMXzc2Z2JaR1NsQWk0RnlHVUwxVEhpYVlELWVXbTVQV25DemliSzhpMmVqN0xFSjY5Q0RUOEhiRkZ1U29LSmJGWXFsUmZTR1Z4Y2F3UjhSbF9pWFJlMmVjaF9KX3NEcnpQMmRn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "LoosePDF Microsoft Store",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xRkVMXzc2Z2JaR1NsQWk0RnlHVUwxVEhpYVlELWVXbTVQV25DemliSzhpMmVqN0xFSjY5Q0RUOEhiRkZ1U29LSmJGWXFsUmZTR1Z4Y2F3UjhSbF9pWFJlMmVjaF9KX3NEcnpQMmRn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "LoosePDF - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "96af3d4c2d977efddc77c95d",
+      "topic": "pc",
+      "title": "Update Rollup 85 for Azure Site Recovery - Microsoft Support",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGFuTjMwNWF5VzVRSUZWWDNrdEtIQThLTkpzU3hQQ0dpUElhRHh2UVQyTmZfYjdvNUx3d29oVUgxanNUMlNrSmx5dHR6Qnk5cnlBYTBPN2ZtWV9FZXJXNWV4ZUZCemxWOENyVE10aU5EUHpMZmowR2d3d21kd0UtbGhWMWRNdlRZemdaTk5wM3ZmTmxDQmFqNzZZUmpVTTNyeGdJQUF3Ry1ITkE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Support",
+      "description": "Update Rollup 85 for Azure Site Recovery Microsoft Support",
+      "published_utc": "2026-12-23T14:36:03+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGFuTjMwNWF5VzVRSUZWWDNrdEtIQThLTkpzU3hQQ0dpUElhRHh2UVQyTmZfYjdvNUx3d29oVUgxanNUMlNrSmx5dHR6Qnk5cnlBYTBPN2ZtWV9FZXJXNWV4ZUZCemxWOENyVE10aU5EUHpMZmowR2d3d21kd0UtbGhWMWRNdlRZemdaTk5wM3ZmTmxDQmFqNzZZUmpVTTNyeGdJQUF3Ry1ITkE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Support",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:36:03+00:00",
+          "title": "Update Rollup 85 for Azure Site Recovery - Microsoft Support"
+        }
+      ]
+    },
+    {
+      "id": "f79cbc1d5462715b00e38a70",
+      "topic": "pc",
+      "title": "NAND Flash Market Bulletin - Dec. 23, 2026 - TrendForce",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hVzVFWmlDQWhvQS1XMjY5N0daVGo5d2Z4RnpER2RDSE40a0QwNTg3MVFSMDJwUjRzYWQyVnhFSGNrU1FuSlR5djRNZlZjS2NmMTN2RWk0S1l1a1FLNnlCai1lcnJVQQ?oc=5",
+      "source": "TrendForce",
+      "publisher": "TrendForce",
+      "description": "NAND Flash Market Bulletin - Dec. 23, 2026 TrendForce",
+      "published_utc": "2026-12-23T14:39:54+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hVzVFWmlDQWhvQS1XMjY5N0daVGo5d2Z4RnpER2RDSE40a0QwNTg3MVFSMDJwUjRzYWQyVnhFSGNrU1FuSlR5djRNZlZjS2NmMTN2RWk0S1l1a1FLNnlCai1lcnJVQQ?oc=5",
+          "source": "TrendForce",
+          "publisher": "TrendForce",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:39:54+00:00",
+          "title": "NAND Flash Market Bulletin - Dec. 23, 2026 - TrendForce"
         }
       ]
     }
