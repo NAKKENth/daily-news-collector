@@ -1,0 +1,23 @@
+# emulators / 2026-12-24 / 候補 1–21
+
+- [Merged PR #15114: GameSettings: Disable hacks for Jikkyō Powerful Major League.](https://github.com/dolphin-emu/dolphin/pull/15114) — Dolphin merged PR｜優先｜2026-12-23T18:42:20+00:00 UTC｜github_event
+- [Merged PR #15126: Save settings in netplay activities onStop functions](https://github.com/dolphin-emu/dolphin/pull/15126) — Dolphin merged PR｜優先｜2026-12-23T21:57:35+00:00 UTC｜github_event
+- [Merged PR #15128: GameSettings: Force EFB to RAM in Amazing Island.](https://github.com/dolphin-emu/dolphin/pull/15128) — Dolphin merged PR｜優先｜2026-12-23T18:40:43+00:00 UTC｜github_event
+- [Merged PR #15129: GameSettings: Fix garbled text in "Paint Works" with safe texture cache.](https://github.com/dolphin-emu/dolphin/pull/15129) — Dolphin merged PR｜優先｜2026-12-23T18:30:55+00:00 UTC｜github_event
+- [Merged PR #15132: GameSettings: Force EFB to RAM in "Finest Hour".](https://github.com/dolphin-emu/dolphin/pull/15132) — Dolphin merged PR｜優先｜2026-12-23T18:40:18+00:00 UTC｜github_event
+- [Merged PR #15141: GameSettings: Add required settings for "Gakuen Toshi Vara Noir Roses".](https://github.com/dolphin-emu/dolphin/pull/15141) — Dolphin merged PR｜優先｜2026-12-23T18:26:26+00:00 UTC｜github_event
+- [Merged PR #15142: BootManager: Disable "Progressive Scan" when booting a PAL game without PAL60.](https://github.com/dolphin-emu/dolphin/pull/15142) — Dolphin merged PR｜優先｜2026-12-23T18:38:20+00:00 UTC｜github_event
+- [Merged PR #15144: GameSettings: Enable CPUCull and add comments for "Densha de Go! Shinkansen EX".](https://github.com/dolphin-emu/dolphin/pull/15144) — Dolphin merged PR｜優先｜2026-12-23T18:26:45+00:00 UTC｜github_event
+- [Merged PR #15145: GameSettings: Adjust SafeTextureCacheColorSamples for "Cosmo Gang the Video"](https://github.com/dolphin-emu/dolphin/pull/15145) — Dolphin merged PR｜優先｜2026-12-23T18:30:18+00:00 UTC｜github_event
+- [Merged PR #15152: DiscExtractor: Call Common::EscapeFileName to avoid path traversal](https://github.com/dolphin-emu/dolphin/pull/15152) — Dolphin merged PR｜優先｜2026-12-24T02:44:16+00:00 UTC｜github_event
+- [Merged PR #15154: Flatpak: Don't create a separate locale package](https://github.com/dolphin-emu/dolphin/pull/15154) — Dolphin merged PR｜優先｜2026-12-24T06:38:27+00:00 UTC｜github_event
+- [743ad36_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/743ad36) — Xenia Canary｜要確認｜2026-12-23T17:55:24+00:00 UTC｜github_event
+- [96f1828_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/96f1828) — Xenia Canary｜要確認｜2026-12-23T18:40:10+00:00 UTC｜github_event
+- [Merged PR #15101: EXI_DeviceEthernet: Make buffer addressing more correct.](https://github.com/dolphin-emu/dolphin/pull/15101) — Dolphin merged PR｜要確認｜2026-12-24T02:44:57+00:00 UTC｜github_event
+- [Merged PR #15113: GameSettings: Disable some hacks for NHK Tensai Bit-Kun: Gramon Battle.](https://github.com/dolphin-emu/dolphin/pull/15113) — Dolphin merged PR｜要確認｜2026-12-23T18:42:37+00:00 UTC｜github_event
+- [Merged PR #15116: GameSettings: Add idle loop speed hacks for "No More Heroes 2" and force EFB to RAM.](https://github.com/dolphin-emu/dolphin/pull/15116) — Dolphin merged PR｜要確認｜2026-12-23T18:43:12+00:00 UTC｜github_event
+- [Merged PR #15124: Avoid stale memory cache game cover lookups](https://github.com/dolphin-emu/dolphin/pull/15124) — Dolphin merged PR｜要確認｜2026-12-23T21:57:49+00:00 UTC｜github_event
+- [Merged PR #15138: GameSettings: Disable EFBScaledCopy and add comments for GoldenEye 007.](https://github.com/dolphin-emu/dolphin/pull/15138) — Dolphin merged PR｜要確認｜2026-12-23T18:29:15+00:00 UTC｜github_event
+- [Merged PR #15153: ElfReader: Add bounds check before CopyToEmu](https://github.com/dolphin-emu/dolphin/pull/15153) — Dolphin merged PR｜要確認｜2026-12-23T18:53:08+00:00 UTC｜github_event
+- [c8a920e_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/c8a920e) — Xenia Canary｜要確認｜2026-12-24T01:25:42+00:00 UTC｜github_event
+- [e6b4189_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/e6b4189) — Xenia Canary｜要確認｜2026-12-23T18:17:22+00:00 UTC｜github_event

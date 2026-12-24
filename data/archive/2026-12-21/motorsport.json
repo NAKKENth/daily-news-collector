@@ -1082,6 +1082,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "a1e3d2f89550",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWgtNkhzQXlQVUJPVlduODRZOVlFd1JZOTU2QmpPTmg2Sy1qUjIzaVEtZmJyY3hIR2toRG9aZGwtc2tjVF9pZVhUcHA3R0taSEd2YzVaSXVmZGNMNzVCb25vN2lKS3VMMW1BV2xjUzZpMkRZUVRCaWtpbjMySGlpblNIcmhsTHhHOTN6dDlEVFpLcHA2RVFV?oc=5",
@@ -9323,6 +9324,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "07c3cda11211",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQTNkQ2taajF3Y25NSmFGTmZkcGlvOXNfVFk0dUhiNG1qQVhTaHZZaFVadl96dkZMTzBQWWdrYzYxRDNlekhLeTc5aWlUb0xCbWNpeUJIWUdwQjY1b05wWk1HM1F6TTFDNERDeTQxYWRIalRJQVNwTzV3UnBFaXkyb09Xb1VJRlBZeW9jRXJxLXVTbUFlb1YwemZzU1U5dkZPVVhaV1ZSR1JiNl9ZU0V3N0hpYU9iX0NNclNtQlY4MnFaQTQ0R3lpX3M3bTlKbGIyd2xYT0RBRVlzVzA?oc=5",
@@ -10347,6 +10349,86 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T05:48:20+00:00",
           "title": "Fransson Per - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8362d188832094253c6e2db8",
+      "topic": "F1",
+      "title": "Sprint Classification - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkt3aDF0VERyQnhwZlRqMzAzN2YtdEM0UWhJZk5OUHJjb2pOaWdlRk53dEVVWUZwdFg4NWxwUUJKN29zVWtpQlk0eDBwb2hGZno2dU5EYnNxUGRfOGZ3UU05eHhpNjFJY0hvZ1BsV1Exd0VUUElFb0F4dExyUndwTDZkS1QtWGIxZHNfcC11Q2E2S05DU01PNTRVQ054OUVmUk9UREVVNldxV0gySGFRT0V3?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "Sprint Classification Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-21T06:26:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkt3aDF0VERyQnhwZlRqMzAzN2YtdEM0UWhJZk5OUHJjb2pOaWdlRk53dEVVWUZwdFg4NWxwUUJKN29zVWtpQlk0eDBwb2hGZno2dU5EYnNxUGRfOGZ3UU05eHhpNjFJY0hvZ1BsV1Exd0VUUElFb0F4dExyUndwTDZkS1QtWGIxZHNfcC11Q2E2S05DU01PNTRVQ054OUVmUk9UREVVNldxV0gySGFRT0V3?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T06:26:00+00:00",
+          "title": "Sprint Classification - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "2e96d1e2edfb6616d6337233",
+      "topic": "F1",
+      "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku Drivers' Championship - Federation Internationale de l'Automobile",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlRzZkRUeGFjaHkwUmhQUnI5SUs1bWh0V25nOWpGWFNuazB0U2c5dHAwdlhCSGdLVjJORjFROVFfNGFDeUExVWpFdTNJU0NUTUk5cEg0UWlXOUI1NTM1djlfbmVEVXRXbjltY2tEcU1TWk02YlAwOEt4Q3M1LTF6U1B2dXNLYnVoekhuSnpzWWdLM2c0d0JN?oc=5",
+      "source": "FIA",
+      "publisher": "Federation Internationale de l'Automobile",
+      "description": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku Drivers' Championship Federation Internationale de l'Automobile",
+      "published_utc": "2026-12-21T09:59:58+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "a1e3d2f89550",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTlRzZkRUeGFjaHkwUmhQUnI5SUs1bWh0V25nOWpGWFNuazB0U2c5dHAwdlhCSGdLVjJORjFROVFfNGFDeUExVWpFdTNJU0NUTUk5cEg0UWlXOUI1NTM1djlfbmVEVXRXbjltY2tEcU1TWk02YlAwOEt4Q3M1LTF6U1B2dXNLYnVoekhuSnpzWWdLM2c0d0JN?oc=5",
+          "source": "FIA",
+          "publisher": "Federation Internationale de l'Automobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T09:59:58+00:00",
+          "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - Baku Drivers' Championship - Federation Internationale de l'Automobile"
+        }
+      ]
+    },
+    {
+      "id": "5aeea7db137a1cf15f16f9f0",
+      "topic": "F1",
+      "title": "Hulkenberg and Grosjean lead the way on day three - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmhhMnRqZk9VX0tsMml6eXp4aExCNGczbUw2T3pidWoyU3g3N2ZwenBjSnIxb2o3dzNMekxFaUZ3YkpuTjl1TlY4eHJKdWgyN0g3aDI5Q000QmkzWXY2WnIyYWk1OHFTeHVoWWpzeW1ETjIzY2VJWTV2cFQ4UGtTYl9oTjYwZHhrdHlneHcxRkxzNkRLdGRkSzNtNVFyUUt4TzA3QThxSmhIbW5KOVVZaEgwRUVxOGJZZUQzdjVhaUN1TVRQeGNRS3pQcWFwVHlsZG5CZ096SzRtZ3M?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Hulkenberg and Grosjean lead the way on day three Formula 1",
+      "published_utc": "2026-12-20T22:30:09+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "07c3cda11211",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmhhMnRqZk9VX0tsMml6eXp4aExCNGczbUw2T3pidWoyU3g3N2ZwenBjSnIxb2o3dzNMekxFaUZ3YkpuTjl1TlY4eHJKdWgyN0g3aDI5Q000QmkzWXY2WnIyYWk1OHFTeHVoWWpzeW1ETjIzY2VJWTV2cFQ4UGtTYl9oTjYwZHhrdHlneHcxRkxzNkRLdGRkSzNtNVFyUUt4TzA3QThxSmhIbW5KOVVZaEgwRUVxOGJZZUQzdjVhaUN1TVRQeGNRS3pQcWFwVHlsZG5CZ096SzRtZ3M?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T22:30:09+00:00",
+          "title": "Hulkenberg and Grosjean lead the way on day three - Formula 1"
         }
       ]
     }

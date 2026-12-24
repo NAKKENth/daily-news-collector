@@ -1,0 +1,39 @@
+# smartphones / 2026-12-24 / 候補 1–37
+
+- [Galaxy S27 series may support Ocean Mode video recording in Expert RAW](https://www.gsmarena.com/galaxy_s27_series_may_support_ocean_mode_video_recording_in_expert_raw-news-76037.php) — GSMArena｜優先｜2026-12-23T20:31:03+00:00 UTC｜article_metadata
+- [Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes](https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes) — 9to5Mac｜優先｜2026-12-23T15:59:03+00:00 UTC｜feed_published
+- [Samsung Galaxy S23 FE finally gets One UI 9 beta](https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php) — GSMArena｜優先｜2026-12-24T08:22:02+00:00 UTC｜article_metadata
+- [Wi-Fiは人感にも使えるんです／スマホのスペックアップが鈍化している？――2026年を振り返る（4月編）](https://www.itmedia.co.jp/mobile/articles/2612/24/news089.html) — ITmedia Mobile｜優先｜2026-12-24T11:00:00+00:00 UTC｜article_metadata
+- [iPhone Duo 2 to get a redesigned camera island](https://www.gsmarena.com/iphone_duo_2_to_get_a_redesigned_camera_island-news-76043.php) — GSMArena｜優先｜2026-12-23T22:17:02+00:00 UTC｜article_metadata
+- [iPhone Duoでマクドナルド公式アプリにUI崩れや機能制限が多発　折りたたみ時代のアプリ最適化が突きつける課題](https://www.itmedia.co.jp/mobile/articles/2612/24/news014.html) — ITmedia Mobile｜優先｜2026-12-24T01:00:00+00:00 UTC｜article_metadata
+- [Ankerの睡眠用イヤフォン「Soundcore Sleep A30」がお得に変えるチャンス 周囲のいびきに合わせて再生されるマスキング音などが特徴](https://www.itmedia.co.jp/mobile/articles/2612/24/news098.html) — ITmedia Mobile｜要確認｜2026-12-24T12:07:00+00:00 UTC｜feed_published
+- [Apple publica guia para proteger o iPhone Duo e desaconselha películas no ecrã interno](https://tugatech.com.pt/t96323-apple-publica-guia-para-proteger-o-iphone-duo-e-desaconselha-peliculas-no-ecra-interno) — VideoCardz｜要確認｜2026-12-24T12:34:07+00:00 UTC｜feed_published
+- [Here's when Honor plans to launch the Robot Phone 2](https://www.gsmarena.com/heres_when_honor_plans_to_launch_the_robot_phone_2-news-76038.php) — GSMArena｜要確認｜2026-12-23T17:02:02+00:00 UTC｜feed_published
+- [Huawei Mate 90 Pro Max with active cooling fan said to launch soon](https://www.gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php) — GSMArena｜要確認｜2026-12-24T04:37:02+00:00 UTC｜feed_published
+- [Huawei nova 17 View design revealed ahead of January 5 debut](https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php) — GSMArena｜要確認｜2026-12-24T06:40:02+00:00 UTC｜feed_published
+- [Moto G88's complete specs and colors revealed in new leak](https://www.gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php) — GSMArena｜要確認｜2026-12-24T05:40:02+00:00 UTC｜feed_published
+- [New Moto G leaks in official-looking image](https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php) — GSMArena｜要確認｜2026-12-23T19:01:02+00:00 UTC｜feed_published
+- [Nothing Phone (4c) leaks ahead of its imminent unveiling](https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php) — GSMArena｜要確認｜2026-12-24T00:02:02+00:00 UTC｜feed_published
+- [Nothing Phone (4c) to launch next week, design teased](https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php) — GSMArena｜要確認｜2026-12-24T10:30:02+00:00 UTC｜feed_published
+- [OCNがサービス開始30周年 ドコモが記念キャンペーン、3000ポイント当たるチャンス](https://www.itmedia.co.jp/mobile/articles/2612/24/news087.html) — ITmedia Mobile｜要確認｜2026-12-24T09:40:00+00:00 UTC｜feed_published
+- [Oppo A7 Ultra goes official with a 12,000mAh battery](https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php) — GSMArena｜要確認｜2026-12-24T13:55:02+00:00 UTC｜feed_published
+- [Oppo Find N7 could pack a bigger battery than earlier leaks suggested](https://www.gsmarena.com/oppo_find_n7_could_pack_a_bigger_battery_than_earlier_leaks_suggested-news-76048.php) — GSMArena｜要確認｜2026-12-24T09:25:02+00:00 UTC｜feed_published
+- [Realme 17 Ultra will have a very special case](https://www.gsmarena.com/realme_17_ultra_will_have_a_very_special_case-news-76041.php) — GSMArena｜要確認｜2026-12-24T02:21:02+00:00 UTC｜feed_published
+- [This cordless vacuum empties itself: Uwant V800 review](https://www.notebookcheck.net/This-cordless-vacuum-empties-itself-Uwant-V800-review.1487394.0.html) — Notebookcheck mobile｜要確認｜2026-12-23T17:02:56+00:00 UTC｜feed_published
+- [Ultra-lightweight laptop with 32 GB RAM: Lenovo ThinkBook 14x G2 IWC review](https://www.notebookcheck.net/Ultra-lightweight-laptop-with-32-GB-RAM-Lenovo-ThinkBook-14x-G2-IWC-review.1478380.0.html) — Notebookcheck mobile｜要確認｜2026-12-24T11:35:00+00:00 UTC｜feed_published
+- [Would a ‘spec reduction’ for the iPhone 20 Pro even matter?](https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter) — 9to5Mac｜要確認｜2026-12-24T12:32:38+00:00 UTC｜feed_published
+- [Y!mobileのSIMフリー「REDMI Note 17 Pro Max 5G」、期間限定で約5万円に【スマホお得情報】](https://www.itmedia.co.jp/mobile/articles/2612/24/news083.html) — ITmedia Mobile｜要確認｜2026-12-24T08:13:00+00:00 UTC｜feed_published
+- [dカードの還元率が2027年1月から0.5％に半減 これまで通り1％還元を維持する方法は？](https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html) — ITmedia Mobile｜要確認｜2026-12-24T10:00:00+00:00 UTC｜feed_published
+- [iPhone Diary: Setting the Duo aside to see how much I miss it](https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it) — 9to5Mac｜要確認｜2026-12-23T15:38:28+00:00 UTC｜feed_published
+- [povoのノウハウを海外へ輸出、ベトナムで新ブランド「dayup」登場 povo先行の新機能「グループプラン」も](https://www.itmedia.co.jp/mobile/articles/2612/24/news015.html) — ITmedia Mobile｜要確認｜2026-12-24T08:00:00+00:00 UTC｜feed_published
+- [vivo is reportedly testing a 15,000 mAh smartphone battery](https://www.gsmarena.com/vivo_15000_mah_smartphone_battery_development-news-76050.php) — GSMArena｜要確認｜2026-12-24T12:14:02+00:00 UTC｜feed_published
+- [「スマートフォン・オブ・ザ・イヤー2026」開催 ハイエンド／コスパ部門で10機種を選定](https://www.itmedia.co.jp/mobile/articles/2612/24/news064.html) — ITmedia Mobile｜要確認｜2026-12-24T02:11:00+00:00 UTC｜feed_published
+- [【3COINS】3850円の「スマホ用サブモニター」 自撮りや動画撮影時も確認しやすい](https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html) — ITmedia Mobile｜要確認｜2026-12-24T01:00:00+00:00 UTC｜feed_published
+- [スマホや鍵を斜め掛けでもリュックサックに取り付けても持ち歩ける「DOD ウサンポッケ」](https://www.itmedia.co.jp/mobile/articles/2612/24/news104.html) — ITmedia Mobile｜要確認｜2026-12-24T12:49:00+00:00 UTC｜feed_published
+- [スマホジンバル「Insta360 Flow 2 Pro」があれば、動き回る人物やペットをスマホで自動追尾しながら撮影できる](https://www.itmedia.co.jp/mobile/articles/2612/24/news092.html) — ITmedia Mobile｜要確認｜2026-12-24T11:52:00+00:00 UTC｜feed_published
+- [ソフトバンク、スペースXと「Starlink Mobile V2」活用で契約 2027年末までに高速データ通信など提供へ](https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html) — ITmedia Mobile｜要確認｜2026-12-24T04:26:00+00:00 UTC｜feed_published
+- [ニトリ、燃えにくい半固体電池を採用したモバイルバッテリー3タイプ発売 1990円から](https://www.itmedia.co.jp/mobile/articles/2612/24/news078.html) — ITmedia Mobile｜要確認｜2026-12-24T07:27:00+00:00 UTC｜feed_published
+- [メルカリモバイルが2027年6月末でサービス終了 「市場環境の変化や利用状況を踏まえて」判断、約2年3カ月で幕](https://www.itmedia.co.jp/mobile/articles/2612/24/news081.html) — ITmedia Mobile｜要確認｜2026-12-24T07:32:00+00:00 UTC｜feed_published
+- [合計9ポートに拡張できるカーチャージャー発売 後部座席まで届く巻き取り式ケーブルを2本内蔵](https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html) — ITmedia Mobile｜要確認｜2026-12-24T03:51:00+00:00 UTC｜feed_published
+- [総務省がドコモに行政指導、11月の「5G SA」通信障害3件で厳重注意 「社会的影響は極めて大きい」](https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html) — ITmedia Mobile｜要確認｜2026-12-24T11:43:00+00:00 UTC｜feed_published
+- [\[Stable\] ColorOS 17 is rolling out for the OnePlus 11 \[EU/GLO ADDED\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85MTJuZGFxM3BXSm5CN2dod1U2eHVES0hsSVdnMU5LSTlxeTlzbVRxVFFRcnEySEpwTnpMU3FkTXBibWE3RnN0MlU0dDZBcEFES3UzR0hqX2dUTmc4cmNsY2psUkt3WVU?oc=5) — OnePlus Audio｜要確認｜2026-12-23T22:26:46+00:00 UTC｜discovery_index

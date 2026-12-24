@@ -1,4 +1,4 @@
-# peripherals / 2026-12-23 / 候補 1–2
+# peripherals / 2026-12-24 / 候補 1–2
 
-- [FanatecのPlayStation対応ハンコン「Gran Turismo DD Pro」が入荷、クラッチペダルやシフターなど対応アクセサリーも](https://akiba-pc.watch.impress.co.jp/docs/news/news/2165779.html) — AKIBA PC Hotline｜要確認｜2026-12-23T04:05:00+00:00 UTC｜article_metadata
-- [1ToPad - The Controller Mod 1.2 - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE9Fd1RWdjJ2b0FnVEUxbEkzNVZLTldGWXBJblhxaU5nZmtLaVRVS1BOUE9QcmNDTXpsMzFwWlozamZxMUhhRjZnSnAtMGt5emFpMUtsWV84a2RxWFpWdjB1eTk1SWg5QXI5RmV4X3RrTXh1ZHVK?oc=5) — OverTake｜要確認｜2026-12-23T12:19:21+00:00 UTC｜discovery_index
+- [Merged PR #3798: dolphin-sa: use the shared controller config on SM4450](https://github.com/ROCKNIX/distribution/pull/3798) — ROCKNIX merged PR｜要確認｜2026-12-24T10:37:14+00:00 UTC｜github_event
+- [Controller:Fanatec Gran Turismo DD Pro - PCGamingWiki - PCGamingWiki](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWmxfUkxXZjZ2cHF2T3BHekJZMkd6ckJIUlRWWUVsUWxEbk5TXzhjdzlCTVhsOERERDNQVEg3T1pFQlVtVnB3UzhyV2E0eDVCNXlQUHJIU1VvdnpqZ2xIMy1uTkVYb2k4bVZCUlR2amx4XzVVak1JMzR4YmxRN2d5bnl5cGFFcDd4eDRXX3hwdndZZ1dDMmpEX2dpTEhLam1SX3VSd2VjaGl5WjhOQW9tV2F3?oc=5) — PCGamingWiki｜要確認｜2026-12-24T04:43:45+00:00 UTC｜discovery_index

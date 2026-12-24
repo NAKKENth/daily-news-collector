@@ -1,3 +1,0 @@
-# pc / 2026-12-23 / 候補 251–251
-
-- [vdst - ROCm Docs](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDlPTU5hVk5ZcUlFMDJWU0xJWUZIMWJJekRFNmxYZ3Jmb19oOEpjdWVITlIyaW5DZmllV3k2TmU1SHBwSW1fckV1OTVfZkFXYUFqc3Z5YmdtT1oxczJmNjc5Z1AtRUZMQVZac0VtOGloaHNfUHRYMzJyVDE3a2pCYUtMVjJKQ1oyTEhFem5NM09uSnBhWHc5VlFacUNySjEwTm5kTUdRcWt0Zw?oc=5) — AMD｜要確認｜2026-12-23T00:58:22+00:00 UTC｜discovery_index

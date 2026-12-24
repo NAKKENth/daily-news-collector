@@ -1525,7 +1525,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
-      "published_utc": "2026-12-21T16:52:53+00:00",
+      "published_utc": "2026-12-21T16:53:06+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -1538,7 +1538,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-21T16:52:53+00:00",
+          "published_utc": "2026-12-21T16:53:06+00:00",
           "title": "Google releases Antigravity app on Android and iPhone"
         }
       ],
@@ -16292,6 +16292,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T21:43:27+00:00",
           "title": "Anthropic 'PR hiccup' hits stock on its Nasdaq 100 debut, investor says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "d3c9cdc2c76aba9e34f6295d",
+      "topic": "pc",
+      "title": "[BUG] GeForce NOW Login and Phone Verification Issues on macOS - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORHQ4dzE4eGw2cnE3YXA3ZVVhRUFsODNRajVNR201bVVmQWJTMFFCczNOSGNnaXBDSFRNaWwxNUFBMFd3cGlCdmhyM0M3elFCYlJ4YjlIVHdWRW1HRWkyQW91cWpOTzA1eVczLUVCNXVBS3NLU0ZGNjNhT004ZS1LQl9jbkFoQWRGWElBdHkxN0duOWVnM2x4ZmU0NjVyeWdCVnlPZFd4ckVYSVNUbU5Iam5zOXVKRmR4WnVxMHZyMA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "[BUG] GeForce NOW Login and Phone Verification Issues on macOS NVIDIA",
+      "published_utc": "2026-12-22T13:38:09+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORHQ4dzE4eGw2cnE3YXA3ZVVhRUFsODNRajVNR201bVVmQWJTMFFCczNOSGNnaXBDSFRNaWwxNUFBMFd3cGlCdmhyM0M3elFCYlJ4YjlIVHdWRW1HRWkyQW91cWpOTzA1eVczLUVCNXVBS3NLU0ZGNjNhT004ZS1LQl9jbkFoQWRGWElBdHkxN0duOWVnM2x4ZmU0NjVyeWdCVnlPZFd4ckVYSVNUbU5Iam5zOXVKRmR4WnVxMHZyMA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T13:38:09+00:00",
+          "title": "[BUG] GeForce NOW Login and Phone Verification Issues on macOS - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "9168e033a4d2c60ce410600f",
+      "topic": "pc",
+      "title": "Financial Services - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3N3E0eTdwU0EwQlJncmNBUEZpcnVWZGVDY2JQajJ2MmdlT3BoY1hEazdybGhpX2MxUVpEbFh4bWJ6Ylo4N2I2S0lhS19EZGpEejk0akgyMDctWElrcERNd3FId19IMk1rZU9GNkZYQQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Financial Services NVIDIA Docs",
+      "published_utc": "2026-12-22T09:49:16+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3N3E0eTdwU0EwQlJncmNBUEZpcnVWZGVDY2JQajJ2MmdlT3BoY1hEazdybGhpX2MxUVpEbFh4bWJ6Ylo4N2I2S0lhS19EZGpEejk0akgyMDctWElrcERNd3FId19IMk1rZU9GNkZYQQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T09:49:16+00:00",
+          "title": "Financial Services - NVIDIA Docs"
         }
       ]
     }

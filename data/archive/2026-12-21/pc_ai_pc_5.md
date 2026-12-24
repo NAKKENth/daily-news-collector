@@ -1,5 +1,9 @@
-# pc / 2026-12-21 / 候補 201–225
+# pc / 2026-12-21 / 候補 201–229
 
+- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBUN01zd1pjanVMSlFnbFp4aUJNZ2xNOFIzald4TmE3cFZzV2FLWHVwZk1xZW0wOXQxMnlkczRzdUJ0eHphMHZOYWlWbllTaWZfWkhPN29TSnVaX1N0V2ZjMi1ud2h0b0JwN0REczJVWHFiYUtKTjZPMGtUcm4?oc=5) — AMD｜要確認｜2026-12-20T21:50:22+00:00 UTC｜discovery_index
+- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE5qaERpM3pUS2E1dkJUTUtLb3l1b2c2VFA2aEswSkZVWWJqckFJM2l6ak5aR05BNVEyWTBMTzgzVTdDTVNaWlVCbUMtS2gzZXd1Rk1YUFNrdExyN0xyRG9EakJFUjUtX0tnbzNnTHM2TXdGVHdFN21FOHBsTjg?oc=5) — AMD｜要確認｜2026-12-20T22:24:41+00:00 UTC｜discovery_index
+- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE1iQjNKbm5IdVZzdk83WXpNLVh2WEN1ZzJtaXZ6N1ZBSEttYXE1RXV2VDRrSFhCRFlvUWItVV9MYzdCTm01OUkzOUJ0WmRYTjJzS1dJcW9GeVROX2NMcHVnRFdyVnJjLW1PZ2RNZnd4Wk9JWXhEVmhLWEZ2QVk?oc=5) — AMD｜要確認｜2026-12-20T22:41:44+00:00 UTC｜discovery_index
+- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE05eUpTaEFaQ0huZ0o5TWt5OHNucFBhVmtLTU9ucWc5eHhuNjN5bVBTYXd1d0c0M1A1emhULVMtZG05ejR0eVFwdmkyaWx1WmRQcExFbElxRjhKSi1HYmg1X0duRUNsWlZlQ0JMYm5lYmdabUFuVUZwZ0J3amw?oc=5) — AMD｜要確認｜2026-12-20T21:09:29+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE01WGtYUmVnMkxZelpfZmxySDBqVlhoVWFCbXE3NWw5WVVRa3Fxa0xoT205QU1KTGx2OXBvRDJSU01IZ1JPNXVyQjN5MU5HQnFfbGt1RVRDMy16MHYteGtUakhNcldTdm15ZVNjTlN5N3Q2WGR3WFdUNS1VMWY?oc=5) — AMD｜要確認｜2026-12-20T21:53:52+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE1lcUVtZ19PTXNuM1lnWV9CbXc5YU81aUZYdVpuX3o0bTdXUTFKc1I4d241SnMzVVYxWG1MVkxjelItSm9wbWRGcHJOSmFodTE0N054LTRramloRFo4MzI2SUc4c3ZmUGdyREF0STNCanVQWTlIWk5TTnpIb20?oc=5) — AMD｜要確認｜2026-12-20T23:00:35+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE90Q3ZoS1lhcWZpWTdVUm9jQUFfZ3h1VThSaDZVVFl2U3hBUkx6M2FJak4zZzh0bHhVQnNXc1BULTRvVTJZeGRjVi1OM1NpQ0ZoTGxITzFSUm9DdVkwM0d1TW9uWGtaVFd3dUpLX00tQVJFeUxnVjBhRGF2UW8?oc=5) — AMD｜要確認｜2026-12-20T22:53:08+00:00 UTC｜discovery_index

@@ -1,139 +1,102 @@
-# games_handhelds preflight v0.4 | 2026-12-23 JST
-生成: 2026-12-24T13:16:40+00:00
-候補 120行 / 見出しグループ 113 / 同一見出し整理 7行。候補のみ。
+# games_handhelds preflight v0.4 | 2026-12-24 JST
+生成: 2026-12-24T19:06:32+00:00
+候補 86行 / 見出しグループ 78 / 同一見出し整理 8行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-steam-racing-updates:deferred, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:ok cap, games_handhelds-xbased-merged-pr:empty, games_handhelds-yostar-jp:empty
 
-## priority (25)
+## priority (26)
 ### racing_games
-C0045 Assetto Corsa 2026 British GT Championship Full Cars & Livery to GT3 and GT4 Test Race Gameplay ITA | overtake.gg | 12/23 07:27 discovery_index | 見出し検索
-C0026 Assetto Corsa BMW M4 GT3 Ceccato Racing Team CIGT 2025 Test First Look Autodromo Imola Gameplay ITA | overtake.gg | 12/23 07:27 discovery_index | 見出し検索
-C0046 Assetto Corsa BMW M4 GT3 Ceccato Racing Team CIGT 2026 Test First Look Autodromo Imola Gameplay ITA | overtake.gg | 12/23 07:28 discovery_index | 見出し検索
-C0110 Assetto Corsa Livery Editor 0.8 | overtake.gg | 12/23 20:02 discovery_index | 見出し検索
-C0018 iRacing Chase - chase camera 1.0 | overtake.gg | 12/23 02:25 discovery_index | 見出し検索
-C0010 iRacing-style HUD | overtake.gg | 12/23 02:30 discovery_index | 見出し検索
-C0037 New Lamborghini Temerario GT3 – Realistic SimHub Dashboard | iRacing 5.4 | overtake.gg | 12/23 09:14 discovery_index | 見出し検索
+C0033 Every racing game releasing in 2027 | Traxion | 12/24 15:00 article_metadata | https://traxion.gg/every-racing-game-releasing-in-2027
+C0001 Gran Turismo 2 - PCGamingWiki | PCGamingWiki | 12/24 12:20 discovery_index | 見出し検索
+C0029 Gran Turismo 7 Is Giving Every Player a Free Ferrari for Christmas | GTPlanet | 12/24 08:13 article_metadata | https://www.gtplanet.net/gran-turismo-7-is-giving-every-player-a-free-ferrari-for-christmas-20261223
+C0051 Kolglen Park - Emerald created by Cool Studios for Assetto Corsa 1.00 | overtake.gg | 12/24 18:56 discovery_index | 見出し検索
+C0006 New Gran Turismo 7 time trial offers free Ferrari 499P | Traxion | 12/24 00:18 article_metadata | https://traxion.gg/new-gran-turismo-7-time-trial-offers-free-ferrari-499p-to-all-players
+C0056 Why BMW is doubling down on the Gran Turismo World Series | Traxion | 12/24 23:06 article_metadata | https://traxion.gg/why-bmw-is-doubling-down-on-the-gran-turismo-world-series
 ### emulators
-C0050 Merged PR #15148: JitArm64: Flush far code icache after GenerateCommonAsm | dolphin-emu/dolphin | 12/23 21:13 github_event | https://github.com/dolphin-emu/dolphin/pull/15148
-C0069 Merged PR #20252: VS: Fix emucore filters | RPCS3/rpcs3 | 12/23 20:31 github_event | https://github.com/RPCS3/rpcs3/pull/20252
-C0013 xbased 1.4.6 | crazyriddler/xbased | 12/23 05:44 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.6
-C0029 xbased 1.4.7 | crazyriddler/xbased | 12/23 17:56 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.7
+C0013 Merged PR #15114: GameSettings: Disable hacks for Jikkyō Powerful Major League. | dolphin-emu/dolphin | 12/24 03:42 github_event | https://github.com/dolphin-emu/dolphin/pull/15114
+C0061 Merged PR #15126: Save settings in netplay activities onStop functions | dolphin-emu/dolphin | 12/24 06:57 github_event | https://github.com/dolphin-emu/dolphin/pull/15126
+C0014 Merged PR #15128: GameSettings: Force EFB to RAM in Amazing Island. | dolphin-emu/dolphin | 12/24 03:40 github_event | https://github.com/dolphin-emu/dolphin/pull/15128
+C0017 Merged PR #15129: GameSettings: Fix garbled text in "Paint Works" with safe texture cache. | dolphin-emu/dolphin | 12/24 03:30 github_event | https://github.com/dolphin-emu/dolphin/pull/15129
+C0015 Merged PR #15132: GameSettings: Force EFB to RAM in "Finest Hour". | dolphin-emu/dolphin | 12/24 03:40 github_event | https://github.com/dolphin-emu/dolphin/pull/15132
+C0021 Merged PR #15141: GameSettings: Add required settings for "Gakuen Toshi Vara Noir Roses". | dolphin-emu/dolphin | 12/24 03:26 github_event | https://github.com/dolphin-emu/dolphin/pull/15141
+C0016 Merged PR #15142: BootManager: Disable "Progressive Scan" when booting a PAL game without PAL60. | dolphin-emu/dolphin | 12/24 03:38 github_event | https://github.com/dolphin-emu/dolphin/pull/15142
+C0020 Merged PR #15144: GameSettings: Enable CPUCull and add comments for "Densha de Go! Shinkansen EX". | dolphin-emu/dolphin | 12/24 03:26 github_event | https://github.com/dolphin-emu/dolphin/pull/15144
+C0018 Merged PR #15145: GameSettings: Adjust SafeTextureCacheColorSamples for "Cosmo Gang the Video" | dolphin-emu/dolphin | 12/24 03:30 github_event | https://github.com/dolphin-emu/dolphin/pull/15145
+C0057 Merged PR #15152: DiscExtractor: Call Common::EscapeFileName to avoid path traversal | dolphin-emu/dolphin | 12/24 11:44 github_event | https://github.com/dolphin-emu/dolphin/pull/15152
+C0058 Merged PR #15154: Flatpak: Don't create a separate locale package | dolphin-emu/dolphin | 12/24 15:38 github_event | https://github.com/dolphin-emu/dolphin/pull/15154
 ### handhelds
-C0120 ONEXPLAYER Custom Parts & Pricing Update | OneXPlayer | 日時不明 unknown | 2候補・直接URL 2本 | https://onexplayerstore.com/products/onexplayer-custom-parts-pricing-update | 別候補はaudit参照 | 調査束 v03:5ef7cd42d469
-C0027 MANGMI Pocket Max Update Adds Virtual Memory and Fixes Controller Issues | Retro Handhelds | 12/23 09:02 article_metadata | https://retrohandhelds.gg/mangmi-pocket-max-update-adds-virtual-memory-and-fixes-controller-issues
-C0068 Merged PR #3291: es: use enhance power saver mode by default | ROCKNIX/distribution | 12/23 07:32 github_event | https://github.com/ROCKNIX/distribution/pull/3291
-C0058 Merged PR #3506: rocknix-memory-manager: support the ES swap file menu | ROCKNIX/distribution | 12/23 12:30 github_event | https://github.com/ROCKNIX/distribution/pull/3506
-C0067 Merged PR #3562: wifictl: keep the connect result and supply the saved PSK | ROCKNIX/distribution | 12/23 07:54 github_event | https://github.com/ROCKNIX/distribution/pull/3562
-C0060 Merged PR #3711: dolphin: bump dolphin-sa to 2606a and dolphin-lr to latest | ROCKNIX/distribution | 12/23 12:29 github_event | https://github.com/ROCKNIX/distribution/pull/3711
-C0057 Merged PR #3736: rocknix: keep RetroArch shader presets when no shader is set | ROCKNIX/distribution | 12/23 12:30 github_event | https://github.com/ROCKNIX/distribution/pull/3736
-C0066 Merged PR #3749: rocknix-fake-suspend: wait for unplug before timed shutdown | ROCKNIX/distribution | 12/23 10:36 github_event | https://github.com/ROCKNIX/distribution/pull/3749
-C0065 Merged PR #3763: ppsspp-lr: use bundled FFmpeg to fix 100% CPU hang at end of .PMF videos | ROCKNIX/distribution | 12/23 10:37 github_event | https://github.com/ROCKNIX/distribution/pull/3763
-C0064 Merged PR #3768: linux: build perf for /usr | ROCKNIX/distribution | 12/23 10:41 github_event | https://github.com/ROCKNIX/distribution/pull/3768
-C0012 nightly-20261222 | ROCKNIX/distribution-nightly | 12/23 04:56 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261222
-C0011 Retroid shows off the Pocket Flip 3 in real-world photos, revealing 4 colorways | Android Authority | 12/23 03:44 discovery_index | 見出し検索
-### azur_lane
-C0115 アズールレーン | azurlane.jp | 12/23 02:01 discovery_index | 見出し検索
+C0086 ONEXPLAYER Custom Parts & Pricing Update | OneXPlayer | 日時不明 unknown | 2候補・直接URL 2本 | https://onexplayerstore.com/products/onexplayer-custom-parts-pricing-update | 別候補はaudit参照 | 調査束 v03:5ef7cd42d469
+C0005 Anbernic RG DDS Setup Guide | Retro Handhelds | 12/24 02:00 article_metadata | https://retrohandhelds.gg/anbernic-rg-dds-setup-guide
+C0032 Anbernic RG DDS Storage Controversy Might Be Part of a Bigger Problem | Retro Handhelds | 12/24 15:20 article_metadata | https://retrohandhelds.gg/anbernic-rg-dds-storage-controversy-might-be-part-of-a-bigger-problem
+C0070 Merged PR #3792: retroarch: fix motion controls on InputPlumber devices | ROCKNIX/distribution | 12/24 06:16 github_event | https://github.com/ROCKNIX/distribution/pull/3792
+C0068 Merged PR #3795: dolphin-sa: fix inverted skip EFB CPU access option | ROCKNIX/distribution | 12/24 08:56 github_event | https://github.com/ROCKNIX/distribution/pull/3795
+C0055 Retroid Pocket Flip 3 Gets a Big Display and a Familiar Processor | Retro Handhelds | 12/24 23:39 article_metadata | https://retrohandhelds.gg/retroid-pocket-flip-3-gets-a-big-display-and-a-familiar-processor
+C0073 Wall World Strategy - New Tower Defense Mode & Steam Deck Verified! | Steam | 12/24 18:58 discovery_index | 見出し検索
 ### peripherals
-C0049 FanatecのPlayStation対応ハンコン「Gran Turismo DD Pro」が入荷、クラッチペダルやシフターなど対応アクセサリーも | AKIBA PC Hotline | 12/23 13:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2165779.html
+C0035 Controller:Fanatec Gran Turismo DD Pro - PCGamingWiki | PCGamingWiki | 12/24 13:43 discovery_index | 見出し検索
+C0063 Merged PR #3798: dolphin-sa: use the shared controller config on SM4450 | ROCKNIX/distribution | 12/24 19:37 github_event | https://github.com/ROCKNIX/distribution/pull/3798
 
-## direct (13)
+## direct (20)
 ### racing_games
-C0028 Your Sim Racing Questions Answered, Q&A Special – Traxion Control Podcast | Traxion | 12/23 16:33 article_metadata | https://traxion.gg/your-sim-racing-questions-answered-qa-special-traxion-control-podcast
+C0030 EA set to leave historic Codemasters Southam HQ | Traxion | 12/24 07:07 article_metadata | https://traxion.gg/ea-set-to-leave-historic-codemasters-southam-hq
+C0031 Euro and American Truck Simulator developer ‘will do its best’ for a 2027 PS5 and Xbox release | Traxion | 12/24 06:00 article_metadata | https://traxion.gg/euro-and-american-truck-simulator-developer-will-do-its-best-for-a-2027-ps5-and-xbox-release
 ### emulators
-C0005 7dc8aa4_canary_experimental | xenia-canary/xenia-canary | 12/23 04:00 github_event | https://github.com/xenia-canary/xenia-canary/releases/tag/7dc8aa4
+C0009 743ad36_canary_experimental | xenia-canary/xenia-canary | 12/24 02:55 github_event | https://github.com/xenia-canary/xenia-canary/releases/tag/743ad36
+C0008 96f1828_canary_experimental | xenia-canary/xenia-canary | 12/24 03:40 github_event | https://github.com/xenia-canary/xenia-canary/releases/tag/96f1828
+C0034 c8a920e_canary_experimental | xenia-canary/xenia-canary | 12/24 10:25 github_event | https://github.com/xenia-canary/xenia-canary/releases/tag/c8a920e
+C0007 e6b4189_canary_experimental | xenia-canary/xenia-canary | 12/24 03:17 github_event | https://github.com/xenia-canary/xenia-canary/releases/tag/e6b4189
+C0059 Merged PR #15101: EXI_DeviceEthernet: Make buffer addressing more correct. | dolphin-emu/dolphin | 12/24 11:44 github_event | https://github.com/dolphin-emu/dolphin/pull/15101
+C0012 Merged PR #15113: GameSettings: Disable some hacks for NHK Tensai Bit-Kun: Gramon Battle. | dolphin-emu/dolphin | 12/24 03:42 github_event | https://github.com/dolphin-emu/dolphin/pull/15113
+C0011 Merged PR #15116: GameSettings: Add idle loop speed hacks for "No More Heroes 2" and force EFB to RAM. | dolphin-emu/dolphin | 12/24 03:43 github_event | https://github.com/dolphin-emu/dolphin/pull/15116
+C0060 Merged PR #15124: Avoid stale memory cache game cover lookups | dolphin-emu/dolphin | 12/24 06:57 github_event | https://github.com/dolphin-emu/dolphin/pull/15124
+C0019 Merged PR #15138: GameSettings: Disable EFBScaledCopy and add comments for GoldenEye 007. | dolphin-emu/dolphin | 12/24 03:29 github_event | https://github.com/dolphin-emu/dolphin/pull/15138
+C0010 Merged PR #15153: ElfReader: Add bounds check before CopyToEmu | dolphin-emu/dolphin | 12/24 03:53 github_event | https://github.com/dolphin-emu/dolphin/pull/15153
 ### handhelds
-C0048 EasySMX X20 Pro Review: A DIY Dock? | Retro Handhelds | 12/23 23:00 article_metadata | https://retrohandhelds.gg/easysmx-x20-pro-review
-C0054 Merged PR #3452: axp717: narrow down usb enable cause detection | ROCKNIX/distribution | 12/23 12:51 github_event | https://github.com/ROCKNIX/distribution/pull/3452
-C0059 Merged PR #3469: gamecontrollerdb: map retrogame_joypad by label like the other built-in pads | ROCKNIX/distribution | 12/23 12:30 github_event | https://github.com/ROCKNIX/distribution/pull/3469
-C0056 Merged PR #3615: system-utils: add set-audio for the ES audio output menu | ROCKNIX/distribution | 12/23 12:42 github_event | https://github.com/ROCKNIX/distribution/pull/3615
-C0055 Merged PR #3739: Dual-screen: keep the second screen when an external display is connected | ROCKNIX/distribution | 12/23 12:42 github_event | https://github.com/ROCKNIX/distribution/pull/3739
-C0061 Merged PR #3745: ppsspp-sa: bump to v2.0.1 | ROCKNIX/distribution | 12/23 11:24 github_event | https://github.com/ROCKNIX/distribution/pull/3745
-C0053 Merged PR #3762: MangmiAirX: make the microphone work | ROCKNIX/distribution | 12/23 12:58 github_event | https://github.com/ROCKNIX/distribution/pull/3762
-C0063 Merged PR #3769: scummvm-sa: depend on the libraries it links | ROCKNIX/distribution | 12/23 10:42 github_event | https://github.com/ROCKNIX/distribution/pull/3769
-C0062 Merged PR #3770: retroarch: set the drmMode resolution after the encoder is found | ROCKNIX/distribution | 12/23 10:44 github_event | https://github.com/ROCKNIX/distribution/pull/3770
-C0051 Merged PR #3784: steam: create missing sdk64, sdk32 symlinks | ROCKNIX/distribution | 12/23 10:46 github_event | https://github.com/ROCKNIX/distribution/pull/3784
-C0052 Merged PR #3789: puae2021-lr: switch back to the 2.6.1 branch | ROCKNIX/distribution | 12/23 15:26 github_event | https://github.com/ROCKNIX/distribution/pull/3789
+C0028 Blaze Drops One More Update for the Super Pocket Before 2027 | Retro Handhelds | 12/24 03:54 article_metadata | https://retrohandhelds.gg/blaze-drops-one-more-update-for-the-super-pocket-before-2027
+C0067 Merged PR #3707: RK3566: support status LED brightness on the Powkiddy X55 | ROCKNIX/distribution | 12/24 10:16 github_event | https://github.com/ROCKNIX/distribution/pull/3707
+C0066 Merged PR #3710: Powkiddy X55: disable the speaker amplifier before suspend | ROCKNIX/distribution | 12/24 10:23 github_event | https://github.com/ROCKNIX/distribution/pull/3710
+C0062 Merged PR #3788: linux: S922X: v7.3.11 | ROCKNIX/distribution | 12/24 22:52 github_event | https://github.com/ROCKNIX/distribution/pull/3788
+C0069 Merged PR #3791: evtest: fetch from git instead of generated archive | ROCKNIX/distribution | 12/24 06:09 github_event | https://github.com/ROCKNIX/distribution/pull/3791
+C0065 Merged PR #3796: linux: add ath10k pmf patch to 7.3 | ROCKNIX/distribution | 12/24 11:34 github_event | https://github.com/ROCKNIX/distribution/pull/3796
+C0064 Merged PR #3797: SM8550: drive the Pocket 6/Nova haptics actuator as an LRA | ROCKNIX/distribution | 12/24 13:21 github_event | https://github.com/ROCKNIX/distribution/pull/3797
+C0004 ModRetro is Making 2027 The Year of Native Resolution GBA and More | Retro Handhelds | 12/24 02:17 article_metadata | https://retrohandhelds.gg/modretro-is-making-2027-the-year-of-native-resolution-gba-and-more
 
-## discovery (75)
+## discovery (32)
 ### racing_games
-C0034 1936 Victor Harbor 0.9.5 | overtake.gg | 12/23 16:46 discovery_index | 見出し検索
-C0025 5ZIGEN C-WEST Honda Integra DC5 – Super Taikyu 1.0 | overtake.gg | 12/23 00:32 discovery_index | 見出し検索
-C0099 A CORUÑA - GALICIA GP 1.0 | overtake.gg | 12/23 22:23 discovery_index | 見出し検索
-C0031 AC Lap Compare 2.1.2 | overtake.gg | 12/23 00:29 discovery_index | 見出し検索
-C0014 Automobilista 2 Bahrain Mod: Coming Soon & Fully Scratch-Built | overtake.gg | 12/23 05:00 discovery_index | 見出し検索
-C0030 Automobilista 2 Racing Club Ends Year in Style With The Boxing Day Bash | overtake.gg | 12/23 19:59 discovery_index | 見出し検索
-C0036 AVUS for AC Evo 26.12.08 | overtake.gg | 12/23 18:19 discovery_index | 見出し検索
-C0035 Campolongo Racing - Galicia 4.1 | overtake.gg | 12/23 10:35 discovery_index | 見出し検索
-C0039 cape ring periphery camtool replay 1.0 | overtake.gg | 12/23 19:49 discovery_index | 見出し検索
-C0109 Career mode fully automated, no race setup needed: Zero to Apex 0.8.3 | overtake.gg | 12/23 02:01 discovery_index | 見出し検索
-C0016 CarX Rally's Physics: Surface Conditions, Water and Vehicle Damage | overtake.gg | 12/23 00:16 discovery_index | 見出し検索
-C0093 Cerita Daripada Kurator Ditampilkan | Steam | 12/23 04:29 discovery_index | 見出し検索
-C0096 Chained Wheels - Steam News Hub | Steam | 12/23 11:23 discovery_index | 見出し検索
-C0100 Circuit du Laquais, replay cameras (race and trackday) .90 | overtake.gg | 12/23 23:18 discovery_index | 見出し検索
-C0024 Curb & Apex (was AC EVO Paddock) - Telemetry, Lap Analysis, Delta HUD & Leaderboards - Updates | overtake.gg | 12/23 06:31 discovery_index | 見出し検索
-C0021 Curb & Apex (was AC EVO Paddock) - Telemetry, Lap Analysis, Delta HUD & Leaderboards 0.14.0-beta.1 | overtake.gg | 12/23 05:50 discovery_index | 見出し検索
-C0092 Deep Rock Galactic: Rogue Core Reclaimers tier list – Best classes to use | Steam | 12/23 12:12 discovery_index | 見出し検索
-C0020 Edgerunners [Night City] - Cadillac 1 | overtake.gg | 12/23 03:12 discovery_index | 見出し検索
-C0118 EK Tsuchisaka Skin – Enhanced Texture, 3D Trees & More! - Updates | overtake.gg | 12/23 23:18 discovery_index | 見出し検索
-C0101 EK Tsuchisaka Skin – Enhanced Texture, 3D Trees & More! 1.0 | overtake.gg | 12/23 21:47 discovery_index | 見出し検索
-C0105 F1 2011 - PS3 (DualShock 3) Button Icons 2026-12-23 | overtake.gg | 12/23 21:25 discovery_index | 見出し検索
-C0106 F1 2012 - PS3 (DualShock 3) Button Icons 1 | overtake.gg | 12/23 21:52 discovery_index | 見出し検索
-C0032 F1 2020 AI overhaul V 0.1.1 beta | overtake.gg | 12/23 13:58 discovery_index | 見出し検索
-C0103 F1 Blitz (BETA) 0.7.1 | overtake.gg | 12/23 22:17 discovery_index | 見出し検索
-C0102 F1 King Of The Hill 0.3.1 | overtake.gg | 12/23 22:42 discovery_index | 見出し検索
-C0107 FP1 Skip 1.0.0 | overtake.gg | 12/23 07:48 discovery_index | 見出し検索
-C0095 FPV SkyDive : FPV Drone Simulator - February Contests on Japanese Garden | Steam | 12/23 09:18 discovery_index | 見出し検索
-C0117 Gabon International Circuit - Reviews | overtake.gg | 12/23 21:22 discovery_index | 見出し検索
-C0111 Ginetta GT5 Cup | overtake.gg | 12/23 23:46 discovery_index | 見出し検索
-C0094 IGN | Steam | 12/23 18:19 discovery_index | 見出し検索
-C0019 Las Vegas Infield Road Course 1.0 | overtake.gg | 12/23 06:52 discovery_index | 見出し検索
-C0038 Leonida Hot Skidz Go-Karting | GTA VI 0.9.0 | overtake.gg | 12/23 11:05 discovery_index | 見出し検索
-C0097 Mina the Hollower Review - Refined Throwback | Steam | 12/23 08:36 discovery_index | 見出し検索
-C0033 My Team Backgrounds & Emblems Editor (Swofty Launcher addon) 1.1.0 | overtake.gg | 12/23 10:07 discovery_index | 見出し検索
-C0088 New Discoveries Awaits on Legend Island | Steam | 12/23 03:00 discovery_index | 見出し検索
-C0112 Pedido | overtake.gg | 12/23 02:29 discovery_index | 見出し検索
-C0001 PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.6 | overtake.gg | 12/23 19:17 discovery_index | 見出し検索
-C0042 Porsche Motorsports F1 Team 1 | overtake.gg | 12/23 13:02 discovery_index | 見出し検索
-C0108 Qualifying time editor v 1.0.0 | overtake.gg | 12/23 20:38 discovery_index | 見出し検索
-C0104 Race Director/Spectator Mod - watch AI races like on TV (UE4SS) 1.0.1 | overtake.gg | 12/23 21:00 discovery_index | 見出し検索
-C0043 Race Helper (Beta) - pit stop assistant 0.09 | overtake.gg | 12/23 12:23 discovery_index | 見出し検索
-C0017 Rally Catalunya – Querol / Les Pobles 1.0 | overtake.gg | 12/23 05:17 discovery_index | 見出し検索
-C0003 Rallye du Touquet - 5 stages (Pas-de-Calais, France) 0.3.8 | overtake.gg | 12/23 00:41 discovery_index | 見出し検索
-C0044 RingMate – See what's behind the next corner 1.0.5 | overtake.gg | 12/23 20:05 discovery_index | 見出し検索
-C0098 Rodenstock skin for the BMW 325 E21 1.0 | overtake.gg | 12/23 23:32 discovery_index | 見出し検索
-C0009 Screen Rant | Steam | 12/23 03:24 discovery_index | 見出し検索
-C0022 Silverstone (2009) for Swofty Launcher 1.01 | overtake.gg | 12/23 05:26 discovery_index | 見出し検索
-C0040 Softbody crashes 1.1 | overtake.gg | 12/23 17:55 discovery_index | 見出し検索
-C0047 Stage- ( 0.2 update) Plaine des Vosges France 10.4 km 0.2 | overtake.gg | 12/23 08:49 discovery_index | 見出し検索
-C0015 Stage- Plaine des Vosges France 10.4 km ( First Release ) 0.1 | overtake.gg | 12/23 01:17 discovery_index | 見出し検索
-C0113 The Temple of Speed | overtake.gg | 12/23 20:30 discovery_index | 見出し検索
-C0041 ThermalCam - Thermal Onboard Camera (UE4SS) 1.0 | overtake.gg | 12/23 17:36 discovery_index | 見出し検索
-C0023 Toca2 Remaster 0.5 | overtake.gg | 12/23 02:26 discovery_index | 見出し検索
-C0091 Trackmania² Lagoon | Steam | 12/23 02:08 discovery_index | 見出し検索
-C0116 VRC F. Alpha 2025 - "Koenigsegg Racing Sport" Fictional Concept V1.2 | overtake.gg | 12/23 15:19 discovery_index | 見出し検索
-C0090 Vybrané novinky – novinkové centrum | Steam | 12/23 15:49 discovery_index | 見出し検索
-C0089 Wired Productions - The Falconeer: Revolution Remaster Comes to Console | Steam | 12/23 05:09 discovery_index | 見出し検索
-C0004 Xmas Freeroam | overtake.gg | 12/23 16:59 discovery_index | 見出し検索
-C0002 Избранные новости — Новостной центр Steam | Steam | 12/23 17:37 discovery_index | 見出し検索
+C0024 Aladdin Quick Setup Overlay HUD-Get setup suggestions in just a few laps! v 1.0 | overtake.gg | 12/24 03:05 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:5489d015f0b5
+C0038 2005 Subaru Legacy GT STI v1.0.0 | overtake.gg | 12/24 00:55 discovery_index | 見出し検索
+C0026 Ado Livery for ACF Mercedes AMG GT3 EVO 2020 1.0 | overtake.gg | 12/24 00:16 discovery_index | 見出し検索
+C0039 AMS2 Sightline HUD 0.1 | overtake.gg | 12/24 00:52 discovery_index | 見出し検索
+C0053 Bahrain International Circuit OPEN BETA | overtake.gg | 12/24 18:00 discovery_index | 見出し検索
+C0037 BMW M Motorsports Replaces williams (swofty addon) V1.0 | overtake.gg | 12/24 06:52 discovery_index | 見出し検索
+C0052 Campolongo Extremo 6 6.0 | overtake.gg | 12/24 20:52 discovery_index | 見出し検索
+C0036 Campolongo Oficial 5.2 | overtake.gg | 12/24 02:24 discovery_index | 見出し検索
+C0048 DTM SSR + Paul 2026-12-24 | overtake.gg | 12/24 18:20 discovery_index | 見出し検索
+C0042 Estrada dos Romeiros v1.0.0 | overtake.gg | 12/24 08:41 discovery_index | 見出し検索
+C0003 Gabon International Circuit 1.02 | overtake.gg | 12/24 08:18 discovery_index | 見出し検索
+C0040 IMSA 2025 Laguna Seca Pfaff Motorsports ''MOTUL Livery'' #9 V1.0 | overtake.gg | 12/24 07:22 discovery_index | 見出し検索
+C0027 Jacó Lokinho skin for HW Firebird WS6 (drag mod) 1.0 | overtake.gg | 12/24 04:00 discovery_index | 見出し検索
+C0046 Kartodromo dos Ingleses (Florianopolis, Brazil) - COBBRA 3D 1.0 | overtake.gg | 12/24 06:45 discovery_index | 見出し検索
+C0054 McLaren MCL40 Cockpit Sound 1.0 | overtake.gg | 12/24 14:45 discovery_index | 見出し検索
+C0022 More Laps 1.5.4 | overtake.gg | 12/24 01:15 discovery_index | 見出し検索
+C0044 My Team Part Picker (Swofty Launcher) 1.0.2 | overtake.gg | 12/24 07:00 discovery_index | 見出し検索
+C0023 Raúl Hernández Skoda Fabia RS Rally 2 | 2024 Rally Islas Canarias 1.0 | overtake.gg | 12/24 03:42 discovery_index | 見出し検索
+C0041 Rodovia Guarujá-Bertioga (Estrada de Pernambuco) - SP-61 v1.0.0 | overtake.gg | 12/24 08:36 discovery_index | 見出し検索
+C0050 Route du Volcan Ile de La Réunion 2026-12-24 | overtake.gg | 12/24 13:06 discovery_index | 見出し検索
+C0047 Soul Reaver Widescreen Fix 1.0.0 | PCGamingWiki (PCGW) Community | 12/24 15:24 discovery_index | 見出し検索
+C0049 Stage (FINAL) - Plaine des Vosges 2026 France - 10..4 km 2026-12-24 | overtake.gg | 12/24 20:12 discovery_index | 見出し検索
+C0045 Start Stop by Wachoo 1.0 | overtake.gg | 12/24 11:20 discovery_index | 見出し検索
+C0043 Super Formula 2026 skin for rt_suzuka 1.1 | overtake.gg | 12/24 06:37 discovery_index | 見出し検索
 ### handhelds
-C0087 Aniimo – More Ways to Play Aniimo – novinky | Steam | 12/23 23:02 discovery_index | 見出し検索
-C0007 Between Adventures IDLE | Steam | 12/23 02:58 discovery_index | 見出し検索
-C0072 Dark Gravity - First Sale! | Steam | 12/23 00:49 discovery_index | 見出し検索
-C0080 Evento de Año Nuevo de Resurgimiento Prime 2027 | Steam | 12/23 12:29 discovery_index | 見出し検索
-C0078 it means that we are getting even closer to the demo release. You see, we've been using the ... - Steam | Steam | 12/23 20:53 discovery_index | 見出し検索
-C0076 More Ways to Play Aniimo | Steam | 12/23 23:02 discovery_index | 7候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照
-C0070 New BETA version is available for testing (0.8.126) | Steam | 12/23 19:43 discovery_index | 見出し検索
-C0075 Official Steam News - Steam News Hub | Steam | 12/23 10:14 discovery_index | 見出し検索
-C0073 Patch 0.7.7.1 | Steam | 12/23 02:58 discovery_index | 見出し検索
-C0084 Steam Client Update - December 22nd | Steam | 12/23 08:47 discovery_index | 見出し検索
-C0085 Super Meat Boy 3D | Steam | 12/23 01:06 discovery_index | 見出し検索
-C0071 Superbrothers: Sword & Sworcery EP - Have an enchanting holiday with this winter sale 🌙❄️ | Steam | 12/23 01:00 discovery_index | 見出し検索
-C0074 We have read what you wrote since day one. This update fixes what hurt most. - Steam | Steam | 12/23 22:24 discovery_index | 見出し検索
-C0006 放置大陆 - Patch 0.7.7.1 | Steam | 12/23 01:39 discovery_index | 見出し検索
-C0008 放置大陸 - Patch 0.7.7.1 | Steam | 12/23 01:39 discovery_index | 見出し検索
-### peripherals
-C0114 1ToPad - The Controller Mod 1.2 | overtake.gg | 12/23 21:19 discovery_index | 見出し検索
+C0077 Aniimo 100-Day Launch Anniversary Song | Catching Feelings | Steam | 12/24 21:02 discovery_index | 7候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:098f3c026497
+C0071 Better Crafting and Recipe Pins - Playtest Update 1.1.1 | Steam | 12/24 11:51 discovery_index | 見出し検索
+C0075 Go to Bed! is OUT NOW! | Steam | 12/24 01:57 discovery_index | 見出し検索
+C0002 Party Animals | Steam | 12/24 02:39 discovery_index | 見出し検索
+C0074 ReStory: Chill Electronics Repairs - Holiday Update - 1.0.050 | Steam | 12/24 01:47 discovery_index | 見出し検索
+C0072 RUNNING WITH RIFLES - Merry Xmas and Happy New Year 2023! | Steam | 12/24 02:48 discovery_index | 見出し検索
+C0079 Sign Up for the First WonderPaws Playtest! | Steam | 12/24 00:07 discovery_index | 見出し検索
+C0076 TechSpot - Intel could land $22 billion in AI chip sales as Nvidia retreats from China | Steam | 12/24 13:41 discovery_index | 見出し検索
 
 ## audit (0)

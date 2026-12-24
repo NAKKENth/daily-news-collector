@@ -214,32 +214,6 @@
       ]
     },
     {
-      "id": "7f8ea454c87a5455b516cd4a",
-      "topic": "handhelds",
-      "title": "Party Animals - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOWJqZEJHVnJPUnV6YnNKWV9GR2N4T3FwRjliRHp3aGM2LThNbkJmRW5OQ28ySWk0RHFyamRDdlBXWDRLYU1mMTJIeDRHLXBzY0pIb1dfbnUyM1BkTFhtTGZUaFRJYm1BaF9WNmxIVVI5Uk1MT0ZUWjVZbDlRN05xSlJzeGVnTVdEQ0VUTVNieVRoMHZLcUdMZjNMWW5WUHlaMDU2Q1VhS0ItWFRuMlMxckl5Z0xZM0FxbE1lX20tYVYwakRtNlFNaUFBZw?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Party Animals Steam",
-      "published_utc": "2026-12-21T19:05:01+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOWJqZEJHVnJPUnV6YnNKWV9GR2N4T3FwRjliRHp3aGM2LThNbkJmRW5OQ28ySWk0RHFyamRDdlBXWDRLYU1mMTJIeDRHLXBzY0pIb1dfbnUyM1BkTFhtTGZUaFRJYm1BaF9WNmxIVVI5Uk1MT0ZUWjVZbDlRN05xSlJzeGVnTVdEQ0VUTVNieVRoMHZLcUdMZjNMWW5WUHlaMDU2Q1VhS0ItWFRuMlMxckl5Z0xZM0FxbE1lX20tYVYwakRtNlFNaUFBZw?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T19:05:01+00:00",
-          "title": "Party Animals - Steam"
-        }
-      ]
-    },
-    {
       "id": "3ecfff9e8d074375197bcf52",
       "topic": "racing_games",
       "title": "Hardpack Rally - Steam",
@@ -1048,11 +1022,11 @@
     {
       "id": "d8e55046fd5f523409d75ff1",
       "topic": "handhelds",
-      "title": "Announcing our next major feature: Companions - Steam",
+      "title": "Dune: Awakening - Announcing our next major feature: Companions - Steam",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VSDFUcldxNHFaWHYyVC1fR3J4RTdKNWpCeDdNX2JuT1JRYjVNTkZreEl6MUQ1aTFLdlhheUpmcUZwVHFESi11NlBEVTJkd0wwa25QVHJSUHdxY0pvRUFQR09jcEFVNk5YdG1jZ3ZYMUVBcHhHTWg3S0lJUQ?oc=5",
       "source": "Valve Steam Deck",
       "publisher": "Steam",
-      "description": "Announcing our next major feature: Companions Steam",
+      "description": "Dune: Awakening - Announcing our next major feature: Companions Steam",
       "published_utc": "2026-12-21T15:11:43+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
@@ -1060,7 +1034,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "cd7f0e441691",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VSDFUcldxNHFaWHYyVC1fR3J4RTdKNWpCeDdNX2JuT1JRYjVNTkZreEl6MUQ1aTFLdlhheUpmcUZwVHFESi11NlBEVTJkd0wwa25QVHJSUHdxY0pvRUFQR09jcEFVNk5YdG1jZ3ZYMUVBcHhHTWg3S0lJUQ?oc=5",
@@ -1068,7 +1041,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T15:11:43+00:00",
-          "title": "Announcing our next major feature: Companions - Steam"
+          "title": "Dune: Awakening - Announcing our next major feature: Companions - Steam"
         }
       ]
     },
@@ -1087,6 +1060,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "72e65b32bab0",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxZFhaSEdfOURnNG5wc25hRXJ1eWhhTjZ5ajZzU0hsWGtlQXIyakNkZHRqZEZOOVVDa0xwVEIyME5SangtdklZODc5NVZ3U1RUMGtDSXh1SXNFejZxZFNkM3VhRzhXNHh2UllfTklMS1BjVkRxYUhNV19PZXhuUQ?oc=5",
@@ -3465,6 +3439,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T07:07:35+00:00",
           "title": "F1 2026 Track Sponsor REWORK - ABU DHABI GP - Extra info - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f2fc88839778f6674f513c2b",
+      "topic": "handhelds",
+      "title": "GamingOnLinux - The wonderful tycoon building sim Car Park Capital gets Steam Workshop support - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHZKeWtSSVRGZTVzaUE2dFgxdXNJOGRIY3VoNWsya3RhTGlQSzc5bnlLYTNROENDNjJDT05RNVhmMGFzYmlBbk5IaDBWb3REUnJzZ0Z6NTJMX2VZQ1k3VXpMOGpQRllGZG15c2hoWmMxM1UzQWs4SVZjTWxPNHp5UDZWTVBvTk80TkdYcA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - The wonderful tycoon building sim Car Park Capital gets Steam Workshop support Steam",
+      "published_utc": "2026-12-22T09:58:39+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHZKeWtSSVRGZTVzaUE2dFgxdXNJOGRIY3VoNWsya3RhTGlQSzc5bnlLYTNROENDNjJDT05RNVhmMGFzYmlBbk5IaDBWb3REUnJzZ0Z6NTJMX2VZQ1k3VXpMOGpQRllGZG15c2hoWmMxM1UzQWs4SVZjTWxPNHp5UDZWTVBvTk80TkdYcA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T09:58:39+00:00",
+          "title": "GamingOnLinux - The wonderful tycoon building sim Car Park Capital gets Steam Workshop support - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5afc131b1d932f61658167a3",
+      "topic": "handhelds",
+      "title": "Embersong: History Is Yours - Young Nations, Fallen Realms is out now - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2tVWlg1T2RrSzNDWG4tbDRVTXYzWnpzVFdYVmJXVWkzbUZqUWVIeU1BdkQyWEtyRHJuZHFlN2VaYmhTMDJnRng2Sk9CRy12bXQ0M0NQajRqNEZtMlJIN3pjQXVJQ2VtM2lBblMtd3NjWXdnendra19HU0JQV2h0SGVhdXlwT2dsUmM4TXdLN1BKNGgyQ2xiZg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Embersong: History Is Yours - Young Nations, Fallen Realms is out now Steam",
+      "published_utc": "2026-12-21T16:07:57+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2tVWlg1T2RrSzNDWG4tbDRVTXYzWnpzVFdYVmJXVWkzbUZqUWVIeU1BdkQyWEtyRHJuZHFlN2VaYmhTMDJnRng2Sk9CRy12bXQ0M0NQajRqNEZtMlJIN3pjQXVJQ2VtM2lBblMtd3NjWXdnendra19HU0JQV2h0SGVhdXlwT2dsUmM4TXdLN1BKNGgyQ2xiZg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T16:07:57+00:00",
+          "title": "Embersong: History Is Yours - Young Nations, Fallen Realms is out now - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6621b15bf85826b9ea83098e",
+      "topic": "handhelds",
+      "title": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXozdnNYbnkxcmd2WlhXdHBfRTlreGJKOHQ1dEFTRDczZC00MGFnQVZ1aFFLYm92U0g3Mk1KYU92VkhwWVJndS1tX3d3b3RKYW5KbEVmdjlsTnJPdjVmZ29sbzlXTTFuS0FQYTUwMXR0amlyV2NwTzhaRWVRWFFNMEx3bnBkejZD?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update Steam",
+      "published_utc": "2026-12-22T10:48:43+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "72e65b32bab0",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXozdnNYbnkxcmd2WlhXdHBfRTlreGJKOHQ1dEFTRDczZC00MGFnQVZ1aFFLYm92U0g3Mk1KYU92VkhwWVJndS1tX3d3b3RKYW5KbEVmdjlsTnJPdjVmZ29sbzlXTTFuS0FQYTUwMXR0amlyV2NwTzhaRWVRWFFNMEx3bnBkejZD?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T10:48:43+00:00",
+          "title": "DWProton 11.0-20 released to fix Wuthering Waves after the 4.0 update - Steam"
         }
       ]
     }

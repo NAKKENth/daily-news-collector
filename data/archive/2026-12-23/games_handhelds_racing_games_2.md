@@ -1,5 +1,6 @@
-# racing_games / 2026-12-23 / 候補 51–67
+# racing_games / 2026-12-23 / 候補 51–68
 
+- [Rodenstock skin for the BMW 325 E21 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiggFBVV95cUxOcUxyemFMd2RsWG9Oc0RkcEhyRFc4RE1Sd0hpWG1Bd0FKSGIySW1zZjRDNHJVc3hnWjdZV2treEhQYmFUVGowdUZSLXl1UHVnNjFrZWlQV1diTm9aazFxT3JtZGtDbGtucHh6Z3FNQ2RRRjNUS0hsalh6TmZZSWpSU2Rn?oc=5) — OverTake｜要確認｜2026-12-23T14:32:47+00:00 UTC｜discovery_index
 - [Screen Rant - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5) — Steam racing updates｜要確認｜2026-12-22T18:24:15+00:00 UTC｜discovery_index
 - [Silverstone (2009) for Swofty Launcher 1.01 - overtake.gg](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdmFJcHdENFRqNldMWEtNOXpOc1ZQd0NVLUlPTjZzbmlEemJPRjZjWnI1bDFCVEp4VV9SaTlqRy1IeElKQ2RfUjR5bVloemNNbUJqeWd5dVlxV2JhbjItd28xbDFNQkEzc0xrNFNVa2RIYVBLay1GeC12ZGtxMVdFNFl1bw?oc=5) — OverTake｜要確認｜2026-12-22T20:26:59+00:00 UTC｜discovery_index
 - [Softbody crashes 1.1 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KY1VuS2RMb2ZTVUJEREZvT1pnXzV5VmlELXhabW1qM1Y1TW81RVBFd3V1ajB5NU9pZjYxRFZmbFFZeTZLajkzZzNPR2VRTjB6WGJPQnNFTWZZVS04LVd3bEJ2VzdWcVFP?oc=5) — OverTake｜要確認｜2026-12-23T08:55:27+00:00 UTC｜discovery_index
