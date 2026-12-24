@@ -1,6 +1,5 @@
-# IndyCar / 2026-12-21 / 候補 1–7
+# IndyCar / 2026-12-21 / 候補 1–6
 
-- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-21T14:48:58+00:00 UTC｜discovery_index
 - [Changes at the top, and a new focus on Honda partnership for Aston Martin - RACER - Racing News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEFPUlNiaHZwNVBET2NNNnkzMWMwTEsyWXd2ekJ4bXd6UlBCSEhpMl9pSDBqcnk2cmdIYUR1U0xyQVFrSDZrSDZRMnhLeGNmcGZFRFJ4WmJBblE3U0hjSjVtNDVJSmJmcDBJUkc1QmJOUElXSWVrTGtjQUxQa05VUUNtYmdkdHZkYjR2cjhPdU9JQjVKVVBkYmtjd2JwMU5lX3Jz?oc=5) — RACER｜要確認｜2026-12-21T13:48:00+00:00 UTC｜discovery_index
 - [From Race Industry Week: Legacy Motor Club’s Michael Guttilla - RACER - Racing News](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTS13TXkyaFNHSFFSMVFYMUNTWnZzOFo4ckoydHJ6Z1JhSDdYcnN5RXRuZXVYS2tEU3ZlYlA1a2w5WEVZUjZheHZJUHFsXy1QbWMwY1ZPZmEtZTJVR2kyT1M2U2g1UWFWZTRITEVrMW80SUVicjVILVQyeDM5bWZ3bWZtc2JhOXJOWm9ab29UNkdBX01aM3NCVjJNdzlJb1JGYk5XYlJNS0dXMmd2UVlnTWkybw?oc=5) — RACER｜要確認｜2026-12-21T13:22:00+00:00 UTC｜discovery_index
 - [Kx250f - RACER - Racing News](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAtMTc3V1lUN0hSa3UwNUdjYktMOVlMaGtQZE1nU0UzWHFHQlNmU0tSZXAwOWZSMW95NFNqZktydlF5STg?oc=5) — RACER｜要確認｜2026-12-21T06:40:28+00:00 UTC｜discovery_index

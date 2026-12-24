@@ -16,6 +16,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 2be941971443
@@ -49,4 +50,3 @@
 - [Google Pixel のタッチ決済が反応しない問題が再び報告。ウォレットを開くと支払える場合も](https://helentech.jp/issue-pixel-tap-to-pay-not-working-again-95205) — HelenTech｜要確認｜2026-12-23T02:40:24+00:00 UTC｜article_metadata
 - [Harvard Researcher Demolishes Anthropic’s Claude Conjecture #163 Over Basic Cell Biology Flaws](https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws) — Wccftech｜要確認｜2026-12-22T22:23:07+00:00 UTC｜feed_published
 - [Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar) — TechCrunch｜要確認｜2026-12-22T15:45:15+00:00 UTC｜article_metadata
-- [I tested five of the latest MacBook Neo competitors — they’re surprisingly good](https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review) — The Verge｜要確認｜2026-12-23T13:30:00+00:00 UTC｜feed_published

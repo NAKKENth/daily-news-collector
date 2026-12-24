@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-23 / 候補 1–16
+# portable_dac / 2026-12-23 / 候補 1–17
 
 - [Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC - MusicTeck](https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac) — MusicTeck｜優先｜日時不明 UTC｜unknown｜同一話題候補 0deb51b3c63a
 - [DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo](https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5) — HiFiGo｜要確認｜2026-12-23T14:22:16+00:00 UTC｜discovery_index
@@ -11,6 +11,7 @@
 - [\[new release\] CFW for kt02h20 dongles - manage EQ on iOS, live! - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMlozdzBMSmxmY01SVHoyRHAxMFFKOFhNNkJtOXV3X0hudUY2aVktd2cxOXNab1Z5Qmctelp2S0lwT3RWMF9zMUxmNlBWQ0pTLUxLZzRHQ1NzM1dUNzZJdWQyd0RRc193ZmdqdkUycGV6ZWs0N0lGaFh5aTcteVk5NFFPUXNxRFhpbkV2SmxjM2k1S0VTME5wNUNzMmIxQnFWbGVJYjlwamR3Uk1DS3c1UkdhRG1la0V2MEduV0RiNk5HRzZUVVNNM3RKNGhUTXls?oc=5) — Audio Science Review｜要確認｜2026-12-22T20:54:18+00:00 UTC｜discovery_index｜同一話題候補 9fc2e24b16b5
 - [\[new release\] CFW for kt02h20 dongles - manage EQ on iOS, live! - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHYwM21YcUstaTFZcmNFSGFySkRaOG9uamM2dUZaRTlZMVk0SUtpdklYN1NKRWYyX29FakRjOE9DSGd1cEhQMEVRZHpZSVdOZE16blRDbVZ5TjBpbDliWDczaEZpQS1WM1MyRnZQR0V3cksxQmd0cnV3SERQcXAxRk5lOFVveXNpQTFSX3phYzNneXQ4Mmpra3FFRFd0ekEtTW95OWFwSUlTQUhQOWNJdFFuSjRwVlRTQU9ZbTllNzA?oc=5) — Audio Science Review｜要確認｜2026-12-22T20:54:18+00:00 UTC｜discovery_index｜同一話題候補 9fc2e24b16b5
 - [Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC](https://shop.musicteck.com/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 0deb51b3c63a
+- [FIIO Control V5.0.0 Released: Introducing Room Calibration and Tablet Support 2026-12-24](https://www.fiio.com/newsinfo/1156880.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [FIIO SR11 V669 Firmware Update Now Available! 2026-12-23](https://www.fiio.com/newsinfo/1156846.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款...](https://shanling.com/article/4628) — Shanling｜要確認｜日時不明 UTC｜unknown
 - [第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 11月7日，第二届SSD蛇口音频节「山海臻音」音乐鉴赏暨新品发布会在深圳南山海上世界艺术中心圆满举办。本...](https://shanling.com/article/4629) — Shanling｜要確認｜日時不明 UTC｜unknown

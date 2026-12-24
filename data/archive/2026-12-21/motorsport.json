@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "a2a3c1f6b5e977d9ce519fdb",
-      "topic": "IndyCar",
-      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
-      "published_utc": "2026-12-21T14:48:58+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T14:48:58+00:00",
-          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
-        }
-      ]
-    },
-    {
       "id": "b43768f736aa22cfa3b3a265",
       "topic": "F1",
       "title": "Rafael Camara - F1 Driver for Haas - Formula 1",
@@ -10061,6 +10035,318 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T08:00:00+00:00",
           "title": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "0a155448949ef20c17d2224b",
+      "topic": "WRC",
+      "title": "Tesche Werner - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nZEhCUlN4MFpZVFdmUlhtZUc0UTZFWnNYMFlGS1AzY2Y0RlpsdHVMam8xVy1MVGRaYWEzbjVkRFpyQXpyaklTaUFueHJNTTBrSjJ2RnBnb1oyc1Q1WnlBdHZZTjlYZw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Tesche Werner eWRC-results.com",
+      "published_utc": "2026-12-21T12:57:25+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nZEhCUlN4MFpZVFdmUlhtZUc0UTZFWnNYMFlGS1AzY2Y0RlpsdHVMam8xVy1MVGRaYWEzbjVkRFpyQXpyaklTaUFueHJNTTBrSjJ2RnBnb1oyc1Q1WnlBdHZZTjlYZw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T12:57:25+00:00",
+          "title": "Tesche Werner - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0e0dc1bf4ec446e4b1aa7bca",
+      "topic": "WRC",
+      "title": "Lanzl Roland - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBySnYyaDFQOXBPaEtrNUMwT0FjQlZVZW1GN0x3SmtNcVFsMGxYb09HeVYydDQxUkZkR1B0aUhNQTdaY1RjUEdwMHYwUDhvWTdHaHRzLU55U2FvbjczTnBxbmRsY0U?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Lanzl Roland eWRC-results.com",
+      "published_utc": "2026-12-21T06:56:50+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBySnYyaDFQOXBPaEtrNUMwT0FjQlZVZW1GN0x3SmtNcVFsMGxYb09HeVYydDQxUkZkR1B0aUhNQTdaY1RjUEdwMHYwUDhvWTdHaHRzLU55U2FvbjczTnBxbmRsY0U?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T06:56:50+00:00",
+          "title": "Lanzl Roland - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "db9bc649bc7e78481e85adc2",
+      "topic": "WRC",
+      "title": "Chatelet Alain - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9obHR0UGkyeXV1NnRtS2xlYlZhMXQwNjFkMGJyOEstSm51QmRMWnJRTTBCT2NrYUFTVGh2aEVzSjBRM2RaaHItUFM3eTRhb2xjblpiaktNNjJQRlBnTFV1OUgyam0yQWc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Chatelet Alain eWRC-results.com",
+      "published_utc": "2026-12-21T10:27:24+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9obHR0UGkyeXV1NnRtS2xlYlZhMXQwNjFkMGJyOEstSm51QmRMWnJRTTBCT2NrYUFTVGh2aEVzSjBRM2RaaHItUFM3eTRhb2xjblpiaktNNjJQRlBnTFV1OUgyam0yQWc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T10:27:24+00:00",
+          "title": "Chatelet Alain - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "43487a1d3f52ba9224807be8",
+      "topic": "WRC",
+      "title": "Canzio Matias - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13eWhUczVMYkNKejVENHNEd1gtaVdnQmFDTzVicmZFckI5XzhzcWpwOU9KM0VZZkQtckhMV1NYeExaLW9BdGRFcFdiMEFxWUsxamFxNExaZGhkMkE2X1g2N3lBTU9hdw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Canzio Matias eWRC-results.com",
+      "published_utc": "2026-12-20T23:20:05+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13eWhUczVMYkNKejVENHNEd1gtaVdnQmFDTzVicmZFckI5XzhzcWpwOU9KM0VZZkQtckhMV1NYeExaLW9BdGRFcFdiMEFxWUsxamFxNExaZGhkMkE2X1g2N3lBTU9hdw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T23:20:05+00:00",
+          "title": "Canzio Matias - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "264deab72641f792acf72591",
+      "topic": "WRC",
+      "title": "Fallman Hanna - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWXJLZ092T2tnUGdmaDJNU1JUUndjMlhUVWVwdzlWb1Buc0lLOEJrbFdPV0RYZm16YVJ3ZGY5R0tJVGRYVEhHNlQ3THVnMkFFZm95OE1fYk1UUU9NWjRJTWVTWFNudw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Fallman Hanna eWRC-results.com",
+      "published_utc": "2026-12-21T10:46:57+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXWXJLZ092T2tnUGdmaDJNU1JUUndjMlhUVWVwdzlWb1Buc0lLOEJrbFdPV0RYZm16YVJ3ZGY5R0tJVGRYVEhHNlQ3THVnMkFFZm95OE1fYk1UUU9NWjRJTWVTWFNudw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T10:46:57+00:00",
+          "title": "Fallman Hanna - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "be7a7aa72661169586da7acd",
+      "topic": "WRC",
+      "title": "Helbig Joachim - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rQ1JPU1R6S2hhQm52QzFEYVB5WHNOc1l0R2pCNWJKWmF3aFFuWmo5aVpUcTY1U1JyNE9IRmJzVkhsRWpQdzhUeHIxemtuQldYYXZlUnQxdEF1eW9MYy1ibEp6X1E?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Helbig Joachim eWRC-results.com",
+      "published_utc": "2026-12-21T13:51:35+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rQ1JPU1R6S2hhQm52QzFEYVB5WHNOc1l0R2pCNWJKWmF3aFFuWmo5aVpUcTY1U1JyNE9IRmJzVkhsRWpQdzhUeHIxemtuQldYYXZlUnQxdEF1eW9MYy1ibEp6X1E?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T13:51:35+00:00",
+          "title": "Helbig Joachim - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5d376c93cd2ca76ca8d60db7",
+      "topic": "WRC",
+      "title": "Zurita Juan Pablo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TQk0yM2pPSWZjVEV0MFFkeUtNSXpKcXRLelktZXBhVXA2dTNiSUZmaExNc1hxVm1aVXhUZzVzM1dQdUxjTFJiLVhlN0hZbmdkYnNEaGtXa0RVSHdiMXBxQzh3N2ZHU0dM?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Zurita Juan Pablo eWRC-results.com",
+      "published_utc": "2026-12-21T05:28:33+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TQk0yM2pPSWZjVEV0MFFkeUtNSXpKcXRLelktZXBhVXA2dTNiSUZmaExNc1hxVm1aVXhUZzVzM1dQdUxjTFJiLVhlN0hZbmdkYnNEaGtXa0RVSHdiMXBxQzh3N2ZHU0dM?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T05:28:33+00:00",
+          "title": "Zurita Juan Pablo - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6acb19a0f78a63792ac3b6a4",
+      "topic": "WRC",
+      "title": "Valletto S. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKSExxdmRTb1BLYkVaQWQ1RHI2c2lubWpkMFlPVzlHRVp5YXI1ZzZ3OWsxbDBxWDFiRWlyc0xhS0ZFLTNuSTFyQUhCWGt4SGQtTzN4QkxWbzZRVkpDUHFRZWhn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Valletto S. eWRC-results.com",
+      "published_utc": "2026-12-20T20:20:44+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKSExxdmRTb1BLYkVaQWQ1RHI2c2lubWpkMFlPVzlHRVp5YXI1ZzZ3OWsxbDBxWDFiRWlyc0xhS0ZFLTNuSTFyQUhCWGt4SGQtTzN4QkxWbzZRVkpDUHFRZWhn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T20:20:44+00:00",
+          "title": "Valletto S. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9ee8b47c00b9db21f354f149",
+      "topic": "WRC",
+      "title": "Valenzuela Daniel - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BaGhHV0FFY090VHJsY0hVZzl0dFhkVWpBejR3NFhNaGROa1ZkOUdkUll3QjZDTkQ5SGR5aF9LOVl4NnFoeE15Skp5NGZyMHRvMURMQzNfaTJTSWNYdW5wbFFnR1E1bjc5?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Valenzuela Daniel eWRC-results.com",
+      "published_utc": "2026-12-21T05:51:55+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BaGhHV0FFY090VHJsY0hVZzl0dFhkVWpBejR3NFhNaGROa1ZkOUdkUll3QjZDTkQ5SGR5aF9LOVl4NnFoeE15Skp5NGZyMHRvMURMQzNfaTJTSWNYdW5wbFFnR1E1bjc5?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T05:51:55+00:00",
+          "title": "Valenzuela Daniel - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "676e9000e87a9f3be687a6e9",
+      "topic": "WRC",
+      "title": "Thomasson Anders - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ObFJoNS15ZkkybUZnUnBhRURDSTdsX1RPUVVpQi1LeVEwRDJ0NEttRkh0S210TFRRRDkwcnp1N19oblRlWlpoWkx2c01HVm9Wa1pBNWdiT2FURm1sZVgwM0d5RXJfX2c?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Thomasson Anders eWRC-results.com",
+      "published_utc": "2026-12-21T00:47:09+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ObFJoNS15ZkkybUZnUnBhRURDSTdsX1RPUVVpQi1LeVEwRDJ0NEttRkh0S210TFRRRDkwcnp1N19oblRlWlpoWkx2c01HVm9Wa1pBNWdiT2FURm1sZVgwM0d5RXJfX2c?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T00:47:09+00:00",
+          "title": "Thomasson Anders - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "920d3ca3f4786ce848710bb1",
+      "topic": "WRC",
+      "title": "Unterseher Gerhard - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Vbks3TFVPVnlDUW5FSjVRSEJ1MzNHRFMxb01xS2FIZDJuMGRlTEZrZXBPa3lXZUx1dER5dzdlTFZOTnk0QWo2ZVgtVnN5bXY5X0s5eDE2Njh4MVBYOU9MZnBta2hKVnVjSWc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Unterseher Gerhard eWRC-results.com",
+      "published_utc": "2026-12-20T22:51:40+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Vbks3TFVPVnlDUW5FSjVRSEJ1MzNHRFMxb01xS2FIZDJuMGRlTEZrZXBPa3lXZUx1dER5dzdlTFZOTnk0QWo2ZVgtVnN5bXY5X0s5eDE2Njh4MVBYOU9MZnBta2hKVnVjSWc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-20T22:51:40+00:00",
+          "title": "Unterseher Gerhard - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "505e5cf6f18a74234d3f58c6",
+      "topic": "WRC",
+      "title": "Fransson Per - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NVmthZVpJX3NjbkUtN1E2anZSWHhRY2c4MFRjUlVBdVI0WThVWWJMMG1GLWFoT01mSFZGZGhHRmhIOGwybEt4WVJ1a2NVcVBsR3pwMS1tRjV1NTNnSjE1RDBn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Fransson Per eWRC-results.com",
+      "published_utc": "2026-12-21T05:48:20+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NVmthZVpJX3NjbkUtN1E2anZSWHhRY2c4MFRjUlVBdVI0WThVWWJMMG1GLWFoT01mSFZGZGhHRmhIOGwybEt4WVJ1a2NVcVBsR3pwMS1tRjV1NTNnSjE1RDBn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T05:48:20+00:00",
+          "title": "Fransson Per - eWRC-results.com"
         }
       ]
     }

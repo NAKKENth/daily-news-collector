@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "a2a3c1f6b5e977d9ce519fdb",
+      "topic": "IndyCar",
+      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
+      "published_utc": "2026-12-22T10:49:56+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T10:49:56+00:00",
+          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "f71f0f633394a94c7d923417",
       "topic": "F1",
       "title": "Red Bull News, Results, Standings, Schedule & History - PlanetF1",
@@ -340,32 +366,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T10:12:55+00:00",
           "title": "What is downforce? - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "00482423e6c1c987d0a318aa",
-      "topic": "F1",
-      "title": "George Russell News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "George Russell News & Rumours PlanetF1",
-      "published_utc": "2026-12-21T23:18:46+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T23:18:46+00:00",
-          "title": "George Russell News & Rumours - PlanetF1"
         }
       ]
     },
@@ -8387,6 +8387,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T19:02:55+00:00",
           "title": "William Byron Action Racing 2027 #24 Valvoline 1:24 Regular Paint Die-Cast Chevrolet Camaro ZL1 - NASCAR Shop"
+        }
+      ]
+    },
+    {
+      "id": "bb7f8c48626a6f45d50cff71",
+      "topic": "WRC",
+      "title": "Acosta Adrian - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lRnotUGlMeHQwWDFVenFlamt1WkdCcjc4NElJR0ZLQ1RIYXFfMDZhSDNXaUN2YTk1elFEWHdPVUhvTU1ibGQ1QzVrdWwxMVdRbmdEVGZVM29fWkc4LXFoRTNpRQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Acosta Adrian eWRC-results.com",
+      "published_utc": "2026-12-22T07:05:14+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lRnotUGlMeHQwWDFVenFlamt1WkdCcjc4NElJR0ZLQ1RIYXFfMDZhSDNXaUN2YTk1elFEWHdPVUhvTU1ibGQ1QzVrdWwxMVdRbmdEVGZVM29fWkc4LXFoRTNpRQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T07:05:14+00:00",
+          "title": "Acosta Adrian - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c334b9905e684fceb95605dd",
+      "topic": "WRC",
+      "title": "Jouvenet \"Ary\" - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vODgwRWIyRXZhMkR4QjdwMnAzSHROM2YxUkZ4LUZqQjViblU5WmxuNkN5d2R5RkVkX1VpbEF6TVBpQ1owSm5pUWN2TDAwdW50S0p4RmVnTDBIS3lV?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Jouvenet \"Ary\" eWRC-results.com",
+      "published_utc": "2026-12-22T05:08:25+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vODgwRWIyRXZhMkR4QjdwMnAzSHROM2YxUkZ4LUZqQjViblU5WmxuNkN5d2R5RkVkX1VpbEF6TVBpQ1owSm5pUWN2TDAwdW50S0p4RmVnTDBIS3lV?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T05:08:25+00:00",
+          "title": "Jouvenet \"Ary\" - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b4d44d22dc0f79ecfb39b189",
+      "topic": "WRC",
+      "title": "Valenzuela Muñoz Antonio Roberto - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtTmpvVlpKSmpHLU00N250dFkyeElfOGp0ZkZkR0ZhSm81b0hXY3BaY0t5RmRwLUZWNEVZWm8wRWJaMFJ0dnpkLUFHVnBfbUtXTVVneFFzUS1qdWU4TmsxaEx2OHY1Y1hmdTRmWFpYejZfMHYyNUJIME5fbU4?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Valenzuela Muñoz Antonio Roberto eWRC-results.com",
+      "published_utc": "2026-12-21T21:27:40+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtTmpvVlpKSmpHLU00N250dFkyeElfOGp0ZkZkR0ZhSm81b0hXY3BaY0t5RmRwLUZWNEVZWm8wRWJaMFJ0dnpkLUFHVnBfbUtXTVVneFFzUS1qdWU4TmsxaEx2OHY1Y1hmdTRmWFpYejZfMHYyNUJIME5fbU4?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T21:27:40+00:00",
+          "title": "Valenzuela Muñoz Antonio Roberto - eWRC-results.com"
         }
       ]
     }
