@@ -1,5 +1,6 @@
-# WRC / 2026-12-24 / 候補 51–65
+# WRC / 2026-12-24 / 候補 51–67
 
+- [Lota Javed - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtaHcyWno1UkkwdzlzUWVwX0RHd19JMGY1bGdjTElfSV9Id25JaS1zZjh3bFJwUFlyd20zTXZqcXdsclFZdWtQYlMwZUdGTUJaN0V3TThXT2ZPT3o0SkI0?oc=5) — eWRC results｜要確認｜2026-12-24T02:35:58+00:00 UTC｜discovery_index
 - [McEwan Ian - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yTjAzWG5Ub0JDalMwQTE5RkRHS1ZxRW5RaVcycnV3Nl9JeTlXblAzVDI1NmtTTWxHcmsxYU5XMGJzaFJ4Tlk3RmNqamtIYnIyN0NuQzRpdjI5WTF3YW93?oc=5) — eWRC results｜要確認｜2026-12-23T15:06:05+00:00 UTC｜discovery_index
 - [Mendoza Mathew - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0QzBBV0V2bGtkMXhBeDRya1BZRjMwOWlYaWJGQWZ2WHU5Mm9KN1BKRTlFU3N1NWhrd0NWaXpUYkxFd0RyWG54WkJOUG5sQ1M3cjRfRTgzbDJYYXFzWmJzNnA1MzU?oc=5) — eWRC results｜要確認｜2026-12-24T07:00:09+00:00 UTC｜discovery_index
 - [Otero Jesús - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE41NE1WTzZoQnk4NGpQSXZpVEZraXNvbjFsbXVaaC1YSUo2d1d4VENUQWo4cjJyRVdfYjZXSGhtRk12ZHhQVy1vazNWZzRTQ3hzeU8yS3RLU1dPWFZqak1JSw?oc=5) — eWRC results｜要確認｜2026-12-24T05:39:08+00:00 UTC｜discovery_index
@@ -14,4 +15,5 @@
 - [Thorén Henrik - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uZVY0eHBLNlJ2M3h0c3kwUG90VTlLR0lzU0JHa1pBRGgzeXFVYXN4Zm5Ydl96OGNPX2tRWmdVUXNCbEpGYlFCWWQ5UTE3ZE16THlkQ01IMlhLM3hYNlVxTENzYw?oc=5) — eWRC results｜要確認｜2026-12-24T06:42:05+00:00 UTC｜discovery_index
 - [Tron Gerhard - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBibmhLUnVSZ1BlbkVMZWN6Q0xKbWxUc0xDX1hHR2xwOTZMQ0ZfdVhTdG5LVEN1ZlFvSzExVHJXYm4wRGxmZy1VdElxMzFLS2F3dzBfeUcwVjFyWEtiREtQbG9RcDA?oc=5) — eWRC results｜要確認｜2026-12-24T14:57:45+00:00 UTC｜discovery_index
 - [Wölfl Michael - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1maDJNdGFSd19xTVZWVkdRSFYxVVFTbXVKeGdzNU92bFFmbWkzeU1HNjMzQ21kNklXUy1hN0dtREhSWHlYbC16Z25OQVpycHpXc2hQeWZlMDh3d081TmZReDNPZnhnUQ?oc=5) — eWRC results｜要確認｜2026-12-24T02:05:42+00:00 UTC｜discovery_index
+- [Zanello Emo - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RZE44T3ZEZXpTYU5HWFlmbThZcXYtSEp1WUtzTjZIclRia2JXeWhZeDJQWFNXMkdHdW9BRUQxVzRfLTdGTG1NLWVLSEVJSmJPQVlDajJUQmx4VDZrT2xUTQ?oc=5) — eWRC results｜要確認｜2026-12-24T07:03:59+00:00 UTC｜discovery_index
 - [de Jesus Richard - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kQ1lHY2dNLUdnSDlCNHpubExyUEs1SGNzRHVEc2xSQTE2WDhLaHVKdE8wbTh2RXBlNXVQcmRiQllDbXBPdUh0M0xlQmp5c28zWUMzQkh5TGxXX2ExOExZSzYtV1Jfdw?oc=5) — eWRC results｜要確認｜2026-12-24T05:39:07+00:00 UTC｜discovery_index

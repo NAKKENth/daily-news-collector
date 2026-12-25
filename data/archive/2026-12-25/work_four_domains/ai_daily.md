@@ -1,128 +1,128 @@
 # ai | 2026-12-25 JST | v0.6.0 事前整理済み候補
 対象 2026-12-25 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-25T20:58:30+00:00 / 元候補 101件 / 確認単位 101件 / 監査退避 0件
+生成 2026-12-25T21:46:07+00:00 / 元候補 103件 / 確認単位 103件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-google-ai:partial/search=ok, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial:cap/search=ok, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
-ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
-ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
 ## priority (61)
 ### services
 C0005 Buying and redeeming OpenAI gift cards | OpenAI Help Center | 索11:34
 C0010 ChatGPT Ads overview for advertisers | OpenAI Help Center | OpenAI Help Center | 索17:18
 C0007 ChatGPT for Financial Services | OpenAI Help Center | OpenAI Help Center | 索09:42
-C0063 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
-C0066 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0065 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0068 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0070 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
-C0073 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
-C0076 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0072 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0075 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0078 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0080 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0082 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
-C0085 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
-C0088 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0084 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0087 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0090 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0092 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0094 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0096 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
-C0099 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
-C0053 Claude Opus 5.5 Hacked A GIGABYTE OLED Gaming Monitor To Unlock A Dimming Switch Because One Modder Wanted Better, Brighter Viewing In Path of Exile 2 | Wccftech | 記事18:14 | https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2
-C0002 Getting started with your dot | OpenAI Help Center | OpenAI Help Center | 索03:16
+C0098 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0101 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0055 Claude Opus 5.5 Hacked A GIGABYTE OLED Gaming Monitor To Unlock A Dimming Switch Because One Modder Wanted Better, Brighter Viewing In Path of Exile 2 | Wccftech | 記事18:14 | https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2
+C0002 Getting started with your dot | OpenAI Help Center | OpenAI Help Center | 索06:18
 C0013 Managed Authorization for ChatGPT plugins | OpenAI Help Center | OpenAI Help Center | 索03:01
-C0040 OpenAI, Meta e Figma: astrólogos e videntes ganham espaço em equipas de Silicon Valley | VideoCardz | RSS18:47 | https://tugatech.com.pt/t96333-openai-meta-e-figma-astrologos-e-videntes-ganham-espaco-em-equipas-de-silicon-valley
-C0023 Popular to-do app Things now works with ChatGPT and Claude | TechCrunch | 記事00:00 | https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude
+C0042 OpenAI, Meta e Figma: astrólogos e videntes ganham espaço em equipas de Silicon Valley | VideoCardz | RSS18:47 | https://tugatech.com.pt/t96333-openai-meta-e-figma-astrologos-e-videntes-ganham-espaco-em-equipas-de-silicon-valley
+C0024 Popular to-do app Things now works with ChatGPT and Claude | TechCrunch | 記事00:00 | https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude
 C0003 Shareable profiles in ChatGPT | OpenAI Help Center | OpenAI Help Center | 索13:34
-C0042 Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash | Tom’s Hardware | RSS22:29 | https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow
+C0044 Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash | Tom’s Hardware | RSS22:29 | https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow
 C0006 Using ChatGPT in Viber | OpenAI Help Center | 索09:52
 C0001 Using the new experience in the ChatGPT mobile app | OpenAI Help Center | OpenAI Help Center | 索18:59
 ### models
-C0064 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
-C0067 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0066 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0069 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0071 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
-C0074 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
-C0075 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0073 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0076 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0077 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0079 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0081 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0083 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
-C0086 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
-C0089 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0085 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0088 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0091 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0093 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0095 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0097 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
-C0100 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0099 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0102 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 ### agents
 C0004 Archiving and deleting Codex chats in the ChatGPT app | OpenAI Help Center | OpenAI Help Center | 索02:48
-C0041 ChatGPT e Codex recebem geração de som em estéreo da OpenAI em todos os planos pagos | VideoCardz | RSS18:37 | https://tugatech.com.pt/t96330-chatgpt-e-codex-recebem-geracao-de-som-em-estereo-da-openai-em-todos-os-planos-pagos
+C0043 ChatGPT e Codex recebem geração de som em estéreo da OpenAI em todos os planos pagos | VideoCardz | RSS18:37 | https://tugatech.com.pt/t96330-chatgpt-e-codex-recebem-geracao-de-som-em-estereo-da-openai-em-todos-os-planos-pagos
 C0009 Codex workload identity federation | OpenAI Help Center | 索02:29
-C0047 Google、Antigravity の Gemini クォータを 12 月 25 日にリセット。次回の週次更新も予定どおり実施 | HelenTech | 記事12:26 | https://helentech.jp/news-antigravity-resets-gemini-quota-holiday-2026-95242
-C0049 In defense of OpenAI’s anti-capitalist poet AI agents | TechCrunch | 記事07:32 | https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents
-C0017 Intel-Macs: OpenAI beendet Mitte Januar Support für ChatGPT und Codex | ComputerBase | 記事01:11 | https://www.computerbase.de/news/apps/intel-macs-openai-beendet-mitte-januar-support-fuer-chatgpt-und-codex.100978
+C0049 Google、Antigravity の Gemini クォータを 12 月 25 日にリセット。次回の週次更新も予定どおり実施 | HelenTech | 記事12:26 | https://helentech.jp/news-antigravity-resets-gemini-quota-holiday-2026-95242
+C0051 In defense of OpenAI’s anti-capitalist poet AI agents | TechCrunch | 記事07:32 | https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents
+C0018 Intel-Macs: OpenAI beendet Mitte Januar Support für ChatGPT und Codex | ComputerBase | 記事01:11 | https://www.computerbase.de/news/apps/intel-macs-openai-beendet-mitte-januar-support-fuer-chatgpt-und-codex.100978
 C0008 Review pull requests with Codex | OpenAI Help Center | 索19:44
 C0012 Support for ChatGPT and Codex usage on personal plans | OpenAI Help Center | 索00:13
 ### plans_limits
-C0087 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 束 v03:b0982c6aa970
-C0101 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 束 v03:b0982c6aa970
+C0089 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 束 v03:b0982c6aa970
+C0103 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 束 v03:b0982c6aa970
 C0011 ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center | OpenAI Help Center | 索04:38
-C0072 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
-C0084 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
-C0098 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
-C0065 Claude usage limits：ページ変更を観測（要差分確認） | Claude Help | 観測日時不明 | https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
-C0032 Google Antigravity resets Gemini quota as holiday surprise | 9to5Google | RSS09:28 | https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset
+C0074 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
+C0086 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
+C0100 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b
+C0067 Claude usage limits：ページ変更を観測（要差分確認） | Claude Help | 観測日時不明 | https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
+C0034 Google Antigravity resets Gemini quota as holiday surprise | 9to5Google | RSS09:28 | https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset
 
 ## direct (17)
 ### services
-C0019 A spacecraft looked back at Earth to see how to spot oceans on exoplanets | Ars Technica | 記事00:00 | https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets
-C0025 Aqara’s feature-rich smart thermostat is 25 percent off for today only | The Verge | RSS00:30 | https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale
-C0018 Celebrate nature's wild and wacky creatures with Animal Oddballs | Ars Technica | 記事03:44 | https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs
-C0048 Google Pixel の音声入力で精度低下が報告。Rambler (AI 音声入力) などで誤変換だけでなく遅延が発生 | HelenTech | 記事12:02 | https://helentech.jp/issue-pixel-gboard-voice-typing-rambler-accuracy-drop-95239
-C0050 I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | The Verge | RSS22:00 | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
-C0051 Jensen Huang and the dark side of the founder myth | The Verge | RSS21:00 | https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
-C0020 Maven Pet tracks your dog’s vitals so you can chew them over with AI | TechCrunch | 記事01:38 | https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai
-C0046 My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to | Ars Technica | 記事20:00 | https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to
-C0024 Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul | The Verge | RSS03:00 | https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
-C0022 Roblox to pay $75M to settle Texas child safety lawsuit | TechCrunch | 記事00:40 | https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit
-C0044 These affordable Matter smart plugs are the Apple Home accessory I keep buying | 9to5Mac | RSS06:52 | https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying
-C0045 Two Apple TV fireplace apps to make your home feel a little more festive | 9to5Mac | RSS05:41 | https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps
-C0052 Volkswagen is the canary in China’s automotive coal mine | The Verge | RSS21:00 | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
-C0043 What’s new with the Carv digital ski coach and how it’s making me better | 9to5Mac | RSS23:29 | https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better
-C0021 Why tech made us feel insane this year | TechCrunch | 記事01:01 | https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year
+C0020 A spacecraft looked back at Earth to see how to spot oceans on exoplanets | Ars Technica | 記事00:00 | https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets
+C0026 Aqara’s feature-rich smart thermostat is 25 percent off for today only | The Verge | 記事00:30 | https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale
+C0019 Celebrate nature's wild and wacky creatures with Animal Oddballs | Ars Technica | 記事03:44 | https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs
+C0050 Google Pixel の音声入力で精度低下が報告。Rambler (AI 音声入力) などで誤変換だけでなく遅延が発生 | HelenTech | 記事12:02 | https://helentech.jp/issue-pixel-gboard-voice-typing-rambler-accuracy-drop-95239
+C0052 I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good | The Verge | 記事22:00 | https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
+C0053 Jensen Huang and the dark side of the founder myth | The Verge | 記事21:00 | https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
+C0021 Maven Pet tracks your dog’s vitals so you can chew them over with AI | TechCrunch | 記事01:38 | https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai
+C0048 My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to | Ars Technica | 記事20:00 | https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to
+C0025 Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul | The Verge | 記事03:00 | https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
+C0023 Roblox to pay $75M to settle Texas child safety lawsuit | TechCrunch | 記事00:40 | https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit
+C0046 These affordable Matter smart plugs are the Apple Home accessory I keep buying | 9to5Mac | RSS06:52 | https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying
+C0047 Two Apple TV fireplace apps to make your home feel a little more festive | 9to5Mac | RSS05:41 | https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps
+C0054 Volkswagen is the canary in China’s automotive coal mine | The Verge | 記事21:00 | https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
+C0045 What’s new with the Carv digital ski coach and how it’s making me better | 9to5Mac | RSS23:29 | https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better
+C0022 Why tech made us feel insane this year | TechCrunch | 記事01:01 | https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year
 ### models
-C0033 Tencent releases open-source Hy4.1 flash AI model | TestingCatalog | RSS08:52 | https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model
-C0026 話の途中で割り込める。日本語AI「LLM-jp-Moshi-v1.1」は相づちも打つ | PC Watch | 記事06:21 | https://pc.watch.impress.co.jp/docs/news/2167881.html
+C0035 Tencent releases open-source Hy4.1 flash AI model | TestingCatalog | 記事08:52 | https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model
+C0027 話の途中で割り込める。日本語AI「LLM-jp-Moshi-v1.1」は相づちも打つ | PC Watch | 記事06:21 | https://pc.watch.impress.co.jp/docs/news/2167881.html
 
-## discovery (23)
+## discovery (25)
 ### services
-C0036 Australia's east coast battered by rare Christmas Day storms | Reuters | 索16:45
+C0038 Australia's east coast battered by rare Christmas Day storms | Reuters | 索16:45
 C0014 Data breach at South Korean power corp leads to leak of classified military documents | Reuters | 索02:04
-C0038 Death toll from landslide in southern Peru climbs to 64 | Reuters | 索04:48
-C0029 DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons | Artificial Analysis | 索03:12
-C0037 Dollar heads for best year since 2022 on Fed rate outlook, yuan gains | Reuters | 索03:56
-C0031 Drex Max v2.5: Release, Decision Index Score, Performance & Price | Artificial Analysis | 索01:08
-C0055 EQT-backed AI services firm Straive files for IPO in India | Reuters | 索23:29
-C0028 HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras | Reuters | 索02:08
-C0056 PODCAST: Chips bill, Nike and holiday 'wellness' shopping | Reuters | 索17:41
-C0061 PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire | Reuters | 索16:35
-C0054 Pope Leo issues Christmas 'wake-up' call over AI and global wars | Reuters | 索23:13
-C0060 Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world | Reuters | 索12:03
-C0059 RTX Spark N1X (ASUS ProArt P16): NVIDIA NPU binds to Display / nvlddmkm — 0% utilization & Copilot+ PC features missing | NVIDIA Developer Forums | 索20:48
-C0039 Seed ASR - Artificial Analysis Word Error Rate Index, Speed & Price Analysis | Artificial Analysis | 索12:04
-C0062 Seed ASR - Artificial Analysis 词错误率指数、速度与价格分析 | Artificial Analysis | 索15:08
+C0040 Death toll from landslide in southern Peru climbs to 64 | Reuters | 索04:48
+C0031 DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons | Artificial Analysis | 索03:12
+C0039 Dollar heads for best year since 2022 on Fed rate outlook, yuan gains | Reuters | 索03:56
+C0033 Drex Max v2.5: Release, Decision Index Score, Performance & Price | Artificial Analysis | 索01:08
+C0057 EQT-backed AI services firm Straive files for IPO in India | Reuters | 索23:29
+C0030 Fire destroys several hundred homes in Cape Town settlement | Reuters | 索00:51
+C0029 HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras | Reuters | 索02:08
+C0017 Meta ordered to halt sales of smart glasses in the Netherlands | Reuters | 索09:17
+C0058 PODCAST: Chips bill, Nike and holiday 'wellness' shopping | Reuters | 索17:41
+C0063 PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire | Reuters | 索16:35
+C0056 Pope Leo issues Christmas 'wake-up' call over AI and global wars | Reuters | 索23:13
+C0062 Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world | Reuters | 索12:03
+C0061 RTX Spark N1X (ASUS ProArt P16): NVIDIA NPU binds to Display / nvlddmkm — 0% utilization & Copilot+ PC features missing | NVIDIA Developer Forums | 索20:48
+C0041 Seed ASR - Artificial Analysis Word Error Rate Index, Speed & Price Analysis | Artificial Analysis | 索12:04
+C0064 Seed ASR - Artificial Analysis 词错误率指数、速度与价格分析 | Artificial Analysis | 索15:08
 C0016 Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached | Reuters | 索02:03
-C0035 South Korea says suspected AI hack exposes data of 860,000 travellers | Reuters | 索15:37
+C0037 South Korea says suspected AI hack exposes data of 860,000 travellers | Reuters | 索15:37
 C0015 US, China agree to extend trade truce for six months despite chip tensions | Reuters | 索01:18
-C0027 Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year | Reuters | 索14:04
-C0034 Wall Street ends higher on Christmas Eve on trade optimism, megacap gains | Reuters | 索06:39
+C0028 Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year | Reuters | 索14:04
+C0036 Wall Street ends higher on Christmas Eve on trade optimism, megacap gains | Reuters | 索06:39
 ### models
-C0057 How do you evaluate a Nemotron tool agent when different physics models predict the same stop? | NVIDIA Developer Forums | 索12:04
-C0058 NVIDIA NIM for Llama Nemotron Embed VL 1B v2 | NVIDIA | 索17:15
+C0059 How do you evaluate a Nemotron tool agent when different physics models predict the same stop? | NVIDIA Developer Forums | 索12:04
+C0060 NVIDIA NIM for Llama Nemotron Embed VL 1B v2 | NVIDIA | 索17:15
 ### agents
-C0030 DeepRSI v1.1: Agentic Machine Learning Research Benchmark | Artificial Analysis | 索03:08
+C0032 DeepRSI v1.1: Agentic Machine Learning Research Benchmark | Artificial Analysis | 索03:08
 
 ## audit (0)

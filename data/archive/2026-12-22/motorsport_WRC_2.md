@@ -1,5 +1,6 @@
-# WRC / 2026-12-22 / 候補 51–75
+# WRC / 2026-12-22 / 候補 51–76
 
+- [Martinez Damien - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE52dlhMQUt1UWhmaWdGZ2IzSUJPVTZqdTRtWHZ4X1lZVzdZa0c2UTdXX0ZuLWZueUNzZlpoai05WXJmUDZrd3ZVZDJXMlhZc0JSUmR1S1k3MzR6SUlaWERyeWUycG94QQ?oc=5) — eWRC results｜要確認｜2026-12-21T18:24:56+00:00 UTC｜discovery_index
 - [Mathieu Christopher - eWRC-results.com](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNNlAzY1JWS2RPYjlPMGV0WWdnd2tYOVh0YnpvdkR1WjhtRlJJVzNLTXdVLW41eFFsUEN0YUVPYWk4d19jY0pCbC1nREJ5ZFZtb05rZ3lvWFZMdE1UWUNJVXBGY3dpWC1tN1J3?oc=5) — eWRC results｜要確認｜2026-12-21T18:43:35+00:00 UTC｜discovery_index
 - [McGeer Trish - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTE13b2RmUTAxX3V2LVp5bGxrb1haWWhRanF0eWx6cFRkUERldS11LUJ2VEhLcXRPcU5kV05wVmtDUy0zeTBxWUUtYjZRb1ZPSUlrSTNleTBnVXA3dFZ4VUVfcjZB?oc=5) — eWRC results｜要確認｜2026-12-21T21:24:44+00:00 UTC｜discovery_index
 - [McPherson Paul - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjank4cVpUcWY3dG1kRnY0M3YzTEtseVhLU0p0SlVvNDd2WDZTdU4tbmxOeUtic1AyNUNxZW5zQ0Z1allOOEUtSGxVNEJqeGp2OVJyQVU5MGotTzF4dzNfTzd5SVQ?oc=5) — eWRC results｜要確認｜2026-12-21T19:09:01+00:00 UTC｜discovery_index

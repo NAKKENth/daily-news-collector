@@ -1,6 +1,6 @@
 # games_handhelds preflight v0.4 | 2026-12-25 JST
-生成: 2026-12-25T20:58:30+00:00
-候補 98行 / 見出しグループ 97 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-25T21:46:07+00:00
+候補 99行 / 見出しグループ 98 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
@@ -47,7 +47,7 @@ C0063 Merged PR #3801: Update kernel configs/device documentation | ROCKNIX/dist
 C0037 nightly-20261224 | ROCKNIX/distribution-nightly | 12/25 07:31 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261224
 C0011 WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost | Retro Handhelds | 12/25 01:10 article_metadata | https://retrohandhelds.gg/watermelonu-gives-wii-u-emulation-on-android-a-much-needed-boost
 
-## discovery (65)
+## discovery (66)
 ### racing_games
 C0089 Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers | Steam | 12/25 21:01 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:10daf1f5807c
 C0045 #27 Project Rally One Rally1 test livery FOR i20 v1.01 | overtake.gg | 12/25 07:49 discovery_index | 見出し検索
@@ -85,6 +85,7 @@ C0039 McLaren F1 GTR Sound Mod 1 | overtake.gg | 12/25 06:45 discovery_index | �
 C0026 Melbourne (Albert Park) AI Line - Standard 1.00 | overtake.gg | 12/25 02:59 discovery_index | 見出し検索
 C0024 Merry Christmas & Happy Holidays From The OverTake Team! | overtake.gg | 12/25 01:00 discovery_index | 見出し検索
 C0096 Naki Drift-Back Beach 2.0 | overtake.gg | 12/25 17:06 discovery_index | 見出し検索
+C0099 OverTake Wishes You Merry Christmas & Happy Holidays! | overtake.gg | 12/25 01:00 discovery_index | 見出し検索
 C0095 PC Gamer | Steam | 12/25 01:58 discovery_index | 見出し検索
 C0030 Porsche 911 Carrera RS 3.0 1.0 | overtake.gg | 12/25 00:13 discovery_index | 見出し検索
 C0031 Rallye Ardèche Les Crozes | overtake.gg | 12/25 02:12 discovery_index | 見出し検索

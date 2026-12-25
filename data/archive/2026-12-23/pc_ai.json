@@ -225,7 +225,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-22T16:53:25+00:00",
+      "published_utc": "2026-12-22T19:56:44+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -238,7 +238,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T16:53:25+00:00",
+          "published_utc": "2026-12-22T19:56:44+00:00",
           "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1566,6 +1566,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T21:28:00+00:00",
           "title": "Get started with the Team plan | Claude Help Center - Claude Help Center"
+        }
+      ]
+    },
+    {
+      "id": "2cd54d998ccd40f97cc891f8",
+      "topic": "ai",
+      "title": "Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning - Claude Help Center",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYy1YQWYxVlJ1bDYyVFBucER6OU14RFhEdVVrWmhJaGtZc05BbTNYeVFPQWVORmQ2OEVQTG1ISWpJOG9TOGRDRFdxMW90OTFhYlBUUDJ0eURuNFlCa3o2dEQxV0VhdnM5MjlZajNhcFk5ckFsckxncWhfTEdNaktKdTg2RURaVXpXdTNuVWxvTlhhVnBuaFcwUjQ3ckZSR3AwdXJQMWcyOGxpQzRtM0xrcVV1T2lzTEp4YTdwcXl0dmg2bVlfa3VSWUtCbGItUQ?oc=5",
+      "source": "Claude Help",
+      "publisher": "Claude Help Center",
+      "description": "Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning Claude Help Center",
+      "published_utc": "2026-12-23T00:04:33+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYy1YQWYxVlJ1bDYyVFBucER6OU14RFhEdVVrWmhJaGtZc05BbTNYeVFPQWVORmQ2OEVQTG1ISWpJOG9TOGRDRFdxMW90OTFhYlBUUDJ0eURuNFlCa3o2dEQxV0VhdnM5MjlZajNhcFk5ckFsckxncWhfTEdNaktKdTg2RURaVXpXdTNuVWxvTlhhVnBuaFcwUjQ3ckZSR3AwdXJQMWcyOGxpQzRtM0xrcVV1T2lzTEp4YTdwcXl0dmg2bVlfa3VSWUtCbGItUQ?oc=5",
+          "source": "Claude Help",
+          "publisher": "Claude Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T00:04:33+00:00",
+          "title": "Important considerations before enabling single sign-on (SSO) and JIT/SCIM provisioning - Claude Help Center"
         }
       ]
     },
@@ -16234,6 +16260,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T16:05:22+00:00",
           "title": "Claude Opus 5.6 vs. Qwen3.5 122B A10B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "61faaf3cbdf1d38fa869e6ac",
+      "topic": "ai",
+      "title": "Muse Glimmer 1.5 vs. Gemini 4 Hydrogen：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVFhJdHVKNkJjbDAwcFBKajE5QnhNaVBZQXFrdXgwR0FXbDFUNzQzTksyejQ0WDBOcjJUall0Y3FXa21xNWNJOHJBOUl3MmdhSFJIaWdBNUFNX0gtSlgtRmhaZ3Jic210RlYzUGk4UGVOV2xBcGtGS0xta0w3eHU5M2dMUkNXenh2MGZvUDRlemlFUTA?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Muse Glimmer 1.5 vs. Gemini 4 Hydrogen：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-23T08:17:41+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVFhJdHVKNkJjbDAwcFBKajE5QnhNaVBZQXFrdXgwR0FXbDFUNzQzTksyejQ0WDBOcjJUall0Y3FXa21xNWNJOHJBOUl3MmdhSFJIaWdBNUFNX0gtSlgtRmhaZ3Jic210RlYzUGk4UGVOV2xBcGtGS0xta0w3eHU5M2dMUkNXenh2MGZvUDRlemlFUTA?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:17:41+00:00",
+          "title": "Muse Glimmer 1.5 vs. Gemini 4 Hydrogen：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "55cccb6114838839444e3537",
+      "topic": "ai",
+      "title": "Claude Opus 5.6 vs. Step 5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTld4bktSTjVVVzkzRU8xV2xWSWI1cF9Qd0lVbkZHSFNzQ1VHckhGYUQ5REJTS3NCTDd6Si1ZSVBlVndXLXNNOTNpRU1YLWttRlV1dm9PUXFhUWhqdFl3ay1WbVptekZoYjVQSjVKV1pOUUxsSjBybDB6M01xbkdtZmQ1Zw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Opus 5.6 vs. Step 5: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2026-12-22T16:05:23+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTld4bktSTjVVVzkzRU8xV2xWSWI1cF9Qd0lVbkZHSFNzQ1VHckhGYUQ5REJTS3NCTDd6Si1ZSVBlVndXLXNNOTNpRU1YLWttRlV1dm9PUXFhUWhqdFl3ay1WbVptekZoYjVQSjVKV1pOUUxsSjBybDB6M01xbkdtZmQ1Zw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T16:05:23+00:00",
+          "title": "Claude Opus 5.6 vs. Step 5: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "a2369523688b14a082e825b8",
+      "topic": "ai",
+      "title": "Claude Opus 5.6 vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2VSamlMU3FKMlZTZjBEWXNJbWVkbEtuaGFmTjVrRVVQcW10NjU1cXk3cjVHOUhyV0RBVEhOZGgxUHNzbUdCWmVtTTZRV3pzWUNUZ2hldV9qZTJKS0tzWFNUZ0s2OTh6ZU9xcmg3S21XNlcwWndLRjZJZl9GRlIweEFlOE9mUUdtUERHdEcxMXJiQXZiSTh5X0xGVXgtYnFNRWtB?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Opus 5.6 vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 Artificial Analysis",
+      "published_utc": "2026-12-22T16:42:10+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2VSamlMU3FKMlZTZjBEWXNJbWVkbEtuaGFmTjVrRVVQcW10NjU1cXk3cjVHOUhyV0RBVEhOZGgxUHNzbUdCWmVtTTZRV3pzWUNUZ2hldV9qZTJKS0tzWFNUZ0s2OTh6ZU9xcmg3S21XNlcwWndLRjZJZl9GRlIweEFlOE9mUUdtUERHdEcxMXJiQXZiSTh5X0xGVXgtYnFNRWtB?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T16:42:10+00:00",
+          "title": "Claude Opus 5.6 vs. NVIDIA Nemotron 3 Nano 30B A3B：リリースの知能・性能・料金の比較 - Artificial Analysis"
         }
       ]
     }

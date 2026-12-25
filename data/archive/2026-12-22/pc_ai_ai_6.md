@@ -1,5 +1,6 @@
-# ai / 2026-12-22 / 候補 251–271
+# ai / 2026-12-22 / 候補 251–272
 
+- [SubQ Savant 1.5 vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison - Artificial Analysis](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWFhZcTUzOHdENUVvRUtuZlVXSVpUQW05REdKSG5lSGp6Z3NvQ1d5MHlhYm1OR0RKZ2NQMW5zWnFEM3VXS3lGcjBUelJ5WVA3REphYVpGbzFmSzljNXJtSzNGV1VjQklUaFo3TlFUd3VwOTkwZmU2RTdRd3pER2I5cVFOM0ZHQQ?oc=5) — Artificial Analysis｜要確認｜2026-12-21T19:46:48+00:00 UTC｜discovery_index
 - [SubQ Savant 1.5: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis](https://news.google.com/rss/articles/CBMib0FVX3lxTFBEYVdWcC1mM2NITGVNZkdEeFFVd25IYk1hSzNJVGo3cnNhWlhuT18yTUN1M1ZuSTRVazRQNkxJUWtkRzdzM00wd3BoODFoWDgxWnFmOVEwM1hrZXJhc3lqZl9Kd1pMRXZCX1FMZGhmWQ?oc=5) — Artificial Analysis｜要確認｜2026-12-21T19:48:27+00:00 UTC｜discovery_index
 - [Summary of OpenAI’s terms and policies - OpenAI Help Center](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2YzajRCVXRaSGZyd1UyNmQ2YUlVQ2pOeFRTVDdCNXRSOEkwNmpqejFDS0ZuUk1OUXE3emlmRnlvMUtWN0dBTV9HZHhwR3hpcGlOdm5ZUzdnd0xsZVJJX2IweGRraDIxS0lZbllrSXJZWHkyZ0dfY2dKeDdBQVFnck5tR1FzaVRs?oc=5) — OpenAI Help｜要確認｜2026-12-22T00:00:07+00:00 UTC｜discovery_index
 - [The biggest upgrade to Gemini Live yet - blog.google](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5) — Google AI｜要確認｜2026-12-22T12:14:21+00:00 UTC｜discovery_index

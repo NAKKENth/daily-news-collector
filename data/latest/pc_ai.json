@@ -91,7 +91,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T18:16:59+00:00",
+      "published_utc": "2026-12-24T21:18:24+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -104,7 +104,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T18:16:59+00:00",
+          "published_utc": "2026-12-24T21:18:24+00:00",
           "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -826,7 +826,7 @@
       "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models , including GPT, Claude, Gemini, and Grok. You can get the Pro Plan as a lifetime subscription for $39.99 (reg. $499). You type a prompt once in A",
+      "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models, including GPT, Claude, Gemini, and Grok. You can get the Pro Plan as a lifetime subscription...",
       "published_utc": "2026-12-24T20:30:14+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -843,7 +843,11 @@
           "published_utc": "2026-12-24T20:30:14+00:00",
           "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "1c56af7b7b03724a6474ccfa",
@@ -950,6 +954,32 @@
       ]
     },
     {
+      "id": "bdc2362f5330304406b15c86",
+      "topic": "ai",
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Meta ordered to halt sales of smart glasses in the Netherlands Reuters",
+      "published_utc": "2026-12-25T00:17:18+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T00:17:18+00:00",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters"
+        }
+      ]
+    },
+    {
       "id": "dfc19b3f7cfc159cc8dc80ee",
       "topic": "ai",
       "title": "Intel-Macs: OpenAI beendet Mitte Januar Support für ChatGPT und Codex",
@@ -1016,12 +1046,12 @@
       "url": "https://www.gsmarena.com/the_honor_magic10_pro_max_could_join_a_very_exclusive_camera_club-news-76053.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "The Magic9 Pro Max pairs 200MP main and periscope telephoto cameras with a comparatively modest 50MP ultrawide, and Honor may be looking to fix that imbalance. Tipster Smart Pikachu claims on Weibo that two more manufacturers are testing 200MP ultrawide cameras, and the only brand named anywhere in the post is Honor, via an Honor Magic10 hashtag. T",
+      "description": "A big jump is rumored. The Magic9 Pro Max pairs 200MP main and periscope telephoto cameras with a comparatively modest 50MP ultrawide, and Honor may be...",
       "published_utc": "2026-12-24T15:39:02+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1029,11 +1059,15 @@
           "url": "https://www.gsmarena.com/the_honor_magic10_pro_max_could_join_a_very_exclusive_camera_club-news-76053.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T15:39:02+00:00",
           "title": "The Honor Magic10 Pro Max could join a very exclusive camera club"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T16:39:02+01:00",
+      "article_modified_raw": "2026-12-24T16:39:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "51597f6fd3f7406f59297c1d",
@@ -1072,7 +1106,7 @@
       "url": "https://www.techpowerup.com/356106/europes-largest-supercomputer-goes-down-again-bringing-2026-downtime-to-roughly-six-weeks",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "The largest and most powerful supercomputer in the European Union, rated for exascale performance, JUPITER, is now down again, bringing its cumulative downtime to around six weeks in 2026. The Jülich Supercomputing Centre's (JSC) status page now shows that JUPITER was brought offline again on December 23, with the outage still ongoing. The official",
+      "description": "The largest and most powerful supercomputer in the European Union, rated for exascale performance, JUPITER, is now down again, bringing its cumulative downtime to around six weeks in 2026. The Jülich Supercomputing Centre's (JSC) status page now shows that JUPITER was brought offline again on...",
       "published_utc": "2026-12-24T17:32:11+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -1089,7 +1123,11 @@
           "published_utc": "2026-12-24T17:32:11+00:00",
           "title": "Europe's Largest Supercomputer Goes Down Again, Bringing 2026 Downtime to Roughly Six Weeks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "34fdde94a8c86012ff41c5bb",
@@ -1098,7 +1136,7 @@
       "url": "https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Chinese semiconductor makers have propped up imports of chip-making tools to a new record, hitting a total of $31.5 billion in the first 11 months of this year. That means all of this data excludes December shipments, but it still marks a record. According to SemiAnalysis ChipBook data, which tracks tool shipments across the world, Chinese customer",
+      "description": "Chinese semiconductor makers have propped up imports of chip-making tools to a new record, hitting a total of $31.5 billion in the first 11 months of this year. That means all of this data excludes December shipments, but it still marks a record. According to SemiAnalysis ChipBook data, which...",
       "published_utc": "2026-12-24T16:53:39+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -1115,7 +1153,11 @@
           "published_utc": "2026-12-24T16:53:39+00:00",
           "title": "China Imports Record $31.5 Billion Worth of Chipmaking Tools"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "cfc6d9b61632f06b1d9743df",
@@ -1124,7 +1166,7 @@
       "url": "https://www.techpowerup.com/356103/amds-bulldozer-era-cpus-get-gcc-optimizations-delivering-up-to-6-5x-gains",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "AMD's CPU lineup, which is more than a decade old and based on the original \"Bulldozer\" microarchitecture and its subsequent updates, has received an intriguing performance patch that can deliver up to a 6.5x boost in specific tasks, according to the latest GCC compiler patches. Thanks to developer Laurent Wandrebeck, four GCC compiler patches are ",
+      "description": "AMD's CPU lineup, which is more than a decade old and based on the original \"Bulldozer\" microarchitecture and its subsequent updates, has received an intriguing performance patch that can deliver up to a 6.5x boost in specific tasks, according to the latest GCC compiler patches. Thanks to...",
       "published_utc": "2026-12-24T15:22:55+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -1141,7 +1183,11 @@
           "published_utc": "2026-12-24T15:22:55+00:00",
           "title": "AMD's \"Bulldozer\"-Era CPUs Get GCC Optimizations Delivering up to 6.5x Gains"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "9bae144a7f958c3396b98675",
@@ -1202,16 +1248,16 @@
     {
       "id": "23a2638529efb1c7392a3fa9",
       "topic": "pc",
-      "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers",
+      "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver",
       "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The Pentagon just released a memo detailing how Section 849 of the 2026 NDAA, which bans certain 3D printers from military use, should be implemented.",
+      "description": "3D printers calling home could be a massive security risk.",
       "published_utc": "2026-12-24T15:20:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1219,11 +1265,15 @@
           "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T15:20:00+00:00",
-          "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers"
+          "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T15:20:00+00:00",
+      "article_modified_raw": "2026-12-24T15:20:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b310d8350ac12ae7195c4f76",
@@ -1498,28 +1548,32 @@
     {
       "id": "75f9ce198cfd488ba7700e52",
       "topic": "smartphones",
-      "title": "データ通信不可の「INFOBAR ZERO」はどう使う？ 最適な活用法とおすすめSIM／プランを徹底検証",
+      "title": "データ通信不可の「INFOBAR ZERO」はどう使う？　最適な活用法とおすすめSIM／プランを徹底検証：スマホ料金プランの選び方（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news060.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "データ通信非対応のINFOBAR ZEROは、仕事用サブ機や子ども・シニア向けに最適である。対応はauとpovo2.0のみだが、他社SIMの日本通信やHISモバイル、mineoも候補になる。初期費用や維持費、管理の手間を考慮すると、物理SIMのpovo2.0で運用するのがオススメだ。",
       "published_utc": "2026-12-24T15:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "スマートフォンへ分類",
       "sources": [
         {
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news060.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T15:00:00+00:00",
-          "title": "データ通信不可の「INFOBAR ZERO」はどう使う？ 最適な活用法とおすすめSIM／プランを徹底検証"
+          "title": "データ通信不可の「INFOBAR ZERO」はどう使う？　最適な活用法とおすすめSIM／プランを徹底検証：スマホ料金プランの選び方（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T00:00:00+09:00",
+      "article_modified_raw": "2026-12-25T00:00:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "885d7036965e9d4f3bddb291",
@@ -1528,7 +1582,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-134552.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Epic Games Storeにて、『Sea of Stars: Sunset Edition』が無料配布されています。 [shudoxxx] Sea of Stars: Sunset Edition 『Sea of […]",
+      "description": "Epic Games Storeにて、『Sea of Stars: Sunset Edition』が無料配布されています。 Sea of Stars: Sunset Edition 『Sea of ...",
       "published_utc": "2026-12-24T16:44:52+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -1545,7 +1599,11 @@
           "published_utc": "2026-12-24T16:44:52+00:00",
           "title": "レトロJRPG風『Sea of Stars: Sunset Edition』が無料。Epic Games Storeにて配布中。2026年12月26日AM1時まで"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/25",
+      "article_modified_raw": "2026/12/25",
+      "enrichment": "url_only"
     },
     {
       "id": "02d7fd1a8219ecd787ad58ed",
@@ -1571,7 +1629,9 @@
           "published_utc": "2026-12-24T16:19:36+00:00",
           "title": "大幅値引き！Kindle本 年末年始コミックスフェア開催中"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "404 Client Error: Not Found for url: https://www.nichepcgamer.com/archives/post-135115.html"
     },
     {
       "id": "8b222d65f28d22252538f4fa",
@@ -1700,12 +1760,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "description": "The update brings better battery life, multiple agents, and improved vibe-coding.﻿",
       "published_utc": "2026-12-24T18:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1713,11 +1773,15 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T18:00:00+00:00",
           "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T18:00:00+00:00",
+      "article_modified_raw": "2026-12-24T18:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "94cc09d89eef46e171130cef",
@@ -1726,12 +1790,12 @@
       "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+      "description": "Aqara’s Smart Thermostat W200 is on sale at Amazon for $119.99. We also found deals on Liene’s Pearl N200 Pro photo printer, Legos, and a Calm subscription.",
       "published_utc": "2026-12-24T15:30:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1739,37 +1803,45 @@
           "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T15:30:00+00:00",
           "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T15:30:00+00:00",
+      "article_modified_raw": "2026-12-24T15:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4bf89810a1cb268d3ef32271",
       "topic": "pc",
-      "title": "Overall PC Shipments Declined By 13.6% In The US, But Apple’s Sub-$700 Laptops Like MacBook Neo Saved The Market, Helping It Grow By 9%",
+      "title": "Overall PC Shipments Declined By 13.6% In The US, But Apple&#8217;s Sub-$700 Laptops Like MacBook Neo Saved The Market, Helping It Grow By 9%",
       "url": "https://wccftech.com/while-pc-shipments-in-the-us-fell-drastically-apple-grew-by-9",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "The overall market is seeing a significant reduction in PC sales, but Apple still managed to beat every major vendor in the industry. Apple Recorded an 8.9% Growth Year-on-Year Despite a 13.6% Decline in the Overall PC Market in the US As usual, the market continues to record negative growth due to soaring PC prices, and we are witnessing one of th",
+      "description": "Apple achieved an 8.9% year-on-year growth in Q3 2026, shipping 3.46 million PCs, outperforming Dell and capturing a 22.6% market share.",
       "published_utc": "2026-12-24T15:29:33+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://wccftech.com/while-pc-shipments-in-the-us-fell-drastically-apple-grew-by-9",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T15:29:33+00:00",
-          "title": "Overall PC Shipments Declined By 13.6% In The US, But Apple’s Sub-$700 Laptops Like MacBook Neo Saved The Market, Helping It Grow By 9%"
+          "title": "Overall PC Shipments Declined By 13.6% In The US, But Apple&#8217;s Sub-$700 Laptops Like MacBook Neo Saved The Market, Helping It Grow By 9%"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T15:29:33+00:00",
+      "article_modified_raw": "2026-12-24T15:48:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a550dcc5c9345815b5edcb10",
@@ -1882,16 +1954,16 @@
     {
       "id": "c9f9737a8c9387723d7babcb",
       "topic": "smartphones",
-      "title": "Samsung's smart ring patent fight with Oura just got pushed into next year",
+      "title": "Samsung&#039;s smart ring patent fight with Oura just got pushed into next year",
       "url": "https://www.gsmarena.com/samsungs_smart_ring_patent_fight_with_oura_just_got_pushed_into_next_year-news-76052.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Oura filed a patent infringement complaint against Samsung over the Galaxy Ring in November 2025, and the first ruling in that case was due on December 22. It did not arrive. The US International Trade Commission has postponed the initial ruling to January 11, 2027, after the Administrative Law Judge overseeing the investigation asked for more time",
+      "description": "Both sides could face US import bans, but not yet. Oura filed a patent infringement complaint against Samsung over the Galaxy Ring in November 2025, and...",
       "published_utc": "2026-12-24T20:31:02+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1899,11 +1971,15 @@
           "url": "https://www.gsmarena.com/samsungs_smart_ring_patent_fight_with_oura_just_got_pushed_into_next_year-news-76052.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T20:31:02+00:00",
-          "title": "Samsung's smart ring patent fight with Oura just got pushed into next year"
+          "title": "Samsung&#039;s smart ring patent fight with Oura just got pushed into next year"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T21:31:02+01:00",
+      "article_modified_raw": "2026-12-24T21:31:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5260636a783b8ea8f0b4a3df",
@@ -1934,16 +2010,16 @@
     {
       "id": "248e821b1764b726ce6befb4",
       "topic": "pc",
-      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips",
+      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
       "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
+      "description": "GTX 1650 owner finds himself in a sticky situation",
       "published_utc": "2026-12-24T20:30:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1951,11 +2027,15 @@
           "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T20:30:00+00:00",
-          "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips"
+          "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T20:30:00+00:00",
+      "article_modified_raw": "2026-12-24T20:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "299f69998a64fdb19af728d8",
@@ -2358,6 +2438,32 @@
       ]
     },
     {
+      "id": "2474da93a670bbe54f58aa86",
+      "topic": "ai",
+      "title": "Fire destroys several hundred homes in Cape Town settlement - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Fire destroys several hundred homes in Cape Town settlement Reuters",
+      "published_utc": "2026-12-24T15:51:44+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T15:51:44+00:00",
+          "title": "Fire destroys several hundred homes in Cape Town settlement - Reuters"
+        }
+      ]
+    },
+    {
       "id": "16a8f1c3e48aef0fec000721",
       "topic": "ai",
       "title": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons - Artificial Analysis",
@@ -2569,7 +2675,9 @@
           "published_utc": "2026-12-24T23:33:48+00:00",
           "title": "Google Could Be Working on Its First Desktop Googlebook"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook"
     },
     {
       "id": "28d01ba48ff867fc3a3145df",
@@ -2578,7 +2686,7 @@
       "url": "https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-cooling-fan",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "ASUS has posted a new 18-second teaser for CES 2027, and it looks like the fan in the next Vivobook S14 might be on its way out. In the teaser, a cooling fan crumbles into small pieces, and a thin, gold-colored plate shows up and takes its place. That indicates a fanless design, which is further corroborated by the commentary, which calls the lapto",
+      "description": "ASUS has posted a new 18-second teaser for CES 2027, and it looks like the fan in the next Vivobook S14 might be on its way out. In the teaser, a cooling fan crumbles into small pieces, and a thin, gold-colored plate shows up and takes its place. That indicates a fanless design, which is further...",
       "published_utc": "2026-12-24T23:07:34+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -2595,7 +2703,11 @@
           "published_utc": "2026-12-24T23:07:34+00:00",
           "title": "ASUS' Next Vivobook S14 Could Ditch the Cooling Fan"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "cf4a309ec3c5935a7ea500c7",
@@ -2634,12 +2746,12 @@
       "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Tencent Hy releases and open-sources Hy4.1 flash, a faster flash model with Hy4 flash pricing, 74.9% on OSWorld 2.1 and free WorkBuddy access.",
+      "description": "Tencent Hy has released and open-sourced Hy4.1 flash, improving on Hy4 flash in office work, front-end development and computer use at the same API price.",
       "published_utc": "2026-12-24T23:52:30+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2647,11 +2759,15 @@
           "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T23:52:30+00:00",
           "title": "Tencent releases open-source Hy4.1 flash AI model"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T23:52:30.000+00:00",
+      "article_modified_raw": "2026-12-24T23:52:30.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "61f48b53251abe9b348917ee",
@@ -2834,12 +2950,12 @@
       "url": "https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "OnePlus and Realme are seemingly sharing more and more hardware these days, and a fresh leak suggests the OnePlus 16R and the Realme 17 Ultra will be near-twins. A tipster on X today claims that the two phones differ in only a handful of places: the 16R gets a 9,000 mAh battery, a Plus Key, and a camera module design identical to the Turbo 7 Pro, w",
+      "description": "They will be almost identical. OnePlus and Realme are seemingly sharing more and more hardware these days, and a fresh leak suggests the OnePlus 16R and...",
       "published_utc": "2026-12-25T03:31:02+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2847,11 +2963,15 @@
           "url": "https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T03:31:02+00:00",
           "title": "Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T04:31:02+01:00",
+      "article_modified_raw": "2026-12-25T04:31:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e1ec55648869b9d7a36f6a43",
@@ -2860,12 +2980,12 @@
       "url": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "WhatsApp has protected your messages with end-to-end encryption by default for years, meaning only the people in a conversation can read them. Now it is gradually adding post-quantum protection on Android, iOS, and the web, starting with one-to-one text chats and slowly reaching some group conversations too. Post-quantum encryption uses newer mathe",
+      "description": "It builds on the encryption already guarding your conversations. WhatsApp has protected your messages with end-to-end encryption by default for years,...",
       "published_utc": "2026-12-25T01:21:02+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2873,11 +2993,15 @@
           "url": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T01:21:02+00:00",
           "title": "Your WhatsApp messages are getting protection against a future threat"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T02:21:02+01:00",
+      "article_modified_raw": "2026-12-25T02:21:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "35b5495177b3dfd4ac9ead4f",
@@ -2954,32 +3078,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T06:37:13+00:00",
           "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "48909fb8c34761adb278f536",
-      "topic": "pc",
-      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal Reuters",
-      "published_utc": "2026-12-24T17:06:54+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T17:06:54+00:00",
-          "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters"
         }
       ]
     },
@@ -3348,16 +3446,16 @@
     {
       "id": "89220bf86e0a4419debac10f",
       "topic": "pc",
-      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
+      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker",
       "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
+      "description": "Only thing hotter than a Radeon VII was the protective plastic film",
       "published_utc": "2026-12-25T12:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -3365,25 +3463,29 @@
           "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T12:00:00+00:00",
-          "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads"
+          "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T12:00:00+00:00",
+      "article_modified_raw": "2026-12-25T12:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "44aa96fd23fd2e619a307aaf",
       "topic": "pc",
-      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added",
       "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+      "description": "This patch has been merged into the Linux 7.5 development tree.",
       "published_utc": "2026-12-25T11:44:57+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3391,25 +3493,29 @@
           "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T11:44:57+00:00",
-          "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted"
+          "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T11:44:57+00:00",
+      "article_modified_raw": "2026-12-25T11:44:57+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "60bcd3628a3772ad91887044",
       "topic": "pc",
-      "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
+      "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
       "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
+      "description": "This might be the beginning of the end for these classic Windows tools",
       "published_utc": "2026-12-25T11:30:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3417,20 +3523,24 @@
           "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T11:30:00+00:00",
-          "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator"
+          "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T11:30:00+00:00",
+      "article_modified_raw": "2026-12-25T11:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c35b6fb912cee6c9a8b5b92f",
       "topic": "pc",
-      "title": "Chips de IA da Nvidia entram na China como sucata falsa com sobrepreço de 50% | TugaTech",
+      "title": "Chips de IA da Nvidia entram na China como sucata falsa com sobrepreço de 50%",
       "url": "https://tugatech.com.pt/t96337-chips-de-ia-da-nvidia-entram-na-china-como-sucata-falsa-com-sobrepreco-de-50",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Redes de contrabando estão a introduzir processadores de inteligência artificial da Nvidia na China disfarçados de sucata eletrónica após declararem falsos incê",
+      "description": "Redes de contrabando estão a introduzir processadores de inteligência artificial da Nvidia na China disfarçados de sucata eletrónica após declararem falsos incêndios em centros de dados no estrangeiro. Segundo uma investigação do The Information, o esquema envolve cúmplices em várias empresas e eleva o preço final do hardware em 50%.",
       "published_utc": "2026-12-25T10:09:25+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -3445,7 +3555,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-25T10:09:25+00:00",
-          "title": "Chips de IA da Nvidia entram na China como sucata falsa com sobrepreço de 50% | TugaTech"
+          "title": "Chips de IA da Nvidia entram na China como sucata falsa com sobrepreço de 50%"
         }
       ],
       "discovery_url": null,
@@ -3486,11 +3596,11 @@
     {
       "id": "cc63f05828d42a2f5a28b689",
       "topic": "pc",
-      "title": "Intel lança Open Image Denoise 3.0 Alpha com reconstrução em Ray Tracing e upscaling 3x | TugaTech",
+      "title": "Intel lança Open Image Denoise 3.0 Alpha com reconstrução em Ray Tracing e upscaling 3x",
       "url": "https://tugatech.com.pt/t96336-intel-lanca-open-image-denoise-3-0-alpha-com-reconstrucao-em-ray-tracing-e-upscaling-3x",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Intel disponibilizou a primeira versão alfa do Open Image Denoise 3.0 (OIDN 3), a biblioteca open-source de redução de ruído em Ray Tracing com menor custo de",
+      "description": "A Intel disponibilizou a primeira versão alfa do Open Image Denoise 3.0 (OIDN 3), a biblioteca open-source de redução de ruído em Ray Tracing com menor custo de renderização. Segundo o Wccftech, a compilação estreia filtros em tempo real e prepara a chegada a placas gráficas rivais em 2027.",
       "published_utc": "2026-12-25T09:58:51+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -3505,7 +3615,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-25T09:58:51+00:00",
-          "title": "Intel lança Open Image Denoise 3.0 Alpha com reconstrução em Ray Tracing e upscaling 3x | TugaTech"
+          "title": "Intel lança Open Image Denoise 3.0 Alpha com reconstrução em Ray Tracing e upscaling 3x"
         }
       ],
       "discovery_url": null,
@@ -3666,16 +3776,16 @@
     {
       "id": "5a81ff05fcdaea149cb95ce1",
       "topic": "smartphones",
-      "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
+      "title": "The OnePlus N7 Lite could fix its predecessor&#039;s biggest limitation",
       "url": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "OnePlus expanded its affordable N series in India this year with the N6 Lite, a 4G-only budget phone. Today, a tipster is claiming its successor, the N7 Lite, will move to 5G while also getting a bigger battery and a sharper display. The N7 Lite is said to use MediaTek's Dimensity 6360 chipset, bringing 5G support that the N6 Lite's Unisoc T7250 la",
+      "description": "A sharper screen may be part of the package as well. OnePlus expanded its affordable N series in India this year with the N6 Lite, a 4G-only budget phone....",
       "published_utc": "2026-12-25T14:01:03+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3683,11 +3793,15 @@
           "url": "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T14:01:03+00:00",
-          "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation"
+          "title": "The OnePlus N7 Lite could fix its predecessor&#039;s biggest limitation"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T15:01:03+01:00",
+      "article_modified_raw": "2026-12-25T15:01:03+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7743fdd3a81dbfb94694b06a",
@@ -3718,16 +3832,16 @@
     {
       "id": "fd815a14fcd46ce5670ea74b",
       "topic": "pc",
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-rays, and flash drives",
       "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity.",
+      "description": "UK charity shop with 500+ outlets says CD and DVD sales are as much as 47% up since 2025.",
       "published_utc": "2026-12-25T14:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3735,11 +3849,15 @@
           "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T14:00:00+00:00",
-          "title": "Media maker Maxell cheers 47% boom in CD and DVD sales"
+          "title": "Media maker Maxell cheers 47% boom in CD and DVD sales — iconic blank media maker is also on the lookout for good news about cassettes, Blu-rays, and flash drives"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T14:00:00+00:00",
+      "article_modified_raw": "2026-12-25T14:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3cf10b1bdb2480bd1a30bdab",
@@ -4445,9 +4563,9 @@
       "description": "インターネットイニシアティブ（IIJ）は、個人向けSIMロックフリー端末の販売サービス「IIJmioサプライサービス」で「OPPO Reno16 5G」を安価に販売中。通常8万9800円のところ、2027年1月4日21時59分まで一括5万9800円になる。",
       "published_utc": "2026-12-25T08:30:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -4455,11 +4573,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news072.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T08:30:00+00:00",
           "title": "「OPPO Reno16 5G」がIIJmioにMNPで3万円割引、5万9800円に【スマホお得情報】"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T17:30:00+09:00",
+      "article_modified_raw": "2026-12-25T18:49:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b9284e5066419b69da82c026",
@@ -4620,16 +4742,16 @@
     {
       "id": "1ede36351dc11d28bfc68ffa",
       "topic": "smartphones",
-      "title": "通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に ローソンでも販売",
+      "title": "通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に　ローソンでも販売",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news075.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "KDDIは、12月25日にau公式SIMフリーブランド「au Flex Style」から通話やSMSなどの機能に特化した携帯電話「INFOBAR ZERO」を発売。これを記念して「セカンドナンバー」が最大4カ月間、実質無料となるキャンペーンを行う。",
       "published_utc": "2026-12-25T03:24:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4637,25 +4759,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news075.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T03:24:00+00:00",
-          "title": "通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に ローソンでも販売"
+          "title": "通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に　ローソンでも販売"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T12:24:00+09:00",
+      "article_modified_raw": "2026-12-25T12:46:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9d7882ec24e102fd1051e742",
       "topic": "smartphones",
-      "title": "手の届くハイエンド「arrows Alpha2」実機レビュー 先代からの進化点と“買い”の判断基準",
+      "title": "手の届くハイエンド「arrows Alpha2」実機レビュー　先代からの進化点と“買い”の判断基準（1/2 ページ）",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news069.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "FCNTの「arrows Alpha2」は先代と同等の処理性能を保ちつつ耐久性と表示を強化した。フラットディスプレイや水中撮影への対応に加え、新センサーで夜景の2倍ズームの画質も向上している。電池持ちは先代並みだが、手頃でバランスの取れた頑丈なスマホを求める人に最適な1台だ。",
       "published_utc": "2026-12-25T01:15:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4663,25 +4789,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news069.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T01:15:00+00:00",
-          "title": "手の届くハイエンド「arrows Alpha2」実機レビュー 先代からの進化点と“買い”の判断基準"
+          "title": "手の届くハイエンド「arrows Alpha2」実機レビュー　先代からの進化点と“買い”の判断基準（1/2 ページ）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T10:15:00+09:00",
+      "article_modified_raw": "2026-12-25T10:34:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0db8cd057710d5d4b29b1419",
       "topic": "smartphones",
-      "title": "【ITmedia Mobile25周年祝辞】オプテージ：異色のKDDI回線から130万回線へ レッドオーシャンで光る「mineoらしさ」",
+      "title": "【ITmedia Mobile25周年祝辞】オプテージ：異色のKDDI回線から130万回線へ　レッドオーシャンで光る「mineoらしさ」",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news063.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "ITmedia Mobileの25周年特別企画として、これまで共にモバイル業界を盛り上げてきたキャリアやメーカーなどの各社からいただいた、25周年への祝辞と「これからのモバイルの未来」についてのメッセージをご紹介します。あわせて、各社の25年間の歩みに対する編集部からの振り返りと今後の期待も添えました。今回はオプテージからの祝辞を紹介します。",
       "published_utc": "2026-12-25T01:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4689,11 +4819,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news063.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T01:00:00+00:00",
-          "title": "【ITmedia Mobile25周年祝辞】オプテージ：異色のKDDI回線から130万回線へ レッドオーシャンで光る「mineoらしさ」"
+          "title": "【ITmedia Mobile25周年祝辞】オプテージ：異色のKDDI回線から130万回線へ　レッドオーシャンで光る「mineoらしさ」"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T10:00:00+09:00",
+      "article_modified_raw": "2026-12-25T10:00:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "065bcda7436a37ca12cc34e0",
@@ -4728,16 +4862,16 @@
     {
       "id": "459d276a4a2535321c7a5d79",
       "topic": "smartphones",
-      "title": "「INFOBAR ZERO」、3万円台できょう発売 “ネット非対応”の狙いは 深澤直人氏が語る対話観",
+      "title": "「INFOBAR ZERO」、3万円台できょう発売　“ネット非対応”の狙いは　深澤直人氏が語る対話観",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news062.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "KDDIは12月25日、音声通話とSMSに特化したSIMロックフリー携帯電話「INFOBAR ZERO」を発売した。インターネット接続機能を省きつつ、深澤直人氏によるデザインやアクリルタイルキーを復活させ、ダムフォンという選択肢を提示する。想定を上回る予約が集まっており、発売時点での供給や新たな対話の形に注目が集まる。",
       "published_utc": "2026-12-24T21:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4745,11 +4879,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news062.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T21:00:00+00:00",
-          "title": "「INFOBAR ZERO」、3万円台できょう発売 “ネット非対応”の狙いは 深澤直人氏が語る対話観"
+          "title": "「INFOBAR ZERO」、3万円台できょう発売　“ネット非対応”の狙いは　深澤直人氏が語る対話観"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T06:00:00+09:00",
+      "article_modified_raw": "2026-12-25T06:01:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6ed0f3502aeca76a30cd6d3f",
@@ -4758,7 +4896,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-135148.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Geeks3Dは、グラボ・GPUストレステストアプリであるFurMark 2 バージョン2.12.0.0を公開しました。 今回のアップデートでは以下のサポートの追加や改善等が含まれています。 [shudoxxx] ▼Wi […]",
+      "description": "Geeks3Dは、グラボ・GPUストレステストアプリであるFurMark 2 バージョン2.12.0.0を公開しました。 今回のアップデートでは以下のサポートの追加や改善等が含まれています。 ▼Wi...",
       "published_utc": "2026-12-25T04:58:18+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -4775,7 +4913,11 @@
           "published_utc": "2026-12-25T04:58:18+00:00",
           "title": "FurMark 2 version 2.12.0.0公開。バグ修正やRadeon 940Mのサポート追加など"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/25",
+      "article_modified_raw": "2026/12/25",
+      "enrichment": "url_only"
     },
     {
       "id": "500ea49c48bdda84db5c33b2",
@@ -4784,7 +4926,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-135151.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Amazonにて、電子書籍読み放題サービス『Kindle+』(旧Kindle Unlimited)の3か月99円キャンペーンが行われています。通常は月額980円のため、お得なキャンペーンとなっています。 4か月目からは通 […]",
+      "description": "Amazonにて、電子書籍読み放題サービス『Kindle+』(旧Kindle Unlimited)の3か月99円キャンペーンが行われています。通常は月額980円のため、お得なキャンペーンとなっていま...",
       "published_utc": "2026-12-25T04:57:41+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -4801,7 +4943,11 @@
           "published_utc": "2026-12-25T04:57:41+00:00",
           "title": "読み放題サービスKindle+が3か月99円キャンペーン中！1か月0円も"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026/12/26",
+      "article_modified_raw": "2026/12/26",
+      "enrichment": "url_only"
     },
     {
       "id": "df538bfa03e218c47625351f",
@@ -4840,12 +4986,12 @@
       "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "description": "Meta’s head of Instagram Adam Mosseri is apparently so fond of a Negroni that he helped dial in a recipe for a seven-ingredient version of the classic cocktail.",
       "published_utc": "2026-12-25T13:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4853,11 +4999,15 @@
           "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T13:00:00+00:00",
           "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T13:00:00+00:00",
+      "article_modified_raw": "2026-12-25T13:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a1eb89f974e8ae032a8e9fc3",
@@ -4866,12 +5016,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "description": "Jensen Huang’s return to Nvidia was cheered on by people who think founders are indispensible. Now we’re seeing the risk of not letting a suit run the show.",
       "published_utc": "2026-12-25T12:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4879,11 +5029,15 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T12:00:00+00:00",
           "title": "Jensen Huang and the dark side of the founder myth"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T12:00:00+00:00",
+      "article_modified_raw": "2026-12-25T12:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "80102386a5dec182ddd19160",
@@ -4892,12 +5046,12 @@
       "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+      "description": "After a $6.5 billion quarterly loss and a 30 percent drop in China sales, Volkswagen’s crisis is a stark warning for Western automakers facing fast-moving Chinese EV rivals.",
       "published_utc": "2026-12-25T12:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4905,11 +5059,15 @@
           "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T12:00:00+00:00",
           "title": "Volkswagen is the canary in China’s automotive coal mine"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T12:00:00+00:00",
+      "article_modified_raw": "2026-12-25T12:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b04064d65ac3fa85be5c8bef",
@@ -5124,16 +5282,16 @@
     {
       "id": "4c74ef580e0c336fa76ee9f8",
       "topic": "pc",
-      "title": "Wccftech’s Best Shooter Games of 2026 – Call of Duty Bounced Back and Nintendo Surprised Us, Even If It Was a Bittersweet Year Overall",
+      "title": "Wccftech’s Best Shooter Games of 2026 &#8211; Call of Duty Bounced Back and Nintendo Surprised Us, Even If It Was a Bittersweet Year Overall",
       "url": "https://wccftech.com/wccftechs-best-shooter-games-of-2026-call-of-duty-bounced-back-and-nintendo-surprised-us-even-if-it-was-a-bittersweet-year-overall",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "2026 carried a lot of promise for fans of shooter games, but it's fair to say it hasn't completely delivered. Several of the games did worse than expected, either commercially, critically, or both. It also compares unfavorably with last year, in our opinion, as 2025 brought Battlefield 6, ARC Raiders, and DOOM: The Dark Ages, among others. Still, t",
+      "description": "2026 wasn't the best year ever for shooter games, but it still launched several games worth playing. Discover our top picks here.",
       "published_utc": "2026-12-24T20:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -5141,11 +5299,15 @@
           "url": "https://wccftech.com/wccftechs-best-shooter-games-of-2026-call-of-duty-bounced-back-and-nintendo-surprised-us-even-if-it-was-a-bittersweet-year-overall",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T20:00:00+00:00",
-          "title": "Wccftech’s Best Shooter Games of 2026 – Call of Duty Bounced Back and Nintendo Surprised Us, Even If It Was a Bittersweet Year Overall"
+          "title": "Wccftech’s Best Shooter Games of 2026 &#8211; Call of Duty Bounced Back and Nintendo Surprised Us, Even If It Was a Bittersweet Year Overall"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T20:00:00+00:00",
+      "article_modified_raw": "2026-12-24T20:01:46+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "faaec8613d0a8e47d24c24aa",
@@ -7187,7 +7349,7 @@
       "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help",
-      "description": "前回観測 2026-12-24T21:48:41+00:00 → 今回観測 2026-12-25T01:21:56+00:00。変更内容・発生日は未確定。",
+      "description": "前回観測 2026-12-25T20:58:30+00:00 → 今回観測 2026-12-25T21:46:07+00:00。変更内容・発生日は未確定。",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "page_change_observed",

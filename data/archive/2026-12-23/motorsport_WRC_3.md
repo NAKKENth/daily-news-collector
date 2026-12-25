@@ -1,5 +1,6 @@
-# WRC / 2026-12-23 / 候補 101–130
+# WRC / 2026-12-23 / 候補 101–131
 
+- [Küpper Jürgen - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSC13ZURUWGtDeHh3TXFPZzlBb1dqR2l6VUtGcGZ1VVAtWjV3MEcwMWFMdDNaRzlwZTZwdk9ZVHZhWWE1eDhORGdZOGNiM09HUHV5QWVqMjhOX2NfZnFwV0ItTQ?oc=5) — eWRC results｜要確認｜2026-12-22T18:25:39+00:00 UTC｜discovery_index
 - [Landon Dominique - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OVTdWOGp3aEVUVzRPdkcxY1U0d3FMM3AzaFR5Q0REd1BjMlFXMF9pSWt1dmtSNjd6Y0RqUE5SN1U3Ql9jRWRscFU1bVpDR3VpcExxaWV5RzlxZ3F6LXZYNUpHSS15QQ?oc=5) — eWRC results｜要確認｜2026-12-22T23:49:44+00:00 UTC｜discovery_index
 - [Larouche Marc-Olivier - eWRC-results.com](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlSXNQaFpudmJ0VkVlUnNUTDNCTkhZTXE3VDVUaEdPQkFZdjdnakNMSHVYRHVrb1NhNTRlQkZXd25JOGJZSl9VSnlGNVU5QWs0ZkRIdDJuM0MwU25uLTkxVEtCYkxqcVR5T0IzS2Fn?oc=5) — eWRC results｜要確認｜2026-12-22T15:17:09+00:00 UTC｜discovery_index
 - [Ledström H. - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtMmR1cUZUc1cySy03VUtsVktqa3BUY0V1d0QtbjlRczgzaTc5M1BlUloya2NNMUV2R2xQbWV1UU0xT0k2QjN1T1k0R2xEMkVCaktLVkxKeXlCMzFEOVhHRExR?oc=5) — eWRC results｜要確認｜2026-12-22T16:43:50+00:00 UTC｜discovery_index

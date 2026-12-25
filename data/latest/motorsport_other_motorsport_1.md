@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-25 / 候補 1–28
+# other_motorsport / 2026-12-25 / 候補 1–29
 
 - [The story of Fabio Quartararo’s rapid rise and eventual split with Yamaha](https://www.autosport.com/motogp/news/the-story-of-fabio-quartararos-rapid-rise-and-eventual-split-with-yamaha/10884896) — Autosport all｜要確認｜2026-12-25T11:00:03+00:00 UTC｜feed_published
 - [F1史上最大の茶番劇。14台がボイコットした2005年アメリカGP“インディゲート”の記憶 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE53MWdlRHVnU0x1bnRPaHhBdUcwcEtCQ0dhMlFTWEprUWpzblEwMWpqdmQxMTl1aVBiQVdUcU9VVDIxMldYMzcw?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T09:00:00+00:00 UTC｜discovery_index
@@ -23,6 +23,7 @@
 - [【写真8】【S耐マシンフォーカス2026】 - autosport web](https://news.google.com/rss/articles/CBMibEFVX3lxTE50NHlMUWZjY1Y5Rzdoem5ZeXJuektrWVpwd2lYeldUUjVLdFZ0azdxSkd6OTdXTDBtTkxGbEVxOWVCYXp0aUg2dDkyOG92RDVSTWlPOERScEE3MW41Qmg1QmpjbjIzNDJ6S1VmLQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-24T15:55:00+00:00 UTC｜discovery_index
 - [【写真9】【S耐マシンフォーカス2026】 - autosport web](https://news.google.com/rss/articles/CBMibEFVX3lxTE1QRXNRZWhTMkZqR0s1OXBUS2hLNzN6Vmtqc2REN1F2NERkWjE2ck9VUE14bk5kQ2FuTkp4dUc5OWo1LTNfcF9RbG5TVVdDbHg5R05Kb3h3YTN0aEdrRjBiaExzcmQxZTllUU9QNw?oc=5) — AUTOSPORT web｜要確認｜2026-12-24T15:55:00+00:00 UTC｜discovery_index
 - [【写真9】フェルナンド・アロンソ（ルノー） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WQWN2ZFZCdWdzaThTeUc2aEpEVm1ZZUtQaEI5NWpqZXFrRHBTSEdjVEo3U3c3NWc0UG9IcEF1cTVoaXUwVFB6Wi1xanlKUU53YUVGOGY0TQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T04:55:00+00:00 UTC｜discovery_index
+- [グランツーリスモ2026ワールドファイナル開催！ BMWがマニュファクチャラーズカップで優勝を飾る - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xUTV6c1oxVmZ5RU1NZk9Tcm96Q3IxZi0zNzNkYUNNZEVkeTRFWTh1eEY4TUlWMTZKcHRVRklzS1VlUzRJNGIzQjhrOXpQMEk?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T09:01:00+00:00 UTC｜discovery_index
 - [ケータハムがオートサロン2027に出展。日本限定27台の限定車とセブンのレースカーを展示へ - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE44LW0yLXI3YjRTVGlKeTA0T1RYYU5jNVZXRWtUcFFSWGh5SGtqZEhrR0hwMnh0Zl9kaE5LdmZjVHg2MU5IX19sZk9B?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T11:17:00+00:00 UTC｜discovery_index
 - [ビモータがWorldSBK参戦の知見を注ぐ『KB998 Rimini Elite ‘Nero’』を発表。カラーリングは最終戦車両を忠実再現 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1rZFJJX1FsTUNrYWNoWXp0NUZYdzdSZnE2QlRmU1F4WXE4aEJNWnl6c3BPd2dRajViLW0yUTh2Z1loNjN3M3VUbzlB?oc=5) — AUTOSPORT web｜要確認｜2026-12-24T21:30:00+00:00 UTC｜discovery_index
 - [日本初公開のコンセプトモデルを展示。ランクルBASE、2年ぶりに東京オートサロン2027へ出展 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SaXUzQ2szSjZUQ0h1Z21xdXNCOHJHSFY2dGE5Q2thQzVwUmRuenREZnkwRGNFWXBKd0FpMDZ2N0Z4Tm9oVTZJRlhB?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T01:55:00+00:00 UTC｜discovery_index

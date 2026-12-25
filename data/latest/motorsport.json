@@ -403,7 +403,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "F1 Joburg Festival postponed as COVID-19 precaution Formula 1",
-      "published_utc": "2026-12-24T20:39:38+00:00",
+      "published_utc": "2026-12-25T11:47:15+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -416,7 +416,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T20:39:38+00:00",
+          "published_utc": "2026-12-25T11:47:15+00:00",
           "title": "F1 Joburg Festival postponed as COVID-19 precaution - Formula 1"
         }
       ]
@@ -470,6 +470,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T15:44:06+00:00",
           "title": "F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 - Sky Sports"
+        }
+      ]
+    },
+    {
+      "id": "4c4169cd289f417192a32048",
+      "topic": "F1",
+      "title": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXg5T2ZiUy1yUDdBenBYVDQyMkkydTJwclBORkROOVVERDVjQjVSRmdqRW9zeGYxanhJWEdmTDRpN2R0MDRaclZnWE1QeTkwb1BfUmYxZFFyNHZ2SlFYT2pqUkphYWsyNUhUTHlKd1BOT2h2OWZqd1kyVjBkbzNocHFXRm5PWjdBN0VTSEZXTDFla2VpeGc?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised PlanetF1",
+      "published_utc": "2026-12-25T12:40:23+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXg5T2ZiUy1yUDdBenBYVDQyMkkydTJwclBORkROOVVERDVjQjVSRmdqRW9zeGYxanhJWEdmTDRpN2R0MDRaclZnWE1QeTkwb1BfUmYxZFFyNHZ2SlFYT2pqUkphYWsyNUhUTHlKd1BOT2h2OWZqd1kyVjBkbzNocHFXRm5PWjdBN0VTSEZXTDFla2VpeGc?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T12:40:23+00:00",
+          "title": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "762b98efef8de14e002e6647",
+      "topic": "F1",
+      "title": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDZNYzJJcWhMZGRFUENxSkRpc09WTzRDTXczVnFfRUhiS1RPNjd0WjkzdVZWcFRlX1VXT2hvMU5EeHdDWXc3b21FUl8tXzZIeTFsS0ZFOF9kU3UzSV9wT3dSeW1zZXRUM0pybks4VDFoY1dWaFk4UnFEdDVBRDdqOTZpc3JGZm4tVngxeg?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era PlanetF1",
+      "published_utc": "2026-12-25T12:54:26+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDZNYzJJcWhMZGRFUENxSkRpc09WTzRDTXczVnFfRUhiS1RPNjd0WjkzdVZWcFRlX1VXT2hvMU5EeHdDWXc3b21FUl8tXzZIeTFsS0ZFOF9kU3UzSV9wT3dSeW1zZXRUM0pybks4VDFoY1dWaFk4UnFEdDVBRDdqOTZpc3JGZm4tVngxeg?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T12:54:26+00:00",
+          "title": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era - PlanetF1"
         }
       ]
     },
@@ -745,9 +797,9 @@
       "description": "The dust has now settled on the 2026 F1 season - but we want to know who or what was the biggest surprise in the season that was.",
       "published_utc": "2026-12-24T19:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -755,11 +807,15 @@
           "url": "https://racingnews365.com/what-was-the-biggest-surprise-in-the-2026-f1-season",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T19:00:00+00:00",
           "title": "What was the biggest surprise in the 2026 F1 season?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T20:00:00+01:00",
+      "article_modified_raw": "2026-12-24T10:21:06+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "82ac126d72633a3f6ea2aabb",
@@ -1047,7 +1103,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lewis Hamilton sets clear F1 V8 objectives as new era confirmed PlanetF1",
-      "published_utc": "2026-12-25T05:43:38+00:00",
+      "published_utc": "2026-12-24T15:55:09+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1060,7 +1116,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T05:43:38+00:00",
+          "published_utc": "2026-12-24T15:55:09+00:00",
           "title": "Lewis Hamilton sets clear F1 V8 objectives as new era confirmed - PlanetF1"
         }
       ]
@@ -2378,12 +2434,12 @@
       "url": "https://www.rallit.fi/valtteri-bottas-jai-statistin-rooliin-se-ei-koskaan-anna-kovin-hyvaa-kuvaa",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "F1-sarjaan Cadillacin riveissä palannut Valtteri Bottas myöntää jääneensä melko näkymättömäksi amerikkalaistallin teknisten ongelmien sävyttämällä kaudella. Artikkeli Valtteri Bottas jäi statistin rooliin – ”Se ei koskaan anna kovin hyvää kuvaa” julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "F1-sarjaan Cadillacin riveissä palannut Valtteri Bottas myöntää jääneensä melko näkymättömäksi amerikkalaistallin teknisten ongelmien sävyttämällä kaudella.",
       "published_utc": "2026-12-25T08:22:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2391,11 +2447,15 @@
           "url": "https://www.rallit.fi/valtteri-bottas-jai-statistin-rooliin-se-ei-koskaan-anna-kovin-hyvaa-kuvaa",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T08:22:00+00:00",
           "title": "Valtteri Bottas jäi statistin rooliin – ”Se ei koskaan anna kovin hyvää kuvaa”"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T08:22:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "be97b52dcb54e31f3d0393bc",
@@ -2517,7 +2577,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Controversial FIA decisions resurface as Lewis Hamilton demands action PlanetF1",
-      "published_utc": "2026-12-25T14:43:54+00:00",
+      "published_utc": "2026-12-25T14:42:57+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2530,7 +2590,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T14:43:54+00:00",
+          "published_utc": "2026-12-25T14:42:57+00:00",
           "title": "Controversial FIA decisions resurface as Lewis Hamilton demands action - PlanetF1"
         }
       ]
@@ -2543,7 +2603,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Nico Rosberg explains why he and Lewis Hamilton will ‘never be friends again’ PlanetF1",
-      "published_utc": "2026-12-25T10:25:52+00:00",
+      "published_utc": "2026-12-25T14:26:57+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2556,7 +2616,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T10:25:52+00:00",
+          "published_utc": "2026-12-25T14:26:57+00:00",
           "title": "Nico Rosberg explains why he and Lewis Hamilton will ‘never be friends again’ - PlanetF1"
         }
       ]
@@ -5068,7 +5128,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "Lewis Hamilton makes winter Ferrari request amid Mercedes comparison PlanetF1",
-      "published_utc": "2026-12-25T09:33:45+00:00",
+      "published_utc": "2026-12-25T12:34:22+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5081,7 +5141,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T09:33:45+00:00",
+          "published_utc": "2026-12-25T12:34:22+00:00",
           "title": "Lewis Hamilton makes winter Ferrari request amid Mercedes comparison - PlanetF1"
         }
       ]
@@ -5112,13 +5172,117 @@
           "title": "INDYCAR Top 10 Stories of 2026: INDYCAR Sets Sail Again for Europe With Barcelona Race - INDYCAR.com"
         }
       ]
+    },
+    {
+      "id": "921300cf868f68e739c9ba9d",
+      "topic": "WRC",
+      "title": "Turner Owen - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QT2FzdTNHdVpmU2xzdm9UYWxUdmI5NHhPMkVtUG9yY3I0Wk1oa0NlVUlWaGZ5UUtFZGVHblVuaEEwNEVhZnNFMHVXYjV0X0FsNE1zWnExOFVkaTF3Y1czWkZQZw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Turner Owen eWRC-results.com",
+      "published_utc": "2026-12-25T09:34:07+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QT2FzdTNHdVpmU2xzdm9UYWxUdmI5NHhPMkVtUG9yY3I0Wk1oa0NlVUlWaGZ5UUtFZGVHblVuaEEwNEVhZnNFMHVXYjV0X0FsNE1zWnExOFVkaTF3Y1czWkZQZw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T09:34:07+00:00",
+          "title": "Turner Owen - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5043e55982d8549428203901",
+      "topic": "WRC",
+      "title": "Fidel Joaquin - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9seTJOaUxVQU1fNkdwMFJqakluRmo5NlRHa0tuWmhyUVlUQTEzVVZLckpBa0cxUUQ4YVhHLWRuaFdBUVk4eTBaVkk3LUctUWIwQjIxWTZ1NFRNeEQ1VDA2a1BCdw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Fidel Joaquin eWRC-results.com",
+      "published_utc": "2026-12-25T00:05:29+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9seTJOaUxVQU1fNkdwMFJqakluRmo5NlRHa0tuWmhyUVlUQTEzVVZLckpBa0cxUUQ4YVhHLWRuaFdBUVk4eTBaVkk3LUctUWIwQjIxWTZ1NFRNeEQ1VDA2a1BCdw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T00:05:29+00:00",
+          "title": "Fidel Joaquin - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "069c59364f315f60a11db6ad",
+      "topic": "WRC",
+      "title": "Nix Roger - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kMEltTEMxNzdSR1JYX2dtZDVGR0hkdHRBVGNqSEl0YVVaMm42MlRWSi1OY0FnZ09kRXBWUU1mWGhqeGpaZzVNSE84WlptS0NZVGtoVTU4c1ppUWs4LXpRdA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Nix Roger eWRC-results.com",
+      "published_utc": "2026-12-25T02:56:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kMEltTEMxNzdSR1JYX2dtZDVGR0hkdHRBVGNqSEl0YVVaMm42MlRWSi1OY0FnZ09kRXBWUU1mWGhqeGpaZzVNSE84WlptS0NZVGtoVTU4c1ppUWs4LXpRdA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T02:56:00+00:00",
+          "title": "Nix Roger - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f08c3393282584af577ebf8a",
+      "topic": "other_motorsport",
+      "title": "グランツーリスモ2026ワールドファイナル開催！ BMWがマニュファクチャラーズカップで優勝を飾る - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xUTV6c1oxVmZ5RU1NZk9Tcm96Q3IxZi0zNzNkYUNNZEVkeTRFWTh1eEY4TUlWMTZKcHRVRklzS1VlUzRJNGIzQjhrOXpQMEk?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "グランツーリスモ2026ワールドファイナル開催！ BMWがマニュファクチャラーズカップで優勝を飾る autosport web",
+      "published_utc": "2026-12-25T09:01:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xUTV6c1oxVmZ5RU1NZk9Tcm96Q3IxZi0zNzNkYUNNZEVkeTRFWTh1eEY4TUlWMTZKcHRVRklzS1VlUzRJNGIzQjhrOXpQMEk?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T09:01:00+00:00",
+          "title": "グランツーリスモ2026ワールドファイナル開催！ BMWがマニュファクチャラーズカップで優勝を飾る - autosport web"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 15,
-    "partial": 6,
-    "deferred": 4,
+    "ok": 14,
+    "partial": 9,
+    "deferred": 2,
     "empty": 1,
     "skipped": 7
   }

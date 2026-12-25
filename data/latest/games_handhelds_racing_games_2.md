@@ -1,5 +1,6 @@
-# racing_games / 2026-12-25 / 候補 51–65
+# racing_games / 2026-12-25 / 候補 51–66
 
+- [Shanghai v2.25 AI Line - Standard 1.01 - overtake.gg](https://news.google.com/rss/articles/CBMifEFVX3lxTE9BMGdVUndmZ1EwVHpVUGlQS2tlTDVieUpONVotbGJndjJoWFd0RmV4OHdsWVllcm9jUUh3Rmd0Q3hoOW9zSjFTa3VZcElpeHpUUzIxdVVMZVNCamhFRTlpRHBaTFhRM3BHck9xUjQ4SUVGMlpYUkZtdDVOYUE?oc=5) — OverTake｜要確認｜2026-12-24T22:53:34+00:00 UTC｜discovery_index
 - [Sim Racer's Movie Reviews: Motorvalley - An Invigorating Sleeper Surprise - overtake.gg](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzZnMmR6RmFCeU9ub1d1bVl0dnlFYVZjNVl5bGgwMzJBWEY4Y1pwam9mTGppdUZOa2hLV3FwMGhYSVJlX1d0MHZaWXFSbHh4VzU0aWdTQVNYR01pcWJqS25za2RjOU1EUmZYY0tCbnp3cGdKTGJ2UXZDeWgxcU1hVlpqcWdtby1yUDNXTXA1elY2Tmg1QW4zUmFlQjB6YXoxd0VxSEtudw?oc=5) — OverTake｜要確認｜2026-12-25T08:00:05+00:00 UTC｜discovery_index
 - [SimRacersTR Dalaman Circuit – Türkiye 0.3 Alpha - overtake.gg](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmp2ODUxdnhVMmcxVkszNVpPQ052VGJBcEQ4T3l6MlFHaGI3ay14N3hCSHNfQjRsRHFyYUFnVDAyTmc5bUhzOE5kMnJ6WTJZSHEyeUtJZjIzdHdJVzNjenViTjRNejVMMlVuYzkzTlltTXNjMGtxaDJyMllEcTBnS2tzcWlwS1ZWZ0pMaTk3T3RPTEFKNXc?oc=5) — OverTake｜要確認｜2026-12-25T10:01:39+00:00 UTC｜discovery_index
 - [South Park BMW M4 GT3 Skin FanArt 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMif0FVX3lxTE5oMm5PaldpQlg0clpQQnlTeGt2UUliaS0tOFhDQjNueXNvaEhnbE81SXM4Y0I0dGxtQ3R3ck1uWXpFOWJtMjUtckdpVkdpUmN5MGp3ZThrNllsVk9fZ2duVmR1M3VOZjFXWHEyd1FvZW5hZ2hJNV9xWmNUX1ZRb2M?oc=5) — OverTake｜要確認｜2026-12-25T06:06:20+00:00 UTC｜discovery_index

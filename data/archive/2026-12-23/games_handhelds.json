@@ -197,7 +197,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "Browser Game overtake.gg",
-      "published_utc": "2026-12-22T20:00:17+00:00",
+      "published_utc": "2026-12-23T14:00:14+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -210,7 +210,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T20:00:17+00:00",
+          "published_utc": "2026-12-23T14:00:14+00:00",
           "title": "Browser Game - overtake.gg"
         }
       ]
@@ -4162,6 +4162,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T15:00:21+00:00",
           "title": "Dying Light - 35 Years of Techland: It All Started With a Love for Games - Part 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2d0490bda2e9015b6e408517",
+      "topic": "racing_games",
+      "title": "Star Wars: Galactic Racer - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KWjQ0SlZkaXk2dnJBMDMyLVo0X1BPZUc0clNqX3FibHlPM3A4WTdSR3lTNTBFQzkxTGhrM0M2Q1pTczJUYXdvaDd0bXFLem82U05URXhIMFFiUW41Q0xOS0t4b0hKLUlhWi1z?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Star Wars: Galactic Racer PCGamingWiki",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KWjQ0SlZkaXk2dnJBMDMyLVo0X1BPZUc0clNqX3FibHlPM3A4WTdSR3lTNTBFQzkxTGhrM0M2Q1pTczJUYXdvaDd0bXFLem82U05URXhIMFFiUW41Q0xOS0t4b0hKLUlhWi1z?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "Star Wars: Galactic Racer - PCGamingWiki"
         }
       ]
     }
