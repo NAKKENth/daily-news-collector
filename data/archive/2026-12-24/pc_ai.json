@@ -6,110 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-24T07:35:37+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T07:35:37+00:00",
-          "title": "TSMC Online - TSMC"
-        }
-      ]
-    },
-    {
-      "id": "fbf09d1cd7a58a6f7c157a94",
-      "topic": "ai",
-      "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T03:58:08+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3B3NDU4RTRjc0ZYNFFqNTAtVnA5VlExQ1BGWWhKUFk2eWt5QmVpMXYxNTktNXBabGc1UTd4WnlKMFMtSWpramp3enV4N3ltby1LclZtZnZuTm1RZUJmcnc0RS1BeUtZOEk4TXZ0dlRPNElWQzd6bUQtaDItal9HU0FiSVVmYXNKcDBCRzVGQnVLREtCelkxQnUwaw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T03:58:08+00:00",
-          "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "6be95d95447ab72f48538241",
-      "topic": "ai",
-      "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T06:11:59+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13di0yRW0tMF9iS1NfZlFCUmVSNEZ6WEVka2U2TkVrMUI5Q0ROdUlrS0tER3NVa0d2eFBUTGdPVERXMXRlMmJET3FVaUxHWFhYOVZJamtBV1JqMGx0MzFKSUdrZmdZNmZPTF8weUdmNmFHdFNVTGNCdTY4QTVjOVE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T06:11:59+00:00",
-          "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "7bf763392c9017f34e174b88",
-      "topic": "ai",
-      "title": "Shareable profiles in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mOVJlQmJoUTc4S1ZZeTNNcmtlbkJpbnh3dGFTNVo4RmJjaWJrRnFld3BXRXk4UmJmRGRWZ1U5RmJNS3JyeVc2ZUlWQkt1ckVLeEd1Z1NhS3llakQ3Sk1WdjBaTk9ibzdxNnZxaHk4d09UZjFsd3RRQVh6aWJsVU0?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Shareable profiles in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T10:15:40+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mOVJlQmJoUTc4S1ZZeTNNcmtlbkJpbnh3dGFTNVo4RmJjaWJrRnFld3BXRXk4UmJmRGRWZ1U5RmJNS3JyeVc2ZUlWQkt1ckVLeEd1Z1NhS3llakQ3Sk1WdjBaTk9ibzdxNnZxaHk4d09UZjFsd3RRQVh6aWJsVU0?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T10:15:40+00:00",
-          "title": "Shareable profiles in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "1b5e0407568a1686dcbf0050",
       "topic": "ai",
       "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -117,7 +13,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T06:53:20+00:00",
+      "published_utc": "2026-12-23T15:58:52+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -130,7 +26,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T06:53:20+00:00",
+          "published_utc": "2026-12-23T15:58:52+00:00",
           "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -143,7 +39,7 @@
       "source": "AMD",
       "publisher": "AMD",
       "description": "Community Forums AMD",
-      "published_utc": "2026-12-23T19:57:21+00:00",
+      "published_utc": "2026-12-24T07:29:58+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -156,90 +52,8 @@
           "source": "AMD",
           "publisher": "AMD",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T19:57:21+00:00",
+          "published_utc": "2026-12-24T07:29:58+00:00",
           "title": "Community Forums - AMD"
-        }
-      ]
-    },
-    {
-      "id": "77ea168110302a36986e6971",
-      "topic": "pc",
-      "title": "export-compliance-review - AMD - AMD",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-12-24T12:55:39+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T12:55:39+00:00",
-          "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
-      "id": "6ca1d2cb5abda58bbdfcaa57",
-      "topic": "pc",
-      "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
-      "url": "https://www.nichepcgamer.com/archives/post-134081.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、1億曲以上が聴ける定額制音楽ストリーミングサービス『Amazon Music Unlimited』の長期無料キャンペーンが開催されています。通常、Amazon Music Unlimitedは月額1,1 […]",
-      "published_utc": "2026-12-24T06:18:30+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134081.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-24T06:18:30+00:00",
-          "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/11/24",
-      "article_modified_raw": "2026/11/24",
-      "enrichment": "url_only"
-    },
-    {
-      "id": "9c66527ab55c4abdc1982522",
-      "topic": "ai",
-      "title": "Moving to the new ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3ZsMThuLTFaT3VEYTRxQ1NoOXpwZTkzYU1lSDJSc3h2cFhOeFZCUk5UejVvMjV2NFhfcHZNTGUzVW0yTmVBeGFOWVhuTmk3NU1xTFQ3a1REdXpOZXVNWVpiajlhRHJ2OWlvYzNSQXZoRGJReEZfSXFxZU8tREdKbXpLdHdIajc5Nmc?oc=5",
-      "source": "OpenAI",
-      "publisher": "OpenAI Help Center",
-      "description": "Moving to the new ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T05:52:44+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3ZsMThuLTFaT3VEYTRxQ1NoOXpwZTkzYU1lSDJSc3h2cFhOeFZCUk5UejVvMjV2NFhfcHZNTGUzVW0yTmVBeGFOWVhuTmk3NU1xTFQ3a1REdXpOZXVNWVpiajlhRHJ2OWlvYzNSQXZoRGJReEZfSXFxZU8tREdKbXpLdHdIajc5Nmc?oc=5",
-          "source": "OpenAI",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T05:52:44+00:00",
-          "title": "Moving to the new ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -251,7 +65,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T07:26:16+00:00",
+      "published_utc": "2026-12-23T16:27:14+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -264,8 +78,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T07:26:16+00:00",
+          "published_utc": "2026-12-23T16:27:14+00:00",
           "title": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "8ed416ad4ffb37607456112d",
+      "topic": "pc",
+      "title": "Download NVIDIA App - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SYXpRMWdlNW1GeWhvOVJnQURaRk9JbkJQdDZvMnZzTThyTkViblBma05QZGhfNmc1LWFOSTU2UFdWWXFSaXBKdnNpVUZ6V1dEZlgwVkFHck51OHpOemxJbVlIdFNoMkN1SU14RWZYb0JMRUlaU0V6bVB3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Download NVIDIA App NVIDIA",
+      "published_utc": "2026-12-24T04:48:15+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SYXpRMWdlNW1GeWhvOVJnQURaRk9JbkJQdDZvMnZzTThyTkViblBma05QZGhfNmc1LWFOSTU2UFdWWXFSaXBKdnNpVUZ6V1dEZlgwVkFHck51OHpOemxJbVlIdFNoMkN1SU14RWZYb0JMRUlaU0V6bVB3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T04:48:15+00:00",
+          "title": "Download NVIDIA App - NVIDIA"
         }
       ]
     },
@@ -277,7 +117,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T04:34:10+00:00",
+      "published_utc": "2026-12-24T06:08:23+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -290,7 +130,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T04:34:10+00:00",
+          "published_utc": "2026-12-24T06:08:23+00:00",
           "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -303,7 +143,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T06:32:48+00:00",
+      "published_utc": "2026-12-23T15:38:52+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -316,34 +156,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T06:32:48+00:00",
+          "published_utc": "2026-12-23T15:38:52+00:00",
           "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "f2aae80c0f1cb0bf764c688a",
-      "topic": "ai",
-      "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1hHNjVQSVlGN3FMWmI2bXRNX2Vvc3B0cGwyRUFwRExxemV5VUxWTFJQMlo3T0xRZTRNaTBLRXF4dHNLVUYtUTYxWmd2QTNrcjZicWt3a0lPRDQ2YW1uRGxJbWE5OGJtNEFWUFNKVEtyaEtRMEJSa2ZQejJqNnZDdkZMSGZsOWpDWEpCQQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T04:58:27+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1hHNjVQSVlGN3FMWmI2bXRNX2Vvc3B0cGwyRUFwRExxemV5VUxWTFJQMlo3T0xRZTRNaTBLRXF4dHNLVUYtUTYxWmd2QTNrcjZicWt3a0lPRDQ2YW1uRGxJbWE5OGJtNEFWUFNKVEtyaEtRMEJSa2ZQejJqNnZDdkZMSGZsOWpDWEpCQQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T04:58:27+00:00",
-          "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -355,7 +169,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T07:05:14+00:00",
+      "published_utc": "2026-12-23T16:11:05+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -368,7 +182,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T07:05:14+00:00",
+          "published_utc": "2026-12-23T16:11:05+00:00",
           "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -381,7 +195,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Plugins in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T07:01:13+00:00",
+      "published_utc": "2026-12-23T16:04:55+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -394,7 +208,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T07:01:13+00:00",
+          "published_utc": "2026-12-23T16:04:55+00:00",
           "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -407,7 +221,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Trusted contacts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T01:18:54+00:00",
+      "published_utc": "2026-12-24T13:28:27+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -420,7 +234,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T01:18:54+00:00",
+          "published_utc": "2026-12-24T13:28:27+00:00",
           "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -485,7 +299,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Use Codex with Amazon Bedrock OpenAI Help Center",
-      "published_utc": "2026-12-24T07:37:11+00:00",
+      "published_utc": "2026-12-24T06:47:48+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -498,7 +312,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T07:37:11+00:00",
+          "published_utc": "2026-12-24T06:47:48+00:00",
           "title": "Use Codex with Amazon Bedrock - OpenAI Help Center"
         }
       ]
@@ -556,32 +370,6 @@
       ]
     },
     {
-      "id": "e20a25a70124602766eba4ab",
-      "topic": "pc",
-      "title": "Workforce - Micron",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYb0o2X0dqSWRlUG1BRnV6cnpYSy1MUERGM2JHMlI2RUJKUGM5c0tiN0RKMzI3cjFubHJKYTJ5Ym8xLWJvTVhkS2hBTml3VW9jcDNkVi1Ea1hHZw?oc=5",
-      "source": "Micron",
-      "publisher": "Micron",
-      "description": "Workforce Micron",
-      "published_utc": "2026-12-23T18:28:00+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYb0o2X0dqSWRlUG1BRnV6cnpYSy1MUERGM2JHMlI2RUJKUGM5c0tiN0RKMzI3cjFubHJKYTJ5Ym8xLWJvTVhkS2hBTml3VW9jcDNkVi1Ea1hHZw?oc=5",
-          "source": "Micron",
-          "publisher": "Micron",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T18:28:00+00:00",
-          "title": "Workforce - Micron"
-        }
-      ]
-    },
-    {
       "id": "d3a867f187603c5ff034a352",
       "topic": "pc",
       "title": "Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元",
@@ -612,32 +400,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "4747d2cd3f4f275bad6b1fdf",
-      "topic": "ai",
-      "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dVM1BlZXFYcVRmeHZwMVBSeVcxV3FwQmFoZkM3TDhrWTFsRDF6ZFlIS3NNc0pUNVV3akxpRGJKLWkzbHZ4MUxrZ2lGd0NjNzJXQUs2MWx4LXI0MzM2U2JnZXM1eDZWSk1zM3o1cUhxN2Jxb1VwMWlYMDczVUw2djM0VktHbkYxYjN4OVZxNTlKUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak Trusted Access requirements OpenAI Help Center",
-      "published_utc": "2026-12-23T23:25:23+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dVM1BlZXFYcVRmeHZwMVBSeVcxV3FwQmFoZkM3TDhrWTFsRDF6ZFlIS3NNc0pUNVV3akxpRGJKLWkzbHZ4MUxrZ2lGd0NjNzJXQUs2MWx4LXI0MzM2U2JnZXM1eDZWSk1zM3o1cUhxN2Jxb1VwMWlYMDczVUw2djM0VktHbkYxYjN4OVZxNTlKUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T23:25:23+00:00",
-          "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "37d0cb2fedd3e0e4b981bcff",
       "topic": "ai",
       "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -660,32 +422,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T18:50:51+00:00",
           "title": "Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "d0c0ec234826a1932c81a8ab",
-      "topic": "ai",
-      "title": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnllalluSm9ZaDQwX0QzcTh6WGMzM18xbkFOUUZHVUtHNFp0aHZ4MVpFUkdfNFRGeVVwb2JNQTJWS1htTVJnZHVtOUgycVhSQmtKSE5PTFZIMmRrakxOeXhiaWpLQ1Q5RlVqdlNtWW9aNVpkTExsWDU3eWdTNnZubzlHejh4T1hVZWluUjRDczNRN2FuUE0waFFid0Qxdw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T06:57:12+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnllalluSm9ZaDQwX0QzcTh6WGMzM18xbkFOUUZHVUtHNFp0aHZ4MVpFUkdfNFRGeVVwb2JNQTJWS1htTVJnZHVtOUgycVhSQmtKSE5PTFZIMmRrakxOeXhiaWpLQ1Q5RlVqdlNtWW9aNVpkTExsWDU3eWdTNnZubzlHejh4T1hVZWluUjRDczNRN2FuUE0waFFid0Qxdw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T06:57:12+00:00",
-          "title": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -742,32 +478,6 @@
       ]
     },
     {
-      "id": "c366d104674017a74ad30537",
-      "topic": "pc",
-      "title": "Micron to invest $25 billion in Marcy, New York - Micron",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdkhLZEFfa21iMmFPSWoyQXItR1hvTGRta192YnhQQ0syT2NpZHZ5aENZWXk3alc5MndsOEVCd0drS0tfWnV3eHlHa0xzZktzcUw2MXQ1X19YSzFrRTg3NXlzakN1Z0w0YzU2NUhwSm1qaUNUQkhuU1NUZW5DaVlrbTVobVVpT1U5dEJYbFNuUG0wa3lEdUpFQ3JPY015cGp6NGFXRTBIYTllRTJ2MlJ6bmZLV3gzWXppcGVrRzJnVGRkTkZrd0dWOWdTaGRETXVLRXRZTnZHQkZEMXdORTBmV3FpNVB6Vk0?oc=5",
-      "source": "Micron",
-      "publisher": "Micron",
-      "description": "Micron to invest $25 billion in Marcy, New York Micron",
-      "published_utc": "2026-12-24T08:47:47+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdkhLZEFfa21iMmFPSWoyQXItR1hvTGRta192YnhQQ0syT2NpZHZ5aENZWXk3alc5MndsOEVCd0drS0tfWnV3eHlHa0xzZktzcUw2MXQ1X19YSzFrRTg3NXlzakN1Z0w0YzU2NUhwSm1qaUNUQkhuU1NUZW5DaVlrbTVobVVpT1U5dEJYbFNuUG0wa3lEdUpFQ3JPY015cGp6NGFXRTBIYTllRTJ2MlJ6bmZLV3gzWXppcGVrRzJnVGRkTkZrd0dWOWdTaGRETXVLRXRZTnZHQkZEMXdORTBmV3FpNVB6Vk0?oc=5",
-          "source": "Micron",
-          "publisher": "Micron",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T08:47:47+00:00",
-          "title": "Micron to invest $25 billion in Marcy, New York - Micron"
-        }
-      ]
-    },
-    {
       "id": "a76511975e8f35698eed28aa",
       "topic": "pc",
       "title": "NVFP4 4-Bit Quantization - NVIDIA Developer",
@@ -820,32 +530,6 @@
       ]
     },
     {
-      "id": "0d67800cca823adc61121fbd",
-      "topic": "ai",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T06:41:05+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T06:41:05+00:00",
-          "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "282044691bdc2b1dca504dea",
       "topic": "pc",
       "title": "NAND power calculator - Micron Technology - Micron",
@@ -872,6 +556,58 @@
       ]
     },
     {
+      "id": "5daa65caf55294e227ebb1e1",
+      "topic": "pc",
+      "title": "Ideogram Doubles AI Image Generation Throughput with AMD - AMD",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVJId295QlpOT0kyaElFWC1OcnVPRWxaSUZhRzE1X2NVNEIwcGt3QU0xendxdWsxZFJWbnZfNm8xOFZZMG5jVFI5SGJSTDMwcDYweVRKdlNUSW5faGRibDBLTXJLTHl3TUhjQkl0cVplYUNBV0VfNFRkZzQzazJLb2RYQnFKRFZRTUlHaGJxVUdwZXRqWW5WTWd2ZUR3Zw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Ideogram Doubles AI Image Generation Throughput with AMD AMD",
+      "published_utc": "2026-12-24T06:12:56+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVJId295QlpOT0kyaElFWC1OcnVPRWxaSUZhRzE1X2NVNEIwcGt3QU0xendxdWsxZFJWbnZfNm8xOFZZMG5jVFI5SGJSTDMwcDYweVRKdlNUSW5faGRibDBLTXJLTHl3TUhjQkl0cVplYUNBV0VfNFRkZzQzazJLb2RYQnFKRFZRTUlHaGJxVUdwZXRqWW5WTWd2ZUR3Zw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:12:56+00:00",
+          "title": "Ideogram Doubles AI Image Generation Throughput with AMD - AMD"
+        }
+      ]
+    },
+    {
+      "id": "0c1235d61e7929d1b6233ba8",
+      "topic": "pc",
+      "title": "赛灵思中文社区论坛 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZzJEd1JUVFRaTzdzTk9XanhycmF0SDRnRDUtcFpYSHcySUZ6YzQ5dEZqQXdlSXBudGhIZFQ2empPUlloSDRIZEhRS0g0Mm1aTDBTWHNYbHVwbG5vc0dSQW1MVDZPd0FVbGRHSmhyck9rT2RUdlN2alZRX3pWMlpjOGJqOVl4bXMzZFBib3U2Nm1vTTM0aV9BNjQ5d0FxTXdMa3hRNVhPdXN0S0V1a093R2RjOHBiWE5Ndy1Jd29vWkNTWTlRMW9qRDM1T3dvLXhFbUNBT0twdVhYQ2hxQzZXTEMteGdocWNpN3M4?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "赛灵思中文社区论坛 AMD",
+      "published_utc": "2026-12-23T21:36:51+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZzJEd1JUVFRaTzdzTk9XanhycmF0SDRnRDUtcFpYSHcySUZ6YzQ5dEZqQXdlSXBudGhIZFQ2empPUlloSDRIZEhRS0g0Mm1aTDBTWHNYbHVwbG5vc0dSQW1MVDZPd0FVbGRHSmhyck9rT2RUdlN2alZRX3pWMlpjOGJqOVl4bXMzZFBib3U2Nm1vTTM0aV9BNjQ5d0FxTXdMa3hRNVhPdXN0S0V1a093R2RjOHBiWE5Ndy1Jd29vWkNTWTlRMW9qRDM1T3dvLXhFbUNBT0twdVhYQ2hxQzZXTEMteGdocWNpN3M4?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T21:36:51+00:00",
+          "title": "赛灵思中文社区论坛 - AMD"
+        }
+      ]
+    },
+    {
       "id": "1c56af7b7b03724a6474ccfa",
       "topic": "smartphones",
       "title": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED - OnePlus Community",
@@ -894,6 +630,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T12:35:42+00:00",
           "title": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "2783cfa3bcfefca4b6160ade",
+      "topic": "pc",
+      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade Reuters",
+      "published_utc": "2026-12-24T00:20:23+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T00:20:23+00:00",
+          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters"
         }
       ]
     },
@@ -931,7 +693,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Wall Street gains, oil dips after US inflation report Reuters",
-      "published_utc": "2026-12-23T21:43:38+00:00",
+      "published_utc": "2026-12-23T22:25:00+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -944,7 +706,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T21:43:38+00:00",
+          "published_utc": "2026-12-23T22:25:00+00:00",
           "title": "Wall Street gains, oil dips after US inflation report - Reuters"
         }
       ]
@@ -4781,7 +4543,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Bank of Japan highlights AI as key factor affecting rate-hike schedule Reuters",
-      "published_utc": "2026-12-24T09:27:55+00:00",
+      "published_utc": "2026-12-24T04:06:00+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4794,7 +4556,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T09:27:55+00:00",
+          "published_utc": "2026-12-24T04:06:00+00:00",
           "title": "Bank of Japan highlights AI as key factor affecting rate-hike schedule - Reuters"
         }
       ]
@@ -5894,6 +5656,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T08:30:52+00:00",
           "title": "New US Rule Leaves Chinese AI Data Centers in Southeast Asia with Few Options - TrendForce"
+        }
+      ]
+    },
+    {
+      "id": "bdc2362f5330304406b15c86",
+      "topic": "ai",
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Meta ordered to halt sales of smart glasses in the Netherlands Reuters",
+      "published_utc": "2026-12-24T11:15:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T11:15:00+00:00",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters"
         }
       ]
     },
@@ -9094,6 +8882,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "45e9dbc805db",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZm5LLXFaX0Y0NTFKVUt4MjRFS2NsTl9VRjZreUtXQWtYdklBNHI4R2RJTk1WbVZOZEc4dWlabjA2MUN6ZkE4dEtHb2gxblA2TGZsNDJhSjQ0Z096T2x1SGtSSU9Md3pCR0hMa0l4WHFIcDJaUjFpRWZvRWFuS05za25PRlRXalhva3pIZy1DRE1ObTROeFRlWDFGMC1WbF9RTzc0UkZGbzdOQVF4REZrcEdpWld3Vzh3RlNUMDlpdjJHSXM?oc=5",
@@ -9730,32 +9519,6 @@
       ]
     },
     {
-      "id": "58bce9ee7e4f295bd885d9e5",
-      "topic": "ai",
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
-      "published_utc": "2026-12-24T10:03:44+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T10:03:44+00:00",
-          "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters"
-        }
-      ]
-    },
-    {
       "id": "07b503641bb390914ca8c720",
       "topic": "ai",
       "title": "ECB likely to pause rate hikes at next meeting, Stournaras says - Reuters",
@@ -9782,6 +9545,32 @@
       ]
     },
     {
+      "id": "2474da93a670bbe54f58aa86",
+      "topic": "ai",
+      "title": "Fire destroys several hundred homes in Cape Town settlement - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Fire destroys several hundred homes in Cape Town settlement Reuters",
+      "published_utc": "2026-12-24T06:46:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FMajJrcndGNTZTX0dEWVowWTlaNGEtcWxEWEROZGY0amFoaHJ0MGZHOFBZM25OdjNscG1JVVdHMWdaaF81czRkdnZOajRVNXJleWpzTlRVSDFTTXlSREFiT0RDcDdxdVpIV2Z0TGI0Sml2YVVmNW13UjFETFQxWnRIVFlZNHc0X0k2Y3BQOGIxeDRLUXdsb25DRkYtX3ZWdnhzTlppSjJKNVcxV0x1S05Kdw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:46:00+00:00",
+          "title": "Fire destroys several hundred homes in Cape Town settlement - Reuters"
+        }
+      ]
+    },
+    {
       "id": "b135fcbed13b1e3e9be601c9",
       "topic": "ai",
       "title": "depthfirst Models - Intelligence, Performance & Price Comparison - Artificial Analysis",
@@ -9804,58 +9593,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T14:52:35+00:00",
           "title": "depthfirst Models - Intelligence, Performance & Price Comparison - Artificial Analysis"
-        }
-      ]
-    },
-    {
-      "id": "516a8ba7dcbc0ea827e1d2c4",
-      "topic": "ai",
-      "title": "Reactions to the death of Hollywood great Clint Eastwood - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNta1ZiVVpOUTJLUVIxc3FTRXR2MF83NC1qTGxQNWxsT2w2cmd2Q3ZrYkMyQ3dLTzUzVnppRFR4VkJvc1lLQjNteGRTWWk5amkxaC1UeWxCbHBTRndOWlFRX3JFeDRHYll3Yk1DM04wejgtVFpqTmdSLTB0bTI0NTNoRE93MjM0bGFMdzRCcmx4SUlFY210dTJmQmJVdVZiZ3NxSWNLYkg?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Reactions to the death of Hollywood great Clint Eastwood Reuters",
-      "published_utc": "2026-12-23T16:01:07+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNta1ZiVVpOUTJLUVIxc3FTRXR2MF83NC1qTGxQNWxsT2w2cmd2Q3ZrYkMyQ3dLTzUzVnppRFR4VkJvc1lLQjNteGRTWWk5amkxaC1UeWxCbHBTRndOWlFRX3JFeDRHYll3Yk1DM04wejgtVFpqTmdSLTB0bTI0NTNoRE93MjM0bGFMdzRCcmx4SUlFY210dTJmQmJVdVZiZ3NxSWNLYkg?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T16:01:07+00:00",
-          "title": "Reactions to the death of Hollywood great Clint Eastwood - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "48909fb8c34761adb278f536",
-      "topic": "pc",
-      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal Reuters",
-      "published_utc": "2026-12-24T05:09:00+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T05:09:00+00:00",
-          "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters"
         }
       ]
     },
@@ -9908,6 +9645,787 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T20:36:00+00:00",
           "title": "Brazil's Rio issues highest-level heat alert as temperatures soar - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "c107e1bbb7bbf232a9609ff5",
+      "topic": "ai",
+      "title": "dfs-flash1: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NS2ljMjljLXlyOVdqWWpuZjRwSHhlWUg4T0FsZzJkUkt4QjJFOVdXZTRJRmZqUjZFM0ZTcVpwdTJLNjV1THpQUGF6WWlUTWpwSkVRZDZ6cWVnM0ZmZG1nSkN2UU1UVnBy?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "dfs-flash1: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-24T14:02:53+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NS2ljMjljLXlyOVdqWWpuZjRwSHhlWUg4T0FsZzJkUkt4QjJFOVdXZTRJRmZqUjZFM0ZTcVpwdTJLNjV1THpQUGF6WWlUTWpwSkVRZDZ6cWVnM0ZmZG1nSkN2UU1UVnBy?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:02:53+00:00",
+          "title": "dfs-flash1: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "081069e3aee21801bf8734f4",
+      "topic": "ai",
+      "title": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Japan moving to new phase in digital finance, BOJ executive says Reuters",
+      "published_utc": "2026-12-24T02:52:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T02:52:00+00:00",
+          "title": "Japan moving to new phase in digital finance, BOJ executive says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "0c4a245c10790bed4916b669",
+      "topic": "ai",
+      "title": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Iranian consul says Iraq drone attack victims targeted for their nationality Reuters",
+      "published_utc": "2026-12-23T21:03:51+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3g2UHB5Mng1ZjhzUnVCdTc3bVdDblhZTnF2Qy1Jd3htWWpMQUwzSlhVSWZwZWYxbm5SYmlLZ08xT1BBalg1MWJMUjk4Z3FhWFVLbzd3eGVDeXU2U2xSbWpwTWUweFozSFZYNW9fbEZMdkpIMWFVdmhJQlJuczlhRmVJSnhUMjViNklLMF9IQ3F2c3ZvM2dWbHFBRmtfRzA2a0hfaFZGU1o1MkJ0M083bEh0dkFSNkV4dERQRDNOZHZhZm1N?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T21:03:51+00:00",
+          "title": "Iranian consul says Iraq drone attack victims targeted for their nationality - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "b54b744473de46f675c08cc2",
+      "topic": "ai",
+      "title": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs Reuters",
+      "published_utc": "2026-12-23T21:57:51+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT3hvZ2xNeG5CRlloUzcyY1k4WC1RVV93NHdHYVUtMENTYkFwLTQwYU1mbkJCZDh0bVJuTVFZVzBIZkhWdndlczYtdWNGWDRLQjB5MG5RUlVOR0JZV1FOZHdUM3dOLWJuZEFGMU1ubk94czF3QnluenVrWGx6TUZOam1kTlFtNm9jdFVUNjBVRy1KVnRpRTBuZ1JocDEyVFZRaUhPUW1xUDVIMlhpX05EemFzSDI1cXNtSjgtaXlKS2RVVzFGdmRaak0yWHY?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T21:57:51+00:00",
+          "title": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "33df7798ebd755d4eda1c1e6",
+      "topic": "pc",
+      "title": "Manual Account Verification Request – API Access Unavailable (No response via email) - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSmEycmpqQnh4UFlhWFpQSy1xUGJ2b0lBNlp4ZWF6TUdTSERWOHBpSjJ0U0RNQW9GdlpzQ1VFRVR4RTZMa1YyTFlrNE11UnhCSDJMOWFnSjAwRElrYTMyQ0E1a0NDNUtuY2ZWNGhMbjNNRUZBLWJ6a3hYREpZOFA5ZFFPSENJS2VXVmp3Njh0eE1RYTlHd3ZqQjJDWjY0alAzNnc0dENFN2xVR05xQ2Z0UnBuWTNMc25LZ1o2Z2pKelcwbkk?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Manual Account Verification Request – API Access Unavailable (No response via email) NVIDIA Developer Forums",
+      "published_utc": "2026-12-24T06:09:27+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSmEycmpqQnh4UFlhWFpQSy1xUGJ2b0lBNlp4ZWF6TUdTSERWOHBpSjJ0U0RNQW9GdlpzQ1VFRVR4RTZMa1YyTFlrNE11UnhCSDJMOWFnSjAwRElrYTMyQ0E1a0NDNUtuY2ZWNGhMbjNNRUZBLWJ6a3hYREpZOFA5ZFFPSENJS2VXVmp3Njh0eE1RYTlHd3ZqQjJDWjY0alAzNnc0dENFN2xVR05xQ2Z0UnBuWTNMc25LZ1o2Z2pKelcwbkk?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:09:27+00:00",
+          "title": "Manual Account Verification Request – API Access Unavailable (No response via email) - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "659e00f5a3219ae3d534280d",
+      "topic": "pc",
+      "title": "Viewable GeForce Session Timer Feature - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUpxRkVSb1YycWllamNJOTl2ZjlRMGVHZ0xockJPNDJrNlk0aWVlMlppQnJtRUk0TkkxdjRnWlFMb0s5T0dSSl9SeENKT19tMHRLY0t4bkwzQzhsendnM0JtZDMyQk9RM0RUSEctX21POGxZR3FpbXlhWWhIaEdqRGc5dFdXQndHTVM4ZGJzQWx5d3F2NjV1dnkzNk5hSTk4d0FVLXNXS1JlOC1UYTVB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Viewable GeForce Session Timer Feature NVIDIA",
+      "published_utc": "2026-12-24T03:32:16+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUpxRkVSb1YycWllamNJOTl2ZjlRMGVHZ0xockJPNDJrNlk0aWVlMlppQnJtRUk0TkkxdjRnWlFMb0s5T0dSSl9SeENKT19tMHRLY0t4bkwzQzhsendnM0JtZDMyQk9RM0RUSEctX21POGxZR3FpbXlhWWhIaEdqRGc5dFdXQndHTVM4ZGJzQWx5d3F2NjV1dnkzNk5hSTk4d0FVLXNXS1JlOC1UYTVB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:32:16+00:00",
+          "title": "Viewable GeForce Session Timer Feature - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "c2ac9b521c3882c94673e4de",
+      "topic": "pc",
+      "title": "Cronos: The New Dawn Game Key Sweepstakes - Intel Gaming Access",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0ZaXzE0NmFtcTA5aXB5YVJwSWJKX2Z6QmlSZklyamJmaWdGcE9pRV9KM2pGSzhvWTlqTGdqWHRYdkpLeEdUWmpha0U5aDgwaWZDcTBDQl9vLURGbjc0RUFJb01OdkJjRVFZY3h6YmZRNnBnNnVlUTBSajhVZFlQazZYdw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Gaming Access",
+      "description": "Cronos: The New Dawn Game Key Sweepstakes Intel Gaming Access",
+      "published_utc": "2026-12-24T06:44:05+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV0ZaXzE0NmFtcTA5aXB5YVJwSWJKX2Z6QmlSZklyamJmaWdGcE9pRV9KM2pGSzhvWTlqTGdqWHRYdkpLeEdUWmpha0U5aDgwaWZDcTBDQl9vLURGbjc0RUFJb01OdkJjRVFZY3h6YmZRNnBnNnVlUTBSajhVZFlQazZYdw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Gaming Access",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:44:05+00:00",
+          "title": "Cronos: The New Dawn Game Key Sweepstakes - Intel Gaming Access"
+        }
+      ]
+    },
+    {
+      "id": "8a7f2109e8022aff02921245",
+      "topic": "pc",
+      "title": "Observers - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORU9lMVFkT2JXcVIyeks1Tm9fOHRpamR5TVRHNnl1X1o0YlUtUHVVR0ttaU54OTMwbHJFeG8zZzZRbnFsLUlialJEVm55d2htX3RhQXJ6R3VPWEpLSXNaczk3V3I5M1Rjajk0NFdza1FDMlN3eFAtRV9jTndYZU9OcU5GbWtJc1p3dTdBT21fbEtVQzVjRjZ3TElmX05keFNGcTNhWEEyZ2xBcTg?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Observers Intel",
+      "published_utc": "2026-12-24T03:53:37+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORU9lMVFkT2JXcVIyeks1Tm9fOHRpamR5TVRHNnl1X1o0YlUtUHVVR0ttaU54OTMwbHJFeG8zZzZRbnFsLUlialJEVm55d2htX3RhQXJ6R3VPWEpLSXNaczk3V3I5M1Rjajk0NFdza1FDMlN3eFAtRV9jTndYZU9OcU5GbWtJc1p3dTdBT21fbEtVQzVjRjZ3TElmX05keFNGcTNhWEEyZ2xBcTg?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:53:37+00:00",
+          "title": "Observers - Intel"
+        }
+      ]
+    },
+    {
+      "id": "49cc6f04f85356a6fc45874f",
+      "topic": "pc",
+      "title": "Concurrently safe modifiers - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWlqMlFYV1F4RzY3N09rRFVCSnF1bUlybWJEd1lTOUdPbmxGdmcyUENoY3FfZ2g0bXJUb0ZLVGtWbmFtMjFLS20zNXZCZjBkUnhxbU1rMXNRTjl4eDhMQVpHbVlqUjlPMzhpMXdwcl94Ymh4RzVqdmNIOEw0ZGh0cUxvV1FEVU5IXzYtY1hKVGFHbXhkNW5yYjNYYTBsbWpSdWRZWDZ1SjFyM1hwdnBmMU1oQjVoTGdsSDlZOTBSc2NyVWs?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Concurrently safe modifiers Intel",
+      "published_utc": "2026-12-24T01:17:29+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "45e9dbc805db",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdWlqMlFYV1F4RzY3N09rRFVCSnF1bUlybWJEd1lTOUdPbmxGdmcyUENoY3FfZ2g0bXJUb0ZLVGtWbmFtMjFLS20zNXZCZjBkUnhxbU1rMXNRTjl4eDhMQVpHbVlqUjlPMzhpMXdwcl94Ymh4RzVqdmNIOEw0ZGh0cUxvV1FEVU5IXzYtY1hKVGFHbXhkNW5yYjNYYTBsbWpSdWRZWDZ1SjFyM1hwdnBmMU1oQjVoTGdsSDlZOTBSc2NyVWs?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T01:17:29+00:00",
+          "title": "Concurrently safe modifiers - Intel"
+        }
+      ]
+    },
+    {
+      "id": "d126cc3c26fe09df97119ec4",
+      "topic": "pc",
+      "title": "Using the mkl-ilp64 Compiler Option - Intel",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVhiM09ULWhFajNjdFplN3NmVU1QcVpjOWhteTFVSXRhdDJpUWN2Y1V1ZFlqS0xCa2lzOWl3YnZ3cHRQZERNTW0zN3FDM0NxVUJQbmh0Wm5WX2NSVTA0WGRfcjFhWWdFbmJEa095LWZrVjNQb0QyRWFxU2Z3eTN4WVZXYWY3VndHZ1ZjUGpyNGRVMFBZWGt4OWNmS2YxSmRHREoxYVdzYnR4NFZRMGZxWHM2OERTSFl5S2E5RDBUMA?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Using the mkl-ilp64 Compiler Option Intel",
+      "published_utc": "2026-12-24T03:45:14+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVhiM09ULWhFajNjdFplN3NmVU1QcVpjOWhteTFVSXRhdDJpUWN2Y1V1ZFlqS0xCa2lzOWl3YnZ3cHRQZERNTW0zN3FDM0NxVUJQbmh0Wm5WX2NSVTA0WGRfcjFhWWdFbmJEa095LWZrVjNQb0QyRWFxU2Z3eTN4WVZXYWY3VndHZ1ZjUGpyNGRVMFBZWGt4OWNmS2YxSmRHREoxYVdzYnR4NFZRMGZxWHM2OERTSFl5S2E5RDBUMA?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:45:14+00:00",
+          "title": "Using the mkl-ilp64 Compiler Option - Intel"
+        }
+      ]
+    },
+    {
+      "id": "2057030b5c1417406c8a34bc",
+      "topic": "pc",
+      "title": "Catching Exceptions Inside the Node that Throws the Exception - Intel",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOHdlYnY2WHVzR2xkSkNtbzJVaWQyOXgzbEV3ZGh3ZWZNOWYtQTNmdjhkRkdENkZUdkVUSlpmVVRXWE5oRXFrMm5HaVJhYTEzYkx5RlZ0SmRfbktVMmFObHZfR183ZjJkbU42NHFRZlhkaThXSGxvWVBqV1VxMlhVc0JnNHlRVkVMRlY4RzcwSV9qWXdHOVA4aExzTkhhdER0c1BndHNHQ2hQN0VqbVF0YnJZUEQyQzVyUk56Z1UyTW43MXRGTktreVliZHEzd1YtanI1M1gyS3Q?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Catching Exceptions Inside the Node that Throws the Exception Intel",
+      "published_utc": "2026-12-24T00:46:27+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOHdlYnY2WHVzR2xkSkNtbzJVaWQyOXgzbEV3ZGh3ZWZNOWYtQTNmdjhkRkdENkZUdkVUSlpmVVRXWE5oRXFrMm5HaVJhYTEzYkx5RlZ0SmRfbktVMmFObHZfR183ZjJkbU42NHFRZlhkaThXSGxvWVBqV1VxMlhVc0JnNHlRVkVMRlY4RzcwSV9qWXdHOVA4aExzTkhhdER0c1BndHNHQ2hQN0VqbVF0YnJZUEQyQzVyUk56Z1UyTW43MXRGTktreVliZHEzd1YtanI1M1gyS3Q?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T00:46:27+00:00",
+          "title": "Catching Exceptions Inside the Node that Throws the Exception - Intel"
+        }
+      ]
+    },
+    {
+      "id": "d35df9a762d8d63a5a20457e",
+      "topic": "pc",
+      "title": "Using MKL_DIRECT_CALL in Fortran Applications - Intel",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbmpuZ1lPQ2dfM0JQZFpKcXc4X1UwN3dZY0wtTmNWd213MGpIUjRzLUtwZGM1YVNOS3Y1dDlXb1hSck84aGxPamZXa0FoNlpTZ1hzRGtCSWNJcmhZUnRwdGd2ZnZnTGMxeFJqS2JHWFBsbVFRY2tKcHBwRkI5ekM3QzhSM3liRFBsQy1ZNUFQLThXbWxLaW5URTBEVTl4MUlKLS1JTXJ6Q2pzRFg3ckt3UVZybzFUZjE5NXVidVBGd29FS1R2N2I0ZEt1YS1Udw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Using MKL_DIRECT_CALL in Fortran Applications Intel",
+      "published_utc": "2026-12-24T01:17:04+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbmpuZ1lPQ2dfM0JQZFpKcXc4X1UwN3dZY0wtTmNWd213MGpIUjRzLUtwZGM1YVNOS3Y1dDlXb1hSck84aGxPamZXa0FoNlpTZ1hzRGtCSWNJcmhZUnRwdGd2ZnZnTGMxeFJqS2JHWFBsbVFRY2tKcHBwRkI5ekM3QzhSM3liRFBsQy1ZNUFQLThXbWxLaW5URTBEVTl4MUlKLS1JTXJ6Q2pzRFg3ckt3UVZybzFUZjE5NXVidVBGd29FS1R2N2I0ZEt1YS1Udw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T01:17:04+00:00",
+          "title": "Using MKL_DIRECT_CALL in Fortran Applications - Intel"
+        }
+      ]
+    },
+    {
+      "id": "f989f89fbd942858b032b9b9",
+      "topic": "pc",
+      "title": "composite_node - Intel",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE83RWpaUjQwbU9DemdzWUYxeU40SWZaWm5wcXpqZUNxTmUzeVNiX25sZTFibTRpUGNSRGZXd0FNbmhIQzZvbFlaRjNIWGVmZkZQMzFCSU1iTXpoeUhhckdpWC00OWxiODN0aU1yZEtlMFIwUk1oMk1zU2xOSi1BWjRfekRVVEk5OE5Obi1Hei1rUUw5bG1TajlQY0xubWtfQ2Vud3lHR0xpeUlM?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "composite_node Intel",
+      "published_utc": "2026-12-24T03:46:07+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdE83RWpaUjQwbU9DemdzWUYxeU40SWZaWm5wcXpqZUNxTmUzeVNiX25sZTFibTRpUGNSRGZXd0FNbmhIQzZvbFlaRjNIWGVmZkZQMzFCSU1iTXpoeUhhckdpWC00OWxiODN0aU1yZEtlMFIwUk1oMk1zU2xOSi1BWjRfekRVVEk5OE5Obi1Hei1rUUw5bG1TajlQY0xubWtfQ2Vud3lHR0xpeUlM?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:46:07+00:00",
+          "title": "composite_node - Intel"
+        }
+      ]
+    },
+    {
+      "id": "889fe29d815bbdfbe57e6361",
+      "topic": "pc",
+      "title": "Odd-Even Communication - Intel",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0pxYjlBY0NnSzQ0OW9Cak1HRnVFallwZ3dRZUtTMlV2Z2gyNUU5MmJHSVg4bmU3VU1xUHpUVEpVN2ZjR2hSakd0TjJyZEprWklKZVJpYXV3enFEeThPcTRScEV4dmhTU2M2RDRERDdKdVNqWWdTcG5CdkFNSmVTdXBwTGdMbkdiTnlkQlBBM2pMZVB0eERsOXRwaHEtQ3F1OFY0Uk42SlYzWWZEN29zR01MY2xTbUk?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Odd-Even Communication Intel",
+      "published_utc": "2026-12-23T23:34:31+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0pxYjlBY0NnSzQ0OW9Cak1HRnVFallwZ3dRZUtTMlV2Z2gyNUU5MmJHSVg4bmU3VU1xUHpUVEpVN2ZjR2hSakd0TjJyZEprWklKZVJpYXV3enFEeThPcTRScEV4dmhTU2M2RDRERDdKdVNqWWdTcG5CdkFNSmVTdXBwTGdMbkdiTnlkQlBBM2pMZVB0eERsOXRwaHEtQ3F1OFY0Uk42SlYzWWZEN29zR01MY2xTbUk?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T23:34:31+00:00",
+          "title": "Odd-Even Communication - Intel"
+        }
+      ]
+    },
+    {
+      "id": "391ca7aafc7c45a71cac516c",
+      "topic": "pc",
+      "title": "Identifiers - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpGaUp0N3g2Ny1xbnAxZEQ3bkVOakNlMUI1clFodEJSdUFaMnJPNXdWQ250X1JtcVYtbllRNVcxNzRuV2V0dldqTHZjT193X2dCTzVZd1JwOE85VnV5eEZJUVZoZHdDeUFZV21FWk00cjlxWGdpWFdGcXZOOEZXek9veDdmSU53LTRhbVJhUmc1Z1pfX052N092V3lITGtzdzJXaXJBNGY?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Identifiers Intel",
+      "published_utc": "2026-12-24T00:45:07+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUpGaUp0N3g2Ny1xbnAxZEQ3bkVOakNlMUI1clFodEJSdUFaMnJPNXdWQ250X1JtcVYtbllRNVcxNzRuV2V0dldqTHZjT193X2dCTzVZd1JwOE85VnV5eEZJUVZoZHdDeUFZV21FWk00cjlxWGdpWFdGcXZOOEZXek9veDdmSU53LTRhbVJhUmc1Z1pfX052N092V3lITGtzdzJXaXJBNGY?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T00:45:07+00:00",
+          "title": "Identifiers - Intel"
+        }
+      ]
+    },
+    {
+      "id": "4e84de2a3e060088bdac4357",
+      "topic": "pc",
+      "title": "collaborative_once_flag - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUE9wX0FYeU10ZlV4eWRYQmswNjdTSFVfblhrZDBjbFJRS0d6cFotTTNTdVVUNGZ3TG1fRlpienRaQnBaTWd3R3RNeXJ0TjlNc2ZNaTdVMUtWeHA4OW5PSlFaajNJeWFZdzNsQUpCUkZQVk9tdHUzX2VBcEhwa3lvcmxJNEY1aXZaaHl0anJ6OG14dnJhNDNtMmlmVXlZa2lMS2QyeTk4Zl8zYmR4VHhiWEZKSzFPTXht?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "collaborative_once_flag Intel",
+      "published_utc": "2026-12-23T22:59:31+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUE9wX0FYeU10ZlV4eWRYQmswNjdTSFVfblhrZDBjbFJRS0d6cFotTTNTdVVUNGZ3TG1fRlpienRaQnBaTWd3R3RNeXJ0TjlNc2ZNaTdVMUtWeHA4OW5PSlFaajNJeWFZdzNsQUpCUkZQVk9tdHUzX2VBcEhwa3lvcmxJNEY1aXZaaHl0anJ6OG14dnJhNDNtMmlmVXlZa2lMS2QyeTk4Zl8zYmR4VHhiWEZKSzFPTXht?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T22:59:31+00:00",
+          "title": "collaborative_once_flag - Intel"
+        }
+      ]
+    },
+    {
+      "id": "187610f97fb41aa0ca319fd2",
+      "topic": "pc",
+      "title": "Concurrently unsafe operations - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQjN1SkZ4R1ZhR3JXRlJWVERzNHlXSUtZNHVsM3NzWF9LYUNaT3JLeWhCN0owLUNwa0pxb0dITko0SUM3d0RfZmhiRnZZeHNhQTFNYVhRVWtueUxCOWdFTzkwcFZyd3FDS0dvX2ROQWVCOEU1UlVSVEo2cER4SXRtOGU1R0hEdVVaZDZ2Y2FUUkpIby1ybmJ5UlNXQjlieTZwbEh2VDc3dzNTYmZMUW56a0txV3BUR3BFZTFRbV9tdUlrUQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Concurrently unsafe operations Intel",
+      "published_utc": "2026-12-23T22:40:01+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQjN1SkZ4R1ZhR3JXRlJWVERzNHlXSUtZNHVsM3NzWF9LYUNaT3JLeWhCN0owLUNwa0pxb0dITko0SUM3d0RfZmhiRnZZeHNhQTFNYVhRVWtueUxCOWdFTzkwcFZyd3FDS0dvX2ROQWVCOEU1UlVSVEo2cER4SXRtOGU1R0hEdVVaZDZ2Y2FUUkpIby1ybmJ5UlNXQjlieTZwbEh2VDc3dzNTYmZMUW56a0txV3BUR3BFZTFRbV9tdUlrUQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T22:40:01+00:00",
+          "title": "Concurrently unsafe operations - Intel"
+        }
+      ]
+    },
+    {
+      "id": "91350e6d523fd35bce471e8e",
+      "topic": "pc",
+      "title": "Developer Software Tools Intel® oneAPI DPC++/C++ Compiler - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDJFMk50clYySGtudDl5Q05FZGdCRG8zQmVtMGVBWHZfVTFDYlR1REVIWUJRT0xMV0hjajVveFNyMG9sNWthMGk2NnpOd2xBb1QxWlg1TnFpUXptNGExNURmNXZDSExfSENSem15Q0RSSUxhMm1wUEp0SUVULWhWWUpiY3VWdjEtay1xNUxPalllMUVna0lN?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Developer Software Tools Intel® oneAPI DPC++/C++ Compiler Intel Community",
+      "published_utc": "2026-12-24T03:12:51+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDJFMk50clYySGtudDl5Q05FZGdCRG8zQmVtMGVBWHZfVTFDYlR1REVIWUJRT0xMV0hjajVveFNyMG9sNWthMGk2NnpOd2xBb1QxWlg1TnFpUXptNGExNURmNXZDSExfSENSem15Q0RSSUxhMm1wUEp0SUVULWhWWUpiY3VWdjEtay1xNUxPalllMUVna0lN?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:12:51+00:00",
+          "title": "Developer Software Tools Intel® oneAPI DPC++/C++ Compiler - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "0241f979c23adfdcb9f3d46e",
+      "topic": "pc",
+      "title": "Roblox Crashes on Launch possibly a graphics driver issue - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZk5nUlduMHVDbHRiTndkVEdma1VvWkc0YXZ3a2tvSHFvZ3E3eC1nS1pOcW45dkFuMGs3dGdsVGxxUGhpSVhTQmI5NzJtOFdwYmMtVGdZZWs5V0E4alZaVGYwY3dycVJ1YlppOGhQSVVfVVZXYkZmT3ctdDVRRW9WUTlyRU5iNkFOSThJdGZLbU5nNGZ0QURSTVRB?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Roblox Crashes on Launch possibly a graphics driver issue Intel Community",
+      "published_utc": "2026-12-23T23:25:32+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZk5nUlduMHVDbHRiTndkVEdma1VvWkc0YXZ3a2tvSHFvZ3E3eC1nS1pOcW45dkFuMGs3dGdsVGxxUGhpSVhTQmI5NzJtOFdwYmMtVGdZZWs5V0E4alZaVGYwY3dycVJ1YlppOGhQSVVfVVZXYkZmT3ctdDVRRW9WUTlyRU5iNkFOSThJdGZLbU5nNGZ0QURSTVRB?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T23:25:32+00:00",
+          "title": "Roblox Crashes on Launch possibly a graphics driver issue - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "6c94d00adb9231d288e58d19",
+      "topic": "pc",
+      "title": "Xeon AVX512-FP16: 0 * infinity + NaN in VFMADD*PH/SH returns the addend's NaN, but Intel SDE 10.17 returns the default NaN - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZjhGNjg5S2ZQNnlDX1diVVlkeEVGRWhkMU5FYndoTjFNY092VzRESk1YZjA5RHQ2UnNUaEw0OV9CZlZ4VGYzdllaM0lRMUJtVjc2YS1HSjM0MmdadHVKM1Q1VmYxQ0NOczZIdGtxX3dNeFB2VTBoZkRqOU1najAxM2pEVW40SDJ2MXdyM2FSYlpUeE9pVnpycVFnbVF0dzVwcklyWEFVeGV1NklOMlQ3M3NFZ2x0dWRTaUFYamhOQmdkUGszRFRDSGVkbFl3SWxBSzZpT003UnZVOGhDbWlON29ocmwta1k?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Xeon AVX512-FP16: 0 * infinity + NaN in VFMADD*PH/SH returns the addend's NaN, but Intel SDE 10.17 returns the default NaN Intel Community",
+      "published_utc": "2026-12-23T15:30:33+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZjhGNjg5S2ZQNnlDX1diVVlkeEVGRWhkMU5FYndoTjFNY092VzRESk1YZjA5RHQ2UnNUaEw0OV9CZlZ4VGYzdllaM0lRMUJtVjc2YS1HSjM0MmdadHVKM1Q1VmYxQ0NOczZIdGtxX3dNeFB2VTBoZkRqOU1najAxM2pEVW40SDJ2MXdyM2FSYlpUeE9pVnpycVFnbVF0dzVwcklyWEFVeGV1NklOMlQ3M3NFZ2x0dWRTaUFYamhOQmdkUGszRFRDSGVkbFl3SWxBSzZpT003UnZVOGhDbWlON29ocmwta1k?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T15:30:33+00:00",
+          "title": "Xeon AVX512-FP16: 0 * infinity + NaN in VFMADD*PH/SH returns the addend's NaN, but Intel SDE 10.17 returns the default NaN - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "fb77e0c05b612653a89198bf",
+      "topic": "pc",
+      "title": "Wavefront - Intel",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUhLZ1RFenYxWFlpMEVIVGs2aE5IalFzbVZKV3k4Y0pybDJ1eXQxaTdPMHBtRlgzcFY0bUIzcnlJOXlPNndxMFYtdXRERHhhaEl0em5paUdsLXliRWl4ZzJLbi02LXl6T1cxdWV2U0hmUERlUUt1VEFfbHpuc0R3S014RmVVV0tnaXItaHhoWkRUNWVHZUNHd05EUzB4ZnBGV2NnaUNn?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Wavefront Intel",
+      "published_utc": "2026-12-24T03:53:45+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUhLZ1RFenYxWFlpMEVIVGs2aE5IalFzbVZKV3k4Y0pybDJ1eXQxaTdPMHBtRlgzcFY0bUIzcnlJOXlPNndxMFYtdXRERHhhaEl0em5paUdsLXliRWl4ZzJLbi02LXl6T1cxdWV2U0hmUERlUUt1VEFfbHpuc0R3S014RmVVV0tnaXItaHhoWkRUNWVHZUNHd05EUzB4ZnBGV2NnaUNn?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:53:45+00:00",
+          "title": "Wavefront - Intel"
+        }
+      ]
+    },
+    {
+      "id": "d8fb0693aa8e38b290d62bfb",
+      "topic": "pc",
+      "title": "Named Requirements x - Intel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzBHSzNFWll1RHN3dUtKb1pQZTczTFkydDNRVWpDMldmQm80S2RSb3JGa01lZklWLXpRRUY3dFN4dmoyV0dLS0t5WFc5cWFTcVlkem1jZEpNZlg0MmNNRDZuVzc1OUIxajFlTjZvZThLNm9DQzUtRDc0NVVkTXJHQUxZODYzc2gxYlJYU0lfRzh3MlQzejZyLThCMUswZTdPMXlZRjhpdHhIVGdTX0NMSGN3?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Named Requirements x Intel",
+      "published_utc": "2026-12-23T23:13:12+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzBHSzNFWll1RHN3dUtKb1pQZTczTFkydDNRVWpDMldmQm80S2RSb3JGa01lZklWLXpRRUY3dFN4dmoyV0dLS0t5WFc5cWFTcVlkem1jZEpNZlg0MmNNRDZuVzc1OUIxajFlTjZvZThLNm9DQzUtRDc0NVVkTXJHQUxZODYzc2gxYlJYU0lfRzh3MlQzejZyLThCMUswZTdPMXlZRjhpdHhIVGdTX0NMSGN3?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T23:13:12+00:00",
+          "title": "Named Requirements x - Intel"
+        }
+      ]
+    },
+    {
+      "id": "e424c0ea07850142cabc690c",
+      "topic": "pc",
+      "title": "Bricklo - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oaXF2em1tYk0yNHdBRkRybzROSzdLeVdqaUNOSDFNdnlSVDJSLWRHd2E1VW5BNGx2V1RRV1VYNjBSTjhLNmhqRDJpUkt3MUVPQ0lSWlFaQnB0dw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Bricklo - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-23T23:29:41+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oaXF2em1tYk0yNHdBRkRybzROSzdLeVdqaUNOSDFNdnlSVDJSLWRHd2E1VW5BNGx2V1RRV1VYNjBSTjhLNmhqRDJpUkt3MUVPQ0lSWlFaQnB0dw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T23:29:41+00:00",
+          "title": "Bricklo - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "fb6f77db4e5cd0f1c8bb2bb3",
+      "topic": "pc",
+      "title": "Apps specials - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0d0SndTMjhORHhfVTNGSHdYVkxPZm56VnQxdklLNHZLb0ZRU2xRRERYZDlNZ2VOM0hieWp2amhMOTJvNkowUExOMlFDUnhNYjU0cXdRdENiUEpuWWNEWW1lakpRX3FyYTJZTENlNDNYeEt5dGJsX0lOUFI0ejRhaFFVZm1ZcDk5a0Vwdnliekc4X1pQeG9jZGg1UQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Apps specials Microsoft",
+      "published_utc": "2026-12-24T10:56:04+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc0d0SndTMjhORHhfVTNGSHdYVkxPZm56VnQxdklLNHZLb0ZRU2xRRERYZDlNZ2VOM0hieWp2amhMOTJvNkowUExOMlFDUnhNYjU0cXdRdENiUEpuWWNEWW1lakpRX3FyYTJZTENlNDNYeEt5dGJsX0lOUFI0ejRhaFFVZm1ZcDk5a0Vwdnliekc4X1pQeG9jZGg1UQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T10:56:04+00:00",
+          "title": "Apps specials - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "3bfdbf48179fee3addd1dfae",
+      "topic": "pc",
+      "title": "Download songs on Spotify for offline listening on my MP3 player - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQVJNVTZQWDZZRnhIWDUwWmVSd2xTajdodlVwNzhfcmhpOGFGdkxMMHFlNllHNFNGVjVwVEVNV2pvWlNuT29YR2JIWFFMZmtsZWc4MnlWc0pkWXM1RV9sYXowb2V1XzJGMlhsV194TXRoc0NBMERoXzB2cG5ZY1hZdGJNZ0pldW15dEV1UHBlbS0tdVJKYUpSZGxxbHAwLTI2Z0JvSG1meDlSb0xfMHRMbkVTeDVPNmxKN05IY3g1M3hmNEcyUlVRMTgtUU5Ib2xRNFhwX0Q5T2pTa3Z5QVlB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Download songs on Spotify for offline listening on my MP3 player Microsoft Community Hub",
+      "published_utc": "2026-12-24T10:17:04+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQVJNVTZQWDZZRnhIWDUwWmVSd2xTajdodlVwNzhfcmhpOGFGdkxMMHFlNllHNFNGVjVwVEVNV2pvWlNuT29YR2JIWFFMZmtsZWc4MnlWc0pkWXM1RV9sYXowb2V1XzJGMlhsV194TXRoc0NBMERoXzB2cG5ZY1hZdGJNZ0pldW15dEV1UHBlbS0tdVJKYUpSZGxxbHAwLTI2Z0JvSG1meDlSb0xfMHRMbkVTeDVPNmxKN05IY3g1M3hmNEcyUlVRMTgtUU5Ib2xRNFhwX0Q5T2pTa3Z5QVlB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T10:17:04+00:00",
+          "title": "Download songs on Spotify for offline listening on my MP3 player - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "589633621aa3cc8213c3e836",
+      "topic": "pc",
+      "title": "Yet another bug in ClipChamp - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXNHNzdXOFo1amhuUWd5dnV2OWhTYzZMNVdnWTVyeUhOVGdqdWVLaWhQR2pOY1A0dm1GM0tNZmJGZ0w4TGFBLWNPSmx4Rk9RQjNsWXB2NkFnaWRJNTFIcGlZMGdmRm8zanZIV3VRZ3JHRE9mbTd3MlktY2t3OVdjcmxEazMtV2tyZUQ2NjgzcDd6Zw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Yet another bug in ClipChamp Microsoft Learn",
+      "published_utc": "2026-12-24T03:18:44+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXNHNzdXOFo1amhuUWd5dnV2OWhTYzZMNVdnWTVyeUhOVGdqdWVLaWhQR2pOY1A0dm1GM0tNZmJGZ0w4TGFBLWNPSmx4Rk9RQjNsWXB2NkFnaWRJNTFIcGlZMGdmRm8zanZIV3VRZ3JHRE9mbTd3MlktY2t3OVdjcmxEazMtV2tyZUQ2NjgzcDd6Zw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:18:44+00:00",
+          "title": "Yet another bug in ClipChamp - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "2b2210a940993955e66991ce",
+      "topic": "pc",
+      "title": "شقاوة خرزات - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQlFIcThVNEhSRW51VlkxTWgtWGZJTGFJWElWLUlrbXFpVkZ2ejMxXzRiYjlnQllvUUs0Mmd3elVHbXZhV2xWQkNqRkpMbnZmazd1VkxzazdWaWRQN2VLTEFXUnFIR3N0dm9kNlFHektLcWFOamR6T1pWU3BmSThYU2ZzbXBsRWIzVkt1Mlh2U3ViQVRBQlNLMVhBM3NaSDUwODB0bHBoZkZOS0oz?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "شقاوة خرزات - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-24T08:00:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQlFIcThVNEhSRW51VlkxTWgtWGZJTGFJWElWLUlrbXFpVkZ2ejMxXzRiYjlnQllvUUs0Mmd3elVHbXZhV2xWQkNqRkpMbnZmazd1VkxzazdWaWRQN2VLTEFXUnFIR3N0dm9kNlFHektLcWFOamR6T1pWU3BmSThYU2ZzbXBsRWIzVkt1Mlh2U3ViQVRBQlNLMVhBM3NaSDUwODB0bHBoZkZOS0oz?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T08:00:00+00:00",
+          "title": "شقاوة خرزات - Windows官方下载 | 微软应用商店 - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "55e37d8b4e40461da3689ba0",
+      "topic": "pc",
+      "title": "Shop the Microsoft Store - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTVIT1BKT1pYR1U0c1JPZE1YRFc4aGdnSjZGVVB3MnNkZ0JTVkZvMG92M1U3ZHNUOTJMTXg3SFBqdjAzSnA3bmFWR3lueGJYdnUycmdKTnlNLXZHTkZlWU5QR3lxMEZBbmtTWWdkaGRIWXhxdEwwZHV3VHRMT1M5Y0h0VVI5dF9ZYjFwSmh4ajU0NWxOQTNrTnI4RTBidU1KRG9kZHlkbHhOOEhucVFTQXN6amFtQ3c?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Shop the Microsoft Store Microsoft",
+      "published_utc": "2026-12-24T06:31:40+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTVIT1BKT1pYR1U0c1JPZE1YRFc4aGdnSjZGVVB3MnNkZ0JTVkZvMG92M1U3ZHNUOTJMTXg3SFBqdjAzSnA3bmFWR3lueGJYdnUycmdKTnlNLXZHTkZlWU5QR3lxMEZBbmtTWWdkaGRIWXhxdEwwZHV3VHRMT1M5Y0h0VVI5dF9ZYjFwSmh4ajU0NWxOQTNrTnI4RTBidU1KRG9kZHlkbHhOOEhucVFTQXN6amFtQ3c?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:31:40+00:00",
+          "title": "Shop the Microsoft Store - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "467d3b6b1378f51b73fec85d",
+      "topic": "pc",
+      "title": "Bigdata.com - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04WHV6aUhzNWdrNEFGalRYMVRJSGp0dHBpQ0lYTVNDUzU4YjR5X1M2Q3Ixdmp3aEJaWFc2Z2NPU1AzRUpDVl9oZDJiVEFvcXBDeEN6Vlhtc1UtV0JqTlhxWnNiMHdYcmgtaWFr?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Bigdata.com Microsoft Marketplace",
+      "published_utc": "2026-12-24T08:06:55+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04WHV6aUhzNWdrNEFGalRYMVRJSGp0dHBpQ0lYTVNDUzU4YjR5X1M2Q3Ixdmp3aEJaWFc2Z2NPU1AzRUpDVl9oZDJiVEFvcXBDeEN6Vlhtc1UtV0JqTlhxWnNiMHdYcmgtaWFr?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T08:06:55+00:00",
+          "title": "Bigdata.com - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "faeec67c0075a7096e80868a",
+      "topic": "pc",
+      "title": "Nodian - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzY3JiVWxOSWhPSlNqMXZJWTAxYlpCV3JrYjlDUmEya2NaR2ZjOXVUWG1UU296SGlrdERIeC1xeGN0ZDRZV2VJdlV3VkE3OWNra045VmxFUHBpMFhM?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Nodian Microsoft Store",
+      "published_utc": "2026-12-24T03:06:01+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzY3JiVWxOSWhPSlNqMXZJWTAxYlpCV3JrYjlDUmEya2NaR2ZjOXVUWG1UU296SGlrdERIeC1xeGN0ZDRZV2VJdlV3VkE3OWNra045VmxFUHBpMFhM?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:06:01+00:00",
+          "title": "Nodian - Microsoft Store"
         }
       ]
     }

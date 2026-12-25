@@ -1,7 +1,5 @@
-# pc / 2026-12-21 / 候補 201–237
+# pc / 2026-12-21 / 候補 201–235
 
-- [VS Code blog - Microsoft](https://news.google.com/rss/articles/CBMif0FVX3lxTFBSekxrbkNQc2YtZ29mR1FZUnJKNGNQN3VVZWVYMktveXduSGF5MUx6V3U0MTAteG90SldzTW5CV2lUYm4zYmpOYTVtdmE4b3JkYmVBTkdTVEw4a0U4TEsxeG5CazY5bFFCMjNLZmloUnVwSDM0ZDg3eWF1T0k1aW8?oc=5) — Microsoft Windows｜要確認｜2026-12-21T14:33:56+00:00 UTC｜discovery_index
-- [VerseGuide Desktop - Microsoft](https://news.google.com/rss/articles/CBMic0FVX3lxTE82Wk5KbERyNlI2djJtRnFQRmwya2FFLU42dEhEMTZLQXRmYzdya0tFaVAzb2o2NmIwMFd0aTFkeWJWY0tld015eThhVXREblRDN1hKMHpjNjliVE5hRVItbDdFZ1BkMW92WE9fM3NiZ1BZQ3c?oc=5) — Microsoft Windows｜要確認｜2026-12-21T11:31:57+00:00 UTC｜discovery_index
 - [Vivado Design Suite Implementation Design Hub - AMD Technical Information Portal](https://news.google.com/rss/articles/CBMiekFVX3lxTE1vUXRTNGljLU9mbXhxVkJqeDNLSnpCUUdkd182ckMyWVpJWnhOMmlja3NSUzVXVjZjNFF6b1J1aFNsTFZfdWFwOFV3Y1JZbjFCdUdtTFBSTFNEYWE1dGVfcEQ0NXh2X0luN1BPUGMwZ3NPVHUycUduYjF3?oc=5) — AMD｜要確認｜2026-12-21T10:20:31+00:00 UTC｜discovery_index
 - [Voidedge: Arena Survivors - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTE1LWGp6UnJyY0hhM2pyZDRuR0tmbjJNUnZQNlJya0tSdEpOTWh3eWx2V0pMczEzY2p4ak9sUUdfQWNudFdnYVdkVm5NVGN1aWw5bVN1N2VpWGFlLXBiOVJJbDFNSjg4Y2ZyY0o1T1BR?oc=5) — Microsoft Windows｜要確認｜2026-12-21T06:08:57+00:00 UTC｜discovery_index
 - [Weekly Radar 015: HDD Lead Times Hit 52 Weeks as 2028 Supply Falls Short - TrendForce](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4dG1nQU1MNEtPQVgzVm1RbTk2dzZtYUdnTDh2eFJjaDI4NkNWNnpQem1WRHRSOTZGcTZyek9UWGtsVVd1V0F1RVFOSDlnemFIM1ZkM1pyVnFGSEpxVms4?oc=5) — TrendForce｜要確認｜2026-12-21T10:01:31+00:00 UTC｜discovery_index

@@ -1,23 +1,22 @@
-# emulators / 2026-12-24 / 候補 1–21
+# emulators / 2026-12-25 / 候補 1–20
 
-- [Merged PR #15114: GameSettings: Disable hacks for Jikkyō Powerful Major League.](https://github.com/dolphin-emu/dolphin/pull/15114) — Dolphin merged PR｜優先｜2026-12-23T18:42:20+00:00 UTC｜github_event
-- [Merged PR #15126: Save settings in netplay activities onStop functions](https://github.com/dolphin-emu/dolphin/pull/15126) — Dolphin merged PR｜優先｜2026-12-23T21:57:35+00:00 UTC｜github_event
-- [Merged PR #15128: GameSettings: Force EFB to RAM in Amazing Island.](https://github.com/dolphin-emu/dolphin/pull/15128) — Dolphin merged PR｜優先｜2026-12-23T18:40:43+00:00 UTC｜github_event
-- [Merged PR #15129: GameSettings: Fix garbled text in "Paint Works" with safe texture cache.](https://github.com/dolphin-emu/dolphin/pull/15129) — Dolphin merged PR｜優先｜2026-12-23T18:30:55+00:00 UTC｜github_event
-- [Merged PR #15132: GameSettings: Force EFB to RAM in "Finest Hour".](https://github.com/dolphin-emu/dolphin/pull/15132) — Dolphin merged PR｜優先｜2026-12-23T18:40:18+00:00 UTC｜github_event
-- [Merged PR #15141: GameSettings: Add required settings for "Gakuen Toshi Vara Noir Roses".](https://github.com/dolphin-emu/dolphin/pull/15141) — Dolphin merged PR｜優先｜2026-12-23T18:26:26+00:00 UTC｜github_event
-- [Merged PR #15142: BootManager: Disable "Progressive Scan" when booting a PAL game without PAL60.](https://github.com/dolphin-emu/dolphin/pull/15142) — Dolphin merged PR｜優先｜2026-12-23T18:38:20+00:00 UTC｜github_event
-- [Merged PR #15144: GameSettings: Enable CPUCull and add comments for "Densha de Go! Shinkansen EX".](https://github.com/dolphin-emu/dolphin/pull/15144) — Dolphin merged PR｜優先｜2026-12-23T18:26:45+00:00 UTC｜github_event
-- [Merged PR #15145: GameSettings: Adjust SafeTextureCacheColorSamples for "Cosmo Gang the Video"](https://github.com/dolphin-emu/dolphin/pull/15145) — Dolphin merged PR｜優先｜2026-12-23T18:30:18+00:00 UTC｜github_event
-- [Merged PR #15152: DiscExtractor: Call Common::EscapeFileName to avoid path traversal](https://github.com/dolphin-emu/dolphin/pull/15152) — Dolphin merged PR｜優先｜2026-12-24T02:44:16+00:00 UTC｜github_event
-- [Merged PR #15154: Flatpak: Don't create a separate locale package](https://github.com/dolphin-emu/dolphin/pull/15154) — Dolphin merged PR｜優先｜2026-12-24T06:38:27+00:00 UTC｜github_event
-- [743ad36_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/743ad36) — Xenia Canary｜要確認｜2026-12-23T17:55:24+00:00 UTC｜github_event
-- [96f1828_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/96f1828) — Xenia Canary｜要確認｜2026-12-23T18:40:10+00:00 UTC｜github_event
-- [Merged PR #15101: EXI_DeviceEthernet: Make buffer addressing more correct.](https://github.com/dolphin-emu/dolphin/pull/15101) — Dolphin merged PR｜要確認｜2026-12-24T02:44:57+00:00 UTC｜github_event
-- [Merged PR #15113: GameSettings: Disable some hacks for NHK Tensai Bit-Kun: Gramon Battle.](https://github.com/dolphin-emu/dolphin/pull/15113) — Dolphin merged PR｜要確認｜2026-12-23T18:42:37+00:00 UTC｜github_event
-- [Merged PR #15116: GameSettings: Add idle loop speed hacks for "No More Heroes 2" and force EFB to RAM.](https://github.com/dolphin-emu/dolphin/pull/15116) — Dolphin merged PR｜要確認｜2026-12-23T18:43:12+00:00 UTC｜github_event
-- [Merged PR #15124: Avoid stale memory cache game cover lookups](https://github.com/dolphin-emu/dolphin/pull/15124) — Dolphin merged PR｜要確認｜2026-12-23T21:57:49+00:00 UTC｜github_event
-- [Merged PR #15138: GameSettings: Disable EFBScaledCopy and add comments for GoldenEye 007.](https://github.com/dolphin-emu/dolphin/pull/15138) — Dolphin merged PR｜要確認｜2026-12-23T18:29:15+00:00 UTC｜github_event
-- [Merged PR #15153: ElfReader: Add bounds check before CopyToEmu](https://github.com/dolphin-emu/dolphin/pull/15153) — Dolphin merged PR｜要確認｜2026-12-23T18:53:08+00:00 UTC｜github_event
-- [c8a920e_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/c8a920e) — Xenia Canary｜要確認｜2026-12-24T01:25:42+00:00 UTC｜github_event
-- [e6b4189_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/e6b4189) — Xenia Canary｜要確認｜2026-12-23T18:17:22+00:00 UTC｜github_event
+- [Merged PR #14561: Android: Improve NAND import progress dialog](https://github.com/dolphin-emu/dolphin/pull/14561) — Dolphin merged PR｜優先｜2026-12-25T12:38:34+00:00 UTC｜github_event
+- [Merged PR #14819: DriverDetails: Set fixed versions for old Adreno bugs](https://github.com/dolphin-emu/dolphin/pull/14819) — Dolphin merged PR｜優先｜2026-12-25T14:51:40+00:00 UTC｜github_event
+- [Merged PR #15105: Externals: Update glslang to 16.7.0 and make it use FetchContent](https://github.com/dolphin-emu/dolphin/pull/15105) — Dolphin merged PR｜優先｜2026-12-25T11:21:22+00:00 UTC｜github_event
+- [Merged PR #15107: Android: Adjust custom RTC date picker end year to 2099 to match GameCube and Qt UI.](https://github.com/dolphin-emu/dolphin/pull/15107) — Dolphin merged PR｜優先｜2026-12-25T11:19:48+00:00 UTC｜github_event
+- [5398089_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/5398089) — Xenia Canary｜要確認｜2026-12-24T20:18:55+00:00 UTC｜github_event
+- [9f27f98_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/9f27f98) — Xenia Canary｜要確認｜2026-12-24T20:49:32+00:00 UTC｜github_event
+- [Merged PR #14533: AutoUpdateChecker: Use separate thread for manual checks](https://github.com/dolphin-emu/dolphin/pull/14533) — Dolphin merged PR｜要確認｜2026-12-25T13:27:23+00:00 UTC｜github_event
+- [Merged PR #14727: Android: Wait for directory initialization in RiivolutionBootActivity](https://github.com/dolphin-emu/dolphin/pull/14727) — Dolphin merged PR｜要確認｜2026-12-25T14:52:25+00:00 UTC｜github_event
+- [Merged PR #14949: UnitTests: Use `gtest_discover_tests` in CMakeLists to make CTest aware of individual tests.](https://github.com/dolphin-emu/dolphin/pull/14949) — Dolphin merged PR｜要確認｜2026-12-25T14:22:17+00:00 UTC｜github_event
+- [Merged PR #14951: Core/TimePlayed: Decouple the TimePlayed tracker thread from CPUManager.](https://github.com/dolphin-emu/dolphin/pull/14951) — Dolphin merged PR｜要確認｜2026-12-25T14:02:19+00:00 UTC｜github_event
+- [Merged PR #14979: Externals/gettext: Update to 1.0, vendor-in from source on non-Windows host platforms](https://github.com/dolphin-emu/dolphin/pull/14979) — Dolphin merged PR｜要確認｜2026-12-25T13:23:07+00:00 UTC｜github_event
+- [Merged PR #14984: Common/DirectIOFile: Properly handle EINTR and partial read/write.](https://github.com/dolphin-emu/dolphin/pull/14984) — Dolphin merged PR｜要確認｜2026-12-25T13:45:25+00:00 UTC｜github_event
+- [Merged PR #15024: DiscIO/VolumeVerifier: Use WorkQueueThreadSP instead of std::async to reduce spawning of new threads.](https://github.com/dolphin-emu/dolphin/pull/15024) — Dolphin merged PR｜要確認｜2026-12-25T13:32:00+00:00 UTC｜github_event
+- [Merged PR #15029: x64CPUDetect: Disable PEXT/PDEP on AMD Excavator](https://github.com/dolphin-emu/dolphin/pull/15029) — Dolphin merged PR｜要確認｜2026-12-25T13:24:24+00:00 UTC｜github_event
+- [Merged PR #15075: Titan2 portrait fullscreen](https://github.com/dolphin-emu/dolphin/pull/15075) — Dolphin merged PR｜要確認｜2026-12-25T13:21:52+00:00 UTC｜github_event
+- [Merged PR #15089: AudioCommon: Remove OpenSLESStream in favor of just using Cubeb on Android.](https://github.com/dolphin-emu/dolphin/pull/15089) — Dolphin merged PR｜要確認｜2026-12-25T13:21:09+00:00 UTC｜github_event
+- [Merged PR #15096: DSP/Jit/x64: Loop, stack handling, and shift arithmetic optimizations](https://github.com/dolphin-emu/dolphin/pull/15096) — Dolphin merged PR｜要確認｜2026-12-25T12:42:16+00:00 UTC｜github_event
+- [Merged PR #15110: Jit64: Implement mfsr and mfsrin](https://github.com/dolphin-emu/dolphin/pull/15110) — Dolphin merged PR｜要確認｜2026-12-25T11:21:02+00:00 UTC｜github_event
+- [Merged PR #15147: Jit64: Sign-extend CR0 for rlwinmx with a wrapping mask](https://github.com/dolphin-emu/dolphin/pull/15147) — Dolphin merged PR｜要確認｜2026-12-25T11:10:53+00:00 UTC｜github_event
+- [d89a6d0_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/d89a6d0) — Xenia Canary｜要確認｜2026-12-24T19:44:12+00:00 UTC｜github_event

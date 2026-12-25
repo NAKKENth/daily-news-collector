@@ -292,32 +292,6 @@
       ]
     },
     {
-      "id": "b9adcbddada8fc59e39382f9",
-      "topic": "racing_games",
-      "title": "Apex Radio - Voice Race Engineer 1.2.4 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZblZDb0RiU3d0R1FFdUoxLVdhVi1FTkhBTzIxNTZxYml0eWswMkVUZFNCQ3lEb3RqS29jMGZzUVVldEY1SU5DZDk5c0hXQWdsQnZUTzdwYk5DenpNSmpTdm1EZGc4RExWeklKR2g1cE9DbkJiV3I2R0VxQQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Apex Radio - Voice Race Engineer 1.2.4 overtake.gg",
-      "published_utc": "2026-12-21T15:53:19+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZblZDb0RiU3d0R1FFdUoxLVdhVi1FTkhBTzIxNTZxYml0eWswMkVUZFNCQ3lEb3RqS29jMGZzUVVldEY1SU5DZDk5c0hXQWdsQnZUTzdwYk5DenpNSmpTdm1EZGc4RExWeklKR2g1cE9DbkJiV3I2R0VxQQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T15:53:19+00:00",
-          "title": "Apex Radio - Voice Race Engineer 1.2.4 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "bb81dca4ed25d64c0ab8b568",
       "topic": "racing_games",
       "title": "Track Line Editor 1.1.0 - overtake.gg",
@@ -4040,6 +4014,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T15:21:39+00:00",
           "title": "1991 – Formula Classic Gen 5 | The Ultimate Automobilista 2 F1 Season Guide - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "211e6b05a2799d3af20abcc4",
+      "topic": "handhelds",
+      "title": "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzIyUGctTzR4Z0Q1Slg5OXdWSmRkb0RFbi04UUVPdFdFdjVFSlFMbm1zejlLZVRkSU92VUNsdDRWTVVrdWMwWWFjbFBTNVdrR1VBbW1ubmp0ZUFtX3NMemFreEJCQ2RKYjJjMHAyYTc5aDRtWkh2TFE0aEZzOWcxdUFWN0hTTFJZck9FMmdn?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux Steam",
+      "published_utc": "2026-12-22T13:19:15+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "aebbad405302",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzIyUGctTzR4Z0Q1Slg5OXdWSmRkb0RFbi04UUVPdFdFdjVFSlFMbm1zejlLZVRkSU92VUNsdDRWTVVrdWMwWWFjbFBTNVdrR1VBbW1ubmp0ZUFtX3NMemFreEJCQ2RKYjJjMHAyYTc5aDRtWkh2TFE0aEZzOWcxdUFWN0hTTFJZck9FMmdn?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T13:19:15+00:00",
+          "title": "Merry Christmas, Happy Holidays and Happy New Year from GamingOnLinux - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4672cd6bb71f2f8525649ec8",
+      "topic": "handhelds",
+      "title": "Moon Sweepers 1.1.2 Patch - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yeVRqanRxT2pwU2h1S3haclF2WWV2U0VLSUxPbGJLMm9oazk1c3lQLWtWOV9CY3NBWTNMcVlSZHZFaGpHVGM2NW9HajJTUVQ5SzBQNWVSaTI1UDZPVnhWNDJFTnh5UlBka0VmYWtuQm96UmZCOFk2LUhxVQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Moon Sweepers 1.1.2 Patch Steam",
+      "published_utc": "2026-12-22T10:32:14+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4yeVRqanRxT2pwU2h1S3haclF2WWV2U0VLSUxPbGJLMm9oazk1c3lQLWtWOV9CY3NBWTNMcVlSZHZFaGpHVGM2NW9HajJTUVQ5SzBQNWVSaTI1UDZPVnhWNDJFTnh5UlBka0VmYWtuQm96UmZCOFk2LUhxVQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T10:32:14+00:00",
+          "title": "Moon Sweepers 1.1.2 Patch - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9e81808ddbc14740933cbf49",
+      "topic": "handhelds",
+      "title": "GamingOnLinux－SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades－Steamニュース - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHVCM0lTY1A3YkdDdG1YTEJYb3pPaWFNTHRTckV2OC1mNDRQeWZEYThaTnl3Mkg4Y0FtMGI3RFVxSzd3dFNRWXk2NmdpR1dGaVNYSzh2OVZLOUtTamhLTWdDbFRPd0pSZENoZHFBdXlkV3psbUo1Qnpza2QzQ25yZGNscVo1Z3FiTTdXaA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GamingOnLinux－SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades－Steamニュース Steam",
+      "published_utc": "2026-12-22T08:48:34+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHVCM0lTY1A3YkdDdG1YTEJYb3pPaWFNTHRTckV2OC1mNDRQeWZEYThaTnl3Mkg4Y0FtMGI3RFVxSzd3dFNRWXk2NmdpR1dGaVNYSzh2OVZLOUtTamhLTWdDbFRPd0pSZENoZHFBdXlkV3psbUo1Qnpza2QzQ25yZGNscVo1Z3FiTTdXaA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:48:34+00:00",
+          "title": "GamingOnLinux－SteamOS 3.9.10 and SteamOS 3.10.3 Beta released with major upgrades－Steamニュース - Steam"
+        }
+      ]
+    },
+    {
+      "id": "73976b3ee9cc5f071c80a33b",
+      "topic": "racing_games",
+      "title": "Power Through Silksong's Sea of Sorrow DLC With IGN's Interactive Map - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2dhNXVlbGhNbjN5ZFFjdzRiRTZteThGTFlRdnpHQU5LTG53aGVIRVZ3b3ZJQVlkV20wWk9vWHFNZjhydFRlRkM2TUtzdUVEWDR1NHR6WHJtUnNVSUFyY19LR2MtSDFJU0hKSHVla0JTSXFzeGR1NGRXT2NLLWpqa1p3aVBDUQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Power Through Silksong's Sea of Sorrow DLC With IGN's Interactive Map Steam",
+      "published_utc": "2026-12-21T20:05:31+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2dhNXVlbGhNbjN5ZFFjdzRiRTZteThGTFlRdnpHQU5LTG53aGVIRVZ3b3ZJQVlkV20wWk9vWHFNZjhydFRlRkM2TUtzdUVEWDR1NHR6WHJtUnNVSUFyY19LR2MtSDFJU0hKSHVla0JTSXFzeGR1NGRXT2NLLWpqa1p3aVBDUQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T20:05:31+00:00",
+          "title": "Power Through Silksong's Sea of Sorrow DLC With IGN's Interactive Map - Steam"
         }
       ]
     }

@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "fcafc8a614a9780027adeb46",
-      "topic": "F1",
-      "title": "Alpine: News, Results, Standings, Schedule - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xcVQyejhjMFRpdjZJOE9SM2dRNThoQ3FieFRtT2pLQXBaeGVpUEQ1eWZuUE9XRWUyOEh2cmtCd2p1SkxuekE?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Alpine: News, Results, Standings, Schedule PlanetF1",
-      "published_utc": "2026-12-23T12:39:11+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xcVQyejhjMFRpdjZJOE9SM2dRNThoQ3FieFRtT2pLQXBaeGVpUEQ1eWZuUE9XRWUyOEh2cmtCd2p1SkxuekE?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T12:39:11+00:00",
-          "title": "Alpine: News, Results, Standings, Schedule - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "fffe0a3bec60ba0ef12ff712",
       "topic": "F1",
       "title": "F1 Race News - PlanetF1",
@@ -236,32 +210,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T23:21:48+00:00",
           "title": "Chase Briscoe Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "70ae6e7100944ddb4338fcdb",
-      "topic": "NASCAR",
-      "title": "Kyle Larson Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TSm1zNVZ6LTZSZG9QQkx6Zy1qbnEzTnBKU3RhalpZaVp2c0poRWQxcV9xTjFoRnZBRTh3TzZVZEhjRENPdHc0VW0tTW1jOEVxTHhCU09fWlJCTGhCaXJ0LUYyUWlvWTBNR3NCMTlybXk?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Kyle Larson Archives NASCAR.com",
-      "published_utc": "2026-12-22T16:37:52+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TSm1zNVZ6LTZSZG9QQkx6Zy1qbnEzTnBKU3RhalpZaVp2c0poRWQxcV9xTjFoRnZBRTh3TzZVZEhjRENPdHc0VW0tTW1jOEVxTHhCU09fWlJCTGhCaXJ0LUYyUWlvWTBNR3NCMTlybXk?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T16:37:52+00:00",
-          "title": "Kyle Larson Archives - NASCAR.com"
         }
       ]
     },
@@ -1021,6 +969,32 @@
       ]
     },
     {
+      "id": "f8654db6c1a917113c8dfd81",
+      "topic": "NASCAR",
+      "title": "Ty Gibbs - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ORHA1Y2RiVTdjUVJiMV9Dc1NPMzBpb00zSzdOeWNtQWVmeUhIbXE0dm5fdG5RZ1JRSXpFSzFYMm5la2JrLWZtdUQ2dFJFLU1uVHBXdQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ty Gibbs NASCAR.com",
+      "published_utc": "2026-12-23T09:40:22+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ORHA1Y2RiVTdjUVJiMV9Dc1NPMzBpb00zSzdOeWNtQWVmeUhIbXE0dm5fdG5RZ1JRSXpFSzFYMm5la2JrLWZtdUQ2dFJFLU1uVHBXdQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T09:40:22+00:00",
+          "title": "Ty Gibbs - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "1d2c1b8011350e04d122b3e2",
       "topic": "F1",
       "title": "Esteban Ocon News, Results, Career, Biography & Standings - PlanetF1",
@@ -1173,32 +1147,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T16:25:55+00:00",
           "title": "Pool days, proposals and paddock preparations – what F1 drivers have been up to ahead of the Dutch Grand Prix - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "fbf87573d1729b831cfd4766",
-      "topic": "F1",
-      "title": "Why the Belgian Grand Prix is special - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlh1cEtiVDZMLWd3MmFGV0dmUVJYMk42OXdnYnJiSzB3RU1LVDloSzd4TTFVX0VmZXB1M3VFMXpwQVpQRW5aLTZXR01zYXYtWjN0X2pROGZzcjZ5VlpxWTZzUm4yeU9QQzF0dWI4SXlfLVZaQXMwN0VjZXZfTlAtNm5fNjFEVGxYRlNuZlVSZFJ3bWFoZEhWclltTUxYS2FjZGYweGdHUVhRc2JaQVNNenBQN01uQXZ1SDJJQ244R0UwMlM3VzBCNzdZNXZtdw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Why the Belgian Grand Prix is special Formula 1",
-      "published_utc": "2026-12-23T13:04:18+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlh1cEtiVDZMLWd3MmFGV0dmUVJYMk42OXdnYnJiSzB3RU1LVDloSzd4TTFVX0VmZXB1M3VFMXpwQVpQRW5aLTZXR01zYXYtWjN0X2pROGZzcjZ5VlpxWTZzUm4yeU9QQzF0dWI4SXlfLVZaQXMwN0VjZXZfTlAtNm5fNjFEVGxYRlNuZlVSZFJ3bWFoZEhWclltTUxYS2FjZGYweGdHUVhRc2JaQVNNenBQN01uQXZ1SDJJQ244R0UwMlM3VzBCNzdZNXZtdw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T13:04:18+00:00",
-          "title": "Why the Belgian Grand Prix is special - Formula 1"
         }
       ]
     },
@@ -2195,11 +2143,11 @@
     {
       "id": "b03b12333588f2a7bd47da22",
       "topic": "IndyCar",
-      "title": "Hartog lands Rolex 24 ride at Kellymoss - RACER - Racing News",
+      "title": "Hartog lands Rolex 24 ride at Kellymoss - Racer",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qSkhxU2JKWW83bkVpallzdlhsVDNEZjA5bkp6cEljNHNkR09HYlIxbl9mdS03azZrbHVFdTBGY2tPbFN1MmlzOGphczRSUHVDZVRTRTduUHlzams5eXcyellTci1EX3RTRmZWS3c3UDg0NDVHcDI0?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Hartog lands Rolex 24 ride at Kellymoss RACER - Racing News",
+      "description": "Hartog lands Rolex 24 ride at Kellymoss Racer",
       "published_utc": "2026-12-22T16:00:00+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
@@ -2214,7 +2162,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T16:00:00+00:00",
-          "title": "Hartog lands Rolex 24 ride at Kellymoss - RACER - Racing News"
+          "title": "Hartog lands Rolex 24 ride at Kellymoss - Racer"
         }
       ]
     },
@@ -2548,6 +2496,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "990bba7c37ac",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZjcwWEhaUnVncnVoRnA1OU1fUVpfTTlaSTQxOS1fblNoeDhCYl84VG8yOXFhZzk2dXE3S0VFcTFtQWZDQVBDcXJIS1VYcEhwakt5dWc0UWo5M292M2k0aUhmNmc5NkplRmdZeS1SbE90VkNOMHVaWkY2QnZBbVZtQjdsRWVzbFpiOGVlU1NaSFZ3NVRpR2VpbnJfRlpiWjhlNWNBUEVqcjZNRzVydFR3YVYzVXdFNl83M2pldE16OUJDanFGRjVRMUdGSHUtdnBwOFlCZ2d2VWJ1Ri1ESFF3LUdYYkZLcmRDMXdDbHVYLTBsYXFTMmdQVDdJTjFlWG93OGRXSw?oc=5",
@@ -8105,11 +8054,11 @@
     {
       "id": "df0207c82317c6c0f72185a5",
       "topic": "IndyCar",
-      "title": "Hocevar breaking out of his comfort zone with Race of Champions - RACER - Racing News",
+      "title": "Hocevar breaking out of his comfort zone with Race of Champions - Racer",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa19fcUpSVkhfaTUwT2FwMy1weHlBa2lFMGdqQXMwS21VbWdtTXkwdmZrOTRyLU1kcGtUUGtvbkdteWJILTZLeDNQS280Z1VSRXppVXNoc0xOMzd2dEM1X2dIMTZneTBZU19EcUwtbFIwbUJMYzJ0X2hoUlA3V05VMkRjazJmNDlv?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Hocevar breaking out of his comfort zone with Race of Champions RACER - Racing News",
+      "description": "Hocevar breaking out of his comfort zone with Race of Champions Racer",
       "published_utc": "2026-12-22T23:06:00+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
@@ -8124,7 +8073,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T23:06:00+00:00",
-          "title": "Hocevar breaking out of his comfort zone with Race of Champions - RACER - Racing News"
+          "title": "Hocevar breaking out of his comfort zone with Race of Champions - Racer"
         }
       ]
     },
@@ -8183,11 +8132,11 @@
     {
       "id": "025085f01c819e1344112a59",
       "topic": "IndyCar",
-      "title": "Stephane Ratel’s Grand Tour - RACER - Racing News",
+      "title": "Stephane Ratel’s Grand Tour - Racer",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SjIxcGoxT1NBRUl6ekVVLU8zc0puMm90THFwNkdqRExXUGlaeFpJV0haUGtzLUhKOU0yd1NEdzFDUWgyenoySUt1UklaNGtfbnpfak0zbkNGRHAwXy11Vm5oZVVoYXc?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Stephane Ratel’s Grand Tour RACER - Racing News",
+      "description": "Stephane Ratel’s Grand Tour Racer",
       "published_utc": "2026-12-23T14:42:00+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
@@ -8202,7 +8151,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T14:42:00+00:00",
-          "title": "Stephane Ratel’s Grand Tour - RACER - Racing News"
+          "title": "Stephane Ratel’s Grand Tour - Racer"
         }
       ]
     },
@@ -10630,6 +10579,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T12:36:54+00:00",
           "title": "Cadamuro - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "dc2b35a65a7620bd55ff45d4",
+      "topic": "WRC",
+      "title": "Andersen Øivind - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4ajRoVkNfMWt0QldHaWFzeWhJYzM0b1ZBZktpV2hHVmNfMDZYU0dDc1libjYyRDBybVA3bjB3MWpGTDF5M1hoNWk2YnJ3aHZLdVpaZG1GQm5UUXFjSzlLanA3S1hTUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Andersen Øivind eWRC-results.com",
+      "published_utc": "2026-12-22T18:26:35+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4ajRoVkNfMWt0QldHaWFzeWhJYzM0b1ZBZktpV2hHVmNfMDZYU0dDc1libjYyRDBybVA3bjB3MWpGTDF5M1hoNWk2YnJ3aHZLdVpaZG1GQm5UUXFjSzlLanA3S1hTUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T18:26:35+00:00",
+          "title": "Andersen Øivind - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "f67c19f40cbdaacb0a65047a",
+      "topic": "WRC",
+      "title": "Salazar Nestor - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xemR3MDlpVVBsN1B1N2ZrVjZpdUdLTTdVcUVRODJSS1NjTGtybHdET0hycjlpS3kyZzRETEtQWC15MXZMQWtRUnJBNVFTUnFmY2ZHZVE4Z1hOMkgweC1RZ1R0MW4?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Salazar Nestor eWRC-results.com",
+      "published_utc": "2026-12-23T04:25:41+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xemR3MDlpVVBsN1B1N2ZrVjZpdUdLTTdVcUVRODJSS1NjTGtybHdET0hycjlpS3kyZzRETEtQWC15MXZMQWtRUnJBNVFTUnFmY2ZHZVE4Z1hOMkgweC1RZ1R0MW4?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T04:25:41+00:00",
+          "title": "Salazar Nestor - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5509a5910cbee1b423aea0dc",
+      "topic": "WRC",
+      "title": "Ledström H. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtMmR1cUZUc1cySy03VUtsVktqa3BUY0V1d0QtbjlRczgzaTc5M1BlUloya2NNMUV2R2xQbWV1UU0xT0k2QjN1T1k0R2xEMkVCaktLVkxKeXlCMzFEOVhHRExR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ledström H. eWRC-results.com",
+      "published_utc": "2026-12-22T16:43:50+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtMmR1cUZUc1cySy03VUtsVktqa3BUY0V1d0QtbjlRczgzaTc5M1BlUloya2NNMUV2R2xQbWV1UU0xT0k2QjN1T1k0R2xEMkVCaktLVkxKeXlCMzFEOVhHRExR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T16:43:50+00:00",
+          "title": "Ledström H. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a4196dee8a7a1ac2d6765dbf",
+      "topic": "F1",
+      "title": "Drive To Survive Season 6 release date announced by Netflix - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN2stdmxEMG14WjNuVDdoSy1RZG1wWnczb1FWdm82b3BaV3dLWV80RmNUZ1BfTUdFamlLY1AwTC0taTV5UXBQREZCRUw0eHJCdkVuV0h2RU5nREc4OTJJYVhIV0NVU1doNDk3QW00VWtwc25yZC1sWF93TnRWVWZsMjczdU9id2ZadFl3blNmNnVvSmxudk43dlNoZWdCeG9HWkxLR09mQ1laNEZWbGVweTh2a09qd0wyQ2wzTXEtZC1kNFg4WS1YNkhRSHVPSGFHZVYyb0owYWNuY2hLRTFubFAxeTEzZw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Drive To Survive Season 6 release date announced by Netflix Formula 1",
+      "published_utc": "2026-12-22T18:28:59+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "990bba7c37ac",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN2stdmxEMG14WjNuVDdoSy1RZG1wWnczb1FWdm82b3BaV3dLWV80RmNUZ1BfTUdFamlLY1AwTC0taTV5UXBQREZCRUw0eHJCdkVuV0h2RU5nREc4OTJJYVhIV0NVU1doNDk3QW00VWtwc25yZC1sWF93TnRWVWZsMjczdU9id2ZadFl3blNmNnVvSmxudk43dlNoZWdCeG9HWkxLR09mQ1laNEZWbGVweTh2a09qd0wyQ2wzTXEtZC1kNFg4WS1YNkhRSHVPSGFHZVYyb0owYWNuY2hLRTFubFAxeTEzZw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T18:28:59+00:00",
+          "title": "Drive To Survive Season 6 release date announced by Netflix - Formula 1"
         }
       ]
     }

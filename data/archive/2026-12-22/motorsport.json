@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "84c930ceb9e30305d9975b25",
-      "topic": "NASCAR",
-      "title": "Noah Gragson Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81cnhPMWs0bFlmM2dibG1BS1FVN1RDSHdiRldvTDcwVWdUdkg5UlktYmhEVmd2R3Q5VFNYU2hLQ016T3pWZk1zV2U3dVY4bHNzQlFTYW1kazA2RnpMekkxbmMzVm5RbU9QemhSNFpFek5odw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Noah Gragson Archives NASCAR.com",
-      "published_utc": "2026-12-21T20:03:52+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81cnhPMWs0bFlmM2dibG1BS1FVN1RDSHdiRldvTDcwVWdUdkg5UlktYmhEVmd2R3Q5VFNYU2hLQ016T3pWZk1zV2U3dVY4bHNzQlFTYW1kazA2RnpMekkxbmMzVm5RbU9QemhSNFpFek5odw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T20:03:52+00:00",
-          "title": "Noah Gragson Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "c7f34738962f5c26b6597e5e",
       "topic": "NASCAR",
       "title": "Ross Chastain Archives - NASCAR.com",
@@ -54,6 +28,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T04:23:24+00:00",
           "title": "Ross Chastain Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "fcafc8a614a9780027adeb46",
+      "topic": "F1",
+      "title": "Alpine: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xcVQyejhjMFRpdjZJOE9SM2dRNThoQ3FieFRtT2pLQXBaeGVpUEQ1eWZuUE9XRWUyOEh2cmtCd2p1SkxuekE?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Alpine: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5xcVQyejhjMFRpdjZJOE9SM2dRNThoQ3FieFRtT2pLQXBaeGVpUEQ1eWZuUE9XRWUyOEh2cmtCd2p1SkxuekE?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "Alpine: News, Results, Standings, Schedule - PlanetF1"
         }
       ]
     },
@@ -84,32 +84,6 @@
       ]
     },
     {
-      "id": "1aa098b937169650ba239d84",
-      "topic": "F1",
-      "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-21T21:05:11+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T21:05:11+00:00",
-          "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "25f781dfbcbf6cee17987c7d",
       "topic": "NASCAR",
       "title": "William Byron Archives - NASCAR.com",
@@ -132,32 +106,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T11:44:46+00:00",
           "title": "William Byron Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "9d18ef400d7d0075cf824a9b",
-      "topic": "NASCAR",
-      "title": "AJ Allmendinger Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ODA2Y2lPWmFGN0pGdDZ4TDRzVF82MDNCOVZsakpWbUxoQVRnTGUtUEc1Z2ZBbFc4VmxYb0FaZ3pfS1JfeDJXNndZeTBJcF9xYVhuaEJ0TzVIcjdselNGNC1PXzdFQUJyWXF0YWhSbWlKR0NaV2c?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "AJ Allmendinger Archives NASCAR.com",
-      "published_utc": "2026-12-21T21:34:35+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ODA2Y2lPWmFGN0pGdDZ4TDRzVF82MDNCOVZsakpWbUxoQVRnTGUtUEc1Z2ZBbFc4VmxYb0FaZ3pfS1JfeDJXNndZeTBJcF9xYVhuaEJ0TzVIcjdselNGNC1PXzdFQUJyWXF0YWhSbWlKR0NaV2c?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T21:34:35+00:00",
-          "title": "AJ Allmendinger Archives - NASCAR.com"
         }
       ]
     },
@@ -8751,6 +8699,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T09:59:34+00:00",
           "title": "Formula 1 Unleash The Dragon Graphic Hoodie - Black - Unisex - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "3e4d059ebba30f7b6d85ed18",
+      "topic": "WRC",
+      "title": "Aldy V. Rallytama - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15TmMzN0l5VWpaa1BhY2ZZRkhhNF9ibF91MXV2cVM2S1ppNm1vV25sVDhEY0g1NnJfaS13ZHVoZElIWGVFLXhsZWh1MVNtS3Jrd1MwVHdITDZEZFJ2OWVab3VkT3BuU28?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Aldy V. Rallytama eWRC-results.com",
+      "published_utc": "2026-12-22T05:12:49+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15TmMzN0l5VWpaa1BhY2ZZRkhhNF9ibF91MXV2cVM2S1ppNm1vV25sVDhEY0g1NnJfaS13ZHVoZElIWGVFLXhsZWh1MVNtS3Jrd1MwVHdITDZEZFJ2OWVab3VkT3BuU28?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T05:12:49+00:00",
+          "title": "Aldy V. Rallytama - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "3ecc4b68a3ec8a61fa90df13",
+      "topic": "WRC",
+      "title": "Meek Christopher - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FSlRfYjBUNEwyV3o3VE8ydmp6aXp3SUtXcEt4cWpNYnZTMFFJU1otcGdjTi1sMHZ3S0Y5OHlUUDRRY09kSk16YTdEaVlHaUhXRUNvOUpGREtaOWR5ZEJCZk5zQTM4Rlk?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Meek Christopher eWRC-results.com",
+      "published_utc": "2026-12-21T19:07:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FSlRfYjBUNEwyV3o3VE8ydmp6aXp3SUtXcEt4cWpNYnZTMFFJU1otcGdjTi1sMHZ3S0Y5OHlUUDRRY09kSk16YTdEaVlHaUhXRUNvOUpGREtaOWR5ZEJCZk5zQTM4Rlk?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T19:07:00+00:00",
+          "title": "Meek Christopher - eWRC-results.com"
         }
       ]
     }

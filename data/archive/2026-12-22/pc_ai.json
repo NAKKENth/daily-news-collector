@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "709f9ad3a60fa06930104734",
-      "topic": "pc",
-      "title": "Agentic Coding - NVIDIA Build - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA Build",
-      "description": "Agentic Coding - NVIDIA Build NVIDIA",
-      "published_utc": "2026-12-21T19:43:40+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fVmxGYWpheWQtend4cUM5TXVtd1lvU0wtd0I4TFpoTUhOdUlYUFFXVnZmWmZ6MWFReEZLX2VhaHY1Rl9WWmhBQlJNOFpfWkNKUG1ETUNsdlViWWY0cWZyczlB?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA Build",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T19:43:40+00:00",
-          "title": "Agentic Coding - NVIDIA Build - NVIDIA"
-        }
-      ]
-    },
-    {
       "id": "0de34794d384bee699d86283",
       "topic": "pc",
       "title": "NVIDIA Holiday - NVIDIA",
@@ -273,7 +247,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-21T22:53:38+00:00",
+      "published_utc": "2026-12-22T10:47:51+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -286,7 +260,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T22:53:38+00:00",
+          "published_utc": "2026-12-22T10:47:51+00:00",
           "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -429,7 +403,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-22T03:27:51+00:00",
+      "published_utc": "2026-12-22T11:22:45+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -442,7 +416,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T03:27:51+00:00",
+          "published_utc": "2026-12-22T11:22:45+00:00",
           "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -470,32 +444,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T23:20:41+00:00",
           "title": "Why am I being asked to verify my payment method? | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "4e802967155778cd4568dc37",
-      "topic": "pc",
-      "title": "621.47 release notes - Nvidia Download - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3NWVWlYRC0tVTRiaWRnbmNRTDRlZWdaRW1tMVVPVWRocGJLQThwVjNnMjl0alZzWGJ4Q01LWVNSR3lXRnJjNFhSSXhuRjAyel9hSi1UbjBXXzZXbFN6WXpVSHo2XzhzWUhjMlhidUxFLTZ4YkJKcHRLamwyOVp2eEg0RFZPWlZKRGRGUE95bE9MZw?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "621.47 release notes - Nvidia Download NVIDIA",
-      "published_utc": "2026-12-21T20:09:48+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3NWVWlYRC0tVTRiaWRnbmNRTDRlZWdaRW1tMVVPVWRocGJLQThwVjNnMjl0alZzWGJ4Q01LWVNSR3lXRnJjNFhSSXhuRjAyel9hSi1UbjBXXzZXbFN6WXpVSHo2XzhzWUhjMlhidUxFLTZ4YkJKcHRLamwyOVp2eEg0RFZPWlZKRGRGUE95bE9MZw?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T20:09:48+00:00",
-          "title": "621.47 release notes - Nvidia Download - NVIDIA"
         }
       ]
     },
@@ -663,7 +611,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-22T06:22:40+00:00",
+      "published_utc": "2026-12-22T12:27:17+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -676,7 +624,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T06:22:40+00:00",
+          "published_utc": "2026-12-22T12:27:17+00:00",
           "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -730,32 +678,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T21:45:11+00:00",
           "title": "Get started with 1Password for Claude | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "705b2eb26524a632cb296ff0",
-      "topic": "pc",
-      "title": "Routing - NVIDIA Build - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4UjJtcW10MWk0RHUxT1FiNHpXWVBNSXk5RWJ3bE5HMkhwSzZlRmFMSEJKN1lrUFNZM2FwSlJjNnhKSnFhUWZObDhoUU15emJWdUhvRTl1RW0?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "Routing - NVIDIA Build NVIDIA",
-      "published_utc": "2026-12-21T17:43:45+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4UjJtcW10MWk0RHUxT1FiNHpXWVBNSXk5RWJ3bE5HMkhwSzZlRmFMSEJKN1lrUFNZM2FwSlJjNnhKSnFhUWZObDhoUU15emJWdUhvRTl1RW0?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T17:43:45+00:00",
-          "title": "Routing - NVIDIA Build - NVIDIA"
         }
       ]
     },
@@ -860,32 +782,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T19:33:45+00:00",
           "title": "Data retention practices for Covered Models | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "3497c9ca0267cd0f3bd89bd7",
-      "topic": "pc",
-      "title": "GeForce RTX - NVIDIA - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmp3bURxWmpXZC03cUFzRW02UUpIYkZxWnFVbkZxQkM4c0xqRmNiUVlkU2hvYXhRMFo5WVBJUDRHaU5KUlVMbVBNNDZqM0xxTWRvX3pxNVBZeC1Camh0RXdOM0FtUlh0czNNSzhqbV9kc1Npa1M4eWVoZmk0Z2dCQ3V3VlhPWnVYcFl6eTlOd2lBX0pYS0hnaEV5MjdrZWgyTnB1dk0xOVdNVE5JYVI4eUtGcjV0ZEJIbDc3OUJVLVYwZG03QU1ERFJOMkhIQkNJ?oc=5",
-      "source": "NVIDIA",
-      "publisher": "NVIDIA",
-      "description": "GeForce RTX - NVIDIA NVIDIA",
-      "published_utc": "2026-12-21T21:50:14+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmp3bURxWmpXZC03cUFzRW02UUpIYkZxWnFVbkZxQkM4c0xqRmNiUVlkU2hvYXhRMFo5WVBJUDRHaU5KUlVMbVBNNDZqM0xxTWRvX3pxNVBZeC1Camh0RXdOM0FtUlh0czNNSzhqbV9kc1Npa1M4eWVoZmk0Z2dCQ3V3VlhPWnVYcFl6eTlOd2lBX0pYS0hnaEV5MjdrZWgyTnB1dk0xOVdNVE5JYVI4eUtGcjV0ZEJIbDc3OUJVLVYwZG03QU1ERFJOMkhIQkNJ?oc=5",
-          "source": "NVIDIA",
-          "publisher": "NVIDIA",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T21:50:14+00:00",
-          "title": "GeForce RTX - NVIDIA - NVIDIA"
         }
       ]
     },
@@ -1473,7 +1369,7 @@
       "source": "9to5Google",
       "publisher": "9to5Google",
       "description": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
-      "published_utc": "2026-12-21T16:52:53+00:00",
+      "published_utc": "2026-12-21T16:53:06+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -1486,7 +1382,7 @@
           "source": "9to5Google",
           "publisher": "9to5Google",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-21T16:52:53+00:00",
+          "published_utc": "2026-12-21T16:53:06+00:00",
           "title": "Google releases Antigravity app on Android and iPhone"
         }
       ],
@@ -14104,32 +14000,6 @@
       ]
     },
     {
-      "id": "2783cfa3bcfefca4b6160ade",
-      "topic": "pc",
-      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade Reuters",
-      "published_utc": "2026-12-22T10:12:00+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T10:12:00+00:00",
-          "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters"
-        }
-      ]
-    },
-    {
       "id": "b0173dd965375ee9cc415ab4",
       "topic": "ai",
       "title": "PODCAST: Rogue AI agents, Gaza strikes, Meta settlement (updated) - Reuters",
@@ -17020,6 +16890,838 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T19:05:00+00:00",
           "title": "Make a 3D zombie survival FPS in one HTML file with http://T... - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "818d80cba91fda8b3cd55016",
+      "topic": "ai",
+      "title": "Claude Sonnet 5.6 vs. MiniCPM5-1B：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTlGbEJhVldYUlhrNzNFU2J2S2JlUW1HaU1oTHhnY0RPb1FFMDRPYWV6YkhRbEJ2ZzU1VGQxaVFWZjV5VEFXTVFzSlBuOXBtZFY0V2pvemNveUtzel9KamUyNE9WQi16eWNvRkxubUZQY0RJSER1VmxJVDBNMm5hc2R4cXVPcmFNbEpKdw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Sonnet 5.6 vs. MiniCPM5-1B：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-22T09:21:50+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZTlGbEJhVldYUlhrNzNFU2J2S2JlUW1HaU1oTHhnY0RPb1FFMDRPYWV6YkhRbEJ2ZzU1VGQxaVFWZjV5VEFXTVFzSlBuOXBtZFY0V2pvemNveUtzel9KamUyNE9WQi16eWNvRkxubUZQY0RJSER1VmxJVDBNMm5hc2R4cXVPcmFNbEpKdw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T09:21:50+00:00",
+          "title": "Claude Sonnet 5.6 vs. MiniCPM5-1B：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "f119399bd745fbd6dfd3407d",
+      "topic": "ai",
+      "title": "Claude Opus 5.6 vs. Step 5：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXZja1NjaVlXdXJXU1l4YTB1YTFsYzZEbVBwZklEVl9WMFVZODlrempMeVhFRm9ZTkJEenEzZ09Xa1NXSHdBX1pWdm1yOWNyYmZNVUw1R2laMHNycFdaQWZJTGRuclZaXzhDSXNTUkk3TS0xT1YwSS0wWnJJWXVpOXFCbw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Opus 5.6 vs. Step 5：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-22T09:21:56+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXZja1NjaVlXdXJXU1l4YTB1YTFsYzZEbVBwZklEVl9WMFVZODlrempMeVhFRm9ZTkJEenEzZ09Xa1NXSHdBX1pWdm1yOWNyYmZNVUw1R2laMHNycFdaQWZJTGRuclZaXzhDSXNTUkk3TS0xT1YwSS0wWnJJWXVpOXFCbw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T09:21:56+00:00",
+          "title": "Claude Opus 5.6 vs. Step 5：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "d46d8ab8fa9745e945ca1440",
+      "topic": "ai",
+      "title": "Claude Opus 5.6 模型：智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54YXZRREg1NmNkV2xZUUdSRk4wWnVmczBDdnpTb2Vya3YwYmJlTldLdXpBdnRzUEJEMGpQYTZVTWlHcm5xNkZaOGRENlVyRlhHMnV2UF9sNmVLNkQybzZrbmhlS0hlUQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Opus 5.6 模型：智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-21T20:57:45+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54YXZRREg1NmNkV2xZUUdSRk4wWnVmczBDdnpTb2Vya3YwYmJlTldLdXpBdnRzUEJEMGpQYTZVTWlHcm5xNkZaOGRENlVyRlhHMnV2UF9sNmVLNkQybzZrbmhlS0hlUQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T20:57:45+00:00",
+          "title": "Claude Opus 5.6 模型：智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "9288ed70bba64f8c91145c4a",
+      "topic": "ai",
+      "title": "The cyclic subgroup of Z_24 generated by 18 has order A) 4 ... - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzRzcVhrenJCcVYyZVBNLXNWekNmYlF6TmxFSFlFTHFzUThvY3c4d2dtS0p0VzlvdGxMY1hjMHlkMU0tbDBWYVQzdmluU2dmRVdpeXhYNDVkajlGNVFQMGNmUVJTN1B2enVxMjR3UUR3R2VzckxWQ3hhaS1jdlhFck5ISmhQQ1VhYkFZdXhGMnNZS1RuNlN4REZndHZKVlQ0TVJKTVlaWWRzdHBWNmdXcGxJcW95VkU?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "The cyclic subgroup of Z_24 generated by 18 has order A) 4 ... Artificial Analysis",
+      "published_utc": "2026-12-21T20:19:59+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzRzcVhrenJCcVYyZVBNLXNWekNmYlF6TmxFSFlFTHFzUThvY3c4d2dtS0p0VzlvdGxMY1hjMHlkMU0tbDBWYVQzdmluU2dmRVdpeXhYNDVkajlGNVFQMGNmUVJTN1B2enVxMjR3UUR3R2VzckxWQ3hhaS1jdlhFck5ISmhQQ1VhYkFZdXhGMnNZS1RuNlN4REZndHZKVlQ0TVJKTVlaWWRzdHBWNmdXcGxJcW95VkU?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T20:19:59+00:00",
+          "title": "The cyclic subgroup of Z_24 generated by 18 has order A) 4 ... - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "e5b758bcd6382a8fe6fd94f9",
+      "topic": "ai",
+      "title": "Fotorealistic Ps5 controller benchmark - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUUxZlFOR0tVS3lUZWlCZHVKUHU3YkRVZFB4RzR3ZGFaR252Ukp2SG5mT2swU2FqT3RUaDZsMDMtTWs4Z0NFVy1WdWdfZENlNHlfY1lYOWMyc2FtTnFsei05VXZWNTRVY0k5WTJyRG4zai03Sm1ST0FzTC1ReldRakdEcDlCVGY0bEVzNi1ncjBnUy1LT1pFdG9MVjU?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Fotorealistic Ps5 controller benchmark Artificial Analysis",
+      "published_utc": "2026-12-21T19:47:08+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVUUxZlFOR0tVS3lUZWlCZHVKUHU3YkRVZFB4RzR3ZGFaR252Ukp2SG5mT2swU2FqT3RUaDZsMDMtTWs4Z0NFVy1WdWdfZENlNHlfY1lYOWMyc2FtTnFsei05VXZWNTRVY0k5WTJyRG4zai03Sm1ST0FzTC1ReldRakdEcDlCVGY0bEVzNi1ncjBnUy1LT1pFdG9MVjU?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T19:47:08+00:00",
+          "title": "Fotorealistic Ps5 controller benchmark - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "69ed5b0e5701d18c3af82418",
+      "topic": "ai",
+      "title": "Claude Opus 5.6 vs. Kimi K3.1 Pro：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSGRlUTcyU2gtUlJJenZFX2hyWlA0SE9tSDZNRmJvQ01Rb1RzSHBsdjFnSmxiekk1WjRDNy1Bem5OdXp0NE5QNm9NUHdiSHFvdTFDTENoRkFmOFFKdUhiVFZUUlg0NTVJX3c2OGxKZE1zem1yNktTVlp2YzVoRUhWQkxMN1FveTk3SXlsbw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Opus 5.6 vs. Kimi K3.1 Pro：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2026-12-22T09:23:16+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSGRlUTcyU2gtUlJJenZFX2hyWlA0SE9tSDZNRmJvQ01Rb1RzSHBsdjFnSmxiekk1WjRDNy1Bem5OdXp0NE5QNm9NUHdiSHFvdTFDTENoRkFmOFFKdUhiVFZUUlg0NTVJX3c2OGxKZE1zem1yNktTVlp2YzVoRUhWQkxMN1FveTk3SXlsbw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T09:23:16+00:00",
+          "title": "Claude Opus 5.6 vs. Kimi K3.1 Pro：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "318030d3ee570cacc8bd89b9",
+      "topic": "ai",
+      "title": "UN food agency chief pledges action to stop famine reaching parts of South Sudan - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2s1c2dxZWpIZ3ZGYjhhamJ4VkJSTGtIS0Fac1p5VFhQek1NMGpXZ3UxcW1JWmpwbU9sT0NJbTg5SmVhdndnYVJoRHRoR0RYUHc5NjBhbC1udTZTQk9ILVdGOG1scVVJaW5XVnJUU3EwcUJ6UGNyTU95S2t0Rl9PeER6b2pCTXM3MmxLeG4yZW5ET1l4bE1WSGZSa2NZSTBhTUQwejE5RnZ5QWFPbWpQN2Y0RUZXa3lDR2VROUxwQWxXUkI3SC1PYlUtUQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "UN food agency chief pledges action to stop famine reaching parts of South Sudan Reuters",
+      "published_utc": "2026-12-21T17:16:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU2s1c2dxZWpIZ3ZGYjhhamJ4VkJSTGtIS0Fac1p5VFhQek1NMGpXZ3UxcW1JWmpwbU9sT0NJbTg5SmVhdndnYVJoRHRoR0RYUHc5NjBhbC1udTZTQk9ILVdGOG1scVVJaW5XVnJUU3EwcUJ6UGNyTU95S2t0Rl9PeER6b2pCTXM3MmxLeG4yZW5ET1l4bE1WSGZSa2NZSTBhTUQwejE5RnZ5QWFPbWpQN2Y0RUZXa3lDR2VROUxwQWxXUkI3SC1PYlUtUQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T17:16:00+00:00",
+          "title": "UN food agency chief pledges action to stop famine reaching parts of South Sudan - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "e10374c57f3e7ba0ba9c577d",
+      "topic": "pc",
+      "title": "Equipment Engineer - Micron",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkNnbWdmaVpkenl6bkkxTlJ2SmtTRlFDTjY1Y2MycWNuQVd6eVdsakJ3RVR6MG1tTFdvOGZrY0pQYU9fdm9EODM4eDcyLWxxLU0xVEVySkdTazBHMUc0YTJpanFsUnlaeHdYeGE3YjBzaTdjT2lpQ0JrLXBLZ0ZjMnlEbWQ1dmdxMUcyX0JseE9nRVpfdjJzMV85SVVlVFRjMGtvVnA0UzE0c1FoX1F3ZWR3SDc1elJGOW9YWkpNdVJmZw?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "Equipment Engineer Micron",
+      "published_utc": "2026-12-22T04:19:30+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkNnbWdmaVpkenl6bkkxTlJ2SmtTRlFDTjY1Y2MycWNuQVd6eVdsakJ3RVR6MG1tTFdvOGZrY0pQYU9fdm9EODM4eDcyLWxxLU0xVEVySkdTazBHMUc0YTJpanFsUnlaeHdYeGE3YjBzaTdjT2lpQ0JrLXBLZ0ZjMnlEbWQ1dmdxMUcyX0JseE9nRVpfdjJzMV85SVVlVFRjMGtvVnA0UzE0c1FoX1F3ZWR3SDc1elJGOW9YWkpNdVJmZw?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T04:19:30+00:00",
+          "title": "Equipment Engineer - Micron"
+        }
+      ]
+    },
+    {
+      "id": "e80f08cf954e1bdb545c4b57",
+      "topic": "pc",
+      "title": "Difference between Smooth Motion and Frame Generation? - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzAwcHAtUVNvaXF1MDJfR2UwRy1FZVVDcnFDdHF3ck0xR0o3R2phU2kxQW1CNFF5SkJqUHFTZGFMcGJtZjNfSnYwbldST25nZUZiaHpEdVV1eVM3YUdNTmd2OVJXcXBjQnpBRWhCWWdNcnpBSnhlS05VcFp0S0NielFVTmZIcXRJbG9uN29udDQxRXBYWWg1LUFRWDRVTVlvcDVmamdEeDVHSEluLV9yTHdHX0NNZmFRaDgtN3dqZTA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Difference between Smooth Motion and Frame Generation? NVIDIA",
+      "published_utc": "2026-12-22T13:48:52+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzAwcHAtUVNvaXF1MDJfR2UwRy1FZVVDcnFDdHF3ck0xR0o3R2phU2kxQW1CNFF5SkJqUHFTZGFMcGJtZjNfSnYwbldST25nZUZiaHpEdVV1eVM3YUdNTmd2OVJXcXBjQnpBRWhCWWdNcnpBSnhlS05VcFp0S0NielFVTmZIcXRJbG9uN29udDQxRXBYWWg1LUFRWDRVTVlvcDVmamdEeDVHSEluLV9yTHdHX0NNZmFRaDgtN3dqZTA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T13:48:52+00:00",
+          "title": "Difference between Smooth Motion and Frame Generation? - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "646f7bc438f1f536c941193b",
+      "topic": "pc",
+      "title": "Articles by Roopa Sampath - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40X3ZTQTNNODhxUlNRR0I0a2VvbDdXTm5hc2FhcDVyM3UxMVVTRm5HWnVxNDV1dlNWU3ZVMU5oVFZvcy1HdHhQaVZZczBSZXk2TDJmOTRvWW1GNkwtNElPTmlsc243Y3JsanFPRQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Articles by Roopa Sampath AMD",
+      "published_utc": "2026-12-22T09:45:57+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40X3ZTQTNNODhxUlNRR0I0a2VvbDdXTm5hc2FhcDVyM3UxMVVTRm5HWnVxNDV1dlNWU3ZVMU5oVFZvcy1HdHhQaVZZczBSZXk2TDJmOTRvWW1GNkwtNElPTmlsc243Y3JsanFPRQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T09:45:57+00:00",
+          "title": "Articles by Roopa Sampath - AMD"
+        }
+      ]
+    },
+    {
+      "id": "1c833923f8ae14fa4ae7a7b1",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WcGF4cTBNYlhKSlRUUElBSnZZS2xHTXp5YVFheWVUd0FpTVB4M1RKNzRjbzh4WE82b002TDFVTm9LUFpyV0YxSXphWW5lOWxEdEljZ3FCSWx4VmpObzliYWtkbGpQbjVWM0tnSm1BN3ZLWGNGNElLNmhrcFA?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-22T01:28:57+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WcGF4cTBNYlhKSlRUUElBSnZZS2xHTXp5YVFheWVUd0FpTVB4M1RKNzRjbzh4WE82b002TDFVTm9LUFpyV0YxSXphWW5lOWxEdEljZ3FCSWx4VmpObzliYWtkbGpQbjVWM0tnSm1BN3ZLWGNGNElLNmhrcFA?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T01:28:57+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "2b03cbd30db9c8c445302c0e",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45dkY1NkRESFprc1RMclU4UlhVbXIyQUhpc0FpMTJlVnV5eFFCN0RZOTFvejhiX3NleHRWbUxOUW9CenpkSGFNeXVmYURldENaT2pBdlJ4Vkl1c0M2US02TmtNYnhiSHkzX3kxcW1iS2otbkFfRVc3R0hMUHY?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-21T22:32:57+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45dkY1NkRESFprc1RMclU4UlhVbXIyQUhpc0FpMTJlVnV5eFFCN0RZOTFvejhiX3NleHRWbUxOUW9CenpkSGFNeXVmYURldENaT2pBdlJ4Vkl1c0M2US02TmtNYnhiSHkzX3kxcW1iS2otbkFfRVc3R0hMUHY?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T22:32:57+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a5fcdcf08cc4e9a7867287e1",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KZ1FFS2txZ1A5RlVMQlFQNGo5RE43OVJGVHlERXVCdXhEWkxkV0FnNF9fd1JSQVpyVTVuTVNzb3JwTmpvZHNjY0E0akFuQTNUVUJVQ2R5WHR6U096UFRNX0dqeUNGcTJhVTNmQkVfMWZvLUd3UFBjbEgtRXU?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-22T02:18:17+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KZ1FFS2txZ1A5RlVMQlFQNGo5RE43OVJGVHlERXVCdXhEWkxkV0FnNF9fd1JSQVpyVTVuTVNzb3JwTmpvZHNjY0E0akFuQTNUVUJVQ2R5WHR6U096UFRNX0dqeUNGcTJhVTNmQkVfMWZvLUd3UFBjbEgtRXU?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T02:18:17+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d05591738efffb8d32a90198",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10WjRfM09UUHlKTE1QVHh6Y0FmWFpXNXhKTHR3WHVhTlFMR0ZHclg4QnRfOVluRjE2MHdnMUVvRlpRWXBCNWw3bktsYmg1VUlrUDR2YTl4VVU4VlM2S1o0cWMzek01dVRlNGpPVWhQSWNRZ1c1aUI0OW9rWHo?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-21T21:52:37+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10WjRfM09UUHlKTE1QVHh6Y0FmWFpXNXhKTHR3WHVhTlFMR0ZHclg4QnRfOVluRjE2MHdnMUVvRlpRWXBCNWw3bktsYmg1VUlrUDR2YTl4VVU4VlM2S1o0cWMzek01dVRlNGpPVWhQSWNRZ1c1aUI0OW9rWHo?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T21:52:37+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "c9618654ef668fbd1b09771c",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tazAxbFdhbTFQbXZBcEVPWWJHRkphdXhiblllbTBIRkNoTHQ3dHludDFtYUZKTjN2bUFlZWJIbm5mNWFJS25YUVk1NmVDUF9MLVdJQzVCUENhWE4xcC1zZDhidUl1bFBaaEdjWWZzQnRDWV9YdEt1NndfSUM?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-22T03:20:35+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tazAxbFdhbTFQbXZBcEVPWWJHRkphdXhiblllbTBIRkNoTHQ3dHludDFtYUZKTjN2bUFlZWJIbm5mNWFJS25YUVk1NmVDUF9MLVdJQzVCUENhWE4xcC1zZDhidUl1bFBaaEdjWWZzQnRDWV9YdEt1NndfSUM?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T03:20:35+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "584f4572f10089eaeb7fef75",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4NVNqX3E1QW1LSHJFc1paUGZwNmJiTkdFRmNpMjVIUkhOVEFVVFhYUjM3eU1ldllJaW1kT0ZUVENXbzhJLTNKemlDaTNwWWVZblgtcHl3aVd5alMtaXhSSjFJZW1jdDlDRUFYSHVfUktZQ2tveTJvbGFycTc?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-22T10:01:53+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB4NVNqX3E1QW1LSHJFc1paUGZwNmJiTkdFRmNpMjVIUkhOVEFVVFhYUjM3eU1ldllJaW1kT0ZUVENXbzhJLTNKemlDaTNwWWVZblgtcHl3aVd5alMtaXhSSjFJZW1jdDlDRUFYSHVfUktZQ2tveTJvbGFycTc?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T10:01:53+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "19d1ae6e87be164c495ddd8c",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Y1UxdFpudjkwV1VIMktNUklyZkYwYjdxWGlXczVXbmFIMnNJenlNQnlTSHFRSWFEb0RmYzhQaHJMV0ZfUGIwQUkyaUhlS3ZCM09ZQWdPZGFvRnhvc1UycEVjZW52bXRNWTQxRW5waHlaTFpqNXZiN1hUX3k?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-22T01:33:27+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Y1UxdFpudjkwV1VIMktNUklyZkYwYjdxWGlXczVXbmFIMnNJenlNQnlTSHFRSWFEb0RmYzhQaHJMV0ZfUGIwQUkyaUhlS3ZCM09ZQWdPZGFvRnhvc1UycEVjZW52bXRNWTQxRW5waHlaTFpqNXZiN1hUX3k?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T01:33:27+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "49f4762ca0c5d29bbfd4f9fb",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lN2t6ZkpFZ2g4czc2YjZUNnFaRkFFb2NEZnRSUzdHNUR5d0NwZElMYkpWMW9odng5YlNtb1dBOGlEQmNwQlhURHpUNkhuM2lOTHVFa1FpUkVfczZPZU8xWUZfR1hlc0pNbnJUc20zbUlHeS1aNmZacUZpRHY?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-22T08:15:36+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lN2t6ZkpFZ2g4czc2YjZUNnFaRkFFb2NEZnRSUzdHNUR5d0NwZElMYkpWMW9odng5YlNtb1dBOGlEQmNwQlhURHpUNkhuM2lOTHVFa1FpUkVfczZPZU8xWUZfR1hlc0pNbnJUc20zbUlHeS1aNmZacUZpRHY?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:15:36+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "58e6dbc8c0ecb52a7fe0593c",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wQ1U1MEtiQXd0TmxDR0M0dkU1aXhER3Z3Ym43cXBIcnNmeG04SXlSTFlQV3M1MjFnR3NfdHdvY1lzc1M1ZlBwbGw0UU5LN0w3RVpYcWFnMmRkZnJMcmMxbEc0Q3dSR3Q5eGN2MlN4Z2hNVXFEbXNCNG1FNUI?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-21T23:37:38+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wQ1U1MEtiQXd0TmxDR0M0dkU1aXhER3Z3Ym43cXBIcnNmeG04SXlSTFlQV3M1MjFnR3NfdHdvY1lzc1M1ZlBwbGw0UU5LN0w3RVpYcWFnMmRkZnJMcmMxbEc0Q3dSR3Q5eGN2MlN4Z2hNVXFEbXNCNG1FNUI?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T23:37:38+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a0577cb8a717ef87f2cbe9dc",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1haUtOQ2VrRUc5eG9YaVdkWTZJTWFXT1VtdHdKSjA5eDl4bmZteDBXNVo3M2tsdy0yRWRmNF9ESWhudkoyZWFCZHMzcnJGLThTSDh6Ti1NdGR3MTJBeC14UHN3SVNiQTdUQjlsSzNWUjYzRUdDY203WHV5dnQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-22T02:04:33+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1haUtOQ2VrRUc5eG9YaVdkWTZJTWFXT1VtdHdKSjA5eDl4bmZteDBXNVo3M2tsdy0yRWRmNF9ESWhudkoyZWFCZHMzcnJGLThTSDh6Ti1NdGR3MTJBeC14UHN3SVNiQTdUQjlsSzNWUjYzRUdDY203WHV5dnQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T02:04:33+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "e51063b4bb934f6e04270ae8",
+      "topic": "pc",
+      "title": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM1F6ZEtSMzUtdmlicENoWFlJWVZ5X1V1VWpUTURJRTNZUjhHOGduWXZZdHdNc1ZuTnlFbUtVYUJXWlRhT2ctQWxXd3JiRDZ0dE1lS3p2YzduRC1zdnplaTh0ZkxZVnAxcW0tcnBGNkluVjhTVE5aU0tjcmlkNUt1eHVFSzMzM29BSy12bVpKWGZiNWZ4c1JIeHl3Zlg1SEx3ckxnUkhhWFJrZVUyM2w1OGhwWTdNTC1iLWVXTi1KamFXUVdtcWJva3RXejdQX3VNaUpscWFSRXRqQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes Microsoft Community Hub",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM1F6ZEtSMzUtdmlicENoWFlJWVZ5X1V1VWpUTURJRTNZUjhHOGduWXZZdHdNc1ZuTnlFbUtVYUJXWlRhT2ctQWxXd3JiRDZ0dE1lS3p2YzduRC1zdnplaTh0ZkxZVnAxcW0tcnBGNkluVjhTVE5aU0tjcmlkNUt1eHVFSzMzM29BSy12bVpKWGZiNWZ4c1JIeHl3Zlg1SEx3ckxnUkhhWFJrZVUyM2w1OGhwWTdNTC1iLWVXTi1KamFXUVdtcWJva3RXejdQX3VNaUpscWFSRXRqQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "Action required: Prepare Database Mail for upcoming Exchange Online authentication changes - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "116f444aeef8c008194671a9",
+      "topic": "pc",
+      "title": "FaroStudy - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUSlBPc05UbDFPN1JZemxrSVlETEs3QUtTa2RLaHdSQVJaelNwVE96ZVJzZWFMWmVWM2s3anhiNm1kZERQWURldG54bDhQeU5sX3N3cUszUE4zZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "FaroStudy Microsoft Store",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUSlBPc05UbDFPN1JZemxrSVlETEs3QUtTa2RLaHdSQVJaelNwVE96ZVJzZWFMWmVWM2s3anhiNm1kZERQWURldG54bDhQeU5sX3N3cUszUE4zZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "FaroStudy - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "648e0c337c7173b42f3a3ead",
+      "topic": "pc",
+      "title": "how to fix we are sorry but excel has run into error that is preventing it from working correctly. Excel will need to be closed as a result - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFpzTjFnbTVlaUdFSndPMnFfd2NKakRKVTNhWmRYNkNoWmYxNkZqemNCNGd5VV9BZzE5UWNOZm0zNXF0QklwY2NwLU1IbmhqQVJLeTV4ZXVzQ2FnQWhnSlItb29fRnNKQTZxS3lGZThOREZ2bFdsaW96blUwSGdWTXJLTVlnOGxTSHBhYmhodXBMamxqRVc4N1VUM2NMQzFITTJiQkpCZ2xzUm43WDkw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "how to fix we are sorry but excel has run into error that is preventing it from working correctly. Excel will need to be closed as a result Microsoft Learn",
+      "published_utc": "2026-12-21T22:24:58+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeFpzTjFnbTVlaUdFSndPMnFfd2NKakRKVTNhWmRYNkNoWmYxNkZqemNCNGd5VV9BZzE5UWNOZm0zNXF0QklwY2NwLU1IbmhqQVJLeTV4ZXVzQ2FnQWhnSlItb29fRnNKQTZxS3lGZThOREZ2bFdsaW96blUwSGdWTXJLTVlnOGxTSHBhYmhodXBMamxqRVc4N1VUM2NMQzFITTJiQkpCZ2xzUm43WDkw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T22:24:58+00:00",
+          "title": "how to fix we are sorry but excel has run into error that is preventing it from working correctly. Excel will need to be closed as a result - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "09eedecbb6891c7592e8a99f",
+      "topic": "pc",
+      "title": "Exchange Online SMTP AUTH Basic Authentication Deprecation Timeline - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYWwxUzJQZDNNSzk3TkYtNk9GUmVjdGJSandnU01TY3NFSTBCdDZsTnlxSXBxRHBtekRrYVlIdFBQejVkcTlqclIxbDh5VHdmajBxNW9WNVpaTDdJbWRLX0ROZVdlcmFZTGxmeE8zdF90RlFoVzd2LUcxaE9WTUl1TUFoNHVuV21FRFJFX2VSN2h0dmo4T2VNVXQ3Yzl1eGhLdmZvRVhadGxOVklGclZHTS1Ccjl1Ukd4R2RoZjR5SzBtTWdRWWlWOVkwWGxXdllzbDJQRUlSTm4?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Exchange Online SMTP AUTH Basic Authentication Deprecation Timeline Microsoft Community Hub",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYWwxUzJQZDNNSzk3TkYtNk9GUmVjdGJSandnU01TY3NFSTBCdDZsTnlxSXBxRHBtekRrYVlIdFBQejVkcTlqclIxbDh5VHdmajBxNW9WNVpaTDdJbWRLX0ROZVdlcmFZTGxmeE8zdF90RlFoVzd2LUcxaE9WTUl1TUFoNHVuV21FRFJFX2VSN2h0dmo4T2VNVXQ3Yzl1eGhLdmZvRVhadGxOVklGclZHTS1Ccjl1Ukd4R2RoZjR5SzBtTWdRWWlWOVkwWGxXdllzbDJQRUlSTm4?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "Exchange Online SMTP AUTH Basic Authentication Deprecation Timeline - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "cb42eb6b12da94bba53ac91a",
+      "topic": "pc",
+      "title": "TidyCite - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxRzZVY0xtRGlrT3JITDlVN3lMREE2aU1DRUNCSUx5OXE1elJjdzFvNFMxeGhFcUZEZkU5ZDBjMmRBMHlNNDNSQWJoMi04dkhaMWd3SXlNend0QQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "TidyCite Microsoft Store",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxRzZVY0xtRGlrT3JITDlVN3lMREE2aU1DRUNCSUx5OXE1elJjdzFvNFMxeGhFcUZEZkU5ZDBjMmRBMHlNNDNSQWJoMi04dkhaMWd3SXlNend0QQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "TidyCite - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "d1132f88ed95e993e03b8ca4",
+      "topic": "ai",
+      "title": "How we're building a better Copilot for legal work - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSThHb0hCY2N1TU9VdUR2Q1UwekNVSUgzcDJpcmJpc3hOb1ZhNUt5blBOaE1vR05UeGZ1aXEtak5jbW1jNlNYU2pNSjhFTGJaQzROekl0UmQ2RndvbGxyblpTSlpSZjExVWhWemxhTkpnX0VfUnhtWW1Rbk5IQjBvVnpJdmdKeHJwSnZVM3YyRWRrb2JNUUtDbzh5dmVVckM3N3FaeWN6clNsWGJHTXJBRmxEa3VwdndHYm1ZTVZB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "How we're building a better Copilot for legal work Microsoft Community Hub",
+      "published_utc": "2026-12-21T19:43:49+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSThHb0hCY2N1TU9VdUR2Q1UwekNVSUgzcDJpcmJpc3hOb1ZhNUt5blBOaE1vR05UeGZ1aXEtak5jbW1jNlNYU2pNSjhFTGJaQzROekl0UmQ2RndvbGxyblpTSlpSZjExVWhWemxhTkpnX0VfUnhtWW1Rbk5IQjBvVnpJdmdKeHJwSnZVM3YyRWRrb2JNUUtDbzh5dmVVckM3N3FaeWN6clNsWGJHTXJBRmxEa3VwdndHYm1ZTVZB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T19:43:49+00:00",
+          "title": "How we're building a better Copilot for legal work - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "e82aef65e7237090d8e0836d",
+      "topic": "pc",
+      "title": "ENotch - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03ek1LVWFPUFJteFZMTEF2YUtYNS1MekkwLWo1WnR2RmNaekw2bVlFSW11QjZLbHNzUXhBY1JxRFRvcXVTRXVkQUZzSDNqOVczOUtFVkViVjNidw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "ENotch Microsoft Store",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03ek1LVWFPUFJteFZMTEF2YUtYNS1MekkwLWo1WnR2RmNaekw2bVlFSW11QjZLbHNzUXhBY1JxRFRvcXVTRXVkQUZzSDNqOVczOUtFVkViVjNidw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "ENotch - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "06b040a0e30e674f84af1fc1",
+      "topic": "pc",
+      "title": "Latch VPS - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56WmVkWEJ1eEU5a0dKSmswNmZvenVySzVkd2pkN1FpMlk4dTA3TWV6RG51M1FaVl9uQ3VMY2lJSVE2RURYajJybEVEUkVaN2ZlNXh1Q3JtV3RTQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Latch VPS Microsoft Store",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56WmVkWEJ1eEU5a0dKSmswNmZvenVySzVkd2pkN1FpMlk4dTA3TWV6RG51M1FaVl9uQ3VMY2lJSVE2RURYajJybEVEUkVaN2ZlNXh1Q3JtV3RTQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "Latch VPS - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "6c7d6a4922a0b4789278765d",
+      "topic": "pc",
+      "title": "Profile avatar update fails when uploading a new image - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckdaYjZLbnl4MnJTZjV1QnVWdTNFMGNVUTVYZmt5RnRMRF9yMUUwc29acmkwTGdKRl9UT2xxajBjV1U1bFpwNnRudThqbUxuME41amF3Z2E4R2lXZTNncEdLN2szQzB0b3FZUjdYZjZ5a2lIQ0lYbzhQUUdxYWhJNDF6cTFpN2g5ZXNqdDVDaEo3X1NfQlVkUWdVQnd1Vi1ZV0V3MkJDNW5ZU1dzS29QZHJwbzRnaW9FMWZUZVFnZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Profile avatar update fails when uploading a new image Microsoft",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckdaYjZLbnl4MnJTZjV1QnVWdTNFMGNVUTVYZmt5RnRMRF9yMUUwc29acmkwTGdKRl9UT2xxajBjV1U1bFpwNnRudThqbUxuME41amF3Z2E4R2lXZTNncEdLN2szQzB0b3FZUjdYZjZ5a2lIQ0lYbzhQUUdxYWhJNDF6cTFpN2g5ZXNqdDVDaEo3X1NfQlVkUWdVQnd1Vi1ZV0V3MkJDNW5ZU1dzS29QZHJwbzRnaW9FMWZUZVFnZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "Profile avatar update fails when uploading a new image - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "09072eb44d2b5607b7be5ad9",
+      "topic": "pc",
+      "title": "GameTune : Game Optimizer & FPS Booster - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zWlFJNFFsYUNpOUFvSmxkdnVsdjlUUm10YWtGekFFd3BmVTB5NEkwc21WbG9LRWZwRWo0YXJ0RWpRYUJmNVpjMEZ1YmI3WDRia2YzRmJJdWUzUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "GameTune : Game Optimizer & FPS Booster Microsoft Store",
+      "published_utc": "2026-12-22T08:00:00+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zWlFJNFFsYUNpOUFvSmxkdnVsdjlUUm10YWtGekFFd3BmVTB5NEkwc21WbG9LRWZwRWo0YXJ0RWpRYUJmNVpjMEZ1YmI3WDRia2YzRmJJdWUzUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:00:00+00:00",
+          "title": "GameTune : Game Optimizer & FPS Booster - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "2743391bd3b08a6591955992",
+      "topic": "pc",
+      "title": "Look for the best Spotify song downloader app 2027 - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXZwT3g1Mm9uUk5USUR3QXpvdi1xVlc2djkxUXpzVEJkWWhRTS10NjRoOTF3c1BoSUZqaDVGY0twN3IwWndyQVBwWXBkWFJ2VUs5aEpZcXA3cTgtSHlkaFkyWENDVXJqaS0zZmdOZXlTNkhWS3ZoZE54U0xBSFNBYWZvdGc3U2xjMnRqVGZWWS13OG91NTdMM1EyVFUwbExSQm9fM05sVExtcTJ1dXBMWUVaV1Ztam1XbW5HaUN1RDFfN1pmQXF3OUN1Qnk?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Look for the best Spotify song downloader app 2027 Microsoft Community Hub",
+      "published_utc": "2026-12-22T14:39:37+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXZwT3g1Mm9uUk5USUR3QXpvdi1xVlc2djkxUXpzVEJkWWhRTS10NjRoOTF3c1BoSUZqaDVGY0twN3IwWndyQVBwWXBkWFJ2VUs5aEpZcXA3cTgtSHlkaFkyWENDVXJqaS0zZmdOZXlTNkhWS3ZoZE54U0xBSFNBYWZvdGc3U2xjMnRqVGZWWS13OG91NTdMM1EyVFUwbExSQm9fM05sVExtcTJ1dXBMWUVaV1Ztam1XbW5HaUN1RDFfN1pmQXF3OUN1Qnk?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T14:39:37+00:00",
+          "title": "Look for the best Spotify song downloader app 2027 - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "cc7761584bb1a613f9984025",
+      "topic": "pc",
+      "title": "Polymine - Windows官方下载 | 微软应用商店 - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxS2NjQUlmbEZDa1hMMGRDa2wwblAwR3h6TE1sSVVPdjNCUnZoVzYzbU9QWWxnRzhMbG5pZXNFRmctQV9YQWNSMzZHREJQc1FnMlc1S25pVUZiRUZUbFluTWZtYXZoQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Polymine - Windows官方下载 | 微软应用商店 Microsoft",
+      "published_utc": "2026-12-22T08:38:27+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxS2NjQUlmbEZDa1hMMGRDa2wwblAwR3h6TE1sSVVPdjNCUnZoVzYzbU9QWWxnRzhMbG5pZXNFRmctQV9YQWNSMzZHREJQc1FnMlc1S25pVUZiRUZUbFluTWZtYXZoQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T08:38:27+00:00",
+          "title": "Polymine - Windows官方下载 | 微软应用商店 - Microsoft"
         }
       ]
     }

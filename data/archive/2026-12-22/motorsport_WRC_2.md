@@ -1,7 +1,9 @@
-# WRC / 2026-12-22 / 候補 51–73
+# WRC / 2026-12-22 / 候補 51–75
 
+- [Mathieu Christopher - eWRC-results.com](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNNlAzY1JWS2RPYjlPMGV0WWdnd2tYOVh0YnpvdkR1WjhtRlJJVzNLTXdVLW41eFFsUEN0YUVPYWk4d19jY0pCbC1nREJ5ZFZtb05rZ3lvWFZMdE1UWUNJVXBGY3dpWC1tN1J3?oc=5) — eWRC results｜要確認｜2026-12-21T18:43:35+00:00 UTC｜discovery_index
 - [McGeer Trish - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTE13b2RmUTAxX3V2LVp5bGxrb1haWWhRanF0eWx6cFRkUERldS11LUJ2VEhLcXRPcU5kV05wVmtDUy0zeTBxWUUtYjZRb1ZPSUlrSTNleTBnVXA3dFZ4VUVfcjZB?oc=5) — eWRC results｜要確認｜2026-12-21T21:24:44+00:00 UTC｜discovery_index
 - [McPherson Paul - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjank4cVpUcWY3dG1kRnY0M3YzTEtseVhLU0p0SlVvNDd2WDZTdU4tbmxOeUtic1AyNUNxZW5zQ0Z1allOOEUtSGxVNEJqeGp2OVJyQVU5MGotTzF4dzNfTzd5SVQ?oc=5) — eWRC results｜要確認｜2026-12-21T19:09:01+00:00 UTC｜discovery_index
+- [Meek Christopher - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FSlRfYjBUNEwyV3o3VE8ydmp6aXp3SUtXcEt4cWpNYnZTMFFJU1otcGdjTi1sMHZ3S0Y5OHlUUDRRY09kSk16YTdEaVlHaUhXRUNvOUpGREtaOWR5ZEJCZk5zQTM4Rlk?oc=5) — eWRC results｜要確認｜2026-12-21T19:07:00+00:00 UTC｜discovery_index
 - [Nazareno Domingo - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZczVSNWdscElnNmxWWDBkbWRqX0h4T0gwMEJGVDRXR1FVc2U1UHFZM1ZfOUVFenliYTdHY1c2aFh2YzBkVEEwbjZVYWo1eXlRQURxY3lUU2RVMWNuNlowY04wejN0ejQ?oc=5) — eWRC results｜要確認｜2026-12-22T06:31:53+00:00 UTC｜discovery_index
 - [Nicoulaud Eric - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yZWZfejF5b0VyWWtZSnpUUWJSVTZHbHNYeVJLNHZkNHNudTdVYW44NExZMkthMktoa0FWdWFPbWd0MzhoRUxlNnN4c0E0cVdWOE56Z1JpeUxlMHdHOU9aaDV0dw?oc=5) — eWRC results｜要確認｜2026-12-22T05:12:40+00:00 UTC｜discovery_index
 - [Nikumaa Kasper - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wT3dEMk4zWnllRElXb3JUNHNZYUhNb0U2dEpVTGRJN2ZEODZFSmtzbkVEZGNYWEFfbWFSNUJZQ052QXh1aERWZHNJWlB5Rmd6cy1jYlY3Qkk1QnhFNGN3RmNneWk?oc=5) — eWRC results｜要確認｜2026-12-22T14:15:06+00:00 UTC｜discovery_index

@@ -1,6 +1,5 @@
 # pc / 2026-12-22 / 候補 51–100
 
-- [Brico Depôt alerta em Portugal para fuga de dados que pode expor Cartão de Cidadão | TugaTech](https://tugatech.com.pt/t96234-brico-depot-alerta-em-portugal-para-fuga-de-dados-que-pode-expor-cartao-de-cidadao) — VideoCardz｜要確認｜2026-12-21T17:08:24+00:00 UTC｜feed_published
 - [Bungie Head Promises "Home for Guardians Beyond Destiny 2" in 2027](https://www.techpowerup.com/356017/bungie-head-promises-home-for-guardians-beyond-destiny-2-in-2027) — TechPowerUp｜要確認｜2026-12-21T23:27:02+00:00 UTC｜feed_published
 - [Buying an Ergonomic Office Chair for Christmas? Start With The Desk Setup](https://wccftech.com/buying-an-ergonomic-office-chair-for-christmas-start-with-sihoo-desk-setup) — Wccftech｜要確認｜2026-12-21T15:32:21+00:00 UTC｜article_metadata
 - [CGD retoma operações nas agências após ataque e afasta impacto no património](https://tugatech.com.pt/t96257-cgd-retoma-operacoes-nas-agencias-apos-ataque-e-afasta-impacto-no-patrimonio) — VideoCardz｜要確認｜2026-12-22T13:51:07+00:00 UTC｜feed_published
@@ -50,3 +49,4 @@
 - [Muse同士がつながる「Muse Network」登場。日程調整なども自動で](https://pc.watch.impress.co.jp/docs/news/2166842.html) — PC Watch｜要確認｜2026-12-22T04:11:50+00:00 UTC｜article_metadata
 - [NetApp EF80L Embeds Lustre in the Controllers of a 2U All-Flash Array, With No Separate Server Tier](https://www.storagereview.com/news/netapp-ef80l-embedded-lustre-santricity-12-15) — StorageReview｜要確認｜2026-12-21T19:22:58+00:00 UTC｜feed_published
 - [New open-source tool revives searching the shuttered Anna's Archive](https://www.tomshardware.com/software/applications/new-open-source-tool-revives-searching-the-shuttered-annas-archive-swarmholler-packs-11-86-million-records-into-1-71-gib-draws-ai-coding-scrutiny) — Tom’s Hardware｜要確認｜2026-12-22T12:10:00+00:00 UTC｜feed_published
+- [Nintendo Switch 2 desbloqueada corre inFAMOUS Second Son da PS4 até 40 fps | TugaTech](https://tugatech.com.pt/t96244-nintendo-switch-2-desbloqueada-corre-infamous-second-son-da-ps4-ate-40-fps) — VideoCardz｜要確認｜2026-12-22T08:05:43+00:00 UTC｜feed_published
