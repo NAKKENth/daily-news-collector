@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-23 / 候補 1–15
+# IndyCar / 2026-12-23 / 候補 1–14
 
 - [2027 tdk austin e prix - RACER - Racing News](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GcnZIMTVQOWpFU210V0I2ZkNYZjA1c2VEVnVPUUg4RWkwdjNuMi12UjdHNTc3MWpGZmoxdVhhbXZxalAySm9aVmJsYktpZms4NDFldEdUN2xHNjRGRy1xX1Jn?oc=5) — RACER｜要確認｜2026-12-23T14:59:46+00:00 UTC｜discovery_index
 - [Driver,rider meeting - RACER - Racing News](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2QXpmb0ZNUUNiMFFzNmxOOXo0endjSTZNa0hlOEhDTXlVSzEtbzN0MjVzTURVeldQQW9la0FKMEVIWlhRRGNDMWJfbHpnVWMtZXMyQjhoSlpxdw?oc=5) — RACER｜要確認｜2026-12-22T16:42:56+00:00 UTC｜discovery_index
@@ -13,5 +13,4 @@
 - [Race of Champions - RACER - Racing News](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yYi1WSzZzc0x5dlRwZndCbGlCcWtkR0RTQXFhOHhkSjVwR21nd20zcGIwcHBCMWV2bVZ1VHFyS01YZ2JlODBKeDNJcFhqdHdMOVBnZVFCaw?oc=5) — RACER｜要確認｜2026-12-22T23:06:00+00:00 UTC｜discovery_index
 - [Siegel completes Hollinger IndyCar line-up for 2027 - RACER - Racing News](https://news.google.com/rss/articles/CBMihwFBVV95cUxQUTJwR2JvbnlFMXZHaUpHS0YtRUkxM2VJYzZ4NVpKY1VvNXlNYzl2MG00SnpZdkJUTzJDa1p0V1cwNFYyM2xQUUdmdmo1dzRsRkNWLVB0YjMwX183UVBlNjNIcmhhMHB1Uk5pb1lCa19pM2duYm9aNm1NaDBaSjdzT1JPUnRqWGc?oc=5) — RACER｜要確認｜2026-12-22T15:00:00+00:00 UTC｜discovery_index
 - [Stephane Ratel’s Grand Tour - RACER - Racing News](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SjIxcGoxT1NBRUl6ekVVLU8zc0puMm90THFwNkdqRExXUGlaeFpJV0haUGtzLUhKOU0yd1NEdzFDUWgyenoySUt1UklaNGtfbnpfak0zbkNGRHAwXy11Vm5oZVVoYXc?oc=5) — RACER｜要確認｜2026-12-23T14:42:00+00:00 UTC｜discovery_index
-- [The RACER Mailbag, December 23 - RACER - Racing News](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQVI3VC1GMl95X21GV09RWjRIZEJ3WnN1b245c2N5Z1E3N0tmWmR4ck1MY1RzeGtBLTdVbjFmRFY1eFhHazd0UmhTLTNVZ3U4bjRSd2NhaUZqOVZaa091VW55ZnZTbEFIa2c?oc=5) — RACER｜要確認｜2026-12-23T10:00:00+00:00 UTC｜discovery_index
 - [インディカーの2027年ドライバーラインアップが確定。1チーム増の全25台がフルタイム参戦 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ybnExdW45OGxGeGpvaEhBN0JfNmNERjVGbmIxZzNKTGphQndvRzQxSVc5ZnRwZEx3XzdxSFRsV291S092cnEydnlrZGFNYVE?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T07:22:00+00:00 UTC｜discovery_index

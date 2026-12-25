@@ -664,5 +664,14 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnZoSnE1TXRQeFk5TndxSXRkUUNpQTNpSXdWN2NVWFB3ZTVpU1BDNUdTSVZzUmpzTWl1WEcyLWpZN2N4bkhwSlkyZTVJOF9JTTdtTm1ZcXVCVUVMdF96M2NzTlhVOWhVc3l3UllCNF9jR0F4WmF4U2J5OEJQbmZqeDhqUHdCcVl4?oc=5",
     "triage": "exclude",
     "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "fb5c9ad7f07027cbe6ab0f37",
+    "group": "audio",
+    "topic": "wired",
+    "title": "SMSL RAW-MU1 Digital Audio Interface",
+    "url": "https://shenzhenaudio.com/collections/new-arrivals/products/smsl-raw-mu1-digital-audio-interface",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
   }
 ]

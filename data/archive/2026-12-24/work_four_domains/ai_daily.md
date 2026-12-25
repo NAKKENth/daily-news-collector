@@ -1,15 +1,15 @@
 # ai | 2026-12-24 JST | v0.6.0 事前整理済み候補
 対象 2026-12-24 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-25T07:25:53+00:00 / 元候補 160件 / 確認単位 160件 / 監査退避 0件
+生成 2026-12-25T13:06:37+00:00 / 元候補 162件 / 確認単位 162件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-google-ai:partial/search=ok, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial:cap/search=ok, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-google-ai:partial/search=ok, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:deferred/search=deferred_rate_limit, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
-## priority (93)
+## priority (95)
 ### services
 C0082 Anthropic duplica limites do Claude até 3 de janeiro e trava pré-treino de IA rival | TugaTech | VideoCardz | RSS21:24 | https://tugatech.com.pt/t96319-anthropic-duplica-limites-do-claude-ate-3-de-janeiro-e-trava-pre-treino-de-ia-rival
 C0112 Azure SRE Agent: Anthropic EU data zone and OpenAI Direct | Microsoft Community Hub | 索16:16
@@ -30,6 +30,7 @@ C0152 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0155 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0157 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0159 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
+C0161 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0067 ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center | 索03:07
 C0046 Claude is refusing to do a ton of math now | The Verge | 記事00:13 | https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
 C0064 Claude Opus 5.6 vs Muse Glimmer 1.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 索00:31
@@ -81,6 +82,7 @@ C0153 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0156 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0158 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0160 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0162 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0102 OpenAI resumes testing model that wrote poetry and held a wedding | The Verge | RSS19:50 | https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
 C0072 OpenAI to resume internal use of AI model whose agents planned wedding | Reuters | 索11:27
 ### local_ai

@@ -1,6 +1,7 @@
-# pc_ai | 2026-12-24 JST | 2026-12-25T07:25:53+00:00 | 候補のみ
+# pc_ai | 2026-12-24 JST | 2026-12-25T13:06:37+00:00 | 候補のみ
 ## direct (154)
 ### pc
+C0202 PlayStation apaga publicação de Natal após críticas ao fim dos jogos físicos em 2028 | VideoCardz | 12/24 21:38 feed_published | https://tugatech.com.pt/t96325-playstation-apaga-publicacao-de-natal-apos-criticas-ao-fim-dos-jogos-fisicos-em-2028
 C0050 Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia | Tom’s Hardware | 12/24 01:20 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity
 C0232 QSPECの布製ゲーミングマウスパッドが店頭入荷、滑り別に計4モデル | AKIBA PC Hotline | 12/24 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167321.html
 C0231 QSPECの汎用ドットマウスソールが店頭入荷、PTFE/UPE/ガラスなど4種 | AKIBA PC Hotline | 12/24 14:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167346.html
@@ -77,30 +78,30 @@ C0205 Apple publica guia para proteger o iPhone Duo e desaconselha películas no
 C0257 dカードの還元率が2027年1月から0.5％に半減 これまで通り1％還元を維持する方法は？ | ITmedia Mobile | 12/24 19:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html
 C0039 Here's when Honor plans to launch the Robot Phone 2 | GSMArena | 12/24 02:02 article_metadata | https://www.gsmarena.com/heres_when_honor_plans_to_launch_the_robot_phone_2-news-76038.php
 C0152 Huawei Mate 90 Pro Max with active cooling fan said to launch soon | GSMArena | 12/24 13:37 article_metadata | https://www.gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php
-C0150 Huawei nova 17 View design revealed ahead of January 5 debut | GSMArena | 12/24 15:40 feed_published | https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php
+C0150 Huawei nova 17 View design revealed ahead of January 5 debut | GSMArena | 12/24 15:40 article_metadata | https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php
 C0055 iPhone Diary: Setting the Duo aside to see how much I miss it | 9to5Mac | 12/24 00:38 feed_published | https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it
-C0151 Moto G88's complete specs and colors revealed in new leak | GSMArena | 12/24 14:40 feed_published | https://www.gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php
-C0038 New Moto G leaks in official-looking image | GSMArena | 12/24 04:01 feed_published | https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php
-C0138 Nothing Phone (4c) leaks ahead of its imminent unveiling | GSMArena | 12/24 09:02 feed_published | https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php
-C0186 Nothing Phone (4c) to launch next week, design teased | GSMArena | 12/24 19:30 feed_published | https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php
+C0151 Moto G88's complete specs and colors revealed in new leak | GSMArena | 12/24 14:40 article_metadata | https://www.gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php
+C0038 New Moto G leaks in official-looking image | GSMArena | 12/24 04:01 article_metadata | https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php
+C0138 Nothing Phone (4c) leaks ahead of its imminent unveiling | GSMArena | 12/24 09:02 article_metadata | https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php
+C0186 Nothing Phone (4c) to launch next week, design teased | GSMArena | 12/24 19:30 article_metadata | https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php
 C0258 OCNがサービス開始30周年 ドコモが記念キャンペーン、3000ポイント当たるチャンス | ITmedia Mobile | 12/24 18:40 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news087.html
-C0216 Oppo A7 Ultra goes official with a 12,000mAh battery | GSMArena | 12/24 22:55 feed_published | https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php
+C0216 Oppo A7 Ultra goes official with a 12,000mAh battery | GSMArena | 12/24 22:55 article_metadata | https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php
 C0187 Oppo Find N7 could pack a bigger battery than earlier leaks suggested | GSMArena | 12/24 18:25 feed_published | https://www.gsmarena.com/oppo_find_n7_could_pack_a_bigger_battery_than_earlier_leaks_suggested-news-76048.php
-C0260 povoのノウハウを海外へ輸出、ベトナムで新ブランド「dayup」登場 povo先行の新機能「グループプラン」も | ITmedia Mobile | 12/24 17:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news015.html
+C0260 povoのノウハウを海外へ輸出、ベトナムで新ブランド「dayup」登場 povo先行の新機能「グループプラン」も | ITmedia Mobile | 12/24 17:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news015.html
 C0153 Realme 17 Ultra will have a very special case | GSMArena | 12/24 11:21 feed_published | https://www.gsmarena.com/realme_17_ultra_will_have_a_very_special_case-news-76041.php
 C0047 This cordless vacuum empties itself: Uwant V800 review | Notebookcheck mobile | 12/24 02:02 feed_published | https://www.notebookcheck.net/This-cordless-vacuum-empties-itself-Uwant-V800-review.1487394.0.html
 C0192 Ultra-lightweight laptop with 32 GB RAM: Lenovo ThinkBook 14x G2 IWC review | Notebookcheck mobile | 12/24 20:35 feed_published | https://www.notebookcheck.net/Ultra-lightweight-laptop-with-32-GB-RAM-Lenovo-ThinkBook-14x-G2-IWC-review.1478380.0.html
 C0185 vivo is reportedly testing a 15,000 mAh smartphone battery | GSMArena | 12/24 21:14 feed_published | https://www.gsmarena.com/vivo_15000_mah_smartphone_battery_development-news-76050.php
 C0225 Would a ‘spec reduction’ for the iPhone 20 Pro even matter? | 9to5Mac | 12/24 21:32 feed_published | https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter
 C0259 Y!mobileのSIMフリー「REDMI Note 17 Pro Max 5G」、期間限定で約5万円に【スマホお得情報】 | ITmedia Mobile | 12/24 17:13 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news083.html
-C0265 「スマートフォン・オブ・ザ・イヤー2026」開催 ハイエンド／コスパ部門で10機種を選定 | ITmedia Mobile | 12/24 11:11 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news064.html
-C0266 【3COINS】3850円の「スマホ用サブモニター」 自撮りや動画撮影時も確認しやすい | ITmedia Mobile | 12/24 10:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html
+C0265 「スマートフォン・オブ・ザ・イヤー2026」開催 ハイエンド／コスパ部門で10機種を選定 | ITmedia Mobile | 12/24 11:11 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news064.html
+C0266 【3COINS】3850円の「スマホ用サブモニター」 自撮りや動画撮影時も確認しやすい | ITmedia Mobile | 12/24 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html
 C0252 スマホや鍵を斜め掛けでもリュックサックに取り付けても持ち歩ける「DOD ウサンポッケ」 | ITmedia Mobile | 12/24 21:49 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news104.html
 C0254 スマホジンバル「Insta360 Flow 2 Pro」があれば、動き回る人物やペットをスマホで自動追尾しながら撮影できる | ITmedia Mobile | 12/24 20:52 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news092.html
-C0263 ソフトバンク、スペースXと「Starlink Mobile V2」活用で契約 2027年末までに高速データ通信など提供へ | ITmedia Mobile | 12/24 13:26 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html
-C0262 ニトリ、燃えにくい半固体電池を採用したモバイルバッテリー3タイプ発売 1990円から | ITmedia Mobile | 12/24 16:27 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news078.html
+C0263 ソフトバンク、スペースXと「Starlink Mobile V2」活用で契約 2027年末までに高速データ通信など提供へ | ITmedia Mobile | 12/24 13:26 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html
+C0262 ニトリ、燃えにくい半固体電池を採用したモバイルバッテリー3タイプ発売 1990円から | ITmedia Mobile | 12/24 16:27 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news078.html
 C0261 メルカリモバイルが2027年6月末でサービス終了 「市場環境の変化や利用状況を踏まえて」判断、約2年3カ月で幕 | ITmedia Mobile | 12/24 16:32 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news081.html
-C0264 合計9ポートに拡張できるカーチャージャー発売 後部座席まで届く巻き取り式ケーブルを2本内蔵 | ITmedia Mobile | 12/24 12:51 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html
+C0264 合計9ポートに拡張できるカーチャージャー発売 後部座席まで届く巻き取り式ケーブルを2本内蔵 | ITmedia Mobile | 12/24 12:51 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html
 C0255 総務省がドコモに行政指導、11月の「5G SA」通信障害3件で厳重注意 「社会的影響は極めて大きい」 | ITmedia Mobile | 12/24 20:43 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html
 
 ## discovery (106)

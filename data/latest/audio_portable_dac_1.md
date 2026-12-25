@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-24 / 候補 1–25
+# portable_dac / 2026-12-24 / 候補 1–27
 
 - [Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC - MusicTeck](https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac) — MusicTeck｜優先｜日時不明 UTC｜unknown｜同一話題候補 0deb51b3c63a
 - [BCDave - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMifkFVX3lxTE1EU0hSdTAwbU0xTXpod0Z3aTdXd1ozd29hTnQ4bXE1R1N2UG8zZmN0SUQydlhmVVZmaHlxVXdOOXYtZnZRbDR1eTl2R0hBOWhZR0hmMXZlTHVkOUY1Z3dIYXRURTdRN2cyNmtkVnkxRkxiLVdRTDdndmFVWHV0Zw?oc=5) — Audio Science Review｜要確認｜2026-12-23T18:05:45+00:00 UTC｜discovery_index
@@ -20,7 +20,9 @@
 - [Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC](https://shop.musicteck.com/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac) — MusicTeck｜要確認｜日時不明 UTC｜unknown｜同一話題候補 0deb51b3c63a
 - [FIIO Control V5.0.0 Released: Introducing Room Calibration and Tablet Support 2026-12-24](https://www.fiio.com/newsinfo/1156880.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [FIIO HiFi Player Third-Party App DSD Native Adaptation Guide 2026-12-25](https://www.fiio.com/newsinfo/1156962.html) — FiiO｜要確認｜日時不明 UTC｜unknown
+- [FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25](https://www.fiio.com/newsinfo/1157000.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [FIIO SR11 V669 Firmware Update Now Available! 2026-12-23](https://www.fiio.com/newsinfo/1156846.html) — FiiO｜要確認｜日時不明 UTC｜unknown
+- [New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25](https://www.fiio.com/newsinfo/1156998.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款...](https://shanling.com/article/4628) — Shanling｜要確認｜日時不明 UTC｜unknown
 - [第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 11月7日，第二届SSD蛇口音频节「山海臻音」音乐鉴赏暨新品发布会在深圳南山海上世界艺术中心圆满举办。本...](https://shanling.com/article/4629) — Shanling｜要確認｜日時不明 UTC｜unknown
 - [胆韵暖声，触动心弦 | SM3.3 R2R电子管流媒体数播一体... 当数字音频的细腻解析遇上电子管自然温润的模拟韵味，声音表达便有了更多可能。山灵全新旗舰级 R2R 电子管...](https://shanling.com/article/4630) — Shanling｜要確認｜日時不明 UTC｜unknown

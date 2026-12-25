@@ -1,11 +1,11 @@
 # pc_hardware | 2026-12-24 JST | v0.6.0 事前整理済み候補
 対象 2026-12-24 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-25T07:25:53+00:00 / 元候補 199件 / 確認単位 196件 / 監査退避 2件
+生成 2026-12-25T13:06:37+00:00 / 元候補 199件 / 確認単位 196件 / 監査退避 2件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 Steam: 見出しだけのストア検索候補は監査退避。公式ニュース・パッチノートで新事実を確認（旧作の終了や新作発売も対象）。
-収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-trendforce:partial/search=ok, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-trendforce:failed/search=failed, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (41)
 ### processors
@@ -78,7 +78,7 @@ C0128 DEEPX Targets 80 TOPS at About 5 Watts With Its 2nm DX-M2 AI Chip | Hardwa
 C0091 Export control loophole lets Chinese firms rent AI GPUs inside the US | Tom’s Hardware | RSS21:30 | https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub
 C0094 Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap — smugglers reportedly certify stripped hardware as e-waste scrap for a 50% markup | Tom’s Hardware | 記事20:00 | https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls
 ### windows
-C0115 Falha SMB no Windows 11 e Server sem correção da Microsoft permite apagar ficheiros | TugaTech | VideoCardz | RSS22:06 | https://tugatech.com.pt/t96329-falha-smb-no-windows-11-e-server-sem-correcao-da-microsoft-permite-apagar-ficheiros
+C0115 Falha SMB no Windows 11 e Server sem correção da Microsoft permite apagar ficheiros | VideoCardz | RSS22:06 | https://tugatech.com.pt/t96329-falha-smb-no-windows-11-e-server-sem-correcao-da-microsoft-permite-apagar-ficheiros
 C0097 Windows 11 27H2 prepara suporte nativo para NVMe com mais velocidade e poupança em SSD | VideoCardz | RSS21:48 | https://tugatech.com.pt/t96327-windows-11-27h2-prepara-suporte-nativo-para-nvme-com-mais-velocidade-e-poupanca-em-ssd
 ### displays
 C0198 LG、Thunderbolt 5＆AIワークスペース対応の39.7型5K2K曲面ウルトラワイドモニター「40U990C-W」 | PHILE WEB | 記事13:05 | https://www.phileweb.com/news/d-av/202612/24/66694.html
@@ -95,7 +95,7 @@ C0066 16 Jahre nach Release: Ein Fan holt aus Red Dead Redemption alles raus | C
 C0060 32GBメモリ/1TB SSDのCore i9搭載ミニPCが約1万5千円オフ | PC Watch | 記事09:14 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167507.html
 C0054 AIデータ基盤エンジニアはAIをこう使っている | PC Watch | 記事06:04 | https://pc.watch.impress.co.jp/docs/column/ai-relay/2167383.html
 C0004 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | RSS15:18 | https://www.nichepcgamer.com/archives/post-134081.html
-C0065 Apple: Epic verlangt im Provi­sions­streit Hundert­tau­sen­de Doku­mente | ComputerBase | RSS14:30 | https://www.computerbase.de/news/wirtschaft/streit-mit-epic-games-apple-weist-vorwuerfe-zu-zurueckgehaltenen-dokumenten-zurueck.100972
+C0065 Apple: Epic verlangt im Provi­sions­streit Hundert­tau­sen­de Doku­mente | ComputerBase | 記事14:30 | https://www.computerbase.de/news/wirtschaft/streit-mit-epic-games-apple-weist-vorwuerfe-zu-zurueckgehaltenen-dokumenten-zurueck.100972
 C0122 ASUSのDDR5-5600 8GBメモリが店頭入荷、価格は24,980円 | AKIBA PC Hotline | 記事10:30 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167392.html
 C0077 ASUSのRTX 5060 Ti搭載ビデオカードが約1万5千円引き | PC Watch | 記事10:21 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167522.html
 C0127 BepiColombo’s Sunshield Is Still Stuck to Its Mercury Orbiter After ESA Said It Was Gone | Hardware Busters | 記事19:09 | https://hwbusters.com/news/bepicolombos-sunshield-is-still-stuck-to-its-mercury-orbiter-after-esa-said-it-was-gone
@@ -119,7 +119,7 @@ C0102 Intel atrai procura na China por mais de 2 milhões de chips de IA após s
 C0007 Kindle本まとめ買いキャンペーン開催中！最大15％ポイント還元 | NichePCGamer | RSS03:59 | https://www.nichepcgamer.com/archives/post-134778.html
 C0120 Lian LiのPCケース「O11 Vision Compact」専用カバーキットが登場、8.8インチ液晶付きモデルも | AKIBA PC Hotline | 記事13:30 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167490.html
 C0058 M.2 SSDを搭載できる8in1 Type-Cドックが5,689円で販売中 | PC Watch | 記事09:55 | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167516.html
-C0096 Memória RAM removível LPDIMM promete 60% menos consumo e até 7.500 MT/s em portáteis | TugaTech | VideoCardz | RSS21:55 | https://tugatech.com.pt/t96328-memoria-ram-removivel-lpdimm-promete-60-menos-consumo-e-ate-7-500-mt-s-em-portateis
+C0096 Memória RAM removível LPDIMM promete 60% menos consumo e até 7.500 MT/s em portáteis | VideoCardz | RSS21:55 | https://tugatech.com.pt/t96328-memoria-ram-removivel-lpdimm-promete-60-menos-consumo-e-ate-7-500-mt-s-em-portateis
 C0068 Mortal Shell 2 Crosses 1 Million Sales in 4 Months | TechPowerUp | RSS13:41 | https://www.techpowerup.com/356098/mortal-shell-2-crosses-1-million-sales-in-4-months
 C0019 No time left for deliveries? Here are some last-minute digital gift ideas for Christmas 2026 for the techie in your life | Tom’s Hardware | RSS00:15 | https://www.tomshardware.com/gift-guides-seasonal-sales/no-time-left-for-deliveries-here-are-some-last-minute-digital-gift-ideas-for-christmas-2026-for-the-techie-in-your-life
 C0125 NoModem Puts 4G on a $5 Wi-Fi Chip With No Modem or SIM Card, but 5G Is 2 Milliseconds Out of Reach | Hardware Busters | 記事22:08 | https://hwbusters.com/news/nomodem-puts-4g-on-a-5-wi-fi-chip-with-no-modem-or-sim-card-but-5g-is-2-milliseconds-out-of-reach

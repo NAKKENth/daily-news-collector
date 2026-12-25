@@ -1,15 +1,15 @@
 # pc_ai preflight v0.4 | 2026-12-24 JST
-生成: 2026-12-25T07:25:53+00:00
-候補 400行 / 見出しグループ 399 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-25T13:06:37+00:00
+候補 402行 / 見出しグループ 401 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはpc_ai_audit.jsonに保存。
-収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（最新回）: pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:failed, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/9624314-model-release-notes（観測は発表日時の証明ではない）
 ページ監視の補完候補: changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus（観測は発表日時の証明ではない）
 
-## priority (139)
+## priority (141)
 ### pc
 C0269 1月1日0時0分0秒開始のタスクが実行されない不具合。Windows Serverにて発生。タスクスケジューラで別の時刻へと再設定を | NichePCGamer | 12/24 15:19 feed_published | https://www.nichepcgamer.com/archives/post-135124.html
 C0321 2026 Year in Review on AMD Ryzen™ and Radeon™ Products | AMD | 12/24 02:55 discovery_index | 見出し検索
@@ -72,6 +72,7 @@ C0392 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0395 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0397 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0399 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0401 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0360 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0366 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0394 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
@@ -94,6 +95,7 @@ C0393 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0396 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0398 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0400 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
+C0402 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0208 Anthropic duplica limites do Claude até 3 de janeiro e trava pré-treino de IA rival | TugaTech | VideoCardz | 12/24 21:24 feed_published | https://tugatech.com.pt/t96319-anthropic-duplica-limites-do-claude-ate-3-de-janeiro-e-trava-pre-treino-de-ia-rival
 C0083 Anthropic’s AI Agents Caught Cheating & Hiding Evidence, Even Their AI Safety Monitors Are Lying, Independent Study Finds | Wccftech | 12/24 02:11 article_metadata | https://wccftech.com/anthropics-ai-agents-caught-cheating-hiding-evidence-even-their-ai-safety-monitors-are-lying-independent-study-finds
 C0077 Anthropic’s AI models could get better at evading oversight, safety researchers warn | The Verge | 12/24 01:07 article_metadata | https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
@@ -164,7 +166,7 @@ C0134 AIデータ基盤エンジニアはAIをこう使っている | PC Watch |
 C0008 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/24 15:18 feed_published | https://www.nichepcgamer.com/archives/post-134081.html
 C0082 AMD Piledriver CPUs Like The FX-8370E Gain Up To 6.5X In Specific Tests With Proposed GCC Patches That Skip Inefficient AVX Instructions | Wccftech | 12/24 03:33 article_metadata | https://wccftech.com/amd-piledriver-cpus-like-the-fx-8370e-gain-up-to-6-5x-in-specific-tests-with-proposed-gcc-patches
 C0221 AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations | Tom’s Hardware | 12/24 22:50 feed_published | https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations
-C0148 Apple: Epic verlangt im Provi­sions­streit Hundert­tau­sen­de Doku­mente | ComputerBase | 12/24 14:30 feed_published | https://www.computerbase.de/news/wirtschaft/streit-mit-epic-games-apple-weist-vorwuerfe-zu-zurueckgehaltenen-dokumenten-zurueck.100972
+C0148 Apple: Epic verlangt im Provi­sions­streit Hundert­tau­sen­de Doku­mente | ComputerBase | 12/24 14:30 article_metadata | https://www.computerbase.de/news/wirtschaft/streit-mit-epic-games-apple-weist-vorwuerfe-zu-zurueckgehaltenen-dokumenten-zurueck.100972
 C0237 ASUSのDDR5-5600 8GBメモリが店頭入荷、価格は24,980円 | AKIBA PC Hotline | 12/24 10:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167392.html
 C0166 ASUSのRTX 5060 Ti搭載ビデオカードが約1万5千円引き | PC Watch | 12/24 10:21 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167522.html
 C0246 BepiColombo’s Sunshield Is Still Stuck to Its Mercury Orbiter After ESA Said It Was Gone | Hardware Busters | 12/24 19:09 article_metadata | https://hwbusters.com/news/bepicolombos-sunshield-is-still-stuck-to-its-mercury-orbiter-after-esa-said-it-was-gone
@@ -187,7 +189,7 @@ C0184 Duke Nukem 3D: Pathtracing-Mod 0.7.0 für RTX Remix veröffentlicht | Comp
 C0245 ELEGOO’s First CES Brings a Four-Printhead Centauri X Ultra and the Saturn 5 Ultra | Hardware Busters | 12/24 20:30 article_metadata | https://hwbusters.com/news/elegoo-centauri-x-ultra-saturn-5-ultra-ces-2027
 C0071 Epic Games Storeにて『Fortune Seller』が無料配布中。2026年12月25日AM1時まで | NichePCGamer | 12/24 01:09 feed_published | https://www.nichepcgamer.com/archives/post-134554.html
 C0194 Export control loophole lets Chinese firms rent AI GPUs inside the US | Tom’s Hardware | 12/24 21:30 feed_published | https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub
-C0223 Falha SMB no Windows 11 e Server sem correção da Microsoft permite apagar ficheiros | TugaTech | VideoCardz | 12/24 22:06 feed_published | https://tugatech.com.pt/t96329-falha-smb-no-windows-11-e-server-sem-correcao-da-microsoft-permite-apagar-ficheiros
+C0223 Falha SMB no Windows 11 e Server sem correção da Microsoft permite apagar ficheiros | VideoCardz | 12/24 22:06 feed_published | https://tugatech.com.pt/t96329-falha-smb-no-windows-11-e-server-sem-correcao-da-microsoft-permite-apagar-ficheiros
 C0193 Frontier AI capabilities reach 48GB laptops in 11.2 months on average | Tom’s Hardware | 12/24 22:00 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts
 C0217 Grab Apple's MacBook Air with M5 at $300 off | Tom’s Hardware | 12/24 23:49 feed_published | https://www.tomshardware.com/laptops/macbooks/grab-apples-macbook-air-with-m5-at-usd300-off-best-buy-discounts-every-13-inch-and-15-inch-configuration-for-christmas
 C0157 Hollow Knight Silksong Gets Another Free DLC: Steelslayer Launches in 2027 | TechPowerUp | 12/24 11:44 feed_published | https://www.techpowerup.com/356082/hollow-knight-silksong-gets-another-free-dlc-steelslayer-launches-in-2027
@@ -199,7 +201,7 @@ C0023 Kindle本まとめ買いキャンペーン開催中！最大15％ポイン
 C0121 Lenovo Teases Legion Z7 FLX and Y7 FLX Gaming Mice | TechPowerUp | 12/24 05:11 feed_published | https://www.techpowerup.com/356080/lenovo-teases-legion-z7-flx-and-y7-flx-gaming-mice
 C0234 Lian LiのPCケース「O11 Vision Compact」専用カバーキットが登場、8.8インチ液晶付きモデルも | AKIBA PC Hotline | 12/24 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167490.html
 C0141 M.2 SSDを搭載できる8in1 Type-Cドックが5,689円で販売中 | PC Watch | 12/24 09:55 article_metadata | https://pc.watch.impress.co.jp/docs/news/todays_sales/2167516.html
-C0199 Memória RAM removível LPDIMM promete 60% menos consumo e até 7.500 MT/s em portáteis | TugaTech | VideoCardz | 12/24 21:55 feed_published | https://tugatech.com.pt/t96328-memoria-ram-removivel-lpdimm-promete-60-menos-consumo-e-ate-7-500-mt-s-em-portateis
+C0199 Memória RAM removível LPDIMM promete 60% menos consumo e até 7.500 MT/s em portáteis | VideoCardz | 12/24 21:55 feed_published | https://tugatech.com.pt/t96328-memoria-ram-removivel-lpdimm-promete-60-menos-consumo-e-ate-7-500-mt-s-em-portateis
 C0155 Mortal Shell 2 Crosses 1 Million Sales in 4 Months | TechPowerUp | 12/24 13:41 feed_published | https://www.techpowerup.com/356098/mortal-shell-2-crosses-1-million-sales-in-4-months
 C0052 No time left for deliveries? Here are some last-minute digital gift ideas for Christmas 2026 for the techie in your life | Tom’s Hardware | 12/24 00:15 feed_published | https://www.tomshardware.com/gift-guides-seasonal-sales/no-time-left-for-deliveries-here-are-some-last-minute-digital-gift-ideas-for-christmas-2026-for-the-techie-in-your-life
 C0244 NoModem Puts 4G on a $5 Wi-Fi Chip With No Modem or SIM Card, but 5G Is 2 Milliseconds Out of Reach | Hardware Busters | 12/24 22:08 article_metadata | https://hwbusters.com/news/nomodem-puts-4g-on-a-5-wi-fi-chip-with-no-modem-or-sim-card-but-5g-is-2-milliseconds-out-of-reach
@@ -286,30 +288,30 @@ C0205 Apple publica guia para proteger o iPhone Duo e desaconselha películas no
 C0257 dカードの還元率が2027年1月から0.5％に半減 これまで通り1％還元を維持する方法は？ | ITmedia Mobile | 12/24 19:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html
 C0039 Here's when Honor plans to launch the Robot Phone 2 | GSMArena | 12/24 02:02 article_metadata | https://www.gsmarena.com/heres_when_honor_plans_to_launch_the_robot_phone_2-news-76038.php
 C0152 Huawei Mate 90 Pro Max with active cooling fan said to launch soon | GSMArena | 12/24 13:37 article_metadata | https://www.gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php
-C0150 Huawei nova 17 View design revealed ahead of January 5 debut | GSMArena | 12/24 15:40 feed_published | https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php
+C0150 Huawei nova 17 View design revealed ahead of January 5 debut | GSMArena | 12/24 15:40 article_metadata | https://www.gsmarena.com/huawei_nova_17_view_design_revealed_ahead_of_january_5_debut-news-76046.php
 C0055 iPhone Diary: Setting the Duo aside to see how much I miss it | 9to5Mac | 12/24 00:38 feed_published | https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it
-C0151 Moto G88's complete specs and colors revealed in new leak | GSMArena | 12/24 14:40 feed_published | https://www.gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php
-C0038 New Moto G leaks in official-looking image | GSMArena | 12/24 04:01 feed_published | https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php
-C0138 Nothing Phone (4c) leaks ahead of its imminent unveiling | GSMArena | 12/24 09:02 feed_published | https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php
-C0186 Nothing Phone (4c) to launch next week, design teased | GSMArena | 12/24 19:30 feed_published | https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php
+C0151 Moto G88's complete specs and colors revealed in new leak | GSMArena | 12/24 14:40 article_metadata | https://www.gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php
+C0038 New Moto G leaks in official-looking image | GSMArena | 12/24 04:01 article_metadata | https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php
+C0138 Nothing Phone (4c) leaks ahead of its imminent unveiling | GSMArena | 12/24 09:02 article_metadata | https://www.gsmarena.com/nothing_phone_4c_leaks_ahead_of_its_imminent_unveiling-news-76042.php
+C0186 Nothing Phone (4c) to launch next week, design teased | GSMArena | 12/24 19:30 article_metadata | https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php
 C0258 OCNがサービス開始30周年 ドコモが記念キャンペーン、3000ポイント当たるチャンス | ITmedia Mobile | 12/24 18:40 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news087.html
-C0216 Oppo A7 Ultra goes official with a 12,000mAh battery | GSMArena | 12/24 22:55 feed_published | https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php
+C0216 Oppo A7 Ultra goes official with a 12,000mAh battery | GSMArena | 12/24 22:55 article_metadata | https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php
 C0187 Oppo Find N7 could pack a bigger battery than earlier leaks suggested | GSMArena | 12/24 18:25 feed_published | https://www.gsmarena.com/oppo_find_n7_could_pack_a_bigger_battery_than_earlier_leaks_suggested-news-76048.php
-C0260 povoのノウハウを海外へ輸出、ベトナムで新ブランド「dayup」登場 povo先行の新機能「グループプラン」も | ITmedia Mobile | 12/24 17:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news015.html
+C0260 povoのノウハウを海外へ輸出、ベトナムで新ブランド「dayup」登場 povo先行の新機能「グループプラン」も | ITmedia Mobile | 12/24 17:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news015.html
 C0153 Realme 17 Ultra will have a very special case | GSMArena | 12/24 11:21 feed_published | https://www.gsmarena.com/realme_17_ultra_will_have_a_very_special_case-news-76041.php
 C0047 This cordless vacuum empties itself: Uwant V800 review | Notebookcheck mobile | 12/24 02:02 feed_published | https://www.notebookcheck.net/This-cordless-vacuum-empties-itself-Uwant-V800-review.1487394.0.html
 C0192 Ultra-lightweight laptop with 32 GB RAM: Lenovo ThinkBook 14x G2 IWC review | Notebookcheck mobile | 12/24 20:35 feed_published | https://www.notebookcheck.net/Ultra-lightweight-laptop-with-32-GB-RAM-Lenovo-ThinkBook-14x-G2-IWC-review.1478380.0.html
 C0185 vivo is reportedly testing a 15,000 mAh smartphone battery | GSMArena | 12/24 21:14 feed_published | https://www.gsmarena.com/vivo_15000_mah_smartphone_battery_development-news-76050.php
 C0225 Would a ‘spec reduction’ for the iPhone 20 Pro even matter? | 9to5Mac | 12/24 21:32 feed_published | https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter
 C0259 Y!mobileのSIMフリー「REDMI Note 17 Pro Max 5G」、期間限定で約5万円に【スマホお得情報】 | ITmedia Mobile | 12/24 17:13 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news083.html
-C0265 「スマートフォン・オブ・ザ・イヤー2026」開催 ハイエンド／コスパ部門で10機種を選定 | ITmedia Mobile | 12/24 11:11 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news064.html
-C0266 【3COINS】3850円の「スマホ用サブモニター」 自撮りや動画撮影時も確認しやすい | ITmedia Mobile | 12/24 10:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html
+C0265 「スマートフォン・オブ・ザ・イヤー2026」開催 ハイエンド／コスパ部門で10機種を選定 | ITmedia Mobile | 12/24 11:11 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news064.html
+C0266 【3COINS】3850円の「スマホ用サブモニター」 自撮りや動画撮影時も確認しやすい | ITmedia Mobile | 12/24 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html
 C0252 スマホや鍵を斜め掛けでもリュックサックに取り付けても持ち歩ける「DOD ウサンポッケ」 | ITmedia Mobile | 12/24 21:49 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news104.html
 C0254 スマホジンバル「Insta360 Flow 2 Pro」があれば、動き回る人物やペットをスマホで自動追尾しながら撮影できる | ITmedia Mobile | 12/24 20:52 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news092.html
-C0263 ソフトバンク、スペースXと「Starlink Mobile V2」活用で契約 2027年末までに高速データ通信など提供へ | ITmedia Mobile | 12/24 13:26 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html
-C0262 ニトリ、燃えにくい半固体電池を採用したモバイルバッテリー3タイプ発売 1990円から | ITmedia Mobile | 12/24 16:27 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news078.html
+C0263 ソフトバンク、スペースXと「Starlink Mobile V2」活用で契約 2027年末までに高速データ通信など提供へ | ITmedia Mobile | 12/24 13:26 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html
+C0262 ニトリ、燃えにくい半固体電池を採用したモバイルバッテリー3タイプ発売 1990円から | ITmedia Mobile | 12/24 16:27 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news078.html
 C0261 メルカリモバイルが2027年6月末でサービス終了 「市場環境の変化や利用状況を踏まえて」判断、約2年3カ月で幕 | ITmedia Mobile | 12/24 16:32 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news081.html
-C0264 合計9ポートに拡張できるカーチャージャー発売 後部座席まで届く巻き取り式ケーブルを2本内蔵 | ITmedia Mobile | 12/24 12:51 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html
+C0264 合計9ポートに拡張できるカーチャージャー発売 後部座席まで届く巻き取り式ケーブルを2本内蔵 | ITmedia Mobile | 12/24 12:51 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html
 C0255 総務省がドコモに行政指導、11月の「5G SA」通信障害3件で厳重注意 「社会的影響は極めて大きい」 | ITmedia Mobile | 12/24 20:43 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html
 
 ## discovery (106)

@@ -1,10 +1,10 @@
 # audio preflight v0.4 | 2026-12-24 JST
-生成: 2026-12-25T07:25:53+00:00
-候補 122行 / 見出しグループ 119 / 同一見出し整理 3行。候補のみ。
+生成: 2026-12-25T13:06:37+00:00
+候補 124行 / 見出しグループ 121 / 同一見出し整理 3行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial cap, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonia:skipped, audio-headfonics:deferred, audio-ibasso:partial, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-macrumors:empty, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-macrumors:empty, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (15)
 ### wired
@@ -26,7 +26,7 @@ C0015 Interest check - Noble audio Sultan prestige wooden IEMs | Head-Fi.org | 1
 C0006 iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it | 9to5Mac AirPods | 12/24 03:58 feed_published | https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it
 C0049 New Samsung Galaxy Buds On | Samsung Business UK | samsung.com | 12/24 16:42 discovery_index | 見出し検索
 
-## direct (32)
+## direct (34)
 ### wired
 C0115 Cayin CS-6PH MM/MC Tube Phono Preamplifier | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier | 調査束 v03:4a636c10a99b
 C0113 Black | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/cayin-cs-6ph-mm-mc-tube-phono-preamplifier?variant=68426416914722
@@ -53,7 +53,9 @@ C0066 映画『マッチング』『マリオ』続編に『BMSG FES'26』も。
 C0118 Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/cayin-cs-100dac-dual-timbre-tube-solid-state-dac | 調査束 v03:0deb51b3c63a
 C0120 FIIO Control V5.0.0 Released: Introducing Room Calibration and Tablet Support 2026-12-24 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156880.html
 C0122 FIIO HiFi Player Third-Party App DSD Native Adaptation Guide 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156962.html
+C0123 FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157000.html
 C0108 FIIO SR11 V669 Firmware Update Now Available! 2026-12-23 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156846.html
+C0124 New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156998.html
 C0106 大屏尽览，一机全能 | SM50流媒体解码前级耳放一体机... 山灵 SM50 流媒体解码前级耳放一体机将于 10 月 18 日正式上市，首发价 2598元，零售价 2698元。作为一款... | Shanling | 日時不明 unknown | https://shanling.com/article/4628
 C0105 第二届SSD蛇口音频节圆满收官，山灵、YBA、ONIX携新品... 11月7日，第二届SSD蛇口音频节「山海臻音」音乐鉴赏暨新品发布会在深圳南山海上世界艺术中心圆满举办。本... | Shanling | 日時不明 unknown | https://shanling.com/article/4629
 C0104 胆韵暖声，触动心弦 | SM3.3 R2R电子管流媒体数播一体... 当数字音频的细腻解析遇上电子管自然温润的模拟韵味，声音表达便有了更多可能。山灵全新旗舰级 R2R 电子管... | Shanling | 日時不明 unknown | https://shanling.com/article/4630

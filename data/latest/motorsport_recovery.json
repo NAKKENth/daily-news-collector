@@ -1075,7 +1075,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-25T14:14:41+00:00",
-      "last_seen_utc": "2026-12-24T21:48:41+00:00",
+      "last_seen_utc": "2026-12-25T13:06:37+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1289,6 +1289,39 @@
         }
       ],
       "recovered_at_utc": "2026-12-24T19:06:32+00:00"
+    },
+    {
+      "id": "7bf0cad616aff441dbd52be0",
+      "group_name": "motorsport",
+      "topic": "IndyCar",
+      "source_id": "motorsport-racer",
+      "source": "RACER",
+      "source_role": "specialist",
+      "title": "The RACER Mailbag, December 23 - Racer",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQVI3VC1GMl95X21GV09RWjRIZEJ3WnN1b245c2N5Z1E3N0tmWmR4ck1MY1RzeGtBLTdVbjFmRFY1eFhHazd0UmhTLTNVZ3U4bjRSd2NhaUZqOVZaa091VW55ZnZTbEFIa2c?oc=5",
+      "publisher": "RACER - Racing News",
+      "description": "The RACER Mailbag, December 23 Racer",
+      "published_utc": "2026-12-22T07:54:51+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-23T13:17:04+00:00",
+      "last_seen_utc": "2026-12-25T13:06:37+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQVI3VC1GMl95X21GV09RWjRIZEJ3WnN1b245c2N5Z1E3N0tmWmR4ck1MY1RzeGtBLTdVbjFmRFY1eFhHazd0UmhTLTNVZ3U4bjRSd2NhaUZqOVZaa091VW55ZnZTbEFIa2c?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T07:54:51+00:00",
+          "title": "The RACER Mailbag, December 23 - Racer"
+        }
+      ],
+      "recovered_at_utc": "2026-12-25T13:06:37+00:00"
     },
     {
       "id": "2654978d5b791b1a28d9898a",
@@ -2297,7 +2330,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-23T19:13:12+00:00",
-      "last_seen_utc": "2026-12-25T01:21:56+00:00",
+      "last_seen_utc": "2026-12-25T13:06:37+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -2363,7 +2396,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-23T19:13:12+00:00",
-      "last_seen_utc": "2026-12-25T01:21:56+00:00",
+      "last_seen_utc": "2026-12-25T13:06:37+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",

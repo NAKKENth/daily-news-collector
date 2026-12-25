@@ -30,6 +30,7 @@
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
+- [ChatGPT Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — OpenAI Help｜優先｜日時不明 UTC｜observed_change｜同一話題候補 3fc81877591f
 - [Claude Release Notes：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/12138966-release-notes) — Claude Help｜優先｜日時不明 UTC｜observed_change
 - ["Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts](https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts) — Ars Technica｜要確認｜2026-12-23T18:30:32+00:00 UTC｜article_metadata
 - [2026, shipped](https://www.theverge.com/verge-product-updates/1060629/2026-shipped) — The Verge｜要確認｜2026-12-23T16:00:00+00:00 UTC｜feed_published
@@ -49,4 +50,3 @@
 - [Here are 25 thoughtful digital gifts you can still pick up before Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026) — The Verge｜要確認｜2026-12-24T13:00:00+00:00 UTC｜feed_published
 - [Hundreds of papers include randomly generated data](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data) — Ars Technica｜要確認｜2026-12-23T17:50:51+00:00 UTC｜article_metadata
 - [In Memoriam: Our top 12 Clint Eastwood films](https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood) — Ars Technica｜要確認｜2026-12-23T23:10:59+00:00 UTC｜article_metadata
-- [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes) — The Verge｜要確認｜2026-12-24T13:08:03+00:00 UTC｜feed_published

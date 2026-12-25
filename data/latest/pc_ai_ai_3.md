@@ -1,5 +1,6 @@
 # ai / 2026-12-24 / 候補 101–150
 
+- [Mobile app (iOS and Android) - OpenAI Help Center](https://news.google.com/rss/articles/CBMifkFVX3lxTE5WQ3g3YkFnNFYxRFlmWnowM1B4ZFNOY3UyTTJsZW1iVjBMUnBPZ3EwNUl5Mmc5LTJfSjg1VWtjNHFBd1NFTURvdWQ3ek10QWVWVGFDNldqTk5ZV3g2c1gwQTlkMTc5UWlLTTBEWVE2QjVhMnA3X0ktVXdyV1BmQQ?oc=5) — OpenAI Help｜要確認｜2026-12-23T20:23:01+00:00 UTC｜discovery_index
 - [Muse Glimmer 1.5 vs GLM-5.4 - Release Intelligence, Performance & Price Comparison - Artificial Analysis](https://news.google.com/rss/articles/CBMiggFBVV95cUxPZUlzVkNac2JzVnNRNlNnSmFTNDZUVFJTWVl5cHFPM3FmeXBOOXlndlQ0cHFYSVp6UW9KZGJpcUtNaTVKRmxfc2ktSG9qNFFDSWRUYkFnWE45OGRfSjRObGdsZnZtU2FGV1RIQlcyRGV2MWh4cUd2RTMwR1RINWZvWnFn?oc=5) — Artificial Analysis｜要確認｜2026-12-23T15:31:01+00:00 UTC｜discovery_index
 - [Muse Glimmer 1.5 vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison - Artificial Analysis](https://news.google.com/rss/articles/CBMihgFBVV95cUxObUtBRjJvN2gyS1FLOWpMMHdNRWVFVXNxTlJBUmUzNFVpTEF1cEdMYkprLUEtb01uX3hZQmFMRmpFcEt3ck1SMFd5ZG93MFBrODVmY0xIS1NCSWZwUGp3bldSYi1hdlloa2s2MmJCUEtKSGFLYzJzUDd2YVJqOHpqU0pWM091UQ?oc=5) — Artificial Analysis｜要確認｜2026-12-23T15:31:01+00:00 UTC｜discovery_index
 - [Muse Glimmer 1.5 vs GPT-6.1 Terra - Release Intelligence, Performance & Price Comparison - Artificial Analysis](https://news.google.com/rss/articles/CBMiigFBVV95cUxQV1hWWTYxU2lpXzJrcTVZbkg3T2VCZzhxVVlBM01hZG9DY1hHNFlPcU0taFUxaVlaaVhlSm1sNHc4ZGtuLS1icTdSS1VYVU1vNFBBb0R2THFYNkVwZkVGV3d3Z01QdU9oc1IxT0l0bV93UkNoQVF3bi1CNGR1MGUxbExXSUVmWEtFVlE?oc=5) — Artificial Analysis｜要確認｜2026-12-23T15:31:01+00:00 UTC｜discovery_index
@@ -40,7 +41,6 @@
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
 - [Claude usage limits：ページ変更を観測（要差分確認）](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 13e7b3934d80
-- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35

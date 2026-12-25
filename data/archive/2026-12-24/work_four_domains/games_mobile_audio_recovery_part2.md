@@ -1,4 +1,4 @@
-# games_mobile_audio_recovery | 2026-12-24 JST | 2026-12-25T07:25:53+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-24 JST | 2026-12-25T13:06:37+00:00 | 候補のみ
 ## discovery (471)
 ### racing_games
 R0064 F1 2026 Track Sponsor REWORK - ABU DHABI GP - Extra info | overtake.gg | 12/22 16:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22

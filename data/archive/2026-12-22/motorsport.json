@@ -266,32 +266,6 @@
       ]
     },
     {
-      "id": "00482423e6c1c987d0a318aa",
-      "topic": "F1",
-      "title": "George Russell News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "George Russell News & Rumours PlanetF1",
-      "published_utc": "2026-12-21T23:18:46+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T23:18:46+00:00",
-          "title": "George Russell News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "e2362fa1a0b1362ae50dbc79",
       "topic": "IndyCar",
       "title": "How dampers work - RACER - Racing News",
@@ -6754,11 +6728,11 @@
     {
       "id": "f5d96188c09c862bf5c107b8",
       "topic": "F1",
-      "title": "New Ferrari team principal will retain autonomy - Vigna - RACER - Racing News",
+      "title": "New Ferrari team principal will retain autonomy - Vigna - Racer",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUDl2YXgwUm1Qd2pyc2dMaU00VnpDMDI3aTlmcFAtU081M09wQ1M0NFF4N1NZVkR1dkVMS1NiaTZYQlFmZkxfT2tzd1BTX05vVkZEazJOYjV3cDFRajBGU3VjQmtBMkRXZm9zUDJCWmtOWl9LX1lZWlVkejBiYmFCdHhQSVJNaVBaVi1zaw?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "New Ferrari team principal will retain autonomy - Vigna RACER - Racing News",
+      "description": "New Ferrari team principal will retain autonomy - Vigna Racer",
       "published_utc": "2026-12-22T13:21:00+00:00",
       "date_jst": "2026-12-22",
       "timestamp_basis": "google_news_index",
@@ -6773,7 +6747,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T13:21:00+00:00",
-          "title": "New Ferrari team principal will retain autonomy - Vigna - RACER - Racing News"
+          "title": "New Ferrari team principal will retain autonomy - Vigna - Racer"
         }
       ]
     },
@@ -7424,6 +7398,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T23:19:14+00:00",
           "title": "【写真2】ウイリアムズのアレクサンダー・アルボンとローガン・サージェント - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "7bf0cad616aff441dbd52be0",
+      "topic": "IndyCar",
+      "title": "The RACER Mailbag, December 23 - Racer",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQVI3VC1GMl95X21GV09RWjRIZEJ3WnN1b245c2N5Z1E3N0tmWmR4ck1MY1RzeGtBLTdVbjFmRFY1eFhHazd0UmhTLTNVZ3U4bjRSd2NhaUZqOVZaa091VW55ZnZTbEFIa2c?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "The RACER Mailbag, December 23 Racer",
+      "published_utc": "2026-12-22T07:54:51+00:00",
+      "date_jst": "2026-12-22",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQVI3VC1GMl95X21GV09RWjRIZEJ3WnN1b245c2N5Z1E3N0tmWmR4ck1MY1RzeGtBLTdVbjFmRFY1eFhHazd0UmhTLTNVZ3U4bjRSd2NhaUZqOVZaa091VW55ZnZTbEFIa2c?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T07:54:51+00:00",
+          "title": "The RACER Mailbag, December 23 - Racer"
         }
       ]
     },

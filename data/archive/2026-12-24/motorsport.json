@@ -318,6 +318,32 @@
       ]
     },
     {
+      "id": "77e68b55832b5650800eaeb6",
+      "topic": "IndyCar",
+      "title": "What are ‘undercut’ and ‘overcut’? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQzlhYklEbF9TcU9ncmNTb1hBSkVGMnFUd05DOEdaMnlTZUpIVDlwRWxETkZvTUNlTzJCV3JqdG94TDF0aV9jLU5oT0x6a2o1WFpuWWtEMFQtVXI2WlRuNFN3YUdIQjRKRUE5TXJUZzhOaExFMUtxeA?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "What are ‘undercut’ and ‘overcut’? RACER - Racing News",
+      "published_utc": "2026-12-24T13:26:42+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5tQzlhYklEbF9TcU9ncmNTb1hBSkVGMnFUd05DOEdaMnlTZUpIVDlwRWxETkZvTUNlTzJCV3JqdG94TDF0aV9jLU5oT0x6a2o1WFpuWWtEMFQtVXI2WlRuNFN3YUdIQjRKRUE5TXJUZzhOaExFMUtxeA?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T13:26:42+00:00",
+          "title": "What are ‘undercut’ and ‘overcut’? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "69ec9c26dfc9d0787482e5f6",
       "topic": "IndyCar",
       "title": "What are sidepods for? - RACER - Racing News",
@@ -656,6 +682,32 @@
       ]
     },
     {
+      "id": "2025f1eb25cd2d95dd376d93",
+      "topic": "F1",
+      "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-23T23:53:32+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T23:53:32+00:00",
+          "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "276186595ff14c3ddd7c0e0c",
       "topic": "NASCAR",
       "title": "Denny Hamlin Archives - NASCAR.com",
@@ -678,6 +730,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T02:51:17+00:00",
           "title": "Denny Hamlin Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "f0c6f8353a2c7c9adfe692d5",
+      "topic": "F1",
+      "title": "Lewis Hamilton News, Results, Career, Biography & Standings - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuSVdicGJKTC15VW1HU0Y1RmxIbVctRFlPMnA1NkJ6bk9yWW01R2hHcnFZbkg1b05OT0RSTU9QTEd0UFg3UngxNDZ5QkFlUnlVMTJDUHlhRC01UQ?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Lewis Hamilton News, Results, Career, Biography & Standings PlanetF1",
+      "published_utc": "2026-12-24T13:04:53+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuSVdicGJKTC15VW1HU0Y1RmxIbVctRFlPMnA1NkJ6bk9yWW01R2hHcnFZbkg1b05OT0RSTU9QTEd0UFg3UngxNDZ5QkFlUnlVMTJDUHlhRC01UQ?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T13:04:53+00:00",
+          "title": "Lewis Hamilton News, Results, Career, Biography & Standings - PlanetF1"
         }
       ]
     },
@@ -1160,8 +1238,8 @@
           "title": "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-th"
     },
     {
       "id": "dc0a8855371a00e7468dd77f",
@@ -2114,7 +2192,10 @@
           "title": "Grist, Balogh Return to Toney for LMP3 Campaign"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-23",
+      "enrichment": "url_only",
       "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/vp-racing-sportscar-challenge/grist-balogh-return-to-toney-for-lmp3-campaign"
     },
     {
@@ -2467,7 +2548,10 @@
           "title": "Watch ‘Build to Win’ S1 E8: Year One With Genesis"
         }
       ],
-      "enrichment": "deferred_host",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-22",
+      "enrichment": "url_only",
       "enrichment_error": "previous 403 for this host in this run"
     },
     {
@@ -3918,11 +4002,11 @@
     {
       "id": "1da0ebab42d781026b58addd",
       "topic": "Dakar",
-      "title": "Aston Martin puts its Dreadnought game face on for Dakar - RACER - Racing News",
+      "title": "Aston Martin puts its Dreadnought game face on for Dakar - Racer",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWtuazVWZ3JzVzJ4cGZ2YzU2VTFydVU2U200Rm9UVDVnUi01ZEkzVU5PazEybXZ2Q1pDbm1KSS1sTHhQZXBJN09vRXZVWWZNTWRYcTF6WnBzZDg1S1NzdDNEU2xYdFJqbDlLWVkxTjM0Qy16dUhoZEpIR1NBVHZETlFkMjlfd253NTRldE9B?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Aston Martin puts its Dreadnought game face on for Dakar RACER - Racing News",
+      "description": "Aston Martin puts its Dreadnought game face on for Dakar Racer",
       "published_utc": "2026-12-24T12:44:00+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
@@ -3937,7 +4021,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T12:44:00+00:00",
-          "title": "Aston Martin puts its Dreadnought game face on for Dakar - RACER - Racing News"
+          "title": "Aston Martin puts its Dreadnought game face on for Dakar - Racer"
         }
       ]
     },
@@ -4020,6 +4104,32 @@
       ]
     },
     {
+      "id": "4c4169cd289f417192a32048",
+      "topic": "F1",
+      "title": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXg5T2ZiUy1yUDdBenBYVDQyMkkydTJwclBORkROOVVERDVjQjVSRmdqRW9zeGYxanhJWEdmTDRpN2R0MDRaclZnWE1QeTkwb1BfUmYxZFFyNHZ2SlFYT2pqUkphYWsyNUhUTHlKd1BOT2h2OWZqd1kyVjBkbzNocHFXRm5PWjdBN0VTSEZXTDFla2VpeGc?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised PlanetF1",
+      "published_utc": "2026-12-24T07:54:11+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXg5T2ZiUy1yUDdBenBYVDQyMkkydTJwclBORkROOVVERDVjQjVSRmdqRW9zeGYxanhJWEdmTDRpN2R0MDRaclZnWE1QeTkwb1BfUmYxZFFyNHZ2SlFYT2pqUkphYWsyNUhUTHlKd1BOT2h2OWZqd1kyVjBkbzNocHFXRm5PWjdBN0VTSEZXTDFla2VpeGc?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T07:54:11+00:00",
+          "title": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "9ead7a3ae1ee13b07165ae44",
       "topic": "F1",
       "title": "Christian Horner given stark Ferrari job warning after talks re-open with F1 giants - PlanetF1",
@@ -4042,32 +4152,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T11:04:12+00:00",
           "title": "Christian Horner given stark Ferrari job warning after talks re-open with F1 giants - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "762b98efef8de14e002e6647",
-      "topic": "F1",
-      "title": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDZNYzJJcWhMZGRFUENxSkRpc09WTzRDTXczVnFfRUhiS1RPNjd0WjkzdVZWcFRlX1VXT2hvMU5EeHdDWXc3b21FUl8tXzZIeTFsS0ZFOF9kU3UzSV9wT3dSeW1zZXRUM0pybks4VDFoY1dWaFk4UnFEdDVBRDdqOTZpc3JGZm4tVngxeg?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era PlanetF1",
-      "published_utc": "2026-12-24T13:00:08+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDZNYzJJcWhMZGRFUENxSkRpc09WTzRDTXczVnFfRUhiS1RPNjd0WjkzdVZWcFRlX1VXT2hvMU5EeHdDWXc3b21FUl8tXzZIeTFsS0ZFOF9kU3UzSV9wT3dSeW1zZXRUM0pybks4VDFoY1dWaFk4UnFEdDVBRDdqOTZpc3JGZm4tVngxeg?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T13:00:08+00:00",
-          "title": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era - PlanetF1"
         }
       ]
     },
@@ -4126,8 +4210,8 @@
           "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "689f7c527cab4fa0d7b06b67",
@@ -4268,8 +4352,8 @@
           "title": "How to go from WRC fan to Rally1 driver in five years"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/wrc/news/how-to-go-from-wrc-fan-to-rally1-driver-in-five-years/10884811"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e258f9601720da1cb0064831",
@@ -4352,8 +4436,8 @@
           "title": "トヨタ、東京オートサロン2027の出展概要を発表。GRセリカ Rally1を世界初公開"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/general/news/gazoo-racing-2027-tokyo-autosalon/10884706"
     },
     {
       "id": "c5b2c3c759167cd22d813ef0",
@@ -4520,8 +4604,8 @@
           "title": "このマシン、乗りにくいぞ……？ 今季苦戦のピアストリが連続表彰台獲得の鈴鹿、マイアミで覚えた“違和感”"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884507"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "f8d46d7cba6333fd24fc30fd",
@@ -6185,7 +6269,7 @@
       "source": "RACER",
       "publisher": "RACER - Racing News",
       "description": "Dakar Rally RACER - Racing News",
-      "published_utc": "2026-12-24T12:44:00+00:00",
+      "published_utc": "2026-12-24T14:16:33+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6198,7 +6282,7 @@
           "source": "RACER",
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T12:44:00+00:00",
+          "published_utc": "2026-12-24T14:16:33+00:00",
           "title": "Dakar Rally - RACER - Racing News"
         }
       ]
@@ -6206,11 +6290,11 @@
     {
       "id": "8f27faa428aa752b3b4dcf65",
       "topic": "IndyCar",
-      "title": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages - RACER - Racing News",
+      "title": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages - Racer",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONjB6cDVMVVhMNG84ak1WZFpMdEJSZVFOeEtnREpWYjYtSnZQWVNOT2RwQVpZUGswVmVKeU1fWXlGeXZnQ1lNSmo0a0NxREVDRW1SUmdiY3praTJuWG5abTNONjZINVVxR2hQaHNHZk50bzZTSW54aVRkckpmbnRYNXZNcWpSblBQLWtRMlBhNlFtcW5XZnEzMU5tLVhoQQ?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages RACER - Racing News",
+      "description": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages Racer",
       "published_utc": "2026-12-24T14:10:00+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
@@ -6225,18 +6309,18 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T14:10:00+00:00",
-          "title": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages - RACER - Racing News"
+          "title": "IMSA’s Doonan sees all elements in place for a Rolex 24 for the ages - Racer"
         }
       ]
     },
     {
       "id": "1492cd7ad986a5a02be221b7",
       "topic": "IndyCar",
-      "title": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more - RACER - Racing News",
+      "title": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more - Racer",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUxoUVg0WkxQU1NZLW80OWVhQlc5XzZ6dzA3ZlA2aTh1Z2R6cTNzNEJLZFdDa0xTMG9BYVlPeGhMRldCZXJETWNYazN4dVQtdmtnLTJMREx6M1dyeHgxN3VKWlJfSm1mNV9EdXRuU0JEZzBGQnF6SWFBMzJHZGVCX3NXQ0xUT3pvOTJYQjlId0Q1YUhtZlFv?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more RACER - Racing News",
+      "description": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more Racer",
       "published_utc": "2026-12-24T10:50:00+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
@@ -6251,7 +6335,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T10:50:00+00:00",
-          "title": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more - RACER - Racing News"
+          "title": "Doug Boles on IndyCar’s 2028 car, Indy 500 speed record and more - Racer"
         }
       ]
     },

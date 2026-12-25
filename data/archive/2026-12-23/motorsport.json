@@ -110,32 +110,6 @@
       ]
     },
     {
-      "id": "d524da17dee6ad626f3043e2",
-      "topic": "F1",
-      "title": "Gallery Archives - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYeHVjWlh5NHZjSms3WjRiY0c4THI0YTQxZGhkRmFVNG5UR0RWZF9RRlRQdW9vcnkxaHdUdkxoWmN5MGdUaWlfWXY2cDFaQQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Gallery Archives PlanetF1",
-      "published_utc": "2026-12-23T11:43:33+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYeHVjWlh5NHZjSms3WjRiY0c4THI0YTQxZGhkRmFVNG5UR0RWZF9RRlRQdW9vcnkxaHdUdkxoWmN5MGdUaWlfWXY2cDFaQQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T11:43:33+00:00",
-          "title": "Gallery Archives - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "fcafc8a614a9780027adeb46",
       "topic": "F1",
       "title": "Alpine: News, Results, Standings, Schedule - PlanetF1",
@@ -630,6 +604,32 @@
       ]
     },
     {
+      "id": "00482423e6c1c987d0a318aa",
+      "topic": "F1",
+      "title": "George Russell News & Rumours - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "George Russell News & Rumours PlanetF1",
+      "published_utc": "2026-12-23T11:48:37+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T11:48:37+00:00",
+          "title": "George Russell News & Rumours - PlanetF1"
+        }
+      ]
+    },
+    {
       "id": "4fd9be08ec41049cf7efb8d1",
       "topic": "F1",
       "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1",
@@ -652,32 +652,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T23:34:26+00:00",
           "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
-      "id": "2025f1eb25cd2d95dd376d93",
-      "topic": "F1",
-      "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari: News, Results, Standings, Schedule PlanetF1",
-      "published_utc": "2026-12-22T20:58:25+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T20:58:25+00:00",
-          "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
         }
       ]
     },
@@ -4049,32 +4023,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T20:33:00+00:00",
           "title": "IndyCar field set as silly season ends before Christmas - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "7bf0cad616aff441dbd52be0",
-      "topic": "IndyCar",
-      "title": "The RACER Mailbag, December 23 - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQVI3VC1GMl95X21GV09RWjRIZEJ3WnN1b245c2N5Z1E3N0tmWmR4ck1MY1RzeGtBLTdVbjFmRFY1eFhHazd0UmhTLTNVZ3U4bjRSd2NhaUZqOVZaa091VW55ZnZTbEFIa2c?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "The RACER Mailbag, December 23 RACER - Racing News",
-      "published_utc": "2026-12-23T10:00:00+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRQVI3VC1GMl95X21GV09RWjRIZEJ3WnN1b245c2N5Z1E3N0tmWmR4ck1MY1RzeGtBLTdVbjFmRFY1eFhHazd0UmhTLTNVZ3U4bjRSd2NhaUZqOVZaa091VW55ZnZTbEFIa2c?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T10:00:00+00:00",
-          "title": "The RACER Mailbag, December 23 - RACER - Racing News"
         }
       ]
     },

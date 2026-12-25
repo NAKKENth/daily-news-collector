@@ -3356,12 +3356,64 @@
           "title": "FIIO HiFi Player Third-Party App DSD Native Adaptation Guide 2026-12-25"
         }
       ]
+    },
+    {
+      "id": "09bf0f84269700fc38a7f066",
+      "topic": "portable_dac",
+      "title": "FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25",
+      "url": "https://www.fiio.com/newsinfo/1157000.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1157000.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "95186f06ca54375e15b83c4b",
+      "topic": "portable_dac",
+      "title": "New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25",
+      "url": "https://www.fiio.com/newsinfo/1156998.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1156998.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25"
+        }
+      ]
     }
   ],
   "health": {
-    "partial": 23,
-    "ok": 8,
-    "deferred": 5,
+    "partial": 16,
+    "ok": 6,
+    "deferred": 14,
     "empty": 2,
     "skipped": 4,
     "manual": 2
