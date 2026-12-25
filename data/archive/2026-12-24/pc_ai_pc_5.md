@@ -1,6 +1,5 @@
-# pc / 2026-12-24 / 候補 201–230
+# pc / 2026-12-24 / 候補 201–229
 
-- [Shop the Microsoft Store - Microsoft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQOTVIT1BKT1pYR1U0c1JPZE1YRFc4aGdnSjZGVVB3MnNkZ0JTVkZvMG92M1U3ZHNUOTJMTXg3SFBqdjAzSnA3bmFWR3lueGJYdnUycmdKTnlNLXZHTkZlWU5QR3lxMEZBbmtTWWdkaGRIWXhxdEwwZHV3VHRMT1M5Y0h0VVI5dF9ZYjFwSmh4ajU0NWxOQTNrTnI4RTBidU1KRG9kZHlkbHhOOEhucVFTQXN6amFtQ3c?oc=5) — Microsoft Windows｜要確認｜2026-12-24T06:31:40+00:00 UTC｜discovery_index
 - [SketchLM – tasuta allalaadimine ja installimine Windowsis - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTE9UZlBsZUNNTzZubzdmY1lQaG9VOEFyV0o2Y25HSDdPSTgzbDJTUW9JeEw2a3hLd1gxYTlXRjJVV3RQYmJDOWUzMFowS1hPRG9HN1ZyX0lpcWhldjh5dFJXXzBKeDVvR29NMHJpdmd3?oc=5) — Microsoft Windows｜要確認｜2026-12-24T12:24:31+00:00 UTC｜discovery_index
 - [Snapshot — NVIDIA Triton Inference Server - NVIDIA Docs](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlRiZDFJMDVybkZLUW1HODZZSC1TLTZaU2JmaHJidWhiLUx3WTJVMTBkZzYzWFRSSjFQeF82N2hHaENuUFZXRjAzWmJGQkZ4dHRQcUJScUdXbzRJZGNSdHJWZWN2RkZOZ2prOV9uQ3czTUcyeUlFc3B2c01qSVBHUGFNazI1UTV2QUM5eHk0ZWQzaWR2dENlVDFmRjdITjJOZmRn?oc=5) — NVIDIA｜要確認｜2026-12-24T01:01:07+00:00 UTC｜discovery_index
 - [Taxgrit Migrate - Microsoft Store](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VSGs4MTVSbkRXZVI3SGxjWmtEd2F3MGdLX0FkclZWbHlKalpRRlp3NzBIWG1kSnhpbUhjc2daQmZzcXp1UGxXaTNlc0tfcXRnZDJfM1pzWXhmRF9O?oc=5) — Microsoft Windows｜要確認｜2026-12-24T02:36:08+00:00 UTC｜discovery_index

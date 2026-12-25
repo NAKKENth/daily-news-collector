@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-25 JST | 見逃し回収
-生成 2026-12-25T19:02:15+00:00 / 候補 451件
+生成 2026-12-25T20:58:30+00:00 / 候補 451件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -10,22 +10,22 @@ priority / direct / discovery は調査順。auditは理由付きの再確認枠
 R0443 GPU Hang When Using WebGPU Applications with MSAA Enabled on Select AMD Ryzen™ PRO 5000 Series Processors | AMD | 12/18 06:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0297 Stop Lurking and Join the #GeForce Community | NVIDIA | 12/20 04:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
 R0186 AMD Ryzen Embedded V3000 CPU Series Technical Brief (73959e) | AMD Technical Information Portal | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0124 [BUG] GeForce NOW Login and Phone Verification Issues on macOS | NVIDIA | 12/22 22:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0123 [BUG] GeForce NOW Login and Phone Verification Issues on macOS | NVIDIA | 12/22 22:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0132 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/22 21:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0141 Web Video Looping May Be Observed on AMD Radeon RX 7000 Series Graphics Products | AMD | 12/22 04:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0064 Intel® Core™ Ultra (Series 3) and Intel® Arc™ G3 Processors Specification Update | Intel | 12/23 11:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0037 Ryzen AI SW Developer Hub | AMD | 12/23 08:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0011 Viewable GeForce Session Timer Feature | NVIDIA | 12/24 12:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0063 Intel® Core™ Ultra (Series 3) and Intel® Arc™ G3 Processors Specification Update | Intel | 12/23 11:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0036 Ryzen AI SW Developer Hub | AMD | 12/23 08:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0010 Viewable GeForce Session Timer Feature | NVIDIA | 12/24 12:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 ### memory_storage
-R0063 NAND Flash Market Bulletin - Dec. 23, 2026 | TrendForce | 12/23 23:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0062 NAND Flash Market Bulletin - Dec. 23, 2026 | TrendForce | 12/23 23:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 ### windows
 R0426 How can I fix INACCESSIBLE_BOOT_DEVICE in Windows 11? | Microsoft Community Hub | 12/18 15:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18 | 調査束 v03:79d8fb41a6ea
 R0352 Windows 11 laptop keeps restarting during updates, gets stuck, and fails with different error codes need help fixing this safely without losing my files | Microsoft Learn | 12/19 07:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
 ### displays
 R0447 [620.85.02] [open modules]: Wayland multi-monitor setup: updates on outputs without active rendering deferred ~1s | NVIDIA Developer Forums | 12/18 21:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 ### pc_technology
-R0104 Driver Quality Initiative: End of Year Update | Microsoft Community Hub | 12/22 03:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0019 Roblox Crashes on Launch possibly a graphics driver issue | Intel Community | 12/24 08:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0103 Driver Quality Initiative: End of Year Update | Microsoft Community Hub | 12/22 03:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0018 Roblox Crashes on Launch possibly a graphics driver issue | Intel Community | 12/24 08:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 
 ## direct (0)
 
@@ -57,10 +57,10 @@ R0301 When to Share a GPU | NVIDIA Docs | 12/20 07:23 discovery_index | 見出�
 R0152 Revision Guide for AMD Family 1Ah Models 50h-57h and Models 90h-9Bh Processors (PUB) (63875) - 63875 | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0153 Revision Guide for AMD Family 1Ah Models C0h–C7h Processors (PUB) (63876) - 63876 | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0450 TechSpot - Fifteen people indicted over $8.2 million in thefts targeting GPUs and other PC hardware | Steam | 12/24 13:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0028 Xeon AVX512-FP16: 0 * infinity + NaN in VFMADD*PH/SH returns the addend's NaN, but Intel SDE 10.17 returns the default NaN | Intel Community | 12/24 00:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0027 Xeon AVX512-FP16: 0 * infinity + NaN in VFMADD*PH/SH returns the addend's NaN, but Intel SDE 10.17 returns the default NaN | Intel Community | 12/24 00:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 ### memory_storage
 R0170 Samsung's Power, Communication, and Thermal Chip Solutions for Server DDR5 DIMM: PMIC, SPD, TS | samsung.com | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0068 BM1773 | Enterprise SSD | Samsung Semiconductor Global | samsung.com | 12/23 13:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0067 BM1773 | Enterprise SSD | Samsung Semiconductor Global | samsung.com | 12/23 13:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 ### semiconductors
 R0442 RE: RoHS Certification Micron Technology, Inc. certifies that our Pb-free die/wafer and component level products meet the requir | Micron | 12/18 11:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0201 GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice | Microsoft Community Hub | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
@@ -76,9 +76,9 @@ R0175 Question about low disk space warning in Windows 11 | Microsoft Community 
 R0198 Windows snipping tool download for taking screenshots in Windows 10? | Microsoft Community Hub | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0134 Windows Insider Horizon Theme, daylight | Microsoft | 12/22 07:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:847a8bc9ec8d
 R0147 Windows Insider Horizon Theme, daylight | Microsoft Store | 12/22 07:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:847a8bc9ec8d
-R0109 Windows Insider Horizon Theme, daylight - Download e installazione gratuiti in Windows | Microsoft Store | 12/22 09:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0108 Windows Insider Horizon Theme, daylight - Download e installazione gratuiti in Windows | Microsoft Store | 12/22 09:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 ### displays
-R0072 Verify and Monitor the Router | NVIDIA Docs | 12/23 04:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0071 Verify and Monitor the Router | NVIDIA Docs | 12/23 04:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 ### pc_technology
 R0373 AMD Solarflare X4522 Ethernet Adapter Installation Guide (UG1735) - Describes how to set up an X4522 NIC, and to provide an environment for testing it. | AMD Technical Information Portal | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0408 Announcing general availability of customized Message Trace retention in Exchange Online | Microsoft Community Hub | 12/18 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
@@ -328,13 +328,13 @@ R0185 Widget | AMD | 12/21 23:48 discovery_index | 見出し検索・詳細JSON�
 R0197 Worst-case (max process) supply currents per rail for XCVP1802-2MSELSVC4072 (Vivado -2MP-e-S) | AMD | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0166 Wuber Helper | Microsoft Store | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0224 المحول العائم - Floating File Converter - Windows官方下载 | 微软应用商店 | Microsoft | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0102 Action required: Prepare Database Mail for upcoming Exchange Online authentication changes | Microsoft Community Hub | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0101 Action required: Prepare Database Mail for upcoming Exchange Online authentication changes | Microsoft Community Hub | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0140 AMD Random Number Generator (PUB) (73610pub) - 73610pub | AMD Technical Information Portal | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0151 AOF News and Insights | Microsoft Security Blog | Microsoft | 12/22 03:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0114 Apple Music - Free download and install on Windows | Microsoft Store | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0095 Articles by Roopa Sampath | AMD | 12/22 18:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0113 Apple Music - Free download and install on Windows | Microsoft Store | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0094 Articles by Roopa Sampath | AMD | 12/22 18:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0142 Assets, Pre-Flight & CLI Wiring | NVIDIA Docs | 12/22 18:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0160 Be aware of debug/ILA limitations in Basic Tier Vivado 2026.x | AMD | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0155 Blazor app hangs on launch with Chrome “Aw, Snap!” error | Microsoft | 12/22 14:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0111 Cronis - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0082 Difference between Smooth Motion and Frame Generation? | NVIDIA | 12/22 22:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0110 Cronis - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0081 Difference between Smooth Motion and Frame Generation? | NVIDIA | 12/22 22:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22

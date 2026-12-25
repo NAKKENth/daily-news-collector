@@ -1,6 +1,7 @@
-# other_motorsport / 2026-12-23 / 候補 1–20
+# other_motorsport / 2026-12-23 / 候補 1–21
 
 - [F1に残るため、日本の“不文律”を破ろうとした佐藤琢磨と容認したホンダ【ギョロ目でチェック／第21回】 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GaUo0SU9NdjR2UFNoQXltMGp5RHJjdjlTa0ZPNXpZSUNqTmRnZTI4M1JOMndjejB6dnBOS0pEZG5zd2xpd3d3?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T09:00:00+00:00 UTC｜discovery_index
+- [【WEEKLY ROUND UP】フェルスタッペン、旧DTM車両を満喫／ケセロウスキー離脱のRFKがリブランドへ - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hWUxia3JzeEtSOE5KUmlLRkF2VVJZZHZwYl92U3BRWlZiam1vbW1YZWppdmh5QWdRUE9NTGszeXdpb3Y1STY1RXhldUd5MWc?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T01:00:00+00:00 UTC｜discovery_index
 - [【写真111】ゴールディー（イギリスのミュージシャン／音楽プロデューサー） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lcHNXT0d3VjBxZmdNUWZPTTZaS1d3LU1IVjdWaUtqMmJ4bXIwbVZmWjR1aVBGN2kyQmhyeXVKMEIyeXZYMGdEd01JeTlCWXJGMDIzM2lUMA?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T09:22:26+00:00 UTC｜discovery_index
 - [【写真113】イヴ（アメリカのラッパー） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE44TnlCLWppRUhLVm45NWl4NjV5X0o5ZG9jWnM4SHdBaE1rVFNBUEdFdDlwNDJGY254WTBRQlp0bmxWcGJFVXA3a0toU3FDSExuSkVrVVpQcw?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T09:22:26+00:00 UTC｜discovery_index
 - [【写真114】ベンジャミン・ウィテカー（イギリスのプロボクサー） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nd0NxTXJiZXdCUE54VEhrV3hsb2NFeTV6MUZwb19GWGtjeGRjWmhVMjBGeWNMdjVyeHhQSkxUVjNwdzM3VnNhSkVGc1NJcTZWSTBac1NiOA?oc=5) — AUTOSPORT web｜要確認｜2026-12-23T09:22:26+00:00 UTC｜discovery_index

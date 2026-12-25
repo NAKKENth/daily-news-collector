@@ -1,10 +1,10 @@
 # motorsport preflight v0.4 | 2026-12-25 JST
-生成: 2026-12-25T19:02:15+00:00
-候補 187行 / 見出しグループ 186 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-25T20:58:30+00:00
+候補 188行 / 見出しグループ 186 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial cap, motorsport-autosport-web:partial cap, motorsport-ewrc-results:partial cap, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-formula-1-official:ok cap, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-wrcwings:empty
+収集補完対象（最新回）: motorsport-amus:partial cap, motorsport-autosport-all:skipped, motorsport-autosport-web:partial cap, motorsport-dailysportscar:skipped, motorsport-ewrc-results:deferred, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-planetf1:deferred, motorsport-racefans:partial, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-wrcwings:empty
 
 ## priority (32)
 ### F1
@@ -25,12 +25,12 @@ C0022 Karun Chandhok explains why he changed his 2026 F1 driver rankings to put 
 C0019 Lewis Hamilton gives cheeky response when Las Vegas fans held out cash | Motorsport EN F1 | 12/25 03:00 feed_published | https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758
 C0187 Lewis Hamilton makes winter Ferrari request amid Mercedes comparison | PlanetF1 | 12/25 18:33 discovery_index | 見出し検索
 C0039 Lewis Hamilton sets clear F1 V8 objectives as new era confirmed | PlanetF1 | 12/25 14:43 discovery_index | 見出し検索
-C0115 Liam Lawson tipped to have played key role in Verstappen's 2026 revival | GPblog | 12/25 09:00 feed_published | https://www.gpblog.com/en/news/liam-lawson-tipped-to-have-played-key-role-in-verstappens-2026-revival
+C0115 Liam Lawson tipped to have played key role in Verstappen's 2026 revival | GPblog | 12/25 09:00 article_metadata | https://www.gpblog.com/en/news/liam-lawson-tipped-to-have-played-key-role-in-verstappens-2026-revival
 C0132 Max Verstappen laments significant F1 change: 'More of a zoo' | RacingNews365 | 12/25 17:00 article_metadata | https://racingnews365.com/max-verstappen-laments-significant-f1-change-more-of-a-zoo
 C0031 McLaren receive huge Mercedes boost over possible thorny F1 decision | RacingNews365 | 12/25 01:30 article_metadata | https://racingnews365.com/mclaren-receive-huge-mercedes-boost-over-possible-thorny-f1-decision
 C0091 Our verdict on the best moment of F1 2026 | The Race | 12/25 16:59 article_metadata | https://www.the-race.com/formula-1/our-verdict-f1-2026-best-moment
 C0020 Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins | Motorsport EN F1 | 12/25 02:30 feed_published | https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769
-C0026 Russell hit with scathing verdict: 'Most of the grid would do just as well' | GPblog | 12/25 01:30 feed_published | https://www.gpblog.com/en/news/russell-told-most-of-the-grid-would-have-matched-or-beaten-him-in-2026
+C0026 Russell hit with scathing verdict: 'Most of the grid would do just as well' | GPblog | 12/25 01:30 article_metadata | https://www.gpblog.com/en/news/russell-told-most-of-the-grid-would-have-matched-or-beaten-him-in-2026
 C0143 【写真1】角田裕毅が最多得票。2026年F1推しドライバーアンケート | autosport web | 12/25 12:13 discovery_index | 見出し検索
 C0103 ピアストリよ、アウディに移籍しろ！？ ナンバー1になれない現状に大胆提案現る | Motorsport JP | 12/25 19:26 feed_published | https://jp.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-guenther-steiner/10884872
 C0137 角田裕毅が最多得票。19.3%の支持を集める【2026年F1推しドライバーアンケート結果】 | autosport web | 12/25 12:37 discovery_index | 見出し検索
@@ -50,28 +50,28 @@ C0136 ビモータがWorldSBK参戦の知見を注ぐ『KB998 Rimini Elite ‘Ne
 ### F1
 C0027 'Ferrari turns to an unexpected name in search for Vasseur’s successor' | GPblog | 12/25 00:00 article_metadata | https://www.gpblog.com/en/news/ferrari-turns-to-an-unexpected-name-in-search-for-vasseurs-successor
 C0131 10 unwanted F1 records and the extraordinary stories behind them | RacingNews365 | 12/25 18:00 article_metadata | https://racingnews365.com/10-unwanted-f1-records-and-the-extraordinary-stories-behind-them
-C0117 All I want for Christmas is... What F1's biggest stars hope to find under the tree | GPblog | 12/25 04:45 feed_published | https://www.gpblog.com/en/features/all-i-want-for-christmas-is-what-f1s-biggest-stars-hope-to-find-under-the-tree
 C0087 Entinen huippukuski teilasi F1:n jättihankkeen – ”Valtava askel taaksepäin” | Rallit | 12/25 20:45 article_metadata | https://www.rallit.fi/entinen-huippukuski-teilasi-f1n-jattihankkeen-valtava-askel-taaksepain
 C0130 Exclusive: Isack Hadjar reveals where Max Verstappen is 'on a very different scale' | RacingNews365 | 12/25 19:00 article_metadata | https://racingnews365.com/exclusive-isack-hadjar-reveals-where-max-verstappen-is-on-a-very-different-scale
-C0112 F1’s 2026 naughty or nice list: Max Verstappen, Lewis Hamilton and more | GPblog | 12/25 17:00 feed_published | https://www.gpblog.com/en/features/f1s-2026-naughty-or-nice-list-max-verstappen-lewis-hamilton-and-more
+C0112 F1’s 2026 naughty or nice list: Max Verstappen, Lewis Hamilton and more | GPblog | 12/25 17:00 article_metadata | https://www.gpblog.com/en/features/f1s-2026-naughty-or-nice-list-max-verstappen-lewis-hamilton-and-more
 C0110 Fans swarm Christian Horner's Christmas post amid Ferrari rumors | GPblog | 12/25 19:55 article_metadata | https://www.gpblog.com/en/news/christian-horner-shares-christmas-post-but-fans-only-care-about-ferrari
 C0082 Ferrari SF-27: il nuovo telaio più leggero é stato omologato | AutoRacer | 12/25 19:16 article_metadata | https://autoracer.it/ferrari-sf-27-nuovo-telaio-piu-leggero-e-stato-omologato
 C0122 Ferrari: le tappe dello sviluppo 2026 | FormulaPassion | 12/25 16:00 article_metadata | https://www.formulapassion.it/f1/f1-analisi-tecnica/ferrari-tappe-sviluppo-2026
 C0097 FIA julkaisi F1-sarjan osallistujalistan – Cadillac erottuu muista | Rallit | 12/25 23:15 article_metadata | https://www.rallit.fi/fia-julkaisi-f1-sarjan-osallistujalistan-cadillac-erottuu-muista
+C0117 Forget Secret Santa: Here's what F1's biggest stars actually need | GPblog | 12/25 04:45 article_metadata | https://www.gpblog.com/en/features/all-i-want-for-christmas-is-what-f1s-biggest-stars-hope-to-find-under-the-tree
 C0032 George Russell finds crumb of satisfaction after Kimi Antonelli annihilation | RacingNews365 | 12/25 00:35 article_metadata | https://racingnews365.com/george-russell-finds-crumb-of-satisfaction-after-kimi-antonelli-annihilation
 C0126 Haas live up to underdog status but driver debacle overshadows gains | RacingNews365 | 12/25 23:00 article_metadata | https://racingnews365.com/haas-live-up-to-underdog-status-but-driver-debacle-overshadows-gains
-C0030 Haas point to 'no-blame culture' as key in F1 recovery worth millions | RacingNews365 | 12/25 02:20 feed_published | https://racingnews365.com/haas-point-to-no-blame-culture-as-key-in-f1-recovery-worth-millions
+C0030 Haas point to 'no-blame culture' as key in F1 recovery worth millions | RacingNews365 | 12/25 02:20 article_metadata | https://racingnews365.com/haas-point-to-no-blame-culture-as-key-in-f1-recovery-worth-millions
 C0119 Lawson e il 5° posto della Racing Bulls: “Ciò che mi ha colpito di più del team è stata la costanza” | FormulaPassion | 12/25 20:00 article_metadata | https://www.formulapassion.it/f1/f1-news/lawson-5-posto-racing-bulls-cio-che-mi-ha-colpito-di-piu-e-stata-costanza
-C0129 Lewis Hamilton 'got in Charles Leclerc's head' during tense Ferrari battle | RacingNews365 | 12/25 20:00 feed_published | https://racingnews365.com/lewis-hamilton-got-in-charles-leclercs-head-during-tense-ferrari-battle
-C0029 Liam Lawson reflects on F1 lows: 'The worst thing in the world' | RacingNews365 | 12/25 03:10 feed_published | https://racingnews365.com/liam-lawson-reflects-on-f1-lows-the-worst-thing-in-the-world
-C0109 Michael Schumacher's yellow Bugatti set to bring in millions at auction | GPblog | 12/25 22:00 feed_published | https://www.gpblog.com/en/news/michael-schumachers-yellow-bugatti-set-to-bring-in-millions-at-auction
-C0133 New Ferrari team boss candidate emerges and surprising Fred Vasseur detail arises - RacingNews365 Review | RacingNews365 | 12/25 06:00 feed_published | https://racingnews365.com/new-ferrari-team-boss-candidate-emerges-and-surprising-fred-vasseur-detail-arises-racingnews365-review
+C0129 Lewis Hamilton 'got in Charles Leclerc's head' during tense Ferrari battle | RacingNews365 | 12/25 20:00 article_metadata | https://racingnews365.com/lewis-hamilton-got-in-charles-leclercs-head-during-tense-ferrari-battle
+C0029 Liam Lawson reflects on F1 lows: 'The worst thing in the world' | RacingNews365 | 12/25 03:10 article_metadata | https://racingnews365.com/liam-lawson-reflects-on-f1-lows-the-worst-thing-in-the-world
+C0109 Michael Schumacher's yellow Bugatti set to bring in millions at auction | GPblog | 12/25 22:00 article_metadata | https://www.gpblog.com/en/news/michael-schumachers-yellow-bugatti-set-to-bring-in-millions-at-auction
+C0133 New Ferrari team boss candidate emerges and surprising Fred Vasseur detail arises - RacingNews365 Review | RacingNews365 | 12/25 06:00 article_metadata | https://racingnews365.com/new-ferrari-team-boss-candidate-emerges-and-surprising-fred-vasseur-detail-arises-racingnews365-review
 C0121 Retroscena Verstappen: “Ad Abu Dhabi 2021 ebbi un crampo fortissimo all’ultimo giro” | FormulaPassion | 12/25 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/retroscena-verstappen-ad-abu-dhabi-2021-ebbi-un-crampo-fortissimo-allultimo-giro
 C0120 Rosberg: “Hamilton il più grande, ma non è più quello di 10 anni fa. E questo regolamento lo ha aiutato” | FormulaPassion | 12/25 16:00 article_metadata | https://www.formulapassion.it/f1/f1-news/rosberg-hamilton-il-piu-grande-ma-non-e-piu-quello-di-10-anni-fa-e-questo-regolamento-lo-ha-aiutato
 C0105 SFチャンピオン太田格之進の覚醒に繋がった、アキュラLMDhでのレース経験「初めて乗った時『うわ、このクルマ無理かも』と」 | Motorsport JP | 12/25 16:32 feed_published | https://jp.motorsport.com/imsa/news/ohta-on-imsa-lmdh-experience/10884018
-C0128 The Big 2026 RacingNews365 F1 Quiz of the Year | RacingNews365 | 12/25 21:00 feed_published | https://racingnews365.com/the-big-2026-racingnews365-f1-quiz-of-the-year
-C0127 Top 10 F1 drivers of 2026 - Part 2: Who tops the RacingNews365 list? | RacingNews365 | 12/25 22:00 feed_published | https://racingnews365.com/top-10-f1-drivers-of-2026-part-2
-C0111 Verstappen poses with Kelly Piquet and daughters in special Christmas photo | GPblog | 12/25 17:44 feed_published | https://www.gpblog.com/en/lifestyle/verstappen-poses-with-kelly-piquet-and-daughters-in-special-christmas-photo
+C0128 The Big 2026 RacingNews365 F1 Quiz of the Year | RacingNews365 | 12/25 21:00 article_metadata | https://racingnews365.com/the-big-2026-racingnews365-f1-quiz-of-the-year
+C0127 Top 10 F1 drivers of 2026 - Part 2: Who tops the RacingNews365 list? | RacingNews365 | 12/25 22:00 article_metadata | https://racingnews365.com/top-10-f1-drivers-of-2026-part-2
+C0111 Verstappen poses with Kelly Piquet and daughters in special Christmas photo | GPblog | 12/25 17:44 article_metadata | https://www.gpblog.com/en/lifestyle/verstappen-poses-with-kelly-piquet-and-daughters-in-special-christmas-photo
 C0028 What was the biggest surprise in the 2026 F1 season? | RacingNews365 | 12/25 04:00 feed_published | https://racingnews365.com/what-was-the-biggest-surprise-in-the-2026-f1-season
 C0104 クリスマスだ！ F1チームも冬休みだ！ 年末年始は開発業務が禁止……とはいえ、やっていいこともそこそこある？ | Motorsport JP | 12/25 18:50 feed_published | https://jp.motorsport.com/f1/news/formel-1-winterpause-was-die-teams-durfen-und-was-verboten-ist/10884873
 C0102 シーズン中盤の失速から復活し、ランキング7位……小松代表率いるハースF1が示した「成熟度」 | Motorsport JP | 12/25 20:10 feed_published | https://jp.motorsport.com/f1/news/f1-haas-il-carattere-di-chi-sa-reagire-perche-il-7-posto-vale-molto-piu-di-quanto-dica-la-classifica/10884874
@@ -106,7 +106,7 @@ C0066 BMW M2 XDrive Testfahrt: Agilität und Dynamik im Schnee | Auto Motor und 
 C0017 BMW plant die nächste iX1-Generation: Was kommt? Dazu Waymo gegen Tesla | Auto Motor und Sport | 12/25 09:15 discovery_index | 見出し検索
 C0094 Controversial FIA decisions resurface as Lewis Hamilton demands action | PlanetF1 | 12/25 23:43 discovery_index | 見出し検索
 C0179 Destination Abu Dhabi: An F1 fan’s guide | Formula 1 | 12/25 13:54 discovery_index | 見出し検索
-C0157 Diese China-Nissans kommen nicht zu uns. Oder doch? | Auto Motor und Sport | 12/25 10:36 discovery_index | 見出し検索
+C0157 Diese China-Nissans kommen nicht zu uns. Oder doch? | Auto Motor und Sport | 12/25 15:13 discovery_index | 見出し検索
 C0077 Ein Schwergewicht geht quer: So wild fährt der BMW M2 mit Allrad | Auto Motor und Sport | 12/25 16:00 discovery_index | 見出し検索
 C0175 END OF YEAR REPORT: Haas’ best and worst moments from 2026 and driver head-to-heads | Formula 1 | 12/25 17:48 discovery_index | 見出し検索
 C0018 F1 2026 awards: Best race, best radio, biggest shock, best Grid Walk moment and more from this season in Formula 1 | Sky Sports | 12/25 00:44 discovery_index | 見出し検索
@@ -120,7 +120,7 @@ C0040 Lindblad’s true feelings emerge on Liam Lawson Racing Bulls stay | Plane
 C0152 Lädt schnell, fährt schnell - dieser Volvo ist anders! EX60 P10 im Test | Auto Motor und Sport | 12/25 20:05 discovery_index | 見出し検索
 C0051 McLaren F1 Team Hot Wheels Merchandise, McLaren F1 Racing Hot Wheels Apparel, Clothing | Formula 1 | 12/25 05:34 discovery_index | 見出し検索
 C0185 McLaren SunGod Renegades Plus Sunglasses - Black | F1 Store | 12/25 08:46 discovery_index | 見出し検索
-C0156 Mercedes Kompressor-Motor: Mit mechanischem Lader gegen das Turboloch | Auto Motor und Sport | 12/25 21:13 discovery_index | 見出し検索
+C0156 Mercedes Kompressor-Motor: Mit mechanischem Lader gegen das Turboloch | Auto Motor und Sport | 12/25 15:05 discovery_index | 見出し検索
 C0184 Mercedes to run special livery in Abu Dhabi finale to honour staff, as question marks remain over Hamilton | Formula 1 | 12/25 10:40 discovery_index | 見出し検索
 C0177 Mercedes-AMG Petronas F1 Team George Russell Shorts | F1 Store | 12/25 20:52 discovery_index | 見出し検索
 C0095 Nico Rosberg explains why he and Lewis Hamilton will ‘never be friends again’ | PlanetF1 | 12/25 19:25 discovery_index | 見出し検索
@@ -149,20 +149,20 @@ C0006 Why the Barcelona-Catalunya Grand Prix is special | Formula 1 | 12/25 04:2
 C0013 Why the Belgian Grand Prix is special | Formula 1 | 12/25 09:44 discovery_index | 見出し検索
 C0008 Why the Las Vegas Grand Prix is special | Formula 1 | 12/25 00:51 discovery_index | 見出し検索
 C0012 Why the Monaco Grand Prix is special | Formula 1 | 12/25 09:18 discovery_index | 見出し検索
-C0076 Wie elektrisch wird Premium? Tiefer Einblick in Audis Elektropläne | Auto Motor und Sport | 12/25 15:20 discovery_index | 見出し検索
+C0076 Wie elektrisch wird Premium? Tiefer Einblick in Audis Elektropläne | Auto Motor und Sport | 12/25 19:11 discovery_index | 見出し検索
 C0183 Williams Racing New Era Replica Team Hoodie - Unisex | F1 Store | 12/25 04:16 discovery_index | 見出し検索
 C0151 Wir schicken 12 PS in den Slalom: BMW Isetta 250 im Test | Auto Motor und Sport | 12/25 09:00 discovery_index | 見出し検索
 C0041 Zak Brown - F1 | Formula 1 | 12/25 08:15 discovery_index | 見出し検索
-C0153 Zehn Minuten von 10 auf 80 Prozent: Zeekrs Angaben zum 009 Grand | Auto Motor und Sport | 12/25 09:10 discovery_index | 見出し検索
+C0153 Zehn Minuten von 10 auf 80 Prozent: Zeekrs Angaben zum 009 Grand | Auto Motor und Sport | 12/25 22:10 discovery_index | 見出し検索
 ### Super GT
 C0159 【2026プレイバック】第5回 GT500クラス総集編その3「“Honda HRC PRELUDE-GT”の2026年」 | Super GT | 12/25 17:13 discovery_index | 見出し検索
 C0078 チーム&ドライバー紹介 | Super GT | 12/25 07:19 discovery_index | 見出し検索
 ### Super Formula
 C0050 SUPER FORMULAのテレメトリデータを活用した データサイエンティスト研修を 『Reスキル講座』として開講 ～2027年4月開講、受講エントリー受け付け中 | スーパーフォーミュラ | 12/25 11:09 discovery_index | 見出し検索
 ### IndyCar
+C0134 INDYCAR Top 10 Stories of 2026: INDYCAR Sets Sail Again for Europe With Barcelona Race | INDYCAR.com | 12/25 23:36 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:54949dff4aba
 C0037 2027 ntt indycar series | RACER - Racing News | 12/25 04:01 discovery_index | 見出し検索
 C0038 Bowman’s goal for 2027: Take time to enjoy his final Cup Series season | RACER - Racing News | 12/25 06:33 discovery_index | 見出し検索
-C0134 INDYCAR Top 10 Stories of 2026: INDYCAR Sets Sail Again for Europe With Barcelona Race | INDYCAR.com | 12/25 23:36 discovery_index | 見出し検索
 C0002 Latest News | INDYCAR.com | 12/25 19:12 discovery_index | 見出し検索
 ### NASCAR
 C0045 Cold Weather Gear | NASCAR Shop | 12/25 01:18 discovery_index | 見出し検索

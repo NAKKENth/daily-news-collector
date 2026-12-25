@@ -1,5 +1,6 @@
-# racing_games / 2026-12-23 / 候補 51–91
+# racing_games / 2026-12-23 / 候補 51–92
 
+- [Leonida Hot Skidz Go-Karting | GTA VI 0.9.0 - overtake.gg](https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFFiLVdINXZFaXZpZkxRZzMteWlvQ1BGcVJySjNxV09PcmtrWVRRTzRQNDBnbmFobWx1U2tDbDlsSGF4T1FLTVFPQVVqS0JtZ2c0cjQ3ZG1KdXllVnNJNjM4UFRwaU42Nnc3bVRPblFUSllyMWZUa2NnazhtWDZ3d21n?oc=5) — OverTake｜要確認｜2026-12-23T02:05:45+00:00 UTC｜discovery_index
 - [Mina the Hollower Review - Refined Throwback - Steam](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFZGMkgyam41aUt1dDYtanFzMUktbFVvM1JJcXlMLWFLM3UyUnJsYXhfTXlUUk9pbXZOb2VTQjRwY2Z1dXEwYlI0T0d0TUgxLUJMLWFHV1EzaXZIT0hPSV9lQlFucFBGdElpV0RCdkJ4UzNnUUcwbTlPVVVkTkFCX2Z5T19ENEdUM2FN?oc=5) — Steam racing updates｜要確認｜2026-12-22T23:36:43+00:00 UTC｜discovery_index
 - [My Team Backgrounds & Emblems Editor (Swofty Launcher addon) 1.1.0 - overtake.gg](https://news.google.com/rss/articles/CBMingFBVV95cUxNS3MtOHhfVGc3X2JMQl9CMktSVms0eU83ZnJJcVo4N1VzTVhqT3BRUTN6a2dWeVpfdlZPMi1FRjZLR25YUjh1MTdMUV9xa2dGM1RybFhjWEpWY0dpVlBud0xQQjRVRVlYVmNubjVTdzJOZXdEdHFVcTJiaWFrWU1iTjc5Qk5sa2h0Rk1iUFJDSVRTOTBCSC1wd1ZUTnZwQQ?oc=5) — OverTake｜要確認｜2026-12-23T01:07:51+00:00 UTC｜discovery_index
 - [New Discoveries Awaits on Legend Island - Steam](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wWEhWMUZ3NGxxTzhZSEE5ZzF0bHVaaTFqbnd4dnd2TW5iemtBeVBBT2lNTFRxeWM5OVhFcDNoZnJzdVZ6eWxyRmdqM18yVDIxLUtCZWo1R0VKeFFqNUNWeEZpQVp5RjJEajRkaV8xaklieF96NzJBU1hxNGVMeEE?oc=5) — Steam racing updates｜要確認｜2026-12-22T18:00:35+00:00 UTC｜discovery_index

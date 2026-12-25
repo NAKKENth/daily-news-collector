@@ -1,9 +1,9 @@
 # pc_hardware | 2026-12-25 JST | 対象日と日時不明
-生成 2026-12-25T19:02:15+00:00 / 候補 143件
+生成 2026-12-25T20:58:30+00:00 / 候補 143件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-amd:ok cap, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-gamers-nexus:empty, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-intel:ok cap, pc_ai-jedec:empty, pc_ai-microsoft-windows:ok cap, pc_ai-nvidia:ok cap, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-sk-hynix:empty, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (19)
 ### processors
@@ -27,8 +27,8 @@ C0027 ASRock Z890M Riptide motherboard review: Budget Micro ATX board offers a l
 C0096 FurMark 2 version 2.12.0.0公開。バグ修正やRadeon 940Mのサポート追加など | NichePCGamer | 12/25 13:58 feed_published | https://www.nichepcgamer.com/archives/post-135148.html
 C0085 MSIの曲面AMOLED搭載水冷クーラー「MEG CORELIQUID E15 DRACO EPIC EDITION」が登場、創立40周年記念モデル | AKIBA PC Hotline | 12/25 14:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167740.html
 C0040 NVIDIA Marks Approval & Asset Request for December Release | NVIDIA Developer Forums | 12/25 01:03 discovery_index | 見出し検索・詳細JSON参照
-C0062 Windowsのファイル共有に未修正の脆弱性。ファイルの盗み見や削除の恐れ | PC Watch | 12/25 11:10 feed_published | https://pc.watch.impress.co.jp/docs/news/2167954.html
-C0044 画像を描かせながらAIに原稿相談、VRAM 32GBのRadeon AI PRO R9700ならできます [Sponsored] | PC Watch | 12/25 06:30 feed_published | https://pc.watch.impress.co.jp/docs/topic/special/2165357.html
+C0062 Windowsのファイル共有に未修正の脆弱性。ファイルの盗み見や削除の恐れ | PC Watch | 12/25 11:10 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167954.html
+C0044 画像を描かせながらAIに原稿相談、VRAM 32GBのRadeon AI PRO R9700ならできます | PC Watch | 12/25 06:30 article_metadata | https://pc.watch.impress.co.jp/docs/topic/special/2165357.html
 
 ## direct (65)
 ### processors
@@ -37,7 +37,7 @@ C0023 AMD's "Bulldozer"-Era CPUs Get GCC Optimizations Delivering up to 6.5x Gai
 C0066 Späte Erkenntnis: Entwickler entlockt AMDs FX-CPUs punktuell die zwölf­fache Leistung | ComputerBase | 12/25 18:27 article_metadata | https://www.computerbase.de/news/prozessoren/12-jahre-spaeter-entwickler-findet-leistungsreserven-in-amds-alten-fx-cpus.100979
 ### memory_storage
 C0092 ADATA Brings a PCIe Gen6 SSD and SSD-Backed Local AI to CES 2027 | Hardware Busters | 12/25 17:30 article_metadata | https://hwbusters.com/news/adata-pcie-gen6-ssd-ai-scaler-ces-2027
-C0078 Kioxia desenvolve SSD convencionais que se autorreparam no espaço até 150 °C | TugaTech | VideoCardz | 12/25 18:55 feed_published | https://tugatech.com.pt/t96334-kioxia-desenvolve-ssd-convencionais-que-se-autorreparam-no-espaco-ate-150-c
+C0078 Kioxia desenvolve SSD convencionais que se autorreparam no espaço até 150 °C | VideoCardz | 12/25 18:55 feed_published | https://tugatech.com.pt/t96334-kioxia-desenvolve-ssd-convencionais-que-se-autorreparam-no-espaco-ate-150-c
 C0101 Save Up To $80 On Apple’s Most Affordable Portable Mac, The MacBook Neo, Now Starting From Just $629 And Comes With Up To A 512GB SSD | Wccftech | 12/25 06:31 article_metadata | https://wccftech.com/save-80-apple-macbook-neo-256gb-512gb-amazon-deal
 ### semiconductors
 C0022 China Imports Record $31.5 Billion Worth of Chipmaking Tools | TechPowerUp | 12/25 01:53 feed_published | https://www.techpowerup.com/356105/china-imports-record-usd-31-5-billion-worth-of-chipmaking-tools
@@ -46,7 +46,7 @@ C0051 Nvidia AI chips hit glut in the wake of fresh US government restrictions �
 C0070 Trump to sign sweeping AI chip and tool export bill despite economic warnings | Tom’s Hardware | 12/25 21:37 feed_published | https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures
 C0071 World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges | Tom’s Hardware | 12/25 21:30 feed_published | https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus
 ### windows
-C0094 Windows 11 Native NVMe Driver Is Officially Coming, but Microsoft’s 2026 Preview Builds Are Already Done | Hardware Busters | 12/25 04:08 feed_published | https://hwbusters.com/news/windows-11-native-nvme-driver-is-officially-coming-but-microsofts-2026-preview-builds-are-already-done
+C0094 Windows 11 Native NVMe Driver Is Officially Coming, but Microsoft’s 2026 Preview Builds Are Already Done | Hardware Busters | 12/25 04:08 article_metadata | https://hwbusters.com/news/windows-11-native-nvme-driver-is-officially-coming-but-microsofts-2026-preview-builds-are-already-done
 ### pc_technology
 C0025 120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks | Tom’s Hardware | 12/25 00:50 feed_published | https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges
 C0049 2026年のSSD市場は台数減も、金額は前年の5倍に爆増 | PC Watch | 12/25 06:03 article_metadata | https://pc.watch.impress.co.jp/docs/column/semicon/2167872.html
@@ -61,9 +61,9 @@ C0057 ASUS' Next Vivobook S14 Could Ditch the Cooling Fan | TechPowerUp | 12/25 
 C0103 Best Buy Customer Visited Retail Outlet To “Kill Time,” And Walked Out With An M4 Max Mac Studio Display Unit With 36GB Unified RAM For Just $750 | Wccftech | 12/25 05:29 article_metadata | https://wccftech.com/best-buy-sells-2499-m4-max-mac-studio-display-unit-for-690
 C0043 Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices | Tom’s Hardware | 12/25 05:00 feed_published | https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices
 C0042 Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips | Tom’s Hardware | 12/25 05:30 feed_published | https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads
-C0080 Casio confirma fuga na Yotpo com 1,35 milhões de registos de clientes em risco | TugaTech | VideoCardz | 12/25 18:39 feed_published | https://tugatech.com.pt/t96331-casio-confirma-fuga-na-yotpo-com-135-milhoes-de-registos-de-clientes-em-risco
-C0084 CFD販売がNZXTの国内正規代理店に――2027年1月1日より、アユートから変更 | AKIBA PC Hotline | 12/25 14:30 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2168077.html
-C0075 Chips de IA da Nvidia entram na China como sucata falsa com sobrepreço de 50% | VideoCardz | 12/25 19:09 feed_published | https://tugatech.com.pt/t96337-chips-de-ia-da-nvidia-entram-na-china-como-sucata-falsa-com-sobrepreco-de-50
+C0080 Casio confirma fuga na Yotpo com 1,35 milhões de registos de clientes em risco | VideoCardz | 12/25 18:39 feed_published | https://tugatech.com.pt/t96331-casio-confirma-fuga-na-yotpo-com-135-milhoes-de-registos-de-clientes-em-risco
+C0084 CFD販売がNZXTの国内正規代理店に――2027年1月1日より、アユートから変更 | AKIBA PC Hotline | 12/25 14:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2168077.html
+C0075 Chips de IA da Nvidia entram na China como sucata falsa com sobrepreço de 50% | TugaTech | VideoCardz | 12/25 19:09 feed_published | https://tugatech.com.pt/t96337-chips-de-ia-da-nvidia-entram-na-china-como-sucata-falsa-com-sobrepreco-de-50
 C0067 Community-Umfrage 2026: Welche Hardware nutzt du? Macht AI dir Angst? Mach mit! | ComputerBase | 12/25 17:00 article_metadata | https://www.computerbase.de/artikel/in-eigener-sache/hardware-software-umfrage-2026.100816
 C0019 Compare Up to Six AI Answers Side by Side for a One-Time $39.99 | TechPowerUp | 12/25 05:30 feed_published | https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99
 C0102 Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches | Wccftech | 12/25 06:09 article_metadata | https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches
@@ -71,7 +71,7 @@ C0090 ESGAMING NEBULA550 AIO Cooler Puts a Detachable 5.5-Inch LCD on the Pump B
 C0021 Europe's Largest Supercomputer Goes Down Again, Bringing 2026 Downtime to Roughly Six Weeks | TechPowerUp | 12/25 02:32 feed_published | https://www.techpowerup.com/356106/europes-largest-supercomputer-goes-down-again-bringing-2026-downtime-to-roughly-six-weeks
 C0055 GIGABYTE Shows Off the Z990 Stealth Duo X Ice Ahead of CES 2027 | TechPowerUp | 12/25 08:58 feed_published | https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027
 C0056 Google Could Be Working on Its First Desktop Googlebook | TechPowerUp | 12/25 08:33 feed_published | https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook
-C0077 Intel lança Open Image Denoise 3.0 Alpha com reconstrução em Ray Tracing e upscaling 3x | VideoCardz | 12/25 18:58 feed_published | https://tugatech.com.pt/t96336-intel-lanca-open-image-denoise-3-0-alpha-com-reconstrucao-em-ray-tracing-e-upscaling-3x
+C0077 Intel lança Open Image Denoise 3.0 Alpha com reconstrução em Ray Tracing e upscaling 3x | TugaTech | VideoCardz | 12/25 18:58 feed_published | https://tugatech.com.pt/t96336-intel-lanca-open-image-denoise-3-0-alpha-com-reconstrucao-em-ray-tracing-e-upscaling-3x
 C0081 Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others | Tom’s Hardware | 12/25 23:30 feed_published | https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others
 C0088 Khadas VIM 5 Takes 4K60 HDMI Straight Into an 8 TOPS AI Board | Hardware Busters | 12/25 23:30 article_metadata | https://hwbusters.com/news/khadas-vim-5-4k60-hdmi-input-8-tops-ces-2027
 C0082 Media maker Maxell cheers 47% boom in CD and DVD sales | Tom’s Hardware | 12/25 23:00 feed_published | https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives
@@ -79,28 +79,28 @@ C0091 Meta Smart Glasses Banned From Sale in the Netherlands, but Pairs Already 
 C0074 Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator | Tom’s Hardware | 12/25 20:30 feed_published | https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free
 C0059 MSI STRIKE 700 Wireless 8K HE Review – Magnetic Switches, 8,000 Hz and Exceptionally Powerful RGB Lighting | Igor’sLAB | 12/25 13:30 feed_published | https://www.igorslab.de/en/msi-strike-700-wireless-8k-he-review-magnetic-switches-8000-hz-rgb-lighting
 C0086 MSIの40周年記念マザー「MEG X870E ACE MAX DRACO EPIC EDITION」が登場 | AKIBA PC Hotline | 12/25 13:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167727.html
-C0089 NoExcuse Mod Unlocks 6x FSR 4 Frame Generation on RX 6000 Cards, but the Last Step Adds Just 6 FPS | Hardware Busters | 12/25 22:08 feed_published | https://hwbusters.com/news/noexcuse-mod-unlocks-6x-fsr-4-frame-generation-on-rx-6000-cards-but-the-last-step-adds-just-6-fps
+C0089 NoExcuse Mod Unlocks 6x FSR 4 Frame Generation on RX 6000 Cards, but the Last Step Adds Just 6 FPS | Hardware Busters | 12/25 22:08 article_metadata | https://hwbusters.com/news/noexcuse-mod-unlocks-6x-fsr-4-frame-generation-on-rx-6000-cards-but-the-last-step-adds-just-6-fps
 C0036 Overall PC Shipments Declined By 13.6% In The US, But Apple’s Sub-$700 Laptops Like MacBook Neo Saved The Market, Helping It Grow By 9% | Wccftech | 12/25 00:29 feed_published | https://wccftech.com/while-pc-shipments-in-the-us-fell-drastically-apple-grew-by-9
-C0031 PC組立キット福袋やゲーミングデバイスセット福袋など、パソコン工房「超 笑門来福 初売り」は1月1日から | AKIBA PC Hotline | 12/25 00:00 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167860.html
+C0031 PC組立キット福袋やゲーミングデバイスセット福袋など、パソコン工房「超 笑門来福 初売り」は1月1日から | AKIBA PC Hotline | 12/25 00:00 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167860.html
 C0026 Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers | Tom’s Hardware | 12/25 00:20 feed_published | https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver
 C0095 Samsung の Android PC「XE940」の実機写真が公開。Glowbar はなく Googlebook とは別製品か | HelenTech | 12/25 11:14 article_metadata | https://helentech.jp/news-samsung-origin-android-laptop-photo-no-glowbar-95324
-C0076 Spyware Android CorpMDM desvia chamadas de transportadoras na Europa para roubar carga | TugaTech | VideoCardz | 12/25 18:59 feed_published | https://tugatech.com.pt/t96335-spyware-android-corpmdm-desvia-chamadas-de-transportadoras-na-europa-para-roubar-carga
+C0076 Spyware Android CorpMDM desvia chamadas de transportadoras na Europa para roubar carga | VideoCardz | 12/25 18:59 feed_published | https://tugatech.com.pt/t96335-spyware-android-corpmdm-desvia-chamadas-de-transportadoras-na-europa-para-roubar-carga
 C0098 User Snags M4 MacBook Air For $50 At Thrift Store, But Tracks Down The Original Owner Instead Of Keeping It | Wccftech | 12/25 23:41 article_metadata | https://wccftech.com/user-snags-m4-macbook-air-for-50-at-thrift-store
-C0099 Wccftech’s Best Action Games of 2026 – Open-World, New IPs and Remakes Dominate a Stacked Year | Wccftech | 12/25 22:30 feed_published | https://wccftech.com/wccftechs-best-action-games-of-2026-open-world-new-ips-and-remakes-dominate-a-stacked-year
-C0037 Wccftech’s Best Role-Playing Games of 2026 – A Stellar Year for Turn-Based, Tactical, and Action RPGs | Wccftech | 12/25 00:00 feed_published | https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs
+C0099 Wccftech’s Best Action Games of 2026 – Open-World, New IPs and Remakes Dominate a Stacked Year | Wccftech | 12/25 22:30 article_metadata | https://wccftech.com/wccftechs-best-action-games-of-2026-open-world-new-ips-and-remakes-dominate-a-stacked-year
+C0037 Wccftech’s Best Role-Playing Games of 2026 – A Stellar Year for Turn-Based, Tactical, and Action RPGs | Wccftech | 12/25 00:00 article_metadata | https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs
 C0104 Wccftech’s Best Shooter Games of 2026 – Call of Duty Bounced Back and Nintendo Surprised Us, Even If It Was a Bittersweet Year Overall | Wccftech | 12/25 05:00 feed_published | https://wccftech.com/wccftechs-best-shooter-games-of-2026-call-of-duty-bounced-back-and-nintendo-surprised-us-even-if-it-was-a-bittersweet-year-overall
-C0093 Windows SMB Flaw Breaks File-Share Signing With No Patch Yet, and One Workaround Can Crash RDMA Servers | Hardware Busters | 12/25 16:08 feed_published | https://hwbusters.com/news/windows-smb-flaw-breaks-file-share-signing-with-no-patch-yet-and-one-workaround-can-crash-rdma-servers
-C0079 WordPress 7.1 remove noreferrer da maioria dos links que abrem em novo separador | TugaTech | VideoCardz | 12/25 18:49 feed_published | https://tugatech.com.pt/t96332-wordpress-7-1-remove-noreferrer-da-maioria-dos-links-que-abrem-em-novo-separador
-C0061 “ホログラムファン”搭載のROG 20周年ゲーミングPCは重さ40kgで220万円 | PC Watch | 12/25 12:05 feed_published | https://pc.watch.impress.co.jp/docs/news/2167976.html
+C0093 Windows SMB Flaw Breaks File-Share Signing With No Patch Yet, and One Workaround Can Crash RDMA Servers | Hardware Busters | 12/25 16:08 article_metadata | https://hwbusters.com/news/windows-smb-flaw-breaks-file-share-signing-with-no-patch-yet-and-one-workaround-can-crash-rdma-servers
+C0079 WordPress 7.1 remove noreferrer da maioria dos links que abrem em novo separador | VideoCardz | 12/25 18:49 feed_published | https://tugatech.com.pt/t96332-wordpress-7-1-remove-noreferrer-da-maioria-dos-links-que-abrem-em-novo-separador
+C0061 “ホログラムファン”搭載のROG 20周年ゲーミングPCは重さ40kgで220万円 | PC Watch | 12/25 12:05 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167976.html
 C0050 コピペも説明も不要！Macは画面に映したものをそのままSiriに聞ける | PC Watch | 12/25 06:00 article_metadata | https://pc.watch.impress.co.jp/docs/column/macinfo/2167888.html
-C0060 ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで | PC Watch | 12/25 12:07 feed_published | https://pc.watch.impress.co.jp/docs/news/2167992.html
-C0068 パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も | PC Watch | 12/25 16:45 feed_published | https://pc.watch.impress.co.jp/docs/news/2168048.html
+C0060 ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで | PC Watch | 12/25 12:07 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167992.html
+C0068 パソコン工房、2027年元日から初売り。自作PC向け組立キット福袋の抽選販売も | PC Watch | 12/25 16:45 article_metadata | https://pc.watch.impress.co.jp/docs/news/2168048.html
 C0034 レトロJRPG風『Sea of Stars: Sunset Edition』が無料。Epic Games Storeにて配布中。2026年12月26日AM1時まで | NichePCGamer | 12/25 01:44 feed_published | https://www.nichepcgamer.com/archives/post-134552.html
 C0045 動画編集や複数PC操作に対応、「Hermes Agent」v1.1.0が公開 | PC Watch | 12/25 06:16 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167880.html
 C0035 大幅値引き！Kindle本 年末年始コミックスフェア開催中 | NichePCGamer | 12/25 01:19 feed_published | https://www.nichepcgamer.com/archives/post-135115.html
 C0083 天然木材をあしらった120mmファン「SWAFAN 120 EX INFINITY ARGB Sync Wood Edition」がThermaltakeから | AKIBA PC Hotline | 12/25 17:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167760.html
 C0028 容量1,600WのATX電源「MEG Ai1600T PCIE5 DRACO EPIC EDITION」が登場、MSI創立40周年記念モデル | AKIBA PC Hotline | 12/25 00:15 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167745.html
-C0029 希少なドリキャス一体型TV「DIVERS 2000 SERIES CX-1」メンテナンス品が入荷、価格は100万円 | AKIBA PC Hotline | 12/25 00:10 feed_published | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167847.html
+C0029 希少なドリキャス一体型TV「DIVERS 2000 SERIES CX-1」メンテナンス品が入荷、価格は100万円 | AKIBA PC Hotline | 12/25 00:10 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2167847.html
 C0097 読み放題サービスKindle+が3か月99円キャンペーン中！1か月0円も | NichePCGamer | 12/25 13:57 feed_published | https://www.nichepcgamer.com/archives/post-135151.html
 
 ## discovery (58)
@@ -108,7 +108,7 @@ C0097 読み放題サービスKindle+が3か月99円キャンペーン中！1か
 C0128 Latest Embedded Intel Atom® Processors topics | Intel Community | 12/25 22:33 discovery_index | 見出し検索・詳細JSON参照
 C0003 PC Processor and Graphics Community | AMD | 12/25 09:02 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
-C0053 Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation | Reuters | 12/25 21:30 discovery_index | 見出し検索・詳細JSON参照
+C0053 Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation | Reuters | 12/25 02:56 discovery_index | 見出し検索・詳細JSON参照
 C0105 What has Trump said on bill passed by Congress to restrict China's access to AI chips? | Reuters | 12/25 15:09 discovery_index | 見出し検索・詳細JSON参照
 ### displays
 C0052 Intel HD Graphics 630 driver causing random black screens on 2nd monitor | Intel Community | 12/25 02:40 discovery_index | 見出し検索・詳細JSON参照

@@ -1,4 +1,4 @@
-# smartphones / 2026-12-24 / 候補 1–38
+# smartphones / 2026-12-24 / 候補 1–37
 
 - [Galaxy S27 series may support Ocean Mode video recording in Expert RAW](https://www.gsmarena.com/galaxy_s27_series_may_support_ocean_mode_video_recording_in_expert_raw-news-76037.php) — GSMArena｜優先｜2026-12-23T20:31:03+00:00 UTC｜article_metadata
 - [Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes](https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes) — 9to5Mac｜優先｜2026-12-23T15:59:03+00:00 UTC｜feed_published
@@ -37,4 +37,3 @@
 - [合計9ポートに拡張できるカーチャージャー発売　後部座席まで届く巻き取り式ケーブルを2本内蔵](https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html) — ITmedia Mobile｜要確認｜2026-12-24T03:51:00+00:00 UTC｜article_metadata
 - [総務省がドコモに行政指導、11月の「5G SA」通信障害3件で厳重注意 「社会的影響は極めて大きい」](https://www.itmedia.co.jp/mobile/articles/2612/24/news090.html) — ITmedia Mobile｜要確認｜2026-12-24T11:43:00+00:00 UTC｜feed_published
 - [\[Stable\] ColorOS 17 is rolling out for the OnePlus 11 \[EU/GLO ADDED\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85MTJuZGFxM3BXSm5CN2dod1U2eHVES0hsSVdnMU5LSTlxeTlzbVRxVFFRcnEySEpwTnpMU3FkTXBibWE3RnN0MlU0dDZBcEFES3UzR0hqX2dUTmc4cmNsY2psUkt3WVU?oc=5) — OnePlus Audio｜要確認｜2026-12-23T22:26:46+00:00 UTC｜discovery_index
-- [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad Go 2 \[GLO ADDED - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5) — OnePlus Audio｜要確認｜2026-12-24T12:35:42+00:00 UTC｜discovery_index

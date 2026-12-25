@@ -497,7 +497,9 @@
           "published_utc": "2026-12-24T18:00:03+00:00",
           "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758"
     },
     {
       "id": "f4562f76c97e8968f4562238",
@@ -523,7 +525,9 @@
           "published_utc": "2026-12-24T17:30:03+00:00",
           "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "cc03ce0826ca7476df8b76f1",
@@ -678,12 +682,12 @@
       "url": "https://www.gpblog.com/en/news/russell-told-most-of-the-grid-would-have-matched-or-beaten-him-in-2026",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "George Russell has come in for some rather hefty criticism from Nelson Piquet Jr, who pulled no punches in his assessment of what was a very difficult season for the Briton, even naming a handful of drivers he believes would have done a better job than him. Heading into the season as the outright fa...",
+      "description": "George Russell has come in for some rather hefty criticism from Nelson Piquet Jr, who pulled no punches in his assessment of what was a very difficult season for the Briton, even naming a handful of d...",
       "published_utc": "2026-12-24T16:30:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -691,11 +695,15 @@
           "url": "https://www.gpblog.com/en/news/russell-told-most-of-the-grid-would-have-matched-or-beaten-him-in-2026",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T16:30:00+00:00",
           "title": "Russell hit with scathing verdict: 'Most of the grid would do just as well'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T16:30:00.000Z",
+      "article_modified_raw": "2026-12-24T16:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "152eb24fbc66ffff86df312c",
@@ -763,9 +771,9 @@
       "description": "Liam Lawson has not had a traditional F1 career so far and has opened up on some of the lows he endured.",
       "published_utc": "2026-12-24T18:10:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -773,11 +781,15 @@
           "url": "https://racingnews365.com/liam-lawson-reflects-on-f1-lows-the-worst-thing-in-the-world",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T18:10:00+00:00",
           "title": "Liam Lawson reflects on F1 lows: 'The worst thing in the world'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T19:10:00+01:00",
+      "article_modified_raw": "2026-12-25T11:20:37+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5e1c86169af5abfabb904362",
@@ -789,9 +801,9 @@
       "description": "Haas eventually secured seventh in the F1 constructors' standings, but only after a strong recovery from a mid-season lull.",
       "published_utc": "2026-12-24T17:20:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -799,11 +811,15 @@
           "url": "https://racingnews365.com/haas-point-to-no-blame-culture-as-key-in-f1-recovery-worth-millions",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T17:20:00+00:00",
           "title": "Haas point to 'no-blame culture' as key in F1 recovery worth millions"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T18:20:00+01:00",
+      "article_modified_raw": "2026-12-24T21:15:15+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b9c3b2abba612c0069f72877",
@@ -2001,7 +2017,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Wie elektrisch wird Premium? Tiefer Einblick in Audis Elektropläne Auto Motor und Sport",
-      "published_utc": "2026-12-25T06:20:25+00:00",
+      "published_utc": "2026-12-25T10:11:22+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2014,7 +2030,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T06:20:25+00:00",
+          "published_utc": "2026-12-25T10:11:22+00:00",
           "title": "Wie elektrisch wird Premium? Tiefer Einblick in Audis Elektropläne - Auto Motor und Sport"
         }
       ]
@@ -2855,7 +2871,9 @@
           "published_utc": "2026-12-25T03:11:28+00:00",
           "title": "引退しても習慣は変えられない？ マルケス「レースに出るつもりでトレーニングする」弟アレックスとバイク練習も一緒に"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/motogp/news/marc-marquez-wants-to-train-like-a-motogp-rider-at-start-of-2027-despite-retirement/1"
     },
     {
       "id": "c4ae5781b61d648482c4043d",
@@ -2920,12 +2938,12 @@
       "url": "https://www.gpblog.com/en/news/michael-schumachers-yellow-bugatti-set-to-bring-in-millions-at-auction",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "The bright yellow Bugatti that belonged to F1 legend Michael Schumacher is going under the hammer. RM Sotheby's expects the EB110 Super Sport to sell for €7 million to €8 million in Paris next February. The car has had an eventful life, including a crash and a flood. Schumacher collected the car him...",
+      "description": "Michael Schumacher's yellow Bugatti EB110 Super Sport will be sold in Paris on 3 February. The rare supercar has survived a crash and a flood.",
       "published_utc": "2026-12-25T13:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2933,11 +2951,15 @@
           "url": "https://www.gpblog.com/en/news/michael-schumachers-yellow-bugatti-set-to-bring-in-millions-at-auction",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T13:00:00+00:00",
           "title": "Michael Schumacher's yellow Bugatti set to bring in millions at auction"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T13:00:00.000Z",
+      "article_modified_raw": "2026-12-25T13:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7a2ef1b848ab4652707f0b08",
@@ -2976,12 +2998,12 @@
       "url": "https://www.gpblog.com/en/lifestyle/verstappen-poses-with-kelly-piquet-and-daughters-in-special-christmas-photo",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Max Verstappen and Kelly Piquet celebrated Christmas Eve together with their children. The family swapped Monaco for Brazil last week, where they are spending the holidays with Piquet’s family. It’s familiar territory for Verstappen: he also celebrated Christmas in his in-laws’ home country in 2023...",
+      "description": "Max Verstappen and Kelly Piquet celebrate Christmas Eve in Brazil with Lily and Penelope. See the photos Piquet shared, including a first for Lily.",
       "published_utc": "2026-12-25T08:44:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2989,11 +3011,15 @@
           "url": "https://www.gpblog.com/en/lifestyle/verstappen-poses-with-kelly-piquet-and-daughters-in-special-christmas-photo",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T08:44:00+00:00",
           "title": "Verstappen poses with Kelly Piquet and daughters in special Christmas photo"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T08:44:00.000Z",
+      "article_modified_raw": "2026-12-25T10:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "915082b1557fe9eda8f9d6a9",
@@ -3002,12 +3028,12 @@
       "url": "https://www.gpblog.com/en/features/f1s-2026-naughty-or-nice-list-max-verstappen-lewis-hamilton-and-more",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Happy Christmas, one and all! With the 2026 F1 season in the history books and the festive season upon us, GPblog takes a look at who has been naughty and nice this year. From record-breaking victories to bitter teammate battles, who deserves a present under the Christmas tree and who might be gett...",
+      "description": "Happy Christmas, one and all! With the 2026 F1 season in the history books and the festive season upon us, GPblog takes a look at who has been naughty and nice this year. From record-breaking victori...",
       "published_utc": "2026-12-25T08:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3015,11 +3041,15 @@
           "url": "https://www.gpblog.com/en/features/f1s-2026-naughty-or-nice-list-max-verstappen-lewis-hamilton-and-more",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T08:00:00+00:00",
           "title": "F1’s 2026 naughty or nice list: Max Verstappen, Lewis Hamilton and more"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T08:00:00.000Z",
+      "article_modified_raw": "2026-12-25T08:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "03b075b77990f17e0dca51a1",
@@ -3088,12 +3118,12 @@
       "url": "https://www.gpblog.com/en/news/liam-lawson-tipped-to-have-played-key-role-in-verstappens-2026-revival",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Former F1 designer and Jordan technical director Gary Anderson believes Liam Lawson may have played a role in Red Bull's turnaround in 2026. After a miserable two-race stint with the Austrian team in 2025, Lawson briefly returned in the second half of 2026 in better form. Filling in for an injured I...",
+      "description": "Former F1 designer and Jordan technical director Gary Anderson believes Liam Lawson may have played a role in Red Bull's turnaround in 2026. After a miserable two-race stint with the Austrian team in...",
       "published_utc": "2026-12-25T00:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3101,11 +3131,15 @@
           "url": "https://www.gpblog.com/en/news/liam-lawson-tipped-to-have-played-key-role-in-verstappens-2026-revival",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T00:00:00+00:00",
           "title": "Liam Lawson tipped to have played key role in Verstappen's 2026 revival"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T00:00:00.000Z",
+      "article_modified_raw": "2026-12-25T00:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "77884f63745641918471ed25",
@@ -3140,16 +3174,16 @@
     {
       "id": "eb273199af9ae72e27ba25fd",
       "topic": "F1",
-      "title": "All I want for Christmas is... What F1's biggest stars hope to find under the tree",
+      "title": "Forget Secret Santa: Here's what F1's biggest stars actually need",
       "url": "https://www.gpblog.com/en/features/all-i-want-for-christmas-is-what-f1s-biggest-stars-hope-to-find-under-the-tree",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "The season has been over for a few weeks now and it will soon be time to turn attention to the next one. Before then, though, with Christmas in between, several drivers will be hoping to find something nice under the tree tonight, whether to put a disappointing 2026 behind them or build on what was...",
+      "description": "The season has been over for a few weeks now and it will soon be time to turn attention to the next one. Before then, though, with Christmas in between, several drivers will be hoping to find somethin...",
       "published_utc": "2026-12-24T19:45:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3157,11 +3191,15 @@
           "url": "https://www.gpblog.com/en/features/all-i-want-for-christmas-is-what-f1s-biggest-stars-hope-to-find-under-the-tree",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T19:45:00+00:00",
-          "title": "All I want for Christmas is... What F1's biggest stars hope to find under the tree"
+          "title": "Forget Secret Santa: Here's what F1's biggest stars actually need"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T19:45:00.000Z",
+      "article_modified_raw": "2026-12-24T19:45:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4865a68567d01db7a049eb12",
@@ -3443,9 +3481,9 @@
       "description": "The RacingNews365 writing team concludes its look at the top 10 drivers of 2026.",
       "published_utc": "2026-12-25T13:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3453,11 +3491,15 @@
           "url": "https://racingnews365.com/top-10-f1-drivers-of-2026-part-2",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T13:00:00+00:00",
           "title": "Top 10 F1 drivers of 2026 - Part 2: Who tops the RacingNews365 list?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T14:00:00+01:00",
+      "article_modified_raw": "2026-12-25T16:08:29+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6a63370b2dd6448edd8ec501",
@@ -3469,9 +3511,9 @@
       "description": "Test your knowledge about the 2026 Formula 1 season with 15 questions selected by the RacingNews365 team, featuring three fun rounds!",
       "published_utc": "2026-12-25T12:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3479,11 +3521,15 @@
           "url": "https://racingnews365.com/the-big-2026-racingnews365-f1-quiz-of-the-year",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T12:00:00+00:00",
           "title": "The Big 2026 RacingNews365 F1 Quiz of the Year"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T13:00:00+01:00",
+      "article_modified_raw": "2026-12-25T16:08:07+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e5e0aa1c7b6f1bfe74b7a825",
@@ -3495,9 +3541,9 @@
       "description": "Matters got tense between Lewis Hamilton and Charles Leclerc inside Ferrari last season.",
       "published_utc": "2026-12-25T11:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3505,11 +3551,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-got-in-charles-leclercs-head-during-tense-ferrari-battle",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T11:00:00+00:00",
           "title": "Lewis Hamilton 'got in Charles Leclerc's head' during tense Ferrari battle"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T12:00:00+01:00",
+      "article_modified_raw": "2026-12-25T12:16:32+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "813c81e205a34fc4dfbfeee2",
@@ -3611,9 +3661,9 @@
       "description": "Catch up on the biggest news stories of the day with the RacingNews365 Review!",
       "published_utc": "2026-12-24T21:00:00+00:00",
       "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3621,11 +3671,15 @@
           "url": "https://racingnews365.com/new-ferrari-team-boss-candidate-emerges-and-surprising-fred-vasseur-detail-arises-racingnews365-review",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-24T21:00:00+00:00",
           "title": "New Ferrari team boss candidate emerges and surprising Fred Vasseur detail arises - RacingNews365 Review"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T22:00:00+01:00",
+      "article_modified_raw": "2026-12-24T21:24:01+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "496fba3a233f486948e4359b",
@@ -3642,6 +3696,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "54949dff4aba",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oRDRUNnJmM08wMU55Sm9rZTNtWl9DZVBhTExwdEZzNTI0UjYtYm9ocFhLWWtLUFlXX2xtUUUtcTJvY3VaNnpOVEFvVFNyTDlhYnF6eENxaHQ4ZVlaYU10cjlIdGJsN3FMdmVycA?oc=5",
@@ -4129,7 +4184,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Zehn Minuten von 10 auf 80 Prozent: Zeekrs Angaben zum 009 Grand Auto Motor und Sport",
-      "published_utc": "2026-12-25T00:10:35+00:00",
+      "published_utc": "2026-12-25T13:10:25+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4142,7 +4197,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T00:10:35+00:00",
+          "published_utc": "2026-12-25T13:10:25+00:00",
           "title": "Zehn Minuten von 10 auf 80 Prozent: Zeekrs Angaben zum 009 Grand - Auto Motor und Sport"
         }
       ]
@@ -4207,7 +4262,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Mercedes Kompressor-Motor: Mit mechanischem Lader gegen das Turboloch Auto Motor und Sport",
-      "published_utc": "2026-12-25T12:13:35+00:00",
+      "published_utc": "2026-12-25T06:05:42+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4220,7 +4275,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T12:13:35+00:00",
+          "published_utc": "2026-12-25T06:05:42+00:00",
           "title": "Mercedes Kompressor-Motor: Mit mechanischem Lader gegen das Turboloch - Auto Motor und Sport"
         }
       ]
@@ -4233,7 +4288,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Diese China-Nissans kommen nicht zu uns. Oder doch? Auto Motor und Sport",
-      "published_utc": "2026-12-25T01:36:41+00:00",
+      "published_utc": "2026-12-25T06:13:14+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4246,7 +4301,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T01:36:41+00:00",
+          "published_utc": "2026-12-25T06:13:14+00:00",
           "title": "Diese China-Nissans kommen nicht zu uns. Oder doch? - Auto Motor und Sport"
         }
       ]
@@ -5028,6 +5083,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T09:33:45+00:00",
           "title": "Lewis Hamilton makes winter Ferrari request amid Mercedes comparison - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "c8f9433d574af70e7234fd4a",
+      "topic": "IndyCar",
+      "title": "INDYCAR Top 10 Stories of 2026: INDYCAR Sets Sail Again for Europe With Barcelona Race - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95OUY1dzBhTFpKWHhUWGZvbjFhNUF5WnhHMERHWEk3SlVYd3JXOV84Q3FIMFViZE5wbExXRHBUY0tuMGMweFdzSkJzNFpOMnp2Rlh0Nmc2cTlXUmx2bU9McnpYWXItNEpRXzBr?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "INDYCAR Top 10 Stories of 2026: INDYCAR Sets Sail Again for Europe With Barcelona Race INDYCAR.com",
+      "published_utc": "2026-12-25T14:39:16+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "54949dff4aba",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95OUY1dzBhTFpKWHhUWGZvbjFhNUF5WnhHMERHWEk3SlVYd3JXOV84Q3FIMFViZE5wbExXRHBUY0tuMGMweFdzSkJzNFpOMnp2Rlh0Nmc2cTlXUmx2bU9McnpYWXItNEpRXzBr?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T14:39:16+00:00",
+          "title": "INDYCAR Top 10 Stories of 2026: INDYCAR Sets Sail Again for Europe With Barcelona Race - INDYCAR.com"
         }
       ]
     }
