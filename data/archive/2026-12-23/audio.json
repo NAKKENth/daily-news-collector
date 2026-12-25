@@ -13,7 +13,7 @@
       "source": "Sennheiser",
       "publisher": "eu.sennheiser-hearing.com",
       "description": "Sennheiser MOMENTUM 5 Wireless – Over-Ear-Kopfhörer mit aktiver Geräuschunterdrückung eu.sennheiser-hearing.com",
-      "published_utc": "2026-12-22T17:28:01+00:00",
+      "published_utc": "2026-12-22T23:30:11+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -26,7 +26,7 @@
           "source": "Sennheiser",
           "publisher": "eu.sennheiser-hearing.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T17:28:01+00:00",
+          "published_utc": "2026-12-22T23:30:11+00:00",
           "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear-Kopfhörer mit aktiver Geräuschunterdrückung - eu.sennheiser-hearing.com"
         }
       ]
@@ -3328,6 +3328,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T01:45:11+00:00",
           "title": "Kiwi Ears Marcato - From 12 Drivers to ONE! How Much Hi-Fi Can $30 Buy? - Linsoul Audio"
+        }
+      ]
+    },
+    {
+      "id": "2e1b6c8598c432bd57302c6f",
+      "topic": "tws",
+      "title": "Remote is intermittent or does not control your Bose product | Lifestyle® 18 Series III DVD home entertainment system - Bose",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTVNvQktWTHBqWWxYZ2hxc3pvVmVNSzdqcFFaY0lhOE9ZUlcxQ0p4eC01YThoSHdzbjZNVVZLZS1PcDNzTUZvRnFqeGlMVFphS2tjS2pIeWZmOTh4dVZWQ05OR2pLNVpmc2lZY3hvcnpRY1RMdUp3QjNGM0pzZ2NxRTVMTjdIR0hOT215bFplVWdnR1puWWdXbVZiRGM3U2VlMDdwSDMtYVNYU190R2VF?oc=5",
+      "source": "Bose",
+      "publisher": "Bose",
+      "description": "Remote is intermittent or does not control your Bose product | Lifestyle® 18 Series III DVD home entertainment system Bose",
+      "published_utc": "2026-12-23T01:11:09+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTVNvQktWTHBqWWxYZ2hxc3pvVmVNSzdqcFFaY0lhOE9ZUlcxQ0p4eC01YThoSHdzbjZNVVZLZS1PcDNzTUZvRnFqeGlMVFphS2tjS2pIeWZmOTh4dVZWQ05OR2pLNVpmc2lZY3hvcnpRY1RMdUp3QjNGM0pzZ2NxRTVMTjdIR0hOT215bFplVWdnR1puWWdXbVZiRGM3U2VlMDdwSDMtYVNYU190R2VF?oc=5",
+          "source": "Bose",
+          "publisher": "Bose",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T01:11:09+00:00",
+          "title": "Remote is intermittent or does not control your Bose product | Lifestyle® 18 Series III DVD home entertainment system - Bose"
+        }
+      ]
+    },
+    {
+      "id": "6cb62e326106b8e95db7db68",
+      "topic": "wired",
+      "title": "KZ PEX: Value Planar IEM - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjdJM1RkbTNmTlVITTZMT1VqRzJWTV9LNXk1VEY1ZlEwYTYtV3pfVHd0RVMwUkcwaE1nNG9yWW5pSXRTcm96ZHl2REkwWWhQdTl2eUplYWFzcjJkeHdXY1R2dDlHNHE1Z1BMZWpTMnIxMzFPZWxkWDFYTHB0anBGRS1B?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "KZ PEX: Value Planar IEM Head-Fi.org",
+      "published_utc": "2026-12-23T13:36:51+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjdJM1RkbTNmTlVITTZMT1VqRzJWTV9LNXk1VEY1ZlEwYTYtV3pfVHd0RVMwUkcwaE1nNG9yWW5pSXRTcm96ZHl2REkwWWhQdTl2eUplYWFzcjJkeHdXY1R2dDlHNHE1Z1BMZWpTMnIxMzFPZWxkWDFYTHB0anBGRS1B?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T13:36:51+00:00",
+          "title": "KZ PEX: Value Planar IEM - Head-Fi.org"
         }
       ]
     }

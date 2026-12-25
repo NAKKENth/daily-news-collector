@@ -214,6 +214,32 @@
       ]
     },
     {
+      "id": "b6f5ea396268e65e84e1b58c",
+      "topic": "NASCAR",
+      "title": "Kyle Busch Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uQ043S0cxZlhtQjZSdUhNSkhaVWFxdHNlQVd2eTdzaVFfT05QMU1oeTZsMmFsRi1UVlRkQWpUV1NXaDUzMXMyRXF2NkQtUzZFN0xQWEJPQ19JQkRObXhUNldDTDlJeUIxcldTellzTQ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Kyle Busch Archives NASCAR.com",
+      "published_utc": "2026-12-23T09:13:54+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uQ043S0cxZlhtQjZSdUhNSkhaVWFxdHNlQVd2eTdzaVFfT05QMU1oeTZsMmFsRi1UVlRkQWpUV1NXaDUzMXMyRXF2NkQtUzZFN0xQWEJPQ19JQkRObXhUNldDTDlJeUIxcldTellzTQ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T09:13:54+00:00",
+          "title": "Kyle Busch Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "5f15ebf2eb66f46222118892",
       "topic": "NASCAR",
       "title": "Chase Briscoe Archives - NASCAR.com",
@@ -236,32 +262,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T23:21:48+00:00",
           "title": "Chase Briscoe Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "ecc13ac771d0c5058646ef47",
-      "topic": "NASCAR",
-      "title": "Richard Childress Racing Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WWY4bmpTRlpPb0NmQUR2MS0yZ0wzVWpKbDNpUW1pM3NsS1hLSVBIRWh1OGd6RXdiVUNoTlB4N3V3Q0NJcGNQak9maWhNREZjei1UOEJIdjF3Q2xHaWR5MzlsTFdxUlFfM1Z2dFhhTjVPX0VJT093bmlQOWZlams?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Richard Childress Racing Archives NASCAR.com",
-      "published_utc": "2026-12-22T17:52:34+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WWY4bmpTRlpPb0NmQUR2MS0yZ0wzVWpKbDNpUW1pM3NsS1hLSVBIRWh1OGd6RXdiVUNoTlB4N3V3Q0NJcGNQak9maWhNREZjei1UOEJIdjF3Q2xHaWR5MzlsTFdxUlFfM1Z2dFhhTjVPX0VJT093bmlQOWZlams?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T17:52:34+00:00",
-          "title": "Richard Childress Racing Archives - NASCAR.com"
         }
       ]
     },
@@ -325,7 +325,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "NASCAR Cup Series Chase Archives NASCAR.com",
-      "published_utc": "2026-12-23T05:51:57+00:00",
+      "published_utc": "2026-12-22T15:51:57+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -338,7 +338,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T05:51:57+00:00",
+          "published_utc": "2026-12-22T15:51:57+00:00",
           "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
         }
       ]
@@ -444,6 +444,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T05:01:39+00:00",
           "title": "Racing Teams Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "5d9a1d310ff8e6fec7f132ac",
+      "topic": "NASCAR",
+      "title": "Austin Cindric - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFaU1rek1lWlFERmNabDBvYTkwcktjbkI2cTNuODZIcWNWRUFVOW9MeVRPUWllbVNmNk9pQkVsN0w5SjViYzVwdWt5TFhLdjNpbS1hVWNmdXJBdw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Austin Cindric NASCAR.com",
+      "published_utc": "2026-12-23T03:40:09+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFaU1rek1lWlFERmNabDBvYTkwcktjbkI2cTNuODZIcWNWRUFVOW9MeVRPUWllbVNmNk9pQkVsN0w5SjViYzVwdWt5TFhLdjNpbS1hVWNmdXJBdw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T03:40:09+00:00",
+          "title": "Austin Cindric - NASCAR.com"
         }
       ]
     },
@@ -10526,6 +10552,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T17:13:10+00:00",
           "title": "Kožíšek sen. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5c81a9977258428cd8f35fa5",
+      "topic": "other_motorsport",
+      "title": "【写真87】ミニーマウスとデイジーダック（ともにアメリカ出身） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnX0JEMDh5NzZiTUwtOVpaV2dsbGdMUzF4aVB2cC1GM1hoQ2N4ejdiWV81aWtCRjd5NHc0T2dDQ0htcC1IbFBZTTRFbS1KYTNhbEhkM3N6b3JHZTlMampGZjJ0aks3VHBDYXltVmhB?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真87】ミニーマウスとデイジーダック（ともにアメリカ出身） autosport web",
+      "published_utc": "2026-12-23T09:07:04+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnX0JEMDh5NzZiTUwtOVpaV2dsbGdMUzF4aVB2cC1GM1hoQ2N4ejdiWV81aWtCRjd5NHc0T2dDQ0htcC1IbFBZTTRFbS1KYTNhbEhkM3N6b3JHZTlMampGZjJ0aks3VHBDYXltVmhB?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T09:07:04+00:00",
+          "title": "【写真87】ミニーマウスとデイジーダック（ともにアメリカ出身） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "d0af09eb01c45aab15c5c483",
+      "topic": "WRC",
+      "title": "Berrier J-M - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SWUhLTnlXY25FV3FYWmNhRHAzUWk2Wng3X2xIbjdYV3VYQjMtWGd6SzlQY3BXMlZVZUZLNkZJdW05OHlPR3NMWURnNDJEN3JSbjdkUHFnUHZOYXZpNUxObA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Berrier J-M eWRC-results.com",
+      "published_utc": "2026-12-23T05:05:49+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SWUhLTnlXY25FV3FYWmNhRHAzUWk2Wng3X2xIbjdYV3VYQjMtWGd6SzlQY3BXMlZVZUZLNkZJdW05OHlPR3NMWURnNDJEN3JSbjdkUHFnUHZOYXZpNUxObA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T05:05:49+00:00",
+          "title": "Berrier J-M - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b5a60e3e0db6bfa25e51aead",
+      "topic": "WRC",
+      "title": "Taylor Jim - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5Y012NXNJdTY5UkhPSTROUE5jdTZUUEZYUUJkUXRBYkUtTjNfNmpYY2FxVzUwVUp2LTJ0ZmloUmZpT3JlOFRZN0Z5d0dhdmxURGhMMGRhRDcxM2t2bmFzX2d3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Taylor Jim eWRC-results.com",
+      "published_utc": "2026-12-23T05:08:26+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5Y012NXNJdTY5UkhPSTROUE5jdTZUUEZYUUJkUXRBYkUtTjNfNmpYY2FxVzUwVUp2LTJ0ZmloUmZpT3JlOFRZN0Z5d0dhdmxURGhMMGRhRDcxM2t2bmFzX2d3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T05:08:26+00:00",
+          "title": "Taylor Jim - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c7e1dfe8f1594e5fa577f2f0",
+      "topic": "WRC",
+      "title": "Desky Kiki - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vSDhtRWdEWnZ5SHdOeVJXS3psZXFQZDlsX01wRDhNb1lkemV1VVJjRkllemVNZW85ZzdaYjdzOTVMUkZubDlZQ1psQXFsNlUwaUp5X09hSGRia2J1TmV3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Desky Kiki eWRC-results.com",
+      "published_utc": "2026-12-23T05:06:26+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vSDhtRWdEWnZ5SHdOeVJXS3psZXFQZDlsX01wRDhNb1lkemV1VVJjRkllemVNZW85ZzdaYjdzOTVMUkZubDlZQ1psQXFsNlUwaUp5X09hSGRia2J1TmV3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T05:06:26+00:00",
+          "title": "Desky Kiki - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cb8dbcd4fd98d544d95d3069",
+      "topic": "WRC",
+      "title": "Cadamuro - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IMTJzYUY3cUl0OGtmdlVwLU1NUEh4WTVZNjJHUTlnd251dVRhUzNTdnBUZVVYaDl3cjFzdVF2OTdFaGNqclVIZ3NHMWF2U01odFI1VFFKRE05cFly?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Cadamuro eWRC-results.com",
+      "published_utc": "2026-12-23T12:36:54+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IMTJzYUY3cUl0OGtmdlVwLU1NUEh4WTVZNjJHUTlnd251dVRhUzNTdnBUZVVYaDl3cjFzdVF2OTdFaGNqclVIZ3NHMWF2U01odFI1VFFKRE05cFly?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T12:36:54+00:00",
+          "title": "Cadamuro - eWRC-results.com"
         }
       ]
     }

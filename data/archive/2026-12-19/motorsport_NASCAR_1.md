@@ -1,5 +1,4 @@
-# NASCAR / 2026-12-19 / 候補 1–3
+# NASCAR / 2026-12-19 / 候補 1–2
 
-- [Christopher Bell Archives - NASCAR.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qT0RWZ1NodkdVSFE3ekNPT21vSkNhT2Vtbzh6cTlIX0pXZk1IdnU5ZEozTUo0aVhDZEUtS05ESkNsU24wVjJVUkFEellMMjE3MGdOMkp0eVVDWHNQLUNYVGhrc3k3RjhrMFZrSDVtUVU1UFQ4SDNN?oc=5) — NASCAR Official｜要確認｜2026-12-18T23:22:18+00:00 UTC｜discovery_index
 - [From Race Industry Week: NASCAR’s O’Donnell on Dodge’s return, more horsepower and what’s next - RACER - Racing News](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOenZGd2duSEdEeEltNlh4eDdra1hudVZSaGVFaUtrTnhCQ19PLWNoREJla0pmeFNBUDZFVHRPRjJUc0FrUXdXZjRjTzF1dEs1TW5hOTZobFhzZ3U1YUlnN3hfLTRlcjZySzN2Vzl2bUx5TDBkNzB0QVFhQzdMZElEeTRLbmthOWMteVZHZlJUQlZ2ZE1WNU1QZXdULWJielhfWF83TWVvVG1YNjFsclhwM1hfcEtKWG5SUWxPQ0JYSFVPRnpxY1p2Qg?oc=5) — RACER｜要確認｜2026-12-19T12:25:00+00:00 UTC｜discovery_index
 - [Jimmie Johnson Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5LZl9KRXg3Tl8xbjdIRjJFX2Nja3NsZVlUa0k2dlduNVBCVjBlMFdkMUNkb0l4ajNzQ0tkUWZiUWJvRk9GYW9DNG1Bc2N1TjV2NjU4emZ6aHdYXzJIYXlXWS1XZHpJMHlnYXVheVc0dDEtYzRV?oc=5) — NASCAR Official｜要確認｜2026-12-18T15:00:07+00:00 UTC｜discovery_index

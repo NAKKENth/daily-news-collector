@@ -1,6 +1,5 @@
-# IndyCar / 2026-12-22 / 候補 1–16
+# IndyCar / 2026-12-22 / 候補 1–15
 
-- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-22T10:49:56+00:00 UTC｜discovery_index
 - [Are all racing hybrid units the same? - RACER - Racing News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNEZ0MDhVdTJJZGs0NHpMenhMMnh5RU5Ea0hJbUdISTN6V0g5ZEQ0Y0VoYmlaR3ZpNUZCMW9zSGFXcnVvaS1taWxPYzBVN3M3ZFFmTW14LVJqTUdzNmNVcVBrZkRhQk5JREgteDNoRGFDQUREQ0FUaUlIZ2tzbnRNM3FUNGtYVzdfcm81YmJZOA?oc=5) — RACER｜要確認｜2026-12-21T15:55:39+00:00 UTC｜discovery_index
 - [Championship 2027 - RACER - Racing News](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qUkxoYjN3Qmw5Q2lXRHZNNld5Y1Y3bWxzbGFhWGFpZTZuWTlBdkNlM1RudC1wMzMxbHRDdTItOFcxTXZzSW5oT19ldGxRNzNxVGlj?oc=5) — RACER｜要確認｜2026-12-22T13:53:16+00:00 UTC｜discovery_index
 - [David george - RACER - Racing News](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1keDg1RG9jSDhyX1lmYWdzUkdWcG9USHpDWFF3TXJUU25XbWpBakNmWVZxXzFoTGdTV09EbjZjaV83UTkzZDFPcnh2RlQ?oc=5) — RACER｜要確認｜2026-12-21T18:35:01+00:00 UTC｜discovery_index

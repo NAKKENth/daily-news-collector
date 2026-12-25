@@ -1,5 +1,6 @@
-# wired / 2026-12-23 / 候補 51–76
+# wired / 2026-12-23 / 候補 51–77
 
+- [Kiwi Ears Marcato - From 12 Drivers to ONE! How Much Hi-Fi Can $30 Buy? - Linsoul Audio](https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3pCcmdHcnpJeUdyNWpKbVhRRFF3Z20xZjM1c2MxTTdfQTgtNzJFcXZwSXZEZUtiRUt0ZGhxSzZBcnlaNDNfTEN1Qk1yWmJ6YzVTMGNpWkt2XzljVTdDWEo5aUxzWWxxbUpSUWI3MDItYm9hT01SZEJNV196TmxSczFoMXdMZk5fVGotRGZhdEVfT1pyZFJFcTJKVWZwbVN5RGtIdm5Xbw?oc=5) — Linsoul｜要確認｜2026-12-23T01:45:11+00:00 UTC｜discovery_index｜同一話題候補 0b624221e10a
 - [Meze Arta (Mint) - Head-Fi.org](https://news.google.com/rss/articles/CBMiakFVX3lxTE9SdnNTMUl4cU1fTHRsN0NETTI2TTROVjZGcTE3bU5Ga1dXdWJpMzE1TU16Umt5QTdUOXVqU0VvczhsTXhXZmxDMWFVMnNCOU1saHpTV0hyMkFBYjNVbC1uVWFkOGdTb1ViZWc?oc=5) — Head-Fi｜要確認｜2026-12-22T20:34:53+00:00 UTC｜discovery_index
 - [Micro USB to Type C - Fiio CL06 DDHIFI TC03 - Head-Fi.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZHBHNVpVY2hpWFFFc0x5ajZUOWJnekoweTllck1Oa3RFbFZnNzZneHNBWmRQbWNSNDljQ3FLSVFaVWQwamZsVlNjRVdwMzYya2RIX2VJOEd2ejBtSi1sMVYydjRPV0VsVTdxbVIxQllIYjRTVW5xcWVrd1hsSVFxdUtIbHpjXzhXcGZGUENn?oc=5) — Head-Fi｜要確認｜2026-12-23T08:02:59+00:00 UTC｜discovery_index
 - [Nightjar Acoustics SS4W 2-pin 4.4mm - Head-Fi.org](https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVQ2SUx2TmVmRWY2YnlYN0pkNXhsLTVUOVRNT0JvOHVsZVNxN1UyU2xUVnNfUEVGUGRvaUNVVnlTVGdacUZGdDQ1cGdyenV1TFRPckxNU19XSkFlTXNMRThQcXNETGhDbFJmUVQ1ZS0yeElRQmFGaDd3eUxrbmFaTHVLUDNwQQ?oc=5) — Head-Fi｜要確認｜2026-12-22T18:28:42+00:00 UTC｜discovery_index

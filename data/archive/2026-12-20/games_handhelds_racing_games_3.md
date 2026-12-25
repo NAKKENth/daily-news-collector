@@ -1,6 +1,5 @@
-# racing_games / 2026-12-20 / 候補 101–136
+# racing_games / 2026-12-20 / 候補 101–135
 
-- [PitWall v1.5 - overtake.gg](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xVm5Lck1TR0xVTHhOU0NlcDZlZ0pQaXg1R3pXVWxLZlNLZ3JQVlJ4VWxMUmNsUG5SeEwyUVhaX0VUdkZZcHNjbTNfQmhlLTA2bE5CR1lPaWlpZXBD?oc=5) — OverTake｜要確認｜2026-12-19T21:34:32+00:00 UTC｜discovery_index
 - [RDAS STAGE 1 Sim 1.3 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1THIwUDZZeW4xclE5NHo0TW9fQVdYNVlPeGgwbW1NUkFtNjVaVC1wUWVFZDVLam5RNmwtTVFJUkxfeF9QWHU2Z3RHZWQ3MG8yNG1icjJ3anMyWUZBS2ZJUXJSVVd2NXhS?oc=5) — OverTake｜要確認｜2026-12-19T19:46:39+00:00 UTC｜discovery_index
 - [RGB lighting middleware - PCGamingWiki](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Hb2FNLVdFZWppQ1d0M2xFUlBMMFdBWnZWbVp6R28tRExLeVlqdTJwUno0WUpPcmpySERoaDNqZFpKX2dLZUpST3ZaT1NfdXIzTGYtYWEySjRQUUota2xsWXc2WUpSQi02?oc=5) — PCGamingWiki｜要確認｜2026-12-20T08:00:00+00:00 UTC｜discovery_index
 - [Race Series Manager - overtake.gg](https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ZHRDUjhMQUJHVHFYNm9yXzRqTWJVZVl2QmwxX05WTzI1TmVxRElvdHhNRWh5bWFjZkQtMUxnSXJJRGt5a0JWTDM1NGxrUnFOZUF4Ty1kV0pBUEZubS13X3dSa1VheEpQYUx5eg?oc=5) — OverTake｜要確認｜2026-12-20T01:23:10+00:00 UTC｜discovery_index

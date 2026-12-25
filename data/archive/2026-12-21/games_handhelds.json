@@ -33,6 +33,32 @@
       "prerelease": true
     },
     {
+      "id": "f6f13309778e3dcd865c73e7",
+      "topic": "racing_games",
+      "title": "SimLauncher – One-Click Startup for Assetto Corsa, ACC & AC Evo 1.3.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGd4RzFVcDlVOEk1YzFydGRaQU5Cbkp2V0pjaGM3U1pIa3JkbUFweGtVQXMtalNydERMQjhQdzlTeVV6WVhHRnV2VXAtbXEwR3o0dGhPS3lxRlM4eThlWEhwbzRrWDNFX1dPYWJNOThUV1Q2QzdPMEtqVWZxRndrY3ctc3ZsOGlGZjdiWV9MRFN1ZTZ5TGd5SXcyTzhyc3E4cUE4WlpfSGd1ODhaTnc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "SimLauncher – One-Click Startup for Assetto Corsa, ACC & AC Evo 1.3.1 overtake.gg",
+      "published_utc": "2026-12-21T13:31:35+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGd4RzFVcDlVOEk1YzFydGRaQU5Cbkp2V0pjaGM3U1pIa3JkbUFweGtVQXMtalNydERMQjhQdzlTeVV6WVhHRnV2VXAtbXEwR3o0dGhPS3lxRlM4eThlWEhwbzRrWDNFX1dPYWJNOThUV1Q2QzdPMEtqVWZxRndrY3ctc3ZsOGlGZjdiWV9MRFN1ZTZ5TGd5SXcyTzhyc3E4cUE4WlpfSGd1ODhaTnc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T13:31:35+00:00",
+          "title": "SimLauncher – One-Click Startup for Assetto Corsa, ACC & AC Evo 1.3.1 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "5381874fcfaff2a5e7f7e1a7",
       "topic": "racing_games",
       "title": "PadX Assist 2.3 - overtake.gg",
@@ -211,32 +237,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T04:52:44+00:00",
           "title": "Vita Corsa – Career Mod 0.7.4 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "8a1ddfc03ca5127a12f823b2",
-      "topic": "racing_games",
-      "title": "Browser Game - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRmZyQnhQc2R5UlNrWWoxdjFFVFBXelNRZldiaHUzSFFVaFpHdmtLd1VjNE01SThFd0NiSUx1RE4yTnBDYkRwWDNPUXg3dnF3RllaMg?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Browser Game overtake.gg",
-      "published_utc": "2026-12-20T18:01:01+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PRmZyQnhQc2R5UlNrWWoxdjFFVFBXelNRZldiaHUzSFFVaFpHdmtLd1VjNE01SThFd0NiSUx1RE4yTnBDYkRwWDNPUXg3dnF3RllaMg?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-20T18:01:01+00:00",
-          "title": "Browser Game - overtake.gg"
         }
       ]
     },
@@ -2902,6 +2902,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T14:47:39+00:00",
           "title": "EasyPit 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "bb968d05ed66daac419b903e",
+      "topic": "racing_games",
+      "title": "Sonic Racing: CrossWorlds - PCGamingWiki",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EazZqNVV6NlAtTk9KZ3BodUZsTWY3Y1l5bGxSN3JNNktlYTQ0a210MklPdk51YTBDTk91SlpLQk40UVRHZTNpTzZHdVNFRXBDUmxraE1RWkZjNWR6bUJyeFJfVWtSYkVkenlB?oc=5",
+      "source": "PCGamingWiki",
+      "publisher": "PCGamingWiki",
+      "description": "Sonic Racing: CrossWorlds PCGamingWiki",
+      "published_utc": "2026-12-21T08:00:00+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EazZqNVV6NlAtTk9KZ3BodUZsTWY3Y1l5bGxSN3JNNktlYTQ0a210MklPdk51YTBDTk91SlpLQk40UVRHZTNpTzZHdVNFRXBDUmxraE1RWkZjNWR6bUJyeFJfVWtSYkVkenlB?oc=5",
+          "source": "PCGamingWiki",
+          "publisher": "PCGamingWiki",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T08:00:00+00:00",
+          "title": "Sonic Racing: CrossWorlds - PCGamingWiki"
+        }
+      ]
+    },
+    {
+      "id": "5ab1ff333f743d05d6891d80",
+      "topic": "racing_games",
+      "title": "EasyPit - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5obUxVTWoyQkROMmFiTGNfWjVHZWFveTRLZk5UZVhpT2c2aFNoQThUMmJqMnQ3R3FralIzZUdmQVhmMmlhY1o0OXktUnNHWUljNU42VmpfZ1M2YjdVTVVXTGQ5dnhEUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "EasyPit - Reviews overtake.gg",
+      "published_utc": "2026-12-21T14:47:39+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5obUxVTWoyQkROMmFiTGNfWjVHZWFveTRLZk5UZVhpT2c2aFNoQThUMmJqMnQ3R3FralIzZUdmQVhmMmlhY1o0OXktUnNHWUljNU42VmpfZ1M2YjdVTVVXTGQ5dnhEUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:47:39+00:00",
+          "title": "EasyPit - Reviews - overtake.gg"
         }
       ]
     }
