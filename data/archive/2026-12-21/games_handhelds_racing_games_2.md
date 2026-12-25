@@ -1,5 +1,6 @@
-# racing_games / 2026-12-21 / 候補 51–69
+# racing_games / 2026-12-21 / 候補 51–70
 
+- [Proakd - Mountain Route v1.0 Track Realistic Traffic Simulation Mod 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTQ4OUVPdHNkNWctalFjZzhWNzA0elhIZ0J5dXkxZVlNVmkzanJZSEN4VnNneU4xb1JmOUxjWDVKOTZaTlUyVmhyN1FWQ2JPRzBtRTI2UU1ITTVCNjJSQkl5MU9FQ3pzZFBuRWR5RTMwMU5UTHpQc0d2LVRHTWpGTHAzUjdEZDljV01neTFEVlNvN0RzOU9TejNvcVdCNUtJYnR3UlVsSXlYZw?oc=5) — OverTake｜要確認｜2026-12-21T14:04:17+00:00 UTC｜discovery_index
 - [RB21 AND W16 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9INkJIVDZ3TFd6cG5GUmhhWUdZZi0yOUZKdXpCOXZFdko5VTktSDBHRHBscEJyS0hpR1k2UVRuZXJwRmxqaGo2TXhMOFNPNzROSGtRM1FsYlcyZC1yWjR5RlhoQQ?oc=5) — OverTake｜要確認｜2026-12-21T11:58:59+00:00 UTC｜discovery_index
 - [RSS Formula Hybrid 2026 Auto sound mod 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNmtpYmFNaEZ3Ml9PZXJvdlQtMXFPNlVHbjN3QWo1V2VLaWRWTTZiYzgtbDgzU1lPWnZHNmhnOFlzS05vV0EySGgwSlRhY0pjQnZSZU84Zy14aTJrTFVUbWdqa1cxUVRINGh0d2JtQWE2cVBvOFdDY2k0T2Zrdk02ZDkyYWhSUQ?oc=5) — OverTake｜要確認｜2026-12-21T11:42:32+00:00 UTC｜discovery_index
 - [Rainbow Six: Vegas Reportedly Returning With New Installment - Steam](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaEZOalR1eGtkRXg4am9pUWFMcXVpRFZKam1RdnQ1dDBjUmgxY3dhRjc1UGt0RDBaeDdKZWRIaXlsVlQtUjFDdkNGUFJDa2o1WUh5SlFWNmtzR0dFU3ZIbzFPWm0zY1FsWWhKTmtCNDN2dFF5dEp2TXp4Z3pfZkhwYXotRQ?oc=5) — Steam racing updates｜要確認｜2026-12-20T18:47:39+00:00 UTC｜discovery_index

@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "c0a773e7e0a6c13ef88e4418",
+      "topic": "NASCAR",
+      "title": "Ryan Preece Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ryan Preece Archives NASCAR.com",
+      "published_utc": "2026-12-23T08:16:37+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:16:37+00:00",
+          "title": "Ryan Preece Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "136a83da35b58ef2478b63e9",
       "topic": "NASCAR",
       "title": "Joey Logano Archives - NASCAR.com",
@@ -28,58 +54,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T02:37:07+00:00",
           "title": "Joey Logano Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "d426940256d98cdfad84c081",
-      "topic": "F1",
-      "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWNOVkxlSkppd0d3SEJ3VER0SGlVWW9OZkxVUnlZcTQ4LVp4UmMwN3huQ0xHTmp1VU1rTVhpUkg3RDFyS01qR0xBTHJqa21GVzA0OElsVnd3ZXI5VFZjdkRNbEJYZFBlVHBiVk95UHhHUkEzMF9rem9GZkc3dzFydXlsZTRHM1pvME9uZXI4UlBNaGYwWXNOeU4xMzhGT2tDYVd0d21LX2NZSnBpMFRpeWhIWEk4MkRBQ1RRR0RTS2lnd3Q1WXF5ZkFTRExlMkFobFNDY1p3?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Kings of Leon complete star-studded line-up for Abu Dhabi GP Formula 1",
-      "published_utc": "2026-12-23T03:40:58+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWNOVkxlSkppd0d3SEJ3VER0SGlVWW9OZkxVUnlZcTQ4LVp4UmMwN3huQ0xHTmp1VU1rTVhpUkg3RDFyS01qR0xBTHJqa21GVzA0OElsVnd3ZXI5VFZjdkRNbEJYZFBlVHBiVk95UHhHUkEzMF9rem9GZkc3dzFydXlsZTRHM1pvME9uZXI4UlBNaGYwWXNOeU4xMzhGT2tDYVd0d21LX2NZSnBpMFRpeWhIWEk4MkRBQ1RRR0RTS2lnd3Q1WXF5ZkFTRExlMkFobFNDY1p3?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T03:40:58+00:00",
-          "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "cee53224a275a0325ace07ee",
-      "topic": "F1",
-      "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - full timetable | Formula 1® - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3VrYWszdjFYTTdpcWJFaG9MRzRiZF83QnRRMm0ySFlOVjJnMGI4ckFrN1RyUVVWYXpvVFJPbHlrM0d0dUtTZkVfRmQ2Zy1uZElTNmlRTW84SUtxWTRrVWhBODJ6YUhkN0IwMjVldXhidzl5bmNUX191SlNxeTgzUEJvR2ZscW1IWEZISEVWNlpEZmhLS01pMllmR0Y5bkwzcWJncmNvRmlseU5WSlZpTjAxV21Xdw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - full timetable | Formula 1® Formula 1",
-      "published_utc": "2026-12-23T04:31:07+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3VrYWszdjFYTTdpcWJFaG9MRzRiZF83QnRRMm0ySFlOVjJnMGI4ckFrN1RyUVVWYXpvVFJPbHlrM0d0dUtTZkVfRmQ2Zy1uZElTNmlRTW84SUtxWTRrVWhBODJ6YUhkN0IwMjVldXhidzl5bmNUX191SlNxeTgzUEJvR2ZscW1IWEZISEVWNlpEZmhLS01pMllmR0Y5bkwzcWJncmNvRmlseU5WSlZpTjAxV21Xdw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T04:31:07+00:00",
-          "title": "FORMULA 1 QATAR AIRWAYS AZERBAIJAN GRAND PRIX 2026 - full timetable | Formula 1® - Formula 1"
         }
       ]
     },
@@ -318,6 +292,32 @@
       ]
     },
     {
+      "id": "0bed24864591b892666f191e",
+      "topic": "NASCAR",
+      "title": "Ricky Stenhouse Jr Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RVHUyTFVJT2F6VUVFVjBnakF4cFdJQVAtWHFFSG94azhYeTgyb25qU3Fudkd6by1LZmNzTzVPZF81VzRJb2xzVkxJXzlVaVF2cUkwck5XZVV6bnFtb1BtOGs4d3hDdFNwM011ZWlGV3V3aWtBc0loY3hB?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ricky Stenhouse Jr Archives NASCAR.com",
+      "published_utc": "2026-12-23T05:02:55+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RVHUyTFVJT2F6VUVFVjBnakF4cFdJQVAtWHFFSG94azhYeTgyb25qU3Fudkd6by1LZmNzTzVPZF81VzRJb2xzVkxJXzlVaVF2cUkwck5XZVV6bnFtb1BtOGs4d3hDdFNwM011ZWlGV3V3aWtBc0loY3hB?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T05:02:55+00:00",
+          "title": "Ricky Stenhouse Jr Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "5c578c4d40771b711dcea5e6",
       "topic": "NASCAR",
       "title": "NASCAR Cup Series Chase Archives - NASCAR.com",
@@ -418,32 +418,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T16:49:32+00:00",
           "title": "How Formula 1 cars have evolved - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "ad73841af6cde0cec3ff8690",
-      "topic": "NASCAR",
-      "title": "Nathan Solomon - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iMlB3WmJ1NUJiUEQzMzNxdEJfUEc2SzREX2pubUgwSmFnN1hHSk1RU0tTRDBrRmpmMTNnSG1qeFR3S3lGc0NmSHFKdF9DUWR6XzZlbHVIeWs4a2hKWWNkMg?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Nathan Solomon NASCAR.com",
-      "published_utc": "2026-12-22T22:39:20+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iMlB3WmJ1NUJiUEQzMzNxdEJfUEc2SzREX2pubUgwSmFnN1hHSk1RU0tTRDBrRmpmMTNnSG1qeFR3S3lGc0NmSHFKdF9DUWR6XzZlbHVIeWs4a2hKWWNkMg?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T22:39:20+00:00",
-          "title": "Nathan Solomon - NASCAR.com"
         }
       ]
     },
@@ -630,32 +604,6 @@
       ]
     },
     {
-      "id": "00482423e6c1c987d0a318aa",
-      "topic": "F1",
-      "title": "George Russell News & Rumours - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "George Russell News & Rumours PlanetF1",
-      "published_utc": "2026-12-23T11:48:37+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lVmJGUXkzWEN1WXd6dmdDNm9RN2dBUFFPX0ROUGpRYlhCTFBUTC10ODNOaG9zLTY3ZzEtU2k4WFp6eTNZVFkxSlhjdnpBMmNXdGh6S2hxdkhfRkItNXZCcA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T11:48:37+00:00",
-          "title": "George Russell News & Rumours - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "4fd9be08ec41049cf7efb8d1",
       "topic": "F1",
       "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1",
@@ -678,6 +626,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T23:34:26+00:00",
           "title": "Carlos Sainz News, Results, Career, Biography & Standings - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "2025f1eb25cd2d95dd376d93",
+      "topic": "F1",
+      "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+      "source": "PlanetF1",
+      "publisher": "PlanetF1",
+      "description": "Ferrari: News, Results, Standings, Schedule PlanetF1",
+      "published_utc": "2026-12-22T20:58:25+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WMVhpLVNhRlRUcktlMWcwYkMxS2Q2ckNtbWQycHZGaDJpLVduV082V1Q2NG9GdVhMZXFHMDgyZk1wTkxUeXFj?oc=5",
+          "source": "PlanetF1",
+          "publisher": "PlanetF1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T20:58:25+00:00",
+          "title": "Ferrari: News, Results, Standings, Schedule - PlanetF1"
         }
       ]
     },
@@ -839,32 +813,6 @@
       ]
     },
     {
-      "id": "82923c236d70298818d57012",
-      "topic": "F1",
-      "title": "Valtteri Bottas News, Results, Career, Biography & Standings - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkaUZUbWVLVTV1SzJzaHB1MnZrU3dJYmdwbW9ENDZuajZCQ1lOLW9vd29zYjZOSmNjMTVRQjhMR1VGZ3VPX2YtbFE5S1BqVDAzTjZKXzRvSzZBVTA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Valtteri Bottas News, Results, Career, Biography & Standings PlanetF1",
-      "published_utc": "2026-12-23T12:38:58+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkaUZUbWVLVTV1SzJzaHB1MnZrU3dJYmdwbW9ENDZuajZCQ1lOLW9vd29zYjZOSmNjMTVRQjhMR1VGZ3VPX2YtbFE5S1BqVDAzTjZKXzRvSzZBVTA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T12:38:58+00:00",
-          "title": "Valtteri Bottas News, Results, Career, Biography & Standings - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "02bd333d58d80221523abd25",
       "topic": "F1",
       "title": "Alex Albon News, Results, Career, Biography & Standings - PlanetF1",
@@ -1002,7 +950,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "nascar-competition Archives NASCAR.com",
-      "published_utc": "2026-12-22T22:58:25+00:00",
+      "published_utc": "2026-12-23T04:58:25+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1015,7 +963,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T22:58:25+00:00",
+          "published_utc": "2026-12-23T04:58:25+00:00",
           "title": "nascar-competition Archives - NASCAR.com"
         }
       ]
@@ -1173,6 +1121,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T15:16:51+00:00",
           "title": "Chase Elliott - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "18e68e3f2a7bada657a68075",
+      "topic": "NASCAR",
+      "title": "Holly Cain - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94dVBVQkN1WFNFSFV4aVBMUkUyOVBUSzFMQTlLR1Y1VE81TU4zYXJJeWstNTRiRHNCb3FoMW1QOENla1BiQ0ZZTm1zRnZ2amRzM1hRSi1jbFZNOTZKNmw5Mw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Holly Cain NASCAR.com",
+      "published_utc": "2026-12-23T04:56:45+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94dVBVQkN1WFNFSFV4aVBMUkUyOVBUSzFMQTlLR1Y1VE81TU4zYXJJeWstNTRiRHNCb3FoMW1QOENla1BiQ0ZZTm1zRnZ2amRzM1hRSi1jbFZNOTZKNmw5Mw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T04:56:45+00:00",
+          "title": "Holly Cain - NASCAR.com"
         }
       ]
     },
@@ -2221,11 +2195,11 @@
     {
       "id": "b03b12333588f2a7bd47da22",
       "topic": "IndyCar",
-      "title": "Hartog lands Rolex 24 ride at Kellymoss - Racer",
+      "title": "Hartog lands Rolex 24 ride at Kellymoss - RACER - Racing News",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qSkhxU2JKWW83bkVpallzdlhsVDNEZjA5bkp6cEljNHNkR09HYlIxbl9mdS03azZrbHVFdTBGY2tPbFN1MmlzOGphczRSUHVDZVRTRTduUHlzams5eXcyellTci1EX3RTRmZWS3c3UDg0NDVHcDI0?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Hartog lands Rolex 24 ride at Kellymoss Racer",
+      "description": "Hartog lands Rolex 24 ride at Kellymoss RACER - Racing News",
       "published_utc": "2026-12-22T16:00:00+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
@@ -2240,7 +2214,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T16:00:00+00:00",
-          "title": "Hartog lands Rolex 24 ride at Kellymoss - Racer"
+          "title": "Hartog lands Rolex 24 ride at Kellymoss - RACER - Racing News"
         }
       ]
     },
@@ -5594,7 +5568,7 @@
       "source": "PlanetF1",
       "publisher": "PlanetF1",
       "description": "F1 Tech Archives PlanetF1",
-      "published_utc": "2026-12-22T19:04:07+00:00",
+      "published_utc": "2026-12-23T07:55:50+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5607,7 +5581,7 @@
           "source": "PlanetF1",
           "publisher": "PlanetF1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T19:04:07+00:00",
+          "published_utc": "2026-12-23T07:55:50+00:00",
           "title": "F1 Tech Archives - PlanetF1"
         }
       ]
@@ -10344,6 +10318,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T15:17:09+00:00",
           "title": "Pellegrini Daniel - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cb37ddf2bf6d2b454e132611",
+      "topic": "F1",
+      "title": "Formula 1 Pitstop Graphic T-Shirt - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRU1ZMm5wLTE2dm5neF9xY21uMERvei1IT2g4TlFybVFnVTVxQzlGMXJnVHIxOTVMUzV4S0RfSlQwZjJIdExRTVZEYi03UTRuckVYZG50SnNfM28zZmxZX0RNWEwxeGh2UklLbmJqYUtpel9wUkpFa3FQWmNxRnAyOFhiYmxWNmxnNkprY3dsM3RqRlcxS29JNUZ5NDlxa3ltZzVQdE12SHUwR3dBYzN3WHZIUHlFOUQxaVQ4MEJnU0JETWlEcjJsa1JTVnpYaDdRUmdIa2tRQmlJRV9VTlMzV3pDTm9oTi1ia0U2VGwxOFU1dzE1b25VUTMwY0hTYzJFSHgtWENEaFg?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Formula 1 Pitstop Graphic T-Shirt F1 Store",
+      "published_utc": "2026-12-22T16:03:24+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRU1ZMm5wLTE2dm5neF9xY21uMERvei1IT2g4TlFybVFnVTVxQzlGMXJnVHIxOTVMUzV4S0RfSlQwZjJIdExRTVZEYi03UTRuckVYZG50SnNfM28zZmxZX0RNWEwxeGh2UklLbmJqYUtpel9wUkpFa3FQWmNxRnAyOFhiYmxWNmxnNkprY3dsM3RqRlcxS29JNUZ5NDlxa3ltZzVQdE12SHUwR3dBYzN3WHZIUHlFOUQxaVQ4MEJnU0JETWlEcjJsa1JTVnpYaDdRUmdIa2tRQmlJRV9VTlMzV3pDTm9oTi1ia0U2VGwxOFU1dzE1b25VUTMwY0hTYzJFSHgtWENEaFg?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T16:03:24+00:00",
+          "title": "Formula 1 Pitstop Graphic T-Shirt - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "154e6a5cfa9fc545e84529d6",
+      "topic": "NASCAR",
+      "title": "Ken Schrader Fall Gear, Ken Schrader Collection, Ken Schrader Fall Gear Gear - NASCAR Shop",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcUhFS0ppck1lbjVsT1pITEg2RFdqdjJiVHUyc0NsWjNOVnVxTjlvR2hyV3VBZzd2bE9NUzdEWmxkSTNmb3U4VnpkT2luTEF1LXhmS1BZMVlNLTQ1WkdqZjBSOUJoVHRLNUR1RE1qcU10V3JBWkxielZOZXQ1U2czTFhSdHRfUzF6WGxZcmpERDhRN3A4cXh6eVFXZFU0Q2QtdjlsU295RmVlUzYzMlNSdEFB?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR Shop",
+      "description": "Ken Schrader Fall Gear, Ken Schrader Collection, Ken Schrader Fall Gear Gear NASCAR Shop",
+      "published_utc": "2026-12-23T14:22:01+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcUhFS0ppck1lbjVsT1pITEg2RFdqdjJiVHUyc0NsWjNOVnVxTjlvR2hyV3VBZzd2bE9NUzdEWmxkSTNmb3U4VnpkT2luTEF1LXhmS1BZMVlNLTQ1WkdqZjBSOUJoVHRLNUR1RE1qcU10V3JBWkxielZOZXQ1U2czTFhSdHRfUzF6WGxZcmpERDhRN3A4cXh6eVFXZFU0Q2QtdjlsU295RmVlUzYzMlNSdEFB?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR Shop",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:22:01+00:00",
+          "title": "Ken Schrader Fall Gear, Ken Schrader Collection, Ken Schrader Fall Gear Gear - NASCAR Shop"
+        }
+      ]
+    },
+    {
+      "id": "5c40fdf8fe573e94a7fd52de",
+      "topic": "WRC",
+      "title": "Claude Jean-Sébastien - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5raXZ2cWZoWkdfRUhfUktTOFptTTlabE05amNUNURiNDBheThRUW9yWk5pNFdoNGVZbndfY2RmbkdsdTZ4N2NpdUhrZnlJQ2FNMGtpQ2JSa1pmV3p4LU53Z2NpR0t2VXVNNXdnZS1YUmo?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Claude Jean-Sébastien eWRC-results.com",
+      "published_utc": "2026-12-22T17:14:56+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5raXZ2cWZoWkdfRUhfUktTOFptTTlabE05amNUNURiNDBheThRUW9yWk5pNFdoNGVZbndfY2RmbkdsdTZ4N2NpdUhrZnlJQ2FNMGtpQ2JSa1pmV3p4LU53Z2NpR0t2VXVNNXdnZS1YUmo?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T17:14:56+00:00",
+          "title": "Claude Jean-Sébastien - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "05319eefd7d52a2b4d146b8c",
+      "topic": "WRC",
+      "title": "Evsyukov Vasiliy - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lR0wxR29pV1E4RGUwaWluLTkxS3ZFa0dQQ20zMEEySkxJQ3VoTWRwMzJkUG1zNEFsOUZCUkF6UHBGQkh6VEJkQTRRYnVrSEdjTkIzWThYYi1zQlVFR2YwM1ZiM0hpa0ptTFE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Evsyukov Vasiliy eWRC-results.com",
+      "published_utc": "2026-12-22T16:38:37+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lR0wxR29pV1E4RGUwaWluLTkxS3ZFa0dQQ20zMEEySkxJQ3VoTWRwMzJkUG1zNEFsOUZCUkF6UHBGQkh6VEJkQTRRYnVrSEdjTkIzWThYYi1zQlVFR2YwM1ZiM0hpa0ptTFE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T16:38:37+00:00",
+          "title": "Evsyukov Vasiliy - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "bc9e7af884414b484b58e4f0",
+      "topic": "WRC",
+      "title": "Brown Robert - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yQ2dqSU5vbXYtUmJtWmtzRGRWN050X2FneTliY0ZjUHhJS2s3cGZkaVdhU01HQmNQUmxVWkZReGFxSjZCbWN2RFFaOEJsUEd1SjVqQWZzRlhpM21ZTWhxQmhn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Brown Robert eWRC-results.com",
+      "published_utc": "2026-12-23T12:36:36+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yQ2dqSU5vbXYtUmJtWmtzRGRWN050X2FneTliY0ZjUHhJS2s3cGZkaVdhU01HQmNQUmxVWkZReGFxSjZCbWN2RFFaOEJsUEd1SjVqQWZzRlhpM21ZTWhxQmhn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T12:36:36+00:00",
+          "title": "Brown Robert - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "474469f8daa7018715d928a2",
+      "topic": "WRC",
+      "title": "Ferraz Alexandre - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RXlQcHVBRVdRbkh2QloybXJ3TEdLUVpzYW80S05Gc2EwV2szNTlEVURlblNaQXV0TXdkZm16VTRQUk1hN2xmUEh4V2xVWDAyWkEzaGNxZDBnMjVqN2J4Zm9IQ3g3eDA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ferraz Alexandre eWRC-results.com",
+      "published_utc": "2026-12-23T05:08:06+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RXlQcHVBRVdRbkh2QloybXJ3TEdLUVpzYW80S05Gc2EwV2szNTlEVURlblNaQXV0TXdkZm16VTRQUk1hN2xmUEh4V2xVWDAyWkEzaGNxZDBnMjVqN2J4Zm9IQ3g3eDA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T05:08:06+00:00",
+          "title": "Ferraz Alexandre - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "452289c2e5eccd89b4669a0a",
+      "topic": "WRC",
+      "title": "Castro Juan - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mUUVsbkpQSlQzTUVJa0pxcmphQlZUNDlTNkxPY2tHZ3JlcGZtV2t1bVN0T1VZWlF2NHNuaHhBUHFnNnFfbjEzVlpZU1VidjJfTnVRdFBtcGRrdm1RRkFCUmxFSQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Castro Juan eWRC-results.com",
+      "published_utc": "2026-12-22T16:15:23+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mUUVsbkpQSlQzTUVJa0pxcmphQlZUNDlTNkxPY2tHZ3JlcGZtV2t1bVN0T1VZWlF2NHNuaHhBUHFnNnFfbjEzVlpZU1VidjJfTnVRdFBtcGRrdm1RRkFCUmxFSQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T16:15:23+00:00",
+          "title": "Castro Juan - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "5ae34483406e0de1edf2ef98",
+      "topic": "WRC",
+      "title": "Kožíšek sen. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02S21MUHBKYklYb3Q1TURvV2xNSW5Mbm9KYjBBcWRvalJsdUdxcjNsUzVuQUV4MDA1WHJXWW1FZWtXUDBXb0R0aV9jZXBpWDBHZlJBWDJWSkVaOXVyY1E?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Kožíšek sen. eWRC-results.com",
+      "published_utc": "2026-12-22T17:13:10+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02S21MUHBKYklYb3Q1TURvV2xNSW5Mbm9KYjBBcWRvalJsdUdxcjNsUzVuQUV4MDA1WHJXWW1FZWtXUDBXb0R0aV9jZXBpWDBHZlJBWDJWSkVaOXVyY1E?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T17:13:10+00:00",
+          "title": "Kožíšek sen. - eWRC-results.com"
         }
       ]
     }

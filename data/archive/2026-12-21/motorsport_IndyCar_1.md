@@ -1,6 +1,7 @@
-# IndyCar / 2026-12-21 / 候補 1–5
+# IndyCar / 2026-12-21 / 候補 1–6
 
 - [Changes at the top, and a new focus on Honda partnership for Aston Martin - RACER - Racing News](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdEFPUlNiaHZwNVBET2NNNnkzMWMwTEsyWXd2ekJ4bXd6UlBCSEhpMl9pSDBqcnk2cmdIYUR1U0xyQVFrSDZrSDZRMnhLeGNmcGZFRFJ4WmJBblE3U0hjSjVtNDVJSmJmcDBJUkc1QmJOUElXSWVrTGtjQUxQa05VUUNtYmdkdHZkYjR2cjhPdU9JQjVKVVBkYmtjd2JwMU5lX3Jz?oc=5) — RACER｜要確認｜2026-12-21T13:48:00+00:00 UTC｜discovery_index
+- [Jeremy stenberg - RACER - Racing News](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GeWRQSTJrOTFNdkVuZnFTUmhQLS1EU05hMVhqUlg2czhJTnR1b01Tbl8xRVRZVDhlSFd0emMzX05HYTBSR3Uwek5CNEVZSmRN?oc=5) — RACER｜要確認｜2026-12-21T06:40:30+00:00 UTC｜discovery_index
 - [Kx250f - RACER - Racing News](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAtMTc3V1lUN0hSa3UwNUdjYktMOVlMaGtQZE1nU0UzWHFHQlNmU0tSZXAwOWZSMW95NFNqZktydlF5STg?oc=5) — RACER｜要確認｜2026-12-21T06:40:28+00:00 UTC｜discovery_index
 - [Rinus VeeKay Returns to Hollinger Motorsport in 2027 - INDYCAR.com](https://news.google.com/rss/articles/CBMiakFVX3lxTE1zMVFOUVphYVR4cWpNMXhvUFFsdjk3NjJSTnFyU0hkdWFGUXBsVER5eHhteC14bGc5dlo5Z1dsaUZjcmJNX194VUhqSFBscW95NWdBaGoyWEtvbENOdkVtSHUtOGdtNjNIRnc?oc=5) — IndyCar Official｜要確認｜2026-12-21T03:19:03+00:00 UTC｜discovery_index
 - [Road courses! Street courses! Ovals! Your guide to racing's different track types - RACER - Racing News](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcVNQemNkbkZ4djZJS3lfRnFzZ2VyYWlLdHVNMGUwTmVWQnFPNHVFWTVlS0FIRDJiOFcwUllqMDFJRjdSU2o5QUk4WVJiYURGdTJhNDBzQUdSWTA2VlJ6QVdrSm13V28zeXprRzVINlUtV2F2VGgzTDRFVUZjYUxjQTJBN2dBUzRsbjEyQld5d2RfS2d1UTJ2MUZuUmNvLUczTU4xOEZicC03dmMxV2w4VlFzb0k0UVhJcmc?oc=5) — RACER｜要確認｜2026-12-20T17:08:32+00:00 UTC｜discovery_index

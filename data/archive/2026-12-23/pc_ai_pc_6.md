@@ -1,6 +1,5 @@
-# pc / 2026-12-23 / 候補 251–274
+# pc / 2026-12-23 / 候補 251–273
 
-- [Technical support contact - Micron - Micron](https://news.google.com/rss/articles/CBMibkFVX3lxTFBPNGw4aFE2RFRLUUdUTE1ZY19uaC1pRE1tTzM3czF6SUVNb3FfXzNiaEVlLVd6QlNISmpULWlJWUVDQkhuS2NVY3Z4cG5DR2JhcWVjalJKeVFBSFZjMkk1NDMxQlhmNVBNb01pQXRB?oc=5) — Micron｜要確認｜2026-12-23T08:47:19+00:00 UTC｜discovery_index
 - [Text-based User Interface (TUI) analysis - ROCm Docs](https://news.google.com/rss/articles/CBMimAFBVV95cUxNN1o2clI1M2J4Rk1TajZORXV6MjktZ2JpM2VxZDRkNDFnMDJna2JjcXlOMDJaOEduSEFqVVc5RFpqZjd2dkotNkRETUJWNkJMam1zNFMycVVBY0k2ZkdsbC10YUxscDBRZ1NBbkw0SG9yeTE2OTVMNUx5LUlMb1FaSUIxSWtKWE9LVUI5VWxOSFVWRVN5TGRSeg?oc=5) — AMD｜要確認｜2026-12-22T23:03:35+00:00 UTC｜discovery_index
 - [The Workaround That Outlived the Problem - Microsoft Dev Blogs](https://news.google.com/rss/articles/CBMijgFBVV95cUxQZjVyMFR3SFYtYmZkZmpCMVRncDhwTGE0NEJXQmRSWkxyOXphQ2JEY3g0QVRmcVVOMDZ6LUttdkxJRGdJWWc2bFBNOTBFNTJmTkFYdXlwcmxoZlJjVWdPTGpLTXFCNkRPYWQ5R2ptQTJyTzV4dWEtZlVUYmY4Zk9aVDc5OUk2d1ptdjFCUmJn?oc=5) — Microsoft Windows｜要確認｜2026-12-22T23:07:23+00:00 UTC｜discovery_index
 - [Topic: Nvidia Shield TV Tube (2019 on NVIDIA #GeForce Forums - NVIDIA](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcllVSWEtaFU0aHFpQ1hpTnRsSExiNzRMejE2dUp2ckk4VGFfSV96b0dnMWdXS0xSQlBmN0JnYnd0b2JmRENNN0NBT04xMWV2TVAxSG0xc3htMnZSbFRQMkRBLUxra2pkM1I5RFN1X19SRDJhZW1pZi1OdEV0OVFDTTlwdjc1R1dlODlEdWpkdkxqTUtzRW5JNU5RdlRMQzZ5ZzFNRV9tMV9LZUY5N0J6Wg?oc=5) — NVIDIA｜要確認｜2026-12-23T09:45:52+00:00 UTC｜discovery_index

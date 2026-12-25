@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-24 / 候補 1–17
+# IndyCar / 2026-12-24 / 候補 1–18
 
 - [All about restrictor plates - RACER - Racing News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUJrcnlLOXZMb1pub2preFcyQ2lsMWVmVk8ycVVQNGdCZUFxaUR4VXFOT1NLUTBYdVJfcGlNS09BTUJDNjlwVzFxdkE5LVVwMUtOQllqMGxNb1BQVnBRWlFQVWJlbVRnbm1icHc4d0tNV0tRRzNSOWVXLUxCLTJzOEJ4TQ?oc=5) — RACER｜要確認｜2026-12-23T19:39:12+00:00 UTC｜discovery_index
 - [Amr dreadnought - Racer](https://news.google.com/rss/articles/CBMiUEFVX3lxTE56Q0lOQ1lRUXJKSnIzZExLOFR6LVNmR284S0kzMHJiY1ZSXzBjZEV6a0Z3eUZlYU9fSnVJckpqRTF3c29WUTBEQUlhaER0Ulla?oc=5) — RACER｜要確認｜2026-12-24T14:19:39+00:00 UTC｜discovery_index
@@ -17,3 +17,4 @@
 - [What are sidepods for? - RACER - Racing News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5nbUlJZmlwNENqZXA2bkxRWUFncThVMC1kNFY5YThKZmQ2RllGMmZ6Q213WTgzVnR6Mjc5V2doUzFibG1oYjdMYkY0WEhDX0UtOTR0V1VZN3oyeks3d2pwQ3VFV0QxeDkwSjU5ckEzU3M2MzBQckQwNE9WOA?oc=5) — RACER｜要確認｜2026-12-23T15:16:25+00:00 UTC｜discovery_index
 - [What is a green-white-checker? - RACER - Racing News](https://news.google.com/rss/articles/CBMieEFVX3lxTE9jdFhtdDFxZXV6RUh6OF93QmRoOXJhRnBzM0xTQkx1OUMzSloyUF9TeVZBZ0RwU09Tb2FpTm0yR3VlVXNENjhqd3VMQzNOcW5LZW5vbGRreTRfSDMwOGhqWnpfWWtnM08yLXBWYm9rZEFYU19TUUF3Wg?oc=5) — RACER｜要確認｜2026-12-23T19:57:11+00:00 UTC｜discovery_index
 - [What is the difference between a battery and a supercapacitor? - RACER - Racing News](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdm1OY1JpZ1RDR090MU9LeW1Td0hKYWk3WXE4eFo5S2FYU25ieWc1aXl2d0ZkRThhMmFnMjVMNExtTlpVQWVNQlU5bWJlaWwza1BjLW5yQUVPdTQ3VWJCanF0SUNwd2MyY256WFBOalQzUGJxVE1ocTBKTWQ1cEgyWVJGcUtuSndTa0xFX2VPWkVaSGFNaW40amxNSVpkMTBuUTVwRTBiMEZBcmk5MHJQaA?oc=5) — RACER｜要確認｜2026-12-24T10:04:59+00:00 UTC｜discovery_index
+- [Why do drivers do installation laps? - Racer](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZW92TGFXcWVEd1ZwNWlZUFZPUy1hMTNLVTdueENLZzdLWUhkWFFGZndkdlB3UWQ5NkhiLWJqdVNReVd1NEtXWjBvMktLZjdER2tfUDg2WFM4ajVnUmRmVGZPMVdtN0NSLXpud0hubXBKanJXM01wTjBkLUVlcGRNUg?oc=5) — RACER｜要確認｜2026-12-24T14:15:23+00:00 UTC｜discovery_index

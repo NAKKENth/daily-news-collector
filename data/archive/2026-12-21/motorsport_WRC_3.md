@@ -1,5 +1,6 @@
-# WRC / 2026-12-21 / 候補 101–111
+# WRC / 2026-12-21 / 候補 101–112
 
+- [Valenzuela Daniel - eWRC-results.com](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BaGhHV0FFY090VHJsY0hVZzl0dFhkVWpBejR3NFhNaGROa1ZkOUdkUll3QjZDTkQ5SGR5aF9LOVl4NnFoeE15Skp5NGZyMHRvMURMQzNfaTJTSWNYdW5wbFFnR1E1bjc5?oc=5) — eWRC results｜要確認｜2026-12-21T05:51:55+00:00 UTC｜discovery_index
 - [Valletto S. - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKSExxdmRTb1BLYkVaQWQ1RHI2c2lubWpkMFlPVzlHRVp5YXI1ZzZ3OWsxbDBxWDFiRWlyc0xhS0ZFLTNuSTFyQUhCWGt4SGQtTzN4QkxWbzZRVkpDUHFRZWhn?oc=5) — eWRC results｜要確認｜2026-12-20T20:20:44+00:00 UTC｜discovery_index
 - [Vigneau Patrick - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHR29rNHBKY3g2SmJ1ODgzTnZGY1RmM0hxTVFZODNOclZXTXZpckNrQUkycnV1aDNQWmZ3M0o5dFRkOFllWjJqd3NZVUxSZlBJdG5lOFh5bEx1Z2xySHQ4WXlWdUU2dw?oc=5) — eWRC results｜要確認｜2026-12-20T20:47:39+00:00 UTC｜discovery_index
 - [WRTラリー1スペイン ニュース - autosport web](https://news.google.com/rss/articles/CBMimAFBVV95cUxNY1ZqMTBGTHR6S2lIVlREaXI1b044enFsZmZnLWR4RzctTUt4Q25PWl9XTEVzWmtaMFVCSzhyQVNLaWpKNF9qbllMbWZMOFhmX1p4eDVkRDhMME5icmdLVkVMMlNfYjNWMHlQekFZRXBOa1YtMnp5Rl9sM3JLZkd3LUc3T1RnaEVPcmFScEQwYkM4Q2Vpcm1KLQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-21T11:16:21+00:00 UTC｜discovery_index

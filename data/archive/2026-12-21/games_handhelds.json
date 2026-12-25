@@ -2878,6 +2878,32 @@
           "title": "Telemetry Tool for rFactor 2 - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "c5517cf12a14a09cea248cd2",
+      "topic": "racing_games",
+      "title": "EasyPit 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoYnhMbV9GV2NWazk0a0U3ZVpJTWlKbDItVnVWWWVlOERkVTlrUUNJbzR4NGRBTm9wUTRKLU9rT1JBNE1MY1dZQzJ6VmxFWk5NaFFoYVV1dkNOd2VS?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "EasyPit 1.0 overtake.gg",
+      "published_utc": "2026-12-21T14:47:39+00:00",
+      "date_jst": "2026-12-21",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoYnhMbV9GV2NWazk0a0U3ZVpJTWlKbDItVnVWWWVlOERkVTlrUUNJbzR4NGRBTm9wUTRKLU9rT1JBNE1MY1dZQzJ6VmxFWk5NaFFoYVV1dkNOd2VS?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-21T14:47:39+00:00",
+          "title": "EasyPit 1.0 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [],

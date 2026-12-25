@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-24 JST
-生成: 2026-12-24T21:48:41+00:00
-候補 113行 / 見出しグループ 103 / 同一見出し整理 10行。候補のみ。
+生成: 2026-12-25T01:21:56+00:00
+候補 115行 / 見出しグループ 105 / 同一見出し整理 10行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:deferred, games_handhelds-ayn:partial, games_handhelds-azahar:failed, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:failed, games_handhelds-cemu:failed, games_handhelds-dolphin:failed, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:failed, games_handhelds-fex:failed, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:failed, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:failed, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:failed, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:failed, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rocknix-nightly:failed, games_handhelds-rpcs3:failed, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased:failed, games_handhelds-xbased-merged-pr:skipped, games_handhelds-xemu:failed, games_handhelds-xenia-canary:failed, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
 
 ## priority (26)
 ### racing_games
@@ -27,7 +27,7 @@ C0022 Merged PR #15145: GameSettings: Adjust SafeTextureCacheColorSamples for "C
 C0062 Merged PR #15152: DiscExtractor: Call Common::EscapeFileName to avoid path traversal | dolphin-emu/dolphin | 12/24 11:44 github_event | https://github.com/dolphin-emu/dolphin/pull/15152
 C0063 Merged PR #15154: Flatpak: Don't create a separate locale package | dolphin-emu/dolphin | 12/24 15:38 github_event | https://github.com/dolphin-emu/dolphin/pull/15154
 ### handhelds
-C0113 ONEXPLAYER Custom Parts & Pricing Update | OneXPlayer | 日時不明 unknown | 2候補・直接URL 2本 | https://onexplayerstore.com/products/onexplayer-custom-parts-pricing-update | 別候補はaudit参照 | 調査束 v03:5ef7cd42d469
+C0115 ONEXPLAYER Custom Parts & Pricing Update | OneXPlayer | 日時不明 unknown | 2候補・直接URL 2本 | https://onexplayerstore.com/products/onexplayer-custom-parts-pricing-update | 別候補はaudit参照 | 調査束 v03:5ef7cd42d469
 C0009 Anbernic RG DDS Setup Guide | Retro Handhelds | 12/24 02:00 article_metadata | https://retrohandhelds.gg/anbernic-rg-dds-setup-guide
 C0037 Anbernic RG DDS Storage Controversy Might Be Part of a Bigger Problem | Retro Handhelds | 12/24 15:20 article_metadata | https://retrohandhelds.gg/anbernic-rg-dds-storage-controversy-might-be-part-of-a-bigger-problem
 C0075 Merged PR #3792: retroarch: fix motion controls on InputPlumber devices | ROCKNIX/distribution | 12/24 06:16 github_event | https://github.com/ROCKNIX/distribution/pull/3792
@@ -63,7 +63,7 @@ C0070 Merged PR #3796: linux: add ath10k pmf patch to 7.3 | ROCKNIX/distribution
 C0069 Merged PR #3797: SM8550: drive the Pocket 6/Nova haptics actuator as an LRA | ROCKNIX/distribution | 12/24 13:21 github_event | https://github.com/ROCKNIX/distribution/pull/3797
 C0008 ModRetro is Making 2027 The Year of Native Resolution GBA and More | Retro Handhelds | 12/24 02:17 article_metadata | https://retrohandhelds.gg/modretro-is-making-2027-the-year-of-native-resolution-gba-and-more
 
-## discovery (57)
+## discovery (59)
 ### racing_games
 C0103 Rally Together — Hotfix (December 5) | Steam | 12/24 14:28 discovery_index | 3候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:2036403915e0
 C0029 Aladdin Quick Setup Overlay HUD-Get setup suggestions in just a few laps! v 1.0 | overtake.gg | 12/24 03:05 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:5489d015f0b5
@@ -84,6 +84,7 @@ C0053 DTM SSR + Paul 2026-12-24 | overtake.gg | 12/24 18:20 discovery_index | �
 C0003 Dynamic Racing Line v3.3 | overtake.gg | 12/24 02:50 discovery_index | 見出し検索
 C0027 EK Tsuchisaka Skin – Enhanced Texture, 3D Trees & More! 2026-12-23 | overtake.gg | 12/24 02:47 discovery_index | 見出し検索
 C0090 Epic Games Lays Off Over 1,000 People, Will Shut Down Fortnite Rocket Racing, Ballistic, And Festival Battle Stage | Steam | 12/24 00:09 discovery_index | 見出し検索
+C0113 Estrada dos Romeiros - Updates | overtake.gg | 12/24 09:05 discovery_index | 見出し検索
 C0047 Estrada dos Romeiros v1.0.0 | overtake.gg | 12/24 08:41 discovery_index | 見出し検索
 C0093 Featured News - Steam News Hub | Steam | 12/24 01:24 discovery_index | 見出し検索
 C0111 Futatsuzuka Pass (Tokyo) 0.1.2 | overtake.gg | 12/24 22:46 discovery_index | 見出し検索
@@ -102,6 +103,7 @@ C0109 Multi Dash Porsche 1.0 | overtake.gg | 12/24 21:36 discovery_index | 見�
 C0049 My Team Part Picker (Swofty Launcher) 1.0.2 | overtake.gg | 12/24 07:00 discovery_index | 見出し検索
 C0100 Notícias em destaque — Central de notícias do Steam | Steam | 12/24 15:03 discovery_index | 見出し検索
 C0028 Raúl Hernández Skoda Fabia RS Rally 2 | 2024 Rally Islas Canarias 1.0 | overtake.gg | 12/24 03:42 discovery_index | 見出し検索
+C0112 Rennstrecke Rechberg Österreich 2.4 | overtake.gg | 12/24 06:55 discovery_index | 見出し検索
 C0110 RingMate – See what's behind the next corner 1.1.0 | overtake.gg | 12/24 07:41 discovery_index | 見出し検索
 C0046 Rodovia Guarujá-Bertioga (Estrada de Pernambuco) - SP-61 v1.0.0 | overtake.gg | 12/24 08:36 discovery_index | 見出し検索
 C0055 Route du Volcan Ile de La Réunion 2026-12-24 | overtake.gg | 12/24 13:06 discovery_index | 見出し検索

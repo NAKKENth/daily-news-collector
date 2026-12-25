@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-24 JST | 2026-12-24T21:48:41+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-24 JST | 2026-12-25T01:21:56+00:00 | 候補のみ
 ## discovery (454)
 ### pc_technology
 R0156 Senior Chip NPI and MP Manufacturing Controller | NVIDIA | 12/20 07:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20

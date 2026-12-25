@@ -1,6 +1,5 @@
-# F1 / 2026-12-19 / 候補 201–214
+# F1 / 2026-12-19 / 候補 201–213
 
-- [Sternzeichen Waage: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHluRnFaS3M1bEh3cHNKQUFMMDd2Ym9mY0RBVVVwMTc0QWJNLWxpVS0tR2ZoOHZldnFHdjh5V0FaWWpZZW42bkhSWVc4WU93QjdKYTFaWjNkWWJuMnNiOG1pMEljMC1HWmNQWTZxV1VjM0xHUDNsQ0pMQUwwSzc4WkJ6UQ?oc=5) — AMuS｜要確認｜2026-12-19T06:09:23+00:00 UTC｜discovery_index
 - [Sternzeichen Wassermann: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmFpUEVqOVlFV1o0ajRoenpLdi1od01tV2tET1Zla1haZm54OWxNR0Itb0lSRmpWOWlkcHoxUEdjUVcwdFo2eDVGaTBUMF9VaTV1dGJEVUVhLXNWV0lrSzVJTV9wLVBYd28tZEdOVFN4Zzh0d1ZWbUxHdHZRRkJfVWVVaXlyQTZFSFE?oc=5) — AMuS｜要確認｜2026-12-19T06:09:23+00:00 UTC｜discovery_index
 - [Sternzeichen Widder: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMihAFBVV95cUxPMGl3NnZscHU3Nk9lWlRPdG5XakNqR2phcnU1b0hmUzZWNUtMczNPSlVnVk56MTZodnlhNk51VE55QWtPTE9CMjVGNU5BbGJJSHJMdWxIQWZsbjllOWpHcXBkVi1QSHBHczZjbkxwbkFqRGdWNWZiOUdrQm1sUER5MVRweGI?oc=5) — AMuS｜要確認｜2026-12-19T06:09:23+00:00 UTC｜discovery_index
 - [Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGNkanZOWmg2OEY0MWQ5R3pDVVUzcjdyWXR2ZUFVRHVoRXZ3X3V3QldRcUdMVU9pQTZMb3puTTdWYVlsdzlfX2xwUlI5QkFpT3RqVWkyU3pEajN5emlmdTN2M0RCeUZxRmRlNlVJamVZbUxVRUR4V0pZaTd5bjVwNE9WdkxwNzVh?oc=5) — AMuS｜要確認｜2026-12-19T06:09:24+00:00 UTC｜discovery_index
