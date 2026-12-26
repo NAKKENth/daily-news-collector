@@ -1,4 +1,4 @@
-# smartphones / 2026-12-25 / 候補 1–30
+# smartphones / 2026-12-25 / 候補 1–29
 
 - [Apple reportedly isn&#039;t expecting the iPhone Air 2 to sell very well](https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php) — GSMArena｜優先｜2026-12-25T09:11:02+00:00 UTC｜article_metadata
 - [New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs](https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php) — GSMArena｜優先｜2026-12-24T22:42:02+00:00 UTC｜article_metadata
@@ -29,4 +29,3 @@
 - [約4.1型カバーディスプレイ搭載　縦折りスマホ「Galaxy Z Flip7（512GB）」がAmazonで最大12％オフ](https://www.itmedia.co.jp/mobile/articles/2612/25/news059.html) — ITmedia Mobile｜要確認｜2026-12-25T01:00:00+00:00 UTC｜article_metadata
 - [通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に　ローソンでも販売](https://www.itmedia.co.jp/mobile/articles/2612/25/news075.html) — ITmedia Mobile｜要確認｜2026-12-25T03:24:00+00:00 UTC｜article_metadata
 - [Samsung Galaxy S26 Ultra 1TB Skyblue Unlocked - Head-Fi.org](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdWRvMXhiSWNYTG9IaEpYX0FTZ0xDRVhSYVVrU215ekx1bHdwX0JmR3BTMWtQVlZqX1c4c3UxMEMwa294TE9oZDBfRlRTekN0Mk5JR0lGZ1gyODFiSjg5Z0dKTnZuaVVaSWFtRzFXX3NIMTlJVHNpeXFKR0ZTZk9wMUxNdXZVZE9yeGlsMjZSdDJqTzA?oc=5) — Head-Fi｜要確認｜2026-12-24T21:32:25+00:00 UTC｜discovery_index
-- [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad Go 2 \[GLO ADDED - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5) — OnePlus Audio｜要確認｜2026-12-25T08:20:46+00:00 UTC｜discovery_index

@@ -6,34 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "b43768f736aa22cfa3b3a265",
-      "topic": "F1",
-      "title": "Rafael Camara - F1 Driver for Haas - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SWmRDSkRJZ3N1TUJ2VWhlSFh6SncyMk9Yc0hBTnJXZm5VSnhId0Q0OFJUNXhoZ2Q5Q1JoYS1Yemo1eEtNUlBEMllFUUxxY3hITk9TRlIwdEJCNGpudlE?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Rafael Camara - F1 Driver for Haas Formula 1",
-      "published_utc": "2026-12-21T10:06:33+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SWmRDSkRJZ3N1TUJ2VWhlSFh6SncyMk9Yc0hBTnJXZm5VSnhId0Q0OFJUNXhoZ2Q5Q1JoYS1Yemo1eEtNUlBEMllFUUxxY3hITk9TRlIwdEJCNGpudlE?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T10:06:33+00:00",
-          "title": "Rafael Camara - F1 Driver for Haas - Formula 1"
-        }
-      ],
-      "enrichment": "failed",
-      "enrichment_error": "Google News circuit open after repeated 429; retry next scheduled run"
-    },
-    {
       "id": "57e6f862b940a753b72dd715",
       "topic": "IndyCar",
       "title": "Road courses! Street courses! Ovals! Your guide to racing's different track types - RACER - Racing News",

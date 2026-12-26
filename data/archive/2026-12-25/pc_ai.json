@@ -162,36 +162,6 @@
       ]
     },
     {
-      "id": "6ca1d2cb5abda58bbdfcaa57",
-      "topic": "pc",
-      "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
-      "url": "https://www.nichepcgamer.com/archives/post-134081.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、1億曲以上が聴ける定額制音楽ストリーミングサービス『Amazon Music Unlimited』の長期無料キャンペーンが開催されています。通常、Amazon Music Unlimitedは月額1,1 […]",
-      "published_utc": "2026-12-24T16:43:30+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-134081.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-24T16:43:30+00:00",
-          "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/11/24",
-      "article_modified_raw": "2026/11/24",
-      "enrichment": "url_only"
-    },
-    {
       "id": "56e31b9081e64dd0f8647482",
       "topic": "pc",
       "title": "AI Playground - Free download and install on Windows - Microsoft Store",
@@ -682,32 +652,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T19:32:18+00:00",
           "title": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "1c56af7b7b03724a6474ccfa",
-      "topic": "smartphones",
-      "title": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED OnePlus Community",
-      "published_utc": "2026-12-25T08:20:46+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "スマートフォンへ分類",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T08:20:46+00:00",
-          "title": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED - OnePlus Community"
         }
       ]
     },
@@ -2481,7 +2425,7 @@
       "url": "https://www.techpowerup.com/356113/modder-gets-6x-fsr-frame-generation-running-on-radeon-rx-6000-and-newer-gpus",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Modders have been doing some great work lately by expanding the compatibility of features such as DLSS 5 and MFG. Now, the mods have gotten so advanced that even a six-year-old Radeon RX 6800 can run 6x frame generation. The mod is called NoExcuse-FG, and it comes from a student developer going...",
+      "description": "Modders have been doing some great work lately by expanding the compatibility of features such as DLSS 5 and MFG . Now, the mods have gotten so advanced that even a six-year-old Radeon RX 6800 can run 6x frame generation. The mod is called NoExcuse-FG , and it comes from a student developer going by umutcancill on Reddit. The mod takes AMD's machin",
       "published_utc": "2026-12-25T01:17:14+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -2512,7 +2456,7 @@
       "url": "https://www.techpowerup.com/356112/gigabyte-shows-off-the-z990-stealth-duo-x-ice-ahead-of-ces-2027",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Minimalism is the name of the game for today's PCs, and GIGABYTE's next cable-hiding motherboard fits that trend perfectly. The company just posted a short teaser on X of a white Z990 motherboard with its connectors on the back, and its full name is printed next to the memory slots. This board...",
+      "description": "Minimalism is the name of the game for today's PCs, and GIGABYTE's next cable-hiding motherboard fits that trend perfectly. The company just posted a short teaser on X of a white Z990 motherboard with its connectors on the back, and its full name is printed next to the memory slots. This board is, of course, a part of GIGABYTE's upcoming Z990 lineu",
       "published_utc": "2026-12-24T23:58:26+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -2543,7 +2487,7 @@
       "url": "https://www.techpowerup.com/356111/google-could-be-working-on-its-first-desktop-googlebook",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Google's polarizing \"Googlebook\" lineup is currently limited to laptops, but it looks like Google may be working to change that. Chrome Unboxed has spotted a device codenamed \"Lime\" in the Chromium code, where developers call it a \"desktop/Mini PC variant.\" It's based on Fatcat, the same...",
+      "description": "Google's polarizing \"Googlebook\" lineup is currently limited to laptops, but it looks like Google may be working to change that. Chrome Unboxed has spotted a device codenamed \"Lime\" in the Chromium code, where developers call it a \"desktop/Mini PC variant.\" It's based on Fatcat, the same baseboard behind the Panther Lake Googlebooks from Acer, ASUS",
       "published_utc": "2026-12-24T23:33:48+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "source_feed_published",
@@ -4842,36 +4786,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "500ea49c48bdda84db5c33b2",
-      "topic": "pc",
-      "title": "読み放題サービスKindle+が3か月99円キャンペーン中！1か月0円も",
-      "url": "https://www.nichepcgamer.com/archives/post-135151.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、電子書籍読み放題サービス『Kindle+』(旧Kindle Unlimited)の3か月99円キャンペーンが行われています。通常は月額980円のため、お得なキャンペーンとなっていま...",
-      "published_utc": "2026-12-25T04:57:41+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-135151.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-25T04:57:41+00:00",
-          "title": "読み放題サービスKindle+が3か月99円キャンペーン中！1か月0円も"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/12/26",
-      "article_modified_raw": "2026/12/26",
-      "enrichment": "url_only"
-    },
-    {
       "id": "df538bfa03e218c47625351f",
       "topic": "ai",
       "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
@@ -5603,7 +5517,7 @@
       "source": "NVIDIA",
       "publisher": "NVIDIA",
       "description": "Topic: installation \"Nvidia App\" ( on NVIDIA #GeForce Forums NVIDIA",
-      "published_utc": "2026-12-25T09:12:18+00:00",
+      "published_utc": "2026-12-25T09:16:43+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5616,7 +5530,7 @@
           "source": "NVIDIA",
           "publisher": "NVIDIA",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T09:12:18+00:00",
+          "published_utc": "2026-12-25T09:16:43+00:00",
           "title": "Topic: installation \"Nvidia App\" ( on NVIDIA #GeForce Forums - NVIDIA"
         }
       ]
@@ -6635,6 +6549,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T06:05:02+00:00",
           "title": "Seed ASR - Artificial Analysis 단어 오류율 지수, 속도 및 가격 분석 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "77a65ee3ec6ea5abc1027dc0",
+      "topic": "pc",
+      "title": "SENIOR ENGINEER, FE CENTRAL QUALITY DL2 SYSTEM - Micron",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0M3FxRkpZZWhsNHVMUWRZRVQ2YW1aLWJPeW4zb3pocFc0M1hCRlVid1RMUnI4SnZ2YzlyejF6YmhyaC1RQUNqTjNWRks1ZC1JczE2MmdZMnhManJHVkw5WkM2a3RIUzhJQzNrcHlZQ2dsRXBHMnhXR19YT3htZGc?oc=5",
+      "source": "Micron",
+      "publisher": "Micron",
+      "description": "SENIOR ENGINEER, FE CENTRAL QUALITY DL2 SYSTEM Micron",
+      "published_utc": "2026-12-25T00:47:03+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0M3FxRkpZZWhsNHVMUWRZRVQ2YW1aLWJPeW4zb3pocFc0M1hCRlVid1RMUnI4SnZ2YzlyejF6YmhyaC1RQUNqTjNWRks1ZC1JczE2MmdZMnhManJHVkw5WkM2a3RIUzhJQzNrcHlZQ2dsRXBHMnhXR19YT3htZGc?oc=5",
+          "source": "Micron",
+          "publisher": "Micron",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T00:47:03+00:00",
+          "title": "SENIOR ENGINEER, FE CENTRAL QUALITY DL2 SYSTEM - Micron"
+        }
+      ]
+    },
+    {
+      "id": "fad8fd606084edb66190cf79",
+      "topic": "pc",
+      "title": "3D-Generation - NVIDIA Build - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85T1Y0UmF1NEtuSF96RFp1TFgtWDZHLUU5RzktN3RJLWM2QmlqQWwyV0U4bFlzekh3aUJ6SlhVcEdKODBsa0djbjRqTjlrTzg5LVpMc1ROa0p6UXcza201aw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "3D-Generation - NVIDIA Build NVIDIA",
+      "published_utc": "2026-12-25T04:13:01+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85T1Y0UmF1NEtuSF96RFp1TFgtWDZHLUU5RzktN3RJLWM2QmlqQWwyV0U4bFlzekh3aUJ6SlhVcEdKODBsa0djbjRqTjlrTzg5LVpMc1ROa0p6UXcza201aw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T04:13:01+00:00",
+          "title": "3D-Generation - NVIDIA Build - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "b717b080c2768dff92266d53",
+      "topic": "pc",
+      "title": "WE NEED A SILVER PALACE - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGVCb0t1dDRldzhBMGh2RXhJWC1IR0pObm1yUHg5ak5fcFVvQTZpZmM2dlZxOHlmSUdJTFlocEhnUHNYaXFfemQ3WENFaWRhZkhyR1J5VlRScUJJLVhRRXZEY3MxSG9aODU4ZVdhSXUyYnJfcXJJS2RCNHBaZVNJemkwRUZFZnpid2J0dUFtdGVSWDE1ZFR6U1BOUQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "WE NEED A SILVER PALACE NVIDIA",
+      "published_utc": "2026-12-24T21:36:02+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGVCb0t1dDRldzhBMGh2RXhJWC1IR0pObm1yUHg5ak5fcFVvQTZpZmM2dlZxOHlmSUdJTFlocEhnUHNYaXFfemQ3WENFaWRhZkhyR1J5VlRScUJJLVhRRXZEY3MxSG9aODU4ZVdhSXUyYnJfcXJJS2RCNHBaZVNJemkwRUZFZnpid2J0dUFtdGVSWDE1ZFR6U1BOUQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T21:36:02+00:00",
+          "title": "WE NEED A SILVER PALACE - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "8cdb5bea030ed7a52e965ab8",
+      "topic": "pc",
+      "title": "Wuber - Uber for WoW Forever - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmM2TFRQbDFEOHA3aVFKcGY1d0Exd1hzUThGdFBnWkN3c2FmT2o5SzB4YTE0Uy1iWmFtNWhHaE8xdXZXV2pDc3N2S1NlZW5Xc2RlenN5RUhBbE9kQnhVc3RVc053aTNuY2R5WTk4N3RfRjZXR2NNdnpNTWJ2UkJJM21wMXEwcHprRXNYeFNSVlVUNjYtM1ZiQ2hmVWE5Vms?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Wuber - Uber for WoW Forever NVIDIA",
+      "published_utc": "2026-12-25T14:07:09+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmM2TFRQbDFEOHA3aVFKcGY1d0Exd1hzUThGdFBnWkN3c2FmT2o5SzB4YTE0Uy1iWmFtNWhHaE8xdXZXV2pDc3N2S1NlZW5Xc2RlenN5RUhBbE9kQnhVc3RVc053aTNuY2R5WTk4N3RfRjZXR2NNdnpNTWJ2UkJJM21wMXEwcHprRXNYeFNSVlVUNjYtM1ZiQ2hmVWE5Vms?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T14:07:09+00:00",
+          "title": "Wuber - Uber for WoW Forever - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "fbcba7ac6be2fcdb4b1f4fe0",
+      "topic": "pc",
+      "title": "Topic: An Open Letter from a Loyal on NVIDIA #GeForce Forums - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdjRYQ3FFWWduNUY0ODI5YkNnejFqSjZhOEFXRDdxVm9QbHZuaXNfZkdMb0VUQ3ZBRHU5dmZReUNKcFNxellnU1dVWlhMclVLaFVaaXpqMUt3end6dmdWYV8wei04VUNNZVZNSVBKMVQ0bW9fenRwNUE3WTJ4ZFBDTlN5SEd1a3pMd1F5R1NMeXZVb2hrZTUxQzFoaW5nVXg2czVjd3I4VjY1elc3RVdDYXlIR2JTc2JBeGFZSjRYb18tZFpu?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Topic: An Open Letter from a Loyal on NVIDIA #GeForce Forums NVIDIA",
+      "published_utc": "2026-12-24T19:43:33+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdjRYQ3FFWWduNUY0ODI5YkNnejFqSjZhOEFXRDdxVm9QbHZuaXNfZkdMb0VUQ3ZBRHU5dmZReUNKcFNxellnU1dVWlhMclVLaFVaaXpqMUt3end6dmdWYV8wei04VUNNZVZNSVBKMVQ0bW9fenRwNUE3WTJ4ZFBDTlN5SEd1a3pMd1F5R1NMeXZVb2hrZTUxQzFoaW5nVXg2czVjd3I4VjY1elc3RVdDYXlIR2JTc2JBeGFZSjRYb18tZFpu?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T19:43:33+00:00",
+          "title": "Topic: An Open Letter from a Loyal on NVIDIA #GeForce Forums - NVIDIA"
         }
       ]
     }

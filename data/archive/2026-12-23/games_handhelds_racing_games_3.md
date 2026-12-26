@@ -1,0 +1,4 @@
+# racing_games / 2026-12-23 / 候補 101–102
+
+- [Избранные новости — Новостной центр Steam - Steam](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWhOMGNDMTh4Smw5bHp5cGktQzVMY05BbGVxdFB4dWR0dEc1NUVyd3hKOXc0ZXluN2hSQ3NOWi16aDc0MnBDREZkaXV1ZVhkOFBRT3FHdldub1I0c0N1Y0xMMTk2NmszSEFIdHN2WDFJX3VKTml3SEw2aFk0ZC1xdjNuZ0JtbThScjZXQ3FVZWV5OXhUeEtRclhtbVVES1ZKMWY0?oc=5) — Steam racing updates｜要確認｜2026-12-22T16:12:08+00:00 UTC｜discovery_index｜同一話題候補 e34148781f2d
+- [Истории от отличени куратори - Steam](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGt2R1B5OFNsRGJlZW5NZVpxdEJSUzFfV1Ezck5XSDdzci1ZMEVMcnRVZGJQbjBhRnJxN2xxWTFiaDZ0dUZfU1k5VF9LYTJYOVgybnBGdDU1WkppRU5wX29tY0tmNHVIUUp1TjlPMzJXdXlBa1VBbzJWN0hCVTVYaTBZNVN5a2xMbHhxR3VtT09MMm9BYThqSTQ5blZYSzZZNF9qS0RncDdseWM?oc=5) — Steam racing updates｜要確認｜2026-12-23T13:06:40+00:00 UTC｜discovery_index

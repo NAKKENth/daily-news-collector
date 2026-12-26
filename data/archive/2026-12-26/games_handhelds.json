@@ -1,0 +1,949 @@
+{
+  "schema_version": 2,
+  "date_jst": "2026-12-26",
+  "group": "games_handhelds",
+  "title": "ゲーム・ハンドヘルド",
+  "status": "candidate_collection_only",
+  "items": [
+    {
+      "id": "a45dfe0faffb21fcafb258b3",
+      "topic": "racing_games",
+      "title": "TURBO-HUD 1.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUFp4a3BQVUdKaFk0dzQ2VHpTb1hxUXJWWXplUEJfVzlSTVJ0MFNWRExxUTBsS1pxNVAwYXh0dERxUW1ER2thZHdLeXRSakUwdVppeEk5eDZNNmsyWklF?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "TURBO-HUD 1.5 overtake.gg",
+      "published_utc": "2026-12-25T22:50:30+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUFp4a3BQVUdKaFk0dzQ2VHpTb1hxUXJWWXplUEJfVzlSTVJ0MFNWRExxUTBsS1pxNVAwYXh0dERxUW1ER2thZHdLeXRSakUwdVppeEk5eDZNNmsyWklF?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T22:50:30+00:00",
+          "title": "TURBO-HUD 1.5 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "055c88aaf3d4bb71a7b70217",
+      "topic": "racing_games",
+      "title": "Kartway Bima 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWMjJYWGR3NHNWemVUWmFhc2NScjlZNnhJNWx0MkFBNDlWbS0zS3hLNUNhU0t2dDlOM0hIS2hTNDlJUll2NG9ncmotRjQ4VUFuRm9ENkRmWmRBR0dYb0pLX2gwOA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Kartway Bima 1.0 overtake.gg",
+      "published_utc": "2026-12-25T19:22:08+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWMjJYWGR3NHNWemVUWmFhc2NScjlZNnhJNWx0MkFBNDlWbS0zS3hLNUNhU0t2dDlOM0hIS2hTNDlJUll2NG9ncmotRjQ4VUFuRm9ENkRmWmRBR0dYb0pLX2gwOA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T19:22:08+00:00",
+          "title": "Kartway Bima 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "2e921856b3e3ab796da4b118",
+      "topic": "handhelds",
+      "title": "nightly-20261225",
+      "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261225",
+      "source": "ROCKNIX nightly",
+      "publisher": "ROCKNIX/distribution-nightly",
+      "description": "Changelog since last nightly: ### 🐧 Kernel & Boot - linux: kernel config (@github-merge-queue[bot]) ([ed8ebc0](https://github.com/ROCKNIX/distribution/commit/ed8ebc014752e5bfbe1863620c78e087082ae77d)) - linux: S922X: v7.3.11 (@porschemad911) ([37d9c1f](https://github.com/ROCKNIX/distribution/commit/37d9c1f2e4ecd87793774389d1e1bdf28785e51d)) ### 🎮 E",
+      "published_utc": "2026-12-25T18:53:34+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261225",
+          "source": "ROCKNIX nightly",
+          "publisher": "ROCKNIX/distribution-nightly",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-25T18:53:34+00:00",
+          "title": "nightly-20261225"
+        }
+      ],
+      "prerelease": true
+    },
+    {
+      "id": "d272f735c6f2e4c2c54e4b2b",
+      "topic": "racing_games",
+      "title": "Wccftech&#8217;s Best Multiplayer Games of 2026 &#8211; Big Walk, Forza Horizon 6, and Call of Duty Lead a Surprisingly Varied Year Online",
+      "url": "https://wccftech.com/wccftech-best-multiplayer-games-of-2026",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "2026 offered an incredibly varied list of new multiplayer games, from the indie hit Big Walk to Forza Horizon 6, Modern Warfare 4, and more.",
+      "published_utc": "2026-12-25T15:30:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/wccftech-best-multiplayer-games-of-2026",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-25T15:30:00+00:00",
+          "title": "Wccftech&#8217;s Best Multiplayer Games of 2026 &#8211; Big Walk, Forza Horizon 6, and Call of Duty Lead a Surprisingly Varied Year Online"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T15:30:00+00:00",
+      "article_modified_raw": "2026-12-25T15:07:24+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "2355937c38f583830df6c472",
+      "topic": "racing_games",
+      "title": "Christmas Cars​ - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ScUZYbEJSalIyYTBUY19tNUlUdkJsOHZzaXJtaDI2SmdkaFNYbWkwZUU0aktvY2J5REpfdFNOYjFpeVlWNGNiNTQ0Mk9RMHJJbFRKdHh6NjZKTzdUV0tJM3Jsb3VIUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Christmas Cars​ overtake.gg",
+      "published_utc": "2026-12-25T16:47:39+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ScUZYbEJSalIyYTBUY19tNUlUdkJsOHZzaXJtaDI2SmdkaFNYbWkwZUU0aktvY2J5REpfdFNOYjFpeVlWNGNiNTQ0Mk9RMHJJbFRKdHh6NjZKTzdUV0tJM3Jsb3VIUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T16:47:39+00:00",
+          "title": "Christmas Cars​ - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "21b419aa8bc351c6498e9390",
+      "topic": "racing_games",
+      "title": "Honda Acty HA3 - OT Racing Club - Ho Ho Honda #27 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcl9GSU9MWkJ2ODc1Vm9PQmN2c2d1bXRQUGVsM3RaWlRSalBONThUeFdRVWtrOVU5dWczZGY3d1I0M3hSMG1pajFWQnFPcWVKanpHSEJESi1kUnZERWViR0xEbFdWcmhHSWZ0MGJyYVJTb2p3bnhuT3RUcy1mbTE3QURpWWJBaWM2WlNsbWFn?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Honda Acty HA3 - OT Racing Club - Ho Ho Honda #27 1.0 overtake.gg",
+      "published_utc": "2026-12-25T15:09:50+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcl9GSU9MWkJ2ODc1Vm9PQmN2c2d1bXRQUGVsM3RaWlRSalBONThUeFdRVWtrOVU5dWczZGY3d1I0M3hSMG1pajFWQnFPcWVKanpHSEJESi1kUnZERWViR0xEbFdWcmhHSWZ0MGJyYVJTb2p3bnhuT3RUcy1mbTE3QURpWWJBaWM2WlNsbWFn?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T15:09:50+00:00",
+          "title": "Honda Acty HA3 - OT Racing Club - Ho Ho Honda #27 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5d64e0a03fe41dfb42fb2ceb",
+      "topic": "racing_games",
+      "title": "Season 2026 fan mod (MotoGP class) 0.27 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wakcwdzFTZ0Naa1BNOHNyMXRLWEQ3V2ZVSnAtX19hRlp6X0k0ZGdKV204RzVYNmotd2RLWklZTTRTV2JpbXg2RGkyWmQ0dVpXZEl4cFFhTnhSS0g3NlN1QU5IOVUxZ2drZEkwZUctNEhTcG5Nc1Z6OUtRNU1fZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Season 2026 fan mod (MotoGP class) 0.27 overtake.gg",
+      "published_utc": "2026-12-25T16:08:14+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wakcwdzFTZ0Naa1BNOHNyMXRLWEQ3V2ZVSnAtX19hRlp6X0k0ZGdKV204RzVYNmotd2RLWklZTTRTV2JpbXg2RGkyWmQ0dVpXZEl4cFFhTnhSS0g3NlN1QU5IOVUxZ2drZEkwZUctNEhTcG5Nc1Z6OUtRNU1fZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T16:08:14+00:00",
+          "title": "Season 2026 fan mod (MotoGP class) 0.27 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5b30272689c20198f7c08ecb",
+      "topic": "handhelds",
+      "title": "Chizha Mount Ling 2 Pro Review - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNm9HT1JhRW4zSVdPdDRCWjVTQm9haHZYdnVYVzFVVTF6YzVSSnROSGU2RWZqX1FBNnBDMTJjdzRWUEFrU3RzVkdyNHBzVWVueUo3aU5OZm1MNDYteTRPWUZfMlBZbHdQUGtha0dMUXV6bTNrTV8zamNMa3NJeU1rdkUwRl9Sa2JXZS1IQ2xn?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Chizha Mount Ling 2 Pro Review Steam",
+      "published_utc": "2026-12-25T17:11:45+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNm9HT1JhRW4zSVdPdDRCWjVTQm9haHZYdnVYVzFVVTF6YzVSSnROSGU2RWZqX1FBNnBDMTJjdzRWUEFrU3RzVkdyNHBzVWVueUo3aU5OZm1MNDYteTRPWUZfMlBZbHdQUGtha0dMUXV6bTNrTV8zamNMa3NJeU1rdkUwRl9Sa2JXZS1IQ2xn?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:11:45+00:00",
+          "title": "Chizha Mount Ling 2 Pro Review - Steam"
+        }
+      ]
+    },
+    {
+      "id": "81bd74c3089f26bb8ff5f21d",
+      "topic": "emulators",
+      "title": "xbased 1.4.8",
+      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.8",
+      "source": "xbased",
+      "publisher": "crazyriddler/xbased",
+      "description": "## 1.4.8 (2026-12) ### Which file | System | File | |---|---| | Windows 10/11 (x64) | `xbased-1.4.8-windows-x64.zip` | | Windows 11 (ARM64), experimental | `xbased-1.4.8-windows-arm64.zip` | | Linux (x86-64) | `xbased-1.4.8-x86_64.AppImage` | | Linux (ARM64), experimental | `xbased-1.4.8-aarch64.AppImage` | | Mac (Apple Silicon), experimental | `xb",
+      "published_utc": "2026-12-25T20:28:25+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.8",
+          "source": "xbased",
+          "publisher": "crazyriddler/xbased",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-25T20:28:25+00:00",
+          "title": "xbased 1.4.8"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "83ca0c0bb45a824d2d99ea17",
+      "topic": "racing_games",
+      "title": "MIERCHAMPS LBB 2023 2026-12-25 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Pdi1ZNVp6SFZ5a0JSWFdLWDcwQ2hTSmdKX0lSM0ZTMXl6QTc1Zk9sWDB0bUx1TUhpMHVHNldpUzNKRzc4ZmNrRUw1SnZrbXREbThpRUR4QTk5T3A5bWZFczk2aXR2ZUtqblVIRg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "MIERCHAMPS LBB 2023 2026-12-25 overtake.gg",
+      "published_utc": "2026-12-25T23:43:34+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "197bd829ea93",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Pdi1ZNVp6SFZ5a0JSWFdLWDcwQ2hTSmdKX0lSM0ZTMXl6QTc1Zk9sWDB0bUx1TUhpMHVHNldpUzNKRzc4ZmNrRUw1SnZrbXREbThpRUR4QTk5T3A5bWZFczk2aXR2ZUtqblVIRg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T23:43:34+00:00",
+          "title": "MIERCHAMPS LBB 2023 2026-12-25 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "62e897c213d86c8c2c593195",
+      "topic": "racing_games",
+      "title": "Mierchamps LBB 2023 2026-12-25 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pQnVmZ011R09uY05xZHdQdGJFdDlQQzgxTS11X19QYTlKZ0lKeVJUVE1GTXg0WWlyRmJBWFJlRkk4eDFIRzRFZS05c3pPTHduRTZHX3dDc0FjZ1ZpaDI3YnhOR0JWWXRlTWNZZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Mierchamps LBB 2023 2026-12-25 overtake.gg",
+      "published_utc": "2026-12-25T19:03:16+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "197bd829ea93",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pQnVmZ011R09uY05xZHdQdGJFdDlQQzgxTS11X19QYTlKZ0lKeVJUVE1GTXg0WWlyRmJBWFJlRkk4eDFIRzRFZS05c3pPTHduRTZHX3dDc0FjZ1ZpaDI3YnhOR0JWWXRlTWNZZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T19:03:16+00:00",
+          "title": "Mierchamps LBB 2023 2026-12-25 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "cf4675da13bb16572c530a88",
+      "topic": "racing_games",
+      "title": "GetSpeed Team Bartone Bros 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6VlB0eGZnQ1RNT0RIODBfR2lYTDl1MnlWQUN4Vkt6N1ZaZm1aVm1xN2wtWHpKbDI0SGE4T2ZFbzRHeGZqb09KVlMtbnd0YXlvQ0Y5S1F3RFNMNXhvakpVRlAxbDZmVXRrZWtqdWpZNS1fM0dlWEE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "GetSpeed Team Bartone Bros 1.0 overtake.gg",
+      "published_utc": "2026-12-25T17:43:13+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6VlB0eGZnQ1RNT0RIODBfR2lYTDl1MnlWQUN4Vkt6N1ZaZm1aVm1xN2wtWHpKbDI0SGE4T2ZFbzRHeGZqb09KVlMtbnd0YXlvQ0Y5S1F3RFNMNXhvakpVRlAxbDZmVXRrZWtqdWpZNS1fM0dlWEE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:43:13+00:00",
+          "title": "GetSpeed Team Bartone Bros 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "da6fc9d44a4038c1b6983efc",
+      "topic": "racing_games",
+      "title": "Abarth 500 Hillclimb - John Player Special #27 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTdObDFITnhqODRaVGZDeXA0TGpJX0xRM0h2T0ZQcVg5RUJJbExPMGpRUHhCMkU0QkpNRjFkX1BDSjBSUTM5aEFjSHFzSlpveG9DT3NUSXF2SXpwV1Z3LUxoYVF6M29HME4zX0ZNZkxGWkotR2xfV1ZNclgyd1lqdS1rQXNQaGlxTnJMZg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Abarth 500 Hillclimb - John Player Special #27 1.0 overtake.gg",
+      "published_utc": "2026-12-25T18:39:43+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTdObDFITnhqODRaVGZDeXA0TGpJX0xRM0h2T0ZQcVg5RUJJbExPMGpRUHhCMkU0QkpNRjFkX1BDSjBSUTM5aEFjSHFzSlpveG9DT3NUSXF2SXpwV1Z3LUxoYVF6M29HME4zX0ZNZkxGWkotR2xfV1ZNclgyd1lqdS1rQXNQaGlxTnJMZg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T18:39:43+00:00",
+          "title": "Abarth 500 Hillclimb - John Player Special #27 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "bfc75fa755e8341ddecefdfa",
+      "topic": "racing_games",
+      "title": "Fiero GTS | Custom Pontiac Fiero GT for Assetto Corsa 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmtrdmY4NUJRckdLLTBIRFBjUk1xMFpORkFZQmlHZFBGWnUzd3FzQUg2dzdYYWtYTlVpN2ZldXA5cTVOaUdrRTh2Z3VGUDZRTDN1ZjZCaEdHbGlRVEFzdkRkWE1tRk44ZDc3YmR1OWRfLVJENF9mS29nVG9pN2pXZTZoQlZTZjQxUHBXalF2NUhjdUtzdGl3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Fiero GTS | Custom Pontiac Fiero GT for Assetto Corsa 1.0 overtake.gg",
+      "published_utc": "2026-12-25T15:03:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmtrdmY4NUJRckdLLTBIRFBjUk1xMFpORkFZQmlHZFBGWnUzd3FzQUg2dzdYYWtYTlVpN2ZldXA5cTVOaUdrRTh2Z3VGUDZRTDN1ZjZCaEdHbGlRVEFzdkRkWE1tRk44ZDc3YmR1OWRfLVJENF9mS29nVG9pN2pXZTZoQlZTZjQxUHBXalF2NUhjdUtzdGl3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T15:03:18+00:00",
+          "title": "Fiero GTS | Custom Pontiac Fiero GT for Assetto Corsa 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "95f1d54f7f5f76ae549bef3d",
+      "topic": "racing_games",
+      "title": "Five overlooked racing and driving games you may have missed in 2026",
+      "url": "https://traxion.gg/five-overlooked-racing-and-driving-games-you-may-have-missed-in-2026",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "From Screamer to an unexpected Crazy Taxi imitator, these five 2026 racing and driving games deserved more recognition.",
+      "published_utc": "2026-12-26T05:11:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/five-overlooked-racing-and-driving-games-you-may-have-missed-in-2026",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T05:11:00+00:00",
+          "title": "Five overlooked racing and driving games you may have missed in 2026"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T05:11:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "41236b0ad243b49486b6cc47",
+      "topic": "racing_games",
+      "title": "RSS MP-L Furiano V6 - Real Name and Logo (UI update) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTm5faTZnZjR3enB0dTFTU1BicWJNRlpERnVnV0tJWEVFUENyZjJSMHU4elM5Vng5bTZmSEhEUEREMmh3OV9tSXNnUGlmSS1HajNBTUw1VWI5ZWV6ZEZCR3MtSDQ5dTNKNzNyRDc2bG9FWjJuZ0xrT0ZWVkpvVlExNzJFNkJUN1dtZlFkc3pTRjF1RU0?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RSS MP-L Furiano V6 - Real Name and Logo (UI update) 1.0 overtake.gg",
+      "published_utc": "2026-12-25T22:03:46+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTm5faTZnZjR3enB0dTFTU1BicWJNRlpERnVnV0tJWEVFUENyZjJSMHU4elM5Vng5bTZmSEhEUEREMmh3OV9tSXNnUGlmSS1HajNBTUw1VWI5ZWV6ZEZCR3MtSDQ5dTNKNzNyRDc2bG9FWjJuZ0xrT0ZWVkpvVlExNzJFNkJUN1dtZlFkc3pTRjF1RU0?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T22:03:46+00:00",
+          "title": "RSS MP-L Furiano V6 - Real Name and Logo (UI update) 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f55a49f64464254879119c0f",
+      "topic": "racing_games",
+      "title": "CornerHugger - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oU2FjZ1hQQVIxNUQ2bWpnOWpFVEI0bElNTVRIX3JFdmo0QURHY3hJRGhleUxmSTZkTGJMSWl3anNITmYwWkc1VW5GSmxkMzFJcHZPTFRTSnFvUm91WnpweXZRSQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "CornerHugger overtake.gg",
+      "published_utc": "2026-12-26T03:50:10+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oU2FjZ1hQQVIxNUQ2bWpnOWpFVEI0bElNTVRIX3JFdmo0QURHY3hJRGhleUxmSTZkTGJMSWl3anNITmYwWkc1VW5GSmxkMzFJcHZPTFRTSnFvUm91WnpweXZRSQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T03:50:10+00:00",
+          "title": "CornerHugger - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1eaf58ffbca5714bb5a6b25c",
+      "topic": "racing_games",
+      "title": "Las Vegas Infield Road Course 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51bFFpcl9TVEZ4UUtfQjl5b2MzQUs2NDlCc2dxNG5ZRjFfd1VtQldhM3JWV3ZDdlNQbnpRY093NnRRWnhvNU1MWld0akU1QTVfMUFTTkNINEU3YVl0OHdxc1lTenFaRkk1YV9KdDJTM0p2Z3J0bmU1Ym9B?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Las Vegas Infield Road Course 1.0 overtake.gg",
+      "published_utc": "2026-12-25T17:20:44+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51bFFpcl9TVEZ4UUtfQjl5b2MzQUs2NDlCc2dxNG5ZRjFfd1VtQldhM3JWV3ZDdlNQbnpRY093NnRRWnhvNU1MWld0akU1QTVfMUFTTkNINEU3YVl0OHdxc1lTenFaRkk1YV9KdDJTM0p2Z3J0bmU1Ym9B?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:20:44+00:00",
+          "title": "Las Vegas Infield Road Course 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0b337fd05e1114bcfea88930",
+      "topic": "racing_games",
+      "title": "tiaoalvino's Clearline – AMS2 SimHub Overlays 0.9.0 Beta - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkFxN01PbEdtdVI4a0RhUDM5YnBTbEc0SlBQb3k2alBMcHQ0b0Vnc1d6T3otTnRIOVZNQnpEWlVmNmxTM194WXhLNXRyN1VOX2NtVGtCb2ROMXF1aHZLSThvQmY5blZuWXk0YjZRb0pzVDBzVk10cVItVTZGSmVONEpwUzg0LVhaVGQtbHhFa1ZsdjNPZ3lwbg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "tiaoalvino's Clearline – AMS2 SimHub Overlays 0.9.0 Beta overtake.gg",
+      "published_utc": "2026-12-25T21:30:26+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkFxN01PbEdtdVI4a0RhUDM5YnBTbEc0SlBQb3k2alBMcHQ0b0Vnc1d6T3otTnRIOVZNQnpEWlVmNmxTM194WXhLNXRyN1VOX2NtVGtCb2ROMXF1aHZLSThvQmY5blZuWXk0YjZRb0pzVDBzVk10cVItVTZGSmVONEpwUzg0LVhaVGQtbHhFa1ZsdjNPZ3lwbg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T21:30:26+00:00",
+          "title": "tiaoalvino's Clearline – AMS2 SimHub Overlays 0.9.0 Beta - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d5a5787532c85e9b856b97f4",
+      "topic": "handhelds",
+      "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+      "source": "Tom’s Hardware",
+      "publisher": "Tom’s Hardware",
+      "description": "This gives you another reason to keep carrying your old Game Boy around.",
+      "published_utc": "2026-12-26T12:40:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game",
+          "source": "Tom’s Hardware",
+          "publisher": "Tom’s Hardware",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T12:40:00+00:00",
+          "title": "New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T12:40:00+00:00",
+      "article_modified_raw": "2026-12-26T12:40:00+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "61425deddd37cbc891cb3f55",
+      "topic": "handhelds",
+      "title": "Retroid Announces New Pocket Flip 3 Handheld Specs, Pricing & Release Date",
+      "url": "https://retrododo.com/retroid-announces-new-pocket-flip-3-handheld-specs-pricing-release-date",
+      "source": "Retro Dodo",
+      "publisher": "Retro Dodo",
+      "description": "I'll be honest, I was surprised to see Retroid announce this device so swiftly after their Pocket Duo started landing in customers' hands, not because I think Duo fans would have wanted this but because I believe it's a device that will likely not sell as well as their other products, even if it has some good specifications. It's a single, clamshel",
+      "published_utc": "2026-12-26T14:38:21+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://retrododo.com/retroid-announces-new-pocket-flip-3-handheld-specs-pricing-release-date",
+          "source": "Retro Dodo",
+          "publisher": "Retro Dodo",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T14:38:21+00:00",
+          "title": "Retroid Announces New Pocket Flip 3 Handheld Specs, Pricing & Release Date"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T14:38:21.000Z",
+      "article_modified_raw": "2026-12-26T14:38:21.000Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "080e6f0fae87c23304b8cc38",
+      "topic": "handhelds",
+      "title": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279",
+      "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "Retroid delivers a Christmas surprise, confirming that Pocket Flip 3 pre-orders open December 28 with prices ranging from $279 to $359.",
+      "published_utc": "2026-12-25T20:22:15+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-25T20:22:15+00:00",
+          "title": "Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T15:22:15-05:00",
+      "article_modified_raw": "2026-12-25T15:23:52-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "275c83322d77a98a9951ea5c",
+      "topic": "handhelds",
+      "title": "Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026",
+      "url": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75",
+      "source": "Wccftech",
+      "publisher": "Wccftech",
+      "description": "Steam Deck sales plummet to 200,000-340,000 units in 2026, down 79% from 2025, with prices soaring to nearly $800 for the OLED model.",
+      "published_utc": "2026-12-26T13:44:06+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75",
+          "source": "Wccftech",
+          "publisher": "Wccftech",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T13:44:06+00:00",
+          "title": "Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T13:44:06+00:00",
+      "article_modified_raw": "2026-12-26T13:52:20+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "e3e4ff922381bebed2bb40e6",
+      "topic": "racing_games",
+      "title": "OverTake Racing Club: WSC Group C At Montreal - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUVPUW5YaWZ0ZTdDcTNsM0xTRHIxQ1Mtc1ZCTy1EZnVyeXBVZVpXcDR3NVFVMTYzWmJIUWdiQUZBa25TZmZZY3lEVWVFTlo2cGRyVzA2emVJUnBtOGhOZlZsbHRfcHFWV21oT1NJMWhSLUdXOVQ4RXBXNEt4cEdORzdieW1KS2FzZWlfVEZYTktTZ1U5WHNvT0tqRHhuak05TW5KbnZGZ2dFazJTcW1BLU9mUjk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "OverTake Racing Club: WSC Group C At Montreal overtake.gg",
+      "published_utc": "2026-12-26T08:00:01+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZUVPUW5YaWZ0ZTdDcTNsM0xTRHIxQ1Mtc1ZCTy1EZnVyeXBVZVpXcDR3NVFVMTYzWmJIUWdiQUZBa25TZmZZY3lEVWVFTlo2cGRyVzA2emVJUnBtOGhOZlZsbHRfcHFWV21oT1NJMWhSLUdXOVQ4RXBXNEt4cEdORzdieW1KS2FzZWlfVEZYTktTZ1U5WHNvT0tqRHhuak05TW5KbnZGZ2dFazJTcW1BLU9mUjk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:01+00:00",
+          "title": "OverTake Racing Club: WSC Group C At Montreal - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e73b5844e29997854011a261",
+      "topic": "racing_games",
+      "title": "A.R.E.S. 0.11.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lVWY0Z2p0c1FBQkdzZVF0aDV3cDVrXzVKd1JWbGt6ZkxqMnJlVHM1SXFPYWdqYTdJOG9XRUpFaUt4bU53NTRBeFh5QjFPNk1EMTJXOEpLaHVWa1NR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "A.R.E.S. 0.11.0 overtake.gg",
+      "published_utc": "2026-12-26T14:08:29+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lVWY0Z2p0c1FBQkdzZVF0aDV3cDVrXzVKd1JWbGt6ZkxqMnJlVHM1SXFPYWdqYTdJOG9XRUpFaUt4bU53NTRBeFh5QjFPNk1EMTJXOEpLaHVWa1NR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:08:29+00:00",
+          "title": "A.R.E.S. 0.11.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "01aec741d7c0342559b24276",
+      "topic": "racing_games",
+      "title": "Kuromori_touge_super_wide_VR46kazu 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0k5Mk9ueGk3SkNNbnV3d0VabFFueWZuLTBKem9rbGJnbnNLNnR4UWtCc3l0NXBxQmgwRDllYi1fUk5SMUtiSVMzR3hseDJTN2t2VFdQcEM5RE5wbjNCOVZ3U1BVMU1QWXVqYlZjRnI1RHA3M1FJSlVZV0p1T21pdA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Kuromori_touge_super_wide_VR46kazu 1.0 overtake.gg",
+      "published_utc": "2026-12-25T23:26:14+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0k5Mk9ueGk3SkNNbnV3d0VabFFueWZuLTBKem9rbGJnbnNLNnR4UWtCc3l0NXBxQmgwRDllYi1fUk5SMUtiSVMzR3hseDJTN2t2VFdQcEM5RE5wbjNCOVZ3U1BVMU1QWXVqYlZjRnI1RHA3M1FJSlVZV0p1T21pdA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T23:26:14+00:00",
+          "title": "Kuromori_touge_super_wide_VR46kazu 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a684dc296dc106df14cdd500",
+      "topic": "racing_games",
+      "title": "Teammate relationship system 0.6.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83Rld1UlFtbHk1Y1g1TXZkQVJIVmVsNERBeGxXLVU2dWJkcWRJcXQxdnRaQUppMGYxei1HUndFSFVCV0xIaXZzVUJFZ2VROE1UUlpjYlJMV2JtWkdyUXUxVDkyZXBFMFVEaTllUEZwUE9OVjZ1SFBQYw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Teammate relationship system 0.6.2 overtake.gg",
+      "published_utc": "2026-12-26T10:06:16+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83Rld1UlFtbHk1Y1g1TXZkQVJIVmVsNERBeGxXLVU2dWJkcWRJcXQxdnRaQUppMGYxei1HUndFSFVCV0xIaXZzVUJFZ2VROE1UUlpjYlJMV2JtWkdyUXUxVDkyZXBFMFVEaTllUEZwUE9OVjZ1SFBQYw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T10:06:16+00:00",
+          "title": "Teammate relationship system 0.6.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "b47fd12ccd8c42a0e36b7a72",
+      "topic": "racing_games",
+      "title": "Brawn BGP001 (Accurate My Team Design) 1.00 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcDNWRXRDLVhzUjJ1ZFFpeF84aWNGRUpDVUV3OE9kLWJxemVQWnlNZExwdUZaWDVHM19qaGxTWmFDNlM5R0dicHRaTVg0RTBOYmlmdGw5VDA0SWhrZDA2ZEZIb1RDWmg0ckNrNFpXMWtyT2xqaXNMdWdRQWJpb0thcDRTMA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Brawn BGP001 (Accurate My Team Design) 1.00 overtake.gg",
+      "published_utc": "2026-12-26T12:58:43+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcDNWRXRDLVhzUjJ1ZFFpeF84aWNGRUpDVUV3OE9kLWJxemVQWnlNZExwdUZaWDVHM19qaGxTWmFDNlM5R0dicHRaTVg0RTBOYmlmdGw5VDA0SWhrZDA2ZEZIb1RDWmg0ckNrNFpXMWtyT2xqaXNMdWdRQWJpb0thcDRTMA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:58:43+00:00",
+          "title": "Brawn BGP001 (Accurate My Team Design) 1.00 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "108a77680573d07907db3841",
+      "topic": "racing_games",
+      "title": "PMR VR FIX 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45TXZ3Qy02UEpYX3E3WXlvRUdpWWVfVXZLMEZEYTRjajFuY3pCdWJiMk9EdXoyXzR6NzRkM2x0ZjgtSmRNU0hIcmZnSkNQb2ZPeFV5WUxOeGV2NmVpdXh3Nw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "PMR VR FIX 1.0 overtake.gg",
+      "published_utc": "2026-12-26T11:45:22+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45TXZ3Qy02UEpYX3E3WXlvRUdpWWVfVXZLMEZEYTRjajFuY3pCdWJiMk9EdXoyXzR6NzRkM2x0ZjgtSmRNU0hIcmZnSkNQb2ZPeFV5WUxOeGV2NmVpdXh3Nw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:45:22+00:00",
+          "title": "PMR VR FIX 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "95c45f4834d89480181d0973",
+      "topic": "racing_games",
+      "title": "992 GT3R Kellymoss #88 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OTVBnTzFkNmhlZTU3cFVrVWY1aDU2V0IxbzdyTGp2dmpQSEZXVVl5NU92N3VDNEVHSVVQZ2FnUHhKNHZZZnBFUHhReE5xZWlNSnkxVk52S2FaVWVySVBHX2ctb0dPT0lReU84ZkMtbw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "992 GT3R Kellymoss #88 1.0 overtake.gg",
+      "published_utc": "2026-12-26T10:23:15+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OTVBnTzFkNmhlZTU3cFVrVWY1aDU2V0IxbzdyTGp2dmpQSEZXVVl5NU92N3VDNEVHSVVQZ2FnUHhKNHZZZnBFUHhReE5xZWlNSnkxVk52S2FaVWVySVBHX2ctb0dPT0lReU84ZkMtbw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T10:23:15+00:00",
+          "title": "992 GT3R Kellymoss #88 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "60ab773a0ed17b9e8ea8bf4a",
+      "topic": "racing_games",
+      "title": "Peugeot 208 rally 4 ACR - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vemZiRklWMGlib0huckI0TTloWVdieTU1NDBJc1ZuWnR1R212NjZtSUY5d3NJRDVXb0tQeDlpbFB2TDFzeVZfRHhlTnpNSVoyLW52ZXFiekJGbTJMcWlhSXMtUThsdExZMWdKa3ZSeldqdw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Peugeot 208 rally 4 ACR overtake.gg",
+      "published_utc": "2026-12-26T08:57:22+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vemZiRklWMGlib0huckI0TTloWVdieTU1NDBJc1ZuWnR1R212NjZtSUY5d3NJRDVXb0tQeDlpbFB2TDFzeVZfRHhlTnpNSVoyLW52ZXFiekJGbTJMcWlhSXMtUThsdExZMWdKa3ZSeldqdw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:57:22+00:00",
+          "title": "Peugeot 208 rally 4 ACR - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8e1eaf55d0944b2738290e48",
+      "topic": "racing_games",
+      "title": "Logo and Font Pack For A.R.E.S. 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qZDFBNGl1ZUs0SVpYSEpPRXJzR0JnZXJYdnlrLXA3dHVFS2RpMWlSWHN4UEg1MnNySjZuRjF6dXk3cGc4M3IxX1BwUVVpd3VqNUxuT0lCbzl4Znc5TjVwUmx2blRyZkhqS3c1VDYxMzVnTHh6QVllRUYtbw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Logo and Font Pack For A.R.E.S. 1.0 overtake.gg",
+      "published_utc": "2026-12-26T13:23:48+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qZDFBNGl1ZUs0SVpYSEpPRXJzR0JnZXJYdnlrLXA3dHVFS2RpMWlSWHN4UEg1MnNySjZuRjF6dXk3cGc4M3IxX1BwUVVpd3VqNUxuT0lCbzl4Znc5TjVwUmx2blRyZkhqS3c1VDYxMzVnTHh6QVllRUYtbw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T13:23:48+00:00",
+          "title": "Logo and Font Pack For A.R.E.S. 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5a7dba95d8ab39e8ee861890",
+      "topic": "racing_games",
+      "title": "Snow Miku 2027 Livery | RSS Formula E GEN4 1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVl5WWE3S1FRZHBTV3ZSQkN6cTc1MUx2Wm1BaUlfVTVpSy1PdTNQaXBWUG5RbldoY3MtSlpnQ29HNEpjMlVPT05ELV9KZmxjQVRZbW9McUhGTmtuYWUydDVJMkdBem1XczVQNklhakotUkRFUy1ObEZvZ001Nlc1cUFsdzNsMWVO?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Snow Miku 2027 Livery | RSS Formula E GEN4 1 overtake.gg",
+      "published_utc": "2026-12-26T00:06:03+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVl5WWE3S1FRZHBTV3ZSQkN6cTc1MUx2Wm1BaUlfVTVpSy1PdTNQaXBWUG5RbldoY3MtSlpnQ29HNEpjMlVPT05ELV9KZmxjQVRZbW9McUhGTmtuYWUydDVJMkdBem1XczVQNklhakotUkRFUy1ObEZvZ001Nlc1cUFsdzNsMWVO?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T00:06:03+00:00",
+          "title": "Snow Miku 2027 Livery | RSS Formula E GEN4 1 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "5fae764a40b1673261c15efb",
+      "topic": "racing_games",
+      "title": "Dynamic Braking Line (CSP Lua App) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03MXpFUzJGZmVBa2FydXEtZkRPb3J4TFh6RUptYUExaFQ4NURYaDlUaEgzbC05RVd3WHBNLThvT0VRMDk1Q0kzVmpOWmRnYUxkMEZwV2l5YjhPNl9mYTZoYjBiNlBCZTBCbzRWSklkLV9UYzAtb0FNTjExdFZRQQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Dynamic Braking Line (CSP Lua App) 1.0 overtake.gg",
+      "published_utc": "2026-12-26T08:12:03+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03MXpFUzJGZmVBa2FydXEtZkRPb3J4TFh6RUptYUExaFQ4NURYaDlUaEgzbC05RVd3WHBNLThvT0VRMDk1Q0kzVmpOWmRnYUxkMEZwV2l5YjhPNl9mYTZoYjBiNlBCZTBCbzRWSklkLV9UYzAtb0FNTjExdFZRQQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:12:03+00:00",
+          "title": "Dynamic Braking Line (CSP Lua App) 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e2b52d2ca84aaacc0478cab2",
+      "topic": "racing_games",
+      "title": "Williams Martini Racing FW40 (Full Williams Team Replacement, SERP's & Swoftyyy Launcher) - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTVvMUxMVW1FeFJ5dldwZFI2WHpwWTVVTnUzYWxTdTRUUUwzaW9tSEk2ZkJCc2NxLTduX3c3RnBwZTY3TFQtZm80RzAtWS1adjktYnpMWHZiVUJVTG95OE5lRnlveXh1Z3VvNlFrZVpaek52aUlrOUE2MDd2RGoxLUZhX056Z19UX1RJMFZSdXNKMlVfbWNZQzNUM0wxSVhGeXRGYUJVWWktSzBwQVI0RVdJUG00TUpnVFJqcEtvYU9iZw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Williams Martini Racing FW40 (Full Williams Team Replacement, SERP's & Swoftyyy Launcher) overtake.gg",
+      "published_utc": "2026-12-26T12:32:02+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLTVvMUxMVW1FeFJ5dldwZFI2WHpwWTVVTnUzYWxTdTRUUUwzaW9tSEk2ZkJCc2NxLTduX3c3RnBwZTY3TFQtZm80RzAtWS1adjktYnpMWHZiVUJVTG95OE5lRnlveXh1Z3VvNlFrZVpaek52aUlrOUE2MDd2RGoxLUZhX056Z19UX1RJMFZSdXNKMlVfbWNZQzNUM0wxSVhGeXRGYUJVWWktSzBwQVI0RVdJUG00TUpnVFJqcEtvYU9iZw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:32:02+00:00",
+          "title": "Williams Martini Racing FW40 (Full Williams Team Replacement, SERP's & Swoftyyy Launcher) - overtake.gg"
+        }
+      ]
+    }
+  ],
+  "date_unknown": [],
+  "health": {}
+}

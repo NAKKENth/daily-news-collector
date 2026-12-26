@@ -1,10 +1,10 @@
 # PC・AI・スマートフォン｜2026-12-25 JST 候補（v0.3）
 候補のみ。記事の日時・出来事・重要度は要検証。検索索引時刻・更新時刻・観測時刻は正式発表時刻ではない。
-日付付き候補 235件／日時不明 0件。全文はJSON・下記の分割ファイル。
+日付付き候補 237件／日時不明 0件。全文はJSON・下記の分割ファイル。
 
 - [ai 1–50件](pc_ai_ai_1.md)
 - [ai 51–64件](pc_ai_ai_2.md)
 - [pc 1–50件](pc_ai_pc_1.md)
 - [pc 51–100件](pc_ai_pc_2.md)
-- [pc 101–141件](pc_ai_pc_3.md)
-- [smartphones 1–30件](pc_ai_smartphones_1.md)
+- [pc 101–144件](pc_ai_pc_3.md)
+- [smartphones 1–29件](pc_ai_smartphones_1.md)

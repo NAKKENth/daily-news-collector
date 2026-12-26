@@ -1,6 +1,5 @@
-# wired / 2026-12-21 / 候補 51–64
+# wired / 2026-12-21 / 候補 51–63
 
-- [Soundaware MDA2 Impressions - Head-Fi.org](https://news.google.com/rss/articles/CBMidkFVX3lxTE1DWElBcjg4b1Zvd2tKeUxxQUIxb1M0c1htM1ZfMlJRVC1iZk45Q1oyZ2dzU1pDelhWR3VJcVVuQVJjZUJGcWYteDFEbHNrcjQxQ2pCT0FOeklCTDNRaTlieng5VnNhTlRaWnc0cVIzcnNlQjJLR2c?oc=5) — Head-Fi｜要確認｜2026-12-20T20:04:22+00:00 UTC｜discovery_index
 - [Topping A900 AMP PREAMP - Head-Fi.org](https://news.google.com/rss/articles/CBMidkFVX3lxTFBvSVVIdThJQzVGVnFRNnRsblJwN2hOSkxmc0Z4dHVkckhQeVlQMnVlMzVPOHlsT21zWGFGeDFyVXlJZUJLZzI0ZUJDb0JvQmhjdV9TMFVLWEVucUo5NUpkOUo5bWZ6WW1wdjBZdGdwQ0EtUkhGNXc?oc=5) — Head-Fi｜要確認｜2026-12-21T11:25:41+00:00 UTC｜discovery_index
 - [Traded: TODAY ONLY...64Audio Ocean - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE9wbFNnVVhZN1dRQk02MlJMNUl4cGxZT3lIT2hfdkJIeUNFUEc0Nm9yQ3R5bVB3XzJNcmEyUGkyblY1VlU1enlBaTZxNFFGaTIzbGt4M0F4UEpnd2JabU5rR3BiTDdVODVONkZqVDV0TXVsRHE2Q29N?oc=5) — Head-Fi｜要確認｜2026-12-20T23:47:14+00:00 UTC｜discovery_index
 - [WTB Rooms Headphone Stand for Abyss 1266 - Head-Fi.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxQdmJJbnA0a0VWamZxNEFKbGhwWEFDYWtMZjFwVjZxbFQwM3lUSk9kcG9uY0RLaDRNNG1VRmw0Z2l0Z0Q3RzJlbm8wNl92bExSX1RyY1VEemxpdVJaaXFSUGVBR2luYkRNcHRHN01RWkFIdkx5S25qaUg1NnZtOEpIOTJ3T2E5bUNJUDhzMg?oc=5) — Head-Fi｜要確認｜2026-12-21T02:32:14+00:00 UTC｜discovery_index

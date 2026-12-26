@@ -14509,6 +14509,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f0a714bdee5e",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12X3AweTN2aG1DM1VJc3NDcVdSRWF5VlVmSFVSc3BfRmRtTGRGczJuMFJ0OGpPSlZMMFFCNjQtajhtUUxXel8xRlhNZVVzMko3SVhWQ05DNWNETVl0?oc=5",
@@ -16962,6 +16963,85 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T08:28:25+00:00",
           "title": "Kimi K3.2 Flash vs. Exaone 4.0 1.2B：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "f2ef56d17fcca980b722dde2",
+      "topic": "pc",
+      "title": "tensorrt.plugin - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXpkT090UDVQWTJHMlVqUFFacVRLSmloU180blBBenVIOTg3aWg3N3lKc3RaT3E1WVRMTFY3NlliRUExdFVyWkxSeldOVVliQWFucXZuZThIWjBqeHkwUmtSY0Z5eDVBcEVycF9ES2tEWGRlWDNuY2FTUFhqb1lld0V2YlRKdzZzeEJ2VUl6elh5YlpwOS1CakpaUi1KelRyUDU3aUNWQQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "tensorrt.plugin NVIDIA Docs",
+      "published_utc": "2026-12-23T11:18:39+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMXpkT090UDVQWTJHMlVqUFFacVRLSmloU180blBBenVIOTg3aWg3N3lKc3RaT3E1WVRMTFY3NlliRUExdFVyWkxSeldOVVliQWFucXZuZThIWjBqeHkwUmtSY0Z5eDVBcEVycF9ES2tEWGRlWDNuY2FTUFhqb1lld0V2YlRKdzZzeEJ2VUl6elh5YlpwOS1CakpaUi1KelRyUDU3aUNWQQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T11:18:39+00:00",
+          "title": "tensorrt.plugin - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "6e2996446fe04f4c73d10134",
+      "topic": "pc",
+      "title": "Senior AI CAD Tool Development Engineer - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjU01WSGhJYmxWT0FuOUY3ZHkwQzMtVmdzOVl6UV9wbTYxLXMyS0NiWjZGNWhfZlZlNWdnR0x2LW5qVHRtUnlGVHdtbTZ4a3pvV04tUG1iNTZmUWtCRkZ4anFDUF9ibm9UaUZrXzR1MjVnOHByNC1sQzFLcy0?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior AI CAD Tool Development Engineer NVIDIA",
+      "published_utc": "2026-12-23T14:04:45+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "f0a714bdee5e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjU01WSGhJYmxWT0FuOUY3ZHkwQzMtVmdzOVl6UV9wbTYxLXMyS0NiWjZGNWhfZlZlNWdnR0x2LW5qVHRtUnlGVHdtbTZ4a3pvV04tUG1iNTZmUWtCRkZ4anFDUF9ibm9UaUZrXzR1MjVnOHByNC1sQzFLcy0?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:04:45+00:00",
+          "title": "Senior AI CAD Tool Development Engineer - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "391c3a9004280d8fb72de584",
+      "topic": "pc",
+      "title": "IC Reliability Manager - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YYXNQbEd4R1paVGJ6N1VvMzJLWmIwVmV5dDd0U3NtWk9tUjZEaEJGa1d6aTFnR0lDR05mb0NQZHJjUUYwNV93U2lzb1BhN1ZHbThNTDRJMzZyalRM?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "IC Reliability Manager NVIDIA",
+      "published_utc": "2026-12-23T11:07:21+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YYXNQbEd4R1paVGJ6N1VvMzJLWmIwVmV5dDd0U3NtWk9tUjZEaEJGa1d6aTFnR0lDR05mb0NQZHJjUUYwNV93U2lzb1BhN1ZHbThNTDRJMzZyalRM?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T11:07:21+00:00",
+          "title": "IC Reliability Manager - NVIDIA"
         }
       ]
     }

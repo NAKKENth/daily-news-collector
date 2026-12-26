@@ -1,22 +1,3 @@
-# emulators / 2026-12-25 / 候補 1–20
+# emulators / 2026-12-26 / 候補 1–1
 
-- [Merged PR #14561: Android: Improve NAND import progress dialog](https://github.com/dolphin-emu/dolphin/pull/14561) — Dolphin merged PR｜優先｜2026-12-25T12:38:34+00:00 UTC｜github_event
-- [Merged PR #14819: DriverDetails: Set fixed versions for old Adreno bugs](https://github.com/dolphin-emu/dolphin/pull/14819) — Dolphin merged PR｜優先｜2026-12-25T14:51:40+00:00 UTC｜github_event
-- [Merged PR #15105: Externals: Update glslang to 16.7.0 and make it use FetchContent](https://github.com/dolphin-emu/dolphin/pull/15105) — Dolphin merged PR｜優先｜2026-12-25T11:21:22+00:00 UTC｜github_event
-- [Merged PR #15107: Android: Adjust custom RTC date picker end year to 2099 to match GameCube and Qt UI.](https://github.com/dolphin-emu/dolphin/pull/15107) — Dolphin merged PR｜優先｜2026-12-25T11:19:48+00:00 UTC｜github_event
-- [5398089_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/5398089) — Xenia Canary｜要確認｜2026-12-24T20:18:55+00:00 UTC｜github_event
-- [9f27f98_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/9f27f98) — Xenia Canary｜要確認｜2026-12-24T20:49:32+00:00 UTC｜github_event
-- [Merged PR #14533: AutoUpdateChecker: Use separate thread for manual checks](https://github.com/dolphin-emu/dolphin/pull/14533) — Dolphin merged PR｜要確認｜2026-12-25T13:27:23+00:00 UTC｜github_event
-- [Merged PR #14727: Android: Wait for directory initialization in RiivolutionBootActivity](https://github.com/dolphin-emu/dolphin/pull/14727) — Dolphin merged PR｜要確認｜2026-12-25T14:52:25+00:00 UTC｜github_event
-- [Merged PR #14949: UnitTests: Use `gtest_discover_tests` in CMakeLists to make CTest aware of individual tests.](https://github.com/dolphin-emu/dolphin/pull/14949) — Dolphin merged PR｜要確認｜2026-12-25T14:22:17+00:00 UTC｜github_event
-- [Merged PR #14951: Core/TimePlayed: Decouple the TimePlayed tracker thread from CPUManager.](https://github.com/dolphin-emu/dolphin/pull/14951) — Dolphin merged PR｜要確認｜2026-12-25T14:02:19+00:00 UTC｜github_event
-- [Merged PR #14979: Externals/gettext: Update to 1.0, vendor-in from source on non-Windows host platforms](https://github.com/dolphin-emu/dolphin/pull/14979) — Dolphin merged PR｜要確認｜2026-12-25T13:23:07+00:00 UTC｜github_event
-- [Merged PR #14984: Common/DirectIOFile: Properly handle EINTR and partial read/write.](https://github.com/dolphin-emu/dolphin/pull/14984) — Dolphin merged PR｜要確認｜2026-12-25T13:45:25+00:00 UTC｜github_event
-- [Merged PR #15024: DiscIO/VolumeVerifier: Use WorkQueueThreadSP instead of std::async to reduce spawning of new threads.](https://github.com/dolphin-emu/dolphin/pull/15024) — Dolphin merged PR｜要確認｜2026-12-25T13:32:00+00:00 UTC｜github_event
-- [Merged PR #15029: x64CPUDetect: Disable PEXT/PDEP on AMD Excavator](https://github.com/dolphin-emu/dolphin/pull/15029) — Dolphin merged PR｜要確認｜2026-12-25T13:24:24+00:00 UTC｜github_event
-- [Merged PR #15075: Titan2 portrait fullscreen](https://github.com/dolphin-emu/dolphin/pull/15075) — Dolphin merged PR｜要確認｜2026-12-25T13:21:52+00:00 UTC｜github_event
-- [Merged PR #15089: AudioCommon: Remove OpenSLESStream in favor of just using Cubeb on Android.](https://github.com/dolphin-emu/dolphin/pull/15089) — Dolphin merged PR｜要確認｜2026-12-25T13:21:09+00:00 UTC｜github_event
-- [Merged PR #15096: DSP/Jit/x64: Loop, stack handling, and shift arithmetic optimizations](https://github.com/dolphin-emu/dolphin/pull/15096) — Dolphin merged PR｜要確認｜2026-12-25T12:42:16+00:00 UTC｜github_event
-- [Merged PR #15110: Jit64: Implement mfsr and mfsrin](https://github.com/dolphin-emu/dolphin/pull/15110) — Dolphin merged PR｜要確認｜2026-12-25T11:21:02+00:00 UTC｜github_event
-- [Merged PR #15147: Jit64: Sign-extend CR0 for rlwinmx with a wrapping mask](https://github.com/dolphin-emu/dolphin/pull/15147) — Dolphin merged PR｜要確認｜2026-12-25T11:10:53+00:00 UTC｜github_event
-- [d89a6d0_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/d89a6d0) — Xenia Canary｜要確認｜2026-12-24T19:44:12+00:00 UTC｜github_event
+- [xbased 1.4.8](https://github.com/crazyriddler/xbased/releases/tag/v1.4.8) — xbased｜優先｜2026-12-25T20:28:25+00:00 UTC｜github_event
