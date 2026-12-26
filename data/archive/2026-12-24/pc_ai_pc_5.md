@@ -1,6 +1,5 @@
-# pc / 2026-12-24 / 候補 201–230
+# pc / 2026-12-24 / 候補 201–229
 
-- [Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5) — Reuters AI｜要確認｜2026-12-24T08:53:41+00:00 UTC｜discovery_index
 - [SketchLM – tasuta allalaadimine ja installimine Windowsis - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTE9UZlBsZUNNTzZubzdmY1lQaG9VOEFyV0o2Y25HSDdPSTgzbDJTUW9JeEw2a3hLd1gxYTlXRjJVV3RQYmJDOWUzMFowS1hPRG9HN1ZyX0lpcWhldjh5dFJXXzBKeDVvR29NMHJpdmd3?oc=5) — Microsoft Windows｜要確認｜2026-12-24T12:24:31+00:00 UTC｜discovery_index
 - [Snapshot — NVIDIA Triton Inference Server - NVIDIA Docs](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlRiZDFJMDVybkZLUW1HODZZSC1TLTZaU2JmaHJidWhiLUx3WTJVMTBkZzYzWFRSSjFQeF82N2hHaENuUFZXRjAzWmJGQkZ4dHRQcUJScUdXbzRJZGNSdHJWZWN2RkZOZ2prOV9uQ3czTUcyeUlFc3B2c01qSVBHUGFNazI1UTV2QUM5eHk0ZWQzaWR2dENlVDFmRjdITjJOZmRn?oc=5) — NVIDIA｜要確認｜2026-12-24T01:01:07+00:00 UTC｜discovery_index
 - [Taxgrit Migrate - Microsoft Store](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VSGs4MTVSbkRXZVI3SGxjWmtEd2F3MGdLX0FkclZWbHlKalpRRlp3NzBIWG1kSnhpbUhjc2daQmZzcXp1UGxXaTNlc0tfcXRnZDJfM1pzWXhmRF9O?oc=5) — Microsoft Windows｜要確認｜2026-12-24T02:36:08+00:00 UTC｜discovery_index

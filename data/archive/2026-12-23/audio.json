@@ -1860,6 +1860,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "97054b7a512f",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON1FKQ2MwdDhvcnhjYURSbng0dE9JM3RYa0g2YUZWcDh6TmtvakJHNkdPdm54SmVRU2U3S205eXJHZVNER3dib25jLUJIQTNYYVBXZGZ4UW5ZaVNjN3FZeHpJcFZiQUdhYnlPYnc5aml4ZU1QOUo0NGVhei1VV3hVX0M5LXVpTW1YSWNqNUhJa2h4d08z?oc=5",
@@ -2686,7 +2687,7 @@
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
       "description": "italian amplifier Head-Fi.org",
-      "published_utc": "2026-12-23T00:06:16+00:00",
+      "published_utc": "2026-12-23T12:52:57+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2699,7 +2700,7 @@
           "source": "Head-Fi",
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T00:06:16+00:00",
+          "published_utc": "2026-12-23T12:52:57+00:00",
           "title": "italian amplifier - Head-Fi.org"
         }
       ]
@@ -3432,6 +3433,86 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T00:54:34+00:00",
           "title": "Fiio FT15 Open Ear Planar Headphones - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "f0a1f0175d1269ac965e7c07",
+      "topic": "wired",
+      "title": "athawx7000 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wYTlubDhmRjNpakh6S0pPN09OSFpRcVZnZUNwWXNXZEtENjF1bWphUHlEQlN3QU0zZ1o0QWVDVkVIWmFKOVBWc3cxakdvU09PRFE?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "athawx7000 Head-Fi.org",
+      "published_utc": "2026-12-22T17:02:18+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wYTlubDhmRjNpakh6S0pPN09OSFpRcVZnZUNwWXNXZEtENjF1bWphUHlEQlN3QU0zZ1o0QWVDVkVIWmFKOVBWc3cxakdvU09PRFE?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-22T17:02:18+00:00",
+          "title": "athawx7000 - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e0a151e6e78a91cc3ae648d7",
+      "topic": "wired",
+      "title": "Gold Note HP-10 and PSU-10 EVO Power supplly - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFabkhUZ1RXaFBmM1pnNHN0LXZQbHZxdWV4R0lzNnc2eFdTS2pxcUxxTHM0dUVXXzJqNEQzUWVvMUtlQzRHendCUFRTZWpRQS0wNlVIVFhPMFFkbDI2REpuMnZnX2xTRklybkd4c2pMUUNDWGxTX1BLTC1EdFMwNVBtOS03V3pKSW5wVA?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Gold Note HP-10 and PSU-10 EVO Power supplly Head-Fi.org",
+      "published_utc": "2026-12-23T00:06:16+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "97054b7a512f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOREFabkhUZ1RXaFBmM1pnNHN0LXZQbHZxdWV4R0lzNnc2eFdTS2pxcUxxTHM0dUVXXzJqNEQzUWVvMUtlQzRHendCUFRTZWpRQS0wNlVIVFhPMFFkbDI2REpuMnZnX2xTRklybkd4c2pMUUNDWGxTX1BLTC1EdFMwNVBtOS03V3pKSW5wVA?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T00:06:16+00:00",
+          "title": "Gold Note HP-10 and PSU-10 EVO Power supplly - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "cf16ee9043cb827285cc1fc1",
+      "topic": "wired",
+      "title": "HZSOUND Crystal AE 1DD+1BA 25$ ANGELEARS - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUZZSDhieFFJOHRHd3Nid012NWxZekVZTkVGUHU5Zlg2ZVdybWRZc1U5UGJhck1LUVVhMGRFM2dlVTA0UnAtYVByYmxtNjFwaUJfTFVRckZvWDhlZmIzcEhLcUpULUtieVBLbFVka1dzYUZOTVdTSzRZM0gtVEJZU09rYmhEX0VLZ2REU1ZuQQ?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "HZSOUND Crystal AE 1DD+1BA 25$ ANGELEARS Head-Fi.org",
+      "published_utc": "2026-12-23T02:50:03+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "9d63d9ccc80c",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUZZSDhieFFJOHRHd3Nid012NWxZekVZTkVGUHU5Zlg2ZVdybWRZc1U5UGJhck1LUVVhMGRFM2dlVTA0UnAtYVByYmxtNjFwaUJfTFVRckZvWDhlZmIzcEhLcUpULUtieVBLbFVka1dzYUZOTVdTSzRZM0gtVEJZU09rYmhEX0VLZ2REU1ZuQQ?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T02:50:03+00:00",
+          "title": "HZSOUND Crystal AE 1DD+1BA 25$ ANGELEARS - Head-Fi.org"
         }
       ]
     }

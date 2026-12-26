@@ -1,6 +1,5 @@
-# IndyCar / 2026-12-24 / 候補 1–20
+# IndyCar / 2026-12-24 / 候補 1–19
 
-- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-24T00:12:49+00:00 UTC｜discovery_index
 - [All about restrictor plates - RACER - Racing News](https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUJrcnlLOXZMb1pub2preFcyQ2lsMWVmVk8ycVVQNGdCZUFxaUR4VXFOT1NLUTBYdVJfcGlNS09BTUJDNjlwVzFxdkE5LVVwMUtOQllqMGxNb1BQVnBRWlFQVWJlbVRnbm1icHc4d0tNV0tRRzNSOWVXLUxCLTJzOEJ4TQ?oc=5) — RACER｜要確認｜2026-12-23T19:39:12+00:00 UTC｜discovery_index
 - [Amr dreadnought - Racer](https://news.google.com/rss/articles/CBMiUEFVX3lxTE56Q0lOQ1lRUXJKSnIzZExLOFR6LVNmR284S0kzMHJiY1ZSXzBjZEV6a0Z3eUZlYU9fSnVJckpqRTF3c29WUTBEQUlhaER0Ulla?oc=5) — RACER｜要確認｜2026-12-24T14:19:39+00:00 UTC｜discovery_index
 - [Andretti Global mulls new strategist for Kirkwood after Herta’s exit - RACER - Racing News](https://news.google.com/rss/articles/CBMingFBVV95cUxOSnhjZmZfaUdfb2lZTHZNVHUxajE5TXlvamhSemtJbThTRFl0NUw4Q2xSNVgxNmZKUlZSY2xlZEFkdlNLdno3Z3U0LXJVVG5EeDMzcUdfVVpOWVpOV3ktU1ZBVk1semJLbDJpYTQ4YV9SdmQ0S3Jhak1pTXFqM2hfdm0zTDVOaXNYOFVINzdIeWJfcVU0SVRUYmM2SjFjQQ?oc=5) — RACER｜要確認｜2026-12-24T13:21:00+00:00 UTC｜discovery_index

@@ -2,8 +2,8 @@
 
 - [Apple reportedly isn&#039;t expecting the iPhone Air 2 to sell very well](https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php) — GSMArena｜優先｜2026-12-25T09:11:02+00:00 UTC｜article_metadata
 - [New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs](https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php) — GSMArena｜優先｜2026-12-24T22:42:02+00:00 UTC｜article_metadata
-- [10代は「PayPay経済圏」、20代以降は「楽天経済圏」を意識 きっかけは？ MMDが調査](https://www.itmedia.co.jp/mobile/articles/2612/25/news079.html) — ITmedia Mobile｜要確認｜2026-12-25T08:01:00+00:00 UTC｜feed_published
-- [MapFan30周年の節目に新サイト誕生 街の新たな魅力やトレンドに出会える「Commu-city」とは](https://www.itmedia.co.jp/mobile/articles/2612/25/news081.html) — ITmedia Mobile｜要確認｜2026-12-25T05:16:00+00:00 UTC｜feed_published
+- [10代は「PayPay経済圏」、20代以降は「楽天経済圏」を意識　きっかけは？　MMDが調査](https://www.itmedia.co.jp/mobile/articles/2612/25/news079.html) — ITmedia Mobile｜要確認｜2026-12-25T08:01:00+00:00 UTC｜article_metadata
+- [MapFan30周年の節目に新サイト誕生　街の新たな魅力やトレンドに出会える「Commu-city」とは](https://www.itmedia.co.jp/mobile/articles/2612/25/news081.html) — ITmedia Mobile｜要確認｜2026-12-25T05:16:00+00:00 UTC｜article_metadata
 - [Merry Christmas!](https://www.gsmarena.com/merry_christmas-news-76056.php) — GSMArena｜要確認｜2026-12-25T06:01:02+00:00 UTC｜article_metadata
 - [My top 5 phones of 2026 - Ivan](https://www.gsmarena.com/my_top_5_phones_of_2026__ivan-news-75915.php) — GSMArena｜要確認｜2026-12-24T18:01:02+00:00 UTC｜article_metadata
 - [Oppo&#039;s Reno17 F is a familiar phone with a fresh coat of paint](https://www.gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php) — GSMArena｜要確認｜2026-12-25T11:11:02+00:00 UTC｜article_metadata
@@ -16,14 +16,14 @@
 - [auの「iPhone 17e（512GB）」がMNPで2年間47円に 2027年1月11日まで](https://www.itmedia.co.jp/mobile/articles/2612/25/news094.html) — ITmedia Mobile｜要確認｜2026-12-25T08:47:00+00:00 UTC｜feed_published
 - [「INFOBAR ZERO」、3万円台できょう発売　“ネット非対応”の狙いは　深澤直人氏が語る対話観](https://www.itmedia.co.jp/mobile/articles/2612/25/news062.html) — ITmedia Mobile｜要確認｜2026-12-24T21:00:00+00:00 UTC｜article_metadata
 - [「INFOBAR ZERO」がAmazonでも発売 3万2780円で分割払いも可能](https://www.itmedia.co.jp/mobile/articles/2612/25/news102.html) — ITmedia Mobile｜要確認｜2026-12-25T11:39:00+00:00 UTC｜feed_published
-- [「INFOBAR ZERO」を買った人は気を付けて “2つ目の電話番号”の設定には別端末が必要](https://www.itmedia.co.jp/mobile/articles/2612/25/news083.html) — ITmedia Mobile｜要確認｜2026-12-25T05:30:00+00:00 UTC｜feed_published
+- [「INFOBAR ZERO」を買った人は気を付けて　“2つ目の電話番号”の設定には別端末が必要](https://www.itmedia.co.jp/mobile/articles/2612/25/news083.html) — ITmedia Mobile｜要確認｜2026-12-25T05:30:00+00:00 UTC｜article_metadata
 - [「OPPO Reno16 5G」がIIJmioにMNPで3万円割引、5万9800円に【スマホお得情報】](https://www.itmedia.co.jp/mobile/articles/2612/25/news072.html) — ITmedia Mobile｜要確認｜2026-12-25T08:30:00+00:00 UTC｜article_metadata
-- [「iPad mini（A20 Pro）」の実力検証 有機EL採用でスマホ並みの軽さに、11万9800円～の価値はある？](https://www.itmedia.co.jp/mobile/articles/2612/25/news092.html) — ITmedia Mobile｜要確認｜2026-12-25T07:36:00+00:00 UTC｜feed_published
+- [「iPad mini（A20 Pro）」の実力検証　有機EL採用でスマホ並みの軽さに、11万9800円〜の価値はある？（1/3 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/25/news092.html) — ITmedia Mobile｜要確認｜2026-12-25T07:36:00+00:00 UTC｜article_metadata
 - [【ITmedia Mobile25周年祝辞】オプテージ：異色のKDDI回線から130万回線へ　レッドオーシャンで光る「mineoらしさ」](https://www.itmedia.co.jp/mobile/articles/2612/25/news063.html) — ITmedia Mobile｜要確認｜2026-12-25T01:00:00+00:00 UTC｜article_metadata
 - [セカンドストリートで5万4059件のクレカ情報が漏えい 再発行費用は会社負担、お見舞い金も用意へ](https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html) — ITmedia Mobile｜要確認｜2026-12-25T12:13:00+00:00 UTC｜feed_published
-- [ソフトバンクとY!mobileで「MIVE ケースマ」「REDMAGIC 12 Pro」発売 5000ポイント還元も](https://www.itmedia.co.jp/mobile/articles/2612/25/news086.html) — ITmedia Mobile｜要確認｜2026-12-25T07:32:00+00:00 UTC｜feed_published
+- [ソフトバンクとY!mobileで「MIVE ケースマ」「REDMAGIC 12 Pro」発売　5000ポイント還元も](https://www.itmedia.co.jp/mobile/articles/2612/25/news086.html) — ITmedia Mobile｜要確認｜2026-12-25T07:32:00+00:00 UTC｜article_metadata
 - [データ通信不可の「INFOBAR ZERO」はどう使う？　最適な活用法とおすすめSIM／プランを徹底検証：スマホ料金プランの選び方（1/2 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/25/news060.html) — ITmedia Mobile｜要確認｜2026-12-24T15:00:00+00:00 UTC｜article_metadata
-- [マイナポータルの「電子申請システム」に不正アクセス 現時点で約30万人の情報漏えいの疑い](https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html) — ITmedia Mobile｜要確認｜2026-12-25T06:45:00+00:00 UTC｜feed_published
+- [マイナポータルの「電子申請システム」に不正アクセス　現時点で約30万人の情報漏えいの疑い](https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html) — ITmedia Mobile｜要確認｜2026-12-25T06:45:00+00:00 UTC｜article_metadata
 - [付属品が見当たらないときは箱をよく確かめて――2026年を振り返る（5月編）](https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html) — ITmedia Mobile｜要確認｜2026-12-25T12:00:00+00:00 UTC｜feed_published
 - [手の届くハイエンド「arrows Alpha2」実機レビュー　先代からの進化点と“買い”の判断基準（1/2 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/25/news069.html) — ITmedia Mobile｜要確認｜2026-12-25T01:15:00+00:00 UTC｜article_metadata
 - [約4.1型カバーディスプレイ搭載　縦折りスマホ「Galaxy Z Flip7（512GB）」がAmazonで最大12％オフ](https://www.itmedia.co.jp/mobile/articles/2612/25/news059.html) — ITmedia Mobile｜要確認｜2026-12-25T01:00:00+00:00 UTC｜article_metadata

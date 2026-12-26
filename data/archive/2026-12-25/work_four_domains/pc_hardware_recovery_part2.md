@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-25 JST | 2026-12-25T21:46:07+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-25 JST | 2026-12-26T05:58:49+00:00 | 候補のみ
 ## discovery (436)
 ### pc_technology
 R0131 Does installing Vitis Embedded Development 2024.2 as a stand-alone package create any functional limitations compared to installing Embedded Development through the AMD Unified Installer with Vivado 2024.2? | AMD | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22 | 調査束 v03:71acb3b07fa7

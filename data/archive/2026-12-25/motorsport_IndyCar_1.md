@@ -1,5 +1,6 @@
-# IndyCar / 2026-12-25 / 候補 1–6
+# IndyCar / 2026-12-25 / 候補 1–7
 
+- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-24T22:55:46+00:00 UTC｜discovery_index
 - [2027 ntt indycar series - RACER - Racing News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSWhQRHpZYzFZV0ZRZVpZOXRLYU1QRjBSTTVKRF9XZU80UV9OcDJ6dDZSTmZQbzFLX2ZlU20wcWtuUVBUZ2x2Znp2dTVtWlVWU3RQZUdISnRPalRHT3VLcQ?oc=5) — RACER｜要確認｜2026-12-24T19:01:17+00:00 UTC｜discovery_index
 - [Bowman’s goal for 2027: Take time to enjoy his final Cup Series season - RACER - Racing News](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SODVxWWFpRml1UjlXN0JDY2pOaGozd1JsaVRwbmpBbnlFWElsWlREUzByTVZ6NjR3NDlpZ1JvLTY5YjhFVHBwQjZ1TjBYMmlwNzdreWpNT3BSQk9PUWZuc1ZIMEd1aVBJT0Iya3N1T0dLWC1lbXVBQXRJMUFTUWM?oc=5) — RACER｜要確認｜2026-12-24T21:33:00+00:00 UTC｜discovery_index
 - [INDYCAR Top 10 Stories of 2026: INDYCAR Sets Sail Again for Europe With Barcelona Race - INDYCAR.com](https://news.google.com/rss/articles/CBMibEFVX3lxTE9oRDRUNnJmM08wMU55Sm9rZTNtWl9DZVBhTExwdEZzNTI0UjYtYm9ocFhLWWtLUFlXX2xtUUUtcTJvY3VaNnpOVEFvVFNyTDlhYnF6eENxaHQ4ZVlaYU10cjlIdGJsN3FMdmVycA?oc=5) — IndyCar Official｜要確認｜2026-12-25T14:36:16+00:00 UTC｜discovery_index｜同一話題候補 54949dff4aba
