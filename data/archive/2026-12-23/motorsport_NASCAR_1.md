@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-23 / 候補 1–24
+# NASCAR / 2026-12-23 / 候補 1–25
 
 - [All about NASCAR’s Next Gen car - RACER - Racing News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbGhIUGRSWFhEZnpCQ3lOU0RsOGo3Yi1NdTg3RDZRR2Q2b0UtU3hRYU5XT3B2RU5ialRTaGoyOVgyaDJGcl9FdEwyUEd4SE9ZZm9PNWhnZDc3bVJVNE83Wm9xemNyQ3lSZFRDUVdkUFA3RXZLWWdTWWJ3QWl2Q1lEUldxSG8xMWdP?oc=5) — RACER｜要確認｜2026-12-22T15:43:13+00:00 UTC｜discovery_index
 - [Austin Cindric - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFaU1rek1lWlFERmNabDBvYTkwcktjbkI2cTNuODZIcWNWRUFVOW9MeVRPUWllbVNmNk9pQkVsN0w5SjViYzVwdWt5TFhLdjNpbS1hVWNmdXJBdw?oc=5) — NASCAR Official｜要確認｜2026-12-23T03:40:09+00:00 UTC｜discovery_index
@@ -21,6 +21,7 @@
 - [Ryan Preece - NASCAR.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pZ28tOVNXc1hFUVV3Yk9QdXlGanFHVHl3c01oM183Tk9zQzZBNXlveEZGSV84M29FYkFKZzdkc1lHTVNQU1BoTFVWM3hzOVpXbzBObEZ3?oc=5) — NASCAR Official｜要確認｜2026-12-23T04:24:21+00:00 UTC｜discovery_index
 - [Ryan Preece Archives - NASCAR.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRmgxUEU1WDc0WGFfdFBMUXNWLURKRHJBSGxhcWhwQlp2aVVYekgtbWlxWFdBTUJ3VmU5eEVVSU1VcmdvbXlVN1dWMWZPNkM1SUdYWmh4OTc1dVlSM0NTcXpMM1VhQVQ0Tm5ZekdlME8?oc=5) — NASCAR Official｜要確認｜2026-12-23T08:16:37+00:00 UTC｜discovery_index
 - [Shane van Gisbergen - NASCAR.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ua05jdmVVTTkya0ZuT1ZOMTBCeEZDUGpabE8wS0w4NXlvaDRWU21ZYUE3b3VaTGlFRkpkYXBWUkVicGFmSWxZOTlIQVFuTWkzdFZnYVhKTUpxLTMzTVo3RA?oc=5) — NASCAR Official｜要確認｜2026-12-22T15:10:41+00:00 UTC｜discovery_index
+- [Ty Dillon - NASCAR.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE53dWRBQk91QldGLUxCNXYtLWRsZE0tUE5PRXVwb1kwbV96OGdubEJRV2Fkci1DbmxBNXZCRzhqTnNvcmlCeDNFWkdad29vZHdMYjNn?oc=5) — NASCAR Official｜要確認｜2026-12-23T12:43:14+00:00 UTC｜discovery_index
 - [Ty Gibbs - NASCAR.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ORHA1Y2RiVTdjUVJiMV9Dc1NPMzBpb00zSzdOeWNtQWVmeUhIbXE0dm5fdG5RZ1JRSXpFSzFYMm5la2JrLWZtdUQ2dFJFLU1uVHBXdQ?oc=5) — NASCAR Official｜要確認｜2026-12-23T09:40:22+00:00 UTC｜discovery_index
 - [Zane Smith - NASCAR.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aUDkyS25qNktMUEdyV21jc2g2VlI2WlVIcFZqOUhMT011ay0wU2JxbEVEWUlpT0dMOHJGdDNZT3YyLVZtRGFQMXFsb3Q3cVM5UWp4WA?oc=5) — NASCAR Official｜要確認｜2026-12-23T02:57:58+00:00 UTC｜discovery_index
 - [nascar-competition Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE5sN0Y5UllQY012WlcwMS1iSTNaRFYxaDAydUNkYm5IRXJaRG0tTFk2R1l0TldOWU5HdnJnVGNOQmh6RGRINTRIV1U2WldqVDB3RnlURjVZTzAxX1htdGJHTWJsQnBUOWg4M2NUQXhqSGpycml0ZUE?oc=5) — NASCAR Official｜要確認｜2026-12-23T04:58:25+00:00 UTC｜discovery_index

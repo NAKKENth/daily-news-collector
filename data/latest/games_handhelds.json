@@ -2788,11 +2788,71 @@
       ]
     }
   ],
-  "date_unknown": [],
+  "date_unknown": [
+    {
+      "id": "80d0c5e6f0825963a01cc7fc",
+      "topic": "handhelds",
+      "title": "Retroid Pocket Flip 3 Handheld",
+      "url": "https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld",
+      "source": "Retroid",
+      "publisher": "Retroid",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "listing_candidate",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "possible_event_id": "5e0a67d9480d",
+      "sources": [
+        {
+          "url": "https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld",
+          "source": "Retroid",
+          "publisher": "Retroid",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Retroid Pocket Flip 3 Handheld"
+        }
+      ]
+    },
+    {
+      "id": "9c7d9a7bdce4893aae909f65",
+      "topic": "handhelds",
+      "title": "Retroid Pocket Flip 3 Handheld",
+      "url": "https://www.goretroid.com/products/retroid-pocket-flip-3-handheld",
+      "source": "Retroid",
+      "publisher": "Retroid",
+      "description": "Retroid Pocket Flip 3 Specs & Features: Processor: QCS8550 CPU: 1 GoldPlus@3.2GHz 4 Gold@2.8GHz 3 Silver@2.0GHz GPU: Adreno 740@680MHz RAM: LPDDR5x12GB Storage: UFS 3.1 128GB/256GB/512GB + TF Card Slot OS: Android 13 Screen: 6 inch, AMOLED, 1080p@120Hz Heat Dissipation: Active-cooling 5500mAh battery Analog L2/R2",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "possible_event_id": "5e0a67d9480d",
+      "sources": [
+        {
+          "url": "https://www.goretroid.com/products/retroid-pocket-flip-3-handheld",
+          "source": "Retroid",
+          "publisher": "Retroid",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Retroid Pocket Flip 3 Handheld"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    }
+  ],
   "health": {
-    "partial": 6,
-    "ok": 15,
-    "empty": 11,
+    "partial": 5,
+    "ok": 13,
+    "empty": 12,
+    "deferred": 2,
     "skipped": 11,
     "manual": 4
   }

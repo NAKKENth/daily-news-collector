@@ -1,12 +1,12 @@
 # games_handhelds preflight v0.4 | 2026-12-25 JST
-生成: 2026-12-26T05:58:49+00:00
-候補 106行 / 見出しグループ 105 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-26T13:13:51+00:00
+候補 108行 / 見出しグループ 106 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-xemu:empty, games_handhelds-yostar-jp:skipped
 
-## priority (12)
+## priority (13)
 ### racing_games
 C0041 A closer look at the modified van coming to a Gran Turismo game | Traxion | 12/25 15:00 article_metadata | https://traxion.gg/a-closer-look-at-the-modified-van-coming-to-a-gran-turismo-game
 C0002 AdvancedIA – Human-like AI opponents for Assetto Corsa | overtake.gg | 12/25 00:05 discovery_index | 見出し検索
@@ -19,6 +19,7 @@ C0046 Merged PR #14819: DriverDetails: Set fixed versions for old Adreno bugs | 
 C0058 Merged PR #15105: Externals: Update glslang to 16.7.0 and make it use FetchContent | dolphin-emu/dolphin | 12/25 20:21 github_event | https://github.com/dolphin-emu/dolphin/pull/15105
 C0060 Merged PR #15107: Android: Adjust custom RTC date picker end year to 2099 to match GameCube and Qt UI. | dolphin-emu/dolphin | 12/25 20:19 github_event | https://github.com/dolphin-emu/dolphin/pull/15107
 ### handhelds
+C0107 Retroid Pocket Flip 3 Handheld | Retroid | 日時不明 unknown | 2候補・直接URL 2本 | https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld | 別候補はaudit参照 | 調査束 v03:5e0a67d9480d
 C0012 GammaOS Comes to Four New Handhelds, Including the Retroid Pocket Duo and Anbernic RG DDS | Retro Handhelds | 12/25 00:16 article_metadata | https://retrohandhelds.gg/gammaos-comes-to-four-new-handhelds-including-the-retroid-pocket-duo-and-anbernic-rg-dds
 C0013 Merged PR #3799: inputplumber: don't treat ADC joysticks as motion sensors | ROCKNIX/distribution | 12/25 02:11 github_event | https://github.com/ROCKNIX/distribution/pull/3799
 ### azur_lane

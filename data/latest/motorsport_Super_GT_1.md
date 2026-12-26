@@ -1,4 +1,6 @@
-# Super GT / 2026-12-25 / 候補 1–2
+# Super GT / 2026-12-25 / 候補 1–4
 
 - [【2026プレイバック】第5回 GT500クラス総集編その3「“Honda HRC PRELUDE-GT”の2026年」 - Super GT](https://news.google.com/rss/articles/CBMivAJBVV95cUxOQW9GcWNNLTU3T1lpazBlU0Nub1kweThROHF0aDFSemZrd3kwRGJrakxUSml0MGQwTWU0VnVpVzZWTDh4SnJZYzAzRGloemUyN1NqVlVXb3NhNDdMVHNyc0RTREtJTkcxTV9aaGNoRDl6U2NXT08xeUhQU1RuTGd6TldZWDRmRlNQYU1ERzNlMHdqV2Nwbnl2bjNKOFRQWC15cVFLeVRnZG1KbWxlVWl5bHdta0I1OGVLTGFncTM4RHRNc1JTdVotMGplRTluUFEzWlRkOFFCMS1NRkF2Sl9lekVuUndScUxBLXdyMjcyejMyYUMtaUxvREt5NFVDNmYtTGJoOEJOU1I4VV9hWUdYcE5neXZ1M2tyRW15QkE2Zlp0cTJPWUYxSC1IclY1Y0pGSXF3aGppQUIya3pM?oc=5) — Super GT Official｜要確認｜2026-12-25T08:13:56+00:00 UTC｜discovery_index
+- [チーム &ドライバー紹介 - Super GT](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZjdVQlJGcFBaRHN3QS1DYV8wTnZsd0RJQ01MQ0lIbE9TazhUUUJtTUlHelZYUHdGM0J2UGktWm1aLXlUeU5LT0s4SXhTa2NlOG5FaGttU0xYb2ZUeV9FM3hKQXhESThSRXVFb08yMzQ4eWM?oc=5) — Super GT Official｜要確認｜2026-12-25T02:52:22+00:00 UTC｜discovery_index
 - [チーム&ドライバー紹介 - Super GT](https://news.google.com/rss/articles/CBMibEFVX3lxTFByOWRNR0ZEcFRha0xKR0dzT1h1QXVjNnNzZ0NmRUJkNGlFQmpyT0Zhd09hN2lqQ1g5dm9CdlQ3cXI4eEt3UFk4LUZVMTR6X09LZkVTV1VoV2g5Qmt0cUEwdnVvTWREelR0ZWc5Rw?oc=5) — Super GT Official｜要確認｜2026-12-24T22:19:25+00:00 UTC｜discovery_index
+- [チーム&ドライバー紹介 - Super GT](https://news.google.com/rss/articles/CBMibEFVX3lxTFB5R3ZCbFozblB6eUR3M1JwVXdCWjVOQzRsVWNfMUVhdl9rSjZTUmQ1Zk5aUmZFcnItb2FjY0ppVFFMYTNOQ0p5eDlnTTRUS29ydnhRRTNZelVLYjR2OUh1YzVjY2N4NzlTbTItTg?oc=5) — Super GT Official｜要確認｜2026-12-25T03:21:59+00:00 UTC｜discovery_index

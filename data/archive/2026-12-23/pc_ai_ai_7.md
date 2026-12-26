@@ -1,0 +1,4 @@
+# ai / 2026-12-23 / 候補 301–302
+
+- [Your AI feature will hit Azure OpenAI 429s in week one - Microsoft Community Hub](https://news.google.com/rss/articles/CBMixgFBVV95cUxNT09VNkNIT091UGtmOW1fX25VbHJrNjVqMDktckxSZ2liNHYwbVV4Z1JsbzhLckJka0lVazI4VGYtRjdSbGllQmZwMk52NjlQXzVFSFNXallNT2tIUjZxaXNzcDh4WGVvWDIydGRQc0ZTcTN3ZGlxbXVrT2FmOE5DZkRMcW9oT0xQZHAzOFVFemthWkczd0dpYlVjTFFfSE9vXzdBbjY5SW5OdmRNeGJER3JKS2s1amZRcnpSWG01RlF1ajQxeXc?oc=5) — Microsoft Windows｜要確認｜2026-12-23T02:21:31+00:00 UTC｜discovery_index
+- [אפליקציית ChatGPT ל-Android – שאלות נפוצות - OpenAI Help Center](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbmlDNkpnZTQ3MWZQV0hJMWRDYktpdnJJc0t3QWdCNkhHU0pSVFdVanZPd0o5d3BiOC1mcUliYThENkduWjgtajJHLUtpenJCRTJqSGY0RkZTOXBsbnhwM29WM0xkTnRHZVJjMGh6R0lhMGpNMjJYa3lKckNNdFlta3JqRHVBWEU5TXVyM0Y5NF96SUhEVENwVEdn?oc=5) — OpenAI Help｜要確認｜2026-12-23T02:50:51+00:00 UTC｜discovery_index

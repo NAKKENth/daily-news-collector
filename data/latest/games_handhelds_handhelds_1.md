@@ -1,7 +1,8 @@
-# handhelds / 2026-12-25 / 候補 1–13
+# handhelds / 2026-12-25 / 候補 1–15
 
 - [GammaOS Comes to Four New Handhelds, Including the Retroid Pocket Duo and Anbernic RG DDS](https://retrohandhelds.gg/gammaos-comes-to-four-new-handhelds-including-the-retroid-pocket-duo-and-anbernic-rg-dds) — Retro Handhelds｜優先｜2026-12-24T15:16:02+00:00 UTC｜article_metadata
 - [Merged PR #3799: inputplumber: don't treat ADC joysticks as motion sensors](https://github.com/ROCKNIX/distribution/pull/3799) — ROCKNIX merged PR｜優先｜2026-12-24T17:11:59+00:00 UTC｜github_event
+- [Retroid Pocket Flip 3 Handheld](https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld) — Retroid｜優先｜日時不明 UTC｜unknown｜同一話題候補 5e0a67d9480d
 - [Merged PR #3733: RK3588 mainline](https://github.com/ROCKNIX/distribution/pull/3733) — ROCKNIX merged PR｜要確認｜2026-12-24T23:49:47+00:00 UTC｜github_event
 - [Merged PR #3800: Update kernel configs/device documentation](https://github.com/ROCKNIX/distribution/pull/3800) — ROCKNIX merged PR｜要確認｜2026-12-25T00:03:20+00:00 UTC｜github_event
 - [Merged PR #3801: Update kernel configs/device documentation](https://github.com/ROCKNIX/distribution/pull/3801) — ROCKNIX merged PR｜要確認｜2026-12-25T07:14:42+00:00 UTC｜github_event
@@ -13,3 +14,4 @@
 - [Proton-CachyOS version 11.0-20261005 released - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxOcnNhRDRpWC1yQVRydWV2Y1IxdEtmQTR2SEZ2eWdKS21lUkVlR29RRE80R3lnS3dxYW52MFpObjBPMWFQUlNKUnM4UmFhUGVheC1CSGRkcXpvRmFnMWFzck9qZG1mUkt5bXNKSnlUbFBtc3dnSTBiSm9lMV93aXJDbFJHSTVZbzlQYmc?oc=5) — Valve Steam Deck｜要確認｜2026-12-25T04:52:50+00:00 UTC｜discovery_index
 - [Tiny Glade - Steam](https://news.google.com/rss/articles/CBMigAFBVV95cUxOendUYnkwQ1JZQU04T3VEWld0Q2xzRnJsMk9ES09WVjFCQUczWnM2bzBoMWhMVFVULTlvbmYyclpZcWJ5RDk2ajlMaURNY0ViSmZLMWx1X3lFVW5rUGxKTkxNM2EzSHdPZFFOLWp0WjFNd01pbkZBWTFOb0xJazRxYg?oc=5) — Valve Steam Deck｜要確認｜2026-12-25T03:32:12+00:00 UTC｜discovery_index
 - [Update 1.08 Is Out Now! - Steam](https://news.google.com/rss/articles/CBMiekFVX3lxTE42ajFQTEZta284UGtZYnBxY3dscENlTXpnSkhGUkRGNnFMd0lHNEZCY2RXYWFNSk9ndDVCYlFuYjdDWGs4YzRBVGJURU5OdEg5SThqS2dreGRCZnNQbVF4S0w4cUxoUzNCTng5bE5reFJYSnN5SWdJV3J3?oc=5) — Valve Steam Deck｜要確認｜2026-12-25T07:37:00+00:00 UTC｜discovery_index
+- [Retroid Pocket Flip 3 Handheld](https://www.goretroid.com/products/retroid-pocket-flip-3-handheld) — Retroid｜要確認｜日時不明 UTC｜unknown｜同一話題候補 5e0a67d9480d

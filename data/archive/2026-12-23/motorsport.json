@@ -604,6 +604,32 @@
       ]
     },
     {
+      "id": "5232f752a5fceb360a609710",
+      "topic": "NASCAR",
+      "title": "Ty Dillon - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53dWRBQk91QldGLUxCNXYtLWRsZE0tUE5PRXVwb1kwbV96OGdubEJRV2Fkci1DbmxBNXZCRzhqTnNvcmlCeDNFWkdad29vZHdMYjNn?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Ty Dillon NASCAR.com",
+      "published_utc": "2026-12-23T12:43:14+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53dWRBQk91QldGLUxCNXYtLWRsZE0tUE5PRXVwb1kwbV96OGdubEJRV2Fkci1DbmxBNXZCRzhqTnNvcmlCeDNFWkdad29vZHdMYjNn?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T12:43:14+00:00",
+          "title": "Ty Dillon - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "13bbe80e0f5bd2288c39dcaa",
       "topic": "F1",
       "title": "F1 Features - PlanetF1",
@@ -3231,7 +3257,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Panzer-SUV Panther und Thor: Wer steckt hinter diesen Allrad-Monstern? Auto Motor und Sport",
-      "published_utc": "2026-12-23T12:05:30+00:00",
+      "published_utc": "2026-12-23T05:03:35+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3244,7 +3270,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T12:05:30+00:00",
+          "published_utc": "2026-12-23T05:03:35+00:00",
           "title": "Panzer-SUV Panther und Thor: Wer steckt hinter diesen Allrad-Monstern? - Auto Motor und Sport"
         }
       ]
@@ -7695,7 +7721,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Auto flieht selbstständig vor Feuer - im Patent von GM Auto Motor und Sport",
-      "published_utc": "2026-12-23T12:16:33+00:00",
+      "published_utc": "2026-12-23T09:16:20+00:00",
       "date_jst": "2026-12-23",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7708,7 +7734,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T12:16:33+00:00",
+          "published_utc": "2026-12-23T09:16:20+00:00",
           "title": "Auto flieht selbstständig vor Feuer - im Patent von GM - Auto Motor und Sport"
         }
       ]

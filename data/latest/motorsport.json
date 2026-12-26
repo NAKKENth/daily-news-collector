@@ -422,32 +422,6 @@
       ]
     },
     {
-      "id": "05637670f4115fd231718f5d",
-      "topic": "NASCAR",
-      "title": "Denny Hamlin - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Denny Hamlin NASCAR.com",
-      "published_utc": "2026-12-25T10:41:09+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T10:41:09+00:00",
-          "title": "Denny Hamlin - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "e7b971bc0993fe7b46b11105",
       "topic": "F1",
       "title": "Why the Monaco Grand Prix is special - Formula 1",
@@ -764,8 +738,8 @@
           "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/1088458"
     },
     {
       "id": "2a7696490172a239c91ac11a",
@@ -2203,7 +2177,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Wie elektrisch wird Premium? Tiefer Einblick in Audis Elektropläne Auto Motor und Sport",
-      "published_utc": "2026-12-25T10:11:22+00:00",
+      "published_utc": "2026-12-25T06:20:25+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2216,8 +2190,34 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T10:11:22+00:00",
+          "published_utc": "2026-12-25T06:20:25+00:00",
           "title": "Wie elektrisch wird Premium? Tiefer Einblick in Audis Elektropläne - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "5ec133ecd3ba64f5a433c479",
+      "topic": "F1",
+      "title": "Das muss Audi für 2027 besser machen - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVm9vT0MtNVFHX2JnT2VLdUozS3g2T2taZUNIR0NXeEFxSnhPaHl4ZzNHWk1BeHVjeHRzaU53bFNOTThVOTctQzEzYVdPdy1FM2sxSjdpazdEclVkUFNWbFhCbnlfWTNMNkN0VnBYWkp3Zk92TXJHNWphN3FYaWI3ZElOWVNQajhwUUE?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Das muss Audi für 2027 besser machen Auto Motor und Sport",
+      "published_utc": "2026-12-25T05:10:25+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVm9vT0MtNVFHX2JnT2VLdUozS3g2T2taZUNIR0NXeEFxSnhPaHl4ZzNHWk1BeHVjeHRzaU53bFNOTThVOTctQzEzYVdPdy1FM2sxSjdpazdEclVkUFNWbFhCbnlfWTNMNkN0VnBYWkp3Zk92TXJHNWphN3FYaWI3ZElOWVNQajhwUUE?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T05:10:25+00:00",
+          "title": "Das muss Audi für 2027 besser machen - Auto Motor und Sport"
         }
       ]
     },
@@ -2229,7 +2229,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Ein Schwergewicht geht quer: So wild fährt der BMW M2 mit Allrad Auto Motor und Sport",
-      "published_utc": "2026-12-25T07:00:25+00:00",
+      "published_utc": "2026-12-25T11:04:01+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2242,7 +2242,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T07:00:25+00:00",
+          "published_utc": "2026-12-25T11:04:01+00:00",
           "title": "Ein Schwergewicht geht quer: So wild fährt der BMW M2 mit Allrad - Auto Motor und Sport"
         }
       ]
@@ -3037,8 +3037,8 @@
           "title": "SFチャンピオン太田格之進の覚醒に繋がった、アキュラLMDhでのレース経験「初めて乗った時『うわ、このクルマ無理かも』と」"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/imsa/news/ohta-on-imsa-lmdh-experience/10884018"
     },
     {
       "id": "67594a25e517516c3b56e068",
@@ -4318,32 +4318,6 @@
       ]
     },
     {
-      "id": "0fb0ea3607e472e27861a7f7",
-      "topic": "F1",
-      "title": "Wir schicken 12 PS in den Slalom: BMW Isetta 250 im Test - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0lmOW9YOGFEcG80OVNxNmlvRFdJX0lwSTAtTHgwS0VlZUJOT0RxODhFWVBsTFI4YWlMYWRRWHF3T3QxSzE3YzYyckk4V09vQTdBeEsyc3gtZWJMS1RxdlNwS1dxdThqVTJMc3pEQkhIWTZNQlVvOFpqMXFjTU1JUTRKNkVQVjg3Y2hydm1aMHhYTzM4M0J0YmZMMA?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Wir schicken 12 PS in den Slalom: BMW Isetta 250 im Test Auto Motor und Sport",
-      "published_utc": "2026-12-25T00:00:46+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0lmOW9YOGFEcG80OVNxNmlvRFdJX0lwSTAtTHgwS0VlZUJOT0RxODhFWVBsTFI4YWlMYWRRWHF3T3QxSzE3YzYyckk4V09vQTdBeEsyc3gtZWJMS1RxdlNwS1dxdThqVTJMc3pEQkhIWTZNQlVvOFpqMXFjTU1JUTRKNkVQVjg3Y2hydm1aMHhYTzM4M0J0YmZMMA?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T00:00:46+00:00",
-          "title": "Wir schicken 12 PS in den Slalom: BMW Isetta 250 im Test - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "6f2ebb922d98671ec5aeb6f7",
       "topic": "F1",
       "title": "Lädt schnell, fährt schnell - dieser Volvo ist anders! EX60 P10 im Test - Auto Motor und Sport",
@@ -4403,7 +4377,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Was darf die Polizei? Monocam und Drohnen im Einsatz - Ihre Rechte Auto Motor und Sport",
-      "published_utc": "2026-12-25T09:40:25+00:00",
+      "published_utc": "2026-12-25T12:40:49+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4416,7 +4390,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T09:40:25+00:00",
+          "published_utc": "2026-12-25T12:40:49+00:00",
           "title": "Was darf die Polizei? Monocam und Drohnen im Einsatz - Ihre Rechte - Auto Motor und Sport"
         }
       ]
@@ -4455,7 +4429,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Mercedes Kompressor-Motor: Mit mechanischem Lader gegen das Turboloch Auto Motor und Sport",
-      "published_utc": "2026-12-25T06:05:42+00:00",
+      "published_utc": "2026-12-25T12:13:35+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4468,7 +4442,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T06:05:42+00:00",
+          "published_utc": "2026-12-25T12:13:35+00:00",
           "title": "Mercedes Kompressor-Motor: Mit mechanischem Lader gegen das Turboloch - Auto Motor und Sport"
         }
       ]
@@ -4481,7 +4455,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Diese China-Nissans kommen nicht zu uns. Oder doch? Auto Motor und Sport",
-      "published_utc": "2026-12-25T06:13:14+00:00",
+      "published_utc": "2026-12-25T14:40:29+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4494,7 +4468,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T06:13:14+00:00",
+          "published_utc": "2026-12-25T14:40:29+00:00",
           "title": "Diese China-Nissans kommen nicht zu uns. Oder doch? - Auto Motor und Sport"
         }
       ]
@@ -5749,13 +5723,66 @@
           "title": "【写真3】グランツーリスモ ワールドシリーズ2026 ワールドファイナル－東京 - autosport web"
         }
       ]
+    },
+    {
+      "id": "f3ddf36b9d3ca93cdeefa782",
+      "topic": "Super GT",
+      "title": "チーム &ドライバー紹介 - Super GT",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZjdVQlJGcFBaRHN3QS1DYV8wTnZsd0RJQ01MQ0lIbE9TazhUUUJtTUlHelZYUHdGM0J2UGktWm1aLXlUeU5LT0s4SXhTa2NlOG5FaGttU0xYb2ZUeV9FM3hKQXhESThSRXVFb08yMzQ4eWM?oc=5",
+      "source": "Super GT Official",
+      "publisher": "Super GT",
+      "description": "チーム &ドライバー紹介 Super GT",
+      "published_utc": "2026-12-25T02:52:22+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TZjdVQlJGcFBaRHN3QS1DYV8wTnZsd0RJQ01MQ0lIbE9TazhUUUJtTUlHelZYUHdGM0J2UGktWm1aLXlUeU5LT0s4SXhTa2NlOG5FaGttU0xYb2ZUeV9FM3hKQXhESThSRXVFb08yMzQ4eWM?oc=5",
+          "source": "Super GT Official",
+          "publisher": "Super GT",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T02:52:22+00:00",
+          "title": "チーム &ドライバー紹介 - Super GT"
+        }
+      ]
+    },
+    {
+      "id": "a187d297d4dcad2954ed31c4",
+      "topic": "Super GT",
+      "title": "チーム&ドライバー紹介 - Super GT",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5R3ZCbFozblB6eUR3M1JwVXdCWjVOQzRsVWNfMUVhdl9rSjZTUmQ1Zk5aUmZFcnItb2FjY0ppVFFMYTNOQ0p5eDlnTTRUS29ydnhRRTNZelVLYjR2OUh1YzVjY2N4NzlTbTItTg?oc=5",
+      "source": "Super GT Official",
+      "publisher": "Super GT",
+      "description": "チーム&ドライバー紹介 Super GT",
+      "published_utc": "2026-12-25T03:21:59+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5R3ZCbFozblB6eUR3M1JwVXdCWjVOQzRsVWNfMUVhdl9rSjZTUmQ1Zk5aUmZFcnItb2FjY0ppVFFMYTNOQ0p5eDlnTTRUS29ydnhRRTNZelVLYjR2OUh1YzVjY2N4NzlTbTItTg?oc=5",
+          "source": "Super GT Official",
+          "publisher": "Super GT",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T03:21:59+00:00",
+          "title": "チーム&ドライバー紹介 - Super GT"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 15,
-    "deferred": 5,
-    "partial": 5,
+    "ok": 11,
+    "deferred": 9,
+    "partial": 4,
+    "failed": 1,
     "empty": 1,
     "skipped": 7
   }

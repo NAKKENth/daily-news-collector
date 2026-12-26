@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-25 JST | 対象日と日時不明
-生成 2026-12-26T05:58:49+00:00 / 候補 141件
+生成 2026-12-26T13:13:51+00:00 / 候補 141件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -53,13 +53,13 @@ C0048 2026年のSSD市場は台数減も、金額は前年の5倍に爆増 | PC 
 C0045 7色のIdeaPad Vibeを直感で選ぶ。新宿の「直感MARKET」に行ってきた | PC Watch | 12/25 06:11 article_metadata | https://pc.watch.impress.co.jp/docs/news/2167873.html
 C0031 Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027, Still as a Prototype | Hardware Busters | 12/25 02:30 article_metadata | https://hwbusters.com/news/agility-digit-5-humanoid-ces-2027-prototype
 C0067 AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required | Tom’s Hardware | 12/25 22:00 article_metadata | https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download
-C0040 AI tech companies now seek up to 7-year long-term memory supply agreements, report says | Tom’s Hardware | 12/25 06:00 feed_published | https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips
+C0040 AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips | Tom’s Hardware | 12/25 06:00 article_metadata | https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips
 C0047 AIサブスクは月額6万超えのエンジョイ勢です | PC Watch | 12/25 06:06 article_metadata | https://pc.watch.impress.co.jp/docs/column/ai-relay/2167709.html
 C0005 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/25 01:43 feed_published | https://www.nichepcgamer.com/archives/post-134081.html
 C0032 AMD Piledriver GCC Patches Make One Loop 6.5x Faster, but You Have to Rebuild Your Software | Hardware Busters | 12/25 01:08 article_metadata | https://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software
 C0056 ASUS' Next Vivobook S14 Could Ditch the Cooling Fan | TechPowerUp | 12/25 08:07 feed_published | https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-cooling-fan
 C0101 Best Buy Customer Visited Retail Outlet To “Kill Time,” And Walked Out With An M4 Max Mac Studio Display Unit With 36GB Unified RAM For Just $750 | Wccftech | 12/25 05:29 article_metadata | https://wccftech.com/best-buy-sells-2499-m4-max-mac-studio-display-unit-for-690
-C0042 Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices | Tom’s Hardware | 12/25 05:00 feed_published | https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices
+C0042 Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022 | Tom’s Hardware | 12/25 05:00 article_metadata | https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices
 C0041 Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material | Tom’s Hardware | 12/25 05:30 article_metadata | https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads
 C0078 Casio confirma fuga na Yotpo com 1,35 milhões de registos de clientes em risco | VideoCardz | 12/25 18:39 feed_published | https://tugatech.com.pt/t96331-casio-confirma-fuga-na-yotpo-com-135-milhoes-de-registos-de-clientes-em-risco
 C0082 CFD販売がNZXTの国内正規代理店に――2027年1月1日より、アユートから変更 | AKIBA PC Hotline | 12/25 14:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2168077.html
@@ -109,7 +109,7 @@ C0003 PC Processor and Graphics Community | AMD | 12/25 09:02 discovery_index | 
 C0018 After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions | Reuters | 12/25 02:45 discovery_index | 見出し検索・詳細JSON参照
 ### ai_hardware
 C0052 Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation | Reuters | 12/25 02:56 discovery_index | 見出し検索・詳細JSON参照
-C0103 What has Trump said on bill passed by Congress to restrict China's access to AI chips? | Reuters | 12/25 15:09 discovery_index | 見出し検索・詳細JSON参照
+C0103 What has Trump said on bill passed by Congress to restrict China's access to AI chips? | Reuters | 12/25 14:04 discovery_index | 見出し検索・詳細JSON参照
 ### displays
 C0051 Intel HD Graphics 630 driver causing random black screens on 2nd monitor | Intel Community | 12/25 02:40 discovery_index | 見出し検索・詳細JSON参照
 ### pc_peripherals

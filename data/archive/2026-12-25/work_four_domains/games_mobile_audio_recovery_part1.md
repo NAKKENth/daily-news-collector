@@ -1,5 +1,5 @@
 # games_mobile_audio | 2026-12-25 JST | 見逃し回収
-生成 2026-12-26T05:58:49+00:00 / 候補 514件
+生成 2026-12-26T13:13:51+00:00 / 候補 516件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -36,62 +36,62 @@ R0313 Maldhalla - 6.0.2 — Steam Deck & Screen Resolution Fix Patch – Știri 
 R0317 Maldhalla – 6.0.2 — Steam Deck & Screen Resolution Fix Patch – Steam-nyheder | Steam | 12/18 02:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0288 Retroid Pocket Flip 3 & 100,000 reasons to watch // Joey’s Retro Newscast | Joey's Retro Handhelds | 12/19 04:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:49f0d6c25b90
 ### smartphones
-R0493 Android 18's Easter egg logo is a 'coming soon' placeholder in Beta 2 | Android Authority | 12/18 20:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0495 Android 18's Easter egg logo is a 'coming soon' placeholder in Beta 2 | Android Authority | 12/18 20:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0004 Galaxy S27 Pro reportedly gets the same M16 OLED panel and thin bezels as the S27 Ultra | Android Authority | 12/18 17:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0479 Android 18 could give gamers control over thumbstick sensitivity and deadzones | Android Authority | 12/19 01:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0407 Android 18 reveals how Fast Switch could handle switching between devices | Android Authority | 12/22 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0375 Android 17: All the new features, release dates, and supported phones | Android Authority | 12/24 00:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0481 Android 18 could give gamers control over thumbstick sensitivity and deadzones | Android Authority | 12/19 01:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0409 Android 18 reveals how Fast Switch could handle switching between devices | Android Authority | 12/22 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0376 Android 17: All the new features, release dates, and supported phones | Android Authority | 12/24 00:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 ### wired
-R0492 Night Owl Over-Ear Headphones | Head-Fi.org | 12/18 22:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0504 Sony MDR-MV700 Open-Back headphone | Head-Fi.org | 12/18 17:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0483 Audeze LCD Balanced XLR, Dan Clark 4.4mm Cable, Ether C Flow Angled Pads | Head-Fi.org | 12/19 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0486 The FiiO R29 made its debut at the Guangzhou Headphone Show！ | Head-Fi.org | 12/19 11:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:73fd578189e5
-R0455 3.5mm Eletech IEM | Head-Fi.org | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0456 Custom 5 ft. Mogami W2893 Dual 3.5mm Headphone Cable with Carbon Fiber Splitter, 4.4 balanced | Head-Fi.org | 12/20 10:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0441 There is no sound, low sound, or sound is only heard from one side of the headphones (WF-1000XM6) | Sony | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0440 What to do when there is no sound in my wired headphones | samsung.com | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0442 What to do when there is no sound in my wired headphones - samsung.com | Samsung | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
-R0433 Audeze LCD-X Planar Magnetic Headphones with Hard Case | Head-Fi.org | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0432 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | shenzhenaudio | 12/21 12:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21 | 調査束 v03:ded54ae195fd
-R0427 Sennheiser IE 200 Wired Headphones | us.sennheiser-hearing.com | 12/21 09:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0422 Sennheiser IE 200 – Audiophile In-Ear Headphones | eu.sennheiser-hearing.com | 12/21 17:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0409 6 IEM Cables, all unused, all 2pin, 4.4 balanced. | Head-Fi.org | 12/22 10:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0411 Penon Vocal IEM Cable 2 pin 4.4 Balanced | Head-Fi.org | 12/22 15:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0382 Fiio FT15 Open Ear Planar Headphones | Head-Fi.org | 12/23 09:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0385 KZ PEX: Value Planar IEM | Head-Fi.org | 12/23 22:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0376 JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! | Head-Fi.org | 12/24 12:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0378 Sennheiser IE 200 Silver – Audiophile In-Ear Headphones | eu.sennheiser-hearing.com | 12/24 19:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0367 Shanling MG200 open back IEM | Head-Fi.org | 12/24 10:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0374 「季刊・アナログ」94号、12月28日（月）発売！ 8人のオーディオ評論家が考える「グッドバリュー」とは？ | PHILE WEB | 12/24 23:56 feed_published | http://www.phileweb.com/news/audio/202612/26/28562.html | 元の日付 2026-12-24
+R0494 Night Owl Over-Ear Headphones | Head-Fi.org | 12/18 22:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0506 Sony MDR-MV700 Open-Back headphone | Head-Fi.org | 12/18 17:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0485 Audeze LCD Balanced XLR, Dan Clark 4.4mm Cable, Ether C Flow Angled Pads | Head-Fi.org | 12/19 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0488 The FiiO R29 made its debut at the Guangzhou Headphone Show！ | Head-Fi.org | 12/19 11:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:73fd578189e5
+R0457 3.5mm Eletech IEM | Head-Fi.org | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0458 Custom 5 ft. Mogami W2893 Dual 3.5mm Headphone Cable with Carbon Fiber Splitter, 4.4 balanced | Head-Fi.org | 12/20 10:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0443 There is no sound, low sound, or sound is only heard from one side of the headphones (WF-1000XM6) | Sony | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0442 What to do when there is no sound in my wired headphones | samsung.com | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0444 What to do when there is no sound in my wired headphones - samsung.com | Samsung | 12/20 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20
+R0435 Audeze LCD-X Planar Magnetic Headphones with Hard Case | Head-Fi.org | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0434 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | shenzhenaudio | 12/21 12:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21 | 調査束 v03:ded54ae195fd
+R0429 Sennheiser IE 200 Wired Headphones | us.sennheiser-hearing.com | 12/21 09:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0424 Sennheiser IE 200 – Audiophile In-Ear Headphones | eu.sennheiser-hearing.com | 12/21 17:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0411 6 IEM Cables, all unused, all 2pin, 4.4 balanced. | Head-Fi.org | 12/22 10:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0413 Penon Vocal IEM Cable 2 pin 4.4 Balanced | Head-Fi.org | 12/22 15:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0384 Fiio FT15 Open Ear Planar Headphones | Head-Fi.org | 12/23 09:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0387 KZ PEX: Value Planar IEM | Head-Fi.org | 12/23 22:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0377 JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! | Head-Fi.org | 12/24 12:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0379 Sennheiser IE 200 Silver – Audiophile In-Ear Headphones | eu.sennheiser-hearing.com | 12/24 19:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0368 Shanling MG200 open back IEM | Head-Fi.org | 12/24 10:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0375 「季刊・アナログ」94号、12月28日（月）発売！ 8人のオーディオ評論家が考える「グッドバリュー」とは？ | PHILE WEB | 12/24 23:56 feed_published | http://www.phileweb.com/news/audio/202612/26/28562.html | 元の日付 2026-12-24
 ### portable_dac
-R0485 request for opinion: earc 7.1 chanel lpcm dac | Audio Science Review (ASR) Forum | 12/19 14:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:35a2fe56f55a
-R0471 Resolving the issue of sound cutting out while using an OTG-based portable DAC/amp dongle | Audio Science Review (ASR) Forum | 12/19 15:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:7e323bb66ded
-R0473 should get an IEM Or a DAC FIRST? | Head-Fi.org | 12/19 08:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:a64b467151df
-R0439 Review and measurements of the E9 USB DAC based on the TT39039F01-PRO MAX OEM board | Audio Science Review (ASR) Forum | 12/21 23:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21 | 調査束 v03:00bab271656a
-R0406 Out of curiousity: USB Battery Bank powering a DAC measurements | Page 2 | Audio Science Review (ASR) Forum | 12/22 22:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0487 request for opinion: earc 7.1 chanel lpcm dac | Audio Science Review (ASR) Forum | 12/19 14:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:35a2fe56f55a
+R0473 Resolving the issue of sound cutting out while using an OTG-based portable DAC/amp dongle | Audio Science Review (ASR) Forum | 12/19 15:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:7e323bb66ded
+R0475 should get an IEM Or a DAC FIRST? | Head-Fi.org | 12/19 08:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19 | 調査束 v03:a64b467151df
+R0441 Review and measurements of the E9 USB DAC based on the TT39039F01-PRO MAX OEM board | Audio Science Review (ASR) Forum | 12/21 23:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21 | 調査束 v03:00bab271656a
+R0408 Out of curiousity: USB Battery Bank powering a DAC measurements | Page 2 | Audio Science Review (ASR) Forum | 12/22 22:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 ### tws
-R0494 Bose Ultra Open Earbuds (2nd Gen) | Bose | 12/18 14:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0491 Snapseed is testing a Color palette option to glow up the app’s appearance | Android Authority | 12/18 20:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
-R0481 Galaxy Buds Active, Galaxy Studio clear another hurdle for launch | SamMobile | 12/19 02:25 feed_published | https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch | 元の日付 2026-12-19 | 調査束 v03:44ef07855a30
-R0465 Portable Audio Player | Sony | 12/19 20:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
-R0452 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/20 11:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:70a6a5e266e9
-R0463 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/20 15:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:70a6a5e266e9
-R0425 How to find my lost Bluetooth headphones or earbuds | Sony | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0431 Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones | uk.sennheiser-hearing.com | 12/21 00:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0423 オーディオテクニカ「ATH-TWX9MK3」、新たなフラグシップ完全ワイヤレスイヤホンはハイレゾ音質とノイキャンが劇的進化していた | PHILE WEB | 12/21 13:54 feed_published | https://headphone.phileweb.com/2026/12/25/ath_twx9mk3 | 元の日付 2026-12-21
-R0428 ゼンハイザー「MOMENTUM True Wireless 5」｜バッテリー交換できて長く使える音質最優先の完全ワイヤレス | PHILE WEB | 12/21 12:21 feed_published | https://headphone.phileweb.com/2026/12/24/sennheiser-_momentum_true_wireless_5 | 元の日付 2026-12-21
-R0400 Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones | eu.sennheiser-hearing.com | 12/22 15:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0390 Sennheiser MOMENTUM 5 Wireless – over-ear met ANC | eu.sennheiser-hearing.com | 12/23 03:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0496 Bose Ultra Open Earbuds (2nd Gen) | Bose | 12/18 14:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0493 Snapseed is testing a Color palette option to glow up the app’s appearance | Android Authority | 12/18 20:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
+R0483 Galaxy Buds Active, Galaxy Studio clear another hurdle for launch | SamMobile | 12/19 02:25 feed_published | https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch | 元の日付 2026-12-19 | 調査束 v03:44ef07855a30
+R0467 Portable Audio Player | Sony | 12/19 20:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-19
+R0454 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/20 11:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:70a6a5e266e9
+R0465 Sennheiser MOMENTUM 4 Wireless – ANC Headphones, 60h Battery | eu.sennheiser-hearing.com | 12/20 15:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-20 | 調査束 v03:70a6a5e266e9
+R0427 How to find my lost Bluetooth headphones or earbuds | Sony | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0433 Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones | uk.sennheiser-hearing.com | 12/21 00:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0425 オーディオテクニカ「ATH-TWX9MK3」、新たなフラグシップ完全ワイヤレスイヤホンはハイレゾ音質とノイキャンが劇的進化していた | PHILE WEB | 12/21 13:54 feed_published | https://headphone.phileweb.com/2026/12/25/ath_twx9mk3 | 元の日付 2026-12-21
+R0430 ゼンハイザー「MOMENTUM True Wireless 5」｜バッテリー交換できて長く使える音質最優先の完全ワイヤレス | PHILE WEB | 12/21 12:21 feed_published | https://headphone.phileweb.com/2026/12/24/sennheiser-_momentum_true_wireless_5 | 元の日付 2026-12-21
+R0402 Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones | eu.sennheiser-hearing.com | 12/22 15:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0392 Sennheiser MOMENTUM 5 Wireless – over-ear met ANC | eu.sennheiser-hearing.com | 12/23 03:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 
 ## direct (5)
 ### wired
-R0497 【ミニレビュー】ホールトーンが精緻に広がる。〈ネオフェード〉を採用したクリプトンのターンテーブルシート「TTS-300」 | PHILE WEB | 12/18 14:03 feed_published | http://www.phileweb.com/review/article/202612/21/6783.html | 元の日付 2026-12-18
-R0424 レインボーノイズをほぼ撲滅、明るい部屋でも揺るがない高画質！ XGIMI「HORIZON 30 Ultra Max」徹底視聴レビュー | PHILE WEB | 12/21 15:11 feed_published | http://www.phileweb.com/review/article/202612/25/6796.html | 元の日付 2026-12-21
-R0429 音楽再生はネットワークスイッチで変わるのか？トップウイング「OPT REF SW」を評論家が自宅で検証【後編】 | PHILE WEB | 12/21 15:12 feed_published | http://www.phileweb.com/review/article/202612/24/6793.html | 元の日付 2026-12-21
-R0373 吉岡秀隆×柴咲コウの名コンビが再び。映画『Dr.コトー診療所』本日フジテレビ系で放送 | PHILE WEB | 12/24 19:20 feed_published | http://www.phileweb.com/news/hobby/202612/26/8827.html | 元の日付 2026-12-24
-R0372 年末年始のドラマ、何観る？ 12/26から1/3までの地上波SPドラマ、再放送ドラマまとめ | PHILE WEB | 12/24 18:23 feed_published | http://www.phileweb.com/news/hobby/202612/26/8843.html | 元の日付 2026-12-24
+R0499 【ミニレビュー】ホールトーンが精緻に広がる。〈ネオフェード〉を採用したクリプトンのターンテーブルシート「TTS-300」 | PHILE WEB | 12/18 14:03 feed_published | http://www.phileweb.com/review/article/202612/21/6783.html | 元の日付 2026-12-18
+R0426 レインボーノイズをほぼ撲滅、明るい部屋でも揺るがない高画質！ XGIMI「HORIZON 30 Ultra Max」徹底視聴レビュー | PHILE WEB | 12/21 15:11 feed_published | http://www.phileweb.com/review/article/202612/25/6796.html | 元の日付 2026-12-21
+R0431 音楽再生はネットワークスイッチで変わるのか？トップウイング「OPT REF SW」を評論家が自宅で検証【後編】 | PHILE WEB | 12/21 15:12 feed_published | http://www.phileweb.com/review/article/202612/24/6793.html | 元の日付 2026-12-21
+R0374 吉岡秀隆×柴咲コウの名コンビが再び。映画『Dr.コトー診療所』本日フジテレビ系で放送 | PHILE WEB | 12/24 19:20 feed_published | http://www.phileweb.com/news/hobby/202612/26/8827.html | 元の日付 2026-12-24
+R0373 年末年始のドラマ、何観る？ 12/26から1/3までの地上波SPドラマ、再放送ドラマまとめ | PHILE WEB | 12/24 18:23 feed_published | http://www.phileweb.com/news/hobby/202612/26/8843.html | 元の日付 2026-12-24
 
-## discovery (440)
+## discovery (442)
 ### racing_games
 R0353 10/10 Dark Souls Replacement Officially Drops Massive Free Update | Steam | 12/18 00:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18
 R0333 AFO Broadcast HUD 2026-12-18 | overtake.gg | 12/18 13:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-18

@@ -1,6 +1,6 @@
 # pc_hardware | 2026-12-25 JST | v0.6.0 事前整理済み候補
 対象 2026-12-25 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-26T05:58:49+00:00 / 元候補 141件 / 確認単位 137件 / 監査退避 1件
+生成 2026-12-26T13:13:51+00:00 / 元候補 141件 / 確認単位 137件 / 監査退避 1件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
@@ -54,13 +54,13 @@ C0048 2026年のSSD市場は台数減も、金額は前年の5倍に爆増 | PC 
 C0045 7色のIdeaPad Vibeを直感で選ぶ。新宿の「直感MARKET」に行ってきた | PC Watch | 記事06:11 | https://pc.watch.impress.co.jp/docs/news/2167873.html
 C0031 Agility’s Digit 5 Humanoid Makes Its In-Person Debut at CES 2027, Still as a Prototype | Hardware Busters | 記事02:30 | https://hwbusters.com/news/agility-digit-5-humanoid-ces-2027-prototype
 C0067 AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required | Tom’s Hardware | 記事22:00 | https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download
-C0040 AI tech companies now seek up to 7-year long-term memory supply agreements, report says | Tom’s Hardware | RSS06:00 | https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips
+C0040 AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips | Tom’s Hardware | 記事06:00 | https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips
 C0047 AIサブスクは月額6万超えのエンジョイ勢です | PC Watch | 記事06:06 | https://pc.watch.impress.co.jp/docs/column/ai-relay/2167709.html
 C0005 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | RSS01:43 | https://www.nichepcgamer.com/archives/post-134081.html
 C0032 AMD Piledriver GCC Patches Make One Loop 6.5x Faster, but You Have to Rebuild Your Software | Hardware Busters | 記事01:08 | https://hwbusters.com/news/amd-piledriver-gcc-patches-make-one-loop-6-5x-faster-but-you-have-to-rebuild-your-software
 C0056 ASUS' Next Vivobook S14 Could Ditch the Cooling Fan | TechPowerUp | RSS08:07 | https://www.techpowerup.com/356110/asus-next-vivobook-s14-could-ditch-the-cooling-fan
 C0101 Best Buy Customer Visited Retail Outlet To “Kill Time,” And Walked Out With An M4 Max Mac Studio Display Unit With 36GB Unified RAM For Just $750 | Wccftech | 記事05:29 | https://wccftech.com/best-buy-sells-2499-m4-max-mac-studio-display-unit-for-690
-C0042 Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices | Tom’s Hardware | RSS05:00 | https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices
+C0042 Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022 | Tom’s Hardware | 記事05:00 | https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices
 C0041 Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material | Tom’s Hardware | 記事05:30 | https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads
 C0078 Casio confirma fuga na Yotpo com 1,35 milhões de registos de clientes em risco | VideoCardz | RSS18:39 | https://tugatech.com.pt/t96331-casio-confirma-fuga-na-yotpo-com-135-milhoes-de-registos-de-clientes-em-risco
 C0082 CFD販売がNZXTの国内正規代理店に――2027年1月1日より、アユートから変更 | AKIBA PC Hotline | 記事14:30 | https://akiba-pc.watch.impress.co.jp/docs/news/news/2168077.html
@@ -110,7 +110,7 @@ C0003 PC Processor and Graphics Community | AMD | 索09:02
 C0018 After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions | Reuters | 索02:45
 ### ai_hardware
 C0052 Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation | Reuters | 索02:56
-C0103 What has Trump said on bill passed by Congress to restrict China's access to AI chips? | Reuters | 索15:09
+C0103 What has Trump said on bill passed by Congress to restrict China's access to AI chips? | Reuters | 索14:04
 ### displays
 C0051 Intel HD Graphics 630 driver causing random black screens on 2nd monitor | Intel Community | 索02:40
 ### pc_peripherals

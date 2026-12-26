@@ -1,5 +1,6 @@
-# wired / 2026-12-25 / 候補 51–70
+# wired / 2026-12-25 / 候補 51–71
 
+- [Register - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-24T22:02:23+00:00 UTC｜discovery_index
 - [Riviera AIC 10 110v - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ieE9Qd2l6Y19zOWoyOXNnN2pVN3lJLVU0MktQUVVqN2lEM1hzaHNDY1hJWVFtcEdIQ1lNVGFNRGItTmRhcUVTaDJOWHRSOHpEUjh6MmNSVFJXSmRsZkJsZERzR2Zmcmw5dkNyNGtNQTM?oc=5) — Head-Fi｜要確認｜2026-12-25T01:36:49+00:00 UTC｜discovery_index
 - [Schiit Yggdrasil A2 Boards - Head-Fi.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE14Yjh3ZXA0QjhmbWZ4VDNaTUNwTXdNSmNreDhZNUxtQlJ6VmQ2cjduVFVCeXZJTGJVc0NISWhoZGN2OU9vR3YyX2lDcHg5bVlvMlFidTh0WnlwX2l5a3lfcEc1YnlXRGRsOUhibFVlZ25kUC1KVWZhdzdB?oc=5) — Head-Fi｜要確認｜2026-12-24T23:01:54+00:00 UTC｜discovery_index
 - [Shortest Way 51+ (SW51+) - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTFBzSjgza0NyNEZWaW1rMXpocm5iR29LZS1GQThWWW5uU1IyeURUbEZIMTFickY2dUg5TDhuR29rQlFPSGUwcFJWQU94bENHUVZlckRYUlZwa2NoVWFmZE4zS0NpSXRNbG5SbjJzTnhJTUdNUQ?oc=5) — Head-Fi｜要確認｜2026-12-25T02:16:39+00:00 UTC｜discovery_index

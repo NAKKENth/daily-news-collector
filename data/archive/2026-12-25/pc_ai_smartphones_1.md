@@ -13,18 +13,18 @@
 - [The OnePlus N7 Lite could fix its predecessor&#039;s biggest limitation](https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php) — GSMArena｜要確認｜2026-12-25T14:01:03+00:00 UTC｜article_metadata
 - [Very short list of differences between the Realme 17 Ultra and OnePlus 16R leaks](https://www.gsmarena.com/the_realme_17_ultra_and_oneplus_16r_to_be_almost_identical-news-76057.php) — GSMArena｜要確認｜2026-12-25T03:31:02+00:00 UTC｜article_metadata
 - [Your WhatsApp messages are getting protection against a future threat](https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php) — GSMArena｜要確認｜2026-12-25T01:21:02+00:00 UTC｜article_metadata
-- [auの「iPhone 17e（512GB）」がMNPで2年間47円に 2027年1月11日まで](https://www.itmedia.co.jp/mobile/articles/2612/25/news094.html) — ITmedia Mobile｜要確認｜2026-12-25T08:47:00+00:00 UTC｜feed_published
+- [auの「iPhone 17e（512GB）」がMNPで2年間47円に　2027年1月11日まで](https://www.itmedia.co.jp/mobile/articles/2612/25/news094.html) — ITmedia Mobile｜要確認｜2026-12-25T08:47:00+00:00 UTC｜article_metadata
 - [「INFOBAR ZERO」、3万円台できょう発売　“ネット非対応”の狙いは　深澤直人氏が語る対話観](https://www.itmedia.co.jp/mobile/articles/2612/25/news062.html) — ITmedia Mobile｜要確認｜2026-12-24T21:00:00+00:00 UTC｜article_metadata
-- [「INFOBAR ZERO」がAmazonでも発売 3万2780円で分割払いも可能](https://www.itmedia.co.jp/mobile/articles/2612/25/news102.html) — ITmedia Mobile｜要確認｜2026-12-25T11:39:00+00:00 UTC｜feed_published
+- [「INFOBAR ZERO」がAmazonでも発売　3万2780円で分割払いも可能](https://www.itmedia.co.jp/mobile/articles/2612/25/news102.html) — ITmedia Mobile｜要確認｜2026-12-25T11:39:00+00:00 UTC｜article_metadata
 - [「INFOBAR ZERO」を買った人は気を付けて　“2つ目の電話番号”の設定には別端末が必要](https://www.itmedia.co.jp/mobile/articles/2612/25/news083.html) — ITmedia Mobile｜要確認｜2026-12-25T05:30:00+00:00 UTC｜article_metadata
 - [「OPPO Reno16 5G」がIIJmioにMNPで3万円割引、5万9800円に【スマホお得情報】](https://www.itmedia.co.jp/mobile/articles/2612/25/news072.html) — ITmedia Mobile｜要確認｜2026-12-25T08:30:00+00:00 UTC｜article_metadata
 - [「iPad mini（A20 Pro）」の実力検証　有機EL採用でスマホ並みの軽さに、11万9800円〜の価値はある？（1/3 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/25/news092.html) — ITmedia Mobile｜要確認｜2026-12-25T07:36:00+00:00 UTC｜article_metadata
 - [【ITmedia Mobile25周年祝辞】オプテージ：異色のKDDI回線から130万回線へ　レッドオーシャンで光る「mineoらしさ」](https://www.itmedia.co.jp/mobile/articles/2612/25/news063.html) — ITmedia Mobile｜要確認｜2026-12-25T01:00:00+00:00 UTC｜article_metadata
-- [セカンドストリートで5万4059件のクレカ情報が漏えい 再発行費用は会社負担、お見舞い金も用意へ](https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html) — ITmedia Mobile｜要確認｜2026-12-25T12:13:00+00:00 UTC｜feed_published
+- [セカンドストリートで5万4059件のクレカ情報が漏えい　再発行費用は会社負担、お見舞い金も用意へ](https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html) — ITmedia Mobile｜要確認｜2026-12-25T12:13:00+00:00 UTC｜article_metadata
 - [ソフトバンクとY!mobileで「MIVE ケースマ」「REDMAGIC 12 Pro」発売　5000ポイント還元も](https://www.itmedia.co.jp/mobile/articles/2612/25/news086.html) — ITmedia Mobile｜要確認｜2026-12-25T07:32:00+00:00 UTC｜article_metadata
 - [データ通信不可の「INFOBAR ZERO」はどう使う？　最適な活用法とおすすめSIM／プランを徹底検証：スマホ料金プランの選び方（1/2 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/25/news060.html) — ITmedia Mobile｜要確認｜2026-12-24T15:00:00+00:00 UTC｜article_metadata
 - [マイナポータルの「電子申請システム」に不正アクセス　現時点で約30万人の情報漏えいの疑い](https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html) — ITmedia Mobile｜要確認｜2026-12-25T06:45:00+00:00 UTC｜article_metadata
-- [付属品が見当たらないときは箱をよく確かめて――2026年を振り返る（5月編）](https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html) — ITmedia Mobile｜要確認｜2026-12-25T12:00:00+00:00 UTC｜feed_published
+- [付属品が見当たらないときは箱をよく確かめて――2026年を振り返る（5月編）：Mobile Monthly Top10](https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html) — ITmedia Mobile｜要確認｜2026-12-25T12:00:00+00:00 UTC｜article_metadata
 - [手の届くハイエンド「arrows Alpha2」実機レビュー　先代からの進化点と“買い”の判断基準（1/2 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/25/news069.html) — ITmedia Mobile｜要確認｜2026-12-25T01:15:00+00:00 UTC｜article_metadata
 - [約4.1型カバーディスプレイ搭載　縦折りスマホ「Galaxy Z Flip7（512GB）」がAmazonで最大12％オフ](https://www.itmedia.co.jp/mobile/articles/2612/25/news059.html) — ITmedia Mobile｜要確認｜2026-12-25T01:00:00+00:00 UTC｜article_metadata
 - [通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に　ローソンでも販売](https://www.itmedia.co.jp/mobile/articles/2612/25/news075.html) — ITmedia Mobile｜要確認｜2026-12-25T03:24:00+00:00 UTC｜article_metadata

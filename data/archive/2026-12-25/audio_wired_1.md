@@ -19,6 +19,7 @@
 - [『季刊・アナログ 94号』、12/28（月）に発売！](https://www.phileweb.com/news/audio/202612/25/28572.html) — PHILE WEB｜要確認｜2026-12-25T04:22:32+00:00 UTC｜article_metadata
 - [【#eイヤ初詣】新年早々e☆イヤへGO！いーいやみくじ引きに来て！【1/1（金）～1/11(月)】](https://e-earphone.blog/?p=1565231) — e earphone｜要確認｜2026-12-25T02:01:00+00:00 UTC｜feed_published
 - [【イベントレポート】e☆イヤホン × OTAIRECORD コラボイベント「EAR & AIR」【2026年10月24日開催】](https://e-earphone.blog/?p=1565290) — e earphone｜要確認｜2026-12-25T10:30:05+00:00 UTC｜feed_published
+- [【動画】廣津留すみれ、高木凜々子ら注目の若手女性演奏家6名が集結！付録CDの制作秘話を語る｜動画シリーズ「オーディオ聴き記」](http://www.phileweb.com/news/d-av/202612/26/66703.html) — PHILE WEB｜要確認｜2026-12-25T09:08:17+00:00 UTC｜feed_published
 - [オーディオテクニカ、ライティング＋浮遊するターンテーブル「Hotaru」試聴体験ツアーを全国5会場で開催](https://www.phileweb.com/news/audio/202612/25/28570.html) — PHILE WEB｜要確認｜2026-12-25T03:24:05+00:00 UTC｜article_metadata
 - [トップウイング、スイッチング／リニア各方式の長所を伸ばしたDC電源シリーズ「Adapt Source」](https://www.phileweb.com/news/audio/202612/25/28571.html) — PHILE WEB｜要確認｜2026-12-25T03:40:25+00:00 UTC｜article_metadata
 - [マランツの“音が決まる部屋”に、B&amp;W「801 D5」とマランツ「10シリーズ」。仕事道具に選ばれた理由](https://av.watch.impress.co.jp/docs/topic/special/2165095.html) — AV Watch Audio｜要確認｜2026-12-24T23:00:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [RCA 5U4G smooth black plate, matched pair - Head-Fi.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUg2dkFlcmh5RS1GX1BhVkZRVm1JYm5Jd05RaW1IZDd4VkZIN1BibjEwaXhFYmh2QzZTMGtacHdRb0puSk9lMW1ULTRuQ1Y0OTJPZVhqRFdDaERuakw0UVFpOFhnUU5UOEF1QWp0N1phbVVjOFZYeENaZ3Q2Nl9mUnNuMTZDOThyak5USw?oc=5) — Head-Fi｜要確認｜2026-12-25T02:22:05+00:00 UTC｜discovery_index
 - [Register - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-24T22:02:23+00:00 UTC｜discovery_index
 - [Riviera AIC 10 110v - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ieE9Qd2l6Y19zOWoyOXNnN2pVN3lJLVU0MktQUVVqN2lEM1hzaHNDY1hJWVFtcEdIQ1lNVGFNRGItTmRhcUVTaDJOWHRSOHpEUjh6MmNSVFJXSmRsZkJsZERzR2Zmcmw5dkNyNGtNQTM?oc=5) — Head-Fi｜要確認｜2026-12-25T01:36:49+00:00 UTC｜discovery_index
-- [Schiit Yggdrasil A2 Boards - Head-Fi.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE14Yjh3ZXA0QjhmbWZ4VDNaTUNwTXdNSmNreDhZNUxtQlJ6VmQ2cjduVFVCeXZJTGJVc0NISWhoZGN2OU9vR3YyX2lDcHg5bVlvMlFidTh0WnlwX2l5a3lfcEc1YnlXRGRsOUhibFVlZ25kUC1KVWZhdzdB?oc=5) — Head-Fi｜要確認｜2026-12-24T23:01:54+00:00 UTC｜discovery_index
