@@ -32,33 +32,6 @@
       ]
     },
     {
-      "id": "ac199eb281fe8221a3d4227f",
-      "topic": "racing_games",
-      "title": "Избранные новости — Новостной центр Steam - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUjhVNl9zRFhiemk1MDJ3ekVYZVpSSERFWktFLUZJdHdXQXB5Q0NaU3dGT0pqUy1TMk9ta1lZbEI4bDJhMGY2d3FySG5SMHNnYzBuMnBCTHdRdw?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Избранные новости — Новостной центр Steam Steam",
-      "published_utc": "2026-12-23T08:37:57+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "e34148781f2d",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUjhVNl9zRFhiemk1MDJ3ekVYZVpSSERFWktFLUZJdHdXQXB5Q0NaU3dGT0pqUy1TMk9ta1lZbEI4bDJhMGY2d3FySG5SMHNnYzBuMnBCTHdRdw?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T08:37:57+00:00",
-          "title": "Избранные новости — Новостной центр Steam - Steam"
-        }
-      ]
-    },
-    {
       "id": "8760ceb25c76a94ec63eb94f",
       "topic": "racing_games",
       "title": "Assetto Corsa AI Whisperer (v0.85g1) - My little AI Character (the safeone) - Reviews - overtake.gg",
@@ -3424,6 +3397,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0e7c651acc29",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMVV6dXIyNlVrODIyWWREazdTRHJuMF9tbEJaSHAzU1Z5bEtwNHNRY0ZhNFhuQ3c4bHZyX282Uy1YWWJMWDJET3JfQ0I2MllyczRCTnZ4aXNPUUZMOGQyaXJvQVFscWd4eDJWUjZoUWg1VVJUUHc2U29EbWRadUtfRUhOOFRLQXNNMlE?oc=5",
@@ -3606,7 +3580,6 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
-      "possible_event_id": "e34148781f2d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWhOMGNDMTh4Smw5bHp5cGktQzVMY05BbGVxdFB4dWR0dEc1NUVyd3hKOXc0ZXluN2hSQ3NOWi16aDc0MnBDREZkaXV1ZVhkOFBRT3FHdldub1I0c0N1Y0xMMTk2NmszSEFIdHN2WDFJX3VKTml3SEw2aFk0ZC1xdjNuZ0JtbThScjZXQ3FVZWV5OXhUeEtRclhtbVVES1ZKMWY0?oc=5",
@@ -4077,6 +4050,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "943d313fb14d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTGJIS3A3RER2RWJ2UTZaRldmYjBwWTZYNXhqQkRNODFsa3MzLTBHeXhMM21scjkxcS1zeWh3SEVGdXUwbVhUYW1BWEtPSG9LYjFEN3FxV01tWDhIZmdLR2JRU2VidHZWWDFlWENqVFFwdThLYW1YQk0zOHZFNVBzUlRHd25tSlQxRHB3?oc=5",
@@ -4207,6 +4181,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "7040d9ed20cd",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2pvNVE2VnV2WFd6ZDJiZmMzaFQ5RkJJR3dvVGNNcXA2cUlZempzOHVlTUdtSEVfZHFzbE5SZDl6czFhV1liS0FWQVkwZzBDajd4OGJ0OHAxTEZrOFdPTWZzODJhdzFsRG9NcTkxdDRrMmFhZXdMT0tHOTh3dnpIaEtmdEdlNk9o?oc=5",
@@ -4450,6 +4425,295 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T02:32:57+00:00",
           "title": "Hawaiian Red Bull Driver Career #2 2026-12-23 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1eb9f4cc3b776fbe1993e959",
+      "topic": "handhelds",
+      "title": "BreakFree - RC37: gunshots you can hear, bonuses you can see - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUZ1ZGVIUjB2UG5QcTd4NlZ0cy1oZDJCV2NsVXRnNERpZHh5X1BhQmdyQVVyb0p2eWp3MUdLdExzVVhycDBjU3JiSW9vSzRtXzVPWU9tWGVSZElyNERFdXZsRW5aOHQ0dEZCdXNpcm5MZ1d2UEdIR19jTWJLWW1BS2ZscWdMNlJ6bUJRNm9SbDZlRGdtOS1F?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "BreakFree - RC37: gunshots you can hear, bonuses you can see Steam",
+      "published_utc": "2026-12-23T03:37:15+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUZ1ZGVIUjB2UG5QcTd4NlZ0cy1oZDJCV2NsVXRnNERpZHh5X1BhQmdyQVVyb0p2eWp3MUdLdExzVVhycDBjU3JiSW9vSzRtXzVPWU9tWGVSZElyNERFdXZsRW5aOHQ0dEZCdXNpcm5MZ1d2UEdIR19jTWJLWW1BS2ZscWdMNlJ6bUJRNm9SbDZlRGdtOS1F?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T03:37:15+00:00",
+          "title": "BreakFree - RC37: gunshots you can hear, bonuses you can see - Steam"
+        }
+      ]
+    },
+    {
+      "id": "aafaae25ae8e084fe4d8401d",
+      "topic": "handhelds",
+      "title": "伊莫 - More Ways to Play Aniimo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc25mSW9ia0xvRW5MYUhXUmhMM1BURU1nZWM4U2RFeVVyMVM5eHBldERhZXA4ajN0WXBwOGJyWE1DMnQ0M1cyUlFKNWlCWVBUTUpGeFBkdEVnX0cxampOa0Q2aDNTSFROTWExeFhYQnRaSDhJQ3ZlN3RPcUVSRUhWMDFNTThPbmU1RXhGYWl0VmZHaFFibmJZQkZKS3ZCVG11S0d1UHJ6WjhESWpNMk5PR2FyUzlQWUtOWFdJeG1QMDgxYzRXMEd4S3IyR1FjY0Z0Q0lzQ0hWMVVOVVdZNkUwb0ZBeVJ4Zjg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "伊莫 - More Ways to Play Aniimo Steam",
+      "published_utc": "2026-12-23T14:02:20+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0e7c651acc29",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc25mSW9ia0xvRW5MYUhXUmhMM1BURU1nZWM4U2RFeVVyMVM5eHBldERhZXA4ajN0WXBwOGJyWE1DMnQ0M1cyUlFKNWlCWVBUTUpGeFBkdEVnX0cxampOa0Q2aDNTSFROTWExeFhYQnRaSDhJQ3ZlN3RPcUVSRUhWMDFNTThPbmU1RXhGYWl0VmZHaFFibmJZQkZKS3ZCVG11S0d1UHJ6WjhESWpNMk5PR2FyUzlQWUtOWFdJeG1QMDgxYzRXMEd4S3IyR1FjY0Z0Q0lzQ0hWMVVOVVdZNkUwb0ZBeVJ4Zjg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:02:20+00:00",
+          "title": "伊莫 - More Ways to Play Aniimo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ffeea1388094823e1adc7a26",
+      "topic": "handhelds",
+      "title": "GamingOnLinux - Proton Experimental gets fixes for Steam Frame, Metro Redux and more - Steam News - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QWUNnSjNaUTg1UndXWklHTmxoME5tcWEyel9QWXFTY1JOZ25BQk1oeWItM3owX0FnazVNRDhxV3hCR3ZLWUljVlM5cWk1aGdSdlptcnViRFVLdG5sNXZSU3VKbVVKSXBOeFdUcVZkVTdnLVRTTTVCYTBYRXdSdw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GamingOnLinux - Proton Experimental gets fixes for Steam Frame, Metro Redux and more - Steam News Steam",
+      "published_utc": "2026-12-23T09:20:29+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "943d313fb14d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QWUNnSjNaUTg1UndXWklHTmxoME5tcWEyel9QWXFTY1JOZ25BQk1oeWItM3owX0FnazVNRDhxV3hCR3ZLWUljVlM5cWk1aGdSdlptcnViRFVLdG5sNXZSU3VKbVVKSXBOeFdUcVZkVTdnLVRTTTVCYTBYRXdSdw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T09:20:29+00:00",
+          "title": "GamingOnLinux - Proton Experimental gets fixes for Steam Frame, Metro Redux and more - Steam News - Steam"
+        }
+      ]
+    },
+    {
+      "id": "91526874ee91c8a46e60e90d",
+      "topic": "handhelds",
+      "title": "Steam Global Top Sellers for week of 15 Dec — 22 December 2026 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90SFNTWUo5TjhVMG11cmV6SlA4bm9rRjJTT1U1QlR6Rk1nSVBlcW9IVVVlbE5Lbm9tOVJERDhKOUQ5OVphYmtPdUdmWDJ4bFdENGFkTWp5LVlKWmhuMVQwNVNXc250aGVVOW5ZTEg3QkxrXzMzUkU5ZC1kQmNZQQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Steam Global Top Sellers for week of 15 Dec — 22 December 2026 Steam",
+      "published_utc": "2026-12-23T03:17:57+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90SFNTWUo5TjhVMG11cmV6SlA4bm9rRjJTT1U1QlR6Rk1nSVBlcW9IVVVlbE5Lbm9tOVJERDhKOUQ5OVphYmtPdUdmWDJ4bFdENGFkTWp5LVlKWmhuMVQwNVNXc250aGVVOW5ZTEg3QkxrXzMzUkU5ZC1kQmNZQQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T03:17:57+00:00",
+          "title": "Steam Global Top Sellers for week of 15 Dec — 22 December 2026 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6f744d022669251e5b7f47bb",
+      "topic": "handhelds",
+      "title": "RC37: gunshots you can hear, bonuses you can see - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM2lIWmFlSXpjcnd4OWh5UnhnclFWcS1sSkpUcGhkdmpMa0RBaTgwX3NmTG9HMHBIODU0MVpNNmRLSkd4NDBMeklWN01FM2hsYlpUbmRWVDVxVXhhVlF1bHlpZWpvMkx2bm0wcnF2ZEM3VjBxdU9yNlFkVFV1aWl5MlVXc183Zmt0?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "RC37: gunshots you can hear, bonuses you can see Steam",
+      "published_utc": "2026-12-23T03:37:15+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM2lIWmFlSXpjcnd4OWh5UnhnclFWcS1sSkpUcGhkdmpMa0RBaTgwX3NmTG9HMHBIODU0MVpNNmRLSkd4NDBMeklWN01FM2hsYlpUbmRWVDVxVXhhVlF1bHlpZWpvMkx2bm0wcnF2ZEM3VjBxdU9yNlFkVFV1aWl5MlVXc183Zmt0?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T03:37:15+00:00",
+          "title": "RC37: gunshots you can hear, bonuses you can see - Steam"
+        }
+      ]
+    },
+    {
+      "id": "6a101f6458d12c8bd13f7f62",
+      "topic": "handhelds",
+      "title": "More Ways to Play Aniimo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZE90aWRnY2VuOVdTNXJHZkxwdDUxOFJES2Z1VTFPR250MGpuNGNXOWRMN3kxa0VFSlFkcWNjeVpuOFNPdHhURDNLbjFRS3VoYlh4cUFXVFF5ZE9UUTluQXVHWm1pb2V0bmt3OHM0c1o5bUNsaWFJcWdyUGVVUjhESUVnYTk5Zw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "More Ways to Play Aniimo Steam",
+      "published_utc": "2026-12-23T14:02:20+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZE90aWRnY2VuOVdTNXJHZkxwdDUxOFJES2Z1VTFPR250MGpuNGNXOWRMN3kxa0VFSlFkcWNjeVpuOFNPdHhURDNLbjFRS3VoYlh4cUFXVFF5ZE9UUTluQXVHWm1pb2V0bmt3OHM0c1o5bUNsaWFJcWdyUGVVUjhESUVnYTk5Zw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:02:20+00:00",
+          "title": "More Ways to Play Aniimo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3269f43b2c01c9f07b4c299c",
+      "topic": "handhelds",
+      "title": "More Ways to Play Aniimo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ2xDSDVTejFYeHZVTG0zOTlQT2lhbWdzUWRMM0Rqc3ZJT3JmOGZXb3RQMDNqdUJPOG5SSWlZS2hvTUE4WU55SFVpeG5wakI2aDZmSk4yNjZQUDhPTXVzbWZCNFQ3Y2NJMTFLQ0dRbVdJRFUzU3Q0bkM3QWU1bmRTZ1B2XzJhMFBE?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "More Ways to Play Aniimo Steam",
+      "published_utc": "2026-12-23T14:02:20+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ2xDSDVTejFYeHZVTG0zOTlQT2lhbWdzUWRMM0Rqc3ZJT3JmOGZXb3RQMDNqdUJPOG5SSWlZS2hvTUE4WU55SFVpeG5wakI2aDZmSk4yNjZQUDhPTXVzbWZCNFQ3Y2NJMTFLQ0dRbVdJRFUzU3Q0bkM3QWU1bmRTZ1B2XzJhMFBE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:02:20+00:00",
+          "title": "More Ways to Play Aniimo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4768d9f26ee0b02c431ba911",
+      "topic": "handhelds",
+      "title": "추천 뉴스 - Steam 뉴스 허브 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR0xFMUlVM19ISmljLVJITWw3N2RyZGZlNGVkaEZRVVEydmoyR2dfLVpGLURVSDZ4bjBvaWFDYXgybjJzMVllcnFXMmh0OEVQenFmRUg3b1N0cWNmZUR3VVRCNU5OX0pwMEpkXzhZYXZLTXZCclRDY2F0dFF5bmJ4SHNOeW9xZVN6VDQyOFdIMkp3OWV1b1JRQ2VUUFRieko2RXMxYlVYdzcxVnF6Q01xMg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "추천 뉴스 - Steam 뉴스 허브 Steam",
+      "published_utc": "2026-12-23T06:35:11+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR0xFMUlVM19ISmljLVJITWw3N2RyZGZlNGVkaEZRVVEydmoyR2dfLVpGLURVSDZ4bjBvaWFDYXgybjJzMVllcnFXMmh0OEVQenFmRUg3b1N0cWNmZUR3VVRCNU5OX0pwMEpkXzhZYXZLTXZCclRDY2F0dFF5bmJ4SHNOeW9xZVN6VDQyOFdIMkp3OWV1b1JRQ2VUUFRieko2RXMxYlVYdzcxVnF6Q01xMg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T06:35:11+00:00",
+          "title": "추천 뉴스 - Steam 뉴스 허브 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "eb528cfd12113826e8d597f6",
+      "topic": "handhelds",
+      "title": "애니모 - More Ways to Play Aniimo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc3BYRnBXaDJxY0wyb1VpbWtoUTBGUkt5czVwaWRqcFdJZ1RjbXEzYkN5SFdXamd2SS1YMFNVR1R4UkgtWVBIbVA4U1B2Mlo2R1FSVGJubTRfVXZKeXlYR3R6Q3IyaTF6YTBROS1NZzBWb0NlZnIyZkJYT20tRFBGMFhmMU5Kdlcta1R6NzFmckJOdnBvdXh4b214anRDN1RSQVRlcng1MmRvOGNzY1hlZWNVcHlIWGpCNm5QVGhJWUI4RURxTW1uRGo2UV91dVBNLUtxNDQyVWlvRkx6RWdmeHhnWU5SZw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "애니모 - More Ways to Play Aniimo Steam",
+      "published_utc": "2026-12-23T14:02:20+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "7040d9ed20cd",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc3BYRnBXaDJxY0wyb1VpbWtoUTBGUkt5czVwaWRqcFdJZ1RjbXEzYkN5SFdXamd2SS1YMFNVR1R4UkgtWVBIbVA4U1B2Mlo2R1FSVGJubTRfVXZKeXlYR3R6Q3IyaTF6YTBROS1NZzBWb0NlZnIyZkJYT20tRFBGMFhmMU5Kdlcta1R6NzFmckJOdnBvdXh4b214anRDN1RSQVRlcng1MmRvOGNzY1hlZWNVcHlIWGpCNm5QVGhJWUI4RURxTW1uRGo2UV91dVBNLUtxNDQyVWlvRkx6RWdmeHhnWU5SZw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:02:20+00:00",
+          "title": "애니모 - More Ways to Play Aniimo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c97c2646aef719184a35ba9f",
+      "topic": "handhelds",
+      "title": "More Ways to Play Aniimo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVhaSzdSY2hHQXZQMDdMaEtOUTVsSTMtVHNhVFg5N1l1VHRvT3hfdHN6Y0JodzRweUZBcXQ4Q21iRUhmYldyOVZ0NG1jMWE2c3cwbU5ZUUItcmlTcTdIVDI3ZHpWRjA1YThPNGNBZE5sZlV1S0t5Z0drNmc2RHZSRk9vZzU?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "More Ways to Play Aniimo Steam",
+      "published_utc": "2026-12-23T14:02:20+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYVhaSzdSY2hHQXZQMDdMaEtOUTVsSTMtVHNhVFg5N1l1VHRvT3hfdHN6Y0JodzRweUZBcXQ4Q21iRUhmYldyOVZ0NG1jMWE2c3cwbU5ZUUItcmlTcTdIVDI3ZHpWRjA1YThPNGNBZE5sZlV1S0t5Z0drNmc2RHZSRk9vZzU?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:02:20+00:00",
+          "title": "More Ways to Play Aniimo - Steam"
+        }
+      ]
+    },
+    {
+      "id": "989f5e7b14ab19234b9b859e",
+      "topic": "handhelds",
+      "title": "More Ways to Play Aniimo - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1I3SXVmaEVFUWZ4UTEyQWhoTTBlOGhBWmxKZGo2eXRJaW9nVHdsMTNmRFRfZ1RUeVZaMk51S2tvTGt6eGhHWl9mT09Pa1FRUF84U2JuVE1pajRkSWI2REhOaFRwclY5Zk96MkRoNWxudHR2UnZTbWRpaVhLMjZUbkpVeHBTc0VwaXc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "More Ways to Play Aniimo Steam",
+      "published_utc": "2026-12-23T14:02:20+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1I3SXVmaEVFUWZ4UTEyQWhoTTBlOGhBWmxKZGo2eXRJaW9nVHdsMTNmRFRfZ1RUeVZaMk51S2tvTGt6eGhHWl9mT09Pa1FRUF84U2JuVE1pajRkSWI2REhOaFRwclY5Zk96MkRoNWxudHR2UnZTbWRpaVhLMjZUbkpVeHBTc0VwaXc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:02:20+00:00",
+          "title": "More Ways to Play Aniimo - Steam"
         }
       ]
     }

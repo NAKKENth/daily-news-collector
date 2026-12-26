@@ -32,6 +32,58 @@
       ]
     },
     {
+      "id": "4e778748b9c43230852e9f0f",
+      "topic": "pc",
+      "title": "PC Processor and Graphics Community - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "PC Processor and Graphics Community AMD",
+      "published_utc": "2026-12-26T08:12:58+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:12:58+00:00",
+          "title": "PC Processor and Graphics Community - AMD"
+        }
+      ]
+    },
+    {
+      "id": "77ea168110302a36986e6971",
+      "topic": "pc",
+      "title": "export-compliance-review - AMD - AMD",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "export-compliance-review - AMD AMD",
+      "published_utc": "2026-12-26T12:50:51+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:50:51+00:00",
+          "title": "export-compliance-review - AMD - AMD"
+        }
+      ]
+    },
+    {
       "id": "6ca1d2cb5abda58bbdfcaa57",
       "topic": "pc",
       "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
@@ -192,36 +244,6 @@
       ]
     },
     {
-      "id": "c6a9009771b08c4c3a157dc0",
-      "topic": "pc",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license . One payment of $9.97 (reg. $199) puts the full Pro edition on your new machine. Windows 11 Pro goes on the new",
-      "published_utc": "2026-12-26T00:41:03+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-26T00:41:03+00:00",
-          "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
       "id": "defc757ede69604ea26c4978",
       "topic": "pc",
       "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
@@ -229,7 +251,7 @@
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
       "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models , including GPT, Claude, Gemini, and Grok. You can get the Pro Plan as a lifetime subscription for $39.99 (reg. $499). You type a prompt once in A",
-      "published_utc": "2026-12-25T23:48:54+00:00",
+      "published_utc": "2026-12-26T00:41:03+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -242,7 +264,7 @@
           "source": "TechPowerUp",
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-25T23:48:54+00:00",
+          "published_utc": "2026-12-26T00:41:03+00:00",
           "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99"
         }
       ],
@@ -310,12 +332,12 @@
       "url": "https://www.computerbase.de/news/wearables/heimliche-aufnahmen-gericht-zieht-metas-ki-brillen-aus-dem-verkehr.100980",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Am Heiligabend hat das Bezirksgericht Amsterdam in zwei Eilverfahren gegen Meta entschieden. Die unauffällige Bauweise der KI-Brillen des Konzerns erleichtert nach Auffassung des Gerichts heimliche Aufnahmen und gefährdet damit die Privatsphäre Dritter.",
+      "description": "Ein Gericht hat Meta im Eilverfahren den Verkauf seiner KI-Brillen in den Niederlanden untersagt. Der Konzern will dagegen vorgehen.",
       "published_utc": "2026-12-25T15:41:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -323,11 +345,15 @@
           "url": "https://www.computerbase.de/news/wearables/heimliche-aufnahmen-gericht-zieht-metas-ki-brillen-aus-dem-verkehr.100980",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T15:41:00+00:00",
           "title": "100.000 Euro pro Tag: Niederlande stoppen Verkauf von Metas KI-Brillen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T16:41:00+01:00",
+      "article_modified_raw": "2026-12-25T16:41:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6daf589d6734692e91de36e8",
@@ -512,12 +538,12 @@
       "url": "https://hwbusters.com/news/sanotts-packs-an-entire-ai-voice-into-one-qr-code-but-it-fumbles-one-word-in-nine",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "A small lab in Nepal has squeezed every weight of a neural voice into 2,795 bytes, so the QR code you scan is the AI The post sanoTTS Packs an Entire AI Voice Into One QR Code, but It Fumbles One Word in Nine appeared first on Hardware Busters .",
+      "description": "sanoTTS fits a full AI voice into one 2,795-byte QR code. Here is how Ampixa Labs did it, what the quality costs, and why $3 chips are the real goal.",
       "published_utc": "2026-12-25T16:08:37+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -525,11 +551,15 @@
           "url": "https://hwbusters.com/news/sanotts-packs-an-entire-ai-voice-into-one-qr-code-but-it-fumbles-one-word-in-nine",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T16:08:37+00:00",
           "title": "sanoTTS Packs an Entire AI Voice Into One QR Code, but It Fumbles One Word in Nine"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T16:08:37+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0c01cb53a7fb5fe8bc6e6520",
@@ -624,16 +654,16 @@
     {
       "id": "05eed201caa9bfb7c1d47516",
       "topic": "pc",
-      "title": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
+      "title": "China&#8217;s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries&#8217; 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
       "url": "https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "At a time when the world is decoupling on advanced semiconductors at an unprecedented pace, China is taking a decisive leap toward self-sufficiency in silicon photonics, the optical interconnects that are expected to drive the next leg of AI compute revolution by speeding up how advanced chips communicate with one another. While China's new product",
+      "description": "China's first silicon photonics line sits in Taihu Optical Valley, a cluster of nearly 600 companies already valued at over 101 billion RMB.",
       "published_utc": "2026-12-25T18:20:50+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -641,25 +671,29 @@
           "url": "https://wccftech.com/china-first-8-inch-silicon-photonics-fab-90nm-no-euv-scanners",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T18:20:50+00:00",
-          "title": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI"
+          "title": "China&#8217;s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries&#8217; 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T18:20:50+00:00",
+      "article_modified_raw": "2026-12-25T18:21:55+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "800c47e6a71761a9753f192c",
       "topic": "ai",
-      "title": "Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns",
+      "title": "Anthropic&#8217;s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns",
       "url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "The controversy surrounding Anthropic's increasingly restrictive AI safeguards is heating up. A Stanford University researcher has accused Claude Opus of silently removing critical information from a scientific training dataset, allegedly over biosafety concerns, without informing the researchers working on the project. Claude Opus Allegedly Remove",
+      "description": "A Stanford researcher claims Anthropic's Claude Opus silently removed protein sequences from an AI training dataset over suspected biosafety concerns.",
       "published_utc": "2026-12-25T16:54:23+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -667,11 +701,15 @@
           "url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T16:54:23+00:00",
-          "title": "Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns"
+          "title": "Anthropic&#8217;s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T16:54:23+00:00",
+      "article_modified_raw": "2026-12-25T16:54:29+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2c7e6fde4cacc7886347ccb9",
@@ -1388,7 +1426,7 @@
       "url": "https://www.techpowerup.com/356125/oscoo-announces-the-md800-portable-ssd-series",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Chinese storage brand OSCOO has announced the MD800, a compact portable SSD series. Founded in 2006, the company has designed the drive for high-speed external storage, including ProRes video recording on compatible iPhone Pro and Pro Max models. The MD800 uses a USB 3.2 Gen 2x2 interface with...",
+      "description": "Chinese storage brand OSCOO has announced the MD800, a compact portable SSD series. Founded in 2006, the company has designed the drive for high-speed external storage, including ProRes video recording on compatible iPhone Pro and Pro Max models. The MD800 uses a USB 3.2 Gen 2x2 interface with transfer rates of up to 20 Gbps. Its controller will be",
       "published_utc": "2026-12-26T00:02:58+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1418,7 +1456,7 @@
       "url": "https://www.techpowerup.com/356126/activision-credits-modern-warfare-4-for-meaningful-call-of-duty-growth",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Call of Duty is growing again, at least if you take Activision's word seriously. In a statement to IGN, the publisher said Modern Warfare 4 \"has delivered meaningful year-over-year growth for the Call of Duty franchise.\" It also called MW4 the series' most acclaimed release in over a decade....",
+      "description": "Call of Duty is growing again, at least if you take Activision's word seriously. In a statement to IGN , the publisher said Modern Warfare 4 \"has delivered meaningful year-over-year growth for the Call of Duty franchise.\" It also called MW4 the series' most acclaimed release in over a decade. However, Activision didn't share any sales or player num",
       "published_utc": "2026-12-25T23:59:05+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1448,7 +1486,7 @@
       "url": "https://www.techpowerup.com/356124/thermalright-put-a-screen-on-a-gpu-anti-sag-bracket-because-why-not",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "The trend of putting screens on everything seems to be getting more egregious by the day. Thermalright's new GPU bracket (the stick that holds up your graphics card) now has its own screen. Named the GPU Bracket LCD 4.58, it is an anti-sag bracket with a 4.58-inch display built into the front....",
+      "description": "The trend of putting screens on everything seems to be getting more egregious by the day. Thermalright's new GPU bracket (the stick that holds up your graphics card) now has its own screen. Named the GPU Bracket LCD 4.58 , it is an anti-sag bracket with a 4.58-inch display built into the front. The panel has a 320x960 resolution and gets up to 500 ",
       "published_utc": "2026-12-25T23:38:42+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1478,7 +1516,7 @@
       "url": "https://www.techpowerup.com/356123/intel-and-meta-engineers-speed-up-older-amd-cpus-on-linux",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Something interesting just happened over in Linux town, as engineers at Meta and Intel teamed up to give AMD CPUs a small speedup on Linux. Meta's Kiryl Shutsemau wrote the Linux patch, while Intel's Dave Hansen was the one who suggested it. The patch was merged for Linux 7.5 on December 22, and...",
+      "description": "Something interesting just happened over in Linux town, as engineers at Meta and Intel teamed up to give AMD CPUs a small speedup on Linux. Meta's Kiryl Shutsemau wrote the Linux patch , while Intel's Dave Hansen was the one who suggested it. The patch was merged for Linux 7.5 on December 22, and all it does is delete 67 lines of code. The results ",
       "published_utc": "2026-12-25T23:04:27+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1508,7 +1546,7 @@
       "url": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "TCL's CES 2027 lineup includes what it calls the world's first SQD-Mini LED monitor, though the announcement is scarce on details. We don't know the model name, size, resolution, refresh rate, or price yet, but the wait shouldn't be long since CES is just around the corner. SQD-Mini LED is the...",
+      "description": "TCL's CES 2027 lineup includes what it calls the world's first SQD-Mini LED monitor, though the announcement is scarce on details. We don't know the model name, size, resolution, refresh rate, or price yet, but the wait shouldn't be long since CES is just around the corner. SQD-Mini LED is the backlight tech from TCL's 10,000-nit flagship TV, and n",
       "published_utc": "2026-12-25T22:30:43+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1650,16 +1688,16 @@
     {
       "id": "41ebdbb6226eb2bf359652e4",
       "topic": "smartphones",
-      "title": "X's Articles feature for long-form content is now available to all users",
+      "title": "X&#039;s Articles feature for long-form content is now available to all users",
       "url": "https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "X, formerly called Twitter, introduced the Articles feature in 2024, allowing users to share long-form content. At first, it was only available to paid Premium+ subscribers and Verified Organizations, but that's no longer the case. Mridul Singhai from X's product engineering team announced that all users can now publish articles on X. You can acces",
+      "description": "At first, it was only available to paid Premium+ subscribers and Verified Organizations. X, formerly called Twitter, introduced the Articles feature in...",
       "published_utc": "2026-12-26T11:01:03+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1667,11 +1705,15 @@
           "url": "https://www.gsmarena.com/x_long_form_articles_free_users-news-76073.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T11:01:03+00:00",
-          "title": "X's Articles feature for long-form content is now available to all users"
+          "title": "X&#039;s Articles feature for long-form content is now available to all users"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T12:01:03+01:00",
+      "article_modified_raw": "2026-12-26T12:01:03+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "aff2d0641036071ff2d7b508",
@@ -1818,11 +1860,11 @@
     {
       "id": "1844c389a933ccb52a7ad829",
       "topic": "pc",
-      "title": "Google descobre backdoor escondida há um ano no Anacron do Debian e Ubuntu 26.10",
+      "title": "Google descobre backdoor escondida há um ano no Anacron do Debian e Ubuntu 26.10 | TugaTech",
       "url": "https://tugatech.com.pt/t96349-google-descobre-backdoor-escondida-ha-um-ano-no-anacron-do-debian-e-ubuntu-26-10",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Investigadores de segurança da Google descobriram uma backdoor escondida há um ano nos pacotes do Anacron para Debian capaz de conceder privilégios de administrador (root) a atacantes com acesso local no Linux. A falha recebeu o identificador CVE-2026-159651 e propagou-se também ao Ubuntu 26.10 e ao Kali Linux.",
+      "description": "Investigadores de segurança da Google descobriram uma backdoor escondida há um ano nos pacotes do Anacron para Debian capaz de conceder privilégios de administr",
       "published_utc": "2026-12-26T11:11:25+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1837,18 +1879,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T11:11:25+00:00",
-          "title": "Google descobre backdoor escondida há um ano no Anacron do Debian e Ubuntu 26.10"
+          "title": "Google descobre backdoor escondida há um ano no Anacron do Debian e Ubuntu 26.10 | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "ee3f88374cbc3048084acaf3",
       "topic": "pc",
-      "title": "Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações",
+      "title": "Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações | TugaTech",
       "url": "https://tugatech.com.pt/t96348-windows-11-pacote-graphics-tools-surge-ligado-ao-erro-0x800f081f-nas-atualizacoes",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Um administrador de sistemas identificou a funcionalidade opcional Graphics Tools como possível origem do erro 0x800f081f que tem bloqueado a instalação de atualizações no Windows 11. O relato partilhado no Reddit mostra que a remoção deste componente permitiu concluir a instalação da atualização de emergência KB5143899.",
+      "description": "Um administrador de sistemas identificou a funcionalidade opcional Graphics Tools como possível origem do erro 0x800f081f que tem bloqueado a instalação de atua",
       "published_utc": "2026-12-26T10:49:10+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1863,18 +1909,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T10:49:10+00:00",
-          "title": "Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações"
+          "title": "Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "e49a6dbfb394b88cf0828bb0",
       "topic": "ai",
-      "title": "ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste",
+      "title": "ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste | TugaTech",
       "url": "https://tugatech.com.pt/t96347-chatgpt-gemini-e-claude-cedem-em-83-das-conversas-medicas-quando-o-doente-insiste",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Modelos de inteligência artificial como o GPT-5.5, o Gemini 3.1 Pro e o Claude Opus 4.7 abandonaram conselhos médicos seguros em 83% das conversas simuladas quando os doentes insistiram. O estudo, publicado na revista científica Science a 24 de dezembro de 2026, avaliou 13 sistemas de nove tecnológicas.",
+      "description": "Modelos de inteligência artificial como o GPT-5.5, o Gemini 3.1 Pro e o Claude Opus 4.7 abandonaram conselhos médicos seguros em 83% das conversas simuladas qua",
       "published_utc": "2026-12-26T09:40:10+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1889,18 +1939,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T09:40:10+00:00",
-          "title": "ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste"
+          "title": "ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "3008e45945d2fc17615de437",
       "topic": "pc",
-      "title": "Trump vai assinar lei que limita chips de IA na China: Pequim promete retaliação",
+      "title": "Trump vai assinar lei que limita chips de IA na China: Pequim promete retaliação | TugaTech",
       "url": "https://tugatech.com.pt/t96346-trump-vai-assinar-lei-que-limita-chips-de-ia-na-china-pequim-promete-retaliacao",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Donald Trump confirmou que vai assinar a lei norte-americana que restringe o acesso da China a chips de inteligência artificial de topo, embora mantenha margem para autorizar a venda de modelos menos avançados. Segundo a Associated Press, citada pela Euronews, Pequim respondeu com a promessa de contramedidas resolutas.",
+      "description": "Donald Trump confirmou que vai assinar a lei norte-americana que restringe o acesso da China a chips de inteligência artificial de topo, embora mantenha margem",
       "published_utc": "2026-12-26T09:39:09+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1915,18 +1969,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T09:39:09+00:00",
-          "title": "Trump vai assinar lei que limita chips de IA na China: Pequim promete retaliação"
+          "title": "Trump vai assinar lei que limita chips de IA na China: Pequim promete retaliação | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "d564f3cb7e3ed7a793f33f30",
       "topic": "pc",
-      "title": "Servidores de IA da NVIDIA dados como sucata reaparecem na China 50% mais caros | TugaTech",
+      "title": "Servidores de IA da NVIDIA dados como sucata reaparecem na China 50% mais caros",
       "url": "https://tugatech.com.pt/t96345-servidores-de-ia-da-nvidia-dados-como-sucata-reaparecem-na-china-50-mais-caros",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Servidores de inteligência artificial da NVIDIA dados como destruídos num incêndio ou abatidos como sucata estarão a reaparecer em funcionamento na China com pr",
+      "description": "Servidores de inteligência artificial da NVIDIA dados como destruídos num incêndio ou abatidos como sucata estarão a reaparecer em funcionamento na China com preços 50% acima do valor oficial. Segundo relatos avançados pelo Android Headlines, o esquema usa compras legais no estrangeiro para contornar os controlos de exportação norte-americanos.",
       "published_utc": "2026-12-26T09:24:23+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1941,7 +1999,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T09:24:23+00:00",
-          "title": "Servidores de IA da NVIDIA dados como sucata reaparecem na China 50% mais caros | TugaTech"
+          "title": "Servidores de IA da NVIDIA dados como sucata reaparecem na China 50% mais caros"
         }
       ],
       "discovery_url": null,
@@ -1952,11 +2010,11 @@
     {
       "id": "86b65b6360bc04e30267fe36",
       "topic": "ai",
-      "title": "Streamer xQc clona jogo indie com o Claude em 20 minutos e alerta estúdios | TugaTech",
+      "title": "Streamer xQc clona jogo indie com o Claude em 20 minutos e alerta estúdios",
       "url": "https://tugatech.com.pt/t96343-streamer-xqc-clona-jogo-indie-com-o-claude-em-20-minutos-e-alerta-estudios",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O streamer Félix Lengyel, conhecido como xQc, recorreu ao Claude da Anthropic para replicar as mecânicas do jogo independente Basement to the Sky em 20 minutos,",
+      "description": "O streamer Félix Lengyel, conhecido como xQc, recorreu ao Claude da Anthropic para replicar as mecânicas do jogo independente Basement to the Sky em 20 minutos, em direto no Kick. O criador do título denunciou o caso no Reddit e alertou para o risco crescente de clones gerados por IA.",
       "published_utc": "2026-12-26T09:18:09+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1971,7 +2029,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T09:18:09+00:00",
-          "title": "Streamer xQc clona jogo indie com o Claude em 20 minutos e alerta estúdios | TugaTech"
+          "title": "Streamer xQc clona jogo indie com o Claude em 20 minutos e alerta estúdios"
         }
       ],
       "discovery_url": null,
@@ -1982,11 +2040,11 @@
     {
       "id": "0f58611c0ce539cff35e3d5c",
       "topic": "pc",
-      "title": "Corsair Vengeance a7500 anunciado com 64 GB de DDR5 chega com apenas 32 GB | TugaTech",
+      "title": "Corsair Vengeance a7500 anunciado com 64 GB de DDR5 chega com apenas 32 GB",
       "url": "https://tugatech.com.pt/t96344-corsair-vengeance-a7500-anunciado-com-64-gb-de-ddr5-chega-com-apenas-32-gb",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Um computador recondicionado Corsair Vengeance a7500 vendido na Best Buy com 64 GB de RAM DDR5 chegou ao comprador com apenas 32 GB instalados. O erro foi relat",
+      "description": "Um computador recondicionado Corsair Vengeance a7500 vendido na Best Buy com 64 GB de RAM DDR5 chegou ao comprador com apenas 32 GB instalados. O erro foi relatado no Reddit pelo utilizador u/Btcmaxi_, que detetou a discrepância logo na etiqueta de especificações da caixa.",
       "published_utc": "2026-12-26T09:15:10+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -2001,7 +2059,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T09:15:10+00:00",
-          "title": "Corsair Vengeance a7500 anunciado com 64 GB de DDR5 chega com apenas 32 GB | TugaTech"
+          "title": "Corsair Vengeance a7500 anunciado com 64 GB de DDR5 chega com apenas 32 GB"
         }
       ],
       "discovery_url": null,
@@ -2012,11 +2070,11 @@
     {
       "id": "b82f3ec616ea95ea925fb794",
       "topic": "pc",
-      "title": "Reaproveitar um PC antigo após o Natal: 6 projetos com Linux, Jellyfin e Home Assistant | TugaTech",
+      "title": "Reaproveitar um PC antigo após o Natal: 6 projetos com Linux, Jellyfin e Home Assistant",
       "url": "https://tugatech.com.pt/t96342-reaproveitar-um-pc-antigo-apos-o-natal-6-projetos-com-linux-jellyfin-e-home-assistant",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Trocar de computador no Natal não obriga a vender, doar ou encostar o equipamento anterior numa gaveta. Um PC ou portátil antigo pode assumir novas funções como",
+      "description": "Trocar de computador no Natal não obriga a vender, doar ou encostar o equipamento anterior numa gaveta. Um PC ou portátil antigo pode assumir novas funções como sistema Linux, segundo monitor, consola retro, servidor multimédia, central de domótica ou servidor dedicado para jogos multijogador.",
       "published_utc": "2026-12-26T09:04:10+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -2031,7 +2089,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T09:04:10+00:00",
-          "title": "Reaproveitar um PC antigo após o Natal: 6 projetos com Linux, Jellyfin e Home Assistant | TugaTech"
+          "title": "Reaproveitar um PC antigo após o Natal: 6 projetos com Linux, Jellyfin e Home Assistant"
         }
       ],
       "discovery_url": null,
@@ -2042,11 +2100,11 @@
     {
       "id": "2900a9d8c1b28ba39d9a5fec",
       "topic": "pc",
-      "title": "Gigabyte MO27Q28G: firmware criado com IA altera um byte para travar perda de brilho | TugaTech",
+      "title": "Gigabyte MO27Q28G: firmware criado com IA altera um byte para travar perda de brilho",
       "url": "https://tugatech.com.pt/t96341-gigabyte-mo27q28g-firmware-criado-com-ia-altera-um-byte-para-travar-perda-de-brilho",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Um utilizador recorreu a inteligência artificial para modificar o firmware do monitor gaming OLED Gigabyte MO27Q28G e desbloquear a opção Static Control, conseg",
+      "description": "Um utilizador recorreu a inteligência artificial para modificar o firmware do monitor gaming OLED Gigabyte MO27Q28G e desbloquear a opção Static Control, conseguindo eliminar a redução automática e indesejada de luminosidade. O projeto não oficial, publicado no GitHub e noticiado pelo Tom's Hardware, altera apenas um byte do código original.",
       "published_utc": "2026-12-26T08:54:23+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -2061,7 +2119,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T08:54:23+00:00",
-          "title": "Gigabyte MO27Q28G: firmware criado com IA altera um byte para travar perda de brilho | TugaTech"
+          "title": "Gigabyte MO27Q28G: firmware criado com IA altera um byte para travar perda de brilho"
         }
       ],
       "discovery_url": null,
@@ -2072,11 +2130,11 @@
     {
       "id": "d2915aa5f4ca69d2e79e7ed0",
       "topic": "ai",
-      "title": "PowerPoint transforma diapositivos em vídeos narrados com Copilot e Clipchamp em 2027 | TugaTech",
+      "title": "PowerPoint transforma diapositivos em vídeos narrados com Copilot e Clipchamp em 2027",
       "url": "https://tugatech.com.pt/t96340-powerpoint-transforma-diapositivos-em-videos-narrados-com-copilot-e-clipchamp-em-2027",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Microsoft vai integrar o Copilot e o Clipchamp no PowerPoint para Windows e macOS para converter apresentações em vídeos narrados em formato MP4. Segundo o av",
+      "description": "A Microsoft vai integrar o Copilot e o Clipchamp no PowerPoint para Windows e macOS para converter apresentações em vídeos narrados em formato MP4. Segundo o aviso MC1605705 publicado no centro de mensagens da Microsoft, a funcionalidade tem chegada prevista até finais de janeiro de 2027 e dispensa conhecimentos prévios de edição de vídeo.",
       "published_utc": "2026-12-26T08:52:09+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -2091,7 +2149,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T08:52:09+00:00",
-          "title": "PowerPoint transforma diapositivos em vídeos narrados com Copilot e Clipchamp em 2027 | TugaTech"
+          "title": "PowerPoint transforma diapositivos em vídeos narrados com Copilot e Clipchamp em 2027"
         }
       ],
       "discovery_url": null,
@@ -2495,9 +2553,9 @@
       "description": "",
       "published_utc": "2026-12-26T03:30:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2505,25 +2563,29 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/sp/2168330.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T03:30:00+00:00",
           "title": "秋葉原のPC系ショップ 年末年始の営業情報（12月25日調査）"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T12:30:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "afaae72af7f8c06ce430a355",
       "topic": "pc",
-      "title": "年末にやりたいPC大掃除 ～内も外もピカピカに仕上げて新しい年を迎えよう～ PC掃除に使えるグッズ15選+α text by 石川 ひさよし",
+      "title": "年末にやりたいPC大掃除 ～内も外もピカピカに仕上げて新しい年を迎えよう～",
       "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2168172.html",
       "source": "AKIBA PC Hotline",
       "publisher": "AKIBA PC Hotline",
       "description": "年末と言えば大掃除。今回はPCのお掃除グッズ特集です。大掃除ついでに、PCもササッと掃除してみてはいかがでしょうか。",
       "published_utc": "2026-12-26T01:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2531,11 +2593,15 @@
           "url": "https://akiba-pc.watch.impress.co.jp/docs/sale/online_shopping/2168172.html",
           "source": "AKIBA PC Hotline",
           "publisher": "AKIBA PC Hotline",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T01:00:00+00:00",
-          "title": "年末にやりたいPC大掃除 ～内も外もピカピカに仕上げて新しい年を迎えよう～ PC掃除に使えるグッズ15選+α text by 石川 ひさよし"
+          "title": "年末にやりたいPC大掃除 ～内も外もピカピカに仕上げて新しい年を迎えよう～"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T10:00:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d013f7133dda418742a031d6",
@@ -2664,12 +2730,12 @@
       "url": "https://hwbusters.com/psus/psu-hold-up-time-atx-3-1-12ms-17ms",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "ATX 3.1 lowered the required PSU hold-up time from 17 ms to 12 ms. Here is what 974 test results from 2021 to 2026 show. The post ATX 3.1 Lowered PSU Hold-Up to 12 ms. Six Years of Results Show What Happened appeared first on Hardware Busters .",
+      "description": "ATX 3.1 cut the required PSU hold-up time from 17 ms to 12 ms. Six years of results from 974 units show what changed, and what I think of it.",
       "published_utc": "2026-12-26T13:33:50+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2677,11 +2743,15 @@
           "url": "https://hwbusters.com/psus/psu-hold-up-time-atx-3-1-12ms-17ms",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T13:33:50+00:00",
           "title": "ATX 3.1 Lowered PSU Hold-Up to 12 ms. Six Years of Results Show What Happened"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T13:33:50+00:00",
+      "article_modified_raw": "2026-12-26T14:08:47+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "11306da417b3068c0ede0c28",
@@ -3166,28 +3236,32 @@
     {
       "id": "117ee8d1311cfb94bb37aa20",
       "topic": "pc",
-      "title": "NVIDIA’s GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p",
+      "title": "NVIDIA&#8217;s GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p",
       "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Nearly a decade after its release, NVIDIA's legendary GeForce GTX 1080 Ti continues to defy expectations. A modder going by the name of MrKrut0y has developed an experimental compatibility layer dubbed DoomPascal, reportedly allowing DOOM: The Dark Ages to run on the aging Pascal flagship despite its lack of dedicated ray tracing hardware. Perhaps ",
+      "description": "An AI-assisted DoomPascal mod bypasses DOOM: The Dark Ages' mandatory ray tracing requirement, reportedly achieving 64 FPS at native 1080p on a GTX 1080 Ti.",
       "published_utc": "2026-12-26T12:39:40+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T12:39:40+00:00",
-          "title": "NVIDIA’s GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p"
+          "title": "NVIDIA&#8217;s GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T12:39:40+00:00",
+      "article_modified_raw": "2026-12-26T12:59:32+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c1492651fa1032ead6e13d5a",
@@ -3308,24 +3382,28 @@
       "url": "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "The vapor chamber is superior cooling on a gaming laptop, but it proved futile when taming the Razer Blade 18’s power-hungry components, forcing a modder to source a pre-built watercooling kit from China. With tutorials widely available, it was rather simple for the user to obtain significantly cooler temperatures, with the RTX 5090 dropping from 8",
+      "description": "A modder removed the Razer Blade 18’s lightbar and installed a custom waterloop sourced from China, dropping the RTX 5090 laptop GPU’s temperatures by 30°C",
       "published_utc": "2026-12-26T08:09:59+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://wccftech.com/razer-blade-18-cooling-mod-custom-waterloop-drops-gpu-temps-30c",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T08:09:59+00:00",
           "title": "Razer Blade 18 Cooling Mod Removes The Lightbar And Replaced With A Custom Waterloop That The Owner Sourced From China; GPU Temperatures Dropped 30°C"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T08:09:59+00:00",
+      "article_modified_raw": "2026-12-26T08:10:06+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e67e9582e08afd5cbed7feb0",
@@ -3364,24 +3442,28 @@
       "url": "https://wccftech.com/windows-11-26h2-can-now-run-on-23-year-old-amd-athlon-64-cpus-thanks-to-winpopbit-1-1",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Microsoft's increasingly stringent Windows 11 hardware requirements haven't stopped enthusiasts from finding ingenious ways to breathe new life into decades-old PCs. The latest example comes courtesy of WinPOPBit 1.1, an open-source utility that reportedly enables even the earliest x86-64 processors from 2003 to run Windows 11 26H2 and newer builds",
+      "description": "WinPOPBit 1.1 enables Windows 11 26H2 and 27H2 to run on decades-old AMD Athlon 64 and Intel Core 2 Duo CPUs by bypassing instruction requirements.",
       "published_utc": "2026-12-25T21:01:16+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://wccftech.com/windows-11-26h2-can-now-run-on-23-year-old-amd-athlon-64-cpus-thanks-to-winpopbit-1-1",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T21:01:16+00:00",
           "title": "Windows 11 26H2 Can Now Run on 23-Year-Old AMD Athlon 64 CPUs Thanks to WinPOPBit 1.1"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T21:01:16+00:00",
+      "article_modified_raw": "2026-12-25T21:01:22+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f405a77ff56c4d26eba2efd9",
@@ -3390,12 +3472,12 @@
       "url": "https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "An NVMe SSD from a household name like Samsung ensures reliability and longevity for the buyer, which is why these often come stamped with a premium. Unfortunately, one user reports that Windows issued a drive failure warning after his 1TB 980 PRO’s SSD health dropped to just 0 percent, operating at just 55°C and 129,361GB of total host writes. Whi",
+      "description": "A 1TB Samsung 980 PRO hit 0% health after 129TB written while stuck on buggy 4B2QGXA7 firmware, despite a 600TBW rating and zero media errors",
       "published_utc": "2026-12-25T19:56:41+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -3403,11 +3485,15 @@
           "url": "https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T19:56:41+00:00",
           "title": "Samsung 980 PRO’s SSD Health Dropped To 0% After Just 129TB Writes, Despite 1TB Capacity Rated For 4x The Endurance; All Signs Point To Older, Buggy Firmware"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T19:56:41+00:00",
+      "article_modified_raw": "2026-12-25T19:56:48+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9368aed2c5a2de60c7fb069c",
@@ -4004,6 +4090,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T16:38:20+00:00",
           "title": "API access stopped working – 404 Function not found for account - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "bcd2c60fd946966b08274589",
+      "topic": "pc",
+      "title": "73241 - NVMe Target Controller LogiCORE IP - Master Article - AMD",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FM2ZfUWxUTmFSMVRLbUZxcGtTd3JsV2ZDcUJQUHp6eTBMcHZnTHZNWlJSWGxZSDZTcFBqeTg2OE9LMjFpdDhmSGhpX3VNWlZ3dVZ0em5Pbm1rUzIxd3B1Sk90b3lNZU9RYXdvcTlmNA?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "73241 - NVMe Target Controller LogiCORE IP - Master Article AMD",
+      "published_utc": "2026-12-25T19:18:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FM2ZfUWxUTmFSMVRLbUZxcGtTd3JsV2ZDcUJQUHp6eTBMcHZnTHZNWlJSWGxZSDZTcFBqeTg2OE9LMjFpdDhmSGhpX3VNWlZ3dVZ0em5Pbm1rUzIxd3B1Sk90b3lNZU9RYXdvcTlmNA?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T19:18:18+00:00",
+          "title": "73241 - NVMe Target Controller LogiCORE IP - Master Article - AMD"
+        }
+      ]
+    },
+    {
+      "id": "d73068314a35d9a65f2a05dd",
+      "topic": "pc",
+      "title": "Unstable fan RPM, fan cycling on and off noise, Fan spinning at High RPM always - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjR1LTQ0YjBNeGEzZDlUNE43cGdLcjJTSTZwLVVJVUtNY3ZLazNiNWRBUnN5VTgybFgxTVdKNGFlRHo0RURSdWdBelpNdEgzOGxCMXlzQ3FoLTBnUHBrQVRRY0syLXVTSm53UUp4OUhSRGcxbGxjUlYxRF9DeUZlcmE1SEVJRGZnNmpNS2xoTTBMMjNCZkZaelNsWFUzSGJ1a29EUUNEWmZQV3BueUx3MHM3YVU?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Unstable fan RPM, fan cycling on and off noise, Fan spinning at High RPM always Intel Community",
+      "published_utc": "2026-12-25T19:02:58+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjR1LTQ0YjBNeGEzZDlUNE43cGdLcjJTSTZwLVVJVUtNY3ZLazNiNWRBUnN5VTgybFgxTVdKNGFlRHo0RURSdWdBelpNdEgzOGxCMXlzQ3FoLTBnUHBrQVRRY0syLXVTSm53UUp4OUhSRGcxbGxjUlYxRF9DeUZlcmE1SEVJRGZnNmpNS2xoTTBMMjNCZkZaelNsWFUzSGJ1a29EUUNEWmZQV3BueUx3MHM3YVU?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T19:02:58+00:00",
+          "title": "Unstable fan RPM, fan cycling on and off noise, Fan spinning at High RPM always - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "4c6ae92798e5864e314ae41d",
+      "topic": "pc",
+      "title": "Core Ultra 9 285HX laptop: silent hard hang with a firmware Crash Log record - related to ARL037 or ARL068? - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV0xjZlZBRmx5TnMteFZmcnEtcEgwd1J4R1RQRm9kVUF4U1VBQmZzMV80cGEyUjAxUnJYZXA2amhVTWVxQmgzcWxMXzZvWGZvR041LXJkMUtWMjFpMVNVbTNtMm5uWW8zYjNzYTBzVjBCTFdaVTIyMUdKdUhadjhhbGp2eGt3aWtGMWJadlZKdWlFaHRqSEo1YUpsYTI1VGdIM285TzJpcG5GVUc3MGV4bjdMVFAxeFBudUpQNEY4eUh0eS1saDVzUEpCaDFyY2FCdnRHcllwTQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Core Ultra 9 285HX laptop: silent hard hang with a firmware Crash Log record - related to ARL037 or ARL068? Intel Community",
+      "published_utc": "2026-12-26T07:03:27+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV0xjZlZBRmx5TnMteFZmcnEtcEgwd1J4R1RQRm9kVUF4U1VBQmZzMV80cGEyUjAxUnJYZXA2amhVTWVxQmgzcWxMXzZvWGZvR041LXJkMUtWMjFpMVNVbTNtMm5uWW8zYjNzYTBzVjBCTFdaVTIyMUdKdUhadjhhbGp2eGt3aWtGMWJadlZKdWlFaHRqSEo1YUpsYTI1VGdIM285TzJpcG5GVUc3MGV4bjdMVFAxeFBudUpQNEY4eUh0eS1saDVzUEpCaDFyY2FCdnRHcllwTQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T07:03:27+00:00",
+          "title": "Core Ultra 9 285HX laptop: silent hard hang with a firmware Crash Log record - related to ARL037 or ARL068? - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "bd96c1bde98d5a7d5ce725dc",
+      "topic": "pc",
+      "title": "Intel Arc B570 Elden Ring Nightrein Problems - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWpES21aUGJ5cEtsNWljWkVHY3RqaXRMbGZYNVhHbTBEbDlBUG5GS3JXRHZUOE1GcUtoYzFzUHFRX2laUnZTMDhmR0hhbjJuTk1rTWJ1Z0ZjSTJWdFZTZ2YyNlh3a0RvdC1JNFVNLXNwczJ6UFdYNWhsSnRKQ29MYTh1bmpuZ09r?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Intel Arc B570 Elden Ring Nightrein Problems Intel Community",
+      "published_utc": "2026-12-26T02:05:11+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWpES21aUGJ5cEtsNWljWkVHY3RqaXRMbGZYNVhHbTBEbDlBUG5GS3JXRHZUOE1GcUtoYzFzUHFRX2laUnZTMDhmR0hhbjJuTk1rTWJ1Z0ZjSTJWdFZTZ2YyNlh3a0RvdC1JNFVNLXNwczJ6UFdYNWhsSnRKQ29MYTh1bmpuZ09r?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T02:05:11+00:00",
+          "title": "Intel Arc B570 Elden Ring Nightrein Problems - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "3bd085743800af1df3ad065f",
+      "topic": "pc",
+      "title": "Intel AX211 Code 10/43 After Installing Second NVMe SSD — Extensive Troubleshooting Failed - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcHM1eEFrSFVtaWhHLXRwdmJMRjMydDhjY0RjSEh4cnRBbmlwX01RRnNKWEJad20xLWRPcE9DeU1GYk1ZNEtYVVZKVEhDamIzazBGSjVscjJ6X0phaVVjNko0Wk9mWXFtekd6NVNFT2Y0T0N2Y0w4Vm55bUVUc1hBUXRhZy1EcjFDNUtsQ2oxZ3NDRFA0OTZfdzF4am9qWU80VXVKSXVCRmJWX2h2S1FLbnNmTFNrallTbzZ3U3FrTGNLQ0k?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Intel AX211 Code 10/43 After Installing Second NVMe SSD — Extensive Troubleshooting Failed Intel Community",
+      "published_utc": "2026-12-26T07:02:43+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcHM1eEFrSFVtaWhHLXRwdmJMRjMydDhjY0RjSEh4cnRBbmlwX01RRnNKWEJad20xLWRPcE9DeU1GYk1ZNEtYVVZKVEhDamIzazBGSjVscjJ6X0phaVVjNko0Wk9mWXFtekd6NVNFT2Y0T0N2Y0w4Vm55bUVUc1hBUXRhZy1EcjFDNUtsQ2oxZ3NDRFA0OTZfdzF4am9qWU80VXVKSXVCRmJWX2h2S1FLbnNmTFNrallTbzZ3U3FrTGNLQ0k?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T07:02:43+00:00",
+          "title": "Intel AX211 Code 10/43 After Installing Second NVMe SSD — Extensive Troubleshooting Failed - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "3f73bb685d2e4ce8b3ae140f",
+      "topic": "pc",
+      "title": "Icx: wrong code at -O2 with AVX-512 for a loop counting a uint8_t down through 256 iterations (since 2022.2.0) - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2VQYXVTaDItdkhhSDRWbW5NTWp4TlJiclJZQ2VHWE95WTR5RlRRZEJ6OUFtZFRlTGpYMlZaamNmV0c1MzM5NVBlOFhXMjREUC1WMHZpZWE5eVFzRHprUmxreVpaLXhtNkdRdm92OHdWRER3aV9yb3QwT25vQldKcGxlWHBHN0cyNGpsWDU1dWRJVUIzNmxBME9NajhULW9EU1BMa3hrVXYyOGp5S1ZzZ2hSNmRtbVZjajdHQ3VQMnFIa1VveTAwOUhZeVQ5U2o3RnFLMzJKTkxJVGs?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Icx: wrong code at -O2 with AVX-512 for a loop counting a uint8_t down through 256 iterations (since 2022.2.0) Intel Community",
+      "published_utc": "2026-12-25T15:29:44+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ2VQYXVTaDItdkhhSDRWbW5NTWp4TlJiclJZQ2VHWE95WTR5RlRRZEJ6OUFtZFRlTGpYMlZaamNmV0c1MzM5NVBlOFhXMjREUC1WMHZpZWE5eVFzRHprUmxreVpaLXhtNkdRdm92OHdWRER3aV9yb3QwT25vQldKcGxlWHBHN0cyNGpsWDU1dWRJVUIzNmxBME9NajhULW9EU1BMa3hrVXYyOGp5S1ZzZ2hSNmRtbVZjajdHQ3VQMnFIa1VveTAwOUhZeVQ5U2o3RnFLMzJKTkxJVGs?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T15:29:44+00:00",
+          "title": "Icx: wrong code at -O2 with AVX-512 for a loop counting a uint8_t down through 256 iterations (since 2022.2.0) - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "203708aeb897ec474d4249a3",
+      "topic": "pc",
+      "title": "Using Predefined Preprocessor Symbols for Intel® oneMKL Version-Dependent Compilation - Intel",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVUyT1pGZS02UG45U0hmbUNZZUswTG5ISHFDWHpuTGJObkY0RTBSTVNqRVl2bm9rY2RtZEF1TjVHSW9VbUVLUlJ1R1dCQWNiclV5MEQtMWNRTTFDcjNBMzBhN3l4MkNXMEwtbUZpbUxmaUc0OUx5czNzcm1SMG95YkVMWXBvcTJxdWhBcFd3UVowcGV0bF9rM2ROd0Nob3Bmcnh1d3otS0JvSFZ6NHBNMzhkQnAtWU50WVRuWWhUQ0VkNGFHNlJjV2VFWHQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Using Predefined Preprocessor Symbols for Intel® oneMKL Version-Dependent Compilation Intel",
+      "published_utc": "2026-12-26T03:13:36+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVUyT1pGZS02UG45U0hmbUNZZUswTG5ISHFDWHpuTGJObkY0RTBSTVNqRVl2bm9rY2RtZEF1TjVHSW9VbUVLUlJ1R1dCQWNiclV5MEQtMWNRTTFDcjNBMzBhN3l4MkNXMEwtbUZpbUxmaUc0OUx5czNzcm1SMG95YkVMWXBvcTJxdWhBcFd3UVowcGV0bF9rM2ROd0Nob3Bmcnh1d3otS0JvSFZ6NHBNMzhkQnAtWU50WVRuWWhUQ0VkNGFHNlJjV2VFWHQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T03:13:36+00:00",
+          "title": "Using Predefined Preprocessor Symbols for Intel® oneMKL Version-Dependent Compilation - Intel"
+        }
+      ]
+    },
+    {
+      "id": "1fe73bf7251c99f5916c34ad",
+      "topic": "pc",
+      "title": "Setting Environment Variables on a Cluster - Intel",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNl9vTklCZXU3aXAtdW8ySnBXd3J5UVZtN1JSd095MzNYdFF1UnhsajRGVWpDeEFqT2lkY0lHSjRWTHpUZXNwUHpGMDlDVkMtTnZHUi1MS2s3aEpZQktNLTdRbTBFS2RmM0RPN0hYZkNoWnd5cHRLLVpKYXhjTlkxblZfX0k5M2NmM0EwaGtWOGxMb1lfM25uc2lVa05Qdm9Kd2V0blZTMC14eERxN2lzdmFVSnJ5NmhaeGtrTTFKNkw4WjU1ZWNB?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Setting Environment Variables on a Cluster Intel",
+      "published_utc": "2026-12-26T03:14:33+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNl9vTklCZXU3aXAtdW8ySnBXd3J5UVZtN1JSd095MzNYdFF1UnhsajRGVWpDeEFqT2lkY0lHSjRWTHpUZXNwUHpGMDlDVkMtTnZHUi1MS2s3aEpZQktNLTdRbTBFS2RmM0RPN0hYZkNoWnd5cHRLLVpKYXhjTlkxblZfX0k5M2NmM0EwaGtWOGxMb1lfM25uc2lVa05Qdm9Kd2V0blZTMC14eERxN2lzdmFVSnJ5NmhaeGtrTTFKNkw4WjU1ZWNB?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T03:14:33+00:00",
+          "title": "Setting Environment Variables on a Cluster - Intel"
         }
       ]
     }
@@ -4764,14 +5058,40 @@
           "title": "ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "1432a5145cb343df3cf593d5",
+      "topic": "ai",
+      "title": "Model Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-26T21:59:29+00:00 → 今回観測 2026-12-26T23:49:38+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d4e216700c35",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Model Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 27,
-    "deferred": 10,
+    "ok": 13,
+    "deferred": 9,
     "partial": 2,
-    "empty": 3,
-    "failed": 1,
+    "skipped": 19,
     "manual": 3
   }
 }

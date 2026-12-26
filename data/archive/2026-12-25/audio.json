@@ -2304,6 +2304,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "88dd435a01f8",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX2t4bUVaVTczSV9nMTQ4V2F5MjJMTGpLdFlWdHZGU09FZGdnTm5ONGJRdWFZUHNPTWpWSGxPV29TVzJwMTZfSUlfV21pUmI1eExHbV9SbFptRzBwSzRKYS1Sd2FoNFgtUHk1UkZ5azFoUHBGendsLWFRbW81bzloUWE2VTRDVFU?oc=5",
@@ -2442,6 +2443,111 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T17:35:24+00:00",
           "title": "Fiio DM11 Portable CD Player, DAC, DDC Review (NTTY) | Page 2 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "b069fd63903f182668319f00",
+      "topic": "wired",
+      "title": "英国アクセサリーの新星「ZeroPoint Matrix」が日本初上陸。キューブ型「Matrix1」を7人のオーディオ評論家がクロスレビュー！",
+      "url": "http://www.phileweb.com/review/article/202612/27/6768.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ZeroPoint Matrixという新しいイギリスのオーディオアクセサリーブランドが、日本に発上陸を果たした。スピーカー端子に接続するのみ、というシンプルなボックスだが、その絶大な音質効果で「オーディオアクセサリー銘機賞2027」において最高峰のグランプリを受賞した。ここでは、7人の審査委員によるクロスレビューをお届けする。",
+      "published_utc": "2026-12-25T08:46:25+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/27/6768.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-25T08:46:25+00:00",
+          "title": "英国アクセサリーの新星「ZeroPoint Matrix」が日本初上陸。キューブ型「Matrix1」を7人のオーディオ評論家がクロスレビュー！"
+        }
+      ]
+    },
+    {
+      "id": "db0479b47f44089f5fcd96ea",
+      "topic": "tws",
+      "title": "Chasing the TWS Sound Dragon: High-End TWS - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1QxN2JScEJUX2lMZDd3RTFlRzdOaUg2QnBMWEhzY0RrWk1tY2NfSHNMYThKcXlzQ09xRlFHRFJoYnJFdVdodXJVaDFTRmNIc09ENWNsazRMYzdKaURUS0dtT1FSYnFiSEhMMVFUcVlqZGE4Y3pURmVhLVB3ZFpHZ1FFSHgxcjV2?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Chasing the TWS Sound Dragon: High-End TWS Head-Fi.org",
+      "published_utc": "2026-12-24T22:17:53+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1QxN2JScEJUX2lMZDd3RTFlRzdOaUg2QnBMWEhzY0RrWk1tY2NfSHNMYThKcXlzQ09xRlFHRFJoYnJFdVdodXJVaDFTRmNIc09ENWNsazRMYzdKaURUS0dtT1FSYnFiSEhMMVFUcVlqZGE4Y3pURmVhLVB3ZFpHZ1FFSHgxcjV2?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T22:17:53+00:00",
+          "title": "Chasing the TWS Sound Dragon: High-End TWS - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "b353cb5020b2015b532de111",
+      "topic": "wired",
+      "title": "634ears ROXA-S100 (OP) - Reviews - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCQ3g3dElUWEFUNHVFMy04YVpNYkp4QmI2ZUpLX0lLS0U4Wkp5cFBZa0J6Z3ZWU0NMUnRBckFabmpDbU1iZENUb0NnYlJCT3YwdF9VeWYxcUVMdTdoLTZnblJYT2Rxa3phV3lWRnp0MFFDa2E0eXc?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "634ears ROXA-S100 (OP) - Reviews Head-Fi.org",
+      "published_utc": "2026-12-25T07:30:08+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCQ3g3dElUWEFUNHVFMy04YVpNYkp4QmI2ZUpLX0lLS0U4Wkp5cFBZa0J6Z3ZWU0NMUnRBckFabmpDbU1iZENUb0NnYlJCT3YwdF9VeWYxcUVMdTdoLTZnblJYT2Rxa3phV3lWRnp0MFFDa2E0eXc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T07:30:08+00:00",
+          "title": "634ears ROXA-S100 (OP) - Reviews - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "d08f0e3bfa7fdfc9f546c064",
+      "topic": "wired",
+      "title": "Night Owl On-Ear Headphones - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSZHFMWk8zMHYwaE0tYTVObk9aSkRLSE5JQVlobE9WYllZMGl4WkZpZTdVTjFmWWcwT0tjNjJQZ2U3elJJLUtmYXlvODY1OEJvMkxybGxFMzh6MG5jZnl6SU9mdVpiTC02ZG9YX3hKMzRNR3Y1M3c?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Night Owl On-Ear Headphones Head-Fi.org",
+      "published_utc": "2026-12-24T15:50:43+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "88dd435a01f8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSZHFMWk8zMHYwaE0tYTVObk9aSkRLSE5JQVlobE9WYllZMGl4WkZpZTdVTjFmWWcwT0tjNjJQZ2U3elJJLUtmYXlvODY1OEJvMkxybGxFMzh6MG5jZnl6SU9mdVpiTC02ZG9YX3hKMzRNR3Y1M3c?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T15:50:43+00:00",
+          "title": "Night Owl On-Ear Headphones - Head-Fi.org"
         }
       ]
     }

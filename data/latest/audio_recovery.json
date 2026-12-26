@@ -4,6 +4,139 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "db0479b47f44089f5fcd96ea",
+      "group_name": "audio",
+      "topic": "tws",
+      "source_id": "audio-head-fi",
+      "source": "Head-Fi",
+      "source_role": "community",
+      "title": "Chasing the TWS Sound Dragon: High-End TWS - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1QxN2JScEJUX2lMZDd3RTFlRzdOaUg2QnBMWEhzY0RrWk1tY2NfSHNMYThKcXlzQ09xRlFHRFJoYnJFdVdodXJVaDFTRmNIc09ENWNsazRMYzdKaURUS0dtT1FSYnFiSEhMMVFUcVlqZGE4Y3pURmVhLVB3ZFpHZ1FFSHgxcjV2?oc=5",
+      "publisher": "Head-Fi.org",
+      "description": "Chasing the TWS Sound Dragon: High-End TWS Head-Fi.org",
+      "published_utc": "2026-12-24T22:17:53+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-26T23:49:38+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1QxN2JScEJUX2lMZDd3RTFlRzdOaUg2QnBMWEhzY0RrWk1tY2NfSHNMYThKcXlzQ09xRlFHRFJoYnJFdVdodXJVaDFTRmNIc09ENWNsazRMYzdKaURUS0dtT1FSYnFiSEhMMVFUcVlqZGE4Y3pURmVhLVB3ZFpHZ1FFSHgxcjV2?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T22:17:53+00:00",
+          "title": "Chasing the TWS Sound Dragon: High-End TWS - Head-Fi.org"
+        }
+      ],
+      "recovered_at_utc": "2026-12-26T23:49:38+00:00"
+    },
+    {
+      "id": "d08f0e3bfa7fdfc9f546c064",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-head-fi",
+      "source": "Head-Fi",
+      "source_role": "community",
+      "title": "Night Owl On-Ear Headphones - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSZHFMWk8zMHYwaE0tYTVObk9aSkRLSE5JQVlobE9WYllZMGl4WkZpZTdVTjFmWWcwT0tjNjJQZ2U3elJJLUtmYXlvODY1OEJvMkxybGxFMzh6MG5jZnl6SU9mdVpiTC02ZG9YX3hKMzRNR3Y1M3c?oc=5",
+      "publisher": "Head-Fi.org",
+      "description": "Night Owl On-Ear Headphones Head-Fi.org",
+      "published_utc": "2026-12-24T15:50:43+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-26T23:49:38+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSZHFMWk8zMHYwaE0tYTVObk9aSkRLSE5JQVlobE9WYllZMGl4WkZpZTdVTjFmWWcwT0tjNjJQZ2U3elJJLUtmYXlvODY1OEJvMkxybGxFMzh6MG5jZnl6SU9mdVpiTC02ZG9YX3hKMzRNR3Y1M3c?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T15:50:43+00:00",
+          "title": "Night Owl On-Ear Headphones - Head-Fi.org"
+        }
+      ],
+      "possible_event_id": "88dd435a01f8",
+      "recovered_at_utc": "2026-12-26T23:49:38+00:00"
+    },
+    {
+      "id": "b353cb5020b2015b532de111",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-head-fi",
+      "source": "Head-Fi",
+      "source_role": "community",
+      "title": "634ears ROXA-S100 (OP) - Reviews - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCQ3g3dElUWEFUNHVFMy04YVpNYkp4QmI2ZUpLX0lLS0U4Wkp5cFBZa0J6Z3ZWU0NMUnRBckFabmpDbU1iZENUb0NnYlJCT3YwdF9VeWYxcUVMdTdoLTZnblJYT2Rxa3phV3lWRnp0MFFDa2E0eXc?oc=5",
+      "publisher": "Head-Fi.org",
+      "description": "634ears ROXA-S100 (OP) - Reviews Head-Fi.org",
+      "published_utc": "2026-12-25T07:30:08+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-26T23:49:38+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCQ3g3dElUWEFUNHVFMy04YVpNYkp4QmI2ZUpLX0lLS0U4Wkp5cFBZa0J6Z3ZWU0NMUnRBckFabmpDbU1iZENUb0NnYlJCT3YwdF9VeWYxcUVMdTdoLTZnblJYT2Rxa3phV3lWRnp0MFFDa2E0eXc?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T07:30:08+00:00",
+          "title": "634ears ROXA-S100 (OP) - Reviews - Head-Fi.org"
+        }
+      ],
+      "recovered_at_utc": "2026-12-26T23:49:38+00:00"
+    },
+    {
+      "id": "b069fd63903f182668319f00",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-phile-web",
+      "source": "PHILE WEB",
+      "source_role": "specialist",
+      "title": "英国アクセサリーの新星「ZeroPoint Matrix」が日本初上陸。キューブ型「Matrix1」を7人のオーディオ評論家がクロスレビュー！",
+      "url": "http://www.phileweb.com/review/article/202612/27/6768.html",
+      "publisher": "PHILE WEB",
+      "description": "ZeroPoint Matrixという新しいイギリスのオーディオアクセサリーブランドが、日本に発上陸を果たした。スピーカー端子に接続するのみ、というシンプルなボックスだが、その絶大な音質効果で「オーディオアクセサリー銘機賞2027」において最高峰のグランプリを受賞した。ここでは、7人の審査委員によるクロスレビューをお届けする。",
+      "published_utc": "2026-12-25T08:46:25+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "first_seen_utc": "2026-12-26T23:49:38+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
+      "group": "audio",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/27/6768.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-25T08:46:25+00:00",
+          "title": "英国アクセサリーの新星「ZeroPoint Matrix」が日本初上陸。キューブ型「Matrix1」を7人のオーディオ評論家がクロスレビュー！"
+        }
+      ],
+      "recovered_at_utc": "2026-12-26T23:49:38+00:00"
+    },
+    {
       "id": "0ba65b61d8fb34f0faf87955",
       "group_name": "audio",
       "topic": "wired",
@@ -35,6 +168,74 @@
         }
       ],
       "recovered_at_utc": "2026-12-26T21:59:29+00:00"
+    },
+    {
+      "id": "7db7a1f6f833670260b1c493",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-head-fi",
+      "source": "Head-Fi",
+      "source_role": "community",
+      "title": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDlGWFBDOFo1cUVlTGN2ME03SnFQazFrUkw2bUdneVJhNm9IaGQ1ZnVDdmhBLTJSdFJPcDdfT1lvRmJVX1ZlZjB5UEdPRGJqR0dzekhiNG5aUHlKdXVucHgwU09hQkN1QkczVXZISmhJRkF3UEdfcnplZVE4Mml0dVlKRkltaUhXbHhrZEZrOGtEYVZQU2dVSlZhN2hTNjY3X21KX2k2c1NTZmxaazZ2Wk9ZSVlaRm91Q2pF?oc=5",
+      "publisher": "Head-Fi.org",
+      "description": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! Head-Fi.org",
+      "published_utc": "2026-12-24T03:13:10+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-26T23:49:38+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDlGWFBDOFo1cUVlTGN2ME03SnFQazFrUkw2bUdneVJhNm9IaGQ1ZnVDdmhBLTJSdFJPcDdfT1lvRmJVX1ZlZjB5UEdPRGJqR0dzekhiNG5aUHlKdXVucHgwU09hQkN1QkczVXZISmhJRkF3UEdfcnplZVE4Mml0dVlKRkltaUhXbHhrZEZrOGtEYVZQU2dVSlZhN2hTNjY3X21KX2k2c1NTZmxaazZ2Wk9ZSVlaRm91Q2pF?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:13:10+00:00",
+          "title": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! - Head-Fi.org"
+        }
+      ],
+      "possible_event_id": "691464ae70f2",
+      "recovered_at_utc": "2026-12-26T23:49:38+00:00"
+    },
+    {
+      "id": "6cebc3bb5e12e638df485077",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-head-fi",
+      "source": "Head-Fi",
+      "source_role": "community",
+      "title": "BA + Bone Conduction vs. Kinetic Bass vs. Isobaric DD in Summit-Fi (Macbeth, FiR Xe6, Volür): Where do your ears land? - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlQ1Q0hpd18wazJkX3JCbEsycTg4Q0RRcHZETWxRa2xtOE9rcjRyZ2FjU2dZemtSMktCNC1HdTRrSkREZGMxT2dyUmdJTmpXNUZsTngycHoyMFFJZExMWE5aQ3JBUjR2QlVaUUs3Z2wzeGM0MVlXZG9BUWJzWFVrMHFFMFVjTkVrNlUzX1pWaXpzamlYZzFVenhXT3NxXzg3TmxKX0NUQ1A1bDVicGNLQ255THFjd2xIVVYxRjRjMl82M1NGSFVOYm83YTJGdXBPaWNvejV2UTV4a0ZOaGpCSjB6cnRDMEc2?oc=5",
+      "publisher": "Head-Fi.org",
+      "description": "BA + Bone Conduction vs. Kinetic Bass vs. Isobaric DD in Summit-Fi (Macbeth, FiR Xe6, Volür): Where do your ears land? Head-Fi.org",
+      "published_utc": "2026-12-24T12:42:29+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-26T23:49:38+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlQ1Q0hpd18wazJkX3JCbEsycTg4Q0RRcHZETWxRa2xtOE9rcjRyZ2FjU2dZemtSMktCNC1HdTRrSkREZGMxT2dyUmdJTmpXNUZsTngycHoyMFFJZExMWE5aQ3JBUjR2QlVaUUs3Z2wzeGM0MVlXZG9BUWJzWFVrMHFFMFVjTkVrNlUzX1pWaXpzamlYZzFVenhXT3NxXzg3TmxKX0NUQ1A1bDVicGNLQ255THFjd2xIVVYxRjRjMl82M1NGSFVOYm83YTJGdXBPaWNvejV2UTV4a0ZOaGpCSjB6cnRDMEc2?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T12:42:29+00:00",
+          "title": "BA + Bone Conduction vs. Kinetic Bass vs. Isobaric DD in Summit-Fi (Macbeth, FiR Xe6, Volür): Where do your ears land? - Head-Fi.org"
+        }
+      ],
+      "possible_event_id": "8c1b0b716b23",
+      "recovered_at_utc": "2026-12-26T23:49:38+00:00"
     },
     {
       "id": "f459bd6e4b05dda35b895cd5",
@@ -118,7 +319,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-26T05:58:49+00:00",
-      "last_seen_utc": "2026-12-26T05:58:49+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -316,7 +517,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-26T05:58:49+00:00",
-      "last_seen_utc": "2026-12-26T21:59:29+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "review",
@@ -349,7 +550,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-26T05:58:49+00:00",
-      "last_seen_utc": "2026-12-26T21:59:29+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "review",
@@ -382,7 +583,7 @@
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "first_seen_utc": "2026-12-26T05:58:49+00:00",
-      "last_seen_utc": "2026-12-26T21:59:29+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
       "group": "audio",
       "date_quality": "feed_published",
       "triage": "review",
@@ -463,6 +664,7 @@
           "title": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! - Head-Fi.org"
         }
       ],
+      "possible_event_id": "691464ae70f2",
       "recovered_at_utc": "2026-12-25T20:58:30+00:00"
     },
     {
@@ -530,6 +732,72 @@
         }
       ],
       "recovered_at_utc": "2026-12-25T20:58:30+00:00"
+    },
+    {
+      "id": "216c9c0460abe57be6ef9281",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-head-fi",
+      "source": "Head-Fi",
+      "source_role": "community",
+      "title": "PD - Schiit Mjolnir 3 - Black - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vdXZjUUtuR0M0X3A0OWx1X0d6T3N1ckMzRnJnemJfeDdxQTFqcjgtX3NBQVdMTVdrWE1wdnZGSkMzV1F2blVBOXJGRmtDLWVoZUV1b3duTExJZ2NZZ3FxQXNFR0xXako4bDlVNm5EZ01yU2RiMXNvMg?oc=5",
+      "publisher": "Head-Fi.org",
+      "description": "PD - Schiit Mjolnir 3 - Black Head-Fi.org",
+      "published_utc": "2026-12-23T14:51:08+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-26T23:49:38+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vdXZjUUtuR0M0X3A0OWx1X0d6T3N1ckMzRnJnemJfeDdxQTFqcjgtX3NBQVdMTVdrWE1wdnZGSkMzV1F2blVBOXJGRmtDLWVoZUV1b3duTExJZ2NZZ3FxQXNFR0xXako4bDlVNm5EZ01yU2RiMXNvMg?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T14:51:08+00:00",
+          "title": "PD - Schiit Mjolnir 3 - Black - Head-Fi.org"
+        }
+      ],
+      "recovered_at_utc": "2026-12-26T23:49:38+00:00"
+    },
+    {
+      "id": "87991c4b3ef7e3ee8fb89253",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-head-fi",
+      "source": "Head-Fi",
+      "source_role": "community",
+      "title": "Closed: cables - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aQjZjTDllRWlqTHVESnkzOUFkNUJQOFprWDBUdzB1R04tRlNWQjZLUDJGUjY5aDZwRUNyenNzdU1mSzlYcG9mNjFUVU9YT0Z0S3ZNRm9zQnR5RDZ1d3JF?oc=5",
+      "publisher": "Head-Fi.org",
+      "description": "Closed: cables Head-Fi.org",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-26T23:49:38+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aQjZjTDllRWlqTHVESnkzOUFkNUJQOFprWDBUdzB1R04tRlNWQjZLUDJGUjY5aDZwRUNyenNzdU1mSzlYcG9mNjFUVU9YT0Z0S3ZNRm9zQnR5RDZ1d3JF?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "Closed: cables - Head-Fi.org"
+        }
+      ],
+      "recovered_at_utc": "2026-12-26T23:49:38+00:00"
     },
     {
       "id": "d79f3b98eb8a32ab94a9aa35",
@@ -780,7 +1048,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-25T07:25:53+00:00",
-      "last_seen_utc": "2026-12-26T05:58:49+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -847,7 +1115,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-25T01:21:56+00:00",
-      "last_seen_utc": "2026-12-25T20:58:30+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1046,7 +1314,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-25T01:21:56+00:00",
-      "last_seen_utc": "2026-12-26T05:58:49+00:00",
+      "last_seen_utc": "2026-12-26T23:49:38+00:00",
       "group": "audio",
       "date_quality": "discovery_index",
       "triage": "review",

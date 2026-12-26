@@ -110,58 +110,6 @@
       ]
     },
     {
-      "id": "4e778748b9c43230852e9f0f",
-      "topic": "pc",
-      "title": "PC Processor and Graphics Community - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "PC Processor and Graphics Community AMD",
-      "published_utc": "2026-12-25T00:02:13+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE50elpEaExzbVpXem9jMjM0V2FyZlVaSFJWOVpxQTFoUWFORmlLMEJxbEhYdS03Z0dyQ0psN1lPYw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T00:02:13+00:00",
-          "title": "PC Processor and Graphics Community - AMD"
-        }
-      ]
-    },
-    {
-      "id": "77ea168110302a36986e6971",
-      "topic": "pc",
-      "title": "export-compliance-review - AMD - AMD",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-12-25T13:24:52+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T13:24:52+00:00",
-          "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
       "id": "56e31b9081e64dd0f8647482",
       "topic": "pc",
       "title": "AI Playground - Free download and install on Windows - Microsoft Store",
@@ -6679,6 +6627,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T19:43:33+00:00",
           "title": "Topic: An Open Letter from a Loyal on NVIDIA #GeForce Forums - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "348d3d61a9ecf97300b7c94a",
+      "topic": "pc",
+      "title": "Member List - ROCm Docs",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMndQb3d1dVlSMU9vemh6ak1LM2VOU1JkS0RiSm13Nnc4SVA0Tm83QS0wbTFKRDdadmNQaFZlc3RCdmRxNEN4dE16bjJ4MTNib1MzYjItM3N0ZS03TlVRcVFnb0xjbEFIZVRDdUdtUHFxbzZmbE0xMzA3T1ZEc0RlV1JaWDVWWmRjcV9RR3J5RC1tZUhzU0l1WlJoRUktTmNncloyQ1FGMG1xUVpwTDFHRFdrRFVoM1VaOTdKdFJJNlFxRWhBOG1qa3BfcWg2LWdMa255Um9ZeDhPWXRfbGY5cGlIUjE?oc=5",
+      "source": "AMD",
+      "publisher": "ROCm Docs",
+      "description": "Member List ROCm Docs",
+      "published_utc": "2026-12-25T13:30:46+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMndQb3d1dVlSMU9vemh6ak1LM2VOU1JkS0RiSm13Nnc4SVA0Tm83QS0wbTFKRDdadmNQaFZlc3RCdmRxNEN4dE16bjJ4MTNib1MzYjItM3N0ZS03TlVRcVFnb0xjbEFIZVRDdUdtUHFxbzZmbE0xMzA3T1ZEc0RlV1JaWDVWWmRjcV9RR3J5RC1tZUhzU0l1WlJoRUktTmNncloyQ1FGMG1xUVpwTDFHRFdrRFVoM1VaOTdKdFJJNlFxRWhBOG1qa3BfcWg2LWdMa255Um9ZeDhPWXRfbGY5cGlIUjE?oc=5",
+          "source": "AMD",
+          "publisher": "ROCm Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T13:30:46+00:00",
+          "title": "Member List - ROCm Docs"
+        }
+      ]
+    },
+    {
+      "id": "8505c9cb046f0ce95832d306",
+      "topic": "pc",
+      "title": "Oh, ILA in Vivado DOES HAVE radix real !!! - AMD",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEtDMFNkVW5kaWFXQlZJN2R6bFFxdmRndTNJZ3VkTHZRUUhNUkp1bE1aV21DTEdPcGJSS09odHlzY09VWk5tZXRBNWN3Smo4Nmt1bDB1RFJ5Ymt3OHZTc2RncEwtNGVRcFFDSVRYZmNJMWp2akRqS0FLclFZaW50d1ZsTnpfRkpEd3NxUElsQ0paLVJiOEtQQ2dtZzlqc0luSEk4SmdyeGVKcFJtRTNJZzJ0aXMtZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Oh, ILA in Vivado DOES HAVE radix real !!! AMD",
+      "published_utc": "2026-12-25T08:00:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEtDMFNkVW5kaWFXQlZJN2R6bFFxdmRndTNJZ3VkTHZRUUhNUkp1bE1aV21DTEdPcGJSS09odHlzY09VWk5tZXRBNWN3Smo4Nmt1bDB1RFJ5Ymt3OHZTc2RncEwtNGVRcFFDSVRYZmNJMWp2akRqS0FLclFZaW50d1ZsTnpfRkpEd3NxUElsQ0paLVJiOEtQQ2dtZzlqc0luSEk4SmdyeGVKcFJtRTNJZzJ0aXMtZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T08:00:00+00:00",
+          "title": "Oh, ILA in Vivado DOES HAVE radix real !!! - AMD"
+        }
+      ]
+    },
+    {
+      "id": "c4176a2eab117f45cb9fb41f",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaWk1TVUZ5M2l5OE5rdnZQNk50TXVIVnZKWnU5WXNjbFd2b2I3Z0JNV2puangzazRyNnEtZE1uMjBmRnZmenk1WG5FZHdDWWdUSTN6LVlVa0toNXE4MjhzakdtYVE1c3ctWWZrSkdEWmlFbkduQWRwWmFTWGQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-25T04:29:54+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaWk1TVUZ5M2l5OE5rdnZQNk50TXVIVnZKWnU5WXNjbFd2b2I3Z0JNV2puangzazRyNnEtZE1uMjBmRnZmenk1WG5FZHdDWWdUSTN6LVlVa0toNXE4MjhzakdtYVE1c3ctWWZrSkdEWmlFbkduQWRwWmFTWGQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T04:29:54+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "9c22066a67497fa21b7ef1fe",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12Rll1Vl9WYUJnSVYwZGwwbTVpdHVjNWZDaGUyOEZ1UU42d281WEcxQW5VWlYyVlhqcmVTdEpYU2ctcUFLZ0Jwb0hGZXRXdHFDQmZTQmxEV0NDZjlsaEJTVmtkTHJFRXBRVEl1MU8yRmJpV3NqeFNNWW5GZzQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-25T14:11:19+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12Rll1Vl9WYUJnSVYwZGwwbTVpdHVjNWZDaGUyOEZ1UU42d281WEcxQW5VWlYyVlhqcmVTdEpYU2ctcUFLZ0Jwb0hGZXRXdHFDQmZTQmxEV0NDZjlsaEJTVmtkTHJFRXBRVEl1MU8yRmJpV3NqeFNNWW5GZzQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T14:11:19+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
+      "id": "c21fdf84ff0d5ea1335fcce8",
+      "topic": "pc",
+      "title": "Vivado 2024.2 synth_design: incorrect sign extension in collapsed adder - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkdKSlh0LS1FTldfN05MTmdUTHZnajNabDE1MERVSE5YOTdTNXhfeGQyOUJUVXEwRDhfanFPRVFEWnc4T0NSU3lzNklrSUk2a2s2UGg4ZV9iZi1fbC1Cd0hyQ2NtTnhiNVdDUWZicElsSVp6bHNObldydXRIeTgwSWRiWDZnc0dReFltSGlVbmYwN2RRU3VzbUxjSW9HVFVzQ3lKUUc0R2lCVFRaODVIeGhhVWhCbjRDZWx0bjRWSnpUTFdyQVY4NUVrdmp2dHFMZ3BPd2JYQ0NwMHFFNXc?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Vivado 2024.2 synth_design: incorrect sign extension in collapsed adder AMD",
+      "published_utc": "2026-12-25T08:00:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkdKSlh0LS1FTldfN05MTmdUTHZnajNabDE1MERVSE5YOTdTNXhfeGQyOUJUVXEwRDhfanFPRVFEWnc4T0NSU3lzNklrSUk2a2s2UGg4ZV9iZi1fbC1Cd0hyQ2NtTnhiNVdDUWZicElsSVp6bHNObldydXRIeTgwSWRiWDZnc0dReFltSGlVbmYwN2RRU3VzbUxjSW9HVFVzQ3lKUUc0R2lCVFRaODVIeGhhVWhCbjRDZWx0bjRWSnpUTFdyQVY4NUVrdmp2dHFMZ3BPd2JYQ0NwMHFFNXc?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T08:00:00+00:00",
+          "title": "Vivado 2024.2 synth_design: incorrect sign extension in collapsed adder - AMD"
+        }
+      ]
+    },
+    {
+      "id": "cd372256c64a1db54cd01ba0",
+      "topic": "pc",
+      "title": "Implement FPGA internal Pass through for program FPGA's flash by third party - AMD",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjBIN1Nwb050WEVvZnYySGcwZ1VSM3cxMFRYSUNDNjhvRlBQWDgwekx2MWJfWUItZFVfNXZsa2RzOTFaX3N2bkNDNnJ3dXlDRmlKNWFhMFVCSHVRQmNSMnhuNXh6UURTb1hqeW5uaFo2UlpsbEFaS2ItWFVCRFJ1cmhJbXdEVm8teHNYNGpES25DeWEzdmNpNFBpdjRhN0Vzc2phb1JtVlR4WGhYVzY1VlBjb3pZZjlvUDg3NDUyUmMxVUhvZ0EzTGtERFpMUWpFTThLTjdTSVB0WDdld0JpcWRaMFdvZEk?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Implement FPGA internal Pass through for program FPGA's flash by third party AMD",
+      "published_utc": "2026-12-25T08:00:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjBIN1Nwb050WEVvZnYySGcwZ1VSM3cxMFRYSUNDNjhvRlBQWDgwekx2MWJfWUItZFVfNXZsa2RzOTFaX3N2bkNDNnJ3dXlDRmlKNWFhMFVCSHVRQmNSMnhuNXh6UURTb1hqeW5uaFo2UlpsbEFaS2ItWFVCRFJ1cmhJbXdEVm8teHNYNGpES25DeWEzdmNpNFBpdjRhN0Vzc2phb1JtVlR4WGhYVzY1VlBjb3pZZjlvUDg3NDUyUmMxVUhvZ0EzTGtERFpMUWpFTThLTjdTSVB0WDdld0JpcWRaMFdvZEk?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T08:00:00+00:00",
+          "title": "Implement FPGA internal Pass through for program FPGA's flash by third party - AMD"
+        }
+      ]
+    },
+    {
+      "id": "9302a1bd5e8ab5c3a0a7921e",
+      "topic": "pc",
+      "title": "新versal板子回来识别不到fpga，xsct显示cant open jtag port，DAP CLOSED - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQblVXWmx0YzY0a254ZnV0Y2d2ODZ4WGdZenhZRmExQVFjaXBZVGhFUUJPenR4OWk5LTAwdTBFbjEtU0RJUnZHYTc5cWlOTG1LdGJSYVVSX1VrV3lQVmZYOUcxS2lfMXBxSnJHY21Wbng0ckxQTmJmM0RLbFVWVmpFV09xU1ZWZUY4N0hkR0MyUDNkY28zNEx2amFIaUlkMDcxVkJUV1g1bWFMOFVJdmhHRDhjMDRtZmZ2cElSZEE5MjFwS3ktOWZqTklNRnFPekR1cGdKX0s2VWxzN1BVSURoQlh5VG1Yc3ZPV2pXZ2t4bnRrcmlCVUUtR2dOWHhxTTZCeTI4aFY4MWtRVHdEakppN0ExNE5XTFotV282akxoa0JLeWtQRm83LXZrMkxlUE41MTJjWU9iby1Lc0tHRTFxLQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "新versal板子回来识别不到fpga，xsct显示cant open jtag port，DAP CLOSED AMD",
+      "published_utc": "2026-12-25T01:29:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQblVXWmx0YzY0a254ZnV0Y2d2ODZ4WGdZenhZRmExQVFjaXBZVGhFUUJPenR4OWk5LTAwdTBFbjEtU0RJUnZHYTc5cWlOTG1LdGJSYVVSX1VrV3lQVmZYOUcxS2lfMXBxSnJHY21Wbng0ckxQTmJmM0RLbFVWVmpFV09xU1ZWZUY4N0hkR0MyUDNkY28zNEx2amFIaUlkMDcxVkJUV1g1bWFMOFVJdmhHRDhjMDRtZmZ2cElSZEE5MjFwS3ktOWZqTklNRnFPekR1cGdKX0s2VWxzN1BVSURoQlh5VG1Yc3ZPV2pXZ2t4bnRrcmlCVUUtR2dOWHhxTTZCeTI4aFY4MWtRVHdEakppN0ExNE5XTFotV282akxoa0JLeWtQRm83LXZrMkxlUE41MTJjWU9iby1Lc0tHRTFxLQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T01:29:00+00:00",
+          "title": "新versal板子回来识别不到fpga，xsct显示cant open jtag port，DAP CLOSED - AMD"
+        }
+      ]
+    },
+    {
+      "id": "fdbc26c8c300fca40e1cf89d",
+      "topic": "pc",
+      "title": "Checking Your Installation - Intel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2dneVZoTkZpU1hsN2ZBOU5FSDFtOXQxOFEtd0ZtclRValZ0TVFBeGpSQW1EWHZBeXRoY1pKcDk3THAxaGh3cS1xcjdSM050bHd0RnVSTmRrOUNEaFdCbVB5WS1BckJTR3gxTnhuVmFyRFZ4WUFrbURxcTBGbjBscThxbk1ZcnNLbDFIUkhLelBKUkwtbTJDMjZra1J6M0x5enotNTRzdXVsczB0b1ZjazRR?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Checking Your Installation Intel",
+      "published_utc": "2026-12-25T12:44:13+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2dneVZoTkZpU1hsN2ZBOU5FSDFtOXQxOFEtd0ZtclRValZ0TVFBeGpSQW1EWHZBeXRoY1pKcDk3THAxaGh3cS1xcjdSM050bHd0RnVSTmRrOUNEaFdCbVB5WS1BckJTR3gxTnhuVmFyRFZ4WUFrbURxcTBGbjBscThxbk1ZcnNLbDFIUkhLelBKUkwtbTJDMjZra1J6M0x5enotNTRzdXVsczB0b1ZjazRR?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T12:44:13+00:00",
+          "title": "Checking Your Installation - Intel"
         }
       ]
     }

@@ -2372,6 +2372,32 @@
       ]
     },
     {
+      "id": "0ecb84802cd698f1ed3f407d",
+      "topic": "pc",
+      "title": "Web Video Looping May Be Observed on AMD Radeon RX 7000 Series Graphics Products - AMD",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fSWlXQ2FOVGVlamRybmxJWDlPTWxuOVJGUkx3V1FtTWhTaThEZDhqN1RWbHlaM0dNVnlFbW83aExDSnRFbmxsSkdkSTV4elR0Rnl3WFdWVXpkT0RyclVRaUtxZVR6YTVtVUowamVRM2dzZ1Nj?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Web Video Looping May Be Observed on AMD Radeon RX 7000 Series Graphics Products AMD",
+      "published_utc": "2026-12-23T16:21:25+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fSWlXQ2FOVGVlamRybmxJWDlPTWxuOVJGUkx3V1FtTWhTaThEZDhqN1RWbHlaM0dNVnlFbW83aExDSnRFbmxsSkdkSTV4elR0Rnl3WFdWVXpkT0RyclVRaUtxZVR6YTVtVUowamVRM2dzZ1Nj?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T16:21:25+00:00",
+          "title": "Web Video Looping May Be Observed on AMD Radeon RX 7000 Series Graphics Products - AMD"
+        }
+      ]
+    },
+    {
       "id": "341acd239d43266ef298cdba",
       "topic": "pc",
       "title": "Articles by Surya Jasper - AMD",
@@ -11518,6 +11544,526 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T09:13:49+00:00",
           "title": "Jaehyun Jung - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "f351cabfc0277d834f7eb9e5",
+      "topic": "pc",
+      "title": "vivado 2025.1在windows环境下运行versal器件大规模设计实现出现报错ERROR: [Common 17-99] Failed to open zip archive - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQQnByaGJGZXUxcVNoNkRkR2RRXzh2ZmRsdVRuR2R1RXU1OGZvRGo4X2lSdWE4LXNhaC1iTWx5T1J2NjRJeFk4amxTcGpWZHhVS0VsMWJsa0t6VVVMc3hSQWJxTDlpTW1rWHBJb1lPLU5BN3BNSktvTlJLNmZYSG9FV1c2V2dpWlpENDlFd2dBUHRCd3daSTZ5VnlfYmJybEhmLS1xWklOcWIwMlAwbklHMWhQajgxc2JsMW5yRnZyMG5lY1ZsUDZveVI5OFhkSDBYTnFRRkJZbTFmUlZyVFREVEpxZ0szeHpBc0xLbDMxSVdHUFpVSHRkSjVyWlZkY3RPa21lMllPR2pkUnRsRDd6b1ZBLWN2TnJiOTdSdnV4a0FGNnFxckZmSnI2VEg3WUhNWnI1UkdXaWRsV0ItbVUtNmR1REtaRTU0alR1MzhDSVI2czdRTWYxOEN3R2lwdkhJa1Y3RVJYYVVrMDVhOXFMSHVJRHhVWmhIcVRTX19mbERUMTMwcUo2Ty1MWF90QUxKTHBMMmJpNUJKTHI5bEx5TlB4aGtfNW13YkVCZW5EdlFYa1FoWnMyTVprT0NnU29zaHJB?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "vivado 2025.1在windows环境下运行versal器件大规模设计实现出现报错ERROR: [Common 17-99] Failed to open zip archive AMD",
+      "published_utc": "2026-12-23T18:01:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQQnByaGJGZXUxcVNoNkRkR2RRXzh2ZmRsdVRuR2R1RXU1OGZvRGo4X2lSdWE4LXNhaC1iTWx5T1J2NjRJeFk4amxTcGpWZHhVS0VsMWJsa0t6VVVMc3hSQWJxTDlpTW1rWHBJb1lPLU5BN3BNSktvTlJLNmZYSG9FV1c2V2dpWlpENDlFd2dBUHRCd3daSTZ5VnlfYmJybEhmLS1xWklOcWIwMlAwbklHMWhQajgxc2JsMW5yRnZyMG5lY1ZsUDZveVI5OFhkSDBYTnFRRkJZbTFmUlZyVFREVEpxZ0szeHpBc0xLbDMxSVdHUFpVSHRkSjVyWlZkY3RPa21lMllPR2pkUnRsRDd6b1ZBLWN2TnJiOTdSdnV4a0FGNnFxckZmSnI2VEg3WUhNWnI1UkdXaWRsV0ItbVUtNmR1REtaRTU0alR1MzhDSVI2czdRTWYxOEN3R2lwdkhJa1Y3RVJYYVVrMDVhOXFMSHVJRHhVWmhIcVRTX19mbERUMTMwcUo2Ty1MWF90QUxKTHBMMmJpNUJKTHI5bEx5TlB4aGtfNW13YkVCZW5EdlFYa1FoWnMyTVprT0NnU29zaHJB?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T18:01:00+00:00",
+          "title": "vivado 2025.1在windows环境下运行versal器件大规模设计实现出现报错ERROR: [Common 17-99] Failed to open zip archive - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a534f6ede5c932fcc32ec1e1",
+      "topic": "pc",
+      "title": "000041488 - Vivado opt_design: debug core (ILA/VIO/Debug Hub) generation fails, and the detailed log in the temporary directory is missing after Vivado exits - AMD",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CWVVYX04yWHkzNDdLLWdVek1MRWpyMTNrQWRDWWpVM2RmYU5BQmNCSG9XMm4ydGRJYWEwWF9XX29RVU82OUt3d0FXdGJGT3Q1dzZycVhEakpuQmdCUFlXRFdISzVENWpQY3FMOHVQQkRIbTBF?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "000041488 - Vivado opt_design: debug core (ILA/VIO/Debug Hub) generation fails, and the detailed log in the temporary directory is missing after Vivado exits AMD",
+      "published_utc": "2026-12-24T08:00:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CWVVYX04yWHkzNDdLLWdVek1MRWpyMTNrQWRDWWpVM2RmYU5BQmNCSG9XMm4ydGRJYWEwWF9XX29RVU82OUt3d0FXdGJGT3Q1dzZycVhEakpuQmdCUFlXRFdISzVENWpQY3FMOHVQQkRIbTBF?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T08:00:00+00:00",
+          "title": "000041488 - Vivado opt_design: debug core (ILA/VIO/Debug Hub) generation fails, and the detailed log in the temporary directory is missing after Vivado exits - AMD"
+        }
+      ]
+    },
+    {
+      "id": "bc7d3dfa081e36e6e6c68654",
+      "topic": "pc",
+      "title": "For ZC702 [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Digilent/210203B7052FA. Check cable connectivity and that the target board is powered up then use the disconnect_hw_server and connect_hw_server to re-register - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOb1FjMXpqLTNweWVFZFhDTEdsS3pnRGh1WGJXaEVVMXhBLTJ2TFViMXJkVXdqVTlxaWhlbV94NEZMNGhDek5GTGoza0o2N1l4Ry0zRjVUQW9SLWlsYXAwY2IyVldscHRyUzd0bzhmLXRUcXZGV2sxSjFudktuV0JfN0dDS2ZFcUwxdnlqaEpmeXR4czFIQkpPNnNWdDh0Yk81TVd4SnRyNWpXaGNBalZ1d0tfOHIyWTlpRGgwWnBwXzRSaFE4X0w3MFVjbjN5Nzhld1MyaXB0ZzBYUlZYblZsamk5enpPem1PWTNOTjk3QmFNZmlocHdXT3NHUkQyV1ZvbzNsOVRWaklHQ1JIYjVFa0dRVUdLbE9SNVl2dXU2TGhKR05DSTh1N2JDSm5keERrUHpyVm5HbHNHZE1YSGlVVWFoWk11Z3h4aThscjJQUjVLemU5VWdKTlFLQkxGNU1ab2p2OExUeUFNd3owR0hkendHaWg0Y1UzX1lJb0h5dVJna2pTUUhya3ZLN216QnUyeFdNUEJZdkw4WWFIeEVkMnk0NDRnbGIzLUxYbEZTN3J5U2M?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "For ZC702 [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Digilent/210203B7052FA. Check cable connectivity and that the target board is powered up then use the disconnect_hw_server and connect_hw_server to re-register AMD",
+      "published_utc": "2026-12-24T08:00:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOb1FjMXpqLTNweWVFZFhDTEdsS3pnRGh1WGJXaEVVMXhBLTJ2TFViMXJkVXdqVTlxaWhlbV94NEZMNGhDek5GTGoza0o2N1l4Ry0zRjVUQW9SLWlsYXAwY2IyVldscHRyUzd0bzhmLXRUcXZGV2sxSjFudktuV0JfN0dDS2ZFcUwxdnlqaEpmeXR4czFIQkpPNnNWdDh0Yk81TVd4SnRyNWpXaGNBalZ1d0tfOHIyWTlpRGgwWnBwXzRSaFE4X0w3MFVjbjN5Nzhld1MyaXB0ZzBYUlZYblZsamk5enpPem1PWTNOTjk3QmFNZmlocHdXT3NHUkQyV1ZvbzNsOVRWaklHQ1JIYjVFa0dRVUdLbE9SNVl2dXU2TGhKR05DSTh1N2JDSm5keERrUHpyVm5HbHNHZE1YSGlVVWFoWk11Z3h4aThscjJQUjVLemU5VWdKTlFLQkxGNU1ab2p2OExUeUFNd3owR0hkendHaWg0Y1UzX1lJb0h5dVJna2pTUUhya3ZLN216QnUyeFdNUEJZdkw4WWFIeEVkMnk0NDRnbGIzLUxYbEZTN3J5U2M?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T08:00:00+00:00",
+          "title": "For ZC702 [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Digilent/210203B7052FA. Check cable connectivity and that the target board is powered up then use the disconnect_hw_server and connect_hw_server to re-register - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a7167868b3e781f37cab72aa",
+      "topic": "pc",
+      "title": "UltraScale+ / Versal Power Supply Design Questions - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzZ6cTE0dmNpczZCUVZkQkktU2Q3V1duWXdSbWdLa1RoSkFQd3VkNUVicW9Uc01peEdJeDNPZzVxN1pYamxIeFpEc19vN1pRSk9jR2I3OE5uTjJLcVMtSmZuYXQ2QW9SZ3ZyRDdyTXVNb0lyaWZHOGw2ZjFCejkzSGFLR0U4Q2piei1mcExDZTVud3Z4YmdJdUF5TldISlhWMWJTTm0zazBWNW14LUZsc1BfczJxTUFBSnhMVnk1WGtkdw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "UltraScale+ / Versal Power Supply Design Questions AMD",
+      "published_utc": "2026-12-24T08:00:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzZ6cTE0dmNpczZCUVZkQkktU2Q3V1duWXdSbWdLa1RoSkFQd3VkNUVicW9Uc01peEdJeDNPZzVxN1pYamxIeFpEc19vN1pRSk9jR2I3OE5uTjJLcVMtSmZuYXQ2QW9SZ3ZyRDdyTXVNb0lyaWZHOGw2ZjFCejkzSGFLR0U4Q2piei1mcExDZTVud3Z4YmdJdUF5TldISlhWMWJTTm0zazBWNW14LUZsc1BfczJxTUFBSnhMVnk1WGtkdw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T08:00:00+00:00",
+          "title": "UltraScale+ / Versal Power Supply Design Questions - AMD"
+        }
+      ]
+    },
+    {
+      "id": "bd41de242fc27e393b5caf94",
+      "topic": "pc",
+      "title": "Fourth unrolling, showing clock cycle 24-31: - Fourth unrolling, showing clock cycle 24-31: - 2026.2 English - XD324 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVBhdUhNb0dsX1dqcXJQeTZNLXNZWXNXX3J0ZXhhYkpaTlRKZ18xUTA4aUFmblhwbGZTUjVuemxQenZ0c1RyQ0VnSUo3dXBDR2xPek5XY2Z0blJvcWpPRVdoU2drZ0hIams3VUhjOGlVRk1iTXlPYUxhSkkySmtGTEVnYUkwbFNIVDRYLV84M1VnbVVzc2V1VVptNHh3aElqaDViYzBEaWpEdGc?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Fourth unrolling, showing clock cycle 24-31: - Fourth unrolling, showing clock cycle 24-31: - 2026.2 English - XD324 AMD Technical Information Portal",
+      "published_utc": "2026-12-23T17:15:20+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVBhdUhNb0dsX1dqcXJQeTZNLXNZWXNXX3J0ZXhhYkpaTlRKZ18xUTA4aUFmblhwbGZTUjVuemxQenZ0c1RyQ0VnSUo3dXBDR2xPek5XY2Z0blJvcWpPRVdoU2drZ0hIams3VUhjOGlVRk1iTXlPYUxhSkkySmtGTEVnYUkwbFNIVDRYLV84M1VnbVVzc2V1VVptNHh3aElqaDViYzBEaWpEdGc?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T17:15:20+00:00",
+          "title": "Fourth unrolling, showing clock cycle 24-31: - Fourth unrolling, showing clock cycle 24-31: - 2026.2 English - XD324 - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "a139db2ad2daa71fcd7b76a7",
+      "topic": "pc",
+      "title": "AI Engine optimizations - AI Engine optimizations - 2026.2 English - XD324 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUWdLYTFZQjViZjY4d0ZqUUlLWmNBRU1oQWNRS3lEc2I3YXMxbnRLNWt3SkdfSWgwLTVoTVpJc2JZUzZRdUxTS2NGTnYtSWdOcW9pWDd5NHU1dlh0T0M2OG1qUnNhUVhyTHV2ZUdNSWxBaEpnMUtYZDZIbmV4S2lKUC1GNkljdklGTDZQdGFLYV9Jdw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "AI Engine optimizations - AI Engine optimizations - 2026.2 English - XD324 AMD Technical Information Portal",
+      "published_utc": "2026-12-23T20:04:31+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUWdLYTFZQjViZjY4d0ZqUUlLWmNBRU1oQWNRS3lEc2I3YXMxbnRLNWt3SkdfSWgwLTVoTVpJc2JZUzZRdUxTS2NGTnYtSWdOcW9pWDd5NHU1dlh0T0M2OG1qUnNhUVhyTHV2ZUdNSWxBaEpnMUtYZDZIbmV4S2lKUC1GNkljdklGTDZQdGFLYV9Jdw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T20:04:31+00:00",
+          "title": "AI Engine optimizations - AI Engine optimizations - 2026.2 English - XD324 - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "dc1ae859437ea16207d7c0c1",
+      "topic": "pc",
+      "title": "Third unrolling, showing clock cycle 16-23: - Third unrolling, showing clock cycle 16-23: - 2026.2 English - XD324 - AMD Technical Information Portal",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbnFxWWdlaG9CcVRlSTVySldzZlZpOUd4UHp6am5xNlBRQ3RjMUNlYTJKQVNJV0l4VXRUZ2ROcGs5aTJGdUFTSU5qUkJWeHVYQVhmMm15ZktnWkdxbVYwbGI5MkJRU1pRalVaOVhFLVo3R1QzaXFGQURXNkljS3Z3VUdVOUtJTjljWnNiSXRRSllma1dxRXlzSEZMT3pXbTI5WW16M1RvYXRIdw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Technical Information Portal",
+      "description": "Third unrolling, showing clock cycle 16-23: - Third unrolling, showing clock cycle 16-23: - 2026.2 English - XD324 AMD Technical Information Portal",
+      "published_utc": "2026-12-23T16:22:37+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbnFxWWdlaG9CcVRlSTVySldzZlZpOUd4UHp6am5xNlBRQ3RjMUNlYTJKQVNJV0l4VXRUZ2ROcGs5aTJGdUFTSU5qUkJWeHVYQVhmMm15ZktnWkdxbVYwbGI5MkJRU1pRalVaOVhFLVo3R1QzaXFGQURXNkljS3Z3VUdVOUtJTjljWnNiSXRRSllma1dxRXlzSEZMT3pXbTI5WW16M1RvYXRIdw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Technical Information Portal",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T16:22:37+00:00",
+          "title": "Third unrolling, showing clock cycle 16-23: - Third unrolling, showing clock cycle 16-23: - 2026.2 English - XD324 - AMD Technical Information Portal"
+        }
+      ]
+    },
+    {
+      "id": "c8ea7eb57cb1f8eaf8f286ae",
+      "topic": "pc",
+      "title": "Language Interfaces Support, by Function Domain - Intel",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYkpjemFjeGVrR1VFN2R3SDRZd3JGZHlhNWtPcVBucWc4eGhzU0FSa2dXTDBVR2RVdHVxTjFIbjBMMTdTNUFqY09tZnR0SEIyZm56Sk5yY1ZfMDNhTGdGMEhYbGIxbkFlVGNhZGpHWXhYUGtKMFZhR0lHcUlqaFpKUE1iYWNiOGduMWtNMHl5Xzk2cTFacHhrT3piOFhHZnRJYjJrUjNUcm4zdzRMOVlvZF85Nk9WeHd3UFA1QWVvU0lIOXdDY2dydFVUR3o?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Language Interfaces Support, by Function Domain Intel",
+      "published_utc": "2026-12-24T03:44:06+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYkpjemFjeGVrR1VFN2R3SDRZd3JGZHlhNWtPcVBucWc4eGhzU0FSa2dXTDBVR2RVdHVxTjFIbjBMMTdTNUFqY09tZnR0SEIyZm56Sk5yY1ZfMDNhTGdGMEhYbGIxbkFlVGNhZGpHWXhYUGtKMFZhR0lHcUlqaFpKUE1iYWNiOGduMWtNMHl5Xzk2cTFacHhrT3piOFhHZnRJYjJrUjNUcm4zdzRMOVlvZF85Nk9WeHd3UFA1QWVvU0lIOXdDY2dydFVUR3o?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:44:06+00:00",
+          "title": "Language Interfaces Support, by Function Domain - Intel"
+        }
+      ]
+    },
+    {
+      "id": "51f3cdfa26db14619e51350d",
+      "topic": "pc",
+      "title": "C Interface to Scalable Allocator - Intel",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3VFMFpTYVJnMGs0bmZFUXV1YTJSWUtHV2dId3ZSd2xNNG9xWU14MVZ3Y19NNGRULVZpQzFYaUpUa25HbkNRMnRJT1dkdzJJUE43NmZVaTg3LWcwcVN1Q0xRaFhSOV9kLUd6TWkxSVd2Q2dtcW9GaVNoVHJkZE12Z0paeDB4MHdLZGtGa2F0cFBFVW85eW1vOG5JaHY3UFpGZHl5TEN5RGRXdS1Tc1E3bWlNamc4RmNJaFBJMldGWE5ISHJoUHc?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "C Interface to Scalable Allocator Intel",
+      "published_utc": "2026-12-24T03:18:28+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3VFMFpTYVJnMGs0bmZFUXV1YTJSWUtHV2dId3ZSd2xNNG9xWU14MVZ3Y19NNGRULVZpQzFYaUpUa25HbkNRMnRJT1dkdzJJUE43NmZVaTg3LWcwcVN1Q0xRaFhSOV9kLUd6TWkxSVd2Q2dtcW9GaVNoVHJkZE12Z0paeDB4MHdLZGtGa2F0cFBFVW85eW1vOG5JaHY3UFpGZHl5TEN5RGRXdS1Tc1E3bWlNamc4RmNJaFBJMldGWE5ISHJoUHc?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:18:28+00:00",
+          "title": "C Interface to Scalable Allocator - Intel"
+        }
+      ]
+    },
+    {
+      "id": "b9bcd27300aeeff0618310cb",
+      "topic": "pc",
+      "title": "Mutual Exclusion x - Intel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGdWZEUzOUdCZHhTMVNJck1DOGpkaEhNQ0hmV0xqSmVvdFJ0X3NwX0lnQ2JzUG5EdXBPeFYyc1RsWVgzWXpfNm9nZnplbFoxbEFQY2ZaRmVUODVRZ2JtQmt3d3ZIZUdyeUdFWTF4azd4VEtxQzdubWxkT1FZblF6c1g1WV9Pb0JURmcxYmkydF9pSjFnNjJ5VFlCeWpPdHB5bVE3cHZOMVhXMmZVSkszM0dDcko?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Mutual Exclusion x Intel",
+      "published_utc": "2026-12-24T00:46:07+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGdWZEUzOUdCZHhTMVNJck1DOGpkaEhNQ0hmV0xqSmVvdFJ0X3NwX0lnQ2JzUG5EdXBPeFYyc1RsWVgzWXpfNm9nZnplbFoxbEFQY2ZaRmVUODVRZ2JtQmt3d3ZIZUdyeUdFWTF4azd4VEtxQzdubWxkT1FZblF6c1g1WV9Pb0JURmcxYmkydF9pSjFnNjJ5VFlCeWpPdHB5bVE3cHZOMVhXMmZVSkszM0dDcko?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T00:46:07+00:00",
+          "title": "Mutual Exclusion x - Intel"
+        }
+      ]
+    },
+    {
+      "id": "0e1312ef7c9d4ecda8e0acdd",
+      "topic": "pc",
+      "title": "Range - Intel",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRG1jc1ZuaE5KNWZMazZQN3ozeHlod3ExWHpCUU1jZ21hNVpXYzJjZ004TVFGSHlkMFpfZUR6WUppTUNWUHVjUll4QUt1UFJhVVNpTkh3ZzE2bFp0RWhUMUZ0N0pBRDNRU04yNm1TQl9RRmpsSjBEdXlRMHhBSUtsMXpHRGQ1TDhNaEhFdXBVREZPYTVvbjZzS0ozUVoyUFRO?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Range Intel",
+      "published_utc": "2026-12-24T04:23:20+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRG1jc1ZuaE5KNWZMazZQN3ozeHlod3ExWHpCUU1jZ21hNVpXYzJjZ004TVFGSHlkMFpfZUR6WUppTUNWUHVjUll4QUt1UFJhVVNpTkh3ZzE2bFp0RWhUMUZ0N0pBRDNRU04yNm1TQl9RRmpsSjBEdXlRMHhBSUtsMXpHRGQ1TDhNaEhFdXBVREZPYTVvbjZzS0ozUVoyUFRO?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T04:23:20+00:00",
+          "title": "Range - Intel"
+        }
+      ]
+    },
+    {
+      "id": "a188001dabe2938756d30fcc",
+      "topic": "pc",
+      "title": "join_node x - Intel",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVY4YUV5RlBvOXQ1bjFnZmpvbC1pRzdRN0Q3b2k4THhTQzBZQ3J1ZTQ5NVJwUlB0MW90T2p4TzFzd1dmY2RmWEFuNnJqUWJqWFc1RDBkVFkyM2J2S25yc1lHWGRMekg2U1RwYWY5aVRaNDhUcUlsYk1tc3A5eEpCZVVmeEJ5LVB5dzI4Uy05YmdaWkJ0UEpmS2pHNWxUbm5ITy10NXZR?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "join_node x Intel",
+      "published_utc": "2026-12-23T23:18:48+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVY4YUV5RlBvOXQ1bjFnZmpvbC1pRzdRN0Q3b2k4THhTQzBZQ3J1ZTQ5NVJwUlB0MW90T2p4TzFzd1dmY2RmWEFuNnJqUWJqWFc1RDBkVFkyM2J2S25yc1lHWGRMekg2U1RwYWY5aVRaNDhUcUlsYk1tc3A5eEpCZVVmeEJ5LVB5dzI4Uy05YmdaWkJ0UEpmS2pHNWxUbm5ITy10NXZR?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T23:18:48+00:00",
+          "title": "join_node x - Intel"
+        }
+      ]
+    },
+    {
+      "id": "f7cb655e1e8b5080c07d30c2",
+      "topic": "pc",
+      "title": "Iterators - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFlFQlZGckR4UDRfLTFrc3FDbnY4Nmw2UDl1QkhrRjZrTFk5c1ZQM1NtejZxb2duTmRaUzJtQTExZm5jWkFiOHVZN3U1M3hGWmpqNDVBZ2pRV2NxcGQ4Z2c3enZLeEtuMXY1VlBLREI0cDg5QnBKOEJPRUhQZ3l2OS1paVA3eFJJT3ZjX0lDVUlWSTBNM29DN2xMYU5OMnBGMFB1WEFtLVMySzA?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Iterators Intel",
+      "published_utc": "2026-12-23T23:02:57+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFlFQlZGckR4UDRfLTFrc3FDbnY4Nmw2UDl1QkhrRjZrTFk5c1ZQM1NtejZxb2duTmRaUzJtQTExZm5jWkFiOHVZN3U1M3hGWmpqNDVBZ2pRV2NxcGQ4Z2c3enZLeEtuMXY1VlBLREI0cDg5QnBKOEJPRUhQZ3l2OS1paVA3eFJJT3ZjX0lDVUlWSTBNM29DN2xMYU5OMnBGMFB1WEFtLVMySzA?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T23:02:57+00:00",
+          "title": "Iterators - Intel"
+        }
+      ]
+    },
+    {
+      "id": "c02c5949835ea1f4c39038d7",
+      "topic": "pc",
+      "title": "ContainerRange - Intel",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcURPUENoQ3lON05OVUxSVjdJa2w5YkpIQ1dwZDB3SzRuUXdpdW9KTzRaNWNKQ2dWR2l1S0piN0lfZTV2SnNKYVZHdktVMGE2ZkR4Rl9tcTBidlBZVGJLbGFOUHV0Q2Z6QjhPWmJFcTAtXzJFVzlKcmc1NUR3NE41Vldaa3d2NXdaaVFEaG9jVExwWW9wSDVzYVdvemh0ckczNmdZNnRWaXlGMllm?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "ContainerRange Intel",
+      "published_utc": "2026-12-24T03:18:31+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcURPUENoQ3lON05OVUxSVjdJa2w5YkpIQ1dwZDB3SzRuUXdpdW9KTzRaNWNKQ2dWR2l1S0piN0lfZTV2SnNKYVZHdktVMGE2ZkR4Rl9tcTBidlBZVGJLbGFOUHV0Q2Z6QjhPWmJFcTAtXzJFVzlKcmc1NUR3NE41Vldaa3d2NXdaaVFEaG9jVExwWW9wSDVzYVdvemh0ckczNmdZNnRWaXlGMllm?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:18:31+00:00",
+          "title": "ContainerRange - Intel"
+        }
+      ]
+    },
+    {
+      "id": "6001b0efa671bfdf149ba9d0",
+      "topic": "pc",
+      "title": "collaborative_call_once x - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWZrWnA0Y3VqcDl3RHpjU1hmVlBPbmNyS0NVazlCbm1aNGN5aVdUdzBuOS10S0kwRVhtWUhEeGxDaFNtalNCelZ6SlVKQmdNX0lHbFpjR0tnQWlQdFRlMTRPYUZJLVk2Mnl6MUt3Q1RlRXcwblVWSmJ2NXh4YWxmYmhKc21KZE5Sd1RDQWRIZWZfUENLUUNLQzZXR2VhdnZaYi05RGU3b3lnajA3d0wzNkd6dXZfdDh1?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "collaborative_call_once x Intel",
+      "published_utc": "2026-12-23T22:42:45+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWZrWnA0Y3VqcDl3RHpjU1hmVlBPbmNyS0NVazlCbm1aNGN5aVdUdzBuOS10S0kwRVhtWUhEeGxDaFNtalNCelZ6SlVKQmdNX0lHbFpjR0tnQWlQdFRlMTRPYUZJLVk2Mnl6MUt3Q1RlRXcwblVWSmJ2NXh4YWxmYmhKc21KZE5Sd1RDQWRIZWZfUENLUUNLQzZXR2VhdnZaYi05RGU3b3lnajA3d0wzNkd6dXZfdDh1?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T22:42:45+00:00",
+          "title": "collaborative_call_once x - Intel"
+        }
+      ]
+    },
+    {
+      "id": "a01a8a89b298924eabe424b1",
+      "topic": "pc",
+      "title": "Lookup - Intel",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjlGY2xlajI2MjhMenBfSnRKeEw3ckhmZGgxRTlsaHVYSDhCNjV0R2VzS280b25IMkhOOFhLUGFFN3hpVTJ2RG9peE1YSUVhNGF2TktGZjYtRDd0U2pJU2cxcU16bnRZcUp1dTQ0R1J1bzlnakoxOWtYdzZLbjRLdlZnS3I1YXFXRkx3Sk4yOTFaWnpPbktBc2toLXhESm9vaGJrekRZYw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Lookup Intel",
+      "published_utc": "2026-12-23T22:44:37+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQjlGY2xlajI2MjhMenBfSnRKeEw3ckhmZGgxRTlsaHVYSDhCNjV0R2VzS280b25IMkhOOFhLUGFFN3hpVTJ2RG9peE1YSUVhNGF2TktGZjYtRDd0U2pJU2cxcU16bnRZcUp1dTQ0R1J1bzlnakoxOWtYdzZLbjRLdlZnS3I1YXFXRkx3Sk4yOTFaWnpPbktBc2toLXhESm9vaGJrekRZYw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T22:44:37+00:00",
+          "title": "Lookup - Intel"
+        }
+      ]
+    },
+    {
+      "id": "cf72c1daa53d435490947244",
+      "topic": "pc",
+      "title": "Lazy Initialization - Intel",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTThkYUZtcHFKQ1dzbEkxY2ZELXgzTktZd1hiZWdOQ01YTHBoTzBSS3NSWHdvT0NYeDh2VXpHM1FWeWRSeWppbHgyeTFza05namwzY0tiY09PVGtBdEpybWh4UlluMkd4TExJMl9oSlV4WkI1YXo3ZWlyVDZsX1NRMWdxMnVsZVptMUZ1bGtwSE1hMGRXX01IZkx4bkNWRUM3eUI2Q2tMNGI4eWlGVU1XR2dnaw?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Lazy Initialization Intel",
+      "published_utc": "2026-12-24T03:45:35+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTThkYUZtcHFKQ1dzbEkxY2ZELXgzTktZd1hiZWdOQ01YTHBoTzBSS3NSWHdvT0NYeDh2VXpHM1FWeWRSeWppbHgyeTFza05namwzY0tiY09PVGtBdEpybWh4UlluMkd4TExJMl9oSlV4WkI1YXo3ZWlyVDZsX1NRMWdxMnVsZVptMUZ1bGtwSE1hMGRXX01IZkx4bkNWRUM3eUI2Q2tMNGI4eWlGVU1XR2dnaw?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:45:35+00:00",
+          "title": "Lazy Initialization - Intel"
+        }
+      ]
+    },
+    {
+      "id": "716842b53b1cef56c925bffd",
+      "topic": "pc",
+      "title": "Attach Flow Graph to an Arbitrary Task Arena x - Intel",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS0lqWVpGckNGN3haTTN3eWE0cl9JOExFeGIyWlJBVnJqR09wY3ViOHVtWnBma1VSNTgzajBxd0M5bTVxZTFxQ1FuS2w0Q3o3Tk5PSi1aYjhQTm1JTjZGVmo4Tk9ZQ3dHWjZ0U1U1MmhjX1VwcVRXMmZOdkRFdWpMOGVBN2oyLUNueWxjQUd0WUJCa25Ia2NOX2FrWUp2VDZ5T2hiMklSZDNpY0xhV1l1Yk91XzdFMWVESWdOMVNRVmpsYUdfeFpFaFowbDRjV3hkQ3dSMQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Attach Flow Graph to an Arbitrary Task Arena x Intel",
+      "published_utc": "2026-12-24T02:07:19+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS0lqWVpGckNGN3haTTN3eWE0cl9JOExFeGIyWlJBVnJqR09wY3ViOHVtWnBma1VSNTgzajBxd0M5bTVxZTFxQ1FuS2w0Q3o3Tk5PSi1aYjhQTm1JTjZGVmo4Tk9ZQ3dHWjZ0U1U1MmhjX1VwcVRXMmZOdkRFdWpMOGVBN2oyLUNueWxjQUd0WUJCa25Ia2NOX2FrWUp2VDZ5T2hiMklSZDNpY0xhV1l1Yk91XzdFMWVESWdOMVNRVmpsYUdfeFpFaFowbDRjV3hkQ3dSMQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T02:07:19+00:00",
+          "title": "Attach Flow Graph to an Arbitrary Task Arena x - Intel"
+        }
+      ]
+    },
+    {
+      "id": "e0e246d695bd38e5d1e84b46",
+      "topic": "pc",
+      "title": "Automatic Chunking - Intel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVduemNqVlcwRTlrYlcxdXhYcUhFejVFLV9nMTZ5T0VuS2s0SnBfUFJsdjdicDcyTkZmY0thNmpuOWtPRnlyaS1QUjVyZ3NoOElubUVZWW1vUUU2ejQ5SWFTSVQwRkstNlVMSjhxYnQ1b2tWRExLTDdCWGg0bVVUUXVwa1hGb3ZxenBmZUFRbnZLNVZiVGRWTWlXQUZQSXN0X1RGTzdOYkxYTG93Q2hZaUdR?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Automatic Chunking Intel",
+      "published_utc": "2026-12-24T03:46:44+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVduemNqVlcwRTlrYlcxdXhYcUhFejVFLV9nMTZ5T0VuS2s0SnBfUFJsdjdicDcyTkZmY0thNmpuOWtPRnlyaS1QUjVyZ3NoOElubUVZWW1vUUU2ejQ5SWFTSVQwRkstNlVMSjhxYnQ1b2tWRExLTDdCWGg0bVVUUXVwa1hGb3ZxenBmZUFRbnZLNVZiVGRWTWlXQUZQSXN0X1RGTzdOYkxYTG93Q2hZaUdR?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:46:44+00:00",
+          "title": "Automatic Chunking - Intel"
+        }
+      ]
+    },
+    {
+      "id": "ab4a8df6f481aa140167391e",
+      "topic": "pc",
+      "title": "Size and capacity - Intel",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0t6SEVINlVmWXZtY3BnOFpDVm05QWlLV3cxZ0JyQ014TEhqRGh4dmtfOUtINmo3M0phSXBYU2ZiZ0dCQnptNUw3QzVuNEhwYnVULXJkc0NGNUN3WDhVUVdpYlFZaDFHYWVrZ1hSSGJpSzRHVFlzTDN5MDh6dmZNM3pFeGxwU2hMMUs1S3gtblpETHEtYkk0eWZNdXBiZWZHVFNmdk5FS01KbHdGZ0wybV9YR050UQ?oc=5",
+      "source": "Intel",
+      "publisher": "Intel",
+      "description": "Size and capacity Intel",
+      "published_utc": "2026-12-24T00:03:53+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0t6SEVINlVmWXZtY3BnOFpDVm05QWlLV3cxZ0JyQ014TEhqRGh4dmtfOUtINmo3M0phSXBYU2ZiZ0dCQnptNUw3QzVuNEhwYnVULXJkc0NGNUN3WDhVUVdpYlFZaDFHYWVrZ1hSSGJpSzRHVFlzTDN5MDh6dmZNM3pFeGxwU2hMMUs1S3gtblpETHEtYkk0eWZNdXBiZWZHVFNmdk5FS01KbHdGZ0wybV9YR050UQ?oc=5",
+          "source": "Intel",
+          "publisher": "Intel",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T00:03:53+00:00",
+          "title": "Size and capacity - Intel"
         }
       ]
     }

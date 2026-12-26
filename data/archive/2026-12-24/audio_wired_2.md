@@ -1,5 +1,7 @@
-# wired / 2026-12-24 / 候補 51–72
+# wired / 2026-12-24 / 候補 51–74
 
+- [Meze 109 pro in great condition - Head-Fi.org](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTjlreDBUV0owejZjNEdObWlOekJqbFo0dGhycFdiYU5yeHNSeXFhUWJyM1hJLVdRc1EzelJtSWY4dFhkanZtVzBnUDhjNm1PYndhTlFXYk5aOG1YbTc0UlBVNW1DT3lKbG9GekNlUmxoci1WX3Zrd212TFJCZm5tdQ?oc=5) — Head-Fi｜要確認｜2026-12-24T12:52:50+00:00 UTC｜discovery_index
+- [Monolith Liquid Platinum - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYTZvSUxGa0Q1MkN5blNOZG9tN0hkS2lFN0t2cTB6bEt1Mm9ldFltY2o1SDFVS1ZyMEZFMTltbmlMUlNuQmU4NGV1UnhfZDNRakN2MmhTNERaZF9PbmQ0OHdBeUpNVzJGX3I1SUowQkdtbkdGQ2Z3?oc=5) — Head-Fi｜要確認｜2026-12-24T02:46:32+00:00 UTC｜discovery_index
 - [NiPo A20 w case - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE9rV3RaM3djbkFtMktvZDU5NnRhRXRkQUZHN285WWZZdVNQQjBNZ0dEdTFHcUcwSW8zYmFFOFFhaGxnT2hPUU1ac25Md1hYUW9MdHBsZHRsZDJoWm5xU0lOQ2Y5STVwUDhUamM4?oc=5) — Head-Fi｜要確認｜2026-12-23T16:20:59+00:00 UTC｜discovery_index
 - [PSA: HifiMan plastic headband recall - Head-Fi.org](https://news.google.com/rss/articles/CBMigAFBVV95cUxONFZySTRSNmxlbnFhLWNHRGdFeGZTb0ZnYmZjNEQ3d0lrQ2ItT0VnQW54U3cwVWlLWENjYUxrSzUzamRxZjdrZlhiNkM3MWoxb3JNVHhUa3F5ei15N2VublczbjJQNTJqUm1CY2Q1dmhnOHI3VHdObi1odXdHLU5UbA?oc=5) — Head-Fi｜要確認｜2026-12-23T15:45:27+00:00 UTC｜discovery_index
 - [Reviews by BuryaMan - Head-Fi.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWdnckcxelk2bFpxVzAxclp5TlNxZlJoUTJGcWRBcXlpTmlQVzlWQ3MydEFHQXh0SFU1QlZaNGVMaHdpeXVTR0pEV0NaNklvdVpfYzIzYjRVUERudl9TdlBDeWNselRHeDR3VmlCdFNGSlFfSVgxUzdodHpkSWlNQ0RLS0xCM181?oc=5) — Head-Fi｜要確認｜2026-12-23T21:50:49+00:00 UTC｜discovery_index

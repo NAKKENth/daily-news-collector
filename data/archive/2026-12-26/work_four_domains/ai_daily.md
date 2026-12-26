@@ -1,17 +1,16 @@
 # ai | 2026-12-26 JST | v0.6.0 事前整理済み候補
 対象 2026-12-26 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-26T21:59:29+00:00 / 元候補 68件 / 確認単位 68件 / 監査退避 0件
+生成 2026-12-26T23:49:38+00:00 / 元候補 69件 / 確認単位 69件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-amd:deferred/search=deferred_rate_limit, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:deferred/search=deferred_rate_limit, pc_ai-google-deepmind:partial, pc_ai-microsoft-windows:deferred/search=deferred_rate_limit, pc_ai-nvidia:ok:cap/search=ok, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:deferred/search=deferred_rate_limit, pc_ai-tibor-blaho:manual
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:deferred/search=deferred_rate_limit, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:deferred/search=deferred_rate_limit, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:deferred/search=deferred_rate_limit, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
-ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
 
-## priority (39)
+## priority (40)
 ### services
 C0026 Anthropic is developing Playable pages for Claude | TestingCatalog | 記事22:33 | https://www.testingcatalog.com/anthropic-is-developing-playable-pages-for-claude
-C0006 Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns | Wccftech | RSS01:54 | https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns
+C0006 Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns | Wccftech | 記事01:54 | https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns
 C0002 Buying and redeeming OpenAI gift cards | OpenAI Help Center | 索19:45
 C0003 ChatGPT Ads overview for advertisers | OpenAI Help Center | OpenAI Help Center | 索09:53
 C0041 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
@@ -26,9 +25,9 @@ C0059 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0061 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0064 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
 C0067 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f
-C0018 ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste | VideoCardz | RSS18:40 | https://tugatech.com.pt/t96347-chatgpt-gemini-e-claude-cedem-em-83-das-conversas-medicas-quando-o-doente-insiste
+C0018 ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste | TugaTech | VideoCardz | RSS18:40 | https://tugatech.com.pt/t96347-chatgpt-gemini-e-claude-cedem-em-83-das-conversas-medicas-quando-o-doente-insiste
 C0035 Claude AI Adds 16 Combat Shortcuts to Final Fantasy VII Rebirth, But Human-Built Shader Injector 3.0 Is What Truly Remasters It | Wccftech | 記事20:20 | https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters
-C0019 Streamer xQc clona jogo indie com o Claude em 20 minutos e alerta estúdios | TugaTech | VideoCardz | RSS18:18 | https://tugatech.com.pt/t96343-streamer-xqc-clona-jogo-indie-com-o-claude-em-20-minutos-e-alerta-estudios
+C0019 Streamer xQc clona jogo indie com o Claude em 20 minutos e alerta estúdios | VideoCardz | RSS18:18 | https://tugatech.com.pt/t96343-streamer-xqc-clona-jogo-indie-com-o-claude-em-20-minutos-e-alerta-estudios
 C0001 The Meetings plugin in ChatGPT | OpenAI Help Center | OpenAI Help Center | 索04:30
 C0004 Using Skydive on Mac and Windows | OpenAI Help Center | OpenAI Help Center | 索03:46
 ### models
@@ -43,6 +42,7 @@ C0058 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0060 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0062 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0065 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
+C0069 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35
 C0017 Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ | Tom’s Hardware | RSS21:15 | https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project
 ### plans_limits
 C0052 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 束 v03:b0982c6aa970
@@ -59,7 +59,7 @@ C0031 A look back at the European unicorns of 2026 | TechCrunch | 記事08:45 | 
 C0030 Amazon で「Lenovo Chromebook Plus Gen 10」が 115,800 円に値下げ | HelenTech | 記事14:13 | https://helentech.jp/sale-amazon-lenovo-chromebook-plus-gen-10-95255
 C0034 Europe finally builds world-class EVs — but will Americans pay the price? | The Verge | 記事21:00 | https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
 C0033 One company says Congress just gave it a green light for deep-sea mining | The Verge | 記事22:00 | https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
-C0020 PowerPoint transforma diapositivos em vídeos narrados com Copilot e Clipchamp em 2027 | TugaTech | VideoCardz | RSS17:52 | https://tugatech.com.pt/t96340-powerpoint-transforma-diapositivos-em-videos-narrados-com-copilot-e-clipchamp-em-2027
+C0020 PowerPoint transforma diapositivos em vídeos narrados com Copilot e Clipchamp em 2027 | VideoCardz | RSS17:52 | https://tugatech.com.pt/t96340-powerpoint-transforma-diapositivos-em-videos-narrados-com-copilot-e-clipchamp-em-2027
 C0028 Walmart’s Apple Pay rollout is back on track for online shoppers | 9to5Mac | RSS07:28 | https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027
 ### models
 C0027 AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs | Tom’s Hardware | RSS23:00 | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops

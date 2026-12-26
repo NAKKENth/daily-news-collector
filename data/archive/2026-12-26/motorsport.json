@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "d8477827bf68e38dc07e8afd",
+      "topic": "IndyCar",
+      "title": "Latest News - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBITTNpazZWWUFqd01CVjc0cFl5T0ZfMlB3QWpRaDRqSU5aV3JJdzdPU3FHQ0lwcURzbGhLTGhsZmp5OWRfNWdweXR1bUx4RkRUSC12QQ?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Latest News INDYCAR.com",
+      "published_utc": "2026-12-26T10:10:21+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBITTNpazZWWUFqd01CVjc0cFl5T0ZfMlB3QWpRaDRqSU5aV3JJdzdPU3FHQ0lwcURzbGhLTGhsZmp5OWRfNWdweXR1bUx4RkRUSC12QQ?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T10:10:21+00:00",
+          "title": "Latest News - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "d426940256d98cdfad84c081",
       "topic": "F1",
       "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1",
@@ -438,12 +464,12 @@
       "url": "https://www.rallit.fi/videot-mm-sarjaan-palannut-lancia-valmistautui-ikoniseen-kisaan-huimassa-saassa",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Rallin MM-sarjan ykkösluokkaan ensimmäistä kertaa sitten vuoden 1993 osallistuva Lancia on jatkanut testejään ensi vuotta varten. Artikkeli Videot: MM-sarjaan palannut Lancia valmistautui ikoniseen kisaan huimassa säässä julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Rallin MM-sarjan ykkösluokkaan ensimmäistä kertaa sitten vuoden 1993 osallistuva Lancia on jatkanut testejään ensi vuotta varten.",
       "published_utc": "2026-12-25T16:05:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -451,11 +477,15 @@
           "url": "https://www.rallit.fi/videot-mm-sarjaan-palannut-lancia-valmistautui-ikoniseen-kisaan-huimassa-saassa",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T16:05:00+00:00",
           "title": "Videot: MM-sarjaan palannut Lancia valmistautui ikoniseen kisaan huimassa säässä"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T16:05:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b91cdd7799b702cfd95525ff",
@@ -494,12 +524,12 @@
       "url": "https://www.gpblog.com/en/news/red-bull-billionaire-mateschitz-returns-to-the-dakar-rally-under-an-alias",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Mark Mateschitz will start the Dakar Rally again in January. Similarly to when he made his debut, the Red Bull co-owner will not be using his own name. His partner Victoria Swarovski is also taking part, in a car of her own. Mateschitz is the son of the late Red Bull founder Dietrich Mateschitz and...",
+      "description": "Red Bull co-owner Mark Mateschitz will race the Dakar Rally again in January without using his real name. His partner Victoria Swarovski also competes.",
       "published_utc": "2026-12-25T18:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -507,11 +537,15 @@
           "url": "https://www.gpblog.com/en/news/red-bull-billionaire-mateschitz-returns-to-the-dakar-rally-under-an-alias",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T18:00:00+00:00",
           "title": "Red Bull billionaire Mateschitz returns to the Dakar Rally under an alias"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T18:00:00.000Z",
+      "article_modified_raw": "2026-12-25T18:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "20ac7b8aeae22f0af001a039",
@@ -583,9 +617,9 @@
       "description": "From an unexpected Red Bull return to a remarkable achievement in Las Vegas, Liam Lawson enjoyed a 2026 F1 season that will live long in the memory. RacingNews365 looks back at seven of the New Zealander's finest moments.",
       "published_utc": "2026-12-25T17:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -593,11 +627,15 @@
           "url": "https://racingnews365.com/how-liam-lawson-silenced-his-critics-with-seven-outstanding-f1-performances",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T17:00:00+00:00",
           "title": "Seven moments that made Liam Lawson one of F1’s stars of 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T18:00:00+01:00",
+      "article_modified_raw": "2026-12-26T16:18:24+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ac70021c8133e636968915aa",
@@ -639,9 +677,9 @@
       "description": "The 2026 F1 season featured some stunning performances, but here are five which stood out for RacingNews365.",
       "published_utc": "2026-12-25T15:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -649,11 +687,15 @@
           "url": "https://racingnews365.com/max-verstappen-and-lewis-hamilton-feature-in-five-best-2026-f1-victories",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T15:00:00+00:00",
           "title": "Max Verstappen and Lewis Hamilton feature in five best 2026 F1 victories"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T16:00:00+01:00",
+      "article_modified_raw": "2026-12-25T20:02:52+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0fb0ea3607e472e27861a7f7",
@@ -1584,12 +1626,12 @@
       "url": "https://www.rallit.fi/yksi-f1-talli-vaihtaa-nimeaan-tuttu-varitys-jaamassa-historiaan",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Alpine vaihtaa nimisponsoriaan. Artikkeli Yksi F1-talli vaihtaa nimeään – tuttu väritys jäämässä historiaan julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Alpine vaihtaa nimisponsoriaan.",
       "published_utc": "2026-12-26T11:20:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1597,11 +1639,15 @@
           "url": "https://www.rallit.fi/yksi-f1-talli-vaihtaa-nimeaan-tuttu-varitys-jaamassa-historiaan",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T11:20:00+00:00",
           "title": "Yksi F1-talli vaihtaa nimeään – tuttu väritys jäämässä historiaan"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T11:20:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "49843e6c5ff0141f22b1ac22",
@@ -2770,12 +2816,12 @@
       "url": "https://www.gpblog.com/en/news/potential-vasseur-successor-reveals-traumatic-experience-in-his-early-days-at-ferrari",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Aprilia CEO Massimo Rivola, one of the names in contention to replace Frederic Vasseur as Ferrari team principal, has opened up about his difficult introduction to life at Maranello and his relationship with the Scuderia today. His appointment would mark a return to the team where he spent a decade...",
+      "description": "Aprilia CEO Massimo Rivola, one of the names in contention to replace Frederic Vasseur as Ferrari team principal, has opened up about his difficult introduction to life at Maranello and his relationsh...",
       "published_utc": "2026-12-26T13:30:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2783,11 +2829,15 @@
           "url": "https://www.gpblog.com/en/news/potential-vasseur-successor-reveals-traumatic-experience-in-his-early-days-at-ferrari",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T13:30:00+00:00",
           "title": "Potential Vasseur successor reveals 'traumatic experience' in his early days at Ferrari"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T13:30:00.000Z",
+      "article_modified_raw": "2026-12-26T13:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c7c833cc505e308b53b59df0",
@@ -2826,12 +2876,12 @@
       "url": "https://www.gpblog.com/en/news/bernie-ecclestone-tears-into-modern-f1-with-provocative-christmas-card",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "It wouldn't be the end of 2026 without Bernie Ecclestone's traditional Christmas card, with the former F1 supremo once again keeping alive a tradition that stretches back decades. The theme chosen by the 96-year-old Briton this year was 'How to power a F1 car soon!', with Ecclestone turning his atte...",
+      "description": "It wouldn't be the end of 2026 without Bernie Ecclestone's traditional Christmas card, with the former F1 supremo once again keeping alive a tradition that stretches back decades. The theme chosen by...",
       "published_utc": "2026-12-26T10:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2839,11 +2889,15 @@
           "url": "https://www.gpblog.com/en/news/bernie-ecclestone-tears-into-modern-f1-with-provocative-christmas-card",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T10:00:00+00:00",
           "title": "Bernie Ecclestone tears into modern F1 with provocative Christmas card"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T10:00:00.000Z",
+      "article_modified_raw": "2026-12-26T10:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b4cac842cbcae0a16dc5d5fa",
@@ -2852,12 +2906,12 @@
       "url": "https://www.gpblog.com/en/news/russell-urged-to-do-a-nico-rosberg-to-turn-the-tables-on-antonelli",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Eddie Irvine has delivered his verdict on the season-long battle between George Russell and Kimi Antonelli, insisting there is only one way for the Briton to get the better of his team-mate again next year following a nightmare 2026 campaign. What was supposed to be Russell's crowning year, one in w...",
+      "description": "Eddie Irvine has delivered his verdict on the season-long battle between George Russell and Kimi Antonelli, insisting there is only one way for the Briton to get the better of his team-mate again next...",
       "published_utc": "2026-12-26T08:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2865,11 +2919,15 @@
           "url": "https://www.gpblog.com/en/news/russell-urged-to-do-a-nico-rosberg-to-turn-the-tables-on-antonelli",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T08:00:00+00:00",
           "title": "Russell urged to ‘do a Nico Rosberg’ to turn the tables on Antonelli"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T08:00:00.000Z",
+      "article_modified_raw": "2026-12-26T08:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "358a5024fc2bfbf5fae5ad1f",
@@ -2908,12 +2966,12 @@
       "url": "https://www.gpblog.com/en/news/rising-motorsport-talent-quits-racing-at-16-in-radical-career-change",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "F1 Academy prospect Kaylee Countryman has made the brave decision to walk away from her motorsport career altogether at just 16 years of age to dedicate herself to a completely different field. The young American driver just spent her first season in the media spotlight in F1 Academy, racing for ART...",
+      "description": "F1 Academy prospect Kaylee Countryman has made the brave decision to walk away from her motorsport career altogether at just 16 years of age to dedicate herself to a completely different field. The yo...",
       "published_utc": "2026-12-26T03:15:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2921,11 +2979,15 @@
           "url": "https://www.gpblog.com/en/news/rising-motorsport-talent-quits-racing-at-16-in-radical-career-change",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T03:15:00+00:00",
           "title": "F1 Academy prospect stuns with unexpected career change at 16"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T03:15:00.000Z",
+      "article_modified_raw": "2026-12-26T03:15:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2ba3f310d482574100ecdee8",
@@ -2934,12 +2996,12 @@
       "url": "https://www.gpblog.com/en/news/colapintos-f1-stardom-prompts-bold-observation-from-brazilian-journalist",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Franco Colapinto has given a clear response to comparisons with Ayrton Senna regarding the enormous popularity he has generated in Argentina since his Formula 1 debut – to the extent that it has become a veritable craze. What was supposed to be a simple replacement at Williams for the departing Loga...",
+      "description": "Franco Colapinto has given a clear response to comparisons with Ayrton Senna regarding the enormous popularity he has generated in Argentina since his Formula 1 debut – to the extent that it has becom...",
       "published_utc": "2026-12-26T00:01:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2947,11 +3009,15 @@
           "url": "https://www.gpblog.com/en/news/colapintos-f1-stardom-prompts-bold-observation-from-brazilian-journalist",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T00:01:00+00:00",
           "title": "Colapinto's F1 stardom prompts bold observation from Brazilian journalist"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T00:01:00.000Z",
+      "article_modified_raw": "2026-12-26T00:01:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e72cc95f2f58a6d83ba6a5b4",
@@ -3053,9 +3119,9 @@
       "description": "Alpine returned to form in F1 this year after a dreadful 2025. However, there is still considerable work to do as it fights its way back to the top of the midfield and beyond.",
       "published_utc": "2026-12-26T13:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3063,11 +3129,15 @@
           "url": "https://racingnews365.com/huge-alpine-change-transforms-f1-fortunes-but-recovery-work-remains",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T13:00:00+00:00",
           "title": "Huge Alpine change transforms F1 fortunes but recovery work remains"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T14:00:00+01:00",
+      "article_modified_raw": "2026-12-26T19:06:36+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d5f97274e7874b12dde29153",
@@ -3079,9 +3149,9 @@
       "description": "There was one race late in the season that stood out as a high point for Mercedes. A one-off or more to come in 2027?",
       "published_utc": "2026-12-26T12:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3089,11 +3159,15 @@
           "url": "https://racingnews365.com/toto-wolff-reveals-worrying-trajectory-for-mercedes-despite-f1-title-triumphs",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T12:00:00+00:00",
           "title": "Toto Wolff reveals 'worrying trajectory' for Mercedes despite F1 title triumphs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T13:00:00+01:00",
+      "article_modified_raw": "2026-12-26T19:06:23+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2cb4cd25a2e241ecc2206148",
@@ -3214,110 +3288,6 @@
       "article_published_raw": "2026-12-26T09:00:00+01:00",
       "article_modified_raw": "2026-12-26T10:19:44+01:00",
       "enrichment": "article_metadata"
-    },
-    {
-      "id": "6c9210546bb7b8cf23adf7e1",
-      "topic": "WEC",
-      "title": "2026 Pictures Of The Year: Frozenspeed - dailysportscar.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0JDNFNEWkFmX29vVGd5MUdSWEZ3MlZyUmNYVmlFT240dWRYdGFRMUpRQVZmNm5QQmVqd0w1UlpCRXJsQWZSMk41bTQ2SzZfNDR2aW94ZjdLN1pmaXpzOVRyVkU5cjRGeEJzVU5oRlN3OFVfRnZveTVMV1hmbjRkZVFNY0lWeV9iSzhUag?oc=5",
-      "source": "DailySportscar",
-      "publisher": "dailysportscar.com",
-      "description": "2026 Pictures Of The Year: Frozenspeed dailysportscar.com",
-      "published_utc": "2026-12-26T10:46:18+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0JDNFNEWkFmX29vVGd5MUdSWEZ3MlZyUmNYVmlFT240dWRYdGFRMUpRQVZmNm5QQmVqd0w1UlpCRXJsQWZSMk41bTQ2SzZfNDR2aW94ZjdLN1pmaXpzOVRyVkU5cjRGeEJzVU5oRlN3OFVfRnZveTVMV1hmbjRkZVFNY0lWeV9iSzhUag?oc=5",
-          "source": "DailySportscar",
-          "publisher": "dailysportscar.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T10:46:18+00:00",
-          "title": "2026 Pictures Of The Year: Frozenspeed - dailysportscar.com"
-        }
-      ]
-    },
-    {
-      "id": "ae2bc1773d97057084bc09e0",
-      "topic": "WEC",
-      "title": "2026 Goodbyes… Andrew Howard - dailysportscar.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zYXVwV3J1el85Vk9JamJjbUt6d3hpYzlVLVlHamluVTZPdjN0RVIwRkh5SjZ4eFBPcGJ5RXRBdl8waEdyN2tiMUlSWko4Q0tjY3VZVUVQcHA4TE5BZWFIdHBhdFhrak1Gb1lzRVdsN05nTkdITDlOMlh5dWQwMEk?oc=5",
-      "source": "DailySportscar",
-      "publisher": "dailysportscar.com",
-      "description": "2026 Goodbyes… Andrew Howard dailysportscar.com",
-      "published_utc": "2026-12-26T11:06:51+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zYXVwV3J1el85Vk9JamJjbUt6d3hpYzlVLVlHamluVTZPdjN0RVIwRkh5SjZ4eFBPcGJ5RXRBdl8waEdyN2tiMUlSWko4Q0tjY3VZVUVQcHA4TE5BZWFIdHBhdFhrak1Gb1lzRVdsN05nTkdITDlOMlh5dWQwMEk?oc=5",
-          "source": "DailySportscar",
-          "publisher": "dailysportscar.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T11:06:51+00:00",
-          "title": "2026 Goodbyes… Andrew Howard - dailysportscar.com"
-        }
-      ]
-    },
-    {
-      "id": "e6080519f494d64cb1ca3954",
-      "topic": "WEC",
-      "title": "DSC Awards 2026: GT Driver Of The Year - dailysportscar.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXpnMVNtUkR4dWh4SmNvYTNsTTJWNDJHVVVKLWVIRFhQa3lleUR1V1lpVXBLa3dWYWNNNXhvNnRoMjlaU0JpTTZfeWJNY1JHVTkzcEpxdDhlVjJ4NnRoWTlsWl9OdVVyWGJCN1ItWVhNUXVTV3FoMWpvZDNNeGFhak5DN0dIQkU2SFpEeQ?oc=5",
-      "source": "DailySportscar",
-      "publisher": "dailysportscar.com",
-      "description": "DSC Awards 2026: GT Driver Of The Year dailysportscar.com",
-      "published_utc": "2026-12-26T10:51:09+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXpnMVNtUkR4dWh4SmNvYTNsTTJWNDJHVVVKLWVIRFhQa3lleUR1V1lpVXBLa3dWYWNNNXhvNnRoMjlaU0JpTTZfeWJNY1JHVTkzcEpxdDhlVjJ4NnRoWTlsWl9OdVVyWGJCN1ItWVhNUXVTV3FoMWpvZDNNeGFhak5DN0dIQkU2SFpEeQ?oc=5",
-          "source": "DailySportscar",
-          "publisher": "dailysportscar.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T10:51:09+00:00",
-          "title": "DSC Awards 2026: GT Driver Of The Year - dailysportscar.com"
-        }
-      ]
-    },
-    {
-      "id": "387f7441f17445b9b1d3963a",
-      "topic": "WEC",
-      "title": "WATCH: 2026 European Le Mans Series Full Race Replays - dailysportscar.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmpiRFRHRzQwcDlKYnQxTXlwNDR0eXdpVVpCMlFEUk81RnFDRHNLSkxMUzVjMENDTkZ1eDVuNjlYWU44bTgxdXdiUFdHNTFRMjFhRGpqZlZZYVBTZWFDMFR1Rmtwb21ROFcwQ1FrUmxuakJiRTZFaGlwMkh2VnhQa3hUcVQ4dE9zdTFrWDRpY0FaMkkxQ09JMEZvSlNXNDNG?oc=5",
-      "source": "DailySportscar",
-      "publisher": "dailysportscar.com",
-      "description": "WATCH: 2026 European Le Mans Series Full Race Replays dailysportscar.com",
-      "published_utc": "2026-12-26T07:47:00+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmpiRFRHRzQwcDlKYnQxTXlwNDR0eXdpVVpCMlFEUk81RnFDRHNLSkxMUzVjMENDTkZ1eDVuNjlYWU44bTgxdXdiUFdHNTFRMjFhRGpqZlZZYVBTZWFDMFR1Rmtwb21ROFcwQ1FrUmxuakJiRTZFaGlwMkh2VnhQa3hUcVQ4dE9zdTFrWDRpY0FaMkkxQ09JMEZvSlNXNDNG?oc=5",
-          "source": "DailySportscar",
-          "publisher": "dailysportscar.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T07:47:00+00:00",
-          "title": "WATCH: 2026 European Le Mans Series Full Race Replays - dailysportscar.com"
-        }
-      ]
     },
     {
       "id": "d26c180ba4f777430206c976",
@@ -3680,6 +3650,152 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T08:51:04+00:00",
           "title": "Max Verstappen edges Lewis Hamilton in F1 2026 pay battle as Antonelli banks $24m bonus - PlanetF1"
+        }
+      ]
+    },
+    {
+      "id": "2a3cfacce61b660ab383ab19",
+      "topic": "WEC",
+      "title": "2026 Goodbyes… Andrew Howard",
+      "url": "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-andrew-howard.html",
+      "source": "DailySportscar",
+      "publisher": "DailySportscar",
+      "description": "2026 Goodbyes… Andrew Howard",
+      "published_utc": "2026-12-26T10:06:51+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://www.dailysportscar.com/2026/12/26/2026-goodbyes-andrew-howard.html",
+          "source": "DailySportscar",
+          "publisher": "DailySportscar",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T10:06:51+00:00",
+          "title": "2026 Goodbyes… Andrew Howard"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T11:06:51+01:00",
+      "article_modified_raw": "2026-12-26T11:06:51+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "88db5ed5de909c5e4ea2b4d1",
+      "topic": "WEC",
+      "title": "DSC Awards 2026: GT Driver Of The Year",
+      "url": "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html",
+      "source": "DailySportscar",
+      "publisher": "DailySportscar",
+      "description": "DSC Awards 2026: GT Driver Of The Year",
+      "published_utc": "2026-12-26T09:51:09+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://www.dailysportscar.com/2026/12/26/dsc-awards-2026-gt-driver-of-the-year.html",
+          "source": "DailySportscar",
+          "publisher": "DailySportscar",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T09:51:09+00:00",
+          "title": "DSC Awards 2026: GT Driver Of The Year"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T10:51:09+01:00",
+      "article_modified_raw": "2026-12-26T10:51:09+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "c638bb9e8399558bae60b97e",
+      "topic": "WEC",
+      "title": "2026 Pictures Of The Year: Frozenspeed",
+      "url": "https://www.dailysportscar.com/2026/12/26/2026-pictures-of-the-year-frozenspeed.html",
+      "source": "DailySportscar",
+      "publisher": "DailySportscar",
+      "description": "Love Frozenspeed's pictures of the year as much as we do? Looking for gifts to kick off the year? You can purchase his 2027 racing calendar.....",
+      "published_utc": "2026-12-26T09:46:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://www.dailysportscar.com/2026/12/26/2026-pictures-of-the-year-frozenspeed.html",
+          "source": "DailySportscar",
+          "publisher": "DailySportscar",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T09:46:18+00:00",
+          "title": "2026 Pictures Of The Year: Frozenspeed"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T10:46:18+01:00",
+      "article_modified_raw": "2026-12-26T10:46:18+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "eb0a15e338cee7d496823664",
+      "topic": "WEC",
+      "title": "WATCH: 2026 European Le Mans Series Full Race Replays",
+      "url": "https://www.dailysportscar.com/2026/12/26/watch-2026-european-le-mans-series-full-race-replays.html",
+      "source": "DailySportscar",
+      "publisher": "DailySportscar",
+      "description": "WATCH: 2026 European Le Mans Series Full Race Replays | All six rounds from the 2026 ELMS season, courtesy of the European Le Mans Series YouTube channel.",
+      "published_utc": "2026-12-26T06:47:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://www.dailysportscar.com/2026/12/26/watch-2026-european-le-mans-series-full-race-replays.html",
+          "source": "DailySportscar",
+          "publisher": "DailySportscar",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T06:47:00+00:00",
+          "title": "WATCH: 2026 European Le Mans Series Full Race Replays"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T07:47:00+01:00",
+      "article_modified_raw": "2026-12-26T10:47:14+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "3379aa9a716958ad49956511",
+      "topic": "IndyCar",
+      "title": "INDYCAR Top 10 Stories of 2026: Charters Start To Grow Up With Rahal Sale to Dreyer & Reinbold - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52YXFkTnlaaXhaLXRVaXRSWlhna2xZZVFWcHVLLWx5enNJQ2ZoUzhNZERhRFRjQUVNUVB6dFl6eWhlbEhRa1lkY3pPNlBYU0hpeE1fV3NHWjhHUkRGTG45NVd1QkFKWEdVdnN6MA?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "INDYCAR Top 10 Stories of 2026: Charters Start To Grow Up With Rahal Sale to Dreyer & Reinbold INDYCAR.com",
+      "published_utc": "2026-12-26T14:44:15+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52YXFkTnlaaXhaLXRVaXRSWlhna2xZZVFWcHVLLWx5enNJQ2ZoUzhNZERhRFRjQUVNUVB6dFl6eWhlbEhRa1lkY3pPNlBYU0hpeE1fV3NHWjhHUkRGTG45NVd1QkFKWEdVdnN6MA?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:44:15+00:00",
+          "title": "INDYCAR Top 10 Stories of 2026: Charters Start To Grow Up With Rahal Sale to Dreyer & Reinbold - INDYCAR.com"
         }
       ]
     }

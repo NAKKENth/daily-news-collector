@@ -6280,6 +6280,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "015859bca9c4",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96S185QzFGSXRDd3BCaUY2Z2tuT0VLeDFuT1R2MVZzbEhKd19xT1RqM0QzNjBuWlBBa3NUTDhTNzNYMTh3QlhsWHgzTEc2b3NHaTdoVGJkNFQ3VmNCLXNUSUJ0S2lCVVBET0lrSA?oc=5",
@@ -7800,6 +7801,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T08:17:43+00:00",
           "title": "Formula 1 Essentials Logo Graphic T-Shirt - Red - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "42bb91c123108fc2df89f37b",
+      "topic": "IndyCar",
+      "title": "INDYCAR Top 10 Stories of 2026: Arlington, Markham Raise Bar for Exciting New Street Races - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BMENVWExmSnlSLXhEb1NvSXF2WUlyX0VMcFY0WVdpQUNwTGdNR0dHSWdaUFdHR1VLR0kxbzBQS1ZWb0FJdXd3NmdOcjg5SzZ1LTlscVlPbm1GSzNGQzg3azJuZVA1SXNGcTZn?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "INDYCAR Top 10 Stories of 2026: Arlington, Markham Raise Bar for Exciting New Street Races INDYCAR.com",
+      "published_utc": "2026-12-24T14:24:29+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "015859bca9c4",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BMENVWExmSnlSLXhEb1NvSXF2WUlyX0VMcFY0WVdpQUNwTGdNR0dHSWdaUFdHR1VLR0kxbzBQS1ZWb0FJdXd3NmdOcjg5SzZ1LTlscVlPbm1GSzNGQzg3azJuZVA1SXNGcTZn?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:24:29+00:00",
+          "title": "INDYCAR Top 10 Stories of 2026: Arlington, Markham Raise Bar for Exciting New Street Races - INDYCAR.com"
         }
       ]
     }

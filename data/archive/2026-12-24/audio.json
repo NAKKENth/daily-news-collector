@@ -2227,6 +2227,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "8c1b0b716b23",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONzV3ME82c052WnRzT3VBTHN6WkgtVzJsVjdmVFZqMmwwZ2hnLWFLbGhKdjV2SzMxV3FxNlpLSjE5S2Ixa0JfRHVxaUN5YThSV2tjOFYxOUFpZ0syRk1zbkgxX2k0eHRTUFUwaTdJVHhFeUZROG1ibTZTeVJCaDFNa0FoaDczTzhQeEl6SjE5cFh0WnZkOEstYlpfSHAtWUMtc1QwSG10OVl1aF85NEh0YktTejh4SWJYSFM3ZTFfRG4xRnNtSmFGQkpvNUoyZEJyYmpuRGJDMHB3WWJuaXgydUxjQk55YTl4VENmeTl1azd0czZ6cmJXcGtB?oc=5",
@@ -2851,6 +2852,7 @@
       "date_quality": "discovery_index",
       "triage": "priority",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "691464ae70f2",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT05qY2E5ZmZZckpJbmRkSHZhRUE3d3RabF9jakNoT2tOYkIwYUw5YWZQVjhzdFVUS0ZSekl5RThDTVRPMEpaU0lWZmVDeXJ4cW9qSTc3SU9RSTNGci1fZ3RSWkYxWm1oV0ZhX3FWZkIxN0o4NnlNUXhhWFU0M1g1OXZSRWU5bWlmNXlrZWtDUFptaUpUQ0ZyWkpzTV9ZQ1QtMGptckplVThkeW4wc3l2TjYyYjl4YWo5U1ZjZTZGNEpkeExo?oc=5",
@@ -3197,6 +3199,60 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T05:51:07+00:00",
           "title": "Nominate Your Favorite Music Track of 2026! | Page 8 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "6cebc3bb5e12e638df485077",
+      "topic": "wired",
+      "title": "BA + Bone Conduction vs. Kinetic Bass vs. Isobaric DD in Summit-Fi (Macbeth, FiR Xe6, Volür): Where do your ears land? - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlQ1Q0hpd18wazJkX3JCbEsycTg4Q0RRcHZETWxRa2xtOE9rcjRyZ2FjU2dZemtSMktCNC1HdTRrSkREZGMxT2dyUmdJTmpXNUZsTngycHoyMFFJZExMWE5aQ3JBUjR2QlVaUUs3Z2wzeGM0MVlXZG9BUWJzWFVrMHFFMFVjTkVrNlUzX1pWaXpzamlYZzFVenhXT3NxXzg3TmxKX0NUQ1A1bDVicGNLQ255THFjd2xIVVYxRjRjMl82M1NGSFVOYm83YTJGdXBPaWNvejV2UTV4a0ZOaGpCSjB6cnRDMEc2?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "BA + Bone Conduction vs. Kinetic Bass vs. Isobaric DD in Summit-Fi (Macbeth, FiR Xe6, Volür): Where do your ears land? Head-Fi.org",
+      "published_utc": "2026-12-24T12:42:29+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "8c1b0b716b23",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTlQ1Q0hpd18wazJkX3JCbEsycTg4Q0RRcHZETWxRa2xtOE9rcjRyZ2FjU2dZemtSMktCNC1HdTRrSkREZGMxT2dyUmdJTmpXNUZsTngycHoyMFFJZExMWE5aQ3JBUjR2QlVaUUs3Z2wzeGM0MVlXZG9BUWJzWFVrMHFFMFVjTkVrNlUzX1pWaXpzamlYZzFVenhXT3NxXzg3TmxKX0NUQ1A1bDVicGNLQ255THFjd2xIVVYxRjRjMl82M1NGSFVOYm83YTJGdXBPaWNvejV2UTV4a0ZOaGpCSjB6cnRDMEc2?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T12:42:29+00:00",
+          "title": "BA + Bone Conduction vs. Kinetic Bass vs. Isobaric DD in Summit-Fi (Macbeth, FiR Xe6, Volür): Where do your ears land? - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "7db7a1f6f833670260b1c493",
+      "topic": "wired",
+      "title": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDlGWFBDOFo1cUVlTGN2ME03SnFQazFrUkw2bUdneVJhNm9IaGQ1ZnVDdmhBLTJSdFJPcDdfT1lvRmJVX1ZlZjB5UEdPRGJqR0dzekhiNG5aUHlKdXVucHgwU09hQkN1QkczVXZISmhJRkF3UEdfcnplZVE4Mml0dVlKRkltaUhXbHhrZEZrOGtEYVZQU2dVSlZhN2hTNjY3X21KX2k2c1NTZmxaazZ2Wk9ZSVlaRm91Q2pF?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! Head-Fi.org",
+      "published_utc": "2026-12-24T03:13:10+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "691464ae70f2",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDlGWFBDOFo1cUVlTGN2ME03SnFQazFrUkw2bUdneVJhNm9IaGQ1ZnVDdmhBLTJSdFJPcDdfT1lvRmJVX1ZlZjB5UEdPRGJqR0dzekhiNG5aUHlKdXVucHgwU09hQkN1QkczVXZISmhJRkF3UEdfcnplZVE4Mml0dVlKRkltaUhXbHhrZEZrOGtEYVZQU2dVSlZhN2hTNjY3X21KX2k2c1NTZmxaazZ2Wk9ZSVlaRm91Q2pF?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:13:10+00:00",
+          "title": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! - Head-Fi.org"
         }
       ]
     }

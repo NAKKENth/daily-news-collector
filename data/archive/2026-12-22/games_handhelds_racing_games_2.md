@@ -1,6 +1,5 @@
-# racing_games / 2026-12-22 / 候補 51–87
+# racing_games / 2026-12-22 / 候補 51–86
 
-- [Mina the Hollower Review - Refined Throwback - Steam](https://news.google.com/rss/articles/CBMiigFBVV95cUxNaTdXekllNWVwVHJHMVVEYjBhVmRVT0xGRU1Xdm9fMlktQXB2ZktWa3pZNGlhQ2hVdXFHTTk5Y1RTVjR4TlhKT1JRUDZMaVQzcFgxMWxiRzRIVFBvamx3R19xRXV6MlRuS3BTUVNwcU1obXh4Mm12Nkx5WE9KbHRKMWdHZHRhUW5uVGc?oc=5) — Steam racing updates｜要確認｜2026-12-22T02:40:08+00:00 UTC｜discovery_index｜同一話題候補 b74283af76d5
 - [Misty Loch for rFactor 1 v7 - overtake.gg](https://news.google.com/rss/articles/CBMic0FVX3lxTE5teU5ZQWhUMmpEXzVkcnljUFlxOFBBbVptYmw4R0NTeGcyV3hpRzlHMzFNeG01Tk9tdUc0RWZxZHc0czlOTjNTaEpod0hyRExGVXo0Sk9OQkZES2Z3eWo5MFMzLWtRelZiQ1dnM3N2UlhDbzQ?oc=5) — OverTake｜要確認｜2026-12-22T08:09:18+00:00 UTC｜discovery_index
 - [New release: Futanari Have a heart too - Steam](https://news.google.com/rss/articles/CBMif0FVX3lxTFBBN0pyNURKWldPVnN1ak1XS0tYdXNNeDdkc1ZHSGRWaTdxX3dNS1BUVmhuRnh4RzJEUUp6ZnJiSDJUeGFRdFQtOFpxcEZTcXR4Tk5nLTItX2lEWF9OSEowRkIybUFoRG5lZjY5bmRJbXFCdnIyTFVfRy1PNG94OUE?oc=5) — Steam racing updates｜要確認｜2026-12-22T02:55:40+00:00 UTC｜discovery_index
 - [Nickelodeon Cozy Adventures Is A Nicktoons-Themed Spin On Animal Crossing - Steam](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYS1VRXZKT3FXZ29ld0V4ZnBtODN5UGJZY3hmekdNbnZGUXNPRTB6UEJsS25QYUQ2VVR0REE1ZjNjZFNVUWJDYzl4Z1ptUnpoUlNFM04tMGFER1B1aHVCakN1MXZ5NkxPbWk1R0hyYWItalJuRGREbmlvR1dZUUFEQnY4Mmp0bXdtV2t1dndQem4?oc=5) — Steam racing updates｜要確認｜2026-12-22T10:10:30+00:00 UTC｜discovery_index

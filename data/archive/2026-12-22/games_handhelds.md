@@ -5,6 +5,6 @@
 - [azur_lane 1–1件](games_handhelds_azur_lane_1.md)
 - [emulators 1–9件](games_handhelds_emulators_1.md)
 - [handhelds 1–50件](games_handhelds_handhelds_1.md)
-- [handhelds 51–59件](games_handhelds_handhelds_2.md)
+- [handhelds 51–60件](games_handhelds_handhelds_2.md)
 - [racing_games 1–50件](games_handhelds_racing_games_1.md)
-- [racing_games 51–87件](games_handhelds_racing_games_2.md)
+- [racing_games 51–86件](games_handhelds_racing_games_2.md)

@@ -1,4 +1,4 @@
-# ai_recovery | 2026-12-26 JST | 2026-12-26T21:59:29+00:00 | 候補のみ
+# ai_recovery | 2026-12-26 JST | 2026-12-26T23:49:38+00:00 | 候補のみ
 ## discovery (131)
 ### services
 R0010 Trump signs first US farm bill since 2018 as growers struggle with high costs | Reuters | 12/24 11:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24

@@ -54,6 +54,42 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "b9f51d181d4f1fea40156da3",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yOHJ5U1dYNk9NbnZPSEdGa2hiMGl3OGNhR3FCdThBS3hPWEh1aEVVMUs1ZmN1LWx4V2JYcGQyYzBxS2RUamJYdmVOZ1RUdFRz?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "8a044f4de6a6baee9bec8c28",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZRFNvT2J2ZTBETjF6VFdrUU41OE9va3pRNDdxaWtaRWF1TThZaUo0aXlpV3lER0RBZ0lCTTBB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7b171bee6d57bba4aca526e6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaDNKLVpNamlYekR3WE1CRl91cndRcTdNamlfeWQ3cDV4YTZoZmY1SzJld0pRRkhiUlJxM2RVNHROWVRTbnB0RVowd0YxV0lI?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "56ceb8bdd844e31c717ebb2f",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS0xXMWhvc2pwem1JbWIwTG9pVUIxalRaYV9sMjltVnFrRWNpcm45X200VTN5TGl6RW9pYXpwbUJSOEQ4Q1dMM1NvQllTeHEzY1RTWGpYSmQ1SUln?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "1481301ea9e603ca9307e9ae",
     "group": "motorsport",
     "topic": "F1",
@@ -90,11 +126,29 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "ac435faa391ffb490cee58aa",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnUmpxZEpYTTFCME5MS0cwTnhzeFF3M2V1UkIyeVNqb0Z3RUFCZEVWQ0k1NDhuSTFQaUJvdDBoWlhOUUY1al9pTWZWOFZRZw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "adb01a39ea23a32273f470e6",
     "group": "motorsport",
     "topic": "NASCAR",
     "title": "- NASCAR.com",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HOWo1YTdLWHQ2aTkydnV3U1RVZmtyc2RZdEtHWTZQRm1mZWVEdk80MHQwTFp1dmlTYW01c2wwT1Q2dUxDb0hhRmMzM3k3UHhMa0I4Njh1TQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "2d9ead6ae7455eef6f45e843",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTF4eG9Hd1ZTVzJRMTJTOGpKTkhWcXZtcS01SUNLcjdFU2piVy0zS2ZRWFE1amJOTXltU2lseTJFME5pY0hMTE5HeTdSSDMtQzMwQkV3bHhURHlfSVJfMzVMa0FSMkpQQUpxanM3bW8zTk9TZmNic2hTUFF3NHctY05ZRmdEcXhycTJ5UGlXNVA4TFlva1oyS19GLURRTEotVHlOcGF4MF9GZi1VN2hZdHB1cDlSTGJUM3ZkMQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -392,6 +446,33 @@
     "topic": "wired",
     "title": "Faith Audio E800 (Like New)",
     "url": "https://shop.musicteck.com/products/faith-audio-e800-9-2mm-dynamic-driver-iems-with-passive-radiator-like-new",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "4321c1c418b6778535a94f11",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Bowers & Wilkins「800 D5シリーズ」で組む極上のホームシアター。カーレースの臨場感もたまらない！",
+    "url": "http://www.phileweb.com/review/article/202612/27/6804.html",
+    "triage": "exclude",
+    "reason": "対象外オーディオ・イベント・販促"
+  },
+  {
+    "id": "3398e24fd05521581c415045",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel Community",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc1V0Q29BcmN0elhFM1plakJiQXlsVjVidnZxQkRFMEhhTDlkRWR2OHFYUDhkMEItYzE5LXgtSkF3UUQ1QURHQTJSRXJxeFpRYzV1RkdIdmRsbWd6MkdOOUM4TkFxYjAtdVVPaUtGYjI4QXg1Q0lsRlExNm91RGdqVXIwSUU?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b90b600e52b3a5b6959c872b",
+    "group": "audio",
+    "topic": "wired",
+    "title": "EverSolo DMP-A10 Flagship Streamer / DAC / Preamp (Black) — Truly Like New, Complete in Original Box - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcHI3ZE1lTGh5bFB5NGV0cWVUM0hzaXFtSjdDMXBkcTdiVHA4b2hPM05sbTRVaXJPOHUzQUdJWGVweHppaThMMGdmcUoySVpTME9JTWk4Z0o4cHo2M2MxN1lUbWlpRVlkYVRqdnhxTExFTG5NUTJUOEt4dkpKY0hjV21QeHJ1bE12TTFQWEl3WXM3OFFXa3JIdkt5bFVwSHloeXptREc0THZjZzBrZTQwa0RWekI0QngxRW5XckZ4YWtXXzhLV1BCZnUyQW53ZG51RzZnelU1MEJQZTFPRUE?oc=5",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   }
