@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "a2a3c1f6b5e977d9ce519fdb",
+      "topic": "IndyCar",
+      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+      "source": "IndyCar Official",
+      "publisher": "INDYCAR.com",
+      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
+      "published_utc": "2026-12-25T23:22:47+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
+          "source": "IndyCar Official",
+          "publisher": "INDYCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T23:22:47+00:00",
+          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
+        }
+      ]
+    },
+    {
       "id": "d426940256d98cdfad84c081",
       "topic": "F1",
       "title": "Kings of Leon complete star-studded line-up for Abu Dhabi GP - Formula 1",
@@ -190,6 +216,32 @@
       ]
     },
     {
+      "id": "9e5ccda56c29f7b00a284cca",
+      "topic": "IndyCar",
+      "title": "How does stage racing work? - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMjJiRW9qdE5lM3JxSUkwdG5SOE5hZUhya19kQ181aTg0XzlSTHFjbVdIT2xZME5jSXY3REwzZGlNcUZkanI1MzAtVTM2dFhlZG1ibnZRTGpaSzdGZm1QQjFCSURld3ZRYTdIYk10V1c5ZlRrQ0JNc09hbm5iQ1RyZmxn?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "How does stage racing work? RACER - Racing News",
+      "published_utc": "2026-12-26T03:34:57+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMjJiRW9qdE5lM3JxSUkwdG5SOE5hZUhya19kQ181aTg0XzlSTHFjbVdIT2xZME5jSXY3REwzZGlNcUZkanI1MzAtVTM2dFhlZG1ibnZRTGpaSzdGZm1QQjFCSURld3ZRYTdIYk10V1c5ZlRrQ0JNc09hbm5iQ1RyZmxn?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T03:34:57+00:00",
+          "title": "How does stage racing work? - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "f0c6f8353a2c7c9adfe692d5",
       "topic": "F1",
       "title": "Lewis Hamilton News, Results, Career, Biography & Standings - PlanetF1",
@@ -223,7 +275,7 @@
       "source": "NASCAR Official",
       "publisher": "NASCAR.com",
       "description": "nascar-competition Archives NASCAR.com",
-      "published_utc": "2026-12-26T08:43:27+00:00",
+      "published_utc": "2026-12-26T02:43:27+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -236,7 +288,7 @@
           "source": "NASCAR Official",
           "publisher": "NASCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T08:43:27+00:00",
+          "published_utc": "2026-12-26T02:43:27+00:00",
           "title": "nascar-competition Archives - NASCAR.com"
         }
       ]
@@ -475,8 +527,8 @@
           "title": "Oscar Piastri: First time in my career I had to adapt so much"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "75bf823dae8023dcf34cef3e",
@@ -1404,8 +1456,8 @@
           "title": "Honda details the reasons behind its struggles in F1 2026"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001"
     },
     {
       "id": "792f09383f59d920bd7fae9d",
@@ -1492,8 +1544,8 @@
           "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricci"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "b04748be71f0c0d594903c91",
@@ -1520,8 +1572,8 @@
           "title": "F1 2026 recap: Williams fails to deliver"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279"
     },
     {
       "id": "dfe3f8b38016e98e5cbf5db5",
@@ -2271,7 +2323,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "R6-, V8- und V12-Benziner: Die 7 stärksten Motoren der Mercedes G-Klasse Auto Motor und Sport",
-      "published_utc": "2026-12-26T06:01:47+00:00",
+      "published_utc": "2026-12-26T11:01:23+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2284,7 +2336,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T06:01:47+00:00",
+          "published_utc": "2026-12-26T11:01:23+00:00",
           "title": "R6-, V8- und V12-Benziner: Die 7 stärksten Motoren der Mercedes G-Klasse - Auto Motor und Sport"
         }
       ]
@@ -2744,8 +2796,8 @@
           "title": "『ハリー・ポッター』の新ドラマにF1が影響……クィディッチがまるでF1の迫力に！？"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/como-la-f1-ha-influido-en-la-nueva-serie-de-harry-potter-/10884977"
     },
     {
       "id": "c0c961a88855f0a85e22b179",
@@ -2800,8 +2852,8 @@
           "title": "F1イタリア人記者の視点｜フェラーリ再建に最適な次のチーム代表はホーナー。問われる跳ね馬の”覚悟”"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/f1-ferrari-la-pista-horner-perche-dovrebbe-essere-la-prima-scelta/10884508"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "4c7d9052a790470a9b2a43b1",
@@ -3349,7 +3401,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "END OF YEAR REPORT: Alpine’s best and worst moments from 2026 and driver head-to-heads Formula 1",
-      "published_utc": "2026-12-26T09:03:17+00:00",
+      "published_utc": "2026-12-26T09:14:08+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3362,7 +3414,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T09:03:17+00:00",
+          "published_utc": "2026-12-26T09:14:08+00:00",
           "title": "END OF YEAR REPORT: Alpine’s best and worst moments from 2026 and driver head-to-heads - Formula 1"
         }
       ]
@@ -3375,7 +3427,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "The incredible stats behind the 2026 F1 season Formula 1",
-      "published_utc": "2026-12-26T09:45:43+00:00",
+      "published_utc": "2026-12-26T09:46:17+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3388,7 +3440,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T09:45:43+00:00",
+          "published_utc": "2026-12-26T09:46:17+00:00",
           "title": "The incredible stats behind the 2026 F1 season - Formula 1"
         }
       ]
@@ -3524,28 +3576,28 @@
       ]
     },
     {
-      "id": "d9231856c2387038004f8d57",
-      "topic": "IndyCar",
-      "title": "Watch Schedule & Streaming Guide: Week of Dec 21-27 - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UaWN2Uzd5UEltaHlwRC1XRWVDeEw0QWRQX1BoSjh0dmw2MkdaTVRiVUw3XzQyWEVVZ2dGT0lQYUMyR2dxaWNHLUU2anh5dlBKUmttYTlVMXRtM2Ux?oc=5",
+      "id": "c24c793e41b70027f605d300",
+      "topic": "WEC",
+      "title": "RACER’s Top 5 moments of 2026: WEC edition - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qSEVXcTV0SWNua3R0N1ZWRnRzUVZMOGx1NmJGakpOVEp2N0NMNVp3TEdwX1FfZGJTUElsYksySF9qREtFcElUS1lCY25jbElWalBYcXdadGZteGdhcW9kT0EwX3puUFZ5TGVLdnE1WnVHMXVVRWxJNVFn?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Watch Schedule & Streaming Guide: Week of Dec 21-27 RACER - Racing News",
-      "published_utc": "2026-12-26T07:51:18+00:00",
+      "description": "RACER’s Top 5 moments of 2026: WEC edition RACER - Racing News",
+      "published_utc": "2026-12-26T13:00:00+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
+      "triage_reason": "競技名一致・新規性の確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UaWN2Uzd5UEltaHlwRC1XRWVDeEw0QWRQX1BoSjh0dmw2MkdaTVRiVUw3XzQyWEVVZ2dGT0lQYUMyR2dxaWNHLUU2anh5dlBKUmttYTlVMXRtM2Ux?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qSEVXcTV0SWNua3R0N1ZWRnRzUVZMOGx1NmJGakpOVEp2N0NMNVp3TEdwX1FfZGJTUElsYksySF9qREtFcElUS1lCY25jbElWalBYcXdadGZteGdhcW9kT0EwX3puUFZ5TGVLdnE1WnVHMXVVRWxJNVFn?oc=5",
           "source": "RACER",
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T07:51:18+00:00",
-          "title": "Watch Schedule & Streaming Guide: Week of Dec 21-27 - RACER - Racing News"
+          "published_utc": "2026-12-26T13:00:00+00:00",
+          "title": "RACER’s Top 5 moments of 2026: WEC edition - RACER - Racing News"
         }
       ]
     },
@@ -3755,7 +3807,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "INDYCAR Top 10 Stories of 2026: Charters Start To Grow Up With Rahal Sale to Dreyer & Reinbold INDYCAR.com",
-      "published_utc": "2026-12-26T14:44:15+00:00",
+      "published_utc": "2026-12-26T02:44:15+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3768,7 +3820,7 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T14:44:15+00:00",
+          "published_utc": "2026-12-26T02:44:15+00:00",
           "title": "INDYCAR Top 10 Stories of 2026: Charters Start To Grow Up With Rahal Sale to Dreyer & Reinbold - INDYCAR.com"
         }
       ]
@@ -3930,32 +3982,6 @@
       ]
     },
     {
-      "id": "2198b0f67dc55fa215988408",
-      "topic": "F1",
-      "title": "Typisch britischer Charme - und sonst? Morris Minor Traveller im Fahrbericht - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORk16U0p0OGljaEpIUF9VcFRiRE84TE9sMDhqakpIWHo4V3hMY2dzQWNxVVRFckZqT0ZPYVY1emJLdmsteXdSeE05X1Z5TUJjV1dYcDFHWG01SmtmMkxHVm9SdDZ1bVYyYW9IYlFlN3dVWW1BRU0tTmljMHVlSG1NcXQ4bkFsbXhXeEcxRnhLVk94ZDRlVVNWS1Z5eWU1bnBKYzhUX2YxZw?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Typisch britischer Charme - und sonst? Morris Minor Traveller im Fahrbericht Auto Motor und Sport",
-      "published_utc": "2026-12-26T04:26:58+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORk16U0p0OGljaEpIUF9VcFRiRE84TE9sMDhqakpIWHo4V3hMY2dzQWNxVVRFckZqT0ZPYVY1emJLdmsteXdSeE05X1Z5TUJjV1dYcDFHWG01SmtmMkxHVm9SdDZ1bVYyYW9IYlFlN3dVWW1BRU0tTmljMHVlSG1NcXQ4bkFsbXhXeEcxRnhLVk94ZDRlVVNWS1Z5eWU1bnBKYzhUX2YxZw?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T04:26:58+00:00",
-          "title": "Typisch britischer Charme - und sonst? Morris Minor Traveller im Fahrbericht - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "8dcba8330f78fc2694cede02",
       "topic": "F1",
       "title": "Welcher Geely passt zu Ihrem Budget? E2, E5, Starray EM-i, Monjaro EM-i im Check - Auto Motor und Sport",
@@ -3963,7 +3989,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Welcher Geely passt zu Ihrem Budget? E2, E5, Starray EM-i, Monjaro EM-i im Check Auto Motor und Sport",
-      "published_utc": "2026-12-26T05:32:59+00:00",
+      "published_utc": "2026-12-26T14:10:34+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3976,7 +4002,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T05:32:59+00:00",
+          "published_utc": "2026-12-26T14:10:34+00:00",
           "title": "Welcher Geely passt zu Ihrem Budget? E2, E5, Starray EM-i, Monjaro EM-i im Check - Auto Motor und Sport"
         }
       ]
@@ -4916,13 +4942,403 @@
           "title": "Unisex NAHMIAS x Formula 1 Black Austin Capsule Waffle Thermal Long Sleeve T-Shirt - Formula 1"
         }
       ]
+    },
+    {
+      "id": "45190cf5f07edef1e319c80b",
+      "topic": "other_motorsport",
+      "title": "TECHNO FIRST、安田裕信率いるHIROTEXと組みFリージョナルに挑戦へ。酒井翔太を起用 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnSEgzR0lmQ3Jmc291NFFhUmNwZG8zSnV4VThyVU9LUDl4d0hmemdTX3g2c3RjVTVLYkZDU0xtYWRIUDBFLXdUeWJJdWdLbGc?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "TECHNO FIRST、安田裕信率いるHIROTEXと組みFリージョナルに挑戦へ。酒井翔太を起用 autosport web",
+      "published_utc": "2026-12-26T13:24:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnSEgzR0lmQ3Jmc291NFFhUmNwZG8zSnV4VThyVU9LUDl4d0hmemdTX3g2c3RjVTVLYkZDU0xtYWRIUDBFLXdUeWJJdWdLbGc?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T13:24:00+00:00",
+          "title": "TECHNO FIRST、安田裕信率いるHIROTEXと組みFリージョナルに挑戦へ。酒井翔太を起用 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "8c977f212444023b7ca1cbe2",
+      "topic": "other_motorsport",
+      "title": "TECHNO FIRST、安田裕信率いるHIROTEXと組みフォーミュラ・リージョナルに挑戦へ。酒井翔太を起用 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IV09pNTVPUWhuWjBjRHA5bjFob280eEJHNV9nbS14cXZ3WDdKc1NEZnU2dWkwYzhEcmMxUHlZNXhzM2p5ckJOZ3dB?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "TECHNO FIRST、安田裕信率いるHIROTEXと組みフォーミュラ・リージョナルに挑戦へ。酒井翔太を起用 autosport web",
+      "published_utc": "2026-12-26T13:24:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9IV09pNTVPUWhuWjBjRHA5bjFob280eEJHNV9nbS14cXZ3WDdKc1NEZnU2dWkwYzhEcmMxUHlZNXhzM2p5ckJOZ3dB?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T13:24:00+00:00",
+          "title": "TECHNO FIRST、安田裕信率いるHIROTEXと組みフォーミュラ・リージョナルに挑戦へ。酒井翔太を起用 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "fc69bd89a61de88d144cc1f2",
+      "topic": "WRC",
+      "title": "Merryweather Paul - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTdHE5ZHEzaXM2eU1nOXRlM01sXzI1LVc2XzFkcktEOTY4cy1mYVEzZTBYdGdFQWlTX1EwN1JuTzM1amNmdzNvaWFGWlJGbWpZemZnZFl2aGMtX2NhX1puOGFucHNLcmc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Merryweather Paul eWRC-results.com",
+      "published_utc": "2026-12-26T10:48:40+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTdHE5ZHEzaXM2eU1nOXRlM01sXzI1LVc2XzFkcktEOTY4cy1mYVEzZTBYdGdFQWlTX1EwN1JuTzM1amNmdzNvaWFGWlJGbWpZemZnZFl2aGMtX2NhX1puOGFucHNLcmc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T10:48:40+00:00",
+          "title": "Merryweather Paul - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7447607a0b52052548e084fe",
+      "topic": "WRC",
+      "title": "Andersson Ove / Davenport John | 37 Rallye Automobile Monte-Carlo 1968 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSS00a1FhQW5MY0hSZklidTh4WEFBM1V5WkgxdUpOM29RS0VZMUVoRGExSl9hWk1lQm02eVU4WWdSbVJ0enJfS09oeV90aFVpT2VsRmJ0VmE3blhPWDh0amdYRjlfSHg1dUNBYlNqcHUtLXJBUW9DU0p4NjQ1TlZ4blByM3hweURNa3ZDUg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Andersson Ove / Davenport John | 37 Rallye Automobile Monte-Carlo 1968 eWRC-results.com",
+      "published_utc": "2026-12-26T12:38:32+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSS00a1FhQW5MY0hSZklidTh4WEFBM1V5WkgxdUpOM29RS0VZMUVoRGExSl9hWk1lQm02eVU4WWdSbVJ0enJfS09oeV90aFVpT2VsRmJ0VmE3blhPWDh0amdYRjlfSHg1dUNBYlNqcHUtLXJBUW9DU0p4NjQ1TlZ4blByM3hweURNa3ZDUg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:38:32+00:00",
+          "title": "Andersson Ove / Davenport John | 37 Rallye Automobile Monte-Carlo 1968 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "906395cbe1de9bdc41af10fc",
+      "topic": "WRC",
+      "title": "Baudouin - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91Nlh3eUhTbVREX3FzNUNpYjdpc0VScjR5a2FVMFd6YzVlMHFjREdHVVktcTViUnR5SUpreGY3OGdTOHVvZXBqSWcydTVJWFVaWnFqSU5BZ2Z6RDVLTUtZ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Baudouin eWRC-results.com",
+      "published_utc": "2026-12-26T14:23:40+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91Nlh3eUhTbVREX3FzNUNpYjdpc0VScjR5a2FVMFd6YzVlMHFjREdHVVktcTViUnR5SUpreGY3OGdTOHVvZXBqSWcydTVJWFVaWnFqSU5BZ2Z6RDVLTUtZ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:23:40+00:00",
+          "title": "Baudouin - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "3b1fd6a0f24034f9f1179067",
+      "topic": "WRC",
+      "title": "Noble D.H. | 11 Rallye Automobile Monte-Carlo 1932 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnZIQUR3cGQ5YmtFaGRRdUN4UlJoRjYwYll3U21LYzVqcWhGSEVhM1liUlZUQ3U0aXEzdGhFb19IckRJMThHQ3NQemdrWGZZbXh6ZElPZ3htejNWS3IxY09OczhTWnFCNFF4OVg4TWZEemhhMmNsMENaYThYZktWT09jT1RCSzRfVlQ5NlNn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Noble D.H. | 11 Rallye Automobile Monte-Carlo 1932 eWRC-results.com",
+      "published_utc": "2026-12-26T13:16:11+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnZIQUR3cGQ5YmtFaGRRdUN4UlJoRjYwYll3U21LYzVqcWhGSEVhM1liUlZUQ3U0aXEzdGhFb19IckRJMThHQ3NQemdrWGZZbXh6ZElPZ3htejNWS3IxY09OczhTWnFCNFF4OVg4TWZEemhhMmNsMENaYThYZktWT09jT1RCSzRfVlQ5NlNn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T13:16:11+00:00",
+          "title": "Noble D.H. | 11 Rallye Automobile Monte-Carlo 1932 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7665a048daf7ec677ac8eea8",
+      "topic": "WRC",
+      "title": "Neyret Bob / Terramorsi Jacques | 36 Rallye Automobile Monte-Carlo 1967 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3NMTkZ1Nkc4N1g4M0ZJWWQxYkdyWmFjeHUtNWRON0h3TWZCUTBLSWhqOGpJOUZDOHJ5MVdtYVFaYnBma3lEdVQ4MFdxOHhPdXhNdjQxaVllLWFseENQemJwWFZWZi0tMnF6a3p4R1Z3UUY2eXNYUzdiWXhmbllndFl4U1RzakxPRGZrQg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Neyret Bob / Terramorsi Jacques | 36 Rallye Automobile Monte-Carlo 1967 eWRC-results.com",
+      "published_utc": "2026-12-25T22:45:08+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc3NMTkZ1Nkc4N1g4M0ZJWWQxYkdyWmFjeHUtNWRON0h3TWZCUTBLSWhqOGpJOUZDOHJ5MVdtYVFaYnBma3lEdVQ4MFdxOHhPdXhNdjQxaVllLWFseENQemJwWFZWZi0tMnF6a3p4R1Z3UUY2eXNYUzdiWXhmbllndFl4U1RzakxPRGZrQg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T22:45:08+00:00",
+          "title": "Neyret Bob / Terramorsi Jacques | 36 Rallye Automobile Monte-Carlo 1967 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7e53f2901730535418917004",
+      "topic": "WRC",
+      "title": "Grue T. L. / Meltzer B. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlV1bWdhRXA2Y1dzLURLaldDcTRVVU1XM2FrVk81S3BQUmRwdEJJa2hOM3l4VGZVaWJHUkF3bExUWnZJS25iSGFjMWxZRUt3MERMSUEwQ3hIY2VEUFNrOER1UEhkVTZwYkY3TVBJX012SUo5dzF0Z1ZxS1V3b3BjTTAycFVmYlVld3FBcjdn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Grue T. L. / Meltzer B. | 21 Rallye Automobile Monte-Carlo 1951 eWRC-results.com",
+      "published_utc": "2026-12-25T17:40:41+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlV1bWdhRXA2Y1dzLURLaldDcTRVVU1XM2FrVk81S3BQUmRwdEJJa2hOM3l4VGZVaWJHUkF3bExUWnZJS25iSGFjMWxZRUt3MERMSUEwQ3hIY2VEUFNrOER1UEhkVTZwYkY3TVBJX012SUo5dzF0Z1ZxS1V3b3BjTTAycFVmYlVld3FBcjdn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:40:41+00:00",
+          "title": "Grue T. L. / Meltzer B. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c626e337028925629e8fecdc",
+      "topic": "WRC",
+      "title": "Boucher M. J. / Mougenot A. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXVZWjhTbC1OdVpqcVhEbHFDbS1XZlZ2Vkh2aFlzN3E1bVV3elVWdkNkY0k3cDQzWnNTOTVIYUNvUGJDeVo2Vlp3MHJibVYxRW5CX3lZakl5SENIUkZSUzcxdGhXUnJkVHFmLWptNTVwQ2dEN05FTEl2VFFyOVRUdE1PS3RHcFNlVTR4Ujl3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Boucher M. J. / Mougenot A. | 21 Rallye Automobile Monte-Carlo 1951 eWRC-results.com",
+      "published_utc": "2026-12-25T23:08:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZXVZWjhTbC1OdVpqcVhEbHFDbS1XZlZ2Vkh2aFlzN3E1bVV3elVWdkNkY0k3cDQzWnNTOTVIYUNvUGJDeVo2Vlp3MHJibVYxRW5CX3lZakl5SENIUkZSUzcxdGhXUnJkVHFmLWptNTVwQ2dEN05FTEl2VFFyOVRUdE1PS3RHcFNlVTR4Ujl3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T23:08:18+00:00",
+          "title": "Boucher M. J. / Mougenot A. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "81ec9fca0885fc5cb0aad194",
+      "topic": "F1",
+      "title": "Hot New Arrivals - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYmJ2MWlMUVUyRWcyNFp6UFhTMDNta1pWbmdKRWFSMWNhQ2x4MTF6ckZISC00azFQY0F4UzQ1R3ZhejlCTW1IaVFlSkdnYXJuNm52dGlUUU9hTUp3UzYzYmR2Z0k5NGljOVlkUXdJOXJuU3VOV0RBWk5IYU9nSXpsTnlkaHZNblJvajU3QlBSb3dDOTN2U1ladVFCcUNnTUZBWllMZVlYTmg0VENMZVJQY2pJLUZzWERLaWRhRldaQ1dLaEpPSElhdjRtQkMzRlFCUmUtZ1RkNUl3aVhpY05ldzVFUmJqZUhlbDcwMVotbUZmX3lSTWpEdk4yVkFxdTBUd3d2UUt3?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Hot New Arrivals F1 Store",
+      "published_utc": "2026-12-26T04:16:01+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYmJ2MWlMUVUyRWcyNFp6UFhTMDNta1pWbmdKRWFSMWNhQ2x4MTF6ckZISC00azFQY0F4UzQ1R3ZhejlCTW1IaVFlSkdnYXJuNm52dGlUUU9hTUp3UzYzYmR2Z0k5NGljOVlkUXdJOXJuU3VOV0RBWk5IYU9nSXpsTnlkaHZNblJvajU3QlBSb3dDOTN2U1ladVFCcUNnTUZBWllMZVlYTmg0VENMZVJQY2pJLUZzWERLaWRhRldaQ1dLaEpPSElhdjRtQkMzRlFCUmUtZ1RkNUl3aVhpY05ldzVFUmJqZUhlbDcwMVotbUZmX3lSTWpEdk4yVkFxdTBUd3d2UUt3?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T04:16:01+00:00",
+          "title": "Hot New Arrivals - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "4cbd187a2e884c9d68560163",
+      "topic": "F1",
+      "title": "Formula 1 Plush Car - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd1BEaERQZzJHeU9UdTVmWHVqSmJBaElXclpvTXVWV21CcFp1d1AxdEtDcjZwMmlLZ0J4MjdZcGNQaHdELXA0ZnB2STlkeFY2a0xhcDdhT0p0aHRiUTZaYWR6LUx6VmZIb0xyTVhCeFRleFJUTFF2T09EeUpWR05sNEc4b09jeGw4NTVsUFdqa2N0blRBendaUHVVNjFNQzVHNmRLTU5WT3RuZmhKVV9QOFFlRGYyTkdhMzgxc0p2R2hPaDRPSDV2OHotdWwtQ0dGSlg3dURaQlpwMlUtWFpMSFJ3?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Formula 1 Plush Car F1 Store",
+      "published_utc": "2026-12-26T09:33:24+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQd1BEaERQZzJHeU9UdTVmWHVqSmJBaElXclpvTXVWV21CcFp1d1AxdEtDcjZwMmlLZ0J4MjdZcGNQaHdELXA0ZnB2STlkeFY2a0xhcDdhT0p0aHRiUTZaYWR6LUx6VmZIb0xyTVhCeFRleFJUTFF2T09EeUpWR05sNEc4b09jeGw4NTVsUFdqa2N0blRBendaUHVVNjFNQzVHNmRLTU5WT3RuZmhKVV9QOFFlRGYyTkdhMzgxc0p2R2hPaDRPSDV2OHotdWwtQ0dGSlg3dURaQlpwMlUtWFpMSFJ3?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T09:33:24+00:00",
+          "title": "Formula 1 Plush Car - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "4a1c49e7b030478496f7a995",
+      "topic": "F1",
+      "title": "Mercedes AMG Petronas adidas F1 Logo Zip Hoodie - Black - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcXNGRVVaV3hkMVVwR0NPZ1N3bFZrTmJzWHVwRDVRaDRtWm1CQld4NUN0MVpTdHhIZ1BkSE5DcTcyYk5hb2J3T21ORzZoREsyQlhKNjBnWnl2OVJrSUo5R0xLN2JfREdJbmtlRlEzbU40NEE0Y01ROHpwY2hsN2VJM0I2ZnBONE5nRnNvSVY2cE1RSDdDRVkzOEVkUUhVVFUxcW5UTWtWcTJFTUV1dWx2dmdRRThwbi1nSFFiOE5ia3Etcm1hMkZiVkdyeDByR0xrZmF6Y3l0WWxISEtraFlQTnEwcWJYZkVDcGZrbnRPNkVYM3NJUEVfMUg0U2pCSVVxa0tSVmtDVy1ZNGJWWGtpeUF4Ui1mbEVNYkVn?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Mercedes AMG Petronas adidas F1 Logo Zip Hoodie - Black F1 Store",
+      "published_utc": "2026-12-26T09:51:25+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcXNGRVVaV3hkMVVwR0NPZ1N3bFZrTmJzWHVwRDVRaDRtWm1CQld4NUN0MVpTdHhIZ1BkSE5DcTcyYk5hb2J3T21ORzZoREsyQlhKNjBnWnl2OVJrSUo5R0xLN2JfREdJbmtlRlEzbU40NEE0Y01ROHpwY2hsN2VJM0I2ZnBONE5nRnNvSVY2cE1RSDdDRVkzOEVkUUhVVFUxcW5UTWtWcTJFTUV1dWx2dmdRRThwbi1nSFFiOE5ia3Etcm1hMkZiVkdyeDByR0xrZmF6Y3l0WWxISEtraFlQTnEwcWJYZkVDcGZrbnRPNkVYM3NJUEVfMUg0U2pCSVVxa0tSVmtDVy1ZNGJWWGtpeUF4Ui1mbEVNYkVn?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T09:51:25+00:00",
+          "title": "Mercedes AMG Petronas adidas F1 Logo Zip Hoodie - Black - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "33c7529b5b4e1d83a8a32fc8",
+      "topic": "F1",
+      "title": "Oracle Red Bull Racing Max Verstappen Helmet Graphic Mepal School Cup - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPWTFiMUcxRDJLcC1tNUJuTEZoa1Jjb2s0UE9YcHYxT1M5NHREUEJrMDJCanVQRDFiSnA2dVV4c0Rfa25EMTRabE5TXzlUbUdjYTBySFJRU3AyWWw2aUtzRE5zaDBMV1k5czNINldGUGZyUWsxMlFINHk2SE5ILWF5REEwVTVUMUZKR19WVWFpTFY0V1Z5Q1dFMHFVaXRvaExjVVFETnVYRGtrdXRTQmdBb1hVWlo4VHBXMjFzWGpMMFFVRU9oYW5BZjg1X1J5S1pZVTVRRFJjZy1vcEdlQWZLNUVDOGU2bHNfakg4Z2NVLURmTkRfdEJzZ0J2NEpMVUhHUkFwaEUtZ09CLVUzR3Z5NnA4VEpiV3hkNXN6RXpmNU4yNTNSQ1VnNG5hWm5Qc0FxRjRfdV9kR2lQZHc?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Oracle Red Bull Racing Max Verstappen Helmet Graphic Mepal School Cup F1 Store",
+      "published_utc": "2026-12-25T17:04:59+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPWTFiMUcxRDJLcC1tNUJuTEZoa1Jjb2s0UE9YcHYxT1M5NHREUEJrMDJCanVQRDFiSnA2dVV4c0Rfa25EMTRabE5TXzlUbUdjYTBySFJRU3AyWWw2aUtzRE5zaDBMV1k5czNINldGUGZyUWsxMlFINHk2SE5ILWF5REEwVTVUMUZKR19WVWFpTFY0V1Z5Q1dFMHFVaXRvaExjVVFETnVYRGtrdXRTQmdBb1hVWlo4VHBXMjFzWGpMMFFVRU9oYW5BZjg1X1J5S1pZVTVRRFJjZy1vcEdlQWZLNUVDOGU2bHNfakg4Z2NVLURmTkRfdEJzZ0J2NEpMVUhHUkFwaEUtZ09CLVUzR3Z5NnA4VEpiV3hkNXN6RXpmNU4yNTNSQ1VnNG5hWm5Qc0FxRjRfdV9kR2lQZHc?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:04:59+00:00",
+          "title": "Oracle Red Bull Racing Max Verstappen Helmet Graphic Mepal School Cup - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "cc5f2b8702699d71c2f0bef9",
+      "topic": "F1",
+      "title": "Formula 1 Essentials T-Shirt - Black - Womens - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNbWxSSzNXUmlpcUl1UGFyZHFRZjMtbUoxcGxyMDd3X1p6QUhUbzBmVHNIMHpKOGs5QUh0d04ySjQ5YkFfYllObnAwekNlZEJ4aVdDODNQY20tSTRMQzBIZHJqSjZKeFJhUWYtQ01TcTJFQ3R1YVlzX3lEUHhwdHBHRjVCT1BsWUpLTF9XZEFmSUVneEw5NHh2ZXF6NWxpRmFLSnZHb1ozMGtiM2EydWMwZ09MMW5iRE5tV2RGaFJ5NGFqU2owdWd6T29LNUJldkRxMjhEblE3eFh2endrTlNMdVdGMERCdEJ2X291R1lmS1oySzFfVmplOUs5RncyRG1jb0lvQUlZU1N2czRYN25XQ3Q5QQ?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Formula 1 Essentials T-Shirt - Black - Womens F1 Store",
+      "published_utc": "2026-12-26T06:11:22+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNbWxSSzNXUmlpcUl1UGFyZHFRZjMtbUoxcGxyMDd3X1p6QUhUbzBmVHNIMHpKOGs5QUh0d04ySjQ5YkFfYllObnAwekNlZEJ4aVdDODNQY20tSTRMQzBIZHJqSjZKeFJhUWYtQ01TcTJFQ3R1YVlzX3lEUHhwdHBHRjVCT1BsWUpLTF9XZEFmSUVneEw5NHh2ZXF6NWxpRmFLSnZHb1ozMGtiM2EydWMwZ09MMW5iRE5tV2RGaFJ5NGFqU2owdWd6T29LNUJldkRxMjhEblE3eFh2endrTlNMdVdGMERCdEJ2X291R1lmS1oySzFfVmplOUs5RncyRG1jb0lvQUlZU1N2czRYN25XQ3Q5QQ?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T06:11:22+00:00",
+          "title": "Formula 1 Essentials T-Shirt - Black - Womens - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "fae8738b621dd7b02d4be421",
+      "topic": "F1",
+      "title": "Mercedes-AMG Petronas F1 Team Funko POP George Russell (T-Pose) - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRWI2NThKMngybVhiQ1M0OVhBeVhBMWpXQjIzV3F6cmRYMlNON3hiMGMwcDdQYTkwb2tuQ1dTVXk5N25Ob2ZhNjBSNkJ6bE5mOUswTjUzWGZWZWtaa0NvV25Gb1RSUUdzeEZGQVp2czFXelU5RDJodExLRENvQ2Q1Nlc1ckkwMTZhOW1xVXZlaFJqc2tJV1lNeTdnTlo5RFZhNmJEejRlczBJY3BsX2dZTXB0eEVUcU1UUWtzck1rVkx0RkJ1anhSenNHX2VqaHBhZDhJU2ZXamFfOWZwS2YzSmhBMEd4S0pxWEZBNVBGMXNieG15Rl85VzhGSFYxM1lsalZkYlE4dTZ2bWdETnlEaXJCTloxWjRBV2VZQnJyWEZnNy04X2c?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Mercedes-AMG Petronas F1 Team Funko POP George Russell (T-Pose) F1 Store",
+      "published_utc": "2026-12-26T08:39:19+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRWI2NThKMngybVhiQ1M0OVhBeVhBMWpXQjIzV3F6cmRYMlNON3hiMGMwcDdQYTkwb2tuQ1dTVXk5N25Ob2ZhNjBSNkJ6bE5mOUswTjUzWGZWZWtaa0NvV25Gb1RSUUdzeEZGQVp2czFXelU5RDJodExLRENvQ2Q1Nlc1ckkwMTZhOW1xVXZlaFJqc2tJV1lNeTdnTlo5RFZhNmJEejRlczBJY3BsX2dZTXB0eEVUcU1UUWtzck1rVkx0RkJ1anhSenNHX2VqaHBhZDhJU2ZXamFfOWZwS2YzSmhBMEd4S0pxWEZBNVBGMXNieG15Rl85VzhGSFYxM1lsalZkYlE4dTZ2bWdETnlEaXJCTloxWjRBV2VZQnJyWEZnNy04X2c?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:39:19+00:00",
+          "title": "Mercedes-AMG Petronas F1 Team Funko POP George Russell (T-Pose) - F1 Store"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 13,
-    "deferred": 4,
     "partial": 8,
+    "ok": 15,
+    "deferred": 2,
     "empty": 1,
     "skipped": 7
   }

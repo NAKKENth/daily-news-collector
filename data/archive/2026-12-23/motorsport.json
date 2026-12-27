@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "136a83da35b58ef2478b63e9",
-      "topic": "NASCAR",
-      "title": "Joey Logano Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Joey Logano Archives NASCAR.com",
-      "published_utc": "2026-12-23T02:37:07+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T02:37:07+00:00",
-          "title": "Joey Logano Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "797d00db282c8e995314203e",
       "topic": "F1",
       "title": "Sergio Perez News, Results, Career, Biography & Standings - PlanetF1",
@@ -11182,6 +11156,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T12:04:10+00:00",
           "title": "Williams Racing New Era Team Cuff Knit - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "4291493b8eaf7d69727a7bf0",
+      "topic": "F1",
+      "title": "Ayrton Senna Yes Polos - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSENCSE5TV0tDWEpLTWdNNFd1RmtYQndMWGpvUlROWjVvYjgweXl0c0RjaWt0ejZ3UEZ3am56U3VyZE1QM2VZbGN5TXpwalJYQVFOdHAzb3hFV0VMMmRpNHRPRGt4MmJFWTVHVUU5RHFNaGdLb1BHamxWVWRBamhCNEJuR3ptVkVKc2FVbndsNUk5dVFrVFZYVlpGb0tkcV9oRUhjbnZheUd3akVPa19XOGlFWTV2Yy1EeWJRbG14RWtlNGpqTUxPVDYtVVNQNWJCWEI1YUc4R3VweTRseVNlVjhzLUU4anBuU3VmYldMdWVEeXduWkliVzIwRDM?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Ayrton Senna Yes Polos Formula 1",
+      "published_utc": "2026-12-23T06:24:52+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSENCSE5TV0tDWEpLTWdNNFd1RmtYQndMWGpvUlROWjVvYjgweXl0c0RjaWt0ejZ3UEZ3am56U3VyZE1QM2VZbGN5TXpwalJYQVFOdHAzb3hFV0VMMmRpNHRPRGt4MmJFWTVHVUU5RHFNaGdLb1BHamxWVWRBamhCNEJuR3ptVkVKc2FVbndsNUk5dVFrVFZYVlpGb0tkcV9oRUhjbnZheUd3akVPa19XOGlFWTV2Yy1EeWJRbG14RWtlNGpqTUxPVDYtVVNQNWJCWEI1YUc4R3VweTRseVNlVjhzLUU4anBuU3VmYldMdWVEeXduWkliVzIwRDM?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T06:24:52+00:00",
+          "title": "Ayrton Senna Yes Polos - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "7bfe28960b770fa2cb48633d",
+      "topic": "F1",
+      "title": "Formula 1 X Disney Winner Circle Crew Sweatshirt - Black - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZi1YSl9CVk9ucC1MWmZXN0FKX0w2eUloczNWYkt4X2tCcHh5OFpiTmhzcElWRlBlbnlPdVZpa0JSaHZoVWF2MURLajVrYklVNzJhOWVKOXl1YXNfU2FlN2IySXRianhjdi14MzE2cUFnVXBMRFdMUjBwQUhDRERBejNVWURnSjZvX0tZNnNnOV9OWjRsRktQSl9QRXI3XzlhVldJU3BGODJXdG1FYWxEMndpM1o4aS1BZFY1UEtlcGVSTUtoWkZYT2pqRmhzdWdydjBfTUtaR3Bzc2dSeEdnTEdVcWJWb01hWF9MNzhrQks5dTNHaFRaM0JGcGxkV2pDUXA4a3pLLXpCekxOWklNX2Nn?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Formula 1 X Disney Winner Circle Crew Sweatshirt - Black Formula 1",
+      "published_utc": "2026-12-23T06:47:23+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZi1YSl9CVk9ucC1MWmZXN0FKX0w2eUloczNWYkt4X2tCcHh5OFpiTmhzcElWRlBlbnlPdVZpa0JSaHZoVWF2MURLajVrYklVNzJhOWVKOXl1YXNfU2FlN2IySXRianhjdi14MzE2cUFnVXBMRFdMUjBwQUhDRERBejNVWURnSjZvX0tZNnNnOV9OWjRsRktQSl9QRXI3XzlhVldJU3BGODJXdG1FYWxEMndpM1o4aS1BZFY1UEtlcGVSTUtoWkZYT2pqRmhzdWdydjBfTUtaR3Bzc2dSeEdnTEdVcWJWb01hWF9MNzhrQks5dTNHaFRaM0JGcGxkV2pDUXA4a3pLLXpCekxOWklNX2Nn?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T06:47:23+00:00",
+          "title": "Formula 1 X Disney Winner Circle Crew Sweatshirt - Black - Formula 1"
         }
       ]
     }

@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "e8306384c1b61bbbeed09512",
+      "topic": "racing_games",
+      "title": "Free Roam Gas Stations 1.10 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wRHVfd3Y3RUxNa0tNQzlXVng1MkJCWEd5T0tESC1TWEVyZ19jNjc5cHFPdl9XMkR6RlgwZFRiYTFENjZnNjVJWUpZa2c1TUtwUk1UdEpMLTJ5cVhEaG5HaVRYSXhIaElseFh2YXhEQ3E?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Free Roam Gas Stations 1.10 overtake.gg",
+      "published_utc": "2026-12-25T22:32:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wRHVfd3Y3RUxNa0tNQzlXVng1MkJCWEd5T0tESC1TWEVyZ19jNjc5cHFPdl9XMkR6RlgwZFRiYTFENjZnNjVJWUpZa2c1TUtwUk1UdEpMLTJ5cVhEaG5HaVRYSXhIaElseFh2YXhEQ3E?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T22:32:00+00:00",
+          "title": "Free Roam Gas Stations 1.10 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "a45dfe0faffb21fcafb258b3",
       "topic": "racing_games",
       "title": "TURBO-HUD 1.5 - overtake.gg",
@@ -217,6 +243,32 @@
       "article_published_raw": "2026-12-25T15:30:00+00:00",
       "article_modified_raw": "2026-12-25T15:07:24+00:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "ac67da234751f1cb2d60564b",
+      "topic": "racing_games",
+      "title": "Rallye du Touquet - 6 stages (Pas-de-Calais, France) 0.5.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdkJhY2R0OUZXYy1lZDgyWUNYZEJkajJfR2VaM1V5MGxCS3laQzFGWFJoUjFQN2FBcTU5Z2lwZ19KaFk5NmRiNjJTVk5XMlFYN0F5dnFzRUZrTExOVTBKWHpNTFpaQnM1NW9mQ0RDV2NBQkxKaEpWRVRYQjJKbVluSDRTZk9kaDlIMlBIREJfaURiUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Rallye du Touquet - 6 stages (Pas-de-Calais, France) 0.5.2 overtake.gg",
+      "published_utc": "2026-12-26T14:21:59+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdkJhY2R0OUZXYy1lZDgyWUNYZEJkajJfR2VaM1V5MGxCS3laQzFGWFJoUjFQN2FBcTU5Z2lwZ19KaFk5NmRiNjJTVk5XMlFYN0F5dnFzRUZrTExOVTBKWHpNTFpaQnM1NW9mQ0RDV2NBQkxKaEpWRVRYQjJKbVluSDRTZk9kaDlIMlBIREJfaURiUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:21:59+00:00",
+          "title": "Rallye du Touquet - 6 stages (Pas-de-Calais, France) 0.5.2 - overtake.gg"
+        }
+      ]
     },
     {
       "id": "2355937c38f583830df6c472",
@@ -2069,6 +2121,84 @@
           "title": "Merged PR #3803: kwin: fix main screen freeze after a rejected display change"
         }
       ]
+    },
+    {
+      "id": "6c900fa14dc8cf92553235d1",
+      "topic": "racing_games",
+      "title": "Carbon Canyons (demo) 0.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uU2FlSWRiNGRpd3JZSGxXSVdvTUlJenhLam1raS1WejJRQzV3cTVwOWhCNE1QVGd2VGsyX2ZkbXpxVTVZYkIxdUhjeGlxUWc5S19QUUlQMENyeEh3dm52aVFmeHVyYTNDLUhpNg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Carbon Canyons (demo) 0.2 overtake.gg",
+      "published_utc": "2026-12-25T21:59:33+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uU2FlSWRiNGRpd3JZSGxXSVdvTUlJenhLam1raS1WejJRQzV3cTVwOWhCNE1QVGd2VGsyX2ZkbXpxVTVZYkIxdUhjeGlxUWc5S19QUUlQMENyeEh3dm52aVFmeHVyYTNDLUhpNg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T21:59:33+00:00",
+          "title": "Carbon Canyons (demo) 0.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "8c0de432cd786a3cc7beab89",
+      "topic": "racing_games",
+      "title": "Saddle Rd - Ashhurst NZ 0.1.6 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDdFdDdUNORjlGUGF4X3FCaDI1b1p6VVNtRFVzamlFSmo1TFk2YXZJQ3dwWE5xZWxNQTZsYldodHVjYmFWcWdObGl3bTZkdEROVWV3R1Z1ZlpkLTVjbk1ZTks5Y21kWFhHMkhRYWRQWQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Saddle Rd - Ashhurst NZ 0.1.6 overtake.gg",
+      "published_utc": "2026-12-26T07:28:40+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDdFdDdUNORjlGUGF4X3FCaDI1b1p6VVNtRFVzamlFSmo1TFk2YXZJQ3dwWE5xZWxNQTZsYldodHVjYmFWcWdObGl3bTZkdEROVWV3R1Z1ZlpkLTVjbk1ZTks5Y21kWFhHMkhRYWRQWQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T07:28:40+00:00",
+          "title": "Saddle Rd - Ashhurst NZ 0.1.6 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "df83c65e8299c93fd54461f1",
+      "topic": "racing_games",
+      "title": "RSS MP-L Adonis V12 - Real Name and Logo (UI update) 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbzhOaEVjVG1SaUV2Qlhpd2ZTUFlqQWhGVEI3TlppTm96NDUwSl9QalNQZm10QkFHVkI2RkFqSkxUYjRxalAteDFkOFBzMm9nMXlVMzRMckpBX3hlRGVzNlkwUS1UTHhES1NqYzlXNkNkR2dzVWxNcUtIYUZpU2NIUkEzWUJBSEhDWnFxRUtKVVBDMGM?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RSS MP-L Adonis V12 - Real Name and Logo (UI update) 1.0 overtake.gg",
+      "published_utc": "2026-12-25T22:06:41+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbzhOaEVjVG1SaUV2Qlhpd2ZTUFlqQWhGVEI3TlppTm96NDUwSl9QalNQZm10QkFHVkI2RkFqSkxUYjRxalAteDFkOFBzMm9nMXlVMzRMckpBX3hlRGVzNlkwUS1UTHhES1NqYzlXNkNkR2dzVWxNcUtIYUZpU2NIUkEzWUJBSEhDWnFxRUtKVVBDMGM?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T22:06:41+00:00",
+          "title": "RSS MP-L Adonis V12 - Real Name and Logo (UI update) 1.0 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2133,9 +2263,9 @@
   ],
   "health": {
     "partial": 6,
-    "ok": 17,
-    "empty": 14,
-    "skipped": 6,
+    "ok": 14,
+    "empty": 12,
+    "skipped": 11,
     "manual": 4
   }
 }

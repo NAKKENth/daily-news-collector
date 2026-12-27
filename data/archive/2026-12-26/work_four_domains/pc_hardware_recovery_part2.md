@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-26 JST | 2026-12-27T00:49:15+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-26 JST | 2026-12-27T05:51:39+00:00 | 候補のみ
 ## discovery (447)
 ### pc_technology
 R0120 Flow Control Basics - Flow Control Basics - 9.0 English - PG051 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23

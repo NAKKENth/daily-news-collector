@@ -1,5 +1,6 @@
-# wired / 2026-12-24 / 候補 51–76
+# wired / 2026-12-24 / 候補 51–77
 
+- [Lua Celestian - Head-Fi.org](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wVm9uN01sNnNzamU2cnJacWpodUJOMGxEM1A4ZkZOOGctSDc1RHZzOVljVXdBT1RjR2M3VWh4YjBNWktTaFBsQXk2WlBENHVhRnhCcmhtQjVSU1RmdnFaamxBSU83eFU2?oc=5) — Head-Fi｜要確認｜2026-12-24T02:25:02+00:00 UTC｜discovery_index
 - [Luxman P200 - Japan 100V with UK Step-Down Transformer - Head-Fi.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOckxmbDI1MTdVV19ZUXZmRzdzWVJnM1pUeFMtdDBTbXE2cWR4ekNFR2djSm11ajFCTTFSNG5SZWF4dHE3WW5wNHhMVWhyMmVLYWZwNmVuN3MyRjZ0RG9aSERWalNBa1JDM2FueFMwVVZlME5CTzJtZS1kYjdBODFRY0pKb2N4b3RjNkUzakh0NU9OUUluem5ZYk1ha0g?oc=5) — Head-Fi｜要確認｜2026-12-24T00:52:19+00:00 UTC｜discovery_index
 - [Meze 109 pro in great condition - Head-Fi.org](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTjlreDBUV0owejZjNEdObWlOekJqbFo0dGhycFdiYU5yeHNSeXFhUWJyM1hJLVdRc1EzelJtSWY4dFhkanZtVzBnUDhjNm1PYndhTlFXYk5aOG1YbTc0UlBVNW1DT3lKbG9GekNlUmxoci1WX3Zrd212TFJCZm5tdQ?oc=5) — Head-Fi｜要確認｜2026-12-24T12:52:50+00:00 UTC｜discovery_index
 - [Monolith Liquid Platinum - Head-Fi.org](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sYTZvSUxGa0Q1MkN5blNOZG9tN0hkS2lFN0t2cTB6bEt1Mm9ldFltY2o1SDFVS1ZyMEZFMTltbmlMUlNuQmU4NGV1UnhfZDNRakN2MmhTNERaZF9PbmQ0OHdBeUpNVzJGX3I1SUowQkdtbkdGQ2Z3?oc=5) — Head-Fi｜要確認｜2026-12-24T02:46:32+00:00 UTC｜discovery_index

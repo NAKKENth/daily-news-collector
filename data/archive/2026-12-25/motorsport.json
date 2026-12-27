@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "136a83da35b58ef2478b63e9",
+      "topic": "NASCAR",
+      "title": "Joey Logano Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Joey Logano Archives NASCAR.com",
+      "published_utc": "2026-12-24T23:44:56+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T23:44:56+00:00",
+          "title": "Joey Logano Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "c7f34738962f5c26b6597e5e",
       "topic": "NASCAR",
       "title": "Ross Chastain Archives - NASCAR.com",
@@ -54,32 +80,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T17:19:29+00:00",
           "title": "Ross Chastain Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "a2a3c1f6b5e977d9ce519fdb",
-      "topic": "IndyCar",
-      "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
-      "source": "IndyCar Official",
-      "publisher": "INDYCAR.com",
-      "description": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR INDYCAR.com",
-      "published_utc": "2026-12-24T22:55:46+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5",
-          "source": "IndyCar Official",
-          "publisher": "INDYCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T22:55:46+00:00",
-          "title": "Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com"
         }
       ]
     },
@@ -158,6 +158,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T17:24:24+00:00",
           "title": "Kyle Busch Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "70ae6e7100944ddb4338fcdb",
+      "topic": "NASCAR",
+      "title": "Kyle Larson Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TSm1zNVZ6LTZSZG9QQkx6Zy1qbnEzTnBKU3RhalpZaVp2c0poRWQxcV9xTjFoRnZBRTh3TzZVZEhjRENPdHc0VW0tTW1jOEVxTHhCU09fWlJCTGhCaXJ0LUYyUWlvWTBNR3NCMTlybXk?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Kyle Larson Archives NASCAR.com",
+      "published_utc": "2026-12-24T22:57:04+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TSm1zNVZ6LTZSZG9QQkx6Zy1qbnEzTnBKU3RhalpZaVp2c0poRWQxcV9xTjFoRnZBRTh3TzZVZEhjRENPdHc0VW0tTW1jOEVxTHhCU09fWlJCTGhCaXJ0LUYyUWlvWTBNR3NCMTlybXk?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T22:57:04+00:00",
+          "title": "Kyle Larson Archives - NASCAR.com"
         }
       ]
     },
@@ -6843,6 +6869,240 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T11:26:58+00:00",
           "title": "Scuderia Ferrari 2026 Drivers Relaxed T-Shirt - Red - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "95e73d3dc58ba52ba662e448",
+      "topic": "other_motorsport",
+      "title": "【写真1】リアム・ローソン（レーシングブルズ） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04R2NpN3BJVUZqLWlKWXpiaFRidW5QRWU5RkNFcWVSemN3Vy16TUl2U0RhYkpmOWxERmhZMEE3Unh3TXFSZjNQbVh6dzNjM2FVdnk5OVo0YWlxaElBeTNyMWxjM0UxeTgyOVE?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真1】リアム・ローソン（レーシングブルズ） autosport web",
+      "published_utc": "2026-12-25T09:34:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04R2NpN3BJVUZqLWlKWXpiaFRidW5QRWU5RkNFcWVSemN3Vy16TUl2U0RhYkpmOWxERmhZMEE3Unh3TXFSZjNQbVh6dzNjM2FVdnk5OVo0YWlxaElBeTNyMWxjM0UxeTgyOVE?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T09:34:00+00:00",
+          "title": "【写真1】リアム・ローソン（レーシングブルズ） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "cf2349941c4e3a440761459e",
+      "topic": "other_motorsport",
+      "title": "【写真2】フェラーリ社CEOのベネデット・ビーニャと会長ジョン・エルカン - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMWIyR2VKRVRQRy1kdTNqYmsxaUhvQ1VFZGNQbUtXaFRfOHlEbHN0dm82ejVNR2NoaTRIa29qXzhzWktCT2YtZS1ybU5xZDJ3M0ZvalVZWHdpTDFJOGI0Q094WnNCUnY3TGdxNHp3V3hUZzV4U2s2VGx2dDZxODQ2Y2VmZE9pT1lGS0ppVw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真2】フェラーリ社CEOのベネデット・ビーニャと会長ジョン・エルカン autosport web",
+      "published_utc": "2026-12-25T09:34:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMWIyR2VKRVRQRy1kdTNqYmsxaUhvQ1VFZGNQbUtXaFRfOHlEbHN0dm82ejVNR2NoaTRIa29qXzhzWktCT2YtZS1ybU5xZDJ3M0ZvalVZWHdpTDFJOGI0Q094WnNCUnY3TGdxNHp3V3hUZzV4U2s2VGx2dDZxODQ2Y2VmZE9pT1lGS0ppVw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T09:34:00+00:00",
+          "title": "【写真2】フェラーリ社CEOのベネデット・ビーニャと会長ジョン・エルカン - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "36636e67557d1a2c1c4c9a2c",
+      "topic": "other_motorsport",
+      "title": "【写真3】リアム・ローソン＆アラン・パーメイン代表（レーシングブルズ） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZSUVoNDVhNGNSaVFIUkVnemk5NGZrUU1qeU54MDZlZ0UtSGZudThtaVVlTHdDaUh1ZXpILXFYMXdzVEdvQldFWUU1ZGFjTWFvc0lIdkhqLWlTWGllM29mdDFYN3dPWXUtZUxsWDlIMEE?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真3】リアム・ローソン＆アラン・パーメイン代表（レーシングブルズ） autosport web",
+      "published_utc": "2026-12-25T09:42:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZSUVoNDVhNGNSaVFIUkVnemk5NGZrUU1qeU54MDZlZ0UtSGZudThtaVVlTHdDaUh1ZXpILXFYMXdzVEdvQldFWUU1ZGFjTWFvc0lIdkhqLWlTWGllM29mdDFYN3dPWXUtZUxsWDlIMEE?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T09:42:00+00:00",
+          "title": "【写真3】リアム・ローソン＆アラン・パーメイン代表（レーシングブルズ） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "a4673522c1bd9c32cccb48a5",
+      "topic": "WRC",
+      "title": "Aalto J.S. / Långström Pehr-Eric | 22 Rallye Automobile Monte-Carlo 1952 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHlqOFNtd1RyU1BrZVotdUtIbFJxN1daZ3MtcXlUNkVFRHc1VE5sSjg5RUV6a3NXWWk0NEd0ZXVwclQxeUh0VV9zcTNoU0hkR0U5SjVlbDNhZk5Fd1BBU1JvMXU3VkYyNUhJamtfNTdDSmYtMUdFMXpzSV9hRENTSHJ4ajl1RDRrNkU3TlZ3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Aalto J.S. / Långström Pehr-Eric | 22 Rallye Automobile Monte-Carlo 1952 eWRC-results.com",
+      "published_utc": "2026-12-25T00:25:05+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHlqOFNtd1RyU1BrZVotdUtIbFJxN1daZ3MtcXlUNkVFRHc1VE5sSjg5RUV6a3NXWWk0NEd0ZXVwclQxeUh0VV9zcTNoU0hkR0U5SjVlbDNhZk5Fd1BBU1JvMXU3VkYyNUhJamtfNTdDSmYtMUdFMXpzSV9hRENTSHJ4ajl1RDRrNkU3TlZ3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T00:25:05+00:00",
+          "title": "Aalto J.S. / Långström Pehr-Eric | 22 Rallye Automobile Monte-Carlo 1952 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "effa822dbaaeb16d3c0c730c",
+      "topic": "WRC",
+      "title": "Quilico Raymond / Michot Raphaël | 30 Rallye Automobile Monte-Carlo 1961 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1pWREltQ0lNZ2x5Q28zaE9vNDd5cElCWjloVUYydEdmZm9USHBtLXl4bHN0OGY2Q05QYXhMUGxqZ19iTWk0VzBaSnNQUi02X1pMdXQ1Q3p3Y0hHM29oYmxIcnljb2t3X2gzZDh1V09VQmVCTWpkT1ZTVnc0LTRGN1E5ckFQMkp4ZE9DZ0tn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Quilico Raymond / Michot Raphaël | 30 Rallye Automobile Monte-Carlo 1961 eWRC-results.com",
+      "published_utc": "2026-12-25T13:16:08+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa1pWREltQ0lNZ2x5Q28zaE9vNDd5cElCWjloVUYydEdmZm9USHBtLXl4bHN0OGY2Q05QYXhMUGxqZ19iTWk0VzBaSnNQUi02X1pMdXQ1Q3p3Y0hHM29oYmxIcnljb2t3X2gzZDh1V09VQmVCTWpkT1ZTVnc0LTRGN1E5ckFQMkp4ZE9DZ0tn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T13:16:08+00:00",
+          "title": "Quilico Raymond / Michot Raphaël | 30 Rallye Automobile Monte-Carlo 1961 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b9b9e9016642fd1c10c3dba5",
+      "topic": "WRC",
+      "title": "Sifflet Dr. P. / Franqueville Jean | 13 Rallye Automobile Monte-Carlo 1934 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3l0T3BNSm1CUlU3cFlxQUJ2QkhEZkhnUFJhb0pZbGVINjJvTTdqTkFQX1pKQ1FRclF4TUxkS000Z3F4RVN1enlTdlI3STl5aS1oLXM1TElnVzlqb3BycE9mclFVU0YybW12SVRnUXF4S2Y0QWhNTVhZLXNpOUUzeGttYUZkQlFQdGRoWm9B?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Sifflet Dr. P. / Franqueville Jean | 13 Rallye Automobile Monte-Carlo 1934 eWRC-results.com",
+      "published_utc": "2026-12-24T23:12:57+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3l0T3BNSm1CUlU3cFlxQUJ2QkhEZkhnUFJhb0pZbGVINjJvTTdqTkFQX1pKQ1FRclF4TUxkS000Z3F4RVN1enlTdlI3STl5aS1oLXM1TElnVzlqb3BycE9mclFVU0YybW12SVRnUXF4S2Y0QWhNTVhZLXNpOUUzeGttYUZkQlFQdGRoWm9B?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T23:12:57+00:00",
+          "title": "Sifflet Dr. P. / Franqueville Jean | 13 Rallye Automobile Monte-Carlo 1934 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "38b4b2ddc0c460108166f8d9",
+      "topic": "WRC",
+      "title": "Tarana Giusto / Salami | 24 Rallye Automobile Monte-Carlo 1954 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTm1GN0R1Z0tReDVCaHVxVnhPWjA5ZXRFTk9ZUHZMU0hTT2pRdk5DLXhITTdOVzY4b0syVWxkMWRJSHJ5endXcTAtZ0RRVlZRc0Y4bmFWWGhvRHI5MHlZM1NnSkpjWGNLdW16SDBaTGFsektDNnpWSkxxXzlQMFBzRUt0YmxPT0ZMbFFrTlln?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Tarana Giusto / Salami | 24 Rallye Automobile Monte-Carlo 1954 eWRC-results.com",
+      "published_utc": "2026-12-25T00:18:13+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTm1GN0R1Z0tReDVCaHVxVnhPWjA5ZXRFTk9ZUHZMU0hTT2pRdk5DLXhITTdOVzY4b0syVWxkMWRJSHJ5endXcTAtZ0RRVlZRc0Y4bmFWWGhvRHI5MHlZM1NnSkpjWGNLdW16SDBaTGFsektDNnpWSkxxXzlQMFBzRUt0YmxPT0ZMbFFrTlln?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T00:18:13+00:00",
+          "title": "Tarana Giusto / Salami | 24 Rallye Automobile Monte-Carlo 1954 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "57511df253ac5c105d62c66c",
+      "topic": "WRC",
+      "title": "Colucci Vincent / Leoni Pierre | 25 Rallye Automobile Monte-Carlo 1955 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaThzZ1d6Q3VsRHJoS1NYUGdPQ2RIMVBHNmRwRmprY0Y5VVF0RTJzdldLVWl6RFBSWDZ5cmwyRF9SSnJmVF9WVkpJMkxUa0VsMC03cVREbEFIdnE1RVBwUVZIaFk0SWZTLVlYd1dnQUFSbnJxa1A2SGdEdW5Gd3VDSmNWTlpNWkc0d2M4QlBn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Colucci Vincent / Leoni Pierre | 25 Rallye Automobile Monte-Carlo 1955 eWRC-results.com",
+      "published_utc": "2026-12-25T05:48:01+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaThzZ1d6Q3VsRHJoS1NYUGdPQ2RIMVBHNmRwRmprY0Y5VVF0RTJzdldLVWl6RFBSWDZ5cmwyRF9SSnJmVF9WVkpJMkxUa0VsMC03cVREbEFIdnE1RVBwUVZIaFk0SWZTLVlYd1dnQUFSbnJxa1A2SGdEdW5Gd3VDSmNWTlpNWkc0d2M4QlBn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T05:48:01+00:00",
+          "title": "Colucci Vincent / Leoni Pierre | 25 Rallye Automobile Monte-Carlo 1955 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "68e39cc7ccd0cf4097c79365",
+      "topic": "WRC",
+      "title": "Delalande Martial / Burglin Pierre | 30 Rallye Automobile Monte-Carlo 1961 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjZzazl3ZnNNWF96X1YxRWZRZDQ5SlJmYURJZC1aNnRiV0dMQTY0QVFhekVIaG1Xb2VjUmRNeEZOUTdhZHRpYUhFVVMtX2tMcmdBS1Nzd2hfaXNCRWM1cGo2ZV9HNlhVQ1E2Vkd3a0JEN1ZjMUhteGlBaTN1ejhZUlRGSHp3S0NEMkFxcHhn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Delalande Martial / Burglin Pierre | 30 Rallye Automobile Monte-Carlo 1961 eWRC-results.com",
+      "published_utc": "2026-12-25T00:25:40+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjZzazl3ZnNNWF96X1YxRWZRZDQ5SlJmYURJZC1aNnRiV0dMQTY0QVFhekVIaG1Xb2VjUmRNeEZOUTdhZHRpYUhFVVMtX2tMcmdBS1Nzd2hfaXNCRWM1cGo2ZV9HNlhVQ1E2Vkd3a0JEN1ZjMUhteGlBaTN1ejhZUlRGSHp3S0NEMkFxcHhn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T00:25:40+00:00",
+          "title": "Delalande Martial / Burglin Pierre | 30 Rallye Automobile Monte-Carlo 1961 - eWRC-results.com"
         }
       ]
     }

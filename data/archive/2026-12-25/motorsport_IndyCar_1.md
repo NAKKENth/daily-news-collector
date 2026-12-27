@@ -1,6 +1,5 @@
-# IndyCar / 2026-12-25 / 候補 1–9
+# IndyCar / 2026-12-25 / 候補 1–8
 
-- [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-24T22:55:46+00:00 UTC｜discovery_index
 - [2027 ntt indycar series - RACER - Racing News](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSWhQRHpZYzFZV0ZRZVpZOXRLYU1QRjBSTTVKRF9XZU80UV9OcDJ6dDZSTmZQbzFLX2ZlU20wcWtuUVBUZ2x2Znp2dTVtWlVWU3RQZUdISnRPalRHT3VLcQ?oc=5) — RACER｜要確認｜2026-12-24T19:01:17+00:00 UTC｜discovery_index
 - [Bowman’s goal for 2027: Take time to enjoy his final Cup Series season - RACER - Racing News](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SODVxWWFpRml1UjlXN0JDY2pOaGozd1JsaVRwbmpBbnlFWElsWlREUzByTVZ6NjR3NDlpZ1JvLTY5YjhFVHBwQjZ1TjBYMmlwNzdreWpNT3BSQk9PUWZuc1ZIMEd1aVBJT0Iya3N1T0dLWC1lbXVBQXRJMUFTUWM?oc=5) — RACER｜要確認｜2026-12-24T21:33:00+00:00 UTC｜discovery_index
 - [How Indy cars have evolved - RACER - Racing News](https://news.google.com/rss/articles/CBMigwFBVV95cUxNTG01NmhtRGF0TXhFcUpnR2NUSXZHN0RkSXkxT09rd1RmM3U4eE1pYUhYRjkwcUdubVhDOGVPN3ZSS25KcjFobVd0U25JMU1vUEE4d1Jhd0dHNWJSem52azB5d21Sa3FzYUZ6VUYyZjRXQkJsVUFtblRDa1gwMFE4bWNsWQ?oc=5) — RACER｜要確認｜2026-12-25T13:24:31+00:00 UTC｜discovery_index
