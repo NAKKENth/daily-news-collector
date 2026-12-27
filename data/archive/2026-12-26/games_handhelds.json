@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "5cb781d19547961fe6cadc2d",
+      "topic": "racing_games",
+      "title": "Pit Wall 2.6.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sZHJBdlFmQ1hXX0g1ZkY1VnhWd2NseHN5OXh2cTNRV0ExVlh6WlE4OVVrRElNdkdsb1lGdC1lTW1zSEVTQ1g2Yi1CSU8wZDRLVGhLbkRJU1RIVWprd3c?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Pit Wall 2.6.0 overtake.gg",
+      "published_utc": "2026-12-26T04:28:30+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sZHJBdlFmQ1hXX0g1ZkY1VnhWd2NseHN5OXh2cTNRV0ExVlh6WlE4OVVrRElNdkdsb1lGdC1lTW1zSEVTQ1g2Yi1CSU8wZDRLVGhLbkRJU1RIVWprd3c?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T04:28:30+00:00",
+          "title": "Pit Wall 2.6.0 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "e8306384c1b61bbbeed09512",
       "topic": "racing_games",
       "title": "Free Roam Gas Stations 1.10 - overtake.gg",
@@ -28,6 +54,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T22:32:00+00:00",
           "title": "Free Roam Gas Stations 1.10 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e0be86c5ff12708d85b7adf5",
+      "topic": "racing_games",
+      "title": "Bačiūnų kartodromas 0.27 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWXA1VGstWHZIeDJlaU5nMkVORmZHUVdtMXptLVdPekJfSzFBb3VMRURjby1xUGxFTnRPUWZUa192N1FYR2dPeDdxLURKVzE4RkRiZTMxdndFZkFrMjZOUU1CS2lMdkZuTWNMdzY3c1ItcVlEY0d0VjgtQklmYzQ0dA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Bačiūnų kartodromas 0.27 overtake.gg",
+      "published_utc": "2026-12-25T21:17:42+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWXA1VGstWHZIeDJlaU5nMkVORmZHUVdtMXptLVdPekJfSzFBb3VMRURjby1xUGxFTnRPUWZUa192N1FYR2dPeDdxLURKVzE4RkRiZTMxdndFZkFrMjZOUU1CS2lMdkZuTWNMdzY3c1ItcVlEY0d0VjgtQklmYzQ0dA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T21:17:42+00:00",
+          "title": "Bačiūnų kartodromas 0.27 - overtake.gg"
         }
       ]
     },
@@ -132,32 +184,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T13:21:39+00:00",
           "title": "Car Flipper - Steam"
-        }
-      ]
-    },
-    {
-      "id": "b276911e76ac3443417fa825",
-      "topic": "racing_games",
-      "title": "Screen Rant - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Screen Rant Steam",
-      "published_utc": "2026-12-25T20:57:43+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T20:57:43+00:00",
-          "title": "Screen Rant - Steam"
         }
       ]
     },
@@ -1326,6 +1352,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0e98aac460fc",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQenlpeTlxZ3NGYm53Rk81dXhQN1lyT2hNQUtHNG5nUVNGVXN6a2tiX3dSbzM3UTMxU3BaT2tPZ1FlZzdzTHBuS3BjQXIzWmdZeVd6YjhHU01ibmNTNjdqNGR5VVlyT1pGcFVPS1JKM0tBYURPemR4UmlVV2pYbk01NGNpeFdtR1M2VFdBUnFacw?oc=5",
@@ -2327,6 +2354,508 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T13:00:23+00:00",
           "title": "No Risk, Full Push - Setup Helper, Live Telemetry Map & AI Race Engineer 1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "06269082367473368830d357",
+      "topic": "handhelds",
+      "title": "Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3g2Zkk1M1AtSHhwMnAxZDVMV3Z1Z1NWU2hVWDVhVEZXX1FYWGhLXzd0aTZhRXY2MVhkRmcxNTdSUXdYd0tmaEpKUTFLQzZlbEZocmZzb2Y5aE1BMHVySjc0SzI2UUgyN1V4WU42S1kwQWhpUkdKeVM5aDVreXYwbVctbzNmTi1pVF9RWkVB?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered Steam",
+      "published_utc": "2026-12-26T01:55:45+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "be9803bcb6c3",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3g2Zkk1M1AtSHhwMnAxZDVMV3Z1Z1NWU2hVWDVhVEZXX1FYWGhLXzd0aTZhRXY2MVhkRmcxNTdSUXdYd0tmaEpKUTFLQzZlbEZocmZzb2Y5aE1BMHVySjc0SzI2UUgyN1V4WU42S1kwQWhpUkdKeVM5aDVreXYwbVctbzNmTi1pVF9RWkVB?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T01:55:45+00:00",
+          "title": "Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered - Steam"
+        }
+      ]
+    },
+    {
+      "id": "df56e9c2237982a277d41a22",
+      "topic": "handhelds",
+      "title": "Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFdqQno2M2NGRXZrT3FGMWF4VTdZcFhLNndpUTVqT2pZQjVwZUZNT3J3T0syWTB1ZVE4WWRiZWV4cjBycTl6THo0QlkwZWt5Qmd4RXpIR1dpejJNU3JDbHVkcThkSGdETHk4VXV5UzVjbDZCaW9NME84YVpyRGx4UzNJVVpOeHRE?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered Steam",
+      "published_utc": "2026-12-26T04:53:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "be9803bcb6c3",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFdqQno2M2NGRXZrT3FGMWF4VTdZcFhLNndpUTVqT2pZQjVwZUZNT3J3T0syWTB1ZVE4WWRiZWV4cjBycTl6THo0QlkwZWt5Qmd4RXpIR1dpejJNU3JDbHVkcThkSGdETHk4VXV5UzVjbDZCaW9NME84YVpyRGx4UzNJVVpOeHRE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T04:53:18+00:00",
+          "title": "Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d641a39df429a09ead10d7be",
+      "topic": "handhelds",
+      "title": "Werewolf: The Inner Beast - Merry Christmas, Survivors! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVUyZDk4RzJrRC1HMGY1QnBoRUNCRmVGYVk1T0FtVFlHNEluZDBWZ3lDdUZWejB5SE1Xb24tMlNSc1R1TnctQ3ktOTRrQXhTWG15bTE2MXZKajdOdGdrMk9SbkZFOXFOR1cycExkOFhTb2lVNWlmWEc3Ukcyd3hCZmQ1Y2lqU1RzblVuNmQ5WmtJNm83eFBGMA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Werewolf: The Inner Beast - Merry Christmas, Survivors! Steam",
+      "published_utc": "2026-12-25T17:02:49+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLVUyZDk4RzJrRC1HMGY1QnBoRUNCRmVGYVk1T0FtVFlHNEluZDBWZ3lDdUZWejB5SE1Xb24tMlNSc1R1TnctQ3ktOTRrQXhTWG15bTE2MXZKajdOdGdrMk9SbkZFOXFOR1cycExkOFhTb2lVNWlmWEc3Ukcyd3hCZmQ1Y2lqU1RzblVuNmQ5WmtJNm83eFBGMA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:02:49+00:00",
+          "title": "Werewolf: The Inner Beast - Merry Christmas, Survivors! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2bef74f3470fa18e17651467",
+      "topic": "handhelds",
+      "title": "With a small tap, Pocket Tactics can be your Google Preferred gaming source - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFhGSkswVFQ3TDhKQk9oZEd5R2xacnBxVXVjMWg3ejhwMHhVWkRnNVV0MGlOOGpNakFNbFROUTdFYXNjYmprT0Zka0NUQlI5ckpHNHo2VUt2TGV2eFV6UEZuV1J2ZTM2NVYtZGw4d1d4ZXJJVDlacTdWY3NRZEFfTUlDTW9IZmhqTUJJcU5R?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "With a small tap, Pocket Tactics can be your Google Preferred gaming source Steam",
+      "published_utc": "2026-12-26T14:15:02+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0e98aac460fc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFhGSkswVFQ3TDhKQk9oZEd5R2xacnBxVXVjMWg3ejhwMHhVWkRnNVV0MGlOOGpNakFNbFROUTdFYXNjYmprT0Zka0NUQlI5ckpHNHo2VUt2TGV2eFV6UEZuV1J2ZTM2NVYtZGw4d1d4ZXJJVDlacTdWY3NRZEFfTUlDTW9IZmhqTUJJcU5R?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:15:02+00:00",
+          "title": "With a small tap, Pocket Tactics can be your Google Preferred gaming source - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3d7f141a0605142814bf001e",
+      "topic": "handhelds",
+      "title": "Dark Messiah of Might & Magic: Community Edition - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ITjlZV3J6amNWclVhaFdqdXh5dWg1MHktcmJrZUV4c3JtZ2lPckU1R1dHZ2VkcWtQcDd3TFRvdVpOTU5DMHZzRm9Wcl9iU0U4NVhldjVCOWtNYWNIUlhMNU5KVDMzdlR1UWZWN1hkaGZPUkx3a2drQzlLNA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Dark Messiah of Might & Magic: Community Edition Steam",
+      "published_utc": "2026-12-25T19:42:23+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ITjlZV3J6amNWclVhaFdqdXh5dWg1MHktcmJrZUV4c3JtZ2lPckU1R1dHZ2VkcWtQcDd3TFRvdVpOTU5DMHZzRm9Wcl9iU0U4NVhldjVCOWtNYWNIUlhMNU5KVDMzdlR1UWZWN1hkaGZPUkx3a2drQzlLNA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T19:42:23+00:00",
+          "title": "Dark Messiah of Might & Magic: Community Edition - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9f604b8c54a7b28f2b350d82",
+      "topic": "handhelds",
+      "title": "Go Game (Baduk · Weiqi) : REAL GO - Includes Gomoku - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQjloSHR2V0drLUtsNHRYelJXdFpXdXVsX2FZa1h1X1dZczN2QzdrY3h1ejBBaXZNa3p3TVUwSEdGMFhLTzlkclFBWUQ3WWdrLU5kTlB1Q0VmOW8yby1qQ3poa0hzQktaa2hGSVU1bWU1dFBfRHVoclNlQjVSTWNOVHJzUUtrYXN6OFY2dy1GVlY?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Go Game (Baduk · Weiqi) : REAL GO - Includes Gomoku Steam",
+      "published_utc": "2026-12-26T09:19:31+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQjloSHR2V0drLUtsNHRYelJXdFpXdXVsX2FZa1h1X1dZczN2QzdrY3h1ejBBaXZNa3p3TVUwSEdGMFhLTzlkclFBWUQ3WWdrLU5kTlB1Q0VmOW8yby1qQ3poa0hzQktaa2hGSVU1bWU1dFBfRHVoclNlQjVSTWNOVHJzUUtrYXN6OFY2dy1GVlY?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T09:19:31+00:00",
+          "title": "Go Game (Baduk · Weiqi) : REAL GO - Includes Gomoku - Steam"
+        }
+      ]
+    },
+    {
+      "id": "78987c9ddd05b48cfe8df948",
+      "topic": "handhelds",
+      "title": "Pocket Tactics Official - With a small tap, Pocket Tactics can be your Google Preferred gaming source - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnJUcWdESElQVUlzN0lnekpSLV9SNXBlcmFEcUN1SW43dTVHWEJRY3p3cFhMQ3VQTGZkNGdMZUY5WWgxX3pIUE92MXZWMmg5T1REWnlkR3FwUVBVVGFNYkZ6M3ZWcE5ndEExbDNBZllITDFzMEphTVUwQzdQd2IteUFTSUNUV01jdHpjY0Zn?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Pocket Tactics Official - With a small tap, Pocket Tactics can be your Google Preferred gaming source Steam",
+      "published_utc": "2026-12-26T13:53:02+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "399fdafbef7f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnJUcWdESElQVUlzN0lnekpSLV9SNXBlcmFEcUN1SW43dTVHWEJRY3p3cFhMQ3VQTGZkNGdMZUY5WWgxX3pIUE92MXZWMmg5T1REWnlkR3FwUVBVVGFNYkZ6M3ZWcE5ndEExbDNBZllITDFzMEphTVUwQzdQd2IteUFTSUNUV01jdHpjY0Zn?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T13:53:02+00:00",
+          "title": "Pocket Tactics Official - With a small tap, Pocket Tactics can be your Google Preferred gaming source - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e45af1026c30f5e0a53850f3",
+      "topic": "handhelds",
+      "title": "Pocket Tactics Official - With a small tap, Pocket Tactics can be your Google Preferred gaming source - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWVZpcEw1ZzBXclBVTFR4N3pFZWR4a2NuNVRGV0RXYjdiV0VSdmc5Vno5SUNOT0VuLTFYTlpCOW9YT2RBR1lobGxreE9nOHp3cHNsUzViYXdrSE9HRkI1Q2loaDQ1TGJmZk1pOEN5VDZwYk1VaU1KcVBEc0ppYVVKRWRlVUdaNHVBa1JqeFVn?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Pocket Tactics Official - With a small tap, Pocket Tactics can be your Google Preferred gaming source Steam",
+      "published_utc": "2026-12-26T13:49:36+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "399fdafbef7f",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWVZpcEw1ZzBXclBVTFR4N3pFZWR4a2NuNVRGV0RXYjdiV0VSdmc5Vno5SUNOT0VuLTFYTlpCOW9YT2RBR1lobGxreE9nOHp3cHNsUzViYXdrSE9HRkI1Q2loaDQ1TGJmZk1pOEN5VDZwYk1VaU1KcVBEc0ppYVVKRWRlVUdaNHVBa1JqeFVn?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T13:49:36+00:00",
+          "title": "Pocket Tactics Official - With a small tap, Pocket Tactics can be your Google Preferred gaming source - Steam"
+        }
+      ]
+    },
+    {
+      "id": "0fd7fc7b4c71595dfbdb73f9",
+      "topic": "racing_games",
+      "title": "Development update: Knockout, Championship and weather - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTHJhaHMxRDA1OTJlN1NNNWZNX200QURSS0VwekpLN1I0Z2xzNHRGclVlY2RQb1pOWXdmMFJYSXQxanZ4cS1wUFBCY1RHU2h6bVlyYVNXMENXUUQ0M3JqdXhiU3FMeW9aLXh0UXk5RjQtUGtlVWRkLWhKMzF5RnV1enhfNmdJeG9TRUE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Development update: Knockout, Championship and weather Steam",
+      "published_utc": "2026-12-25T22:01:39+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTHJhaHMxRDA1OTJlN1NNNWZNX200QURSS0VwekpLN1I0Z2xzNHRGclVlY2RQb1pOWXdmMFJYSXQxanZ4cS1wUFBCY1RHU2h6bVlyYVNXMENXUUQ0M3JqdXhiU3FMeW9aLXh0UXk5RjQtUGtlVWRkLWhKMzF5RnV1enhfNmdJeG9TRUE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T22:01:39+00:00",
+          "title": "Development update: Knockout, Championship and weather - Steam"
+        }
+      ]
+    },
+    {
+      "id": "de6ac72cb0313e8d4f247f21",
+      "topic": "racing_games",
+      "title": "Star Wars: Galactic Racer (PS5) Review - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX25rcEEzMnY2MHJoSTByRFl2NWYxdnFjWUZsRTRSV1RiamMwU2NOU0c4U3k1TzVacVFOdENkNkJfcjktMHk1aERYd2FIQkJrR21PV3BmRVVGLXdqNzR1X3ZCWkV2bVNSNEpXUkNocW9wV0pPTWk1Y1RDbWtBcmNtVUhQYzJleWdUR2Rqdg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Star Wars: Galactic Racer (PS5) Review Steam",
+      "published_utc": "2026-12-26T04:56:22+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "65c90e5b3fe1",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX25rcEEzMnY2MHJoSTByRFl2NWYxdnFjWUZsRTRSV1RiamMwU2NOU0c4U3k1TzVacVFOdENkNkJfcjktMHk1aERYd2FIQkJrR21PV3BmRVVGLXdqNzR1X3ZCWkV2bVNSNEpXUkNocW9wV0pPTWk1Y1RDbWtBcmNtVUhQYzJleWdUR2Rqdg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T04:56:22+00:00",
+          "title": "Star Wars: Galactic Racer (PS5) Review - Steam"
+        }
+      ]
+    },
+    {
+      "id": "65227b9cd0eb8e0a91e296e5",
+      "topic": "racing_games",
+      "title": "Stories From Featured Curators - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVNmRE16a1h6dFpqSFpaSjd0NzNPSW9xQkhZaVlib1Q4MDhMdHlEQTJtbmRYZTV1bVJQTF83d3o3UkQwMzVMRjZvZlFMQURUWThrZHBWNHY4c0VQUE9EaHdxMHZERVhqUmtEblhjUHJIWFJET20xNEN4cHI4VzRjb1BnakRnTFVZbnZQeEhBVThLb0lN?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Stories From Featured Curators Steam",
+      "published_utc": "2026-12-26T06:13:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVNmRE16a1h6dFpqSFpaSjd0NzNPSW9xQkhZaVlib1Q4MDhMdHlEQTJtbmRYZTV1bVJQTF83d3o3UkQwMzVMRjZvZlFMQURUWThrZHBWNHY4c0VQUE9EaHdxMHZERVhqUmtEblhjUHJIWFJET20xNEN4cHI4VzRjb1BnakRnTFVZbnZQeEhBVThLb0lN?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T06:13:00+00:00",
+          "title": "Stories From Featured Curators - Steam"
+        }
+      ]
+    },
+    {
+      "id": "39a56cb6eea34fac11a9ceb8",
+      "topic": "racing_games",
+      "title": "ข่าวเด่น - ศูนย์กลางข่าวสารบน Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZXpXdjZaaktLR0R2dlFDLUxYRHNDOXFwbkpfNWNlMGVfbWRYYXZ0dS1iT2JObHNBSW1mR0Q5UkxFdjcyMTB6T3JZWU05ckQyZ25uQU44VkVVdlliZlVxbmFtU1l0Y3JSbkRmVU1Xa053N0JOWWxtWWRGbzg2YkJsckozV3pyRDFXMlRVdlJIdXpxNlpqSlRXdzZSd1BDU3N4VFZ1SWJCZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "ข่าวเด่น - ศูนย์กลางข่าวสารบน Steam Steam",
+      "published_utc": "2026-12-26T02:31:19+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZXpXdjZaaktLR0R2dlFDLUxYRHNDOXFwbkpfNWNlMGVfbWRYYXZ0dS1iT2JObHNBSW1mR0Q5UkxFdjcyMTB6T3JZWU05ckQyZ25uQU44VkVVdlliZlVxbmFtU1l0Y3JSbkRmVU1Xa053N0JOWWxtWWRGbzg2YkJsckozV3pyRDFXMlRVdlJIdXpxNlpqSlRXdzZSd1BDU3N4VFZ1SWJCZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T02:31:19+00:00",
+          "title": "ข่าวเด่น - ศูนย์กลางข่าวสารบน Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a68b7e64c597d6817a12bace",
+      "topic": "racing_games",
+      "title": "Lihat semua yang mendatang 4 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjlKejdqWHlqenpDaHdXaXRsNHJaQzNjMnF4ZlJFZXVoaXljRkQ5bUdPTU9lY0lnTGFaQVdyRVVoalV1Wl91VTRDUDc3cVMtZkZtYzBSd3kyeDZrMF8wYS1xNHd5ckFmNHpkVHlEWWNIYWtCQnpUd0E0a2NSUFZhVlRlSWlqQTRZbVVzdFV2OHRiQVREN2pWYnlTYWVQVmZEaWJ3YldR?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Lihat semua yang mendatang 4 Steam",
+      "published_utc": "2026-12-26T12:07:30+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZjlKejdqWHlqenpDaHdXaXRsNHJaQzNjMnF4ZlJFZXVoaXljRkQ5bUdPTU9lY0lnTGFaQVdyRVVoalV1Wl91VTRDUDc3cVMtZkZtYzBSd3kyeDZrMF8wYS1xNHd5ckFmNHpkVHlEWWNIYWtCQnpUd0E0a2NSUFZhVlRlSWlqQTRZbVVzdFV2OHRiQVREN2pWYnlTYWVQVmZEaWJ3YldR?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:07:30+00:00",
+          "title": "Lihat semua yang mendatang 4 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "cce1bc5253f9facadbb7357b",
+      "topic": "racing_games",
+      "title": "Warhammer 40,000: Speed Freeks coming to consoles in 2026 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEl2dzBUTVFJZlVGcG43ZXBXTVpXZzB6bTFtcldpLXpYZS0zdmtnUHZDUWVObzlnd0tXbHVleXFoWVFDdlBhSEZTSkx2ZGktWmpxSVAtTFZpQ3VKRzhyWDJPdzYwY2Z3Qm1uS3pfSjVXNHluSy0tSGpQY1FyQ3JlVnNJeGVCbHNG?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Warhammer 40,000: Speed Freeks coming to consoles in 2026 Steam",
+      "published_utc": "2026-12-26T11:52:17+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "183993bf82a6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOEl2dzBUTVFJZlVGcG43ZXBXTVpXZzB6bTFtcldpLXpYZS0zdmtnUHZDUWVObzlnd0tXbHVleXFoWVFDdlBhSEZTSkx2ZGktWmpxSVAtTFZpQ3VKRzhyWDJPdzYwY2Z3Qm1uS3pfSjVXNHluSy0tSGpQY1FyQ3JlVnNJeGVCbHNG?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:52:17+00:00",
+          "title": "Warhammer 40,000: Speed Freeks coming to consoles in 2026 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fb08bdd01b0721355c061a67",
+      "topic": "racing_games",
+      "title": "Warhammer 40,000: Speed Freeks coming to consoles in 2026 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3VJU2ZYZUh6Rkw5WHcweUl0WGZfSkRIVnNnNEtNQmRhaERpVUhWSl9ZeUhFZ3hGTEJYNTZxMzJoOVBIQzJqbFY0VHdmbExCVWlVOWR5d1F1VGl0cmJPWHpSRk9tYTFDYl92d29YU19fR0Y4cXdFYk1HRHlSX0hRdnV5ZTBIOFRjd0VCT1FQYw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Warhammer 40,000: Speed Freeks coming to consoles in 2026 Steam",
+      "published_utc": "2026-12-26T12:44:58+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "183993bf82a6",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3VJU2ZYZUh6Rkw5WHcweUl0WGZfSkRIVnNnNEtNQmRhaERpVUhWSl9ZeUhFZ3hGTEJYNTZxMzJoOVBIQzJqbFY0VHdmbExCVWlVOWR5d1F1VGl0cmJPWHpSRk9tYTFDYl92d29YU19fR0Y4cXdFYk1HRHlSX0hRdnV5ZTBIOFRjd0VCT1FQYw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:44:58+00:00",
+          "title": "Warhammer 40,000: Speed Freeks coming to consoles in 2026 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "8ad8b45eefad1a290aaa3cb1",
+      "topic": "racing_games",
+      "title": "추천 뉴스 - Steam 뉴스 허브 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUlOYVV3bEZBNm8xN0xMT3llQ21iOF9oV096Q1FqYm5WWDJiREhhWXkwYVRjRDk4VTlxOVVTXzV1eFdyYkIzZ1ItamZaU2ZnM3RadWtINXh0cF94X1BxVE9DaTJtQnRxOEl3SHFERW9obmpwOGhQUUVNZGFFa2VxNkN2NzFKSTB3OUF6T3R5ZmI4NGhxVnZsejZYTXBRMDhqYklN?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "추천 뉴스 - Steam 뉴스 허브 Steam",
+      "published_utc": "2026-12-25T20:43:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUlOYVV3bEZBNm8xN0xMT3llQ21iOF9oV096Q1FqYm5WWDJiREhhWXkwYVRjRDk4VTlxOVVTXzV1eFdyYkIzZ1ItamZaU2ZnM3RadWtINXh0cF94X1BxVE9DaTJtQnRxOEl3SHFERW9obmpwOGhQUUVNZGFFa2VxNkN2NzFKSTB3OUF6T3R5ZmI4NGhxVnZsejZYTXBRMDhqYklN?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T20:43:18+00:00",
+          "title": "추천 뉴스 - Steam 뉴스 허브 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c57bd64ca578313a15a36922",
+      "topic": "racing_games",
+      "title": "All rare chest locations in Fortnite Treasure Hunters - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVZDZ2I1OTFJV2l2U2xyeEZ0Qm5fNi1HRHNKUWx5bTAtSFBlOExFWl9MdG9KNnZVUzJCd2tEYS16amlYbGVvZEpRcXJKdDktWFNTRk9BajJGdEdpM2dLZGtmX2d6d0NJLXB0aGVxeXhfNFl3VlJBbkx6RWRNQ0N4T1JPa05lVVViZFVUemF3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "All rare chest locations in Fortnite Treasure Hunters Steam",
+      "published_utc": "2026-12-26T08:43:19+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcVZDZ2I1OTFJV2l2U2xyeEZ0Qm5fNi1HRHNKUWx5bTAtSFBlOExFWl9MdG9KNnZVUzJCd2tEYS16amlYbGVvZEpRcXJKdDktWFNTRk9BajJGdEdpM2dLZGtmX2d6d0NJLXB0aGVxeXhfNFl3VlJBbkx6RWRNQ0N4T1JPa05lVVViZFVUemF3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:43:19+00:00",
+          "title": "All rare chest locations in Fortnite Treasure Hunters - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e576306708b17866de43efdc",
+      "topic": "racing_games",
+      "title": "Hot Pursuit Equipment 0.8.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1OFRXUHRhdzNJaUdMaEVlcFBMdFpEOHd4bDk2bGhCMC00dXVxSlBQakhBVVhRUHk2NkZ4YWExLU13dWp5OXJfa2R1LWVyeGRmbkdvd0NEcHVFT1dDa2MwY3BjUVM1LVQwN0pMM0xPMA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Hot Pursuit Equipment 0.8.0 overtake.gg",
+      "published_utc": "2026-12-26T05:24:25+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1OFRXUHRhdzNJaUdMaEVlcFBMdFpEOHd4bDk2bGhCMC00dXVxSlBQakhBVVhRUHk2NkZ4YWExLU13dWp5OXJfa2R1LWVyeGRmbkdvd0NEcHVFT1dDa2MwY3BjUVM1LVQwN0pMM0xPMA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T05:24:25+00:00",
+          "title": "Hot Pursuit Equipment 0.8.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "9b0bf75db8f473f7f59c5172",
+      "topic": "racing_games",
+      "title": "ASSETTO CAREER BIT 0.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5OTNsM1FKOUhIUng3S1JJeWhsb1luRzg3RGNMbklyM0xKcE5MRjhjMlptQVVHYlFYOEZhdU56ZGRybVQ5LVFXSTQ5SXVaQU0tbXlVa08tcVhaQ0hQY1dvSHV1ck9IZTBBTmNz?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ASSETTO CAREER BIT 0.3 overtake.gg",
+      "published_utc": "2026-12-25T23:42:09+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5OTNsM1FKOUhIUng3S1JJeWhsb1luRzg3RGNMbklyM0xKcE5MRjhjMlptQVVHYlFYOEZhdU56ZGRybVQ5LVFXSTQ5SXVaQU0tbXlVa08tcVhaQ0hQY1dvSHV1ck9IZTBBTmNz?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T23:42:09+00:00",
+          "title": "ASSETTO CAREER BIT 0.3 - overtake.gg"
         }
       ]
     }

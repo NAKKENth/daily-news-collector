@@ -1,0 +1,4 @@
+# tws / 2026-12-27 / 候補 1–2
+
+- [Galaxy Buds2 Pro – Battery drain after software update. - samsung.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOX3R4anVTTHlvOXIwaUdyNXlsNUZxVEpDZnBuMGJuXzZHdlJ5YlptdUZGd05nY1FYVEN3Y21rTTlBWm5tUUtEWHNhZEYxVWtuZVlRLU5JYzRuSHBoczBZbUtqeWNjYkNlOWFUQW1jQndUZk1NOXNEaWtwQUdldFFZOFM2N0ZYT1hYWEpjLVRzT3N1eWpxcG1PWDZDcWt6T0I0SDdIOExMYWE4Z2dndHVLc0daQXJkSVZvbnQtWnFGblhsZ2RtTnEtSEFTUjlWMFE?oc=5) — Samsung Audio｜要確認｜2026-12-26T21:39:08+00:00 UTC｜discovery_index
+- [Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5) — Sennheiser｜要確認｜2026-12-27T09:53:20+00:00 UTC｜discovery_index

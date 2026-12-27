@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-25 / 候補 1–42
+# other_motorsport / 2026-12-25 / 候補 1–43
 
 - [The story of Fabio Quartararo’s rapid rise and eventual split with Yamaha](https://www.autosport.com/motogp/news/the-story-of-fabio-quartararos-rapid-rise-and-eventual-split-with-yamaha/10884896) — Autosport all｜要確認｜2026-12-25T11:00:03+00:00 UTC｜feed_published
 - [F1史上最大の茶番劇。14台がボイコットした2005年アメリカGP“インディゲート”の記憶 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE53MWdlRHVnU0x1bnRPaHhBdUcwcEtCQ0dhMlFTWEprUWpzblEwMWpqdmQxMTl1aVBiQVdUcU9VVDIxMldYMzcw?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T09:00:00+00:00 UTC｜discovery_index
@@ -11,6 +11,7 @@
 - [【写真11】【S耐マシンフォーカス2026】 - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FamZWVDRmbW55MU1vZFhYVDZrdE5kVVBVZ3gzUTMzYWtsRDZwa05Mcnd2TGpFYWVFU3pOWHZVYzlCSzVPSlMzb2lMWkpMeXZHemVWdE5Gcw?oc=5) — AUTOSPORT web｜要確認｜2026-12-24T15:55:00+00:00 UTC｜discovery_index
 - [【写真13】【S耐マシンフォーカス2026】 - autosport web](https://news.google.com/rss/articles/CBMibEFVX3lxTFBjLUliVkJxWHd5MmNkazRmdng4bXBYenNuQUlCR2Q1UlFOdkZiSFdxc0RLVWJOTFducWUxMVBEZDQ0cW04UWtDRGVqOUhkeXZZaGRDb1pIX0NFREF5VkFVTHM5LWxpQ2FwbDdndA?oc=5) — AUTOSPORT web｜要確認｜2026-12-24T15:55:00+00:00 UTC｜discovery_index
 - [【写真14】2005年F1第9戦アメリカGP - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tQUlvejVCWWZ6NVpnRjRudmttQjdqeE5FZmdhbTdHOXRIUFRpREl2SnB6Zy1WcHU4ZV81V1NNVDdYclNGYnRKaU9RUE5XNEVkVGlkYWlzNA?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T04:55:00+00:00 UTC｜discovery_index
+- [【写真17】ラルフ・シューマッハー（トヨタ） - autosport web](https://news.google.com/rss/articles/CBMia0FVX3lxTE00YWFsYTBxcFgtdW9IZHVoTTY0SlhzUDVFU0xwNm1JVUNaWlhUMXFQekw1VGUtN3hfX0pxdG42dmtPZkdCTWRvUGNWMnJNWjEzT0xha2FsY1VqcDVvVkN4a3E1dGlDd1l4ZFZz?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T04:55:00+00:00 UTC｜discovery_index
 - [【写真19】ミハエル・シーマッハー（フェラーリ） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMR0pTbUNJVHh0NmRyZWotSlNxYmQ4NkR5WkxrS3NFSFY2a2tHQ3V3cEc4ckZoQ210UWFVanMxQnQxR2FvVDc1WXl4ZUtqRWtTUnIzRWN3dw?oc=5) — AUTOSPORT web｜要確認｜2026-12-25T05:53:00+00:00 UTC｜discovery_index
 - [【写真1】TWR製作のボルボ850エステート - autosport web](https://news.google.com/rss/articles/CBMingFBVV95cUxNMnBXQXg5a3JESmk1R2RzQVNIbFNFUHgxOTdoRVNIdG1ERXhEQldwRlp0NEJhbVVXV0lXQWxPZGhTV1hpVjRIWUJvaTNZcGQ0THRiT2prY0ZhNWhrcHdiVEliNmhsNktzOHMwV3Ixa1o2cnktLUlOa1FGRGVrRTE4RHVNUHAyZVlyYlhrcE5mWWFKemJMbUZMSEZxdkJkQQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-24T15:55:00+00:00 UTC｜discovery_index
 - [【写真1】マックス・フェルスタッペン - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5ZmlLWjhpYXZFWjExS3hfT0VfSEo5R3lqWF9OOVNkNkV2cEVFbTBhcXVNYlZmWUFncXNtdGlUMC1Vci1jeFVydTdpSTU2UjFjd3RJOTNRQQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-24T23:47:00+00:00 UTC｜discovery_index

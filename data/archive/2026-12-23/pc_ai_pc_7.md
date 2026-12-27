@@ -1,6 +1,5 @@
-# pc / 2026-12-23 / 候補 301–319
+# pc / 2026-12-23 / 候補 301–318
 
-- [Wee Bothy - Microsoft Store](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTRnNKN1dfMWswLXFULUg3UmtvZ3hTVEpKOXRxeE1tVUdyMmRiM0pUN3JUN2F5Z3l0MF9HV3FUUlBGbENhSHdmUUVfZl9SRlNpcm9CVU5YMkktUQ?oc=5) — Microsoft Windows｜要確認｜2026-12-23T09:52:48+00:00 UTC｜discovery_index
 - [When agents write the code: Lessons from rebuilding Microsoft Photos - Microsoft](https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUMzdlZWNFV3cXlDdFhnZUs0OFN5S21NaWljR3hHZWxDWnNNaDlMaWRFamVsa1VDQ2hzS0NuVW01T0dkeFJTbk1SeEpHRFBRd0hNUW1ScEk2c0g2a1FONGd2V0NjeG43NGNGMVd4NkpBcmdiQ3g0VHdnQ1k3ZmE0ZGlyMVc?oc=5) — Microsoft Windows｜要確認｜2026-12-23T02:44:58+00:00 UTC｜discovery_index
 - [Where can I find Vivado 2025.2 patch AR000040461? - AMD](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOFIwUVNuOHFUZHl4T1ZKc0JoaDFpTFZLMXBYbHhoNklCMDFON0tWUl9jcGtOQ1J6b3o2ek1Pb2hOZEhPLVJSaWtpc0tZbFM2aGlQeVZ6aG5NaGNXUzRyQ29tRnhqZ0pFRWx2eDgzcHlyYjZkSHBLNFhJV2xsXzhiQl9qb2NKTzNhWldjZXpnbjRDdVdfM3hBSEdMeFYwNTFHTGw3YjdZMVh1dldONkxpV3dlR1B6alRlWHVoQXllV2ZFQQ?oc=5) — AMD｜要確認｜2026-12-23T08:00:00+00:00 UTC｜discovery_index
 - [WinAppCLI 0.9 is here: DevTools and Hot Reload for Microsoft.UI.Reactor (and more) - Microsoft Dev Blogs](https://news.google.com/rss/articles/CBMijAFBVV95cUxPYW40UXVVMkpzajJ1Ynk1UmZncmZmelMwQlZQZzNRbV91a0w2Q2pxOGdmSWJteUpERkc5Q296T1c5Y3gwa2xodXZRWWlhVmRHODdBWmctdk9nSWRZcm1FS3ZyNTZYcmZVekFxSmhOVDJZenotWWxVWU5jNlFUWWduLWhYQ2dlN0xOa3VEcw?oc=5) — Microsoft Windows｜要確認｜2026-12-22T22:56:39+00:00 UTC｜discovery_index

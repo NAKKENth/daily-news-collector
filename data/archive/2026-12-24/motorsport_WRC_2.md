@@ -1,5 +1,6 @@
-# WRC / 2026-12-24 / 候補 51–92
+# WRC / 2026-12-24 / 候補 51–93
 
+- [Fiore Mirko - eWRC-results.com](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5heGwyYXpHanhyR2RtMHFyNFBPTWpYaUJoVzI2dUx1amJ2OFFOTGdyMmtYaVdISE9GSUtNNWdxd3FMRmRMOFRKWXU2MlZ4cXdGM2VpcVpHWDNtSVRrN2hIVQ?oc=5) — eWRC results｜要確認｜2026-12-24T10:37:12+00:00 UTC｜discovery_index
 - [Fàbregas-Bas Salvador / Soler Pantaleoni Miguel | 36 Rallye Automobile Monte-Carlo 1967 - eWRC-results.com](https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmRuNlRHd0xCWllHczZBakhwVFhjWmFKdDBFaGpOSWFWcEFUelZ6Y0RtellZS0hFb1F1YlJGZ2tjWFVwUE1XY3M3LVZfTFoyNDZtR2lYM1hKbThNLTlIdFZ0aGZZZGRPNktoVlRBd2dDdFFZa3ZLTW5obURmSlNkdDM0VXJPdk83VFZEcg?oc=5) — eWRC results｜要確認｜2026-12-23T23:22:31+00:00 UTC｜discovery_index
 - [García Pérez Andrés - eWRC-results.com](https://news.google.com/rss/articles/CBMia0FVX3lxTFBWRFpidmlzOW95cWcxdkpFLW4xQnFWZDhWeGpUN2JQaTkzMmxOWGtlbzJGUUtHNzNyMGNnZHNBaXZQRklQTTk3aTA3Q0lzODVBVmQtR3JQUlE4ZzFWd1NQdDJkWHloQUJNcktV?oc=5) — eWRC results｜要確認｜2026-12-24T06:46:05+00:00 UTC｜discovery_index
 - [Gardossi Claudio - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYzhoNk9zT1BMX1pOX2Noay1XdWJocl8xWEZFOEVZWnhjTHVqT3BjODcyRTY1cUU1a2ZUTzVrdnRyYm9NZHpmd1U3UkxpblRyTGxBQmN5b2dmS2lzVWpKaDN6Wi1pMEE?oc=5) — eWRC results｜要確認｜2026-12-24T06:40:03+00:00 UTC｜discovery_index

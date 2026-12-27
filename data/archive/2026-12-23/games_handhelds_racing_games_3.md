@@ -1,6 +1,4 @@
-# racing_games / 2026-12-23 / 候補 101–104
+# racing_games / 2026-12-23 / 候補 101–102
 
-- [iRacing-style HUD - overtake.gg](https://news.google.com/rss/articles/CBMiakFVX3lxTE45bnp2RTFwU3k3MjAyZ210c1RtSVBRRWdjUG8wWW90RG9nWmp2M2Z4aFBicXpGWUFkMjJTMjFUMGF4ZnZEMGlBV1Z5RG1vRmpOR3hNdkpXTXZNTUIxVFRCc2ZLM3M0MFV2TlE?oc=5) — OverTake｜要確認｜2026-12-22T17:30:19+00:00 UTC｜discovery_index
-- [Öne Çıkan Küratörlerden Hikâyeler - Steam](https://news.google.com/rss/articles/CBMieEFVX3lxTE16TW16XzhERklLd1czeHZNMEpBTDJpQm4zVi1NUGIwcUt4VFE0OEI0RnZRNDQtc1JqX01Oa2hBZnBUTnBqTFVVNU9zWFpZQTIyWjctbnVXMW9PNERTY0NKdnkwQjQxZ0Y1NXY1UU5neTNlR2wtbnViTg?oc=5) — Steam racing updates｜要確認｜2026-12-23T14:13:22+00:00 UTC｜discovery_index
 - [Избранные новости — Новостной центр Steam - Steam](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQWhOMGNDMTh4Smw5bHp5cGktQzVMY05BbGVxdFB4dWR0dEc1NUVyd3hKOXc0ZXluN2hSQ3NOWi16aDc0MnBDREZkaXV1ZVhkOFBRT3FHdldub1I0c0N1Y0xMMTk2NmszSEFIdHN2WDFJX3VKTml3SEw2aFk0ZC1xdjNuZ0JtbThScjZXQ3FVZWV5OXhUeEtRclhtbVVES1ZKMWY0?oc=5) — Steam racing updates｜要確認｜2026-12-22T16:12:08+00:00 UTC｜discovery_index
 - [Истории от отличени куратори - Steam](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGt2R1B5OFNsRGJlZW5NZVpxdEJSUzFfV1Ezck5XSDdzci1ZMEVMcnRVZGJQbjBhRnJxN2xxWTFiaDZ0dUZfU1k5VF9LYTJYOVgybnBGdDU1WkppRU5wX29tY0tmNHVIUUp1TjlPMzJXdXlBa1VBbzJWN0hCVTVYaTBZNVN5a2xMbHhxR3VtT09MMm9BYThqSTQ5blZYSzZZNF9qS0RncDdseWM?oc=5) — Steam racing updates｜要確認｜2026-12-23T13:06:40+00:00 UTC｜discovery_index

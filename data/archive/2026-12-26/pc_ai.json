@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "7bf763392c9017f34e174b88",
+      "topic": "ai",
+      "title": "Shareable profiles in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mOVJlQmJoUTc4S1ZZeTNNcmtlbkJpbnh3dGFTNVo4RmJjaWJrRnFld3BXRXk4UmJmRGRWZ1U5RmJNS3JyeVc2ZUlWQkt1ckVLeEd1Z1NhS3llakQ3Sk1WdjBaTk9ibzdxNnZxaHk4d09UZjFsd3RRQVh6aWJsVU0?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Shareable profiles in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-25T17:03:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mOVJlQmJoUTc4S1ZZeTNNcmtlbkJpbnh3dGFTNVo4RmJjaWJrRnFld3BXRXk4UmJmRGRWZ1U5RmJNS3JyeVc2ZUlWQkt1ckVLeEd1Z1NhS3llakQ3Sk1WdjBaTk9ibzdxNnZxaHk4d09UZjFsd3RRQVh6aWJsVU0?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:03:18+00:00",
+          "title": "Shareable profiles in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "4e778748b9c43230852e9f0f",
       "topic": "pc",
       "title": "PC Processor and Graphics Community - AMD",
@@ -58,6 +84,32 @@
       ]
     },
     {
+      "id": "ef2885eece9ba3e9b8bb8301",
+      "topic": "pc",
+      "title": "RCCL Documentation - ROCm Docs",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oVl9YSUJFZTZKbFR2YTBxTXVvVDZENU5NSWJyZVJtbTk1YS1BcU5NT2xZS0RoZGtXSU9tbW5zcTg1eUd3TmpIWU1uV18xVmcyaVliT3l0aHNMV0pIempmdjh2OFBGanhfdWc?oc=5",
+      "source": "AMD",
+      "publisher": "ROCm Docs",
+      "description": "RCCL Documentation ROCm Docs",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oVl9YSUJFZTZKbFR2YTBxTXVvVDZENU5NSWJyZVJtbTk1YS1BcU5NT2xZS0RoZGtXSU9tbW5zcTg1eUd3TmpIWU1uV18xVmcyaVliT3l0aHNMV0pIempmdjh2OFBGanhfdWc?oc=5",
+          "source": "AMD",
+          "publisher": "ROCm Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "RCCL Documentation - ROCm Docs"
+        }
+      ]
+    },
+    {
       "id": "6ca1d2cb5abda58bbdfcaa57",
       "topic": "pc",
       "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
@@ -88,32 +140,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
-      "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-26T00:10:19+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T00:10:19+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
-        }
-      ]
-    },
-    {
       "id": "3f5106ebc4ede0c414fa51fe",
       "topic": "ai",
       "title": "Microsoft 365 Copilot for business - Microsoft",
@@ -140,6 +166,84 @@
       ]
     },
     {
+      "id": "010a6dd34611b61a95d04692",
+      "topic": "pc",
+      "title": "社区论坛 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "社区论坛 AMD",
+      "published_utc": "2026-12-26T14:53:49+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:53:49+00:00",
+          "title": "社区论坛 - AMD"
+        }
+      ]
+    },
+    {
+      "id": "a6f6093591f6c8defeff528f",
+      "topic": "ai",
+      "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT for Financial Services | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-25T15:42:37+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T15:42:37+00:00",
+          "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "43327f8605d9bd95e77f09c5",
+      "topic": "ai",
+      "title": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45VHdNdVhGeG1fRmRlbGlKTTJjX2JjQ1Z5NFBRdFMyRkVpRDFZSHVzU2JramFhdEhpc3NYYnREelRueUZTdWwyUDJGZ3Q4aWhjekZ2eGI1RGtaTWxJT0gySHctUWw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45VHdNdVhGeG1fRmRlbGlKTTJjX2JjQ1Z5NFBRdFMyRkVpRDFZSHVzU2JramFhdEhpc3NYYnREelRueUZTdWwyUDJGZ3Q4aWhjekZ2eGI1RGtaTWxJT0gySHctUWw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "329a4582d0606f671fa72f9a",
       "topic": "ai",
       "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center",
@@ -147,7 +251,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Composer predictions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-26T14:46:53+00:00",
+      "published_utc": "2026-12-26T12:59:04+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -160,8 +264,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T14:46:53+00:00",
+          "published_utc": "2026-12-26T12:59:04+00:00",
           "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "b4d2e1d808698e22a40c5c71",
+      "topic": "ai",
+      "title": "Muse Ember 1.1: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OZWUwODdvWUk0ZWU4OGtpbXhmOFNCVkZqVzE5enNIUkRJMkxxTGxnbXFBM0xqcWtTTEtQQ1VIS0hURWtwaWs1ODZEMURqaDluNldzZU5DbkZsaGtJdkdmSld0X05PYUJOR3NfM1pn?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Muse Ember 1.1: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OZWUwODdvWUk0ZWU4OGtpbXhmOFNCVkZqVzE5enNIUkRJMkxxTGxnbXFBM0xqcWtTTEtQQ1VIS0hURWtwaWs1ODZEMURqaDluNldzZU5DbkZsaGtJdkdmSld0X05PYUJOR3NfM1pn?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Muse Ember 1.1: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
         }
       ]
     },
@@ -199,7 +329,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Ads overview for advertisers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-26T00:53:05+00:00",
+      "published_utc": "2026-12-26T07:07:59+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -212,8 +342,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T00:53:05+00:00",
+          "published_utc": "2026-12-26T07:07:59+00:00",
           "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "5d8e07305f6e9635857e75ef",
+      "topic": "ai",
+      "title": "GPT-6.3 Astra: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfd2pzS1p5elQyS1ExZTdmN2dPRy1yZXFxZ1docU0zcVNNLWtZVWpfblFXZ05uVkNDSGtHTXhFVjFOUGNTYS05dUw1SnRzb1N4dUxfbUk5N0s2LTl5cVdyeGNCTnp4Q2ZIclB2aw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "GPT-6.3 Astra: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfd2pzS1p5elQyS1ExZTdmN2dPRy1yZXFxZ1docU0zcVNNLWtZVWpfblFXZ05uVkNDSGtHTXhFVjFOUGNTYS05dUw1SnRzb1N4dUxfbUk5N0s2LTl5cVdyeGNCTnp4Q2ZIclB2aw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "GPT-6.3 Astra: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
         }
       ]
     },
@@ -244,14 +400,40 @@
       ]
     },
     {
-      "id": "0d67800cca823adc61121fbd",
+      "id": "f5322093560718480d2a868e",
       "topic": "ai",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-26T12:52:31+00:00",
+      "title": "Mistral 5 Nano: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZ0lxWklUZG1lbloxVVp0WG1xb2Exb042dTdwSGFSS2M1N0o5ejFjNEZNQy1sX0otWTBJdTFfVjBpOUZlajVIWUo1MFdZOXRyelRkWTgwTUhNMTRlNGR3U090RGZIa2JaTXBlTHlNZm0?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Mistral 5 Nano: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZ0lxWklUZG1lbloxVVp0WG1xb2Exb042dTdwSGFSS2M1N0o5ejFjNEZNQy1sX0otWTBJdTFfVjBpOUZlajVIWUo1MFdZOXRyelRkWTgwTUhNMTRlNGR3U090RGZIa2JaTXBlTHlNZm0?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Mistral 5 Nano: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "766215b61e8e25ac792e5ca0",
+      "topic": "ai",
+      "title": "Claude Sonnet 5.6: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wbFowQUV3UTA5VHM3c01scUVjODRSbU5EdVFOVnYzSlMwQjc5LTJ1R0l1Q2gyS2MtTEdGd05xTFphd1htWFJ0ODZZRlQ5QkE5OFNQaUh5YlAxaWlWVXNnNHJkaDhBOXQ5NW5VQmZRMldSQQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Sonnet 5.6: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -260,90 +442,64 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wbFowQUV3UTA5VHM3c01scUVjODRSbU5EdVFOVnYzSlMwQjc5LTJ1R0l1Q2gyS2MtTEdGd05xTFphd1htWFJ0ODZZRlQ5QkE5OFNQaUh5YlAxaWlWVXNnNHJkaDhBOXQ5NW5VQmZRMldSQQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Claude Sonnet 5.6: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "cfd01e99a39002690a52ba45",
+      "topic": "ai",
+      "title": "Kimi K3.2 Flash: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xd1VpbUNpdkt3VmpxanIxR0pYYURLc3ZSSGY5cXFycVRDVUVfWW5PYTZ0RFlnVkhnUWZENDNCOHp2OUMxcXlYMWM0V2tPODkyRnFSbGVQaHdob05rMm8ySUYtZnpib0hjekdwLU5oVQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Kimi K3.2 Flash: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xd1VpbUNpdkt3VmpxanIxR0pYYURLc3ZSSGY5cXFycVRDVUVfWW5PYTZ0RFlnVkhnUWZENDNCOHp2OUMxcXlYMWM0V2tPODkyRnFSbGVQaHdob05rMm8ySUYtZnpib0hjekdwLU5oVQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Kimi K3.2 Flash: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "6635f7fd041f665ba7c7e420",
+      "topic": "ai",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-25T20:35:53+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T12:52:31+00:00",
-          "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "2a5599a26d6e793627760006",
-      "topic": "pc",
-      "title": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJ2Y0Jrb3JBaGdNS0JOQmpVYkZjM19PT09Jb2NFMkpqbUVvQVd0Vi1WYjZKaHJId2EwV1JHZWp0eU4xTElMNzR6ejJsNTVWSnhXN2xPQzhwRHc3NmJLYU1iZTZyMU1uQ0JFSmV4MHM2LVZfYVYxMzhCT2I4TURJSHNDMmwtclJKSXFRV3M1WTE?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center Microsoft",
-      "published_utc": "2026-12-26T10:18:03+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJ2Y0Jrb3JBaGdNS0JOQmpVYkZjM19PT09Jb2NFMkpqbUVvQVd0Vi1WYjZKaHJId2EwV1JHZWp0eU4xTElMNzR6ejJsNTVWSnhXN2xPQzhwRHc3NmJLYU1iZTZyMU1uQ0JFSmV4MHM2LVZfYVYxMzhCT2I4TURJSHNDMmwtclJKSXFRV3M1WTE?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T10:18:03+00:00",
-          "title": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "5df473880cecfc384c00be0c",
-      "topic": "pc",
-      "title": "Developer technologies - Microsoft Q&A - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wUktqY2NiQmpOYzY3elhIbXA1aUZwUFp1a0dkVlRmR3RzQXd4X0xuUWFFay1KOFU2QXJmU29mTmFkZllmbV9peFhiMm8tbHJ5bkRGUGdIcWEydndsUEpnODdFSTFnUTBPMGNfMi0tb0FseGwyb0NfdU90eVlfQQ?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Developer technologies - Microsoft Q&A Microsoft",
-      "published_utc": "2026-12-26T00:57:39+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wUktqY2NiQmpOYzY3elhIbXA1aUZwUFp1a0dkVlRmR3RzQXd4X0xuUWFFay1KOFU2QXJmU29mTmFkZllmbV9peFhiMm8tbHJ5bkRGUGdIcWEydndsUEpnODdFSTFnUTBPMGNfMi0tb0FseGwyb0NfdU90eVlfQQ?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T00:57:39+00:00",
-          "title": "Developer technologies - Microsoft Q&A - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "1c56af7b7b03724a6474ccfa",
-      "topic": "smartphones",
-      "title": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED - OnePlus Community",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5",
-      "source": "OnePlus Audio",
-      "publisher": "OnePlus Community",
-      "description": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED OnePlus Community",
-      "published_utc": "2026-12-26T12:35:37+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "スマートフォンへ分類",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5",
-          "source": "OnePlus Audio",
-          "publisher": "OnePlus Community",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T12:35:37+00:00",
-          "title": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED - OnePlus Community"
+          "published_utc": "2026-12-25T20:35:53+00:00",
+          "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -648,36 +804,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "500ea49c48bdda84db5c33b2",
-      "topic": "pc",
-      "title": "読み放題サービスKindle+が3か月99円キャンペーン中！1か月0円も",
-      "url": "https://www.nichepcgamer.com/archives/post-135151.html",
-      "source": "NichePCGamer",
-      "publisher": "NichePCGamer",
-      "description": "Amazonにて、電子書籍読み放題サービス『Kindle+』(旧Kindle Unlimited)の3か月99円キャンペーンが行われています。通常は月額980円のため、お得なキャンペーンとなっています。 4か月目からは通 […]",
-      "published_utc": "2026-12-25T18:14:41+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.nichepcgamer.com/archives/post-135151.html",
-          "source": "NichePCGamer",
-          "publisher": "NichePCGamer",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-25T18:14:41+00:00",
-          "title": "読み放題サービスKindle+が3か月99円キャンペーン中！1か月0円も"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026/12/26",
-      "article_modified_raw": "2026/12/26",
-      "enrichment": "url_only"
-    },
-    {
       "id": "05eed201caa9bfb7c1d47516",
       "topic": "pc",
       "title": "China&#8217;s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries&#8217; 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI",
@@ -906,32 +1032,6 @@
       ]
     },
     {
-      "id": "8b8591ad5addc58ba66cd32d",
-      "topic": "ai",
-      "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping Reuters",
-      "published_utc": "2026-12-26T10:37:00+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T10:37:00+00:00",
-          "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping - Reuters"
-        }
-      ]
-    },
-    {
       "id": "4ea6aa7d84dc6e893d88b902",
       "topic": "pc",
       "title": "Request to enable Public API Endpoints for nvidia/nemotron-3-ultra-550b-a55b - NVIDIA Developer Forums",
@@ -1151,7 +1251,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree Reuters",
-      "published_utc": "2026-12-25T17:35:44+00:00",
+      "published_utc": "2026-12-25T20:49:29+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1164,7 +1264,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T17:35:44+00:00",
+          "published_utc": "2026-12-25T20:49:29+00:00",
           "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters"
         }
       ]
@@ -1406,7 +1506,7 @@
       "url": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Sony built the PlayStation Portal to stream PlayStation games, but curiously, one modder is using theirs for Steam. A developer called scanf shared a photo of Steam being streamed to the $250 handheld on December 23. Two days later, they claimed root access on firmware 8.0.0, which is the latest...",
+      "description": "Sony built the PlayStation Portal to stream PlayStation games, but curiously, one modder is using theirs for Steam. A developer called scanf shared a photo of Steam being streamed to the $250 handheld on December 23. Two days later, they claimed root access on firmware 8.0.0, which is the latest version. The dev also showed Steam Link, Moonlight, a",
       "published_utc": "2026-12-26T01:12:32+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1433,11 +1533,11 @@
     {
       "id": "23d4ae3a33f5f2cbd4ac4838",
       "topic": "pc",
-      "title": "ADATA Showcases AI Innovations at CES 2027",
+      "title": "(PR) ADATA Showcases AI Innovations at CES 2027",
       "url": "https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "ADATA Technology, the global leader in memory modules and flash storage, will present its latest innovations under the theme \"Powering AI Possibilities\" at CES 2027, taking place from January 6 to 9 in Las Vegas, USA. Together with its enterprise brand for storage and memory, TRUSTA,...",
+      "description": "ADATA Technology, the global leader in memory modules and flash storage, will present its latest innovations under the theme \"Powering AI Possibilities\" at CES 2027, taking place from January 6 to 9 in Las Vegas, USA. Together with its enterprise brand for storage and memory, TRUSTA, industrial-grade embedded storage brand, ADATA Industrial, and ga",
       "published_utc": "2026-12-26T00:09:34+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1452,7 +1552,7 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T00:09:34+00:00",
-          "title": "ADATA Showcases AI Innovations at CES 2027"
+          "title": "(PR) ADATA Showcases AI Innovations at CES 2027"
         }
       ],
       "discovery_url": null,
@@ -2215,7 +2315,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Italy's Nexi says card data relating to 42,000 transactions affected in hack Reuters",
-      "published_utc": "2026-12-25T16:34:00+00:00",
+      "published_utc": "2026-12-25T16:39:20+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2228,7 +2328,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T16:34:00+00:00",
+          "published_utc": "2026-12-25T16:39:20+00:00",
           "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack - Reuters"
         }
       ]
@@ -4843,6 +4943,32 @@
       ]
     },
     {
+      "id": "440314e54d7fe06499673e37",
+      "topic": "ai",
+      "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation Reuters",
+      "published_utc": "2026-12-26T14:57:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:57:00+00:00",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation - Reuters"
+        }
+      ]
+    },
+    {
       "id": "0413200539766026634baf55",
       "topic": "ai",
       "title": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
@@ -4943,6 +5069,474 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T11:28:46+00:00",
           "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "5af9c19f8c16920108b2f121",
+      "topic": "ai",
+      "title": "DeepSeek V4.1 Flash 1214: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZb280OEkxSEU0enBGUUJWTjNpeG5XQS1XNzhDSzVsdmJXRHdOOW01WHI1bFFtdUNWZnlFNHZSRlUyWUtJN3dsaE8tTTI5YzVocHFtS3pPYXhsRmw1cldWQnRzanh5bGpVbWlTb1IxWHpjdld0?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "DeepSeek V4.1 Flash 1214: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZb280OEkxSEU0enBGUUJWTjNpeG5XQS1XNzhDSzVsdmJXRHdOOW01WHI1bFFtdUNWZnlFNHZSRlUyWUtJN3dsaE8tTTI5YzVocHFtS3pPYXhsRmw1cldWQnRzanh5bGpVbWlTb1IxWHpjdld0?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "DeepSeek V4.1 Flash 1214: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "25496bbd2aa70a8c9d403529",
+      "topic": "pc",
+      "title": "Frost Chill Air: Everyday Convenience for Year-Round Comfort - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjRKSDZPS24zbS1tWW5oaXI1Y3RmeEZwYmV4d0I1SVQwNmJNeGVzMm5MX1hsaThvNk5VdDhYR2NiS285RDRsMkN3OEUwQkNEZmh3OXdiQ0NnTE91WVJfR2FyWHVYZ3o4dW52ZUZBMjJQTDQ2cmFRS2FhbzJVemxFalZMclA3Tzd6TWFBdVhZMlIydDZzX19zRDlfUmpERjdMc0w5bmZHMG1CbFA4Zm1fMTlKdDhaemZxbUFkSA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Frost Chill Air: Everyday Convenience for Year-Round Comfort NVIDIA",
+      "published_utc": "2026-12-26T08:08:14+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQjRKSDZPS24zbS1tWW5oaXI1Y3RmeEZwYmV4d0I1SVQwNmJNeGVzMm5MX1hsaThvNk5VdDhYR2NiS285RDRsMkN3OEUwQkNEZmh3OXdiQ0NnTE91WVJfR2FyWHVYZ3o4dW52ZUZBMjJQTDQ2cmFRS2FhbzJVemxFalZMclA3Tzd6TWFBdVhZMlIydDZzX19zRDlfUmpERjdMc0w5bmZHMG1CbFA4Zm1fMTlKdDhaemZxbUFkSA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:08:14+00:00",
+          "title": "Frost Chill Air: Everyday Convenience for Year-Round Comfort - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "5b82f03450372cbc64f00232",
+      "topic": "pc",
+      "title": "I can't play War Thunder in Sim mode on GeForce now. - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR296cXZFZElHTzlDUTNwdHBPMnlVRG1TNzZkbXBvLWo3aEo3SEhYOHMwM3Q5QUNCVEkyNkVuQzhFbktwdnpxaWtxQWRjaHBHeXZvTkxuaURUX3NfTWliNGx5MzZBSkNCOW9mN3ZFVGxIUHRuWm9WeThnRGhEcXBkYTNsNHVOTGRyUWhRVUttcTNQR2g1MWNMZlpYc3hpaTlmdkdBVTR5dndRYWRFck1mOEVQNmVGczdzNGFWYUZyYw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "I can't play War Thunder in Sim mode on GeForce now. NVIDIA",
+      "published_utc": "2026-12-26T14:07:22+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR296cXZFZElHTzlDUTNwdHBPMnlVRG1TNzZkbXBvLWo3aEo3SEhYOHMwM3Q5QUNCVEkyNkVuQzhFbktwdnpxaWtxQWRjaHBHeXZvTkxuaURUX3NfTWliNGx5MzZBSkNCOW9mN3ZFVGxIUHRuWm9WeThnRGhEcXBkYTNsNHVOTGRyUWhRVUttcTNQR2g1MWNMZlpYc3hpaTlmdkdBVTR5dndRYWRFck1mOEVQNmVGczdzNGFWYUZyYw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:07:22+00:00",
+          "title": "I can't play War Thunder in Sim mode on GeForce now. - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "5b5c9706767cbe67377c7ebb",
+      "topic": "pc",
+      "title": "Struct Process Metrics - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmxGelJ3T0dWS2wwTlNBUHplRkpVd0xmUmxPU2VxWUZOSVlxU3JrYXUzdFJQaXZ6alFTRlM1QkEtVFVaVDEzWHgxQ1U1ajN0WXVfaE1LN2ItNXdtZkd2NG9vOGpySFY3RzdnM2M5MEppMmEwckFJUVJNbm1SNGk0U0plN2t2VEtfY0N3NDVheHdRbDFZMW1fOElXZWdseWVHandMNmdvUFJxVmo4YW94Q2hna2FxT05BenBnTFBibWRsT3hJaWU4S2NZeFhIUl9wZTZxR0d3?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Struct Process Metrics NVIDIA Docs",
+      "published_utc": "2026-12-26T09:07:37+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmxGelJ3T0dWS2wwTlNBUHplRkpVd0xmUmxPU2VxWUZOSVlxU3JrYXUzdFJQaXZ6alFTRlM1QkEtVFVaVDEzWHgxQ1U1ajN0WXVfaE1LN2ItNXdtZkd2NG9vOGpySFY3RzdnM2M5MEppMmEwckFJUVJNbm1SNGk0U0plN2t2VEtfY0N3NDVheHdRbDFZMW1fOElXZWdseWVHandMNmdvUFJxVmo4YW94Q2hna2FxT05BenBnTFBibWRsT3hJaWU4S2NZeFhIUl9wZTZxR0d3?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T09:07:37+00:00",
+          "title": "Struct Process Metrics - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "3320167128b698533c267535",
+      "topic": "pc",
+      "title": "Configuring and Verifying DynamicMIG with the DRA Driver on OpenShift - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTJCMHdDRzlOZndscEVockVxQUF6c2xUVUdjNnNwOWdKOGx5dlBXMDdNQXhyaHpOREtIY1p2RG16UkhiMERiZlo5MThhNGQ3RlFZbE95d3NOR0FUSXE1VkFYb00xVmpvbDcwUnhpcldGQ2Q5a0J1UnZtdkJiN3dpNkRoUGhBeE1w?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Configuring and Verifying DynamicMIG with the DRA Driver on OpenShift NVIDIA Docs",
+      "published_utc": "2026-12-25T16:40:05+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTJCMHdDRzlOZndscEVockVxQUF6c2xUVUdjNnNwOWdKOGx5dlBXMDdNQXhyaHpOREtIY1p2RG16UkhiMERiZlo5MThhNGQ3RlFZbE95d3NOR0FUSXE1VkFYb00xVmpvbDcwUnhpcldGQ2Q5a0J1UnZtdkJiN3dpNkRoUGhBeE1w?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T16:40:05+00:00",
+          "title": "Configuring and Verifying DynamicMIG with the DRA Driver on OpenShift - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "f69f7cdf19ae14373b6c9480",
+      "topic": "pc",
+      "title": "Running a 5070 on a single daisy chained PcIE. - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtzOWdYRGs5MjVoWTdYRUJvZzlBNDF0TWtqcUpnWXhwemllLVNrb0hZT2RMQy1fOXFISUxBdjFOb1VPelVlWVlYeUFJd1A2cEVTc3JvQi04bUU3RUFSdEJGN0tqSnp3S1FQMDZiWWxIY3Zaa3NBbVFLdlhhdU9JUHJKaDlxWUNTSnFTcElTc0FSY1NOcXRUbUJ1Tlc2Q1BJaGx1dV91T01Hcm9yZzZIdzVGZkJNdw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Running a 5070 on a single daisy chained PcIE. NVIDIA",
+      "published_utc": "2026-12-26T12:51:25+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtzOWdYRGs5MjVoWTdYRUJvZzlBNDF0TWtqcUpnWXhwemllLVNrb0hZT2RMQy1fOXFISUxBdjFOb1VPelVlWVlYeUFJd1A2cEVTc3JvQi04bUU3RUFSdEJGN0tqSnp3S1FQMDZiWWxIY3Zaa3NBbVFLdlhhdU9JUHJKaDlxWUNTSnFTcElTc0FSY1NOcXRUbUJ1Tlc2Q1BJaGx1dV91T01Hcm9yZzZIdzVGZkJNdw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:51:25+00:00",
+          "title": "Running a 5070 on a single daisy chained PcIE. - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "5cdaaf8f46f5917aaa9ad0ab",
+      "topic": "pc",
+      "title": "LoRA Adapters - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUml4WXNhY1Z4LWhpVmctNEFacWRwVlozV0JYMC1acmpzNFo1cldma2tOdmRQTUptNlhCTE96NFdDODJpTHVMVktTR0NNSFZuX2xSdmRXUkZEQ180SjZ5T0RzQU9RVmQwSFljbU1GZGxhaWJuUTBkdlJVdmIxWlFaZFBpczRZU1E?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "LoRA Adapters NVIDIA Docs",
+      "published_utc": "2026-12-26T11:44:20+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUml4WXNhY1Z4LWhpVmctNEFacWRwVlozV0JYMC1acmpzNFo1cldma2tOdmRQTUptNlhCTE96NFdDODJpTHVMVktTR0NNSFZuX2xSdmRXUkZEQ180SjZ5T0RzQU9RVmQwSFljbU1GZGxhaWJuUTBkdlJVdmIxWlFaZFBpczRZU1E?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:44:20+00:00",
+          "title": "LoRA Adapters - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "f708720d7d6ff661f786fb15",
+      "topic": "ai",
+      "title": "Senior Research Scientist, LLM and Foundation Models - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCWS03WUlwUjUzYVBESW9Kd0tMX290X21mSDdLNXFfam9SejZsX2JVaVNiYkUwY2FZaFpxdm1ydllFbzFrUGRLdmJZZmpzSHo1WndlanhFX09nZ3lr?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Senior Research Scientist, LLM and Foundation Models NVIDIA",
+      "published_utc": "2026-12-26T02:29:10+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCWS03WUlwUjUzYVBESW9Kd0tMX290X21mSDdLNXFfam9SejZsX2JVaVNiYkUwY2FZaFpxdm1ydllFbzFrUGRLdmJZZmpzSHo1WndlanhFX09nZ3lr?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T02:29:10+00:00",
+          "title": "Senior Research Scientist, LLM and Foundation Models - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "a85592b42b015269f846a0df",
+      "topic": "pc",
+      "title": "Hybrid Work - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeC1ZX05YNlRrLUlVWFV2QUVTZ1FDTTZJUDZmWS00dWFsRTFiaWpqOE9saExHak1COVZmZkNoU1dsbENSUkJ3M0ZoMHh2YWE1SFYwUFpqNlV3TTlUaHFXeFdkUmo1WmhCb0tHVFR6VU4ycmNVakQwUnN4a3g4YjJHNE9ENU5ydWU0ZEFhTExMX05jamRlSWc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Hybrid Work Microsoft",
+      "published_utc": "2026-12-26T02:47:24+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeC1ZX05YNlRrLUlVWFV2QUVTZ1FDTTZJUDZmWS00dWFsRTFiaWpqOE9saExHak1COVZmZkNoU1dsbENSUkJ3M0ZoMHh2YWE1SFYwUFpqNlV3TTlUaHFXeFdkUmo1WmhCb0tHVFR6VU4ycmNVakQwUnN4a3g4YjJHNE9ENU5ydWU0ZEFhTExMX05jamRlSWc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T02:47:24+00:00",
+          "title": "Hybrid Work - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "6eb1308bc50654649d608409",
+      "topic": "pc",
+      "title": "Microsoft Foundry blocks my manual deployment of gpt-6.3-astra with: “Our system has detected this request as unusual activity for your account.” Please route this for an account eligibility/risk review and clear the deployment block if it was applie",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOekRMWXRPdGtNaU15VENPM2ItNXN0anFfQVlxVlQ3d0JMWXFzcDhFNUlNRXp6Q1NwUERtdkxGR0FMOHNTdnhtOTBTRlBXUHhOejRZQTBpRDhDSDVQTFZodGZzc3M0ZTlYNUFYbVdlWnI4QjRqYlo1RzRqdDluc2Y2QWY3WF9HS0I4T2lnOWVwMXZjZTNjNWFzbmdTTzdMN0V2ZTFLY2xmZWFKbEx4R0dV?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Microsoft Foundry blocks my manual deployment of gpt-6.3-astra with: “Our system has detected this request as unusual activity for your account.” Please route this for an account eligibility/risk review and clear the deployment block if it was applied in Microsoft Learn",
+      "published_utc": "2026-12-25T20:43:15+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOekRMWXRPdGtNaU15VENPM2ItNXN0anFfQVlxVlQ3d0JMWXFzcDhFNUlNRXp6Q1NwUERtdkxGR0FMOHNTdnhtOTBTRlBXUHhOejRZQTBpRDhDSDVQTFZodGZzc3M0ZTlYNUFYbVdlWnI4QjRqYlo1RzRqdDluc2Y2QWY3WF9HS0I4T2lnOWVwMXZjZTNjNWFzbmdTTzdMN0V2ZTFLY2xmZWFKbEx4R0dV?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T20:43:15+00:00",
+          "title": "Microsoft Foundry blocks my manual deployment of gpt-6.3-astra with: “Our system has detected this request as unusual activity for your account.” Please route this for an account eligibility/risk review and clear the deployment block if it was applie"
+        }
+      ]
+    },
+    {
+      "id": "cc86d1c764488af77969ebff",
+      "topic": "pc",
+      "title": "Windows 11 November–December Update Error 0x800f081f (KB5132057, KB5135566, KB5143579) - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeV9PUVVoVmx2SURnMExwNWRGY0dvVlY3RnBUY0hiOVVOdnBpeTJGU2lPaE1mc1diWkQ3NTBiT3Q0M2RVQmRnenJKaTRFSnB4OGtjSHQ1WlNkUWNzNGdGQXRsNjFnVG93cG1pTXVOOEFRblBYanNON0N4VDZGMkV2WkpxeU80T0F0V1paVnAtNDZwMUhUOTZKTkFjcGZ6NUg0WEpMalZsWGlsTTBjSDcxcnhlYTQxOHZaLXY4cmh5cy1VY05UMzRNYzNoMldMSjVXN3kyTWNabmk5Y3hhcThZLVV3SkVWR2J3Yk5sUmtpN1RPUWQ5TXRUQmZkb01CeTA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Windows 11 November–December Update Error 0x800f081f (KB5132057, KB5135566, KB5143579) Microsoft Community Hub",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeV9PUVVoVmx2SURnMExwNWRGY0dvVlY3RnBUY0hiOVVOdnBpeTJGU2lPaE1mc1diWkQ3NTBiT3Q0M2RVQmRnenJKaTRFSnB4OGtjSHQ1WlNkUWNzNGdGQXRsNjFnVG93cG1pTXVOOEFRblBYanNON0N4VDZGMkV2WkpxeU80T0F0V1paVnAtNDZwMUhUOTZKTkFjcGZ6NUg0WEpMalZsWGlsTTBjSDcxcnhlYTQxOHZaLXY4cmh5cy1VY05UMzRNYzNoMldMSjVXN3kyTWNabmk5Y3hhcThZLVV3SkVWR2J3Yk5sUmtpN1RPUWQ5TXRUQmZkb01CeTA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Windows 11 November–December Update Error 0x800f081f (KB5132057, KB5135566, KB5143579) - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "5af339a5b315d6e47dc2aa1f",
+      "topic": "pc",
+      "title": "Orynex - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMHpqazBBVXRuMDRfR1AwX2VqUXdQdWd1cWt6U2tNdllxME91NGxtZjRReVNObjI4MHU1MTJCS3dPNGE2UEc4anIwN3o0bUpMT291OURiZTdCUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Orynex Microsoft Store",
+      "published_utc": "2026-12-26T11:21:04+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMHpqazBBVXRuMDRfR1AwX2VqUXdQdWd1cWt6U2tNdllxME91NGxtZjRReVNObjI4MHU1MTJCS3dPNGE2UEc4anIwN3o0bUpMT291OURiZTdCUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:21:04+00:00",
+          "title": "Orynex - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "b8ac569afa74b03fefdea707",
+      "topic": "pc",
+      "title": "Skyline Reflex - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CZkdzMmt0QkNyV2hORl80eVUyc2Nyb1BwY1NvX2NxUW9BOUUyYkZaRzdmQ21Kam9kV1ZSa3A1QmR4Z2poYnRnaWNkMUtNZC10bm1ybHVnVmhQZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Skyline Reflex Microsoft Store",
+      "published_utc": "2026-12-26T09:57:06+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CZkdzMmt0QkNyV2hORl80eVUyc2Nyb1BwY1NvX2NxUW9BOUUyYkZaRzdmQ21Kam9kV1ZSa3A1QmR4Z2poYnRnaWNkMUtNZC10bm1ybHVnVmhQZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T09:57:06+00:00",
+          "title": "Skyline Reflex - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "ad134ad894b730e2588536c5",
+      "topic": "pc",
+      "title": "Microsoft Update Catalog - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DNVhQSTBCT2dUc2c3SEdxVGtvZ3l5ZFZSNHQtVW9hZXNpb3NDUlhJel9pSkMzSUtLYjRvQ0ZIekstU2NVQXNZQ1RwRjI5N0s4Q1Jpc2dRQ3RrUUJIVDZtNHR1dUZXcHpQS0drRA?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Microsoft Update Catalog Microsoft Update Catalog",
+      "published_utc": "2026-12-25T23:16:14+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DNVhQSTBCT2dUc2c3SEdxVGtvZ3l5ZFZSNHQtVW9hZXNpb3NDUlhJel9pSkMzSUtLYjRvQ0ZIekstU2NVQXNZQ1RwRjI5N0s4Q1Jpc2dRQ3RrUUJIVDZtNHR1dUZXcHpQS0drRA?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T23:16:14+00:00",
+          "title": "Microsoft Update Catalog - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "87b85d0d5b3c32e72bf86436",
+      "topic": "pc",
+      "title": "Taskvas - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fZjBFN1FCZlR3THd4WWNkZDVFSEY1RDFDOElwQTh1cW5IdzRtYlJYSUN1QXl0akEwQjAxY2lNVTR2azBnQnJ2bG5RcjJTbTVvUWh1UzV4NGhpbk5HRmVvUTF1ZHMtSmdVbFdPNkJB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Taskvas Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fZjBFN1FCZlR3THd4WWNkZDVFSEY1RDFDOElwQTh1cW5IdzRtYlJYSUN1QXl0akEwQjAxY2lNVTR2azBnQnJ2bG5RcjJTbTVvUWh1UzV4NGhpbk5HRmVvUTF1ZHMtSmdVbFdPNkJB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Taskvas - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "0066b7f339e1cd0491ee4faf",
+      "topic": "ai",
+      "title": "Ecuador landslides triggered by heavy rains kill 17 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTlBdEQ0QWlyQzQtZWZqYjhPeTZQdmgzdzVyX1p5OFJhWUhsd011RGVJbjkwaFIydmFQVENaTGpkLTlTZWtXTGFPU2dqRXUtWE9pTGVsS3RabDBDcU9wX1FIOGN0YjJYNHZMV2stbFllb25nMXAwQkIzVWI2NWR6ODRXMXp4WGxnalFoRzhTRkxCR0x3OGZsV2VOa1I3bi1VbEM1b29TM2ZiYTNL?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Ecuador landslides triggered by heavy rains kill 17 Reuters",
+      "published_utc": "2026-12-26T11:40:36+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRTlBdEQ0QWlyQzQtZWZqYjhPeTZQdmgzdzVyX1p5OFJhWUhsd011RGVJbjkwaFIydmFQVENaTGpkLTlTZWtXTGFPU2dqRXUtWE9pTGVsS3RabDBDcU9wX1FIOGN0YjJYNHZMV2stbFllb25nMXAwQkIzVWI2NWR6ODRXMXp4WGxnalFoRzhTRkxCR0x3OGZsV2VOa1I3bi1VbEM1b29TM2ZiYTNL?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:40:36+00:00",
+          "title": "Ecuador landslides triggered by heavy rains kill 17 - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "8b5930baa7a16855b9653605",
+      "topic": "ai",
+      "title": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Myanmar's military-backed leader to visit China ahead of peace conference Reuters",
+      "published_utc": "2026-12-26T02:04:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T02:04:00+00:00",
+          "title": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "745ed9f60558463e346a143a",
+      "topic": "ai",
+      "title": "nkk - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4taXk5UTJhcjEzOUk3WVkxOVBjTkphZTZQc091Q2VXWWh5SEJranZkUHptcFNOck1xZVlBY0cxQnExa013WXBzdU1ZVHBVekNLdE1vc3M0TEctVWpmQ3dOTTdGdFlWQUxjTHc?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "nkk Artificial Analysis",
+      "published_utc": "2026-12-26T13:46:36+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4taXk5UTJhcjEzOUk3WVkxOVBjTkphZTZQc091Q2VXWWh5SEJranZkUHptcFNOck1xZVlBY0cxQnExa013WXBzdU1ZVHBVekNLdE1vc3M0TEctVWpmQ3dOTTdGdFlWQUxjTHc?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T13:46:36+00:00",
+          "title": "nkk - Artificial Analysis"
         }
       ]
     }

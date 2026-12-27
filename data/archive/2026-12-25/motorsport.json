@@ -266,32 +266,6 @@
       ]
     },
     {
-      "id": "c0b1f7152d2d96ac30c2fcdc",
-      "topic": "F1",
-      "title": "Why the Barcelona-Catalunya Grand Prix is special - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVpiRC1WMVl1UGg0SDdHQ3JrMkNOeWJrU2d0RENzWWtXOXpLLVpXUVo2OGh5Mmh4VmFwdWRnd2wwX0xjM1U2VnpnRzdBeHRVcmtWeDlDazVLNkxOcF9UZFNkUEM2dkprazA3YkNpX3RSU0FzSU81bGxhbFlwMEVzWE8xeDVKTkozNlpGZU41dUhPVmpQMEF1eHVmRjk0MGNobk1sTkxDLWItMFRmVXdJbmJSM3pCZDhqWm5OS1p6YV9pOUZOVGRYUTVMOGR4QU5JTExWYkt5NEpnUQ?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Why the Barcelona-Catalunya Grand Prix is special Formula 1",
-      "published_utc": "2026-12-24T19:24:43+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcVpiRC1WMVl1UGg0SDdHQ3JrMkNOeWJrU2d0RENzWWtXOXpLLVpXUVo2OGh5Mmh4VmFwdWRnd2wwX0xjM1U2VnpnRzdBeHRVcmtWeDlDazVLNkxOcF9UZFNkUEM2dkprazA3YkNpX3RSU0FzSU81bGxhbFlwMEVzWE8xeDVKTkozNlpGZU41dUhPVmpQMEF1eHVmRjk0MGNobk1sTkxDLWItMFRmVXdJbmJSM3pCZDhqWm5OS1p6YV9pOUZOVGRYUTVMOGR4QU5JTExWYkt5NEpnUQ?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T19:24:43+00:00",
-          "title": "Why the Barcelona-Catalunya Grand Prix is special - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "5d9a1d310ff8e6fec7f132ac",
       "topic": "NASCAR",
       "title": "Austin Cindric - NASCAR.com",
@@ -1678,11 +1652,11 @@
     {
       "id": "e3533583c65cf411937d3b3d",
       "topic": "Super Formula",
-      "title": "SUPER FORMULAのテレメトリデータを活用した データサイエンティスト研修を 『Reスキル講座』として開講 ～2027年4月開講 - スーパーフォーミュラ",
+      "title": "SUPER FORMULAのテレメトリデータを活用した データサイエンティスト研修を 『Reスキル講座』として開講 ～2027年4月開講、受講エントリー受け付け中 - スーパーフォーミュラ",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MN0tGd05FVTNIdTh4aWctWXR1SFhIVFltamZfYzM4cDhDZFFLbmNIcVI4LU1jc2E2Y29Db1JjVndsNWVnR2UxVTF5ZGJaOThGcS1kWV9B?oc=5",
       "source": "Super Formula Official",
       "publisher": "スーパーフォーミュラ",
-      "description": "SUPER FORMULAのテレメトリデータを活用した データサイエンティスト研修を 『Reスキル講座』として開講 ～2027年4月開講 スーパーフォーミュラ",
+      "description": "SUPER FORMULAのテレメトリデータを活用した データサイエンティスト研修を 『Reスキル講座』として開講 ～2027年4月開講、受講エントリー受け付け中 スーパーフォーミュラ",
       "published_utc": "2026-12-25T02:09:53+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
@@ -1697,7 +1671,7 @@
           "publisher": "スーパーフォーミュラ",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T02:09:53+00:00",
-          "title": "SUPER FORMULAのテレメトリデータを活用した データサイエンティスト研修を 『Reスキル講座』として開講 ～2027年4月開講 - スーパーフォーミュラ"
+          "title": "SUPER FORMULAのテレメトリデータを活用した データサイエンティスト研修を 『Reスキル講座』として開講 ～2027年4月開講、受講エントリー受け付け中 - スーパーフォーミュラ"
         }
       ]
     },
@@ -2132,6 +2106,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e57f52034382",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFdBWTdDMDByLVJqWTVjUG93MnE5U0ZoeXoxcW4wUC01QjFhSHk1YXFuclVJTzNscTFnM2lsSUlNWHZBZzFfTl94OGpKLU9jLXhES1oxeXltR0s4dlFwdmlPY3hCdVJEQWZmYVpSN3BYZ1NpVzF1S2lIc2o4eXVQOFY4eDV6ZW1t?oc=5",
@@ -7103,6 +7078,137 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T00:25:40+00:00",
           "title": "Delalande Martial / Burglin Pierre | 30 Rallye Automobile Monte-Carlo 1961 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7847e6e7e4e3ac4ce5af8d3f",
+      "topic": "WEC",
+      "title": "Fleming Wins FIA Action Of The Year",
+      "url": "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html",
+      "source": "DailySportscar",
+      "publisher": "DailySportscar",
+      "description": "Tom Fleming was recognised at last weekend’s FIA Awards in Shanghai, as the winner of the fan-voted FIA World Endurance Championship’s Action of the Year award. The Garage 59 racer was nominated for his overtake on TF Sport’s Jonny Edgar during the 6 Hours of Imola, as the British pair battled for the LMGT3 lead. […] The post Fleming Wins FIA Actio",
+      "published_utc": "2026-12-24T15:45:44+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://www.dailysportscar.com/2026/12/24/fleming-wins-fia-action-of-the-year.html",
+          "source": "DailySportscar",
+          "publisher": "DailySportscar",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-24T15:45:44+00:00",
+          "title": "Fleming Wins FIA Action Of The Year"
+        }
+      ]
+    },
+    {
+      "id": "e9d921ae7f3955951ce817c9",
+      "topic": "F1",
+      "title": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVXVib3ZqTEp2Z1Qyd2xOa2xxa3dDdFZLZWdUMjRaUFpLMjdTZGJkOVp6QWxvRGYtcXRBZVJiWGxpa20xbFNRUU54Q3czcTdkdXhsZ0lvZWhRSXE5Q04ybklKSGFPZlo5Znhhd0s5MzhRc1FFdTJoVWV1R3NqQ2Jua2xMcw?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil Auto Motor und Sport",
+      "published_utc": "2026-12-25T02:39:30+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "e57f52034382",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVXVib3ZqTEp2Z1Qyd2xOa2xxa3dDdFZLZWdUMjRaUFpLMjdTZGJkOVp6QWxvRGYtcXRBZVJiWGxpa20xbFNRUU54Q3czcTdkdXhsZ0lvZWhRSXE5Q04ybklKSGFPZlo5Znhhd0s5MzhRc1FFdTJoVWV1R3NqQ2Jua2xMcw?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T02:39:30+00:00",
+          "title": "Sternzeichen Löwe: Charakter, Stärken und Fahrstil - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
+      "id": "e4e5ef2f923fca6b911523aa",
+      "topic": "F1",
+      "title": "FIA press conference schedule - Austria - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNEdWWUJCZ3p1U3F5Z2lSWjhQR2NjSkJHUmNWUEUzWm54bUxPQk9hVW9KN0dval94VVUtc0lKQlEyMU51bTlGYW9TUkJ0eFFtcnpLNF9mYnFoOVhxdUNqSjZjbE5TZjFyc2p6bkRKeEFkck9qai14RkcwaTF5OGY5ZnpnS2NkazdhVFVTd25MYnkzN0FDT2Jocl9IRnA0Tm9NZEM5S09zUUJvenZBLUFrUmZUNXR5aEowczVzUTZIbDZhN0x4VlhDNw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "FIA press conference schedule - Austria Formula 1",
+      "published_utc": "2026-12-25T12:09:15+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNEdWWUJCZ3p1U3F5Z2lSWjhQR2NjSkJHUmNWUEUzWm54bUxPQk9hVW9KN0dval94VVUtc0lKQlEyMU51bTlGYW9TUkJ0eFFtcnpLNF9mYnFoOVhxdUNqSjZjbE5TZjFyc2p6bkRKeEFkck9qai14RkcwaTF5OGY5ZnpnS2NkazdhVFVTd25MYnkzN0FDT2Jocl9IRnA0Tm9NZEM5S09zUUJvenZBLUFrUmZUNXR5aEowczVzUTZIbDZhN0x4VlhDNw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T12:09:15+00:00",
+          "title": "FIA press conference schedule - Austria - Formula 1"
+        }
+      ]
+    },
+    {
+      "id": "131027f734bd678f17b7c045",
+      "topic": "F1",
+      "title": "Scuderia Ferrari Charles LeClerc 60 x 90 Flag - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZFU5aFBYVlhtaEFSZUZXNkFiRG1NbEJKRXFjcVFpWmFVQy1mS1kzTzAzNlhhdlZOVllQdjBiNWdUeTU2bFgySWlSLVBibXJKdXJEV3FSbWQtdkgtbnN1VGVBVW9wWnNSTXZxb3p1M1VpZVB2T0h1V09nTzBoTXF1WW55Q2pMVGNDd3ZHNDl0WHpIRUF4VlpPTVd0SHU2Rk41S29GR1pJdElQOXNnRzE1WDNmOGlpR01oNUtoM1N1bFFIc0h4RDB3MTUyNThpRWNMeG5UbG9iWm1qMHJmdEo2ZExSUG8teU1xbmo3VXI5ODlQMFZobjd1MTVMNmgwTlNiUTZMU2NkZjN3enVfN3ZzU2ptWE5adkNidUhsZw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Scuderia Ferrari Charles LeClerc 60 x 90 Flag F1 Store",
+      "published_utc": "2026-12-25T07:48:52+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZFU5aFBYVlhtaEFSZUZXNkFiRG1NbEJKRXFjcVFpWmFVQy1mS1kzTzAzNlhhdlZOVllQdjBiNWdUeTU2bFgySWlSLVBibXJKdXJEV3FSbWQtdkgtbnN1VGVBVW9wWnNSTXZxb3p1M1VpZVB2T0h1V09nTzBoTXF1WW55Q2pMVGNDd3ZHNDl0WHpIRUF4VlpPTVd0SHU2Rk41S29GR1pJdElQOXNnRzE1WDNmOGlpR01oNUtoM1N1bFFIc0h4RDB3MTUyNThpRWNMeG5UbG9iWm1qMHJmdEo2ZExSUG8teU1xbmo3VXI5ODlQMFZobjd1MTVMNmgwTlNiUTZMU2NkZjN3enVfN3ZzU2ptWE5adkNidUhsZw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T07:48:52+00:00",
+          "title": "Scuderia Ferrari Charles LeClerc 60 x 90 Flag - F1 Store"
+        }
+      ]
+    },
+    {
+      "id": "88d68d4ab359d7d61dd6c256",
+      "topic": "other_motorsport",
+      "title": "【写真17】ラルフ・シューマッハー（トヨタ） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00YWFsYTBxcFgtdW9IZHVoTTY0SlhzUDVFU0xwNm1JVUNaWlhUMXFQekw1VGUtN3hfX0pxdG42dmtPZkdCTWRvUGNWMnJNWjEzT0xha2FsY1VqcDVvVkN4a3E1dGlDd1l4ZFZz?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真17】ラルフ・シューマッハー（トヨタ） autosport web",
+      "published_utc": "2026-12-25T04:55:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00YWFsYTBxcFgtdW9IZHVoTTY0SlhzUDVFU0xwNm1JVUNaWlhUMXFQekw1VGUtN3hfX0pxdG42dmtPZkdCTWRvUGNWMnJNWjEzT0xha2FsY1VqcDVvVkN4a3E1dGlDd1l4ZFZz?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T04:55:00+00:00",
+          "title": "【写真17】ラルフ・シューマッハー（トヨタ） - autosport web"
         }
       ]
     }

@@ -1,4 +1,4 @@
-# smartphones / 2026-12-26 / 候補 1–13
+# smartphones / 2026-12-26 / 候補 1–12
 
 - [Here&#039;s another look at the iPhone 20 Pro&#039;s quad-curved front glass](https://www.gsmarena.com/heres_another_look_at_the_iphone_20_pros_quadcurved_front_glass-news-76062.php) — GSMArena｜優先｜2026-12-25T15:00:02+00:00 UTC｜article_metadata
 - [Honor&#039;s first wide foldable may borrow a familiar camera island design](https://www.gsmarena.com/honors_first_wide_foldable_may_borrow_a_familiar_camera_island_design-news-76064.php) — GSMArena｜優先｜2026-12-26T14:02:02+00:00 UTC｜article_metadata
@@ -12,4 +12,3 @@
 - [ダイソーで「透明なスマホの充電環境」を550円でそろえてみた　激安セットは実用に耐えるのか？：格安雑貨店のガジェットを試す](https://www.itmedia.co.jp/mobile/articles/2612/26/news013.html) — ITmedia Mobile｜要確認｜2026-12-26T02:00:00+00:00 UTC｜article_metadata
 - [ワークマンがTVアニメ版「薬屋のひとりごと」とのコラボウォレットショルダーを発売：Mobile Weekly Top10](https://www.itmedia.co.jp/mobile/articles/2612/26/news014.html) — ITmedia Mobile｜要確認｜2026-12-26T05:00:00+00:00 UTC｜article_metadata
 - [Smartphone for AC — Your phone, your drive. 2.3.18 - overtake.gg](https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjJ5TWFJNTFoYnZ5T1phUmJaWEMtSTZONVB2T3gxMmFDNTNRTVlfNEV0V25TdFI4TGRfdEJqZW9vUVZkMTJLbjdXcHdzZjVMUW9QRWRxZ0tETS0wOEpoSWw4WF9mWUZUZ2d4YlFKdEUxVXlucUcza1FxRHo0cWlvRi1vMWo1WFNObkZvSWFkeEx2bnZv?oc=5) — OverTake｜要確認｜2026-12-26T01:35:18+00:00 UTC｜discovery_index
-- [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad Go 2 \[GLO ADDED - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5) — OnePlus Audio｜要確認｜2026-12-26T12:35:37+00:00 UTC｜discovery_index

@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "316a5a069a052bf9afd187a6",
-      "topic": "racing_games",
-      "title": "Gran Turismo 2 - PCGamingWiki - PCGamingWiki",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVZCbHZRN004UkJVb2xzVU9SZU45VjZEMVN1SW9WMlhzYm5sWEdXOXZ1OFlVenBiMVdiTEFWa3hBWGlTdlRFWUpMSVNtMjU4TTZfMEVXSlAwV1cyRW45QnNHVmpDT0c3N1Y5WWs0SXQ1NWZsbnRyd0pXTDZvaHRvOHY1T0ZYSF9ZbXZr?oc=5",
-      "source": "PCGamingWiki",
-      "publisher": "PCGamingWiki",
-      "description": "Gran Turismo 2 - PCGamingWiki PCGamingWiki",
-      "published_utc": "2026-12-24T03:20:41+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVVZCbHZRN004UkJVb2xzVU9SZU45VjZEMVN1SW9WMlhzYm5sWEdXOXZ1OFlVenBiMVdiTEFWa3hBWGlTdlRFWUpMSVNtMjU4TTZfMEVXSlAwV1cyRW45QnNHVmpDT0c3N1Y5WWs0SXQ1NWZsbnRyd0pXTDZvaHRvOHY1T0ZYSF9ZbXZr?oc=5",
-          "source": "PCGamingWiki",
-          "publisher": "PCGamingWiki",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T03:20:41+00:00",
-          "title": "Gran Turismo 2 - PCGamingWiki - PCGamingWiki"
-        }
-      ]
-    },
-    {
       "id": "230c205839eae36b9d4d6699",
       "topic": "racing_games",
       "title": "Toyota AE86 Super N2 | 18 Breakable Parts 0.9.8 - overtake.gg",
@@ -214,6 +188,32 @@
       ]
     },
     {
+      "id": "efa17a72b2422be8eb386179",
+      "topic": "racing_games",
+      "title": "Wada Pass (Tokyo side) 0.2.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tMm92ckJZY3lORFNEeVhRQ2k2bkgzdUVCak95ZTRsWVBOeW41OVo5dDM0NmUtWFhRMGJrb09tTXBXYlZSUEppdkdDc1h4MXgzQ3h5NU52eWNUWkltUmwzYUJDUGdraG5LOFpDN2hR?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Wada Pass (Tokyo side) 0.2.0 overtake.gg",
+      "published_utc": "2026-12-24T13:58:42+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tMm92ckJZY3lORFNEeVhRQ2k2bkgzdUVCak95ZTRsWVBOeW41OVo5dDM0NmUtWFhRMGJrb09tTXBXYlZSUEppdkdDc1h4MXgzQ3h5NU52eWNUWkltUmwzYUJDUGdraG5LOFpDN2hR?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T13:58:42+00:00",
+          "title": "Wada Pass (Tokyo side) 0.2.0 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "b68532ccd2facefb607245dd",
       "topic": "racing_games",
       "title": "SpotterEngineer – Voice spotter and race engineer for Assetto Corsa beta.2.3.3 - overtake.gg",
@@ -236,32 +236,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T20:23:55+00:00",
           "title": "SpotterEngineer – Voice spotter and race engineer for Assetto Corsa beta.2.3.3 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "59502b6036ac6857c43c5453",
-      "topic": "racing_games",
-      "title": "Curb & Apex (was AC EVO Paddock) - Telemetry, Lap Analysis, Delta HUD & Leaderboards 0.15.0-beta.1 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUkzeUdDNXFhaDg3ZzlLcWxLeG1NYzhWalJ2Q2UtMFpkdEFEWE9xRHQ0TU5lakZzU01IT091cS1PbV93akQxMno4aG9nZFJQYzNkNnA4Wjk5bVJGWEoycW5PYVBwSWQ5eXFCOTFBYVo5YmpWazZETHVvWkJrV1JWcjBFNzFmYU4tR01XTG1qZnlOVW50a3kzbi1wZWFXX1J2djh6MGRUQ2FrQU1wQlhIb2NGcUlFQQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Curb & Apex (was AC EVO Paddock) - Telemetry, Lap Analysis, Delta HUD & Leaderboards 0.15.0-beta.1 overtake.gg",
-      "published_utc": "2026-12-23T21:01:31+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUkzeUdDNXFhaDg3ZzlLcWxLeG1NYzhWalJ2Q2UtMFpkdEFEWE9xRHQ0TU5lakZzU01IT091cS1PbV93akQxMno4aG9nZFJQYzNkNnA4Wjk5bVJGWEoycW5PYVBwSWQ5eXFCOTFBYVo5YmpWazZETHVvWkJrV1JWcjBFNzFmYU4tR01XTG1qZnlOVW50a3kzbi1wZWFXX1J2djh6MGRUQ2FrQU1wQlhIb2NGcUlFQQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T21:01:31+00:00",
-          "title": "Curb & Apex (was AC EVO Paddock) - Telemetry, Lap Analysis, Delta HUD & Leaderboards 0.15.0-beta.1 - overtake.gg"
         }
       ]
     },
@@ -1480,11 +1454,11 @@
     {
       "id": "95f4a42f7ec08a6c9b133684",
       "topic": "racing_games",
-      "title": "Bahrain International Circuit OPEN BETA - overtake.gg",
+      "title": "Bahrain International Circuit OPEN BETA V0.13 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmgyYTVzZXc5ZDNfLTJsajdKamxnNVBvT3NLTlR6YmNOUVdvSTF4SWwycEVCZWZYaGFFYWdnUklfVXM5VGlFMENUNlJNT2NqUnpQS2FBM09hTFNWeWFrLVViM1hlR0Yya0RhMFV0N0tRdDEya0N3d3RyVmZFMG8ycXJUdjFGUHM?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Bahrain International Circuit OPEN BETA overtake.gg",
+      "description": "Bahrain International Circuit OPEN BETA V0.13 overtake.gg",
       "published_utc": "2026-12-24T09:00:01+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
@@ -1499,7 +1473,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T09:00:01+00:00",
-          "title": "Bahrain International Circuit OPEN BETA - overtake.gg"
+          "title": "Bahrain International Circuit OPEN BETA V0.13 - overtake.gg"
         }
       ]
     },
@@ -2852,12 +2826,12 @@
     {
       "id": "bd8f9462526c330a5e657a53",
       "topic": "racing_games",
-      "title": "Futatsuzuka Pass (Tokyo) 0.1.2 - overtake.gg",
+      "title": "Futatsuzuka Pass (Tokyo) 0.2.0 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZejBTVzhhQ1UxWDVTUmtVXzAzTk81c0R2ZVJCMG43aDk1SzFua05MQTd5WE1mTFFBWEhxM1BHbXdKUEI3MWFLdXBUcGZ5NVJoT184bG1hNWtVTmR2amRqZVNVWWd4YlN6ZXluMDRHYWs?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Futatsuzuka Pass (Tokyo) 0.1.2 overtake.gg",
-      "published_utc": "2026-12-24T13:46:01+00:00",
+      "description": "Futatsuzuka Pass (Tokyo) 0.2.0 overtake.gg",
+      "published_utc": "2026-12-24T01:41:31+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2870,8 +2844,8 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T13:46:01+00:00",
-          "title": "Futatsuzuka Pass (Tokyo) 0.1.2 - overtake.gg"
+          "published_utc": "2026-12-24T01:41:31+00:00",
+          "title": "Futatsuzuka Pass (Tokyo) 0.2.0 - overtake.gg"
         }
       ]
     },
@@ -4372,6 +4346,139 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T21:00:43+00:00",
           "title": "Aston Martin DBR1/3 - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d18b9234c024cd9c20ba56b3",
+      "topic": "handhelds",
+      "title": "Tugboat's Boneventure - Steam",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zRTlKNlJxQXdjUXpPUVVET1FQY1M1Q3lROUF5UUR0MFREUS13ck5yajFMcUZfTkpmQlVGdm5QVzBlMkZBenkyVkdGdWZ2TTdnbmc5UXdMSkxFSzRHQzMwSml6cXUzZGtPZkFrc0xqQmZwYkdk?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Tugboat's Boneventure Steam",
+      "published_utc": "2026-12-24T08:00:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zRTlKNlJxQXdjUXpPUVVET1FQY1M1Q3lROUF5UUR0MFREUS13ck5yajFMcUZfTkpmQlVGdm5QVzBlMkZBenkyVkdGdWZ2TTdnbmc5UXdMSkxFSzRHQzMwSml6cXUzZGtPZkFrc0xqQmZwYkdk?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T08:00:00+00:00",
+          "title": "Tugboat's Boneventure - Steam"
+        }
+      ]
+    },
+    {
+      "id": "eeaf7ea765e6e7128a95b751",
+      "topic": "racing_games",
+      "title": "Happy Holidays from Assetto Corsa - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTFpQXhuWU5pc3YxSm5rNFhoSW4zbWxlR0RQU0FhOGl3c3kxNVB4V3ZMQjJab29ER1BJZUstd0RxcTNvWUY5SU1pOE8tMGxfaVd6bUwtVVo5WW9VNnZtWGhqanB5Z1UtOHBGNXZJWjVhekFHTkk5XzBOZHU4ZFBDNDBxbTJ6N0ZkaWNQVHVVWGJBRGR0?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Happy Holidays from Assetto Corsa Steam",
+      "published_utc": "2026-12-24T14:59:19+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "bd1a381ae1f9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTFpQXhuWU5pc3YxSm5rNFhoSW4zbWxlR0RQU0FhOGl3c3kxNVB4V3ZMQjJab29ER1BJZUstd0RxcTNvWUY5SU1pOE8tMGxfaVd6bUwtVVo5WW9VNnZtWGhqanB5Z1UtOHBGNXZJWjVhekFHTkk5XzBOZHU4ZFBDNDBxbTJ6N0ZkaWNQVHVVWGJBRGR0?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:59:19+00:00",
+          "title": "Happy Holidays from Assetto Corsa - Steam"
+        }
+      ]
+    },
+    {
+      "id": "510e30067a199776b0de01a8",
+      "topic": "racing_games",
+      "title": "《神力科莎EVO》 Assetto Corsa EVO - Happy Holidays from Assetto Corsa - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnE4cTFUclRaQlNJb1FlQmJwNDFsSE5rWHh4WFNzSlhIQlo1OTZPSWZUM3ZFSmE1Qi1hcW4wb1VLZEQybzhlRlRZZnc4TzRpMzJzcndjb0tmbU5RRHc1ZnZfQ2lyT01YZVZZRHdUdjZ1UlNVWFNQN2V6SlhHd3I5V3lHdGhNTlVSNk5QQk9CSDZSdk9hSmlnLQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "《神力科莎EVO》 Assetto Corsa EVO - Happy Holidays from Assetto Corsa Steam",
+      "published_utc": "2026-12-24T14:59:19+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnE4cTFUclRaQlNJb1FlQmJwNDFsSE5rWHh4WFNzSlhIQlo1OTZPSWZUM3ZFSmE1Qi1hcW4wb1VLZEQybzhlRlRZZnc4TzRpMzJzcndjb0tmbU5RRHc1ZnZfQ2lyT01YZVZZRHdUdjZ1UlNVWFNQN2V6SlhHd3I5V3lHdGhNTlVSNk5QQk9CSDZSdk9hSmlnLQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:59:19+00:00",
+          "title": "《神力科莎EVO》 Assetto Corsa EVO - Happy Holidays from Assetto Corsa - Steam"
+        }
+      ]
+    },
+    {
+      "id": "01fda51bde641169bd93a2b7",
+      "topic": "racing_games",
+      "title": "Happy Holidays from Assetto Corsa - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFhVbW5yX0liN2dxVkVOY09mY0tlNWpfNDlwdGZrODBjdUxvSlQ0aWUtSEp5a0xMaElFeHo3UGM4cTdfNEVZQWMxeEdVemI5RUZMQXNnTnExcm5oRFg1OEVrdFlISGpnaDI2Zmg1YjA5NDJockF3SWJsWUJ0bzRzU05FV1FwQUc0SnA2QXFLdUxyT1lwRkE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Happy Holidays from Assetto Corsa Steam",
+      "published_utc": "2026-12-24T14:59:19+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "bd1a381ae1f9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFhVbW5yX0liN2dxVkVOY09mY0tlNWpfNDlwdGZrODBjdUxvSlQ0aWUtSEp5a0xMaElFeHo3UGM4cTdfNEVZQWMxeEdVemI5RUZMQXNnTnExcm5oRFg1OEVrdFlISGpnaDI2Zmg1YjA5NDJockF3SWJsWUJ0bzRzU05FV1FwQUc0SnA2QXFLdUxyT1lwRkE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:59:19+00:00",
+          "title": "Happy Holidays from Assetto Corsa - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a2f3e07587663e80202082a3",
+      "topic": "racing_games",
+      "title": "Happy Holidays from Assetto Corsa - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd09XeVl1YUVIZmNiMENZOXJRNWliUEZ3aGdCSTB5Y0ZFTzBSNFppbnJNOHNqODl2NDVFU3pFZmFIQi1YLUZUUUJmb25iVktMMVJFdU9OMmJYSWhZRFFjSXVRc3dDb2RyYW54ZTNNMHlhTDRqVk1lRG44cTUyN0g4dDJTZDctWUkydUgza3V2bEZFcFk?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Happy Holidays from Assetto Corsa Steam",
+      "published_utc": "2026-12-24T14:59:19+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "possible_event_id": "bd1a381ae1f9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd09XeVl1YUVIZmNiMENZOXJRNWliUEZ3aGdCSTB5Y0ZFTzBSNFppbnJNOHNqODl2NDVFU3pFZmFIQi1YLUZUUUJmb25iVktMMVJFdU9OMmJYSWhZRFFjSXVRc3dDb2RyYW54ZTNNMHlhTDRqVk1lRG44cTUyN0g4dDJTZDctWUkydUgza3V2bEZFcFk?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:59:19+00:00",
+          "title": "Happy Holidays from Assetto Corsa - Steam"
         }
       ]
     }
