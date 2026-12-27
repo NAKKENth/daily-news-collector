@@ -1,5 +1,6 @@
-# wired / 2026-12-25 / 候補 51–64
+# wired / 2026-12-25 / 候補 51–65
 
+- [Nitsch DSHA-3FN - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE1HNF9DZmQ3OHVjVmZsa2JUUDRraExGUWJzbURQRm5UTFpvUlZQNlZRdmpYLVdCakp5LUw2Q0dxaWhyRmRld3hBMktZbXRFU0FWNFBGVU9Ga0pOaHp6eWZjZWxsX01reTh5U1BV?oc=5) — Head-Fi｜要確認｜2026-12-24T23:44:16+00:00 UTC｜discovery_index
 - [RCA 5U4G smooth black plate, matched pair - Head-Fi.org](https://news.google.com/rss/articles/CBMijAFBVV95cUxNOUg2dkFlcmh5RS1GX1BhVkZRVm1JYm5Jd05RaW1IZDd4VkZIN1BibjEwaXhFYmh2QzZTMGtacHdRb0puSk9lMW1ULTRuQ1Y0OTJPZVhqRFdDaERuakw0UVFpOFhnUU5UOEF1QWp0N1phbVVjOFZYeENaZ3Q2Nl9mUnNuMTZDOThyak5USw?oc=5) — Head-Fi｜要確認｜2026-12-25T02:22:05+00:00 UTC｜discovery_index
 - [Register - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-24T22:02:23+00:00 UTC｜discovery_index
 - [Riviera AIC 10 110v - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTE1ieE9Qd2l6Y19zOWoyOXNnN2pVN3lJLVU0MktQUVVqN2lEM1hzaHNDY1hJWVFtcEdIQ1lNVGFNRGItTmRhcUVTaDJOWHRSOHpEUjh6MmNSVFJXSmRsZkJsZERzR2Zmcmw5dkNyNGtNQTM?oc=5) — Head-Fi｜要確認｜2026-12-25T01:36:49+00:00 UTC｜discovery_index

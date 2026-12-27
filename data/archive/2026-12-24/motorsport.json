@@ -242,11 +242,11 @@
     {
       "id": "ef7bf79e19ff31f730952bd2",
       "topic": "IndyCar",
-      "title": "Why do drivers do installation laps? - Racer",
+      "title": "Why do drivers do installation laps? - RACER - Racing News",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZW92TGFXcWVEd1ZwNWlZUFZPUy1hMTNLVTdueENLZzdLWUhkWFFGZndkdlB3UWQ5NkhiLWJqdVNReVd1NEtXWjBvMktLZjdER2tfUDg2WFM4ajVnUmRmVGZPMVdtN0NSLXpud0hubXBKanJXM01wTjBkLUVlcGRNUg?oc=5",
       "source": "RACER",
       "publisher": "RACER - Racing News",
-      "description": "Why do drivers do installation laps? Racer",
+      "description": "Why do drivers do installation laps? RACER - Racing News",
       "published_utc": "2026-12-24T14:15:23+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
@@ -261,7 +261,7 @@
           "publisher": "RACER - Racing News",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T14:15:23+00:00",
-          "title": "Why do drivers do installation laps? - Racer"
+          "title": "Why do drivers do installation laps? - RACER - Racing News"
         }
       ]
     },
@@ -730,32 +730,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T00:38:57+00:00",
           "title": "Ty Dillon Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
-      "id": "05637670f4115fd231718f5d",
-      "topic": "NASCAR",
-      "title": "Denny Hamlin - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Denny Hamlin NASCAR.com",
-      "published_utc": "2026-12-24T08:43:57+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T08:43:57+00:00",
-          "title": "Denny Hamlin - NASCAR.com"
         }
       ]
     },
@@ -5708,6 +5682,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "c13644674b5b",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zbmRycXN0T0Y3empRejVRbUh0LUVkMVQydnlKWFdzYVlsQXRIMW40cDMxNENFQk51SGh0QWJWNmR0dlZMbnc3T21YQ2ZMYTgwNi1Zc2pHRQ?oc=5",
@@ -6132,32 +6107,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T14:57:45+00:00",
           "title": "Tron Gerhard - eWRC-results.com"
-        }
-      ]
-    },
-    {
-      "id": "8936fdbed55414390890e280",
-      "topic": "Dakar",
-      "title": "Dakar Rally - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qMVpKUWhCVnVhcExua3R2cUR0VEc2WnQ3SkdJaFhieDRfdkMwYWZzY3pSQXB6Zjd6SktIYmVEdjl6cTZKNndTdGhNV0w3dUk?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "Dakar Rally RACER - Racing News",
-      "published_utc": "2026-12-24T14:16:33+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qMVpKUWhCVnVhcExua3R2cUR0VEc2WnQ3SkdJaFhieDRfdkMwYWZzY3pSQXB6Zjd6SktIYmVEdjl6cTZKNndTdGhNV0w3dUk?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T14:16:33+00:00",
-          "title": "Dakar Rally - RACER - Racing News"
         }
       ]
     },
@@ -7805,6 +7754,58 @@
       ]
     },
     {
+      "id": "c24c793e41b70027f605d300",
+      "topic": "WEC",
+      "title": "RACER’s Top 5 moments of 2026: WEC edition - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qSEVXcTV0SWNua3R0N1ZWRnRzUVZMOGx1NmJGakpOVEp2N0NMNVp3TEdwX1FfZGJTUElsYksySF9qREtFcElUS1lCY25jbElWalBYcXdadGZteGdhcW9kT0EwX3puUFZ5TGVLdnE1WnVHMXVVRWxJNVFn?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "RACER’s Top 5 moments of 2026: WEC edition RACER - Racing News",
+      "published_utc": "2026-12-24T00:45:13+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qSEVXcTV0SWNua3R0N1ZWRnRzUVZMOGx1NmJGakpOVEp2N0NMNVp3TEdwX1FfZGJTUElsYksySF9qREtFcElUS1lCY25jbElWalBYcXdadGZteGdhcW9kT0EwX3puUFZ5TGVLdnE1WnVHMXVVRWxJNVFn?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T00:45:13+00:00",
+          "title": "RACER’s Top 5 moments of 2026: WEC edition - RACER - Racing News"
+        }
+      ]
+    },
+    {
+      "id": "ce5c8d08bcccd070212f5fa0",
+      "topic": "Dakar",
+      "title": "Red Bull KTM Factory Racing targeting three-peat as 2027 Dakar Rally relocates to Africa - RACER - Racing News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1pYT3RsWmF2Rk5JN09WTjFCSXh1ZUplUG5USll5ZnJwZmJ6eExLaUMwSy1nTmZscUlEeUhqRHZWaW1HUW5zNDl3eGNyQi1La3VGblZvbEQzS0JnQU0xRG9GcUtpQTd6UWlNNWtLVkFKRVJEcHA2bXdLejNxcTgxTkZkRnU0SzZkZnh2blh0ZGU4NHBIN0lPNnJobDMtZXNaaVpJQXp6ekhjUXZRYU1hTl9vaGo3MnZu?oc=5",
+      "source": "RACER",
+      "publisher": "RACER - Racing News",
+      "description": "Red Bull KTM Factory Racing targeting three-peat as 2027 Dakar Rally relocates to Africa RACER - Racing News",
+      "published_utc": "2026-12-24T00:21:24+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1pYT3RsWmF2Rk5JN09WTjFCSXh1ZUplUG5USll5ZnJwZmJ6eExLaUMwSy1nTmZscUlEeUhqRHZWaW1HUW5zNDl3eGNyQi1La3VGblZvbEQzS0JnQU0xRG9GcUtpQTd6UWlNNWtLVkFKRVJEcHA2bXdLejNxcTgxTkZkRnU0SzZkZnh2blh0ZGU4NHBIN0lPNnJobDMtZXNaaVpJQXp6ekhjUXZRYU1hTl9vaGo3MnZu?oc=5",
+          "source": "RACER",
+          "publisher": "RACER - Racing News",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T00:21:24+00:00",
+          "title": "Red Bull KTM Factory Racing targeting three-peat as 2027 Dakar Rally relocates to Africa - RACER - Racing News"
+        }
+      ]
+    },
+    {
       "id": "42bb91c123108fc2df89f37b",
       "topic": "IndyCar",
       "title": "INDYCAR Top 10 Stories of 2026: Arlington, Markham Raise Bar for Exciting New Street Races - INDYCAR.com",
@@ -7828,6 +7829,605 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T14:24:29+00:00",
           "title": "INDYCAR Top 10 Stories of 2026: Arlington, Markham Raise Bar for Exciting New Street Races - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "d66540d9a8f7d80796fddcd3",
+      "topic": "other_motorsport",
+      "title": "【海外ライターが選ぶF1ベストドライバー：8位ラッセル】大本命だったはずが輝けず。自信喪失と焦りも影響か - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KSEVIZ1hjZW52UjhJelMwS0N5d1RMbXJqbFMzMGk1X3ppZmpjN003amQySEQ3bXpMVm5MeEZyZ2ZKNXc4SkNz?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【海外ライターが選ぶF1ベストドライバー：8位ラッセル】大本命だったはずが輝けず。自信喪失と焦りも影響か autosport web",
+      "published_utc": "2026-12-24T09:06:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KSEVIZ1hjZW52UjhJelMwS0N5d1RMbXJqbFMzMGk1X3ppZmpjN003amQySEQ3bXpMVm5MeEZyZ2ZKNXc4SkNz?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T09:06:00+00:00",
+          "title": "【海外ライターが選ぶF1ベストドライバー：8位ラッセル】大本命だったはずが輝けず。自信喪失と焦りも影響か - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "5406caf9758922017ea773b0",
+      "topic": "other_motorsport",
+      "title": "エブロ復活の第一弾が予約開始。拘りの取材と新規金型で谷口信輝の『AE85』を1／64スケールモデル化 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tYlNOSmNBVE9DSjAyUlBqOWdBVGtXZkUyM0NLWUs1MUhDeVJfWHl0bkNSLURhV0R4al9GMklsaUpheDZvOWVZSXJB?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "エブロ復活の第一弾が予約開始。拘りの取材と新規金型で谷口信輝の『AE85』を1／64スケールモデル化 autosport web",
+      "published_utc": "2026-12-24T02:44:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tYlNOSmNBVE9DSjAyUlBqOWdBVGtXZkUyM0NLWUs1MUhDeVJfWHl0bkNSLURhV0R4al9GMklsaUpheDZvOWVZSXJB?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T02:44:00+00:00",
+          "title": "エブロ復活の第一弾が予約開始。拘りの取材と新規金型で谷口信輝の『AE85』を1／64スケールモデル化 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "36440379bfd6243083acd08e",
+      "topic": "other_motorsport",
+      "title": "【写真12】bimota『KB998 Rimini Elite ‘Nero’』 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40TjkxNEtWM2NzOEhpT3VsUURRN1dKYUpndjQxQk9OaVZCbk03ckphMUlrNGpPSmNNTzR1V3FnQ3Z1MFg2OVQtQU9KeEZsN1VKTHJHeXZvNndOZjNnVjdRX0x5UVNFdkxGT1Bv?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真12】bimota『KB998 Rimini Elite ‘Nero’』 autosport web",
+      "published_utc": "2026-12-24T10:40:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40TjkxNEtWM2NzOEhpT3VsUURRN1dKYUpndjQxQk9OaVZCbk03ckphMUlrNGpPSmNNTzR1V3FnQ3Z1MFg2OVQtQU9KeEZsN1VKTHJHeXZvNndOZjNnVjdRX0x5UVNFdkxGT1Bv?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T10:40:00+00:00",
+          "title": "【写真12】bimota『KB998 Rimini Elite ‘Nero’』 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "2dc5ab1cf6dffc16b4acabb9",
+      "topic": "other_motorsport",
+      "title": "【写真1】太田格之進（DOCOMO TEAM DANDELION RACING） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGWkZ5Unk2MHpuRkRpaXNTa0E5YjZZd3UxVFVfNF9YT2F0bm1YaUIyRkVQVmhvWkFSRVhSZlRWMG0tckt2a1ptWFllbmRhckl2SFhXSjNIVkRQQnN1UWxaUWVxNHdjVnI5c3d3NUpSNDhNdw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真1】太田格之進（DOCOMO TEAM DANDELION RACING） autosport web",
+      "published_utc": "2026-12-24T09:53:00+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "c13644674b5b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGWkZ5Unk2MHpuRkRpaXNTa0E5YjZZd3UxVFVfNF9YT2F0bm1YaUIyRkVQVmhvWkFSRVhSZlRWMG0tckt2a1ptWFllbmRhckl2SFhXSjNIVkRQQnN1UWxaUWVxNHdjVnI5c3d3NUpSNDhNdw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T09:53:00+00:00",
+          "title": "【写真1】太田格之進（DOCOMO TEAM DANDELION RACING） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "ffb5a8a23f50a910c662f289",
+      "topic": "WRC",
+      "title": "Bolya Tamás - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sZkY0WmNMSl9SMVd3bHJHM1FjREhZOHpCSjlfZFRQbVZtdWtyQTM2UWFMY1NTNW5CdVkzMjlGbEVDaWlzWDlHb2lpeEU4b0hSQXAtTkoyYUpRbmtBNXZSSw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bolya Tamás eWRC-results.com",
+      "published_utc": "2026-12-24T08:59:46+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sZkY0WmNMSl9SMVd3bHJHM1FjREhZOHpCSjlfZFRQbVZtdWtyQTM2UWFMY1NTNW5CdVkzMjlGbEVDaWlzWDlHb2lpeEU4b0hSQXAtTkoyYUpRbmtBNXZSSw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T08:59:46+00:00",
+          "title": "Bolya Tamás - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a8b0e7133e94a8ffaf2fdfad",
+      "topic": "WRC",
+      "title": "Stats · Statystyki – Rajd Nadwiślański (HRSMP) 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KamprcC1SczBMQ01YdVJQeWQxR2JZR29aQTlfdzZCZGpMLU9QYUxZd0I0OVdMSGxxT2QxLWJTaHRvSTNEV1NpYjRVZEI3bm1PNEFneW9OZklxbF9ndlAwNVJ3YU9lUEx6S0dKSXk0WVp4aEFBaDNQWnJWTUs?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Stats · Statystyki – Rajd Nadwiślański (HRSMP) 2027 eWRC-results.com",
+      "published_utc": "2026-12-24T04:31:07+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KamprcC1SczBMQ01YdVJQeWQxR2JZR29aQTlfdzZCZGpMLU9QYUxZd0I0OVdMSGxxT2QxLWJTaHRvSTNEV1NpYjRVZEI3bm1PNEFneW9OZklxbF9ndlAwNVJ3YU9lUEx6S0dKSXk0WVp4aEFBaDNQWnJWTUs?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T04:31:07+00:00",
+          "title": "Stats · Statystyki – Rajd Nadwiślański (HRSMP) 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cb99af86b0469f6626d837e0",
+      "topic": "WRC",
+      "title": "Retirement · Wycofania – Rajd Polski (HRSMP) 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UNjhCcEpUc0pKNGVpV21qZW9IRWktTEF1UU1QVkVsTHNXM0gyTmpzUnA4V016RDF2bkRYYW04eGZkQ2ZxZllkVjZtaTNLQVd0Slk5blJiU1llRkdDaUN2a245WEZiYk4yRlVvQy1qQ2UyTVBCM1NF?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Retirement · Wycofania – Rajd Polski (HRSMP) 2027 eWRC-results.com",
+      "published_utc": "2026-12-24T14:34:26+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9UNjhCcEpUc0pKNGVpV21qZW9IRWktTEF1UU1QVkVsTHNXM0gyTmpzUnA4V016RDF2bkRYYW04eGZkQ2ZxZllkVjZtaTNLQVd0Slk5blJiU1llRkdDaUN2a245WEZiYk4yRlVvQy1qQ2UyTVBCM1NF?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:34:26+00:00",
+          "title": "Retirement · Wycofania – Rajd Polski (HRSMP) 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a320b51f5b5d0fd325412575",
+      "topic": "WRC",
+      "title": "Retirement · Wycofania – Baja Poland - National 2027 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84U3FjcWRMckZlNng4ZGZlUHFOU1c4Z2UwZ1kxRERfcFRhbElESXo1emVtTThqSzByNGhtdy1BNW50TUJIZDgzNU1hS00zQVZvRlA0MFhWTjctbkE5YkgxRzMySS1oUlhkUXFveENOLXNHOWJJZFFudkUwNA?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Retirement · Wycofania – Baja Poland - National 2027 eWRC-results.com",
+      "published_utc": "2026-12-24T14:34:28+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84U3FjcWRMckZlNng4ZGZlUHFOU1c4Z2UwZ1kxRERfcFRhbElESXo1emVtTThqSzByNGhtdy1BNW50TUJIZDgzNU1hS00zQVZvRlA0MFhWTjctbkE5YkgxRzMySS1oUlhkUXFveENOLXNHOWJJZFFudkUwNA?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T14:34:28+00:00",
+          "title": "Retirement · Wycofania – Baja Poland - National 2027 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "2c8874f7e6427c2ecbf06355",
+      "topic": "WRC",
+      "title": "Poland Cross Country 2027 – Results · Wyniki - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42RGpPSVhGcXNWSjl6VWRGbHh3T1RWTjBjMHdxMWZJdjdiN2c1VmFJUF94MGdaUUdxUDkwbjVNMWUyTDc0S3RhYjlfTU5na1FZZWdNMERQWld5Yk1jY1ljM2Jvc0F5VVZqV0pZd3J2aHNHOEJobmowNg?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Poland Cross Country 2027 – Results · Wyniki eWRC-results.com",
+      "published_utc": "2026-12-24T01:38:43+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42RGpPSVhGcXNWSjl6VWRGbHh3T1RWTjBjMHdxMWZJdjdiN2c1VmFJUF94MGdaUUdxUDkwbjVNMWUyTDc0S3RhYjlfTU5na1FZZWdNMERQWld5Yk1jY1ljM2Jvc0F5VVZqV0pZd3J2aHNHOEJobmowNg?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T01:38:43+00:00",
+          "title": "Poland Cross Country 2027 – Results · Wyniki - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "c6eb9b3619a8e832962069c1",
+      "topic": "WRC",
+      "title": "Hall of Fame Baja Stalowa Wola - Bikes - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JVlYyV0hWZm5uZmNITHduREhaV0VWRW5NcHFTM3NmV0FwUjJDaTBtQ0FrQ1pxRTFJdkMzemdKVXZ4RkRzRXNMbjI0M3NIbzJTekxOSXNxb0VXM3FVbThQb2hIS0dBRDNhYXc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Hall of Fame Baja Stalowa Wola - Bikes eWRC-results.com",
+      "published_utc": "2026-12-24T04:34:53+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JVlYyV0hWZm5uZmNITHduREhaV0VWRW5NcHFTM3NmV0FwUjJDaTBtQ0FrQ1pxRTFJdkMzemdKVXZ4RkRzRXNMbjI0M3NIbzJTekxOSXNxb0VXM3FVbThQb2hIS0dBRDNhYXc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T04:34:53+00:00",
+          "title": "Hall of Fame Baja Stalowa Wola - Bikes - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7a72061a04945270e575002f",
+      "topic": "WRC",
+      "title": "Poland Historic 2027 – Results · Wyniki - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Oa2xpTVFnR2FLbzVpLTY1YS1ibXg2NkUzWHdYLVIxVWo5Qm1vS21ZWFRYX0ZKUVc5Sm04dkhqa3c1UTc2aU1zM1pzY2RrekxyamhNVm1UOWxoUjF0RUYyNnNpenA5Wmw1R1RseHgyUkw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Poland Historic 2027 – Results · Wyniki eWRC-results.com",
+      "published_utc": "2026-12-24T03:31:18+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Oa2xpTVFnR2FLbzVpLTY1YS1ibXg2NkUzWHdYLVIxVWo5Qm1vS21ZWFRYX0ZKUVc5Sm04dkhqa3c1UTc2aU1zM1pzY2RrekxyamhNVm1UOWxoUjF0RUYyNnNpenA5Wmw1R1RseHgyUkw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T03:31:18+00:00",
+          "title": "Poland Historic 2027 – Results · Wyniki - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "3c844e651cc306a4a55e7148",
+      "topic": "WRC",
+      "title": "Czech Republic Local Championship 1959 – Results · Výsledky - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VSHhRdVd2czBJV0FRcDRoN3dlckFxZF9GZ3lpT0ZBdThJLTRwT3FLdU4zQjJnMzZDMDloam12a0daUW9CVGVfcDlHQng0ZUV3M0dBV3I4cWlWYVMxdDB1bXJGYzRfTzlYM2F2R0drREMyeC1GR0w0Z19VQXltX1k?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Czech Republic Local Championship 1959 – Results · Výsledky eWRC-results.com",
+      "published_utc": "2026-12-24T09:17:08+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VSHhRdVd2czBJV0FRcDRoN3dlckFxZF9GZ3lpT0ZBdThJLTRwT3FLdU4zQjJnMzZDMDloam12a0daUW9CVGVfcDlHQng0ZUV3M0dBV3I4cWlWYVMxdDB1bXJGYzRfTzlYM2F2R0drREMyeC1GR0w0Z19VQXltX1k?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T09:17:08+00:00",
+          "title": "Czech Republic Local Championship 1959 – Results · Výsledky - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cc92f9f532a3400bca57d6b6",
+      "topic": "WRC",
+      "title": "Stille Ingeborg | 20 Rallye Automobile Monte-Carlo 1950 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTHBQUDNWYmxIMW1ydHUwWWhiRG82S2pveHJhTjlEck10MDF1ZTg0OWdpQjV5RU5ybXNtT2ZiYXhLWkFJd3RSTjRSN1RqZmdpQk8zMElHZkMxd0JmTDhmbklvMHVqSXVYYWlUM3RtSlBSWGlWNzBXRURKODVybEE3N3otRDhQZ3BOYklkejFn?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Stille Ingeborg | 20 Rallye Automobile Monte-Carlo 1950 eWRC-results.com",
+      "published_utc": "2026-12-24T10:38:07+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTHBQUDNWYmxIMW1ydHUwWWhiRG82S2pveHJhTjlEck10MDF1ZTg0OWdpQjV5RU5ybXNtT2ZiYXhLWkFJd3RSTjRSN1RqZmdpQk8zMElHZkMxd0JmTDhmbklvMHVqSXVYYWlUM3RtSlBSWGlWNzBXRURKODVybEE3N3otRDhQZ3BOYklkejFn?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T10:38:07+00:00",
+          "title": "Stille Ingeborg | 20 Rallye Automobile Monte-Carlo 1950 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "670a2ae25749c88a4cbc7ce2",
+      "topic": "WRC",
+      "title": "Landon François / Briat André | 20 Rallye Automobile Monte-Carlo 1950 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjZfZVAwUkw1SXE5dWtUSzlPNS1NYVJFa056dnhlNlFabnVocXhvRTJtTjhMQm9GakR2ZlBXeUZ5TUlIcXNqTlAzaUtWUnM0WkY0RGJReGNzTWloMmdHYllaWEplZzFDMkhEc0Fsb1Q4MUk5VjVVVk81SFVLMi04eTlrZ2J3bC02U0FjUzBB?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Landon François / Briat André | 20 Rallye Automobile Monte-Carlo 1950 eWRC-results.com",
+      "published_utc": "2026-12-23T21:01:52+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjZfZVAwUkw1SXE5dWtUSzlPNS1NYVJFa056dnhlNlFabnVocXhvRTJtTjhMQm9GakR2ZlBXeUZ5TUlIcXNqTlAzaUtWUnM0WkY0RGJReGNzTWloMmdHYllaWEplZzFDMkhEc0Fsb1Q4MUk5VjVVVk81SFVLMi04eTlrZ2J3bC02U0FjUzBB?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T21:01:52+00:00",
+          "title": "Landon François / Briat André | 20 Rallye Automobile Monte-Carlo 1950 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e6715c8d74a3c3f034c2633d",
+      "topic": "WRC",
+      "title": "De Rijk, Sr Hans J. C. / Unen A. G. J. | 22 Rallye Automobile Monte-Carlo 1952 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd3RGc05uVlAzckdRMjVkdHlXbEg1VldXSExvcXpUQkdsTThIR0FqaFgtMXlmZGp0Y3oxTFgxU190MnlHTUxkV1dqWkQydGlYMjd1RVNGRDN4UTdXRk9ZMVNSMEl2YzVQSWhjcmpXTy1wcUFnZHE5WmhXSV9pX1lLMkwzRU1pcGRSU1N3NVl3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "De Rijk, Sr Hans J. C. / Unen A. G. J. | 22 Rallye Automobile Monte-Carlo 1952 eWRC-results.com",
+      "published_utc": "2026-12-24T05:59:53+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd3RGc05uVlAzckdRMjVkdHlXbEg1VldXSExvcXpUQkdsTThIR0FqaFgtMXlmZGp0Y3oxTFgxU190MnlHTUxkV1dqWkQydGlYMjd1RVNGRDN4UTdXRk9ZMVNSMEl2YzVQSWhjcmpXTy1wcUFnZHE5WmhXSV9pX1lLMkwzRU1pcGRSU1N3NVl3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T05:59:53+00:00",
+          "title": "De Rijk, Sr Hans J. C. / Unen A. G. J. | 22 Rallye Automobile Monte-Carlo 1952 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0ae0b3124fbe3a84204ddb56",
+      "topic": "WRC",
+      "title": "Jakobson B. / Kansky E. | 14 Rallye Automobile Monte-Carlo 1935 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZITkUtM1FtbGYwVGJ6YjlDR0ljMkw0QnI1SFNsT0lsYlE2S0JfSC0tSm5JOVRIYTR1dGR1eE0zcUpkMzQtM0RXaFlMN1dzUW5RQlh2YUJCN1o0TTdqX0t1ZlVablBjbmZuNzQ4c2lCWjIxZU4yRHVydzZYeS1WSjlUZ3dBWXpxTEZHN3F3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Jakobson B. / Kansky E. | 14 Rallye Automobile Monte-Carlo 1935 eWRC-results.com",
+      "published_utc": "2026-12-23T18:11:54+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTlZITkUtM1FtbGYwVGJ6YjlDR0ljMkw0QnI1SFNsT0lsYlE2S0JfSC0tSm5JOVRIYTR1dGR1eE0zcUpkMzQtM0RXaFlMN1dzUW5RQlh2YUJCN1o0TTdqX0t1ZlVablBjbmZuNzQ4c2lCWjIxZU4yRHVydzZYeS1WSjlUZ3dBWXpxTEZHN3F3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T18:11:54+00:00",
+          "title": "Jakobson B. / Kansky E. | 14 Rallye Automobile Monte-Carlo 1935 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d8a652d7225a03f895316e0a",
+      "topic": "WRC",
+      "title": "Dohse Dennis - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oLUExX0dmOU5KdExqbWtTMDN1YkRtN1J5WldCbjBTcXN2MXktTmk2Ymg5Wk05Xy1qRVFQSDg3RzFFVElqOWs2Z1AxR1BZX2ItUlJsUkNzWDhRTWVkS0g1dS14MXU?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dohse Dennis eWRC-results.com",
+      "published_utc": "2026-12-23T16:33:21+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oLUExX0dmOU5KdExqbWtTMDN1YkRtN1J5WldCbjBTcXN2MXktTmk2Ymg5Wk05Xy1qRVFQSDg3RzFFVElqOWs2Z1AxR1BZX2ItUlJsUkNzWDhRTWVkS0g1dS14MXU?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T16:33:21+00:00",
+          "title": "Dohse Dennis - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "cd9fc672bb94f5a1c92152ca",
+      "topic": "WRC",
+      "title": "Pappou Loukia | 17 Rallye Automobile Monte-Carlo 1938 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlZUOUF6VUs5THdjeF9haTd2VnU5N3J2c0p6WTRrc1JmSXI5NnFwTVNvTEt6eVEyWUQ4WlV6SldjaHJCb3lBc2lNUjNnLUxpaWV6OXZjMzJfSmFuVVppa2VPaG9iaGc0Y1ZYZkZ0dHRYOTNZLXZGWjlNTl9MeC1acHFFamdEOExoM3VucTN3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Pappou Loukia | 17 Rallye Automobile Monte-Carlo 1938 eWRC-results.com",
+      "published_utc": "2026-12-24T07:12:15+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlZUOUF6VUs5THdjeF9haTd2VnU5N3J2c0p6WTRrc1JmSXI5NnFwTVNvTEt6eVEyWUQ4WlV6SldjaHJCb3lBc2lNUjNnLUxpaWV6OXZjMzJfSmFuVVppa2VPaG9iaGc0Y1ZYZkZ0dHRYOTNZLXZGWjlNTl9MeC1acHFFamdEOExoM3VucTN3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T07:12:15+00:00",
+          "title": "Pappou Loukia | 17 Rallye Automobile Monte-Carlo 1938 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "a62159201c5a6271b65ac5aa",
+      "topic": "WRC",
+      "title": "Eriksson Ulf - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85TmhJalU5M1JrdFBCX2h3MDhzaHllNnAtZGtoUmttVlEtUVdhdXMxZTAwdFZra3p0N2lWeWpFQ19jNFhPZ2w2TlRQc3NDRGw4VGtDNGJpSFQ4SXFnaEZ1Q0RR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Eriksson Ulf eWRC-results.com",
+      "published_utc": "2026-12-24T02:36:03+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85TmhJalU5M1JrdFBCX2h3MDhzaHllNnAtZGtoUmttVlEtUVdhdXMxZTAwdFZra3p0N2lWeWpFQ19jNFhPZ2w2TlRQc3NDRGw4VGtDNGJpSFQ4SXFnaEZ1Q0RR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T02:36:03+00:00",
+          "title": "Eriksson Ulf - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "33659efa1064d0ed45e8ded5",
+      "topic": "WRC",
+      "title": "Boulanger M. / Bouchayer R. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlFianNzVkZiSzBtOUZKNF83Z1lHYlU2SEh0SGZicm5CUDkxT1hRclQxcC1kY1NEdlNENGxwMDFFMDR5ZEhudzRnQWY2RmV1Rm80NVN0SHU3T3hYTkpyX3JyWWI3UVpTd3hzX2Q3MVo5VTVjSXdaODZqZlZlZ3pxZ0hJc0NWdW9YQXBTYjBB?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Boulanger M. / Bouchayer R. | 21 Rallye Automobile Monte-Carlo 1951 eWRC-results.com",
+      "published_utc": "2026-12-24T06:13:34+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlFianNzVkZiSzBtOUZKNF83Z1lHYlU2SEh0SGZicm5CUDkxT1hRclQxcC1kY1NEdlNENGxwMDFFMDR5ZEhudzRnQWY2RmV1Rm80NVN0SHU3T3hYTkpyX3JyWWI3UVpTd3hzX2Q3MVo5VTVjSXdaODZqZlZlZ3pxZ0hJc0NWdW9YQXBTYjBB?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:13:34+00:00",
+          "title": "Boulanger M. / Bouchayer R. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "aaeb87023c6e1be4546cbdb4",
+      "topic": "WRC",
+      "title": "Bergh Anders / Fraenckel A. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUhDeVFfMnRJeGhBTEZJbzl5ZnFxRDhLUkVvQ2Q4NjBqdUNOaFVNdkNCZGd5MmJZQ2ljXzhDSGJpekdxZkRrb0hKWTAyQ0Y4TmpIWHpsbE5nTnRtbnd0VHhzTjRHZ0NnNGU0MEFGUFJ6SzVNRHNhMFJfQmp4Z3hlUUsyVXREUlVfd0JnOVJ3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Bergh Anders / Fraenckel A. | 21 Rallye Automobile Monte-Carlo 1951 eWRC-results.com",
+      "published_utc": "2026-12-24T06:13:35+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUhDeVFfMnRJeGhBTEZJbzl5ZnFxRDhLUkVvQ2Q4NjBqdUNOaFVNdkNCZGd5MmJZQ2ljXzhDSGJpekdxZkRrb0hKWTAyQ0Y4TmpIWHpsbE5nTnRtbnd0VHhzTjRHZ0NnNGU0MEFGUFJ6SzVNRHNhMFJfQmp4Z3hlUUsyVXREUlVfd0JnOVJ3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T06:13:35+00:00",
+          "title": "Bergh Anders / Fraenckel A. | 21 Rallye Automobile Monte-Carlo 1951 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "8298c1697e276680f5c25c79",
+      "topic": "WRC",
+      "title": "Pairo Bernardo - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqUzJDck5PUTRUWm9vcl84XzNNZkpXZjVfRzBWQ05ORGl6ZUI5ZjF6Z0FNNE5EYzlYRXloRk02X3BMR0pzUnVRb2k2Xy1MbXVGd0hHbkdYTGZRNjFfSENnYTExbTQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Pairo Bernardo eWRC-results.com",
+      "published_utc": "2026-12-24T04:35:02+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqUzJDck5PUTRUWm9vcl84XzNNZkpXZjVfRzBWQ05ORGl6ZUI5ZjF6Z0FNNE5EYzlYRXloRk02X3BMR0pzUnVRb2k2Xy1MbXVGd0hHbkdYTGZRNjFfSENnYTExbTQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T04:35:02+00:00",
+          "title": "Pairo Bernardo - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ef06bdf907e75cc3ddfc2248",
+      "topic": "WRC",
+      "title": "Dahlin Peter - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sWDJJbDV4eGtDZU9sallWdXhJVTZGdTFHOEI3SHBJUlM3c0ZNbG1jbkhORklfaWZqUUtPSmVaMGF5Nk92bU9aRVBMWVRGQlBFVXJCTDZyNTIxM212MG5fMnd3MjQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dahlin Peter eWRC-results.com",
+      "published_utc": "2026-12-23T20:45:57+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sWDJJbDV4eGtDZU9sallWdXhJVTZGdTFHOEI3SHBJUlM3c0ZNbG1jbkhORklfaWZqUUtPSmVaMGF5Nk92bU9aRVBMWVRGQlBFVXJCTDZyNTIxM212MG5fMnd3MjQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T20:45:57+00:00",
+          "title": "Dahlin Peter - eWRC-results.com"
         }
       ]
     }

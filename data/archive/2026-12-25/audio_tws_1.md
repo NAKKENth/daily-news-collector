@@ -1,7 +1,8 @@
-# tws / 2026-12-25 / 候補 1–15
+# tws / 2026-12-25 / 候補 1–16
 
 - [【12/25発売】EarFunからデュアルドライバー×Qualcomm ANC×Auracast™を搭載したヘッドホン Wave Pro X が登場！](https://e-earphone.blog/?p=1565102) — e earphone｜優先｜2026-12-25T02:00:00+00:00 UTC｜feed_published
 - [Chasing the TWS Sound Dragon: High-End TWS - Head-Fi.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1QxN2JScEJUX2lMZDd3RTFlRzdOaUg2QnBMWEhzY0RrWk1tY2NfSHNMYThKcXlzQ09xRlFHRFJoYnJFdVdodXJVaDFTRmNIc09ENWNsazRMYzdKaURUS0dtT1FSYnFiSEhMMVFUcVlqZGE4Y3pURmVhLVB3ZFpHZ1FFSHgxcjV2?oc=5) — Head-Fi｜要確認｜2026-12-24T22:17:53+00:00 UTC｜discovery_index
+- [Galaxy Buds4 Pro - samsung.com](https://news.google.com/rss/articles/CBMie0FVX3lxTE1GenJncW9MOEg1U2dNalh3cGVtSFNTTXEteFRrM1JoWUp0ZFVxU29CM1pwdGpuTVRZaURkRlUtc3N2LTRfRFhSa08tX1g1S25DMEJlbkN5a0paaWQxM3JfZHlzOW5UR0tLcmhhV19yWGJRRlRTMzJ0SmNIMA?oc=5) — Samsung Audio｜要確認｜2026-12-25T14:12:17+00:00 UTC｜discovery_index
 - [Just got a Pixel or Galaxy phone for Christmas? Do these 7 things first - Android Authority](https://news.google.com/rss/articles/CBMie0FVX3lxTE9Qd0ZYVEJhRUxpNnR1VFpGOTlUclhPV1YzSGVjWUF4RUk4VkZmeEpUOEkxUm9YLXo5ZDl4eXl4Z1lvY2xXenhvQlRQMHdISG40UjYzd2RuU3N6enpEa0lHNjhjRnBDUU1TUExrLVZEUFJLeFAyaktGMnJiaw?oc=5) — Android Authority TWS｜要確認｜2026-12-25T10:00:00+00:00 UTC｜discovery_index
 - [MOONDROP PILL2 PRO OWS Ear-clip Earbuds - Moondrop](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBicmZsVTJGMnV4VU1OWkJwb3dqSEV6NnZNQ3FiYTVmbURsX1d1OThKRlU0bFp0WDlBX25HWUVRVGZPUERheXpfV2YxLTB1ZnBVT0YwSW5NS1g?oc=5) — Moondrop｜要確認｜2026-12-24T22:50:24+00:00 UTC｜discovery_index
 - [NORD CE 6LITE - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OQjZRT3U1YkJnNmF2M0RXTXpJRFBkSFZBQW9WSnU3bU1pUlI4ZmdXVXlyWlp3WjNpSkxhZFd6RkZhbDZHUkJtb0ZBcUoyUUp6Tmd0cXhiak5Tb2k4TnBnRnZlZkd4MXc?oc=5) — OnePlus Audio｜要確認｜2026-12-24T18:09:24+00:00 UTC｜discovery_index

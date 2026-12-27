@@ -1,5 +1,6 @@
-# handhelds / 2026-12-26 / 候補 1–16
+# handhelds / 2026-12-26 / 候補 1–17
 
+- [Merged PR #3803: kwin: fix main screen freeze after a rejected display change](https://github.com/ROCKNIX/distribution/pull/3803) — ROCKNIX merged PR｜優先｜2026-12-26T06:06:00+00:00 UTC｜github_event
 - [New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game](https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game) — Tom’s Hardware｜優先｜2026-12-26T12:40:00+00:00 UTC｜article_metadata
 - [Retroid Announces New Pocket Flip 3 Handheld Specs, Pricing & Release Date](https://retrododo.com/retroid-announces-new-pocket-flip-3-handheld-specs-pricing-release-date) — Retro Dodo｜優先｜2026-12-26T14:38:21+00:00 UTC｜article_metadata
 - [Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026](https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75) — Wccftech｜要確認｜2026-12-26T13:44:06+00:00 UTC｜article_metadata

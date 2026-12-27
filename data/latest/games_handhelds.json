@@ -1705,6 +1705,370 @@
           "title": "Berita yang Difiturkan - Portal Berita Steam - Steam"
         }
       ]
+    },
+    {
+      "id": "6151edd5732de6d367e3c09e",
+      "topic": "emulators",
+      "title": "Merged PR #15157: Externals/glslang: Mirror source tree include layout",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15157",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This fixes a regression introduced by https://github.com/dolphin-emu/dolphin/pull/15105. I suspect buildbot didn't catch it because `Externals/glslang/glslang/SPIRV` still exists in the builder's environment",
+      "published_utc": "2026-12-26T09:12:08+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15157",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T09:12:08+00:00",
+          "title": "Merged PR #15157: Externals/glslang: Mirror source tree include layout"
+        }
+      ]
+    },
+    {
+      "id": "4ede843d15346b72d9d1abab",
+      "topic": "emulators",
+      "title": "Merged PR #14410: AMMediaboard: Fix setsockopt timeout parameters",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14410",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This PR fixes `setsockopt` returning 22 (EINVAL) when setting timeout values. Ready to be reviewed and tested.",
+      "published_utc": "2026-12-26T01:34:49+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14410",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T01:34:49+00:00",
+          "title": "Merged PR #14410: AMMediaboard: Fix setsockopt timeout parameters"
+        }
+      ]
+    },
+    {
+      "id": "447069380c047a097892daf0",
+      "topic": "emulators",
+      "title": "Merged PR #14321: IOS/KBD: Move keyboard logic to InputCommon",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14321",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "A split version of https://github.com/dolphin-emu/dolphin/pull/13623. This PR only moves the keyboard logic to Common/Keyboard. In other words, the Wii's `Connect USB Keyboard` feature is still Windows only. It can be tested on the Wii Menu Message Board's Create Message, then Memo, and click on the Write a memo card: Ready to be reviewed & merged.",
+      "published_utc": "2026-12-26T01:32:45+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14321",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T01:32:45+00:00",
+          "title": "Merged PR #14321: IOS/KBD: Move keyboard logic to InputCommon"
+        }
+      ]
+    },
+    {
+      "id": "becb2595e0bf877af7127080",
+      "topic": "emulators",
+      "title": "Merged PR #15030: Externals: Update liblzma to 5.8.4 and make it use FetchContent",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15030",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "The bundled liblzma in `Externals/liblzma` is xz 5.2.4 from 2018. It was vendored with a hand-written `CMakeLists.txt`, since xz only had experimental CMake support back then. This PR replaces it with a submodule of upstream xz (https://github.com/tukaani-project/xz), pinned to the **v5.8.4** release, and builds it with xz's own CMake. liblzma has ",
+      "published_utc": "2026-12-26T03:00:08+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15030",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T03:00:08+00:00",
+          "title": "Merged PR #15030: Externals: Update liblzma to 5.8.4 and make it use FetchContent"
+        }
+      ]
+    },
+    {
+      "id": "301942609c5ca08e7cc03682",
+      "topic": "emulators",
+      "title": "Merged PR #15106: GDBStub: Don't wait for packets while the game is running ",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15106",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "While a GDB client is connected and the game is running, ProcessCommands(false) runs on the CPU thread every GDB_UPDATE_CYCLES to check for incoming packets. IsDataAvailable() passes a 20 µs timeout to select(), so each poll can block the CPU thread even when nothing is waiting. It happens about 4,900 times per emulated second, and the real cost of",
+      "published_utc": "2026-12-26T01:17:58+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15106",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T01:17:58+00:00",
+          "title": "Merged PR #15106: GDBStub: Don't wait for packets while the game is running "
+        }
+      ]
+    },
+    {
+      "id": "107cba8668d74a56842f9223",
+      "topic": "emulators",
+      "title": "Merged PR #15086: InputCommon/evdev: Handle udev monitor creation failure",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15086",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "I ran into this while running the Flathub build of Dolphin in a sandbox I'm building. The sandbox refuses `NETLINK_KOBJECT_UEVENT` sockets, so `udev_monitor_new_from_netlink()` in `HotplugThreadFunc` returns NULL. That isn't checked: `udev_monitor_get_fd()` then returns a negative value, and `FD_SET` aborts Dolphin at startup: ``` *** bit out of ra",
+      "published_utc": "2026-12-26T01:15:30+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15086",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T01:15:30+00:00",
+          "title": "Merged PR #15086: InputCommon/evdev: Handle udev monitor creation failure"
+        }
+      ]
+    },
+    {
+      "id": "903b222a8aae75c0729e216d",
+      "topic": "emulators",
+      "title": "Merged PR #15036: EXI_DeviceModem: Minor cleanups.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15036",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "The `SendAndRemoveAllHDLCFrames` function seemed out of place in `TAPServerConnection` (which is shared with BBA tapserver) so I've moved it to `CEXIModem` which seems more appropriate. I've also removed some unused functions and did some minor `std::string` operation cleanups. I tested that \"Modem Adapter (tapserver)\" still works with PSO via \"rag",
+      "published_utc": "2026-12-26T01:14:33+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15036",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T01:14:33+00:00",
+          "title": "Merged PR #15036: EXI_DeviceModem: Minor cleanups."
+        }
+      ]
+    },
+    {
+      "id": "9968f00d99dddaac8faa5237",
+      "topic": "emulators",
+      "title": "Merged PR #15108: Interpreter: Deduplicate the load/store instructions",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15108",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Add private helpers to Interpreter: - Helper_Get_EA replaces the four Helper_Get_EA* functions (modes D, U, X and UX). - Helper_Load and Helper_Store do the alignment check when needed, the memory access, the DSI check and the rA update, in the same order as before. - Helper_LoadGPR and Helper_StoreGPR handle the integer forms, with zero or sign ex",
+      "published_utc": "2026-12-26T01:11:47+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15108",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T01:11:47+00:00",
+          "title": "Merged PR #15108: Interpreter: Deduplicate the load/store instructions"
+        }
+      ]
+    },
+    {
+      "id": "c64d523cd3f5e22f24adecad",
+      "topic": "emulators",
+      "title": "Merged PR #15070: Externals: Update libusb to v1.0.30 and make it use FetchContent.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15070",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Updates us from libusb v1.0.29 to v1.0.30. https://github.com/libusb/libusb/blob/master/ChangeLog Notable changes: - Add hotplug support on Microsoft Windows - Fix compilation with Microsoft Visual Studio 2026 - I was getting `winsock2.h(2434,1): error C2375: 'WSAIsBlocking': redefinition; different linkage` errors when including libusb.h in new pl",
+      "published_utc": "2026-12-25T23:48:09+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15070",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T23:48:09+00:00",
+          "title": "Merged PR #15070: Externals: Update libusb to v1.0.30 and make it use FetchContent."
+        }
+      ]
+    },
+    {
+      "id": "36c0a0e45984b2ff61aa6065",
+      "topic": "emulators",
+      "title": "Merged PR #15034: EXI_DeviceEthernet: Move NetworkInterface class definitions out of the main header file.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15034",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "I've moved all the individual `NetworkInterface` implementations out of \"EXI_DeviceEthernet.h\". This eliminates a bunch of system includes there and makes that header less huge. There should be no functional changes. I've just moved classes around.",
+      "published_utc": "2026-12-25T23:38:11+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15034",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T23:38:11+00:00",
+          "title": "Merged PR #15034: EXI_DeviceEthernet: Move NetworkInterface class definitions out of the main header file."
+        }
+      ]
+    },
+    {
+      "id": "32c0a0b943f8bc25b85d8273",
+      "topic": "emulators",
+      "title": "Merged PR #14457: ChunkFile: Eliminate double pointer, fix bool handling, and other cleanups.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14457",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "`m_ptr_current` was a double pointer for no good reason. I've made it a normal pointer. A `const bool m_sdhc_supported;` was incorrectly using our `Do(T&)` overload instead of our `Do(bool&)` overload. I've replaced the `std::is_trivially_copyable_v` check with a more thorough `IsSafeToMemcpy`. There's still potential for a UDT struct containing a ",
+      "published_utc": "2026-12-25T23:36:22+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14457",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T23:36:22+00:00",
+          "title": "Merged PR #14457: ChunkFile: Eliminate double pointer, fix bool handling, and other cleanups."
+        }
+      ]
+    },
+    {
+      "id": "6856dda0685d3ca8d05a4b56",
+      "topic": "emulators",
+      "title": "Merged PR #15035: Externals: Update zlib-ng to 2.3.3 and use FetchContent",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15035",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Updates the zlib-ng submodule from a dev snapshot from 2022-08 to the 2.3.3 (SIMD optimizations, bug fix...). Tested on Ubuntu 24.04 with -DUSE_SYSTEM_LIBS=OFF. Tested on Windows 11 x64. Not tested: macOS and Android. Help testing macOS and Android is welcome. Note: This will conflict with pending #14927 (FetchContent).",
+      "published_utc": "2026-12-25T22:00:58+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15035",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T22:00:58+00:00",
+          "title": "Merged PR #15035: Externals: Update zlib-ng to 2.3.3 and use FetchContent"
+        }
+      ]
+    },
+    {
+      "id": "5065d1334b8e5eeb374e2d73",
+      "topic": "emulators",
+      "title": "Merged PR #15082: AchievementManager: Avoid leaking memory on shutdown.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15082",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "From examining rcheevos source, they seem to expect to free memory inside their HTTP request callbacks. https://github.com/RetroAchievements/rcheevos/blob/926e4608f8dca7989267c787bbefb3ab1c835ac5/src/rc_client.c#L662 Our existing code cancelled pending requests on shutdown, which skipped callbacks, which would leak memory. This PR uses `std::stop_t",
+      "published_utc": "2026-12-25T21:12:42+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15082",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T21:12:42+00:00",
+          "title": "Merged PR #15082: AchievementManager: Avoid leaking memory on shutdown."
+        }
+      ]
+    },
+    {
+      "id": "ded80313c7bf164746f299b4",
+      "topic": "handhelds",
+      "title": "Merged PR #3803: kwin: fix main screen freeze after a rejected display change",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3803",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? Fixes below reported issue in discord: \"GarcaMan — 7:54 PM I'm seeing a weird issue on Thor + Control Center enabled. After opening and playing some games in different emulators, your main display freezes or with severe lag If anyone can help me reproduce the issue with this steps on the Thor: - Set Display Mode",
+      "published_utc": "2026-12-26T06:06:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3803",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-26T06:06:00+00:00",
+          "title": "Merged PR #3803: kwin: fix main screen freeze after a rejected display change"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -1768,11 +2132,10 @@
     }
   ],
   "health": {
-    "deferred": 6,
-    "partial": 5,
-    "failed": 20,
-    "ok": 8,
-    "skipped": 4,
+    "partial": 6,
+    "ok": 17,
+    "empty": 14,
+    "skipped": 6,
     "manual": 4
   }
 }

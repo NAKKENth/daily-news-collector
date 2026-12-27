@@ -1,12 +1,12 @@
 # games_handhelds preflight v0.4 | 2026-12-26 JST
-生成: 2026-12-26T23:49:38+00:00
-候補 66行 / 見出しグループ 58 / 同一見出し整理 8行。候補のみ。
+生成: 2026-12-27T00:49:15+00:00
+候補 80行 / 見出しグループ 72 / 同一見出し整理 8行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:partial, games_handhelds-azahar:failed, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:failed, games_handhelds-cemu:failed, games_handhelds-dolphin:failed, games_handhelds-dolphin-merged-pr:failed, games_handhelds-eden-mirror:failed, games_handhelds-fex:failed, games_handhelds-gammaos-merged-pr:failed, games_handhelds-gammaos-next:failed, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:failed, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:failed, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:failed, games_handhelds-rocknix-merged-pr:failed, games_handhelds-rocknix-nightly:failed, games_handhelds-rpcs3:failed, games_handhelds-rpcs3-merged-pr:failed, games_handhelds-steam-racing-updates:ok cap, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:ok cap, games_handhelds-xbased:failed, games_handhelds-xbased-merged-pr:failed, games_handhelds-xemu:failed, games_handhelds-xenia-canary:failed, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:empty, games_handhelds-xemu:empty, games_handhelds-yostar-jp:skipped
 
-## priority (13)
+## priority (21)
 ### racing_games
 C0054 Star Wars: Galactic Racer (PS5) Review | Steam | 12/26 00:57 discovery_index | 5候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:65c90e5b3fe1
 C0019 Fiero GTS | Custom Pontiac Fiero GT for Assetto Corsa 1.0 | overtake.gg | 12/26 00:03 discovery_index | 見出し検索
@@ -16,17 +16,32 @@ C0053 Forza Horizon 5 | Steam | 12/26 17:35 discovery_index | 見出し検索
 C0052 Happy Holidays from Assetto Corsa | Steam | 12/26 21:03 discovery_index | 見出し検索
 C0008 Wccftech’s Best Multiplayer Games of 2026 – Big Walk, Forza Horizon 6, and Call of Duty Lead a Surprisingly Varied Year Online | Wccftech | 12/26 00:30 article_metadata | https://wccftech.com/wccftech-best-multiplayer-games-of-2026
 ### emulators
+C0066 Merged PR #14410: AMMediaboard: Fix setsockopt timeout parameters | dolphin-emu/dolphin | 12/26 10:34 github_event | https://github.com/dolphin-emu/dolphin/pull/14410
+C0075 Merged PR #14457: ChunkFile: Eliminate double pointer, fix bool handling, and other cleanups. | dolphin-emu/dolphin | 12/26 08:36 github_event | https://github.com/dolphin-emu/dolphin/pull/14457
+C0068 Merged PR #15030: Externals: Update liblzma to 5.8.4 and make it use FetchContent | dolphin-emu/dolphin | 12/26 12:00 github_event | https://github.com/dolphin-emu/dolphin/pull/15030
+C0076 Merged PR #15035: Externals: Update zlib-ng to 2.3.3 and use FetchContent | dolphin-emu/dolphin | 12/26 07:00 github_event | https://github.com/dolphin-emu/dolphin/pull/15035
+C0073 Merged PR #15070: Externals: Update libusb to v1.0.30 and make it use FetchContent. | dolphin-emu/dolphin | 12/26 08:48 github_event | https://github.com/dolphin-emu/dolphin/pull/15070
+C0077 Merged PR #15082: AchievementManager: Avoid leaking memory on shutdown. | dolphin-emu/dolphin | 12/26 06:12 github_event | https://github.com/dolphin-emu/dolphin/pull/15082
+C0065 Merged PR #15157: Externals/glslang: Mirror source tree include layout | dolphin-emu/dolphin | 12/26 18:12 github_event | https://github.com/dolphin-emu/dolphin/pull/15157
 C0014 xbased 1.4.8 | crazyriddler/xbased | 12/26 05:28 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.8
 ### handhelds
-C0065 Retroid Pocket Flip 3 Handheld | Retroid | 日時不明 unknown | 2候補・直接URL 2本 | https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld | 別候補はaudit参照 | 調査束 v03:5e0a67d9480d
+C0079 Retroid Pocket Flip 3 Handheld | Retroid | 日時不明 unknown | 2候補・直接URL 2本 | https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld | 別候補はaudit参照 | 調査束 v03:5e0a67d9480d
+C0078 Merged PR #3803: kwin: fix main screen freeze after a rejected display change | ROCKNIX/distribution | 12/26 15:06 github_event | https://github.com/ROCKNIX/distribution/pull/3803
 C0025 New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game | Tom’s Hardware | 12/26 21:40 article_metadata | https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game
 C0026 Retroid Announces New Pocket Flip 3 Handheld Specs, Pricing & Release Date | Retro Dodo | 12/26 23:38 article_metadata | https://retrododo.com/retroid-announces-new-pocket-flip-3-handheld-specs-pricing-release-date
 C0027 Retroid Pocket Flip 3 Pre-orders Open on December 28, Starting at $279 | Retro Handhelds | 12/26 05:22 article_metadata | https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279
 C0042 TechSpot - SteamOS 3.9.5 updates KDE Plasma, improves compatibility and device support : actualités Steam | Steam | 12/26 15:10 discovery_index | 見出し検索
 
-## direct (3)
+## direct (9)
 ### racing_games
 C0020 Five overlooked racing and driving games you may have missed in 2026 | Traxion | 12/26 14:11 article_metadata | https://traxion.gg/five-overlooked-racing-and-driving-games-you-may-have-missed-in-2026
+### emulators
+C0067 Merged PR #14321: IOS/KBD: Move keyboard logic to InputCommon | dolphin-emu/dolphin | 12/26 10:32 github_event | https://github.com/dolphin-emu/dolphin/pull/14321
+C0074 Merged PR #15034: EXI_DeviceEthernet: Move NetworkInterface class definitions out of the main header file. | dolphin-emu/dolphin | 12/26 08:38 github_event | https://github.com/dolphin-emu/dolphin/pull/15034
+C0071 Merged PR #15036: EXI_DeviceModem: Minor cleanups. | dolphin-emu/dolphin | 12/26 10:14 github_event | https://github.com/dolphin-emu/dolphin/pull/15036
+C0070 Merged PR #15086: InputCommon/evdev: Handle udev monitor creation failure | dolphin-emu/dolphin | 12/26 10:15 github_event | https://github.com/dolphin-emu/dolphin/pull/15086
+C0069 Merged PR #15106: GDBStub: Don't wait for packets while the game is running | dolphin-emu/dolphin | 12/26 10:17 github_event | https://github.com/dolphin-emu/dolphin/pull/15106
+C0072 Merged PR #15108: Interpreter: Deduplicate the load/store instructions | dolphin-emu/dolphin | 12/26 10:11 github_event | https://github.com/dolphin-emu/dolphin/pull/15108
 ### handhelds
 C0007 nightly-20261225 | ROCKNIX/distribution-nightly | 12/26 03:53 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261225
 C0028 Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026 | Wccftech | 12/26 22:44 article_metadata | https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75

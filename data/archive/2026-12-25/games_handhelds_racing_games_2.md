@@ -1,5 +1,6 @@
-# racing_games / 2026-12-25 / 候補 51–98
+# racing_games / 2026-12-25 / 候補 51–99
 
+- [Help Us Name The Cars! - Devlog #10 - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxNUnRzeVBablFzQXp3SFNUaE9VZFd5NFNmcTFYbnFwczNVV3B1R1FIakNtLUFhaV9Fa3dGbWIxTnV5Y0FWWnpBdW40eHpWcWNrYktVRzZ4dVNiWnZWZUhtTXVsRTQxMGtHNjU5SmoxRXJxNldBVUFreGZqVkxkTUZvS3M3azBIRU0?oc=5) — Steam racing updates｜要確認｜2026-12-24T17:03:51+00:00 UTC｜discovery_index
 - [How to complete the Ultimate Driving Machine challenge in Forza Horizon 6 - Steam](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa3AxM0xHaEhKUXBXM1lWLVl5MFB6aUlMS2JQWTBsQWRDekZYVmFqVDBUUDVRVlVpb2liSGg4LTU3UkFOM0NsVzE4MFprWmJveXNwanc1Sk83bm1tNEVPaXlNYnF4dmphTFZoMWRUZllZcFo5X0xlWlFFdnJSQUpXb1VjNFZyc0libjRj?oc=5) — Steam racing updates｜要確認｜2026-12-25T04:29:00+00:00 UTC｜discovery_index
 - [Kiemelt hírek - Steam Hírközpont - Steam](https://news.google.com/rss/articles/CBMisAFBVV95cUxOUjAxbGtNWGhTQVA3ZWhsVTFjRjhyXzlhckQteDFCODVZQWdFdGxJQVN4RXhEMWtjcXJiOWw3Q1hjOFcxR0ZfNVBRajFJaGNDUzhaY3hXTGd2bkh1YjdHUHQ2QXV1a29OYl9NTHRaVi1leDhDcUk3S1lEbXZ4YlNZcUg3eFlSaGVrOWZPMTQxMjZkTDJuZW95SDZwRkFKNndZTDBGQXFpNEQ4RjFNalBwUg?oc=5) — Steam racing updates｜要確認｜2026-12-25T00:09:06+00:00 UTC｜discovery_index
 - [McLaren F1 GTR Sound Mod 1 - overtake.gg](https://news.google.com/rss/articles/CBMic0FVX3lxTFBxVUFPSzNFMUpRcXdWb0QtR2FsNERmR1UyOFZENkNmaDdiellZQ1NNam9CRzZVQUw1TFVmZ25fbEFfWktkTXE0bzVtQzZKMVBnWFlrSGsxa2oxaGtmdHFNMG51alpmQ0ZFYU1vdXBOQjBNWFE?oc=5) — OverTake｜要確認｜2026-12-24T21:45:53+00:00 UTC｜discovery_index

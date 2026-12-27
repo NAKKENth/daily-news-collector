@@ -1,0 +1,5 @@
+# WRC / 2026-12-26 / 候補 51–53
+
+- [Viikari Ilkka - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE16TXBfd2dTaGQwWDRDZkk4RW5WeXVWZklhcDU2WGRjWWpuOXNqVEJPWXk2NkVJOGhCZXNpX1lnYmlESmtxSFJlRGRUbzZYVVdub0UxWWFDdHR2WTRQMVJsaHdySWdyZw?oc=5) — eWRC results｜要確認｜2026-12-26T04:16:02+00:00 UTC｜discovery_index
+- [Zetter P. I. / Lee F. | 20 Rallye Automobile Monte-Carlo 1950 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQelVVWEluYW9TTERDQ2lqMi0zbzViSGhSR2V5V2hLVE14cVE0Wm9GMEpQZlZobkFjYjdXY3lzUVFlM3NranVwbk5yaXoyc3lrR0tBLUFwNmF5MmFlU3M0RjhUajV1ZFpGOWE3emNyVERyRDFsM2hKcFkyMWpKdlB6YjRvb09tanphZTk1N1FB?oc=5) — eWRC results｜要確認｜2026-12-25T20:58:46+00:00 UTC｜discovery_index
+- [de Jong W. Zweerts | 13 Rallye Automobile Monte-Carlo 1934 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxPcWRYX0hkcEh5R1RKZHV0MWRsbnhFVkhVLUdvaHpMbEFGWWo2SlhiZGFyU2JyWDZpd0dkUW5Ed1MyNllWNEVkT0JYSXdoMlF4ZVZpb1hnTjAyakNkY3E5V1VoSkhkNWZnaGZYcUlpa3Uxa3ByeVhEdTkxVkV0SHNJNS1iUUNkRDdLOXB3Zmt3?oc=5) — eWRC results｜要確認｜2026-12-25T16:13:48+00:00 UTC｜discovery_index

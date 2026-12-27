@@ -452,6 +452,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4a636c10a99b",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX3lDS2pCLW1ZZVFtcTM0OGNscGNIWDdZS2MtNmJSckk5ZVBQOTk3TGoxRFdwVU1BMG50d3lnVVU1QkpubU1pTGp4ZDRYVVhDNDZUN1k2WEVYcTJvdzd3Z3ZiSjMxRi1UY1RzQ3ZUOWNRRzktSC1iaW9zcjZtMjBXdGU3WXJjcTNXVGpVRDZWN0xucWU1bzE1dDdnV1RsNWotdzQ4eEJvNUpNbDNwdmwyVHBTalBKZWJyQ0NsaTZuTHdlUGlp?oc=5",
@@ -3253,6 +3254,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T03:13:10+00:00",
           "title": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "a40314f7d3f6589e63857344",
+      "topic": "wired",
+      "title": "Cayin CS-6PH MM/MC Tube Phono Preamplifier - MusicTeck",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVktNUW85LXZUckpKaDY4RkhvT1g2SldVQ3pyTUdDQjc5bDhOWktuX3JLOUxVRkdoWVNpVi00UlF6NkkyT3lzeUJ1VnNCa0htZE1tbmtCdGxpR3JLeWpreTVVNkZDRkxPUVdDdl9OMVloeTliOTA5VjYwazJ5RjFTZVAzeXJzcnZXM0gwenFwTVpRWHkteHdwQjJ4dEpzWXBacTN4anJn?oc=5",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Cayin CS-6PH MM/MC Tube Phono Preamplifier MusicTeck",
+      "published_utc": "2026-12-23T17:54:15+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "4a636c10a99b",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVktNUW85LXZUckpKaDY4RkhvT1g2SldVQ3pyTUdDQjc5bDhOWktuX3JLOUxVRkdoWVNpVi00UlF6NkkyT3lzeUJ1VnNCa0htZE1tbmtCdGxpR3JLeWpreTVVNkZDRkxPUVdDdl9OMVloeTliOTA5VjYwazJ5RjFTZVAzeXJzcnZXM0gwenFwTVpRWHkteHdwQjJ4dEpzWXBacTN4anJn?oc=5",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T17:54:15+00:00",
+          "title": "Cayin CS-6PH MM/MC Tube Phono Preamplifier - MusicTeck"
+        }
+      ]
+    },
+    {
+      "id": "2039e42e4dcda66515e7919b",
+      "topic": "wired",
+      "title": "TOPPING Groove Phono Preamplifier - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92bC11RUViY01rcXY2R3FTVHJ5dE05N3VLMkgwWm5OYUdSS1U1OFBIOG5zeDU3ZFZ5aG5aZWRHZ0Y0X3pGYVlybm9lTE1zd0J2a2hoVUxKNERibnBteGJNbVo2aHpUOTNYX0tDakFaRk45QWowbXZJ?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "TOPPING Groove Phono Preamplifier shenzhenaudio",
+      "published_utc": "2026-12-24T10:53:38+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92bC11RUViY01rcXY2R3FTVHJ5dE05N3VLMkgwWm5OYUdSS1U1OFBIOG5zeDU3ZFZ5aG5aZWRHZ0Y0X3pGYVlybm9lTE1zd0J2a2hoVUxKNERibnBteGJNbVo2aHpUOTNYX0tDakFaRk45QWowbXZJ?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T10:53:38+00:00",
+          "title": "TOPPING Groove Phono Preamplifier - shenzhenaudio"
         }
       ]
     }

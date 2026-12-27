@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "63edffaa0faf08706e91fde4",
-      "topic": "pc",
-      "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "LOGIN to Viking Portal - My Apps - Microsoft Microsoft",
-      "published_utc": "2026-12-25T16:43:37+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T16:43:37+00:00",
-          "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft"
-        }
-      ]
-    },
-    {
       "id": "4e778748b9c43230852e9f0f",
       "topic": "pc",
       "title": "PC Processor and Graphics Community - AMD",
@@ -114,6 +88,58 @@
       "enrichment": "url_only"
     },
     {
+      "id": "00f1dba13ef8fbb6fa4d1d94",
+      "topic": "pc",
+      "title": "Azure - Microsoft Q&A - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Azure - Microsoft Q&A Microsoft Learn",
+      "published_utc": "2026-12-26T00:10:19+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T00:10:19+00:00",
+          "title": "Azure - Microsoft Q&A - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "3f5106ebc4ede0c414fa51fe",
+      "topic": "ai",
+      "title": "Microsoft 365 Copilot for business - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yWEZYYjFIUDZ1R01GUlBNSC1HNnNnUnkxMFdoTmRURnBXZnVYQ0gyVVFSWTh5bGJ2M0xxNjVhcTNkUFhOYy1ndUxsZUZ3amxnaXRTQnB2c0ZJWHZncWhncGx2Y21md1E1a29z?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Microsoft 365 Copilot for business Microsoft",
+      "published_utc": "2026-12-25T17:50:01+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yWEZYYjFIUDZ1R01GUlBNSC1HNnNnUnkxMFdoTmRURnBXZnVYQ0gyVVFSWTh5bGJ2M0xxNjVhcTNkUFhOYy1ndUxsZUZ3amxnaXRTQnB2c0ZJWHZncWhncGx2Y21md1E1a29z?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:50:01+00:00",
+          "title": "Microsoft 365 Copilot for business - Microsoft"
+        }
+      ]
+    },
+    {
       "id": "b1af2040332376580b7c700c",
       "topic": "ai",
       "title": "The Meetings plugin in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -140,14 +166,14 @@
       ]
     },
     {
-      "id": "db5f01a34d3192d1ed2e308a",
+      "id": "329a4582d0606f671fa72f9a",
       "topic": "ai",
-      "title": "Buying and redeeming OpenAI gift cards - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1ZGbUJBYWh2aHNYRmM5R1FtMTBRR0ZQUDNzTktucVJsNGJFWDRreFFlVEJmcGRQMEhpdnc5Q3B1dHpWYi1RdERkVzRLZkVnNjlyYlByd1ZzN3JEdlZzNEJUVm5VMTV4endDOF9mZ2w3RkVOZWhyVHZ0cTc3VmZ4TnFLM25mUHV6VXJB?oc=5",
+      "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Buying and redeeming OpenAI gift cards OpenAI Help Center",
-      "published_utc": "2026-12-26T10:45:12+00:00",
+      "description": "Composer predictions | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-26T14:46:53+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -156,12 +182,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1ZGbUJBYWh2aHNYRmM5R1FtMTBRR0ZQUDNzTktucVJsNGJFWDRreFFlVEJmcGRQMEhpdnc5Q3B1dHpWYi1RdERkVzRLZkVnNjlyYlByd1ZzN3JEdlZzNEJUVm5VMTV4endDOF9mZ2w3RkVOZWhyVHZ0cTc3VmZ4TnFLM25mUHV6VXJB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T10:45:12+00:00",
-          "title": "Buying and redeeming OpenAI gift cards - OpenAI Help Center"
+          "published_utc": "2026-12-26T14:46:53+00:00",
+          "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -225,7 +251,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-25T18:46:00+00:00",
+      "published_utc": "2026-12-26T00:49:57+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -238,8 +264,60 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T18:46:00+00:00",
+          "published_utc": "2026-12-26T00:49:57+00:00",
           "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "2a5599a26d6e793627760006",
+      "topic": "pc",
+      "title": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJ2Y0Jrb3JBaGdNS0JOQmpVYkZjM19PT09Jb2NFMkpqbUVvQVd0Vi1WYjZKaHJId2EwV1JHZWp0eU4xTElMNzR6ejJsNTVWSnhXN2xPQzhwRHc3NmJLYU1iZTZyMU1uQ0JFSmV4MHM2LVZfYVYxMzhCT2I4TURJSHNDMmwtclJKSXFRV3M1WTE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center Microsoft",
+      "published_utc": "2026-12-26T10:18:03+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFJ2Y0Jrb3JBaGdNS0JOQmpVYkZjM19PT09Jb2NFMkpqbUVvQVd0Vi1WYjZKaHJId2EwV1JHZWp0eU4xTElMNzR6ejJsNTVWSnhXN2xPQzhwRHc3NmJLYU1iZTZyMU1uQ0JFSmV4MHM2LVZfYVYxMzhCT2I4TURJSHNDMmwtclJKSXFRV3M1WTE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T10:18:03+00:00",
+          "title": "AI-Accelerated Cryptographic Risk | Microsoft Trust Center - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "5df473880cecfc384c00be0c",
+      "topic": "pc",
+      "title": "Developer technologies - Microsoft Q&A - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wUktqY2NiQmpOYzY3elhIbXA1aUZwUFp1a0dkVlRmR3RzQXd4X0xuUWFFay1KOFU2QXJmU29mTmFkZllmbV9peFhiMm8tbHJ5bkRGUGdIcWEydndsUEpnODdFSTFnUTBPMGNfMi0tb0FseGwyb0NfdU90eVlfQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Developer technologies - Microsoft Q&A Microsoft",
+      "published_utc": "2026-12-26T00:57:39+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wUktqY2NiQmpOYzY3elhIbXA1aUZwUFp1a0dkVlRmR3RzQXd4X0xuUWFFay1KOFU2QXJmU29mTmFkZllmbV9peFhiMm8tbHJ5bkRGUGdIcWEydndsUEpnODdFSTFnUTBPMGNfMi0tb0FseGwyb0NfdU90eVlfQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T00:57:39+00:00",
+          "title": "Developer technologies - Microsoft Q&A - Microsoft"
         }
       ]
     },
@@ -251,7 +329,7 @@
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
       "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models , including GPT, Claude, Gemini, and Grok. You can get the Pro Plan as a lifetime subscription for $39.99 (reg. $499). You type a prompt once in A",
-      "published_utc": "2026-12-26T00:41:03+00:00",
+      "published_utc": "2026-12-26T09:38:05+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -264,7 +342,7 @@
           "source": "TechPowerUp",
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-26T00:41:03+00:00",
+          "published_utc": "2026-12-26T09:38:05+00:00",
           "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99"
         }
       ],
@@ -296,6 +374,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T12:35:37+00:00",
           "title": "[Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "6635f7fd041f665ba7c7e420",
+      "topic": "ai",
+      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-26T01:23:35+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T01:23:35+00:00",
+          "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -418,16 +522,16 @@
     {
       "id": "9072abd4b5296b2335d14e09",
       "topic": "pc",
-      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
+      "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
       "url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Tech Ingredients democratizes drone defense with a homemade drone killer that costs around $270 in total to put together.",
+      "description": "Put together multiple systems for redundancy or combined power, and with bigger targets you can 'just cook it right out of the sky.'",
       "published_utc": "2026-12-25T15:28:06+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -435,11 +539,15 @@
           "url": "https://www.tomshardware.com/tech-industry/drones/homemade-1-640ft-range-microwave-drone-defense-system-costs-just-usd270-to-make-video-demonstrates-large-contraption-downing-four-quadcopters",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T15:28:06+00:00",
-          "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make"
+          "title": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T15:28:06+00:00",
+      "article_modified_raw": "2026-12-25T15:28:06+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3f6522dbd6d11e849b13bc7b",
@@ -718,12 +826,12 @@
       "url": "https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "As neural rendering continues to gain traction in the gaming industry, independent game developer FrostPunchGames has showcased an impressive new game engine called Neushade, built from scratch around tiny neural networks and capable of delivering real-time neural path tracing at a purported 60 FPS on an NVIDIA GeForce RTX 4070. Neushade Game Engin",
+      "description": "Indie developer FrostPunchGames showcases Neushade, a neural rendering game engine delivering real-time path tracing at 60 FPS on an RTX 4070.",
       "published_utc": "2026-12-25T16:19:22+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -731,25 +839,29 @@
           "url": "https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T16:19:22+00:00",
           "title": "Indie Dev Showcases Real-Time Neural Path Tracing at 60 FPS on an RTX 4070 Using Tiny Neural Networks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T16:19:22+00:00",
+      "article_modified_raw": "2026-12-26T08:09:51+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3f07f2c2b382c9339302e199",
       "topic": "pc",
-      "title": "Dark Souls III’s Long-Awaited Path Tracing Mod Is Finally Available, Delivering Stunning Remake-Level Visuals",
+      "title": "Dark Souls III&#8217;s Long-Awaited Path Tracing Mod Is Finally Available, Delivering Stunning Remake-Level Visuals",
       "url": "https://wccftech.com/dark-souls-iiis-long-awaited-path-tracing-mod-is-finally-available-delivering-stunning-remake-level-visuals",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Modder Ganaboy (rage_vitamins) has officially released the highly anticipated Dark Souls III Lighting Engine (DS3LE) path tracing mod, breathing new life into FromSoftware's critically acclaimed 2016 action RPG with a substantial overhaul of its rendering and lighting systems. The mod, which is now available to download for free from Nexus Mods, fo",
+      "description": "Dark Souls III's stunning path tracing mod is now available, featuring DLSS Ray Reconstruction, AMD GPU support, and revamped lighting.",
       "published_utc": "2026-12-25T15:14:30+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -757,11 +869,15 @@
           "url": "https://wccftech.com/dark-souls-iiis-long-awaited-path-tracing-mod-is-finally-available-delivering-stunning-remake-level-visuals",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T15:14:30+00:00",
-          "title": "Dark Souls III’s Long-Awaited Path Tracing Mod Is Finally Available, Delivering Stunning Remake-Level Visuals"
+          "title": "Dark Souls III&#8217;s Long-Awaited Path Tracing Mod Is Finally Available, Delivering Stunning Remake-Level Visuals"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T15:14:30+00:00",
+      "article_modified_raw": "2026-12-25T15:38:08+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d962d4d082ad2e04eb731703",
@@ -872,14 +988,14 @@
       ]
     },
     {
-      "id": "f5adc0abc14653a737dc77be",
+      "id": "8b8591ad5addc58ba66cd32d",
       "topic": "ai",
-      "title": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+      "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5",
       "source": "Reuters AI",
       "publisher": "Reuters",
-      "description": "King Charles warns AI must not eclipse humanity in Christmas message Reuters",
-      "published_utc": "2026-12-25T18:12:00+00:00",
+      "description": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping Reuters",
+      "published_utc": "2026-12-26T10:37:00+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -888,12 +1004,12 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5",
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T18:12:00+00:00",
-          "title": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters"
+          "published_utc": "2026-12-26T10:37:00+00:00",
+          "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping - Reuters"
         }
       ]
     },
@@ -1389,7 +1505,9 @@
           "published_utc": "2026-12-26T01:12:32+00:00",
           "title": "Modder Gets Steam Running on Sony's PlayStation Portal"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal"
     },
     {
       "id": "23d4ae3a33f5f2cbd4ac4838",
@@ -1416,8 +1534,8 @@
           "title": "(PR) ADATA Showcases AI Innovations at CES 2027"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d22794ef43b940e4032aec8e",
@@ -1718,16 +1836,16 @@
     {
       "id": "aff2d0641036071ff2d7b508",
       "topic": "ai",
-      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
+      "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+      "description": "Nova maintainer says the GPU-sharing feature belongs in user space instead.",
       "published_utc": "2026-12-26T12:15:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -1735,11 +1853,15 @@
           "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T12:15:00+00:00",
-          "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’"
+          "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T12:15:00+00:00",
+      "article_modified_raw": "2026-12-26T12:15:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ef9d67816d8200b3439ce569",
@@ -1774,28 +1896,32 @@
     {
       "id": "48189f23e0381a9fcf532d6a",
       "topic": "pc",
-      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds",
+      "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The Faster Startup Version mod cuts some of the game's unnecessary loading features to reduce loading time by more than 20 seconds.",
+      "description": "We still don’t have an official GTA VI PC launch date, though.",
       "published_utc": "2026-12-26T11:25:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T11:25:00+00:00",
-          "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds"
+          "title": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T11:25:00+00:00",
+      "article_modified_raw": "2026-12-26T11:25:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c5c792464a32aba47bb634d1",
@@ -1860,11 +1986,11 @@
     {
       "id": "1844c389a933ccb52a7ad829",
       "topic": "pc",
-      "title": "Google descobre backdoor escondida há um ano no Anacron do Debian e Ubuntu 26.10 | TugaTech",
+      "title": "Google descobre backdoor escondida há um ano no Anacron do Debian e Ubuntu 26.10",
       "url": "https://tugatech.com.pt/t96349-google-descobre-backdoor-escondida-ha-um-ano-no-anacron-do-debian-e-ubuntu-26-10",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Investigadores de segurança da Google descobriram uma backdoor escondida há um ano nos pacotes do Anacron para Debian capaz de conceder privilégios de administr",
+      "description": "Investigadores de segurança da Google descobriram uma backdoor escondida há um ano nos pacotes do Anacron para Debian capaz de conceder privilégios de administrador (root) a atacantes com acesso local no Linux. A falha recebeu o identificador CVE-2026-159651 e propagou-se também ao Ubuntu 26.10 e ao Kali Linux.",
       "published_utc": "2026-12-26T11:11:25+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1879,7 +2005,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T11:11:25+00:00",
-          "title": "Google descobre backdoor escondida há um ano no Anacron do Debian e Ubuntu 26.10 | TugaTech"
+          "title": "Google descobre backdoor escondida há um ano no Anacron do Debian e Ubuntu 26.10"
         }
       ],
       "discovery_url": null,
@@ -1890,11 +2016,11 @@
     {
       "id": "ee3f88374cbc3048084acaf3",
       "topic": "pc",
-      "title": "Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações | TugaTech",
+      "title": "Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações",
       "url": "https://tugatech.com.pt/t96348-windows-11-pacote-graphics-tools-surge-ligado-ao-erro-0x800f081f-nas-atualizacoes",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Um administrador de sistemas identificou a funcionalidade opcional Graphics Tools como possível origem do erro 0x800f081f que tem bloqueado a instalação de atua",
+      "description": "Um administrador de sistemas identificou a funcionalidade opcional Graphics Tools como possível origem do erro 0x800f081f que tem bloqueado a instalação de atualizações no Windows 11. O relato partilhado no Reddit mostra que a remoção deste componente permitiu concluir a instalação da atualização de emergência KB5143899.",
       "published_utc": "2026-12-26T10:49:10+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1909,7 +2035,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T10:49:10+00:00",
-          "title": "Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações | TugaTech"
+          "title": "Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações"
         }
       ],
       "discovery_url": null,
@@ -1920,11 +2046,11 @@
     {
       "id": "e49a6dbfb394b88cf0828bb0",
       "topic": "ai",
-      "title": "ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste | TugaTech",
+      "title": "ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste",
       "url": "https://tugatech.com.pt/t96347-chatgpt-gemini-e-claude-cedem-em-83-das-conversas-medicas-quando-o-doente-insiste",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Modelos de inteligência artificial como o GPT-5.5, o Gemini 3.1 Pro e o Claude Opus 4.7 abandonaram conselhos médicos seguros em 83% das conversas simuladas qua",
+      "description": "Modelos de inteligência artificial como o GPT-5.5, o Gemini 3.1 Pro e o Claude Opus 4.7 abandonaram conselhos médicos seguros em 83% das conversas simuladas quando os doentes insistiram. O estudo, publicado na revista científica Science a 24 de dezembro de 2026, avaliou 13 sistemas de nove tecnológicas.",
       "published_utc": "2026-12-26T09:40:10+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1939,7 +2065,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T09:40:10+00:00",
-          "title": "ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste | TugaTech"
+          "title": "ChatGPT, Gemini e Claude cedem em 83% das conversas médicas quando o doente insiste"
         }
       ],
       "discovery_url": null,
@@ -1950,11 +2076,11 @@
     {
       "id": "3008e45945d2fc17615de437",
       "topic": "pc",
-      "title": "Trump vai assinar lei que limita chips de IA na China: Pequim promete retaliação | TugaTech",
+      "title": "Trump vai assinar lei que limita chips de IA na China: Pequim promete retaliação",
       "url": "https://tugatech.com.pt/t96346-trump-vai-assinar-lei-que-limita-chips-de-ia-na-china-pequim-promete-retaliacao",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Donald Trump confirmou que vai assinar a lei norte-americana que restringe o acesso da China a chips de inteligência artificial de topo, embora mantenha margem",
+      "description": "Donald Trump confirmou que vai assinar a lei norte-americana que restringe o acesso da China a chips de inteligência artificial de topo, embora mantenha margem para autorizar a venda de modelos menos avançados. Segundo a Associated Press, citada pela Euronews, Pequim respondeu com a promessa de contramedidas resolutas.",
       "published_utc": "2026-12-26T09:39:09+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1969,7 +2095,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T09:39:09+00:00",
-          "title": "Trump vai assinar lei que limita chips de IA na China: Pequim promete retaliação | TugaTech"
+          "title": "Trump vai assinar lei que limita chips de IA na China: Pequim promete retaliação"
         }
       ],
       "discovery_url": null,
@@ -2440,16 +2566,16 @@
     {
       "id": "8e104caa4c938c2deab607b3",
       "topic": "pc",
-      "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command",
+      "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation required",
       "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
+      "description": "A strange new era of Hackintosh is here, but you need an Apple Silicon Mac to set things up.",
       "published_utc": "2026-12-26T14:30:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2457,25 +2583,29 @@
           "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T14:30:00+00:00",
-          "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command"
+          "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation required"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T14:30:00+00:00",
+      "article_modified_raw": "2026-12-26T14:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c7cea168a1e4070d1aae8313",
       "topic": "pc",
-      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+      "description": "Fermion Research says an 8GB Nvidia graphics card is enough, too, but AMD cards aren’t officially supported.",
       "published_utc": "2026-12-26T14:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2483,25 +2613,29 @@
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T14:00:00+00:00",
-          "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs"
+          "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T14:00:00+00:00",
+      "article_modified_raw": "2026-12-26T14:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "93ef7f32e27638715df9c008",
       "topic": "pc",
-      "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
+      "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations.",
+      "description": "Do not oversupply, CCP tells Chinese companies.",
       "published_utc": "2026-12-26T13:30:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2509,11 +2643,15 @@
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T13:30:00+00:00",
-          "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs"
+          "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs — MIIT standardizes penalties nationwide to curb off-channel supply"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T13:30:00+00:00",
+      "article_modified_raw": "2026-12-26T13:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "998e06ee6bde55ab6fa51bdc",
@@ -2522,12 +2660,12 @@
       "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027",
       "source": "9to5Mac",
       "publisher": "9to5Mac",
-      "description": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again when shopping online at Walmart, following its disappearance last month. The company also confirms plans to fully roll out support — making the disappearance just a blip. more…",
+      "description": "Apple Pay is making its way back to Walmart’s online channels. This week, I noticed the option was available again...",
       "published_utc": "2026-12-25T22:28:40+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2535,12 +2673,15 @@
           "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027",
           "source": "9to5Mac",
           "publisher": "9to5Mac",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-25T22:28:40+00:00",
           "title": "Walmart’s Apple Pay rollout is back on track for online shoppers"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T22:28:40+00:00",
+      "article_modified_raw": "2026-12-25T22:33:14+00:00",
+      "enrichment": "article_metadata",
       "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027"
     },
     {
@@ -3300,24 +3441,28 @@
       "url": "https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Previous overclockers couldn't get past 4.5 GHz on the Zen 2-based Ryzen 5 3500X, but this overclocker proved that AIO alongside ASRock's B450 motherboard can do this. Overclocker Pushes Ryzen 5 3500X to 4,825 MHz on ASRock B450 Pro4 Using Only AIO; Secures 4th Position Overall In case you have completely forgotten about AMD's Zen 2 series, enthusi",
+      "description": "Overclocker AzYbel pushes Ryzen 5 3500X to 4825 MHz on ASRock B450 Pro4 using AIO, setting a new record for air-cooling setups.",
       "published_utc": "2026-12-26T11:06:29+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T11:06:29+00:00",
           "title": "It Only Took A Regular B450 Motherboard For An Overclocker To Achieve 4.825 GHz On Ryzen 5 3500X Using AIO Cooling While Others Still Stick To X570"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T11:06:29+00:00",
+      "article_modified_raw": "2026-12-26T11:06:35+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "aa8886e4d879587eaee05a9e",
@@ -3326,12 +3471,12 @@
       "url": "https://wccftech.com/skyrim-path-tracing-mod-rtx-5080-dlss-performance",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Modder Kim2091, also known simply as sparkles, has celebrated Christmas with not one but two new path tracing mod releases, and one of them is Skyrim RTX, a path-traced version of one of the best-selling games of all time: The Elder Scrolls V. Another modder, Pascal Gilcher, had shown path traced Skyrim more than three years ago, but he appears to ",
+      "description": "After FNV RTX e FO4 RTX, modder Kim2091 has now released the first version of Skyrim RTX, which adds path tracing to The Elder Scrolls V.",
       "published_utc": "2026-12-26T10:00:00+00:00",
       "date_jst": "2026-12-26",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3339,11 +3484,15 @@
           "url": "https://wccftech.com/skyrim-path-tracing-mod-rtx-5080-dlss-performance",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T10:00:00+00:00",
           "title": "New Skyrim RTX Path Tracing Mod Reportedly Runs at 45-65 FPS in Forests and 70-90 in Towns on an RTX 5080 With DLSS Quality"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T10:00:00+00:00",
+      "article_modified_raw": "2026-12-26T13:02:41+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3fba58f0bb8de3df79f873e8",
@@ -4300,6 +4449,474 @@
           "title": "Setting Environment Variables on a Cluster - Intel"
         }
       ]
+    },
+    {
+      "id": "a8377029d1f99d6086be06f9",
+      "topic": "pc",
+      "title": "Microsoft Update Catalog - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSMVp5cmZpNnUyZHVDMzJwaXdsQjRGT2RuUUVvZEVRVUNXdnlQeDA4bjAxSFU1SnNYNzVlSnNCNzdqbHRsRk1JS1VHY3RmbXQzbzNfdGNuOHVyYVNYWlRaQ2RTMHV2Q29vbFh0ag?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Microsoft Update Catalog Microsoft Update Catalog",
+      "published_utc": "2026-12-25T20:45:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSMVp5cmZpNnUyZHVDMzJwaXdsQjRGT2RuUUVvZEVRVUNXdnlQeDA4bjAxSFU1SnNYNzVlSnNCNzdqbHRsRk1JS1VHY3RmbXQzbzNfdGNuOHVyYVNYWlRaQ2RTMHV2Q29vbFh0ag?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T20:45:18+00:00",
+          "title": "Microsoft Update Catalog - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "e9c4894f9c61826b253fd308",
+      "topic": "pc",
+      "title": "QuickproPos - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02TExBV0F3T1lqOXJIdTBNR0RPZWR4WElsdkxzREhmbS1ieXNzVjktbFo3YnNpQXp5b1c3eVlZcnBMbHNxb2tJYm52WEkydkVYeGltMFFYZmFYNVJBMFZZZVowcDhGLXNmOGVmQWdR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "QuickproPos - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-26T11:58:21+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02TExBV0F3T1lqOXJIdTBNR0RPZWR4WElsdkxzREhmbS1ieXNzVjktbFo3YnNpQXp5b1c3eVlZcnBMbHNxb2tJYm52WEkydkVYeGltMFFYZmFYNVJBMFZZZVowcDhGLXNmOGVmQWdR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:58:21+00:00",
+          "title": "QuickproPos - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "0e71e0fcd172b214946e4e16",
+      "topic": "pc",
+      "title": "PC Sentinel 電腦哨兵 - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93emFsOFBuUkRObjNNSnpEM01FOGhvRkdESUtjMVZmd1RIUi1ONVFCUDQxeFN1eWlqcnFLTUFXcHVYSURpeTBPTnM1NFk0RWxPcGRTLUw0cFdmVHc2SjZhR09NYkZ5aEhWRXFkOXd3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "PC Sentinel 電腦哨兵 - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-26T11:58:21+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93emFsOFBuUkRObjNNSnpEM01FOGhvRkdESUtjMVZmd1RIUi1ONVFCUDQxeFN1eWlqcnFLTUFXcHVYSURpeTBPTnM1NFk0RWxPcGRTLUw0cFdmVHc2SjZhR09NYkZ5aEhWRXFkOXd3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:58:21+00:00",
+          "title": "PC Sentinel 電腦哨兵 - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "b5d8b0ac9f15b5a39e82e5e6",
+      "topic": "pc",
+      "title": "Netwoven's Agentic AI Assessment - 2 Hour Free Assessment - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNODg0Y0picm1tTjVEc3F5UF9rdDZZZGwwN2lTM2pTSW5uV0piQjROdU1pYzgzZ0FiS3JNVHlMZFNMZVByaFlTYWF2NlZzVlNyeTN1V0l0U2JoYjBLb0w0RTc3V240V0hjX0doNldQa1pjLU80dzFKekdaRUhlUnlQcE9qOGhIOWV4OUwtUWh6aFY5RWhldkpxOGpWWUtVM0FpejdMcHM1U0ozdXhfSG55Z3luVUl6VHA1SDJWdkJiSkJyMjJvdDdUVEllQTFmbTZncUlXTERoS1Jzb21mYzNZYjBYZkRFd05leEJzd1l2ZW5LeGRIUjVYdXFnQ3g4RVpHQk9FdFlZdktvRnAwbUpUUHZTWnd3MDhFRkFKMTJiMkF5UlZaLWQ2cG5uS0daMThlX0lUVjY4VmhENnc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Netwoven's Agentic AI Assessment - 2 Hour Free Assessment Microsoft Marketplace",
+      "published_utc": "2026-12-25T18:36:55+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNODg0Y0picm1tTjVEc3F5UF9rdDZZZGwwN2lTM2pTSW5uV0piQjROdU1pYzgzZ0FiS3JNVHlMZFNMZVByaFlTYWF2NlZzVlNyeTN1V0l0U2JoYjBLb0w0RTc3V240V0hjX0doNldQa1pjLU80dzFKekdaRUhlUnlQcE9qOGhIOWV4OUwtUWh6aFY5RWhldkpxOGpWWUtVM0FpejdMcHM1U0ozdXhfSG55Z3luVUl6VHA1SDJWdkJiSkJyMjJvdDdUVEllQTFmbTZncUlXTERoS1Jzb21mYzNZYjBYZkRFd05leEJzd1l2ZW5LeGRIUjVYdXFnQ3g4RVpHQk9FdFlZdktvRnAwbUpUUHZTWnd3MDhFRkFKMTJiMkF5UlZaLWQ2cG5uS0daMThlX0lUVjY4VmhENnc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T18:36:55+00:00",
+          "title": "Netwoven's Agentic AI Assessment - 2 Hour Free Assessment - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "2905a50502184d054ceed664",
+      "topic": "pc",
+      "title": "how to fix subscription related issue - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnRJZmhEb0F5Qzh0MDVtRDNsd05kTzdmRGlaeHliMy1YajYyVUF1eXlZQ0lQTlhYZE9fQjEtX1BEbVlVdHpEQ2lISU9aR1E3MVd0V0RDeWF3QnpqcGU3bUJzU0VBcjRLMGF5dTQ2RW84N2otei1veHkwUTVaS1ZKRzMyUFBKdnhkUzZPX1JTdTR3YkE2Z0JFZmJ1LXIzQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "how to fix subscription related issue Microsoft Learn",
+      "published_utc": "2026-12-26T07:10:42+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnRJZmhEb0F5Qzh0MDVtRDNsd05kTzdmRGlaeHliMy1YajYyVUF1eXlZQ0lQTlhYZE9fQjEtX1BEbVlVdHpEQ2lISU9aR1E3MVd0V0RDeWF3QnpqcGU3bUJzU0VBcjRLMGF5dTQ2RW84N2otei1veHkwUTVaS1ZKRzMyUFBKdnhkUzZPX1JTdTR3YkE2Z0JFZmJ1LXIzQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T07:10:42+00:00",
+          "title": "how to fix subscription related issue - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "09ccaac05ced4d89830959d6",
+      "topic": "pc",
+      "title": "XanoNest - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zVkctV1JtUjB5NGJUTEwyVUlyWk0ySHoxaHBkcEtiWXo2bmIyMWIyanBicUpOMFZLY0IwMTlVczdWaGcta1h4Q2xsS2pBNFcxbFpUamVjT19ydnk3S0VVN0l5MHZVTDQxQWJHV01n?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "XanoNest Microsoft Store",
+      "published_utc": "2026-12-26T11:58:23+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zVkctV1JtUjB5NGJUTEwyVUlyWk0ySHoxaHBkcEtiWXo2bmIyMWIyanBicUpOMFZLY0IwMTlVczdWaGcta1h4Q2xsS2pBNFcxbFpUamVjT19ydnk3S0VVN0l5MHZVTDQxQWJHV01n?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:58:23+00:00",
+          "title": "XanoNest - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "51d5fb416495ea1f660070ad",
+      "topic": "pc",
+      "title": "Microsoft 365 business admin access blocked by MFA — request for secure tenant recovery intake - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXRQQ0xOaGtDTFBRcXpIb1o5aGc4c1lGZXJUeXpKU3hlaTRTU1ViOGp5cjVRZDJGeENCUlRZdFk4X1NRQ0lsZzNZNC1qSVJqZ3BkNDJLc0hrbV9DNEgzd3pVTmlkTUliNHdpZ2s0UUsxSHh5QU8tMFJpdl9hQjI0VmNkNUc3YUVRSzYwbzFRS3MzT2lmZlh4NHd0S0V4WG4xLTNVS1RRT2tfT0EtNl84?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Microsoft 365 business admin access blocked by MFA — request for secure tenant recovery intake Microsoft Learn",
+      "published_utc": "2026-12-26T05:03:38+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXRQQ0xOaGtDTFBRcXpIb1o5aGc4c1lGZXJUeXpKU3hlaTRTU1ViOGp5cjVRZDJGeENCUlRZdFk4X1NRQ0lsZzNZNC1qSVJqZ3BkNDJLc0hrbV9DNEgzd3pVTmlkTUliNHdpZ2s0UUsxSHh5QU8tMFJpdl9hQjI0VmNkNUc3YUVRSzYwbzFRS3MzT2lmZlh4NHd0S0V4WG4xLTNVS1RRT2tfT0EtNl84?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T05:03:38+00:00",
+          "title": "Microsoft 365 business admin access blocked by MFA — request for secure tenant recovery intake - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "7fedcb00232cd435d91bf7b9",
+      "topic": "pc",
+      "title": "Microsoft Update Catalog - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YN3dNVVR5SW5zdEg3cC00NTZldUk1VTZBR2pLUHdFNURGdW5LbGtvWU5wS1c1dm1sT3NaTmtGaDBkMERvOGpGUXZobFJYQjVybU52ZHhxU3BHeHlpeHUyRm05U2NvZS1rX2RLeQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Microsoft Update Catalog Microsoft Update Catalog",
+      "published_utc": "2026-12-25T16:54:01+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YN3dNVVR5SW5zdEg3cC00NTZldUk1VTZBR2pLUHdFNURGdW5LbGtvWU5wS1c1dm1sT3NaTmtGaDBkMERvOGpGUXZobFJYQjVybU52ZHhxU3BHeHlpeHUyRm05U2NvZS1rX2RLeQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T16:54:01+00:00",
+          "title": "Microsoft Update Catalog - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "cf0c3cdfc4d59eb73307afb7",
+      "topic": "pc",
+      "title": "Repeit - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45bDE5MmJ3UUZJU2tya2tkMWtjQ29OTTlTcF9SbDRpNUs3Ylp5eDVVMlctbnlkdUFIVTlFRDFyb3N4TlJwUnZJWmFQeTMxbVMzejJxaTZTNDM5eG04dFdZMkdqZGoyNmxfd1l1MUd3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Repeit - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-26T11:58:22+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45bDE5MmJ3UUZJU2tya2tkMWtjQ29OTTlTcF9SbDRpNUs3Ylp5eDVVMlctbnlkdUFIVTlFRDFyb3N4TlJwUnZJWmFQeTMxbVMzejJxaTZTNDM5eG04dFdZMkdqZGoyNmxfd1l1MUd3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:58:22+00:00",
+          "title": "Repeit - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "831b8f237e7cda2e187125e5",
+      "topic": "pc",
+      "title": "Microsoft Update Catalog - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1T0xVZEN5SExFNkgzd2hjWWM2ZmY0Ukk3SWZqTXpOMGEyWDNIZFBIUkFSODM2eDZvZGw3ZnpzN2wwbWJFM3ltSWJZTUt6NXlvZG9wd3lmTnB5Q0xTS0hFaHJLeXBlRmhRSlpsNg?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Microsoft Update Catalog Microsoft Update Catalog",
+      "published_utc": "2026-12-25T16:51:56+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1T0xVZEN5SExFNkgzd2hjWWM2ZmY0Ukk3SWZqTXpOMGEyWDNIZFBIUkFSODM2eDZvZGw3ZnpzN2wwbWJFM3ltSWJZTUt6NXlvZG9wd3lmTnB5Q0xTS0hFaHJLeXBlRmhRSlpsNg?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T16:51:56+00:00",
+          "title": "Microsoft Update Catalog - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "c263fc3bccd5a3f5d1c1bde7",
+      "topic": "pc",
+      "title": "My VCA2 (Viewer) - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKaWxPNW9kNU04Ym9JbHFYMWUtS3dZS09QZEpVaFFGS0dqNkZibXlkVFF1YUlSY1REdGJsazdybHdGTndEY2ROYWhzNWJZQXpsd2s1TkpxLVowMUREOENGWUtta0hlZmMxbld5YnFB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "My VCA2 (Viewer) - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-26T11:58:21+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKaWxPNW9kNU04Ym9JbHFYMWUtS3dZS09QZEpVaFFGS0dqNkZibXlkVFF1YUlSY1REdGJsazdybHdGTndEY2ROYWhzNWJZQXpsd2s1TkpxLVowMUREOENGWUtta0hlZmMxbld5YnFB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:58:21+00:00",
+          "title": "My VCA2 (Viewer) - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "41fcfc99740f4a2d9f8f656b",
+      "topic": "pc",
+      "title": "Bathak - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuLXo3U3lSTVhnTG9PRlF1SVdTTmNGMGNXNFNWS3l5VlQ2YWs1YldXQ1BFRmVZbWl2SHRwekZQOFRpWGNyX1dvcmQ1Q0VCRXI5TENEdmJCSWY5c2JxSF9WME04WTJ4eFUwRVphN1BR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Bathak - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-26T11:58:20+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuLXo3U3lSTVhnTG9PRlF1SVdTTmNGMGNXNFNWS3l5VlQ2YWs1YldXQ1BFRmVZbWl2SHRwekZQOFRpWGNyX1dvcmQ1Q0VCRXI5TENEdmJCSWY5c2JxSF9WME04WTJ4eFUwRVphN1BR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:58:20+00:00",
+          "title": "Bathak - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "475990eb5beec01942f6da10",
+      "topic": "pc",
+      "title": "Microsoft Update Catalog - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWYWl6blYxTUhhVGprUDRweHlWVHVPdWcxVHJ1T25ELWU5amFrRTMxblpxRWVEUUtxNE9mLUNGc05iLXpBRjctbVdQZ0Q3U2s1MHZuWmpCcGx2c2NtTm5oUHZMa25SUnpxM1NpYw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Microsoft Update Catalog Microsoft Update Catalog",
+      "published_utc": "2026-12-26T04:56:04+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWYWl6blYxTUhhVGprUDRweHlWVHVPdWcxVHJ1T25ELWU5amFrRTMxblpxRWVEUUtxNE9mLUNGc05iLXpBRjctbVdQZ0Q3U2s1MHZuWmpCcGx2c2NtTm5oUHZMa25SUnpxM1NpYw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T04:56:04+00:00",
+          "title": "Microsoft Update Catalog - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "fe30863d4ca0538c951952a4",
+      "topic": "pc",
+      "title": "TICK. - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QRWFaVUZHQ293ZUZqcVRDX09wSkZsOXI0WjlfUjFzclgxSzNVcmVTRk5TZ29HTTR4ZmxrYmlkZFZ5MG4zM05NMkFwWmhnWktvVXY4M2I5ZUt1U2hwRFY5MHBod3hNODJwVkRDTWNB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "TICK. Microsoft Store",
+      "published_utc": "2026-12-26T12:08:34+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QRWFaVUZHQ293ZUZqcVRDX09wSkZsOXI0WjlfUjFzclgxSzNVcmVTRk5TZ29HTTR4ZmxrYmlkZFZ5MG4zM05NMkFwWmhnWktvVXY4M2I5ZUt1U2hwRFY5MHBod3hNODJwVkRDTWNB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:08:34+00:00",
+          "title": "TICK. - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "52d34760cfdb6e5327857316",
+      "topic": "pc",
+      "title": "How to fix device syncing problems on OneNote - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFF4ZGpoYkZ5SlZwVHVxbHRlaU1DMnN1bm5Pb1dZTG9TY1NtM2tNeG9HS0RoZ1k2VVM2YXQ1cVJQUFp2dUtNaXZMTG9CTGtRU25VUURuRk92V041RnY2aVhCMFBhZDFKOFl5RHBIcm5PZGo3MTVSNEt5X0JXeldqeURNd09fV3JvTFVCdVREa25DQmJqWmpJeW5WdDhoQ045dEJVbm1YVDE?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "How to fix device syncing problems on OneNote Microsoft Learn",
+      "published_utc": "2026-12-26T07:10:42+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFF4ZGpoYkZ5SlZwVHVxbHRlaU1DMnN1bm5Pb1dZTG9TY1NtM2tNeG9HS0RoZ1k2VVM2YXQ1cVJQUFp2dUtNaXZMTG9CTGtRU25VUURuRk92V041RnY2aVhCMFBhZDFKOFl5RHBIcm5PZGo3MTVSNEt5X0JXeldqeURNd09fV3JvTFVCdVREa25DQmJqWmpJeW5WdDhoQ045dEJVbm1YVDE?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T07:10:42+00:00",
+          "title": "How to fix device syncing problems on OneNote - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "2d0f84e1e00f39987e95cfd4",
+      "topic": "ai",
+      "title": "测试一下编码能力| MicroEval - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yWTJuQXpia0pXclVKRUFBVUo5MEtOOU9yQkZIc3Vna2JEcHJjNVhLOTZCWVJqdTVsQmpQdVFtMU9yYnh6Zk9NcDdGUm1jX28zOHJ0bUVHY3BiZWhnWTZLejlIZ01jNXhtUUVn?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "测试一下编码能力| MicroEval Artificial Analysis",
+      "published_utc": "2026-12-26T13:44:44+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yWTJuQXpia0pXclVKRUFBVUo5MEtOOU9yQkZIc3Vna2JEcHJjNVhLOTZCWVJqdTVsQmpQdVFtMU9yYnh6Zk9NcDdGUm1jX28zOHJ0bUVHY3BiZWhnWTZLejlIZ01jNXhtUUVn?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T13:44:44+00:00",
+          "title": "测试一下编码能力| MicroEval - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "7f05a84ff88b483ca54d7a24",
+      "topic": "ai",
+      "title": "Seed ASR - Artificial Analysis単語誤り率指数、速度・料金分析 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9heU4wbVRDLWxrXzVIZFVOUE5OaGJOWm1BYngyQjVkdjEtdVdwZFdYd2U3dHJjcXRwZWRkaFJGX2NUenRITWtiZ0tlZW9RZVRsOTFQMk5UNFVoWDhpelhkSGZwZWpmX0o5Rno2Rkpfb1A?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Seed ASR - Artificial Analysis単語誤り率指数、速度・料金分析 Artificial Analysis",
+      "published_utc": "2026-12-25T18:38:20+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9heU4wbVRDLWxrXzVIZFVOUE5OaGJOWm1BYngyQjVkdjEtdVdwZFdYd2U3dHJjcXRwZWRkaFJGX2NUenRITWtiZ0tlZW9RZVRsOTFQMk5UNFVoWDhpelhkSGZwZWpmX0o5Rno2Rkpfb1A?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T18:38:20+00:00",
+          "title": "Seed ASR - Artificial Analysis単語誤り率指数、速度・料金分析 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "0a33c4df31108aa4da6e9820",
+      "topic": "ai",
+      "title": "Rezept glutenfreie Brötchen backen - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRFZGcEJMLXVzVXFEeTBrX3RVS3UzQ0l0M0N3cmJoR3BSZnFudXNNMEhFajdkMzVtcHgwRzRMOEhZdURpTGtJak9xbHNQVDlvbEZqNnE2X3lYNmRsaGw1WE1XbWM4bkVFa0gwdHRGaWdUd3lqZl9RNFZIZ1B0Mm1UTzVXZDhObGJvaTdCUDVCNDU4QQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Rezept glutenfreie Brötchen backen Artificial Analysis",
+      "published_utc": "2026-12-26T12:57:02+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRFZGcEJMLXVzVXFEeTBrX3RVS3UzQ0l0M0N3cmJoR3BSZnFudXNNMEhFajdkMzVtcHgwRzRMOEhZdURpTGtJak9xbHNQVDlvbEZqNnE2X3lYNmRsaGw1WE1XbWM4bkVFa0gwdHRGaWdUd3lqZl9RNFZIZ1B0Mm1UTzVXZDhObGJvaTdCUDVCNDU4QQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:57:02+00:00",
+          "title": "Rezept glutenfreie Brötchen backen - Artificial Analysis"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -5085,13 +5702,39 @@
           "title": "Model Release Notes：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "f14fbf0b32b38e54b0ad43da",
+      "topic": "ai",
+      "title": "Model Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-26T23:49:38+00:00 → 今回観測 2026-12-27T00:49:15+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d4e216700c35",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Model Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 13,
-    "deferred": 9,
-    "partial": 2,
-    "skipped": 19,
+    "ok": 16,
+    "partial": 6,
+    "skipped": 21,
     "manual": 3
   }
 }

@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "6cb2e6d2522910f599e61541",
+      "topic": "wired",
+      "title": "Reviews - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84V0dwMEtaT2d3X0lwbnBlV2dfVTE2RHk0SGhxeFZkMURSQXJYVnJYNG55dzBkX0IwTUxaMl9DcFJYaXBaYkxNbnVSRzhNdw?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Reviews Linsoul Audio",
+      "published_utc": "2026-12-23T08:00:00+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84V0dwMEtaT2d3X0lwbnBlV2dfVTE2RHk0SGhxeFZkMURSQXJYVnJYNG55dzBkX0IwTUxaMl9DcFJYaXBaYkxNbnVSRzhNdw?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T08:00:00+00:00",
+          "title": "Reviews - Linsoul Audio"
+        }
+      ]
+    },
+    {
       "id": "1a9ce80db172a97eeafa29c5",
       "topic": "tws",
       "title": "Sennheiser MOMENTUM 5 Wireless – Over-Ear-Kopfhörer mit aktiver Geräuschunterdrückung - eu.sennheiser-hearing.com",
@@ -54,32 +80,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T18:46:03+00:00",
           "title": "Sennheiser MOMENTUM 5 Wireless – over-ear met ANC - eu.sennheiser-hearing.com"
-        }
-      ]
-    },
-    {
-      "id": "0d0215217cc3c630f72af3f3",
-      "topic": "portable_dac",
-      "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5",
-      "source": "HiFiGo",
-      "publisher": "HiFiGo",
-      "description": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP HiFiGo",
-      "published_utc": "2026-12-23T14:22:16+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5",
-          "source": "HiFiGo",
-          "publisher": "HiFiGo",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T14:22:16+00:00",
-          "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo"
         }
       ]
     },
@@ -3591,6 +3591,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T14:51:08+00:00",
           "title": "PD - Schiit Mjolnir 3 - Black - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "74c10cd55fd8b2576e96471b",
+      "topic": "tws",
+      "title": "Boxing Day Sale - Galaxy Buds3 FE Gray - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkpkSnRodk55TGFhX3Ric3pnQjBZeElzRnhIVTk0Z25RVlZncVJ5eEhicDQ0QVVJZllPZlJaVXRPRTVPVFU2WjFXbmtIeFBBelNBUHBkNlFkcmczR1dvb2NQTFNISXpXR29raEZNbC1Qcmg5cXZtSjJCQUhfcFdubkNlR0s2bWlGMW52UG9kQmg?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Boxing Day Sale - Galaxy Buds3 FE Gray samsung.com",
+      "published_utc": "2026-12-23T05:18:50+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkpkSnRodk55TGFhX3Ric3pnQjBZeElzRnhIVTk0Z25RVlZncVJ5eEhicDQ0QVVJZllPZlJaVXRPRTVPVFU2WjFXbmtIeFBBelNBUHBkNlFkcmczR1dvb2NQTFNISXpXR29raEZNbC1Qcmg5cXZtSjJCQUhfcFdubkNlR0s2bWlGMW52UG9kQmg?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T05:18:50+00:00",
+          "title": "Boxing Day Sale - Galaxy Buds3 FE Gray - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "02b3d0f81c48b11cc18b5f8c",
+      "topic": "wired",
+      "title": "Gear Iconx left earbud won't turn on - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYTdqWnQweklFb05xdjJGUW00RzNSaXhwNHZQcm5lQlRtOW1RbDdncFFOQWNRWkxPUm5YSXJNVC02M3YzdXVGdHpiQ3B1VHZvZU1mVzk0NUNRNzBzM2QzWEhLb2FRbG1waURRN24yM05LeU5uN0dtMWZENDFMTzBOV0NkWk1URkFwSkZrVlV0N0VRRUswc2NXbFN0VUtodzhfb3h6cHpOSQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Gear Iconx left earbud won't turn on samsung.com",
+      "published_utc": "2026-12-23T05:50:03+00:00",
+      "date_jst": "2026-12-23",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYTdqWnQweklFb05xdjJGUW00RzNSaXhwNHZQcm5lQlRtOW1RbDdncFFOQWNRWkxPUm5YSXJNVC02M3YzdXVGdHpiQ3B1VHZvZU1mVzk0NUNRNzBzM2QzWEhLb2FRbG1waURRN24yM05LeU5uN0dtMWZENDFMTzBOV0NkWk1URkFwSkZrVlV0N0VRRUswc2NXbFN0VUtodzhfb3h6cHpOSQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-23T05:50:03+00:00",
+          "title": "Gear Iconx left earbud won't turn on - samsung.com"
         }
       ]
     }
