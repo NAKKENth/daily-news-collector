@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-26 JST
-生成: 2026-12-27T05:51:39+00:00
-候補 85行 / 見出しグループ 77 / 同一見出し整理 8行。候補のみ。
+生成: 2026-12-27T13:25:32+00:00
+候補 90行 / 見出しグループ 82 / 同一見出し整理 8行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-xemu:empty, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-xemu:empty, games_handhelds-yostar-jp:skipped
 
 ## priority (21)
 ### racing_games
@@ -25,7 +25,7 @@ C0079 Merged PR #15082: AchievementManager: Avoid leaking memory on shutdown. | 
 C0067 Merged PR #15157: Externals/glslang: Mirror source tree include layout | dolphin-emu/dolphin | 12/26 18:12 github_event | https://github.com/dolphin-emu/dolphin/pull/15157
 C0016 xbased 1.4.8 | crazyriddler/xbased | 12/26 05:28 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.8
 ### handhelds
-C0084 Retroid Pocket Flip 3 Handheld | Retroid | 日時不明 unknown | 2候補・直接URL 2本 | https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld | 別候補はaudit参照 | 調査束 v03:5e0a67d9480d
+C0089 Retroid Pocket Flip 3 Handheld | Retroid | 日時不明 unknown | 2候補・直接URL 2本 | https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld | 別候補はaudit参照 | 調査束 v03:5e0a67d9480d
 C0080 Merged PR #3803: kwin: fix main screen freeze after a rejected display change | ROCKNIX/distribution | 12/26 15:06 github_event | https://github.com/ROCKNIX/distribution/pull/3803
 C0027 New Game Boy cartridge that turns retro handheld into MP3 music player hits Kickstarter — $99 'anyway' packs a 3.5-mm jack, microSD slot, album art display, and beat-matching mini-game | Tom’s Hardware | 12/26 21:40 article_metadata | https://www.tomshardware.com/video-games/retro-gaming/new-game-boy-cartridge-that-turns-retro-handheld-into-mp3-music-player-hits-kickstarter-usd99-anyway-packs-a-3-5-mm-jack-microsd-slot-album-art-display-and-beat-matching-mini-game
 C0028 Retroid Announces New Pocket Flip 3 Handheld Specs, Pricing & Release Date | Retro Dodo | 12/26 23:38 article_metadata | https://retrododo.com/retroid-announces-new-pocket-flip-3-handheld-specs-pricing-release-date
@@ -46,7 +46,7 @@ C0074 Merged PR #15108: Interpreter: Deduplicate the load/store instructions | d
 C0008 nightly-20261225 | ROCKNIX/distribution-nightly | 12/26 03:53 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261225
 C0030 Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026 | Wccftech | 12/26 22:44 article_metadata | https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75
 
-## discovery (47)
+## discovery (52)
 ### racing_games
 C0017 MIERCHAMPS LBB 2023 2026-12-25 | overtake.gg | 12/26 08:43 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:197bd829ea93
 C0037 992 GT3R Kellymoss #88 1.0 | overtake.gg | 12/26 19:23 discovery_index | 見出し検索
@@ -54,10 +54,12 @@ C0032 A.R.E.S. 0.11.0 | overtake.gg | 12/26 23:08 discovery_index | 見出し検
 C0020 Abarth 500 Hillclimb - John Player Special #27 1.0 | overtake.gg | 12/26 03:39 discovery_index | 見出し検索
 C0066 Berita yang Difiturkan - Portal Berita Steam | Steam | 12/26 10:55 discovery_index | 見出し検索
 C0035 Brawn BGP001 (Accurate My Team Design) 1.00 | overtake.gg | 12/26 21:58 discovery_index | 見出し検索
+C0085 Car Booster - BeamNG-Style Rocket Thrust & Air Brake (Any Car) 1.2 | overtake.gg | 12/26 19:49 discovery_index | 見出し検索
 C0005 Car Flipper | Steam | 12/26 22:21 discovery_index | 見出し検索
 C0081 Carbon Canyons (demo) 0.2 | overtake.gg | 12/26 06:59 discovery_index | 見出し検索
 C0011 Christmas Cars​ | overtake.gg | 12/26 01:47 discovery_index | 見出し検索
 C0024 CornerHugger | overtake.gg | 12/26 12:50 discovery_index | 見出し検索
+C0087 Deutsche Autobahn! 320km+ - Updates | overtake.gg | 12/26 06:11 discovery_index | 見出し検索
 C0041 Dynamic Braking Line (CSP Lua App) 1.0 | overtake.gg | 12/26 17:12 discovery_index | 見出し検索
 C0061 Featured News - Steam News Hub | Steam | 12/26 16:23 discovery_index | 見出し検索
 C0001 Free Roam Gas Stations 1.10 | overtake.gg | 12/26 07:32 discovery_index | 見出し検索
@@ -70,16 +72,19 @@ C0033 Kuromori_touge_super_wide_VR46kazu 1.0 | overtake.gg | 12/26 08:26 discove
 C0025 Las Vegas Infield Road Course 1.0 | overtake.gg | 12/26 02:20 discovery_index | 見出し検索
 C0051 Liftoff®: FPV Drone Racing | Steam | 12/26 12:42 discovery_index | 見出し検索
 C0039 Logo and Font Pack For A.R.E.S. 1.0 | overtake.gg | 12/26 22:23 discovery_index | 見出し検索
+C0088 No Risk, Full Push - Setup Helper, Live Telemetry Map & AI Race Engineer 1.0.0 | overtake.gg | 12/26 22:00 discovery_index | 見出し検索
 C0031 OverTake Racing Club: WSC Group C At Montreal | overtake.gg | 12/26 17:00 discovery_index | 見出し検索
 C0038 Peugeot 208 rally 4 ACR | overtake.gg | 12/26 17:57 discovery_index | 見出し検索
 C0036 PMR VR FIX 1.0 | overtake.gg | 12/26 20:45 discovery_index | 見出し検索
 C0010 Rallye du Touquet - 6 stages (Pas-de-Calais, France) 0.5.2 | overtake.gg | 12/26 23:21 discovery_index | 見出し検索
+C0086 Retro i20 N Rally2 – Silver, Green & Red Livery 1.0 | overtake.gg | 12/26 19:57 discovery_index | 見出し検索
 C0083 RSS MP-L Adonis V12 - Real Name and Logo (UI update) 1.0 | overtake.gg | 12/26 07:06 discovery_index | 見出し検索
 C0023 RSS MP-L Furiano V6 - Real Name and Logo (UI update) 1.0 | overtake.gg | 12/26 07:03 discovery_index | 見出し検索
 C0082 Saddle Rd - Ashhurst NZ 0.1.6 | overtake.gg | 12/26 16:28 discovery_index | 見出し検索
 C0006 Screen Rant | Steam | 12/26 05:57 discovery_index | 見出し検索
 C0013 Season 2026 fan mod (MotoGP class) 0.27 | overtake.gg | 12/26 01:08 discovery_index | 見出し検索
 C0040 Snow Miku 2027 Livery | RSS Formula E GEN4 1 | overtake.gg | 12/26 09:06 discovery_index | 見出し検索
+C0084 Strecken Sprung - Teleport to any possition on the track to check bugs 1.2 | overtake.gg | 12/26 21:01 discovery_index | 見出し検索
 C0034 Teammate relationship system 0.6.2 | overtake.gg | 12/26 19:06 discovery_index | 見出し検索
 C0026 tiaoalvino's Clearline – AMS2 SimHub Overlays 0.9.0 Beta | overtake.gg | 12/26 06:30 discovery_index | 見出し検索
 C0062 Tin tức nổi bật - Trung tâm tin Steam | Steam | 12/26 02:53 discovery_index | 見出し検索

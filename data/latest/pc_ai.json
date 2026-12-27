@@ -166,6 +166,32 @@
       ]
     },
     {
+      "id": "79d42738dac6ee6a42b0a877",
+      "topic": "smartphones",
+      "title": "Smartphone for AC — Your phone, your drive. 2.3.18 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjJ5TWFJNTFoYnZ5T1phUmJaWEMtSTZONVB2T3gxMmFDNTNRTVlfNEV0V25TdFI4TGRfdEJqZW9vUVZkMTJLbjdXcHdzZjVMUW9QRWRxZ0tETS0wOEpoSWw4WF9mWUZUZ2d4YlFKdEUxVXlucUcza1FxRHo0cWlvRi1vMWo1WFNObkZvSWFkeEx2bnZv?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Smartphone for AC — Your phone, your drive. 2.3.18 overtake.gg",
+      "published_utc": "2026-12-26T01:35:18+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "スマートフォンへ分類",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjJ5TWFJNTFoYnZ5T1phUmJaWEMtSTZONVB2T3gxMmFDNTNRTVlfNEV0V25TdFI4TGRfdEJqZW9vUVZkMTJLbjdXcHdzZjVMUW9QRWRxZ0tETS0wOEpoSWw4WF9mWUZUZ2d4YlFKdEUxVXlucUcza1FxRHo0cWlvRi1vMWo1WFNObkZvSWFkeEx2bnZv?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T01:35:18+00:00",
+          "title": "Smartphone for AC — Your phone, your drive. 2.3.18 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "910d6aaf0f394c16a8ea8e63",
       "topic": "ai",
       "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center",
@@ -225,7 +251,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-26T03:50:26+00:00",
+      "published_utc": "2026-12-26T12:52:31+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -238,7 +264,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T03:50:26+00:00",
+          "published_utc": "2026-12-26T12:52:31+00:00",
           "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -1380,7 +1406,7 @@
       "url": "https://www.techpowerup.com/356128/modder-gets-steam-running-on-sonys-playstation-portal",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Sony built the PlayStation Portal to stream PlayStation games, but curiously, one modder is using theirs for Steam. A developer called scanf shared a photo of Steam being streamed to the $250 handheld on December 23. Two days later, they claimed root access on firmware 8.0.0, which is the latest version. The dev also showed Steam Link, Moonlight, a",
+      "description": "Sony built the PlayStation Portal to stream PlayStation games, but curiously, one modder is using theirs for Steam. A developer called scanf shared a photo of Steam being streamed to the $250 handheld on December 23. Two days later, they claimed root access on firmware 8.0.0, which is the latest...",
       "published_utc": "2026-12-26T01:12:32+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1398,17 +1424,20 @@
           "title": "Modder Gets Steam Running on Sony's PlayStation Portal"
         }
       ],
-      "enrichment": "deferred_host",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "23d4ae3a33f5f2cbd4ac4838",
       "topic": "pc",
-      "title": "(PR) ADATA Showcases AI Innovations at CES 2027",
+      "title": "ADATA Showcases AI Innovations at CES 2027",
       "url": "https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "ADATA Technology, the global leader in memory modules and flash storage, will present its latest innovations under the theme \"Powering AI Possibilities\" at CES 2027, taking place from January 6 to 9 in Las Vegas, USA. Together with its enterprise brand for storage and memory, TRUSTA, industrial-grade embedded storage brand, ADATA Industrial, and ga",
+      "description": "ADATA Technology, the global leader in memory modules and flash storage, will present its latest innovations under the theme \"Powering AI Possibilities\" at CES 2027, taking place from January 6 to 9 in Las Vegas, USA. Together with its enterprise brand for storage and memory, TRUSTA,...",
       "published_utc": "2026-12-26T00:09:34+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "source_feed_published",
@@ -1423,10 +1452,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-26T00:09:34+00:00",
-          "title": "(PR) ADATA Showcases AI Innovations at CES 2027"
+          "title": "ADATA Showcases AI Innovations at CES 2027"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027"
     },
     {
@@ -2178,12 +2210,12 @@
     {
       "id": "7a69ed9081b28caba3846dd2",
       "topic": "ai",
-      "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says - Reuters",
+      "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
       "source": "Reuters AI",
       "publisher": "Reuters",
-      "description": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says Reuters",
-      "published_utc": "2026-12-25T16:35:43+00:00",
+      "description": "Italy's Nexi says card data relating to 42,000 transactions affected in hack Reuters",
+      "published_utc": "2026-12-25T16:34:00+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2196,8 +2228,8 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T16:35:43+00:00",
-          "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says - Reuters"
+          "published_utc": "2026-12-25T16:34:00+00:00",
+          "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack - Reuters"
         }
       ]
     },
@@ -4835,6 +4867,84 @@
           "title": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters"
         }
       ]
+    },
+    {
+      "id": "93ac8e0163f86c26e8d23912",
+      "topic": "ai",
+      "title": "Congo says Ebola outbreak death toll tops 7,000 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Congo says Ebola outbreak death toll tops 7,000 Reuters",
+      "published_utc": "2026-12-26T09:34:06+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T09:34:06+00:00",
+          "title": "Congo says Ebola outbreak death toll tops 7,000 - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "470595546e4727def72d3f0a",
+      "topic": "ai",
+      "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "South Korea to begin work on nuclear-powered submarine, seeks US fuel Reuters",
+      "published_utc": "2026-12-26T04:19:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T04:19:00+00:00",
+          "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "0c0868be40a7521e9cc213f7",
+      "topic": "ai",
+      "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage Reuters",
+      "published_utc": "2026-12-26T11:28:46+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T11:28:46+00:00",
+          "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage - Reuters"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -5142,7 +5252,7 @@
       "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help",
-      "description": "前回観測 2026-12-24T19:06:32+00:00 → 今回観測 2026-12-24T21:00:33+00:00。変更内容・発生日は未確定。",
+      "description": "前回観測 2026-12-27T05:51:39+00:00 → 今回観測 2026-12-27T13:25:32+00:00。変更内容・発生日は未確定。",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "page_change_observed",
@@ -5656,6 +5766,60 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help",
       "description": "前回観測 2026-12-27T00:49:15+00:00 → 今回観測 2026-12-27T05:51:39+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d4e216700c35",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Model Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "30b04bf78d424b2e32a41713",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-27T05:51:39+00:00 → 今回観測 2026-12-27T13:25:32+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "f051fa678813d2b0f1a43e30",
+      "topic": "ai",
+      "title": "Model Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-27T05:51:39+00:00 → 今回観測 2026-12-27T13:25:32+00:00。変更内容・発生日は未確定。",
       "published_utc": null,
       "date_jst": null,
       "timestamp_basis": "page_change_observed",

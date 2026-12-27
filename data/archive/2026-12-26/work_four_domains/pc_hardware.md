@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-26 JST | 対象日と日時不明
-生成 2026-12-27T05:51:39+00:00 / 候補 118件
+生成 2026-12-27T13:25:32+00:00 / 候補 118件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -45,10 +45,10 @@ C0075 Windows 11 26H2 Can Now Run on 23-Year-Old AMD Athlon 64 CPUs Thanks to Wi
 C0052 Windows 11: Nativer NVMe-Treiber soll SSDs um bis zu 34 Prozent beschleunigen | ComputerBase | 12/26 22:39 article_metadata | https://www.computerbase.de/news/betriebssysteme/windows-11-nativer-nvme-treiber-soll-ssds-um-bis-zu-34-prozent-beschleunigen.100984
 C0044 Windows 11: pacote Graphics Tools surge ligado ao erro 0x800f081f nas atualizações | VideoCardz | 12/26 19:49 feed_published | https://tugatech.com.pt/t96348-windows-11-pacote-graphics-tools-surge-ligado-ao-erro-0x800f081f-nas-atualizacoes
 ### pc_technology
-C0030 (PR) ADATA Showcases AI Innovations at CES 2027 | TechPowerUp | 12/26 09:09 feed_published | https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027
 C0008 100.000 Euro pro Tag: Niederlande stoppen Verkauf von Metas KI-Brillen | ComputerBase | 12/26 00:41 article_metadata | https://www.computerbase.de/news/wearables/heimliche-aufnahmen-gericht-zieht-metas-ki-brillen-aus-dem-verkehr.100980
 C0058 3.95インチ液晶搭載の水冷クーラー「Phantom S 360 ARGB」がAntecから、カラーはブラックとホワイト | AKIBA PC Hotline | 12/26 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2168289.html
 C0032 Activision Credits Modern Warfare 4 for "Meaningful" Call of Duty Growth | TechPowerUp | 12/26 08:59 feed_published | https://www.techpowerup.com/356126/activision-credits-modern-warfare-4-for-meaningful-call-of-duty-growth
+C0030 ADATA Showcases AI Innovations at CES 2027 | TechPowerUp | 12/26 09:09 feed_published | https://www.techpowerup.com/356127/adata-showcases-ai-innovations-at-ces-2027
 C0027 AIが“ダチ”になった。Meta「Muse」と過ごした2週間 | PC Watch | 12/26 09:12 article_metadata | https://pc.watch.impress.co.jp/docs/topic/readitnow/2168358.html
 C0003 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/26 02:12 feed_published | https://www.nichepcgamer.com/archives/post-134081.html
 C0065 Anacron Backdoor Hid in Debian for a Year and Shipped With Ubuntu 26.10, and the Fix Looks Like a Bad Version | Hardware Busters | 12/26 16:08 article_metadata | https://hwbusters.com/news/anacron-backdoor-hid-in-debian-for-a-year-and-shipped-with-ubuntu-26-10-and-the-fix-looks-like-a-bad-version

@@ -1332,6 +1332,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "0deb51b3c63a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUZKbWRLT1ZGMFFvQWRtWFU3QU1maXZGVldpOXZmNEVjQnNWYTdmNVFYY2pheGFJOFpLWW4yTWNZdXl3aWFYaTUwcG95c1dLc3llc0p6THVpRmdjb19OeE56WThNUzlhRDV1WjNCeloxa1I0X1R6WWg2M1VFUC1sZ212MHM5eS0xUUs5VWVlZkVta3NLSlJTZTIyYmlrQzZVck9MelhURE01OHFaWXc?oc=5",
@@ -3359,6 +3360,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T05:08:39+00:00",
           "title": "Sennheiser HD 480 Pro (Plus) Review | Page 3 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "322e449e79d191a2c11231d2",
+      "topic": "portable_dac",
+      "title": "Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC - MusicTeck",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDdTRTQwVHN1TmFWcXFjZ3N5Wjc4em5ySTZvV2pXUV90UlVmOEE0d1hYaTdRbkk0SVR5TVJsbjJrMzVlXzQ1WVJ3RWIxTnRLbWQ5SEs2QjNMY1dtV2szd0g1Z2oyWVlmYlBTNWFDZ3lxZFVXeThkbEdxOTNpd1dzdGw3RkNwcGVFZ1ZNdA?oc=5",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC MusicTeck",
+      "published_utc": "2026-12-24T09:55:56+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "0deb51b3c63a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaDdTRTQwVHN1TmFWcXFjZ3N5Wjc4em5ySTZvV2pXUV90UlVmOEE0d1hYaTdRbkk0SVR5TVJsbjJrMzVlXzQ1WVJ3RWIxTnRLbWQ5SEs2QjNMY1dtV2szd0g1Z2oyWVlmYlBTNWFDZ3lxZFVXeThkbEdxOTNpd1dzdGw3RkNwcGVFZ1ZNdA?oc=5",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T09:55:56+00:00",
+          "title": "Cayin CS-100DAC Dual-Timbre Tube & Solid-State DAC - MusicTeck"
         }
       ]
     }
