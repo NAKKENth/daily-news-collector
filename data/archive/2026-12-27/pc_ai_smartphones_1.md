@@ -9,7 +9,7 @@
 - [Huawei nova 17 SE battery tipped to reach a new record for the brand](https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php) — GSMArena｜要確認｜2026-12-27T05:32:02+00:00 UTC｜article_metadata
 - [Redmi Turbo 6 specs leak](https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php) — GSMArena｜要確認｜2026-12-27T13:01:02+00:00 UTC｜article_metadata
 - [Samsung Galaxy A58 bags one more certification](https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php) — GSMArena｜要確認｜2026-12-26T17:02:01+00:00 UTC｜article_metadata
-- [Ulefone Armor 35 Pro hands-on](https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php) — GSMArena｜要確認｜2026-12-27T09:02:03+00:00 UTC｜feed_published
+- [Ulefone Armor 35 Pro hands-on](https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php) — GSMArena｜要確認｜2026-12-27T09:02:03+00:00 UTC｜article_metadata
 - [折りたたみ「iPhone Duo」と「Galaxy Z Fold8」を徹底比較　UI、ヒンジ、カメラの決定的な違いとは？（1/3 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/27/news005.html) — ITmedia Mobile｜要確認｜2026-12-27T01:00:00+00:00 UTC｜article_metadata
 - [格安ガジェットはあなどれない（特にライト系）――2026年7月を振り返る：Mobile Monthly Top10](https://www.itmedia.co.jp/mobile/articles/2612/27/news014.html) — ITmedia Mobile｜要確認｜2026-12-27T10:00:00+00:00 UTC｜article_metadata
 - [楽天モバイル販売ランキング：「iPhone 17e」が首位キープ、MNPで1円の機種も好調【2026年11月】](https://www.itmedia.co.jp/mobile/articles/2612/27/news011.html) — ITmedia Mobile｜要確認｜2026-12-27T01:00:00+00:00 UTC｜article_metadata

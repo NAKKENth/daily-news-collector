@@ -1,12 +1,12 @@
 # motorsport preflight v0.4 | 2026-12-27 JST
-生成: 2026-12-27T22:25:53+00:00
+生成: 2026-12-28T00:04:06+00:00
 候補 186行 / 見出しグループ 186 / 同一見出し整理 0行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial, motorsport-autosport-web:partial cap, motorsport-ewrc-results:partial cap, motorsport-f1technical:partial, motorsport-fia-wec:partial, motorsport-formula-1-official:ok cap, motorsport-planetf1:partial, motorsport-racefans:partial, motorsport-racer:partial, motorsport-sky-sports-f1:partial, motorsport-wrcwings:empty
+収集補完対象（最新回）: motorsport-amus:partial cap, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:partial, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-wrcwings:empty
 
-## priority (25)
+## priority (24)
 ### F1
 C0096 Alonso makes emphatic Hamilton claim amid F1 retirement debate | GPblog | 12/27 15:00 article_metadata | https://www.gpblog.com/en/news/alonso-sends-defiant-message-over-hamiltons-f1-future
 C0015 Antonelli immortalizes a very special moment with Verstappen and Hamilton | GPblog | 12/27 04:45 article_metadata | https://www.gpblog.com/en/news/antonelli-immortalizes-a-very-special-moment-with-verstappen-and-hamilton
@@ -15,14 +15,13 @@ C0108 Ferrari title winner backs Christian Horner becoming team boss — on one 
 C0050 FIA pleased with one aspect of F1's 2026 regulations: "We do get things right at times" | Autosport F1 | 12/27 18:54 feed_published | https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112
 C0047 Formula 1 Just Leave Me Alone Graphic Hoodie - Red - Womens | F1 Store | 12/27 01:46 discovery_index | 見出し検索
 C0054 Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound | Motorsport EN F1 | 12/27 19:00 feed_published | https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315
-C0017 Hamilton's crucial mistake in joining Ferrari highlighted by former F1 driver | GPblog | 12/27 01:30 feed_published | https://www.gpblog.com/en/news/hamiltons-crucial-mistake-in-joining-ferrari-highlighted-by-former-f1-driver
+C0017 Hamilton's crucial mistake in joining Ferrari highlighted by former F1 driver | GPblog | 12/27 01:30 article_metadata | https://www.gpblog.com/en/news/hamiltons-crucial-mistake-in-joining-ferrari-highlighted-by-former-f1-driver
 C0094 Kimi Antonelli expected to face huge €1.11 million bill to defend his F1 title | GPblog | 12/27 19:00 article_metadata | https://www.gpblog.com/en/features/kimi-antonelli-expected-to-face-huge-eur111-million-bill-to-defend-his-f1-title
 C0028 New Jack Doohan announcement ahead of F1 2027 season | PlanetF1 | 12/27 04:21 discovery_index | 見出し検索
 C0115 Red Bull confirm significant F1 2027 changes in 'risk' approach | RacingNews365 | 12/27 14:30 article_metadata | https://racingnews365.com/red-bull-confirm-significant-f1-2027-changes-in-risk-approach
 C0012 Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings | Motorsport EN F1 | 12/27 00:00 feed_published | https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046
 C0055 The one aspect of F1's rule change that hasn't been as bad as feared | Motorsport EN F1 | 12/27 18:44 feed_published | https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033
 C0053 This is how close Max Verstappen really came to retiring from F1 in 2026 | Motorsport EN F1 | 12/27 20:30 feed_published | https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130
-C0093 Verstappen looks forward to title duel with Antonelli and reveals his own 'problem' | GPblog | 12/27 21:00 feed_published | https://www.gpblog.com/en/news/verstappen-looks-forward-to-title-duel-with-antonelli-and-reveals-his-own-problem
 C0049 Verstappen seriously considered F1 retirement in 2026 | Autosport F1 | 12/27 20:34 feed_published | https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133
 C0016 Why Horner's path to Ferrari may be more complicated than it seems | GPblog | 12/27 03:00 article_metadata | https://www.gpblog.com/en/news/former-f1-boss-exposes-two-weak-spots-in-horners-dream-move-to-ferrari
 C0179 ‘Unbearable’ rules prompted Max Verstappen F1 retirement talks | PlanetF1 | 12/27 14:33 discovery_index | 見出し検索
@@ -37,7 +36,7 @@ C0077 【写真24】ストロマエ（ベルギーのミュージシャン／決
 C0070 アロンソが予選で21勝2敗。新参キャデラックはペレスが決勝で優位／2026年F1チームメイト対決 | autosport web | 12/27 17:00 discovery_index | 見出し検索
 C0043 電撃移籍の岩佐歩夢は「全力プッシュ」。元F1ドライバーのドゥーハンらも参戦表明【国内SNSセレクト 2027年体制発表編】 | autosport web | 12/27 11:01 discovery_index | 見出し検索
 
-## direct (53)
+## direct (54)
 ### F1
 C0018 'Your first rival, but also your brother': Hamilton and Leclerc issued stark warning | GPblog | 12/27 00:00 article_metadata | https://www.gpblog.com/en/news/ex-ferrari-star-identifies-the-key-to-resolving-hamilton-and-leclercs-tensions
 C0021 10 controversial F1 cars that forced a ruling or rethink | RacingNews365 | 12/27 00:00 article_metadata | https://racingnews365.com/10-controversial-f1-cars-that-forced-a-ruling-or-rethink
@@ -46,8 +45,8 @@ C0009 6 Cilindri – 15 COSTOSISSIMI CAVALLI(NI) | AutoRacer | 12/27 00:14 artic
 C0081 Antonelli-Verstappen, sodalizio indissolubile: “Max migliore amico in griglia. Nel 2028 saremo insieme al Nürburgring” | FormulaPassion | 12/27 20:30 article_metadata | https://www.formulapassion.it/f1/f1-news/antonelli-verstappen-sodalizio-indissolubile-max-mio-migliore-amico-2028-correremo-insieme-al-nurburgring
 C0010 Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes | Motorsport EN F1 | 12/27 05:00 feed_published | https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571
 C0112 Charles Leclerc rejects F1 myth after major life change | RacingNews365 | 12/27 17:15 article_metadata | https://racingnews365.com/charles-leclerc-rejects-f1-myth-after-major-life-change
-C0084 Diogo Moreira sanzionato in seguito a un incidente per guida in stato di ebbrezza | FormulaPassion | 12/27 19:02 feed_published | https://www.formulapassion.it/motogp/motogp-news/diogo-moreira-sanzionato-in-seguito-incidente-per-guida-in-stato-di-ebbrezza
-C0014 Ecclestone slams modern F1 as Hamilton mistake is highlighted by ex-driver | F1 Today | GPblog | 12/27 06:30 feed_published | https://www.gpblog.com/en/news/ecclestone-slams-modern-f1-as-hamilton-mistake-is-highlighted-by-ex-driver-f1-today
+C0084 Diogo Moreira sanzionato in seguito a un incidente per guida in stato di ebbrezza | FormulaPassion | 12/27 19:02 article_metadata | https://www.formulapassion.it/motogp/motogp-news/diogo-moreira-sanzionato-in-seguito-incidente-per-guida-in-stato-di-ebbrezza
+C0014 Ecclestone slams modern F1 as Hamilton mistake is highlighted by ex-driver | F1 Today | GPblog | 12/27 06:30 article_metadata | https://www.gpblog.com/en/news/ecclestone-slams-modern-f1-as-hamilton-mistake-is-highlighted-by-ex-driver-f1-today
 C0109 Exclusive: Max Verstappen manager voices major surprise over career decision | RacingNews365 | 12/27 20:00 article_metadata | https://racingnews365.com/exclusive-max-verstappen-manager-voices-major-surprise-over-career-decision
 C0020 F1 2026 average finish position: the best and worst drivers revealed | RacingNews365 | 12/27 01:00 article_metadata | https://racingnews365.com/f1-2026-average-finish-position-the-best-and-worst-drivers-revealed
 C0051 F1 2026, il bilancio di Wolff: “Mercedes non è cambiata molto dagli scorsi anni. Credo in Kimi dal 2018. Anno prosssimo sarà più semplice per Russell” | AutoRacer | 12/27 20:45 article_metadata | https://autoracer.it/bilancio-mercedes-f1-2026-toto-wolff-antonelli-russell-2027
@@ -56,24 +55,25 @@ C0087 Ferrari, Arrivabene non si sbilancia sul dopo-Vasseur, ma sponsorizza Dieg
 C0056 Ferrari-tähti tyrmää vanhan F1-uskomuksen – ”Ehkä 30 vuotta sitten” | Rallit | 12/27 21:15 article_metadata | https://www.rallit.fi/ferrari-tahti-tyrmaa-vanhan-f1-uskomuksen-ehka-30-vuotta-sitten
 C0086 Horner-Ferrari, i Tifosi hanno già scelto: il suo Instagram invaso di appelli ‘rossi’ | FormulaPassion | 12/27 18:11 article_metadata | https://www.formulapassion.it/f1/f1-news/horner-ferrari-i-tifosi-hanno-gia-scelto-il-suo-instagram-invaso-di-appelli-rossi
 C0085 Il futuro di Mirafiori: Stellantis ne discute con la politica | FormulaPassion | 12/27 18:19 article_metadata | https://www.formulapassion.it/auto/auto-news/stellantis-futuro-mirafiori-produzione-incontro-urso
-C0083 Jari-Matti Latvala rischia tre anni di detenzione per frode fiscale | FormulaPassion | 12/27 19:52 feed_published | https://www.formulapassion.it/wrc/wrc-news/jari-matti-latvala-rischia-tre-anni-di-detenzione-frode-fiscale
+C0083 Jari-Matti Latvala rischia tre anni di detenzione per frode fiscale | FormulaPassion | 12/27 19:52 article_metadata | https://www.formulapassion.it/wrc/wrc-news/jari-matti-latvala-rischia-tre-anni-di-detenzione-frode-fiscale
 C0011 Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open | Motorsport EN F1 | 12/27 02:48 feed_published | https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582
 C0082 Lawson sul rinnovo di contratto: “Non ho gradito che la situazione sia stata tirata per le lunghe” | FormulaPassion | 12/27 20:00 article_metadata | https://www.formulapassion.it/f1/f1-news/lawson-rinnovo-contratto-non-ho-gradito-che-situazione-sia-stata-tirata-per-le-lunghe
-C0114 Lewis Hamilton hands Ferrari rally cry as 2026 weaknesses set for change | RacingNews365 | 12/27 15:25 feed_published | https://racingnews365.com/lewis-hamilton-hands-ferrari-rally-cry-as-2026-weaknesses-set-for-change
-C0019 Liam Lawson reveals key reason behind Racing Bulls tale of the 'unexpected' | RacingNews365 | 12/27 02:00 feed_published | https://racingnews365.com/liam-lawson-reveals-key-reason-behind-racing-bulls-tale-of-the-unexpected
-C0107 Max Verstappen Daytona entry hailed by F1 rival as personal desire set | RacingNews365 | 12/27 21:50 feed_published | https://racingnews365.com/max-verstappen-daytona-entry-hailed-by-f1-rival-as-personal-desire-set
-C0110 Max Verstappen ‘power’ outlined in league of his own declaration | RacingNews365 | 12/27 19:05 feed_published | https://racingnews365.com/max-verstappen-power-outlined-in-league-of-his-own-declaration
+C0114 Lewis Hamilton hands Ferrari rally cry as 2026 weaknesses set for change | RacingNews365 | 12/27 15:25 article_metadata | https://racingnews365.com/lewis-hamilton-hands-ferrari-rally-cry-as-2026-weaknesses-set-for-change
+C0019 Liam Lawson reveals key reason behind Racing Bulls tale of the 'unexpected' | RacingNews365 | 12/27 02:00 article_metadata | https://racingnews365.com/liam-lawson-reveals-key-reason-behind-racing-bulls-tale-of-the-unexpected
+C0107 Max Verstappen Daytona entry hailed by F1 rival as personal desire set | RacingNews365 | 12/27 21:50 article_metadata | https://racingnews365.com/max-verstappen-daytona-entry-hailed-by-f1-rival-as-personal-desire-set
+C0110 Max Verstappen ‘power’ outlined in league of his own declaration | RacingNews365 | 12/27 19:05 article_metadata | https://racingnews365.com/max-verstappen-power-outlined-in-league-of-his-own-declaration
 C0064 Moreira charged over Christmas Eve drink-driving incident | The Race | 12/27 20:53 article_metadata | https://www.the-race.com/motogp/moreira-charged-over-christmas-eve-drink-driving-incident
-C0105 Oliver Bearman expresses surprise at scale of 'severe' Haas F1 slump | RacingNews365 | 12/27 23:40 feed_published | https://racingnews365.com/oliver-bearman-expresses-surprise-at-scale-of-severe-haas-f1-slump
-C0111 Rally veteran facing prison sentence in long-running fraud case | RacingNews365 | 12/27 18:10 feed_published | https://racingnews365.com/rally-veteran-facing-prison-sentence-in-long-running-fraud-case
+C0105 Oliver Bearman expresses surprise at scale of 'severe' Haas F1 slump | RacingNews365 | 12/27 23:40 article_metadata | https://racingnews365.com/oliver-bearman-expresses-surprise-at-scale-of-severe-haas-f1-slump
+C0111 Rally veteran facing prison sentence in long-running fraud case | RacingNews365 | 12/27 18:10 article_metadata | https://racingnews365.com/rally-veteran-facing-prison-sentence-in-long-running-fraud-case
 C0089 Red Bull, dal centro-gruppo alla vittoria: le tappe dello sviluppo della RB22 | FormulaPassion | 12/27 16:00 article_metadata | https://www.formulapassion.it/f1/f1-analisi-tecnica/red-bull-da-centro-gruppo-vittoria-tappe-sviluppo-rb22
-C0088 Sfida Acosta-Fernandez, il manager di Raúl lo sprona: “Pedro straordinario, averlo al fianco sarà una motivazione” | FormulaPassion | 12/27 16:00 feed_published | https://www.formulapassion.it/motogp/motogp-news/sfida-acosta-fernandez-il-manager-di-raul-lo-sprona-pedro-straordinario-averlo-al-fianco-sara-una-motivazione
+C0088 Sfida Acosta-Fernandez, il manager di Raúl lo sprona: “Pedro straordinario, averlo al fianco sarà una motivazione” | FormulaPassion | 12/27 16:00 article_metadata | https://www.formulapassion.it/motogp/motogp-news/sfida-acosta-fernandez-il-manager-di-raul-lo-sprona-pedro-straordinario-averlo-al-fianco-sara-una-motivazione
 C0113 Toto Wolff reveals 'yellow card' from son: 'Need to keep myself in check' | RacingNews365 | 12/27 16:20 feed_published | https://racingnews365.com/toto-wolff-reveals-yellow-card-from-son-need-to-keep-myself-in-check
-C0092 Toto Wolff says he has been warned about his temper while watching karting races | GPblog | 12/27 22:00 feed_published | https://www.gpblog.com/en/news/toto-wolff-says-he-has-been-warned-about-his-temper-while-watching-karting-races
+C0092 Toto Wolff says he has been warned about his temper while watching karting races | GPblog | 12/27 22:00 article_metadata | https://www.gpblog.com/en/news/toto-wolff-says-he-has-been-warned-about-his-temper-while-watching-karting-races
+C0093 Verstappen looks forward to title duel with Antonelli and reveals his own 'problem' | GPblog | 12/27 21:00 article_metadata | https://www.gpblog.com/en/news/verstappen-looks-forward-to-title-duel-with-antonelli-and-reveals-his-own-problem
 C0095 Vesti sheds light on Mercedes' unexpected F1 development struggles | GPblog | 12/27 17:00 article_metadata | https://www.gpblog.com/en/interview/vesti-sheds-light-on-mercedes-unexpected-f1-development-struggles
 C0008 What Cadillac's ongoing brake issues says about its inferior infrastructure | Autosport F1 | 12/27 00:00 feed_published | https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051
 C0065 What's really behind Haas's multi-million dollar F1 problem | The Race | 12/27 17:58 article_metadata | https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem
-C0097 Why 2027 could be a defining year for Piastri's McLaren future | GPblog | 12/27 12:15 feed_published | https://www.gpblog.com/en/opinion/why-2027-could-be-a-defining-year-for-piastris-mclaren-future
+C0097 Why 2027 could be a defining year for Piastri's McLaren future | GPblog | 12/27 12:15 article_metadata | https://www.gpblog.com/en/opinion/why-2027-could-be-a-defining-year-for-piastris-mclaren-future
 C0106 Why 2027 is the make-or-break year for Formula E survival | RacingNews365 | 12/27 22:45 feed_published | https://racingnews365.com/why-2027-is-the-make-or-break-year-for-formula-e-survival
 C0102 ジャンアントニオ、目指すは「あらゆる面で完全なライダー」“最高のシーズン”を経てKTMへ | Motorsport JP | 12/27 12:40 feed_published | https://jp.motorsport.com/motogp/news/how-ktms-new-signing-is-better-prepared-than-ever-for-his-next-motogp-challenge/10884719
 C0099 フェルスタッペン、2年連続で「後半戦チャンピオン」に。開発アプローチを変えていればどちらかは王者になれた……？ それでもレッドブルは後悔せず | Motorsport JP | 12/27 19:50 feed_published | https://jp.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884894
@@ -89,7 +89,7 @@ C0059 Kiinnostava teoria Red Bullin noususta – avainasemassa tallin hyllyttäm
 C0052 Mitsubishi’s WRC return that never happened | DirtFish | 12/27 19:07 article_metadata | https://dirtfish.com/rally/wrc/mitsubishis-wrc-return-that-never-happened
 C0061 Thierry Neuville’s costly mistake brought tensions to the surface at Hyundai | RallyJournal | 12/27 20:36 article_metadata | https://rallyjournal.com/thierry-neuvilles-costly-mistake-brought-tensions-to-the-surface-at-hyundai
 C0079 Viron rallisarja vaihtaa intialaisrenkaisiin – Pirelli väistyy | Rallit | 12/27 22:40 article_metadata | https://www.rallit.fi/viron-rallisarja-vaihtaa-intialaisrenkaisiin-pirelli-vaistyy
-C0057 WRC-kuskin karmea virhe sai tunteet kuumenemaan – kartanlukija ei enää puhunut | Rallit | 12/27 20:36 feed_published | https://www.rallit.fi/wrc-kuskin-karmea-virhe-sai-tunteet-kuumenemaan-kartanlukija-ei-enaa-puhunut
+C0057 WRC-kuskin karmea virhe sai tunteet kuumenemaan – kartanlukija ei enää puhunut | Rallit | 12/27 20:36 article_metadata | https://www.rallit.fi/wrc-kuskin-karmea-virhe-sai-tunteet-kuumenemaan-kartanlukija-ei-enaa-puhunut
 ### WEC
 C0091 2026 Goodbyes… Lexus’ RC F GT3 | DailySportscar | 12/27 07:37 article_metadata | https://www.dailysportscar.com/2026/12/26/2026-goodbyes-lexus-rc-f-gt3.html
 C0030 Great Wall Announces June/July ‘Reveal’ For New GT3 Car | DailySportscar | 12/27 06:59 article_metadata | https://www.dailysportscar.com/2026/12/26/great-wall-reveal-june-july-reveal-for-new-gt3-car.html
@@ -120,8 +120,8 @@ C0169 Race - Ricciardo claims maiden win in Montreal thriller | Formula 1 | 12/2
 C0175 RACER’s Top 5 moments of 2026: Formula 1 edition | RACER - Racing News | 12/27 22:01 discovery_index | 見出し検索
 C0068 Red Bull highlights 'serious' RB22 issue despite late F1 2026 resurgence | PlanetF1 | 12/27 20:04 discovery_index | 見出し検索
 C0116 So fühlt sich die Zukunft im Auto an: Interieur des Audi Concept C | Auto Motor und Sport | 12/27 17:05 discovery_index | 見出し検索
-C0137 So gut ist der Hyundai, den Europa nicht bekommt: Hyundai Elantra Fahrtest | Auto Motor und Sport | 12/27 13:38 discovery_index | 見出し検索
-C0121 Spaß macht er - aber hält er auch? Toyota GR Yaris im Dauertest | Auto Motor und Sport | 12/27 23:10 discovery_index | 見出し検索
+C0137 So gut ist der Hyundai, den Europa nicht bekommt: Hyundai Elantra Fahrtest | Auto Motor und Sport | 12/27 22:00 discovery_index | 見出し検索
+C0121 Spaß macht er - aber hält er auch? Toyota GR Yaris im Dauertest | Auto Motor und Sport | 12/27 18:43 discovery_index | 見出し検索
 C0133 Sternzeichen Fische: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/27 15:05 discovery_index | 見出し検索
 C0130 Sternzeichen Jungfrau: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/27 15:05 discovery_index | 見出し検索
 C0135 Sternzeichen Krebs: Charakter, Stärken und Fahrstil | Auto Motor und Sport | 12/27 15:05 discovery_index | 見出し検索

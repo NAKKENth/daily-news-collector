@@ -24,9 +24,11 @@
 - [【ミニレビュー】設置方法で効果も変わる！深い余韻を引き出すSynergistic Researchのインシュレーター「MiG 4.0」](http://www.phileweb.com/review/article/202612/28/6767.html) — PHILE WEB｜要確認｜2026-12-25T08:57:45+00:00 UTC｜feed_published
 - [【動画】廣津留すみれ、高木凜々子ら注目の若手女性演奏家6名が集結！付録CDの制作秘話を語る｜動画シリーズ「オーディオ聴き記」](http://www.phileweb.com/news/d-av/202612/26/66703.html) — PHILE WEB｜要確認｜2026-12-25T09:08:17+00:00 UTC｜feed_published
 - [オーディオテクニカ、ライティング＋浮遊するターンテーブル「Hotaru」試聴体験ツアーを全国5会場で開催](https://www.phileweb.com/news/audio/202612/25/28570.html) — PHILE WEB｜要確認｜2026-12-25T03:24:05+00:00 UTC｜article_metadata
+- [サエク、由紀精密と共同開発した外周スタビライザー＆ターンテーブルマット「RSM-350」](http://www.phileweb.com/news/audio/202612/28/28567.html) — PHILE WEB｜要確認｜2026-12-24T15:01:10+00:00 UTC｜feed_published
 - [スクランブルで徹底検証！12/28発売『季刊・アナログ 94号』、特集は「Mix＆Match！ ターンテーブルとカートリッジ」](http://www.phileweb.com/news/audio/202612/27/28554.html) — PHILE WEB｜要確認｜2026-12-25T09:46:44+00:00 UTC｜feed_published
 - [トップウイング、スイッチング／リニア各方式の長所を伸ばしたDC電源シリーズ「Adapt Source」](https://www.phileweb.com/news/audio/202612/25/28571.html) — PHILE WEB｜要確認｜2026-12-25T03:40:25+00:00 UTC｜article_metadata
 - [マランツの“音が決まる部屋”に、B&amp;W「801 D5」とマランツ「10シリーズ」。仕事道具に選ばれた理由](https://av.watch.impress.co.jp/docs/topic/special/2165095.html) — AV Watch Audio｜要確認｜2026-12-24T23:00:00+00:00 UTC｜article_metadata
+- [大河ドラマ『鎌倉殿の13人』は年末年始にイッキ観すべき超傑作。三谷幸喜脚本の極致を味わおう](http://www.phileweb.com/review/column/202612/28/3283.html) — PHILE WEB｜要確認｜2026-12-25T14:11:20+00:00 UTC｜feed_published
 - [憧れていたオーディオ機器を買い、ブルーアーカイブのリアルイベントに遠征した1年](https://av.watch.impress.co.jp/docs/topic/pb2026/2167495.html) — AV Watch Audio｜要確認｜2026-12-24T23:00:00+00:00 UTC｜article_metadata
 - [映画も音楽も最高の音で！ 名古屋・ミッドランドスクエア シネマ「至高」「鼓動」の再チューニングに密着](http://www.phileweb.com/review/article/202612/26/6803.html) — PHILE WEB｜要確認｜2026-12-25T08:46:11+00:00 UTC｜feed_published
 - [水月雨（MOONDROP）アクティブスピーカー「MM3A」は、サイズを超えた低域とナチュラルな音。3万円未満と思えない完成度だった](https://headphone.phileweb.com/2026/12/28/mm3a) — PHILE WEB｜要確認｜2026-12-25T06:51:07+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [EarAcoustic Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMicEFVX3lxTE0wc0MtSlpHYXJ4RjUtUHFRTnZyZEFvSnQ3Wk8tLTI2Yk9ud0pxenNBMGdmSkl2MUFNT29RdEM5WEtWdEVDdWM5aktBWk9MeW1yWEIwSV9tMkFZU1VvVm9jVmFTZHNCbUVhVmQ0UjFEc2U?oc=5) — Linsoul｜要確認｜2026-12-25T04:38:03+00:00 UTC｜discovery_index
 - [Eletech Aristotle (Versa, 4.4) - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE4zbHc5T2hreGQxN1NzelZzSFAtOHM2WTk5V2E1ZTcwNGxaSEdMNWpHb1dyNi1RODFoSEI4dXlLV1Qtbk9VSnlFV3M4VUxOYmUzWWNGUTFDNm56T3NEYkhUMUh5bXM0YWw2RUlFSlczRkFrOVR2WWc2Q09OVQ?oc=5) — Head-Fi｜要確認｜2026-12-25T02:22:05+00:00 UTC｜discovery_index
 - [Elysian Annihilator Prime s/n 69 - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjZKQXBOUGVxOWRpd2lsT0ZBTGx4RmM1M1hoa2ZJQms5RW9WQUxSeW4yekpIUjBJY1NobUF6LVhldERDOGsxMnNDQmM1aE1FNGRoV2ZCb3l1NnJTcjFVUnRFLV9BNVo5NzBubEFnVkpoN21pVFByWDFYQ2w2a0oxZGpR?oc=5) — Head-Fi｜要確認｜2026-12-25T11:36:34+00:00 UTC｜discovery_index
-- [FiiO JadeAudio TRUSTBLU Review - Headfonics](https://news.google.com/rss/articles/CBMiZEFVX3lxTE85SmloRFJheEdDY2l0dWlJcEthTm1tSzFHRkhJdWxCRmtCbE9MZEdiemtuZG9hM3hXejI4RjlEM2VEdm5XMVJsNWhjTk16YVRidGpsZXdUZGg3enhLeDZCMGRDZ1I?oc=5) — Headfonics｜要確認｜2026-12-25T10:51:15+00:00 UTC｜discovery_index
-- [FiiO JadeAudio TRUSTBLU Review — Page 2 of 2 - Headfonics](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nZVZIcjN3Z1k3SzF6NF9tYWJONnVBTFdCQlh2TnJCMTN5WnRyYjFVZ0d0Z3A3dFd5dDVUemhTcHdXT1pNM1kyT0twME9aTHNYUzVyWEh4YW9kOTcxT3Z5MDFtbU5tdUk?oc=5) — Headfonics｜要確認｜2026-12-25T10:51:15+00:00 UTC｜discovery_index

@@ -84,6 +84,32 @@
       ]
     },
     {
+      "id": "76de39f686693bdaf74a859a",
+      "topic": "ai",
+      "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Trusted contacts in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-27T01:49:55+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T01:49:55+00:00",
+          "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "4d1fc6f7ef0b7460735baf4f",
       "topic": "ai",
       "title": "Amazon Ergo: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
@@ -212,36 +238,6 @@
           "title": "Developer technologies - Microsoft Q&A - Microsoft"
         }
       ]
-    },
-    {
-      "id": "defc757ede69604ea26c4978",
-      "topic": "pc",
-      "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
-      "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models , including GPT, Claude, Gemini, and Grok. You can get the Pro Plan as a lifetime subscription for $39.99 (reg. $499). You type a prompt once in A",
-      "published_utc": "2026-12-27T11:43:33+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/355999/compare-up-to-six-ai-answers-side-by-side-for-a-one-time-usd-39-99",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-27T11:43:33+00:00",
-          "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
     },
     {
       "id": "500ea49c48bdda84db5c33b2",
@@ -428,12 +424,12 @@
       "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well as a built-in OLED screen for adjusting settings without G Hub and up to an 8,000 Hz polling rate. But it's still a mainstream keyboard, and it's on the pricey side.",
+      "description": "Now with an OLED screen for adjusting actuation and Rapid Trigger without having to open G Hub.",
       "published_utc": "2026-12-26T17:00:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -441,11 +437,15 @@
           "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T17:00:00+00:00",
           "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T17:00:00Z",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2cc3bf501fb1267a48bb22a6",
@@ -510,16 +510,16 @@
     {
       "id": "038ce10cf3017da45fc98c07",
       "topic": "pc",
-      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger",
+      "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs",
       "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "This 9-in-1 hub will let you burn CDs, DVDs, and Blu-ray discs while charging your phone and transferring files to your device.",
+      "description": "Burn, baby, burn.",
       "published_utc": "2026-12-26T15:00:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -527,11 +527,15 @@
           "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T15:00:00+00:00",
-          "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger"
+          "title": "9-in-1 Blu-ray hub hits Kickstarter for $59, has a built-in phone charger — burns 100GB BDXL and 100-year M-Discs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T15:00:00+00:00",
+      "article_modified_raw": "2026-12-26T15:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b5d2e40ba6e27d90146bf489",
@@ -840,12 +844,12 @@
       "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models. Developer Alexey Fateev has now managed to push Alibaba's Qwen4-35B-A3B to over 300 tokens per second on a single RTX 3090 using his assembly-based inference engine, without relying on a conventional operating system ",
+      "description": "NVIDIA's RTX 3090 runs Qwen4 35B at over 300 tokens per second using llm.asm, a bare-metal AI inference engine that bypasses Linux and CUDA.",
       "published_utc": "2026-12-26T21:45:40+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -853,11 +857,15 @@
           "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T21:45:40+00:00",
           "title": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T21:45:40+00:00",
+      "article_modified_raw": "2026-12-26T21:45:45+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "147093bda9bf81fe3244ce02",
@@ -952,12 +960,12 @@
       "url": "https://wccftech.com/four-retired-macs-claude-code-server-rack",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "AI agents like Claude barely consume any system resources, but when you throw in a mix of automated builds, test suites, and compilation jobs, it’s hard for even something like a MacBook to keep up. Realizing that there needed to be a better way to tackle this problem, one developer found a clever use for his retired Apple hardware that included fo",
+      "description": "After 40 coding sessions overwhelmed his primary MacBook, one developer turned four retired Macs into a closed-lid SSH server rack for Claude Code",
       "published_utc": "2026-12-26T16:18:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -965,11 +973,15 @@
           "url": "https://wccftech.com/four-retired-macs-claude-code-server-rack",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T16:18:00+00:00",
           "title": "One Developer’s Primary MacBook Got Overwhelmed With 40 Coding Sessions, So He Pulled Out Four Retired Macs To Make A Closed-Lid Server Rack For Claude Code"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T16:18:00+00:00",
+      "article_modified_raw": "2026-12-26T16:18:06+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2971ec356ba88d4973f1cc93",
@@ -1752,7 +1764,9 @@
           "published_utc": "2026-12-27T00:59:34+00:00",
           "title": "Microsoft's OneDrive and SharePoint Team Now Codes With AI Agents"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "eff3251f4ab4d22a1aed9f85",
@@ -1989,12 +2003,12 @@
       "url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Rugged phones have been the unorthodox proving ground, embracing maximalist “everything but the kitchen-sink” engineering that mainstream brands wouldn't dare touch. We’ve seen just about everything from devices with 25,000 mAh batteries and built-in projectors to units with lighters and everything in between. The Ulefone Armor 35 Pro is the latest",
+      "description": "A laser rangefinder, a powerful camping light, a night vision camera and a massive battery all packed in one rugged package.",
       "published_utc": "2026-12-27T09:02:03+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2002,11 +2016,15 @@
           "url": "https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T09:02:03+00:00",
           "title": "Ulefone Armor 35 Pro hands-on"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T10:02:03+01:00",
+      "article_modified_raw": "2026-12-27T10:02:03+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "294cb03ff8055131f1d29b74",
@@ -2060,7 +2078,9 @@
           "published_utc": "2026-12-27T11:39:22+00:00",
           "title": "This Week in Gaming (Week 53)"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e792452fb823a64a838ac031",
@@ -2207,16 +2227,16 @@
     {
       "id": "cc3f6d7606ae64ed4e160dc1",
       "topic": "pc",
-      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement",
+      "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
       "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
+      "description": "WinPOPBit 1.1 emulates instructions older chips lack, right inside the Windows kernel.",
       "published_utc": "2026-12-27T12:20:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2224,11 +2244,15 @@
           "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T12:20:00+00:00",
-          "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement"
+          "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T12:20:00+00:00",
+      "article_modified_raw": "2026-12-27T12:20:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "440f7cda8f62b2fbfb165ec1",
@@ -2263,16 +2287,16 @@
     {
       "id": "a9f4943ec557b714afcc15e7",
       "topic": "pc",
-      "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image",
+      "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image — just rename it to .html to run it in your browser",
       "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Dope OS packs Linux and Doom into PNG and GIF images that boot in a web browser once the file is renamed to .html.",
+      "description": "A picture is worth more than a thousand words.",
       "published_utc": "2026-12-27T11:40:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2280,11 +2304,15 @@
           "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T11:40:00+00:00",
-          "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image"
+          "title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image — just rename it to .html to run it in your browser"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T11:40:00+00:00",
+      "article_modified_raw": "2026-12-27T11:40:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2b7936e4692b944798e39462",
@@ -2502,7 +2530,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany Reuters",
-      "published_utc": "2026-12-27T10:39:18+00:00",
+      "published_utc": "2026-12-27T14:26:59+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2515,7 +2543,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T10:39:18+00:00",
+          "published_utc": "2026-12-27T14:26:59+00:00",
           "title": "Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany - Reuters"
         }
       ]
@@ -2609,16 +2637,16 @@
     {
       "id": "f59136a950e9615276f987d9",
       "topic": "pc",
-      "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+      "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell — at least two coders have already shared OS build and booting guides",
       "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The leaked Windows 3.1 source code includes jokes and gossip about Donald Turmp, BillG, Gaben and Elvis.",
+      "description": "1992-era code has been leaked on Christmas Day, when all Microsoft’s lawyers are on holiday.",
       "published_utc": "2026-12-27T14:35:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2626,11 +2654,15 @@
           "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T14:35:00+00:00",
-          "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell"
+          "title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell — at least two coders have already shared OS build and booting guides"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T14:35:00+00:00",
+      "article_modified_raw": "2026-12-27T14:35:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e599bab7dbea4bb68f54fc3a",
@@ -2661,16 +2693,16 @@
     {
       "id": "e1b637ce9666bfa9304722ce",
       "topic": "pc",
-      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "description": "The biggest transition for Nvidia is still ahead?",
       "published_utc": "2026-12-27T14:00:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2678,11 +2710,15 @@
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T14:00:00+00:00",
-          "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades"
+          "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T14:00:00+00:00",
+      "article_modified_raw": "2026-12-27T14:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "efe84650d34f4f1dd6018cdd",
@@ -2869,24 +2905,28 @@
       "url": "https://hwbusters.com/news/windows-11-boots-on-a-core-2-duo-again-because-winpopbit-fakes-the-instruction-the-chip-never-had",
       "source": "Hardware Busters",
       "publisher": "Hardware Busters",
-      "description": "Windows 11 24H2 was supposed to be the end of the road for the Core 2 Duo, since the chip lacks an instruction the kernel The post Windows 11 Boots on a Core 2 Duo Again, Because WinPOPBit Fakes the Instruction the Chip Never Had appeared first on Hardware Busters .",
+      "description": "WinPOPBit 1.1 gets Windows 11 on Core 2 Duo, Athlon 64 and 64-bit Pentium 4 chips by emulating POPCNT in the kernel. Updates can still break it.",
       "published_utc": "2026-12-27T13:08:05+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
+      "date_quality": "article_metadata",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://hwbusters.com/news/windows-11-boots-on-a-core-2-duo-again-because-winpopbit-fakes-the-instruction-the-chip-never-had",
           "source": "Hardware Busters",
           "publisher": "Hardware Busters",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T13:08:05+00:00",
           "title": "Windows 11 Boots on a Core 2 Duo Again, Because WinPOPBit Fakes the Instruction the Chip Never Had"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T13:08:05+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9ba2e3ed0a58bee7d29f076c",
@@ -3315,12 +3355,12 @@
       "url": "https://wccftech.com/flextailgear-mb200-electric-air-duster-39-99-amazon",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Disposable compressed air cans add up quickly to your financial total if you regularly clean out gaming PCs, mechanical keyboards, car interiors, and more, making a rechargeable electric duster a much smarter long-term investment. Right now, Amazon is offering a limited-time deal on the FLEXTAILGEAR MB200, slashing its price by 33 percent from its ",
+      "description": "The FLEXTAILGEAR MB200 cordless electric air duster drops 33% to $39.99 on Amazon, packing a 110,000 RPM motor, stepless trigger, and 5,000mAh battery",
       "published_utc": "2026-12-27T11:46:08+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3328,11 +3368,15 @@
           "url": "https://wccftech.com/flextailgear-mb200-electric-air-duster-39-99-amazon",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T11:46:08+00:00",
           "title": "FLEXTAILGEAR MB200 Cordless Electric Air Duster Drops 33 Percent To $39.99 On Amazon, Packing A 110,000 RPM Motor And A 5,000mAh Battery"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T11:46:08+00:00",
+      "article_modified_raw": "2026-12-27T11:46:13+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "40f0cd9145199444422eec91",
@@ -3341,7 +3385,7 @@
       "url": "https://wccftech.com/review/blacklyte-kraken-pro-review-a-kraken-good-seat",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Having previously reviewed a chair costing more than some people's first cars, it seems right that my next review would look at something a bit cheaper. Of course, that is still relative when we’re talking about hundreds of pounds for somewhere to park your arse. Also, unlike the LiberNovo Omni Pro, the Blacklyte Kraken Pro is very much a tradition",
+      "description": "The Blacklyte Kraken Pro offers excellent build quality, spacious seating and impressive adjustability, but is its firm seat an acquired sit?",
       "published_utc": "2026-12-27T11:00:00+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "source_feed_published",
@@ -3358,21 +3402,25 @@
           "published_utc": "2026-12-27T11:00:00+00:00",
           "title": "Blacklyte Kraken Pro Review – The Seat Felt Like Sitting on a Wall at First, but After a Week It Won Me Over"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-27T13:22:32+00:00",
+      "enrichment": "url_only"
     },
     {
       "id": "4e6e0d2945100466544fd669",
       "topic": "pc",
-      "title": "Naughty Dog’s Intergalactic: The Heretic Prophet Reportedly Targets Fall 2027, the Studio’s First Game Since The Last of Us Part II in 2020",
+      "title": "Naughty Dog&#8217;s Intergalactic: The Heretic Prophet Reportedly Targets Fall 2027, the Studio&#8217;s First Game Since The Last of Us Part II in 2020",
       "url": "https://wccftech.com/naughty-dog-intergalactic-the-heretic-prophet-fall-2027",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Developer Naughty Dog and publisher Sony Interactive Entertainment are reportedly targeting Fall 2027 for the launch window of Intergalactic: The Heretic Prophet. The news comes from Bonus XP, which is a brand new website. However, it was created by the former MP1st insider news and leaks team, which had a well-earned reputation. This particular ne",
+      "description": "According to several credible reports, Naughty Dog and SIE are targeting Fall 2027 for Naughty Dog's Intergalactic: The Heretic Prophet.",
       "published_utc": "2026-12-27T10:30:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3380,11 +3428,15 @@
           "url": "https://wccftech.com/naughty-dog-intergalactic-the-heretic-prophet-fall-2027",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T10:30:00+00:00",
-          "title": "Naughty Dog’s Intergalactic: The Heretic Prophet Reportedly Targets Fall 2027, the Studio’s First Game Since The Last of Us Part II in 2020"
+          "title": "Naughty Dog&#8217;s Intergalactic: The Heretic Prophet Reportedly Targets Fall 2027, the Studio&#8217;s First Game Since The Last of Us Part II in 2020"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T10:30:00+00:00",
+      "article_modified_raw": "2026-12-27T10:28:29+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "350057ce5b877c3fc59e8404",
@@ -3419,16 +3471,16 @@
     {
       "id": "e61710ada565c7d66195aec1",
       "topic": "pc",
-      "title": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency",
+      "title": "SK hynix&#8217;s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds &amp; 20% Better Power Efficiency",
       "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "SK hynix has commenced mass production of its HBM4E memory with the first 8-Hi stacks offering 32 GB capacities. SK Hynix's Next-Gen HBM4E Standards Now Being Mass Produced With 8-Hi 32 GB Design First, 12-Hi 48 GB Variant Also Planned Today's surprise announcement comes from SK hynix who have initiated the mass production of their first HBM4E DRAM",
+      "description": "SK hynix has commenced mass production of its HBM4E memory with the first 8-Hi stacks offering 32 GB capacities.",
       "published_utc": "2026-12-27T10:00:12+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -3436,11 +3488,15 @@
           "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T10:00:12+00:00",
-          "title": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency"
+          "title": "SK hynix&#8217;s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds &amp; 20% Better Power Efficiency"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T10:00:12+00:00",
+      "article_modified_raw": "2026-12-27T10:24:11+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "26f892923cd9d8a631e6d1ab",
@@ -4906,6 +4962,110 @@
           "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters"
         }
       ]
+    },
+    {
+      "id": "c435f0cc1bfa79d0ea0bc520",
+      "topic": "ai",
+      "title": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Iran says it will continue nuclear activities 'stronger than before' Reuters",
+      "published_utc": "2026-12-27T14:09:41+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T14:09:41+00:00",
+          "title": "Iran says it will continue nuclear activities 'stronger than before' - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "bbb6914feb2502c5f83da54c",
+      "topic": "ai",
+      "title": "Japan's SMFG plans to buy India's Yes Bank, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Japan's SMFG plans to buy India's Yes Bank, sources say Reuters",
+      "published_utc": "2026-12-27T14:18:05+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T14:18:05+00:00",
+          "title": "Japan's SMFG plans to buy India's Yes Bank, sources say - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "63161e86e0d7614e858a1f78",
+      "topic": "ai",
+      "title": "Iran prioritises military spending as war squeezes finances - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Iran prioritises military spending as war squeezes finances Reuters",
+      "published_utc": "2026-12-27T11:50:09+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T11:50:09+00:00",
+          "title": "Iran prioritises military spending as war squeezes finances - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "d30f63c216cecfa48d8bb419",
+      "topic": "ai",
+      "title": "Iraq puts security forces on highest alert after militia threat - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Iraq puts security forces on highest alert after militia threat Reuters",
+      "published_utc": "2026-12-26T23:57:38+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T23:57:38+00:00",
+          "title": "Iraq puts security forces on highest alert after militia threat - Reuters"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -5475,12 +5635,40 @@
           "title": "ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）"
         }
       ]
+    },
+    {
+      "id": "806275a9815085dca059fdef",
+      "topic": "ai",
+      "title": "Model Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-27T22:25:53+00:00 → 今回観測 2026-12-28T00:04:06+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d4e216700c35",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "Model Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
     }
   ],
   "health": {
-    "ok": 33,
-    "partial": 6,
-    "empty": 4,
+    "ok": 13,
+    "partial": 5,
+    "deferred": 1,
+    "skipped": 24,
     "manual": 3
   }
 }

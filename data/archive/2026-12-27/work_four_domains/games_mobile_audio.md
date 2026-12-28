@@ -1,9 +1,9 @@
 # games_mobile_audio | 2026-12-27 JST | 対象日と日時不明
-生成 2026-12-27T22:25:53+00:00 / 候補 142件
+生成 2026-12-28T00:04:06+00:00 / 候補 143件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial cap, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonics:partial, audio-ibasso:partial, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:empty, games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-steam-racing-updates:ok cap, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-xbased-merged-pr:empty, games_handhelds-xemu:empty, games_handhelds-yostar-jp:empty, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-gamers-nexus:empty, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-jedec:empty, pc_ai-microsoft-windows:ok cap, pc_ai-nvidia:ok cap, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-samsung-semiconductor:empty, pc_ai-storagereview:empty, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial
+収集補完対象（最新回） audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped, games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:partial, games_handhelds-ayaneo:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-xemu:empty, games_handhelds-yostar-jp:skipped, pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (26)
 ### racing_games
@@ -32,14 +32,14 @@ C0068 Valve announces Steam Deck OLED — Новости Steam | Steam | 12/27 1
 C0003 スマホの水冷が“光って見える”時代に 「REDMAGIC 12 Pro」はプロセッサとバッテリーを2系統で冷やす：山根康宏の海外モバイル探訪記 | ITmedia Mobile | 12/27 06:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/27/news001.html
 ### wired
 C0117 Cayin Soul 170HA Flagship KT170 Tube Headphone Amplifier Extra tubes included | Head-Fi.org | 12/27 07:15 discovery_index | 見出し検索・詳細JSON参照
-C0136 MOONDROP PILL2 | Built-in Bone Conduction Microphone & AI Noise Cancellation | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/moondrop-pill2
-C0140 Oriolus Flavocinctus 10-Driver Tribrid IEM System with 5-Way Active Crossover | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/oriolus-flavocinctus-iem-system | 調査束 v03:deade3ea7c8d
-C0142 Oriolus Flavocinctus 10-Driver Tribrid IEM System with 5-Way Active Crossover | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/oriolus-flavocinctus-iem-system | 調査束 v03:deade3ea7c8d
+C0137 MOONDROP PILL2 | Built-in Bone Conduction Microphone & AI Noise Cancellation | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/moondrop-pill2
+C0141 Oriolus Flavocinctus 10-Driver Tribrid IEM System with 5-Way Active Crossover | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/oriolus-flavocinctus-iem-system | 調査束 v03:deade3ea7c8d
+C0143 Oriolus Flavocinctus 10-Driver Tribrid IEM System with 5-Way Active Crossover | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/oriolus-flavocinctus-iem-system | 調査束 v03:deade3ea7c8d
 C0134 Thieaudio Clairvoyance Mk2 as NEW | Head-Fi.org | 12/27 09:24 discovery_index | 見出し検索・詳細JSON参照
 ### tws
 C0104 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/27 18:53 discovery_index | 見出し検索・詳細JSON参照
 
-## direct (29)
+## direct (30)
 ### racing_games
 C0053 Why Automobilista 2 is sim racing’s sleeping giant | Traxion | 12/27 15:00 article_metadata | https://traxion.gg/why-automobilista-2-is-sim-racings-sleeping-giant
 C0031 You Can Build a Complete Sim Racing Rig for Under $900 This Week | GTPlanet | 12/27 08:40 article_metadata | https://www.gtplanet.net/you-can-build-a-complete-sim-racing-rig-for-under-900-this-week-20261226
@@ -53,28 +53,29 @@ C0032 Steam Deck Sales Down an Estimated 76% in 2026 | TechPowerUp | 12/27 07:01
 C0001 2026 Winners and Losers: Google | GSMArena | 12/27 05:02 article_metadata | https://www.gsmarena.com/2026_winners_and_losers_google-news-75904.php
 C0009 6.7インチAndroidスマホ「nubia S2 Lite」が21,800円！未使用品が大量入荷 | AKIBA PC Hotline | 12/27 11:30 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/news/news/2168319.html
 C0013 Amazon整備済み「Galaxy Z Fold6（256GB）」が約13万円で販売中 AI機能を備えた横折りフォルダブルスマホ | ITmedia Mobile | 12/27 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/27/news006.html
-C0138 FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157000.html
+C0139 FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157000.html
 C0004 Honor 800 series tipped to include a wide-screen smartphone | GSMArena | 12/27 08:07 article_metadata | https://www.gsmarena.com/honor_800_series_wide_screen_smartphone-news-76074.php
 C0005 Huawei nova 17 SE battery tipped to reach a new record for the brand | GSMArena | 12/27 14:32 article_metadata | https://www.gsmarena.com/huawei_nova_17_se_battery_tipped_to_reach_a_new_record_for_the_brand-news-76070.php
 C0006 Huawei Watch 6 46mm review | GSMArena | 12/27 11:07 article_metadata | https://www.gsmarena.com/huawei_watch_6_46mm_review-news-75725.php
 C0007 Redmi Turbo 6 specs leak | GSMArena | 12/27 22:01 article_metadata | https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php
 C0002 Samsung Galaxy A58 bags one more certification | GSMArena | 12/27 02:02 article_metadata | https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php
-C0008 Ulefone Armor 35 Pro hands-on | GSMArena | 12/27 18:02 feed_published | https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php
+C0008 Ulefone Armor 35 Pro hands-on | GSMArena | 12/27 18:02 article_metadata | https://www.gsmarena.com/ulefone_armor_35_pro_handson-news-76075.php
 C0014 折りたたみ「iPhone Duo」と「Galaxy Z Fold8」を徹底比較 UI、ヒンジ、カメラの決定的な違いとは？（1/3 ページ） | ITmedia Mobile | 12/27 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/27/news005.html
 C0010 格安ガジェットはあなどれない（特にライト系）――2026年7月を振り返る：Mobile Monthly Top10 | ITmedia Mobile | 12/27 19:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/27/news014.html
 C0012 楽天モバイル販売ランキング：「iPhone 17e」が首位キープ、MNPで1円の機種も好調【2026年11月】 | ITmedia Mobile | 12/27 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/27/news011.html
 C0011 約8年ぶりの新作「INFOBAR ZERO」開封レポート 「使い道は後から考えればいい」と割り切って衝動買い（1/2 ページ） | ITmedia Mobile | 12/27 18:38 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/27/news013.html
 ### wired
-C0141 Faith Audio E800 - MusicTeck | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/faith-audio-e800-9-2mm-dynamic-driver-iems-with-passive-radiator-like-new
+C0142 Faith Audio E800 - MusicTeck | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/faith-audio-e800-9-2mm-dynamic-driver-iems-with-passive-radiator-like-new
+C0136 【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞ | PHILE WEB | 12/27 12:24 feed_published | http://www.phileweb.com/review/column/202612/28/3279.html
 C0105 【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞ | PHILE WEB | 12/27 07:30 article_metadata | https://www.phileweb.com/review/column/202612/27/3304.html
 C0122 【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！ | PHILE WEB | 12/27 16:07 article_metadata | https://www.phileweb.com/news/audio/202612/27/28582.html
 C0119 【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！ | e earphone | 12/27 18:00 feed_published | https://e-earphone.blog/?p=1565296
 ### portable_dac
 C0123 Blog: CIHE Guangzhou 2026 Report | Headfonia | 12/27 21:00 article_metadata | https://www.headfonia.com/cihe-guangzhou-2026-report
-C0137 FIIO HiFi Player Third-Party App DSD Native Adaptation Guide 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156962.html
+C0138 FIIO HiFi Player Third-Party App DSD Native Adaptation Guide 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156962.html
 C0120 iBasso DC04Ultra Firmware&UAC APP - iBasso Audio | iBasso | 12/27 20:51 article_metadata | https://ibasso.com/dc04uapp
 C0121 Macchiato Driver & APP - iBasso Audio | iBasso | 12/27 20:30 article_metadata | https://ibasso.com/macchiatoapp
-C0139 New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156998.html
+C0140 New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156998.html
 
 ## discovery (87)
 ### racing_games

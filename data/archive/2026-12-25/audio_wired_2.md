@@ -1,5 +1,7 @@
-# wired / 2026-12-25 / 候補 51–74
+# wired / 2026-12-25 / 候補 51–76
 
+- [FiiO JadeAudio TRUSTBLU Review - Headfonics](https://news.google.com/rss/articles/CBMiZEFVX3lxTE85SmloRFJheEdDY2l0dWlJcEthTm1tSzFHRkhJdWxCRmtCbE9MZEdiemtuZG9hM3hXejI4RjlEM2VEdm5XMVJsNWhjTk16YVRidGpsZXdUZGg3enhLeDZCMGRDZ1I?oc=5) — Headfonics｜要確認｜2026-12-25T10:51:15+00:00 UTC｜discovery_index
+- [FiiO JadeAudio TRUSTBLU Review — Page 2 of 2 - Headfonics](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nZVZIcjN3Z1k3SzF6NF9tYWJONnVBTFdCQlh2TnJCMTN5WnRyYjFVZ0d0Z3A3dFd5dDVUemhTcHdXT1pNM1kyT0twME9aTHNYUzVyWEh4YW9kOTcxT3Z5MDFtbU5tdUk?oc=5) — Headfonics｜要確認｜2026-12-25T10:51:15+00:00 UTC｜discovery_index
 - [Fiio SR11 - new in box - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTFB5Vm5vdXJyTk91cVRzV1JlR3RkWjhWUEtVejNnU2ZqSHd1dV9iN3NtOXctdklxYWZkR1pYRVFuNXRNUUlJOW8yaEFPQ1BnRUlmS01saHN3eXVaT2ZmcmtyTjhQX2RzSnhDNjU4cktzV0d6Zw?oc=5) — Head-Fi｜要確認｜2026-12-24T15:04:51+00:00 UTC｜discovery_index
 - [Grell Oae1 Woot - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE9OR19YbkV1Z2Ffd2c5dUVVWF9BdzA4dHN1WU9wVDFXNVVRMXotZV9laXNYWGh3bkxXbmlqWldwSHlJQWJuSENrTzdlZVZ5b1RYQUNjVUxmMUthY09oejZWVE1QUWNmaDBSbnpj?oc=5) — Head-Fi｜要確認｜2026-12-25T06:53:39+00:00 UTC｜discovery_index
 - [Headphone Cable - shenzhenaudio - shenzhenaudio](https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEF2VTd4aUpCY0c5UjBEdC05ajUxNmVYUl8xaWwwMDlzR2pJRGRFcDVHYlJyY2F4Yk96Vk9sZGNOSU5qb3hwSHZUVXZ3eVpoamtKUjB4OEZYT1ZtN2JVY09VTmNyTzRPNzg4dmd4Y3YzbVFKNEJtZTVfRnVmTUMtM1dENXFXd3o4azIxazg2QXVvRmEzeGdOVE8zZy1BWU1rTHZKSFYtb3lLM3ZyRjJoa25MdXlpU1ViR01IM3BDMVRaUFdsNjl4cXEybjE2b0RsWUNDLW8zYVJZYkNQOFc0ejdB?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-24T19:01:24+00:00 UTC｜discovery_index

@@ -901,6 +901,32 @@
           "title": "SMSL SU-3 Review — Page 2 of 2 - Headfonics"
         }
       ]
+    },
+    {
+      "id": "5ead6d398da2aabe8aef34ed",
+      "topic": "wired",
+      "title": "【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞",
+      "url": "http://www.phileweb.com/review/column/202612/28/3279.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ファイルウェブのライター陣が、その年に購入した「お気に入りアイテム」を披露する年末企画「今年の素敵なお買い物」。今回は、連載「オーディオを、遊ぼう！ ザ・良音計画」の前田賢紀さんから、ティアックのオープンリールデッキをご紹介いただきます。",
+      "published_utc": "2026-12-27T03:24:05+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/28/3279.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-27T03:24:05+00:00",
+          "title": "【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -1110,10 +1136,11 @@
     }
   ],
   "health": {
-    "ok": 11,
-    "partial": 24,
-    "deferred": 4,
-    "empty": 3,
+    "partial": 16,
+    "ok": 7,
+    "deferred": 14,
+    "empty": 1,
+    "skipped": 4,
     "manual": 2
   }
 }

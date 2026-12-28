@@ -366,12 +366,12 @@
       "url": "https://www.gpblog.com/en/news/ecclestone-slams-modern-f1-as-hamilton-mistake-is-highlighted-by-ex-driver-f1-today",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "From Bernie Ecclestone giving his opinion on modern Formula 1 to a former driver identifying the key mistake Lewis Hamilton made with his switch to Ferrari, here are the main F1 news from Boxing Day, 26 December. Bernie Ecclestone has once again used his annual Christmas card to have a dig at Formu...",
+      "description": "From Bernie Ecclestone giving his opinion on modern Formula 1 to a former driver identifying the key mistake Lewis Hamilton made with his switch to Ferrari, here are the main F1 news from Boxing Day,...",
       "published_utc": "2026-12-26T21:30:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -379,11 +379,15 @@
           "url": "https://www.gpblog.com/en/news/ecclestone-slams-modern-f1-as-hamilton-mistake-is-highlighted-by-ex-driver-f1-today",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T21:30:00+00:00",
           "title": "Ecclestone slams modern F1 as Hamilton mistake is highlighted by ex-driver | F1 Today"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T21:30:00.000Z",
+      "article_modified_raw": "2026-12-26T21:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e5b9bdd3ec2e265ed11c2f42",
@@ -452,12 +456,12 @@
       "url": "https://www.gpblog.com/en/news/hamiltons-crucial-mistake-in-joining-ferrari-highlighted-by-former-f1-driver",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Sky Sports pundit Martin Brundle has identified what he believes was the mistake Lewis Hamilton made in his historic move to Ferrari, while praising the 41-year-old’s current form after an excellent season in which he got the better of his team-mate. Given how his previous season unfolded, few would...",
+      "description": "Sky Sports pundit Martin Brundle has identified what he believes was the mistake Lewis Hamilton made in his historic move to Ferrari, while praising the 41-year-old’s current form after an excellent s...",
       "published_utc": "2026-12-26T16:30:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -465,11 +469,15 @@
           "url": "https://www.gpblog.com/en/news/hamiltons-crucial-mistake-in-joining-ferrari-highlighted-by-former-f1-driver",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T16:30:00+00:00",
           "title": "Hamilton's crucial mistake in joining Ferrari highlighted by former F1 driver"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T16:30:00.000Z",
+      "article_modified_raw": "2026-12-26T16:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4a7e907fd0b740cf48d5390b",
@@ -511,9 +519,9 @@
       "description": "It was a fabulous 2026 for Racing Bulls driver Liam Lawson. Here, he explains what he felt were the key differences behind such a campaign.",
       "published_utc": "2026-12-26T17:00:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -521,11 +529,15 @@
           "url": "https://racingnews365.com/liam-lawson-reveals-key-reason-behind-racing-bulls-tale-of-the-unexpected",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T17:00:00+00:00",
           "title": "Liam Lawson reveals key reason behind Racing Bulls tale of the 'unexpected'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T18:00:00+01:00",
+      "article_modified_raw": "2026-12-27T08:04:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "734a2f9ba4b4ebe963cb8c6b",
@@ -1530,12 +1542,12 @@
       "url": "https://www.rallit.fi/wrc-kuskin-karmea-virhe-sai-tunteet-kuumenemaan-kartanlukija-ei-enaa-puhunut",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Hyundain Thierry Neuvillelle mennyt MM-rallikausi alkoi haastavasti. Artikkeli WRC-kuskin karmea virhe sai tunteet kuumenemaan – kartanlukija ei enää puhunut julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Hyundain Thierry Neuvillelle mennyt MM-rallikausi alkoi haastavasti.",
       "published_utc": "2026-12-27T11:36:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -1543,11 +1555,15 @@
           "url": "https://www.rallit.fi/wrc-kuskin-karmea-virhe-sai-tunteet-kuumenemaan-kartanlukija-ei-enaa-puhunut",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T11:36:00+00:00",
           "title": "WRC-kuskin karmea virhe sai tunteet kuumenemaan – kartanlukija ei enää puhunut"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T11:36:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ae7651d50364062e0a584f5b",
@@ -2254,12 +2270,12 @@
       "url": "https://www.formulapassion.it/wrc/wrc-news/jari-matti-latvala-rischia-tre-anni-di-detenzione-frode-fiscale",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "La sentenza è prevista a metà gennaio, con il team principal di Toyota Gazoo Racing accusato di aver evaso circa 3,7 milioni di euro",
+      "description": "L'ex pilota finlandese e oggi team principal di Toyota Gazoo Racing è accusato di aver evaso circa di 3,7 milioni di euro",
       "published_utc": "2026-12-27T10:52:50+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2267,11 +2283,15 @@
           "url": "https://www.formulapassion.it/wrc/wrc-news/jari-matti-latvala-rischia-tre-anni-di-detenzione-frode-fiscale",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T10:52:50+00:00",
           "title": "Jari-Matti Latvala rischia tre anni di detenzione per frode fiscale"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T10:52:50+00:00",
+      "article_modified_raw": "2026-12-27T10:52:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b6e0473ce7a8b952c39f2fca",
@@ -2280,12 +2300,12 @@
       "url": "https://www.formulapassion.it/motogp/motogp-news/diogo-moreira-sanzionato-in-seguito-incidente-per-guida-in-stato-di-ebbrezza",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Nessuna conseguenza fisica per il brasiliano della Honda, il quale ha urtato sei vetture, alcune delle quali in sosta dopo aver perso il controllo del suo veicolo",
+      "description": "Il brasiliano ha perso il controllo del suo veicolo e ha urtato sei auto, ma non vi sono state conseguenze fisiche né penali per l'accaduto",
       "published_utc": "2026-12-27T10:02:57+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2293,11 +2313,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/diogo-moreira-sanzionato-in-seguito-incidente-per-guida-in-stato-di-ebbrezza",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T10:02:57+00:00",
           "title": "Diogo Moreira sanzionato in seguito a un incidente per guida in stato di ebbrezza"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T10:02:57+00:00",
+      "article_modified_raw": "2026-12-27T10:08:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d36e9e86c9ff07f2ce41a53e",
@@ -2392,16 +2416,16 @@
     {
       "id": "9b52ef3df79034266616fae6",
       "topic": "F1",
-      "title": "Sfida Acosta-Fernandez, il manager di Raúl lo sprona: “Pedro straordinario, averlo al fianco sarà una motivazione”",
+      "title": "Sfida Acosta-Fernandez, il manager di Raúl lo sprona: &#8220;Pedro straordinario, averlo al fianco sarà una motivazione&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/sfida-acosta-fernandez-il-manager-di-raul-lo-sprona-pedro-straordinario-averlo-al-fianco-sara-una-motivazione",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
       "description": "In una intervista al Mundo Deportivo il manager di Fernandez ha spiegato che il suo assistito non deve pensare di poter 'sostituire' Marquez",
       "published_utc": "2026-12-27T07:00:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2409,11 +2433,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/sfida-acosta-fernandez-il-manager-di-raul-lo-sprona-pedro-straordinario-averlo-al-fianco-sara-una-motivazione",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T07:00:00+00:00",
-          "title": "Sfida Acosta-Fernandez, il manager di Raúl lo sprona: “Pedro straordinario, averlo al fianco sarà una motivazione”"
+          "title": "Sfida Acosta-Fernandez, il manager di Raúl lo sprona: &#8220;Pedro straordinario, averlo al fianco sarà una motivazione&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T07:00:00+00:00",
+      "article_modified_raw": "2026-12-27T07:00:02+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "41309ca5f9618354a3c58ed0",
@@ -2512,12 +2540,12 @@
       "url": "https://www.gpblog.com/en/news/toto-wolff-says-he-has-been-warned-about-his-temper-while-watching-karting-races",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Toto Wolff says he has already received a waring from his son, Jack about his temper. The Mercedes boss is overseeing his son’s junior career in karting in between his spell managing the Silver Arrows. Jack Wolff picked up his first karting title earlier in the season, winning the IAME Series Italy...",
+      "description": "Toto Wolff says he has already received a waring from his son, Jack about his temper. The Mercedes boss is overseeing his son’s junior career in karting in between his spell managing the Silver Arrows...",
       "published_utc": "2026-12-27T13:00:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2525,11 +2553,15 @@
           "url": "https://www.gpblog.com/en/news/toto-wolff-says-he-has-been-warned-about-his-temper-while-watching-karting-races",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T13:00:00+00:00",
           "title": "Toto Wolff says he has been warned about his temper while watching karting races"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T13:00:00.000Z",
+      "article_modified_raw": "2026-12-27T13:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a69c20fbe497a913eb2a444f",
@@ -2538,24 +2570,28 @@
       "url": "https://www.gpblog.com/en/news/verstappen-looks-forward-to-title-duel-with-antonelli-and-reveals-his-own-problem",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "After a promising second half of the season, Max Verstappen hopes to take the fight to Mercedes in 2027. That means he wants to dethrone Kimi Antonelli and claim his fifth title - but would rather not talk about Mercedes’ second driver. After finishing second in the world championship in two consec...",
+      "description": "After a promising second half of the season, Max Verstappen hopes to take the fight to Mercedes in 2027. That means he wants to dethrone Kimi Antonelli and claim his fifth title - but would rather not...",
       "published_utc": "2026-12-27T12:00:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
+      "date_quality": "article_metadata",
+      "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
         {
           "url": "https://www.gpblog.com/en/news/verstappen-looks-forward-to-title-duel-with-antonelli-and-reveals-his-own-problem",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T12:00:00+00:00",
           "title": "Verstappen looks forward to title duel with Antonelli and reveals his own 'problem'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T12:00:00.000Z",
+      "article_modified_raw": "2026-12-27T12:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "190db3c101e36644274a0f32",
@@ -2654,12 +2690,12 @@
       "url": "https://www.gpblog.com/en/opinion/why-2027-could-be-a-defining-year-for-piastris-mclaren-future",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Guenther Steiner has suggested Oscar Piastri should consider a future away from McLaren, identifying Audi as a potential destination for the Australian. However, what happens at the Woking-based team in 2027 and his battle with teammate Lando Norris should go some way towards determining whether the...",
+      "description": "Guenther Steiner has suggested Oscar Piastri should consider a future away from McLaren, identifying Audi as a potential destination for the Australian. However, what happens at the Woking-based team...",
       "published_utc": "2026-12-27T03:15:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2667,11 +2703,15 @@
           "url": "https://www.gpblog.com/en/opinion/why-2027-could-be-a-defining-year-for-piastris-mclaren-future",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T03:15:00+00:00",
           "title": "Why 2027 could be a defining year for Piastri's McLaren future"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T03:15:00.000Z",
+      "article_modified_raw": "2026-12-27T03:15:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "46ba53935df52c5adb6db9e4",
@@ -2809,7 +2849,9 @@
           "published_utc": "2026-12-27T03:40:59+00:00",
           "title": "ジャンアントニオ、目指すは「あらゆる面で完全なライダー」“最高のシーズン”を経てKTMへ"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/motogp/news/how-ktms-new-signing-is-better-prepared-than-ever-for-his-next-motogp-challenge/10884"
     },
     {
       "id": "3507a0cd8094c94448dbc417",
@@ -2877,9 +2919,9 @@
       "description": "Read the latest part of RacingNews365's exclusive interview with Haas F1 driver Oliver Bearman.",
       "published_utc": "2026-12-27T14:40:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2887,11 +2929,15 @@
           "url": "https://racingnews365.com/oliver-bearman-expresses-surprise-at-scale-of-severe-haas-f1-slump",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T14:40:00+00:00",
           "title": "Oliver Bearman expresses surprise at scale of 'severe' Haas F1 slump"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T15:40:00+01:00",
+      "article_modified_raw": "2026-12-27T12:27:34+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e458747649b5fa175e5399af",
@@ -2929,9 +2975,9 @@
       "description": "Max Verstappen will get back behind the racing cockpit next month at the 24-hour race from Daytona.",
       "published_utc": "2026-12-27T12:50:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2939,11 +2985,15 @@
           "url": "https://racingnews365.com/max-verstappen-daytona-entry-hailed-by-f1-rival-as-personal-desire-set",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T12:50:00+00:00",
           "title": "Max Verstappen Daytona entry hailed by F1 rival as personal desire set"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T13:50:00+01:00",
+      "article_modified_raw": "2026-12-27T16:40:59+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e0beaaccf4acd164dcda47bb",
@@ -3015,9 +3065,9 @@
       "description": "Max Verstappen started 2026 on a real low, but ended it as the strongest performing driver yet again.",
       "published_utc": "2026-12-27T10:05:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3025,11 +3075,15 @@
           "url": "https://racingnews365.com/max-verstappen-power-outlined-in-league-of-his-own-declaration",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T10:05:00+00:00",
           "title": "Max Verstappen ‘power’ outlined in league of his own declaration"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T11:05:00+01:00",
+      "article_modified_raw": "2026-12-27T12:24:11+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0a1a8eb6b5bd5b8172858c4b",
@@ -3041,9 +3095,9 @@
       "description": "A ruling is set to be made in January in a case involving rally veteran Jari-Matti Latvala.",
       "published_utc": "2026-12-27T09:10:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3051,11 +3105,15 @@
           "url": "https://racingnews365.com/rally-veteran-facing-prison-sentence-in-long-running-fraud-case",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T09:10:00+00:00",
           "title": "Rally veteran facing prison sentence in long-running fraud case"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T10:10:00+01:00",
+      "article_modified_raw": "2026-12-27T13:41:59+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "69cbea61bcd2854fd4d9d00c",
@@ -3123,9 +3181,9 @@
       "description": "Lewis Hamilton and Ferrari have a big opportunity to take a giant leap forward in 2027 with a big change coming to a 2026 weakness.",
       "published_utc": "2026-12-27T06:25:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -3133,11 +3191,15 @@
           "url": "https://racingnews365.com/lewis-hamilton-hands-ferrari-rally-cry-as-2026-weaknesses-set-for-change",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T06:25:00+00:00",
           "title": "Lewis Hamilton hands Ferrari rally cry as 2026 weaknesses set for change"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T07:25:00+01:00",
+      "article_modified_raw": "2026-12-27T12:23:43+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1cf6e29cb863144073b771ec",
@@ -3307,7 +3369,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Spaß macht er - aber hält er auch? Toyota GR Yaris im Dauertest Auto Motor und Sport",
-      "published_utc": "2026-12-27T14:10:45+00:00",
+      "published_utc": "2026-12-27T09:43:45+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3320,7 +3382,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T14:10:45+00:00",
+          "published_utc": "2026-12-27T09:43:45+00:00",
           "title": "Spaß macht er - aber hält er auch? Toyota GR Yaris im Dauertest - Auto Motor und Sport"
         }
       ]
@@ -3723,7 +3785,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "So gut ist der Hyundai, den Europa nicht bekommt: Hyundai Elantra Fahrtest Auto Motor und Sport",
-      "published_utc": "2026-12-27T04:38:29+00:00",
+      "published_utc": "2026-12-27T13:00:45+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3736,7 +3798,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T04:38:29+00:00",
+          "published_utc": "2026-12-27T13:00:45+00:00",
           "title": "So gut ist der Hyundai, den Europa nicht bekommt: Hyundai Elantra Fahrtest - Auto Motor und Sport"
         }
       ]

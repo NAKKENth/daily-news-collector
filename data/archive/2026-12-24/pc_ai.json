@@ -4562,32 +4562,6 @@
       ]
     },
     {
-      "id": "590f8f48079a27a519e8de55",
-      "topic": "ai",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T01:05:44+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T01:05:44+00:00",
-          "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "57f1e1a66d322978aa87cbf8",
       "topic": "ai",
       "title": "Usage limits, credits, and resets - OpenAI Help Center",
@@ -4602,6 +4576,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "ed04196a2b50",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTk5JUmdpWFppNFZzUWpYRW8xT3FOeGNqYWkyZDNRX2JDSGpyTnJFSXp1ZktrekFPbWxZRnF2UGc1cGt0TFQ5SjdTd0JMMFJlYTZHU0ktOWtUYWhGcjNHcW9MZV9CbC13NndBbTdwQkMtNEpFQ3BlUWpraGdGME94NTRMWHNfZw?oc=5",
@@ -14586,6 +14561,33 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T10:34:57+00:00",
           "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "d3b990bcd742a5391ca7878a",
+      "topic": "ai",
+      "title": "Usage limits, credits, and resets - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUtjeU1VQ213YjF4MXA3VnNieDM2VlBZeGF5eTd3ZUtqZXRvX0FCdDNyM3ZGUEtQNzZvbzhZQms5Y3gzanVWRjhHNVlVemE2anpGSFRHcG4zWmpsQ0lNTVNKZDdSV0s4bnE4aDhFVjFYSUgxVXNJNUdjQkNJMUp1cEZEYXpBaUc3UlE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Usage limits, credits, and resets OpenAI Help Center",
+      "published_utc": "2026-12-24T13:05:15+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "ed04196a2b50",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUtjeU1VQ213YjF4MXA3VnNieDM2VlBZeGF5eTd3ZUtqZXRvX0FCdDNyM3ZGUEtQNzZvbzhZQms5Y3gzanVWRjhHNVlVemE2anpGSFRHcG4zWmpsQ0lNTVNKZDdSV0s4bnE4aDhFVjFYSUgxVXNJNUdjQkNJMUp1cEZEYXpBaUc3UlE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T13:05:15+00:00",
+          "title": "Usage limits, credits, and resets - OpenAI Help Center"
         }
       ]
     }

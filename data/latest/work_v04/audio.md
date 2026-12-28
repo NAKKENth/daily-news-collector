@@ -1,33 +1,34 @@
 # audio preflight v0.4 | 2026-12-27 JST
-生成: 2026-12-27T22:25:53+00:00
-候補 40行 / 見出しグループ 38 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-28T00:04:06+00:00
+候補 41行 / 見出しグループ 39 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial cap, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonics:partial, audio-ibasso:partial, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:empty
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (5)
 ### wired
-C0038 Oriolus Flavocinctus 10-Driver Tribrid IEM System with 5-Way Active Crossover | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/oriolus-flavocinctus-iem-system | 別候補はaudit参照 | 調査束 v03:deade3ea7c8d
+C0039 Oriolus Flavocinctus 10-Driver Tribrid IEM System with 5-Way Active Crossover | MusicTeck | 日時不明 unknown | 2候補・直接URL 2本 | https://shop.musicteck.com/collections/new-arrivals/products/oriolus-flavocinctus-iem-system | 別候補はaudit参照 | 調査束 v03:deade3ea7c8d
 C0015 Cayin Soul 170HA Flagship KT170 Tube Headphone Amplifier Extra tubes included | Head-Fi.org | 12/27 07:15 discovery_index | 見出し検索
-C0034 MOONDROP PILL2 | Built-in Bone Conduction Microphone & AI Noise Cancellation | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/moondrop-pill2
+C0035 MOONDROP PILL2 | Built-in Bone Conduction Microphone & AI Noise Cancellation | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/moondrop-pill2
 C0032 Thieaudio Clairvoyance Mk2 as NEW | Head-Fi.org | 12/27 09:24 discovery_index | 見出し検索
 ### tws
 C0002 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/27 18:53 discovery_index | 見出し検索
 
-## direct (10)
+## direct (11)
 ### wired
-C0039 Faith Audio E800 - MusicTeck | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/faith-audio-e800-9-2mm-dynamic-driver-iems-with-passive-radiator-like-new
+C0040 Faith Audio E800 - MusicTeck | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/faith-audio-e800-9-2mm-dynamic-driver-iems-with-passive-radiator-like-new
+C0034 【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞ | PHILE WEB | 12/27 12:24 feed_published | http://www.phileweb.com/review/column/202612/28/3279.html
 C0003 【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞ | PHILE WEB | 12/27 07:30 article_metadata | https://www.phileweb.com/review/column/202612/27/3304.html
 C0020 【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！ | PHILE WEB | 12/27 16:07 article_metadata | https://www.phileweb.com/news/audio/202612/27/28582.html
 C0017 【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！ | e earphone | 12/27 18:00 feed_published | https://e-earphone.blog/?p=1565296
 ### portable_dac
 C0021 Blog: CIHE Guangzhou 2026 Report | Headfonia | 12/27 21:00 article_metadata | https://www.headfonia.com/cihe-guangzhou-2026-report
-C0035 FIIO HiFi Player Third-Party App DSD Native Adaptation Guide 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156962.html
-C0036 FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157000.html
+C0036 FIIO HiFi Player Third-Party App DSD Native Adaptation Guide 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156962.html
+C0037 FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157000.html
 C0018 iBasso DC04Ultra Firmware&UAC APP - iBasso Audio | iBasso | 12/27 20:51 article_metadata | https://ibasso.com/dc04uapp
 C0019 Macchiato Driver & APP - iBasso Audio | iBasso | 12/27 20:30 article_metadata | https://ibasso.com/macchiatoapp
-C0037 New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156998.html
+C0038 New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1156998.html
 
 ## discovery (23)
 ### wired

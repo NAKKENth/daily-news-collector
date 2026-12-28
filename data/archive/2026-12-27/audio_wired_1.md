@@ -1,5 +1,6 @@
-# wired / 2026-12-27 / 候補 1–22
+# wired / 2026-12-27 / 候補 1–23
 
+- [【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞](http://www.phileweb.com/review/column/202612/28/3279.html) — PHILE WEB｜要確認｜2026-12-27T03:24:05+00:00 UTC｜feed_published
 - [【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞](https://www.phileweb.com/review/column/202612/27/3304.html) — PHILE WEB｜要確認｜2026-12-26T22:30:00+00:00 UTC｜article_metadata
 - [【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！](https://www.phileweb.com/news/audio/202612/27/28582.html) — PHILE WEB｜要確認｜2026-12-27T07:07:59+00:00 UTC｜article_metadata
 - [【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！](https://e-earphone.blog/?p=1565296) — e earphone｜要確認｜2026-12-27T09:00:00+00:00 UTC｜feed_published
