@@ -1,5 +1,6 @@
-# WRC / 2026-12-25 / 候補 51–57
+# WRC / 2026-12-25 / 候補 51–58
 
+- [Torres López Miguel - eWRC-results.com](https://news.google.com/rss/articles/CBMibkFVX3lxTFBpWGlDcS1JblBFTHgxbGcxcnhuNUFwQ2FWRFhxdEpDUnE3OHgxZHdGVEZUaFVUZnlSTENoT0xXTkwtZVBrSFBURzg1NGRleDNkalFPWERhaWJoc3BaaEVreXZ5eGxmZXR1TUpjNFlB?oc=5) — eWRC results｜要確認｜2026-12-25T09:34:07+00:00 UTC｜discovery_index
 - [Turner Owen - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QT2FzdTNHdVpmU2xzdm9UYWxUdmI5NHhPMkVtUG9yY3I0Wk1oa0NlVUlWaGZ5UUtFZGVHblVuaEEwNEVhZnNFMHVXYjV0X0FsNE1zWnExOFVkaTF3Y1czWkZQZw?oc=5) — eWRC results｜要確認｜2026-12-25T09:34:07+00:00 UTC｜discovery_index
 - [Wdowiak Aleksandra - eWRC-results.com](https://news.google.com/rss/articles/CBMibEFVX3lxTE00akFremt2S2RONHh1ektWanhYYzlFd3NjM3RjZTBBTm1xVUhHdWdqQVpWRE9hYVFzaTZDSk43TlhURS01SXo0SEVHSnBEbkFLMW5IeDhFaUhDWmlMa3FQLW5wMzdLbmk2YzNoUw?oc=5) — eWRC results｜要確認｜2026-12-25T09:34:07+00:00 UTC｜discovery_index
 - [Zambrana Grover - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE84S1owdDVCc2dINXBLZ21vLTc2V0RvVGtHc05yTXoxeXFmSDhKdTN6ZnJjd1ZEZ2JjWUFMY3p1a0RnTk5XNGFCVDhfQTdFVjVPZFFCMWdfcDY2SC04ZV9fY2dUcV9uUQ?oc=5) — eWRC results｜要確認｜2026-12-24T17:04:22+00:00 UTC｜discovery_index

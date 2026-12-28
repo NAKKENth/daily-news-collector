@@ -1,4 +1,4 @@
-# WEC / 2026-12-24 / 候補 1–15
+# WEC / 2026-12-24 / 候補 1–14
 
 - [Toyota: Move to single Hypercar platform won’t solve all WEC’s problems](https://www.autosport.com/wec/news/toyota-says-move-to-single-hypercar-platform-wont-solve-all-wecs-problems/10884600) — Autosport all｜優先｜2026-12-23T16:30:01+00:00 UTC｜feed_published
 - [2026 DSC Awards: GT Team Of The Year](https://www.dailysportscar.com/2026/12/24/dscs-2026-gt-team-of-the-year.html) — DailySportscar｜要確認｜2026-12-24T09:07:14+00:00 UTC｜article_metadata｜同一話題候補 76c1eefbeff4
@@ -13,5 +13,4 @@
 - [2026 Goodbyes… Peugeot’s 9X8 - dailysportscar.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE56R0ZsS1pYZ1JPNHBGWWZLWGtyajB4ZXpNUllKdUJOQ25UUklTV3RYYzd3eHhWYXBwMWdqSGFDdjJ2aVpfeWJyT3dOX0ZuXzVMTmhLOEJROGxJenI2b0kxak9fb1QxdWRaMC1LTjJOMU8zSWRFX25naGlXVmdoQQ?oc=5) — DailySportscar｜要確認｜2026-12-24T13:20:23+00:00 UTC｜discovery_index｜同一話題候補 b215d4f69f8f
 - [New Customers Confirmed For Porsche 911 GT4 R - dailysportscar.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYV9GeUNPN3A1MlF0b2Z5Ulk0OG9sdWRNMTRuNkxMNjZTYXdhZkhtTEE5Rk1HV05hejJkOGdrOTJ5WXVieXVIZXkwRkNrN1piVEdkTDRWNGk3RmJHc2hISnF6TVRMaWZrTGNhTzhxZEpWNFBuR04wbjB3dkdSbEFtYXZqeFpGcWJvaXdWdFFvRnVILWZoWk00?oc=5) — DailySportscar｜要確認｜2026-12-23T15:22:13+00:00 UTC｜discovery_index
 - [Peugeot 9x8 hypercar - RACER - Racing News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ld28xUjJ5dVFPWlRDVktVWGJYYUZ0ZnotdnhHbTFDYWhidjlRN2djeldaTXE5d2d2QWQ3akk3MVdPX0ZCdWZmbWRsdjRacVJuY0hmeDFWcjZuUQ?oc=5) — RACER｜要確認｜2026-12-23T21:38:30+00:00 UTC｜discovery_index
-- [RACER’s Top 5 moments of 2026: WEC edition - RACER - Racing News](https://news.google.com/rss/articles/CBMiekFVX3lxTE9qSEVXcTV0SWNua3R0N1ZWRnRzUVZMOGx1NmJGakpOVEp2N0NMNVp3TEdwX1FfZGJTUElsYksySF9qREtFcElUS1lCY25jbElWalBYcXdadGZteGdhcW9kT0EwX3puUFZ5TGVLdnE1WnVHMXVVRWxJNVFn?oc=5) — RACER｜要確認｜2026-12-24T01:01:22+00:00 UTC｜discovery_index
 - [United Autosports Confirms Pin For Rolex 24 - dailysportscar.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxQUV91OXk4bXZab2JkVERhbHFWQmVCdmZGaEVYc24zZlBYR20wY3EwcW1IYU9CY1E4alR5MFUwX3FmcVVTeVNDRFRYUDdFTXFtUDV4YWhPcFh3Q1Y2WWVnY1lqRGhNbzRQekZXWVVVLU9QTmlxWDRyc0NEeHNlNldiX3gwLTNlSVlqY0ZVNUhCX2tmUG5p?oc=5) — DailySportscar｜要確認｜2026-12-23T20:10:33+00:00 UTC｜discovery_index｜同一話題候補 ef638de0f9c7

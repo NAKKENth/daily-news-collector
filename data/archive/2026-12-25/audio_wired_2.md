@@ -1,5 +1,6 @@
-# wired / 2026-12-25 / 候補 51–78
+# wired / 2026-12-25 / 候補 51–79
 
+- [EarAcoustic Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMicEFVX3lxTE0wc0MtSlpHYXJ4RjUtUHFRTnZyZEFvSnQ3Wk8tLTI2Yk9ud0pxenNBMGdmSkl2MUFNT29RdEM5WEtWdEVDdWM5aktBWk9MeW1yWEIwSV9tMkFZU1VvVm9jVmFTZHNCbUVhVmQ0UjFEc2U?oc=5) — Linsoul｜要確認｜2026-12-25T04:38:03+00:00 UTC｜discovery_index
 - [Eletech Aristotle (Versa, 4.4) - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE4zbHc5T2hreGQxN1NzelZzSFAtOHM2WTk5V2E1ZTcwNGxaSEdMNWpHb1dyNi1RODFoSEI4dXlLV1Qtbk9VSnlFV3M4VUxOYmUzWWNGUTFDNm56T3NEYkhUMUh5bXM0YWw2RUlFSlczRkFrOVR2WWc2Q09OVQ?oc=5) — Head-Fi｜要確認｜2026-12-25T02:22:05+00:00 UTC｜discovery_index
 - [Elysian Annihilator Prime s/n 69 - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjZKQXBOUGVxOWRpd2lsT0ZBTGx4RmM1M1hoa2ZJQms5RW9WQUxSeW4yekpIUjBJY1NobUF6LVhldERDOGsxMnNDQmM1aE1FNGRoV2ZCb3l1NnJTcjFVUnRFLV9BNVo5NzBubEFnVkpoN21pVFByWDFYQ2w2a0oxZGpR?oc=5) — Head-Fi｜要確認｜2026-12-25T11:36:34+00:00 UTC｜discovery_index
 - [FiiO JadeAudio TRUSTBLU Review - Headfonics](https://news.google.com/rss/articles/CBMiZEFVX3lxTE85SmloRFJheEdDY2l0dWlJcEthTm1tSzFHRkhJdWxCRmtCbE9MZEdiemtuZG9hM3hXejI4RjlEM2VEdm5XMVJsNWhjTk16YVRidGpsZXdUZGg3enhLeDZCMGRDZ1I?oc=5) — Headfonics｜要確認｜2026-12-25T10:51:15+00:00 UTC｜discovery_index

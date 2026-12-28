@@ -218,6 +218,32 @@
       ]
     },
     {
+      "id": "e1f3ff7b1efbfd94b96ae7e5",
+      "topic": "ai",
+      "title": "Qwen4 35B A3B: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FZjIyVmlCd3Znemg3aXpsWVNQcjNrWUxEbVk5R3pzakZobEhRV2wtaXdERHBIbEN0ZWpFc3pzazBfQzlzSm1ldGlxbVd4QTV3ejVfUENzLUxoT01KR2lGWHBYSkxXM2dKMHhxbg?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Qwen4 35B A3B: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FZjIyVmlCd3Znemg3aXpsWVNQcjNrWUxEbVk5R3pzakZobEhRV2wtaXdERHBIbEN0ZWpFc3pzazBfQzlzSm1ldGlxbVd4QTV3ejVfUENzLUxoT01KR2lGWHBYSkxXM2dKMHhxbg?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Qwen4 35B A3B: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "43327f8605d9bd95e77f09c5",
       "topic": "ai",
       "title": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
@@ -240,32 +266,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T08:00:00+00:00",
           "title": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
-        }
-      ]
-    },
-    {
-      "id": "329a4582d0606f671fa72f9a",
-      "topic": "ai",
-      "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Composer predictions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-26T12:59:04+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T12:59:04+00:00",
-          "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5522,7 +5522,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Ecuador landslides triggered by heavy rains kill 17 Reuters",
-      "published_utc": "2026-12-26T11:40:36+00:00",
+      "published_utc": "2026-12-26T01:53:00+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5535,8 +5535,34 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T11:40:36+00:00",
+          "published_utc": "2026-12-26T01:53:00+00:00",
           "title": "Ecuador landslides triggered by heavy rains kill 17 - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "ac2a5a3d3b8cfd21dd42feac",
+      "topic": "ai",
+      "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China's lab-grown diamond boom, fading demand squeeze global industry Reuters",
+      "published_utc": "2026-12-26T01:01:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T01:01:00+00:00",
+          "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters"
         }
       ]
     },
@@ -5719,6 +5745,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T07:07:21+00:00",
           "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "e1e4a64ff67d18998ba5ec4f",
+      "topic": "ai",
+      "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported Reuters",
+      "published_utc": "2026-12-25T16:29:57+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T16:29:57+00:00",
+          "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "7de819469e738d705168d599",
+      "topic": "ai",
+      "title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats Reuters",
+      "published_utc": "2026-12-26T14:06:09+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T14:06:09+00:00",
+          "title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "51fc4f4aff107ea13ab2c03d",
+      "topic": "ai",
+      "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say Reuters",
+      "published_utc": "2026-12-25T20:18:51+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T20:18:51+00:00",
+          "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
         }
       ]
     }

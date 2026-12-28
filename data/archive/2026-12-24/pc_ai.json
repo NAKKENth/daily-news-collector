@@ -348,32 +348,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "4747d2cd3f4f275bad6b1fdf",
-      "topic": "ai",
-      "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dVM1BlZXFYcVRmeHZwMVBSeVcxV3FwQmFoZkM3TDhrWTFsRDF6ZFlIS3NNc0pUNVV3akxpRGJKLWkzbHZ4MUxrZ2lGd0NjNzJXQUs2MWx4LXI0MzM2U2JnZXM1eDZWSk1zM3o1cUhxN2Jxb1VwMWlYMDczVUw2djM0VktHbkYxYjN4OVZxNTlKUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak Trusted Access requirements OpenAI Help Center",
-      "published_utc": "2026-12-24T03:28:46+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1dVM1BlZXFYcVRmeHZwMVBSeVcxV3FwQmFoZkM3TDhrWTFsRDF6ZFlIS3NNc0pUNVV3akxpRGJKLWkzbHZ4MUxrZ2lGd0NjNzJXQUs2MWx4LXI0MzM2U2JnZXM1eDZWSk1zM3o1cUhxN2Jxb1VwMWlYMDczVUw2djM0VktHbkYxYjN4OVZxNTlKUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T03:28:46+00:00",
-          "title": "OpenAI Daybreak Trusted Access requirements - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "5de8579ac421aae21dc99d27",
       "topic": "pc",
       "title": "Muse from Meta - Free download and install on Windows - Microsoft Store",
@@ -9501,7 +9475,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Fire destroys several hundred homes in Cape Town settlement Reuters",
-      "published_utc": "2026-12-24T14:30:52+00:00",
+      "published_utc": "2026-12-24T06:48:50+00:00",
       "date_jst": "2026-12-24",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9514,7 +9488,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T14:30:52+00:00",
+          "published_utc": "2026-12-24T06:48:50+00:00",
           "title": "Fire destroys several hundred homes in Cape Town settlement - Reuters"
         }
       ]
@@ -14588,6 +14562,110 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T13:05:15+00:00",
           "title": "Usage limits, credits, and resets - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "b0cc951de9fd61d939093dee",
+      "topic": "ai",
+      "title": "Indian shares post worst week in 2 months on rate, oil woes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Indian shares post worst week in 2 months on rate, oil woes Reuters",
+      "published_utc": "2026-12-24T10:45:46+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T10:45:46+00:00",
+          "title": "Indian shares post worst week in 2 months on rate, oil woes - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "edbc16fe4d2e24aac4ae6e85",
+      "topic": "ai",
+      "title": "FTSE 100 ends two-week losing streak on financials boost - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVdlRk44clVfZWY5ejhEUDUwSDdoT1JybG1ISkNxS1FqamFQRDgyNktmS1RQOG9MNmM5Nmh5WUJrQ01LRWxfcjdDdnk2SHdqVDMwSlluRjg1bzJ0N0xoa1Y5alhxUHNOMEdocFFoQXp2M3VrOERoOHBnZW9DbTRualVCUE5sbEZ2c2pvTWVMM3NBTVpmd1dDdEVCUU5hWWJqS2RfTg?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "FTSE 100 ends two-week losing streak on financials boost Reuters",
+      "published_utc": "2026-12-24T13:26:21+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLVdlRk44clVfZWY5ejhEUDUwSDdoT1JybG1ISkNxS1FqamFQRDgyNktmS1RQOG9MNmM5Nmh5WUJrQ01LRWxfcjdDdnk2SHdqVDMwSlluRjg1bzJ0N0xoa1Y5alhxUHNOMEdocFFoQXp2M3VrOERoOHBnZW9DbTRualVCUE5sbEZ2c2pvTWVMM3NBTVpmd1dDdEVCUU5hWWJqS2RfTg?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T13:26:21+00:00",
+          "title": "FTSE 100 ends two-week losing streak on financials boost - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "3e6ccab01973895aed65451f",
+      "topic": "ai",
+      "title": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs Reuters",
+      "published_utc": "2026-12-24T09:05:10+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T09:05:10+00:00",
+          "title": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "4b4e0caaa2f22b08d2efde12",
+      "topic": "ai",
+      "title": "Generating sound in ChatGPT and Codex - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEJZdzNEbVlhV0hsYkIzcFBfY0xTbFB4UUlNQTlUM3RJUVpfYVNna25USksxMjZWaXdiSl9sZXhOSEE5U3YySzYyTEs0TXhEendveW1TOFpBd2tBRGxPUHNjdDlTZEFyM2xxV21KYVM0VzNmRDRkYzBhOEZuVXpGSUtpYWhjMGRvQlpkdld3?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Generating sound in ChatGPT and Codex OpenAI Help Center",
+      "published_utc": "2026-12-24T07:55:06+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEJZdzNEbVlhV0hsYkIzcFBfY0xTbFB4UUlNQTlUM3RJUVpfYVNna25USksxMjZWaXdiSl9sZXhOSEE5U3YySzYyTEs0TXhEendveW1TOFpBd2tBRGxPUHNjdDlTZEFyM2xxV21KYVM0VzNmRDRkYzBhOEZuVXpGSUtpYWhjMGRvQlpkdld3?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T07:55:06+00:00",
+          "title": "Generating sound in ChatGPT and Codex - OpenAI Help Center"
         }
       ]
     }

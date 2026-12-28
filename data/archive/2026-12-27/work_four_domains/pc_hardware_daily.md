@@ -1,10 +1,10 @@
 # pc_hardware | 2026-12-27 JST | v0.6.0 事前整理済み候補
 対象 2026-12-27 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-28T01:06:07+00:00 / 元候補 123件 / 確認単位 122件 / 監査退避 1件
+生成 2026-12-28T06:44:54+00:00 / 元候補 123件 / 確認単位 122件 / 監査退避 1件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-trendforce:deferred/search=deferred_rate_limit, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-trendforce:partial/search=ok, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
 ## priority (20)
 ### processors
@@ -16,7 +16,7 @@ C0009 Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 ant
 C0019 XMG NEO 16 (M26) Laptop Review: Enthusiast Mobile Platform With Fully Tunable Ultra 9 290HX Plus CPU, RTX 5080 GPU, & Liquid-Cooled "Oasis" Goodness | Wccftech | RSS04:55 | https://wccftech.com/review/xmg-neo-16-m26-laptop-review
 ### memory_storage
 C0037 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 索08:35
-C0040 SK Hynix starts HBM4E chip production as Samsung rivalry intensifies | Reuters | 索09:42
+C0040 SK Hynix starts HBM4E chip production as Samsung rivalry intensifies | Reuters | 索09:12
 C0074 SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps+ Pin Speeds & 20% Better Power Efficiency | Wccftech | 記事19:00 | https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps
 ### windows
 C0064 Windows 11 Boots on a Core 2 Duo Again, Because WinPOPBit Fakes the Instruction the Chip Never Had | Hardware Busters | 記事22:08 | https://hwbusters.com/news/windows-11-boots-on-a-core-2-duo-again-because-winpopbit-fakes-the-instruction-the-chip-never-had

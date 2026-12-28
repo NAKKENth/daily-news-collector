@@ -1,4 +1,4 @@
-# portable_dac / 2026-12-27 / 候補 1–12
+# portable_dac / 2026-12-27 / 候補 1–14
 
 - [Blog: CIHE Guangzhou 2026 Report](https://www.headfonia.com/cihe-guangzhou-2026-report) — Headfonia｜要確認｜2026-12-27T12:00:34+00:00 UTC｜article_metadata
 - [Macchiato Driver & APP - iBasso Audio](https://ibasso.com/macchiatoapp) — iBasso｜要確認｜2026-12-27T11:30:23+00:00 UTC｜article_metadata
@@ -9,6 +9,8 @@
 - [Need more volume on Xbox Series X: FiiO A3 vs GameDAC Gen 2 vs Astro MixAmp? - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRk1FWExjZk5NTVlUZE82TUg1aUt6dXVlSTlJQVN4ZkROR05hckJzeXlkRTRZRXFWY1BvY0JaazZ0M0tCblZiY1RtWmd1ZTZNWERlZlJGeW1XbnI5VXNka2tlTnZnNGxuSk1WWElEd0ZSOTVSUEd6em1mNm9VNFA2TjFvVTVrUHU5clIxYVhtQW56RXZPX29GUkRJMVJhWXdUcFgwZ0ZyQnF2UWUzMGl6anhiazc0TGY1cmxxVXR3NmZ6bnJKWDFMS0RSYlU3UGNqenFGQi1Mdw?oc=5) — Audio Science Review｜要確認｜2026-12-26T17:58:48+00:00 UTC｜discovery_index｜同一話題候補 3e7e8241abab
 - [Please close mistake - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzg0aFNOWGFIcEFVcnYwbmw1bE1uWHlpSnEtTGJSaFIzTjhyR1ZMSmQtamxpOFg1eERjeHJjNWhsV0pCMnl2SnRiYmdsMTJKbVVkdmJvcF9rN1U5T3JBZF9TWUFXUjhmT0lhRWVyQ0VaaU5zbXlGUkp2Tk5TS1J1VEwxelJPZ0lYQ3kxOGktdw?oc=5) — Audio Science Review｜要確認｜2026-12-26T18:30:13+00:00 UTC｜discovery_index
 - [Stunning Developments in AI - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMimAFBVV95cUxOVnpEWUJzZjNyendvVy0zQXM1cVhKaW1jdTkxcFU3Y18wUUlXVDhKbjBBdkZiTGZmMnluREkxRkZPa0tTR2dNd011eTlXNk55aW85WUZUcXZaMmo2MTJFSU52b3VwRjBmRU0ydDhhM0ZUaXEwcDk0R0wzUWhESURSUUtxU1hsb2x3OVEzTTZySWY2M2Q1Wk9kWg?oc=5) — Audio Science Review｜要確認｜2026-12-27T04:02:38+00:00 UTC｜discovery_index
+- [Stunning Developments in AI | Page 6 - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmROWDk2NWg4TnN3blE2TTVTM1pwS2NTdnd2d1hVcld1Q2hqSzM2Q3hUWGtZQUNVMWdlRVNTV0R4S1RjUXM2TGtpdHdIb3FiLXRmdTk1WjlOc2NiX1Z0M2Vyalc1Z29mcUl2aHRnU281eU9fWktySEpUU1B4SkZQUTRLUnl6M0t6aE12R0hLU0VhdU1jMTdocFhqUldnMGpC?oc=5) — Audio Science Review｜要確認｜2026-12-27T04:02:38+00:00 UTC｜discovery_index
+- [pffb - Audio Science Review (ASR) Forum](https://news.google.com/rss/articles/CBMibkFVX3lxTE1DLVEzTkRwTk9JV19ZRkQwdnNFUUlTcUVxc3VlbUl5cUdUZ183bVFHZFBrRm9mdk9Wam9rQ1FDdUpZZzhZbW5pUUdUb3lESVdRRHlMU0RSNUZsckNMTmRGWFRfLU1KcFhhelBSRkln?oc=5) — Audio Science Review｜要確認｜2026-12-27T02:29:06+00:00 UTC｜discovery_index
 - [FIIO HiFi Player Third-Party App DSD Native Adaptation Guide 2026-12-25](https://www.fiio.com/newsinfo/1156962.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [FIIO QX11 V1.36 Firmware Update: Improved Playback Stability on Computers and iPhones 2026-12-25](https://www.fiio.com/newsinfo/1157000.html) — FiiO｜要確認｜日時不明 UTC｜unknown
 - [New Firmware Updates for FIIO JM21, M21, M33 R2R and DT11 2026-12-25](https://www.fiio.com/newsinfo/1156998.html) — FiiO｜要確認｜日時不明 UTC｜unknown

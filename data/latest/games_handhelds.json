@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "ade8c8a1f1cf0b2d2d5dc595",
+      "topic": "racing_games",
+      "title": "RBIC 0.9.7 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1U2lLdDB6NHYwbXdWaE0yVmowMVVkampDVG9KY19EaDF2WkdzV25wVXhCT1Nub0Y3Y3d2ekN3TjhFZWxNZnU4ZHR4NUJCc0pHMXRIY0l0RTA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RBIC 0.9.7 overtake.gg",
+      "published_utc": "2026-12-26T21:38:48+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1U2lLdDB6NHYwbXdWaE0yVmowMVVkampDVG9KY19EaDF2WkdzV25wVXhCT1Nub0Y3Y3d2ekN3TjhFZWxNZnU4ZHR4NUJCc0pHMXRIY0l0RTA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T21:38:48+00:00",
+          "title": "RBIC 0.9.7 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "975b292c826cd6455c6e388e",
       "topic": "racing_games",
       "title": "AMS2 QVFR - Quad views foveated rendering + DLSS, DLAA, DLSS5, FSR mod for Automobilista 2 VR - overtake.gg",
@@ -462,7 +488,7 @@
       "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "It looks like 2026 was a rough year for Steam Deck sales. Linux gaming site Boiling Steam estimates that Valve has moved roughly 270,000 units in 2026, compared with about 1.13 million in 2025. That works out to an estimated drop of around 76%, which is quite significant. These numbers are...",
+      "description": "It looks like 2026 was a rough year for Steam Deck sales. Linux gaming site Boiling Steam estimates that Valve has moved roughly 270,000 units in 2026, compared with about 1.13 million in 2025. That works out to an estimated drop of around 76%, which is quite significant. These numbers are modeled from the handheld's position on Steam's weekly top ",
       "published_utc": "2026-12-26T22:01:41+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "source_feed_published",
@@ -2297,6 +2323,58 @@
           "title": "Red Bull RB22 2026 | Verstappen #3 & Hadjar #6 | RSS Formula Hybrid 2026 1.1 - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "236ba2cee522649f7b45e995",
+      "topic": "racing_games",
+      "title": "Ferrari 499P #51 | 24 Hours of Le Mans 2026 | RSS MP-L Furiano V6 - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVTRveWkxUVBXY09YYlY5T1h2QVJYT254VWQwVzFnbGlHT01DcDFCUlRwcndOajV0WVppajQwQkhBTXNRU2ZERV9LYmZBT1ZsZkpiLUQzRzEtU1ZmV01NNUhlT2lnTW5sdW1QTFpPYkFseUhmWF9xek5LZkdwT3ZWMGJXSGVZa0RmZFFmTlhiNjlWcm9zdjV0dkF3cDQwcGJVZVhUcnhoSmM5SkN4?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Ferrari 499P #51 | 24 Hours of Le Mans 2026 | RSS MP-L Furiano V6 - Updates overtake.gg",
+      "published_utc": "2026-12-27T00:08:31+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVTRveWkxUVBXY09YYlY5T1h2QVJYT254VWQwVzFnbGlHT01DcDFCUlRwcndOajV0WVppajQwQkhBTXNRU2ZERV9LYmZBT1ZsZkpiLUQzRzEtU1ZmV01NNUhlT2lnTW5sdW1QTFpPYkFseUhmWF9xek5LZkdwT3ZWMGJXSGVZa0RmZFFmTlhiNjlWcm9zdjV0dkF3cDQwcGJVZVhUcnhoSmM5SkN4?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T00:08:31+00:00",
+          "title": "Ferrari 499P #51 | 24 Hours of Le Mans 2026 | RSS MP-L Furiano V6 - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d5664b92dc5df69831c72316",
+      "topic": "racing_games",
+      "title": "RaceMatrix Telemetry Tester for SimHub - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzRZOHZseENJaUlXQ2lDWjhTN0xZR0hGOTd2Wmp1aDBObHRseVBPbnJ1d3dYRnpGcll1MXNOMVdiMWZkWHE1amI1YnRKU0ZrY3E0VzZkUXFqZGtBLVF3SDV1T1NBT1Fna29penBDM1M1em1TeElzMFoxV3pOYlA2WE1OaUhTdWdLWVh2Ums5NA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RaceMatrix Telemetry Tester for SimHub - Updates overtake.gg",
+      "published_utc": "2026-12-27T05:26:47+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQXzRZOHZseENJaUlXQ2lDWjhTN0xZR0hGOTd2Wmp1aDBObHRseVBPbnJ1d3dYRnpGcll1MXNOMVdiMWZkWHE1amI1YnRKU0ZrY3E0VzZkUXFqZGtBLVF3SDV1T1NBT1Fna29penBDM1M1em1TeElzMFoxV3pOYlA2WE1OaUhTdWdLWVh2Ums5NA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T05:26:47+00:00",
+          "title": "RaceMatrix Telemetry Tester for SimHub - Updates - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2360,10 +2438,9 @@
     }
   ],
   "health": {
-    "deferred": 6,
-    "partial": 5,
+    "partial": 7,
+    "ok": 13,
     "empty": 12,
-    "ok": 9,
     "skipped": 11,
     "manual": 4
   }

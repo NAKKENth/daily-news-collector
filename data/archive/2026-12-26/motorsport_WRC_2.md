@@ -1,5 +1,6 @@
-# WRC / 2026-12-26 / 候補 51–68
+# WRC / 2026-12-26 / 候補 51–69
 
+- [Noble D.H. | 11 Rallye Automobile Monte-Carlo 1932 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnZIQUR3cGQ5YmtFaGRRdUN4UlJoRjYwYll3U21LYzVqcWhGSEVhM1liUlZUQ3U0aXEzdGhFb19IckRJMThHQ3NQemdrWGZZbXh6ZElPZ3htejNWS3IxY09OczhTWnFCNFF4OVg4TWZEemhhMmNsMENaYThYZktWT09jT1RCSzRfVlQ5NlNn?oc=5) — eWRC results｜要確認｜2026-12-26T13:16:11+00:00 UTC｜discovery_index
 - [Papp Regina - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZYTdGcFRLTUlrMjlxQW1BV2ZIczRxZmRpWlBPZG5NVUNhU1NZVFo4ZkhZRnZ0d2ZqRWVqT3J4cFB2Y0YxMmJqV2VjazNwUWV0bDk5dlpFUld6azRael9HVnRmaw?oc=5) — eWRC results｜要確認｜2026-12-26T14:14:17+00:00 UTC｜discovery_index
 - [RTS Rallysprint Nationaal – Results · Résultats - eWRC-results.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFA3SGpja1dNNmViYUJmQVhkMjhkMllZZ3RfcjZIWHBHeEJCUnZWdkZqVHZxcWpkU3VOSlIwXzdDNEVPMDE1VjdlbGluMExWOThZRUVuSkRCNERvbC1ibGhTaXhtRXROZk5mdklod19qdDQ?oc=5) — eWRC results｜要確認｜2026-12-26T07:20:17+00:00 UTC｜discovery_index
 - [Raessuo Seppo - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GRE8yQ2Z5Mm9jRXo5LWR3dGUyVFp3MlN2V2ExUnJNa3RZcXFUNGdfbGJKT1pBYlRGRS1SYzJQdWk1NFoyQTkwVnFwODVxeXBxZDNFOTVZQUI4dmtTRFZfbDBOMmRhZw?oc=5) — eWRC results｜要確認｜2026-12-26T04:19:08+00:00 UTC｜discovery_index

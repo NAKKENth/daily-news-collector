@@ -46,6 +46,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d6629091e8d2",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJWkt0V01yQjhIdHJwRHhhenhoc0VRUGxNaXFBWE9VSnNFV2hWYWVhLTcxNDJWakVFSlNxMlFneDR3MGt2dVdtMW95bEotRC0wTXpGYjVBcTBCZFFzZ3VfdndEaERlRzk2OFd5Zmt1RUI?oc=5",
@@ -84,6 +85,32 @@
       ]
     },
     {
+      "id": "8760ceb25c76a94ec63eb94f",
+      "topic": "racing_games",
+      "title": "Assetto Corsa AI Whisperer (v0.85g1) - My little AI Character (the safeone) - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGhWMUIzdnBMNWNSUFpxRG1zZHpqVlU2VGdrb2dfWXhiSDZpcjEybU93XzA3TnJ1R0Q0OVJrTmFqOG9ZbzRCM3RyN09UamFNajg1d19ZN2JWeW93bW5zZi0yZVJveW5TV1JXdjhNbk9vUHBaZXNGOFNSRTJUbDFYTER5VFZSS21weXFkOWlocFNEbHN5eFpzQTR5NG1KT2lJVlV5V3B6enJHLVZqaEVsVFhBalkyVWdm?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Assetto Corsa AI Whisperer (v0.85g1) - My little AI Character (the safeone) - Reviews overtake.gg",
+      "published_utc": "2026-12-24T16:00:08+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGhWMUIzdnBMNWNSUFpxRG1zZHpqVlU2VGdrb2dfWXhiSDZpcjEybU93XzA3TnJ1R0Q0OVJrTmFqOG9ZbzRCM3RyN09UamFNajg1d19ZN2JWeW93bW5zZi0yZVJveW5TV1JXdjhNbk9vUHBaZXNGOFNSRTJUbDFYTER5VFZSS21weXFkOWlocFNEbHN5eFpzQTR5NG1KT2lJVlV5V3B6enJHLVZqaEVsVFhBalkyVWdm?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T16:00:08+00:00",
+          "title": "Assetto Corsa AI Whisperer (v0.85g1) - My little AI Character (the safeone) - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "2b6283fcfc1493bf0bf7b80a",
       "topic": "racing_games",
       "title": "Mouse Steering Assist - Reviews - overtake.gg",
@@ -117,7 +144,7 @@
       "source": "OverTake",
       "publisher": "overtake.gg",
       "description": "F1 26 Career Mode Companion - Reviews overtake.gg",
-      "published_utc": "2026-12-24T16:00:08+00:00",
+      "published_utc": "2026-12-25T08:00:05+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -130,7 +157,7 @@
           "source": "OverTake",
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T16:00:08+00:00",
+          "published_utc": "2026-12-25T08:00:05+00:00",
           "title": "F1 26 Career Mode Companion - Reviews - overtake.gg"
         }
       ]
@@ -240,6 +267,33 @@
       ]
     },
     {
+      "id": "1a68ce40cc42131b077a3f52",
+      "topic": "racing_games",
+      "title": "Affinity SimHub Plugin 1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HMklHUTVKWUFpSktyWGJ6QXNZX0RyN3NvRHowZkdLOVpkOEdBMzhkbEExU2pObm92T0ZUSE9RWDVlU2VRRXkxMC1nSUxSTUVSVlpGRVhVaF9rMHIxQUljQnA2czM1UXJXbEV4WXVLV2k?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Affinity SimHub Plugin 1.0.0 overtake.gg",
+      "published_utc": "2026-12-24T19:10:58+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "d6629091e8d2",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HMklHUTVKWUFpSktyWGJ6QXNZX0RyN3NvRHowZkdLOVpkOEdBMzhkbEExU2pObm92T0ZUSE9RWDVlU2VRRXkxMC1nSUxSTUVSVlpGRVhVaF9rMHIxQUljQnA2czM1UXJXbEV4WXVLV2k?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T19:10:58+00:00",
+          "title": "Affinity SimHub Plugin 1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "e2edeb6b9b5ef1dfd88b74c2",
       "topic": "racing_games",
       "title": "Ultimate Sound by CEVITEE​ - overtake.gg",
@@ -314,6 +368,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T15:06:12+00:00",
           "title": "F1 26 Skins Mods & Downloads | Page 4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "e89e5e760174a57afc671fe5",
+      "topic": "racing_games",
+      "title": "Automobilista 2 Content Manager - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTkc0dWtyMGJRRUJxMGF3UklhQjMyRi1wUERlY3p4Q1AyRFlfWjRHaktZbWJac1FSMkhHbDFEZHNGU3pkSnJhenFZXzVONXRDQmllc3BOWWtMYm41VjlvTjEwNlZWSlp0a29UbWV1Q3hoN1R5ZTgtVHhrVEVqb1pFc2ExMEJJUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Automobilista 2 Content Manager - Reviews overtake.gg",
+      "published_utc": "2026-12-24T17:32:29+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTkc0dWtyMGJRRUJxMGF3UklhQjMyRi1wUERlY3p4Q1AyRFlfWjRHaktZbWJac1FSMkhHbDFEZHNGU3pkSnJhenFZXzVONXRDQmllc3BOWWtMYm41VjlvTjEwNlZWSlp0a29UbWV1Q3hoN1R5ZTgtVHhrVEVqb1pFc2ExMEJJUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T17:32:29+00:00",
+          "title": "Automobilista 2 Content Manager - Reviews - overtake.gg"
         }
       ]
     },
@@ -4507,6 +4587,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T08:00:05+00:00",
           "title": "F1 ELITE: Remake - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "36cd60b1421b830996e84982",
+      "topic": "racing_games",
+      "title": "Track Building AI Skill v1.0.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50SDktME81MkdjbGRva05MQ2pCeHFra0hBNC1aMGtDVV9SNC1Qc2l1Y3Q1Qm5vdVdlY2ZpTDRUQ291aDVjX3YzTUgtLXV2VlRfLWd5UzhkVU5FdEJpWDNpTlRkVVBCVVNWbjNmWHUzcFBPUQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Track Building AI Skill v1.0.2 overtake.gg",
+      "published_utc": "2026-12-24T23:55:34+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50SDktME81MkdjbGRva05MQ2pCeHFra0hBNC1aMGtDVV9SNC1Qc2l1Y3Q1Qm5vdVdlY2ZpTDRUQ291aDVjX3YzTUgtLXV2VlRfLWd5UzhkVU5FdEJpWDNpTlRkVVBCVVNWbjNmWHUzcFBPUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T23:55:34+00:00",
+          "title": "Track Building AI Skill v1.0.2 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "ddf6e16b2f8522f7548ea14e",
+      "topic": "racing_games",
+      "title": "Semetín (Barum Czech Rally Zlín) · First Beta - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQblRaQThETDhXT21sdy11ZXdLRzdQWmt2STJrdTd6QnZXcm8weTlzdV9xUkFWdlFrNWM1SjFMb0VFUS1WNFJZTm1ZYmVDUWZ4X1BvOTJNQm04SHFEVkFLVHpGRjdhNjBTR2swRDNIT2dNd3hkdTBUWXhDMVJlazNrZ0RXNmRQMEplSHlJTXhYVDRSTXVSOUtSYkNiSmdOYXRORjVtdExDYTg5Zw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Semetín (Barum Czech Rally Zlín) · First Beta - Updates overtake.gg",
+      "published_utc": "2026-12-24T17:48:15+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQblRaQThETDhXT21sdy11ZXdLRzdQWmt2STJrdTd6QnZXcm8weTlzdV9xUkFWdlFrNWM1SjFMb0VFUS1WNFJZTm1ZYmVDUWZ4X1BvOTJNQm04SHFEVkFLVHpGRjdhNjBTR2swRDNIT2dNd3hkdTBUWXhDMVJlazNrZ0RXNmRQMEplSHlJTXhYVDRSTXVSOUtSYkNiSmdOYXRORjVtdExDYTg5Zw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-24T17:48:15+00:00",
+          "title": "Semetín (Barum Czech Rally Zlín) · First Beta - Updates - overtake.gg"
         }
       ]
     }
