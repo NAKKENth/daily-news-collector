@@ -1,7 +1,6 @@
-# wired / 2026-12-23 / 候補 51–85
+# wired / 2026-12-23 / 候補 51–84
 
 - [Hifiman HE-R10P - Head-Fi.org](https://news.google.com/rss/articles/CBMia0FVX3lxTE02ZkpXOWd5VkNTNWpib3BpSE5WWkVZQzBBLS1IUWQ0LTNKSWI2dVREbjFTVldzRXUwTExOaGxYdzlIc3hyd3AxMjZqS1lZYWJOcTNEODFWZmxaOVprZm9IZXIxNWpZMjVSaGNj?oc=5) — Head-Fi｜要確認｜2026-12-23T06:50:29+00:00 UTC｜discovery_index
-- [IOAUDIO PITTORE 2DD+4BA In-Ear Headphone - shenzhenaudio](https://news.google.com/rss/articles/CBMigAFBVV95cUxQRk1icUtlRXV0NGR4MmxXSWJsUFZDYzcwcGtQRjdPSFVDbDBXd04xQlE2aFdvN3libE4yU0U3aHBQZmNieklfckpmTFhUQ1c1anBlUXF1dDAzbmM4bUk2eXJDbVpHYzdJM3I0ZGFtc1VZMXdWZHVrTjZWSWdiMkh0ZA?oc=5) — SHENZHENAUDIO｜要確認｜2026-12-22T15:24:14+00:00 UTC｜discovery_index
 - [KZ PEX: Value Planar IEM - Gallery - Head-Fi.org](https://news.google.com/rss/articles/CBMiekFVX3lxTE5PVF9qNzZ3dkFpWVMyalVpczJ3MlROMFJ3aHJMc0prRFgzbXdRbldlMElxQ1pmbEtoRS1kbVhiQ3JFREdBSFZnSU1jQWxsemo3MWFmTmREblhOX0l6TlZTaWU1Uy1WbHFrbHJtUzE5ZkxGM09abzd1akhn?oc=5) — Head-Fi｜要確認｜2026-12-23T13:36:51+00:00 UTC｜discovery_index
 - [KZ PEX: Value Planar IEM - Head-Fi.org](https://news.google.com/rss/articles/CBMicEFVX3lxTFB4VVRRendBUnEzMV9sUVlrNWdVU3BxNVFwVUtpSl9nNkVidmVydXRPVGRtQVU0NW01S0VCTm5ZSHFTVEV0MUlhQzAwLUJtOW11THFtWXF6QUQ1cFlvRGduQXBiT0dXWk55clA0cEI1RGs?oc=5) — Head-Fi｜要確認｜2026-12-23T13:36:51+00:00 UTC｜discovery_index
 - [KZ PEX: Value Planar IEM - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjdJM1RkbTNmTlVITTZMT1VqRzJWTV9LNXk1VEY1ZlEwYTYtV3pfVHd0RVMwUkcwaE1nNG9yWW5pSXRTcm96ZHl2REkwWWhQdTl2eUplYWFzcjJkeHdXY1R2dDlHNHE1Z1BMZWpTMnIxMzFPZWxkWDFYTHB0anBGRS1B?oc=5) — Head-Fi｜要確認｜2026-12-23T13:36:51+00:00 UTC｜discovery_index

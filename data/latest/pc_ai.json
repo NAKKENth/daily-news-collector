@@ -84,58 +84,6 @@
       ]
     },
     {
-      "id": "76de39f686693bdaf74a859a",
-      "topic": "ai",
-      "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Trusted contacts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-27T01:49:55+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T01:49:55+00:00",
-          "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "4d1fc6f7ef0b7460735baf4f",
-      "topic": "ai",
-      "title": "Amazon Ergo: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00OG03NHd1SVJpRDZrOE14ZGtaMlBwZUpTX0g1NjNpTElqVkRPWTVxX2h5SnVFYnFTQUR2dE13RVhoeXVLcGZTUExGN3N4Sko3NEFQNUN2cVpnUlEtb0NOSE9QTUZuY3lvV3c?oc=5",
-      "source": "Artificial Analysis",
-      "publisher": "Artificial Analysis",
-      "description": "Amazon Ergo: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
-      "published_utc": "2026-12-27T02:50:45+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00OG03NHd1SVJpRDZrOE14ZGtaMlBwZUpTX0g1NjNpTElqVkRPWTVxX2h5SnVFYnFTQUR2dE13RVhoeXVLcGZTUExGN3N4Sko3NEFQNUN2cVpnUlEtb0NOSE9QTUZuY3lvV3c?oc=5",
-          "source": "Artificial Analysis",
-          "publisher": "Artificial Analysis",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T02:50:45+00:00",
-          "title": "Amazon Ergo: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
-        }
-      ]
-    },
-    {
       "id": "329a4582d0606f671fa72f9a",
       "topic": "ai",
       "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center",
@@ -1340,7 +1288,7 @@
       "url": "https://www.techpowerup.com/356143/mechrevos-ces-teaser-hints-at-a-new-water-cooled-gaming-laptop",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Chinese brand Machrevo posted a CES 2027 teaser showing the back of a gaming laptop with pink and cyan lighting along its rear edge. There are no name or specs in the teaser, but Weibo tech blogger Gucheng Hardware thinks it's the water-cooled 2027 Yaoshi 16 Ultra. He analyzed the image and said the port layout has changed, and in the teaser, you c",
+      "description": "Chinese brand Machrevo posted a CES 2027 teaser showing the back of a gaming laptop with pink and cyan lighting along its rear edge. There are no name or specs in the teaser, but Weibo tech blogger Gucheng Hardware thinks it's the water-cooled 2027 Yaoshi 16 Ultra. He analyzed the image and said...",
       "published_utc": "2026-12-26T23:31:54+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "source_feed_published",
@@ -1358,7 +1306,10 @@
           "title": "Mechrevo's CES Teaser Hints at a New Water-Cooled Gaming Laptop"
         }
       ],
-      "enrichment": "deferred_host",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "previous 403 for this host in this run"
     },
     {
@@ -1368,7 +1319,7 @@
       "url": "https://www.techpowerup.com/356142/take-two-applies-for-sixm-trademark-covering-multiplayer-mods-and-servers",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "As we have extensively covered before, the modding scene around GTA 6 has been pretty impressive to observe, even though GTA 6 has not even been officially confirmed for PC yet. Among those fan-made mods, many of them offer some kind of multiplayer experience, and several of them use the SixM name. If that name sounds familiar, it is because many o",
+      "description": "As we have extensively covered before, the modding scene around GTA 6 has been pretty impressive to observe, even though GTA 6 has not even been officially confirmed for PC yet. Among those fan-made mods, many of them offer some kind of multiplayer experience, and several of them use the SixM...",
       "published_utc": "2026-12-26T22:59:38+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "source_feed_published",
@@ -1386,7 +1337,10 @@
           "title": "Take-Two Applies for \"SixM\" Trademark Covering Multiplayer Mods and Servers"
         }
       ],
-      "enrichment": "deferred_host",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "previous 403 for this host in this run"
     },
     {
@@ -1728,7 +1682,7 @@
       "url": "https://www.techpowerup.com/356145/microsofts-onedrive-and-sharepoint-team-now-codes-with-ai-agents",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Microsoft recently revealed that its new Windows 11 Photos app was mostly built using AI , but it now looks like AI agents at Microsoft have been doing a lot more than that. Jeff Teper, the executive in charge of OneDrive and SharePoint, says on X that the team behind both has been \"embracing human-agent software development this year,\" which is co",
+      "description": "Microsoft recently revealed that its new Windows 11 Photos app was mostly built using AI, but it now looks like AI agents at Microsoft have been doing a lot more than that. Jeff Teper, the executive in charge of OneDrive and SharePoint, says on X that the team behind both has been \"embracing...",
       "published_utc": "2026-12-27T00:59:34+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "source_feed_published",
@@ -1746,7 +1700,10 @@
           "title": "Microsoft's OneDrive and SharePoint Team Now Codes With AI Agents"
         }
       ],
-      "enrichment": "deferred_host",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "previous 403 for this host in this run"
     },
     {
@@ -1772,32 +1729,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-27T00:12:00+00:00",
           "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "f70dc84245729f94b1b4c6a7",
-      "topic": "ai",
-      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "China's industrial profit growth slows to 3-month low in November as demand stays weak Reuters",
-      "published_utc": "2026-12-27T01:39:00+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T01:39:00+00:00",
-          "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters"
         }
       ]
     },
@@ -2010,11 +1941,11 @@
     {
       "id": "294cb03ff8055131f1d29b74",
       "topic": "pc",
-      "title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+      "title": "Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
       "url": "https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Samsung Display announced today that it will unveil a wide range of new QD-OLED products at CES 2027, held in Las Vegas in January. The lineup spans from a 27-inch model that refreshes the screen 1,100 times per second (1,100 Hz), the highest refresh rate among existing OLED monitors, to a 31.5-inch 5K (5120 x 2880) model with 14.75 million pixels.",
+      "description": "Samsung Display announced today that it will unveil a wide range of new QD-OLED products at CES 2027, held in Las Vegas in January. The lineup spans from a 27-inch model that refreshes the screen 1,100 times per second (1,100 Hz), the highest refresh rate among existing OLED monitors, to a...",
       "published_utc": "2026-12-27T11:47:43+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "source_feed_published",
@@ -2029,10 +1960,13 @@
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-27T11:47:43+00:00",
-          "title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027"
+          "title": "Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027"
         }
       ],
-      "enrichment": "deferred_host",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "previous 403 for this host in this run"
     },
     {
@@ -2042,7 +1976,7 @@
       "url": "https://www.techpowerup.com/356154/this-week-in-gaming-week-53",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Welcome to the last few days of 2026 and the first few days of 2027 and this week there won't be a major release, as there is none. We've managed to dig out a handful of games that might have some kind of appeal, but this is the slowest week of the year when it comes to new game releases. We kick off the week with some big game hunting, followed by",
+      "description": "Welcome to the last few days of 2026 and the first few days of 2027 and this week there won't be a major release, as there is none. We've managed to dig out a handful of games that might have some kind of appeal, but this is the slowest week of the year when it comes to new game releases. We kick...",
       "published_utc": "2026-12-27T11:39:22+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "source_feed_published",
@@ -2060,7 +1994,10 @@
           "title": "This Week in Gaming (Week 53)"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356154/this-week-in-gaming-week-53"
     },
     {
@@ -2438,32 +2375,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T23:34:18+00:00",
           "title": "Tropical cyclone brewing off Australia's Queensland state - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "32703181ae6466b4b479fcb1",
-      "topic": "ai",
-      "title": "Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2ZMQlptQUtacjh2VEFMWll1LUViWGJPWWc4eDRmS3owLWNISWxKXzZOUGRHTWRNSjByeHpPeDVXYWZVcTc3VzBoUHZwZ2FxbHdlVjhqem1YX052eGdEVEpXdGV2cG5FYVdxTEk4N2d4Y1AtZGRneXdCRlhvTE1BZ2hTZXFycVlaQVRlMlVvUXhLZTN0cHBGWmFCOEp0VElOX0FTZkRLcTl3SWVfMThMd09WX05oUQ?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany Reuters",
-      "published_utc": "2026-12-27T14:26:59+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2ZMQlptQUtacjh2VEFMWll1LUViWGJPWWc4eDRmS3owLWNISWxKXzZOUGRHTWRNSjByeHpPeDVXYWZVcTc3VzBoUHZwZ2FxbHdlVjhqem1YX052eGdEVEpXdGV2cG5FYVdxTEk4N2d4Y1AtZGRneXdCRlhvTE1BZ2hTZXFycVlaQVRlMlVvUXhLZTN0cHBGWmFCOEp0VElOX0FTZkRLcTl3SWVfMThMd09WX05oUQ?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T14:26:59+00:00",
-          "title": "Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany - Reuters"
         }
       ]
     },
@@ -4842,7 +4753,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers Reuters",
-      "published_utc": "2026-12-27T14:27:51+00:00",
+      "published_utc": "2026-12-27T07:11:00+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4855,7 +4766,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T14:27:51+00:00",
+          "published_utc": "2026-12-27T07:11:00+00:00",
           "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers - Reuters"
         }
       ]
@@ -4868,7 +4779,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
-      "published_utc": "2026-12-27T12:55:27+00:00",
+      "published_utc": "2026-12-26T20:38:00+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4881,7 +4792,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T12:55:27+00:00",
+          "published_utc": "2026-12-26T20:38:00+00:00",
           "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters"
         }
       ]
@@ -5065,6 +4976,136 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-27T07:27:12+00:00",
           "title": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "603ca57fa930e62554f0d671",
+      "topic": "ai",
+      "title": "Why fire departments are waiting years for new trucks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3VfZWhxWVZrT0htSkdYRDlEZnhkQVBkZWJYYlpSa0dhWUpVQkxKR2tCUkYxQWRxV2t2LWZlQzlidFE3ek51RnhzcjcxVzM1MjZVcHkzX2VqZGVQeUNoY2IxdGk3bzRxV20zSG5oOXU0Rmp6bFdsa2RMaHBVbUV6SDZvbFJyVmJ1TkVjYUlYaklhRGxHbnlnbkhzRE1PS29EVmFXV3lFQTh6ZGs1cXVKZkdwTEE4cENJYjdya3BpRTJoNXhIV0E?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Why fire departments are waiting years for new trucks Reuters",
+      "published_utc": "2026-12-26T19:03:38+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3VfZWhxWVZrT0htSkdYRDlEZnhkQVBkZWJYYlpSa0dhWUpVQkxKR2tCUkYxQWRxV2t2LWZlQzlidFE3ek51RnhzcjcxVzM1MjZVcHkzX2VqZGVQeUNoY2IxdGk3bzRxV20zSG5oOXU0Rmp6bFdsa2RMaHBVbUV6SDZvbFJyVmJ1TkVjYUlYaklhRGxHbnlnbkhzRE1PS29EVmFXV3lFQTh6ZGs1cXVKZkdwTEE4cENJYjdya3BpRTJoNXhIV0E?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T19:03:38+00:00",
+          "title": "Why fire departments are waiting years for new trucks - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "18532dd062fb5bf98f94ab85",
+      "topic": "ai",
+      "title": "OSCE agrees four-year plan for future chairs, Switzerland says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlXLUFWdllud2hXUEhoXzFPRW8ybjZJNnFGWl8wWk5idnk1S2JmUFU2TV9YTEY5RVlnS013LTQ2WHBDSGVCaDEzU3Jyb2daTjFBMlhFWGhkazRpUFJyV0VOSnpiODZ0RnhHZElHT2RQUGpuRkNFSnpOVHlYc19OWTlTdGNvMmtFZ3lhTTIydHVPMjdOR3hIMS1HUnI3OVk2?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "OSCE agrees four-year plan for future chairs, Switzerland says Reuters",
+      "published_utc": "2026-12-26T21:35:43+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlXLUFWdllud2hXUEhoXzFPRW8ybjZJNnFGWl8wWk5idnk1S2JmUFU2TV9YTEY5RVlnS013LTQ2WHBDSGVCaDEzU3Jyb2daTjFBMlhFWGhkazRpUFJyV0VOSnpiODZ0RnhHZElHT2RQUGpuRkNFSnpOVHlYc19OWTlTdGNvMmtFZ3lhTTIydHVPMjdOR3hIMS1HUnI3OVk2?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T21:35:43+00:00",
+          "title": "OSCE agrees four-year plan for future chairs, Switzerland says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "917e5c5fcb1d6e8f897aa999",
+      "topic": "ai",
+      "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it Reuters",
+      "published_utc": "2026-12-26T15:02:27+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T15:02:27+00:00",
+          "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "d5b06a9c38bf847af4e568e8",
+      "topic": "ai",
+      "title": "Israeli shelling damages water pumping station in southern Syria - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Israeli shelling damages water pumping station in southern Syria Reuters",
+      "published_utc": "2026-12-27T09:42:19+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T09:42:19+00:00",
+          "title": "Israeli shelling damages water pumping station in southern Syria - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "f67d36734bd2aaa15da10f03",
+      "topic": "ai",
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed Reuters",
+      "published_utc": "2026-12-26T19:23:37+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T19:23:37+00:00",
+          "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters"
         }
       ]
     }
@@ -5661,6 +5702,33 @@
           "timestamp_basis": "page_change_observed",
           "published_utc": null,
           "title": "Model Release Notes：ページ変更を観測（要差分確認）"
+        }
+      ]
+    },
+    {
+      "id": "666583f014c19342f9b4c485",
+      "topic": "ai",
+      "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help",
+      "description": "前回観測 2026-12-28T06:44:54+00:00 → 今回観測 2026-12-28T22:32:56+00:00。変更内容・発生日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "page_change_observed",
+      "link_role": "monitor_page",
+      "date_quality": "observed_change",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "possible_event_id": "3fc81877591f",
+      "sources": [
+        {
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help",
+          "timestamp_basis": "page_change_observed",
+          "published_utc": null,
+          "title": "ChatGPT Release Notes：ページ変更を観測（要差分確認）"
         }
       ]
     }

@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-27 JST | 対象日と日時不明
-生成 2026-12-28T06:44:54+00:00 / 候補 123件
+生成 2026-12-28T22:32:56+00:00 / 候補 123件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -20,9 +20,9 @@ C0074 SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design Th
 ### windows
 C0064 Windows 11 Boots on a Core 2 Duo Again, Because WinPOPBit Fakes the Instruction the Chip Never Had | Hardware Busters | 12/27 22:08 article_metadata | https://hwbusters.com/news/windows-11-boots-on-a-core-2-duo-again-because-winpopbit-fakes-the-instruction-the-chip-never-had
 ### displays
-C0045 (PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027 | TechPowerUp | 12/27 20:47 feed_published | https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027
 C0048 Samsung Display Announce New QD-OLED Panels Reaching Up to 1,100Hz and 5K | TFTCentral | 12/27 17:34 article_metadata | https://tftcentral.co.uk/news/samsung-display-announce-new-qd-oled-panels-reaching-up-to-1100hz-and-5k
 C0067 Samsung Display Takes QD-OLED Monitors to 1,100Hz and Adds a 5K Panel | Hardware Busters | 12/27 17:30 article_metadata | https://hwbusters.com/news/samsung-display-1100hz-qd-oled-monitor-ces-2027
+C0045 Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027 | TechPowerUp | 12/27 20:47 feed_published | https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027
 C0073 Samsung Display’s Jeremy Yun Says Samsung Is “Firmly Establishing QD-OLED As The New Standard For Premium Monitors” As 1,100Hz And 5K Panels Head To CES 2027 | Wccftech | 12/27 19:20 article_metadata | https://wccftech.com/samsung-displays-premium-monitors-1100hz-5k-panels-head-to-ces-2027
 C0012 Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off – upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price | Tom’s Hardware | 12/27 00:30 article_metadata | https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price
 C0047 The Definitive OLED Frequently Asked Questions (FAQ) | TFTCentral | 12/27 20:46 article_metadata | https://tftcentral.co.uk/articles/the-definitive-oled-frequently-asked-questions-faq

@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "d48a95322d230a419dd49b85",
+      "topic": "racing_games",
+      "title": "EGO GameDatabases Editor - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSGJLRWthNl9oUnZpY2kxcGN2TENiY1l4OHMtU3R6VEJnMnVSOENhQzU3S0Q5WUlJMVdlUGFKTnBGU203Xzd0c0RJOGVQZDgzUGtYLXo1dXhTZGtQY3VpTU1INW5RRzlmM29aUnFtb2JGZDdRdFpOWFhxcUw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "EGO GameDatabases Editor - Reviews overtake.gg",
+      "published_utc": "2026-12-26T08:00:01+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSGJLRWthNl9oUnZpY2kxcGN2TENiY1l4OHMtU3R6VEJnMnVSOENhQzU3S0Q5WUlJMVdlUGFKTnBGU203Xzd0c0RJOGVQZDgzUGtYLXo1dXhTZGtQY3VpTU1INW5RRzlmM29aUnFtb2JGZDdRdFpOWFhxcUw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:01+00:00",
+          "title": "EGO GameDatabases Editor - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "e8306384c1b61bbbeed09512",
       "topic": "racing_games",
       "title": "Free Roam Gas Stations 1.10 - overtake.gg",
@@ -2856,6 +2882,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T23:42:09+00:00",
           "title": "ASSETTO CAREER BIT 0.3 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "635c81df0d56d2ca285051a6",
+      "topic": "peripherals",
+      "title": "Advanced Gamepad Assist - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrS3RlQW9EX210VlBIUHd3MTRVVXJwRU5fdVZaaER5NDFoUUNyemxPWnNKR2pIMFVLekFBS3dmRnBZWUtVWXhfMWZUMGl4akVJQ3dGZHc4YmFTZlI4VW9GYjExOXZDMGdIZVdIV3dDLUw1aEc3U1o2MFdITQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Advanced Gamepad Assist - Reviews overtake.gg",
+      "published_utc": "2026-12-26T08:00:01+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "周辺機器候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrS3RlQW9EX210VlBIUHd3MTRVVXJwRU5fdVZaaER5NDFoUUNyemxPWnNKR2pIMFVLekFBS3dmRnBZWUtVWXhfMWZUMGl4akVJQ3dGZHc4YmFTZlI4VW9GYjExOXZDMGdIZVdIV3dDLUw1aEc3U1o2MFdITQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:01+00:00",
+          "title": "Advanced Gamepad Assist - Reviews - overtake.gg"
         }
       ]
     }

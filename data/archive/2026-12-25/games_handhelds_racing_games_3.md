@@ -1,5 +1,6 @@
-# racing_games / 2026-12-25 / 候補 101–119
+# racing_games / 2026-12-25 / 候補 101–120
 
+- [Ultimate Sound by CEVITEE​ - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTFBjbzBpSm1XSmR2YVJBdWNFRVVCNVJrbEtYcWFDeXFfVWltam43VGdySmRwN1Rob2F4VTA3VEFDYWtSN1dpYzVvSjBaUHVucjJ3Z18xLWtIVktwNTd2cHpPUjNRcmwxVWhrSXZ0UWFfWDBCd0Fs?oc=5) — OverTake｜要確認｜2026-12-24T22:25:06+00:00 UTC｜discovery_index
 - [Valmet Raceabout 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zZmFXZGZtVjB2TVVONlpZanJEaTlfdFdsLWVRejRwUEJFSm9xM1o1RDZpekpFdFM0SVZmMW1SU0Y0NW9FVzhadnEzaEJVd2ZfcFFBcHBuNzBBQm11dVVfOFM4SmlpR25Q?oc=5) — OverTake｜要確認｜2026-12-25T05:10:53+00:00 UTC｜discovery_index
 - [Video Games Chronicle - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JcFpGZ2t4a0xtaEdtT2dkU0FOSG1ES3liVHlwM0Z2YW56UFUzWmRBWmdhTjlqRThRMXJueFNJdXl3R3dBVno2eW9ZRGNmdlYwVDZfNjlGQ0tyM05XTnZR?oc=5) — Steam racing updates｜要確認｜2026-12-24T17:56:51+00:00 UTC｜discovery_index
 - [Vybrané novinky – novinkové centrum - Steam](https://news.google.com/rss/articles/CBMinwFBVV95cUxORDlUQmpIN1pVS1hNT1FNT3lTQXRsbDRxSThJdWxZZXE4SlZQdTkwLU83NWZubzEwNHlRcFNiZFNfU3FWdnZYLUlLdm9tN2VKNWpxTy1oMnNrcXppVGJYX1BGenBDaDQ2QTR4TkN4T3FVaFQyMDZlX3l3enNfUXBGbGQ0N0NJUEdrVFBwMVNSN2NrRHM1VHU2V1VVTVo1Nms?oc=5) — Steam racing updates｜要確認｜2026-12-24T19:21:18+00:00 UTC｜discovery_index

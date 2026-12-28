@@ -4,6 +4,72 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "d48a95322d230a419dd49b85",
+      "group_name": "games_handhelds",
+      "topic": "racing_games",
+      "source_id": "games_handhelds-overtake",
+      "source": "OverTake",
+      "source_role": "specialist",
+      "title": "EGO GameDatabases Editor - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSGJLRWthNl9oUnZpY2kxcGN2TENiY1l4OHMtU3R6VEJnMnVSOENhQzU3S0Q5WUlJMVdlUGFKTnBGU203Xzd0c0RJOGVQZDgzUGtYLXo1dXhTZGtQY3VpTU1INW5RRzlmM29aUnFtb2JGZDdRdFpOWFhxcUw?oc=5",
+      "publisher": "overtake.gg",
+      "description": "EGO GameDatabases Editor - Reviews overtake.gg",
+      "published_utc": "2026-12-26T08:00:01+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-11-30T07:55:15+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSGJLRWthNl9oUnZpY2kxcGN2TENiY1l4OHMtU3R6VEJnMnVSOENhQzU3S0Q5WUlJMVdlUGFKTnBGU203Xzd0c0RJOGVQZDgzUGtYLXo1dXhTZGtQY3VpTU1INW5RRzlmM29aUnFtb2JGZDdRdFpOWFhxcUw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:01+00:00",
+          "title": "EGO GameDatabases Editor - Reviews - overtake.gg"
+        }
+      ],
+      "recovered_at_utc": "2026-12-28T22:32:56+00:00"
+    },
+    {
+      "id": "635c81df0d56d2ca285051a6",
+      "group_name": "games_handhelds",
+      "topic": "peripherals",
+      "source_id": "games_handhelds-overtake",
+      "source": "OverTake",
+      "source_role": "specialist",
+      "title": "Advanced Gamepad Assist - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrS3RlQW9EX210VlBIUHd3MTRVVXJwRU5fdVZaaER5NDFoUUNyemxPWnNKR2pIMFVLekFBS3dmRnBZWUtVWXhfMWZUMGl4akVJQ3dGZHc4YmFTZlI4VW9GYjExOXZDMGdIZVdIV3dDLUw1aEc3U1o2MFdITQ?oc=5",
+      "publisher": "overtake.gg",
+      "description": "Advanced Gamepad Assist - Reviews overtake.gg",
+      "published_utc": "2026-12-26T08:00:01+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-28T22:32:56+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "周辺機器候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrS3RlQW9EX210VlBIUHd3MTRVVXJwRU5fdVZaaER5NDFoUUNyemxPWnNKR2pIMFVLekFBS3dmRnBZWUtVWXhfMWZUMGl4akVJQ3dGZHc4YmFTZlI4VW9GYjExOXZDMGdIZVdIV3dDLUw1aEc3U1o2MFdITQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:01+00:00",
+          "title": "Advanced Gamepad Assist - Reviews - overtake.gg"
+        }
+      ],
+      "recovered_at_utc": "2026-12-28T22:32:56+00:00"
+    },
+    {
       "id": "39a56cb6eea34fac11a9ceb8",
       "group_name": "games_handhelds",
       "topic": "racing_games",
@@ -555,7 +621,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-04T02:36:51+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -621,7 +687,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-27T22:25:53+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -654,7 +720,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-27T22:25:53+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -687,7 +753,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-25T21:21:12+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -703,6 +769,105 @@
         }
       ],
       "recovered_at_utc": "2026-12-27T22:25:53+00:00"
+    },
+    {
+      "id": "3ea27e730d1847ba8a545336",
+      "group_name": "games_handhelds",
+      "topic": "racing_games",
+      "source_id": "games_handhelds-overtake",
+      "source": "OverTake",
+      "source_role": "specialist",
+      "title": "SimRacersTR Dalaman Circuit – Türkiye - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2Zoby1ZZ0Z4SUhrSFJmRUZqNUFiNl90TDJNWGw0R2JmZDZVNXRwNUR4RU5jQ1QtN2JBOVczTmhqT1FfYTVsX2ZaWUgtUldKU0tZa212dG1ZWHVFeDNqbXVsZlhpRmtOZDQzcUY3SDliRnFNblp0XzRKb2JrQVJpOWhtR04ycG9Nd1RubkotbjJCcGQxN1JyWWFFalVQWVU?oc=5",
+      "publisher": "overtake.gg",
+      "description": "SimRacersTR Dalaman Circuit – Türkiye - Updates overtake.gg",
+      "published_utc": "2026-12-25T10:01:39+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-28T22:32:56+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2Zoby1ZZ0Z4SUhrSFJmRUZqNUFiNl90TDJNWGw0R2JmZDZVNXRwNUR4RU5jQ1QtN2JBOVczTmhqT1FfYTVsX2ZaWUgtUldKU0tZa212dG1ZWHVFeDNqbXVsZlhpRmtOZDQzcUY3SDliRnFNblp0XzRKb2JrQVJpOWhtR04ycG9Nd1RubkotbjJCcGQxN1JyWWFFalVQWVU?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T10:01:39+00:00",
+          "title": "SimRacersTR Dalaman Circuit – Türkiye - Updates - overtake.gg"
+        }
+      ],
+      "recovered_at_utc": "2026-12-28T22:32:56+00:00"
+    },
+    {
+      "id": "df0e9c8a5d872959143ec3dc",
+      "group_name": "games_handhelds",
+      "topic": "peripherals",
+      "source_id": "games_handhelds-overtake",
+      "source": "OverTake",
+      "source_role": "specialist",
+      "title": "Improved Force Feedback for F1 25 / 26 DLC - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdi1sUVVWeC1oZHRtSkJ3S3I2bi1GRkc0UWZ4YjJweXRHSnFEX0hPR2NyXzVrV3RUM21zVUtiZHl4UE9uNEhLUzljZkZzUEtLdlFHYXNiY1lQVTVIbXdrMVBQVkh3WWdMeVdscHlkamJ5V0pBd3ZEdUZjMGVrM3pjMWdsTVExWVQxNV9UaXA1SVVFUQ?oc=5",
+      "publisher": "overtake.gg",
+      "description": "Improved Force Feedback for F1 25 / 26 DLC - Reviews overtake.gg",
+      "published_utc": "2026-12-25T08:00:05+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-11-29T07:32:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdi1sUVVWeC1oZHRtSkJ3S3I2bi1GRkc0UWZ4YjJweXRHSnFEX0hPR2NyXzVrV3RUM21zVUtiZHl4UE9uNEhLUzljZkZzUEtLdlFHYXNiY1lQVTVIbXdrMVBQVkh3WWdMeVdscHlkamJ5V0pBd3ZEdUZjMGVrM3pjMWdsTVExWVQxNV9UaXA1SVVFUQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T08:00:05+00:00",
+          "title": "Improved Force Feedback for F1 25 / 26 DLC - Reviews - overtake.gg"
+        }
+      ],
+      "recovered_at_utc": "2026-12-28T22:32:56+00:00"
+    },
+    {
+      "id": "d2c880a28d4cd9b5491eba2f",
+      "group_name": "games_handhelds",
+      "topic": "racing_games",
+      "source_id": "games_handhelds-overtake",
+      "source": "OverTake",
+      "source_role": "specialist",
+      "title": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSVhHZGNKWEF5Nmlnb3VUVWFJUXEtWXVINEpzZXI3cUFTa01aNHBMMU1RV1dIdTd5b09tSnp1OVNoSkhSU3F1Rms3d2ZBUXJjRFVHMkhZVjZJRHdCbFo3TDlyYnJzVG5YQnM5ZWhnSEZaQnEtUnFCOHM2VG9JUElOdE5acURiRDd0Mm53eXNEenlDeU1fVmZLdklFckYwdzhUYmFDSDMxY2hyOUNmZTFFOEF3Zm9WOXkyZFEtRUhhU3ExYmJxRU5BOG5qUEtRV05uU085SHp6ODk4VVdrZTRrd1ZZVnh1VDlqY21j?oc=5",
+      "publisher": "overtake.gg",
+      "description": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews overtake.gg",
+      "published_utc": "2026-12-25T08:00:05+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-26T21:59:29+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
+      "group": "games_handhelds",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSVhHZGNKWEF5Nmlnb3VUVWFJUXEtWXVINEpzZXI3cUFTa01aNHBMMU1RV1dIdTd5b09tSnp1OVNoSkhSU3F1Rms3d2ZBUXJjRFVHMkhZVjZJRHdCbFo3TDlyYnJzVG5YQnM5ZWhnSEZaQnEtUnFCOHM2VG9JUElOdE5acURiRDd0Mm53eXNEenlDeU1fVmZLdklFckYwdzhUYmFDSDMxY2hyOUNmZTFFOEF3Zm9WOXkyZFEtRUhhU3ExYmJxRU5BOG5qUEtRV05uU085SHp6ODk4VVdrZTRrd1ZZVnh1VDlqY21j?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T08:00:05+00:00",
+          "title": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews - overtake.gg"
+        }
+      ],
+      "recovered_at_utc": "2026-12-28T22:32:56+00:00"
     },
     {
       "id": "8760ceb25c76a94ec63eb94f",
@@ -819,7 +984,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-28T06:44:54+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1218,7 +1383,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-27T22:25:53+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1383,7 +1548,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-27T13:25:32+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1515,7 +1680,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-27T05:51:39+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -3004,7 +3169,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-26T21:59:29+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -3037,7 +3202,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-28T13:19:11+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -3050,39 +3215,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T08:00:05+00:00",
           "title": "F1 26 Career Mode Companion - Reviews - overtake.gg"
-        }
-      ],
-      "recovered_at_utc": "2026-12-26T21:59:29+00:00"
-    },
-    {
-      "id": "d48a95322d230a419dd49b85",
-      "group_name": "games_handhelds",
-      "topic": "racing_games",
-      "source_id": "games_handhelds-overtake",
-      "source": "OverTake",
-      "source_role": "specialist",
-      "title": "EGO GameDatabases Editor - Reviews - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSGJLRWthNl9oUnZpY2kxcGN2TENiY1l4OHMtU3R6VEJnMnVSOENhQzU3S0Q5WUlJMVdlUGFKTnBGU203Xzd0c0RJOGVQZDgzUGtYLXo1dXhTZGtQY3VpTU1INW5RRzlmM29aUnFtb2JGZDdRdFpOWFhxcUw?oc=5",
-      "publisher": "overtake.gg",
-      "description": "EGO GameDatabases Editor - Reviews overtake.gg",
-      "published_utc": "2026-12-24T16:00:08+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-11-30T07:55:15+00:00",
-      "last_seen_utc": "2026-12-28T06:44:54+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zSGJLRWthNl9oUnZpY2kxcGN2TENiY1l4OHMtU3R6VEJnMnVSOENhQzU3S0Q5WUlJMVdlUGFKTnBGU203Xzd0c0RJOGVQZDgzUGtYLXo1dXhTZGtQY3VpTU1INW5RRzlmM29aUnFtb2JGZDdRdFpOWFhxcUw?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T16:00:08+00:00",
-          "title": "EGO GameDatabases Editor - Reviews - overtake.gg"
         }
       ],
       "recovered_at_utc": "2026-12-26T21:59:29+00:00"
@@ -3103,7 +3235,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-03T20:19:12+00:00",
-      "last_seen_utc": "2026-12-27T13:25:32+00:00",
+      "last_seen_utc": "2026-12-28T22:32:56+00:00",
       "group": "games_handhelds",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -5785,39 +5917,6 @@
       "recovered_at_utc": "2026-12-26T21:59:29+00:00"
     },
     {
-      "id": "df0e9c8a5d872959143ec3dc",
-      "group_name": "games_handhelds",
-      "topic": "peripherals",
-      "source_id": "games_handhelds-overtake",
-      "source": "OverTake",
-      "source_role": "specialist",
-      "title": "Improved Force Feedback for F1 25 / 26 DLC - Reviews - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdi1sUVVWeC1oZHRtSkJ3S3I2bi1GRkc0UWZ4YjJweXRHSnFEX0hPR2NyXzVrV3RUM21zVUtiZHl4UE9uNEhLUzljZkZzUEtLdlFHYXNiY1lQVTVIbXdrMVBQVkh3WWdMeVdscHlkamJ5V0pBd3ZEdUZjMGVrM3pjMWdsTVExWVQxNV9UaXA1SVVFUQ?oc=5",
-      "publisher": "overtake.gg",
-      "description": "Improved Force Feedback for F1 25 / 26 DLC - Reviews overtake.gg",
-      "published_utc": "2026-12-23T14:00:14+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-11-29T07:32:54+00:00",
-      "last_seen_utc": "2026-12-27T13:25:32+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdi1sUVVWeC1oZHRtSkJ3S3I2bi1GRkc0UWZ4YjJweXRHSnFEX0hPR2NyXzVrV3RUM21zVUtiZHl4UE9uNEhLUzljZkZzUEtLdlFHYXNiY1lQVTVIbXdrMVBQVkh3WWdMeVdscHlkamJ5V0pBd3ZEdUZjMGVrM3pjMWdsTVExWVQxNV9UaXA1SVVFUQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T14:00:14+00:00",
-          "title": "Improved Force Feedback for F1 25 / 26 DLC - Reviews - overtake.gg"
-        }
-      ],
-      "recovered_at_utc": "2026-12-26T21:59:29+00:00"
-    },
-    {
       "id": "b0cee3313501d81f730b3241",
       "group_name": "games_handhelds",
       "topic": "racing_games",
@@ -5947,40 +6046,6 @@
           "title": "AC-X (GamepadFX) - Reviews - overtake.gg"
         }
       ],
-      "recovered_at_utc": "2026-12-26T21:59:29+00:00"
-    },
-    {
-      "id": "d2c880a28d4cd9b5491eba2f",
-      "group_name": "games_handhelds",
-      "topic": "racing_games",
-      "source_id": "games_handhelds-overtake",
-      "source": "OverTake",
-      "source_role": "specialist",
-      "title": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSVhHZGNKWEF5Nmlnb3VUVWFJUXEtWXVINEpzZXI3cUFTa01aNHBMMU1RV1dIdTd5b09tSnp1OVNoSkhSU3F1Rms3d2ZBUXJjRFVHMkhZVjZJRHdCbFo3TDlyYnJzVG5YQnM5ZWhnSEZaQnEtUnFCOHM2VG9JUElOdE5acURiRDd0Mm53eXNEenlDeU1fVmZLdklFckYwdzhUYmFDSDMxY2hyOUNmZTFFOEF3Zm9WOXkyZFEtRUhhU3ExYmJxRU5BOG5qUEtRV05uU085SHp6ODk4VVdrZTRrd1ZZVnh1VDlqY21j?oc=5",
-      "publisher": "overtake.gg",
-      "description": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews overtake.gg",
-      "published_utc": "2026-12-23T14:00:14+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-26T21:59:29+00:00",
-      "last_seen_utc": "2026-12-27T13:25:32+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSVhHZGNKWEF5Nmlnb3VUVWFJUXEtWXVINEpzZXI3cUFTa01aNHBMMU1RV1dIdTd5b09tSnp1OVNoSkhSU3F1Rms3d2ZBUXJjRFVHMkhZVjZJRHdCbFo3TDlyYnJzVG5YQnM5ZWhnSEZaQnEtUnFCOHM2VG9JUElOdE5acURiRDd0Mm53eXNEenlDeU1fVmZLdklFckYwdzhUYmFDSDMxY2hyOUNmZTFFOEF3Zm9WOXkyZFEtRUhhU3ExYmJxRU5BOG5qUEtRV05uU085SHp6ODk4VVdrZTRrd1ZZVnh1VDlqY21j?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T14:00:14+00:00",
-          "title": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews - overtake.gg"
-        }
-      ],
-      "possible_event_id": "6cbbf6a1d02b",
       "recovered_at_utc": "2026-12-26T21:59:29+00:00"
     },
     {
@@ -6644,7 +6709,6 @@
           "title": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews - overtake.gg"
         }
       ],
-      "possible_event_id": "6cbbf6a1d02b",
       "recovered_at_utc": "2026-12-25T19:02:15+00:00"
     },
     {
@@ -7835,39 +7899,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T16:05:22+00:00",
           "title": "Silent Hill 3 PC Fix by Steam006 - Page 18 - Unofficial patches - PCGamingWiki (PCGW) Community"
-        }
-      ],
-      "recovered_at_utc": "2026-12-25T01:21:56+00:00"
-    },
-    {
-      "id": "670c31d365d88cb7e4a67c24",
-      "group_name": "games_handhelds",
-      "topic": "racing_games",
-      "source_id": "games_handhelds-overtake",
-      "source": "OverTake",
-      "source_role": "specialist",
-      "title": "Mazda MX-5 Cup — Revamped 2.1.5 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fbUgyeG1xcUxIR2ZhVUVOOEFyeVg3RWVyV0ZTOEd0OWx0ZkxHeHBCWG1kaE4wRjNleWo3ZDhkMVNfOTNtNmlIam9LR0xndnJnVWs0Ynh2Umt2U215Z2l5WlhCWnJQNHozeGpWakJ1TmFYdTE3UlktMFNzZERIYzg?oc=5",
-      "publisher": "overtake.gg",
-      "description": "Mazda MX-5 Cup — Revamped 2.1.5 overtake.gg",
-      "published_utc": "2026-12-22T05:54:37+00:00",
-      "date_jst": "2026-12-22",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-13T13:42:49+00:00",
-      "last_seen_utc": "2026-12-25T21:46:07+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fbUgyeG1xcUxIR2ZhVUVOOEFyeVg3RWVyV0ZTOEd0OWx0ZkxHeHBCWG1kaE4wRjNleWo3ZDhkMVNfOTNtNmlIam9LR0xndnJnVWs0Ynh2Umt2U215Z2l5WlhCWnJQNHozeGpWakJ1TmFYdTE3UlktMFNzZERIYzg?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T05:54:37+00:00",
-          "title": "Mazda MX-5 Cup — Revamped 2.1.5 - overtake.gg"
         }
       ],
       "recovered_at_utc": "2026-12-25T01:21:56+00:00"
@@ -10017,39 +10048,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-21T04:39:06+00:00",
           "title": "Inicia sesión para obtener noticias personalizadas - Steam"
-        }
-      ],
-      "recovered_at_utc": "2026-12-22T19:13:16+00:00"
-    },
-    {
-      "id": "ee8bea20190135fac603abc2",
-      "group_name": "games_handhelds",
-      "topic": "racing_games",
-      "source_id": "games_handhelds-overtake",
-      "source": "OverTake",
-      "source_role": "specialist",
-      "title": "Hauptstadt Racer World – Gravel Works | Kieswerk 0.4 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnRJVVkzcktiREI0V0h1RWZrcENPSU8zTTNQRVlvOUQ3TFhHTE4yWC1FVTB0dTMyQTVveThSY2ZNSm1EX1NGZEREa0h3N1JFOFBDQlEwTjFjTHJzeDZ0aC1VZ0JFX2JHZHhxWUNtcmxhRzJweUYtUkNiYjZJclBBb2NXWXhUeE9Fa1BIUFg5LXFFcHpSdS1tT20tNA?oc=5",
-      "publisher": "overtake.gg",
-      "description": "Hauptstadt Racer World – Gravel Works | Kieswerk 0.4 overtake.gg",
-      "published_utc": "2026-12-21T00:58:04+00:00",
-      "date_jst": "2026-12-21",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-22T19:13:16+00:00",
-      "last_seen_utc": "2026-12-24T13:16:40+00:00",
-      "group": "games_handhelds",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbnRJVVkzcktiREI0V0h1RWZrcENPSU8zTTNQRVlvOUQ3TFhHTE4yWC1FVTB0dTMyQTVveThSY2ZNSm1EX1NGZEREa0h3N1JFOFBDQlEwTjFjTHJzeDZ0aC1VZ0JFX2JHZHhxWUNtcmxhRzJweUYtUkNiYjZJclBBb2NXWXhUeE9Fa1BIUFg5LXFFcHpSdS1tT20tNA?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-21T00:58:04+00:00",
-          "title": "Hauptstadt Racer World – Gravel Works | Kieswerk 0.4 - overtake.gg"
         }
       ],
       "recovered_at_utc": "2026-12-22T19:13:16+00:00"

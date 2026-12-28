@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "f301e16cc2ba9c809eb075ca",
-      "topic": "wired",
-      "title": "In-ear Headphone - shenzhenaudio - shenzhenaudio",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNjBzcEdHMHB5R0tpeGViSnBnaktNY00tVEppNXR0QzhYZEk1QUZCMnVCcVVqM2FjZkRhbVZ3LVZRMndFaEtLdlVrNlhzZU5lc01RVDdsbGhJYk5ZNkk4NkxkWkswSjQyQk42dXVCTXZZMWFGWjBoWFRBYVpUMGlZeUE0ekgwVFRZMS04cDJ5NFJZTkllcExYX202WEFBTkdTZ3JCaWIwTUd4TWlqMEhlWG8wcEpCaU1XMzkwbUVRUnVJTnc5T3dCbWVrZE53ejFKNHFqZUxPeC12MktJcW9sVmlqSmFkQVVhODRhdTBEZw?oc=5",
-      "source": "SHENZHENAUDIO",
-      "publisher": "shenzhenaudio",
-      "description": "In-ear Headphone - shenzhenaudio shenzhenaudio",
-      "published_utc": "2026-12-24T09:52:39+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNjBzcEdHMHB5R0tpeGViSnBnaktNY00tVEppNXR0QzhYZEk1QUZCMnVCcVVqM2FjZkRhbVZ3LVZRMndFaEtLdlVrNlhzZU5lc01RVDdsbGhJYk5ZNkk4NkxkWkswSjQyQk42dXVCTXZZMWFGWjBoWFRBYVpUMGlZeUE0ekgwVFRZMS04cDJ5NFJZTkllcExYX202WEFBTkdTZ3JCaWIwTUd4TWlqMEhlWG8wcEpCaU1XMzkwbUVRUnVJTnc5T3dCbWVrZE53ejFKNHFqZUxPeC12MktJcW9sVmlqSmFkQVVhODRhdTBEZw?oc=5",
-          "source": "SHENZHENAUDIO",
-          "publisher": "shenzhenaudio",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T09:52:39+00:00",
-          "title": "In-ear Headphone - shenzhenaudio - shenzhenaudio"
-        }
-      ]
-    },
-    {
       "id": "d47f4848586669a64a70ed7d",
       "topic": "tws",
       "title": "Android 18: Features, release date, supported devices, and everything else we know - Android Authority",
@@ -3544,6 +3518,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T03:13:10+00:00",
           "title": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "cc07b9ca5eb7579716739f11",
+      "topic": "wired",
+      "title": "Amazon、初売りで最大5,000ポイント還元。「ポイントアップキャンペーン」本日よりエントリー開始",
+      "url": "http://www.phileweb.com/news/hobby/202612/29/8847.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "Amazonは、2027年1月3日（日）より開催する「Amazon 初売り」にあわせて、ポイントアップキャンペーンを実施。エントリー受付を本日12月29日（火）0時より開始した。",
+      "published_utc": "2026-12-24T09:16:24+00:00",
+      "date_jst": "2026-12-24",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/hobby/202612/29/8847.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-24T09:16:24+00:00",
+          "title": "Amazon、初売りで最大5,000ポイント還元。「ポイントアップキャンペーン」本日よりエントリー開始"
         }
       ]
     }

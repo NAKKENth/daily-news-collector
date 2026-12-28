@@ -1,6 +1,5 @@
-# racing_games / 2026-12-22 / 候補 51–86
+# racing_games / 2026-12-22 / 候補 51–85
 
-- [Misty Loch for rFactor 1 v7 - overtake.gg](https://news.google.com/rss/articles/CBMic0FVX3lxTE5teU5ZQWhUMmpEXzVkcnljUFlxOFBBbVptYmw4R0NTeGcyV3hpRzlHMzFNeG01Tk9tdUc0RWZxZHc0czlOTjNTaEpod0hyRExGVXo0Sk9OQkZES2Z3eWo5MFMzLWtRelZiQ1dnM3N2UlhDbzQ?oc=5) — OverTake｜要確認｜2026-12-22T08:09:18+00:00 UTC｜discovery_index
 - [New release: Futanari Have a heart too - Steam](https://news.google.com/rss/articles/CBMif0FVX3lxTFBBN0pyNURKWldPVnN1ak1XS0tYdXNNeDdkc1ZHSGRWaTdxX3dNS1BUVmhuRnh4RzJEUUp6ZnJiSDJUeGFRdFQtOFpxcEZTcXR4Tk5nLTItX2lEWF9OSEowRkIybUFoRG5lZjY5bmRJbXFCdnIyTFVfRy1PNG94OUE?oc=5) — Steam racing updates｜要確認｜2026-12-22T02:55:40+00:00 UTC｜discovery_index
 - [Nickelodeon Cozy Adventures Is A Nicktoons-Themed Spin On Animal Crossing - Steam](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYS1VRXZKT3FXZ29ld0V4ZnBtODN5UGJZY3hmekdNbnZGUXNPRTB6UEJsS25QYUQ2VVR0REE1ZjNjZFNVUWJDYzl4Z1ptUnpoUlNFM04tMGFER1B1aHVCakN1MXZ5NkxPbWk1R0hyYWItalJuRGREbmlvR1dZUUFEQnY4Mmp0bXdtV2t1dndQem4?oc=5) — Steam racing updates｜要確認｜2026-12-22T10:10:30+00:00 UTC｜discovery_index
 - [Noticias destacadas - Centro de noticias de Steam - Steam](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVNxWUtGTlh5MVI3RUZCdTdLdkgwZjJFVWFKYWxwM3BObHB0QV9jNFJxbmlHRU9iLWhMZmZIcXdvWWhaTThPbzBMOUVENVQ5TTVEQjZFUVNiUmFHM2pCTGhYZ3ByMlY2YzhiS21Fb1MxWGlnY1RPeGNQend6d3hPam1sb0ZXS2FhMWRqc0RQaUZnVTBua25GUHNxbFgzWjFuZGc?oc=5) — Steam racing updates｜要確認｜2026-12-22T13:51:20+00:00 UTC｜discovery_index

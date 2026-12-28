@@ -13,7 +13,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Shareable profiles in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-25T17:03:18+00:00",
+      "published_utc": "2026-12-25T16:14:46+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -26,7 +26,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T17:03:18+00:00",
+          "published_utc": "2026-12-25T16:14:46+00:00",
           "title": "Shareable profiles in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -192,28 +192,28 @@
       ]
     },
     {
-      "id": "a6f6093591f6c8defeff528f",
+      "id": "4d1fc6f7ef0b7460735baf4f",
       "topic": "ai",
-      "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for Financial Services | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-25T15:42:37+00:00",
+      "title": "Amazon Ergo: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00OG03NHd1SVJpRDZrOE14ZGtaMlBwZUpTX0g1NjNpTElqVkRPWTVxX2h5SnVFYnFTQUR2dE13RVhoeXVLcGZTUExGN3N4Sko3NEFQNUN2cVpnUlEtb0NOSE9QTUZuY3lvV3c?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Amazon Ergo: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "AI候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00OG03NHd1SVJpRDZrOE14ZGtaMlBwZUpTX0g1NjNpTElqVkRPWTVxX2h5SnVFYnFTQUR2dE13RVhoeXVLcGZTUExGN3N4Sko3NEFQNUN2cVpnUlEtb0NOSE9QTUZuY3lvV3c?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T15:42:37+00:00",
-          "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Amazon Ergo: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
         }
       ]
     },
@@ -266,6 +266,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T08:00:00+00:00",
           "title": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "6c7b7968b5d13f501debb1dc",
+      "topic": "ai",
+      "title": "MiniMax-M4: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUU04bnNsVGE2YV9wb2JTYnVIaWJmS1dzU1hUVVlxLV9uVzhxR1IzQkN4VzlWMmRqZTFkVWpaZ1E2ODk3eXh4cGJmQms2RHFFSXdnVDg2ZVJrNGpKMWFMMmI5V2lnZF9y?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniMax-M4: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xUU04bnNsVGE2YV9wb2JTYnVIaWJmS1dzU1hUVVlxLV9uVzhxR1IzQkN4VzlWMmRqZTFkVWpaZ1E2ODk3eXh4cGJmQms2RHFFSXdnVDg2ZVJrNGpKMWFMMmI5V2lnZF9y?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "MiniMax-M4: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
         }
       ]
     },
@@ -348,6 +374,32 @@
       ]
     },
     {
+      "id": "6f25006deafb069557e9b79c",
+      "topic": "ai",
+      "title": "Solar Mini 4.5: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PTUxMOVZwd1d0Yi1JcmpuNWc1Yzl0NnJFb29hREtVWFVobVVjM2NqSHlmeklJSmFTREtJajhmUTdKell3SC15VEhBdEJvV0pnd0FUNGZPVG1uZXB4blJzNEhtMjZtR19wRmY3YUlB?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Solar Mini 4.5: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PTUxMOVZwd1d0Yi1JcmpuNWc1Yzl0NnJFb29hREtVWFVobVVjM2NqSHlmeklJSmFTREtJajhmUTdKell3SC15VEhBdEJvV0pnd0FUNGZPVG1uZXB4blJzNEhtMjZtR19wRmY3YUlB?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Solar Mini 4.5: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "910d6aaf0f394c16a8ea8e63",
       "topic": "ai",
       "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center",
@@ -355,7 +407,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Ads overview for advertisers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-26T07:07:59+00:00",
+      "published_utc": "2026-12-26T12:34:21+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -368,7 +420,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T07:07:59+00:00",
+          "published_utc": "2026-12-26T12:34:21+00:00",
           "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -478,6 +530,32 @@
       ]
     },
     {
+      "id": "18bf5168e814b02cf5cfd3a8",
+      "topic": "ai",
+      "title": "Claude Opus 5.6: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xQjBEdGdYQWRrU0JaaUJfRk0zejRWSHoybjJXMWlhdU5GZnctbFVJelJncEVraWQ2c1lUNVJURjg1MmxvV1JPYlZ0YVhPd3Jpbng1Y2l3dUhSdkwyX0VZVmlmdXVUQTl2QmZHa193VQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Opus 5.6: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xQjBEdGdYQWRrU0JaaUJfRk0zejRWSHoybjJXMWlhdU5GZnctbFVJelJncEVraWQ2c1lUNVJURjg1MmxvV1JPYlZ0YVhPd3Jpbng1Y2l3dUhSdkwyX0VZVmlmdXVUQTl2QmZHa193VQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Claude Opus 5.6: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "cfd01e99a39002690a52ba45",
       "topic": "ai",
       "title": "Kimi K3.2 Flash: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
@@ -504,54 +582,28 @@
       ]
     },
     {
-      "id": "590f8f48079a27a519e8de55",
+      "id": "1e5a7a15b192454f151cf270",
       "topic": "ai",
-      "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Generating sound in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-25T22:59:46+00:00",
+      "title": "SubQ Savant 1.5: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEYVdWcC1mM2NITGVNZkdEeFFVd25IYk1hSzNJVGo3cnNhWlhuT18yTUN1M1ZuSTRVazRQNkxJUWtkRzdzM00wd3BoODFoWDgxWnFmOVEwM1hrZXJhc3lqZl9Kd1pMRXZCX1FMZGhmWQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "SubQ Savant 1.5: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
       "date_jst": "2026-12-26",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "AI候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFl5UmhNWWNSWWZveXFwN1BfVVBqbkFmSTJTQm1FTnB1Z0ZkeGxjSkNlaktEYm5kNTRXYmlpd2QxU1hpUmEzVE5BWlc4YlEyM3U3NENXd3U3b3NZb0RobTJZYWlteFY3ejJsbXM3aGJYT3pLWmNmbHVzZXRPQ0MwYlJOM1dHQ212YXc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEYVdWcC1mM2NITGVNZkdEeFFVd25IYk1hSzNJVGo3cnNhWlhuT18yTUN1M1ZuSTRVazRQNkxJUWtkRzdzM00wd3BoODFoWDgxWnFmOVEwM1hrZXJhc3lqZl9Kd1pMRXZCX1FMZGhmWQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T22:59:46+00:00",
-          "title": "Generating sound in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "6635f7fd041f665ba7c7e420",
-      "topic": "ai",
-      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-25T23:36:04+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T23:36:04+00:00",
-          "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "SubQ Savant 1.5: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
         }
       ]
     },
@@ -1080,6 +1132,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T21:18:05+00:00",
           "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "8b8591ad5addc58ba66cd32d",
+      "topic": "ai",
+      "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping Reuters",
+      "published_utc": "2026-12-25T16:24:45+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T16:24:45+00:00",
+          "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping - Reuters"
         }
       ]
     },
@@ -1762,6 +1840,32 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "99497e6f1a6602dc8b24d310",
+      "topic": "ai",
+      "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system Reuters",
+      "published_utc": "2026-12-26T06:27:27+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T06:27:27+00:00",
+          "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system - Reuters"
+        }
+      ]
     },
     {
       "id": "76006b105d889ea53c190a4a",
@@ -5823,6 +5927,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T20:18:51+00:00",
           "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "809eba5de2b7a0d55035428d",
+      "topic": "ai",
+      "title": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters",
+      "published_utc": "2026-12-26T06:57:47+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T06:57:47+00:00",
+          "title": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters"
         }
       ]
     }
