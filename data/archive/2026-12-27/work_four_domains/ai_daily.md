@@ -1,11 +1,10 @@
 # ai | 2026-12-27 JST | v0.6.0 事前整理済み候補
 対象 2026-12-27 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-28T00:04:06+00:00 / 元候補 69件 / 確認単位 68件 / 監査退避 0件
+生成 2026-12-28T01:06:07+00:00 / 元候補 69件 / 確認単位 68件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:partial/search=ok, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-google-ai:deferred/search=deferred_rate_limit, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-reuters-ai:partial:cap/search=ok, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
-ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:partial/search=empty, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:deferred/search=deferred_rate_limit, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
 ## priority (30)

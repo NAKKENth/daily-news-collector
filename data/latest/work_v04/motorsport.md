@@ -1,10 +1,10 @@
 # motorsport preflight v0.4 | 2026-12-27 JST
-生成: 2026-12-28T00:04:06+00:00
+生成: 2026-12-28T01:06:07+00:00
 候補 186行 / 見出しグループ 186 / 同一見出し整理 0行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはmotorsport_audit.jsonに保存。
-収集補完対象（最新回）: motorsport-amus:partial cap, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:partial, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-wrcwings:empty
+収集補完対象（最新回）: motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:empty
 
 ## priority (24)
 ### F1
@@ -67,14 +67,14 @@ C0105 Oliver Bearman expresses surprise at scale of 'severe' Haas F1 slump | Rac
 C0111 Rally veteran facing prison sentence in long-running fraud case | RacingNews365 | 12/27 18:10 article_metadata | https://racingnews365.com/rally-veteran-facing-prison-sentence-in-long-running-fraud-case
 C0089 Red Bull, dal centro-gruppo alla vittoria: le tappe dello sviluppo della RB22 | FormulaPassion | 12/27 16:00 article_metadata | https://www.formulapassion.it/f1/f1-analisi-tecnica/red-bull-da-centro-gruppo-vittoria-tappe-sviluppo-rb22
 C0088 Sfida Acosta-Fernandez, il manager di Raúl lo sprona: “Pedro straordinario, averlo al fianco sarà una motivazione” | FormulaPassion | 12/27 16:00 article_metadata | https://www.formulapassion.it/motogp/motogp-news/sfida-acosta-fernandez-il-manager-di-raul-lo-sprona-pedro-straordinario-averlo-al-fianco-sara-una-motivazione
-C0113 Toto Wolff reveals 'yellow card' from son: 'Need to keep myself in check' | RacingNews365 | 12/27 16:20 feed_published | https://racingnews365.com/toto-wolff-reveals-yellow-card-from-son-need-to-keep-myself-in-check
+C0113 Toto Wolff reveals 'yellow card' from son: 'Need to keep myself in check' | RacingNews365 | 12/27 16:20 article_metadata | https://racingnews365.com/toto-wolff-reveals-yellow-card-from-son-need-to-keep-myself-in-check
 C0092 Toto Wolff says he has been warned about his temper while watching karting races | GPblog | 12/27 22:00 article_metadata | https://www.gpblog.com/en/news/toto-wolff-says-he-has-been-warned-about-his-temper-while-watching-karting-races
 C0093 Verstappen looks forward to title duel with Antonelli and reveals his own 'problem' | GPblog | 12/27 21:00 article_metadata | https://www.gpblog.com/en/news/verstappen-looks-forward-to-title-duel-with-antonelli-and-reveals-his-own-problem
 C0095 Vesti sheds light on Mercedes' unexpected F1 development struggles | GPblog | 12/27 17:00 article_metadata | https://www.gpblog.com/en/interview/vesti-sheds-light-on-mercedes-unexpected-f1-development-struggles
 C0008 What Cadillac's ongoing brake issues says about its inferior infrastructure | Autosport F1 | 12/27 00:00 feed_published | https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051
 C0065 What's really behind Haas's multi-million dollar F1 problem | The Race | 12/27 17:58 article_metadata | https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem
 C0097 Why 2027 could be a defining year for Piastri's McLaren future | GPblog | 12/27 12:15 article_metadata | https://www.gpblog.com/en/opinion/why-2027-could-be-a-defining-year-for-piastris-mclaren-future
-C0106 Why 2027 is the make-or-break year for Formula E survival | RacingNews365 | 12/27 22:45 feed_published | https://racingnews365.com/why-2027-is-the-make-or-break-year-for-formula-e-survival
+C0106 Why 2027 is the make-or-break year for Formula E survival | RacingNews365 | 12/27 22:45 article_metadata | https://racingnews365.com/why-2027-is-the-make-or-break-year-for-formula-e-survival
 C0102 ジャンアントニオ、目指すは「あらゆる面で完全なライダー」“最高のシーズン”を経てKTMへ | Motorsport JP | 12/27 12:40 feed_published | https://jp.motorsport.com/motogp/news/how-ktms-new-signing-is-better-prepared-than-ever-for-his-next-motogp-challenge/10884719
 C0099 フェルスタッペン、2年連続で「後半戦チャンピオン」に。開発アプローチを変えていればどちらかは王者になれた……？ それでもレッドブルは後悔せず | Motorsport JP | 12/27 19:50 feed_published | https://jp.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884894
 C0100 ホンダF1、2026年大苦戦の原因は”高速燃焼”を使えなくなったことだと明かす。折原エンジニア「現在は別の燃焼方式を開発している」 | Motorsport JP | 12/27 17:26 feed_published | https://jp.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10885087

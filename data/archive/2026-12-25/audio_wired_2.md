@@ -1,5 +1,7 @@
-# wired / 2026-12-25 / 候補 51–76
+# wired / 2026-12-25 / 候補 51–78
 
+- [Eletech Aristotle (Versa, 4.4) - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE4zbHc5T2hreGQxN1NzelZzSFAtOHM2WTk5V2E1ZTcwNGxaSEdMNWpHb1dyNi1RODFoSEI4dXlLV1Qtbk9VSnlFV3M4VUxOYmUzWWNGUTFDNm56T3NEYkhUMUh5bXM0YWw2RUlFSlczRkFrOVR2WWc2Q09OVQ?oc=5) — Head-Fi｜要確認｜2026-12-25T02:22:05+00:00 UTC｜discovery_index
+- [Elysian Annihilator Prime s/n 69 - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjZKQXBOUGVxOWRpd2lsT0ZBTGx4RmM1M1hoa2ZJQms5RW9WQUxSeW4yekpIUjBJY1NobUF6LVhldERDOGsxMnNDQmM1aE1FNGRoV2ZCb3l1NnJTcjFVUnRFLV9BNVo5NzBubEFnVkpoN21pVFByWDFYQ2w2a0oxZGpR?oc=5) — Head-Fi｜要確認｜2026-12-25T11:36:34+00:00 UTC｜discovery_index
 - [FiiO JadeAudio TRUSTBLU Review - Headfonics](https://news.google.com/rss/articles/CBMiZEFVX3lxTE85SmloRFJheEdDY2l0dWlJcEthTm1tSzFHRkhJdWxCRmtCbE9MZEdiemtuZG9hM3hXejI4RjlEM2VEdm5XMVJsNWhjTk16YVRidGpsZXdUZGg3enhLeDZCMGRDZ1I?oc=5) — Headfonics｜要確認｜2026-12-25T10:51:15+00:00 UTC｜discovery_index
 - [FiiO JadeAudio TRUSTBLU Review — Page 2 of 2 - Headfonics](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nZVZIcjN3Z1k3SzF6NF9tYWJONnVBTFdCQlh2TnJCMTN5WnRyYjFVZ0d0Z3A3dFd5dDVUemhTcHdXT1pNM1kyT0twME9aTHNYUzVyWEh4YW9kOTcxT3Z5MDFtbU5tdUk?oc=5) — Headfonics｜要確認｜2026-12-25T10:51:15+00:00 UTC｜discovery_index
 - [Fiio SR11 - new in box - Head-Fi.org](https://news.google.com/rss/articles/CBMickFVX3lxTFB5Vm5vdXJyTk91cVRzV1JlR3RkWjhWUEtVejNnU2ZqSHd1dV9iN3NtOXctdklxYWZkR1pYRVFuNXRNUUlJOW8yaEFPQ1BnRUlmS01saHN3eXVaT2ZmcmtyTjhQX2RzSnhDNjU4cktzV0d6Zw?oc=5) — Head-Fi｜要確認｜2026-12-24T15:04:51+00:00 UTC｜discovery_index

@@ -2949,9 +2949,9 @@
       "description": "Formula E's 2027 campaign kickstarts in just a fortnight, and will begin the biggest year in the championship's history.",
       "published_utc": "2026-12-27T13:45:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2959,11 +2959,15 @@
           "url": "https://racingnews365.com/why-2027-is-the-make-or-break-year-for-formula-e-survival",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T13:45:00+00:00",
           "title": "Why 2027 is the make-or-break year for Formula E survival"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T14:45:00+01:00",
+      "article_modified_raw": "2026-12-27T16:41:09+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a10a0dcccf509f11dfd53dc3",
@@ -3155,9 +3159,9 @@
       "description": "Toto Wolff's son has embarked on his own racing career - but the youngster has already had a run-in with his father!",
       "published_utc": "2026-12-27T07:20:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3165,11 +3169,15 @@
           "url": "https://racingnews365.com/toto-wolff-reveals-yellow-card-from-son-need-to-keep-myself-in-check",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T07:20:00+00:00",
           "title": "Toto Wolff reveals 'yellow card' from son: 'Need to keep myself in check'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T08:20:00+01:00",
+      "article_modified_raw": "2026-12-27T16:40:32+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4f0c8c476b4822f353075066",
@@ -5080,9 +5088,8 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 10,
-    "deferred": 12,
-    "partial": 3,
+    "ok": 8,
+    "deferred": 17,
     "empty": 1,
     "skipped": 7
   }

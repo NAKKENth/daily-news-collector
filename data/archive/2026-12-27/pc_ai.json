@@ -366,7 +366,7 @@
       "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Chinese GPU maker Moore Threads is set to unveil a new gaming graphics card at the MUSA Developer Conference (MDC 2026) in Beijing, scheduled for December 29-30. The new GPU is promised to deliver significant performance improvements in ray tracing, game rendering, AI performance, and overall VRAM capacity. According to the latest teaser from Moore",
+      "description": "Chinese GPU maker Moore Threads is set to unveil a new gaming graphics card at the MUSA Developer Conference (MDC 2026) in Beijing, scheduled for December 29-30. The new GPU is promised to deliver significant performance improvements in ray tracing, game rendering, AI performance, and overall...",
       "published_utc": "2026-12-26T18:03:37+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "source_feed_published",
@@ -384,7 +384,10 @@
           "title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM"
         }
       ],
-      "enrichment": "deferred_host",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "previous 403 for this host in this run"
     },
     {
@@ -934,12 +937,12 @@
       "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "A CPU and GPU will always be the preferred components when it comes to token-generation speeds, but we shouldn’t discount the leaps that Neural Processing Units (NPUs) have brought to the table, especially when it comes to tackling local LLM workloads. To demonstrate the advantage of SoCs with NPUs, a benchmark was conducted on a laptop featuring Q",
+      "description": "A local LLM benchmark on a Snapdragon X laptop shows Qualcomm’s 45 TOPS Hexagon NPU drops CPU usage from 99.6% to 21.1% at 26.5 tokens per second",
       "published_utc": "2026-12-26T18:05:54+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -947,11 +950,15 @@
           "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-26T18:05:54+00:00",
           "title": "NPUs Prove To Be Crucial Additions When Paired With Snapdragon SoCs And Running Local AI Models; CPU Usage Reduced From 100% To 21% While Maintaining Token Speeds"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-26T18:05:54+00:00",
+      "article_modified_raw": "2026-12-26T18:06:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dfadb9d527286eda3d8243f0",
@@ -2051,8 +2058,8 @@
           "title": "(PR) Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356155/samsung-display-to-unveil-the-first-1-100hz-qd-oled-for-monitors-at-ces-2027"
     },
     {
       "id": "1a18c3f8725bc080625533f7",
@@ -2175,16 +2182,16 @@
     {
       "id": "aab2e80393a8699aabce3123",
       "topic": "pc",
-      "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
+      "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
       "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.",
+      "description": "Each about half the size of a golf cart, two drones fetched four people stranded near the front line 12 miles from safety.",
       "published_utc": "2026-12-27T13:12:08+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2192,37 +2199,45 @@
           "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T13:12:08+00:00",
-          "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve"
+          "title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T13:12:08+00:00",
+      "article_modified_raw": "2026-12-27T13:12:08+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e2cdb185db57989ff426f285",
       "topic": "pc",
-      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
+      "description": "Running on FPGAs, the design has already helped generate a five-second video with sound.",
       "published_utc": "2026-12-27T12:40:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T12:40:00+00:00",
-          "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software"
+          "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T12:40:00+00:00",
+      "article_modified_raw": "2026-12-27T12:40:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cc3f6d7606ae64ed4e160dc1",
@@ -2317,16 +2332,16 @@
     {
       "id": "2b7936e4692b944798e39462",
       "topic": "pc",
-      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading",
+      "description": "Shades of Nvidia Neural Radiance Cache and AMD FSR Radiance Cache.",
       "published_utc": "2026-12-27T11:20:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2334,25 +2349,29 @@
           "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T11:20:00+00:00",
-          "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070"
+          "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T11:20:00+00:00",
+      "article_modified_raw": "2026-12-27T11:20:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1368b3cc117acc36f2046b37",
       "topic": "pc",
-      "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs",
+      "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs — custom 32-bit OS switches between BIOS and UEFI while needing just a 486DX2 and 32 MB of RAM",
       "url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs — custom kernel and operating system comes with built-in Wine and Executer 2000 needs only a 486DX2 and 32 MB of RAM",
+      "description": "Having multiple computers was an expensive chore back then, and it hasn't gotten any easier.",
       "published_utc": "2026-12-27T11:00:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2360,11 +2379,15 @@
           "url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T11:00:00+00:00",
-          "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs"
+          "title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs — custom 32-bit OS switches between BIOS and UEFI while needing just a 486DX2 and 32 MB of RAM"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T11:00:00+00:00",
+      "article_modified_raw": "2026-12-27T11:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f451dcf5175c6d5c1bd58bcf",
@@ -2667,16 +2690,16 @@
     {
       "id": "e599bab7dbea4bb68f54fc3a",
       "topic": "pc",
-      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+      "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060",
       "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A Geekbench 7 submission shows Sony's console running Windows 11, with its AMD GPU delivering a Vulkan score just shy of the RTX 4060's average.",
+      "description": "Sony's console gets a taste of Windows.",
       "published_utc": "2026-12-27T14:20:00+00:00",
       "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2684,11 +2707,15 @@
           "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T14:20:00+00:00",
-          "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7"
+          "title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7 — Vulkan score of 101,048 rivals desktop RTX 4060"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T14:20:00+00:00",
+      "article_modified_raw": "2026-12-27T14:20:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e1b637ce9666bfa9304722ce",

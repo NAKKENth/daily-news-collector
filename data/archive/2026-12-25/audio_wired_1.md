@@ -9,6 +9,7 @@
 - [アユート、米イヤホンブランド「FiR Audio」の輸入代理店業務を2026年12月末で終了](https://www.phileweb.com/news/d-av/202612/25/66693.html) — PHILE WEB｜優先｜2026-12-25T01:00:00+00:00 UTC｜article_metadata
 - [2026年No.1と言ってもいい傑作！ブラッド・ピット×デビッド・フィンチャーで贈る“あの映画”のその後](http://www.phileweb.com/review/column/202612/25/3277.html) — PHILE WEB｜要確認｜2026-12-25T04:57:47+00:00 UTC｜feed_published
 - [AUDIA、ブランドの技術を結集したDAコンバーター「FLS22」。ハイエンド・オーディオの“デジタル・ハート”](http://www.phileweb.com/news/audio/202612/25/28574.html) — PHILE WEB｜要確認｜2026-12-25T08:24:07+00:00 UTC｜feed_published
+- [Bowers & Wilkins、60周年記念アナログレコード『The Reference』を12/30に発売。C面／D面は内周スタート方式](http://www.phileweb.com/news/audio/202612/28/28577.html) — PHILE WEB｜要確認｜2026-12-25T09:24:03+00:00 UTC｜feed_published
 - [DELAのミュージックサーバー「N50/2」レビュー。骨太な音が躍動する中核モデルの着実な進化](http://www.phileweb.com/review/article/202612/26/6799.html) — PHILE WEB｜要確認｜2026-12-25T05:39:41+00:00 UTC｜feed_published
 - [HiByの新たなポータブルオーディオプレーヤー入門機「RS2 II」をテスト。R-2Rらしい情感豊かなサウンド](http://www.phileweb.com/review/article/202612/28/6798.html) — PHILE WEB｜要確認｜2026-12-25T05:10:41+00:00 UTC｜feed_published
 - [Kii Audio、アクティブスピーカー「Kii SEVEN」に新色ファインタッチ・チタニウム](http://www.phileweb.com/news/audio/202612/25/28578.html) — PHILE WEB｜要確認｜2026-12-25T09:51:31+00:00 UTC｜feed_published
@@ -19,6 +20,7 @@
 - [「ゲオの初売り 2027」1/1 - 1/3に開催。Nintendo Switch 2本体も値引き対象に](http://www.phileweb.com/news/hobby/202612/25/8852.html) — PHILE WEB｜要確認｜2026-12-25T04:00:52+00:00 UTC｜feed_published
 - [『VIVANT』特別編集版、本日12月28日と明日29日に地上波で計12時間放送。年末イッキ観でお正月は映画館へ](http://www.phileweb.com/news/hobby/202612/28/8832.html) — PHILE WEB｜要確認｜2026-12-25T07:25:26+00:00 UTC｜feed_published
 - [『季刊・アナログ 94号』、12/28（月）に発売！](https://www.phileweb.com/news/audio/202612/25/28572.html) — PHILE WEB｜要確認｜2026-12-25T04:22:32+00:00 UTC｜article_metadata
+- [『季刊・アナログ 94号』、本日12/28発売！ 3名の達人が語る「リード線」接続の流儀](http://www.phileweb.com/news/audio/202612/28/28566.html) — PHILE WEB｜要確認｜2026-12-25T11:13:11+00:00 UTC｜feed_published
 - [【#eイヤ初詣】新年早々e☆イヤへGO！いーいやみくじ引きに来て！【1/1（金）～1/11(月)】](https://e-earphone.blog/?p=1565231) — e earphone｜要確認｜2026-12-25T02:01:00+00:00 UTC｜feed_published
 - [【イベントレポート】e☆イヤホン × OTAIRECORD コラボイベント「EAR & AIR」【2026年10月24日開催】](https://e-earphone.blog/?p=1565290) — e earphone｜要確認｜2026-12-25T10:30:05+00:00 UTC｜feed_published
 - [【ミニレビュー】設置方法で効果も変わる！深い余韻を引き出すSynergistic Researchのインシュレーター「MiG 4.0」](http://www.phileweb.com/review/article/202612/28/6767.html) — PHILE WEB｜要確認｜2026-12-25T08:57:45+00:00 UTC｜feed_published
@@ -48,5 +50,3 @@
 - [DACs & amps - Linsoul Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHJsY1lEYTEweHNiOUdhUTAtS2dlN3ZUNzRldVBPWmRTS3U2UWFrdWZnMXBrY0pYallvYU11a29lUWpYV0FGNDRDUVYxSzdLeEJ3dWpnQlp4SEg3cnlJNGE2TTI4eXdDSFFUMm5kZHBYbTRJZnFCcWdPbTQ1T0tVWm9R?oc=5) — Linsoul｜要確認｜2026-12-24T22:29:00+00:00 UTC｜discovery_index
 - [DHC Molecule E Electrostatic Chimera Fusion Headphone Cable for Stax - Head-Fi.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFR6c3Z3b2tQM3dqX1g2WkxsSHFXcmkxRi1DTWg1YjNCa05xOEU2c2lPYTFnclVLZ19pTFhXbUN6ZmVWN2FpR2lGQVJJRERqcE4wZHpWTW5UOXpRNmNrU1lCYzFNaVRSSGUyZi1MNmhja3FKTHpoYnZLcVFLTmRXMk9Lc3FiSk9BclNFVXZBZGh1UmlTaE9EVFhUTkZnOFhuWVVPYVU2emFYZ1ZubVVSWFRR?oc=5) — Head-Fi｜要確認｜2026-12-25T04:50:12+00:00 UTC｜discovery_index
 - [EarAcoustic Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMicEFVX3lxTE0wc0MtSlpHYXJ4RjUtUHFRTnZyZEFvSnQ3Wk8tLTI2Yk9ud0pxenNBMGdmSkl2MUFNT29RdEM5WEtWdEVDdWM5aktBWk9MeW1yWEIwSV9tMkFZU1VvVm9jVmFTZHNCbUVhVmQ0UjFEc2U?oc=5) — Linsoul｜要確認｜2026-12-25T04:38:03+00:00 UTC｜discovery_index
-- [Eletech Aristotle (Versa, 4.4) - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE4zbHc5T2hreGQxN1NzelZzSFAtOHM2WTk5V2E1ZTcwNGxaSEdMNWpHb1dyNi1RODFoSEI4dXlLV1Qtbk9VSnlFV3M4VUxOYmUzWWNGUTFDNm56T3NEYkhUMUh5bXM0YWw2RUlFSlczRkFrOVR2WWc2Q09OVQ?oc=5) — Head-Fi｜要確認｜2026-12-25T02:22:05+00:00 UTC｜discovery_index
-- [Elysian Annihilator Prime s/n 69 - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjZKQXBOUGVxOWRpd2lsT0ZBTGx4RmM1M1hoa2ZJQms5RW9WQUxSeW4yekpIUjBJY1NobUF6LVhldERDOGsxMnNDQmM1aE1FNGRoV2ZCb3l1NnJTcjFVUnRFLV9BNVo5NzBubEFnVkpoN21pVFByWDFYQ2w2a0oxZGpR?oc=5) — Head-Fi｜要確認｜2026-12-25T11:36:34+00:00 UTC｜discovery_index
