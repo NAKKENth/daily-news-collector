@@ -2251,8 +2251,8 @@
           "title": "The hidden reasons that affected Alpine's 2026 F1 season"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195"
     },
     {
       "id": "c9497b6fb8e7996ec240e000",

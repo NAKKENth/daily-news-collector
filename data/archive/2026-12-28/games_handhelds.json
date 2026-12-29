@@ -630,7 +630,7 @@
       "url": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy . In a similarly impressive effort, u/wewillmakeitnow on Reddit has just published their Xbox Series S handheld b",
+      "description": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy. In a similarly impressive effort, u/wewillmakeitnow on...",
       "published_utc": "2026-12-27T23:31:32+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -648,7 +648,10 @@
           "title": "Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display"
     },
     {

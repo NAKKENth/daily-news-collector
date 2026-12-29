@@ -1,11 +1,11 @@
 # games_mobile_audio | 2026-12-28 JST | 見逃し回収
-生成 2026-12-29T03:43:01+00:00 / 候補 497件
+生成 2026-12-29T07:14:50+00:00 / 候補 498件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
 元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。
 
-## priority (63)
+## priority (64)
 ### racing_games
 R0323 SimLauncher – One-Click Startup for Assetto Corsa, ACC & AC Evo 1.3.1 | overtake.gg | 12/21 22:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
 R0283 F1 2026 Real FIA Weather For Pure Planner 1.5 Fixed | overtake.gg | 12/22 11:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
@@ -34,69 +34,70 @@ R0080 아세토 코르사 랠리 Assetto Corsa Rally | Steam | 12/25 00:00 disco
 R0057 Star Wars: Galactic Racer (PS5) Review | Steam | 12/26 13:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:65c90e5b3fe1
 R0013 How to complete Guts. Glory. Ram. in Forza Horizon 6 | Steam | 12/27 23:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 ### smartphones
-R0466 Android 18 reveals how Fast Switch could handle switching between devices | Android Authority | 12/22 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0428 Android 17: All the new features, release dates, and supported phones | Android Authority | 12/24 00:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0467 Android 18 reveals how Fast Switch could handle switching between devices | Android Authority | 12/22 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0429 Android 17: All the new features, release dates, and supported phones | Android Authority | 12/24 00:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 ### game_peripherals
 R0071 Improved Force Feedback for F1 25 / 26 DLC - Reviews | overtake.gg | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
 ### wired
-R0491 Audeze LCD-X Planar Magnetic Headphones with Hard Case | Head-Fi.org | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0490 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | shenzhenaudio | 12/21 12:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21 | 調査束 v03:ded54ae195fd
-R0485 Sennheiser IE 200 Wired Headphones | us.sennheiser-hearing.com | 12/21 09:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0468 6 IEM Cables, all unused, all 2pin, 4.4 balanced. | Head-Fi.org | 12/22 10:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0470 Penon Vocal IEM Cable 2 pin 4.4 Balanced | Head-Fi.org | 12/22 15:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0441 Fiio FT15 Open Ear Planar Headphones | Head-Fi.org | 12/23 09:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0432 Gear Iconx left earbud won't turn on | samsung.com | 12/23 14:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0444 KZ PEX: Value Planar IEM | Head-Fi.org | 12/23 22:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0412 2027年「Amazon 初売り」は1/3 9時から5日間開催。テレビにイヤホン、プロジェクターもお得に | PHILE WEB | 12/24 17:44 feed_published | http://www.phileweb.com/news/hobby/202612/27/8846.html | 元の日付 2026-12-24
-R0404 JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! | Head-Fi.org | 12/24 12:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24 | 調査束 v03:691464ae70f2
-R0415 JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! | Head-Fi.org | 12/24 12:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24 | 調査束 v03:691464ae70f2
-R0429 JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! | Head-Fi.org | 12/24 12:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24 | 調査束 v03:691464ae70f2
-R0431 Sennheiser IE 200 Silver – Audiophile In-Ear Headphones | eu.sennheiser-hearing.com | 12/24 19:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0420 Shanling MG200 open back IEM | Head-Fi.org | 12/24 10:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0427 「季刊・アナログ」94号、12月28日（月）発売！ 8人のオーディオ評論家が考える「グッドバリュー」とは？ | PHILE WEB | 12/24 23:56 feed_published | http://www.phileweb.com/news/audio/202612/26/28562.html | 元の日付 2026-12-24
-R0379 B&W、60周年記念アナログレコードの発売前日試聴イベント。12/29にビックカメラ大宮西口そごう店にて | PHILE WEB | 12/25 18:38 feed_published | http://www.phileweb.com/news/audio/202612/28/28575.html | 元の日付 2026-12-25
-R0380 Bowers & Wilkins、60周年記念アナログレコード『The Reference』を12/30に発売。C面／D面は内周スタート方式 | PHILE WEB | 12/25 18:24 feed_published | http://www.phileweb.com/news/audio/202612/28/28577.html | 元の日付 2026-12-25
-R0392 CIHE Guangzhou International Headphones Expo 2026 Impressions Thread (December 18-19, 2026) | Head-Fi.org | 12/25 14:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0398 Night Owl On-Ear Headphones | Head-Fi.org | 12/25 00:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25 | 調査束 v03:88dd435a01f8
-R0401 Sennheiser IE 200 – Audiophile In-Ear Headphones | eu.sennheiser-hearing.com | 12/25 04:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0381 『季刊・アナログ 94号』、本日12/28発売！ 3名の達人が語る「リード線」接続の流儀 | PHILE WEB | 12/25 20:13 feed_published | http://www.phileweb.com/news/audio/202612/28/28566.html | 元の日付 2026-12-25
-R0396 スクランブルで徹底検証！12/28発売『季刊・アナログ 94号』、特集は「Mix＆Match！ ターンテーブルとカートリッジ」 | PHILE WEB | 12/25 18:46 feed_published | http://www.phileweb.com/news/audio/202612/27/28554.html | 元の日付 2026-12-25
-R0387 🍑 SoundFactor V2 🍇Victory Bionic Sound 🍑 AMT Heil IEM - trades | Head-Fi.org | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0365 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | shenzhenaudio | 12/26 22:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0366 Sennheiser HD 599 SE – Open-Back Headphones for Home | eu.sennheiser-hearing.com | 12/26 05:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0492 Audeze LCD-X Planar Magnetic Headphones with Hard Case | Head-Fi.org | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0491 ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone | shenzhenaudio | 12/21 12:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21 | 調査束 v03:ded54ae195fd
+R0486 Sennheiser IE 200 Wired Headphones | us.sennheiser-hearing.com | 12/21 09:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0469 6 IEM Cables, all unused, all 2pin, 4.4 balanced. | Head-Fi.org | 12/22 10:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0471 Penon Vocal IEM Cable 2 pin 4.4 Balanced | Head-Fi.org | 12/22 15:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0442 Fiio FT15 Open Ear Planar Headphones | Head-Fi.org | 12/23 09:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0433 Gear Iconx left earbud won't turn on | samsung.com | 12/23 14:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0445 KZ PEX: Value Planar IEM | Head-Fi.org | 12/23 22:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0413 2027年「Amazon 初売り」は1/3 9時から5日間開催。テレビにイヤホン、プロジェクターもお得に | PHILE WEB | 12/24 17:44 feed_published | http://www.phileweb.com/news/hobby/202612/27/8846.html | 元の日付 2026-12-24
+R0405 JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! | Head-Fi.org | 12/24 12:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24 | 調査束 v03:691464ae70f2
+R0416 JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! | Head-Fi.org | 12/24 12:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24 | 調査束 v03:691464ae70f2
+R0430 JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! | Head-Fi.org | 12/24 12:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24 | 調査束 v03:691464ae70f2
+R0432 Sennheiser IE 200 Silver – Audiophile In-Ear Headphones | eu.sennheiser-hearing.com | 12/24 19:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0421 Shanling MG200 open back IEM | Head-Fi.org | 12/24 10:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0428 「季刊・アナログ」94号、12月28日（月）発売！ 8人のオーディオ評論家が考える「グッドバリュー」とは？ | PHILE WEB | 12/24 23:56 feed_published | http://www.phileweb.com/news/audio/202612/26/28562.html | 元の日付 2026-12-24
+R0380 B&W、60周年記念アナログレコードの発売前日試聴イベント。12/29にビックカメラ大宮西口そごう店にて | PHILE WEB | 12/25 18:38 feed_published | http://www.phileweb.com/news/audio/202612/28/28575.html | 元の日付 2026-12-25
+R0381 Bowers & Wilkins、60周年記念アナログレコード『The Reference』を12/30に発売。C面／D面は内周スタート方式 | PHILE WEB | 12/25 18:24 feed_published | http://www.phileweb.com/news/audio/202612/28/28577.html | 元の日付 2026-12-25
+R0393 CIHE Guangzhou International Headphones Expo 2026 Impressions Thread (December 18-19, 2026) | Head-Fi.org | 12/25 14:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0399 Night Owl On-Ear Headphones | Head-Fi.org | 12/25 00:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25 | 調査束 v03:88dd435a01f8
+R0402 Sennheiser IE 200 – Audiophile In-Ear Headphones | eu.sennheiser-hearing.com | 12/25 04:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0382 『季刊・アナログ 94号』、本日12/28発売！ 3名の達人が語る「リード線」接続の流儀 | PHILE WEB | 12/25 20:13 feed_published | http://www.phileweb.com/news/audio/202612/28/28566.html | 元の日付 2026-12-25
+R0397 スクランブルで徹底検証！12/28発売『季刊・アナログ 94号』、特集は「Mix＆Match！ ターンテーブルとカートリッジ」 | PHILE WEB | 12/25 18:46 feed_published | http://www.phileweb.com/news/audio/202612/27/28554.html | 元の日付 2026-12-25
+R0388 🍑 SoundFactor V2 🍇Victory Bionic Sound 🍑 AMT Heil IEM - trades | Head-Fi.org | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0366 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | shenzhenaudio | 12/26 22:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0367 Sennheiser HD 599 SE – Open-Back Headphones for Home | eu.sennheiser-hearing.com | 12/26 05:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 ### portable_dac
-R0497 Review and measurements of the E9 USB DAC based on the TT39039F01-PRO MAX OEM board | Audio Science Review (ASR) Forum | 12/21 23:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21 | 調査束 v03:00bab271656a
-R0465 Out of curiousity: USB Battery Bank powering a DAC measurements | Page 2 | Audio Science Review (ASR) Forum | 12/22 22:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0498 Review and measurements of the E9 USB DAC based on the TT39039F01-PRO MAX OEM board | Audio Science Review (ASR) Forum | 12/21 23:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21 | 調査束 v03:00bab271656a
+R0466 Out of curiousity: USB Battery Bank powering a DAC measurements | Page 2 | Audio Science Review (ASR) Forum | 12/22 22:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 ### tws
-R0483 How to find my lost Bluetooth headphones or earbuds | Sony | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0489 Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones | uk.sennheiser-hearing.com | 12/21 00:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0481 オーディオテクニカ「ATH-TWX9MK3」、新たなフラグシップ完全ワイヤレスイヤホンはハイレゾ音質とノイキャンが劇的進化していた | PHILE WEB | 12/21 13:54 feed_published | https://headphone.phileweb.com/2026/12/25/ath_twx9mk3 | 元の日付 2026-12-21
-R0486 ゼンハイザー「MOMENTUM True Wireless 5」｜バッテリー交換できて長く使える音質最優先の完全ワイヤレス | PHILE WEB | 12/21 12:21 feed_published | https://headphone.phileweb.com/2026/12/24/sennheiser-_momentum_true_wireless_5 | 元の日付 2026-12-21
-R0459 Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones | eu.sennheiser-hearing.com | 12/22 15:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0449 Sennheiser MOMENTUM 5 Wireless – over-ear met ANC | eu.sennheiser-hearing.com | 12/23 03:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0397 Chasing the TWS Sound Dragon: High-End TWS | Head-Fi.org | 12/25 07:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0484 How to find my lost Bluetooth headphones or earbuds | Sony | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0490 Sennheiser MOMENTUM 4 Denim – Wireless ANC Headphones | uk.sennheiser-hearing.com | 12/21 00:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0482 オーディオテクニカ「ATH-TWX9MK3」、新たなフラグシップ完全ワイヤレスイヤホンはハイレゾ音質とノイキャンが劇的進化していた | PHILE WEB | 12/21 13:54 feed_published | https://headphone.phileweb.com/2026/12/25/ath_twx9mk3 | 元の日付 2026-12-21
+R0487 ゼンハイザー「MOMENTUM True Wireless 5」｜バッテリー交換できて長く使える音質最優先の完全ワイヤレス | PHILE WEB | 12/21 12:21 feed_published | https://headphone.phileweb.com/2026/12/24/sennheiser-_momentum_true_wireless_5 | 元の日付 2026-12-21
+R0460 Sennheiser MOMENTUM 5 Wireless – Over-Ear ANC Headphones | eu.sennheiser-hearing.com | 12/22 15:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0450 Sennheiser MOMENTUM 5 Wireless – over-ear met ANC | eu.sennheiser-hearing.com | 12/23 03:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0398 Chasing the TWS Sound Dragon: High-End TWS | Head-Fi.org | 12/25 07:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0363 MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS) | shenzhenaudio | 12/26 22:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 
 ## direct (19)
 ### wired
-R0482 レインボーノイズをほぼ撲滅、明るい部屋でも揺るがない高画質！ XGIMI「HORIZON 30 Ultra Max」徹底視聴レビュー | PHILE WEB | 12/21 15:11 feed_published | http://www.phileweb.com/review/article/202612/25/6796.html | 元の日付 2026-12-21
-R0487 音楽再生はネットワークスイッチで変わるのか？トップウイング「OPT REF SW」を評論家が自宅で検証【後編】 | PHILE WEB | 12/21 15:12 feed_published | http://www.phileweb.com/review/article/202612/24/6793.html | 元の日付 2026-12-21
-R0408 4K UHD BD『恋人たちの予感』、4Kで“弾む”ラブコメの金字塔。秋色ニューヨークの味わい深さ…！ | PHILE WEB | 12/24 18:44 feed_published | http://www.phileweb.com/review/column/202612/28/3282.html | 元の日付 2026-12-24
-R0403 Amazon、初売りで最大5,000ポイント還元。「ポイントアップキャンペーン」本日よりエントリー開始 | PHILE WEB | 12/24 18:16 feed_published | http://www.phileweb.com/news/hobby/202612/29/8847.html | 元の日付 2026-12-24
-R0426 吉岡秀隆×柴咲コウの名コンビが再び。映画『Dr.コトー診療所』本日フジテレビ系で放送 | PHILE WEB | 12/24 19:20 feed_published | http://www.phileweb.com/news/hobby/202612/26/8827.html | 元の日付 2026-12-24
-R0425 年末年始のドラマ、何観る？ 12/26から1/3までの地上波SPドラマ、再放送ドラマまとめ | PHILE WEB | 12/24 18:23 feed_published | http://www.phileweb.com/news/hobby/202612/26/8843.html | 元の日付 2026-12-24
-R0402 月額3万円の最強ChatGPTに「電源で音質が変わるか」と聞いたら意外な展開に【再掲】 | PHILE WEB | 12/24 17:22 feed_published | http://www.phileweb.com/review/column/202612/29/3291.html | 元の日付 2026-12-24
-R0409 音質の違いは？共通点は？ デノン「AVR-X3900H」「AVR-X2900H」、最新ミドルクラスAVアンプ聴き比べ！ | PHILE WEB | 12/24 09:56 feed_published | http://www.phileweb.com/review/article/202612/28/6808.html | 元の日付 2026-12-24
-R0389 HiByの新たなポータブルオーディオプレーヤー入門機「RS2 II」をテスト。R-2Rらしい情感豊かなサウンド | PHILE WEB | 12/25 14:10 feed_published | http://www.phileweb.com/review/article/202612/28/6798.html | 元の日付 2026-12-25
-R0391 『VIVANT』特別編集版、本日12月28日と明日29日に地上波で計12時間放送。年末イッキ観でお正月は映画館へ | PHILE WEB | 12/25 16:25 feed_published | http://www.phileweb.com/news/hobby/202612/28/8832.html | 元の日付 2026-12-25
-R0375 『アベンジャーズ／エンドゲーム』今夜19時より地上波初放送。MCU未見でも間に合う超ざっくり解説 | PHILE WEB | 12/25 16:17 feed_published | http://www.phileweb.com/news/hobby/202612/29/8831.html | 元の日付 2026-12-25
-R0378 『機動戦士ガンダムSEED FREEDOM』本日フジテレビ系で地上波初放送！500カット以上をアップデートした特別版 | PHILE WEB | 12/25 16:12 feed_published | http://www.phileweb.com/news/hobby/202612/29/8830.html | 元の日付 2026-12-25
-R0390 【ミニレビュー】設置方法で効果も変わる！深い余韻を引き出すSynergistic Researchのインシュレーター「MiG 4.0」 | PHILE WEB | 12/25 17:57 feed_published | http://www.phileweb.com/review/article/202612/28/6767.html | 元の日付 2026-12-25
-R0383 サエク、由紀精密と共同開発した外周スタビライザー＆ターンテーブルマット「RSM-350」 | PHILE WEB | 12/25 00:01 feed_published | http://www.phileweb.com/news/audio/202612/28/28567.html | 元の日付 2026-12-25
-R0382 大河ドラマ『鎌倉殿の13人』は年末年始にイッキ観すべき超傑作。三谷幸喜脚本の極致を味わおう | PHILE WEB | 12/25 23:11 feed_published | http://www.phileweb.com/review/column/202612/28/3283.html | 元の日付 2026-12-25
-R0388 水月雨（MOONDROP）アクティブスピーカー「MM3A」は、サイズを超えた低域とナチュラルな音。3万円未満と思えない完成度だった | PHILE WEB | 12/25 15:51 feed_published | https://headphone.phileweb.com/2026/12/28/mm3a | 元の日付 2026-12-25
-R0400 英国アクセサリーの新星「ZeroPoint Matrix」が日本初上陸。キューブ型「Matrix1」を7人のオーディオ評論家がクロスレビュー！ | PHILE WEB | 12/25 17:46 feed_published | http://www.phileweb.com/review/article/202612/27/6768.html | 元の日付 2026-12-25
-R0368 【2027年注目】令和に蘇る「懐かし名作アニメ」4選。オリジナル版の配信状況は？ | PHILE WEB | 12/26 11:25 feed_published | http://www.phileweb.com/review/column/202612/28/3308.html | 元の日付 2026-12-26
-R0364 【年末特別企画】ニュース記事アクセスランキングで振り返る2026年＜上半期編＞ | PHILE WEB | 12/26 00:28 feed_published | http://www.phileweb.com/review/column/202612/29/3297.html | 元の日付 2026-12-26
+R0483 レインボーノイズをほぼ撲滅、明るい部屋でも揺るがない高画質！ XGIMI「HORIZON 30 Ultra Max」徹底視聴レビュー | PHILE WEB | 12/21 15:11 feed_published | http://www.phileweb.com/review/article/202612/25/6796.html | 元の日付 2026-12-21
+R0488 音楽再生はネットワークスイッチで変わるのか？トップウイング「OPT REF SW」を評論家が自宅で検証【後編】 | PHILE WEB | 12/21 15:12 feed_published | http://www.phileweb.com/review/article/202612/24/6793.html | 元の日付 2026-12-21
+R0409 4K UHD BD『恋人たちの予感』、4Kで“弾む”ラブコメの金字塔。秋色ニューヨークの味わい深さ…！ | PHILE WEB | 12/24 18:44 feed_published | http://www.phileweb.com/review/column/202612/28/3282.html | 元の日付 2026-12-24
+R0404 Amazon、初売りで最大5,000ポイント還元。「ポイントアップキャンペーン」本日よりエントリー開始 | PHILE WEB | 12/24 18:16 feed_published | http://www.phileweb.com/news/hobby/202612/29/8847.html | 元の日付 2026-12-24
+R0427 吉岡秀隆×柴咲コウの名コンビが再び。映画『Dr.コトー診療所』本日フジテレビ系で放送 | PHILE WEB | 12/24 19:20 feed_published | http://www.phileweb.com/news/hobby/202612/26/8827.html | 元の日付 2026-12-24
+R0426 年末年始のドラマ、何観る？ 12/26から1/3までの地上波SPドラマ、再放送ドラマまとめ | PHILE WEB | 12/24 18:23 feed_published | http://www.phileweb.com/news/hobby/202612/26/8843.html | 元の日付 2026-12-24
+R0403 月額3万円の最強ChatGPTに「電源で音質が変わるか」と聞いたら意外な展開に【再掲】 | PHILE WEB | 12/24 17:22 feed_published | http://www.phileweb.com/review/column/202612/29/3291.html | 元の日付 2026-12-24
+R0410 音質の違いは？共通点は？ デノン「AVR-X3900H」「AVR-X2900H」、最新ミドルクラスAVアンプ聴き比べ！ | PHILE WEB | 12/24 09:56 feed_published | http://www.phileweb.com/review/article/202612/28/6808.html | 元の日付 2026-12-24
+R0390 HiByの新たなポータブルオーディオプレーヤー入門機「RS2 II」をテスト。R-2Rらしい情感豊かなサウンド | PHILE WEB | 12/25 14:10 feed_published | http://www.phileweb.com/review/article/202612/28/6798.html | 元の日付 2026-12-25
+R0392 『VIVANT』特別編集版、本日12月28日と明日29日に地上波で計12時間放送。年末イッキ観でお正月は映画館へ | PHILE WEB | 12/25 16:25 feed_published | http://www.phileweb.com/news/hobby/202612/28/8832.html | 元の日付 2026-12-25
+R0376 『アベンジャーズ／エンドゲーム』今夜19時より地上波初放送。MCU未見でも間に合う超ざっくり解説 | PHILE WEB | 12/25 16:17 feed_published | http://www.phileweb.com/news/hobby/202612/29/8831.html | 元の日付 2026-12-25
+R0379 『機動戦士ガンダムSEED FREEDOM』本日フジテレビ系で地上波初放送！500カット以上をアップデートした特別版 | PHILE WEB | 12/25 16:12 feed_published | http://www.phileweb.com/news/hobby/202612/29/8830.html | 元の日付 2026-12-25
+R0391 【ミニレビュー】設置方法で効果も変わる！深い余韻を引き出すSynergistic Researchのインシュレーター「MiG 4.0」 | PHILE WEB | 12/25 17:57 feed_published | http://www.phileweb.com/review/article/202612/28/6767.html | 元の日付 2026-12-25
+R0384 サエク、由紀精密と共同開発した外周スタビライザー＆ターンテーブルマット「RSM-350」 | PHILE WEB | 12/25 00:01 feed_published | http://www.phileweb.com/news/audio/202612/28/28567.html | 元の日付 2026-12-25
+R0383 大河ドラマ『鎌倉殿の13人』は年末年始にイッキ観すべき超傑作。三谷幸喜脚本の極致を味わおう | PHILE WEB | 12/25 23:11 feed_published | http://www.phileweb.com/review/column/202612/28/3283.html | 元の日付 2026-12-25
+R0389 水月雨（MOONDROP）アクティブスピーカー「MM3A」は、サイズを超えた低域とナチュラルな音。3万円未満と思えない完成度だった | PHILE WEB | 12/25 15:51 feed_published | https://headphone.phileweb.com/2026/12/28/mm3a | 元の日付 2026-12-25
+R0401 英国アクセサリーの新星「ZeroPoint Matrix」が日本初上陸。キューブ型「Matrix1」を7人のオーディオ評論家がクロスレビュー！ | PHILE WEB | 12/25 17:46 feed_published | http://www.phileweb.com/review/article/202612/27/6768.html | 元の日付 2026-12-25
+R0369 【2027年注目】令和に蘇る「懐かし名作アニメ」4選。オリジナル版の配信状況は？ | PHILE WEB | 12/26 11:25 feed_published | http://www.phileweb.com/review/column/202612/28/3308.html | 元の日付 2026-12-26
+R0365 【年末特別企画】ニュース記事アクセスランキングで振り返る2026年＜上半期編＞ | PHILE WEB | 12/26 00:28 feed_published | http://www.phileweb.com/review/column/202612/29/3297.html | 元の日付 2026-12-26
 
 ## discovery (415)
 ### racing_games
@@ -304,4 +305,3 @@ R0060 Warhammer 40,000: Speed Freeks coming to consoles in 2026 | Steam | 12/26 
 R0045 ข่าวเด่น - ศูนย์กลางข่าวสารบน Steam | Steam | 12/26 11:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0047 추천 뉴스 - Steam 뉴스 허브 | Steam | 12/26 05:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0010 1.13: Tractor Pull, Mud Bog and a real tow truck | Steam | 12/27 22:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0025 Amazing Curves Racing – Network and FFB Updates – novinky | Steam | 12/27 22:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27

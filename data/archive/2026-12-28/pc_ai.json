@@ -1320,16 +1320,16 @@
     {
       "id": "41714274e23bc8f7932da83a",
       "topic": "pc",
-      "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
+      "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables — latency between browser and public servers provides an approximate area, helps with VPN location testing",
       "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Roughly Here is a website that uses the latency between your browser and the 50+ public servers it sends requests to in order to get an estimated area.",
+      "description": "The latency between your browser and several public servers can be used to get your rough location.",
       "published_utc": "2026-12-27T17:35:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1337,25 +1337,29 @@
           "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T17:35:00+00:00",
-          "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables"
+          "title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables — latency between browser and public servers provides an approximate area, helps with VPN location testing"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T17:35:00+00:00",
+      "article_modified_raw": "2026-12-27T17:35:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e8fbf51a564bff365a8f9207",
       "topic": "pc",
-      "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail",
+      "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Luxury yachts are increasingly targeted by cyber attackers, say reports.",
+      "description": "Malware got into one yacht's systems after the crew connected to a dodgy World Cup streaming site.",
       "published_utc": "2026-12-27T17:10:13+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1363,11 +1367,15 @@
           "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T17:10:13+00:00",
-          "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail"
+          "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T17:10:13+00:00",
+      "article_modified_raw": "2026-12-27T17:10:13+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7ad99730469a1eb17dae890d",
@@ -1398,16 +1406,16 @@
     {
       "id": "c602372417d47fc8f554825a",
       "topic": "pc",
-      "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+      "title": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Japan’s word of the year 2026 is 'gyurareru,' internet slang that describes a person who has been made redundant by AI.",
+      "description": "Last year the Japanese nickname for ChatGPT, Chappi, won an honorable mention in Sanseido's competition.",
       "published_utc": "2026-12-27T16:05:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1415,11 +1423,15 @@
           "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T16:05:00+00:00",
-          "title": "Japan’s word of the year is slang for someone who lost their job because of AI"
+          "title": "Japan’s word of the year is slang for someone who lost their job because of AI — ‘Gyurareru’ recognized by country’s largest dictionary, we hope no readers get gyurareru’d in 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T16:05:00+00:00",
+      "article_modified_raw": "2026-12-27T16:05:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7548a909802a032a18fe095a",
@@ -2568,7 +2580,7 @@
       "url": "https://www.techpowerup.com/356175/playstations-new-privacy-policy-lets-sony-train-ai-on-player-data",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "The personal information of PlayStation users may now end up training Sony's AI models. That's according to the updated PlayStation Privacy Policy that took effect on September 29, but Sony's email about it only started making the rounds around Christmas. The policy states that personal information may go toward new technologies, including \"develop",
+      "description": "The personal information of PlayStation users may now end up training Sony's AI models. That's according to the updated PlayStation Privacy Policy that took effect on September 29, but Sony's email about it only started making the rounds around Christmas. The policy states that personal...",
       "published_utc": "2026-12-27T23:58:32+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -2585,7 +2597,11 @@
           "published_utc": "2026-12-27T23:58:32+00:00",
           "title": "PlayStation's New Privacy Policy Lets Sony Train AI on Player Data"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "0ac44a222100dde42cb46653",
@@ -2594,7 +2610,7 @@
       "url": "https://www.techpowerup.com/356174/jailbroken-nintendo-switch-2-runs-dark-souls-iii-through-an-unofficial-steam-client",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Developers and modders have been doing all sorts of wacky things with the Nintendo Switch 2 ever since its first jailbreak . Apparently, the console can now even run Steam games as long as it's jailbroken. To achieve that, developer Marcus Andre has released Steamgrator , which is an unofficial Steam client packed with game downloads, achievements,",
+      "description": "Developers and modders have been doing all sorts of wacky things with the Nintendo Switch 2 ever since its first jailbreak. Apparently, the console can now even run Steam games as long as it's jailbroken. To achieve that, developer Marcus Andre has released Steamgrator, which is an unofficial...",
       "published_utc": "2026-12-27T23:36:32+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -2611,7 +2627,11 @@
           "published_utc": "2026-12-27T23:36:32+00:00",
           "title": "Jailbroken Nintendo Switch 2 Runs Dark Souls III Through an Unofficial Steam Client"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "7e8240394792b97847947af3",
@@ -2620,7 +2640,7 @@
       "url": "https://www.techpowerup.com/356172/galax-joins-the-rtx-3070-ti-comeback-in-china-at-usd-536",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We know that NVIDIA is bringing back the RTX 3070 Ti from 2021 with a new limited production run, and it looks like GALAX is invited to the party too. GALAX now has its GeForce RTX 3070 Ti FIRE listed on JD.com in Chine for 3,599 yuan, which is roughly $536. That's also 49 yuan less than Gainward's revived model , so it is undercutting the competit",
+      "description": "We know that NVIDIA is bringing back the RTX 3070 Ti from 2021 with a new limited production run, and it looks like GALAX is invited to the party too. GALAX now has its GeForce RTX 3070 Ti FIRE listed on JD.com in Chine for 3,599 yuan, which is roughly $536. That's also 49 yuan less than...",
       "published_utc": "2026-12-27T23:14:47+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -2637,7 +2657,11 @@
           "published_utc": "2026-12-27T23:14:47+00:00",
           "title": "GALAX Joins the RTX 3070 Ti Comeback in China at $536"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "e6046db6c2f8e42a856efaab",
@@ -2674,7 +2698,7 @@
       "url": "https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "It shouldn't come as a surprise that NVIDIA wants a spot among the companies building top-tier AI models, and that's what CEO Jensen Huang confirmed recently on the No Priors podcast . In his first interview since being reinstated , Huang said NVIDIA is \"going to be a frontier AI model company.\" It currently has five families of open models. Cosmos",
+      "description": "It shouldn't come as a surprise that NVIDIA wants a spot among the companies building top-tier AI models, and that's what CEO Jensen Huang confirmed recently on the No Priors podcast. In his first interview since being reinstated, Huang said NVIDIA is \"going to be a frontier AI model company.\" It...",
       "published_utc": "2026-12-27T22:52:00+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -2691,7 +2715,11 @@
           "published_utc": "2026-12-27T22:52:00+00:00",
           "title": "NVIDIA Plans Top-Tier AI Models, Leaves the Specializing to Partners"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "60e81158b7d2890ea07efaf6",
@@ -3087,7 +3115,9 @@
           "published_utc": "2026-12-28T00:08:54+00:00",
           "title": "Analyst Predicts Sony Will \"Subsidize the Hell Out Of\" Early PS6 Hardware"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356176/analyst-predicts-sony-will-subsidize-the-hell-out-of-early-ps6-hardware"
     },
     {
       "id": "7f8aaf001fa46aac81e2dd55",
@@ -3124,7 +3154,7 @@
       "url": "https://www.gsmarena.com/top_10_most_popular_reviews_of_2026_q2-news-76001.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Q2 2026 wasn't as eventful, though. In Q2 2026, you guys seemed most interested in midrangers or upper-midrangers. That's not to say there weren't any...",
+      "description": "In Q2 2026, you guys seemed most interested in midrangers or upper-midrangers. That's not to say there weren't any popular flagship releases, though. Unsurprisingly, the Sony Xperia 1 VIII got quite a few eyeballs, but definitely not nearly as many buyers. And Samsung's most anticipated midranger, the Galaxy A57, overtook the Sony for first place a",
       "published_utc": "2026-12-28T05:01:02+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -3422,6 +3452,32 @@
       ]
     },
     {
+      "id": "871c55e0e54b116540e8cb8e",
+      "topic": "ai",
+      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "World stocks under pressure, dollar gains after US strike on Cuba Reuters",
+      "published_utc": "2026-12-28T01:04:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T01:04:00+00:00",
+          "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters"
+        }
+      ]
+    },
+    {
       "id": "830e270551760c11f5ac94e7",
       "topic": "ai",
       "title": "Dollar climbs on chip curbs, Cuba strikes - Reuters",
@@ -3455,7 +3511,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Malaysia's Maybank restricts web banking in Singapore after cyberattack Reuters",
-      "published_utc": "2026-12-28T02:46:21+00:00",
+      "published_utc": "2026-12-28T02:41:00+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3468,7 +3524,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T02:46:21+00:00",
+          "published_utc": "2026-12-28T02:41:00+00:00",
           "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack - Reuters"
         }
       ]
@@ -4300,16 +4356,16 @@
     {
       "id": "059115e4111ec54c2cda1a9c",
       "topic": "pc",
-      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo",
+      "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump",
       "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
       "description": "Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what.",
       "published_utc": "2026-12-28T14:50:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4317,11 +4373,15 @@
           "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T14:50:00+00:00",
-          "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo"
+          "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T14:50:00+00:00",
+      "article_modified_raw": "2026-12-28T14:50:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "134a377962d8686bdd0c17e5",
@@ -4438,16 +4498,16 @@
     {
       "id": "2dcc24a0ed28f2889eef8e28",
       "topic": "pc",
-      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million AI server smuggling conspiracy — embattled firm faces fines up to twice the alleged fraud proceeds",
       "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+      "description": "Megaspeed faces a fine of S$1 million per charge or twice the value of the alleged criminal proceedings.",
       "published_utc": "2026-12-28T13:28:14+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -4455,11 +4515,15 @@
           "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T13:28:14+00:00",
-          "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements"
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million AI server smuggling conspiracy — embattled firm faces fines up to twice the alleged fraud proceeds"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T13:28:14+00:00",
+      "article_modified_raw": "2026-12-28T13:28:14+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "cfc1cb47e8dde9e8386dd431",
@@ -4602,16 +4666,16 @@
     {
       "id": "a11ab889c29cf575d3b87910",
       "topic": "pc",
-      "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage",
+      "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage — 'If it’s not your thing, that’s perfectly fine,' says VP of design of recreated Bliss wallpaper",
       "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Windows 11's recent homage to the iconic XP-era Bliss wallpaper wasn't generated with AI. Instead, it was created by a small, passionate team, says Microsoft's VP of Windows design.",
+      "description": "The Horizon Theme was \"a small labor of love,\" says design VP",
       "published_utc": "2026-12-28T12:10:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -4619,11 +4683,15 @@
           "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T12:10:00+00:00",
-          "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage"
+          "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage — 'If it’s not your thing, that’s perfectly fine,' says VP of design of recreated Bliss wallpaper"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T12:10:00+00:00",
+      "article_modified_raw": "2026-12-28T12:10:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "489b35ba69442b24f2653cb9",
@@ -4849,7 +4917,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips Reuters",
-      "published_utc": "2026-12-28T10:56:26+00:00",
+      "published_utc": "2026-12-28T02:12:00+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4862,7 +4930,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T10:56:26+00:00",
+          "published_utc": "2026-12-28T02:12:00+00:00",
           "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters"
         }
       ]
@@ -6456,7 +6524,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-135219.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "Intel Nove LakeデスクトップCPU (Nova Lake-S)が早くも海外ショップに掲載されました。 [shudoxxx] 掲載されたモデルはCore Ultra 9 4970K BFCとCore Ultr […]",
+      "description": "Intel Nove LakeデスクトップCPU (Nova Lake-S)が早くも海外ショップに掲載されました。 掲載されたモデルはCore Ultra 9 4970K BFCとCore Ultr...",
       "published_utc": "2026-12-28T07:58:58+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -6474,7 +6542,10 @@
           "title": "Intel Nova LakeデスクトップCPUが早くも海外ショップに掲載。お値段は。Core Ultra 9 4970K BFCとCore Ultra 7 4870K BFC"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "2026/12/28",
+      "article_modified_raw": "2026/12/28",
+      "enrichment": "url_only",
       "enrichment_error": "HTTPSConnectionPool(host='www.nichepcgamer.com', port=443): Max retries exceeded with url: /archives/post-135219.html (Caused by ConnectTimeoutError(<HTTPSConne"
     },
     {
@@ -6484,7 +6555,7 @@
       "url": "https://www.nichepcgamer.com/archives/post-135207.html",
       "source": "NichePCGamer",
       "publisher": "NichePCGamer",
-      "description": "大手3社のGeForce RTX 3070 Tiのおおまかな再販台数が判明しました。 [shudoxxx] 中国語圏フォーラム博板堂のハードウェアリーカー、高手一号氏は以下のようの述べています。 Palit、GALAX、 […]",
+      "description": "大手3社のGeForce RTX 3070 Tiのおおまかな再販台数が判明しました。 中国語圏フォーラム博板堂のハードウェアリーカー、高手一号氏は以下のようの述べています。 Palit、GALAX、...",
       "published_utc": "2026-12-28T05:49:44+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -6502,7 +6573,10 @@
           "title": "GeForce RTX 3070 Ti、大手3社のおおまかな再販台数が明らかに"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "2026/12/28",
+      "article_modified_raw": "2026/12/28",
+      "enrichment": "url_only",
       "enrichment_error": "HTTPSConnectionPool(host='www.nichepcgamer.com', port=443): Max retries exceeded with url: /archives/post-135207.html (Caused by ConnectTimeoutError(<HTTPSConne"
     },
     {
@@ -8902,6 +8976,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T10:40:03+00:00",
           "title": "South Africa condemns US military strikes against Cuba, foreign ministry says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "88ff1811182abbd902773858",
+      "topic": "ai",
+      "title": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFV1VnJHWUI0eW1BRTkweHkxcmowMVpsQ3FmVmJwUmU0TWc3R0JlcDhFeFdXREpzLXhoOHdHRGhBODRrS3VxMjV3eW5wcXFlX3ZYNkMxc2o5bGRSWjA5WnI5LTFvRGx4ZzdwVWJCUGpJZUhhZEVxVDlRN29qSnBXNk5adGU0a3NaWXp2VTFXcnhhVnFvNHJrS056cTlIcTlWYTBBWU9Bdw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba Reuters",
+      "published_utc": "2026-12-28T13:00:29+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFV1VnJHWUI0eW1BRTkweHkxcmowMVpsQ3FmVmJwUmU0TWc3R0JlcDhFeFdXREpzLXhoOHdHRGhBODRrS3VxMjV3eW5wcXFlX3ZYNkMxc2o5bGRSWjA5WnI5LTFvRGx4ZzdwVWJCUGpJZUhhZEVxVDlRN29qSnBXNk5adGU0a3NaWXp2VTFXcnhhVnFvNHJrS056cTlIcTlWYTBBWU9Bdw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T13:00:29+00:00",
+          "title": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "4e9f371d7d433e5feb010d01",
+      "topic": "ai",
+      "title": "Trump says US struck military targets in Cuba, destroyed weapons - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Trump says US struck military targets in Cuba, destroyed weapons Reuters",
+      "published_utc": "2026-12-28T09:14:31+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T09:14:31+00:00",
+          "title": "Trump says US struck military targets in Cuba, destroyed weapons - Reuters"
         }
       ]
     }

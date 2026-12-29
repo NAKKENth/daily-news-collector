@@ -1,4 +1,4 @@
-# motorsport | 2026-12-28 JST | 2026-12-29T03:43:01+00:00 | 候補のみ
+# motorsport | 2026-12-28 JST | 2026-12-29T07:14:50+00:00 | 候補のみ
 ## audit (79)
 ### WRC
 C0193 Karlsen-Haugen Morten / Haug Ronald | Lygnasætersprinten 2026 | eWRC-results.com | 12/28 22:26 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
