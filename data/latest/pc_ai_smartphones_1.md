@@ -1,10 +1,11 @@
-# smartphones / 2026-12-28 / 候補 1–28
+# smartphones / 2026-12-28 / 候補 1–29
 
 - [Samsung Galaxy S27 Ultra colors leak](https://www.gsmarena.com/samsung_galaxy_s27_ultra_colors_leak-news-76079.php) — GSMArena｜優先｜2026-12-28T11:33:02+00:00 UTC｜article_metadata
 - [Lawnchair’s big new update brings foldable support, Material 3 Expressive, and more - Android Authority](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVURkb2FndXU2NHlUOGVWQWFjdU0xQWlhNU9Ydm53WEh3LWtMM0FnSXBnMDBnc2pzTVpvclIyZnZXUm8td1Uxb1lrRFVGZGJWMFByRVRwXzZwSkw4SHhfOG1KeTZJb1NkVS1mVFB4T2FseHhiWGRKV2w4T0o5MDVsN1h6anJrNzhBcmVCSXU1T2E2V2FDeTYyR0xzTjJnVUU?oc=5) — Android Authority TWS｜優先｜2026-12-28T11:53:00+00:00 UTC｜discovery_index
 - [Samsung announces huge 200MP camera sensor, but Galaxy S27 Ultra might miss out - Android Authority](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1RWSWgwclMzUGZMSy1FRUhfZGJrY1gtV29zYmZ1b3BqUmhMSUxZMFVEZ2FPMU9MM0tDZnp4dm1zaWxZZjJpWlV6RVJTTGNaNU9SLWlJVnNNZUpSWWNIczZzSzZMYWYyMnZqelBiclk2QVZrQldHR3JNd01lZFZIdWtJQTRMbVdR?oc=5) — Android Authority TWS｜優先｜2026-12-28T08:33:00+00:00 UTC｜discovery_index
 - [100GBを最長5年間備蓄できる　バッテリーレスの防災用Wi-Fiルーター「AN-S117＋」](https://www.itmedia.co.jp/mobile/articles/2612/28/news060.html) — ITmedia Mobile｜要確認｜2026-12-28T06:24:00+00:00 UTC｜article_metadata
 - [2026 Winners and losers: Samsung](https://www.gsmarena.com/2026_winners_and_losers_samsung-news-75967.php) — GSMArena｜要確認｜2026-12-27T17:01:02+00:00 UTC｜article_metadata
+- [Antarctic smartphone flagship stress test: How good can it be as a dedicated camera?](https://www.notebookcheck.net/Antarctic-smartphone-flagship-stress-test-How-good-can-it-be-as-a-dedicated-camera.1489480.0.html) — Notebookcheck Handheld｜要確認｜2026-12-28T13:17:00+00:00 UTC｜article_metadata
 - [Appleが初売り　対象製品購入でApple Gift CardやDarumaデザインのAirTagをプレゼント](https://www.itmedia.co.jp/mobile/articles/2612/28/news055.html) — ITmedia Mobile｜要確認｜2026-12-28T02:25:00+00:00 UTC｜article_metadata
 - [FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から](https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html) — ITmedia Mobile｜要確認｜2026-12-28T08:15:00+00:00 UTC｜article_metadata
 - [Galaxy Z Fold 9: Samsung Notes liefert Hinweise auf Rückkehr des S Pen](https://www.computerbase.de/news/smartphones/galaxy-z-fold-9-samsung-notes-liefert-hinweise-auf-rueckkehr-des-s-pen.100999) — ComputerBase｜要確認｜2026-12-28T10:00:00+00:00 UTC｜article_metadata

@@ -2348,12 +2348,72 @@
       "article_published_raw": "",
       "article_modified_raw": "",
       "enrichment": "url_only"
+    },
+    {
+      "id": "74fa0715efd1e279d4485064",
+      "topic": "bluetooth_dac",
+      "title": "FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29",
+      "url": "https://www.fiio.com/newsinfo/1157193.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1157193.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "0626cad0e1dfdf88a8f7108c",
+      "topic": "portable_dac",
+      "title": "FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29",
+      "url": "https://www.fiio.com/newsinfo/1157192.html",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "公式・販売店の一覧で新たに観測したリンク。発表・発売日は未確定。",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.fiio.com/newsinfo/1157192.html",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     }
   ],
   "health": {
-    "partial": 13,
+    "partial": 14,
     "ok": 7,
-    "deferred": 15,
+    "deferred": 14,
     "empty": 2,
     "skipped": 5,
     "manual": 2

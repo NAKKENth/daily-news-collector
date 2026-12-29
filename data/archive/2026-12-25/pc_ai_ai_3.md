@@ -1,4 +1,0 @@
-# ai / 2026-12-25 / 候補 101–102
-
-- [Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5) — Reuters AI｜要確認｜2026-12-25T08:32:00+00:00 UTC｜discovery_index
-- [אפליקציית ChatGPT ל-Android – שאלות נפוצות - OpenAI Help Center](https://news.google.com/rss/articles/CBMimgFBVV95cUxNbmlDNkpnZTQ3MWZQV0hJMWRDYktpdnJJc0t3QWdCNkhHU0pSVFdVanZPd0o5d3BiOC1mcUliYThENkduWjgtajJHLUtpenJCRTJqSGY0RkZTOXBsbnhwM29WM0xkTnRHZVJjMGh6R0lhMGpNMjJYa3lKckNNdFlta3JqRHVBWEU5TXVyM0Y5NF96SUhEVENwVEdn?oc=5) — OpenAI Help｜要確認｜2026-12-24T20:09:13+00:00 UTC｜discovery_index

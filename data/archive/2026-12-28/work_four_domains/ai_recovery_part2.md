@@ -1,8 +1,6 @@
-# ai_recovery | 2026-12-28 JST | 2026-12-29T07:14:50+00:00 | 候補のみ
+# ai_recovery | 2026-12-28 JST | 2026-12-29T20:00:44+00:00 | 候補のみ
 ## discovery (243)
 ### services
-R0143 Petrobras, EDF Power Solutions to develop $212 million wind farm in Brazil | Reuters | 12/24 06:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0156 PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire | Reuters | 12/24 19:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0138 Poland's Nitro-Chem cannot boost TNT output, CEO says after blast in Serbia | Reuters | 12/24 01:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0106 Quantum Systems co-founder Seibel to become chairman, steps down as CEO | Reuters | 12/24 02:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0157 Roblox agrees to pay $75 million in Texas child safety lawsuit | Reuters | 12/24 06:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
@@ -23,7 +21,7 @@ R0091 US urges humanitarian release of jailed Hong Kong activist Jimmy Lai | Reu
 R0096 US-Iran war triggers profound shift in energy markets, IEA chief tells FT | Reuters | 12/24 20:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0144 Uzbek president fires state oil and gas company head as fuel runs short | Reuters | 12/24 22:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0117 Vietnam warns of power shortages in 2027 as demand surges | Reuters | 12/24 17:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0166 Warnings of cyber disruptions spur demand for cash at Canadian ATMs | Reuters | 12/24 06:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0165 Warnings of cyber disruptions spur demand for cash at Canadian ATMs | Reuters | 12/24 06:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0105 WHO says Chinese authorities reported no epidemiological links between MERS cases | Reuters | 12/24 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0081 Análise de inteligência, desempenho e preço do Ling 3.3 Flash | Artificial Analysis | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
 R0072 Brazil's Rio issues highest-level heat alert as temperatures soar | Reuters | 12/25 05:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
@@ -61,14 +59,14 @@ R0075 Why is Sheikh Hasina's planned return to Bangladesh contentious? | Reuters
 R0012 Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system | Reuters | 12/26 15:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0020 At least five workers killed in coal mine explosion in India's Meghalaya, local media reported | Reuters | 12/26 01:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0027 China's lab-grown diamond boom shakes global industry | Reuters | 12/26 10:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0006 COMMENTARY: AI's power grab is rewiring the US grid | Reuters | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0007 COMMENTARY: AI's power grab is rewiring the US grid | Reuters | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0032 DeepSeek V4.1 Flash 1214: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0030 Ecuador landslides triggered by heavy rains kill 17 | Reuters | 12/26 10:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0041 Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation | Reuters | 12/26 23:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0023 From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers | Reuters | 12/26 16:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0039 GLM-5.4: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0013 Indonesia denies planning to buy S-400 air defence from Turkey | Reuters | 12/26 15:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0004 Iran-backed Iraq militia says it attacked US base in Kuwait | Reuters | 12/26 02:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0005 Iran-backed Iraq militia says it attacked US base in Kuwait | Reuters | 12/26 02:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0019 Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats | Reuters | 12/26 23:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0037 Kimi K3.2 Flash: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0026 Ling 3.2 Flash: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
@@ -85,26 +83,26 @@ R0022 Qwen4 35B A3B: API Provider Performance Benchmarking & Price Analysis | Ar
 R0014 Solar Mini 4.5: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0015 SubQ Savant 1.5: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0024 Sudan's military and rival RSF battle near Ethiopian border | Reuters | 12/26 01:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0005 US warship spotted off Cuba as fears of military strike mount | Reuters | 12/26 10:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0006 US warship spotted off Cuba as fears of military strike mount | Reuters | 12/26 10:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0021 Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say | Reuters | 12/26 05:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0002 China's lab-grown diamond boom, fading demand squeeze global industry | Reuters | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0001 EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia | Reuters | 12/27 13:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0003 Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander | Reuters | 12/27 18:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0003 China's lab-grown diamond boom, fading demand squeeze global industry | Reuters | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0002 EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia | Reuters | 12/27 13:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0004 Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander | Reuters | 12/27 18:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 ### models
-R0360 AA-InboxBench: can a model handle a busy inbox consistently? | Artificial Analysis | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0356 AA-Omniscience v1.1: Knowledge and Hallucination Benchmark | Artificial Analysis | 12/21 20:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0346 FORTRESS-AA Benchmark | Artificial Analysis | 12/21 14:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0348 GPT-6.1 Terra vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/21 00:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0349 Iris Safety-AA Benchmark | Artificial Analysis | 12/21 21:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0355 Nemotron 3 Ultra 550B – DEGRADED Function Cannot Be Invoked | NVIDIA Developer Forums | 12/21 13:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
-R0338 Dory2.0 4B: A Looped Language Model That Teaches Itself | NVIDIA | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
-R0212 AIモデルとAPIプロバイダーの分析 | Artificial Analysis | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0201 Kimi K3.2 Flash vs. GPT-6.2 Sol: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/23 22:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0204 Muse Glimmer 1.5 vs. GPT-6 Luna：发布智能、性能与价格对比 | Artificial Analysis | 12/23 17:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0197 Muse Glimmer 1.5 vs. GPT-6.1 Terra：发布智能、性能与价格对比 | Artificial Analysis | 12/23 17:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0223 Muse Glimmer 1.5 vs. GPT-6.2 Sol：发布智能、性能与价格对比 | Artificial Analysis | 12/23 17:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0198 Muse Glimmer 1.5 vs. GPT-6.3 Astra：发布智能、性能与价格对比 | Artificial Analysis | 12/23 17:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0255 NVIDIA-Nemotron-Labs-Dory2.0-4B | NVIDIA | 12/23 02:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0358 AA-InboxBench: can a model handle a busy inbox consistently? | Artificial Analysis | 12/21 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0354 AA-Omniscience v1.1: Knowledge and Hallucination Benchmark | Artificial Analysis | 12/21 20:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0344 FORTRESS-AA Benchmark | Artificial Analysis | 12/21 14:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0346 GPT-6.1 Terra vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/21 00:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0347 Iris Safety-AA Benchmark | Artificial Analysis | 12/21 21:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0353 Nemotron 3 Ultra 550B – DEGRADED Function Cannot Be Invoked | NVIDIA Developer Forums | 12/21 13:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-21
+R0336 Dory2.0 4B: A Looped Language Model That Teaches Itself | NVIDIA | 12/22 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0211 AIモデルとAPIプロバイダーの分析 | Artificial Analysis | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0200 Kimi K3.2 Flash vs. GPT-6.2 Sol: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/23 22:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0203 Muse Glimmer 1.5 vs. GPT-6 Luna：发布智能、性能与价格对比 | Artificial Analysis | 12/23 17:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0196 Muse Glimmer 1.5 vs. GPT-6.1 Terra：发布智能、性能与价格对比 | Artificial Analysis | 12/23 17:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0222 Muse Glimmer 1.5 vs. GPT-6.2 Sol：发布智能、性能与价格对比 | Artificial Analysis | 12/23 17:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0197 Muse Glimmer 1.5 vs. GPT-6.3 Astra：发布智能、性能与价格对比 | Artificial Analysis | 12/23 17:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0254 NVIDIA-Nemotron-Labs-Dory2.0-4B | NVIDIA | 12/23 02:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 R0154 India approves new investment treaty model with shorter local dispute resolution period, source says | Reuters | 12/24 23:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0148 Muse Glimmer 1.5 vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/24 00:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0047 GLM-5.3-Flash vs. Nemotron 3 Ultra 550B A55B – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/25 20:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
@@ -114,10 +112,10 @@ R0010 Request to Activate NVIDIA Nemotron 3 Ultra API Access | NVIDIA Developer 
 R0011 Request to Enable Public API Endpoints and Sync Function Access for nvidia/nemotron-3-ultra-550b-a55b (HTTP 404 Function Not Found) | NVIDIA Developer Forums | 12/26 22:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0040 Senior Research Scientist, LLM and Foundation Models | NVIDIA | 12/26 11:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 ### agents
-R0320 Your Meta Muse AI agent can now make plans with your friends' AI agents | Android Authority | 12/22 15:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
+R0318 Your Meta Muse AI agent can now make plans with your friends' AI agents | Android Authority | 12/22 15:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0137 GitHub Copilot App Modernization: How AI Agents Are Changing Legacy Application Upgrades | Microsoft Community Hub | 12/24 20:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0082 DeepRSI v1.1: Agentic Machine Learning Research Benchmark | Artificial Analysis | 12/25 03:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25 | 調査束 v03:9479bbb85a7b
 ### plans_limits
-R0266 Change your Team plan from monthly to annual billing | Claude Help Center | 12/23 08:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0265 Change your Team plan from monthly to annual billing | Claude Help Center | 12/23 08:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 
 ## audit (0)

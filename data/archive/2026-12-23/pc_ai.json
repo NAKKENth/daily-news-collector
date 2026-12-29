@@ -218,32 +218,6 @@
       "enrichment": "url_only"
     },
     {
-      "id": "f1762d4218fb1abf882c4f2d",
-      "topic": "ai",
-      "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
-      "source": "OpenAI",
-      "publisher": "OpenAI Help Center",
-      "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-22T22:57:15+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
-          "source": "OpenAI",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T22:57:15+00:00",
-          "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "3bc47abb7978f3ebe0a4752d",
       "topic": "pc",
       "title": "Developer technologies - Microsoft Q&A - Microsoft",
@@ -682,32 +656,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-22T17:53:02+00:00",
           "title": "What are projects? | Claude Help Center - Claude Help Center"
-        }
-      ]
-    },
-    {
-      "id": "662da95a8140ee9e81006a06",
-      "topic": "ai",
-      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-22T17:06:14+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T17:06:14+00:00",
-          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },

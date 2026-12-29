@@ -6756,7 +6756,8 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-27T16:00:28+01:00",
       "article_modified_raw": "2026-12-28T08:48:48+01:00",
-      "enrichment": "article_metadata"
+      "enrichment": "article_metadata",
+      "enrichment_error": "401 Client Error: Unauthorized for url: https://www.dailysportscar.com/2026/12/27/2026-pictures-of-the-year-andrew-scott.html"
     },
     {
       "id": "07b5ce60f07025880cf869c5",
@@ -7680,6 +7681,658 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T14:17:34+00:00",
           "title": "INDY NXT Top 5 Stories of 2026: Enzo Fittipaldi Adds New Winning Chapter to Family History at IMS - INDYCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "e9318dddd75e3df10b6cb474",
+      "topic": "other_motorsport",
+      "title": "【写真5】ランス・ストロール（アストンマーティン） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVm9lOUMtZzd2ZWwwRjRieDc4RGc5ZlRqMk56em5WbTY4N1R1c1c2UXV4Z2RlZ0lEamJ4Z1VHdE1IbVhVYUdKYWJiUFlVXzJsQzA5TjlidzlocXA2cEJTSThYdUw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真5】ランス・ストロール（アストンマーティン） autosport web",
+      "published_utc": "2026-12-28T12:26:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BVm9lOUMtZzd2ZWwwRjRieDc4RGc5ZlRqMk56em5WbTY4N1R1c1c2UXV4Z2RlZ0lEamJ4Z1VHdE1IbVhVYUdKYWJiUFlVXzJsQzA5TjlidzlocXA2cEJTSThYdUw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:26:00+00:00",
+          "title": "【写真5】ランス・ストロール（アストンマーティン） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "bd94897fcfc8993bd000ef94",
+      "topic": "other_motorsport",
+      "title": "【写真4】アンドレア・キミ・アントネッリ（メルセデス） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PeVc5NXJtRzV1SUw0anJiVW55bGZDaXNwQ0t1ck1QeVhNNjZNTUxLZzNvVlFyUzUyRTRxb2REYnZmRU0waTZ6MzVwMHE2RW5FVXg5YXdaWGppcm03cURwanJqeDVXc2Nnem5za25UWnM?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真4】アンドレア・キミ・アントネッリ（メルセデス） autosport web",
+      "published_utc": "2026-12-28T12:18:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PeVc5NXJtRzV1SUw0anJiVW55bGZDaXNwQ0t1ck1QeVhNNjZNTUxLZzNvVlFyUzUyRTRxb2REYnZmRU0waTZ6MzVwMHE2RW5FVXg5YXdaWGppcm03cURwanJqeDVXc2Nnem5za25UWnM?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:18:00+00:00",
+          "title": "【写真4】アンドレア・キミ・アントネッリ（メルセデス） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "df735a89b872e11b1e0c9009",
+      "topic": "other_motorsport",
+      "title": "【写真6】アンドレア・キミ・アントネッリ（メルセデス） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWpkdTBvNEcxLUwyVGdTUHg5a0dySzlDbjlUaEFLU3V0ckhaZlVtTHVPLVlUazZPaFV6QkpqV2VxTHVRZDEyZWpuWGxrcUpBb043VzNsbmhDQVp2VDBtd2ZWZVUyMTNGUzNIdENzMHhwZldFTms0YVVNX2t4NTBTLVVaNnk5QndHQXc?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真6】アンドレア・キミ・アントネッリ（メルセデス） autosport web",
+      "published_utc": "2026-12-28T12:36:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWpkdTBvNEcxLUwyVGdTUHg5a0dySzlDbjlUaEFLU3V0ckhaZlVtTHVPLVlUazZPaFV6QkpqV2VxTHVRZDEyZWpuWGxrcUpBb043VzNsbmhDQVp2VDBtd2ZWZVUyMTNGUzNIdENzMHhwZldFTms0YVVNX2t4NTBTLVVaNnk5QndHQXc?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:36:00+00:00",
+          "title": "【写真6】アンドレア・キミ・アントネッリ（メルセデス） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "de283db5464ce021866c9951",
+      "topic": "other_motorsport",
+      "title": "【写真3】ルイス・ハミルトン＆シャルル・ルクレール（フェラーリ） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWnpINTFDMVZEa1dPaFRtZkZ5NVZKME1KWXE5OXZuWVFEdzhZN3J1MmtqRFJUYWlIeWpscUoxUTc2SUozQmN1NW5XenVJUGZXNXUwMHNkRTl5NF9tWFRoRFBsdExlNG1GbjNtQlA5VVc?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真3】ルイス・ハミルトン＆シャルル・ルクレール（フェラーリ） autosport web",
+      "published_utc": "2026-12-28T11:18:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWnpINTFDMVZEa1dPaFRtZkZ5NVZKME1KWXE5OXZuWVFEdzhZN3J1MmtqRFJUYWlIeWpscUoxUTc2SUozQmN1NW5XenVJUGZXNXUwMHNkRTl5NF9tWFRoRFBsdExlNG1GbjNtQlA5VVc?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:18:00+00:00",
+          "title": "【写真3】ルイス・ハミルトン＆シャルル・ルクレール（フェラーリ） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "5d4e157b7e3e1e49ea8fcfa7",
+      "topic": "other_motorsport",
+      "title": "【写真8】マックス・フェルスタッペン（レッドブル）＆アンドレア・キミ・アントネッリ（メルセデス） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rYzdUZWVTQ2d6TFVCUWFtRnlseFhFUmljVTNwejB2V1JtcEx2LWs2Nnk4cUlqdno5OFc2dXNKbC03TnNkLXF5SWFiMndaLVJNUHNVNzNBdnRLQzJGYmF6U2NIY1AwdFJoUnc?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真8】マックス・フェルスタッペン（レッドブル）＆アンドレア・キミ・アントネッリ（メルセデス） autosport web",
+      "published_utc": "2026-12-28T13:16:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rYzdUZWVTQ2d6TFVCUWFtRnlseFhFUmljVTNwejB2V1JtcEx2LWs2Nnk4cUlqdno5OFc2dXNKbC03TnNkLXF5SWFiMndaLVJNUHNVNzNBdnRLQzJGYmF6U2NIY1AwdFJoUnc?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T13:16:00+00:00",
+          "title": "【写真8】マックス・フェルスタッペン（レッドブル）＆アンドレア・キミ・アントネッリ（メルセデス） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "7eb91f8f29f7f9ded2ca94d3",
+      "topic": "other_motorsport",
+      "title": "【写真3】SHOEI『Z-9 SEVENTY-TWO（セブンティーツー）』8万5800円（税込） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YX0M2UXdqS2lqcmNTWXNrNHFHdHhkZzVrRHZsZGdCRE5KUk5ZM3hfNHhRd01wQlhsZ0J6ZlRfa0lLRWNfSVA5NUdtc3R2Z01XRm9qdjI4a3d3U2RIcWRwd0Zjb2FqUHpCdm45YUJtdnR0dw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真3】SHOEI『Z-9 SEVENTY-TWO（セブンティーツー）』8万5800円（税込） autosport web",
+      "published_utc": "2026-12-28T06:34:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YX0M2UXdqS2lqcmNTWXNrNHFHdHhkZzVrRHZsZGdCRE5KUk5ZM3hfNHhRd01wQlhsZ0J6ZlRfa0lLRWNfSVA5NUdtc3R2Z01XRm9qdjI4a3d3U2RIcWRwd0Zjb2FqUHpCdm45YUJtdnR0dw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T06:34:00+00:00",
+          "title": "【写真3】SHOEI『Z-9 SEVENTY-TWO（セブンティーツー）』8万5800円（税込） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "f9774b0443b972c6500e0434",
+      "topic": "other_motorsport",
+      "title": "【写真4】SHOEI『X-Fifteen CROSS LOGO（クロスロゴ）』10万4500円（税込） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CbHY3bHJDamV4OS1FMnExUEV6V2doSzlzbGZwNzVaX181OFctVXNMVVI5WjF5VlZEbFRjRS12NjRUQV92d2hvNF9uV19nLUlDLTFDdmFQOA?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真4】SHOEI『X-Fifteen CROSS LOGO（クロスロゴ）』10万4500円（税込） autosport web",
+      "published_utc": "2026-12-28T06:39:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CbHY3bHJDamV4OS1FMnExUEV6V2doSzlzbGZwNzVaX181OFctVXNMVVI5WjF5VlZEbFRjRS12NjRUQV92d2hvNF9uV19nLUlDLTFDdmFQOA?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T06:39:00+00:00",
+          "title": "【写真4】SHOEI『X-Fifteen CROSS LOGO（クロスロゴ）』10万4500円（税込） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "07c516e3768229001aff2828",
+      "topic": "other_motorsport",
+      "title": "【写真2】SHOEI『X-Fifteen CROSS LOGO（クロスロゴ）』10万4500円（税込） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56M2dVN252NFpqMG9IN1VROHF1QUtYb1BMcWtEY0xnRWpEanFDWHo1bUJuTVlZbEZZcC1BOWFhMzZkMmV1NkduMHBUaVdxT09aWDQ3UlFPNA?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真2】SHOEI『X-Fifteen CROSS LOGO（クロスロゴ）』10万4500円（税込） autosport web",
+      "published_utc": "2026-12-28T06:33:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56M2dVN252NFpqMG9IN1VROHF1QUtYb1BMcWtEY0xnRWpEanFDWHo1bUJuTVlZbEZZcC1BOWFhMzZkMmV1NkduMHBUaVdxT09aWDQ3UlFPNA?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T06:33:00+00:00",
+          "title": "【写真2】SHOEI『X-Fifteen CROSS LOGO（クロスロゴ）』10万4500円（税込） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "b1be7f0aff0d3fdf9ef44737",
+      "topic": "other_motorsport",
+      "title": "ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOUGxxREtWOVZkUm1qT0RaMkZ6NFVic0Q3dmtid2xtNm9VUkpUQWVlT1FnQ0xweTRpdlV6TkRMZ2pZbFN1eGlTZEVXWXdORURjWXFWYUVPNA?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き autosport web",
+      "published_utc": "2026-12-28T01:33:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "425e1c7d19b3",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOUGxxREtWOVZkUm1qT0RaMkZ6NFVic0Q3dmtid2xtNm9VUkpUQWVlT1FnQ0xweTRpdlV6TkRMZ2pZbFN1eGlTZEVXWXdORURjWXFWYUVPNA?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T01:33:00+00:00",
+          "title": "ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "69189d5b560c69fedcc9d54a",
+      "topic": "other_motorsport",
+      "title": "ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vZW1IckVDS2JrM0JNT3FicHNDb2tyTmpOVEdLcmRwSWdxN1hPUDdqNFVRemZyQTEyZ0xmSEJHdWZrSzJuSUtjdVFpY2R3MUZwemthWm9lUzRUSWRiRk5QcVhLY3g?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き autosport web",
+      "published_utc": "2026-12-28T01:33:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "425e1c7d19b3",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vZW1IckVDS2JrM0JNT3FicHNDb2tyTmpOVEdLcmRwSWdxN1hPUDdqNFVRemZyQTEyZ0xmSEJHdWZrSzJuSUtjdVFpY2R3MUZwemthWm9lUzRUSWRiRk5QcVhLY3g?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T01:33:00+00:00",
+          "title": "ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "56208e761539a5ac77f9c765",
+      "topic": "WRC",
+      "title": "Ford Fiesta Rally2 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jTDVDSkkxeW9sRERDak5tcG1Zc0s0WjVKLWI2QVVkZGpGUXE5Yi1uQ2FKM3ZmQXFtSXZ0ZDRWOTFoSFZYM25xa0ZxY3pXZjJKVWp1QzFpdjlvT216VDZja2dwQm5XdlhyeWRWalJCSEw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ford Fiesta Rally2 eWRC-results.com",
+      "published_utc": "2026-12-27T23:08:47+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jTDVDSkkxeW9sRERDak5tcG1Zc0s0WjVKLWI2QVVkZGpGUXE5Yi1uQ2FKM3ZmQXFtSXZ0ZDRWOTFoSFZYM25xa0ZxY3pXZjJKVWp1QzFpdjlvT216VDZja2dwQm5XdlhyeWRWalJCSEw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T23:08:47+00:00",
+          "title": "Ford Fiesta Rally2 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "7cba213a9d974a78ddfac5e7",
+      "topic": "WRC",
+      "title": "Gattinger Herbert - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pMFUwczJLRWxiV3RYamowSlh5N3BCU3NiSGZwekpnR3Y1cnhYaFZQLUI3Z3pzWV9qamI2LURCUUk2ZXQzWTRTeXlZby1HWXRraFh0ZkZzRmZTMDI0blBXMlNCNEJoMk00?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Gattinger Herbert eWRC-results.com",
+      "published_utc": "2026-12-28T11:07:29+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pMFUwczJLRWxiV3RYamowSlh5N3BCU3NiSGZwekpnR3Y1cnhYaFZQLUI3Z3pzWV9qamI2LURCUUk2ZXQzWTRTeXlZby1HWXRraFh0ZkZzRmZTMDI0blBXMlNCNEJoMk00?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:07:29+00:00",
+          "title": "Gattinger Herbert - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "9322c41613195d0cd12c493e",
+      "topic": "WRC",
+      "title": "Archetti Aurelio - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYnhSRW04N1JnNWZId0U0S2FweVV0bGltdm9OaVc3ck5UYXM5Vy1FSHE1VEFQYkJrU19vUDN3c3pJOXpzNzllQUdMN09vNGU4T0k0cVpsX01RTlNhaU9yazF6VENoRGVBNWc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Archetti Aurelio eWRC-results.com",
+      "published_utc": "2026-12-28T10:36:59+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OYnhSRW04N1JnNWZId0U0S2FweVV0bGltdm9OaVc3ck5UYXM5Vy1FSHE1VEFQYkJrU19vUDN3c3pJOXpzNzllQUdMN09vNGU4T0k0cVpsX01RTlNhaU9yazF6VENoRGVBNWc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:36:59+00:00",
+          "title": "Archetti Aurelio - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "1264df887cf187fa348fce44",
+      "topic": "WRC",
+      "title": "Lamarra Fabien - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QXdEcFo3WnhQOURNYjllSGZjQTZXMTdVQS15b1cwX0ppSEtQU3RETDMwcDFFYVJ5b2lxd2NtWW5TTTI5WkZyZV92S1YydElmWjVCSW1ZRENWcTVZUU1hZnlWcmZkSE0?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Lamarra Fabien eWRC-results.com",
+      "published_utc": "2026-12-28T10:41:39+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QXdEcFo3WnhQOURNYjllSGZjQTZXMTdVQS15b1cwX0ppSEtQU3RETDMwcDFFYVJ5b2lxd2NtWW5TTTI5WkZyZV92S1YydElmWjVCSW1ZRENWcTVZUU1hZnlWcmZkSE0?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:41:39+00:00",
+          "title": "Lamarra Fabien - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "eaf38344b9b02cb0b3f73f2a",
+      "topic": "WRC",
+      "title": "Weynants Jean - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hdk81dUUtNGtzb29xbXlBOXF3ZFluZlFjRlFUclBwRmxTQ0tzaDF1T3lZZW1HSzBHTnhHQ0VpT0NQczU0NUFKMjA4RTRYdnFuTEFGLXpCV3BTSkJTVXJuNUNEQQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Weynants Jean eWRC-results.com",
+      "published_utc": "2026-12-27T18:37:29+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hdk81dUUtNGtzb29xbXlBOXF3ZFluZlFjRlFUclBwRmxTQ0tzaDF1T3lZZW1HSzBHTnhHQ0VpT0NQczU0NUFKMjA4RTRYdnFuTEFGLXpCV3BTSkJTVXJuNUNEQQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T18:37:29+00:00",
+          "title": "Weynants Jean - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "90c8bbcec7b8d2177d26e1a4",
+      "topic": "WRC",
+      "title": "Toelen Jerry - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ucUNOa3JzaGRYV2VZcG1XMHMyX3BIbzYtUUllTGtfUHJxWW5PV3pqbTFTOWxmR29QWTEyLTVoclNCaWk1VGdIQnRGa3VNVEJMZ09aMTRVTWVGLS1ldWdlZTJR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Toelen Jerry eWRC-results.com",
+      "published_utc": "2026-12-28T06:01:22+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ucUNOa3JzaGRYV2VZcG1XMHMyX3BIbzYtUUllTGtfUHJxWW5PV3pqbTFTOWxmR29QWTEyLTVoclNCaWk1VGdIQnRGa3VNVEJMZ09aMTRVTWVGLS1ldWdlZTJR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T06:01:22+00:00",
+          "title": "Toelen Jerry - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e005cecfb8d868c369b83518",
+      "topic": "WRC",
+      "title": "SS3 Ring külső /2 results – Szilveszter Rallye Classic 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGdYQkx0MFhHTkpOcFBabUZPcWNmVXdKSFZDdjdIZU5td1pWS0ZqdGhfUVRYR2NGXzF6OU9MeWVfWlc0a29IX1Z1NjB2c3M3RmdrajlqOHBDUk1mLWx4c2ktM1dNQ2hzMVdEbXRuWlp0QUFzT2JQVUlhYllnTWVzU3ZnUQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "SS3 Ring külső /2 results – Szilveszter Rallye Classic 2026 eWRC-results.com",
+      "published_utc": "2026-12-28T12:10:38+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGdYQkx0MFhHTkpOcFBabUZPcWNmVXdKSFZDdjdIZU5td1pWS0ZqdGhfUVRYR2NGXzF6OU9MeWVfWlc0a29IX1Z1NjB2c3M3RmdrajlqOHBDUk1mLWx4c2ktM1dNQ2hzMVdEbXRuWlp0QUFzT2JQVUlhYllnTWVzU3ZnUQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:10:38+00:00",
+          "title": "SS3 Ring külső /2 results – Szilveszter Rallye Classic 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "48cc712f9703693e5796a29c",
+      "topic": "WRC",
+      "title": "SEAT Córdoba WRC E2 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UVG1oZDRFVWF6QXVyVEtqZVEwblJucHNYNUNta2VIWVFpSFgtSGhNa0p4RTdqM0kzbFdYenhGamVCVnhlQV9YU1dsY1pnY2VIdHY2dlBhbmlRRjAxRmFFNzlVVzZOUTBUQW5YcQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "SEAT Córdoba WRC E2 eWRC-results.com",
+      "published_utc": "2026-12-28T00:58:07+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UVG1oZDRFVWF6QXVyVEtqZVEwblJucHNYNUNta2VIWVFpSFgtSGhNa0p4RTdqM0kzbFdYenhGamVCVnhlQV9YU1dsY1pnY2VIdHY2dlBhbmlRRjAxRmFFNzlVVzZOUTBUQW5YcQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T00:58:07+00:00",
+          "title": "SEAT Córdoba WRC E2 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "fb6fdc930a59f7bcdea77c6f",
+      "topic": "WRC",
+      "title": "Vigneron Pascual - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LRGpRaGI3Ylh3ekJ1Qnd6S0dmQ3gwa19OUWk3Ynpaa0pxcDBrdWM1MlF1NEpzQTNaSnU4eEJYczF6YjZ6OHBtMzBvS29hajZYbndkXy1Nc0hqQ1MtT3ZDNTFjTjVhV2ZqRkE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Vigneron Pascual eWRC-results.com",
+      "published_utc": "2026-12-28T10:05:28+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LRGpRaGI3Ylh3ekJ1Qnd6S0dmQ3gwa19OUWk3Ynpaa0pxcDBrdWM1MlF1NEpzQTNaSnU4eEJYczF6YjZ6OHBtMzBvS29hajZYbndkXy1Nc0hqQ1MtT3ZDNTFjTjVhV2ZqRkE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:05:28+00:00",
+          "title": "Vigneron Pascual - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "edc900ba32d1afa0bb11c399",
+      "topic": "WRC",
+      "title": "Karlsson L. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRQXQxdEM5R0NjaEYwSFRhRFoyZHFCRXNQTk5jdWd2M1NQdkxNRURuck9hN1QwcGkxczRNWGxvX1BRamkxMnJLTWhPLWI1Q2hpRFlxalltTHFhbnJ4em5nRWd3?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Karlsson L. eWRC-results.com",
+      "published_utc": "2026-12-28T12:15:43+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRQXQxdEM5R0NjaEYwSFRhRFoyZHFCRXNQTk5jdWd2M1NQdkxNRURuck9hN1QwcGkxczRNWGxvX1BRamkxMnJLTWhPLWI1Q2hpRFlxalltTHFhbnJ4em5nRWd3?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:15:43+00:00",
+          "title": "Karlsson L. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "505627985ecc9a7eab4a8c56",
+      "topic": "WRC",
+      "title": "Battinelli G. - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVzM1QW5aS1Q4VTdDUVI5MTFMR2trcXJwamxlQlFEN1dRS3JPTVBYWlVtZ0hyN3JPQnVTcFQ1STg4ODllRElGSl9RSVFxNWp4VVVvdFFpdV9rUEYya29VZ2d4VjU?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Battinelli G. eWRC-results.com",
+      "published_utc": "2026-12-27T16:42:49+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SVzM1QW5aS1Q4VTdDUVI5MTFMR2trcXJwamxlQlFEN1dRS3JPTVBYWlVtZ0hyN3JPQnVTcFQ1STg4ODllRElGSl9RSVFxNWp4VVVvdFFpdV9rUEYya29VZ2d4VjU?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T16:42:49+00:00",
+          "title": "Battinelli G. - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "92c6749ceee1f69acaeb00d4",
+      "topic": "WRC",
+      "title": "Ferry Daniel | JWA Promotional Products Turkey Run Rally 2026 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSDkxdUw2MV9hNlFxUHZrVzJJcHNFVE0yN3RGNXFYV01NQ0M3bVVuQWJRVFdKem9EUG8tTjIydXVKSHFmWjZRMFZiTnNJU3kwcXN0VUNYc2Jwcm1hSlFSQ2Z4NXZBYUVRQ2J6NmNmQjB5MnNlN25SdTFxRTFRc2RoVDJ1T2hob2pxSGxuUTZYY2x3VDBSTzViYzhKSVhIdw?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Ferry Daniel | JWA Promotional Products Turkey Run Rally 2026 eWRC-results.com",
+      "published_utc": "2026-12-28T09:45:33+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSDkxdUw2MV9hNlFxUHZrVzJJcHNFVE0yN3RGNXFYV01NQ0M3bVVuQWJRVFdKem9EUG8tTjIydXVKSHFmWjZRMFZiTnNJU3kwcXN0VUNYc2Jwcm1hSlFSQ2Z4NXZBYUVRQ2J6NmNmQjB5MnNlN25SdTFxRTFRc2RoVDJ1T2hob2pxSGxuUTZYY2x3VDBSTzViYzhKSVhIdw?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T09:45:33+00:00",
+          "title": "Ferry Daniel | JWA Promotional Products Turkey Run Rally 2026 - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "6db07cff9752b3773e27d826",
+      "topic": "WRC",
+      "title": "Andersson Nelly - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pdnNZVGYweDZidEtvaC11WWZDaEJ5X05BNTNCUXFzanJjb3d1M3hFUmhtVXNHQVZLd1psVmFXRTdOZDYxVllvYmFsRVluNWFrTEF0Sk5HWG1GMnYyU2ZyNXNueW1LMWF4?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Andersson Nelly eWRC-results.com",
+      "published_utc": "2026-12-28T12:15:41+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pdnNZVGYweDZidEtvaC11WWZDaEJ5X05BNTNCUXFzanJjb3d1M3hFUmhtVXNHQVZLd1psVmFXRTdOZDYxVllvYmFsRVluNWFrTEF0Sk5HWG1GMnYyU2ZyNXNueW1LMWF4?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:15:41+00:00",
+          "title": "Andersson Nelly - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "eabc14355b88bef0b893bc17",
+      "topic": "WRC",
+      "title": "Meyles Dwayne - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3Qkk4TU0wM3A4TF9qQXFsTmJoUWpmX3RyRUZfWUc5VjBmV3k4LXo2d0RWMWVfOVBQRHZtR1lNRWx0Y0c5WHRfVnFmX2s4cksyOC0zSk9vYW1hWWNJSWF0RGJ3TQ?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Meyles Dwayne eWRC-results.com",
+      "published_utc": "2026-12-28T14:36:01+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3Qkk4TU0wM3A4TF9qQXFsTmJoUWpmX3RyRUZfWUc5VjBmV3k4LXo2d0RWMWVfOVBQRHZtR1lNRWx0Y0c5WHRfVnFmX2s4cksyOC0zSk9vYW1hWWNJSWF0RGJ3TQ?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T14:36:01+00:00",
+          "title": "Meyles Dwayne - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "ca9a459401e6c6284dda6b5c",
+      "topic": "WRC",
+      "title": "Malaret Edouard-P. | 4 Rallye Automobile Monte-Carlo 1925 - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQalFQWEkwcTJSY2ZUQVprc0tQT05ZbE15Yk45a1R0ejVuZm5QSTBQZUpZSTB3alpSYnh0azVRM2lFNkNqSlBHRUdyRkpDX2oweFZhOXJ0ZVRFbkttME5WN29UbGJOTTdSc0ZmaHpwbWFuSjQ1cGtEbUlUZFRDNElXUnozeDRpLW9OWFFoNFBB?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Malaret Edouard-P. | 4 Rallye Automobile Monte-Carlo 1925 eWRC-results.com",
+      "published_utc": "2026-12-28T09:45:03+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQalFQWEkwcTJSY2ZUQVprc0tQT05ZbE15Yk45a1R0ejVuZm5QSTBQZUpZSTB3alpSYnh0azVRM2lFNkNqSlBHRUdyRkpDX2oweFZhOXJ0ZVRFbkttME5WN29UbGJOTTdSc0ZmaHpwbWFuSjQ1cGtEbUlUZFRDNElXUnozeDRpLW9OWFFoNFBB?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T09:45:03+00:00",
+          "title": "Malaret Edouard-P. | 4 Rallye Automobile Monte-Carlo 1925 - eWRC-results.com"
         }
       ]
     }

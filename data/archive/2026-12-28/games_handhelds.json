@@ -630,7 +630,7 @@
       "url": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy. In a similarly impressive effort, u/wewillmakeitnow on...",
+      "description": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy . In a similarly impressive effort, u/wewillmakeitnow on Reddit has just published their Xbox Series S handheld b",
       "published_utc": "2026-12-27T23:31:32+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -2329,6 +2329,36 @@
           "title": "Starbase Street Circuit 0.9.0-beta - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "36fd13c562cf0adbb98c4c57",
+      "topic": "handhelds",
+      "title": "Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink",
+      "url": "https://retrohandhelds.gg/flydigi-apex-6-pro-review",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "Flydigi is back again with their latest high end controller on the market; the Apex 6 Pro. With improved haptics, and plenty of features. Is it worth $159?",
+      "published_utc": "2026-12-28T14:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/flydigi-apex-6-pro-review",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T14:00:00+00:00",
+          "title": "Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T09:00:00-05:00",
+      "article_modified_raw": "2026-12-28T09:00:57-05:00",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],

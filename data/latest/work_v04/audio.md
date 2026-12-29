@@ -1,12 +1,12 @@
 # audio preflight v0.4 | 2026-12-28 JST
-生成: 2026-12-29T07:14:50+00:00
-候補 89行 / 見出しグループ 87 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-29T20:00:44+00:00
+候補 91行 / 見出しグループ 89 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:deferred, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:deferred, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (19)
+## priority (20)
 ### wired
 C0013 Canpur & Eletech Mona Lisa iem | Head-Fi.org | 12/28 03:15 discovery_index | 見出し検索
 C0034 Cleopatra Octa IEM Cable | Head-Fi.org | 12/28 11:13 discovery_index | 見出し検索
@@ -28,14 +28,18 @@ C0085 Samsung's 14-inch 'Origin' Android laptop makes its first appearance in a 
 C0006 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/28 03:13 discovery_index | 見出し検索
 C0001 Wireless Headphone - shenzhenaudio | shenzhenaudio | 12/28 01:45 discovery_index | 見出し検索
 C0005 Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 | OnePlus Community | 12/28 05:50 discovery_index | 見出し検索
+### bluetooth_dac
+C0090 FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157193.html
 
-## direct (6)
+## direct (7)
 ### wired
 C0027 20万円超の高級LANケーブルを借りパクしてます。by秋山真 | AV Watch Audio | 12/28 11:00 article_metadata | https://av.watch.impress.co.jp/docs/topic/pb2026/2168006.html
 C0089 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
 C0088 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
 C0026 【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞ | PHILE WEB | 12/28 07:30 article_metadata | https://www.phileweb.com/review/column/202612/28/3279.html
 C0025 今年最高の画質「落下の王国」UHD BD、驚愕のプレーヤーMAGNETAR「ULTIMA」。'26年印象的アイテム後編 | AV Watch Audio | 12/28 08:00 article_metadata | https://av.watch.impress.co.jp/docs/series/asakura/2165340.html
+### portable_dac
+C0091 FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157192.html
 ### tws
 C0082 We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro | SamMobile | 12/28 23:51 article_metadata | https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look
 

@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-28 JST | 2026-12-29T07:14:50+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-28 JST | 2026-12-29T20:00:44+00:00 | 候補のみ
 ## discovery (417)
 ### pc_technology
 R0206 Observers | Intel | 12/24 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24

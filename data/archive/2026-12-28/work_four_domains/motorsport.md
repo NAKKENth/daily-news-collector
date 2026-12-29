@@ -1,11 +1,11 @@
 # motorsport | 2026-12-28 JST | 対象日と日時不明
-生成 2026-12-29T07:14:50+00:00 / 候補 283件
+生成 2026-12-29T20:00:44+00:00 / 候補 308件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:deferred, motorsport-autoracer:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:partial, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:partial, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrcwings:deferred
+収集補完対象（最新回） motorsport-amus:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:partial cap, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:partial cap, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-wrc-official:deferred
 
-## priority (35)
+## priority (37)
 ### F1
 C0075 'It's not great from Ocon' – Daniil Kvyat blames Renault driver for Austrian GP retirement | Formula 1® | Formula 1 | 12/28 11:26 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a20681315f8
 C0076 'It's not great from Ocon' – Daniil Kvyat blames Renault driver for Austrian GP retirement | Formula 1® | Formula 1 | 12/28 07:56 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:8a20681315f8
@@ -30,8 +30,10 @@ C0025 ‘It was a desperate move’ – Furious Horner hits out at Hamilton afte
 C0054 ‘Unbearable’ rules prompted Max Verstappen F1 retirement talks | PlanetF1 | 12/28 00:05 discovery_index | 見出し検索・詳細JSON参照
 ### WRC
 C0065 Citroën C3 Rally2 | eWRC-results.com | 12/28 09:44 discovery_index | 見出し検索・詳細JSON参照
+C0294 Ford Fiesta Rally2 | eWRC-results.com | 12/28 08:08 discovery_index | 見出し検索・詳細JSON参照
 C0182 Hyundai i20 N Rally2 | eWRC-results.com | 12/28 08:03 discovery_index | 見出し検索・詳細JSON参照
 C0198 Qatar Off Road Championship - Round 1 - Bikes 2026 | eWRC-results.com | 12/28 15:18 discovery_index | 見出し検索・詳細JSON参照
+C0301 SEAT Córdoba WRC E2 | eWRC-results.com | 12/28 09:58 discovery_index | 見出し検索・詳細JSON参照
 C0277 Subaru Impreza WRC '97 | eWRC-results.com | 12/28 08:17 discovery_index | 見出し検索・詳細JSON参照
 C0095 Toyota confirms reveal date for new GR Celica Rally1 | RallyJournal | 12/28 18:10 article_metadata | https://rallyjournal.com/toyota-confirms-reveal-date-for-new-gr-celica-rally1
 C0266 Toyota GR Yaris Rally2 | eWRC-results.com | 12/28 08:13 discovery_index | 見出し検索・詳細JSON参照
@@ -120,7 +122,7 @@ C0097 Sportscar365’s Team of the Year | Sportscar365 | 12/28 22:00 feed_publis
 C0098 TruSpeed Launches Motorsport Mechanic Training Program | Sportscar365 | 12/28 22:00 feed_published | https://sportscar365.com/industry/truspeed-launches-motorsport-mechanic-training-program
 C0059 Watch ‘ICONS: The Johor Racing Story’ | Sportscar365 | 12/28 14:01 feed_published | https://sportscar365.com/lemans/wec/watch-icons-the-johor-racing-story
 
-## discovery (101)
+## discovery (111)
 ### F1
 C0129 'Strong customers a positive for Mercedes' | Sky Sports | 12/28 16:02 discovery_index | 見出し検索・詳細JSON参照
 C0112 Alpine Armoring: Dieser Ford-Umbau kostet bis zu eine Million Dollar | Auto Motor und Sport | 12/28 15:25 discovery_index | 見出し検索・詳細JSON参照
@@ -211,12 +213,20 @@ C0133 0.5点差に泣いたアラン・プロスト。歴史に刻まれた1984�
 C0130 「やらなかった後悔をするのが一番嫌」坪井翔が語るF2挑戦と、アブダビテストでの手応え | autosport web | 12/28 14:24 discovery_index | 見出し検索・詳細JSON参照
 C0138 【SNS特集：F1オフシーズン】『シークレット・サンタ』企画でまさかのミス／アントネッリの凱旋／チームからホリデーメッセージ | autosport web | 12/28 08:12 discovery_index | 見出し検索・詳細JSON参照
 C0144 【写真1】2026年F1第1戦オーストラリアGP | autosport web | 12/28 17:03 discovery_index | 見出し検索・詳細JSON参照
+C0291 【写真2】SHOEI『X-Fifteen CROSS LOGO（クロスロゴ）』10万4500円（税込） | autosport web | 12/28 15:33 discovery_index | 見出し検索・詳細JSON参照
 C0145 【写真2】マックス・フェルスタッペン（レッドブル） | autosport web | 12/28 17:07 discovery_index | 見出し検索・詳細JSON参照
 C0142 【写真2】坪井翔 | autosport web | 12/28 14:01 discovery_index | 見出し検索・詳細JSON参照
+C0289 【写真3】SHOEI『Z-9 SEVENTY-TWO（セブンティーツー）』8万5800円（税込） | autosport web | 12/28 15:34 discovery_index | 見出し検索・詳細JSON参照
 C0148 【写真3】シャルル・ルクレール、ルイス・ハミルトン | autosport web | 12/28 17:09 discovery_index | 見出し検索・詳細JSON参照
+C0287 【写真3】ルイス・ハミルトン＆シャルル・ルクレール（フェラーリ） | autosport web | 12/28 20:18 discovery_index | 見出し検索・詳細JSON参照
 C0146 【写真3】坪井翔（VANTELIN TEAM TOM’S） | autosport web | 12/28 14:01 discovery_index | 見出し検索・詳細JSON参照
+C0290 【写真4】SHOEI『X-Fifteen CROSS LOGO（クロスロゴ）』10万4500円（税込） | autosport web | 12/28 15:39 discovery_index | 見出し検索・詳細JSON参照
+C0285 【写真4】アンドレア・キミ・アントネッリ（メルセデス） | autosport web | 12/28 21:18 discovery_index | 見出し検索・詳細JSON参照
 C0143 【写真4】坪井翔 | autosport web | 12/28 14:01 discovery_index | 見出し検索・詳細JSON参照
 C0147 【写真5】2026年FIA F2第14戦ヤス・マリーナ | autosport web | 12/28 14:03 discovery_index | 見出し検索・詳細JSON参照
+C0284 【写真5】ランス・ストロール（アストンマーティン） | autosport web | 12/28 21:26 discovery_index | 見出し検索・詳細JSON参照
+C0286 【写真6】アンドレア・キミ・アントネッリ（メルセデス） | autosport web | 12/28 21:36 discovery_index | 見出し検索・詳細JSON参照
+C0288 【写真8】マックス・フェルスタッペン（レッドブル）＆アンドレア・キミ・アントネッリ（メルセデス） | autosport web | 12/28 22:16 discovery_index | 見出し検索・詳細JSON参照
 C0140 【海外ライターが選ぶF1ベストドライバー：4位ローソン】レーシングブルズ躍進の立役者。実力で2027年シートをつかむ | autosport web | 12/28 17:50 discovery_index | 見出し検索・詳細JSON参照
 C0141 【海外ライターが選ぶF1ベストドライバー：5位ルクレール】苦悩の末に1勝も、ハミルトンの政治的駆け引きに対応できず | autosport web | 12/28 12:32 discovery_index | 見出し検索・詳細JSON参照
 C0139 ホンダ、ヴェゼルにアウトドアシーンに映える“トレイルスポーツ”を追加。“RS”にも一部改良を実施 | autosport web | 12/28 12:10 discovery_index | 見出し検索・詳細JSON参照
@@ -225,15 +235,20 @@ C0151 ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの
 C0152 ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き | autosport web | 12/28 10:33 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:425e1c7d19b3
 C0153 ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き | autosport web | 12/28 10:32 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:425e1c7d19b3
 C0154 ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き | autosport web | 12/28 10:33 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:425e1c7d19b3
+C0292 ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き | autosport web | 12/28 10:33 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:425e1c7d19b3
+C0293 ワンメイクレースGR86／BRZ Cupの極限バトルがホイールの真価を証明する。1000分の1秒を争うホイール選びの駆け引き | autosport web | 12/28 10:33 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:425e1c7d19b3
 C0134 ワンメイクレースGR86／BRZ Cupの極限バトルが真価を証明する。1000分の1秒を争うホイール選びの駆け引き | autosport web | 12/28 11:10 discovery_index | 見出し検索・詳細JSON参照
 C0137 歴史に刻まれる2026年のF1。新世代マシンがもたらした変化と各チームの明暗／スペイン人ライターのF1コラム | autosport web | 12/28 17:42 discovery_index | 見出し検索・詳細JSON参照
 C0131 跳ねるデビューから王座へ。ホンダHRCプレリュードGT、捨てずに蒔いたゲインの種【GT500テクニカルレビュー】 | autosport web | 12/28 17:30 discovery_index | 見出し検索・詳細JSON参照
 
-## audit (79)
+## audit (92)
 ### F1
 C0159 Ferrari | eWRC-results.com | 12/28 21:15 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 ### WRC
 C0273 Alpine A110 1600 | eWRC-results.com | 12/28 09:20 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0306 Andersson Nelly | eWRC-results.com | 12/28 21:15 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0296 Archetti Aurelio | eWRC-results.com | 12/28 19:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0304 Battinelli G. | eWRC-results.com | 12/28 01:42 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0189 Belus Patrick | eWRC-results.com | 12/28 01:51 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0194 Berg Herbert | 14 Rallye Automobile Monte-Carlo 1935 | eWRC-results.com | 12/28 17:49 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0268 BMW M3 E30 | eWRC-results.com | 12/28 09:58 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -250,6 +265,7 @@ C0162 Dieckmann Hans-Hermann | eWRC-results.com | 12/28 04:05 discovery_index | 
 C0073 Doherty Padraig | eWRC-results.com | 12/28 02:05 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0195 Estonia Sprintrally 2027 – Results · Tulemused | eWRC-results.com | 12/28 11:47 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0267 eWRC-results.com | eWRC-results.com | 12/28 12:33 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0305 Ferry Daniel | JWA Promotional Products Turkey Run Rally 2026 | eWRC-results.com | 12/28 18:45 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0062 Final results · Ergebnisse – Int. Roland Rallye 1964 | eWRC-results.com | 12/28 01:39 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0047 Final results · Ergebnisse – RSC Rallye Melsungen 2027 | eWRC-results.com | 12/28 01:32 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0049 Final results · Tulemused – Otepää Sprintralli 2027 | eWRC-results.com | 12/28 06:52 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -259,6 +275,7 @@ C0177 Ford Sierra RS Cosworth | eWRC-results.com | 12/28 09:42 discovery_index |
 C0184 Ford Sierra RS Cosworth 4x4 | eWRC-results.com | 12/28 10:10 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0271 Frank Kai | eWRC-results.com | 12/28 23:33 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0185 García Pérez Alejandro | eWRC-results.com | 12/28 18:33 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0295 Gattinger Herbert | eWRC-results.com | 12/28 20:07 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0072 Gentilini Brun | 4 Rallye Automobile Monte-Carlo 1925 | eWRC-results.com | 12/28 02:24 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0167 Georgiou George S. | eWRC-results.com | 12/28 17:31 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0181 Godof Yves | eWRC-results.com | 12/28 16:25 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -272,16 +289,20 @@ C0050 Itinerary · Ajatabel – Otepää Sprintralli 2027 | eWRC-results.com | 1
 C0169 Johansen Kim / Bakken-Lundgård Christoffer | Lygnasætersprinten 2026 | eWRC-results.com | 12/28 22:26 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0168 Juncadella José-Maria / Ruiz-Giménez Enrique | 36 Rallye Automobile Monte-Carlo 1967 | eWRC-results.com | 12/28 06:49 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0193 Karlsen-Haugen Morten / Haug Ronald | Lygnasætersprinten 2026 | eWRC-results.com | 12/28 22:26 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0303 Karlsson L. | eWRC-results.com | 12/28 21:15 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0066 Keogh Wayne / Bull Haley | Carlow Rallysprint 2026 | eWRC-results.com | 12/28 09:15 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0158 Kojic Zivko | eWRC-results.com | 12/28 19:37 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0297 Lamarra Fabien | eWRC-results.com | 12/28 19:41 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0262 Lazzarini | eWRC-results.com | 12/28 19:34 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0188 Makinson P.W. | 14 Rallye Automobile Monte-Carlo 1935 | eWRC-results.com | 12/28 16:52 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0308 Malaret Edouard-P. | 4 Rallye Automobile Monte-Carlo 1925 | eWRC-results.com | 12/28 18:45 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0281 Martens | eWRC-results.com | 12/28 16:32 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0197 Martinek I. / Rajna E. | 18 Rallye Automobile Monte-Carlo 1939 | eWRC-results.com | 12/28 05:35 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0191 Mazda 323 4WD BFMR | eWRC-results.com | 12/28 08:15 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0192 Mazzotti | eWRC-results.com | 12/28 01:38 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0155 McDonald P. | eWRC-results.com | 12/28 19:34 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0199 Meyhöfer Silvia | eWRC-results.com | 12/28 04:02 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0307 Meyles Dwayne | eWRC-results.com | 12/28 23:36 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0279 MG ZR S1600 2002 | eWRC-results.com | 12/28 12:27 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0179 Mitsubishi Galant VR-4 | eWRC-results.com | 12/28 09:23 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0074 Mitsubishi Lancer Evolution IV | eWRC-results.com | 12/28 08:03 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
@@ -301,13 +322,17 @@ C0264 Secco | eWRC-results.com | 12/28 19:36 discovery_index | 見出し検索�
 C0070 Segovia | 4 Rallye Automobile Monte-Carlo 1925 | eWRC-results.com | 12/28 00:53 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0166 Simonsen Kurt | eWRC-results.com | 12/28 15:34 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0180 Sivesind Emil / Paulsen Henrik | Lygnasætersprinten 2026 | eWRC-results.com | 12/28 22:26 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0300 SS3 Ring külső /2 results – Szilveszter Rallye Classic 2026 | eWRC-results.com | 12/28 21:10 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0272 Stats · Veranstaltungsstatistik – RSC Lansdbergrallye 2027 | eWRC-results.com | 12/28 05:05 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0163 Stats · Veranstaltungsstatistik – RSC Rallye Melsungen 2027 | eWRC-results.com | 12/28 05:38 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0275 Subaru Impreza 555 GC8 | eWRC-results.com | 12/28 07:37 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0172 Technical data and specifications | eWRC-results.com | 12/28 06:35 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0048 Three Sisters Junior Rally 2027 | eWRC-results.com | 12/28 06:52 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0299 Toelen Jerry | eWRC-results.com | 12/28 15:01 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0278 Toyota Celica Turbo 4WD (ST185) | eWRC-results.com | 12/28 06:28 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0175 Vanlierde Erwin | eWRC-results.com | 12/28 03:41 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0051 Veismanis Atis | eWRC-results.com | 12/28 01:34 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0302 Vigneron Pascual | eWRC-results.com | 12/28 19:05 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0274 Vinokurov Mikhail / Rakitin Mikhail | Rally Petrovskaya Versta - December 2026 | eWRC-results.com | 12/28 19:02 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0270 Volkswagen Polo GTI R5 | eWRC-results.com | 12/28 10:00 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0298 Weynants Jean | eWRC-results.com | 12/28 03:37 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

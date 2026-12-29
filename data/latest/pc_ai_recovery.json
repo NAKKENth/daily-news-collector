@@ -4,6 +4,39 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "df74d355de4f38388c6054c8",
+      "group_name": "pc_ai",
+      "topic": "ai",
+      "source_id": "pc_ai-openai-help",
+      "source": "OpenAI Help",
+      "source_role": "official",
+      "title": "ChatGPT Custom Instructions | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hY28wTWVJa25QNTU5Y1NqTnU2akFVRXpfOU5CNTkyOGJjWGduWDNUUHBQZDB3Tm5rdTlzUkFPb00tSUNYb1VXbTN6S2lEMGh2ZEFrdnNxd1Y2TlZYcERJWE1WaTlqRHpMbzktbnU5N0tKOUMtb0Z2TG9wcw?oc=5",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Custom Instructions | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-26T15:54:29+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-17T13:13:23+00:00",
+      "last_seen_utc": "2026-12-29T20:00:44+00:00",
+      "group": "pc_ai",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hY28wTWVJa25QNTU5Y1NqTnU2akFVRXpfOU5CNTkyOGJjWGduWDNUUHBQZDB3Tm5rdTlzUkFPb00tSUNYb1VXbTN6S2lEMGh2ZEFrdnNxd1Y2TlZYcERJWE1WaTlqRHpMbzktbnU5N0tKOUMtb0Z2TG9wcw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T15:54:29+00:00",
+          "title": "ChatGPT Custom Instructions | OpenAI Help Center - OpenAI Help Center"
+        }
+      ],
+      "recovered_at_utc": "2026-12-29T20:00:44+00:00"
+    },
+    {
       "id": "9d11e6be84868e98d4b62097",
       "group_name": "pc_ai",
       "topic": "ai",
@@ -1123,39 +1156,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T17:28:42+00:00",
           "title": "Shop the Microsoft Store - Microsoft"
-        }
-      ],
-      "recovered_at_utc": "2026-12-29T03:04:48+00:00"
-    },
-    {
-      "id": "df74d355de4f38388c6054c8",
-      "group_name": "pc_ai",
-      "topic": "ai",
-      "source_id": "pc_ai-openai-help",
-      "source": "OpenAI Help",
-      "source_role": "official",
-      "title": "ChatGPT Custom Instructions | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hY28wTWVJa25QNTU5Y1NqTnU2akFVRXpfOU5CNTkyOGJjWGduWDNUUHBQZDB3Tm5rdTlzUkFPb00tSUNYb1VXbTN6S2lEMGh2ZEFrdnNxd1Y2TlZYcERJWE1WaTlqRHpMbzktbnU5N0tKOUMtb0Z2TG9wcw?oc=5",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Custom Instructions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-26T00:49:43+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-17T13:13:23+00:00",
-      "last_seen_utc": "2026-12-29T03:43:01+00:00",
-      "group": "pc_ai",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hY28wTWVJa25QNTU5Y1NqTnU2akFVRXpfOU5CNTkyOGJjWGduWDNUUHBQZDB3Tm5rdTlzUkFPb00tSUNYb1VXbTN6S2lEMGh2ZEFrdnNxd1Y2TlZYcERJWE1WaTlqRHpMbzktbnU5N0tKOUMtb0Z2TG9wcw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T00:49:43+00:00",
-          "title": "ChatGPT Custom Instructions | OpenAI Help Center - OpenAI Help Center"
         }
       ],
       "recovered_at_utc": "2026-12-29T03:04:48+00:00"
@@ -11790,39 +11790,6 @@
       "recovered_at_utc": "2026-12-25T20:58:30+00:00"
     },
     {
-      "id": "d91b2418ae600e9cf902811b",
-      "group_name": "pc_ai",
-      "topic": "ai",
-      "source_id": "pc_ai-openai-help",
-      "source": "OpenAI Help",
-      "source_role": "official",
-      "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
-      "publisher": "OpenAI Help Center",
-      "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-23T17:37:22+00:00",
-      "date_jst": "2026-12-24",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-11-27T13:34:47+00:00",
-      "last_seen_utc": "2026-12-25T21:46:07+00:00",
-      "group": "pc_ai",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-23T17:37:22+00:00",
-          "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
-        }
-      ],
-      "recovered_at_utc": "2026-12-25T20:58:30+00:00"
-    },
-    {
       "id": "d35df9a762d8d63a5a20457e",
       "group_name": "pc_ai",
       "topic": "pc",
@@ -18455,39 +18422,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-23T06:43:36+00:00",
           "title": "Block Puzzle Torture - Microsoft Store"
-        }
-      ],
-      "recovered_at_utc": "2026-12-24T21:48:41+00:00"
-    },
-    {
-      "id": "662da95a8140ee9e81006a06",
-      "group_name": "pc_ai",
-      "topic": "ai",
-      "source_id": "pc_ai-openai-help",
-      "source": "OpenAI Help",
-      "source_role": "official",
-      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-      "publisher": "OpenAI Help Center",
-      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-22T17:06:14+00:00",
-      "date_jst": "2026-12-23",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "first_seen_utc": "2026-12-02T14:33:23+00:00",
-      "last_seen_utc": "2026-12-26T05:58:49+00:00",
-      "group": "pc_ai",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-22T17:06:14+00:00",
-          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
         }
       ],
       "recovered_at_utc": "2026-12-24T21:48:41+00:00"

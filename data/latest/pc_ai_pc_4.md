@@ -1,6 +1,5 @@
-# pc / 2026-12-28 / 候補 151–182
+# pc / 2026-12-28 / 候補 151–181
 
-- [Previously On - Windows官方下载 | 微软应用商店 - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTE9leVlIUi1sZ3owekV0QkxuWmhVQy1wRElpdFhkY1NWRXE2U3lta3UyWFh4WFptYzhuWmJRRWZ6WGVFc1lvQ3pQOExpSzRsRlI0dWhEejlJSFBycnBrUktGZHZJUzNqM2pCMXNQSVNR?oc=5) — Microsoft Windows｜要確認｜2026-12-28T10:54:00+00:00 UTC｜discovery_index
 - [Principal Technical Marketing Manager, Memory - NVIDIA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1keUhySjlxdm9wcWlCMlV6TDI4UGpud21lZUxRbTdDcXN5MjAyMDBLbGdtN0Q5UXZSVXc3ME81bkJxVF9pNnFiMVFGU0dCUnlWQlh6YkpOMzNLY2hI?oc=5) — NVIDIA｜要確認｜2026-12-28T11:58:40+00:00 UTC｜discovery_index
 - [Products formerly Black Bear Pass - Intel](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3B5NDdpbW5TLXZYdlhULUJTcTJtekU0TTVpS3VjY1Q3SHYzdjZlWFMwS04xX29QS1BoZUFzT2V3U040MHE1QnZJWFZCdjhVYVZheWVqNFk5SUxYLTBQbDJILS11aTFCVkV5cWd2a3pGZFZvdDZIaFZzLUstTDlTSmlFcVlMQWxKYTBOWUltZXFwSklNSVZMZXBrVE9DamFlRlVJN0pTMVE?oc=5) — Intel｜要確認｜2026-12-27T19:05:18+00:00 UTC｜discovery_index
 - [Request for Public API Endpoints - NVIDIA Developer Forums](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOFhPeFdlQUV6SkRKbENkN2VfM2FFSUlacGNwdk56X05Fb0JJaTQ5UlhkRzFqWHNtLXVWcHU0ODUwRUNweUFFSFVlbGZBeTJlWEw2dmh3SHd2VkVuOHhWNXV2R2d2WFFGMk5NY2tpR2lFUmhHZlp2dl84cVlHekhINWFZMA?oc=5) — NVIDIA｜要確認｜2026-12-28T09:01:17+00:00 UTC｜discovery_index

@@ -1,9 +1,10 @@
-# handhelds / 2026-12-28 / 候補 1–25
+# handhelds / 2026-12-28 / 候補 1–26
 
 - [バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」](https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html) — PC Watch｜優先｜2026-12-27T21:03:00+00:00 UTC｜article_metadata
 - [ANBERNIC and MANGMI might be using recycled storage chips in brand-new handhelds - Android Authority](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFZEUzZiWTFnU2JxSDVZcVUxdG02SmJtTUJieFF2a0FrVEtWbUpZSFB5cHBxYlNtOWllMGdFTDlVSkhsTEFpS3ZwSjNoZVRkcTkxNHg0VjVrd1Rsa2hkbFYwNmFRWDJWVThkN3ZKSlpvMDhkNmFfLWpKckxtZ2pYWW9yTkt0cUNWS1lRSHVIaU1yVVhs?oc=5) — Android Authority TWS｜優先｜2026-12-28T11:18:00+00:00 UTC｜discovery_index
 - [ARMSX2 3.1 Brings Custom HUDs to Dual-Screen Android Handhelds](https://retrohandhelds.gg/armsx2-3-1-brings-custom-huds-to-dual-screen-android-handhelds) — Retro Handhelds｜要確認｜2026-12-27T17:59:52+00:00 UTC｜article_metadata
 - [Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II](https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html) — Notebookcheck Handheld｜要確認｜2026-12-28T13:17:00+00:00 UTC｜article_metadata
+- [Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink](https://retrohandhelds.gg/flydigi-apex-6-pro-review) — Retro Handhelds｜要確認｜2026-12-28T14:00:00+00:00 UTC｜article_metadata
 - [Merged PR #3810: kwin: default to the preferred display mode](https://github.com/ROCKNIX/distribution/pull/3810) — ROCKNIX merged PR｜要確認｜2026-12-28T11:57:26+00:00 UTC｜github_event
 - [Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display](https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display) — TechPowerUp｜要確認｜2026-12-27T23:31:32+00:00 UTC｜feed_published
 - [Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs](https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds) — Tom’s Hardware｜要確認｜2026-12-27T15:00:00+00:00 UTC｜article_metadata

@@ -1,10 +1,10 @@
 # games_handhelds preflight v0.4 | 2026-12-28 JST
-生成: 2026-12-29T07:14:50+00:00
-候補 89行 / 見出しグループ 85 / 同一見出し整理 4行。候補のみ。
+生成: 2026-12-29T20:00:44+00:00
+候補 90行 / 見出しグループ 86 / 同一見出し整理 4行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:partial, games_handhelds-ayaneo:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:deferred, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
+収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:deferred, games_handhelds-ayaneo:partial, games_handhelds-ayn:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:deferred, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-dolphin-merged-pr:skipped, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:skipped, games_handhelds-gammaos-next:empty, games_handhelds-gpd:skipped, games_handhelds-joey-retro-handhelds:skipped, games_handhelds-knulli:empty, games_handhelds-overtake:deferred, games_handhelds-pcgamingwiki:deferred, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:skipped, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rocknix-merged-pr:skipped, games_handhelds-rpcs3:empty, games_handhelds-rpcs3-merged-pr:skipped, games_handhelds-steam-racing-updates:skipped, games_handhelds-teknoparrot:manual, games_handhelds-trimui:deferred, games_handhelds-valve-steam-deck:skipped, games_handhelds-xbased-merged-pr:skipped, games_handhelds-yostar-jp:skipped
 
 ## priority (12)
 ### racing_games
@@ -19,16 +19,17 @@ C0011 Merged PR #13943: Core/HW: Make BBA HLE detect the subnet mask. | dolphin-
 C0053 Merged PR #15164: Externals/libusb: Fix include path so SDL can see it | dolphin-emu/dolphin | 12/28 15:09 github_event | https://github.com/dolphin-emu/dolphin/pull/15164
 C0027 xbased 1.4.10 | crazyriddler/xbased | 12/28 11:04 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.10
 ### handhelds
-C0088 Retroid Pocket Flip 3 Handheld | Retroid | 日時不明 unknown | 2候補・直接URL 2本 | https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld | 別候補はaudit参照 | 調査束 v03:5e0a67d9480d
+C0089 Retroid Pocket Flip 3 Handheld | Retroid | 日時不明 unknown | 2候補・直接URL 2本 | https://www.goretroid.com/collections/frontpage/products/retroid-pocket-flip-3-handheld | 別候補はaudit参照 | 調査束 v03:5e0a67d9480d
 C0052 ANBERNIC and MANGMI might be using recycled storage chips in brand-new handhelds | Android Authority | 12/28 20:18 discovery_index | 見出し検索
 C0005 バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」 | PC Watch | 12/28 06:03 article_metadata | https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html
 
-## direct (9)
+## direct (10)
 ### emulators
 C0010 Merged PR #15077: HW/DSPLLE: Optimize interthread communication with atomics. | dolphin-emu/dolphin | 12/28 06:58 github_event | https://github.com/dolphin-emu/dolphin/pull/15077
 ### handhelds
 C0008 ARMSX2 3.1 Brings Custom HUDs to Dual-Screen Android Handhelds | Retro Handhelds | 12/28 02:59 article_metadata | https://retrohandhelds.gg/armsx2-3-1-brings-custom-huds-to-dual-screen-android-handhelds
 C0034 Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II | Notebookcheck Handheld | 12/28 22:17 article_metadata | https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html
+C0088 Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink | Retro Handhelds | 12/28 23:00 article_metadata | https://retrohandhelds.gg/flydigi-apex-6-pro-review
 C0054 Merged PR #3810: kwin: default to the preferred display mode | ROCKNIX/distribution | 12/28 20:57 github_event | https://github.com/ROCKNIX/distribution/pull/3810
 C0006 Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs | Tom’s Hardware | 12/28 00:00 article_metadata | https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds
 C0024 Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display | TechPowerUp | 12/28 08:31 feed_published | https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display
