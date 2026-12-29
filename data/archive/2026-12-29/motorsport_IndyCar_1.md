@@ -1,0 +1,6 @@
+# IndyCar / 2026-12-29 / 候補 1–4
+
+- [Dinner with racers podcast - RACER - Racing News](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TcWdFQk1MQWFMRVhCQWNfemFoZGJTNU4tQUJrRVpTMC1FekJQczd4SVVRNDRxTkx3dDZ6Z3VzMDhGN21VNlI5RVVMaWIzNUpzem5SNk9qbWhMSm1RWE5kNzNZNWI?oc=5) — RACER｜要確認｜2026-12-28T22:57:29+00:00 UTC｜discovery_index
+- [Icon alert: 1967 Ford GT40 Lightweight Mirage Gulf Team Car heads to Mecum Kissimmee 2027 auction - RACER - Racing News](https://news.google.com/rss/articles/CBMipAFBVV95cUxNcWlicFEtajZTbk15M0F5cnJzaVlOWllob1V3eGdTYmNZUm53d1hyVGVybldVOTZjb3o1Qml2NTNGX2ExQ0plLVRLM004TVF2NC05a043amV6OGNJU2lhVGtQd1NiSHJodVhObWh0U0hOYm04N0R3Y1pOTEdVUjAxd2YyWUdEQVN4aUhtcDBnREZfcnRMZHFPeTd0Sk5DZjVzaW9hZg?oc=5) — RACER｜要確認｜2026-12-28T15:09:00+00:00 UTC｜discovery_index
+- [Nigel mathias - RACER - Racing News](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwRExRcGpiU0lHN1JjUGZBTHFFLV9YeDByNzRIRXppUWZfQ1ZnY3lldWI4LW9mQVk3N3MzUEswUlM0cHlsMnJBbGRkLXdhUQ?oc=5) — RACER｜要確認｜2026-12-28T16:13:23+00:00 UTC｜discovery_index
+- [What are sidepods for? - RACER - Racing News](https://news.google.com/rss/articles/CBMie0FVX3lxTE5nbUlJZmlwNENqZXA2bkxRWUFncThVMC1kNFY5YThKZmQ2RllGMmZ6Q213WTgzVnR6Mjc5V2doUzFibG1oYjdMYkY0WEhDX0UtOTR0V1VZN3oyeks3d2pwQ3VFV0QxeDkwSjU5ckEzU3M2MzBQckQwNE9WOA?oc=5) — RACER｜要確認｜2026-12-28T16:02:35+00:00 UTC｜discovery_index

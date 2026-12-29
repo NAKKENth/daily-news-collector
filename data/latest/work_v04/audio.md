@@ -1,113 +1,58 @@
-# audio preflight v0.4 | 2026-12-28 JST
-生成: 2026-12-29T20:00:44+00:00
-候補 91行 / 見出しグループ 89 / 同一見出し整理 2行。候補のみ。
+# audio preflight v0.4 | 2026-12-29 JST
+生成: 2026-12-29T23:45:46+00:00
+候補 36行 / 見出しグループ 35 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:skipped, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:partial, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:failed, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:empty
 
-## priority (20)
+## priority (12)
 ### wired
-C0013 Canpur & Eletech Mona Lisa iem | Head-Fi.org | 12/28 03:15 discovery_index | 見出し検索
-C0034 Cleopatra Octa IEM Cable | Head-Fi.org | 12/28 11:13 discovery_index | 見出し検索
-C0078 Exclusive: Here's your first look at Samsung's upcoming Galaxy Studio headphones | SamMobile | 12/28 19:01 discovery_index | 見出し検索
-C0051 FiiO R7 R2R Streamer and Headphone Amp. | Head-Fi.org | 12/28 06:21 discovery_index | 見出し検索
-C0011 Focal Utopia 2022 Flagship Headphones | Head-Fi.org | 12/28 03:15 discovery_index | 見出し検索
-C0076 Headphones won't pair with tablet | samsung.com | 12/28 13:56 discovery_index | 見出し検索
-C0050 IEM Database | Head-Fi.org | 12/28 09:13 discovery_index | 見出し検索
-C0004 In-ear Headphone - shenzhenaudio | shenzhenaudio | 12/28 07:48 discovery_index | 見出し検索
-C0046 Mysticraft Myth In-Ear Monitor IEM Earphones + $400 Upgrade Cable Package | Head-Fi.org | 12/28 18:25 discovery_index | 見出し検索
-C0017 Schiit Imp Impedance Multiplier. | Head-Fi.org | 12/28 03:21 discovery_index | 見出し検索
-C0087 XENNS Mangird Tea Pro SE | 2DD + 6BA Hybrid IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/xenns-mangird-tea-pro-se
-C0020 ZMF Bokeh Closed Headphones - Ltd Indian Rosewood | Head-Fi.org | 12/28 06:21 discovery_index | 見出し検索
+C0028 『季刊・アナログ』94号、発売中！ ベイシー・菅原正二氏との音作りを綴ったエッセイに注目 | PHILE WEB | 12/29 15:48 feed_published | 2候補・直接URL 2本 | http://www.phileweb.com/news/audio/202612/26/28579.html | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:bb24a2cd4be7
+C0018 AKG N9 Hybrid - Noise Cancelling Headphones - White | Head-Fi.org | 12/29 08:18 discovery_index | 見出し検索
+C0005 Hart Audio Custom NK Series Dual MMCX IEM Cables (4.4mm Balanced & 3.5mm TRS) | Head-Fi.org | 12/29 03:13 discovery_index | 見出し検索
+C0006 Headphone Cables (Forza, Kimber, AF), Interconnects (DH-Labs) | Head-Fi.org | 12/29 00:26 discovery_index | 見出し検索
+C0014 Looking for new/smaller IEMs | Audio Science Review (ASR) Forum | 12/29 01:47 discovery_index | 見出し検索
+C0032 XENNS Mangird Tea Pro SE | 2DD + 6BA Hybrid IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/xenns-mangird-tea-pro-se
 ### tws
-C0079 Exclusive: A clear look at Samsung's upcoming Galaxy Buds Active earbuds | SamMobile | 12/28 19:26 discovery_index | 見出し検索
-C0067 Nothing Phone 4c launches with a simpler design, 4GB of RAM, and a ~$258 price tag | Android Authority | 12/28 16:43 discovery_index | 見出し検索
-C0077 Oneui9 earbuds 4 pro no animation when opening the case on s25 | samsung.com | 12/28 19:37 discovery_index | 見出し検索
-C0085 Samsung's 14-inch 'Origin' Android laptop makes its first appearance in a new leak | Android Authority | 12/28 17:58 discovery_index | 見出し検索
-C0006 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/28 03:13 discovery_index | 見出し検索
-C0001 Wireless Headphone - shenzhenaudio | shenzhenaudio | 12/28 01:45 discovery_index | 見出し検索
-C0005 Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 | OnePlus Community | 12/28 05:50 discovery_index | 見出し検索
+C0025 Galaxy Buds Active may lack wireless charging | SamMobile | 12/29 00:19 feed_published | https://www.sammobile.com/news/galaxy-buds-active-may-lack-wireless-charging
+C0011 My favorite tips and tricks for new AirPods users | 9to5Mac AirPods | 12/29 00:08 feed_published | https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5
+C0024 SamMobile Daily Recap, December 28, 2026: Galaxy Buds Active with ear hooks, Galaxy S27 launch timeframe, and more | SamMobile | 12/29 02:59 feed_published | https://www.sammobile.com/news/sammobile-daily-recap-december-28-2026
+C0013 Samsung's first over-ear headphones and ear-hook earbuds leak in images | GSMArena | 12/29 11:21 article_metadata | https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php
+C0001 Your AirPods Pro 3 Might Be Eating Your iPhone's Storage | MacRumors | 12/29 06:43 article_metadata | https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug
 ### bluetooth_dac
-C0090 FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157193.html
+C0035 FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157193.html
 
-## direct (7)
+## direct (11)
 ### wired
-C0027 20万円超の高級LANケーブルを借りパクしてます。by秋山真 | AV Watch Audio | 12/28 11:00 article_metadata | https://av.watch.impress.co.jp/docs/topic/pb2026/2168006.html
-C0089 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
-C0088 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
-C0026 【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞ | PHILE WEB | 12/28 07:30 article_metadata | https://www.phileweb.com/review/column/202612/28/3279.html
-C0025 今年最高の画質「落下の王国」UHD BD、驚愕のプレーヤーMAGNETAR「ULTIMA」。'26年印象的アイテム後編 | AV Watch Audio | 12/28 08:00 article_metadata | https://av.watch.impress.co.jp/docs/series/asakura/2165340.html
+C0034 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
+C0033 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
+C0010 ‘26年紅白初出場アイドル曲の聴きどころはこれだ！EBiDAN・Aぇ!・＝LOVE・きゅーすと(＋モナキ) | AV Watch Audio | 12/29 08:00 article_metadata | https://av.watch.impress.co.jp/docs/topic/2167616.html
+C0027 『劇音版 Ado STADIUM LIVE 2026「Ao」』2027年2月に5.1ch/7.1chで上映決定 。映画館で体験する最高のライブを一足先に体験してきた | PHILE WEB | 12/29 15:45 article_metadata | https://www.phileweb.com/news/d-av/202612/29/66704.html
+C0004 【2026年の素敵なお買い物】「聴く」「録る」「考える」の可能性を広げた3つのアイテム＜生形三郎さん＞ | PHILE WEB | 12/29 07:30 article_metadata | https://www.phileweb.com/review/column/202612/29/3305.html
+C0003 現代の高音質の新基準。マランツのエントリー「70シリーズ」をオーディオ銘機賞審査委員がクロスレビュー！ | PHILE WEB | 12/29 07:00 article_metadata | https://www.phileweb.com/review/article/202612/29/6790.html
+C0030 純国産“ひさご電材”からプレミアムブランドが誕生！ゴードの電源ケーブル＆USBケーブルの魅力を検証 | PHILE WEB | 12/29 15:01 feed_published | http://www.phileweb.com/review/article/202612/30/6765.html
 ### portable_dac
-C0091 FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157192.html
+C0036 FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157192.html
+C0012 Woo Audio WA33 2nd Gen Review | Headfonia | 12/29 07:30 article_metadata | https://www.headfonia.com/woo-audio-wa33-2nd-gen-review
 ### tws
-C0082 We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro | SamMobile | 12/28 23:51 article_metadata | https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look
+C0029 AirPods Pro 3: erro de firmware enche o iPhone com mais de 120 GB de dados | TugaTech | VideoCardz | 12/29 19:13 feed_published | https://tugatech.com.pt/t96393-airpods-pro-3-erro-de-firmware-enche-o-iphone-com-mais-de-120-gb-de-dados
+C0002 TALIX H50 review | SoundGuys | 12/29 04:11 article_metadata | https://www.soundguys.com/talix-h50-review-167037
 
-## discovery (62)
+## discovery (12)
 ### wired
-C0059 (Last PD #) Campfire Audio Clara with Time Stream Ultra Cable | Head-Fi.org | 12/28 14:51 discovery_index | 見出し検索
-C0045 (PD#) Brise Akagane Cable 8w 4.4mm | Head-Fi.org | 12/28 07:59 discovery_index | 見出し検索
-C0039 (PD) Quill Acoustics Satin | Head-Fi.org | 12/28 06:21 discovery_index | 見出し検索
-C0018 *one-of-a-kind* HE6 6-screw + detachable cable! | Head-Fi.org | 12/28 01:27 discovery_index | 見出し検索
-C0038 [PD] Decware Taboo MKiii | Head-Fi.org | 12/28 07:59 discovery_index | 見出し検索
-C0002 Account - shenzhenaudio | shenzhenaudio | 12/28 01:45 discovery_index | 見出し検索
-C0040 Bang & Olufsen H95 Black | Head-Fi.org | 12/28 09:21 discovery_index | 見出し検索
-C0057 Black Sand Silver Reference Mk 5 power cord | Head-Fi.org | 12/28 11:13 discovery_index | 見出し検索
-C0032 Closed: Oriolus EJ01 | Head-Fi.org | 12/28 03:49 discovery_index | 見出し検索
-C0054 Dunu SA6 Ultra | Head-Fi.org | 12/28 06:52 discovery_index | 見出し検索
-C0048 Feedback: Request new ToS rule regarding AI generated reviews | Head-Fi.org | 12/28 23:27 discovery_index | 見出し検索
-C0042 FS (Local Pickup Only - MD/DC/PA): Eddie Current Aficionado #33 2A3 Tube Amp w/ External PSU, WE 396A & Original Boxes | Head-Fi.org | 12/28 06:21 discovery_index | 見出し検索
-C0024 GiveSendGo for Ric Schultz [Electronic Visionary Systems] | Head-Fi.org | 12/28 01:56 discovery_index | 見出し検索
-C0058 GUCraftsman 2Pin 6N Single Crystal Silver 4.4mm Cable | Head-Fi.org | 12/28 11:13 discovery_index | 見出し検索
-C0056 HEDD DX vs D1 (and Aune AR9000, AR3000, Dunu Arashi) | Head-Fi.org | 12/28 07:13 discovery_index | 見出し検索
-C0055 HifiMan HE6se V1 | Head-Fi.org | 12/28 11:13 discovery_index | 見出し検索
-C0016 iBasso D18 Crotalus | Head-Fi.org | 12/28 03:15 discovery_index | 見出し検索
-C0015 Khadas Tea Pro | Head-Fi.org | 12/28 03:21 discovery_index | 見出し検索
-C0021 Kiwi ears astral (green) | Head-Fi.org | 12/28 03:49 discovery_index | 見出し検索
-C0060 Lotoo PAW Gold Touch with 1TB SD Card | Head-Fi.org | 12/28 06:21 discovery_index | 見出し検索
-C0066 MUSE HiFi M7 Player Review | Headfonics | 12/28 19:44 discovery_index | 見出し検索
-C0052 Naim Uniti Atom | Head-Fi.org | 12/28 09:21 discovery_index | 見出し検索
-C0037 NF ACOUS NA25 | Head-Fi.org | 12/28 23:01 discovery_index | 見出し検索
-C0041 Puck Strap for Rosson RAD-0 | Head-Fi.org | 12/28 12:23 discovery_index | 見出し検索
-C0061 Qobuz introducing bit-perfect for Android app | Head-Fi.org | 12/28 08:47 discovery_index | 見出し検索
-C0047 Rosson Rad-0 Original Pads, New | Head-Fi.org | 12/28 11:13 discovery_index | 見出し検索
-C0065 Schiit (HappenedStammtisch) Thread - Head-Fi | Head-Fi.org | 12/28 01:22 discovery_index | 見出し検索
-C0044 Shanling M8T Copper **Mint** | Head-Fi.org | 12/28 06:21 discovery_index | 見出し検索
-C0064 Singxer SA1 | Head-Fi.org | 12/28 06:49 discovery_index | 見出し検索
-C0036 SOLD - Audeze LCDi4 | Head-Fi.org | 12/28 09:21 discovery_index | 見出し検索
-C0049 Sonic Visions podcast episode 31 | Head-Fi.org | 12/28 13:34 discovery_index | 見出し検索
-C0053 Stax SR-009 | Head-Fi.org | 12/28 11:13 discovery_index | 見出し検索
-C0063 Tansio Mirai Shock 425 shipped usa only | Head-Fi.org | 12/28 06:52 discovery_index | 見出し検索
-C0012 Thieaudio Valhalla | Head-Fi.org | 12/28 06:52 discovery_index | 見出し検索
-C0035 Vortex Reference Limited edition 78/100 | Head-Fi.org | 12/28 21:25 discovery_index | 見出し検索
-C0043 WTB - ZMF Pads for Arya | Head-Fi.org | 12/28 09:21 discovery_index | 見出し検索
-C0014 WTB : Asgard X (Black) | Head-Fi.org | 12/28 06:21 discovery_index | 見出し検索
-C0022 Xduoo MT-604 | Head-Fi.org | 12/28 03:15 discovery_index | 見出し検索
-C0033 ZiiGaat x 0DiBi: SAMSAM | Head-Fi.org | 12/28 06:57 discovery_index | 見出し検索
-C0019 Ziigaat x Jay Audio Seraphim w/ extra cable | Head-Fi.org | 12/28 03:49 discovery_index | 見出し検索
-### portable_dac
-C0008 Will this RCA switch degrade my audio? or use an ADC? | Audio Science Review (ASR) Forum | 12/28 04:41 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:22440318083a
-C0010 Adding a sub to a 2 ch. system...how to (methods) | Audio Science Review (ASR) Forum | 12/28 04:49 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:42bdd7849ddf
-C0081 Brains | Audio Science Review (ASR) Forum | 12/28 11:57 discovery_index | 見出し検索
-C0062 Chord Qutest DAC | Head-Fi.org | 12/28 09:21 discovery_index | 見出し検索
-C0007 Edorox | Audio Science Review (ASR) Forum | 12/28 01:16 discovery_index | 見出し検索
-C0023 Fiio Warmer R2R dac/amp. Silver | Head-Fi.org | 12/28 03:15 discovery_index | 見出し検索
-C0031 K11 or K11 R2R for the HD600? | Audio Science Review (ASR) Forum | 12/28 11:26 discovery_index | 見出し検索
-C0028 wielder | Audio Science Review (ASR) Forum | 12/28 08:04 discovery_index | 見出し検索
-C0030 WiiM Ultimate | Audio Science Review (ASR) Forum | 12/28 11:22 discovery_index | 見出し検索
+C0019 Campfire Audio Andromeda Gold Ti | Head-Fi.org | 12/29 00:26 discovery_index | 見出し検索
+C0022 EFEP Poison Frog Gold Planar (Serene) | Head-Fi.org | 12/29 09:32 discovery_index | 見出し検索
+C0015 Elysian Annihilator 2023 | Head-Fi.org | 12/29 08:36 discovery_index | 見出し検索
+C0007 First Thread Intro | Head-Fi.org | 12/29 05:23 discovery_index | 見出し検索
+C0021 Poison Frog Planar | Head-Fi.org | 12/29 09:32 discovery_index | 見出し検索
+C0020 Schiit SYS (Silver) | Head-Fi.org | 12/29 08:18 discovery_index | 見出し検索
+C0023 Singxer SA-2 | Head-Fi.org | 12/29 09:32 discovery_index | 見出し検索
+C0016 VE Devastator Pro - 3.5mm | Head-Fi.org | 12/29 09:32 discovery_index | 見出し検索
+C0017 Vortex Reference | Head-Fi.org | 12/29 09:32 discovery_index | 見出し検索
 ### tws
-C0071 Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos | Android Authority | 12/28 23:47 discovery_index | 見出し検索
-C0080 Exclusive: Clear images of Samsung's upcoming Galaxy Buds Active | SamMobile | 12/28 19:19 discovery_index | 見出し検索
-C0073 Galaxy XCover 8 leak reveals a new look, faster chip, and eight years of updates | Android Authority | 12/28 18:09 discovery_index | 見出し検索
-C0070 Google Fi's new Super Network: What it costs, what you need, and how it compares to US Mobile | Android Authority | 12/28 21:34 discovery_index | 見出し検索
-C0074 Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio | Android Authority | 12/28 21:56 discovery_index | 見出し検索
-C0068 Motorola Razr 2027 listing gives us first potential look, reveals wireless charging details | Android Authority | 12/28 15:23 discovery_index | 見出し検索
-C0069 Nothing CEO calls on Phone 3a and 4a owners to help investigate overnight battery drain | Android Authority | 12/28 18:05 discovery_index | 見出し検索
-C0072 Peanuts Native now lets you turn over 500 Switch games into unofficial Android ports | Android Authority | 12/28 18:22 discovery_index | 見出し検索
-C0086 Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key | Android Authority | 12/28 19:32 discovery_index | 見出し検索
-C0084 Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs | Android Authority | 12/28 21:27 discovery_index | 見出し検索
-C0003 Writer | Android Authority | 12/28 23:22 discovery_index | 見出し検索
-C0083 Your Gmail inbox will soon stop pulling in mail from other accounts | Android Authority | 12/28 12:46 discovery_index | 見出し検索
-C0075 YouTube Music now lets you pin your favorite playlists and albums to the top of your Library | Android Authority | 12/28 19:55 discovery_index | 見出し検索
+C0026 Dolphin’s latest update fixes broken graphics and adds hotkey support | Android Authority | 12/29 12:23 discovery_index | 見出し検索
+C0009 Galaxy Buds FE Issues | samsung.com | 12/29 00:23 discovery_index | 見出し検索
+C0008 Samsung Galaxy Buds Active may arrive without wireless charging support | Android Authority | 12/29 01:55 discovery_index | 見出し検索
 
 ## audit (0)
