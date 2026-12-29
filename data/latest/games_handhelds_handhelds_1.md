@@ -1,4 +1,4 @@
-# handhelds / 2026-12-28 / 候補 1–26
+# handhelds / 2026-12-28 / 候補 1–27
 
 - [バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」](https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html) — PC Watch｜優先｜2026-12-27T21:03:00+00:00 UTC｜article_metadata
 - [ANBERNIC and MANGMI might be using recycled storage chips in brand-new handhelds - Android Authority](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFZEUzZiWTFnU2JxSDVZcVUxdG02SmJtTUJieFF2a0FrVEtWbUpZSFB5cHBxYlNtOWllMGdFTDlVSkhsTEFpS3ZwSjNoZVRkcTkxNHg0VjVrd1Rsa2hkbFYwNmFRWDJWVThkN3ZKSlpvMDhkNmFfLWpKckxtZ2pYWW9yTkt0cUNWS1lRSHVIaU1yVVhs?oc=5) — Android Authority TWS｜優先｜2026-12-28T11:18:00+00:00 UTC｜discovery_index
@@ -8,6 +8,7 @@
 - [Merged PR #3810: kwin: default to the preferred display mode](https://github.com/ROCKNIX/distribution/pull/3810) — ROCKNIX merged PR｜要確認｜2026-12-28T11:57:26+00:00 UTC｜github_event
 - [Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display](https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display) — TechPowerUp｜要確認｜2026-12-27T23:31:32+00:00 UTC｜feed_published
 - [Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs](https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds) — Tom’s Hardware｜要確認｜2026-12-27T15:00:00+00:00 UTC｜article_metadata
+- [War Thunder benchmarks – Do you really need a gaming laptop for tank battles?](https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html) — Notebookcheck Handheld｜要確認｜2026-12-28T11:22:00+00:00 UTC｜article_metadata
 - [Xbox Series „XS“: Bastler zersägt Microsofts Konsole für einen Handheld](https://www.computerbase.de/news/gaming/xbox-series-xs-bastler-zersaegt-microsofts-konsole-fuer-einen-handheld.100995) — ComputerBase｜要確認｜2026-12-28T05:00:00+00:00 UTC｜article_metadata
 - [muOS Goes Supernova With Over 350 Changes](https://retrohandhelds.gg/muos-goes-supernova-with-over-350-changes) — Retro Handhelds｜要確認｜2026-12-27T18:28:48+00:00 UTC｜article_metadata
 - [Dragon Age: Dreadwolf loses another veteran BioWare producer - Steam](https://news.google.com/rss/articles/CBMijgFBVV95cUxOcXhibmk1dE03UXNUQTA5WEp6VVFTMkNTQjByaFc1aVVnSV9iOUlWLUVLbm94RlZkLTg5M0hNcXFsTWU5bGRuMG1FZ3FDUml5M0dxLWhDdFlFbGFyUXlQNGxsZkI5VU9CS3phcDVfQWlDTVlxRUN4WWJ0RXdXTlRTVVlWaVdKdE9IZGN3QktB?oc=5) — Valve Steam Deck｜要確認｜2026-12-28T07:30:11+00:00 UTC｜discovery_index

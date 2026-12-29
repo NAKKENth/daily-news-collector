@@ -4,9 +4,9 @@
 
 - [ai 1–50件](pc_ai_ai_1.md)
 - [ai 51–100件](pc_ai_ai_2.md)
-- [ai 101–113件](pc_ai_ai_3.md)
+- [ai 101–114件](pc_ai_ai_3.md)
 - [pc 1–50件](pc_ai_pc_1.md)
 - [pc 51–100件](pc_ai_pc_2.md)
 - [pc 101–150件](pc_ai_pc_3.md)
 - [pc 151–182件](pc_ai_pc_4.md)
-- [smartphones 1–29件](pc_ai_smartphones_1.md)
+- [smartphones 1–28件](pc_ai_smartphones_1.md)

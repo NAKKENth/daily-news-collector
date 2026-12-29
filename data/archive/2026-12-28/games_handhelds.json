@@ -922,7 +922,7 @@
           "url": "https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html",
           "source": "Notebookcheck mobile",
           "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T13:17:00+00:00",
           "title": "Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II"
         }
@@ -930,6 +930,44 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-28T14:17:00+01:00",
       "article_modified_raw": "2026-12-28T14:23:35+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "4cfa8d5f7bee94632c3c8a6f",
+      "topic": "handhelds",
+      "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?",
+      "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "We benchmark War Thunder on 12 GPUs from AMD, Intel, Nvidia and Qualcomm. How smoothly does Tank Battle run at 1080p, 1440p and 4K?",
+      "published_utc": "2026-12-28T11:22:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T11:22:00+00:00",
+          "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?"
+        },
+        {
+          "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T11:22:00+00:00",
+          "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T12:22:00+01:00",
+      "article_modified_raw": "2026-12-28T12:22:16+01:00",
       "enrichment": "article_metadata"
     },
     {

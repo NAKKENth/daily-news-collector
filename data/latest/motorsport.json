@@ -242,6 +242,32 @@
       ]
     },
     {
+      "id": "5c578c4d40771b711dcea5e6",
+      "topic": "NASCAR",
+      "title": "NASCAR Cup Series Chase Archives - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "NASCAR Cup Series Chase Archives NASCAR.com",
+      "published_utc": "2026-12-28T09:40:30+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdHBIMzNhNmFJR3ZWRWl0ZDBkZ3k0Q1hfck85X0lSV201clpYeHJVbDVrOUE0elZabkpZYkpINTV4RVR4eGpwdzI4aXBKZlVKNmlMalRnZFlaa0JwYUI4OTRJYnFiMVVFRW5FZU56RGlmUS1PTjdIY3A1aEhmVVVkWUxLT0dac2JKYTFRUUtUcjE4VWdkUGRZ?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T09:40:30+00:00",
+          "title": "NASCAR Cup Series Chase Archives - NASCAR.com"
+        }
+      ]
+    },
+    {
       "id": "c0b1f7152d2d96ac30c2fcdc",
       "topic": "F1",
       "title": "Why the Barcelona-Catalunya Grand Prix is special - Formula 1",
@@ -746,16 +772,16 @@
     {
       "id": "42889d3ff8a6070a372a317c",
       "topic": "F1",
-      "title": "Moreira: “Ho commesso un errore, sono ingiustificabile. Chiedo scusa a tutti”",
+      "title": "Moreira: &#8220;Ho commesso un errore, sono ingiustificabile. Chiedo scusa a tutti&#8221;",
       "url": "https://www.formulapassion.it/motogp/motogp-news/incidente-moreira-ho-commesso-un-errore-sono-ingiustificabile-chiedo-scusa-a-tutti",
       "source": "FormulaPassion",
       "publisher": "FormulaPassion",
-      "description": "Diogo Moreira si è scusato su Instagram per l'incidente stradale che ha causato il giorno di Natale a Lleida. Il brasiliano è risultato positivo all'alcoltest",
+      "description": "Diogo Moreira si è scusato su Instagram per l'incidente stradale che ha causato il giorno di Natale a Lleida, in Spagna",
       "published_utc": "2026-12-27T15:38:06+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -763,11 +789,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/incidente-moreira-ho-commesso-un-errore-sono-ingiustificabile-chiedo-scusa-a-tutti",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T15:38:06+00:00",
-          "title": "Moreira: “Ho commesso un errore, sono ingiustificabile. Chiedo scusa a tutti”"
+          "title": "Moreira: &#8220;Ho commesso un errore, sono ingiustificabile. Chiedo scusa a tutti&#8221;"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T15:38:06+00:00",
+      "article_modified_raw": "2026-12-27T15:38:09+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "991d5201262cf6a5194dd5a9",
@@ -824,7 +854,9 @@
           "published_utc": "2026-12-27T15:00:28+00:00",
           "title": "2026 Pictures Of The Year: Andrew Scott"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "401 Client Error: Unauthorized for url: https://www.dailysportscar.com/2026/12/27/2026-pictures-of-the-year-andrew-scott.html"
     },
     {
       "id": "c69e0f3b68e5583fa6433abe",
@@ -2135,8 +2167,8 @@
           "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "9720ab90e0311f6c092b1ce4",
@@ -2162,7 +2194,9 @@
           "published_utc": "2026-12-28T13:30:03+00:00",
           "title": "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242"
     },
     {
       "id": "f138406852bd19822d38ee2e",
@@ -2315,12 +2349,12 @@
       "url": "https://www.rallit.fi/wrc-tahden-tallista-valmistui-todellinen-subaru-hirvio-teholukema-on-jarjeton",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Hayden Paddonin tiimi rakensi huiman version 1990-luvun lopun legendaarisesta kaksiovisesta Subaru Impreza WRX -ralliautosta. Artikkeli WRC-tähden tallista valmistui todellinen Subaru-hirviö – teholukema on järjetön julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Hayden Paddonin tiimi rakensi huiman version 1990-luvun lopun legendaarisesta kaksiovisesta Subaru Impreza WRX -ralliautosta.",
       "published_utc": "2026-12-28T11:15:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2328,11 +2362,15 @@
           "url": "https://www.rallit.fi/wrc-tahden-tallista-valmistui-todellinen-subaru-hirvio-teholukema-on-jarjeton",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T11:15:00+00:00",
           "title": "WRC-tähden tallista valmistui todellinen Subaru-hirviö – teholukema on järjetön"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T11:15:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3c63a33049c19ff457d32674",
@@ -2371,12 +2409,12 @@
       "url": "https://www.rallit.fi/toyotan-odotetun-rallitykin-paljastuksen-ajankohta-julki",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Toyotan uuden GR Celica Rally1 -auton maailmanensiesittelyn ajankohta on vahvistunut. Artikkeli Toyotan odotetun rallitykin paljastuksen ajankohta julki julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Toyotan uuden GR Celica Rally1 -auton maailmanensiesittelyn ajankohta on vahvistunut.",
       "published_utc": "2026-12-28T09:10:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -2384,11 +2422,15 @@
           "url": "https://www.rallit.fi/toyotan-odotetun-rallitykin-paljastuksen-ajankohta-julki",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T09:10:00+00:00",
           "title": "Toyotan odotetun rallitykin paljastuksen ajankohta julki"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T09:10:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "60bbf53ddac0070bd8149527",
@@ -2397,12 +2439,12 @@
       "url": "https://www.rallit.fi/valtteri-bottas-paljastaa-kuinka-kiireessa-cadillacin-f1-auto-rakennettiin",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Valtteri Bottas suhtautuu erittäin optimistisesti Cadillacin mahdollisuuksiin F1-kaudella 2027, vaikka tallin ensimmäistä kautta varjostivat lukuisat lastentaudit. Artikkeli Valtteri Bottas paljastaa, kuinka kiireessä Cadillacin F1-auto rakennettiin julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Valtteri Bottas suhtautuu erittäin optimistisesti Cadillacin mahdollisuuksiin F1-kaudella 2027, vaikka tallin ensimmäistä kautta varjostivat lukuisat lastentaudit.",
       "published_utc": "2026-12-28T08:36:28+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -2410,11 +2452,15 @@
           "url": "https://www.rallit.fi/valtteri-bottas-paljastaa-kuinka-kiireessa-cadillacin-f1-auto-rakennettiin",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T08:36:28+00:00",
           "title": "Valtteri Bottas paljastaa, kuinka kiireessä Cadillacin F1-auto rakennettiin"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T08:36:28+00:00",
+      "article_modified_raw": "2026-12-28T08:36:30+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "73f8f8f49b878b7dba85574d",
@@ -5953,9 +5999,9 @@
       "description": "Il connubio tra la RC213V e il campione spagnolo ha fatto la storia del motociclismo; ora il colosso nipponico è pronto per una nuova era",
       "published_utc": "2026-12-28T10:34:30+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5963,11 +6009,15 @@
           "url": "https://www.formulapassion.it/motogp/motogp-news/honda-dice-addio-alla-rc213v-la-moto-dei-trionfi-di-marquez-e-non-solo",
           "source": "FormulaPassion",
           "publisher": "FormulaPassion",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T10:34:30+00:00",
           "title": "Honda dice addio alla RC213V, la moto dei trionfi di Marquez (e non solo)"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T10:34:30+00:00",
+      "article_modified_raw": "2026-12-28T10:53:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2507ad2c2c60eb60bc145cf9",
@@ -6384,12 +6434,12 @@
       "url": "https://www.gpblog.com/en/news/team-slammed-for-leaving-out-key-driver-from-end-of-season-social-media-video",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Haas has drawn criticism from fans after its video looking back on the 2026 Formula 1 season did not feature Esteban Ocon at all, despite the Frenchman driving for the team for most of the year, until he was replaced. The American outfit shared the clip on X, presenting it as a look back at a memora...",
+      "description": "Haas has drawn criticism from fans after its video looking back on the 2026 Formula 1 season did not feature Esteban Ocon at all, despite the Frenchman driving for the team for most of the year, until...",
       "published_utc": "2026-12-28T13:00:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6397,11 +6447,15 @@
           "url": "https://www.gpblog.com/en/news/team-slammed-for-leaving-out-key-driver-from-end-of-season-social-media-video",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T13:00:00+00:00",
           "title": "Team slammed for leaving out key driver from end of season social media video"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T13:00:00.000Z",
+      "article_modified_raw": "2026-12-28T13:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9b663c1692f61eac33236e40",
@@ -6470,12 +6524,12 @@
       "url": "https://www.gpblog.com/en/news/wolff-defends-current-generation-of-f1-cars-it-made-many-weekends-a-highlight",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Toto Wolff explained that he noticed how the approach to the current-generation cars had evolved over the 2026 Formula 1 season. The Mercedes team principal saw the naysayers get quieter over the course of the year. The current power units have been a major talking point throughout the 2026 F1 campa...",
+      "description": "Toto Wolff explained that he noticed how the approach to the current-generation cars had evolved over the 2026 Formula 1 season. The Mercedes team principal saw the naysayers get quieter over the cour...",
       "published_utc": "2026-12-28T08:00:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6483,11 +6537,15 @@
           "url": "https://www.gpblog.com/en/news/wolff-defends-current-generation-of-f1-cars-it-made-many-weekends-a-highlight",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T08:00:00+00:00",
           "title": "Wolff sees positive side of current F1 cars: 'It made many weekends a highlight'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T08:00:00.000Z",
+      "article_modified_raw": "2026-12-28T08:00:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "5c5a0143b357adc5fe600e00",
@@ -6526,12 +6584,12 @@
       "url": "https://www.gpblog.com/en/news/red-bull-racing-told-to-work-on-the-rb23-in-this-key-area",
       "source": "GPblog",
       "publisher": "GPblog",
-      "description": "Isack Hadjar explained where the next Red Bull car needs to improve ahead of the upcoming Formula 1 season. Red Bull Racing finished the 2026 season on a positive note. Max Verstappen scored multiple Grand Prix victories, while Hadjar finished on the podium several times and also secured his first-e...",
+      "description": "Isack Hadjar explained where the next Red Bull car needs to improve ahead of the upcoming Formula 1 season. Red Bull Racing finished the 2026 season on a positive note. Max Verstappen scored multiple...",
       "published_utc": "2026-12-28T03:30:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6539,11 +6597,15 @@
           "url": "https://www.gpblog.com/en/news/red-bull-racing-told-to-work-on-the-rb23-in-this-key-area",
           "source": "GPblog",
           "publisher": "GPblog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T03:30:00+00:00",
           "title": "Red Bull Racing told to work on the RB23 in this key area"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T03:30:00.000Z",
+      "article_modified_raw": "2026-12-28T03:30:00.000Z",
+      "enrichment": "article_metadata"
     },
     {
       "id": "eafdb797eabdbdce8de4370e",
@@ -6706,9 +6768,9 @@
       "description": "It's time to have your say in the latest RacingNews365 poll!",
       "published_utc": "2026-12-28T14:40:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6716,11 +6778,15 @@
           "url": "https://racingnews365.com/what-was-the-best-race-drive-of-the-2026-f1-season",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T14:40:00+00:00",
           "title": "What was the best race drive of the 2026 F1 season?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T15:40:00+01:00",
+      "article_modified_raw": "2026-12-28T09:33:18+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fd1803e9671b33ba32adb27a",
@@ -6732,9 +6798,9 @@
       "description": "The latest in RacingNews365's series of team reviews for 2026 brings us to McLaren.",
       "published_utc": "2026-12-28T13:45:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6742,11 +6808,15 @@
           "url": "https://racingnews365.com/mclaren-suffer-drastic-f1-drop-in-title-defence-blighted-by-what-ifs",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T13:45:00+00:00",
           "title": "McLaren suffer drastic F1 drop in title defence blighted by 'what ifs'"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T14:45:00+01:00",
+      "article_modified_raw": "2026-12-28T17:28:34+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "28217f9a46ac2f45824b7b0f",
@@ -6758,9 +6828,9 @@
       "description": "Some say Michael Schumacher was The Stig. All we know is...",
       "published_utc": "2026-12-28T12:55:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -6768,11 +6838,15 @@
           "url": "https://racingnews365.com/when-michael-schumacher-pretended-to-be-the-stig-on-top-gear",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T12:55:00+00:00",
           "title": "When Michael Schumacher pretended to be The Stig on Top Gear"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T13:55:00+01:00",
+      "article_modified_raw": "2026-12-28T17:28:17+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ba520a1c29f7713e7d9faa87",
@@ -6964,9 +7038,9 @@
       "description": "Oscar Piastri endured a challenging season with McLaren in 2026 and has been told to consider a new F1 home.",
       "published_utc": "2026-12-28T05:30:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -6974,11 +7048,15 @@
           "url": "https://racingnews365.com/oscar-piastri-backed-for-surprising-f1-team-switch-after-2027-season",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T05:30:00+00:00",
           "title": "Oscar Piastri backed for surprising F1 team switch after 2027 season"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T06:30:00+01:00",
+      "article_modified_raw": "2026-12-28T12:08:21+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0992377ca97f32ab90d92a0e",
@@ -7608,10 +7686,10 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 13,
-    "partial": 7,
-    "deferred": 4,
-    "empty": 2,
+    "ok": 9,
+    "deferred": 13,
+    "partial": 3,
+    "failed": 1,
     "skipped": 7
   }
 }

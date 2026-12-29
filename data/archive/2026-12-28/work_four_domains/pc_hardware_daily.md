@@ -1,14 +1,15 @@
 # pc_hardware | 2026-12-28 JST | v0.6.0 事前整理済み候補
 対象 2026-12-28 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-29T03:04:48+00:00 / 元候補 179件 / 確認単位 177件 / 監査退避 0件
+生成 2026-12-29T03:43:01+00:00 / 元候補 179件 / 確認単位 177件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
-収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:ok:cap/search=ok, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-trendforce:partial/search=ok, pc_ai-wccftech:skipped
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-trendforce:partial/search=ok, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (33)
+## priority (34)
 ### processors
 C0098 [News] CES 2027 Preview: NVIDIA May Outline Server Rental Plans, AMD, Intel CPU Updates, Samsung Humanoid Debut | TrendForce | 索16:45
+C0095 Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions | Tom’s Hardware | 記事20:30 | https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions
 C0007 GeForce RTX - NVIDIA | NVIDIA | 索08:30
 C0112 GeForce RTX 3070 Ti、大手3社のおおまかな再販台数が明らかに | NichePCGamer | RSS14:49 | https://www.nichepcgamer.com/archives/post-135207.html
 C0138 Get ANANTA onto GeForce Now as early as release day! | NVIDIA | 索15:52
@@ -17,7 +18,7 @@ C0147 Intel Core i5-14400F — CPU Package Temperature Sensor Update Frequency a
 C0060 Intel Core Ultra 9 4970K BFC Shows Up at UK Retailer with £558 Price Tag | TechPowerUp | RSS12:52 | https://www.techpowerup.com/356180/intel-core-ultra-9-4970k-bfc-shows-up-at-uk-retailer-with-gbp-558-price-tag
 C0178 Linux gives older Ryzen chips a speed boost by removing 67 lines of code | Steam | 索09:33
 C0062 Modder Runs macOS 27 on a 128-Core Arm PC With a Radeon RX 9070 XT | TechPowerUp | RSS10:26 | https://www.techpowerup.com/356178/modder-runs-macos-27-on-a-128-core-arm-pc-with-a-radeon-rx-9070-xt
-C0085 Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF Gaming motherboard from Newegg — just $643 buys your way into a solid foundation for an AM4 PC | Tom’s Hardware | RSS22:56 | https://www.tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc
+C0085 Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF Gaming motherboard from Newegg — just $643 buys your way into a solid foundation for an AM4 PC | Tom’s Hardware | 記事22:56 | https://www.tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc
 C0177 TechSpot - Linux gives older Ryzen chips a speed boost by removing 67 lines of code | Steam | 索07:44 | 束 v03:0c9b800c4b0a | 同見出し検索束（別事実は監査確認） C0179
 C0012 Vierfache GPU-Leistung: Bastler bringt Radeon RX 9070 XT am Mac mini zum Laufen | ComputerBase | 記事01:31 | https://www.computerbase.de/news/pc-systeme/comeback-auf-arm-bastler-bringt-macos-auf-128-kern-cpu-und-radeon-gpu.100989
 ### memory_storage
@@ -26,7 +27,7 @@ C0066 [News] SK hynix Hits HBM4E Mass Production Milestone, Betting on 8-High ov
 C0073 HBM4E: SK Hynix startet Serienfertigung mit 32 GB und 8 DRAM-Lagen | ComputerBase | 記事17:30 | https://www.computerbase.de/news/arbeitsspeicher/hbm4e-sk-hynix-startet-serienfertigung-mit-32-gb-und-8-dram-lagen.100997
 C0077 SK hynix Explores 3D DRAM Stacked Directly on Compute Dies as HBM Successor | TechPowerUp | RSS21:09 | https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor
 C0108 SK hynix Starts HBM4E Mass Production Early, but With a Smaller 32GB Stack | Hardware Busters | 記事19:08 | https://hwbusters.com/news/sk-hynix-starts-hbm4e-mass-production-early-but-with-a-smaller-32gb-stack
-C0088 SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target | Tom’s Hardware | RSS22:10 | https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply
+C0088 SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply | Tom’s Hardware | 記事22:10 | https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply
 ### windows
 C0009 Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97 | TechPowerUp | RSS11:22 | https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97
 ### displays
@@ -46,19 +47,20 @@ C0143 Intel Computing Improvement Program crashed 4 times over last 2 weeks (onc
 C0113 Metroid Prime 4: Beyond Gets a New Native PC Port With AMD FSR 4, Uncapped FPS, and Ultrawide Support | Wccftech | 記事23:21 | https://wccftech.com/metroid-prime-4-beyond-gets-a-new-native-pc-port-with-amd-fsr-4-uncapped-fps-and-ultrawide-support
 C0075 Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery | GSMArena | 記事16:41 | https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php
 
-## direct (68)
+## direct (67)
 ### processors
+C0027 Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead | Tom’s Hardware | 記事00:20 | https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead
 C0094 Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing — brings up to 64 GB of memory, multi-frame generation, and DirectX 12 Ultimate | Tom’s Hardware | 記事20:50 | https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate
 C0084 Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713 — Core Ultra 9 4970K and Core Ultra 7 4870K hint at higher prices | Tom’s Hardware | 記事23:10 | https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices
 C0103 Intel Core Ultra 9 4970K BFC 與 Core Ultra 7 4870K 可能價格曝光 | BenchLife | 記事14:18 | https://benchlife.info/intel-core-ultra-9-4970k-bfc-core-ultra-7-4870k-bfc-price-show-at-uk
 C0111 Intel Nova LakeデスクトップCPUが早くも海外ショップに掲載。お値段は。Core Ultra 9 4970K BFCとCore Ultra 7 4870K BFC | NichePCGamer | RSS16:58 | https://www.nichepcgamer.com/archives/post-135219.html
-C0039 Linux 7.5 Boosts AMD Strix Halo In Gaming, Networking, And CPU Workloads, Early Benchmarks Reveal | Wccftech | RSS03:00 | https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads
+C0039 Linux 7.5 Boosts AMD Strix Halo In Gaming, Networking, And CPU Workloads, Early Benchmarks Reveal | Wccftech | 記事03:00 | https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads
 ### memory_storage
 C0070 Lexar Thor Ultra SSD im Test: Der Donnergott kommt mit Controller-Premiere | ComputerBase | 記事21:00 | https://www.computerbase.de/artikel/storage/lexar-thor-ultra-ssd-test.100713
 ### semiconductors
 C0038 Final Fantasy VII Rebirth Path Tracing Mod Runs at 60 FPS on an RTX 5090 With an i7 13700K, Says Digital Foundry, Praising It as ‘Phenomenal’ | Wccftech | 記事04:30 | https://wccftech.com/final-fantasy-7-rebirth-path-tracing-mod-rtx-5090-60-fps
 C0083 Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV | Tom’s Hardware | RSS23:30 | https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large
-C0037 Huawei’s Patent Reveals A Backup Plan To Circumvent The U.S. Trade Ban And Develop 1.4nm-Class Chips Without Needing Immersion Lithography | Wccftech | RSS06:56 | https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf
+C0037 Huawei’s Patent Reveals A Backup Plan To Circumvent The U.S. Trade Ban And Develop 1.4nm-Class Chips Without Needing Immersion Lithography | Wccftech | 記事06:56 | https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf
 C0057 Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III | Tom’s Hardware | RSS08:20 | https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress
 C0036 Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ | TechCrunch | 記事07:15 | https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable
 ### ai_hardware
@@ -74,8 +76,6 @@ C0002 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 |
 C0058 Analyst Predicts Sony Will "Subsidize the Hell Out Of" Early PS6 Hardware | TechPowerUp | RSS09:08 | https://www.techpowerup.com/356176/analyst-predicts-sony-will-subsidize-the-hell-out-of-early-ps6-hardware
 C0081 ASRock Announce Two New Displays Ahead of CES 2027 | TFTCentral | 記事20:09 | https://tftcentral.co.uk/news/asrock-announce-two-new-displays-ahead-of-ces-2027
 C0116 ASRock Z990 Taichi OCF Succeeds The Z890 Taichi OCF As The Brand’s Extreme Overclocking Board For Nova Lake-S | Wccftech | 記事20:52 | https://wccftech.com/asrock-introduces-four-z990-motherboards-under-taichi-series
-C0095 Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease | Tom’s Hardware | RSS20:30 | https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions
-C0027 Asus server motherboard ditches onboard PCIe slots entirely for copper cables | Tom’s Hardware | RSS00:20 | https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead
 C0014 ASUS Walks Back "Next-Generation Graphics Cards" Promise for CES 2027 | TechPowerUp | RSS05:38 | https://www.techpowerup.com/356160/asus-walks-back-next-generation-graphics-cards-promise-for-ces-2027
 C0069 Atari 2600+ und 7800+: Fan-Patch ermöglicht auf Ret­ro-Konsole Spie­le per USB | ComputerBase | 記事21:13 | https://www.computerbase.de/news/gaming/atari-2600-plus-und-7800-plus-fan-patch-ermoeglicht-auf-retro-konsole-spiele-per-usb.101001
 C0017 ATOKが間違えた文章も正しく変換。AI対応IMEが話題らしいので試してみた | PC Watch | 記事06:21 | https://pc.watch.impress.co.jp/docs/topic/feature/2167818.html
@@ -98,10 +98,10 @@ C0031 Light Origins Opens a Beta of LightManip-0, a Robot Arm Model That Plans i
 C0061 Linux 7.5 Benchmarks Show Significant Performance Boosts on AMD Strix Halo | TechPowerUp | RSS12:18 | https://www.techpowerup.com/356179/linux-7-5-benchmarks-show-significant-performance-boosts-on-amd-strix-halo
 C0022 Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail | Tom’s Hardware | RSS02:10 | https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous
 C0093 Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage | Tom’s Hardware | RSS21:10 | https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper
-C0019 MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy | Tom’s Hardware | RSS03:25 | https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199
+C0019 MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy — grab the thin-and-light Cyborg A15 AI for just $1,199 | Tom’s Hardware | 記事03:25 | https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199
 C0110 Nova Lake Price Leak Puts the 28-Core Flagship at £558, but UK Buyers Would Pay £670 | Hardware Busters | 記事16:08 | https://hwbusters.com/news/nova-lake-price-leak-puts-the-28-core-flagship-at-558-but-uk-buyers-would-pay-670
 C0055 NVIDIA Plans Top-Tier AI Models, Leaves the Specializing to Partners | TechPowerUp | RSS07:52 | https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners
-C0020 Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser | Tom’s Hardware | RSS02:58 | https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync
+C0020 Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser — Bookworm supports annotations, bookmarks, and encrypted multi-device sync | Tom’s Hardware | 記事02:58 | https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync
 C0028 PlayStation 4 com jailbreak atinge 120 Hz com Frame Generation 4x e recebe Discord | TugaTech | VideoCardz | RSS03:47 | https://tugatech.com.pt/t96351-playstation-4-com-jailbreak-atinge-120-hz-com-frame-generation-4x-e-recebe-discord
 C0051 PlayStation's New Privacy Policy Lets Sony Train AI on Player Data | TechPowerUp | RSS08:58 | https://www.techpowerup.com/356175/playstations-new-privacy-policy-lets-sony-train-ai-on-player-data
 C0105 PlayStation’s Privacy Policy Lets Sony Train AI on Player Data, and There Is No Switch to Turn It Off | Hardware Busters | 記事22:08 | https://hwbusters.com/news/playstations-privacy-policy-lets-sony-train-ai-on-player-data-and-there-is-no-switch-to-turn-it-off
@@ -114,7 +114,7 @@ C0090 Taiwan pulls 47 rooftop satellite antennas over China missile fears | Tom�
 C0076 U.S. Government Removes CXMT from Restricted Chinese Companies List | TechPowerUp | RSS23:26 | https://www.techpowerup.com/356192/u-s-government-removes-cxmt-from-restricted-chinese-companies-list
 C0092 US data center permits jumped 83% to 2,080 in 2026, tracker says | Tom’s Hardware | RSS21:24 | https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects
 C0072 Vodafone: Mobiler Datenverkehr steigt 2026 um 28 Prozent | ComputerBase | 記事18:30 | https://www.computerbase.de/news/internet/vodafone-mobiler-datenverkehr-steigt-2026-um-28-prozent.101000
-C0114 Wccftech’s Best Adventure Games of 2026 – Big Walk, Cairn, Mixtape, and More Weird, Wonderful Journeys That Really Shouldn’t Be Missed | Wccftech | RSS23:00 | https://wccftech.com/wccftech-best-adventure-games-of-2026
+C0114 Wccftech’s Best Adventure Games of 2026 – Big Walk, Cairn, Mixtape, and More Weird, Wonderful Journeys That Really Shouldn’t Be Missed | Wccftech | 記事23:00 | https://wccftech.com/wccftech-best-adventure-games-of-2026
 C0033 Windows11でファイル履歴がオンにならない不具合。直す方法あり | NichePCGamer | RSS03:00 | https://www.nichepcgamer.com/archives/post-132799.html
 C0029 ペットボトルから給水できる電動高圧洗浄機「コードレス高圧ちょい洗浄機」がサンコーから | AKIBA PC Hotline | 記事00:00 | https://akiba-pc.watch.impress.co.jp/docs/topic/popular/2163420.html
 C0018 大原はあんまり使ってません……いえ、控えめにAIを使ってます | PC Watch | 記事06:12 | https://pc.watch.impress.co.jp/docs/column/ai-relay/2168326.html

@@ -65,7 +65,7 @@
       "source": "Android Authority TWS",
       "publisher": "Android Authority",
       "description": "Writer Android Authority",
-      "published_utc": "2026-12-28T13:24:52+00:00",
+      "published_utc": "2026-12-28T14:22:09+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -78,7 +78,7 @@
           "source": "Android Authority TWS",
           "publisher": "Android Authority",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T13:24:52+00:00",
+          "published_utc": "2026-12-28T14:22:09+00:00",
           "title": "Writer - Android Authority"
         }
       ]
@@ -2076,32 +2076,6 @@
       ]
     },
     {
-      "id": "1e3734012a60e9f5bbf6c5ed",
-      "topic": "tws",
-      "title": "We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro - SamMobile",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSHBBZEIwWDVob2JSMjBVNHNCYzhNQnFpN1gwUVk4YmZDdllKc0ZjZVp0S3BQeVYtaEUtbV8yRDVQRnlpZ3B1UEJUVWRScEtPaXVqZFgtNENZeE95YlZ5NE01VzkzdmgxVVViUk1ONlM5c1ZCeS1xR29iMFAtNUl5cjlwN19zVlhURFE?oc=5",
-      "source": "SamMobile",
-      "publisher": "SamMobile",
-      "description": "We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro SamMobile",
-      "published_utc": "2026-12-28T14:51:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSHBBZEIwWDVob2JSMjBVNHNCYzhNQnFpN1gwUVk4YmZDdllKc0ZjZVp0S3BQeVYtaEUtbV8yRDVQRnlpZ3B1UEJUVWRScEtPaXVqZFgtNENZeE95YlZ5NE01VzkzdmgxVVViUk1ONlM5c1ZCeS1xR29iMFAtNUl5cjlwN19zVlhURFE?oc=5",
-          "source": "SamMobile",
-          "publisher": "SamMobile",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T14:51:00+00:00",
-          "title": "We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro - SamMobile"
-        }
-      ]
-    },
-    {
       "id": "4cc7c85c9bd34e78f5c3b727",
       "topic": "tws",
       "title": "Exclusive: Clear images of Samsung's upcoming Galaxy Buds Active - SamMobile",
@@ -2150,6 +2124,140 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T02:57:35+00:00",
           "title": "Brains - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "8f5a271314bd99e05550cc47",
+      "topic": "tws",
+      "title": "We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro",
+      "url": "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look",
+      "source": "SamMobile",
+      "publisher": "SamMobile",
+      "description": "We provide an exclusive first look at the hearing aid feature that's coming to Samsung's Pro wireless earbuds.",
+      "published_utc": "2026-12-28T14:51:17+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look",
+          "source": "SamMobile",
+          "publisher": "SamMobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T14:51:17+00:00",
+          "title": "We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T14:51:17+00:00",
+      "article_modified_raw": "2026-12-28T14:51:23+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "b04e8b44c3838e53f6dbb348",
+      "topic": "tws",
+      "title": "Your Gmail inbox will soon stop pulling in mail from other accounts - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTNYZ2o5aFRndkprWnVwNGRSeEJVRHNGYV9sYUxxSlh1NGhVS3JYQjJsUUpmY05QbEowbnV4cFFGcWlmVjVHMDZqa256andndW5Ob3J4OHN6NjlWbnJkeHNwZ1hkRVZrMzhEUHgzampFOWtVMi0xUEVGdDk3TEtnSFoyenkxY2VOWU1v?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Your Gmail inbox will soon stop pulling in mail from other accounts Android Authority",
+      "published_utc": "2026-12-28T03:46:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOTNYZ2o5aFRndkprWnVwNGRSeEJVRHNGYV9sYUxxSlh1NGhVS3JYQjJsUUpmY05QbEowbnV4cFFGcWlmVjVHMDZqa256andndW5Ob3J4OHN6NjlWbnJkeHNwZ1hkRVZrMzhEUHgzampFOWtVMi0xUEVGdDk3TEtnSFoyenkxY2VOWU1v?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T03:46:00+00:00",
+          "title": "Your Gmail inbox will soon stop pulling in mail from other accounts - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "159ae18c72e429924e8b9ad5",
+      "topic": "tws",
+      "title": "Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVUdHRU52RUJXU3dRX0FtN2NwNDdsWjdMM2t2aFYwNEZOUVJyWE1lNE9TbkM2b0wzZHpXOC1pMWtPZFlMdTZoRVNkTUVZVl9nWXY2Rl9lVHkxaURfX05KVnY1NzJYZVB1WVo1WGM0LVdXdlB6QlJOazFyblVBOFNWNk5B?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs Android Authority",
+      "published_utc": "2026-12-28T12:27:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVUdHRU52RUJXU3dRX0FtN2NwNDdsWjdMM2t2aFYwNEZOUVJyWE1lNE9TbkM2b0wzZHpXOC1pMWtPZFlMdTZoRVNkTUVZVl9nWXY2Rl9lVHkxaURfX05KVnY1NzJYZVB1WVo1WGM0LVdXdlB6QlJOazFyblVBOFNWNk5B?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:27:00+00:00",
+          "title": "Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "c4bea53c02879437d26e0fea",
+      "topic": "tws",
+      "title": "Samsung's 14-inch 'Origin' Android laptop makes its first appearance in a new leak - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcmJWUzIzMW16ckVhM09tMWlCWjVnb1o4Yk9zY0NfaUVmU0JiZUNmT2lqTlBZN1lBSmJ6c2U3am95MDR5TUJ2RE9lS2VPcEtMbXhwd2RNSFg4MkJOdy1FbE03X3I5aF8ycEluVzc2M28yT2ZPUFFNQVFfQnBnaGhoQlZnbGNmUkU?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Samsung's 14-inch 'Origin' Android laptop makes its first appearance in a new leak Android Authority",
+      "published_utc": "2026-12-28T08:58:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcmJWUzIzMW16ckVhM09tMWlCWjVnb1o4Yk9zY0NfaUVmU0JiZUNmT2lqTlBZN1lBSmJ6c2U3am95MDR5TUJ2RE9lS2VPcEtMbXhwd2RNSFg4MkJOdy1FbE03X3I5aF8ycEluVzc2M28yT2ZPUFFNQVFfQnBnaGhoQlZnbGNmUkU?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:58:00+00:00",
+          "title": "Samsung's 14-inch 'Origin' Android laptop makes its first appearance in a new leak - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "8b2f9ada832724fc940ecc86",
+      "topic": "tws",
+      "title": "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYk9LQlhWZkFBcHhHZ29Ud2hUUDZrLUJPSHg5a0RJZzQwMG15WjFKbGhVUFJ6dVdJd3h1QVdoUTJpUjRuckcwaWZRVzltX25PaXk1TG9QbWNXZFk3NkVpLU5TUUZhMkZtV1BIWmNrOUlPUnhUOVowSHRTbndQbjdzeUZTWFlrSGh6?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key Android Authority",
+      "published_utc": "2026-12-28T10:32:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYk9LQlhWZkFBcHhHZ29Ud2hUUDZrLUJPSHg5a0RJZzQwMG15WjFKbGhVUFJ6dVdJd3h1QVdoUTJpUjRuckcwaWZRVzltX25PaXk1TG9QbWNXZFk3NkVpLU5TUUZhMkZtV1BIWmNrOUlPUnhUOVowSHRTbndQbjdzeUZTWFlrSGh6?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:32:00+00:00",
+          "title": "Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key - Android Authority"
         }
       ]
     }

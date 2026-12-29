@@ -192,32 +192,6 @@
       ]
     },
     {
-      "id": "76de39f686693bdaf74a859a",
-      "topic": "ai",
-      "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Trusted contacts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-28T04:25:37+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KY29YUHprMkNRUHVPbTFMUmVsRXVqUWpBLWVReEdyMHhfRmVoejlxbkJVRHV2MUJuenl1WVlfSmlCZWxDa29TV1Qwejg0R3VKamstcS1QRFhTVkdKR3QwWGk5QmFhSHRKZ1RIc2wzcXdMSlVZd2pGbXpvdS0?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T04:25:37+00:00",
-          "title": "Trusted contacts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "c4ef03281bd509f0ca0e1f88",
       "topic": "ai",
       "title": "Gifting credits in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -292,32 +266,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T02:08:20+00:00",
           "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "46bcda23605f4dfa4b3b71d4",
-      "topic": "ai",
-      "title": "Setting up and using ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnBuS05mOEhMNWZ0dmVEbi1mUTlUMnBfZTZodVFjcktaZGtGY2hxdGtKUEY3ME9uT2EzekVaelI2S0VqS0VZMUlfX3RzOGJzZWFwLVNYRTNTaXJod3VpTHd5ZC1XRVJXMWxIRk9ZQ25ZdlRBR0ZZcWJCSkpJc19vSmVLN3pqaUpUR2p3YlpiWFRzYTM0WThhdHlDN2Q?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Setting up and using ChatGPT for Financial Services | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-28T03:15:02+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnBuS05mOEhMNWZ0dmVEbi1mUTlUMnBfZTZodVFjcktaZGtGY2hxdGtKUEY3ME9uT2EzekVaelI2S0VqS0VZMUlfX3RzOGJzZWFwLVNYRTNTaXJod3VpTHd5ZC1XRVJXMWxIRk9ZQ25ZdlRBR0ZZcWJCSkpJc19vSmVLN3pqaUpUR2p3YlpiWFRzYTM0WThhdHlDN2Q?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T03:15:02+00:00",
-          "title": "Setting up and using ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1071,7 +1019,9 @@
           "published_utc": "2026-12-27T21:31:01+00:00",
           "title": "(PR) SK hynix Completes Development and Begins Mass Production of HBM4E"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "ab35ce3aa85f217369429bcf",
@@ -1097,7 +1047,9 @@
           "published_utc": "2026-12-27T20:38:42+00:00",
           "title": "ASUS Walks Back \"Next-Generation Graphics Cards\" Promise for CES 2027"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "348f3987256ab22aad8c7b52",
@@ -1123,7 +1075,9 @@
           "published_utc": "2026-12-27T20:14:02+00:00",
           "title": "Keychron Publishes Magnetic Keyboard Firmware Underpinning HE 8K-Series Gaming Keyboards"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "62b3702988a2cbc2b77688ac",
@@ -1280,12 +1234,12 @@
       "url": "https://www.testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Google DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon, while defensive security and textbook study stay supported.",
+      "description": "Google DeepMind has started rolling out cryptanalysis safeguards on Gemini Carbon and Neon to prevent use of Gemini to break widely used cryptography.",
       "published_utc": "2026-12-27T15:56:47+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -1293,25 +1247,29 @@
           "url": "https://www.testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T15:56:47+00:00",
           "title": "Google adds cryptanalysis safeguards to Gemini"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T15:56:47.000+00:00",
+      "article_modified_raw": "2026-12-27T16:02:03.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "12169a661e72f5ba282109d0",
       "topic": "pc",
-      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy — grab the thin-and-light Cyborg A15 AI for just $1,199",
       "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
+      "description": "Get an RTX 5070 gaming laptop for under $1,200, with a few compromises.",
       "published_utc": "2026-12-27T18:25:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1319,25 +1277,29 @@
           "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T18:25:00+00:00",
-          "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy"
+          "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy — grab the thin-and-light Cyborg A15 AI for just $1,199"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T18:25:00+00:00",
+      "article_modified_raw": "2026-12-27T18:25:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d65e26920089bc8248817b5d",
       "topic": "pc",
-      "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
+      "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser — Bookworm supports annotations, bookmarks, and encrypted multi-device sync",
       "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Bookworm, an open-source browser-based app, turns PDFs, EPUBs, and more into 3D books with rich lighting and animations. It supports annotations, multi-device syncing, and works offline without an account. Users can also self-host Bookworm, though the official web-based version stores data in the browser, not in a server.",
+      "description": "Some readers may find it impractical, but we can all agree that Bookworm looks amazing.",
       "published_utc": "2026-12-27T17:58:07+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -1345,11 +1307,15 @@
           "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T17:58:07+00:00",
-          "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser"
+          "title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser — Bookworm supports annotations, bookmarks, and encrypted multi-device sync"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T17:58:07+00:00",
+      "article_modified_raw": "2026-12-27T17:58:07+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "41714274e23bc8f7932da83a",
@@ -1514,16 +1480,16 @@
     {
       "id": "d5b25a7b95d4e1dab3ed5254",
       "topic": "pc",
-      "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+      "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
       "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+      "description": "32 SSDs with 1 TB/s of aggregate bandwidth.",
       "published_utc": "2026-12-27T15:20:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -1531,11 +1497,15 @@
           "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T15:20:00+00:00",
-          "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables"
+          "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T15:20:00+00:00",
+      "article_modified_raw": "2026-12-27T15:20:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d808edc39f465848a477b39f",
@@ -2054,12 +2024,12 @@
       "url": "https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Huawei has previously outlined plans to use its LogicFolding technology to achieve 1.4nm-class chip density by 2031. On a conventional roadmap, this approach corresponds to a 45nm gate pitch and a 115nm cell height. Unfortunately, with the U.S. tightening the noose around its export controls, with even the MATCH Act putting immersion lithography eq",
+      "description": "A Huawei patent reveals a two-stage method to reach 1.4nm-class chip density using older dry ArF lithography without EUV",
       "published_utc": "2026-12-27T21:56:33+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -2067,11 +2037,15 @@
           "url": "https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T21:56:33+00:00",
           "title": "Huawei’s Patent Reveals A Backup Plan To Circumvent The U.S. Trade Ban And Develop 1.4nm-Class Chips Without Needing Immersion Lithography"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T21:56:33+00:00",
+      "article_modified_raw": "2026-12-27T21:56:39+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "87a48d13f591c146c970755c",
@@ -2110,12 +2084,12 @@
       "url": "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "The initial testing of the upcoming Linux kernel on AMD's flagship Ryzen AI Max 300 CPU reveals noticeable gains in various workloads. Linux 7.5 is Already Showing Decent Performance Boost on AMD Strix Halo, Particularly in Networking and CPU-Intensive Workloads The upcoming Linux 7.5 kernel appears promising as early benchmarks reveal decent gains",
+      "description": "Linux 7.5 shows notable performance gains on AMD Ryzen AI Max+ Pro 395, especially in networking and CPU workloads over Linux 7.4.",
       "published_utc": "2026-12-27T18:00:15+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -2123,11 +2097,15 @@
           "url": "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T18:00:15+00:00",
           "title": "Linux 7.5 Boosts AMD Strix Halo In Gaming, Networking, And CPU Workloads, Early Benchmarks Reveal"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T18:00:15+00:00",
+      "article_modified_raw": "2026-12-27T18:00:22+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "90f1b629268e7b89b1c92d3c",
@@ -2685,7 +2663,9 @@
           "published_utc": "2026-12-27T22:57:49+00:00",
           "title": "Tex Electronics Reveals Ergonomic Keyboard with Integrated Trackpoint"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "640e8da2e483747b2efde759",
@@ -2737,7 +2717,9 @@
           "published_utc": "2026-12-27T22:24:24+00:00",
           "title": "Akko Teases 65% Low-Profile Mechanical Keyboard with AI Integrations for Global Launch in 2027"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "987c1dd2fb8c01125659c5ea",
@@ -2746,12 +2728,12 @@
       "url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "ChatGPT is working on a built-in Spotify music player that can play full songs and manage Liked Songs.",
+      "description": "ChatGPT is working on a built-in Spotify music player inside chats, with full song playback and Liked Songs controls.",
       "published_utc": "2026-12-27T23:00:40+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "AI候補",
       "sources": [
@@ -2759,11 +2741,15 @@
           "url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-27T23:00:40+00:00",
           "title": "ChatGPT is working on a built-in Spotify music player"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T23:00:40.000+00:00",
+      "article_modified_raw": "2026-12-27T23:01:12.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a851933abdaae9443517aa74",
@@ -3138,7 +3124,7 @@
       "url": "https://www.gsmarena.com/top_10_most_popular_reviews_of_2026_q2-news-76001.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "In Q2 2026, you guys seemed most interested in midrangers or upper-midrangers. That's not to say there weren't any popular flagship releases, though. Unsurprisingly, the Sony Xperia 1 VIII got quite a few eyeballs, but definitely not nearly as many buyers. And Samsung's most anticipated midranger, the Galaxy A57, overtook the Sony for first place a",
+      "description": "Q2 2026 wasn't as eventful, though. In Q2 2026, you guys seemed most interested in midrangers or upper-midrangers. That's not to say there weren't any...",
       "published_utc": "2026-12-28T05:01:02+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -3155,7 +3141,11 @@
           "published_utc": "2026-12-28T05:01:02+00:00",
           "title": "Top 10 most popular reviews of 2026 Q2"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "14873137b1d5575bed409937",
@@ -3335,7 +3325,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "China submits draft AI bill to top legislature for first review, Xinhua reports Reuters",
-      "published_utc": "2026-12-28T02:28:57+00:00",
+      "published_utc": "2026-12-28T02:27:00+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3348,7 +3338,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T02:28:57+00:00",
+          "published_utc": "2026-12-28T02:27:00+00:00",
           "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters"
         }
       ]
@@ -3874,12 +3864,12 @@
       "url": "https://www.computerbase.de/news/smartphones/galaxy-z-fold-9-samsung-notes-liefert-hinweise-auf-rueckkehr-des-s-pen.100999",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "In Samsungs eigener Notizen-App finden sich Hinweise darauf, dass das Galaxy Z Fold 9 wieder den S Pen unterstützen könnte. Die Gerätekennung F98, die im November durch Einträge in der GSMA-IMEI-Datenbank bestätigt wurde, taucht in zwei Funktionslisten auf, die mit Stifteingaben zusammenhängen.",
+      "description": "Samsung könnte mit dem Galaxy Z Fold 9 die Unterstützung für den S-Pen zurückbringen. Darauf deuten Einträge in der eigenen Notizen-App hin.",
       "published_utc": "2026-12-28T10:00:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -3887,11 +3877,15 @@
           "url": "https://www.computerbase.de/news/smartphones/galaxy-z-fold-9-samsung-notes-liefert-hinweise-auf-rueckkehr-des-s-pen.100999",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T10:00:00+00:00",
           "title": "Galaxy Z Fold 9: Samsung Notes liefert Hinweise auf Rückkehr des S Pen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T11:00:00+01:00",
+      "article_modified_raw": "2026-12-28T11:00:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a20c49282785ff22fb95c949",
@@ -4080,12 +4074,12 @@
       "url": "https://www.gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Last week, vivo teased the arrival of a new phone with the Pro Max moniker, which we initially thought would be part of the Y600 lineup. However, vivo is actually introducing a new Y700 series, with the first devices confirmed to include the Y700 Pro Max and Y700 Pro Lite. The vivo Y700 Pro Max and Y700 Pro Lite Edition will debut in China on Janua",
+      "description": "The Lite edition will be powered by a Dimensity 7400 Full Power variant. Last week, vivo teased the arrival of a new phone with the Pro Max moniker, which...",
       "published_utc": "2026-12-28T09:17:02+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -4093,11 +4087,15 @@
           "url": "https://www.gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T09:17:02+00:00",
           "title": "vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T10:17:02+01:00",
+      "article_modified_raw": "2026-12-28T10:17:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "fe25fe9888c01bc8b532244f",
@@ -4162,7 +4160,7 @@
       "url": "https://www.techpowerup.com/356188/sk-hynix-explores-3d-dram-stacked-directly-on-compute-dies-as-hbm-successor",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "SK hynix has reportedly developed a successor to its high-bandwidth memory (HBM) technology. This new technology, called sHBM, involves a vertically stacked 3D DRAM placed directly on top of traditional compute dies, such as GPUs. The memory is interconnected by thousands of pins to maximize...",
+      "description": "SK hynix has reportedly developed a successor to its high-bandwidth memory (HBM) technology. This new technology, called sHBM, involves a vertically stacked 3D DRAM placed directly on top of traditional compute dies, such as GPUs. The memory is interconnected by thousands of pins to maximize bandwidth. For instance, a U.S. startup, DensityAI, has b",
       "published_utc": "2026-12-28T12:09:50+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "source_feed_published",
@@ -4388,12 +4386,12 @@
       "url": "https://www.tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Looking to build on the AM4 platform? This $643 Ryzen 7 5800X3D, DDR4 RAM and Asus motherboard combo is on discount and a great way to get started without emptying your wallet.",
+      "description": "Building with AM4 saves money, and it's still a very capable platform.",
       "published_utc": "2026-12-28T13:56:16+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -4401,11 +4399,15 @@
           "url": "https://www.tomshardware.com/pc-components/ryzen-7-5800x3d-budget-gaming-combo-shaves-usd65-off-with-32gb-ram-asus-tuf-gaming-motherboard-from-newegg-just-usd643-buys-your-way-into-a-solid-foundation-for-an-am4-pc",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T13:56:16+00:00",
           "title": "Ryzen 7 5800X3D budget gaming combo shaves $65 off, with 32GB RAM, Asus TUF Gaming motherboard from Newegg — just $643 buys your way into a solid foundation for an AM4 PC"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T13:56:16+00:00",
+      "article_modified_raw": "2026-12-28T13:56:16+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "088f65b72c3cdabb082daa8e",
@@ -4462,28 +4464,32 @@
     {
       "id": "cfc1cb47e8dde9e8386dd431",
       "topic": "pc",
-      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target",
+      "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
       "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+      "description": "The first units go to customers for qualification before production scales up to meet demand.",
       "published_utc": "2026-12-28T13:10:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T13:10:00+00:00",
-          "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target"
+          "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T13:10:00+00:00",
+      "article_modified_raw": "2026-12-28T13:10:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1c0808702b8667bfd6a4f785",
@@ -4652,28 +4658,32 @@
     {
       "id": "a4ef360b6f5cb8009bdbcc2c",
       "topic": "pc",
-      "title": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease",
+      "title": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions",
       "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards.",
+      "description": "New GeForce and Radeon GPUs are still a long way off?",
       "published_utc": "2026-12-28T11:30:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T11:30:00+00:00",
-          "title": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease"
+          "title": "Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T11:30:00+00:00",
+      "article_modified_raw": "2026-12-28T11:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "777841f54bd9b31562f83938",
@@ -4698,40 +4708,6 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-28T11:00:00+00:00",
           "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware"
-        }
-      ]
-    },
-    {
-      "id": "7e2f1eee6250637312bb958a",
-      "topic": "smartphones",
-      "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?",
-      "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
-      "source": "Notebookcheck mobile",
-      "publisher": "Notebookcheck mobile",
-      "description": "Tank hunting on an iGPU. | A ThinkPad, of all things, averages a healthy 75 fps in War Thunder at 1080p on High, using nothing but integrated graphics. So why bother with a GeForce? Turn on ray tracing and crank up the resolution to 4K, and even the GeForce RTX 5090 Laptop GPU has its work cut out for it.",
-      "published_utc": "2026-12-28T11:22:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T11:22:00+00:00",
-          "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?"
-        },
-        {
-          "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-28T11:22:00+00:00",
-          "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?"
         }
       ]
     },
@@ -6116,16 +6092,16 @@
     {
       "id": "dc34c0c17f591c13c18e9433",
       "topic": "smartphones",
-      "title": "モトローラの新折りたたみはiPhone Duoより小さい？ 日本法人が予告、1月8日発表へ",
+      "title": "モトローラの新折りたたみはiPhone Duoより小さい？　日本法人が予告、1月8日発表へ",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news074.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "モトローラの日本法人が、1月8日に折りたたみスマートフォンの新機種を発表する。同社は、「大キクナイ？」というメッセージと共に、手のひらでリンゴを握っている写真をXに投稿。ライバルの「iPhone Duo」よりも小型であることをアピールしている。",
       "published_utc": "2026-12-28T12:32:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6133,25 +6109,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news074.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T12:32:00+00:00",
-          "title": "モトローラの新折りたたみはiPhone Duoより小さい？ 日本法人が予告、1月8日発表へ"
+          "title": "モトローラの新折りたたみはiPhone Duoより小さい？　日本法人が予告、1月8日発表へ"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T21:32:00+09:00",
+      "article_modified_raw": "2026-12-28T22:48:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f90ea29cec7794be4de1ca66",
       "topic": "smartphones",
-      "title": "auが「Galaxy Z Flip8（256GB）」を値下げ MNPだと2年4万9300円に【スマホお得情報】",
+      "title": "auが「Galaxy Z Flip8（256GB）」を値下げ　MNPだと2年4万9300円に【スマホお得情報】",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news064.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "KDDIは、au Online Shopで「Galaxy Z Flip8（256GB）」を安価で販売中。MNPかつ「スマホトクするプログラム＋」などの適用で通常18万9800円のところ2年間4万9300円で購入できる。",
       "published_utc": "2026-12-28T10:12:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -6159,25 +6139,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news064.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T10:12:00+00:00",
-          "title": "auが「Galaxy Z Flip8（256GB）」を値下げ MNPだと2年4万9300円に【スマホお得情報】"
+          "title": "auが「Galaxy Z Flip8（256GB）」を値下げ　MNPだと2年4万9300円に【スマホお得情報】"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T19:12:00+09:00",
+      "article_modified_raw": "2026-12-28T20:04:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7aef0adcb857356ef19b2188",
       "topic": "smartphones",
-      "title": "サイバー攻撃の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に MM総研",
+      "title": "サイバー攻撃の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に　MM総研",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news066.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "MM総研は「国内サイバー攻撃による情報漏えい動向調査（2026年12月25日時点）」の結果を発表。漏えい情報件数は2026年12月25日までで約8億7490万件となり、2025年1年間（4953万件）の17.7倍となった。",
       "published_utc": "2026-12-28T09:53:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6185,11 +6169,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news066.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T09:53:00+00:00",
-          "title": "サイバー攻撃の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に MM総研"
+          "title": "サイバー攻撃の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に　MM総研"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T18:53:00+09:00",
+      "article_modified_raw": "2026-12-28T20:09:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "040dbdf0bfc5f5c5adc61804",
@@ -6201,9 +6189,9 @@
       "description": "ITmedia Mobileの25周年特別企画として、これまで共にモバイル業界を盛り上げてきたキャリアやメーカーなどの各社からいただいた、25周年への祝辞と「これからのモバイルの未来」についてのメッセージをご紹介します。あわせて、各社の25年間の歩みに対する編集部からの振り返りと今後の期待も添えました。今回は、オウガ・ジャパンからの祝辞を紹介します。",
       "published_utc": "2026-12-28T09:37:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6211,25 +6199,29 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news071.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T09:37:00+00:00",
           "title": "【ITmedia Mobile25周年祝辞】OPPO：日本専用「Reno A」シリーズへの方針転換が成功、先進技術で驚きも"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T18:37:00+09:00",
+      "article_modified_raw": "2026-12-28T18:50:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6328d7846ca14b5a311c9d45",
       "topic": "smartphones",
-      "title": "新幹線のビジネス席「S Work」「TRAIN DESK」って使ってますか？――2026年8月を振り返る",
+      "title": "新幹線のビジネス席「S Work」「TRAIN DESK」って使ってますか？――2026年8月を振り返る：Mobile Monthly Top10",
       "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news069.html",
       "source": "ITmedia Mobile",
       "publisher": "ITmedia Mobile",
       "description": "東海道・山陽新幹線の16両編成に連結されているビジネス向け指定席「S Work」（7号車）には、通常の特急料金にプラスαすることでより広いスペースを専有できる「Pシート」というものがあります。「独りぼっち席」とも言われるのですが、使ったことありますか……？",
       "published_utc": "2026-12-28T09:15:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6237,11 +6229,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news069.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T09:15:00+00:00",
-          "title": "新幹線のビジネス席「S Work」「TRAIN DESK」って使ってますか？――2026年8月を振り返る"
+          "title": "新幹線のビジネス席「S Work」「TRAIN DESK」って使ってますか？――2026年8月を振り返る：Mobile Monthly Top10"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T18:15:00+09:00",
+      "article_modified_raw": "2026-12-28T18:11:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "373dc912881fa3c72108dbdf",
@@ -6253,9 +6249,9 @@
       "description": "モトローラのスマートフォン「moto g37j」が、Amazon.co.jpで定価の3万8800円から28％オフとなる2万7999円から販売中だ。約6.72型のFHD+ディスプレイや5200mAhバッテリーを備える。",
       "published_utc": "2026-12-28T08:15:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6263,11 +6259,15 @@
           "url": "https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html",
           "source": "ITmedia Mobile",
           "publisher": "ITmedia Mobile",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T08:15:00+00:00",
           "title": "FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T17:15:00+09:00",
+      "article_modified_raw": "2026-12-28T17:28:00+09:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0816c4ef8c1d1048645ea17b",
@@ -6473,7 +6473,9 @@
           "published_utc": "2026-12-28T07:58:58+00:00",
           "title": "Intel Nova LakeデスクトップCPUが早くも海外ショップに掲載。お値段は。Core Ultra 9 4970K BFCとCore Ultra 7 4870K BFC"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "HTTPSConnectionPool(host='www.nichepcgamer.com', port=443): Max retries exceeded with url: /archives/post-135219.html (Caused by ConnectTimeoutError(<HTTPSConne"
     },
     {
       "id": "fad3aab0817ca3025452fa1f",
@@ -6499,7 +6501,9 @@
           "published_utc": "2026-12-28T05:49:44+00:00",
           "title": "GeForce RTX 3070 Ti、大手3社のおおまかな再販台数が明らかに"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "HTTPSConnectionPool(host='www.nichepcgamer.com', port=443): Max retries exceeded with url: /archives/post-135207.html (Caused by ConnectTimeoutError(<HTTPSConne"
     },
     {
       "id": "b2951313dd35586ff5670a43",
@@ -6538,12 +6542,12 @@
       "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
+      "description": "A more intuitive interface, customizable dashboard, and family calendar make the Echo Show 16 the most useful smart display I’ve tested — once you turn off the ads. ﻿",
       "published_utc": "2026-12-28T14:00:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6551,11 +6555,15 @@
           "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T14:00:00+00:00",
           "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T14:00:00+00:00",
+      "article_modified_raw": "2026-12-28T14:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0cf24d83d805577a245407d7",
@@ -6564,12 +6572,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "description": "Dealing with email is a thankless chore, but AI doesn’t seem to mind. Why not let the robots handle it for us?",
       "published_utc": "2026-12-28T13:00:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6577,11 +6585,15 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T13:00:00+00:00",
           "title": "I’m ready to hand my inbox over to AI"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T13:00:00+00:00",
+      "article_modified_raw": "2026-12-28T13:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "05430fd69eba229753728bc5",
@@ -6590,12 +6602,12 @@
       "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language",
+      "description": "Pangram is trying to rebuild trust amid a proliferation of AI. But the divisive detection tool is tearing the literary world apart.﻿",
       "published_utc": "2026-12-28T12:30:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6603,11 +6615,15 @@
           "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T12:30:00+00:00",
           "title": "The year AI broke our faith in the written world"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T12:30:00+00:00",
+      "article_modified_raw": "2026-12-28T12:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "480a9eb3bca2ca6941c516ba",
@@ -6616,12 +6632,12 @@
       "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+      "description": "A slick design and Bluetooth Channel Sounding make the Pixel Tag better than most Find Hub trackers — except one.",
       "published_utc": "2026-12-28T12:00:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6629,11 +6645,15 @@
           "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T12:00:00+00:00",
           "title": "The Pixel Tag is almost the best Android tracker around"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T12:00:00+00:00",
+      "article_modified_raw": "2026-12-28T12:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "9ca3708a5e62873382d03bbb",
@@ -6642,12 +6662,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
       "source": "The Verge",
       "publisher": "The Verge",
-      "description": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+      "description": "Winning at all costs has become an excuse for all sorts of irresponsible behavior, and it’s not even clear what winning means.",
       "published_utc": "2026-12-28T12:00:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6655,11 +6675,15 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
           "source": "The Verge",
           "publisher": "The Verge",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T12:00:00+00:00",
           "title": "The AI race to where?"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T12:00:00+00:00",
+      "article_modified_raw": "2026-12-28T12:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "84f1f4799c195a88163cdd02",
@@ -6694,16 +6718,16 @@
     {
       "id": "3b3078f93ead0748c35b4fb4",
       "topic": "pc",
-      "title": "Wccftech’s Best Adventure Games of 2026 – Big Walk, Cairn, Mixtape, and More Weird, Wonderful Journeys That Really Shouldn’t Be Missed",
+      "title": "Wccftech&#8217;s Best Adventure Games of 2026 &#8211; Big Walk, Cairn, Mixtape, and More Weird, Wonderful Journeys That Really Shouldn&#8217;t Be Missed",
       "url": "https://wccftech.com/wccftech-best-adventure-games-of-2026",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "In a gaming world that's increasingly dominated by action and action-adjacent games, the adventure genre stands out for focusing on narrative and/or asking the player to use their brain rather than their muscle memory. Since it's a space most triple-A studios tend to set aside in favor of other genres, it's usually led by indie developers, fosterin",
+      "description": "2026 was yet another remarkable year in the adventure genre, thanks to Big Walk, Cairn, Mixtape, Phonopolis, and Order of the Sinking Star.",
       "published_utc": "2026-12-28T14:00:00+00:00",
       "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6711,11 +6735,15 @@
           "url": "https://wccftech.com/wccftech-best-adventure-games-of-2026",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-28T14:00:00+00:00",
-          "title": "Wccftech’s Best Adventure Games of 2026 – Big Walk, Cairn, Mixtape, and More Weird, Wonderful Journeys That Really Shouldn’t Be Missed"
+          "title": "Wccftech&#8217;s Best Adventure Games of 2026 &#8211; Big Walk, Cairn, Mixtape, and More Weird, Wonderful Journeys That Really Shouldn&#8217;t Be Missed"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T14:00:00+00:00",
+      "article_modified_raw": "2026-12-28T18:04:36+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "49c434d5eaf7ac8b0e4e96d9",
@@ -8796,6 +8824,84 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T13:34:46+00:00",
           "title": "Indian banks' bad loans at multi-decade low, lenders' sensitive sector exposure rises, RBI says - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "3a061090100c3b5b8304b8d2",
+      "topic": "ai",
+      "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond Reuters",
+      "published_utc": "2026-12-28T11:44:03+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:44:03+00:00",
+          "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "3ec9d733d80f604ea1f1c0d1",
+      "topic": "ai",
+      "title": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations Reuters",
+      "published_utc": "2026-12-28T11:46:14+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjNTWkpsNU5yZnBubFl5SnRUMHhYTGpTSzczTmtpMzlKclg2SVFvME9uY1pPZFlJZVFtd0tQZDVaWkhXTWoxUDFxeE1TTTJRb2l1TUIxRUtjbjc5VFR6cmYxWkpMRFRrVVdIa0FzdDNhSXFEaGp1aTZfYzVaYmZsaWdOY0tFZzlWZnpxUG5wbDVJZzllZWczTlhTc3pic21nWWVVNUJmUHowNWpmS0dYYVVkWEUwdWdJdUNEMnQyS182NkV5R1E?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:46:14+00:00",
+          "title": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "726efdee0cf8dd3c37708672",
+      "topic": "ai",
+      "title": "South Africa condemns US military strikes against Cuba, foreign ministry says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "South Africa condemns US military strikes against Cuba, foreign ministry says Reuters",
+      "published_utc": "2026-12-28T10:40:03+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:40:03+00:00",
+          "title": "South Africa condemns US military strikes against Cuba, foreign ministry says - Reuters"
         }
       ]
     }

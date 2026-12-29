@@ -1,12 +1,12 @@
 # audio preflight v0.4 | 2026-12-28 JST
-生成: 2026-12-29T03:04:48+00:00
-候補 85行 / 見出しグループ 83 / 同一見出し整理 2行。候補のみ。
+生成: 2026-12-29T03:43:01+00:00
+候補 89行 / 見出しグループ 87 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial cap, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonia:skipped, audio-headfonics:deferred, audio-ibasso:partial, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-e-earphone:deferred, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-hifigo:partial, audio-ibasso:deferred, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-rtings-headphones:empty, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
-## priority (18)
+## priority (19)
 ### wired
 C0013 Canpur & Eletech Mona Lisa iem | Head-Fi.org | 12/28 03:15 discovery_index | 見出し検索
 C0034 Cleopatra Octa IEM Cable | Head-Fi.org | 12/28 11:13 discovery_index | 見出し検索
@@ -18,25 +18,28 @@ C0050 IEM Database | Head-Fi.org | 12/28 09:13 discovery_index | 見出し検索
 C0004 In-ear Headphone - shenzhenaudio | shenzhenaudio | 12/28 07:48 discovery_index | 見出し検索
 C0046 Mysticraft Myth In-Ear Monitor IEM Earphones + $400 Upgrade Cable Package | Head-Fi.org | 12/28 18:25 discovery_index | 見出し検索
 C0017 Schiit Imp Impedance Multiplier. | Head-Fi.org | 12/28 03:21 discovery_index | 見出し検索
-C0083 XENNS Mangird Tea Pro SE | 2DD + 6BA Hybrid IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/xenns-mangird-tea-pro-se
+C0087 XENNS Mangird Tea Pro SE | 2DD + 6BA Hybrid IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/xenns-mangird-tea-pro-se
 C0020 ZMF Bokeh Closed Headphones - Ltd Indian Rosewood | Head-Fi.org | 12/28 06:21 discovery_index | 見出し検索
 ### tws
 C0079 Exclusive: A clear look at Samsung's upcoming Galaxy Buds Active earbuds | SamMobile | 12/28 19:26 discovery_index | 見出し検索
 C0067 Nothing Phone 4c launches with a simpler design, 4GB of RAM, and a ~$258 price tag | Android Authority | 12/28 16:43 discovery_index | 見出し検索
 C0077 Oneui9 earbuds 4 pro no animation when opening the case on s25 | samsung.com | 12/28 19:37 discovery_index | 見出し検索
+C0085 Samsung's 14-inch 'Origin' Android laptop makes its first appearance in a new leak | Android Authority | 12/28 17:58 discovery_index | 見出し検索
 C0006 Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds | eu.sennheiser-hearing.com | 12/28 03:13 discovery_index | 見出し検索
 C0001 Wireless Headphone - shenzhenaudio | shenzhenaudio | 12/28 01:45 discovery_index | 見出し検索
 C0005 Yesterday I won oppo earbuds, first gift from oppo 🎉🎉🔥🔥 | OnePlus Community | 12/28 05:50 discovery_index | 見出し検索
 
-## direct (5)
+## direct (6)
 ### wired
 C0027 20万円超の高級LANケーブルを借りパクしてます。by秋山真 | AV Watch Audio | 12/28 11:00 article_metadata | https://av.watch.impress.co.jp/docs/topic/pb2026/2168006.html
-C0085 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
-C0084 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
+C0089 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
+C0088 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
 C0026 【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞ | PHILE WEB | 12/28 07:30 article_metadata | https://www.phileweb.com/review/column/202612/28/3279.html
 C0025 今年最高の画質「落下の王国」UHD BD、驚愕のプレーヤーMAGNETAR「ULTIMA」。'26年印象的アイテム後編 | AV Watch Audio | 12/28 08:00 article_metadata | https://av.watch.impress.co.jp/docs/series/asakura/2165340.html
+### tws
+C0082 We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro | SamMobile | 12/28 23:51 article_metadata | https://www.sammobile.com/news/samsung-galaxy-buds-hearing-aid-feature-first-look
 
-## discovery (60)
+## discovery (62)
 ### wired
 C0059 (Last PD #) Campfire Audio Clara with Time Stream Ultra Cable | Head-Fi.org | 12/28 14:51 discovery_index | 見出し検索
 C0045 (PD#) Brise Akagane Cable 8w 4.4mm | Head-Fi.org | 12/28 07:59 discovery_index | 見出し検索
@@ -81,7 +84,7 @@ C0019 Ziigaat x Jay Audio Seraphim w/ extra cable | Head-Fi.org | 12/28 03:49 di
 ### portable_dac
 C0008 Will this RCA switch degrade my audio? or use an ADC? | Audio Science Review (ASR) Forum | 12/28 04:41 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:22440318083a
 C0010 Adding a sub to a 2 ch. system...how to (methods) | Audio Science Review (ASR) Forum | 12/28 04:49 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:42bdd7849ddf
-C0082 Brains | Audio Science Review (ASR) Forum | 12/28 11:57 discovery_index | 見出し検索
+C0081 Brains | Audio Science Review (ASR) Forum | 12/28 11:57 discovery_index | 見出し検索
 C0062 Chord Qutest DAC | Head-Fi.org | 12/28 09:21 discovery_index | 見出し検索
 C0007 Edorox | Audio Science Review (ASR) Forum | 12/28 01:16 discovery_index | 見出し検索
 C0023 Fiio Warmer R2R dac/amp. Silver | Head-Fi.org | 12/28 03:15 discovery_index | 見出し検索
@@ -90,15 +93,17 @@ C0028 wielder | Audio Science Review (ASR) Forum | 12/28 08:04 discovery_index |
 C0030 WiiM Ultimate | Audio Science Review (ASR) Forum | 12/28 11:22 discovery_index | 見出し検索
 ### tws
 C0071 Android’s file picker redesign also adds full-screen previews for PDFs, photos, and videos | Android Authority | 12/28 23:47 discovery_index | 見出し検索
-C0081 Exclusive: Clear images of Samsung's upcoming Galaxy Buds Active | SamMobile | 12/28 19:19 discovery_index | 見出し検索
+C0080 Exclusive: Clear images of Samsung's upcoming Galaxy Buds Active | SamMobile | 12/28 19:19 discovery_index | 見出し検索
 C0073 Galaxy XCover 8 leak reveals a new look, faster chip, and eight years of updates | Android Authority | 12/28 18:09 discovery_index | 見出し検索
 C0070 Google Fi's new Super Network: What it costs, what you need, and how it compares to US Mobile | Android Authority | 12/28 21:34 discovery_index | 見出し検索
 C0074 Leak provides our best look yet at the Galaxy Buds Active and Galaxy Studio | Android Authority | 12/28 21:56 discovery_index | 見出し検索
 C0068 Motorola Razr 2027 listing gives us first potential look, reveals wireless charging details | Android Authority | 12/28 15:23 discovery_index | 見出し検索
 C0069 Nothing CEO calls on Phone 3a and 4a owners to help investigate overnight battery drain | Android Authority | 12/28 18:05 discovery_index | 見出し検索
 C0072 Peanuts Native now lets you turn over 500 Switch games into unofficial Android ports | Android Authority | 12/28 18:22 discovery_index | 見出し検索
-C0080 We got Samsung’s unreleased hearing aid feature working early on the Galaxy Buds 4 Pro | SamMobile | 12/28 23:51 discovery_index | 見出し検索
-C0003 Writer | Android Authority | 12/28 22:24 discovery_index | 見出し検索
+C0086 Rabbit R1 ends free AI features, and owners now need a $20 monthly plan or their own API key | Android Authority | 12/28 19:32 discovery_index | 見出し検索
+C0084 Some Motorola Edge and Moto G phones are suddenly dying, leaving owners facing costly repairs | Android Authority | 12/28 21:27 discovery_index | 見出し検索
+C0003 Writer | Android Authority | 12/28 23:22 discovery_index | 見出し検索
+C0083 Your Gmail inbox will soon stop pulling in mail from other accounts | Android Authority | 12/28 12:46 discovery_index | 見出し検索
 C0075 YouTube Music now lets you pin your favorite playlists and albums to the top of your Library | Android Authority | 12/28 19:55 discovery_index | 見出し検索
 
 ## audit (0)
