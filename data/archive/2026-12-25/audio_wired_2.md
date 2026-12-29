@@ -1,5 +1,6 @@
-# wired / 2026-12-25 / 候補 51–80
+# wired / 2026-12-25 / 候補 51–81
 
+- [DHC Molecule E Electrostatic Chimera Fusion Headphone Cable for Stax - Head-Fi.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFR6c3Z3b2tQM3dqX1g2WkxsSHFXcmkxRi1DTWg1YjNCa05xOEU2c2lPYTFnclVLZ19pTFhXbUN6ZmVWN2FpR2lGQVJJRERqcE4wZHpWTW5UOXpRNmNrU1lCYzFNaVRSSGUyZi1MNmhja3FKTHpoYnZLcVFLTmRXMk9Lc3FiSk9BclNFVXZBZGh1UmlTaE9EVFhUTkZnOFhuWVVPYVU2emFYZ1ZubVVSWFRR?oc=5) — Head-Fi｜要確認｜2026-12-25T04:50:12+00:00 UTC｜discovery_index
 - [EarAcoustic Audio - Linsoul Audio](https://news.google.com/rss/articles/CBMicEFVX3lxTE0wc0MtSlpHYXJ4RjUtUHFRTnZyZEFvSnQ3Wk8tLTI2Yk9ud0pxenNBMGdmSkl2MUFNT29RdEM5WEtWdEVDdWM5aktBWk9MeW1yWEIwSV9tMkFZU1VvVm9jVmFTZHNCbUVhVmQ0UjFEc2U?oc=5) — Linsoul｜要確認｜2026-12-25T04:38:03+00:00 UTC｜discovery_index
 - [Eletech Aristotle (Versa, 4.4) - Head-Fi.org](https://news.google.com/rss/articles/CBMie0FVX3lxTE4zbHc5T2hreGQxN1NzelZzSFAtOHM2WTk5V2E1ZTcwNGxaSEdMNWpHb1dyNi1RODFoSEI4dXlLV1Qtbk9VSnlFV3M4VUxOYmUzWWNGUTFDNm56T3NEYkhUMUh5bXM0YWw2RUlFSlczRkFrOVR2WWc2Q09OVQ?oc=5) — Head-Fi｜要確認｜2026-12-25T02:22:05+00:00 UTC｜discovery_index
 - [Elysian Annihilator Prime s/n 69 - Head-Fi.org](https://news.google.com/rss/articles/CBMiggFBVV95cUxNVjZKQXBOUGVxOWRpd2lsT0ZBTGx4RmM1M1hoa2ZJQms5RW9WQUxSeW4yekpIUjBJY1NobUF6LVhldERDOGsxMnNDQmM1aE1FNGRoV2ZCb3l1NnJTcjFVUnRFLV9BNVo5NzBubEFnVkpoN21pVFByWDFYQ2w2a0oxZGpR?oc=5) — Head-Fi｜要確認｜2026-12-25T11:36:34+00:00 UTC｜discovery_index

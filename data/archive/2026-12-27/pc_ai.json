@@ -6,14 +6,14 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "63edffaa0faf08706e91fde4",
+      "id": "efcbe4f0fc778b9a07afe8f2",
       "topic": "pc",
-      "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "LOGIN to Viking Portal - My Apps - Microsoft Microsoft",
-      "published_utc": "2026-12-26T22:47:45+00:00",
+      "title": "Community Forums - AMD",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Community Forums AMD",
+      "published_utc": "2026-12-27T14:23:16+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -22,24 +22,24 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MYUpINkdOb2hzR1pZS1hzbTUtTV9FZzM3dm5hRE1kMzJUSzZHYWg3OWZGWWxSb2xmRTFlRmd5V2dBSFFkaW9uaVBMR3BacEZ0djhFWHYtQkk?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T22:47:45+00:00",
-          "title": "LOGIN to Viking Portal - My Apps - Microsoft - Microsoft"
+          "published_utc": "2026-12-27T14:23:16+00:00",
+          "title": "Community Forums - AMD"
         }
       ]
     },
     {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
+      "id": "010a6dd34611b61a95d04692",
       "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-27T03:54:48+00:00",
+      "title": "社区论坛 - AMD",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "社区论坛 AMD",
+      "published_utc": "2026-12-27T09:13:39+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -48,24 +48,24 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T03:54:48+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
+          "published_utc": "2026-12-27T09:13:39+00:00",
+          "title": "社区论坛 - AMD"
         }
       ]
     },
     {
-      "id": "4510224f49cd30f76abda412",
+      "id": "a1851861f684f4c3d95e7380",
       "topic": "pc",
-      "title": "Future Visions - Microsoft - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eG1sbEVJUjJBLUkwMzV3OWdCVDRRSGwzdHgwWDhxUGRUaHdTZC1UdzA2aHBLdjVXR1BKa1IwWkxhZ0E4Nm5IMUVmbw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "Future Visions - Microsoft Microsoft",
-      "published_utc": "2026-12-27T10:04:57+00:00",
+      "title": "The Business Case for Local AI: Six Benefits to Consider - AMD",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFNTcGgxX3g0MXJqWnFRR0RXU2xuZER0d1JWY0RFaHNSMU1QMHhLRFo1bkl3NW0yWWdEYVlMN0doMGhhQ25WZFBjMXpaNnU0QVZpeTRRWVRub3B5Ynh5SGZuYnRtdFE4Vmp5SG85TG83VURDcW9KRjlCZU5TNnF6VDc0ZzBNLVNFRlEtRUQ5ZkM2QWltYU9TNUZrRjVyd0dXbHlwX2ZB?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "The Business Case for Local AI: Six Benefits to Consider AMD",
+      "published_utc": "2026-12-27T08:20:31+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -74,38 +74,12 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eG1sbEVJUjJBLUkwMzV3OWdCVDRRSGwzdHgwWDhxUGRUaHdTZC1UdzA2aHBLdjVXR1BKa1IwWkxhZ0E4Nm5IMUVmbw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFNTcGgxX3g0MXJqWnFRR0RXU2xuZER0d1JWY0RFaHNSMU1QMHhLRFo1bkl3NW0yWWdEYVlMN0doMGhhQ25WZFBjMXpaNnU0QVZpeTRRWVRub3B5Ynh5SGZuYnRtdFE4Vmp5SG85TG83VURDcW9KRjlCZU5TNnF6VDc0ZzBNLVNFRlEtRUQ5ZkM2QWltYU9TNUZrRjVyd0dXbHlwX2ZB?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T10:04:57+00:00",
-          "title": "Future Visions - Microsoft - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "329a4582d0606f671fa72f9a",
-      "topic": "ai",
-      "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Composer predictions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-26T16:04:02+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T16:04:02+00:00",
-          "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-27T08:20:31+00:00",
+          "title": "The Business Case for Local AI: Six Benefits to Consider - AMD"
         }
       ]
     },
@@ -2269,6 +2243,58 @@
       "article_published_raw": "2026-12-27T11:00:00+00:00",
       "article_modified_raw": "2026-12-27T11:00:00+00:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "f451dcf5175c6d5c1bd58bcf",
+      "topic": "ai",
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports Reuters",
+      "published_utc": "2026-12-27T05:42:45+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T05:42:45+00:00",
+          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "16199a85e3b912e0006527d4",
+      "topic": "ai",
+      "title": "China completes US trade barrier probes, holds back findings - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China completes US trade barrier probes, holds back findings Reuters",
+      "published_utc": "2026-12-27T10:15:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T10:15:00+00:00",
+          "title": "China completes US trade barrier probes, holds back findings - Reuters"
+        }
+      ]
     },
     {
       "id": "b8b47f00e781a98bf956ff0e",
@@ -4664,6 +4690,32 @@
       ]
     },
     {
+      "id": "ac2a5a3d3b8cfd21dd42feac",
+      "topic": "ai",
+      "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China's lab-grown diamond boom, fading demand squeeze global industry Reuters",
+      "published_utc": "2026-12-27T08:00:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T08:00:00+00:00",
+          "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters"
+        }
+      ]
+    },
+    {
       "id": "084dd8788d574e3823a966b0",
       "topic": "ai",
       "title": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed - Reuters",
@@ -5312,6 +5364,344 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-27T02:04:49+00:00",
           "title": "Senior Circuit Methodology Engineer - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "51e4a7310f12ef3342ed6a6d",
+      "topic": "pc",
+      "title": "Fortran Compiler 2026.3 und Visual Studio 2026 - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHNlN2J2S2hzcmJiSER1VnJWcnJWa3pCNEM5OVNFcFY2S0k1V3ZFXzFMeVFmUGQzdF9DSlVBUzd0NHluV3hQbEpVLXFVR2gtbnloWjBEY1A3R2NVQV93UkpIYTAzREcwWVJGMGRUdk5qMWdWVEg3TFhhbXdKWWx3V2Y0QWp1RS1DLVdF?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Fortran Compiler 2026.3 und Visual Studio 2026 Intel Community",
+      "published_utc": "2026-12-27T09:03:01+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUHNlN2J2S2hzcmJiSER1VnJWcnJWa3pCNEM5OVNFcFY2S0k1V3ZFXzFMeVFmUGQzdF9DSlVBUzd0NHluV3hQbEpVLXFVR2gtbnloWjBEY1A3R2NVQV93UkpIYTAzREcwWVJGMGRUdk5qMWdWVEg3TFhhbXdKWWx3V2Y0QWp1RS1DLVdF?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T09:03:01+00:00",
+          "title": "Fortran Compiler 2026.3 und Visual Studio 2026 - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "0c2312635e89db5b3c323679",
+      "topic": "pc",
+      "title": "Questions - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0VldlNVTUs5TThXU0xpWVVaZTh6QVZHTUhGeUFYWWhRM2NaRmRXc25reEt2RHNGajAyMDE1WmtNVTNibWI5QV81eUtmTjdPODZsbTJPMGtqNG9EVzlndk93?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Questions Microsoft Learn",
+      "published_utc": "2026-12-27T02:16:52+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S0VldlNVTUs5TThXU0xpWVVaZTh6QVZHTUhGeUFYWWhRM2NaRmRXc25reEt2RHNGajAyMDE1WmtNVTNibWI5QV81eUtmTjdPODZsbTJPMGtqNG9EVzlndk93?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T02:16:52+00:00",
+          "title": "Questions - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "e2a8af6993dd47745c6f7282",
+      "topic": "pc",
+      "title": "PROTOCOLO 12 - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96NnNyYjJqcVk3WEVFN2o3Szg5dGFiclVGQThYaEo5YmdTY2J1dGlpaThVS1dvRDNkWl9BZl9LUVZ5bWxXZWNvT1VPckF1dXQ5ZEF3Z29NQnJKellCa2dKdHRtSm43ZFoyVWpaNlVB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "PROTOCOLO 12 - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-26T21:45:45+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96NnNyYjJqcVk3WEVFN2o3Szg5dGFiclVGQThYaEo5YmdTY2J1dGlpaThVS1dvRDNkWl9BZl9LUVZ5bWxXZWNvT1VPckF1dXQ5ZEF3Z29NQnJKellCa2dKdHRtSm43ZFoyVWpaNlVB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T21:45:45+00:00",
+          "title": "PROTOCOLO 12 - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "1436c448fdf659b691e211d3",
+      "topic": "pc",
+      "title": "how can I save each row individually with their column info? - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeVM1ZFRQdlR3LXRBbS1tYlljMzRMdGFZM0luM241eTNiQlA3LWYyU3pfZDBNTjVvMHRqRENFNWFxZGNKU3lDMEd5VkhUTE9kY2FXX2hzOUVDUlZpb2hVR1I3STJkdjBPZ19PWk9wUmltak5nbFR6V0pRWjVYWkkxaTMxNENIVk1YcF85X2NQbzhqZkZYVjkxNW1nMXlyaHdVWHpkc2U1dzhNVXltOXc5ZnRqTzAzZDBoNTE5TzJYck9kU0trUDdvTmpkYlJ1RzVSRzhTcnFPZW9qWnA3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "how can I save each row individually with their column info? Microsoft Community Hub",
+      "published_utc": "2026-12-27T00:23:41+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeVM1ZFRQdlR3LXRBbS1tYlljMzRMdGFZM0luM241eTNiQlA3LWYyU3pfZDBNTjVvMHRqRENFNWFxZGNKU3lDMEd5VkhUTE9kY2FXX2hzOUVDUlZpb2hVR1I3STJkdjBPZ19PWk9wUmltak5nbFR6V0pRWjVYWkkxaTMxNENIVk1YcF85X2NQbzhqZkZYVjkxNW1nMXlyaHdVWHpkc2U1dzhNVXltOXc5ZnRqTzAzZDBoNTE5TzJYck9kU0trUDdvTmpkYlJ1RzVSRzhTcnFPZW9qWnA3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T00:23:41+00:00",
+          "title": "how can I save each row individually with their column info? - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "0dc199dad3770c1c00a123e5",
+      "topic": "pc",
+      "title": "Torchward: Lumen Rift - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPTXRnVzNlNHNtdG5kc1g2QS1pcjhWcXFDZThJcWRZaWRLTExuMDhUeGNmeE82aUljNlZfM1I4OWdlYzg3azlHUlVEM182eW1IaHYtVUl1RVRhdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Torchward: Lumen Rift Microsoft Store",
+      "published_utc": "2026-12-26T18:23:44+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPTXRnVzNlNHNtdG5kc1g2QS1pcjhWcXFDZThJcWRZaWRLTExuMDhUeGNmeE82aUljNlZfM1I4OWdlYzg3azlHUlVEM182eW1IaHYtVUl1RVRhdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T18:23:44+00:00",
+          "title": "Torchward: Lumen Rift - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "dd75751adfcbac0293701fe4",
+      "topic": "pc",
+      "title": "RedactPDF - Offline PDF Redaction & Bates Stamp - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QaTJ0bjRBYUl6a01ZdnFrSDlJY1JZYjIzSnlVUzNxZHk3YzRzTjFPQjR4bS1sOGpaZlZVY0M5RlBjYWYxUkFlaWtKQlhqWXhWVGZ5RENsdk9adw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "RedactPDF - Offline PDF Redaction & Bates Stamp Microsoft Store",
+      "published_utc": "2026-12-27T02:36:30+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QaTJ0bjRBYUl6a01ZdnFrSDlJY1JZYjIzSnlVUzNxZHk3YzRzTjFPQjR4bS1sOGpaZlZVY0M5RlBjYWYxUkFlaWtKQlhqWXhWVGZ5RENsdk9adw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T02:36:30+00:00",
+          "title": "RedactPDF - Offline PDF Redaction & Bates Stamp - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "59311e821f6f0091ecf6a29a",
+      "topic": "pc",
+      "title": "GeckoNest: Gecko Desktop Pet - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLdXZ3SFNfMXpYVVlic3l5T181WGh6LWU0bUlSQWNMb0lmSWJTMzJaeE1LR0xUdjRSOWJUOTlrX3YxNDlURWttaGNmVEpNVDJvWFBnc19mWXMyZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "GeckoNest: Gecko Desktop Pet Microsoft Store",
+      "published_utc": "2026-12-27T08:00:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLdXZ3SFNfMXpYVVlic3l5T181WGh6LWU0bUlSQWNMb0lmSWJTMzJaeE1LR0xUdjRSOWJUOTlrX3YxNDlURWttaGNmVEpNVDJvWFBnc19mWXMyZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T08:00:00+00:00",
+          "title": "GeckoNest: Gecko Desktop Pet - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "53e6ca1c4b27d1c7d8c2d4a5",
+      "topic": "pc",
+      "title": "Rivetwing - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14UUFwXzBCWG1yZm45RWowNUgwc2h4cGgxLWEtR3ZoT1RIOGhrRUhCSExWOHhNS1VQOFVpcE9RT1duRzVUWUZOVGEwbHZrd3ltSnlzbTJsZk01ZTJaYzdBTjRIRjlwbndiVWtaRmhB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Rivetwing - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-27T14:42:32+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14UUFwXzBCWG1yZm45RWowNUgwc2h4cGgxLWEtR3ZoT1RIOGhrRUhCSExWOHhNS1VQOFVpcE9RT1duRzVUWUZOVGEwbHZrd3ltSnlzbTJsZk01ZTJaYzdBTjRIRjlwbndiVWtaRmhB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T14:42:32+00:00",
+          "title": "Rivetwing - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "cdcfd25fcecf15a851c32f57",
+      "topic": "pc",
+      "title": "Phone on the Last Train - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtUlBGOEFwckwtbjQ2c1F0azVVRnBZSlFQQTlnemhWOW02YWpLLWdITy1yV2V3S1EwM3BzeGtCTE8zQk1xWGFqclVxVFptNk91TEZZa0U5S25JNHdTZEV2a1loSUFDVVdRaDdZOEt3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Phone on the Last Train - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-26T21:17:46+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtUlBGOEFwckwtbjQ2c1F0azVVRnBZSlFQQTlnemhWOW02YWpLLWdITy1yV2V3S1EwM3BzeGtCTE8zQk1xWGFqclVxVFptNk91TEZZa0U5S25JNHdTZEV2a1loSUFDVVdRaDdZOEt3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T21:17:46+00:00",
+          "title": "Phone on the Last Train - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "9ca186f33cebb9cbe7752876",
+      "topic": "pc",
+      "title": "Golf: Chasing the Flag - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92S08zMS0wRW1lVU0zUFJTRm5ES3BuNy1YZzVUZmVLY0REd09PdEd3YVpUOHFwSGVNaGpnRXAyNzBMS1pqbGc0SUhmMGRMNXFUb19pTU9UMExFUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Golf: Chasing the Flag Microsoft Store",
+      "published_utc": "2026-12-27T08:00:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92S08zMS0wRW1lVU0zUFJTRm5ES3BuNy1YZzVUZmVLY0REd09PdEd3YVpUOHFwSGVNaGpnRXAyNzBMS1pqbGc0SUhmMGRMNXFUb19pTU9UMExFUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T08:00:00+00:00",
+          "title": "Golf: Chasing the Flag - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "68947bb85c450b38f4e24434",
+      "topic": "pc",
+      "title": "Clock Out, Ghost In - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tcWJWampTcUFFSWtpQlQtVGJTY0NubEVDVzJYV3dvYkI4Zm5KVElmNF9kWS1oa3pYUktmNTV6TUFmM1YwUHFIVmIzSWVfd21zRnl2aVJjcnZOZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Clock Out, Ghost In Microsoft Store",
+      "published_utc": "2026-12-26T18:19:25+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tcWJWampTcUFFSWtpQlQtVGJTY0NubEVDVzJYV3dvYkI4Zm5KVElmNF9kWS1oa3pYUktmNTV6TUFmM1YwUHFIVmIzSWVfd21zRnl2aVJjcnZOZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T18:19:25+00:00",
+          "title": "Clock Out, Ghost In - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "9bf6e12f2801da436b27935b",
+      "topic": "pc",
+      "title": "BoniGallery - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZdDQ5TlFPbUdzM2s3MlVodHBsSEZxSFNRQVlQLWV1aW5sYmt0aWxFcFlWdTVHVmVyYlZKaGdBM2hxX1dhRkRGM3VldTFucTFqV2x4dVNsRTNUUktvejVUQUxjUFpEQlNtby12YWl3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "BoniGallery - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-27T05:38:20+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZdDQ5TlFPbUdzM2s3MlVodHBsSEZxSFNRQVlQLWV1aW5sYmt0aWxFcFlWdTVHVmVyYlZKaGdBM2hxX1dhRkRGM3VldTFucTFqV2x4dVNsRTNUUktvejVUQUxjUFpEQlNtby12YWl3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T05:38:20+00:00",
+          "title": "BoniGallery - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "be4a3a37ba14a662b5bdd468",
+      "topic": "ai",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander Reuters",
+      "published_utc": "2026-12-27T09:04:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T09:04:00+00:00",
+          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters"
         }
       ]
     }

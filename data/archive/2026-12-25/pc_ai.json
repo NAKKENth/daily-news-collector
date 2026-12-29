@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "c6964aa4a06e01d27f42f602",
-      "topic": "pc",
-      "title": "TSMC Online - TSMC",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-      "source": "TSMC",
-      "publisher": "TSMC",
-      "description": "TSMC Online TSMC",
-      "published_utc": "2026-12-25T04:26:45+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5",
-          "source": "TSMC",
-          "publisher": "TSMC",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T04:26:45+00:00",
-          "title": "TSMC Online - TSMC"
-        }
-      ]
-    },
-    {
       "id": "fbf09d1cd7a58a6f7c157a94",
       "topic": "ai",
       "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center",
@@ -548,32 +522,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T23:22:02+00:00",
           "title": "ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "857d6d0cd4eab91ef64fa1c6",
-      "topic": "ai",
-      "title": "Luna Reserve in Codex and ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0NVUEhIMkVnNmtBbk9nRlJPdjZqNkk3d0VJWkJaM2VXdTVXQjRON083TGtIbC1ZLUlHRlhIalVZTUxIMGpFMzY2OXREa3ZxSkRiQlZ5YW5mYWFEMUE2T09kWjFBWDhXZHNnRndkTWptNmNjWlNIMWxjLU9jTmNzQldvdHA?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Luna Reserve in Codex and ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-24T22:30:29+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0NVUEhIMkVnNmtBbk9nRlJPdjZqNkk3d0VJWkJaM2VXdTVXQjRON083TGtIbC1ZLUlHRlhIalVZTUxIMGpFMzY2OXREa3ZxSkRiQlZ5YW5mYWFEMUE2T09kWjFBWDhXZHNnRndkTWptNmNjWlNIMWxjLU9jTmNzQldvdHA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T22:30:29+00:00",
-          "title": "Luna Reserve in Codex and ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -8474,6 +8422,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T08:05:46+00:00",
           "title": "Sms otp - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "714107f4c095c5a382535037",
+      "topic": "pc",
+      "title": "Snowpane - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93S2t2dzYzYU4tbXJSTHJOeHFjSURSaXVzWGxvZl85NjRtVWl6U3UyV3hQQnVPMy1EU1NPdlVNSm5zY3U5alBiTHlaOTFGY2NHOWwxUS1PWGg4RXFCWHB1UVJlclBKblRETFV6TE9n?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Snowpane Microsoft Store",
+      "published_utc": "2026-12-25T08:00:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93S2t2dzYzYU4tbXJSTHJOeHFjSURSaXVzWGxvZl85NjRtVWl6U3UyV3hQQnVPMy1EU1NPdlVNSm5zY3U5alBiTHlaOTFGY2NHOWwxUS1PWGg4RXFCWHB1UVJlclBKblRETFV6TE9n?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T08:00:00+00:00",
+          "title": "Snowpane - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "77fdd8533528597f02e9b631",
+      "topic": "pc",
+      "title": "Most played games - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlZlX0YtTGpwWTdlSlNPYXdZSWd1ZFlnbFAyUmFEOE56X18zWWhfU2g4N0hRZTM2RjhIa2p4RHlETVJPdmQ3MG40LVdQZExCNzZSQjdWRVRGd0MzaDloZVdfZFh3WjVsWUsxbFlnNFY0TDJjUXBfWEVEVHhTWW5odnljZWxzN1pBVGhlaWJXbUdJak5CS01RZ28tYWtEZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Most played games Microsoft",
+      "published_utc": "2026-12-25T14:21:39+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlZlX0YtTGpwWTdlSlNPYXdZSWd1ZFlnbFAyUmFEOE56X18zWWhfU2g4N0hRZTM2RjhIa2p4RHlETVJPdmQ3MG40LVdQZExCNzZSQjdWRVRGd0MzaDloZVdfZFh3WjVsWUsxbFlnNFY0TDJjUXBfWEVEVHhTWW5odnljZWxzN1pBVGhlaWJXbUdJak5CS01RZ28tYWtEZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T14:21:39+00:00",
+          "title": "Most played games - Microsoft"
         }
       ]
     }

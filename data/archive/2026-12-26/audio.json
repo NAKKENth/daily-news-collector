@@ -608,6 +608,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5064737297b8",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRXRSRXlpeEkyRHFQaXhFX2dwMUtCSXduemdtM0wyamZkODVBcDVHcW1TMVNyaEFVWDRpNXFZNnE2b0FXdG5JbVFWUko3LWxTS2Y4Ull3cW12MFBpdTFtUzhwbm1FUkdkSDUtMVNtcHY4Wm0ybnJlZGJlVnF1TzBrWnZhYTVoQTlJOEFvZm1od3BUZnctamt2NXBnakFWQ0tWYzdWQWF0S3pjUTNTZ1EwdmpHNzV4YWNOMFhIaTFxcElYaFN4MENUN0JINmpWOC03cGxlQlMtZkNuRjQ?oc=5",
@@ -1668,6 +1669,33 @@
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-25T15:28:19+00:00",
           "title": "【年末特別企画】ニュース記事アクセスランキングで振り返る2026年＜上半期編＞"
+        }
+      ]
+    },
+    {
+      "id": "75ef36c42a9ddfbe997e710c",
+      "topic": "portable_dac",
+      "title": "Zuiver - real time vinyl click removal software for Mac, Windows and Linux - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQzVrWDRsR09uRThiMmJTTEFPakdTN2lZLVhZaGtYd2tDdC1yenMzVS1vQmFGZ3hNTFRhUGxabWdhdldhOHBCc2JYVkZ3V3F2Z05HUnlzcFE3LVRWazhfOG11LV9Jd2VpM29hRHZBV280MmpWWV9Ddmp0am5tSmFKZ19ZVjBWMVZXdWhSUkRwWktRaERaWXpmRmFKU3hTOW55TWx5TTNjLXRGYmhJVkpLM3JFVEVxYzhmS2lQWXhETVhXRnd5VExaVFhHRklvZ25CcEtN?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Zuiver - real time vinyl click removal software for Mac, Windows and Linux Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-25T20:06:04+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "5064737297b8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQzVrWDRsR09uRThiMmJTTEFPakdTN2lZLVhZaGtYd2tDdC1yenMzVS1vQmFGZ3hNTFRhUGxabWdhdldhOHBCc2JYVkZ3V3F2Z05HUnlzcFE3LVRWazhfOG11LV9Jd2VpM29hRHZBV280MmpWWV9Ddmp0am5tSmFKZ19ZVjBWMVZXdWhSUkRwWktRaERaWXpmRmFKU3hTOW55TWx5TTNjLXRGYmhJVkpLM3JFVEVxYzhmS2lQWXhETVhXRnd5VExaVFhHRklvZ25CcEtN?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T20:06:04+00:00",
+          "title": "Zuiver - real time vinyl click removal software for Mac, Windows and Linux - Audio Science Review (ASR) Forum"
         }
       ]
     }

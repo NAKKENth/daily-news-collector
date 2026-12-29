@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-27 / 候補 1–24
+# other_motorsport / 2026-12-27 / 候補 1–25
 
 - [YUYU - autosport web](https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2anlnQ2tOaGE4WnNpMVBLRm1tVkFiX2p2RWxNOXFDZXJILWFxNzhoUEd3YkV1Qjc3LXlzSkhzT1lRZFJ6aTlLWTNjdWpFSkxwT0E?oc=5) — AUTOSPORT web｜要確認｜2026-12-27T10:44:00+00:00 UTC｜discovery_index
 - [「彼がいなければレースに出られない可能性もあった」ローソン、代表への感謝と長引いた契約交渉を振り返る - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE80U2NjdzNfbk1pQ0VUcm42YXhWb1JYeDQtdUZSSVJGVkw1ZTlYWTFja3pHU1ZaNk8zT2hoRUUweFFuVFVSV3U0?oc=5) — AUTOSPORT web｜要確認｜2026-12-26T23:00:00+00:00 UTC｜discovery_index
@@ -7,6 +7,7 @@
 - [【写真1】ニコ・ヒュルケンベルグとガブリエル・ボルトレート（アウディ） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE04enJpNUlFeG11R0xaS0pCbWhMallyNTd5X2xqVmtjQ0hfdmpLaUc3d2tiQnd6bFVHZ2FoMFFOZUtYNXlZd0N3UU1kZk1zS1k4eEFzdHVETQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-27T03:11:00+00:00 UTC｜discovery_index
 - [【写真24】ストロマエ（ベルギーのミュージシャン／決勝のチェッカーフラッグを振った） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE53S2pTdHlXWHZQMzlpemV2aU44Zzh0dVhXTzE1ekZPT0FtcXNqZXQtRHdQbGdGRU5RbzZvWjRYaUUwZDcyTUFkbDZONzRvbk5GY3J4cEpURQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-26T22:51:41+00:00 UTC｜discovery_index
 - [【写真2】カルロス・サインツとアレクサンダー・アルボン（ウイリアムズ） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DQms0b0phN3VqcDVVTVZ2WG5VYU1oWTJCenZfaU5CNHJ4V2w0RUpSemdMZzA0QjRMaFhTR04zbzhqVG4zd1lsQnNRN3lTRlNnMUQyNEhFdw?oc=5) — AUTOSPORT web｜要確認｜2026-12-27T03:11:00+00:00 UTC｜discovery_index
+- [【写真3】ホンダ、ヴェゼルにアウトドアシーンに映える“トレイルスポーツ”を追加。“RS”にも一部改良を実施 - autosport web](https://news.google.com/rss/articles/CBMicEFVX3lxTE5JV1ZHZVVlWW9ERndBczBmcXpnZExjc3BUQm1tZGhZZ21yRFlzY3dtMjZKQUpkcmhRVmhkUWx1cWlYVk9BekplWHdWWjROQ1MtTTBkYzB3cGY3X1FuaUt6bFEtRGgzUVZaV0lMNTZIdko?oc=5) — AUTOSPORT web｜要確認｜2026-12-27T04:49:00+00:00 UTC｜discovery_index
 - [【写真3】ランス・ストロールとフェルナンド・アロンソ（アストンマーティン） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tZVNJeUZjcmRVYjZwcmNLUkhXeWk2M3BYSVE1ei1QRGFBblNuR0d2SEZIcmw1eUNsSzRlYVp5OTFUM21Wel9QZ1RXaXVVOFZROTFFdDFBbw?oc=5) — AUTOSPORT web｜要確認｜2026-12-27T03:11:00+00:00 UTC｜discovery_index
 - [【写真4】バルテリ・ボッタスとセルジオ・ペレス（キャデラック） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BUzdwR1ZNVlpGZXZYZGpuaVJWdGlWN2RfSW5RbW9xeURxWTljSHMya0RYYjM3WlVZSXh2R0dhbTd4VWNBQkctLWVIeEVIVkItTmctd2hfVQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-27T03:11:00+00:00 UTC｜discovery_index
 - [【写真5】ホンダ、ヴェゼルにアウトドアシーンに映える“トレイルスポーツ”を追加。“RS”にも一部改良を実施 - autosport web](https://news.google.com/rss/articles/CBMia0FVX3lxTFAzRzJJaVM0ck5GTGdEVTMyczlvMEMzZnBkemVOdDB1Um9ITGg1dkVjX016ekRvSHVDS182NUI4WlR0TlFsRWdKU3cwZ2xrclVvYWx2SGVjM2o1VHN4cDRLNlJSU3N3a1pIQXhV?oc=5) — AUTOSPORT web｜要確認｜2026-12-27T04:49:00+00:00 UTC｜discovery_index

@@ -58,32 +58,6 @@
       ]
     },
     {
-      "id": "77ea168110302a36986e6971",
-      "topic": "pc",
-      "title": "export-compliance-review - AMD - AMD",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-12-26T12:50:51+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T12:50:51+00:00",
-          "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
       "id": "ef2885eece9ba3e9b8bb8301",
       "topic": "pc",
       "title": "RCCL Documentation - ROCm Docs",
@@ -132,32 +106,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T17:50:01+00:00",
           "title": "Microsoft 365 Copilot for business - Microsoft"
-        }
-      ]
-    },
-    {
-      "id": "010a6dd34611b61a95d04692",
-      "topic": "pc",
-      "title": "社区论坛 - AMD",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "社区论坛 AMD",
-      "published_utc": "2026-12-26T14:53:49+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBta0xxS2NFTUlDZFFQLTJSbTFnSXY5RlZsb2JuYU4zcVpMc1pHVWNxNmlENFpLcmh4dmNTc2xWdHhDc1U0bWd0Q0xSVDdEWG1LWnpISE1CZXdNSGRfV2V3bWVpTmpUZkVmTG1rMElR?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T14:53:49+00:00",
-          "title": "社区论坛 - AMD"
         }
       ]
     },
@@ -236,6 +184,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T08:00:00+00:00",
           "title": "GLM-5.4: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "1b38ce902a7c12245c2922ea",
+      "topic": "ai",
+      "title": "MiniCPM5-15B-A2.5B: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tR3FPS1VrOWxVNXNjMmlzYXk3OGs1OVB1UU41VmxmbFBVcEtkVmwtMDc2SFhvRFJGRnFXMERMN3VhOHZjc1pzUlVySnJvbDZhcmhmaW5Qcjk2LVI4eHdweDllSGV2dU9VWDREbE1kMlhwVU0?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "MiniCPM5-15B-A2.5B: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tR3FPS1VrOWxVNXNjMmlzYXk3OGs1OVB1UU41VmxmbFBVcEtkVmwtMDc2SFhvRFJGRnFXMERMN3VhOHZjc1pzUlVySnJvbDZhcmhmaW5Qcjk2LVI4eHdweDllSGV2dU9VWDREbE1kMlhwVU0?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "MiniCPM5-15B-A2.5B: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
         }
       ]
     },
@@ -448,6 +422,58 @@
       ]
     },
     {
+      "id": "df74d355de4f38388c6054c8",
+      "topic": "ai",
+      "title": "ChatGPT Custom Instructions | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hY28wTWVJa25QNTU5Y1NqTnU2akFVRXpfOU5CNTkyOGJjWGduWDNUUHBQZDB3Tm5rdTlzUkFPb00tSUNYb1VXbTN6S2lEMGh2ZEFrdnNxd1Y2TlZYcERJWE1WaTlqRHpMbzktbnU5N0tKOUMtb0Z2TG9wcw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Custom Instructions | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-26T00:49:43+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hY28wTWVJa25QNTU5Y1NqTnU2akFVRXpfOU5CNTkyOGJjWGduWDNUUHBQZDB3Tm5rdTlzUkFPb00tSUNYb1VXbTN6S2lEMGh2ZEFrdnNxd1Y2TlZYcERJWE1WaTlqRHpMbzktbnU5N0tKOUMtb0Z2TG9wcw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T00:49:43+00:00",
+          "title": "ChatGPT Custom Instructions | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "0d292ce23a8a118774e9a9ac",
+      "topic": "ai",
+      "title": "Mistral 5 Flash: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yM2pVWGZ1ZVdhX2o3UmQydGdYX2tPQnRZcWNOOWUxS1ZFb0ZvRFFPN3dNakdfS1hIc2lXXzFNVGkwNjJQVE4ya1gtSW5MQUVjWDVCQm1qa0hpTE5OeWhmajNGSDBGX0pPU0gzNS1KcGFvZw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Mistral 5 Flash: API Provider Performance Benchmarking & Price Analysis Artificial Analysis",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yM2pVWGZ1ZVdhX2o3UmQydGdYX2tPQnRZcWNOOWUxS1ZFb0ZvRFFPN3dNakdfS1hIc2lXXzFNVGkwNjJQVE4ya1gtSW5MQUVjWDVCQm1qa0hpTE5OeWhmajNGSDBGX0pPU0gzNS1KcGFvZw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Mistral 5 Flash: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "f5322093560718480d2a868e",
       "topic": "ai",
       "title": "Mistral 5 Nano: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis",
@@ -548,6 +574,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T08:00:00+00:00",
           "title": "Kimi K3.2 Flash: API Provider Performance Benchmarking & Price Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "2426604e2a67934dbbb6e9d5",
+      "topic": "ai",
+      "title": "COMMENTARY: AI's power grab is rewiring the US grid - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXV2ZDhyNllNME8wUHdPOGVZTHFnYTZjR2JiaFozd3dzQXE4YnE3RlpFWmxXVEZ1YlZuOTBuUFRyNk9uaFRjckx2U1g5alJ0Z0pKNElIVWxqY0NvY3hRcHltYWJraU5Sbjg1Z2NqdEJfazRDYTR5M2p5QUs0cWt2X2RLbGkxRml2blAtMlBTYnBmQW5oRWhGX1kxNW4zSnlkZW9BbEJB?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "COMMENTARY: AI's power grab is rewiring the US grid Reuters",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXV2ZDhyNllNME8wUHdPOGVZTHFnYTZjR2JiaFozd3dzQXE4YnE3RlpFWmxXVEZ1YlZuOTBuUFRyNk9uaFRjckx2U1g5alJ0Z0pKNElIVWxqY0NvY3hRcHltYWJraU5Sbjg1Z2NqdEJfazRDYTR5M2p5QUs0cWt2X2RLbGkxRml2blAtMlBTYnBmQW5oRWhGX1kxNW4zSnlkZW9BbEJB?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "COMMENTARY: AI's power grab is rewiring the US grid - Reuters"
         }
       ]
     },
@@ -5615,32 +5667,6 @@
       ]
     },
     {
-      "id": "ac2a5a3d3b8cfd21dd42feac",
-      "topic": "ai",
-      "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "China's lab-grown diamond boom, fading demand squeeze global industry Reuters",
-      "published_utc": "2026-12-26T01:01:00+00:00",
-      "date_jst": "2026-12-26",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T01:01:00+00:00",
-          "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters"
-        }
-      ]
-    },
-    {
       "id": "8b5930baa7a16855b9653605",
       "topic": "ai",
       "title": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
@@ -6053,6 +6079,474 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T08:35:42+00:00",
           "title": "How to Experience the Ultimate Interactive Game - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "ab52c5c88a58f9f6f9095d74",
+      "topic": "pc",
+      "title": "Digonto Slides - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Sdlc1UUxtR2tyY2JJNTVzeXNDQ05rTUVQX2UyX1JaN2hJTW56SmYyVlJDNjRsTzQxX19GbUV3NUdibGJhcUJXdGp6TnB0S0pDX3laSmtHME9hUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Digonto Slides Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Sdlc1UUxtR2tyY2JJNTVzeXNDQ05rTUVQX2UyX1JaN2hJTW56SmYyVlJDNjRsTzQxX19GbUV3NUdibGJhcUJXdGp6TnB0S0pDX3laSmtHME9hUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Digonto Slides - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "fd97f073522ea5260f2c0004",
+      "topic": "pc",
+      "title": "Can Microsoft.ArtifactSigning.Client 1.0.151 prevent automatic signing resubmissions? - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUJweWl6T280X09HXzBVLWxab0gycWpfLWl4VklxaHZnaDVheWNsb0djb20xN3dNdEVxYWtVN2J5Mi1qZDR3OTdqaHd5YXQtTm5VYjNxVG1IY2d6WWFoeFRCbTRPby1BeXJieTAyRGN5UkI0VnVHSHVZSnQ2RDhpU3lHTHNVTUlXaXlib3ljT0Y0eVZvWlFBaEVtWWVGYkljZjVsbkFPRmZiSGhacjJZ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Can Microsoft.ArtifactSigning.Client 1.0.151 prevent automatic signing resubmissions? Microsoft Learn",
+      "published_utc": "2026-12-25T16:43:37+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUJweWl6T280X09HXzBVLWxab0gycWpfLWl4VklxaHZnaDVheWNsb0djb20xN3dNdEVxYWtVN2J5Mi1qZDR3OTdqaHd5YXQtTm5VYjNxVG1IY2d6WWFoeFRCbTRPby1BeXJieTAyRGN5UkI0VnVHSHVZSnQ2RDhpU3lHTHNVTUlXaXlib3ljT0Y0eVZvWlFBaEVtWWVGYkljZjVsbkFPRmZiSGhacjJZ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T16:43:37+00:00",
+          "title": "Can Microsoft.ArtifactSigning.Client 1.0.151 prevent automatic signing resubmissions? - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "c5cb8941e629947d539d76c3",
+      "topic": "pc",
+      "title": "BCS Rentals - Windows官方下载 | 微软应用商店 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xLXBnS3VWcTU0d3ZHNGlvM0t3VkMzdkhCUGZmdHJ3Vm9Kb21qQXZkWExFXy0ybEJZVWZ3ZW0xSzJzQ1RiaXhrNUNibmtKNDdycUR1dFl2bDBHV0JaNjV6S2ktOFN6bDJSTEEtQ2VR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "BCS Rentals - Windows官方下载 | 微软应用商店 Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xLXBnS3VWcTU0d3ZHNGlvM0t3VkMzdkhCUGZmdHJ3Vm9Kb21qQXZkWExFXy0ybEJZVWZ3ZW0xSzJzQ1RiaXhrNUNibmtKNDdycUR1dFl2bDBHV0JaNjV6S2ktOFN6bDJSTEEtQ2VR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "BCS Rentals - Windows官方下载 | 微软应用商店 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "70aa33ed186de1cef2086666",
+      "topic": "pc",
+      "title": "Engine Information System - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSzU1bXdxTWNlZTdlczlqYU1mMVRKSFVNc2MyLTFId3NZNlZSdktydFNPN05JV2xEbmU1RHdNd3ZVNmZlTlB1MEpFNEpsNDFjcEhfRmt6Q1V1Z29Fb0IySjFNRzMzMWNocjBCeHdB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Engine Information System Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HSzU1bXdxTWNlZTdlczlqYU1mMVRKSFVNc2MyLTFId3NZNlZSdktydFNPN05JV2xEbmU1RHdNd3ZVNmZlTlB1MEpFNEpsNDFjcEhfRmt6Q1V1Z29Fb0IySjFNRzMzMWNocjBCeHdB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Engine Information System - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "8f738a434260436b1cec0a0a",
+      "topic": "pc",
+      "title": "Phantom Strike 幻影突袭 - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4amVHck1QZ0l3NTVLempUZG1ZbVhUZnJpdlg1SWRRSVRVUlN3WkliMjBCSFZteG9KS3B4WjEzZHFyYWw1M3Y5Y3VRSzlfNldKQVF3Ykg4MXdOUQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Phantom Strike 幻影突袭 Microsoft Store",
+      "published_utc": "2026-12-26T07:08:59+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4amVHck1QZ0l3NTVLempUZG1ZbVhUZnJpdlg1SWRRSVRVUlN3WkliMjBCSFZteG9KS3B4WjEzZHFyYWw1M3Y5Y3VRSzlfNldKQVF3Ykg4MXdOUQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T07:08:59+00:00",
+          "title": "Phantom Strike 幻影突袭 - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "8173198c1bc0a29db91e3763",
+      "topic": "pc",
+      "title": "Microsoft 365 Developer Program sandbox admin locked out by MFA after password change - Microsoft Learn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3dVMGNfU0VTX3UzX2prVkdMRkZ2eUYtVlRXcjUzb1lRVzBjSWVZWUtkTjBaZkIzMDYtNEdsR1JFVmZjYzJUdXZZMVc1cldGVloxa21HQUUzam4zbm1aYldpeFJpQXF6MldkaFNLaVhLdTJiUzJydWlEVFhXb1RDcFhmS2Y2MGNyNkZiYXJvQjU3dDdNT1gyTzUtQUdiNE1Bbnh4MWJoNUpCOWhMYjE4?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Learn",
+      "description": "Microsoft 365 Developer Program sandbox admin locked out by MFA after password change Microsoft Learn",
+      "published_utc": "2026-12-25T20:48:33+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3dVMGNfU0VTX3UzX2prVkdMRkZ2eUYtVlRXcjUzb1lRVzBjSWVZWUtkTjBaZkIzMDYtNEdsR1JFVmZjYzJUdXZZMVc1cldGVloxa21HQUUzam4zbm1aYldpeFJpQXF6MldkaFNLaVhLdTJiUzJydWlEVFhXb1RDcFhmS2Y2MGNyNkZiYXJvQjU3dDdNT1gyTzUtQUdiNE1Bbnh4MWJoNUpCOWhMYjE4?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Learn",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T20:48:33+00:00",
+          "title": "Microsoft 365 Developer Program sandbox admin locked out by MFA after password change - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "d3f940f4e6e3a9d82dce0206",
+      "topic": "pc",
+      "title": "Horizon PocketShelf - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zeFJ6Z2ZieGdUNGNoRm1Ea2JuRHR3YVRZQjVYcERMZ1o5cFp1a1NlUHQtNS1TWlVLTzZrVGhkRUFlczkwd0Y1MEJPMnB2VC04ZkZ1NkpobmpxQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Horizon PocketShelf Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zeFJ6Z2ZieGdUNGNoRm1Ea2JuRHR3YVRZQjVYcERMZ1o5cFp1a1NlUHQtNS1TWlVLTzZrVGhkRUFlczkwd0Y1MEJPMnB2VC04ZkZ1NkpobmpxQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Horizon PocketShelf - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "42e3afe8c12c0bda06ef4cc1",
+      "topic": "pc",
+      "title": "Shop the Microsoft Store - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMkhKaWhvdExfNUlnX1Z4VzFiZEtXQzdON0tfSFd5OVJfN2lxYWxBZ294UHJKMGJFcUx0YmdKV2xLMnhkc1FqeVVSLW5DY3J2M3B6Q2M3anBCcXIwWWQ2Unczd0pEMU9KVC1Qeng3a3pLSjdnZ0w5T0s2NzA1OEdaSWh6MU9qSXcycnZVbUlhWFFNbHprNWtkVkh3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Shop the Microsoft Store Microsoft",
+      "published_utc": "2026-12-25T17:28:42+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMkhKaWhvdExfNUlnX1Z4VzFiZEtXQzdON0tfSFd5OVJfN2lxYWxBZ294UHJKMGJFcUx0YmdKV2xLMnhkc1FqeVVSLW5DY3J2M3B6Q2M3anBCcXIwWWQ2Unczd0pEMU9KVC1Qeng3a3pLSjdnZ0w5T0s2NzA1OEdaSWh6MU9qSXcycnZVbUlhWFFNbHprNWtkVkh3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T17:28:42+00:00",
+          "title": "Shop the Microsoft Store - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "d2581325ccc1958900ad381b",
+      "topic": "pc",
+      "title": "ND Exposure Calculator - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HNGxINnFjR2h2cGRRWG1ZZmNsdW1JSDNVbm1EaExiYnpxbGtMNlFHMlRUMnFJc0ZBTFV4VUhKN2N3a19kaUg2WHoxX0c1ajZnTDRUT2psek9sSWlOVXR0dTd5SFo4T2ZEVHFaOFhn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "ND Exposure Calculator Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HNGxINnFjR2h2cGRRWG1ZZmNsdW1JSDNVbm1EaExiYnpxbGtMNlFHMlRUMnFJc0ZBTFV4VUhKN2N3a19kaUg2WHoxX0c1ajZnTDRUT2psek9sSWlOVXR0dTd5SFo4T2ZEVHFaOFhn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "ND Exposure Calculator - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "24277218d84b99cf4a5d9e7a",
+      "topic": "pc",
+      "title": "TICK. - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KLU53SUZqZTZGZ2dGWlIydnFwX0dlNUNvVExHMEQtZ3BnOUhFYXE3WGxWSDhsNG1tSkQwdFZmNGVGU2I1X0hDaWxkZVpUUDgwZmlETHhWZ1VVQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "TICK. Microsoft Store",
+      "published_utc": "2026-12-26T12:42:59+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KLU53SUZqZTZGZ2dGWlIydnFwX0dlNUNvVExHMEQtZ3BnOUhFYXE3WGxWSDhsNG1tSkQwdFZmNGVGU2I1X0hDaWxkZVpUUDgwZmlETHhWZ1VVQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:42:59+00:00",
+          "title": "TICK. - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "2d045fd54da682ebbc3820b8",
+      "topic": "pc",
+      "title": "ClipBucket - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbXA4RmVjdE1oelh5Tk1YZFZKMWNvb25BLVNLMVpwUERHc2ozN0xmNXc4U3gzS3pubzR4RXFEeC0wZk5aQlRYcTVVcFNWRXJ5NU1aSGRRaDQtQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "ClipBucket Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbXA4RmVjdE1oelh5Tk1YZFZKMWNvb25BLVNLMVpwUERHc2ozN0xmNXc4U3gzS3pubzR4RXFEeC0wZk5aQlRYcTVVcFNWRXJ5NU1aSGRRaDQtQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "ClipBucket - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "fcdfac4b4b9f7bc06fccbe2c",
+      "topic": "pc",
+      "title": "MessageVault - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sLUVhOGw3QmRqMy1JZkNyMWVxTTFJOE82V1BZOG5SMWt3eGo4UnZZTEVwYjdCMkV4dmtmbzdYT3FpSGF3eWhnWVJNQ240OFZwWGNrU25fU0RBZw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "MessageVault Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sLUVhOGw3QmRqMy1JZkNyMWVxTTFJOE82V1BZOG5SMWt3eGo4UnZZTEVwYjdCMkV4dmtmbzdYT3FpSGF3eWhnWVJNQ240OFZwWGNrU25fU0RBZw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "MessageVault - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "30b09f6cd6c51d3442cd64f0",
+      "topic": "pc",
+      "title": "Talk Her In - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fQWVZaFFMOU1lX2VWa05ZaTlHUC12aHFZVldZcjRGcjA1RWxsZlBHVnc0c3N6WkhMR2JER0RtMS1ubi1Dd1ZkYXJkUndPQ05lZTBneDR4ZGpGQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Talk Her In Microsoft Store",
+      "published_utc": "2026-12-26T12:11:56+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fQWVZaFFMOU1lX2VWa05ZaTlHUC12aHFZVldZcjRGcjA1RWxsZlBHVnc0c3N6WkhMR2JER0RtMS1ubi1Dd1ZkYXJkUndPQ05lZTBneDR4ZGpGQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T12:11:56+00:00",
+          "title": "Talk Her In - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "e8833d809b167273ca620c75",
+      "topic": "pc",
+      "title": "Horror One Block - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0dnlGUUZHZmNVdUkxb2QzTktXUXBWQTl1a1NTS2NsSlc4ZVB3WTVHYjlqcENNMHZsdEhMQ3RyNE5Sanpld1gzYmlFQXp1MVlscERSR3Z3Zm44UQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Horror One Block Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0dnlGUUZHZmNVdUkxb2QzTktXUXBWQTl1a1NTS2NsSlc4ZVB3WTVHYjlqcENNMHZsdEhMQ3RyNE5Sanpld1gzYmlFQXp1MVlscERSR3Z3Zm44UQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Horror One Block - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "9770927093ff8ceb8826eb13",
+      "topic": "pc",
+      "title": "Vistas Cloud LLC - Microsoft Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQlUtSWZxcU13VGFLSmhHZnF0QnQ1TWVWTUwxRUJfZDJCOEJfdW5GNGxSX2Y3UktyNTMyMmpyakJVblBPbTEtTDB2b3J5ZXA2V2Zkd0VTNmI0WFhpX29kZ3FFQ2NjUlFhQ2w3VldnTG9sYXhZam9FQVlXemxreFZDUHRUVEZNclhjNms1TlR5VFhaclhHVmIzQjl3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Marketplace",
+      "description": "Vistas Cloud LLC Microsoft Marketplace",
+      "published_utc": "2026-12-25T22:47:19+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQlUtSWZxcU13VGFLSmhHZnF0QnQ1TWVWTUwxRUJfZDJCOEJfdW5GNGxSX2Y3UktyNTMyMmpyakJVblBPbTEtTDB2b3J5ZXA2V2Zkd0VTNmI0WFhpX29kZ3FFQ2NjUlFhQ2w3VldnTG9sYXhZam9FQVlXemxreFZDUHRUVEZNclhjNms1TlR5VFhaclhHVmIzQjl3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Marketplace",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T22:47:19+00:00",
+          "title": "Vistas Cloud LLC - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "3353a6eb63fc32a72dd1429d",
+      "topic": "pc",
+      "title": "Tom: Transcribe Audio & Video - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QR2UwbVI2ejNKTHJBdUZvSlM0Y2pVY1dLeGx2aHU1bGNGRXRuRkFNai1SVTVEekxhRURYTFZfb1dabGZfb2V6Q0l6Nk1uZ2d2ejktLVRobDVDaFhuc25uTFVKbjVlVE5ISEdEcTFB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Tom: Transcribe Audio & Video Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QR2UwbVI2ejNKTHJBdUZvSlM0Y2pVY1dLeGx2aHU1bGNGRXRuRkFNai1SVTVEekxhRURYTFZfb1dabGZfb2V6Q0l6Nk1uZ2d2ejktLVRobDVDaFhuc25uTFVKbjVlVE5ISEdEcTFB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "Tom: Transcribe Audio & Video - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "ded1d81dacf27cf017d4c7cc",
+      "topic": "pc",
+      "title": "DiaryNest: Private Encrypted Journal - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMXNfdkx0UzI4U2REQkZmYlNRU05OMC02T3VSTkMySnhpaVZ1QlZ4V3AwaXpuS3gwSXRhbWR6ZTNxNlNtcHRjTld3dldWNkhuaTVWSTNZZ2Zidw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "DiaryNest: Private Encrypted Journal Microsoft Store",
+      "published_utc": "2026-12-26T08:00:00+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMXNfdkx0UzI4U2REQkZmYlNRU05OMC02T3VSTkMySnhpaVZ1QlZ4V3AwaXpuS3gwSXRhbWR6ZTNxNlNtcHRjTld3dldWNkhuaTVWSTNZZ2Zidw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T08:00:00+00:00",
+          "title": "DiaryNest: Private Encrypted Journal - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "3d8456622fafe67050baa623",
+      "topic": "ai",
+      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US warship spotted off Cuba as fears of military strike mount Reuters",
+      "published_utc": "2026-12-26T01:22:20+00:00",
+      "date_jst": "2026-12-26",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T01:22:20+00:00",
+          "title": "US warship spotted off Cuba as fears of military strike mount - Reuters"
         }
       ]
     }

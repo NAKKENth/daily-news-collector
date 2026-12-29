@@ -1,5 +1,6 @@
-# racing_games / 2026-12-25 / 候補 101–122
+# racing_games / 2026-12-25 / 候補 101–123
 
+- [The Daytona 240 - overtake.gg](https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtQWJUWW1NeEZLaUhsRlY4OU5SLWlPNGc2NlhEMnlrTThhdnNIRERlR1UyUmMwVGFTUnIwMENUQkFFUGNvUkZDTDVBbl9uR0JRdzR0M0NEbGxWdFdfV2ZLUzZFZFdxQQ?oc=5) — OverTake｜要確認｜2026-12-25T08:00:05+00:00 UTC｜discovery_index
 - [This Week in Forza Motorsport! - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxNN0FQMmxNcnkyX21uSGdNUUwzVmdvcFN6enVRMXd0Y0hQQlBYWk1Hc2ZKMXBVZS1lT2lzMTlkMUpuNTg4c21sdXJCOGxDV2ZWRWZHQUZaUUhrZS02MUNZZi1CeU52NV9FcjJvX1FfVVhybVJoeDV3V1JEWlFYQmd5RDgyN0JKX0E?oc=5) — Steam racing updates｜要確認｜2026-12-25T14:14:07+00:00 UTC｜discovery_index
 - [Track Building AI Skill v1.0.2 - overtake.gg](https://news.google.com/rss/articles/CBMickFVX3lxTE50SDktME81MkdjbGRva05MQ2pCeHFra0hBNC1aMGtDVV9SNC1Qc2l1Y3Q1Qm5vdVdlY2ZpTDRUQ291aDVjX3YzTUgtLXV2VlRfLWd5UzhkVU5FdEJpWDNpTlRkVVBCVVNWbjNmWHUzcFBPUQ?oc=5) — OverTake｜要確認｜2026-12-24T23:55:34+00:00 UTC｜discovery_index
 - [Tyrell livery (1974) for my team 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMie0FVX3lxTE8wbTBOVDFGR2R2TjdPMFZZQTJsMjRGYkVPX2U1UlJWM005MGZKUElsWExJeTBMbDhDSktmU3AtUkZPbkpSR3V2bEtYcWZ0YVFqUC1XN1NYSU5Qdnc4RXNzRldEUkhfcFNwT3JtVlNIU1AxaTg2amlGcmxBQQ?oc=5) — OverTake｜要確認｜2026-12-24T16:00:08+00:00 UTC｜discovery_index

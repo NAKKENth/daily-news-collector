@@ -1,5 +1,6 @@
-# pc / 2026-12-25 / 候補 151–174
+# pc / 2026-12-25 / 候補 151–175
 
+- [Texte – suite libre - Microsoft Store](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFcWpFdHV1cm5ERDMtUm1SX29IcEJ4bHV6Z2RBX005MGlQQnhiQTUxeU8xVFNtbE5NWnRXM1J0cldWMDNpMU5wVGp5OGpoVG0zMUlrZnczc2VVUQ?oc=5) — Microsoft Windows｜要確認｜2026-12-25T11:52:26+00:00 UTC｜discovery_index
 - [The Last Elevator - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTE1pSmFfbUpkck1rOXJ4RDRBN2h2ZVhvUzU3cGdMSEhCaXljVFNYNVNfWlotckhsZy1QeFd6Skpnb181VE9SRnR0WDVMRjEwMnEwTFZzaC1UQkxPdXFsOXU2dENPQUJGcU9LRmgwZHhB?oc=5) — Microsoft Windows｜要確認｜2026-12-25T07:11:46+00:00 UTC｜discovery_index
 - [Topic: An Open Letter from a Loyal on NVIDIA #GeForce Forums - NVIDIA](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdjRYQ3FFWWduNUY0ODI5YkNnejFqSjZhOEFXRDdxVm9QbHZuaXNfZkdMb0VUQ3ZBRHU5dmZReUNKcFNxellnU1dVWlhMclVLaFVaaXpqMUt3end6dmdWYV8wei04VUNNZVZNSVBKMVQ0bW9fenRwNUE3WTJ4ZFBDTlN5SEd1a3pMd1F5R1NMeXZVb2hrZTUxQzFoaW5nVXg2czVjd3I4VjY1elc3RVdDYXlIR2JTc2JBeGFZSjRYb18tZFpu?oc=5) — NVIDIA｜要確認｜2026-12-24T19:43:33+00:00 UTC｜discovery_index
 - [Topic: installation "Nvidia App" ( on NVIDIA #GeForce Forums - NVIDIA](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcVJPRHRGVjdPQ2RFODUwNm1PaHdpOXJjVVdMaGxqcXRzZkJNT2ZWZmhtMW1hcHlCTEozRGk0blFRaXAxaWNYMzlCQnhlak9xdzN1a2hWYzQ1RHRWOWlNMnBpNUZkeEl0Tnl6WHJyRF9jNURmbS1fUDcybkk5RVVQYmVpNGg5MU1BdjBtTGtrMkdTMjRfbllWQjlFWmJGemNhbjk0S2liZnphWUU0TDJ4ZC1Ba2JlTUtHV25QTVNrYVBZQQ?oc=5) — NVIDIA｜要確認｜2026-12-25T09:16:43+00:00 UTC｜discovery_index
