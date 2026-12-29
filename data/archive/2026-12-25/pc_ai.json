@@ -474,28 +474,28 @@
       ]
     },
     {
-      "id": "3497c9ca0267cd0f3bd89bd7",
+      "id": "6b706f510f002e9c77abfaf8",
       "topic": "pc",
-      "title": "GeForce RTX - NVIDIA - NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmp3bURxWmpXZC03cUFzRW02UUpIYkZxWnFVbkZxQkM4c0xqRmNiUVlkU2hvYXhRMFo5WVBJUDRHaU5KUlVMbVBNNDZqM0xxTWRvX3pxNVBZeC1Camh0RXdOM0FtUlh0czNNSzhqbV9kc1Npa1M4eWVoZmk0Z2dCQ3V3VlhPWnVYcFl6eTlOd2lBX0pYS0hnaEV5MjdrZWgyTnB1dk0xOVdNVE5JYVI4eUtGcjV0ZEJIbDc3OUJVLVYwZG03QU1ERFJOMkhIQkNJ?oc=5",
+      "title": "Playground | Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3WDhpem1MYjVWOHFNNm1GUTJKcjBaYThHOGNKVUZ2bXdmcnpqc0ljTElPZ0hIbUxIU2l1eFVDY1dKa2YxYUl2bVVQd1lHazFQeFBsMEtnTDUxTUNBNWdoSDFGMDdmZGtWdG9NR1ZGZ0RpRDZWd2c?oc=5",
       "source": "NVIDIA",
       "publisher": "NVIDIA",
-      "description": "GeForce RTX - NVIDIA NVIDIA",
-      "published_utc": "2026-12-25T00:02:05+00:00",
+      "description": "Playground | Perplexity Decider v1.3 Model by Perplexity-ai NVIDIA",
+      "published_utc": "2026-12-25T11:53:50+00:00",
       "date_jst": "2026-12-25",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
       "triage": "review",
-      "triage_reason": "PC技術候補",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYmp3bURxWmpXZC03cUFzRW02UUpIYkZxWnFVbkZxQkM4c0xqRmNiUVlkU2hvYXhRMFo5WVBJUDRHaU5KUlVMbVBNNDZqM0xxTWRvX3pxNVBZeC1Camh0RXdOM0FtUlh0czNNSzhqbV9kc1Npa1M4eWVoZmk0Z2dCQ3V3VlhPWnVYcFl6eTlOd2lBX0pYS0hnaEV5MjdrZWgyTnB1dk0xOVdNVE5JYVI4eUtGcjV0ZEJIbDc3OUJVLVYwZG03QU1ERFJOMkhIQkNJ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3WDhpem1MYjVWOHFNNm1GUTJKcjBaYThHOGNKVUZ2bXdmcnpqc0ljTElPZ0hIbUxIU2l1eFVDY1dKa2YxYUl2bVVQd1lHazFQeFBsMEtnTDUxTUNBNWdoSDFGMDdmZGtWdG9NR1ZGZ0RpRDZWd2c?oc=5",
           "source": "NVIDIA",
           "publisher": "NVIDIA",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T00:02:05+00:00",
-          "title": "GeForce RTX - NVIDIA - NVIDIA"
+          "published_utc": "2026-12-25T11:53:50+00:00",
+          "title": "Playground | Perplexity Decider v1.3 Model by Perplexity-ai - NVIDIA"
         }
       ]
     },
@@ -8422,6 +8422,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T22:57:18+00:00",
           "title": "Jadwalka qiimayaasha ChatGPT ee Enterprise (qiimayaasha USD) - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "faf2b8ccfcbd946f06942946",
+      "topic": "pc",
+      "title": "GeForce Special Event - NVIDIA - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWVFaOWRCS203aHBvSVR0MVZ1RFh5U0dCMno1c2RnaXozS0ZZSzUzVmZDOEpNOWFtRl93Nkh2bWFRcUE1OXJhMTJwc3haNFM1RFlrWVEwaDZscFFpcUhaR0NBSEE3WXJVRXFOU1kxSGZVb3hIWlZXb3c5QU5ybGVKeHFB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Special Event - NVIDIA NVIDIA",
+      "published_utc": "2026-12-25T10:38:53+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWVFaOWRCS203aHBvSVR0MVZ1RFh5U0dCMno1c2RnaXozS0ZZSzUzVmZDOEpNOWFtRl93Nkh2bWFRcUE1OXJhMTJwc3haNFM1RFlrWVEwaDZscFFpcUhaR0NBSEE3WXJVRXFOU1kxSGZVb3hIWlZXb3c5QU5ybGVKeHFB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T10:38:53+00:00",
+          "title": "GeForce Special Event - NVIDIA - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "1ba43d2b94002cb011e5b947",
+      "topic": "pc",
+      "title": "Sms otp - NVIDIA Developer Forums",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9adFlNNEszYVJRcEwyMVJMNUlLVnd6UkJwVVZ2OThJTE1qbzJCTlVaV2ZPZWJsSml2NDNnWTIyS05rUDl3a3FfdC1IbnJ5WGlzYkxlOVRqM1VZblpPY0otWHpn?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Developer Forums",
+      "description": "Sms otp NVIDIA Developer Forums",
+      "published_utc": "2026-12-25T08:05:46+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9adFlNNEszYVJRcEwyMVJMNUlLVnd6UkJwVVZ2OThJTE1qbzJCTlVaV2ZPZWJsSml2NDNnWTIyS05rUDl3a3FfdC1IbnJ5WGlzYkxlOVRqM1VZblpPY0otWHpn?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Developer Forums",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-25T08:05:46+00:00",
+          "title": "Sms otp - NVIDIA Developer Forums"
         }
       ]
     }

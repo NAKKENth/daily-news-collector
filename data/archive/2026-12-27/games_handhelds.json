@@ -32,6 +32,33 @@
       ]
     },
     {
+      "id": "ac199eb281fe8221a3d4227f",
+      "topic": "racing_games",
+      "title": "Избранные новости — Новостной центр Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUjhVNl9zRFhiemk1MDJ3ekVYZVpSSERFWktFLUZJdHdXQXB5Q0NaU3dGT0pqUy1TMk9ta1lZbEI4bDJhMGY2d3FySG5SMHNnYzBuMnBCTHdRdw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Избранные новости — Новостной центр Steam Steam",
+      "published_utc": "2026-12-27T04:06:21+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e34148781f2d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUjhVNl9zRFhiemk1MDJ3ekVYZVpSSERFWktFLUZJdHdXQXB5Q0NaU3dGT0pqUy1TMk9ta1lZbEI4bDJhMGY2d3FySG5SMHNnYzBuMnBCTHdRdw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T04:06:21+00:00",
+          "title": "Избранные новости — Новостной центр Steam - Steam"
+        }
+      ]
+    },
+    {
       "id": "f9d5f3f41d7b1fc5f4260953",
       "topic": "racing_games",
       "title": "Game Over Assetto Corsa EVO 2.2.8 - overtake.gg",
@@ -184,32 +211,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T17:46:30+00:00",
           "title": "AMS2 QVFR - Quad views foveated rendering + DLSS, DLAA, DLSS5, FSR mod for Automobilista 2 VR - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "b276911e76ac3443417fa825",
-      "topic": "racing_games",
-      "title": "Screen Rant - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Screen Rant Steam",
-      "published_utc": "2026-12-26T20:05:31+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LSWNvNDdFaUwyaFpYZWxSX3lwRUwycmNyNEo1cThjand2LWtOOEtndTZURzd5VHVOdkd6a3hBYnVaSFNqbmtwMFdSUWlBS1RwR1EzbWNsZTZCcGNQcmdF?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T20:05:31+00:00",
-          "title": "Screen Rant - Steam"
         }
       ]
     },
@@ -1842,6 +1843,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "191b9630b932",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWpmNy1WVzF5VjdrejJERWQ5MnpQY21zeG5ZMF9wZUZTNEJnWUNOV0tIXzBHZWU2US15dEJHYy1qZlFHUlZibVRCN1dLWkJ4Vi10UGMtUEVnZHlzXzg5THNHc2RJLVRGMW9qZkxaRDZGYjJrN3BWY2NjbDlfMjNvM1l6Y0pfYlc1M1VR?oc=5",
@@ -2131,6 +2133,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2fd72a9c9835",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVWNmbUw1TlpmQjY4UmlxR0ktV1p5aEs4ME00ZnRwUXk3NG12STFCbV9kTVlTN2x4ZlQ1TGNSaUNqZkNpc1J5Z01LQ3BtVll6eXJqMC1LZFktMURjYVc5RGpxa0JXS0VGMDg5T1FjTk0yZ3RkblBvS3R5RDlaR2VrZHNGdGtCdjVY?oc=5",
@@ -2157,6 +2160,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e34148781f2d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNHNmQUc5NW9pQ19IeVZPNW0waks4QXZyeGxnYjhTWHhmRnBRMTdBV3JzNUN6WUthYktJbDlCMGY0bDZVdFpmajM3VmJBQVJ2eEtZWTRNTFhMMGNSenVYTHl0VF82QzJDRWNUTGtyNWNFXzVNZDNlTmF1dWs4QnBUbmlOYm1rVk12eVRfRHRrcEU4VmNDc1I0SEZhUlg3UUs0VDFVcV9RY3lEV0Z4LVE?oc=5",
@@ -2191,32 +2195,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-26T17:04:56+00:00",
           "title": "Minions of the Immortal Serpent - Steam"
-        }
-      ]
-    },
-    {
-      "id": "06c6b57b1c72ca4168e1848d",
-      "topic": "racing_games",
-      "title": "Pocket Gamer - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPelZTWldHVzZpU0hiakdxRVRBZjlWWTVSdUVuMFJuRWJQVFZMbmVTLWNYbkFoQkdnYk93YWJVVHdMX25xa1JhcFRtM1pXbnY4WmgxeDl4ekthU096MjNR?oc=5",
-      "source": "Steam racing updates",
-      "publisher": "Steam",
-      "description": "Pocket Gamer Steam",
-      "published_utc": "2026-12-26T22:03:25+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPelZTWldHVzZpU0hiakdxRVRBZjlWWTVSdUVuMFJuRWJQVFZMbmVTLWNYbkFoQkdnYk93YWJVVHdMX25xa1JhcFRtM1pXbnY4WmgxeDl4ekthU096MjNR?oc=5",
-          "source": "Steam racing updates",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-26T22:03:25+00:00",
-          "title": "Pocket Gamer - Steam"
         }
       ]
     },
@@ -2607,6 +2585,716 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-27T02:59:57+00:00",
           "title": "Rallye National Nord Deux Sèvres 2010 2026-12-27 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d2026de30de5dcbd9a605dd0",
+      "topic": "handhelds",
+      "title": "We might get Digimon Story Time Stranger on Nintendo Switch 2 and here's why - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOS1kOU1USTJWT19UUjQ5Yk5OTTFQNDRKMUk3VjNRWTJ6ZXNITHNWUDlsS25QSlNIV3RsMWR3bElob0tRNWEzWER0YmhIOHZpOFg0OVNQUHJDQXRWRmlaYm51UjI2M0VSS0hWUnY4S2NHa1N6VjhQQW9LQllYQ0hKWFdzTHFTSl9H?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "We might get Digimon Story Time Stranger on Nintendo Switch 2 and here's why Steam",
+      "published_utc": "2026-12-27T07:57:30+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "191b9630b932",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOS1kOU1USTJWT19UUjQ5Yk5OTTFQNDRKMUk3VjNRWTJ6ZXNITHNWUDlsS25QSlNIV3RsMWR3bElob0tRNWEzWER0YmhIOHZpOFg0OVNQUHJDQXRWRmlaYm51UjI2M0VSS0hWUnY4S2NHa1N6VjhQQW9LQllYQ0hKWFdzTHFTSl9H?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T07:57:30+00:00",
+          "title": "We might get Digimon Story Time Stranger on Nintendo Switch 2 and here's why - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5135f906b0f0b7a55842616d",
+      "topic": "handhelds",
+      "title": "Crazy action game Killer Bean confirmed for launch on June 8 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUTBOeldEMlRvVFRjN3UxYnFZSnhMdDJYZmxzdi10REFZc3ZfRG5MODN0VWdHYkNhMmRWbHZkN3dyaDN1VzNsSXp6QnRZWjJ2dzlrc1ExNWRBNWZxZFZYdmZIVmE0Und4MnBEZ3kwa214SkphVGlxd3p6OTdWb3Y2MVpuQk9uVm4wX2Q4VHhn?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Crazy action game Killer Bean confirmed for launch on June 8 Steam",
+      "published_utc": "2026-12-27T13:57:48+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUTBOeldEMlRvVFRjN3UxYnFZSnhMdDJYZmxzdi10REFZc3ZfRG5MODN0VWdHYkNhMmRWbHZkN3dyaDN1VzNsSXp6QnRZWjJ2dzlrc1ExNWRBNWZxZFZYdmZIVmE0Und4MnBEZ3kwa214SkphVGlxd3p6OTdWb3Y2MVpuQk9uVm4wX2Q4VHhn?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T13:57:48+00:00",
+          "title": "Crazy action game Killer Bean confirmed for launch on June 8 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ee8f0ab1bae033e1ab317ad3",
+      "topic": "handhelds",
+      "title": "Nominate Escape Academy 2 for \"Better with Friends\" in the 2026 Steam Awards! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbDRMVnFjZjAzZ0hTcDl2SkRwU1RmdlE4RVY1X0Z5NG9ENXFiLVo3WHhZelhyRTVQVkptNXJzZHJjcXlPR3R5R3ZRZjlxNUF5QV90QjZhQWltOUxPcVlyQWoxNmRRTzFnejJ2T2M3Z3pwVnU1SEdkbklSRHZ6SmpFa2c2NUZ0RDFuSDVKS25OVE9tcl9zdHc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Nominate Escape Academy 2 for \"Better with Friends\" in the 2026 Steam Awards! Steam",
+      "published_utc": "2026-12-27T05:06:44+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbDRMVnFjZjAzZ0hTcDl2SkRwU1RmdlE4RVY1X0Z5NG9ENXFiLVo3WHhZelhyRTVQVkptNXJzZHJjcXlPR3R5R3ZRZjlxNUF5QV90QjZhQWltOUxPcVlyQWoxNmRRTzFnejJ2T2M3Z3pwVnU1SEdkbklSRHZ6SmpFa2c2NUZ0RDFuSDVKS25OVE9tcl9zdHc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T05:06:44+00:00",
+          "title": "Nominate Escape Academy 2 for \"Better with Friends\" in the 2026 Steam Awards! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d3914d87884b9a2b6ba55803",
+      "topic": "handhelds",
+      "title": "The new Frozen Flame update is finally out! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0ZWs5bTA0ODFGNnJGcnNYVjNhWEx2NzE4X2U5Nm5WZ0l5bVhlV3k0X096c2k3ZmlicmVzSl9mRTJpQXlUTkt4NElNQ3JHSF8xMDIxcjRlQkMxUnE3YldpNzZzYzZNQzBjT0V0Z2hTbUhGQ3NIdFdmeGJR?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "The new Frozen Flame update is finally out! Steam",
+      "published_utc": "2026-12-27T13:31:41+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0ZWs5bTA0ODFGNnJGcnNYVjNhWEx2NzE4X2U5Nm5WZ0l5bVhlV3k0X096c2k3ZmlicmVzSl9mRTJpQXlUTkt4NElNQ3JHSF8xMDIxcjRlQkMxUnE3YldpNzZzYzZNQzBjT0V0Z2hTbUhGQ3NIdFdmeGJR?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T13:31:41+00:00",
+          "title": "The new Frozen Flame update is finally out! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2224b3739b552ee82dd7fbaf",
+      "topic": "handhelds",
+      "title": "Thanks For Supporting Wanted Shadows: Unchained! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTVjTTRfc1lSemVUdFdlVXVKbmMweDdKS0hmOVdvRkx2YVhOX19iR043VV8wcnpjQ0JXY3gwRWFFVGtLenN1c0xBUXdUVlpjM0JrUGdobkI3bC1NZ1YtaVR3cjRYaHZfNHRmMU9SdzRLay1VQV92TktiMWpTc2VVcmxIQUJObUNIUUI5bUY2RWN6Z0tNeWluZ1Nn?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Thanks For Supporting Wanted Shadows: Unchained! Steam",
+      "published_utc": "2026-12-27T01:12:23+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTVjTTRfc1lSemVUdFdlVXVKbmMweDdKS0hmOVdvRkx2YVhOX19iR043VV8wcnpjQ0JXY3gwRWFFVGtLenN1c0xBUXdUVlpjM0JrUGdobkI3bC1NZ1YtaVR3cjRYaHZfNHRmMU9SdzRLay1VQV92TktiMWpTc2VVcmxIQUJObUNIUUI5bUY2RWN6Z0tNeWluZ1Nn?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T01:12:23+00:00",
+          "title": "Thanks For Supporting Wanted Shadows: Unchained! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "146a24d4196a6331803d1714",
+      "topic": "handhelds",
+      "title": "Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGJCbS1HdVpfdFV4THJwZmJZQ3V0bndOTFM2eVY5U3BEZTZzVC1NMm5UWVFKVDZ5WHlEWXY1N2RsTEYzSElCUzFGdlZhM1JOdXdsZ2VOclB5SzU1ZVU4MjYxMnZoMHl5ZHNoaWtZa0E2MTduWUpaWFlLSE5BR3Q3S0hvSkQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it Steam",
+      "published_utc": "2026-12-27T05:29:09+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "possible_event_id": "2eeede2bfca9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGJCbS1HdVpfdFV4THJwZmJZQ3V0bndOTFM2eVY5U3BEZTZzVC1NMm5UWVFKVDZ5WHlEWXY1N2RsTEYzSElCUzFGdlZhM1JOdXdsZ2VOclB5SzU1ZVU4MjYxMnZoMHl5ZHNoaWtZa0E2MTduWUpaWFlLSE5BR3Q3S0hvSkQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T05:29:09+00:00",
+          "title": "Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it - Steam"
+        }
+      ]
+    },
+    {
+      "id": "ca042b2d9b9b8640b6c944ec",
+      "topic": "handhelds",
+      "title": "Back on Track: Crazy Wheels update is out! - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSUhOVXNXTnlMNTZ5RkxrNy12T1VjMUtSc01yam1HeXl2Qm5vcWFDNmUzU3F1MWN3ZXZOSnU0ZFFmNXpBbnZ0MldXY01jOFNZYnZpV0M4Z0RDX2lxSnNoY3FfZV9kUnRqdWV6UXhldjNXMUxBMTh4WkNhOGRvZlFPM0w1VEFfbjBXdGc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Back on Track: Crazy Wheels update is out! Steam",
+      "published_utc": "2026-12-27T07:22:12+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSUhOVXNXTnlMNTZ5RkxrNy12T1VjMUtSc01yam1HeXl2Qm5vcWFDNmUzU3F1MWN3ZXZOSnU0ZFFmNXpBbnZ0MldXY01jOFNZYnZpV0M4Z0RDX2lxSnNoY3FfZV9kUnRqdWV6UXhldjNXMUxBMTh4WkNhOGRvZlFPM0w1VEFfbjBXdGc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T07:22:12+00:00",
+          "title": "Back on Track: Crazy Wheels update is out! - Steam"
+        }
+      ]
+    },
+    {
+      "id": "5029bae81f6fb45eaf1b7f12",
+      "topic": "handhelds",
+      "title": "Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHNUQ2NNbnFSb2ExN2xjVHpPQkVWd183TGZYb1VydkNoR3FtOEFtdF84SDUyZGdEQTVGR183enZWeVB2Skk2ekVIVWdwbUg3V29aRjJVeHVYbGZKcFVlVkdJRzgwOW5zaEtoSnBrWkVDQmE1U0FXdGQwa1ZnVkpHdUFVN2w?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it Steam",
+      "published_utc": "2026-12-27T05:24:31+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "possible_event_id": "2eeede2bfca9",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHNUQ2NNbnFSb2ExN2xjVHpPQkVWd183TGZYb1VydkNoR3FtOEFtdF84SDUyZGdEQTVGR183enZWeVB2Skk2ekVIVWdwbUg3V29aRjJVeHVYbGZKcFVlVkdJRzgwOW5zaEtoSnBrWkVDQmE1U0FXdGQwa1ZnVkpHdUFVN2w?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T05:24:31+00:00",
+          "title": "Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it - Steam"
+        }
+      ]
+    },
+    {
+      "id": "975bd03ed2d4ae634159d87b",
+      "topic": "handhelds",
+      "title": "MetalMercs - The Protectorate Preview Is Over: Demo v1.4 Is Here - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTJGZVE0eTF2U20ySXZkdklsb2cwYW9tb0NzWWlWbEtlS3dmMGN1QnRBV0JZWllsUXNxNEh0Q1VsNTBQNXNMVFhDLWlKYUxEZlV2LTQ5RkpaS0U2bTViTkludDZESXQ2WWxaMEFCdFpQT3pCRTdjTnNNY1VyekN2R21yVW1BOG5hdUo0R1JmTmRFVlJHUF9tVg?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "MetalMercs - The Protectorate Preview Is Over: Demo v1.4 Is Here Steam",
+      "published_utc": "2026-12-27T03:14:54+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTJGZVE0eTF2U20ySXZkdklsb2cwYW9tb0NzWWlWbEtlS3dmMGN1QnRBV0JZWllsUXNxNEh0Q1VsNTBQNXNMVFhDLWlKYUxEZlV2LTQ5RkpaS0U2bTViTkludDZESXQ2WWxaMEFCdFpQT3pCRTdjTnNNY1VyekN2R21yVW1BOG5hdUo0R1JmTmRFVlJHUF9tVg?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T03:14:54+00:00",
+          "title": "MetalMercs - The Protectorate Preview Is Over: Demo v1.4 Is Here - Steam"
+        }
+      ]
+    },
+    {
+      "id": "bafc72471cb70d7ed02134e7",
+      "topic": "handhelds",
+      "title": "Öne Çıkan Küratörlerden Hikâyeler - Steam",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUVNqdzVhZFdtNlBIU2laeHNfRHZ0aHQ5RklTUjZrQ01fSzNOdjdEUnNYaDQtQTRlelFGa3Z5dkpLTnRWQ1pyM0JGalZreGdka1gwV2J5djVJeFIwd29zaDBTdlZjd1VIdl9YVVY3dGhSandaQkIwSFVFUU5MRkcyanZlaXVaVThmV0xoV2psSnZtekdEZ1dXQnFDTGhQdDY5bVFSczMycTlnNm51RHR5RQ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Öne Çıkan Küratörlerden Hikâyeler Steam",
+      "published_utc": "2026-12-27T14:40:20+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUVNqdzVhZFdtNlBIU2laeHNfRHZ0aHQ5RklTUjZrQ01fSzNOdjdEUnNYaDQtQTRlelFGa3Z5dkpLTnRWQ1pyM0JGalZreGdka1gwV2J5djVJeFIwd29zaDBTdlZjd1VIdl9YVVY3dGhSandaQkIwSFVFUU5MRkcyanZlaXVaVThmV0xoV2psSnZtekdEZ1dXQnFDTGhQdDY5bVFSczMycTlnNm51RHR5RQ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T14:40:20+00:00",
+          "title": "Öne Çıkan Küratörlerden Hikâyeler - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3ad6be6b4062c515eefe0e63",
+      "topic": "handhelds",
+      "title": "Six Days in Fallujah – Hotfix 0.3.2.3 – novinky - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHI4N2hRUXRKMVIzOTlCaWk0ZjZoS2R3a05IWXNwZV90U3Y1QVhtSUt1SDkxMFQ1V2FsdFFjUUlSUUZYblVjdXJxcDJfbGVYeEd1eDFKNUVFcFdNM21pWWF4V0phbWZlbjNNUTJvMGxkNDNIb1hUVnZtdmlzSkFCbVdoUlRaZWc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Six Days in Fallujah – Hotfix 0.3.2.3 – novinky Steam",
+      "published_utc": "2026-12-27T05:06:05+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHI4N2hRUXRKMVIzOTlCaWk0ZjZoS2R3a05IWXNwZV90U3Y1QVhtSUt1SDkxMFQ1V2FsdFFjUUlSUUZYblVjdXJxcDJfbGVYeEd1eDFKNUVFcFdNM21pWWF4V0phbWZlbjNNUTJvMGxkNDNIb1hUVnZtdmlzSkFCbVdoUlRaZWc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T05:06:05+00:00",
+          "title": "Six Days in Fallujah – Hotfix 0.3.2.3 – novinky - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a86542ceed792a42ee04328c",
+      "topic": "handhelds",
+      "title": "GIANT ROBOT GAME - Demo released - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTFITWRoZzhrcU9Ec1RkNWdhZHd5WmkxMERzZkQ0ZmlkWFF4dmV4bU0xa1V5V3BGcTlZMWdYNnFiLXotRnJBR3NXU2pvWUJlQTUxQjByeEMtZHczVmdYakJkbXdzdGdUSFhzbmdFbzFRTFJJV2pUMGNacjhXbDMwLU5IQzNUejJVeGc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GIANT ROBOT GAME - Demo released Steam",
+      "published_utc": "2026-12-27T12:38:12+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTFITWRoZzhrcU9Ec1RkNWdhZHd5WmkxMERzZkQ0ZmlkWFF4dmV4bU0xa1V5V3BGcTlZMWdYNnFiLXotRnJBR3NXU2pvWUJlQTUxQjByeEMtZHczVmdYakJkbXdzdGdUSFhzbmdFbzFRTFJJV2pUMGNacjhXbDMwLU5IQzNUejJVeGc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T12:38:12+00:00",
+          "title": "GIANT ROBOT GAME - Demo released - Steam"
+        }
+      ]
+    },
+    {
+      "id": "27d32168ec6f925b3873cd8c",
+      "topic": "handhelds",
+      "title": "GIANT ROBOT GAME - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWVdoeFdsU0NnUDVnZ2tFbnI4elh5NjlxOWNRTHExS3Q4VlFVRmhmSDFzUVpFYkp2NUl1enp6RHZYN2hJY2JRUHRkUmVhcC16V1hERFM2cUlfNXZhNW9EZkZtVVh2Nm1BUld1dVFNUE1OejViLVVMZ3pOdS11UFhKbkg3anhsZ09YMG14cw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "GIANT ROBOT GAME Steam",
+      "published_utc": "2026-12-27T14:37:08+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWVdoeFdsU0NnUDVnZ2tFbnI4elh5NjlxOWNRTHExS3Q4VlFVRmhmSDFzUVpFYkp2NUl1enp6RHZYN2hJY2JRUHRkUmVhcC16V1hERFM2cUlfNXZhNW9EZkZtVVh2Nm1BUld1dVFNUE1OejViLVVMZ3pOdS11UFhKbkg3anhsZ09YMG14cw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T14:37:08+00:00",
+          "title": "GIANT ROBOT GAME - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c1cf47eec3dc0211bb8fb342",
+      "topic": "racing_games",
+      "title": "How to complete Guts. Glory. Ram. in Forza Horizon 6 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3FKS25aZGN6MFFHYWVQRE01a3pPR0RaR0RHQ2g4UlM4TmhHNTIyWjM4eE11YWVuT0ZKREhOdnBsbzdwb29waWRmTnVxUDZXSVc5THR0S2gxbXMwb3VCUjRqWkxHZGZlUC1wNVIwNG5acFpEX3duSWpjS29WM1kyZ1BOWkZNZU43MU51NzdR?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "How to complete Guts. Glory. Ram. in Forza Horizon 6 Steam",
+      "published_utc": "2026-12-27T14:41:48+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3FKS25aZGN6MFFHYWVQRE01a3pPR0RaR0RHQ2g4UlM4TmhHNTIyWjM4eE11YWVuT0ZKREhOdnBsbzdwb29waWRmTnVxUDZXSVc5THR0S2gxbXMwb3VCUjRqWkxHZGZlUC1wNVIwNG5acFpEX3duSWpjS29WM1kyZ1BOWkZNZU43MU51NzdR?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T14:41:48+00:00",
+          "title": "How to complete Guts. Glory. Ram. in Forza Horizon 6 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e53b5a1ca233d906ab4035b9",
+      "topic": "racing_games",
+      "title": "Amazing Curves Racing – Network and FFB Updates – novinky - Steam",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlpnSUN4M0tlWUh6VklkQ2pPcEh4YURjOVZSU2gtNm9fRnZqXzFzaVh6OTZhOVdZWlN6ODRMVHVHdG9WQnM2SDhsaFdYZ2NXOTNSSUNlU29Nd2pTN0k2VXFxREtiYUZpMlhfa0xJdTY5SFoxbU5kdy1fR2h5MFhLb2pjX0dtZw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Amazing Curves Racing – Network and FFB Updates – novinky Steam",
+      "published_utc": "2026-12-27T13:51:46+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlpnSUN4M0tlWUh6VklkQ2pPcEh4YURjOVZSU2gtNm9fRnZqXzFzaVh6OTZhOVdZWlN6ODRMVHVHdG9WQnM2SDhsaFdYZ2NXOTNSSUNlU29Nd2pTN0k2VXFxREtiYUZpMlhfa0xJdTY5SFoxbU5kdy1fR2h5MFhLb2pjX0dtZw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T13:51:46+00:00",
+          "title": "Amazing Curves Racing – Network and FFB Updates – novinky - Steam"
+        }
+      ]
+    },
+    {
+      "id": "c7f31f2aab6ef5144f5a382d",
+      "topic": "racing_games",
+      "title": "Christmas Update - New Multiplayer Game Mode: Space Race - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGMyRGNaTDZldHdVTjZFMUVJVUhNT0F5X2tCQVNSVkFKWE15ZjE5V1JObV80bmxLU0xXT3VRWmpHOUVRYm1vaVJvVkJVc2FYNlp6Und1TUdGUFRIVGRpUmNyTlo3ZnI2SWNWMUk3Mk1IN09iS0JBV3ZiUTJFQzM1bURNMGlvSm93dnlaQ0dlT3dRczg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Christmas Update - New Multiplayer Game Mode: Space Race Steam",
+      "published_utc": "2026-12-27T01:47:58+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGMyRGNaTDZldHdVTjZFMUVJVUhNT0F5X2tCQVNSVkFKWE15ZjE5V1JObV80bmxLU0xXT3VRWmpHOUVRYm1vaVJvVkJVc2FYNlp6Und1TUdGUFRIVGRpUmNyTlo3ZnI2SWNWMUk3Mk1IN09iS0JBV3ZiUTJFQzM1bURNMGlvSm93dnlaQ0dlT3dRczg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T01:47:58+00:00",
+          "title": "Christmas Update - New Multiplayer Game Mode: Space Race - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3e83b9a31edb51b346866fe7",
+      "topic": "racing_games",
+      "title": "Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObEtrRDU2YW1aNWNfWlNudm1wLVhUTXViUUw2MHd4OFFZbURXaU1mWkFkcloxYVk3SlNJeXFaZzUtNHVEWUZScjFxRFN0dGlBbkNhYXQ5aGRWNnNZdzhLZmJwN05CXzZHRGdMR09hY3oxSjdmelBKbE83N1Q1V3cxS2RvSWFHbUc0RHVneA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp Steam",
+      "published_utc": "2026-12-27T12:04:53+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e8412b636ee8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObEtrRDU2YW1aNWNfWlNudm1wLVhUTXViUUw2MHd4OFFZbURXaU1mWkFkcloxYVk3SlNJeXFaZzUtNHVEWUZScjFxRFN0dGlBbkNhYXQ5aGRWNnNZdzhLZmJwN05CXzZHRGdMR09hY3oxSjdmelBKbE83N1Q1V3cxS2RvSWFHbUc0RHVneA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T12:04:53+00:00",
+          "title": "Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b18b36a898795d04c4528ea2",
+      "topic": "racing_games",
+      "title": "Car Flipper - Steam",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95bkJKdTY4QkVjWUtRTksycTNZOUE1cXhUVTdqYnBvZDhVc2lHSm1OdzVMbFRqNXlud0pfWktuVk93eG1LanRNd3VNeWZGbWdsbnNxMk5xeWlDSFV3TVVhcmtheTh5U2hESnBud0tXakp1WUVXRmo1ag?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Car Flipper Steam",
+      "published_utc": "2026-12-26T21:26:10+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95bkJKdTY4QkVjWUtRTksycTNZOUE1cXhUVTdqYnBvZDhVc2lHSm1OdzVMbFRqNXlud0pfWktuVk93eG1LanRNd3VNeWZGbWdsbnNxMk5xeWlDSFV3TVVhcmtheTh5U2hESnBud0tXakp1WUVXRmo1ag?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T21:26:10+00:00",
+          "title": "Car Flipper - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1e9804e32689d0d8c573c646",
+      "topic": "racing_games",
+      "title": "How to unlock Digestion in Subnautica 2 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1RoTXFwYkdiY1lYUmZYQVU0bG1lOGlhUElsdXJCYk0yRDRWV2lMd0FLLWtVRENsWjlHcEp4WWxyNmQ3aW05WDN6QWJ2Z0N6N0Fncnp5Q2tMbmZSNjE1WXhDRUIxVmZqbldSQVlSdVF1SGt1Qmw4bkJvTUtoWVZ3N3JCcnNhWXducThrZg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "How to unlock Digestion in Subnautica 2 Steam",
+      "published_utc": "2026-12-27T11:08:30+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1RoTXFwYkdiY1lYUmZYQVU0bG1lOGlhUElsdXJCYk0yRDRWV2lMd0FLLWtVRENsWjlHcEp4WWxyNmQ3aW05WDN6QWJ2Z0N6N0Fncnp5Q2tMbmZSNjE1WXhDRUIxVmZqbldSQVlSdVF1SGt1Qmw4bkJvTUtoWVZ3N3JCcnNhWXducThrZg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T11:08:30+00:00",
+          "title": "How to unlock Digestion in Subnautica 2 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f3a4e755b14282a2b8a979b2",
+      "topic": "racing_games",
+      "title": "Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUFZb1F3V3pCM28xcHJ5S2c2SVRhUTVsUUpCNVc3dHVFanNoT3d6Y0ZrZlIyYVBreGtqU0tacElGSFVlZzRuNXJxSFRRUDJkOHdkVEFDYVh1eU56UWVGY3NPTmF4OWJaOElIZzMxbmUxeXlDUHlCWXlNb2p2TVc4X0dZVjJPeGUzOHRVTkt3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp Steam",
+      "published_utc": "2026-12-27T01:08:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "e8412b636ee8",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUFZb1F3V3pCM28xcHJ5S2c2SVRhUTVsUUpCNVc3dHVFanNoT3d6Y0ZrZlIyYVBreGtqU0tacElGSFVlZzRuNXJxSFRRUDJkOHdkVEFDYVh1eU56UWVGY3NPTmF4OWJaOElIZzMxbmUxeXlDUHlCWXlNb2p2TVc4X0dZVjJPeGUzOHRVTkt3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T01:08:00+00:00",
+          "title": "Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp - Steam"
+        }
+      ]
+    },
+    {
+      "id": "90965a284b3f342a8668c387",
+      "topic": "racing_games",
+      "title": "Their time has come: Warzone is leaving PS4 and XBOX One this year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWGx1alFjZ2hIVkF0VEdwWmhCVVU2bWl1VHl4V1JMSWFneEpXNkszQ1FlMnlTUWFTaXFoMTh4c2hieXpIYXY0SkdSWWxaNHV1bVgxdGp6ZEIwa216RkxXZkF0S0VtS0FyaWRDYUhKUVRPN1R0WGJ2UWRPZTNIRDZlTjYxUGU1NXBNTjVV?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Their time has come: Warzone is leaving PS4 and XBOX One this year Steam",
+      "published_utc": "2026-12-27T12:10:56+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2fd72a9c9835",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWGx1alFjZ2hIVkF0VEdwWmhCVVU2bWl1VHl4V1JMSWFneEpXNkszQ1FlMnlTUWFTaXFoMTh4c2hieXpIYXY0SkdSWWxaNHV1bVgxdGp6ZEIwa216RkxXZkF0S0VtS0FyaWRDYUhKUVRPN1R0WGJ2UWRPZTNIRDZlTjYxUGU1NXBNTjVV?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T12:10:56+00:00",
+          "title": "Their time has come: Warzone is leaving PS4 and XBOX One this year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "81fff4aba1f3cd714a53b7e1",
+      "topic": "racing_games",
+      "title": "Their time has come: Warzone is leaving PS4 and XBOX One this year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLUU3Q25MS2VNRWNIRE84Yk11ejVQYU1ERVpiVDBDV202QU1CcjdUYmJwcnhxRXJxUV85UjZMcjlrTndkcEphdVF6X2p1WGxpMlE1TGhNbFhXeklpNDJUVF9nMEZSd2l4a0FPRVQzc1ZvbEpFOURkdEdUX0FWVEtfTjRGRFNsZGhqSWc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Their time has come: Warzone is leaving PS4 and XBOX One this year Steam",
+      "published_utc": "2026-12-27T12:14:17+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2fd72a9c9835",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLUU3Q25MS2VNRWNIRE84Yk11ejVQYU1ERVpiVDBDV202QU1CcjdUYmJwcnhxRXJxUV85UjZMcjlrTndkcEphdVF6X2p1WGxpMlE1TGhNbFhXeklpNDJUVF9nMEZSd2l4a0FPRVQzc1ZvbEpFOURkdEdUX0FWVEtfTjRGRFNsZGhqSWc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T12:14:17+00:00",
+          "title": "Their time has come: Warzone is leaving PS4 and XBOX One this year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "121475973fb6929f007a0dfa",
+      "topic": "racing_games",
+      "title": "Their time has come: Warzone is leaving PS4 and XBOX One this year - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTTUyTzBUdjRnLXJVbWVPUjlWWGp4T0tBRDNldlc3cGpKNjFpOFB2MEd4YVYtdElGZ3NtY3VjSU9QOEpWa2h3c3BQRWMyU0s2bVlYNzVOdHlmeFo0TGlzUks2cDlodUhRMG5MM3VaaVoxOWxzNUxPVHN6RWJBMERRbEZkY3NyUEZ4cnlOUnItd04?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Their time has come: Warzone is leaving PS4 and XBOX One this year Steam",
+      "published_utc": "2026-12-27T10:57:21+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "2fd72a9c9835",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTTUyTzBUdjRnLXJVbWVPUjlWWGp4T0tBRDNldlc3cGpKNjFpOFB2MEd4YVYtdElGZ3NtY3VjSU9QOEpWa2h3c3BQRWMyU0s2bVlYNzVOdHlmeFo0TGlzUks2cDlodUhRMG5MM3VaaVoxOWxzNUxPVHN6RWJBMERRbEZkY3NyUEZ4cnlOUnItd04?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T10:57:21+00:00",
+          "title": "Their time has come: Warzone is leaving PS4 and XBOX One this year - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1d0a3b2e42439a8bbc625c8b",
+      "topic": "racing_games",
+      "title": "Noticias destacadas - Centro de noticias de Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMW1ZMGNsdFRIX3BPbEc2Y0JrQWFSbjZ5Qld4eUlIalUydnJ1aTdUY1hGbEhXZEZaNGhLcEZWSVY5c00yYk9aSGlMLWVHWXAxT3F0clNSVHJ3cnI5OTNfcG5lc2VFOVd2Si1yd0RvVFNtalhZekZOd3VuMzNaQ1p3UHI0YThKRk1qZk5UUmtKbnAxdkotM09SN0x3RnlXdUxlbWc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Noticias destacadas - Centro de noticias de Steam Steam",
+      "published_utc": "2026-12-27T14:40:51+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMW1ZMGNsdFRIX3BPbEc2Y0JrQWFSbjZ5Qld4eUlIalUydnJ1aTdUY1hGbEhXZEZaNGhLcEZWSVY5c00yYk9aSGlMLWVHWXAxT3F0clNSVHJ3cnI5OTNfcG5lc2VFOVd2Si1yd0RvVFNtalhZekZOd3VuMzNaQ1p3UHI0YThKRk1qZk5UUmtKbnAxdkotM09SN0x3RnlXdUxlbWc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T14:40:51+00:00",
+          "title": "Noticias destacadas - Centro de noticias de Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "2c35d779c4227f3992608264",
+      "topic": "racing_games",
+      "title": "Inicia sesión para obtener noticias personalizadas - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkNnh2aTBySGZMNS15REpxMjN1OXNPQ1luR2RpVFpwWHQ3Q04wVnZsNVNadWc4NFZqU2lLeEQ0b3ZmbzFpSnlYS1ExTk5Ba1dtaElpakJn?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Inicia sesión para obtener noticias personalizadas Steam",
+      "published_utc": "2026-12-26T15:25:29+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkNnh2aTBySGZMNS15REpxMjN1OXNPQ1luR2RpVFpwWHQ3Q04wVnZsNVNadWc4NFZqU2lLeEQ0b3ZmbzFpSnlYS1ExTk5Ba1dtaElpakJn?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T15:25:29+00:00",
+          "title": "Inicia sesión para obtener noticias personalizadas - Steam"
+        }
+      ]
+    },
+    {
+      "id": "99c1ade3b02789b466db7af9",
+      "topic": "racing_games",
+      "title": "1.13: Tractor Pull, Mud Bog and a real tow truck - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUV6OEp6dDYyVlBvOFgyTDZqTUxoZEJlVF9aN3JmUFZ0SFRXNVIxME5HQzJEWk9XNzNpMFBPNDFRcHp4Qk9yTVY0MGJjVzA1MEVLUFE5dFFXQ0hYUmpYSlQ5czBmOXBQV2hkSWZ2X1JjMHhWWUNpbmpnVlV0clpDTzNnOEphWmJ0NXZZS21DQU4zdmc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "1.13: Tractor Pull, Mud Bog and a real tow truck Steam",
+      "published_utc": "2026-12-27T13:57:09+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUV6OEp6dDYyVlBvOFgyTDZqTUxoZEJlVF9aN3JmUFZ0SFRXNVIxME5HQzJEWk9XNzNpMFBPNDFRcHp4Qk9yTVY0MGJjVzA1MEVLUFE5dFFXQ0hYUmpYSlQ5czBmOXBQV2hkSWZ2X1JjMHhWWUNpbmpnVlV0clpDTzNnOEphWmJ0NXZZS21DQU4zdmc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T13:57:09+00:00",
+          "title": "1.13: Tractor Pull, Mud Bog and a real tow truck - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4b73a09f9e61779cf9662261",
+      "topic": "racing_games",
+      "title": "Two New Hard Truck Bundles Are Here - Steam",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12Q0doTWNPcjMwT2YzMGdhWGdsclZHbWlHSFdFQ09kWWUzeDQ2ZnBkNTE5N3ZLME1MU29QdWpYUWp3ZjJmZzVpTHRNN3JhVW9kcFhpXzBIMGU0eS0tY3VqY1ZaLV9fbUpEZXo4UmkwUElsbk9sWVBhZHlZS2xwRTg?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Two New Hard Truck Bundles Are Here Steam",
+      "published_utc": "2026-12-26T22:16:08+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12Q0doTWNPcjMwT2YzMGdhWGdsclZHbWlHSFdFQ09kWWUzeDQ2ZnBkNTE5N3ZLME1MU29QdWpYUWp3ZjJmZzVpTHRNN3JhVW9kcFhpXzBIMGU0eS0tY3VqY1ZaLV9fbUpEZXo4UmkwUElsbk9sWVBhZHlZS2xwRTg?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-26T22:16:08+00:00",
+          "title": "Two New Hard Truck Bundles Are Here - Steam"
         }
       ]
     }

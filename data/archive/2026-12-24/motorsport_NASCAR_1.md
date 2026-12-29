@@ -1,7 +1,6 @@
-# NASCAR / 2026-12-24 / 候補 1–22
+# NASCAR / 2026-12-24 / 候補 1–21
 
 - [NASCAR Cup Series latest news | News and Results from NASCAR - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OOTh0M3BKZG5EazJ3aTUxTlEwY1MyaEF2QkE3V1BRdFJmRDlFZ19DMlVnbTJlbTA1WFVLUmJ1QmpsZEJPNlJQcWJ2bFFibzZvdFdqZXJnMWEwUQ?oc=5) — NASCAR Official｜優先｜2026-12-23T20:33:21+00:00 UTC｜discovery_index
-- [AJ Allmendinger Archives - NASCAR.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE45ODA2Y2lPWmFGN0pGdDZ4TDRzVF82MDNCOVZsakpWbUxoQVRnTGUtUEc1Z2ZBbFc4VmxYb0FaZ3pfS1JfeDJXNndZeTBJcF9xYVhuaEJ0TzVIcjdselNGNC1PXzdFQUJyWXF0YWhSbWlKR0NaV2c?oc=5) — NASCAR Official｜要確認｜2026-12-24T00:38:57+00:00 UTC｜discovery_index
 - [Bubba Wallace - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kMkFIQy1leFNvR00tMENGMmJEQnJQUUJZY0NQSTdDaVUwbzFqY2RjaUJTZm9CZXg0QWdDTlp6dUhPV3M2ODNnRkE1RG9vOFEtNUxVelo3dmY?oc=5) — NASCAR Official｜要確認｜2026-12-23T15:07:56+00:00 UTC｜discovery_index
 - [Chase Elliott Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE4xSHhaVUNCMHl3ZmtXaUtJUWdpNWxZUGJrM0xpdVZVemtMZVQ3Z2NqNjY4WkFtTDlFZlNPT1pCdE1sdHVXVDJoMlJhU0UyTzdOcGJzZDJNX29zVDVPZzBnNDZFVndCWXVYOWlpMEVKOFJSMDQ?oc=5) — NASCAR Official｜要確認｜2026-12-23T22:43:07+00:00 UTC｜discovery_index
 - [Christopher Bell Archives - NASCAR.com](https://news.google.com/rss/articles/CBMid0FVX3lxTE1qT0RWZ1NodkdVSFE3ekNPT21vSkNhT2Vtbzh6cTlIX0pXZk1IdnU5ZEozTUo0aVhDZEUtS05ESkNsU24wVjJVUkFEellMMjE3MGdOMkp0eVVDWHNQLUNYVGhrc3k3RjhrMFZrSDVtUVU1UFQ4SDNN?oc=5) — NASCAR Official｜要確認｜2026-12-24T06:37:20+00:00 UTC｜discovery_index

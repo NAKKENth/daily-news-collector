@@ -1,5 +1,6 @@
-# wired / 2026-12-24 / 候補 51–83
+# wired / 2026-12-24 / 候補 51–84
 
+- [Is the OnePlus headphones warranty claims - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bWtRZWJNSTlmZ0JjM0VDeHFITUtYblJWeGdGTDhxZF9MTHlCdVB2XzM2d0FsOEtvelozSS1mQmYxZzJJbGkzcEZhSm9MMDViWW5CNnFpOVMwZXZlZkM5NVdXMGsta0U?oc=5) — OnePlus Audio｜要確認｜2026-12-24T08:42:28+00:00 UTC｜discovery_index
 - [Kennerton ECL-02 earpads for Stax 007 MK1 - Head-Fi.org](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2dnSm5seE9QVXhTTVV1STFTRmhhVkR4bG9Wd2gzMDRYMVNVdGdRSkJ2eVlQbXpiOEJYUkN3QzhQM3BKWTc2dzFJUXd6OEdrZWRxQUZJYklSdWg4bkF5T3IxTzJfU1RhTGJWWHFQMWlrY3Y3QjBUenlmRFFxX0NGWmRnOWMzT0pGZ2hTVFN3?oc=5) — Head-Fi｜要確認｜2026-12-24T12:01:37+00:00 UTC｜discovery_index
 - [Lawton Fostex TH900 mk2 - Head-Fi.org](https://news.google.com/rss/articles/CBMidkFVX3lxTE9QbmtxSlRnV1kxYU5peDdQOG9abFlRSUVuVkFJUnBNN2k2MTJubzBoU1hrRnZTcldEUTRRMzdWUWhldm1EdkZPNS1hV0FoOVhKYzNhNF9NZ0NUampMRjVvSk81MExCaWhqRlozX3FzMXJMZWtDcVE?oc=5) — Head-Fi｜要確認｜2026-12-23T23:19:37+00:00 UTC｜discovery_index
 - [Lawton Modded Denon AH-D7000 - Head-Fi.org](https://news.google.com/rss/articles/CBMifEFVX3lxTE5QOHIzMVJHODBXNHF4OXlKY2MwZlJiM21sZDB2alh6RnZVeDhyTkd6bWdscXIxVXJIa04yaktGQ25GS3c4Ty02azR5bjFtMXJDSEUwZlFoY1o1MG80V29OS1pQemRMYjJ0NnVpRnROSFZyTkI5cXZBTUNENlY?oc=5) — Head-Fi｜要確認｜2026-12-23T22:50:53+00:00 UTC｜discovery_index

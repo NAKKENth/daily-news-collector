@@ -1,101 +1,124 @@
-# pc_ai | 2026-12-25 JST | 2026-12-26T13:13:51+00:00 | 候補のみ
-## direct (105)
+# pc_ai | 2026-12-28 JST | 2026-12-29T01:59:19+00:00 | 候補のみ
+## direct (113)
 ### smartphones
-C0152 セカンドストリートで5万4059件のクレカ情報が漏えい 再発行費用は会社負担、お見舞い金も用意へ | ITmedia Mobile | 12/25 21:13 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html
-C0159 ソフトバンクとY!mobileで「MIVE ケースマ」「REDMAGIC 12 Pro」発売 5000ポイント還元も | ITmedia Mobile | 12/25 16:32 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/25/news086.html
-C0160 マイナポータルの「電子申請システム」に不正アクセス 現時点で約30万人の情報漏えいの疑い | ITmedia Mobile | 12/25 15:45 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html
-C0153 付属品が見当たらないときは箱をよく確かめて――2026年を振り返る（5月編）：Mobile Monthly Top10 | ITmedia Mobile | 12/25 21:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html
-C0164 手の届くハイエンド「arrows Alpha2」実機レビュー 先代からの進化点と“買い”の判断基準（1/2 ページ） | ITmedia Mobile | 12/25 10:15 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/25/news069.html
-C0166 約4.1型カバーディスプレイ搭載 縦折りスマホ「Galaxy Z Flip7（512GB）」がAmazonで最大12％オフ | ITmedia Mobile | 12/25 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/25/news059.html
-C0163 通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に ローソンでも販売 | ITmedia Mobile | 12/25 12:24 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/25/news075.html
+C0228 FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から | ITmedia Mobile | 12/28 17:15 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html
+C0141 Galaxy Z Fold 9: Samsung Notes liefert Hinweise auf Rückkehr des S Pen | ComputerBase | 12/28 19:00 feed_published | https://www.computerbase.de/news/smartphones/galaxy-z-fold-9-samsung-notes-liefert-hinweise-auf-rueckkehr-des-s-pen.100999
+C0115 My top 5 phones of 2026 - Kaloyan | GSMArena | 12/28 10:02 article_metadata | https://www.gsmarena.com/my_top_5_phones_of_2026__kaloyan-news-75996.php
+C0057 Porque deixou a LG de fabricar smartphones após seis anos de prejuízos? | TugaTech | VideoCardz | 12/28 03:51 feed_published | https://tugatech.com.pt/t96350-porque-deixou-a-lg-de-fabricar-smartphones-apos-seis-anos-de-prejuizos
+C0146 Realme 17 Ultra shows up in real-life photos with its cooling fan case | GSMArena | 12/28 22:33 article_metadata | https://www.gsmarena.com/realme_17_ultra_shows_up_in_reallife_photos_with_its_cooling_fan_case-news-76080.php
+C0037 Top 10 most popular reviews of 2026 Q1 | GSMArena | 12/28 06:00 article_metadata | https://www.gsmarena.com/top_10_most_popular_reviews_of_2026_q1-news-75978.php
+C0114 Top 10 most popular reviews of 2026 Q2 | GSMArena | 12/28 14:01 feed_published | https://www.gsmarena.com/top_10_most_popular_reviews_of_2026_q2-news-76001.php
+C0143 Unsere Notebooks & Smartphones: Mit dieser Hardware sind wir unterwegs – und womit ihr? | ComputerBase | 12/28 18:00 article_metadata | https://www.computerbase.de/artikel/notebooks/mobile-hardware-der-computerbase-redakteure-2026.100763
+C0148 vivo Y700 Pro Max to debut next week with a 12,300mAh battery, Pro Lite also confirmed | GSMArena | 12/28 18:17 feed_published | https://www.gsmarena.com/vivo_y700_pro_max_to_debut_next_week_with_a_12300mah_battery_pro_lite_also_confirmed-news-76077.php
+C0171 War Thunder benchmarks – Do you really need a gaming laptop for tank battles? | Notebookcheck mobile | 12/28 20:22 feed_published | https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html
+C0232 【3COINS】手のひらサイズに折りたためる、3台同時充電可能な「3IN1チャージャーセット」 3850円 | ITmedia Mobile | 12/28 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/28/news040.html
+C0226 【ITmedia Mobile25周年祝辞】OPPO：日本専用「Reno A」シリーズへの方針転換が成功、先進技術で驚きも | ITmedia Mobile | 12/28 18:37 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/28/news071.html
+C0206 インク不要のスマホ向けプリンターが1,700円、色違いで4種類 | AKIBA PC Hotline | 12/28 08:35 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/topic/popular/2163414.html
+C0225 サイバー攻撃の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に MM総研 | ITmedia Mobile | 12/28 18:53 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/28/news066.html
+C0233 スマホだけで仕事を済ませたい記者のモバイル遍歴 AIという新UIが切り開く「スマホの次」：私とモバイルの25年（1/2 ページ） | ITmedia Mobile | 12/28 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/28/news045.html
+C0223 モトローラの新折りたたみはiPhone Duoより小さい？ 日本法人が予告、1月8日発表へ | ITmedia Mobile | 12/28 21:32 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/28/news074.html
+C0227 新幹線のビジネス席「S Work」「TRAIN DESK」って使ってますか？――2026年8月を振り返る | ITmedia Mobile | 12/28 18:15 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/28/news069.html
+C0230 純正iPhone Duoケース2製品の“いいとこ取り”で5980円 収納式のヒンジ保護が賢いarareeの「AERO FLEX M」：iPhone Duoケース、どぅ？（1/3 ページ） | ITmedia Mobile | 12/28 11:40 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/28/news051.html
 
-## discovery (84)
+## discovery (96)
 ### pc
-C0215 How to remove password from excel file if password forgot? | Microsoft Community Hub | 12/25 01:05 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:3d3f0043e742
-C0224 22K Audio Quality Inspector | Microsoft | 12/25 20:55 discovery_index | 見出し検索
-C0104 [Deep Dive] Demand and Policy Risks Mount: Mapping the China Footprints of Samsung, SK hynix, and Micron | TrendForce | 12/25 10:25 discovery_index | 見出し検索
-C0103 [News] MiniMax Forms Strategic Partnerships with Four Chinese EDA Companies | TrendForce | 12/25 11:51 discovery_index | 見出し検索
-C0029 After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions | Reuters | 12/25 02:45 discovery_index | 見出し検索
-C0001 Agentic Coding - Nvidia NIM | NVIDIA Build | 12/25 08:27 discovery_index | 見出し検索
-C0008 AI Playground - Free download and install on Windows | Microsoft Store | 12/25 13:41 discovery_index | 見出し検索
-C0026 AI-Accelerated Cryptographic Risk | Microsoft Trust Center | Microsoft | 12/25 04:32 discovery_index | 見出し検索
-C0225 Aviation English Trainer - Windows官方下载 | 微软应用商店 | Microsoft | 12/25 20:55 discovery_index | 見出し検索
-C0208 AX211 driver 24.90.0.3 - wlanext.exe memory leak (~77 MiB/hour) | Intel Community | 12/25 19:19 discovery_index | 見出し検索
-C0009 Azure - Microsoft Q&A | Microsoft Learn | 12/25 17:22 discovery_index | 見出し検索
-C0207 B580 not allowing 144hz on LG C4 42" | Intel Community | 12/25 18:44 discovery_index | 見出し検索
-C0198 Binary server /nvmcumd.dll/56A2BB2A75000 | NVIDIA | 12/25 06:44 discovery_index | 見出し検索
-C0200 blue lume glasses reviews and complaints | NVIDIA | 12/25 21:09 discovery_index | 見出し検索
-C0191 Chat completions return HTTP 401 on all models — please enable Public API Endpoints for my personal organization | NVIDIA Developer Forums | 12/25 08:32 discovery_index | 見出し検索
-C0018 Classification - NVIDIA Build | NVIDIA | 12/25 19:45 discovery_index | 見出し検索
-C0214 Corner Studio Digital Learning Check-In - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/25 20:54 discovery_index | 見出し検索
-C0204 DGX Spark Custom Inference Benchmarks | NVIDIA Developer Forums | 12/25 04:16 discovery_index | 見出し検索
-C0006 export-compliance-review - AMD | AMD | 12/25 22:24 discovery_index | 見出し検索
-C0193 Garry`s Mod problem | NVIDIA | 12/25 10:34 discovery_index | 見出し検索
-C0192 How do you evaluate a Nemotron tool agent when different physics models predict the same stop? | NVIDIA Developer Forums | 12/25 12:04 discovery_index | 見出し検索
-C0211 Intel Arc Graphics: Vulkan Synchronization Issue with Unused RayQuery Declaration Summary | Intel | 12/25 02:28 discovery_index | 見出し検索
-C0081 Intel HD Graphics 630 driver causing random black screens on 2nd monitor | Intel Community | 12/25 02:40 discovery_index | 見出し検索
-C0188 Introduction - Faijal Shaikh, B.Tech CSE from KKWIEER, Nashik | NVIDIA Developer Forums | 12/25 04:06 discovery_index | 見出し検索
-C0218 iPiano - Grand Piano Keyboard - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/25 20:55 discovery_index | 見出し検索
-C0209 Killer software enumeration bug | Intel Community | 12/25 19:20 discovery_index | 見出し検索
-C0210 Latest Embedded Intel Atom® Processors topics | Intel Community | 12/25 22:33 discovery_index | 見出し検索
-C0190 Manual Account Verification Request - API Access Unavailable | NVIDIA Developer Forums | 12/25 20:18 discovery_index | 見出し検索
-C0024 Micron to invest $25 billion in Marcy, New York | Micron | 12/25 17:02 discovery_index | 見出し検索
-C0216 Microsoft Update Catalog | Microsoft Update Catalog | 12/25 17:30 discovery_index | 3候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり
-C0185 Module otel_logs | NVIDIA Docs | 12/25 18:25 discovery_index | 見出し検索
-C0025 MS Word - Microsoft | Microsoft | 12/25 03:39 discovery_index | 見出し検索
-C0220 MSP StageQ - Windows官方下载 | 微软应用商店 | Microsoft | 12/25 20:55 discovery_index | 見出し検索
-C0187 Namespace nvidia::omniverse::simulation | NVIDIA Isaac Sim Documentation | 12/25 04:14 discovery_index | 見出し検索
-C0203 nemo_automodel.components.models.glm_loop.config | NVIDIA Docs | 12/25 14:45 discovery_index | 見出し検索
-C0201 nemo_automodel.components.models.glm_loop.flops | NVIDIA Docs | 12/25 14:09 discovery_index | 見出し検索
-C0202 nemo_automodel.components.models.glm_loop.state_dict_adapter | NVIDIA Docs | 12/25 13:35 discovery_index | 見出し検索
-C0195 NVIDIA NIM for Llama Nemotron Embed VL 1B v2 | NVIDIA | 12/25 17:15 discovery_index | 見出し検索
-C0186 Olicept Capsules | NVIDIA | 12/25 15:32 discovery_index | 見出し検索
-C0005 PC Processor and Graphics Community | AMD | 12/25 09:02 discovery_index | 見出し検索
-C0066 Please enable Public API Endpoints for my NVIDIA NIM account (404 Function not found) | NVIDIA Developer Forums | 12/25 02:11 discovery_index | 見出し検索
-C0223 Possible Duplicates | Microsoft Store | 12/25 20:55 discovery_index | 見出し検索
-C0199 Request to enable Public API Endpoints / Sync Function Access (404 Function Not Found) | NVIDIA Developer Forums | 12/25 04:05 discovery_index | 見出し検索
-C0065 Request to enable Public API Endpoints for my personal organization — 401 on inference, models list works | NVIDIA Developer Forums | 12/25 00:08 discovery_index | 見出し検索
-C0194 Request to enable Public API Endpoints for personal organization (404 Function not found for account) | NVIDIA Developer Forums | 12/25 22:43 discovery_index | 見出し検索
-C0189 Request to enable Public API Endpoints — 401 Invalid JWT serialization on chat/completions | NVIDIA Developer Forums | 12/25 09:30 discovery_index | 見出し検索
-C0019 Routing - NVIDIA Build | NVIDIA | 12/25 02:56 discovery_index | 見出し検索
-C0010 Sales support contact - Micron Technology | Micron | 12/25 14:25 discovery_index | 見出し検索
-C0205 SDE 10.17.0 (Linux): intermittent Pin assertion "Non-fixed application mmap request overlapping with existing Pin mapping" (exit 127) | Intel Community | 12/25 05:44 discovery_index | 見出し検索
-C0022 SharePoint - Microsoft | Microsoft | 12/25 05:51 discovery_index | 見出し検索
-C0206 Surviving Mars: Relaunched crashes on B570 | Intel Community | 12/25 03:59 discovery_index | 見出し検索
-C0219 Tableur – suite libre - Windows官方下载 | 微软应用商店 | Microsoft | 12/25 20:55 discovery_index | 見出し検索
-C0002 TSMC Online | TSMC | 12/25 13:26 discovery_index | 見出し検索
-C0212 Unit.fyi | Intel | 12/25 11:34 discovery_index | 見出し検索
-C0213 WCT Global Technologies | Intel | 12/25 03:45 discovery_index | 見出し検索
-C0020 Workforce | Micron | 12/25 03:23 discovery_index | 見出し検索
+C0083 (Access/Accounts | NVIDIA Developer Forums | 12/28 01:44 discovery_index | 見出し検索
+C0270 401 Invalid JWT serialization on chat/completions — please enable Public API Endpoints for personal org gulangai-lab | NVIDIA Developer Forums | 12/28 16:33 discovery_index | 見出し検索
+C0259 [BUG] Neverness to Everness native touch broken | NVIDIA | 12/28 07:20 discovery_index | 見出し検索
+C0194 [News] Panel-Level Packaging May Accelerate in 2027 as TSMC Eyes CoPoS Tools; Samsung, Intel Advance Plans | TrendForce | 12/28 19:46 discovery_index | 見出し検索
+C0133 [News] Taiwan PC Trio ASUS, Acer, MSI Combined Inventories Up ~140% YoY amid Stockpiling, Weak Demand | TrendForce | 12/28 10:40 discovery_index | 見出し検索
+C0135 [News] Trump Won’t Sign AI Chip Export Bill Over Concerns About China Ties but Will Let It Become Law on January 1 | TrendForce | 12/28 13:43 discovery_index | 見出し検索
+C0026 AI-Accelerated Cryptographic Risk | Microsoft Trust Center | Microsoft | 12/28 03:34 discovery_index | 見出し検索
+C0019 API Reference | Perplexity Decider v1.3 Model by Perplexity-ai | NVIDIA | 12/28 22:17 discovery_index | 見出し検索
+C0266 Binary server /nvopencl64.dll/57209F7C1478000 | NVIDIA | 12/28 12:22 discovery_index | 見出し検索
+C0252 December 01, 2026 | NVIDIA Newsroom | 12/28 01:40 discovery_index | 見出し検索
+C0262 Enterprise Software Test Development Engineer (RDSS Intern) | NVIDIA | 12/28 20:58 discovery_index | 見出し検索
+C0267 Fix Delta Force! | NVIDIA | 12/28 03:34 discovery_index | 見出し検索
+C0272 Frost Chill Air Conditioner – Cooling, Heating & Comfort in One | NVIDIA | 12/28 15:41 discovery_index | 見出し検索
+C0258 HTTP 401 Invalid JWT serialization on chat/completions — please enable Public API Endpoints for personal org | NVIDIA Developer Forums | 12/28 14:57 discovery_index | 見出し検索
+C0087 Intel Data Center GPU Max Series | Intel | 12/28 02:47 discovery_index | 見出し検索
+C0271 Introduction – ECE Student Exploring AI, Wireless Communication & 6G | NVIDIA Developer Forums | 12/28 12:26 discovery_index | 見出し検索
+C0269 ISAC sensing demo mapped to the Aerial ISAC SDK pipeline, feedback welcome | NVIDIA Developer Forums | 12/28 15:59 discovery_index | 見出し検索
+C0279 ISOCELL HPU | Mobile Image Sensor | Samsung Semiconductor Global | samsung.com | 12/28 08:40 discovery_index | 見出し検索
+C0263 Manual Account Verification Request for build.nvidia.com API Access | NVIDIA Developer Forums | 12/28 05:30 discovery_index | 見出し検索
+C0254 Manual account verification request – build.nvidia.com "Please contact support to verify your account" | NVIDIA Developer Forums | 12/28 11:06 discovery_index | 見出し検索
+C0257 Manual verification request — +86 SMS OTP not received on build.nvidia.com | NVIDIA Developer Forums | 12/28 15:21 discovery_index | 見出し検索
+C0088 Microsoft 365 Backup | Microsoft | 12/28 02:58 discovery_index | 見出し検索
+C0080 Monitor NVIDIA GB10 GPU load, temperature and power with Intermapper and SNMPv3 | NVIDIA Developer Forums | 12/28 02:26 discovery_index | 見出し検索
+C0128 Mount Fuji's 'doctors' monitor the volcano's vital signs | Reuters | 12/28 11:40 discovery_index | 見出し検索
+C0024 MS Word - Microsoft | Microsoft | 12/28 03:02 discovery_index | 見出し検索
+C0277 Nemotron 3.5 Super VL HTTP 503 Error for Image Inputs (Bug ID 7349905) | NVIDIA Developer Forums | 12/28 15:42 discovery_index | 見出し検索
+C0255 Not receiving SMS OTP for API Keys verification ( +62 Indonesia Telkomsel ) | NVIDIA Developer Forums | 12/28 10:18 discovery_index | 見出し検索
+C0278 Omniverse legal query | NVIDIA Developer Forums | 12/28 18:15 discovery_index | 見出し検索
+C0253 Phone verification failed / Cannot receive OTP for NVIDIA NIM (+84 Vietnam) | NVIDIA Developer Forums | 12/28 16:04 discovery_index | 見出し検索
+C0082 Please enable Public API Endpoints for my NVIDIA NIM account (404 Function not found) | NVIDIA Developer Forums | 12/28 00:31 discovery_index | 見出し検索
+C0274 Principal Technical Marketing Manager, Memory | NVIDIA | 12/28 20:58 discovery_index | 見出し検索
+C0260 Request for Public API Endpoints | NVIDIA Developer Forums | 12/28 18:01 discovery_index | 見出し検索
+C0256 Request to enable Public API Endpoints / sync function access for nvidia/nemotron-3-ultra-550b-a55b (404 Function not found) | NVIDIA Developer Forums | 12/28 09:25 discovery_index | 見出し検索
+C0275 Request to enable Public API Endpoints for my NVIDIA organization | NVIDIA Developer Forums | 12/28 05:18 discovery_index | 見出し検索
+C0268 Request to enable Public API Endpoints for nvidia/nemotron-3-ultra-550b-a55b (404 Function not found) | NVIDIA Developer Forums | 12/28 22:52 discovery_index | 見出し検索
+C0273 Request to Enable Public API Endpoints – Nemotron 3 Ultra 550B – HTTP 404 | NVIDIA Developer Forums | 12/28 06:57 discovery_index | 見出し検索
+C0084 Request to sync Public API Endpoint access for nvidia/nemotron-3-ultra-550b-a55b (HTTP 404: Function not found for account) | NVIDIA Developer Forums | 12/28 02:03 discovery_index | 見出し検索
+C0085 Scaling AI: Engineering the AI Factory | AMD | 12/28 01:29 discovery_index | 見出し検索
+C0261 Senior System Software Engineer - GPU Power Management | NVIDIA | 12/28 15:08 discovery_index | 見出し検索
+C0177 Singapore prosecutors charge Megaspeed in case linked to Nvidia chips | Reuters | 12/28 19:56 discovery_index | 見出し検索
+C0081 SMS OTP not received - Morocco (+212) | NVIDIA Developer Forums | 12/28 01:13 discovery_index | 見出し検索
+C0264 Unable to receive SMS verification code (+86) on build.nvidia.com | NVIDIA Developer Forums | 12/28 14:28 discovery_index | 見出し検索
+C0086 WCT Global Technologies | Intel | 12/28 03:32 discovery_index | 見出し検索
+C0195 Weekly Radar 016: U.S. Chip Export Control Bill Set to Become Law on Jan 1 | TrendForce | 12/28 19:00 discovery_index | 見出し検索
 ### ai
-C0085 DeepRSI v1.1: Agentic Machine Learning Research Benchmark | Artificial Analysis | 12/25 03:08 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり | 調査束 v03:9479bbb85a7b
-C0230 Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system | Reuters | 12/25 17:17 discovery_index | 見出し検索
-C0105 Australia's east coast battered by rare Christmas Day storms | Reuters | 12/25 09:14 discovery_index | 見出し検索
-C0233 Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say | Reuters | 12/25 06:14 discovery_index | 見出し検索
-C0107 Death toll from landslide in southern Peru climbs to 64 | Reuters | 12/25 04:48 discovery_index | 見出し検索
-C0084 DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons | Artificial Analysis | 12/25 03:12 discovery_index | 見出し検索
-C0106 Dollar heads for best year since 2022 on Fed rate outlook, yuan gains | Reuters | 12/25 05:36 discovery_index | 見出し検索
-C0086 Drex Max v2.5: Release, Decision Index Score, Performance & Price | Artificial Analysis | 12/25 01:08 discovery_index | 見出し検索
-C0183 EQT-backed AI services firm Straive files for IPO in India | Reuters | 12/25 23:29 discovery_index | 見出し検索
-C0083 HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras | Reuters | 12/25 02:08 discovery_index | 見出し検索
-C0234 India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations | Reuters | 12/25 02:44 discovery_index | 見出し検索
-C0232 Italy's Snam to sell Agri Biomethane business to F2i, Femo Gas for $458 million | Reuters | 12/25 06:53 discovery_index | 見出し検索
-C0028 Major chip-gear makers facing revenue risks from tighter US curbs on China | Reuters | 12/25 04:17 discovery_index | 見出し検索
-C0226 Oil steady as Iran fears ease; crude set for 40% annual gain | Reuters | 12/25 01:20 discovery_index | 見出し検索
-C0184 PODCAST: Chips bill, Nike and holiday 'wellness' shopping | Reuters | 12/25 17:41 discovery_index | 見出し検索
-C0227 Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world | Reuters | 12/25 12:03 discovery_index | 見出し検索
-C0197 RTX Spark N1X (ASUS ProArt P16): NVIDIA NPU binds to Display / nvlddmkm — 0% utilization & Copilot+ PC features missing | NVIDIA Developer Forums | 12/25 20:48 discovery_index | 見出し検索
-C0108 Seed ASR - Artificial Analysis Word Error Rate Index, Speed & Price Analysis | Artificial Analysis | 12/25 12:04 discovery_index | 見出し検索
-C0228 Seed ASR - Artificial Analysis 词错误率指数、速度与价格分析 | Artificial Analysis | 12/25 15:08 discovery_index | 見出し検索
-C0235 Seed ASR - Artificial Analysis 단어 오류율 지수, 속도 및 가격 분석 | Artificial Analysis | 12/25 15:05 discovery_index | 見出し検索
-C0034 Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached | Reuters | 12/25 02:03 discovery_index | 見出し検索
-C0082 Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation | Reuters | 12/25 02:56 discovery_index | 見出し検索
-C0031 US, China agree to extend trade truce for six months despite chip tensions | Reuters | 12/25 01:18 discovery_index | 見出し検索
-C0095 Wall Street ends higher on Christmas Eve on trade optimism, megacap gains | Reuters | 12/25 06:39 discovery_index | 見出し検索
-C0030 Wall Street higher, dollar dips as Trump to sign chip crackdown | Reuters | 12/25 05:15 discovery_index | 見出し検索
-C0182 What has Trump said on bill passed by Congress to restrict China's access to AI chips? | Reuters | 12/25 14:04 discovery_index | 見出し検索
+C0196 ACR Copilot Beta 1.0 | overtake.gg | 12/28 05:47 discovery_index | 見出し検索
+C0031 AI-powered hack hits over 50 Chinese payment firms, Caixin reports | Reuters | 12/28 09:35 discovery_index | 見出し検索
+C0172 As AI raises cyber risks for financial firms, what does it mean for consumers? | Reuters | 12/28 22:17 discovery_index | 見出し検索
+C0190 At least 21 killed in Cameroon stadium crush ahead of concert | Reuters | 12/28 09:35 discovery_index | 見出し検索
+C0089 Axis Bank says it detected cybersecurity incident but no impact on operations | Reuters | 12/28 09:56 discovery_index | 見出し検索
+C0111 Azure Dragon HD Omni V2 API Provider Benchmarking and Analysis | Artificial Analysis | 12/28 06:46 discovery_index | 見出し検索
+C0182 Bank of Japan debated inflationary impact of weak yen, December summary shows | Reuters | 12/28 11:13 discovery_index | 見出し検索
+C0179 Belgium's French speaking region's government hit by major cybersecurity incident | Reuters | 12/28 16:47 discovery_index | 見出し検索
+C0032 China completes US trade barrier probes, holds back findings | Reuters | 12/28 09:47 discovery_index | 見出し検索
+C0121 China submits draft AI bill to top legislature for first review, Xinhua reports | Reuters | 12/28 11:28 discovery_index | 見出し検索
+C0030 China's industrial profit growth slows to 3-month low in November as demand stays weak | Reuters | 12/28 10:43 discovery_index | 見出し検索
+C0173 EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say | Reuters | 12/28 19:10 discovery_index | 見出し検索
+C0101 Explosive-laden drone hits Iranian Kurdish opposition group camp in Iraq, sources say | Reuters | 12/28 02:23 discovery_index | 見出し検索
+C0123 France's Mistral says security incident hit sandboxes | Reuters | 12/28 11:10 discovery_index | 見出し検索
+C0183 German job market set to stay 'lacklustre' in 2027, says labour office head | Reuters | 12/28 12:08 discovery_index | 見出し検索
+C0130 Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says | Reuters | 12/28 11:10 discovery_index | 見出し検索
+C0091 Haiti omits former president from candidate list for 2027 presidential election | Reuters | 12/28 01:02 discovery_index | 見出し検索
+C0102 Houthis claim responsibility for attack on Saudi power station | Reuters | 12/28 04:25 discovery_index | 見出し検索
+C0092 India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her | Reuters | 12/28 06:28 discovery_index | 見出し検索
+C0174 Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia | Reuters | 12/28 19:23 discovery_index | 見出し検索
+C0180 Investor risk aversion flares after US attacks on Cuba | Reuters | 12/28 23:33 discovery_index | 見出し検索
+C0110 Iraq appoints new military commanders amid rising tensions with Iran-backed militia | Reuters | 12/28 00:41 discovery_index | 見出し検索
+C0106 Israel central bank chief to step down nearly two years early | Reuters | 12/28 04:31 discovery_index | 見出し検索
+C0176 Israel to reassess natural gas export policy as local AI energy needs grow | Reuters | 12/28 21:33 discovery_index | 見出し検索
+C0181 Italy asks Stellantis to update national plans ahead of January talks | Reuters | 12/28 22:45 discovery_index | 見出し検索
+C0132 Janet’s ducks lay 16 eggs per day. She eats three for breakf... | Artificial Analysis | 12/28 00:52 discovery_index | 見出し検索
+C0125 Malaysia's Maybank restricts web banking in Singapore after cyberattack | Reuters | 12/28 11:46 discovery_index | 見出し検索
+C0033 Musk says SpaceX will transfer two shares to claimed US child accounts | Reuters | 12/28 09:48 discovery_index | 見出し検索
+C0129 Ousted Bangladesh PM Hasina nears border for risky return as deadly violence erupts | Reuters | 12/28 14:21 discovery_index | 見出し検索
+C0126 Rupee hits one-month low on firm dollar, waning foreign equity inflows | Reuters | 12/28 14:25 discovery_index | 見出し検索
+C0186 Russia to redirect LNG supplies away from Europe as EU ban looms | Reuters | 12/28 18:13 discovery_index | 見出し検索
+C0184 Russia's Rosatom begins start-up of Turkey's Akkuyu nuclear plant | Reuters | 12/28 19:55 discovery_index | 見出し検索
+C0131 Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere | Reuters | 12/28 11:20 discovery_index | 見出し検索
+C0187 Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows | Reuters | 12/28 17:54 discovery_index | 見出し検索
+C0108 Serbia's Saicic set to win presidential vote-pollster | Reuters | 12/28 05:18 discovery_index | 見出し検索
+C0127 Singapore cyber breach led to unauthorised transfers, says Malayan Banking | Reuters | 12/28 11:37 discovery_index | 見出し検索
+C0105 Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says | Reuters | 12/28 00:35 discovery_index | 見出し検索
+C0175 South Korea mounts 'all-out efforts' to fix errors in homegrown AI service | Reuters | 12/28 19:09 discovery_index | 見出し検索
+C0103 Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict | Reuters | 12/28 04:51 discovery_index | 見出し検索
+C0188 Swisscom CEO says cyberattacks have surged since late September | Reuters | 12/28 16:17 discovery_index | 見出し検索
+C0034 Switzerland's Rieter to cut 100 jobs at Heinsberg plant in Germany | Reuters | 12/28 09:50 discovery_index | 見出し検索
+C0189 Tanker struck by unknown projectile off Oman's Khasab, UKMTO says | Reuters | 12/28 06:39 discovery_index | 見出し検索
+C0124 Trump calls Taiwan part of China in social media post | Reuters | 12/28 23:38 discovery_index | 見出し検索
+C0090 Trump seeks to ban remittances from US to Somalia | Reuters | 12/28 02:26 discovery_index | 見出し検索
+C0104 Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says | Reuters | 12/28 00:05 discovery_index | 見出し検索
+C0109 US asked Iran for direct talks, says senior Iranian official | Reuters | 12/28 05:57 discovery_index | 見出し検索
+C0107 US Democrats, some Republicans warn against Trump attack on Cuba | Reuters | 12/28 12:37 discovery_index | 見出し検索
+C0185 US equity funds record their largest weekly inflow in five weeks | Reuters | 12/28 19:16 discovery_index | 見出し検索
+C0178 Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year | Reuters | 12/28 10:28 discovery_index | 見出し検索
 ### smartphones
-C0027 [Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [GLO ADDED | OnePlus Community | 12/25 17:20 discovery_index | 見出し検索
-C0229 Samsung Galaxy S26 Ultra 1TB Skyblue Unlocked | Head-Fi.org | 12/25 06:32 discovery_index | 見出し検索
+C0201 From the OG Pixel to Pixel 11, Google's official wallpapers show what's inside your phone | Android Authority | 12/28 11:49 discovery_index | 見出し検索
+C0197 Galaxy S27 Ultra leak names five colors and hints at a February Unpacked event | Android Authority | 12/28 13:41 discovery_index | 見出し検索
+C0202 Samsung's code just gave us a clearer picture of the Galaxy Z Fold 9's S Pen plans | Android Authority | 12/28 12:41 discovery_index | 見出し検索
 
 ## audit (0)
