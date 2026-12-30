@@ -219,6 +219,44 @@
       "enrichment": "article_metadata"
     },
     {
+      "id": "c45d4b0eb231f768e47e7954",
+      "topic": "handhelds",
+      "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference",
+      "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "We benchmark Final Fantasy XIV: Evercold on 14 GPU configurations, compare both High presets and test Maximum with and without DLSS from 1080p to 4K.",
+      "published_utc": "2026-12-28T16:26:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T16:26:00+00:00",
+          "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T16:26:00+00:00",
+          "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T17:26:00+01:00",
+      "article_modified_raw": "2026-12-28T17:26:07+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
       "id": "f5ac01678cb5e1af276ad99b",
       "topic": "handhelds",
       "title": "A New Pokémon TCG Advance Fan Game Is Here For Your GBA",
@@ -1244,6 +1282,120 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-29T06:00:00+00:00",
       "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "3a8c60766c68e3f3c473c033",
+      "topic": "handhelds",
+      "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?",
+      "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "We benchmark Strange Brigade on laptops and desktop PCs from 720p to 4K and compare the Medium, High and Ultra presets at 1080p across 1,490 configurations.",
+      "published_utc": "2026-12-29T11:51:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T11:51:00+00:00",
+          "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T11:51:00+00:00",
+          "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T12:51:00+01:00",
+      "article_modified_raw": "2026-12-29T12:51:40+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "e801a32738a8d26d14f3400a",
+      "topic": "handhelds",
+      "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming",
+      "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "It’s a good time to be an Android gamer. More gaming tablets are coming to market, making high-performance gaming on Android easier to find. Vivo aims to set a new standard with the iQOO Pad Ultra: an especially slim tablet that still packs a cooling fan and plenty of power. We take a closer look.",
+      "published_utc": "2026-12-29T11:01:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T11:01:00+00:00",
+          "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T11:01:00+00:00",
+          "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T12:01:00+01:00",
+      "article_modified_raw": "2026-12-29T16:45:00+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "8b3985a417af59e082ed0a0a",
+      "topic": "handhelds",
+      "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review",
+      "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "We test the MSI Crosshair 16 Max HX with a Core Ultra 9 275HX and a GeForce RTX 5070. How does this 16-inch gaming laptop stack up against the competition?",
+      "published_utc": "2026-12-29T07:27:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T07:27:00+00:00",
+          "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review"
+        },
+        {
+          "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T07:27:00+00:00",
+          "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T08:27:00+01:00",
+      "article_modified_raw": "2026-12-29T08:27:00+01:00",
       "enrichment": "article_metadata"
     },
     {
@@ -3329,10 +3481,9 @@
   "date_unknown": [],
   "health": {
     "partial": 7,
-    "ok": 14,
-    "empty": 14,
-    "deferred": 1,
-    "skipped": 7,
+    "ok": 13,
+    "empty": 12,
+    "skipped": 11,
     "manual": 4
   }
 }

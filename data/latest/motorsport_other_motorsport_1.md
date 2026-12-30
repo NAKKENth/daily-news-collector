@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-29 / 候補 1–12
+# other_motorsport / 2026-12-29 / 候補 1–11
 
 - [SFライツ、FRJ、FIA-F4の2027年カレンダーが確定。SFライツは2大会、FRJは4大会がSFと併催 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tSFlLdmdULTYzSEdZb2JFNGswSGRlOU02ZG1YNkNhYXI1ZnFzTURtWVdMcFBnbnRMTWtJSzB5eHE5TnNOREYyMERkTHk3ZGM?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T00:00:00+00:00 UTC｜discovery_index
 - [WorldSBKで2度王者に輝いたバウティスタがMotoAmerica最高峰クラスに『パニガーレ V4 R』で参戦決定 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tWDUyRXZWNXgyZVJzSWZIek90TjktOS1aeElGQnZZZG9uV0Q5THBTZFV6ZGx5VjZJRmZ1enNfWjAwZmtmVjNiaE1B?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T06:22:00+00:00 UTC｜discovery_index
@@ -8,7 +8,6 @@
 - [【海外ライターが選ぶF1ベストドライバー：3位ノリス】衝撃のダブルDNSから3勝。マクラーレンの巻き返しを牽引 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hcUg5VzgyUUt0Uzdxd1VLNHZjd2FzOFMxRW16X0xRV01ES3ZGczdlT3hEbEhfOVY5TmJrWXJTbXlDd3lkXzdR?oc=5) — AUTOSPORT web｜要確認｜2026-12-28T22:23:00+00:00 UTC｜discovery_index
 - [シューマッハーとヒルの接触。1994年は後味の悪い幕切れ【僅差で決着したF1王座争い】 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qV3BYRExkSFNfQ1RLbnc4MGFhZFE0RC1lUXlJTi05cnNqUnkzWkxOSmhqSU9nRGFwb2lEbnhJZ0VtV3JYeTAw?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T03:00:00+00:00 UTC｜discovery_index
 - [ショウエイが大胆なグラフィックを施した『X-Fifteen CROSS LOGO』『Z-9 SEVENTY-TWO』発表 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0ajdscmliSVI3WFVJTW5DSzhYODVJWmNfaGt2aXRFY0pKRi0yTTBzUkdvNlBaNTlod2ZkUUh6ZWdzRlR1dVBzZXpB?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T06:19:00+00:00 UTC｜discovery_index
-- [勝田貴元の初勝利にセリカ復活。豊田章男会長の言葉などに注目集まる／2026年WRC記事ランキング - autosport web](https://news.google.com/rss/articles/CBMiS0FVX3lxTE00alYxWnZBQ0JtcXVROF9OT3dlRnVRTDFKMVJ0UmR1QW92OWMzZkphcjNEbmVveWdmQkQ0VU5QZUp4SXRPM1VrZUROYw?oc=5) — AUTOSPORT web｜要確認｜2026-12-28T22:00:00+00:00 UTC｜discovery_index
 - [岩佐との2台体制は「大きな利点」とKCMG移籍のチャーリー・ブルツ「すでに多くを学べた」 - autosport web](https://news.google.com/rss/articles/CBMiVkFVX3lxTE81RWtHLW1QN1JUaDJKZ05hd3FYSHR2cW1sSWYzNklZZUlFeEVXYTVoWmxIZDREVUU2WFgtaVEtaWVsWFBjbVExc0xSZllDNnZQb2ljSzhR?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T09:36:00+00:00 UTC｜discovery_index
 - [最年少王者アントネッリが決勝で17勝6敗。ハジャーはフェルスタッペンから予選7勝／2026年F1チームメイト対決 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJd0NWUVpYSXBhdUNxOC1rdUkwU1k1Wm9wVjVlSVVmQlo0Sjg3Zm15Qll4R0wzbDl4QXB0X0Q0X0V4YlhqN0Jn?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T08:00:00+00:00 UTC｜discovery_index
 - [近藤真彦会長の秘蔵ポスターに話題のドラマ、悪天候のオートポリス。人とシーンに注目／2026年SFフォトランキング - autosport web](https://news.google.com/rss/articles/CBMiVkFVX3lxTE04ZnBvUUZJWnpGMEpBZ0dCYmh4RlVhZ3k3dXpBaHZkbGtsNmVNUUpIY242bEJ5aUNqS2dNdlZaTkZlNFNwdUJ4WXZNdHpGYjdrOWZUZFVR?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T03:00:00+00:00 UTC｜discovery_index

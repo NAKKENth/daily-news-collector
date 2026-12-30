@@ -1,5 +1,6 @@
-# racing_games / 2026-12-28 / 候補 51–72
+# racing_games / 2026-12-28 / 候補 51–73
 
+- [Pocket Gamer - Steam](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPelZTWldHVzZpU0hiakdxRVRBZjlWWTVSdUVuMFJuRWJQVFZMbmVTLWNYbkFoQkdnYk93YWJVVHdMX25xa1JhcFRtM1pXbnY4WmgxeDl4ekthU096MjNR?oc=5) — Steam racing updates｜要確認｜2026-12-27T23:44:44+00:00 UTC｜discovery_index
 - [Quiet Housekeeping v0.83.3 - Steam](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSk5YY2JiNmNPM3VTUm9xS0NUbENGWnJiOUNuTGJrdWpLWHVzaGpwOTN0VXZfYnJUYnp0ejVFbUQwYVhuTmRFalVYZFBqTGtSYmk3ZzVZTHgwWkhkR3NpaVRvbzdBSDF4TUtPLURFclM3QjhxelJLM1p0REJoN2hyTTlpdGhZUlRscjlnYWhBWlpEa0Ri?oc=5) — Steam racing updates｜要確認｜2026-12-28T04:14:53+00:00 UTC｜discovery_index
 - [Rallye Loire-Atlantique 1998 2026-12-27 - overtake.gg](https://news.google.com/rss/articles/CBMieEFVX3lxTE1hT1BaRk5TOEZrX1AyT1FxYTJLYlV2QXhUNm54SnFvNF9xQmlTdlRfbmJVS0tvNWptb3RGd2dNb1NYc1BMU2lGU2JERm5KU0dSalp6ZGtvMjRTZURiaGNNc3ZCd3NpWVQ0X2JTZlV3aldyUVNVVDFxbw?oc=5) — OverTake｜要確認｜2026-12-27T20:14:05+00:00 UTC｜discovery_index
 - [Red Bull Ford #33 | Contour Launch & Race | RSS Formula E GEN4 2027 2026-12-27 - overtake.gg](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaEZfUVRwbTZEMlRjeC1sLVNMbHdGd2I1WUFralAtZkdCaklvN0FuT3NIOUxRQUVGa1NVZklBSXh6V1JXNDRtczBkQjBqaEd2aVN6anU2TzJwU2xodUZOSGJBWXBpQ3h6U2h5S3VrZDBWVUhZNWwyQ3hIeUVQaHdkbWc1YnoyMzh3MndqWHJ6T3JKSWgtYUIzUW1xNGFVSnBRbXU4?oc=5) — OverTake｜要確認｜2026-12-27T20:40:21+00:00 UTC｜discovery_index

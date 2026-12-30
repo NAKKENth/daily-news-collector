@@ -1,5 +1,6 @@
-# F1 / 2026-12-26 / 候補 101–118
+# F1 / 2026-12-26 / 候補 101–119
 
+- [Sternzeichen Wassermann: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUxNTnV1aHB5ZFdOajBmSHFjUWViRGpHZ2RUZ0plVUdROVlRMXAyb3c1bWlsQ3h5dmVlR21TNC1ubUZ5dWVfdHBIOG80dUNhdnp6R09uZm5MdnZWeUtEenI0RlZmWDFoRGJDcExjZ25UWVZ2Q2NMcUNXVkRzVkpST2w4SDczV0lUVXc?oc=5) — AMuS｜要確認｜2026-12-26T05:48:11+00:00 UTC｜discovery_index
 - [Sternzeichen Widder: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUE5veUdQaXpUQlNWdmVHbFlsNFJ1WU44dmJ4d09uVXIwaVRHb0t4bDZQYXVNSFpPempKOXVuMElPdW42ekgzZW52RXV6VXZvQllZUk5ETE9weWNNalpidFRiZ0FvTkdITXZhYUFqOUhFSUp1SWEzNnBmbE1zV0kwcV9MWE8?oc=5) — AMuS｜要確認｜2026-12-26T05:48:10+00:00 UTC｜discovery_index
 - [Sternzeichen Zwillinge: Charakter, Stärken und Fahrstil - Auto Motor und Sport](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTNzYTg0Q0dVMXctN2UxQllHZVhXeGVvREppNUlyR2lsa19feUw5azFBZ2VHYktqTFhvazlhQUJpLTNrWXJ2cjd3OU83TFpmc0FfOS0wT1dYMXVxRzQ1ZGhBZzFFa0pXdjVwNFQtVG5OMzRoTWtoYmdsQlBteC1Tb2tncHRDYTZQ?oc=5) — AMuS｜要確認｜2026-12-26T05:48:10+00:00 UTC｜discovery_index
 - [Teaminterner Streit bei Ferrari hält die Formel 1 in Atem - Auto Motor und Sport](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTU5hTjFJemlmYklocUpKQlZ4VGhIVTFjTG5rSHg4Q3U4Q2Z2cWg4VHVkN2ZncTlOaDlSTFBmTDlLTjJRbWFFdUVDT01qeE9JN0NzSm1PRTBHdkNUZzRRU3hmaGUwNUF4NnVjdG5ySkJQN1lobzBjRmVidDY0aW9mcTZLSjVKTkRBbGVIRmcwTm8zNjQ?oc=5) — AMuS｜要確認｜2026-12-26T05:05:28+00:00 UTC｜discovery_index

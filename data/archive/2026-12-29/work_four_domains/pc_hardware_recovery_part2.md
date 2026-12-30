@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-29 JST | 2026-12-30T01:25:09+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-29 JST | 2026-12-30T02:04:15+00:00 | 候補のみ
 ## discovery (393)
 ### pc_technology
 R0102 Most played games | Microsoft | 12/25 23:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25

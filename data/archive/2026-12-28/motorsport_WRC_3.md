@@ -1,5 +1,6 @@
-# WRC / 2026-12-28 / 候補 101–110
+# WRC / 2026-12-28 / 候補 101–111
 
+- [Technical data and specifications - eWRC-results.com](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoTkttUnJvaktWUHplNm5HNWV1SUlsRWg5YlRZOGJVM1FFV0IxWTRmaFJaeFlxZ3lGYk1FblhydjdvcC1pcFc1bA?oc=5) — eWRC results｜要確認｜2026-12-27T21:35:26+00:00 UTC｜discovery_index
 - [Three Sisters Junior Rally 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXEwRjl4N3pmaVRFVF9BNzcxblBaa2dsWmc4Qkc0Rk5DNG5mZGxhR0J5V3ZlMHBvTDhHbEw3ZmxKT3BzU0Y0V1YwOG10N0pHOEhpei1hQk1OLTZKZFJaTGUwcGpZRTFVZG5EcHdPb2xvQUVtTk9RODd3ZEpORC1KaWF1SEpXRW1ZWEVj?oc=5) — eWRC results｜要確認｜2026-12-27T21:52:52+00:00 UTC｜discovery_index
 - [Toelen Jerry - eWRC-results.com](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ucUNOa3JzaGRYV2VZcG1XMHMyX3BIbzYtUUllTGtfUHJxWW5PV3pqbTFTOWxmR29QWTEyLTVoclNCaWk1VGdIQnRGa3VNVEJMZ09aMTRVTWVGLS1ldWdlZTJR?oc=5) — eWRC results｜要確認｜2026-12-28T06:01:22+00:00 UTC｜discovery_index
 - [Toyota Celica Turbo 4WD (ST185) - eWRC-results.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE5HdVBnWjRQY3FFcnM3QTdZbi1qSVdwUVVHZ0xBallmcnFncjE3NmxLd3dXb0pJeTlMNF9JWjkxX2hGSE5hLW9qejRSdF85UEpqaWtnVjRmZFlaQWNUNUVwSmlQRFJxNXNlVjdpcDlZd3ZJbzhiOWdvY1QxZlQ4UQ?oc=5) — eWRC results｜要確認｜2026-12-27T21:28:39+00:00 UTC｜discovery_index

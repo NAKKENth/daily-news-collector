@@ -6,6 +6,58 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "b057e5beb64dda9cb998a4d7",
+      "topic": "wired",
+      "title": "Register - shenzhenaudio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Register - shenzhenaudio shenzhenaudio",
+      "published_utc": "2026-12-29T11:14:39+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FVjN1TGdIYWVrckdtNjNwcG9TLWFuR3YwRTd2YTZDSGxIR3FXNVppbkljbmh1ZzVfM244bl9kTExndUk4Q0Y2R2dmSG11ejE1a1Y5Qw?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T11:14:39+00:00",
+          "title": "Register - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "508be4528bdce62f67787a3a",
+      "topic": "wired",
+      "title": "Account - Linsoul Audio - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE81TEJxaDRneDN2WHFXemtIYnYxc0ZYZEdzOFNXQ3dpVDJrdnphcENvd3czN2ptM01pZ0wzSTZ1UkM2ODRrYXc?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Account - Linsoul Audio Linsoul Audio",
+      "published_utc": "2026-12-29T08:33:20+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE81TEJxaDRneDN2WHFXemtIYnYxc0ZYZEdzOFNXQ3dpVDJrdnphcENvd3czN2ptM01pZ0wzSTZ1UkM2ODRrYXc?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T08:33:20+00:00",
+          "title": "Account - Linsoul Audio - Linsoul Audio"
+        }
+      ]
+    },
+    {
       "id": "b5db837c11f249811d42e40d",
       "topic": "tws",
       "title": "Sennheiser MOMENTUM 5 Wireless – Hybrid ANC Headphones - uk.sennheiser-hearing.com",
@@ -28,6 +80,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T12:24:58+00:00",
           "title": "Sennheiser MOMENTUM 5 Wireless – Hybrid ANC Headphones - uk.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "d4e8286923074718282b667f",
+      "topic": "wired",
+      "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlhLUlNqWGVWUktwaDJQdlZGWFlNOWRrNXZEeTFkN0M5aGI4eGg4cDJpV054NHByeThBMzFQSEpXMno0YlVRcU5oNWg5WDF2QUdXUVN6ZThxUWhGWWNheHhRWmcwU3Y4eHRJblRQSmxZX3g4ZmhRWFlPTjZlckozdVVSWQ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound samsung.com",
+      "published_utc": "2026-12-28T23:42:33+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlhLUlNqWGVWUktwaDJQdlZGWFlNOWRrNXZEeTFkN0M5aGI4eGg4cDJpV054NHByeThBMzFQSEpXMno0YlVRcU5oNWg5WDF2QUdXUVN6ZThxUWhGWWNheHhRWmcwU3Y4eHRJblRQSmxZX3g4ZmhRWFlPTjZlckozdVVSWQ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T23:42:33+00:00",
+          "title": "Volume Booster - Sound Booster, Bass Booster & Equalizer, Audio Amplifier for Louder Speaker & Headphone Sound - samsung.com"
         }
       ]
     },
@@ -360,8 +438,8 @@
           "title": "My favorite tips and tricks for new AirPods users"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5"
     },
     {
       "id": "1cfcf12a6685eab693d164f7",
@@ -1564,6 +1642,188 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T04:37:51+00:00",
           "title": "JadeAudio GIGAS 2 Portable Headphone Amplifier is Now Officially Launched! - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6c880d85746a6613852b1c4e",
+      "topic": "wired",
+      "title": "The Mid-Fi IEM Guide 2027: Your Upgrade Guide for IEMs Around $300!! - HiFiGo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVp6bDZsTXJwSUozS0xhTVBOM0Y1ajhOamowR3Z1YUxZY2Jkbm5od1F0akRxM3ViZHRKRlpZZ3ZrX21Qb0x2TVdTeVRtRTVmUGtkOTNuYjV2RjliOEJRRlFGN0c1Yy1QeGFVUy1xanNtWmVSSGJhN2lQOWd1cDFmRC1pUHNKS1Eyd0REUndMM3pLSkItWEpsN2FnQQ?oc=5",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "The Mid-Fi IEM Guide 2027: Your Upgrade Guide for IEMs Around $300!! HiFiGo",
+      "published_utc": "2026-12-28T18:45:07+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVp6bDZsTXJwSUozS0xhTVBOM0Y1ajhOamowR3Z1YUxZY2Jkbm5od1F0akRxM3ViZHRKRlpZZ3ZrX21Qb0x2TVdTeVRtRTVmUGtkOTNuYjV2RjliOEJRRlFGN0c1Yy1QeGFVUy1xanNtWmVSSGJhN2lQOWd1cDFmRC1pUHNKS1Eyd0REUndMM3pLSkItWEpsN2FnQQ?oc=5",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T18:45:07+00:00",
+          "title": "The Mid-Fi IEM Guide 2027: Your Upgrade Guide for IEMs Around $300!! - HiFiGo"
+        }
+      ]
+    },
+    {
+      "id": "15e7d3e0a3813d60b5360145",
+      "topic": "wired",
+      "title": "MOONDROP GAMING MAESTRO 01 PRO Headphone - Moondrop",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rUkZXdnBuanI4cHVGcDdkSkRkaGlMaHpqRjI5dVhPaVg4S0UzVWwxRWh0WnBubXBfTmJWbHV2R05mVGprY1VteHNYVERrMkM5VFJ2akZJZVFPX1IxRDZ2S3ZoQzlzYmZM?oc=5",
+      "source": "Moondrop",
+      "publisher": "Moondrop",
+      "description": "MOONDROP GAMING MAESTRO 01 PRO Headphone Moondrop",
+      "published_utc": "2026-12-29T10:07:01+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rUkZXdnBuanI4cHVGcDdkSkRkaGlMaHpqRjI5dVhPaVg4S0UzVWwxRWh0WnBubXBfTmJWbHV2R05mVGprY1VteHNYVERrMkM5VFJ2akZJZVFPX1IxRDZ2S3ZoQzlzYmZM?oc=5",
+          "source": "Moondrop",
+          "publisher": "Moondrop",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T10:07:01+00:00",
+          "title": "MOONDROP GAMING MAESTRO 01 PRO Headphone - Moondrop"
+        }
+      ]
+    },
+    {
+      "id": "b86a9459de16c483f6fb3250",
+      "topic": "wired",
+      "title": "MOONDROP EVO2 HiFi True Wireless Earhook - Moondrop",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mUXJVX09uUlV5Rm1xTG9kc3hpQWRCZ0NuQVNTOXV0VFBURjZOZ2gxRHlkNVpTVkdNMHM2XzFBZFkzc3pYS0RyemFBdy1wNmtJckE?oc=5",
+      "source": "Moondrop",
+      "publisher": "Moondrop",
+      "description": "MOONDROP EVO2 HiFi True Wireless Earhook Moondrop",
+      "published_utc": "2026-12-29T10:06:47+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mUXJVX09uUlV5Rm1xTG9kc3hpQWRCZ0NuQVNTOXV0VFBURjZOZ2gxRHlkNVpTVkdNMHM2XzFBZFkzc3pYS0RyemFBdy1wNmtJckE?oc=5",
+          "source": "Moondrop",
+          "publisher": "Moondrop",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T10:06:47+00:00",
+          "title": "MOONDROP EVO2 HiFi True Wireless Earhook - Moondrop"
+        }
+      ]
+    },
+    {
+      "id": "6c5cfb8da4b09997b346697e",
+      "topic": "tws",
+      "title": "Android 18 could tell your car or watch exactly how much battery your phone has left - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlIzLXppMmNRZ0N1T3o3S2xQbjlFVUg2RHdFa1RxNTBoWThKUmNla01zam1aRWlrWkZoVmlaVFNFa1RHRTJ4d1JaSk1DaEd1RUs4VU5EOERQNXNIcGlIQUNheng3b1kzMTJBenRabzNJMjUwLVplTmpLYWVWcGl1OGx4UFJkVkR5em9FSlRGVjRJblpNbTRCcF9VRzA5RFVZMjE0?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Android 18 could tell your car or watch exactly how much battery your phone has left Android Authority",
+      "published_utc": "2026-12-29T12:44:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlIzLXppMmNRZ0N1T3o3S2xQbjlFVUg2RHdFa1RxNTBoWThKUmNla01zam1aRWlrWkZoVmlaVFNFa1RHRTJ4d1JaSk1DaEd1RUs4VU5EOERQNXNIcGlIQUNheng3b1kzMTJBenRabzNJMjUwLVplTmpLYWVWcGl1OGx4UFJkVkR5em9FSlRGVjRJblpNbTRCcF9VRzA5RFVZMjE0?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T12:44:00+00:00",
+          "title": "Android 18 could tell your car or watch exactly how much battery your phone has left - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "802e809af7e83b27b14bf503",
+      "topic": "tws",
+      "title": "Earbuds L/R Stereo & Phase Lab - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemE5TDdYSHF5bXdDZXdPZmpITUxPLVhWY2RpWVhjMmN1OUx0b3AycURETDBpanNCajRoOTNNeUthbVQ1Tm1yRGRaNnhkWWM5b3lrV1dVa1l5Tkc0M2taSk5mVnRON28zTVlWQWN0WHJfbm5WTFRaOUZ2NTVfUms3RWppOFg3V1ZPUllhR2dvdXo?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Earbuds L/R Stereo & Phase Lab samsung.com",
+      "published_utc": "2026-12-29T11:20:37+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemE5TDdYSHF5bXdDZXdPZmpITUxPLVhWY2RpWVhjMmN1OUx0b3AycURETDBpanNCajRoOTNNeUthbVQ1Tm1yRGRaNnhkWWM5b3lrV1dVa1l5Tkc0M2taSk5mVnRON28zTVlWQWN0WHJfbm5WTFRaOUZ2NTVfUms3RWppOFg3V1ZPUllhR2dvdXo?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T11:20:37+00:00",
+          "title": "Earbuds L/R Stereo & Phase Lab - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "9d6e12ccfd92818677d85d6f",
+      "topic": "tws",
+      "title": "Samsung’s first ear-hook wireless earbuds - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaUNnajg1dlB0UkpKcV9JZ1NmeXpMZkplZW9adS13T3Q0WnBXNDBxamN3bGhKVHlsTGp4bEd6MWtLT09XbXNoUmpjdUE1OVMxWmhkWmhJMGh0NFFjbUZOZWtxWkdpSjZqMFNCNTBHcjBkSHdUaHBYTFFGekpGbGtQS0xqNTF6OG5HNGs4WUxDRmlEYmpwaTJqd1B2VjlSTTdpSFcza1Nsc2tCQ1BnN0xpLXlDWkFYcTgxSDkwbg?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Samsung’s first ear-hook wireless earbuds samsung.com",
+      "published_utc": "2026-12-29T12:39:26+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaUNnajg1dlB0UkpKcV9JZ1NmeXpMZkplZW9adS13T3Q0WnBXNDBxamN3bGhKVHlsTGp4bEd6MWtLT09XbXNoUmpjdUE1OVMxWmhkWmhJMGh0NFFjbUZOZWtxWkdpSjZqMFNCNTBHcjBkSHdUaHBYTFFGekpGbGtQS0xqNTF6OG5HNGs4WUxDRmlEYmpwaTJqd1B2VjlSTTdpSFcza1Nsc2tCQ1BnN0xpLXlDWkFYcTgxSDkwbg?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T12:39:26+00:00",
+          "title": "Samsung’s first ear-hook wireless earbuds - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "746f9d45bce3bfd446680637",
+      "topic": "wired",
+      "title": "Which headphones support to samsung m52 5g - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkRGb1VsTTBHZ0RKeEg4WWRERDNzZHUtVEhXX3NJQ200MGhyUmJSU0hqVjc5WmpXUWZ4VjEwMUtwZHdtLXZ6UE5fMjdBRENoM1B1OGdTZlJTVklFcllqV3YweXMzbDJFMVd6SDNBWXVYYWdPSmZ2Umw0aTFFV2lNYm9HekJSZmxUb0Y5eVN6ZHZZa1JWVG84WHBScVNRVDhFdmZ0Z29mZ2NBZUpRcDZJ?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Which headphones support to samsung m52 5g samsung.com",
+      "published_utc": "2026-12-29T14:38:20+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkRGb1VsTTBHZ0RKeEg4WWRERDNzZHUtVEhXX3NJQ200MGhyUmJSU0hqVjc5WmpXUWZ4VjEwMUtwZHdtLXZ6UE5fMjdBRENoM1B1OGdTZlJTVklFcllqV3YweXMzbDJFMVd6SDNBWXVYYWdPSmZ2Umw0aTFFV2lNYm9HekJSZmxUb0Y5eVN6ZHZZa1JWVG84WHBScVNRVDhFdmZ0Z29mZ2NBZUpRcDZJ?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T14:38:20+00:00",
+          "title": "Which headphones support to samsung m52 5g - samsung.com"
         }
       ]
     }
