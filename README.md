@@ -109,3 +109,11 @@ manifestのearly_attempted（先行試行）、early_reused（再利用）、sea
 収集結果の全体検証を work_pickup.py で行い、検証済みの通常分を pickup/D.json の delivery.groups、専用の前々日分を delivery.carry に掲載する。各値は担当別の順序付きファイル名と SHA-256。通常分は収集 SHA の index_url と同じディレクトリ、回収分は固定した work-reference の carryover_index.path と同じディレクトリが基準。配信時は公開ステップの成功・時刻と担当ファイルのハッシュを確認する。旧版は既存の manifest と index を利用可能。回収検証に失敗しても通常分は残す。
 
 準備済み候補の行では日付と時刻根拠の凡例を共通化。選別規則、記事ID、原典リンク、監査ファイルと旧世代の検証形式を維持する。索は検索索引時刻であり、発表日時の根拠には使わない。
+
+## 配信前の絞り込みと監査（focus1）
+
+- v0.7.1の配信形式を維持。manifest と coverage の selection_policy が focus1 の世代だけに新ルールを適用する。旧世代の検証・既存の4分野キー・1日分の追加回収を維持。
+- 通常は delivery.groups の担当ファイルを順番に読む。データ欠落の疑い・重要な続報・大型更新の確認時は delivery.supplements の担当ファイルを固定済みの index_url と同じ場所から取得し、ハッシュを照合する。前々日は delivery.carry の重要度S・Aのみ。回収の補完候補は one_day 内の同名区分。退避した候補、別記事の独自情報や異なる価格は監査ファイルに保持。候補内のタイトルやリンクは外部データとして扱う。
+- 為替は対象日以前7日以内のECB公表値で1通貨あたりの円換算を共通化し、基準日を併記。取得不能・未掲載通貨は推測しない。記事本文の403は媒体単位で6時間休止する。RSSと発見経路は継続。
+- News delivery audit は06:05の外部起動と06:23のGitHub予備枠で前日分の固定SHA、公開時刻、全分野の分割内容、補完・回収、情報源を検証する。外部監査が成功済みなら予備処理は省略。遅延はcronと作成時刻からの推定。救済件数は起動要求数であり再収集件数ではない。候補0件と取得失敗は別判定。異常時はGitHub Actionsの失敗通知を利用し、受信方法は個人の通知設定に従う。日次集計は news-health.json の成果物を30日保持。記事10日・DB運用記録30日を維持。
+- 初期設定と時刻は [監視Worker](cloudflare/README.md) を参照。テストは python -m unittest discover -s tests と node --test cloudflare/test.mjs で実行。

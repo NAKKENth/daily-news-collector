@@ -1,0 +1,47 @@
+name: News delivery audit
+run-name: "delivery / ${{ github.event_name }} / ${{ inputs.target_jst || 'daily' }}"
+on:
+  workflow_dispatch:
+    inputs:
+      target_jst:
+        type: string
+        required: true
+      auth_warning:
+        type: choice
+        options: [none, expiring]
+        default: none
+  schedule:
+    - cron: '23 21 * * *'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: daily-news-delivery-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          sparse-checkout: |
+            .github
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Verify delivery and report anomalies
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_DAY: ${{ inputs.target_jst }}
+          AUTH_WARNING: ${{ inputs.auth_warning }}
+        run: python news_health.py
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('news-health.json') != ''
+        with:
+          name: daily-news-health-${{ github.run_id }}-${{ github.run_attempt }}
+          path: news-health.json
+          retention-days: 30

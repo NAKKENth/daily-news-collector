@@ -421,6 +421,7 @@ def connect_db(path):
         source TEXT, source_role TEXT, title TEXT, url TEXT, publisher TEXT,
         description TEXT, published_utc TEXT, date_jst TEXT, timestamp_basis TEXT,
         link_role TEXT, first_seen_utc TEXT, last_seen_utc TEXT, metadata TEXT)''')
+    con.execute('CREATE INDEX IF NOT EXISTS articles_day_role ON articles(date_jst,link_role)')
     con.execute('CREATE INDEX IF NOT EXISTS articles_group_date ON articles(group_name,date_jst)')
     con.execute('''CREATE TABLE IF NOT EXISTS runs(run_time_utc TEXT PRIMARY KEY, scope TEXT,
         successes INTEGER, empties INTEGER, failures INTEGER, skipped INTEGER, new_items INTEGER, status_json TEXT)''')
@@ -601,6 +602,8 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
 def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=100,search_budget=48):
     global NEWS_BLOCKED, NEWS_RETRY_EPOCH, NEWS_LAST, NEWS_429_COUNT
     from work_prepare import noise_reason
+    from focus import POLICY
+    import acquisition as acq
     VERSION='0.7.1'
     ENRICH_BLOCKED_HOSTS.clear()
     cfg=json.loads((root/'sources.json').read_text(encoding='utf-8'));all_sources=cfg['sources']
@@ -621,7 +624,8 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     db.commit()
     results=[];health=[]
     with ThreadPoolExecutor(max_workers=max(1,min(workers,8))) as pool:
-        for f in as_completed([pool.submit(collect_one,s,retrieved_at,token,True) for s in fair_order(selected,rotation=rotation)]):
+        fx_task=pool.submit(acq.exchange,requests.get,target_date) if os.getenv('GITHUB_ACTIONS')=='true' else None
+        for f in as_completed([pool.submit(collect_one,acq.with_feed(s),retrieved_at,token,True) for s in fair_order(selected,rotation=rotation)]):
             items,h=f.result();results.extend(items);health.append(h)
     for s in all_sources:
         if s['id'] not in {x['id'] for x in selected}:health.append({'source_id':s['id'],'group':s['group'],'status':'manual' if s['kind']=='manual' else 'skipped','items':0})
@@ -643,9 +647,9 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     candidates=[row_dict(x) for x in db.execute('SELECT * FROM articles WHERE date_jst=? OR (date_jst IS NULL AND first_seen_utc>=?)',(target_date,(datetime.fromisoformat(target_date)-timedelta(days=2)).date().isoformat()))]
     # Match exact title to a direct observation on the configured publisher domain. Look
     # across adjacent days to correct index timestamps. Never fabricate an article URL.
-    by_title=defaultdict(list)
+    by_title=defaultdict(list);by_signature=defaultdict(list)
     for r in db.execute("SELECT * FROM articles WHERE date_jst BETWEEN ? AND ? AND link_role='source_article'",((datetime.fromisoformat(target_date)-timedelta(days=2)).date().isoformat(),(datetime.fromisoformat(target_date)+timedelta(days=2)).date().isoformat())):
-        y=row_dict(r);by_title[title_key(y)].append(y)
+        y=row_dict(r);by_title[title_key(y)].append(y);by_signature[acq.signature(y)].append(y)
     domains={s['id']:s.get('domain','').lower().removeprefix('www.') for s in all_sources}
     mapped=[];alias_urls=set()
     for x in candidates:
@@ -653,8 +657,11 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         domain=domains.get(x.get('source_id'),'');key=title_key(x)
         def matches_site(y):
             host=(urlparse(y['url']).hostname or '').lower().removeprefix('www.')
-            return bool(domain and (host==domain or host.endswith('.'+domain))) or y.get('publisher','').casefold()==x.get('publisher','').casefold()
-        matches=[y for y in by_title.get(key,[]) if len(key)>=20 and matches_site(y)]
+            return bool(domain and (host==domain or host.endswith('.'+domain))) or bool(x.get('publisher') and y.get('publisher','').casefold()==x['publisher'].casefold())
+        matches=[y for y in by_title.get(key,[]) if len(key)>=20 and matches_site(y) and acq.signature(x)==acq.signature(y)]
+        if not matches:
+            ref=acq.match(x,by_signature.get(acq.signature(x),()),domain)
+            if ref: matches=[ref]
         if len({y['url'] for y in matches})==1:
             y=max(matches,key=lambda z:(z['timestamp_basis']=='article_published',len(z.get('description',''))))
             db.execute('INSERT OR REPLACE INTO discovery_aliases VALUES (?,?,?)',(x['url'],y['url'],retrieved_at));alias_urls.add(x['url'])
@@ -668,17 +675,21 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         if x['link_role']=='discovery_link':continue  # do not spend discovery quota trying opaque Google links
         queues[t['group']].append((t['triage']!='priority',x))
     for q in queues.values():q.sort(key=lambda z:(z[1].get('enrichment_attempted_at',''),z[0],z[1].get('url','')))
-    chosen=[];host_counts=Counter()
+    cooling=acq.cooldowns(db,time.time())
+    chosen=[];host_counts=Counter();deferred=Counter()
     while len(chosen)<enrich_limit and any(queues.values()):
         for g in GROUP_ORDER[rotation:]+GROUP_ORDER[:rotation]:
             if queues[g] and len(chosen)<enrich_limit:
                 x=queues[g].pop(0)[1];host=urlparse(x['url']).hostname
+                if host in cooling:
+                    deferred[host]+=1;continue
                 if host_counts[host]<6:chosen.append(x);host_counts[host]+=1
     # A serial batch per hostname stops repeated 403 requests while other hosts run concurrently.
     per_host=defaultdict(list)
     for x in chosen:per_host[urlparse(x['url']).hostname].append(x)
     with ThreadPoolExecutor(max_workers=4) as pool:
         for batch in pool.map(lambda xs:[enrich_item(x) for x in xs],per_host.values()):enriched.extend(batch)
+    acq.cooldowns(db,time.time(),ENRICH_BLOCKED_HOSTS)
     for x in enriched:x['enrichment_attempted_at']=retrieved_at
     insert_items(db,enriched,retrieved_at)
     db.execute('INSERT OR REPLACE INTO runs VALUES (?,?,?,?,?,?,?,?)',(retrieved_at,scoped,sum(h['status']=='ok' for h in health),sum(h['status']=='empty' for h in health),sum(h['status'] in ('failed','partial') for h in health),sum(h['status'] in ('skipped','manual') for h in health),added,json.dumps(health,ensure_ascii=False)));db.commit()
@@ -699,6 +710,9 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         audit[group]=dict(Counter(x['triage'] for x in gr))
     # Keep raw candidate database, publish short audit instead of full page content.
     state={'schema_version':2,'collector_version':VERSION,'search_attempted':searched,'early_attempted':early,'early_reused':reused,'total_search_attempted':early+searched,'search_budget':search_budget,'search_deferred':sum(h.get('search_status','').startswith('deferred') for h in health),'pending_search_total':db.execute('SELECT count(*) FROM search_state WHERE pending=1').fetchone()[0],'google_retry_after_utc':datetime.fromtimestamp(NEWS_RETRY_EPOCH,UTC).isoformat() if NEWS_BLOCKED else None,'enrichment_errors':[{'url':x['url'],'error':x.get('enrichment_error','')} for x in enriched if x.get('enrichment')=='failed'],'generated_at_utc':retrieved_at,'target_date_jst':target_date,'scope':scoped,'catalog_sources':len(all_sources),'attempted_sources':len(selected),'status_counts':dict(Counter(x['status'] for x in health)),'new_unique_articles':added,'candidates_per_group':counts,'triage_counts':audit,'raw_target_rows':len(rows),'curated_rows':len(active),'enrichment_attempted':len(chosen),'enrichment_counts':dict(Counter(x.get('enrichment','unknown') for x in enriched+mapped)),'overall_status':'partial' if any(x['status'] in ('failed','partial','skipped','deferred') for x in health) or any(x['status']=='failed' for x in monitor_health) else 'sources_fetched_not_fact_checked','monitor_health':monitor_health,'source_health':sorted(health,key=lambda x:x['source_id'])}
+    state.update(selection_policy=POLICY,detail_deferred=dict(deferred))
+    if fx_task and (fx := fx_task.result()):
+        state['fx']=fx
     cov=coverage(db,health,retrieved_at)
     dump(report/'coverage.json',cov)
     state['successful_route_24h']=cov['successful_route_24h']

@@ -7,6 +7,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 
 from work_domains import AI, DOMAINS, GAMES, PC, classify, investigation_lane
+from focus import POLICY, split
 from work_prepare import VERSION as PREP_VERSION, prepare, coverage_notes
 from work_v04 import (
     GROUP_TOPICS, canonical, clean, digest, direct, research_hint, stamp, title, write_parts,
@@ -103,7 +104,7 @@ def source_context(report, state, sources):
         'catalog': catalog, 'source_ids_by_group': ids_by_domain,
         **{key: state[key] for key in (
             'scope', 'overall_status', 'status_counts', 'search_deferred', 'pending_search_total',
-            'google_retry_after_utc', 'source_health', 'monitor_health', 'enrichment_errors',
+            'google_retry_after_utc', 'source_health', 'monitor_health', 'enrichment_errors', 'selection_policy', 'fx',
         ) if key in state},
         'coverage': coverage,
     }
@@ -300,15 +301,30 @@ def short_line(cid, entry, target):
     return ' | '.join(fields)
 
 
-def prepared_rows(group, entries, generated, day, context, *, recovery=False, compact=False):
+def prepared_rows(group, entries, generated, day, context, *, recovery=False, compact=False, sidecar=None):
     """Render preselected candidates while keeping the complete raw audit."""
     selected, stats = prepare(entries)
     buckets = defaultdict(list)
     if compact:
         target = date.fromisoformat(day) - timedelta(days=int(recovery))
+    focused = compact and context.get('selection_policy') == POLICY
+    if focused:
+        selected, extra = split(group, selected, stats, recovery)
+        extra_name = group + ('_recovery' if recovery else '') + '_extra.md'
+        appendix = [f'# {group} | {target} JST | 補完候補。該当項目に限り確認。']
+        for member, reason in extra:
+            line = short_line(member['candidate_id'],member,target)
+            appendix.append(f'{line} | {reason}')
+        extra_text = '\n'.join(appendix)+'\n'
+        if extra:
+            stats['supplement'] = file_info(extra_name,extra_text)
+            if sidecar is not None:
+                sidecar[extra_name] = extra_text
     for member in selected:
         cid = member['candidate_id']
         line = short_line(cid, member, target) if compact else candidate_line(cid, member)
+        if focused and cid in stats['related']:
+            line += ' | 同報候補（独自情報は別扱い） ' + ','.join(stats['related'][cid])
         alias_ids = stats['aliases'].get(cid, [])
         if alias_ids:
             label = '同見出し検索束（別事実は監査確認）' if stats['alias_types'][cid] == 'same_headline_search' else '同一原典候補'
@@ -326,6 +342,21 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False, co
         lines.insert(1, f'対象 {target} JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。')
         if recovery:
             lines.insert(2, '【差分】同記事の追加事実を確認。【照合】新規候補を既報照合。')
+    if focused:
+        lines.append('重要・通常候補を優先。該当なしでも可。既に確認済みの0件を再検索しない。')
+        if extra:
+            lines.append(f'補完 {len(extra)}件（重要な欠落の確認時のみ） {extra_name} SHA-256 {stats["supplement"]["sha256"]}')
+        if recovery:
+            lines.append('前々日はS・Aのみ。B以下や明確な追加事実のない既報は省略。')
+        if group == PC:
+            lines.append('Windowsは重大事項だけ1～3文。レビュー・比較実測はノートを含むCPU/GPUだけ。')
+        if group == GAMES:
+            lines.append('スマホ・携帯機はハード限定。Linux機の新機種・価格は対象。エミュは新規公開・大型更新のみ。アズールレーンはメンテ日時、新規・復刻・コラボの発表と開催時期のみ。')
+        if group != 'motorsport' and context.get('fx'):
+            fx = context['fx']
+            lines.append('円換算目安（1通貨あたり、送料・関税別） '+fx['day']+' ECB '+fx['source']+' '+ ' '.join(k+'='+v for k,v in sorted(fx['jpy'].items())))
+    if focused and group == AI:
+        lines.append('画像・動画・音楽生成、単体音声合成は対象外。重大な利用制限や新サービスの情報は区別する。')
     if stats['parked_reasons'].get('steam_title_only_needs_news_hub'):
         lines.append('Steam: 見出しだけのストア検索候補は監査退避。公式ニュース・パッチノートで新事実を確認（旧作の終了や新作発売も対象）。')
     if recovery:
@@ -354,8 +385,13 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False, co
 
 def build_prepared(out, group, entries, state, context, *, recovery=False):
     day, generated = state['target_date_jst'], state['generated_at_utc']
-    markdown, stats = prepared_rows(group, entries, generated, day, context, recovery=recovery,
+    sidecar = {}
+    if recovery and state.get('selection_policy') == POLICY:
+        context = dict(context,selection_policy=POLICY)
+    markdown, stats = prepared_rows(group, entries, generated, day, context, recovery=recovery,sidecar=sidecar,
                                     compact=state.get("collector_version") == COMPACT)
+    for name,text in sidecar.items():
+        write_file(out,name,text)
     stem = group + ('_recovery_prepared' if recovery else '_daily')
     info = write_file(out, stem + '.md', markdown)
     parts = write_parts(out, {'group':stem, 'date_jst':day, 'generated_at_utc':generated,

@@ -29,6 +29,8 @@ def triage(x):
     if not t.strip(' -–—') or t.startswith('- ') or has(r'^(?:news|latest articles|member login|power rankings archives|oneplus community|about us|home|careers|over-ear headphone|wireless over-ear noise cancelling headphones)(?:\s*[-|].*)?$',t):return out(group,topic,'exclude','一覧・ナビゲーション候補')
     if has(r'/(?:author|category|tag|careers|login|account)/[^/]+/?$',p) and not x.get('timestamp_basis','').startswith('github_'):return out(group,topic,'exclude','一覧・プロフィール候補')
     if has(r'\b(?:apply now|job opening|job vacancy|careers at|hiring now|senior .* engineer in|sr\. .* engineer in|engineer lead .* in|software development .* in)\b|採用情報|求人',t):return out(group,topic,'exclude','求人・採用ページ')
+    if has(HAND,t) and has(r'price drop|price cut|値下げ|価格改定|新価格',t) and not has(r'used|中古|coupon|限定セール',t):
+        return out('games_handhelds','handhelds','review','携帯機本体の価格変更候補')
     if has(SALE,t) and not has(r'launch date|launches|pre[- ]?order|new product|発売日|予約開始',t):return out(group,topic,'exclude','通常セール・販促・中古')
     if group=='audio' and has(r'\b(?:desktop|stationary|benchtop)\b.{0,40}\b(?:amp|dac|amplifier)\b|据え置き|\b(?:dap|digital audio player|ddc|digital audio interface)\b',text) and not has(r'portable|dongle|ポータブル',t):return out(group,topic,'exclude','据え置き/DAP/DDC候補')
     if group=='audio' and has(r'\b(?:sold|wanted):|auracast location profile|market blueprint|member login',t):return out(group,topic,'exclude','中古・施設一覧・一般資料')

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {mock} from 'node:test';
-import worker from './worker.mjs';
+import worker, {queueState} from './worker.mjs';
 import {readFileSync} from 'node:fs';
 
 const token = 'test-only';
@@ -38,9 +38,9 @@ async function check({slot='16:17', ref, busy=false, status='completed', success
   } finally {mock.restoreAll();}
 }
 
-test('exact four UTC runs, including year boundary JST',async()=>{
+test('four rescue and three audit slots, including year boundary JST',async()=>{
   const cron=readFileSync(new URL('wrangler.toml',import.meta.url),'utf8');
-  assert.match(cron,/\["17 16,17,19 \* \* \*", "10 20 \* \* \*"\]/);
+  assert.match(cron,/\["17 16,17,19 \* \* \*", "10,40,55 20 \* \* \*", "5 21 \* \* \*"\]/);
   for(const slot of ['16:17','17:17','19:17','20:10'])
     assert.equal(await check({slot}),'dispatched');
   assert.equal(await check({slot:'18:17'}),'outside-window');
@@ -60,4 +60,34 @@ test('broken or stale references defer to runner verification',async()=>{
 test('network or permission failure stops without blind retries',async()=>{
   await assert.rejects(check({error:503}),/failed: 503/);
   await assert.rejects(check({denied:true}),/failed: 403/);
+});
+test('old queue may request a serialized recheck, but never cancel or stack a rescue',()=>{
+  const target='2026-12-31', now=Date.parse(target+'T17:17:00Z');
+  const queued={status:'queued',created_at:target+'T17:02:00Z'};
+  assert.equal(queueState([queued],now,target),'stalled');
+  assert.equal(queueState([queued],now-1,target),'busy');
+  assert.equal(queueState([{...queued,status:'in_progress'}],now,target),'long-running');
+  assert.equal(queueState([{...queued,display_title:'news / rescue / '+target}],now,target),'rescue-pending');
+});
+test('late checks never trigger another collection',async()=>{
+  for (const slot of ['20:40','20:55']) {
+    assert.equal(await check({slot}),'not-published:clear');
+    assert.equal(await check({slot,ref:pin}),'published');
+  }
+});
+test('06:05 submits only a delivery check and passes expiry warning without credential',async()=>{
+  const time=Date.parse('2026-12-31T21:05:00Z');
+  mock.method(Date,'now',()=>time);
+  const sent=[];
+  mock.method(globalThis,'fetch', async(url,options)=>{
+    assert.ok(url.includes('/actions/workflows/news-health.yml/'));
+    if (options.method==='GET')
+      return Response.json({workflow_runs:[]},{headers:{'github-authentication-token-expiration':'2027-01-04T01:00:00Z'}});
+    sent.push(JSON.parse(options.body));
+    return new Response(null,{status:204});
+  });
+  try {
+    assert.equal(await worker.scheduled({scheduledTime:time},{GH_ACTIONS_TOKEN:token}),'audit-dispatched');
+    assert.deepEqual(sent,[{ref:'main',inputs:{target_jst:'2026-12-31',auth_warning:'expiring'}}]);
+  } finally { mock.restoreAll(); }
 });

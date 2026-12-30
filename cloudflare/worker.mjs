@@ -3,14 +3,32 @@ const api = 'https://api.github.com/repos/NAKKENth/daily-news-collector';
 const workflow = '/actions/workflows/collect.yml';
 const slots = ['16:17','17:17','19:17','20:10']; // 01:17, 02:17, 04:17, 05:10 JST
 
+const checks = ['20:40','20:55','21:05']; // observe only, then audit
+
+export function queueState(runs, now, target) {
+  const active = runs.filter(r=>r.status!=='completed');
+  if (!active.length) return 'clear';
+  const age = r => now - Date.parse(r.created_at);
+  if (active.some(r=>r.status==='in_progress'))
+    return active.some(r=>r.status==='in_progress' && age(r)>=900000) ? 'long-running' : 'running';
+  if (active.some(r=>r.display_title==='news / rescue / '+target)) return 'rescue-pending';
+  if (active.every(r=>['pending','queued','waiting','requested'].includes(r.status) && age(r)>=900000))
+    return 'stalled';
+  return 'busy';
+}
+
 async function monitor(scheduled, now, env, request) {
   const stamp = new Date(scheduled).toISOString();
   const target = stamp.slice(0, 10); // These four UTC slots fall on the news date.
   const deadline = Date.parse(target + 'T20:35:00Z');
-  if (!slots.includes(stamp.slice(11,16)) || now < scheduled || now >= deadline)
+  const slot = stamp.slice(11,16);
+  const audit = checks.includes(slot);
+  if (now < scheduled || (!audit && (!slots.includes(slot) || now >= deadline))
+      || (audit && now - scheduled > 30*60000))
     return 'outside-window';
   if (!env.GH_ACTIONS_TOKEN) throw Error('Missing GH_ACTIONS_TOKEN');
 
+  let expiry = null;
   async function github(path, method='GET', body) {
     const headers = {
       'User-Agent': 'daily-news-watchdog', 'Accept': 'application/vnd.github+json',
@@ -20,9 +38,22 @@ async function monitor(scheduled, now, env, request) {
     const response = await request(api + path, {method, headers, redirect:'error',
       body: body ? JSON.stringify(body) : undefined, signal:AbortSignal.timeout(12000)});
     if (!response.ok) throw Error('GitHub ' + method + ' failed: ' + response.status);
+    const expires = Date.parse(response.headers.get('github-authentication-token-expiration'));
+    if (Number.isFinite(expires)) expiry = expires;
     return method === 'GET' ? response.json() : null;
   }
 
+  if (slot==='21:05') {
+    // Audit even if the raw reference endpoint is unavailable.
+    const path='/actions/workflows/news-health.yml';
+    const recent=await github(path+'/runs?event=workflow_dispatch&per_page=10');
+    if (recent.workflow_runs.some(r=>r.display_title==='delivery / workflow_dispatch / '+target))
+      return 'audit-requested';
+    if (env.DRY_RUN==='1') return 'would-audit';
+    const warning=expiry !== null && expiry-now <= 7*86400000 ? 'expiring' : 'none';
+    await github(path+'/dispatches','POST',{ref:'main',inputs:{target_jst:target,auth_warning:warning}});
+    return 'audit-dispatched';
+  }
   // Public repository. Never forward the Actions token to raw content hosts.
   const raw = await request('https://raw.githubusercontent.com/NAKKENth/daily-news-collector/work-reference/data/work/pickup/' + target + '.json',
     {redirect:'error', cache:'no-store', signal:AbortSignal.timeout(12000)});
@@ -43,8 +74,11 @@ async function monitor(scheduled, now, env, request) {
     throw Error('Reference check failed: '+raw.status);
   }
 
-  const runs = await github(workflow + '/runs?branch=main&per_page=10');
-  if (runs.workflow_runs.some(run => run.status !== 'completed')) return 'busy';
+  const runs = await github(workflow + '/runs?branch=main&per_page=50');
+  const state=queueState(runs.workflow_runs,now,target);
+  if (audit) return 'not-published:'+state;
+  if (state!=='clear' && state!=='stalled') return state;
+  if (state==='stalled') console.warn('Queue delayed >=15 minutes. Serialized recheck requested');
   if (env.DRY_RUN === '1') return 'would-dispatch';
   await github(workflow+'/dispatches', 'POST', {ref:'main', inputs:{scope:'rescue',target_jst:target}});
   return 'dispatched';

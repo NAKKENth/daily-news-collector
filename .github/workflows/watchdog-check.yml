@@ -5,8 +5,9 @@ on:
     branches: [main]
     paths:
       - 'cloudflare/**'
-      - 'external_start.py'
-      - 'tests/test_external_start.py'
+      - '*.py'
+      - 'tests/**'
+      - '.github/workflows/news-health.yml'
       - '.github/workflows/collect.yml'
       - '.github/workflows/watchdog-check.yml'
 permissions:
@@ -33,3 +34,24 @@ jobs:
       - run: python -m pip install --disable-pip-version-check -r requirements.txt
       - run: python -m unittest discover -s tests -v
       - run: node --test cloudflare/test.mjs
+      - name: Check optional public sources without collecting news
+        timeout-minutes: 2
+        continue-on-error: true
+        run: |
+          python - <<'PYTHON'
+          from datetime import datetime, timedelta
+          import requests
+          import acquisition as a
+          from collector import JST, validate_feed
+          for name,url in a.FEEDS.items():
+              try:
+                  r=requests.get(url,timeout=(3,7),allow_redirects=False)
+                  r.raise_for_status()
+                  validate_feed(r.content)
+                  print(name,'valid feed')
+              except Exception as exc:
+                  print(name,'use fallback',type(exc).__name__)
+          day=str(datetime.now(JST).date()-timedelta(days=1))
+          fx=a.exchange(requests.get,day)
+          print('ECB',fx['day'] if fx else 'unavailable')
+          PYTHON
