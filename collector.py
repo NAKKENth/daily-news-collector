@@ -609,7 +609,8 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     db=connect_db(root/'data'/'news.sqlite')
     saved=db.execute("SELECT value FROM collector_state WHERE key='news_retry_epoch'").fetchone()
     NEWS_RETRY_EPOCH=float(saved[0]) if saved else 0;NEWS_BLOCKED=time.time()<NEWS_RETRY_EPOCH;NEWS_LAST=0;NEWS_429_COUNT=0
-    rotation=db.execute('SELECT count(*) FROM runs').fetchone()[0]%4
+    rotation=db.execute("""SELECT (count(*) + coalesce(
+        (SELECT CAST(value AS INTEGER) FROM collector_state WHERE key='rotation_offset'),0))%4 FROM runs""").fetchone()[0]
     previous=db.execute('SELECT status_json FROM runs ORDER BY run_time_utc DESC LIMIT 1').fetchone()
     prior=json.loads(previous[0]) if previous else []
     retry_ids={x['source_id'] for x in prior if x['status'] in ('failed','partial','deferred') or x.get('previous_status') in ('failed','partial','deferred')}
@@ -736,6 +737,9 @@ def main():
     p.add_argument('--enrich-limit',type=int,default=80,help='Max candidate article fetches per run')
     p.add_argument('--search-budget',type=int,default=48,help='Max Google News requests per run; deferred sources retained')
     args=p.parse_args()
-    build(args.scope,args.date,PATH_ROOT,args.workers,args.enrich_limit,max(0,min(80,args.search_budget)))
+    state=build(args.scope,args.date,PATH_ROOT,args.workers,args.enrich_limit,max(0,min(80,args.search_budget)))
+    if os.environ.get('GITHUB_ACTIONS') == 'true':
+        from state_maintenance import maintain
+        maintain(PATH_ROOT/'data',state['target_date_jst'])
 
 if __name__=='__main__':main()
