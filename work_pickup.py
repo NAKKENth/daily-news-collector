@@ -644,6 +644,9 @@ def main():
         publish(args.state, day, grouped, 'pin', now, receipt, clock)
     else:
         publish_completed_collection(args.state, day, grouped, now, receipt, clock)
+        # Only the post-collection worker prunes old files, after publishing deltas.
+        from state_maintenance import clean_reference
+        clean_reference(args.state, day)
 
 
 if __name__ == '__main__':
