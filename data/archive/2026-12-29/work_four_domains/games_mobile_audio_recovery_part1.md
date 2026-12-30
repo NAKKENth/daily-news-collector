@@ -1,5 +1,5 @@
 # games_mobile_audio | 2026-12-29 JST | 見逃し回収
-生成 2026-12-30T03:01:38+00:00 / 候補 496件
+生成 2026-12-30T06:36:46+00:00 / 候補 496件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -30,12 +30,12 @@ R0178 This Week in Forza Motorsport! | Steam | 12/25 23:14 discovery_index | 見
 R0129 《神力科莎：拉力賽​》Assetto Corsa Rally | Steam | 12/25 00:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
 R0131 아세토 코르사 랠리 Assetto Corsa Rally | Steam | 12/25 00:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
 R0108 Star Wars: Galactic Racer (PS5) Review | Steam | 12/26 13:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:65c90e5b3fe1
-R0029 ac-dlssg - DLSS Frame Generation for Assetto Corsa (CSP) 1.3.1 | overtake.gg | 12/27 06:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0040 Game Over Assetto Corsa - Updates | overtake.gg | 12/27 09:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0055 How to complete Guts. Glory. Ram. in Forza Horizon 6 | Steam | 12/27 23:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0043 Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews | overtake.gg | 12/27 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0028 ac-dlssg - DLSS Frame Generation for Assetto Corsa (CSP) 1.3.1 | overtake.gg | 12/27 06:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0039 Game Over Assetto Corsa - Updates | overtake.gg | 12/27 09:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0054 How to complete Guts. Glory. Ram. in Forza Horizon 6 | Steam | 12/27 23:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0042 Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews | overtake.gg | 12/27 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 ### handhelds
-R0031 Hex Party - Hex Party’s Steam Deck Update Is Live | Steam | 12/27 10:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0030 Hex Party - Hex Party’s Steam Deck Update Is Live | Steam | 12/27 10:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 ### smartphones
 R0483 Android 18 reveals how Fast Switch could handle switching between devices | Android Authority | 12/22 23:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-22
 R0445 Android 17: All the new features, release dates, and supported phones | Android Authority | 12/24 00:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
@@ -250,7 +250,7 @@ R0154 Știri deosebite – Centrul de știri Steam | Steam | 12/25 12:26 discove
 R0165 ⛄️ Crashing Through The Mud ⛄️ | Steam | 12/25 17:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
 R0175 极限竞速：地平线 6 - Your Final Guest for this Season: the Porsche Desert Flyer! | Steam | 12/25 00:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
 R0150 추천 뉴스 - Steam 뉴스 허브 | Steam | 12/25 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0078 992 GT3R Kellymoss #88 - Reviews | overtake.gg | 12/26 19:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0077 992 GT3R Kellymoss #88 - Reviews | overtake.gg | 12/26 19:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0094 A steadier view in the garage | Steam | 12/26 16:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0083 AC Sectors 1.3 | overtake.gg | 12/26 19:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0105 All rare chest locations in Fortnite Treasure Hunters | Steam | 12/26 17:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
@@ -259,6 +259,7 @@ R0112 Bačiūnų kartodromas 0.27 | overtake.gg | 12/26 06:17 discovery_index | 
 R0088 Deutsche Autobahn! 320km+ 0.8 | overtake.gg | 12/26 06:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0109 Development update: Knockout, Championship and weather | Steam | 12/26 07:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0092 Engine Evolution 2021 - ENGINE EVOLUTION 2022 ANNOUNCED | Steam | 12/26 04:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0078 F1 26 Career Mode Companion - Reviews | overtake.gg | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0081 F1 Season 2010 0.5 | overtake.gg | 12/26 11:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0079 Formula First Manager | Steam | 12/26 11:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0084 Game Informer Magazine | Steam | 12/26 19:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
@@ -269,7 +270,7 @@ R0114 Hot Pursuit Equipment 0.8.0 | overtake.gg | 12/26 14:24 discovery_index | 
 R0089 Inicia sesión para obtener noticias personalizadas | Steam | 12/26 20:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0086 IRIS 20/20 - Ultra Realistic PPFilter - Reviews | overtake.gg | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0097 Lihat semua yang mendatang 4 | Steam | 12/26 21:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0077 N31 is now TANDM, a multiplayer racing MMO | Steam | 12/26 10:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0076 N31 is now TANDM, a multiplayer racing MMO | Steam | 12/26 10:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0116 Pit Wall 2.6.0 | overtake.gg | 12/26 13:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0091 Reward Car Build - December 25 | Steam | 12/26 03:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0100 Stories From Featured Curators | Steam | 12/26 15:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
@@ -278,31 +279,30 @@ R0080 Techspeed Velopark​ | overtake.gg | 12/26 10:34 discovery_index | 見出
 R0102 Warhammer 40,000: Speed Freeks coming to consoles in 2026 | Steam | 12/26 21:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:183993bf82a6
 R0111 Warhammer 40,000: Speed Freeks coming to consoles in 2026 | Steam | 12/26 20:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:183993bf82a6
 R0096 ข่าวเด่น - ศูนย์กลางข่าวสารบน Steam | Steam | 12/26 11:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0075 추천 뉴스 - Steam 뉴스 허브 | Steam | 12/26 16:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0074 추천 뉴스 - Steam 뉴스 허브 | Steam | 12/26 16:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0098 추천 뉴스 - Steam 뉴스 허브 | Steam | 12/26 05:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0052 1.13: Tractor Pull, Mud Bog and a real tow truck | Steam | 12/27 22:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0067 Amazing Curves Racing – Network and FFB Updates – novinky | Steam | 12/27 22:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0046 BLACK LINE DREAMS | overtake.gg | 12/27 10:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0072 Car Flipper | Steam | 12/27 06:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0053 Christmas Update - New Multiplayer Game Mode: Space Race | Steam | 12/27 10:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0036 EGO GameDatabases Editor - Reviews | overtake.gg | 12/27 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0027 F1 26 Career Mode Companion - Reviews | overtake.gg | 12/27 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0037 Fish for Secret Animals codes (December 2026) | Steam | 12/27 10:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0045 Futatsuzuka Pass (Tokyo) 0.2.0 | overtake.gg | 12/27 21:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0042 GamesRadar News | Steam | 12/27 21:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0028 GC Auto Replay – automatic TV director for your replays 0.9.6.2 | overtake.gg | 12/27 08:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0059 How to unlock Digestion in Subnautica 2 | Steam | 12/27 20:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0074 Inicia sesión para obtener noticias personalizadas | Steam | 12/27 00:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0033 Les Makes - Reunion Island - 16 épingles - Asphalte 1.0 | overtake.gg | 12/27 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0039 Mouse Steering Assist - Reviews | overtake.gg | 12/27 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0048 Noticias destacadas - Centro de noticias de Steam | Steam | 12/27 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0038 Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp | Steam | 12/27 10:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:e8412b636ee8
-R0057 Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp | Steam | 12/27 10:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:e8412b636ee8
-R0058 Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp | Steam | 12/27 21:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:e8412b636ee8
-R0035 Pocket Gamer - Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp | Steam | 12/27 10:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0044 SetupLab – Setup generator that learns from your laps beta.2.0.7.1 | overtake.gg | 12/27 19:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0054 Their time has come: Warzone is leaving PS4 and XBOX One this year | Steam | 12/27 19:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2fd72a9c9835
-R0061 Their time has come: Warzone is leaving PS4 and XBOX One this year | Steam | 12/27 21:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2fd72a9c9835
-R0064 Their time has come: Warzone is leaving PS4 and XBOX One this year | Steam | 12/27 21:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2fd72a9c9835
-R0041 Traffic City | overtake.gg | 12/27 22:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0070 Two New Hard Truck Bundles Are Here | Steam | 12/27 07:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0051 1.13: Tractor Pull, Mud Bog and a real tow truck | Steam | 12/27 22:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0066 Amazing Curves Racing – Network and FFB Updates – novinky | Steam | 12/27 22:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0045 BLACK LINE DREAMS | overtake.gg | 12/27 10:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0071 Car Flipper | Steam | 12/27 06:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0052 Christmas Update - New Multiplayer Game Mode: Space Race | Steam | 12/27 10:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0035 EGO GameDatabases Editor - Reviews | overtake.gg | 12/27 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0036 Fish for Secret Animals codes (December 2026) | Steam | 12/27 10:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0044 Futatsuzuka Pass (Tokyo) 0.2.0 | overtake.gg | 12/27 21:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0041 GamesRadar News | Steam | 12/27 21:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0027 GC Auto Replay – automatic TV director for your replays 0.9.6.2 | overtake.gg | 12/27 08:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0058 How to unlock Digestion in Subnautica 2 | Steam | 12/27 20:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0073 Inicia sesión para obtener noticias personalizadas | Steam | 12/27 00:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0032 Les Makes - Reunion Island - 16 épingles - Asphalte 1.0 | overtake.gg | 12/27 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0038 Mouse Steering Assist - Reviews | overtake.gg | 12/27 22:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0047 Noticias destacadas - Centro de noticias de Steam | Steam | 12/27 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0037 Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp | Steam | 12/27 10:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:e8412b636ee8
+R0056 Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp | Steam | 12/27 10:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:e8412b636ee8
+R0057 Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp | Steam | 12/27 21:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:e8412b636ee8
+R0034 Pocket Gamer - Onthel Purwodadi codes (December 2026) - Boost your bike with some free Rp | Steam | 12/27 10:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0043 SetupLab – Setup generator that learns from your laps beta.2.0.7.1 | overtake.gg | 12/27 19:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0053 Their time has come: Warzone is leaving PS4 and XBOX One this year | Steam | 12/27 19:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2fd72a9c9835
+R0060 Their time has come: Warzone is leaving PS4 and XBOX One this year | Steam | 12/27 21:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2fd72a9c9835
+R0063 Their time has come: Warzone is leaving PS4 and XBOX One this year | Steam | 12/27 21:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2fd72a9c9835
+R0040 Traffic City | overtake.gg | 12/27 22:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0069 Two New Hard Truck Bundles Are Here | Steam | 12/27 07:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27

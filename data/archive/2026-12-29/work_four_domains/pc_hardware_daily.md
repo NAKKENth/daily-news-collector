@@ -1,13 +1,13 @@
 # pc_hardware | 2026-12-29 JST | v0.6.0 事前整理済み候補
 対象 2026-12-29 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-30T03:01:38+00:00 / 元候補 267件 / 確認単位 258件 / 監査退避 3件
+生成 2026-12-30T06:36:46+00:00 / 元候補 268件 / 確認単位 259件 / 監査退避 3件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 Steam: 見出しだけのストア検索候補は監査退避。公式ニュース・パッチノートで新事実を確認（旧作の終了や新作発売も対象）。
 収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:skipped, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:skipped, pc_ai-sk-hynix:skipped, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-trendforce:partial/search=ok, pc_ai-tsmc:skipped, pc_ai-wccftech:skipped
 
-## priority (29)
+## priority (30)
 ### processors
 C0025 "Ada Lovelace" Unlocked: Modders Enable Disabled CUDA Cores on NVIDIA GeForce RTX 40-Series | TechPowerUp | RSS00:38 | https://www.techpowerup.com/356194/ada-lovelace-unlocked-modders-enable-disabled-cuda-cores-on-nvidia-geforce-rtx-40-series
 C0137 [News] Moore Threads Unveils S6000, Eyes 100K-GPU Clusters as CEO Highlights 7× U.S.-China AI Compute Gap | TrendForce | 索20:03
@@ -30,6 +30,7 @@ C0037 US removes ban from China’s premiere memory chip maker to allow more DRA
 C0019 AOC Launches 710 Hz Tri-Mode IPS Gaming Monitor | TechPowerUp | RSS07:03 | https://www.techpowerup.com/356201/aoc-launches-710-hz-tri-mode-ips-gaming-monitor
 C0038 ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027 — next-gen boards, 520Hz triple-mode gaming monitor, 3,000W supply, and more teased before the show opens | Tom’s Hardware | 記事01:50 | https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens
 C0144 ASRock’s CES 2027 Lineup: Z990 Boards, Taichi AIOs, a 520Hz Monitor and a 3000W PSU | Hardware Busters | 記事17:30 | https://hwbusters.com/news/asrock-ces-2027-z990-motherboards-taichi-aio-520hz-monitor
+C0262 Monitor Launch Tracker | TFTCentral | 記事02:37 | https://tftcentral.co.uk/updates/monitor-launch-tracker
 C0031 Philips Evnia 27M4N6500U Unveiled with 27″ 1440p 320Hz Penta Tandem QD-OLED Panel | TFTCentral | 記事01:28 | https://tftcentral.co.uk/news/philips-evnia-27m4n6500u-unveiled-with-27-1440p-320hz-penta-tandem-qd-oled-panel
 C0111 VRR-Flackern: KI schreibt jetzt auch Monitor-Firmware und schaltet Funktionen frei | ComputerBase | 記事14:30 | https://www.computerbase.de/news/monitore/vrr-flackern-ki-schreibt-jetzt-auch-monitor-firmware-und-schaltet-funktionen-frei.101016
 ### pc_technology
@@ -50,11 +51,11 @@ C0154 Intel’s Xe5 GPU Architecture Will Reportedly Power “Explorer Island”
 C0076 NVIDIA’s RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD’s EPYC CPU | Wccftech | 記事00:48 | https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu
 C0132 RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches | Tom’s Hardware | 記事20:00 | https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries
 C0130 South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market warranty stickers | Tom’s Hardware | 記事21:00 | https://www.tomshardware.com/pc-components/gpus/south-korea-emerges-as-a-new-route-for-rtx-5090-smuggling-into-china-gpus-reportedly-surface-with-korean-market-warranty-stickers
-C0262 Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K? | Notebookcheck Handheld | 記事20:51 | https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html
+C0263 Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K? | Notebookcheck Handheld | 記事20:51 | https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html
 ### memory_storage
 C0112 Four Terabytes for My AI Workbench: A Massive USB4 NVMe Enclosure with ASMedia ASM2464PD Put to the Test | Igor’sLAB | RSS13:30 | https://www.igorslab.de/en/four-terabyte-ai-workbench-usb4-nvme-enclosure-asm2464pd-test
 C0070 Lucky Gamer Gets One Of The Best Christmas Gifts Of 2026; A 4TB WD_BLACK SN850X NVMe SSD, With A Box Signed By VALORANT E-Sports Team Sentinels | Wccftech | 記事03:17 | https://wccftech.com/lucky-gamer-christmas-gift-4tb-wd-black-sn850x-sentinels-signed
-C0041 Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash | Tom’s Hardware | RSS00:29 | https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data
+C0041 Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash — company throws in bonus 1TB FireCuda 530R, though original data is gone for good | Tom’s Hardware | 記事00:29 | https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data
 ### semiconductors
 C0022 (PR) HyperAccel to Showcase Samsung 4 nm LPU 'Bertha 500' at CES 2027 | TechPowerUp | RSS03:21 | https://www.techpowerup.com/356198/hyperaccel-to-showcase-samsung-4-nm-lpu-bertha-500-at-ces-2027
 ### ai_hardware
@@ -71,7 +72,7 @@ C0123 (PR) LG Electronics to Unveil LG Gram Pro Lineup Led by 17-Inch AeroMinum 
 C0120 (PR) Other World Computing (OWC) to Showcase Range of Storage, Data Management, Connectivity, Performance, and Expansion Solutions at CES | TechPowerUp | RSS22:57 | https://www.techpowerup.com/356219/other-world-computing-owc-to-showcase-range-of-storage-data-management-connectivity-performance-and-expansion-solutions-at-ces
 C0023 (PR) PXN Teases Its Most Comprehensive Racing and Flight Simulation Ecosystem Ahead of CES 2027 | TechPowerUp | RSS03:17 | https://www.techpowerup.com/356197/pxn-teases-its-most-comprehensive-racing-and-flight-simulation-ecosystem-ahead-of-ces-2027
 C0024 (PR) VZMORE Debuts AX9 Max Gen 2 at CES 2027, Bringing LPCAMM2 Memory to Mini PCs | TechPowerUp | RSS03:11 | https://www.techpowerup.com/356196/vzmore-debuts-ax9-max-gen-2-at-ces-2027-bringing-lpcamm2-memory-to-mini-pcs
-C0033 AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush | Tom’s Hardware | RSS05:00 | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program
+C0033 AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program | Tom’s Hardware | 記事05:00 | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program
 C0141 An RTX 3090 Compiled 1.46 Million Lines of Linux Kernel Code in 0.57 Seconds, but the Result Runs Slower | Hardware Busters | 記事22:07 | https://hwbusters.com/news/an-rtx-3090-compiled-1-46-million-lines-of-linux-kernel-code-in-0-57-seconds-but-the-result-runs-slower
 C0046 ASUS antecipa novo Zenbook DUO e leva agentes de IA Zenni à CES 2027 a 5 de janeiro | TugaTech | VideoCardz | RSS05:44 | https://tugatech.com.pt/t96385-asus-antecipa-novo-zenbook-duo-e-leva-agentes-de-ia-zenni-a-ces-2027-a-5-de-janeiro
 C0128 Asus, Acer, and MSI inventories rocket as they seek to protect themselves from price rises — but consumers are losing interest in their pricey PCs | Tom’s Hardware | 記事21:42 | https://www.tomshardware.com/pc-components/asus-acer-and-msi-inventories-rocket-as-they-seek-to-protect-themselves-from-price-rises-but-consumers-are-losing-interest-in-their-pricey-pcs
@@ -89,7 +90,7 @@ C0152 Final Fantasy VII Rebirth Path Tracing Mod Adds Pitch-Dark Nights and Heav
 C0069 Ghost of Yōtei’s Unofficial PC Port Is Out Now, Featuring NVIDIA DLSS, Hardware Ray Tracing and Frame Generation via Modder alielmorsy’s KytyPS5-Based Build | Wccftech | 記事03:30 | https://wccftech.com/ghost-of-yotei-unofficial-pc-port-dlss-ray-tracing-frame-generation
 C0114 Goldenes Gehäuse: Cooler Master vergoldet das MasterFrame 400 doppelt | ComputerBase | 記事21:59 | https://www.computerbase.de/news/gehaeuse/goldenes-gehaeuse-cooler-master-vergoldet-das-masterframe-400-doppelt.101024
 C0045 HaloPSA sob ataque: falha zero-day Halo2Shell dá acesso SYSTEM sem autenticação | TugaTech | VideoCardz | RSS05:44 | https://tugatech.com.pt/t96386-halopsa-sob-ataque-falha-zero-day-halo2shell-da-acesso-system-sem-autenticacao
-C0124 Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game | Tom’s Hardware | RSS23:46 | https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram
+C0124 Hobbyists run neural networks and DOOM inside 1985's Super Mario Bros. game — controller-only memory exploit injects code right into NES RAM | Tom’s Hardware | 記事23:46 | https://www.tomshardware.com/software/programming/hobbyists-run-neural-networks-and-doom-inside-1985s-super-mario-bros-game-controller-only-memory-exploit-injects-code-right-into-nes-ram
 C0020 Intel to Remain the Biggest Buyer of High-NA EUV Systems Through 2029 | TechPowerUp | RSS04:25 | https://www.techpowerup.com/356200/intel-to-remain-the-biggest-buyer-of-high-na-euv-systems-through-2029
 C0056 Intel Xe4 "Druid" Graphics May Not Reach Consumer Chips This Decade, Says Leaker | TechPowerUp | RSS07:59 | https://www.techpowerup.com/356206/intel-xe4-druid-graphics-may-not-reach-consumer-chips-this-decade-says-leaker
 C0116 Killzone 3: Inoffizieller PC-Port mit 4K und 120 FPS er­schie­nen | ComputerBase | 記事20:30 | https://www.computerbase.de/news/gaming/killzone-3-inoffizieller-pc-port-mit-4k-und-120-fps-erschienen.101019
@@ -102,7 +103,7 @@ C0042 Microsoft Teams já permite personalizar até 250 extensões de ficheiros 
 C0118 Moore Threads MTT-S180: Neue Grafikkarte mit 96 GB ist auch ein „Gaming-Monster“ | ComputerBase | 記事19:36 | https://www.computerbase.de/news/grafikkarten/mtt-s180-moore-threads-neue-allzweck-grafikkarte-hat-96-gb-speicher.101018
 C0119 Nacon Revolution Pro X im Test: „The one to get“ ist trotzdem keine klare Sache | ComputerBase | 記事17:00 | https://www.computerbase.de/artikel/gaming/nacon-revolution-pro-x-review.100180
 C0110 Ohne GPS und IP-Ortung: Webseite nutzt Lichtgeschwindigkeit zur Standortbestimmung | ComputerBase | 記事15:49 | https://www.computerbase.de/news/internet/roughly-here-webseite-schaetzt-den-standort-anhand-von-netzwerklatenzen.101015
-C0131 Open-source Linux project nearly triples battery life on M4 Max MacBook Pro | Tom’s Hardware | RSS20:30 | https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent
+C0131 Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time | Tom’s Hardware | 記事20:30 | https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent
 C0061 Pentagon Drops CXMT From Its Military List, but a 2027 Federal Ban on Its Chips Still Stands | Hardware Busters | 記事04:08 | https://hwbusters.com/news/pentagon-drops-cxmt-from-its-military-list-but-a-2027-federal-ban-on-its-chips-still-stands
 C0140 PlayStation 2開発機「DTL-T10000H」が店頭入荷、価格は348,000円 | AKIBA PC Hotline | 記事12:05 | https://akiba-pc.watch.impress.co.jp/docs/topic/popular/2163647.html
 C0049 Realme 17 Ultra confirma capa de 32 g na caixa com ventoinha externa de 17 mm | TugaTech | VideoCardz | RSS04:00 | https://tugatech.com.pt/t96382-realme-17-ultra-confirma-capa-de-32-g-na-caixa-com-ventoinha-externa-de-17-mm
@@ -156,9 +157,9 @@ C0013 Trump will not sign China AI chip bill but will let it become law | Reuter
 C0232 Storage space Windows 11 | Microsoft Learn | 索04:48
 C0240 Teams meeting agenda templates for Windows 11 | Microsoft Community Hub | 索15:20
 ### displays
-C0264 Neumann KH 350 Monitor Review | Audio Science Review (ASR) Forum | 索17:10 | 束 v03:c0322efe6bd1 | 同見出し検索束（別事実は監査確認） C0266
-C0265 Neumann KH 350 Monitor Review | Page 2 | Audio Science Review (ASR) Forum | 索17:10
-C0267 Neumann KH 350 Monitor Review | Page 4 | Audio Science Review (ASR) Forum | 索17:10
+C0265 Neumann KH 350 Monitor Review | Audio Science Review (ASR) Forum | 索17:10 | 束 v03:c0322efe6bd1 | 同見出し検索束（別事実は監査確認） C0267
+C0266 Neumann KH 350 Monitor Review | Page 2 | Audio Science Review (ASR) Forum | 索17:10
+C0268 Neumann KH 350 Monitor Review | Page 4 | Audio Science Review (ASR) Forum | 索17:10
 ### pc_peripherals
 C0233 Clearglass Dock - Windows官方下载 | 微软应用商店 | Microsoft Store | 索20:31
 C0090 Does mouse polling rate (1000Hz vs 8000Hz) put noticeable load on the CPU? | Intel Community | 索02:47

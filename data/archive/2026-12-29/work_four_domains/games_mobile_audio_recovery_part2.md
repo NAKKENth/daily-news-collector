@@ -1,7 +1,7 @@
-# games_mobile_audio_recovery | 2026-12-29 JST | 2026-12-30T03:01:38+00:00 | 候補のみ
+# games_mobile_audio_recovery | 2026-12-29 JST | 2026-12-30T06:36:46+00:00 | 候補のみ
 ## discovery (415)
 ### racing_games
-R0073 Избранные новости — Новостной центр Steam | Steam | 12/27 13:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:e34148781f2d
+R0072 Избранные новости — Новостной центр Steam | Steam | 12/27 13:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:e34148781f2d
 R0022 ACRally Pacenote Codriver 0.4.10 | overtake.gg | 12/28 23:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0015 Covert X Universe | Steam | 12/28 22:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0008 Ditampilkan | Steam | 12/28 23:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
@@ -98,28 +98,28 @@ R0113 Dark Messiah of Might & Magic: Community Edition - Preparing for Launch | 
 R0101 Go Game (Baduk · Weiqi) : REAL GO - Includes Gomoku | Steam | 12/26 18:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0103 Pocket Tactics Official - With a small tap, Pocket Tactics can be your Google Preferred gaming source | Steam | 12/26 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:399fdafbef7f
 R0104 Pocket Tactics Official - With a small tap, Pocket Tactics can be your Google Preferred gaming source | Steam | 12/26 22:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:399fdafbef7f
-R0076 RPG Site - Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered | Steam | 12/26 11:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0075 RPG Site - Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered | Steam | 12/26 11:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0099 Werewolf: The Inner Beast - Merry Christmas, Survivors! | Steam | 12/26 02:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0107 Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered | Steam | 12/26 10:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:be9803bcb6c3
 R0110 Which is the best version of Digimon Story: Time Stranger? Switch 1, Switch 2, Xbox, PS5, & Steam covered | Steam | 12/26 13:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:be9803bcb6c3
 R0106 With a small tap, Pocket Tactics can be your Google Preferred gaming source | Steam | 12/26 23:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26 | 調査束 v03:0e98aac460fc
 R0090 추천 뉴스 - Steam 뉴스 허브 | Steam | 12/26 21:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0063 Back on Track: Crazy Wheels update is out! | Steam | 12/27 16:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0056 Crazy action game Killer Bean confirmed for launch on June 8 | Steam | 12/27 22:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0032 Day 2: ImmaterialAI 7.0.1 on Linux and Steam Deck (beta channel) | Steam | 12/27 07:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0060 GIANT ROBOT GAME | Steam | 12/27 23:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0062 GIANT ROBOT GAME - Demo released | Steam | 12/27 21:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0050 MetalMercs - The Protectorate Preview Is Over: Demo v1.4 Is Here | Steam | 12/27 12:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0068 Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it | Steam | 12/27 14:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2eeede2bfca9
-R0069 Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it | Steam | 12/27 14:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2eeede2bfca9
-R0051 Nominate Escape Academy 2 for "Better with Friends" in the 2026 Steam Awards! | Steam | 12/27 14:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0034 Nominate OFFERING APP for Steam Awards 2026! | Steam | 12/27 23:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0066 Six Days in Fallujah – Hotfix 0.3.2.3 – novinky | Steam | 12/27 14:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0049 Thanks For Supporting Wanted Shadows: Unchained! | Steam | 12/27 10:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0071 The new Frozen Flame update is finally out! | Steam | 12/27 22:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0030 Train Keeper - Patch 0.1.20: Items inside the walls | Steam | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0065 We might get Digimon Story Time Stranger on Nintendo Switch 2 and here's why | Steam | 12/27 16:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:191b9630b932
-R0047 Öne Çıkan Küratörlerden Hikâyeler | Steam | 12/27 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0062 Back on Track: Crazy Wheels update is out! | Steam | 12/27 16:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0055 Crazy action game Killer Bean confirmed for launch on June 8 | Steam | 12/27 22:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0031 Day 2: ImmaterialAI 7.0.1 on Linux and Steam Deck (beta channel) | Steam | 12/27 07:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0059 GIANT ROBOT GAME | Steam | 12/27 23:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0061 GIANT ROBOT GAME - Demo released | Steam | 12/27 21:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0049 MetalMercs - The Protectorate Preview Is Over: Demo v1.4 Is Here | Steam | 12/27 12:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0067 Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it | Steam | 12/27 14:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2eeede2bfca9
+R0068 Modder rigs his Steam Deck with spikes and an automated taser to stop family members from borrowing it | Steam | 12/27 14:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2eeede2bfca9
+R0050 Nominate Escape Academy 2 for "Better with Friends" in the 2026 Steam Awards! | Steam | 12/27 14:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0033 Nominate OFFERING APP for Steam Awards 2026! | Steam | 12/27 23:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0065 Six Days in Fallujah – Hotfix 0.3.2.3 – novinky | Steam | 12/27 14:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0048 Thanks For Supporting Wanted Shadows: Unchained! | Steam | 12/27 10:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0070 The new Frozen Flame update is finally out! | Steam | 12/27 22:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0029 Train Keeper - Patch 0.1.20: Items inside the walls | Steam | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0064 We might get Digimon Story Time Stranger on Nintendo Switch 2 and here's why | Steam | 12/27 16:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:191b9630b932
+R0046 Öne Çıkan Küratörlerden Hikâyeler | Steam | 12/27 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 R0020 GE-Proton 11-3 brings better OptiScaler integration, AMD FSR4 improvements and lots of game fixes | Steam | 12/28 23:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28 | 調査束 v03:b2b4f93f95b3
 R0012 Goodnight, B | Steam | 12/28 15:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0016 Moonlight Peaks Nintendo Switch 2 review - supernaturally good | Steam | 12/28 17:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28 | 調査束 v03:2f87a7e54026

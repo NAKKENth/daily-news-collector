@@ -1,5 +1,6 @@
-# racing_games / 2026-12-26 / 候補 51–87
+# racing_games / 2026-12-26 / 候補 51–88
 
+- [Kartway Bima 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWMjJYWGR3NHNWemVUWmFhc2NScjlZNnhJNWx0MkFBNDlWbS0zS3hLNUNhU0t2dDlOM0hIS2hTNDlJUll2NG9ncmotRjQ4VUFuRm9ENkRmWmRBR0dYb0pLX2gwOA?oc=5) — OverTake｜要確認｜2026-12-25T19:22:08+00:00 UTC｜discovery_index
 - [Kuromori_touge_super_wide_VR46kazu 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0k5Mk9ueGk3SkNNbnV3d0VabFFueWZuLTBKem9rbGJnbnNLNnR4UWtCc3l0NXBxQmgwRDllYi1fUk5SMUtiSVMzR3hseDJTN2t2VFdQcEM5RE5wbjNCOVZ3U1BVMU1QWXVqYlZjRnI1RHA3M1FJSlVZV0p1T21pdA?oc=5) — OverTake｜要確認｜2026-12-25T23:26:14+00:00 UTC｜discovery_index
 - [Las Vegas Infield Road Course 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiekFVX3lxTE51bFFpcl9TVEZ4UUtfQjl5b2MzQUs2NDlCc2dxNG5ZRjFfd1VtQldhM3JWV3ZDdlNQbnpRY093NnRRWnhvNU1MWld0akU1QTVfMUFTTkNINEU3YVl0OHdxc1lTenFaRkk1YV9KdDJTM0p2Z3J0bmU1Ym9B?oc=5) — OverTake｜要確認｜2026-12-25T17:20:44+00:00 UTC｜discovery_index
 - [Liftoff®: FPV Drone Racing - Steam](https://news.google.com/rss/articles/CBMiekFVX3lxTE1DNTdIYUJMQUlNRDRzNDhJS2FkTk55OUVYczlaZGlCSEh3Z2xtdnlCM2RMUklySDNyWVFRdW81X2lKWDJmMWFoeG0yTk8zS3RqQ2xENFhwUlY4cmJjU1JmcHBTZWY4cG9XWUVnTlJFeVE0aG4wREFTVnJR?oc=5) — Steam racing updates｜要確認｜2026-12-26T03:42:45+00:00 UTC｜discovery_index

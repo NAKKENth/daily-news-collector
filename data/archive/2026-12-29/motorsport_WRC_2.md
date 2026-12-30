@@ -1,5 +1,7 @@
-# WRC / 2026-12-29 / 候補 51–65
+# WRC / 2026-12-29 / 候補 51–67
 
+- [Odell L. | 19 Rallye Automobile Monte-Carlo 1949 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxPQzB5TjdZMDFDZE1iczN6X0JXaVhfbTR4amlVaEFESjlTQkQxZkc0LUYyMVpUSW0xZ1ZGU0tRR2cyaDd3bHhLamJZZmRRb2ctNnNCNktsRmlERU1kTjNRaHdkVWpGdkxKVGt1SnpPUmlwQmhIdEJKakgydTVMZ0JoUS1La2wxUzJyR3BYWllR?oc=5) — eWRC results｜要確認｜2026-12-28T21:24:59+00:00 UTC｜discovery_index
+- [Passadouro Tiago - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHa3Q0eHR1cS1ZQkdsdGFILWNhVnNpSjR6b293bmJ5YlpQbnBtMkdZSDBVN21USUo1dWwyWVpFNlhJYVY0RXdWR3Y0N1p1U2FXUWFZWVZTcmZDUXV4SFZiVEJhVVZmMUE?oc=5) — eWRC results｜要確認｜2026-12-29T05:25:12+00:00 UTC｜discovery_index
 - [Puskádi János / Galvács Erik | 24 Szilveszter Rallye 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOW0wS213NG9KZ2pqaUs0SlM1emU3MHlLZ1NlTTgxaDRiUGFwZ1EtRjF4aWVnZWNEeHdjQ2NqQTF1UGc3UWJkTWNjYV9ET0t1M1FWbTlPOXhsd3ZNOW1pQU1TSWN1ajdyclNRakhqUmp5UE8xMWhFS2E4UmhTUVBWQg?oc=5) — eWRC results｜要確認｜2026-12-29T13:23:50+00:00 UTC｜discovery_index
 - [Rodriguez Fernando - eWRC-results.com](https://news.google.com/rss/articles/CBMiakFVX3lxTFBvclgxZ09qcjMtcjhPaFAxMUFCdTJvb0JPanFzRnNCdWxpX2F1U2IxMDFWS256NllTd09ScVc2QzBucHhpWDRvS2oxbk9NczhfT2tJekhCY192SmxfUzZkSFVUc2p2SVZxU0E?oc=5) — eWRC results｜要確認｜2026-12-29T10:03:56+00:00 UTC｜discovery_index
 - [Roy - eWRC-results.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTE45NnBGNXFlX0l3bjZsV2VGUjNOWUNkR2p5WGRZSlRSSzNXUlpxaVFxN2VuY0FuSm5BNnZ0LXhzNDBscnpJRTFxVEJqTnU4bUtQNW9HbHBR?oc=5) — eWRC results｜要確認｜2026-12-29T02:46:48+00:00 UTC｜discovery_index

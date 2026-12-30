@@ -1,6 +1,5 @@
-# racing_games / 2026-12-27 / 候補 51–97
+# racing_games / 2026-12-27 / 候補 51–96
 
-- [Hyundai IONIQ 6 N 0.3 - overtake.gg](https://news.google.com/rss/articles/CBMiakFVX3lxTE1rNEgzeWNfdE1yeVBSRXlEVTBxSTNJVXRwUGxlSlZTR1lxRmN4SUNseXcwR0JpVXR2UV93OW5CZU1qaDF2cTNRTC1iQTN0aEd4UWloMjdWa2lfNExOMXBGY0Y3N0d1RGZ0bWc?oc=5) — OverTake｜要確認｜2026-12-26T16:22:26+00:00 UTC｜discovery_index
 - [IGN - Star Wars: Galactic Racers Is Free to Play for Amazon Prime Members - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0ZGeGlmSE00OVpTcVRTOS1zcGtOc2ZNb3JFZTVkZlAwcm95cWY3VmR4SzBsQ1NUeng4S1ZibXpta0kxdXdxanJHZDhnNm84NmgyaGlpd0J1VmlJM3djbU14MDl5QkZtNmtVZ1FXdHZvOG1KazVLZENjVjdBT0FES2RYckpVbXc?oc=5) — Steam racing updates｜要確認｜2026-12-26T20:57:31+00:00 UTC｜discovery_index
 - [IMSA 2025 Laguna Seca Pfaff Motorsports ''MOTUL Livery'' #9 V1.1 - overtake.gg](https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVI1Y2NiLWhMQlRuSjhGWmJjUU5QTmJIaW5NcVVTbXhoR3huU1hPR2YwVmc3VnZOejRzTVphazhubHNLVmhLYThZNm9Oa0dPQ01BQmpaYzFoMXNiSVY2dmFFa0dDUTQ2UFY1WXNwcjMtMWhoZmNPeS02eWJPeHRMSF9ncjR5aGE2TThGWG56LTBXelBCdng5LVk4RQ?oc=5) — OverTake｜要確認｜2026-12-26T22:49:26+00:00 UTC｜discovery_index
 - [Inicia sesión para obtener noticias personalizadas - Steam](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkNnh2aTBySGZMNS15REpxMjN1OXNPQ1luR2RpVFpwWHQ3Q04wVnZsNVNadWc4NFZqU2lLeEQ0b3ZmbzFpSnlYS1ExTk5Ba1dtaElpakJn?oc=5) — Steam racing updates｜要確認｜2026-12-26T15:25:29+00:00 UTC｜discovery_index

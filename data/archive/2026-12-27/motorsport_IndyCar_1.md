@@ -1,4 +1,4 @@
-# IndyCar / 2026-12-27 / 候補 1–12
+# IndyCar / 2026-12-27 / 候補 1–11
 
 - [Latest NTT INDYCAR SERIES News and Results | Official Site of INDYCAR - INDYCAR.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTFBxV01QMldQckhaUnZKejRaT2t0OHg5dEkxakZfS0pFSkpFclpVSUx4OUItQ1hrUlJFS3htczcwTUE?oc=5) — IndyCar Official｜優先｜2026-12-26T15:22:47+00:00 UTC｜discovery_index
 - [Atlanta,page,3 - RACER - Racing News](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lYVdsSTM5TkhJb1BtQkFlQzhfNmFMZXhEckVZaVUwaktULXYtWnNGQmVDTWZEY1dobURob29YODdVcVZQS0F0Qlc1NlM?oc=5) — RACER｜要確認｜2026-12-27T04:10:35+00:00 UTC｜discovery_index
@@ -10,5 +10,4 @@
 - [ROC a shot at redemption on home ground for Team NZ’s Wood - RACER - Racing News](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVV6Mm5RVkkzd0FNbzJJVW5BM21QN2dpaUNBYVZWalZzTjVfSTEzNlVCYUE2NTkzUHN2bUVSY1NGTEhuZllVczZBUThrR1I3WklPNUxBWUdqZXBmcUhXTGp3SnBZZnRHb2pZSjQ4bDRUeWFBYnFFbnQ5RVBmaFJyX0tTbHdnNWotb1psUEpQRGo?oc=5) — RACER｜要確認｜2026-12-27T13:00:00+00:00 UTC｜discovery_index
 - [Toyota tr010 lmh - RACER - Racing News](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OdGctLTAyd042dHpzNWFOenFnb3NjWGpYNmlLOEZrRjdWcDhualkxeThENGFkLUNqN2JJc3NPdkhWXzBGeVNrTmk0cUNRZGJMSDdiOQ?oc=5) — RACER｜要確認｜2026-12-26T15:04:56+00:00 UTC｜discovery_index
 - [Watch Schedule & Streaming Guide: Week of Dec 21-27 - RACER - Racing News](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UaWN2Uzd5UEltaHlwRC1XRWVDeEw0QWRQX1BoSjh0dmw2MkdaTVRiVUw3XzQyWEVVZ2dGT0lQYUMyR2dxaWNHLUU2anh5dlBKUmttYTlVMXRtM2Ux?oc=5) — RACER｜要確認｜2026-12-26T23:27:52+00:00 UTC｜discovery_index
-- [What is BoP? - RACER - Racing News](https://news.google.com/rss/articles/CBMic0FVX3lxTE1wY2FrMmtRN0FvNlhZMHptdV9RNndwcmlOSWhxaFZlUkY5aFNLekhteG1XcGFvMnc0QU1rLUh2aGVSZGZvSll0TjNFbDlzVWp5MUc0M1dRSkNrMERGTG5UMVU3dmRTcGtMT1RHV0hOZktfMWc?oc=5) — RACER｜要確認｜2026-12-26T15:38:00+00:00 UTC｜discovery_index
 - [What is Push to Pass? - RACER - Racing News](https://news.google.com/rss/articles/CBMie0FVX3lxTE42eERzdlZ3alBGdnNMdzJnR1NINmRPdDAyM0NGNVd5VVJPcUFHYUx4Z2kwTTN0MjdWcTQwaUpRQVhkQmF4YkhxQlR2UHBxQ2FrY1RxVEtxdEN3Q1EyeU1nSzRkSXJVbWdUeHJvclJ4ZWpjLUEwZ1NKbzRHSQ?oc=5) — RACER｜要確認｜2026-12-26T17:26:49+00:00 UTC｜discovery_index

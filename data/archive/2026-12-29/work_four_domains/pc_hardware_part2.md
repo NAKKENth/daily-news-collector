@@ -1,6 +1,11 @@
-# pc_hardware | 2026-12-29 JST | 2026-12-30T03:01:38+00:00 | 候補のみ
+# pc_hardware | 2026-12-29 JST | 2026-12-30T06:36:46+00:00 | 候補のみ
 ## discovery (152)
 ### pc_technology
+C0164 Jolt — Home Assistant monitoring, control and token economics for Jetson Orin and Thor | NVIDIA Developer Forums | 12/29 23:33 discovery_index | 見出し検索・詳細JSON参照
+C0219 Junck Technologies | Intel | 12/29 03:02 discovery_index | 見出し検索・詳細JSON参照
+C0103 Kemet Gin | Microsoft Store | 12/29 03:23 discovery_index | 見出し検索・詳細JSON参照
+C0198 KServe Deployment | AMD Enterprise AI Documentation | 12/29 06:37 discovery_index | 見出し検索・詳細JSON参照
+C0258 Locaith Shield - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/29 20:31 discovery_index | 見出し検索・詳細JSON参照
 C0088 Local procedure pointer is stored statically (wrong result in recursive procedures, crash with OpenMP) | Intel Community | 12/29 07:00 discovery_index | 見出し検索・詳細JSON参照
 C0252 Manager Pro - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/29 23:37 discovery_index | 見出し検索・詳細JSON参照
 C0178 Manual Account Verification Request – build.nvidia.com "API Access Unavailable" | NVIDIA Developer Forums | 12/29 05:35 discovery_index | 見出し検索・詳細JSON参照

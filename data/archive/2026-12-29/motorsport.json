@@ -474,6 +474,32 @@
       ]
     },
     {
+      "id": "c63e877a59d619337e59c74c",
+      "topic": "F1",
+      "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "Formula 1",
+      "description": "Verstappen reflects on ‘painful’ Monaco DNF Formula 1",
+      "published_utc": "2026-12-29T12:03:26+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGpET2lTRHZuWmJDVExOOS1XYWUtbHE4djM1Z1U0eVpiNk1BeXJKaEE1RU45UjREZ2tPc3RFSk9VNFp1NC03RG9aamQxcGEtdktTZVVDX2NaUWhHNzZDenpRWDU5d2xyUURJT1Y5Y3JOOUtnOEV3OUk0NHBVbWl1OURiTTR1MWt2Z2EtTHhmOEptT3pGeWhtY0JVV2xFS3Fyc2o4bFJlXzlkRTlhUFdUaTVZVWVDdXgyZWhaS3FSTnZMOVU4V3RXQ2Zia29HUHFQcjBOcFFjRTFEX3JWXy1rdHpWaHQyUnpSeXhOOVlTMnJoZw?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "Formula 1",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T12:03:26+00:00",
+          "title": "Verstappen reflects on ‘painful’ Monaco DNF - Formula 1"
+        }
+      ]
+    },
+    {
       "id": "276186595ff14c3ddd7c0e0c",
       "topic": "NASCAR",
       "title": "Denny Hamlin Archives - NASCAR.com",
@@ -1062,8 +1088,8 @@
           "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246"
     },
     {
       "id": "b9e5483d3dddeb7216c74492",
@@ -3180,8 +3206,8 @@
           "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/108853"
     },
     {
       "id": "59d1ebf7cdc7fe04476546de",
@@ -3465,8 +3491,8 @@
           "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-t"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "075aae2dae305098e11471ba",
@@ -5193,8 +5219,8 @@
           "title": "角田裕毅と平川亮が入賞……日本人ふたりがF1で入賞したのはいつ以来？ 実は”当たり年”だった｜2026年F1シーズン振り返りコラム3"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/f1-2026-column-japanese-drivers/10885005"
     },
     {
       "id": "a507699044aea34714d6ddb1",
@@ -5221,8 +5247,8 @@
           "title": "レッドブル、チームの重要スタッフ2人と契約を延長。”第3の黄金期”実現を目指す"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/108853"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "e1161337f7aba891933a14e0",
@@ -5855,32 +5881,6 @@
       "enrichment": "article_metadata"
     },
     {
-      "id": "d1a383a16b4563bfcd8ecbe0",
-      "topic": "F1",
-      "title": "EXCLUSIVE: The F1 team bosses choose their top 10 drivers of 2026 - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjBBeV9tazZqUW5sZDFrRlo3d3k0M21PUjJsSXJLbGxyVzQyV05LTEJkY1dHOHJ4SEdBazM3QmllbVF0RzRNajBZUk05OGMySnBkNlJvSmdud1pPRy1nb0NrTjVXMTAwbC1vTS00ZGhRSWtTSHN1RS04X0J0SW1lNENBV0V4WHJiM2k0a2RlOTlHWDZfZ1VJMUdGV3RTX0pEaU8wYXBKTDI0eWJMemhpb1JyR3hiZzZUZVlramNpSk5MVlVYa0l4OU9R?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "EXCLUSIVE: The F1 team bosses choose their top 10 drivers of 2026 Formula 1",
-      "published_utc": "2026-12-29T13:27:24+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjBBeV9tazZqUW5sZDFrRlo3d3k0M21PUjJsSXJLbGxyVzQyV05LTEJkY1dHOHJ4SEdBazM3QmllbVF0RzRNajBZUk05OGMySnBkNlJvSmdud1pPRy1nb0NrTjVXMTAwbC1vTS00ZGhRSWtTSHN1RS04X0J0SW1lNENBV0V4WHJiM2k0a2RlOTlHWDZfZ1VJMUdGV3RTX0pEaU8wYXBKTDI0eWJMemhpb1JyR3hiZzZUZVlramNpSk5MVlVYa0l4OU9R?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T13:27:24+00:00",
-          "title": "EXCLUSIVE: The F1 team bosses choose their top 10 drivers of 2026 - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "2eb6de03ddcbe544f93cf144",
       "topic": "F1",
       "title": "END OF YEAR REPORT: Red Bull’s best and worst moments from 2026 and driver head-to-heads - Formula 1",
@@ -6304,7 +6304,7 @@
       "source": "IndyCar Official",
       "publisher": "INDYCAR.com",
       "description": "INDYCAR Top 10 Stories of 2026: Improbable D.C. Race Soars Above Huge Expectations as Iconic Event INDYCAR.com",
-      "published_utc": "2026-12-29T14:31:46+00:00",
+      "published_utc": "2026-12-29T02:31:46+00:00",
       "date_jst": "2026-12-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6317,7 +6317,7 @@
           "source": "IndyCar Official",
           "publisher": "INDYCAR.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T14:31:46+00:00",
+          "published_utc": "2026-12-29T02:31:46+00:00",
           "title": "INDYCAR Top 10 Stories of 2026: Improbable D.C. Race Soars Above Huge Expectations as Iconic Event - INDYCAR.com"
         }
       ]
@@ -6427,6 +6427,32 @@
       ]
     },
     {
+      "id": "c6c2e328fc771e97be788a02",
+      "topic": "F1",
+      "title": "Tankrabatt endet am 31.12.: Wann Sie vorher günstig volltanken sollten - Auto Motor und Sport",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzhmU2YtVU9PMmV0a1F2VkVOQXgxZEVuc2paYUtYQXRuS0lMVWV0QnZJU2RfWWp2V1RIZTFsSV9XMGdxc3BLcFNYZDZWeEhxYW9JOS1YQ0pLNE1MUUdYS0ZSZXpTeENxRUVxeWtEU3B4cVlJVFhiY2llVVRzcXpZRTBiV29rcFotdm9JM25iQ1l4dkl3X0VONVVXYTRnUHhERlNLamJnT2UzdWV0NngzcXJzUng?oc=5",
+      "source": "AMuS",
+      "publisher": "Auto Motor und Sport",
+      "description": "Tankrabatt endet am 31.12.: Wann Sie vorher günstig volltanken sollten Auto Motor und Sport",
+      "published_utc": "2026-12-29T10:36:41+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzhmU2YtVU9PMmV0a1F2VkVOQXgxZEVuc2paYUtYQXRuS0lMVWV0QnZJU2RfWWp2V1RIZTFsSV9XMGdxc3BLcFNYZDZWeEhxYW9JOS1YQ0pLNE1MUUdYS0ZSZXpTeENxRUVxeWtEU3B4cVlJVFhiY2llVVRzcXpZRTBiV29rcFotdm9JM25iQ1l4dkl3X0VONVVXYTRnUHhERlNLamJnT2UzdWV0NngzcXJzUng?oc=5",
+          "source": "AMuS",
+          "publisher": "Auto Motor und Sport",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T10:36:41+00:00",
+          "title": "Tankrabatt endet am 31.12.: Wann Sie vorher günstig volltanken sollten - Auto Motor und Sport"
+        }
+      ]
+    },
+    {
       "id": "d80cd41ba21096347a402aa9",
       "topic": "F1",
       "title": "Alpina XB7 Erlkönig: Luxus-SUV mit viel V8 und wenig Hybrid - Auto Motor und Sport",
@@ -6460,7 +6486,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "VW ID. Up kommt 2027: Bezahlbare Konkurrenz für den Elektro-Twingo Auto Motor und Sport",
-      "published_utc": "2026-12-29T12:07:12+00:00",
+      "published_utc": "2026-12-29T11:10:53+00:00",
       "date_jst": "2026-12-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6473,7 +6499,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T12:07:12+00:00",
+          "published_utc": "2026-12-29T11:10:53+00:00",
           "title": "VW ID. Up kommt 2027: Bezahlbare Konkurrenz für den Elektro-Twingo - Auto Motor und Sport"
         }
       ]
@@ -7475,6 +7501,321 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T04:35:36+00:00",
           "title": "Jenniskens Frans - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "d5547f9087d9d0e6676cab6e",
+      "topic": "other_motorsport",
+      "title": "モトアメリカ ニュース - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmo0UG16bTIzQ0g1a05raFZzTnotalJpdUJ1WVVpdERFaHl0aWFBZlNpanBhR2NlOTVxTXRvMExWSTlwSnUwaGhEZkZMa2k2a2xqUTlqbk5TVmxoYWJ2QjF4aDUxcTZ0TXNKM3JuOWV2X1M3WHQ5SXlNcFFKQktNc0phbjdsdUU?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "モトアメリカ ニュース autosport web",
+      "published_utc": "2026-12-29T06:24:48+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmo0UG16bTIzQ0g1a05raFZzTnotalJpdUJ1WVVpdERFaHl0aWFBZlNpanBhR2NlOTVxTXRvMExWSTlwSnUwaGhEZkZMa2k2a2xqUTlqbk5TVmxoYWJ2QjF4aDUxcTZ0TXNKM3JuOWV2X1M3WHQ5SXlNcFFKQktNc0phbjdsdUU?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T06:24:48+00:00",
+          "title": "モトアメリカ ニュース - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "8dae67dc30ea9c30d9e1ebc7",
+      "topic": "other_motorsport",
+      "title": "【写真5】オリバー・ベアマン（ハース） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmWUpnZGtYb2dFZUhTOVhfcTAwZ0wtM2NXMVQzY0N0dGE1UnhDa0JiUnM5ZjdzazcxTEtPVThYeWlldTdQOU9xc0IxaHltR2VtUFpjdWUxYw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真5】オリバー・ベアマン（ハース） autosport web",
+      "published_utc": "2026-12-29T04:42:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmWUpnZGtYb2dFZUhTOVhfcTAwZ0wtM2NXMVQzY0N0dGE1UnhDa0JiUnM5ZjdzazcxTEtPVThYeWlldTdQOU9xc0IxaHltR2VtUFpjdWUxYw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T04:42:00+00:00",
+          "title": "【写真5】オリバー・ベアマン（ハース） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "7032cbf5e032ae5dc2ab1a1d",
+      "topic": "other_motorsport",
+      "title": "【写真6】ラファエル・カマラ（ハース） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xdlBKSjVFdVphZ1dGLTJwRHN0NzJVdkpPLUNoOURubGctN0NwS3c0TE53R3VNdU42RXJCWExBWXY4YlNCajRPd0VmRjA4YXkzS1Z4U2l5WQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真6】ラファエル・カマラ（ハース） autosport web",
+      "published_utc": "2026-12-29T04:49:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xdlBKSjVFdVphZ1dGLTJwRHN0NzJVdkpPLUNoOURubGctN0NwS3c0TE53R3VNdU42RXJCWExBWXY4YlNCajRPd0VmRjA4YXkzS1Z4U2l5WQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T04:49:00+00:00",
+          "title": "【写真6】ラファエル・カマラ（ハース） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "59cffedfbee547603034ff03",
+      "topic": "other_motorsport",
+      "title": "【写真7】ラファエル・カマラ（ハース）＆セルジオ・ペレス（キャデラック） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKTTI0aDVtY0tEY0dHN2lhaUwwQmlIUUZ2aUdzUGkwMzNkcHpwVkxxOW1PYVZWallJRUs5em1VbUNKb2tWUnpZTEZiNXAxdklCTnNBd2xicw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真7】ラファエル・カマラ（ハース）＆セルジオ・ペレス（キャデラック） autosport web",
+      "published_utc": "2026-12-29T04:53:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKTTI0aDVtY0tEY0dHN2lhaUwwQmlIUUZ2aUdzUGkwMzNkcHpwVkxxOW1PYVZWallJRUs5em1VbUNKb2tWUnpZTEZiNXAxdklCTnNBd2xicw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T04:53:00+00:00",
+          "title": "【写真7】ラファエル・カマラ（ハース）＆セルジオ・ペレス（キャデラック） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "260ddd8c125f45f617dc1745",
+      "topic": "other_motorsport",
+      "title": "【写真3】ラファエル・カマラ＆オリバー・ベアマン（ハース） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0tkc2RrQllwbURKcUV1M0Q5RmdNX2t5MFpEYW9BbTlyTExlN1pXNkNPanREQmhhSk1hbzJBN1VxamE1NnVISTJGLTYtQ2owekd2Snp1RQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真3】ラファエル・カマラ＆オリバー・ベアマン（ハース） autosport web",
+      "published_utc": "2026-12-29T04:40:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0tkc2RrQllwbURKcUV1M0Q5RmdNX2t5MFpEYW9BbTlyTExlN1pXNkNPanREQmhhSk1hbzJBN1VxamE1NnVISTJGLTYtQ2owekd2Snp1RQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T04:40:00+00:00",
+          "title": "【写真3】ラファエル・カマラ＆オリバー・ベアマン（ハース） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "1eec56ee90f798ef03c6b3b8",
+      "topic": "other_motorsport",
+      "title": "【写真4】ラファエル・カマラ＆小松礼雄代表（ハース） - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RTDc0WXM0dGNvRFYyNUJyckhxZFNkMlEzZW5Kc05VMHBCN1RzRWoxVHhOWThkTHRGaWktR0E3NG5ZTGp0cldRS2ZDd0dXd2FZeElrZFlSUQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "【写真4】ラファエル・カマラ＆小松礼雄代表（ハース） autosport web",
+      "published_utc": "2026-12-29T04:41:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RTDc0WXM0dGNvRFYyNUJyckhxZFNkMlEzZW5Kc05VMHBCN1RzRWoxVHhOWThkTHRGaWktR0E3NG5ZTGp0cldRS2ZDd0dXd2FZeElrZFlSUQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T04:41:00+00:00",
+          "title": "【写真4】ラファエル・カマラ＆小松礼雄代表（ハース） - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "9aff2008cd443389a88b8a48",
+      "topic": "other_motorsport",
+      "title": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Gb0RLN0FtVnlHeF8wYXdEVUVzdlJ5aHp0cnVIY2Q0a3JfQVVkaGVWTDc2cUs2dHZCSFB4c2xka0xtdXA5Q1otaEhfZlRraTB1dHhsa3Y0UQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 autosport web",
+      "published_utc": "2026-12-29T05:32:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "aa4184b598bc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Gb0RLN0FtVnlHeF8wYXdEVUVzdlJ5aHp0cnVIY2Q0a3JfQVVkaGVWTDc2cUs2dHZCSFB4c2xka0xtdXA5Q1otaEhfZlRraTB1dHhsa3Y0UQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T05:32:00+00:00",
+          "title": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "3cb4925f89e35ba02243f0a2",
+      "topic": "other_motorsport",
+      "title": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OUmxMRE16WnRsZDQxemxMRlN6b29kX2NCZXpfZkFXSGIyZVlnUWpzclQ2a09lVVM2b0dZSHZtNjlEYkNqdmhOVV9lMWpRT0pzc0ZFVjY1UQ?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 autosport web",
+      "published_utc": "2026-12-29T05:32:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "aa4184b598bc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OUmxMRE16WnRsZDQxemxMRlN6b29kX2NCZXpfZkFXSGIyZVlnUWpzclQ2a09lVVM2b0dZSHZtNjlEYkNqdmhOVV9lMWpRT0pzc0ZFVjY1UQ?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T05:32:00+00:00",
+          "title": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "262d292d16acf84ef41e794f",
+      "topic": "other_motorsport",
+      "title": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 - autosport web",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VODQ2bXc5NGtiMG0yUXplbllJM3M5cHRrUnRtZE16blhQMHZVZTdUTlJ5NS1TSWpieDNmd2JjcVkzTWh6R1dBQ0V6UV9KQ3NyT1hqb04zbw?oc=5",
+      "source": "AUTOSPORT web",
+      "publisher": "autosport web",
+      "description": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 autosport web",
+      "published_utc": "2026-12-29T05:32:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "possible_event_id": "aa4184b598bc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VODQ2bXc5NGtiMG0yUXplbllJM3M5cHRrUnRtZE16blhQMHZVZTdUTlJ5NS1TSWpieDNmd2JjcVkzTWh6R1dBQ0V6UV9KQ3NyT1hqb04zbw?oc=5",
+          "source": "AUTOSPORT web",
+          "publisher": "autosport web",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T05:32:00+00:00",
+          "title": "『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったマシン【忘れがたき銘車たち】 - autosport web"
+        }
+      ]
+    },
+    {
+      "id": "d4c4d23903d71d5af3c9836a",
+      "topic": "WRC",
+      "title": "Belliard - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CSGRyc3QxZjNyekFnN2Z3czRGMHQxSDBmbm5IclJySnJQdlJibXVMbEtMb3JvOEstNVJGU0NpOTM2WGY5MmdaU3hMbEQwR0l3OGRwNDYxeHB1QXBH?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Belliard eWRC-results.com",
+      "published_utc": "2026-12-29T10:37:27+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CSGRyc3QxZjNyekFnN2Z3czRGMHQxSDBmbm5IclJySnJQdlJibXVMbEtMb3JvOEstNVJGU0NpOTM2WGY5MmdaU3hMbEQwR0l3OGRwNDYxeHB1QXBH?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T10:37:27+00:00",
+          "title": "Belliard - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b4a07faa61ab10de1532b8b5",
+      "topic": "WRC",
+      "title": "Demaire - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mbXE3SklaVEZvYTlVNW5US3lCbWlIbW9DR2hSb3dyMWlma0JQX21CenB6c1RYS2VTbno0VFVTemxmRmxYWm9mZXB6MHMxVHZYaDlIemFqYXMwVEx5bmc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Demaire eWRC-results.com",
+      "published_utc": "2026-12-28T22:02:37+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mbXE3SklaVEZvYTlVNW5US3lCbWlIbW9DR2hSb3dyMWlma0JQX21CenB6c1RYS2VTbno0VFVTemxmRmxYWm9mZXB6MHMxVHZYaDlIemFqYXMwVEx5bmc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T22:02:37+00:00",
+          "title": "Demaire - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "e4fa4579060f52ec67736113",
+      "topic": "F1",
+      "title": "Oracle Red Bull Racing Hot Wheels Premium 2-Pack - F1 Store",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRVdNbmtlZ1VFOUVIc3BvZUNYZnpYaHFaTUdOWEtpNTBPTko5bEw3NF9XakZPdnVpOVRMUjg0MzRpcWd5aGdORGVWSDZaaFFnUnk5d2RZQUs4VFBUUkVJYlo1NnVyMmJYcFVDVmV5TmJtVzhkc1lHYlczZ1pPRDFlQWY3R0VZbmpXbjBzWTlzRkRxVmdVcHE1cjR0Wkhta2IxWnJGcFlZYzZldDR1Ulh1blg1aWQyMm1jNE8wRU5NMUlRbFl0bl9jYmswVEQ5SmV1NE9ETTFUOFpxa0p5QnlrMkpQMA?oc=5",
+      "source": "Formula 1 Official",
+      "publisher": "F1 Store",
+      "description": "Oracle Red Bull Racing Hot Wheels Premium 2-Pack F1 Store",
+      "published_utc": "2026-12-29T13:41:23+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRVdNbmtlZ1VFOUVIc3BvZUNYZnpYaHFaTUdOWEtpNTBPTko5bEw3NF9XakZPdnVpOVRMUjg0MzRpcWd5aGdORGVWSDZaaFFnUnk5d2RZQUs4VFBUUkVJYlo1NnVyMmJYcFVDVmV5TmJtVzhkc1lHYlczZ1pPRDFlQWY3R0VZbmpXbjBzWTlzRkRxVmdVcHE1cjR0Wkhta2IxWnJGcFlZYzZldDR1Ulh1blg1aWQyMm1jNE8wRU5NMUlRbFl0bl9jYmswVEQ5SmV1NE9ETTFUOFpxa0p5QnlrMkpQMA?oc=5",
+          "source": "Formula 1 Official",
+          "publisher": "F1 Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T13:41:23+00:00",
+          "title": "Oracle Red Bull Racing Hot Wheels Premium 2-Pack - F1 Store"
         }
       ]
     }

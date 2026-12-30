@@ -1,5 +1,6 @@
-# racing_games / 2026-12-29 / 候補 51–76
+# racing_games / 2026-12-29 / 候補 51–77
 
+- [Luis Moya 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BMkNIM3ZZRDF0cXdad0gxUHhGUjhreUhLbkhudFNYVDBZQ1BrS29ZTGd1Nl9YM3dTMHFwaGFudHVYNTE3Tm9hZDJrclNWMnRrRjRvYkFZOUE2QUE5V3Zv?oc=5) — OverTake｜要確認｜2026-12-29T12:04:01+00:00 UTC｜discovery_index
 - [Orobikart Curno 2025 (kart track) 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMifEFVX3lxTE50WVM2VXFVOFg2WjV3WFhrRFlEZC1OXzFEVTJKUy1WTHhmVExGOVFOUWE5aDNIWGZabU5ua1JDWTZaUzZqbnh3eWgzQ2JQQUZNSUNRVHd6SHFrQnBsLTJ0Qjd1YlhPMk9XSmJtSy1STzB0LXRIc1hIN1IyV24?oc=5) — OverTake｜要確認｜2026-12-28T20:35:32+00:00 UTC｜discovery_index
 - [Oscar Piastri #81 | Black Circuit Helmet – 2025 United States GP 1.0.0 - overtake.gg](https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1FtVy1ULVZELXp4LUV2VUxsejRhamhqcFVGYk95RTA2ZE1hRU5YNDk0Mlc4QVdUcE9oVzlGenJQQ0E2NVNQM21NRlRIb0s3UldIV1hfU1FaUjh6cUQ5VzZzaWpxWWM0Z3ozNG43Q1VYS1VONGZMN2k0LUpYcktWV0xmTEpwNnlMeE5VY0ZGcDZWSnVSaEg1NnNEM2dfMkFsQkEtSldjZ3RBSDNPTnlv?oc=5) — OverTake｜要確認｜2026-12-28T15:56:54+00:00 UTC｜discovery_index
 - [Physioteam Franz livery for Skoda Fabia RS Rally 2 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWNHa0FYVkdCNzhFb0pFNzVVMHY4MnB3NDFvcC1lWlRTdmdEOWRuSFUxR2J0Wk5WenBhYXVtamt4MV9WT3pwQUEzSzBhMjdMcVQ0V1E1cE84VWVXUXB1cFNVOFVIQlVPSEwwT3lNekpha01KcWVPeHMyVlFLeVBUWDNZYWVnNm82NDlfa2Nka2lmUk9qeWc?oc=5) — OverTake｜要確認｜2026-12-28T21:56:44+00:00 UTC｜discovery_index
