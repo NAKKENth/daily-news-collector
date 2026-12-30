@@ -737,6 +737,24 @@ def main():
     p.add_argument('--enrich-limit',type=int,default=80,help='Max candidate article fetches per run')
     p.add_argument('--search-budget',type=int,default=48,help='Max Google News requests per run; deferred sources retained')
     args=p.parse_args()
+    if os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and os.environ.get('SCHEDULE') and args.date:
+        from morning_schedule import choose, discovery_slot
+        now = now_utc()
+        if os.environ['SCHEDULE'] == '11 15 * * *':
+            mode = discovery_slot(now)
+            if mode == 'prefetch':
+                from prefetch import run
+                print(run(args.date))
+                return
+            if mode == 'skip':
+                print('Discovery slot missed the morning window')
+                return
+        plan = choose(PATH_ROOT,now,args.date,args.scope,args.search_budget,args.enrich_limit)
+        if plan is None:
+            print('Skipped obsolete or redundant slot after successful morning collection')
+            return
+        print('Morning plan (date, scope, searches, details):', plan, flush=True)
+        args.date,args.scope,args.search_budget,args.enrich_limit = plan
     state=build(args.scope,args.date,PATH_ROOT,args.workers,args.enrich_limit,max(0,min(80,args.search_budget)))
     if os.environ.get('GITHUB_ACTIONS') == 'true':
         from state_maintenance import maintain

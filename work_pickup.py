@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import sys
 from urllib.error import URLError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -54,7 +55,7 @@ def dispatch_time(run):
     try:
         return utc(api(f'actions/runs/{int(run)}')['created_at'])
     except (URLError, TimeoutError):
-        print('GitHub run metadata is unavailable; using runner time', flush=True)
+        print('GitHub run metadata is unavailable; using runner time', file=sys.stderr, flush=True)
         return datetime.now(UTC)
 
 
@@ -567,6 +568,8 @@ def publish(root, day, by_day, mode, now, run=None, clock=None, *, snapshots=Non
                 print('One-day carryover unavailable:', type(exc).__name__)
         pin_path.parent.mkdir(parents=True, exist_ok=True)
         write_atomic(pin_path, json_text(picked))
+        if picked['validation_status'] == 'web_only':
+            print(f'::warning::No verified daily reference for {day}. Web fallback only.')
         print(json.dumps(picked, ensure_ascii=False))
         return
 
@@ -575,6 +578,7 @@ def publish(root, day, by_day, mode, now, run=None, clock=None, *, snapshots=Non
             return
         pin_path.parent.mkdir(parents=True, exist_ok=True)
         write_atomic(pin_path, json_text(pickup_record(day, [], now, run)))
+        print(f'::warning::No verified daily reference for {day}. Web fallback only.')
     pin = read_json(pin_path)
     if pin['sha'] and (receipt := pin['publication_run']):
         confirmed = completed_step(receipt['id'], receipt['attempt'], 'Publish Work reference')

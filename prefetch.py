@@ -25,7 +25,7 @@ def decode(row):
 
 def eligible(day, now):
     local = now.astimezone(c.JST)
-    return (local.date() - timedelta(days=1)).isoformat() == day and 1 <= local.hour < 3
+    return (local.date() - timedelta(days=1)).isoformat() == day and 0 <= local.hour < 3
 
 
 def plan(db, catalog, rotation):
@@ -41,7 +41,14 @@ def run(day, root=c.PATH_ROOT):
     now = c.now_utc()
     if not eligible(day, now):
         return 'outside_window'
-    db = c.connect_db(root/'data'/'news.sqlite')
+    from morning_schedule import full_ready
+    if full_ready(root, datetime.fromisoformat(day).date(), now):
+        return 'full_already_ready'
+    path = root/'data'/'news.sqlite'
+    if path.exists() and path.stat().st_size >= 90 * 1024 * 1024:
+        # This job stages only SQLite, never the history folder.
+        return 'awaiting_maintenance'
+    db = c.connect_db(path)
     try:
         row = db.execute('SELECT value FROM collector_state WHERE key=?',(KEY,)).fetchone()
         if row and decode(row).get('day') == day:
