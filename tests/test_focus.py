@@ -126,3 +126,14 @@ class FocusTests(unittest.TestCase):
             self.assertEqual(len(report['alerts']),4) # synthetic fixture has no live feeds
             with patch('news_health.completed_step',return_value=w.utc_clock(day,6,0)):
                 with self.assertRaises(ValueError):health.check(day,report)
+
+    def test_optional_rss_pause_does_not_remove_search(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db=connect_db(Path(tmp)/'test.db')
+            self.addCleanup(db.close)
+            source='pc_ai-sk-hynix'
+            held=acq.supplemental_sources(db,100,[dict(source_id=source,errors=['direct RSS: bad'])])
+            self.assertIn(source,held)
+            self.assertIn(source,acq.supplemental_sources(db,3600))
+            self.assertNotIn(source,acq.supplemental_sources(db,86500))
+            self.assertTrue(acq.with_feed(dict(id=source,kind='news'))['search_supplement'])

@@ -82,3 +82,15 @@ def exchange(get, day):
     except (OSError,ValueError,KeyError,ElementTree.ParseError,InvalidOperation):
         pass
     return None
+
+def supplemental_sources(db, when, health=()):
+    """Remember broken optional feeds without suspending their regular searches."""
+    key='optional_rss_resume'
+    row=db.execute('SELECT value FROM collector_state WHERE key=?',(key,)).fetchone()
+    cooldown={s:v for s,v in json.loads(row[0] if row else '{}').items() if v>when}
+    for h in health:
+        if h['source_id'] in FEEDS and any(str(e).startswith('direct RSS:') for e in h.get('errors',[])):
+            cooldown[h['source_id']]=when+86400
+    db.execute('INSERT OR REPLACE INTO collector_state VALUES (?,?)',(key,json.dumps(cooldown)))
+    db.commit()
+    return set(cooldown)

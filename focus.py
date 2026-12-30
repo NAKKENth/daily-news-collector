@@ -35,6 +35,9 @@ def classify(group, entry, recovery=False):
     handheld = topic == 'handhelds' or has(HAND)
     if has(r'linux kernel|linux driver|linux distro|GE-Proton|Proton Upscalers|SteamOS [\d.]+|Linux向け|Linuxカーネル') and not has(r'price|価格|新機種|新製品|hardware launch|搭載モデル'):
         return 'park','linux_software'
+    if (handheld or topic=='smartphones') and not has(r'価格|予約|搭載モデル|新機種|pre.?order|new model|price|teardown|recall|[$€¥]\d'):
+        if has(r'whatsapp|ayaspace|display settings|スタンバイモード設定|設定方法|Steam Deck black screen|firmware update|ios app|アプリ更新|アプリ配信'):
+            return 'park','mobile_software'
     if handheld and (has(HARDWARE) or has(r'linux[- ](?:based |powered )?handheld|linux搭載')) and not has('firmware update|アップデート配信'):
         return 'main',''
     if has(r'^(?:\[?(?:FS|WTB|WTS|WTT)(?:[/ :\]]|$)|for sale\b|購入相談|おすすめ教えて)|lightly used.+for sale|looking for .*(?:iems?|dac|earphone|headphone)|what .+ should i buy'):
@@ -53,7 +56,7 @@ def classify(group, entry, recovery=False):
             return 'park','accessory_review'
         if group=='pc_hardware' and not has(CPU):
             return 'extra','unclear_review'
-    if topic=='emulators' or has(r'\bemulator\b|エミュレータ'):
+    if topic=='emulators' or has(r'\bemulator\b|エミュレータ|(?:dolphin|xbased|rpcs3|pcsx2).*(?:graphics|update|release|emulation)'):
         if re.search(r'大型|初公開|新登場|new emulator|first (?:public )?release|major|overhaul|new backend|adds support for|rewrite|初対応|大幅',t+' '+desc,re.I):
             return 'main',''
         if has(r'丸め修正|軽微|typo|translation only|bump dependencies|minor (?:fix|update)|nightly build|hotfix only'):
@@ -71,6 +74,8 @@ def classify(group, entry, recovery=False):
         return 'extra','check_game_schedule'
     if has(IMPORTANT) or entry.get('change') or r.get('timestamp_basis')=='page_change_observed':
         return 'main',''
+    if group=='pc_hardware' and (has(r'ノート|laptop|notebook') and has(r'review|レビュー') and not has(r'CPU性能|GPU性能|processor test|GPU review|CPU review|GPUレビュー|CPUレビュー|GPU test|VRAM|CPU test|performance|ベンチマーク')):
+        return 'extra','check_processor_scope'
     if topic=='windows' or (group=='pc_hardware' and has(r'\bwindows\s*(?:10|11|12|update)')):
         return 'extra','check_windows_impact'
     if has(EVENT) or re.search(EVENT,desc,re.I) or (has(CPU) and has('review|benchmark|比較|実測|レビュー')):

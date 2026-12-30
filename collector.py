@@ -623,10 +623,12 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     for sid in retry_ids:db.execute('INSERT OR IGNORE INTO search_state VALUES (?,?,?,?)',(sid,0,0,1))
     db.commit()
     results=[];health=[]
+    held=acq.supplemental_sources(db,time.time())
     with ThreadPoolExecutor(max_workers=max(1,min(workers,8))) as pool:
         fx_task=pool.submit(acq.exchange,requests.get,target_date) if os.getenv('GITHUB_ACTIONS')=='true' else None
-        for f in as_completed([pool.submit(collect_one,acq.with_feed(s),retrieved_at,token,True) for s in fair_order(selected,rotation=rotation)]):
+        for f in as_completed([pool.submit(collect_one,s if s['id'] in held else acq.with_feed(s),retrieved_at,token,True) for s in fair_order(selected,rotation=rotation)]):
             items,h=f.result();results.extend(items);health.append(h)
+    acq.supplemental_sources(db,time.time(),health)
     for s in all_sources:
         if s['id'] not in {x['id'] for x in selected}:health.append({'source_id':s['id'],'group':s['group'],'status':'manual' if s['kind']=='manual' else 'skipped','items':0})
     # Retry list is persisted by source; do not discard last known failure just because scope skipped it.

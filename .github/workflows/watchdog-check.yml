@@ -42,13 +42,14 @@ jobs:
           from datetime import datetime, timedelta
           import requests
           import acquisition as a
-          from collector import JST, validate_feed
+          from collector import JST, discover_feed, parse_rss, now_utc
+          import json
+          sources={s['id']:s for s in json.load(open('sources.json'))['sources']}
           for name,url in a.FEEDS.items():
               try:
-                  r=requests.get(url,timeout=(3,7),allow_redirects=False)
-                  r.raise_for_status()
-                  validate_feed(r.content)
-                  print(name,'valid feed')
+                  data,_=discover_feed(a.with_feed(sources[name]))
+                  rows=parse_rss(data,dict(sources[name],kind='rss'),now_utc().isoformat())
+                  print(name,'feed entries',len(rows))
               except Exception as exc:
                   print(name,'use fallback',type(exc).__name__)
           day=str(datetime.now(JST).date()-timedelta(days=1))
