@@ -1,5 +1,5 @@
 # pc_hardware | 2026-12-30 JST | 見逃し回収
-生成 2026-12-30T21:42:24+00:00 / 候補 384件
+生成 2026-12-30T23:43:08+00:00 / 候補 384件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -39,13 +39,11 @@ R0227 Which Windows version first introduced the explorer.exe VCD bug? | Microso
 R0040 621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download | NVIDIA | 12/28 03:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0029 Improving BNG Performance with PPPoE-Aware Hardware Offloads on Intel® Ethernet 800 Series Technology Guide | Intel | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0008 Driver update changed my touchpad sensitivity | Microsoft Community Hub | 12/29 19:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0004 NVIDIA Inception – Authorized User Domain Migration Unresolved Since October 2026 (60 Days Without Update) | NVIDIA Developer Forums | 12/29 05:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0005 NVIDIA Inception – Authorized User Domain Migration Unresolved Since October 2026 (60 Days Without Update) | NVIDIA Developer Forums | 12/29 05:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 
-## direct (1)
-### pc_technology
-R0005 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/29 03:59 feed_published | https://www.nichepcgamer.com/archives/post-134081.html | 元の日付 2026-12-29
+## direct (0)
 
-## discovery (354)
+## discovery (355)
 ### processors
 R0382 TechSpot - Fifteen people indicted over $8.2 million in thefts targeting GPUs and other PC hardware | Steam | 12/24 13:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 R0305 Xeon AVX512-FP16: 0 * infinity + NaN in VFMADD*PH/SH returns the addend's NaN, but Intel SDE 10.17 returns the default NaN | Intel Community | 12/24 00:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
@@ -383,17 +381,18 @@ R0044 Software | NVIDIA | 12/28 06:47 discovery_index | 見出し検索・詳細
 R0031 Tabular Language Predictor | NVIDIA Docs | 12/28 13:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0049 tk-clienti | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0054 WinShelf Pro | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0001 2026 Year in Review | Microsoft Community Hub | 12/29 23:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0002 2026 Year in Review | Microsoft Community Hub | 12/29 23:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0026 [Workaround Found] Resident Evil Requiem | Intel Community | 12/29 15:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0027 Charged more than my usual subscription amount | Microsoft Learn | 12/29 22:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0007 Delta force down for a month and u do nothing!!!!!!! | NVIDIA | 12/29 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0001 Game request | NVIDIA | 12/29 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0010 How to find Microsoft Services Agreement | Microsoft Learn | 12/29 15:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0012 Louisville International Airport | NVIDIA | 12/29 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0028 Microsoft Store | Microsoft | 12/29 22:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0002 Microsoft Update Catalog | Microsoft Update Catalog | 12/29 10:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0003 Microsoft Update Catalog | Microsoft Update Catalog | 12/29 10:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0006 Renaming several files without the numbers in parentheses | Microsoft Community Hub | 12/29 19:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0011 RYM Dynamics | Intel | 12/29 20:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0003 Tag page: workloads | AMD Enterprise AI Documentation | 12/29 12:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0004 Tag page: workloads | AMD Enterprise AI Documentation | 12/29 12:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0013 Widget | AMD | 12/29 21:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0014 Widget | AMD | 12/29 17:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0015 Widget | AMD | 12/29 12:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29

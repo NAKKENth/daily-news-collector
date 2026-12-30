@@ -1,7 +1,6 @@
-# ai_recovery | 2026-12-30 JST | 2026-12-30T21:42:24+00:00 | 候補のみ
-## discovery (231)
+# ai_recovery | 2026-12-30 JST | 2026-12-30T23:43:08+00:00 | 候補のみ
+## discovery (232)
 ### services
-R0055 Myanmar's military-backed leader to visit China ahead of peace conference | Reuters | 12/26 11:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0063 nkk | Artificial Analysis | 12/26 22:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0051 Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks | Reuters | 12/26 01:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0048 Qwen4 35B A3B: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
@@ -31,11 +30,12 @@ R0015 Standard Chartered restores online, mobile banking after month's second ou
 R0021 Trump's Cuba strikes defy voters' midterm rebuke | Reuters | 12/28 23:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0008 Vodafone says it was hit by cyberattack before Christmas | Reuters | 12/28 00:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0009 Wall Street ends lower as Cuba attack dampens risk appetite | Reuters | 12/28 19:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0002 China extends loan interest subsidy plans through 2027 to boost demand, investment | Reuters | 12/29 18:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0003 China extends loan interest subsidy plans through 2027 to boost demand, investment | Reuters | 12/29 18:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0001 Ling 3.3 Flash vs DeepSeek V4.1 Flash 1214 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 02:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0004 Ling 3.3 Flash vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0006 Ling 3.3 Flash vs. GLM-5.4: 릴리스 지능, 성능 및 가격 비교 | Artificial Analysis | 12/29 17:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0007 Spero v1 - Quality Elo, Speed & Price Analysis | Artificial Analysis | 12/29 16:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0001 Trump pressured to justify Cuba attack as US vows to drive out communism | Reuters | 12/29 15:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0002 Trump pressured to justify Cuba attack as US vows to drive out communism | Reuters | 12/29 15:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 ### models
 R0234 AIモデルとAPIプロバイダーの分析 | Artificial Analysis | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 R0223 Kimi K3.2 Flash vs. GPT-6.2 Sol: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/23 22:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23

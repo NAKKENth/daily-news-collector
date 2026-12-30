@@ -1,4 +1,4 @@
-# other_motorsport / 2026-12-29 / 候補 1–22
+# other_motorsport / 2026-12-29 / 候補 1–23
 
 - [SFライツ、FRJ、FIA-F4の2027年カレンダーが確定。SFライツは2大会、FRJは4大会がSFと併催 - autosport web](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tSFlLdmdULTYzSEdZb2JFNGswSGRlOU02ZG1YNkNhYXI1ZnFzTURtWVdMcFBnbnRMTWtJSzB5eHE5TnNOREYyMERkTHk3ZGM?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T00:00:00+00:00 UTC｜discovery_index
 - [WorldSBKで2度王者に輝いたバウティスタがMotoAmerica最高峰クラスに『パニガーレ V4 R』で参戦決定 - autosport web](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tWDUyRXZWNXgyZVJzSWZIek90TjktOS1aeElGQnZZZG9uV0Q5THBTZFV6ZGx5VjZJRmZ1enNfWjAwZmtmVjNiaE1B?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T06:22:00+00:00 UTC｜discovery_index
@@ -9,6 +9,7 @@
 - [【写真1】チャーリー・ブルツ（KCMG） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE91ZkJ3Rk5CNS04eS1ZZjJVSHhSU3gxeDhHZlBueFdlVEM0SEZUWE5qbDVjV0Y4czV4WEE5ZnNtRXRPU3k2RnpFaWpPT3lRY2UxeHBTLVBndw?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T09:25:00+00:00 UTC｜discovery_index
 - [【写真1】チャーリー・ブルツ（KCMG） - autosport web](https://news.google.com/rss/articles/CBMib0FVX3lxTE9rcWJtcWNDVnJKbDJPWUY2TVBNWFhsamE0T1pHT1dJV0xNdzYwZWhyYVNnMVN6QXZmdm5HMDN0amM3bkN6eExzMzBmMl9rbnNmRTNYTWw3RnJ5TW9RdC1hOWY0YWdwUUYxQ1ZNN1NMRQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T09:25:00+00:00 UTC｜discovery_index
 - [【写真2】チャーリー・ブルツ（KCMG） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PdE9zYm5DaEhQZUMxMjZHVDJuVmgzV3BYUGVUY1ZoWE42UlBJLXdGcmFqVXAwbVBZTElRWFVkYzYyd1l5MHpFX19iM0M0MkxRNHRnNERKUQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T09:25:00+00:00 UTC｜discovery_index
+- [【写真2】チャーリー・ブルツ（KCMG） - autosport web](https://news.google.com/rss/articles/CBMib0FVX3lxTE9QNUs3Z2dmNFkxTGpaVjQwOHdUUlJ4dTdqVnpvelZqYUJOQmlBWW12NkZrN2ZiVEQtZWFMUnFieFBiaHZlY3pEcWd3REJBbUszanJRWnFqbUJnZlNGOUZMQ2VMaXo4YjlOQ00tUlVBYw?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T09:25:00+00:00 UTC｜discovery_index
 - [【写真3】ラファエル・カマラ＆オリバー・ベアマン（ハース） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNS0tkc2RrQllwbURKcUV1M0Q5RmdNX2t5MFpEYW9BbTlyTExlN1pXNkNPanREQmhhSk1hbzJBN1VxamE1NnVISTJGLTYtQ2owekd2Snp1RQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T04:40:00+00:00 UTC｜discovery_index
 - [【写真4】ラファエル・カマラ＆小松礼雄代表（ハース） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RTDc0WXM0dGNvRFYyNUJyckhxZFNkMlEzZW5Kc05VMHBCN1RzRWoxVHhOWThkTHRGaWktR0E3NG5ZTGp0cldRS2ZDd0dXd2FZeElrZFlSUQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T04:41:00+00:00 UTC｜discovery_index
 - [【写真5】オリバー・ベアマン（ハース） - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmWUpnZGtYb2dFZUhTOVhfcTAwZ0wtM2NXMVQzY0N0dGE1UnhDa0JiUnM5ZjdzazcxTEtPVThYeWlldTdQOU9xc0IxaHltR2VtUFpjdWUxYw?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T04:42:00+00:00 UTC｜discovery_index

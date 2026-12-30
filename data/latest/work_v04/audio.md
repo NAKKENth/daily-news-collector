@@ -1,24 +1,24 @@
 # audio preflight v0.4 | 2026-12-30 JST
-生成: 2026-12-30T21:42:24+00:00
-候補 91行 / 見出しグループ 90 / 同一見出し整理 1行。候補のみ。
+生成: 2026-12-30T23:43:08+00:00
+候補 95行 / 見出しグループ 94 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial cap, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonics:partial, audio-hifigo:partial, audio-jbl:partial cap, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:deferred, audio-shanling:partial, audio-sony-audio:partial, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:empty
+収集補完対象（最新回）: audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:partial, audio-jbl:deferred, audio-l7audiolab:partial, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:empty
 
 ## priority (25)
 ### wired
-C0088 Astral Acoustics x Alpha & Omega Project TTG 6-Driver Tribrid IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/astral-acoustics-x-alpha-omega-project-ttg
-C0085 Celest Luna | 1DD + 1BC + 2MP Hybrid Driver IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/celest-luna
+C0092 Astral Acoustics x Alpha & Omega Project TTG 6-Driver Tribrid IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/astral-acoustics-x-alpha-omega-project-ttg
+C0089 Celest Luna | 1DD + 1BC + 2MP Hybrid Driver IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/celest-luna
 C0018 digital chains inc. headphones for use with cd transport | Head-Fi.org | 12/30 01:05 discovery_index | 見出し検索
 C0040 DUNU Mortise | Open-Back Dynamic Headphones | Head-Fi.org | 12/30 09:40 discovery_index | 見出し検索
 C0020 Etymotic ER4P/T's are still my favorite IEM's in my collection, and why I love them | Head-Fi.org | 12/30 02:09 discovery_index | 見出し検索
 C0004 Headphone Cable - Shenzhen Audio | shenzhenaudio | 12/30 20:29 discovery_index | 見出し検索
-C0091 HiFiMAN HE1000 Unveiled Open-Back Planar Magnetic Headphones | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/hifiman-he1000-unveiled
+C0095 HiFiMAN HE1000 Unveiled Open-Back Planar Magnetic Headphones | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/hifiman-he1000-unveiled
 C0006 IOAUDIO PITTORE 2DD+4BA In-Ear Headphone | shenzhenaudio | 12/30 02:17 discovery_index | 見出し検索
-C0089 OASEAR ALIOTH 9-Driver Dynamic, BA and Micro-Planar Tribrid IEMs (4.4mm) | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/oasear-alioth
-C0081 XENNS Mangird Tea Pro SE | 2DD + 6BA Hybrid IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/xenns-mangird-tea-pro-se
-C0078 『季刊・アナログ』94号、発売中！ 新企画「ブランドの肖像 Now and Then」、第1回目はNAGRAの歴史と現在に迫る | PHILE WEB | 12/30 12:00 article_metadata | https://www.phileweb.com/news/audio/202612/30/28580.html
+C0093 OASEAR ALIOTH 9-Driver Dynamic, BA and Micro-Planar Tribrid IEMs (4.4mm) | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/oasear-alioth
+C0085 XENNS Mangird Tea Pro SE | 2DD + 6BA Hybrid IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/xenns-mangird-tea-pro-se
+C0079 『季刊・アナログ』94号、発売中！ 新企画「ブランドの肖像 Now and Then」、第1回目はNAGRAの歴史と現在に迫る | PHILE WEB | 12/30 12:00 article_metadata | https://www.phileweb.com/news/audio/202612/30/28580.html
 ### portable_dac
 C0022 [Free / Open Source] Sonora v1.2.0 — A Free, Local-First Alternative to Roon (WASAPI Exclusive + Android 14+ USB DAC Bit-Perfect) | Head-Fi.org | 12/30 03:40 discovery_index | 2候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 調査束 v03:0f0e52ec1740
 C0063 Questyle QCC Dongle Pro2 Review | Headfonics | 12/30 19:21 discovery_index | 見出し検索
@@ -26,33 +26,36 @@ C0070 SMSL SU-1 DSP DAC: measurements and review | Audio Science Review (ASR) Fo
 ### tws
 C0014 [PD] Interest check - Noble audio Sultan prestige wooden body IEMs | Head-Fi.org | 12/30 03:37 discovery_index | 見出し検索
 C0028 AirPods Pro 3 update bug is filling phone storage with gigabytes of duplicate downloads | Android Authority | 12/30 07:01 discovery_index | 見出し検索
-C0071 Bizarre AirPods Pro 3 bug may be stealing your iPhone storage | 9to5Mac AirPods | 12/30 08:11 feed_published | https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone
-C0075 I’ve tested sleep earbuds for years, and these are the best headphones for sleeping in 2026 | SoundGuys | 12/30 06:44 article_metadata | https://www.soundguys.com/best-headphones-for-sleeping-2-164435
+C0072 Bizarre AirPods Pro 3 bug may be stealing your iPhone storage | 9to5Mac AirPods | 12/30 08:11 feed_published | https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone
+C0076 I’ve tested sleep earbuds for years, and these are the best headphones for sleeping in 2026 | SoundGuys | 12/30 06:44 article_metadata | https://www.soundguys.com/best-headphones-for-sleeping-2-164435
 C0008 MOONDROP PILL 2 Ear-clip Wireless Headphone (OWS) | shenzhenaudio | 12/30 02:17 discovery_index | 見出し検索
 C0048 New Galaxy Buds 3 Pro update brings stability, reliability improvements | SamMobile | 12/30 15:15 discovery_index | 見出し検索
 C0065 Samsung Introduces FDA-Cleared Hearing Aid, Additional Features to Galaxy Buds Users in the US | samsung.com | 12/30 04:35 discovery_index | 見出し検索
 C0005 Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds | uk.sennheiser-hearing.com | 12/30 04:09 discovery_index | 見出し検索
 ### bluetooth_dac
-C0087 FIIO BTR19 Firmware Update: Bluetooth V1.0 & UAC V1.0 Now Available! 2026-12-30 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157275.html
+C0091 FIIO BTR19 Firmware Update: Bluetooth V1.0 & UAC V1.0 Now Available! 2026-12-30 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157275.html
 C0069 FIIO BTR19 Firmware Update: Bluetooth V1.0 & UAC V1.0 Now Available!-FIIO---BORN FOR MUSIC | FiiO | 12/30 19:13 discovery_index | 見出し検索
-C0083 FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157193.html
+C0087 FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157193.html
 
-## direct (11)
+## direct (14)
 ### wired
-C0080 BGVP Moonbox top close-up showing purple panels, wood sides, silver cloud ornaments, and gold perforated grille. | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/bgvp-moonbox-portable-balanced-tube-usb-dac-headphone-amplifier-like-new
-C0074 Emotiv and Donut Robotics Will Steer a Humanoid Robot With an EEG Headset at CES 2027 | Hardware Busters | 12/30 05:30 article_metadata | https://hwbusters.com/news/emotiv-donut-robotics-brain-controlled-humanoid-robot-ces-2027
-C0090 EvoAria Evo Era CD Player | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/evoaria-evo-era
-C0082 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
-C0079 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
-C0073 【2026年の素敵なお買い物】面白いほど音が変わる！ちょっとコダワリの電源ケーブルの作り方＜栗原祥光さん＞ | PHILE WEB | 12/30 07:30 article_metadata | https://www.phileweb.com/review/column/202612/30/3312.html
-C0077 【福耳袋2027】当選者発表！福耳袋は誰に手に…！？ | e earphone | 12/30 12:00 feed_published | https://e-earphone.blog/?p=1565286
-C0072 マランツのAVプリアンプはなぜ音がいい？ 白河の開発現場にて、古賀健一さんがAV 10とAV 30を徹底比較！ | PHILE WEB | 12/30 07:00 article_metadata | https://www.phileweb.com/review/column/202612/30/3288.html
-C0076 純国産“ひさご電材”からプレミアムブランドが誕生！ゴードの電源ケーブル＆USBケーブルの魅力を検証 | PHILE WEB | 12/30 07:30 article_metadata | https://www.phileweb.com/review/article/202612/30/6765.html
+C0084 BGVP Moonbox top close-up showing purple panels, wood sides, silver cloud ornaments, and gold perforated grille. | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/bgvp-moonbox-portable-balanced-tube-usb-dac-headphone-amplifier-like-new
+C0075 Emotiv and Donut Robotics Will Steer a Humanoid Robot With an EEG Headset at CES 2027 | Hardware Busters | 12/30 05:30 article_metadata | https://hwbusters.com/news/emotiv-donut-robotics-brain-controlled-humanoid-robot-ces-2027
+C0094 EvoAria Evo Era CD Player | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/evoaria-evo-era
+C0086 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
+C0083 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
+C0081 【2026年の素敵なお買い物】30年経っても色褪せない “楽器性”。Sonus faber「Guarneri Homage」を導入＜園田洋世さん＞ | PHILE WEB | 12/30 20:58 feed_published | http://www.phileweb.com/review/column/202612/31/3280.html
+C0074 【2026年の素敵なお買い物】面白いほど音が変わる！ちょっとコダワリの電源ケーブルの作り方＜栗原祥光さん＞ | PHILE WEB | 12/30 07:30 article_metadata | https://www.phileweb.com/review/column/202612/30/3312.html
+C0078 【福耳袋2027】当選者発表！福耳袋は誰に手に…！？ | e earphone | 12/30 12:00 feed_published | https://e-earphone.blog/?p=1565286
+C0082 アクティブスピーカーは新時代へ。1年間の連載を通じて見えたオーディオの新たな可能性 | PHILE WEB | 12/30 22:51 feed_published | http://www.phileweb.com/review/column/202612/31/3309.html
+C0073 マランツのAVプリアンプはなぜ音がいい？ 白河の開発現場にて、古賀健一さんがAV 10とAV 30を徹底比較！ | PHILE WEB | 12/30 07:00 article_metadata | https://www.phileweb.com/review/column/202612/30/3288.html
+C0080 初音ミクからクラシックまで。マランツのオールインワンシステムが呼び覚ます、特別な音楽の記憶 | PHILE WEB | 12/30 20:25 feed_published | http://www.phileweb.com/review/article/202612/31/6812.html
+C0077 純国産“ひさご電材”からプレミアムブランドが誕生！ゴードの電源ケーブル＆USBケーブルの魅力を検証 | PHILE WEB | 12/30 07:30 article_metadata | https://www.phileweb.com/review/article/202612/30/6765.html
 ### portable_dac
-C0084 FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157192.html
-C0086 ShanLing M10 | Flagship Eight-Chip DAC & Discrete Amplification | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/shanling-m10
+C0088 FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157192.html
+C0090 ShanLing M10 | Flagship Eight-Chip DAC & Discrete Amplification | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/shanling-m10
 
-## discovery (54)
+## discovery (55)
 ### wired
 C0023 Abyss Audio Diana DZ w/extra pads | Head-Fi.org | 12/30 06:40 discovery_index | 見出し検索
 C0026 Abyss Diana MR | Head-Fi.org | 12/30 03:12 discovery_index | 見出し検索
@@ -102,6 +105,7 @@ C0034 Tonewinner AT-600 Measurements | Audio Science Review (ASR) Forum | 12/30 
 C0049 Bluetooth® HDT creates new product differentiation opportunities across connected devices | Bluetooth® Technology Website | Bluetooth® Technology Website | 12/30 14:03 discovery_index | 見出し検索
 C0030 Galaxy buds is not working | samsung.com | 12/30 00:32 discovery_index | 見出し検索
 C0007 Galaxy Buds On - samsung.com | Samsung | 12/30 17:45 discovery_index | 見出し検索
+C0071 In the latest update of nord 2 i have faced several issues:1 | OnePlus Community | 12/30 10:57 discovery_index | 見出し検索
 C0050 Product Detail | Bose | 12/30 19:04 discovery_index | 見出し検索
 C0009 Samsung’s Galaxy Buds 3 Pro and Buds 4 Pro can now work as hearing aids in the US | SamMobile | 12/30 02:55 discovery_index | 見出し検索
 C0043 Stephen Schenck | Android Authority | 12/30 06:38 discovery_index | 見出し検索

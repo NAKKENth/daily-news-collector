@@ -1,7 +1,8 @@
-# handhelds / 2026-12-28 / 候補 1–35
+# handhelds / 2026-12-28 / 候補 1–36
 
 - [バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」](https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html) — PC Watch｜優先｜2026-12-27T21:03:00+00:00 UTC｜article_metadata
 - [ANBERNIC and MANGMI might be using recycled storage chips in brand-new handhelds - Android Authority](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFZEUzZiWTFnU2JxSDVZcVUxdG02SmJtTUJieFF2a0FrVEtWbUpZSFB5cHBxYlNtOWllMGdFTDlVSkhsTEFpS3ZwSjNoZVRkcTkxNHg0VjVrd1Rsa2hkbFYwNmFRWDJWVThkN3ZKSlpvMDhkNmFfLWpKckxtZ2pYWW9yTkt0cUNWS1lRSHVIaU1yVVhs?oc=5) — Android Authority TWS｜優先｜2026-12-28T11:18:00+00:00 UTC｜discovery_index
+- [Abyssal Lapidary - December 28 Update | Controller Support & Steam Deck Optimisations - ข่าวสารบน Steam - Steam](https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ25lYzVsUWo3cklRenJwT0l4UDhqM191VlhweGF5ZzgzcUZUQjlKdXNkYzYwVS1BM1QwbDFDVlBoT0I5ejcyM0NBUmJ1Z1ZJN19Tc3YzQWFWX21mdjZzQ1RxWnFLSThnMmdwUUMzV053MGwtN2NxaUhhdHlSRGFmS3RWVFBhc1FkajJVdzE5SWkzeWc?oc=5) — Valve Steam Deck｜優先｜2026-12-28T10:00:02+00:00 UTC｜discovery_index
 - [ARMSX2 3.1 Brings Custom HUDs to Dual-Screen Android Handhelds](https://retrohandhelds.gg/armsx2-3-1-brings-custom-huds-to-dual-screen-android-handhelds) — Retro Handhelds｜要確認｜2026-12-27T17:59:52+00:00 UTC｜article_metadata
 - [Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II](https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html) — Notebookcheck Handheld｜要確認｜2026-12-28T13:17:00+00:00 UTC｜article_metadata
 - [Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink](https://retrohandhelds.gg/flydigi-apex-6-pro-review) — Retro Handhelds｜要確認｜2026-12-28T14:00:00+00:00 UTC｜article_metadata

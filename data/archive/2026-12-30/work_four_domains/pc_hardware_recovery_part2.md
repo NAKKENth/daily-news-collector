@@ -1,8 +1,6 @@
-# pc_hardware_recovery | 2026-12-30 JST | 2026-12-30T21:42:24+00:00 | 候補のみ
-## discovery (354)
+# pc_hardware_recovery | 2026-12-30 JST | 2026-12-30T23:43:08+00:00 | 候補のみ
+## discovery (355)
 ### pc_technology
-R0066 IntelliSense autocomplete stuck loading member list; AI suggestions absent | Microsoft | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0064 Issues after waking up | Microsoft Community Hub | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 R0073 Keystamp | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 R0076 Masee Automotive - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 R0070 Microsoft Update Catalog | Microsoft Update Catalog | 12/27 15:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
@@ -54,17 +52,18 @@ R0044 Software | NVIDIA | 12/28 06:47 discovery_index | 見出し検索・詳細
 R0031 Tabular Language Predictor | NVIDIA Docs | 12/28 13:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0049 tk-clienti | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0054 WinShelf Pro | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0001 2026 Year in Review | Microsoft Community Hub | 12/29 23:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0002 2026 Year in Review | Microsoft Community Hub | 12/29 23:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0026 [Workaround Found] Resident Evil Requiem | Intel Community | 12/29 15:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0027 Charged more than my usual subscription amount | Microsoft Learn | 12/29 22:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0007 Delta force down for a month and u do nothing!!!!!!! | NVIDIA | 12/29 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0001 Game request | NVIDIA | 12/29 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0010 How to find Microsoft Services Agreement | Microsoft Learn | 12/29 15:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0012 Louisville International Airport | NVIDIA | 12/29 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0028 Microsoft Store | Microsoft | 12/29 22:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0002 Microsoft Update Catalog | Microsoft Update Catalog | 12/29 10:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0003 Microsoft Update Catalog | Microsoft Update Catalog | 12/29 10:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0006 Renaming several files without the numbers in parentheses | Microsoft Community Hub | 12/29 19:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0011 RYM Dynamics | Intel | 12/29 20:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0003 Tag page: workloads | AMD Enterprise AI Documentation | 12/29 12:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0004 Tag page: workloads | AMD Enterprise AI Documentation | 12/29 12:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0013 Widget | AMD | 12/29 21:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0014 Widget | AMD | 12/29 17:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 R0015 Widget | AMD | 12/29 12:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29

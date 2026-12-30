@@ -1,10 +1,13 @@
-# wired / 2026-12-30 / 候補 1–42
+# wired / 2026-12-30 / 候補 1–45
 
 - [Emotiv and Donut Robotics Will Steer a Humanoid Robot With an EEG Headset at CES 2027](https://hwbusters.com/news/emotiv-donut-robotics-brain-controlled-humanoid-robot-ces-2027) — Hardware Busters｜要確認｜2026-12-29T20:30:00+00:00 UTC｜article_metadata
 - [『季刊・アナログ』94号、発売中！ 新企画「ブランドの肖像 Now and Then」、第1回目はNAGRAの歴史と現在に迫る](https://www.phileweb.com/news/audio/202612/30/28580.html) — PHILE WEB｜要確認｜2026-12-30T03:00:00+00:00 UTC｜article_metadata
+- [【2026年の素敵なお買い物】30年経っても色褪せない “楽器性”。Sonus faber「Guarneri Homage」を導入＜園田洋世さん＞](http://www.phileweb.com/review/column/202612/31/3280.html) — PHILE WEB｜要確認｜2026-12-30T11:58:05+00:00 UTC｜feed_published
 - [【2026年の素敵なお買い物】面白いほど音が変わる！ちょっとコダワリの電源ケーブルの作り方＜栗原祥光さん＞](https://www.phileweb.com/review/column/202612/30/3312.html) — PHILE WEB｜要確認｜2026-12-29T22:30:00+00:00 UTC｜article_metadata
 - [【福耳袋2027】当選者発表！福耳袋は誰に手に…！？](https://e-earphone.blog/?p=1565286) — e earphone｜要確認｜2026-12-30T03:00:00+00:00 UTC｜feed_published
+- [アクティブスピーカーは新時代へ。1年間の連載を通じて見えたオーディオの新たな可能性](http://www.phileweb.com/review/column/202612/31/3309.html) — PHILE WEB｜要確認｜2026-12-30T13:51:08+00:00 UTC｜feed_published
 - [マランツのAVプリアンプはなぜ音がいい？ 白河の開発現場にて、古賀健一さんがAV 10とAV 30を徹底比較！](https://www.phileweb.com/review/column/202612/30/3288.html) — PHILE WEB｜要確認｜2026-12-29T22:00:00+00:00 UTC｜article_metadata
+- [初音ミクからクラシックまで。マランツのオールインワンシステムが呼び覚ます、特別な音楽の記憶](http://www.phileweb.com/review/article/202612/31/6812.html) — PHILE WEB｜要確認｜2026-12-30T11:25:13+00:00 UTC｜feed_published
 - [純国産“ひさご電材”からプレミアムブランドが誕生！ゴードの電源ケーブル＆USBケーブルの魅力を検証](https://www.phileweb.com/review/article/202612/30/6765.html) — PHILE WEB｜要確認｜2026-12-29T22:30:00+00:00 UTC｜article_metadata
 - [AME IGRIS - MA Alter Ego - Head-Fi.org](https://news.google.com/rss/articles/CBMidEFVX3lxTFB1VkhiV2hFTUhJal9VSlBxOXE4NXNCYXYwSTViakZFNnR3Sl9jZkJkNUdOdzZjcmoycmdoZ1RGWjdVTzNfcER6VVRMSWh4SFVhY3VyWmNyb1IzN3FXUnZvb0plNlpna3dOMkdtV1ZOcHRQREx1?oc=5) — Head-Fi｜要確認｜2026-12-29T21:40:27+00:00 UTC｜discovery_index
 - [ARTPICAL Blue Planet – Excellent/Like-New Condition – $500 Firm - Head-Fi.org](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTnEySmVINmxKc2lKYzdqdFhaV1Byc0pMcnNqeUdXUzlic1g3MUVCa1JCZmpSUlFrWEs4eDdWbEhXOEVyVnJfWHFHQzB5dnprWWxaUjZ1c0prM2JvTXpzMjZBTUVzWFhkZ0NCYzF0VkZoMFRaSmhuX1N1bk9uekJpYlgwQUtnTWYwMWcwc1ZKamtDdldfVnVCQzRJSmNkUngydHB1SHFZTG9TMFFHNWwzTXFxazFMMW1iVVRQRDVhVQ?oc=5) — Head-Fi｜要確認｜2026-12-30T05:47:27+00:00 UTC｜discovery_index

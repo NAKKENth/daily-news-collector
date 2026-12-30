@@ -1828,6 +1828,32 @@
       ]
     },
     {
+      "id": "83f462827388688d3734f57d",
+      "topic": "tws",
+      "title": "In the latest update of nord 2 i have faced several issues:1 - OnePlus Community",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqOGI1MHRMdUJnUlVDdFVYckNGU1pNV3dhQkl4cDk0c21EdzBOb2pxSGptTTcyYWFad0dUMlpOTjZXWUNpSVozU3B0OGNETFRoT1FJRXZDOXRSRjdPTTNnVzF2eW12VUU?oc=5",
+      "source": "OnePlus Audio",
+      "publisher": "OnePlus Community",
+      "description": "In the latest update of nord 2 i have faced several issues:1 OnePlus Community",
+      "published_utc": "2026-12-30T01:57:29+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqOGI1MHRMdUJnUlVDdFVYckNGU1pNV3dhQkl4cDk0c21EdzBOb2pxSGptTTcyYWFad0dUMlpOTjZXWUNpSVozU3B0OGNETFRoT1FJRXZDOXRSRjdPTTNnVzF2eW12VUU?oc=5",
+          "source": "OnePlus Audio",
+          "publisher": "OnePlus Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T01:57:29+00:00",
+          "title": "In the latest update of nord 2 i have faced several issues:1 - OnePlus Community"
+        }
+      ]
+    },
+    {
       "id": "afa29ce2b970df43d91a8746",
       "topic": "tws",
       "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
@@ -1860,8 +1886,8 @@
           "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "c8f7c6dc4087ca8ec882d3fa",
@@ -2085,6 +2111,84 @@
       "article_published_raw": "2026-12-30T12:00:00+09:00",
       "article_modified_raw": "2026-12-30T12:00:00+09:00",
       "enrichment": "article_metadata"
+    },
+    {
+      "id": "c24a45549be8c407e0b8269a",
+      "topic": "wired",
+      "title": "初音ミクからクラシックまで。マランツのオールインワンシステムが呼び覚ます、特別な音楽の記憶",
+      "url": "http://www.phileweb.com/review/article/202612/31/6812.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "音楽配信やネットワークオーディオが全盛となっても、CDを手放すことができない人は多い。それは虹色に光る銀盤には、音楽だけではなく所有者の思い出が詰め込まれているからだ。マランツの「M-CR612」と「MCR 60n」は、演奏家の想いはもちろんのこと、CDに込められた聴き手の思い出までも解き放つオールインワンシステムだ。",
+      "published_utc": "2026-12-30T11:25:13+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/article/202612/31/6812.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-30T11:25:13+00:00",
+          "title": "初音ミクからクラシックまで。マランツのオールインワンシステムが呼び覚ます、特別な音楽の記憶"
+        }
+      ]
+    },
+    {
+      "id": "9bc5a9ed1d9589c9534848e1",
+      "topic": "wired",
+      "title": "【2026年の素敵なお買い物】30年経っても色褪せない “楽器性”。Sonus faber「Guarneri Homage」を導入＜園田洋世さん＞",
+      "url": "http://www.phileweb.com/review/column/202612/31/3280.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ファイルウェブのライター陣が、その年に購入した「お気に入りアイテム」を披露する年末企画「今年の素敵なお買い物」。今回は、連載「オーディオアクセサリーひとくちレビュー」でおなじみ園田洋世さんから、この春に導入したSonus faberのスピーカー「Guarneri Homage」について語っていただきます。",
+      "published_utc": "2026-12-30T11:58:05+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/31/3280.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-30T11:58:05+00:00",
+          "title": "【2026年の素敵なお買い物】30年経っても色褪せない “楽器性”。Sonus faber「Guarneri Homage」を導入＜園田洋世さん＞"
+        }
+      ]
+    },
+    {
+      "id": "41f6934e71a806381e58e7cc",
+      "topic": "wired",
+      "title": "アクティブスピーカーは新時代へ。1年間の連載を通じて見えたオーディオの新たな可能性",
+      "url": "http://www.phileweb.com/review/column/202612/31/3309.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "2026年からスタートした新連載「アクティブスピーカー最前線」。毎月1回、11機種をレビューしてきた逆木 一氏が、2026年のアクティブスピーカーの現在地を振り返るとともに、未来の可能性を提示する。",
+      "published_utc": "2026-12-30T13:51:08+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/31/3309.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-30T13:51:08+00:00",
+          "title": "アクティブスピーカーは新時代へ。1年間の連載を通じて見えたオーディオの新たな可能性"
+        }
+      ]
     }
   ],
   "date_unknown": [
@@ -2472,9 +2576,9 @@
     }
   ],
   "health": {
-    "partial": 24,
-    "ok": 10,
-    "deferred": 4,
+    "partial": 17,
+    "ok": 8,
+    "deferred": 13,
     "empty": 4,
     "manual": 2
   }

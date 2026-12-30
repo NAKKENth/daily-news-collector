@@ -2855,6 +2855,32 @@
       ]
     },
     {
+      "id": "4f1bbd8bb6dedfb3aa592a31",
+      "topic": "handhelds",
+      "title": "Abyssal Lapidary - December 28 Update | Controller Support & Steam Deck Optimisations - ข่าวสารบน Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ25lYzVsUWo3cklRenJwT0l4UDhqM191VlhweGF5ZzgzcUZUQjlKdXNkYzYwVS1BM1QwbDFDVlBoT0I5ejcyM0NBUmJ1Z1ZJN19Tc3YzQWFWX21mdjZzQ1RxWnFLSThnMmdwUUMzV053MGwtN2NxaUhhdHlSRGFmS3RWVFBhc1FkajJVdzE5SWkzeWc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Abyssal Lapidary - December 28 Update | Controller Support & Steam Deck Optimisations - ข่าวสารบน Steam Steam",
+      "published_utc": "2026-12-28T10:00:02+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ25lYzVsUWo3cklRenJwT0l4UDhqM191VlhweGF5ZzgzcUZUQjlKdXNkYzYwVS1BM1QwbDFDVlBoT0I5ejcyM0NBUmJ1Z1ZJN19Tc3YzQWFWX21mdjZzQ1RxWnFLSThnMmdwUUMzV053MGwtN2NxaUhhdHlSRGFmS3RWVFBhc1FkajJVdzE5SWkzeWc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:00:02+00:00",
+          "title": "Abyssal Lapidary - December 28 Update | Controller Support & Steam Deck Optimisations - ข่าวสารบน Steam - Steam"
+        }
+      ]
+    },
+    {
       "id": "39fd137ec1bbc635227faa81",
       "topic": "emulators",
       "title": "Merged PR #15077: HW/DSPLLE: Optimize interthread communication with atomics.",

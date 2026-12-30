@@ -1,11 +1,11 @@
 # ai | 2026-12-30 JST | 見逃し回収
-生成 2026-12-30T21:42:24+00:00 / 候補 305件
+生成 2026-12-30T23:43:08+00:00 / 候補 305件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
 元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。
 
-## priority (74)
+## priority (73)
 ### services
 R0292 API key best practices: keep your keys safe and secure | Claude Help Center | Claude Help Center | 12/23 08:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 R0298 Artifacts admin guide for Team and Enterprise plans | Claude Help Center | Claude Help Center | 12/23 09:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
@@ -56,7 +56,6 @@ R0042 Claude Opus 5.6: API Provider Performance Benchmarking & Price Analysis | 
 R0058 Claude Sonnet 5.6: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0056 Shareable profiles in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/26 01:14 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0026 ChatGPT Custom Instructions | OpenAI Help Center | OpenAI Help Center | 12/27 00:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0003 Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center | OpenAI Help Center | 12/29 23:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 ### models
 R0231 Claude models from Anthropic in Microsoft Online Services | Microsoft Learn | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 R0252 Claude Opus 5.6 vs. NVIDIA Nemotron Nano 12B v2 VL: comparação de lançamentos | Artificial Analysis | 12/23 01:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
@@ -87,7 +86,7 @@ R0111 Usage limits, credits, and resets | OpenAI Help Center | 12/24 22:05 disco
 
 ## direct (0)
 
-## discovery (231)
+## discovery (232)
 ### services
 R0276 Abu Dhabi's IRH Global Trading to invest $1.25 billion in energy unit of India's Essar | Reuters | 12/23 22:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
 R0235 Brazil's Petrobras signs contract with Yinson to build P-88 FPSO | Reuters | 12/23 22:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
@@ -266,3 +265,4 @@ R0044 MiniMax-M4: API Provider Performance Benchmarking & Price Analysis | Artif
 R0034 Mistral 5 Flash: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0059 Mistral 5 Nano: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 R0060 Muse Ember 1.1: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0055 Myanmar's military-backed leader to visit China ahead of peace conference | Reuters | 12/26 11:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26

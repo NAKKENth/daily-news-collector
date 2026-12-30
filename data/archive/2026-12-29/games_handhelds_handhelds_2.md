@@ -1,5 +1,6 @@
-# handhelds / 2026-12-29 / 候補 51–54
+# handhelds / 2026-12-29 / 候補 51–55
 
+- [Train Keeper — Patch 0.1.21: Steam Deck black screen — Новости Steam - Steam](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdG5sUk9Pd3BBMjVnUkpLR3F4bWE4a1RVcXVOM0ZtS19idVU5Rk9md3RkUHhBVFpyRkVOcHpEa3R0NzVBZ21wanVXaTdvcU04em04YXNidzlGWS1HTk9WVVc4OWFMWEEyY3VpRzhEMGhnZ2pKT2owd3g2QmxsZlFuOF85QkVMLXI2?oc=5) — Valve Steam Deck｜要確認｜2026-12-29T02:38:08+00:00 UTC｜discovery_index
 - [Update: Callan's romance is here, plus In Season! - Steam](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSGNUM1k5NFV0VFZsZTFkbmtGbzRoSnZacFMzd3dZYXJjWDJSb2Q0YWlITmoxWWI5dXdXTkd0UkF4aWlQNWdqbWZZTHk5VU1QR1dnWW15Q3RLMmk1ZndhMXFRUTF0SmhURTlXUXAtYlNnd2xiTmt2ZHplUnlCS3EwaUV0eTdlTFZlUlpHakdwejVtLV83?oc=5) — Valve Steam Deck｜要確認｜2026-12-28T15:22:01+00:00 UTC｜discovery_index
 - [Valor Mortis rewards you for taking risks and exploring that scary second path - Steam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQY3A1Y2V5SElmUWJtR1Zyd2FsazF1Z296bV9aTVdSUC1la1ZLbzFiWExNNUxkNlhqMkJUbXctTU90RUZQb01WS1o2YUpEYVA1X0duYl9EaHBQTkU3dlBCZERnWXE5aTZma2dpcjJLYmtyaVFORGdQdldWNmlKV1I4dm1ZVFFjV1pkRDhtYQ?oc=5) — Valve Steam Deck｜要確認｜2026-12-28T18:31:25+00:00 UTC｜discovery_index
 - [Wish Upon A Llama - Steam](https://news.google.com/rss/articles/CBMiekFVX3lxTE5GMDFqb0JZUGNicTRLMmpkeE96SjZHSDNiNlVzc3BUTFdjc3VlaDdRdXFWZ2RWWTZ1OTJHOHZwdEdOU19KWE5hLW9iZEdIRTAyb1FEclpPZ3Zuczhka1ZCWm5uek1jWHhTT3NsTGhlMXRFZG1mQm01ZzFR?oc=5) — Valve Steam Deck｜要確認｜2026-12-29T12:13:51+00:00 UTC｜discovery_index
