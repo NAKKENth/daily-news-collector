@@ -54,15 +54,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "99a3c66f9e98e1a80edc71c0",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "News - PlanetF1",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxLUx1cS1XR2dpNGFMZ0cxQ0k3OUFhYmhScHNMM1JjV21zUHpSTUhPUXdRajZHWDlHcTMyVHJ4Qm9zS3pNeFNTMDV6cGs?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "2094c6a76ea8663293c8e928",
     "group": "motorsport",
     "topic": "Dakar",
@@ -671,6 +662,24 @@
     "topic": "wired",
     "title": "- MusicTeck",
     "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNQmpyX0JSLUxXdnBzNkpQVEZDRTNsaFVNc3A1OUNDdGJBM3U3bEFIS0RFdlpsWkZZemx5TE0wc2RQMFlwWFA4RjNnbERDQ2pGcmpkNDMwT0thU0xHcWNfbzVHZlZXMkhoNm92bE9FOVFmeU1tTmtvN2lzcW1YQnp5a1g5QWVTQ1lLUE9Id3p4c0ZTR2IxMmk5RDR3M1c1dVhYZi1oOUhLWlFsc1Itd2FLUk1yd1pOM2VjcDNxTWQzQzgxUVhXQ05iUFlLQlA3blhlV2E5WHBkZ2d2czhlRHBBZC01YUVTZnpKYld3QTZ3Uk10VVAtVmNpZ2dKdGxnQVZkc2o2T0xQbFpjdUk3VkpXQ3llWnJsa0dqYldjYmpYcno0T0lDREcySG83UFhMRFRPN2FGZk5wSzA3aE14eUl2R1NDWjdiejQwVC1mclR4ODlPVjJHTUNpV1R5R01oRk1JbUtWQg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0e59d5572c03e7263dff920a",
+    "group": "audio",
+    "topic": "portable_dac",
+    "title": "Amp wattage for nearfield speakers? | Page 3 - Audio Science Review (ASR) Forum",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmlaMkR1Y01BYnFJMVVja2lmeXV6em9PUEU2NVcwNEhEQk1jekdGN3VtMkVySzdrSUxELVl6bzBhbmgwcTFpMzBNWnBpUTNQQ1V0RzQwdjRCdnYyRXhSOUJWSXd0b2hnNTVrVl9oVGVoMTRwWkdoekx3QjhINzhZWENXYW1uNUNnS09YSEZsOEhSb3k3aUtZWUhtTzlpMWR0V2RzS051VHlNUQ?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "e14ed77d9866dc470b154d75",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQkZNNjh1RENPY21hZDlYNTJNU24xVFFVSHpHV25VNzYzODN4Tlo1XzFFLVNHczcweGdON2d6YUNDNkRmSng3b2tOaklZT2I3MDRyX3ZQWWY1aXVjeTJaSHFDdU4tVXRfb3ZhdEhmRkpqY0o5VjI3SGlyeXVVem00VXJqeEZtNnU5WXpTTWVHQkRxYWxMQ1Z5eXRQWnV4ZWw1UjFMS1hmajhSR2E3c0hmVVQ0eFUtRjU3X0RMc3VLSXJsOU16ZDFnOA?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   }

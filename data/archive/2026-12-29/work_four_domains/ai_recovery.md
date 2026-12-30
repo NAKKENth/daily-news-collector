@@ -1,5 +1,5 @@
 # ai | 2026-12-29 JST | 見逃し回収
-生成 2026-12-30T02:04:15+00:00 / 候補 349件
+生成 2026-12-30T03:01:38+00:00 / 候補 349件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -334,14 +334,14 @@ R0015 EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too
 R0017 Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander | Reuters | 12/27 18:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
 R0008 American Air suspends Cuba flights through the New Year after US strikes | Reuters | 12/28 21:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0004 Bangladesh's ousted PM Hasina heads home despite death sentence | Reuters | 12/28 17:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0001 Coinbase says hackers exploited bug to steal corporate cash | Reuters | 12/28 08:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0001 Blast sounds captured by phone camera in Havana as US strikes Cuba | Reuters | 12/28 21:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0002 Coinbase says hackers exploited bug to steal corporate cash | Reuters | 12/28 08:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0006 Houthis, Yemeni government forces exchange blame over deadly Taiz market strike | Reuters | 12/28 07:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0011 India's November industrial output growth slows to 2.8% y/y | Reuters | 12/28 20:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0009 Lufthansa Group suspends Havana overflights after US strikes | Reuters | 12/28 19:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0012 Palabra TTS v1 API Provider Benchmarking and Analysis | Artificial Analysis | 12/28 15:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0007 Petrovietnam Gas starts building $1.1 billion LNG terminal | Reuters | 12/28 11:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0003 Russia's Putin admits Finland missile incursion, blames technical fault | Reuters | 12/28 19:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0002 Standard Chartered restores online, mobile banking after month's second outage | Reuters | 12/28 22:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0003 Standard Chartered restores online, mobile banking after month's second outage | Reuters | 12/28 22:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0005 Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana | Reuters | 12/28 16:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 R0010 Trump's Cuba strikes defy voters' midterm rebuke | Reuters | 12/28 23:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 ### models

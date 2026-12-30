@@ -1,6 +1,0 @@
-# handhelds / 2026-11-27 / 候補 51–54
-
-- [Storyteller - Steam](https://news.google.com/rss/articles/CBMiZkFVX3lxTE14ckxXQjZMWTV1R1dvSTdORXBveURwa1l4N0Flb0ozNFJaREg4VmhCaG8yVW1XeU1zOVM4WU5QWWZWTFllR1dZbHZ6ZURFQjM4UUFqVDY5cGl5WFI4aXc0MDlXN20zUQ?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T19:49:24+00:00 UTC｜discovery_index
-- [TRIMUI Brick Hammer Pro U is finally here: Premium Android Game Boy handheld for $250 - Android Authority](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdDNISXc0UGV2VU85NUg0OUdxUFp5cHFTODE3bUx0a2dvOHdBUFQtakhLSmhObnB1eUdWWWk5NjQ1d2VWNk1ucUthdzYxRHlLenhiV1RMT0ZXOThOZVl0cXcwYldwdHlPWEFJLUZIOFpRczVvbzROS2hGNFF3UHMxTExEc1lHRHA1U2tqZzVqRQ?oc=5) — Android Authority TWS｜要確認｜2026-11-27T11:55:00+00:00 UTC｜discovery_index
-- [Train Station Staff Simulator - Steam](https://news.google.com/rss/articles/CBMifkFVX3lxTE9xUy1SMDBaeDlqaWpNU1ZWTHhCUmRUWFFFMy04VU5kejE4clVMaGJUcVNQdGJJOEJ5N0tub1JGbkxQN0x4M2x3dmtQS0ZoSDdGekdGX1hOME9QQWx1M19ud3hLcnNhdW5waXplYUtxdkVEam9nZnEtZU5MekVldw?oc=5) — Valve Steam Deck｜要確認｜2026-11-27T01:44:40+00:00 UTC｜discovery_index
-- [ZED ZONE - Steam](https://news.google.com/rss/articles/CBMiYkFVX3lxTE05ZkhCdTJ0cXUwV184U3RCX3VoVEpTQlczZVRWUlNuZmFIdUpXbHZzZG9kRk5vcF81X2VzRkt4Ri1nbHI1elJwWnBjZEdkQW5wRzNUVlhWSmExT1ExcW1jQzBR?oc=5) — Valve Steam Deck｜要確認｜2026-11-26T21:39:23+00:00 UTC｜discovery_index

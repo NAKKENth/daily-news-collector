@@ -1,5 +1,0 @@
-# F1 / 2026-12-07 / 候補 351–353
-
-- [“Stop telling me useless s*** and put me in front”: Piastri urged McLaren to swap places - RaceFans](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRU9IMnFBMFhva3E3eTJmMFNNd2tSa2JZV0dGclJxV3g4bnByMWlRMkNDUFU3RkRWaWU1b0lxREp5a1ZYbUlESnppVlB1SlBENDc4YUZRNEFPWFB0YVJJS1RFeWQ0OENnRFVNZHNPSG5obC1oUnpvU0x3Mk5SNVZraHZHTlBUalMtU0xYQmVjWnFTN1dIY1BBMmNNeGgyanUxVGZzZGNYZUFkblFYUEs0MkRzemdhc3BPM0dv?oc=5) — RaceFans｜要確認｜2026-12-07T14:23:00+00:00 UTC｜discovery_index
-- [第21戦ラスベガスGP ニュース | ページ 3 - autosport web](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYkQtNS1KWmRlUUVWcTFnYnVoUElzUGY0SFRwY05RLU8xNF9RdUZUaVp4YnZDNzdZUlpIWXRkRGFBSW1mNFdjVWdUWXYxbjgzTVJSaFdxSUlyYmZzVm5kOXlwWVhCaTFxZ1VNcDBOZ05reC1yQ0I3NVZaT2lkcXZHVm5HZlp0bHIzVkhzc2VGUWt6VDhZVHc0cjk5NURPOVhadTJhRVl4R1RNRUU?oc=5) — AUTOSPORT web｜要確認｜2026-12-06T22:46:41+00:00 UTC｜discovery_index
-- [角田裕毅、2027年の去就を今週中にも判断へ。選択肢は「ふたつ」とマネージャーが明かす - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5INFhaZFVCVlpyeFpyUGpiMkoxQUlvdFFJZkZPdUJWbjAwQy1lenBCSENvcGJNVm1LaktLcnd5WkFXbjYySUdZ?oc=5) — AUTOSPORT web｜要確認｜2026-12-07T03:00:00+00:00 UTC｜discovery_index

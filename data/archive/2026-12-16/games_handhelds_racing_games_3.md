@@ -1,5 +1,0 @@
-# racing_games / 2026-12-16 / 候補 101–103
-
-- [\[OUTDATED\] Game Over App ACR 1.0.9 - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTE1yQnV2Y25UaG1fc3I0QkFQbGNsZDBXY0tnd3RtZU9SLTJ0amt4cWFCSl9hUjQtRHpCbjVnQWpNYjZqUXVVaThWWE9mN1RzaWU1dTIzdlc0T3hsZjFvVDVXakVfODhSY3RObEhDZkZRUGluMFp5d0E?oc=5) — OverTake｜要確認｜2026-12-15T20:53:57+00:00 UTC｜discovery_index
-- [\[OUTDATED\] Game Over App SimRacing 1.1.5 - overtake.gg](https://news.google.com/rss/articles/CBMifkFVX3lxTFBQWEh5MnNoZFhnWVlBbWxlZy1zeTF1NVY3NHhlLW9ydlBxTXFfNHdKdUl1dUdxNG0wOFZtM1dPOXctLXBrSnNtRlZEWGhMaElmWk5vUDZXWHZqMWY3VTU0T2ZjTmdEVHdVX0lVQmNxQnRHMldKU19ST2hCR1NnQQ?oc=5) — OverTake｜要確認｜2026-12-15T20:55:50+00:00 UTC｜discovery_index
-- [\[OUTDATED\] Game Over App Simracing 1.0.9 - overtake.gg](https://news.google.com/rss/articles/CBMifkFVX3lxTE1xdjhJaVRMV09FdWxVeXdQSXJ4WS1aUmZQRjFreUpGblJ5b01VNnZqSWxBbHVoYk5jaGlKcTUwOTlqOXFLLWh4NThvZXdUUWlnRnc0cnQ5emNaY0U0aExDUGRXdGFfRVBlb3ZlZU5MLTd6cklMNUFldHFxVVNmZw?oc=5) — OverTake｜要確認｜2026-12-15T23:54:32+00:00 UTC｜discovery_index

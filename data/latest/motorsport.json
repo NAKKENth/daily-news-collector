@@ -526,32 +526,6 @@
       ]
     },
     {
-      "id": "13bbe80e0f5bd2288c39dcaa",
-      "topic": "F1",
-      "title": "F1 Features - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XMkRQLUVEM1l3cUNJOHhmd0lEOEJCaW1aa0t1V2hhUmlnS1RsQ25EcThDTWFVSER2b0Q2b2hzZWh2UzRMTEhodA?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "F1 Features PlanetF1",
-      "published_utc": "2026-12-28T15:03:32+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5XMkRQLUVEM1l3cUNJOHhmd0lEOEJCaW1aa0t1V2hhUmlnS1RsQ25EcThDTWFVSER2b0Q2b2hzZWh2UzRMTEhodA?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T15:03:32+00:00",
-          "title": "F1 Features - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "61e767ab6db470688e78385d",
       "topic": "F1",
       "title": "Lando Norris News, Results, Career, Biography & Standings - PlanetF1",
@@ -862,8 +836,8 @@
           "title": "The crucial lesson Perez didn’t expect to learn at Cadillac"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311"
     },
     {
       "id": "c47e4bfa27e6fe1d4122d489",
@@ -1060,8 +1034,8 @@
           "title": "Bruno Senna: “No reason” a woman can’t be F1 champion"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/bruno-senna-no-reason-a-woman-cant-be-f1-champion/10885324"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "2d0521f3db40e987694f3e88",
@@ -1115,7 +1089,9 @@
           "published_utc": "2026-12-28T15:00:03+00:00",
           "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "9710af01946fd9e3e12960da",
@@ -1641,18 +1617,18 @@
     {
       "id": "14f42572bf268c2e5c5a20d7",
       "topic": "F1",
-      "title": "McLaren chief Zak Brown 'all in' on keeping Mercedes as engine supplier if F1 rules reduce power-unit customers in 2030 - Sky Sports",
+      "title": "'Strong customers a positive for Mercedes' - Sky Sports",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQzdycWRCeTU2cWl0RmdmY3JoU2xoUnNXOURKWERmaHlnVkhSTU5KUzV2Zll6dmo3YmdUS00wcmVVb0N6VVBlRDFIOWVpeWpiVUNJUEhuNE9FZTZvREZzN2xxbGx5d0Vmck1lUGY3ZEs0Y3dXeEVHc0NQR0Fzc2xPSVN4T09PQ2tWbktvMVNONGR4S1h1ZWJPQTEzZmF0d3h2emlqbVh4aHBwYVhqMF9IM2haQTBwWk5KX3pvX0hVQVgwNkRzY2MxQVVRcUdjWVdhWVBURzcyUVhreTdEX3ZrajZPb1hVc3hiQ2MtMnRzNHUwQQ?oc=5",
       "source": "Sky Sports F1",
       "publisher": "Sky Sports",
-      "description": "McLaren chief Zak Brown 'all in' on keeping Mercedes as engine supplier if F1 rules reduce power-unit customers in 2030 Sky Sports",
+      "description": "'Strong customers a positive for Mercedes' Sky Sports",
       "published_utc": "2026-12-28T17:46:47+00:00",
       "date_jst": "2026-12-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQzdycWRCeTU2cWl0RmdmY3JoU2xoUnNXOURKWERmaHlnVkhSTU5KUzV2Zll6dmo3YmdUS00wcmVVb0N6VVBlRDFIOWVpeWpiVUNJUEhuNE9FZTZvREZzN2xxbGx5d0Vmck1lUGY3ZEs0Y3dXeEVHc0NQR0Fzc2xPSVN4T09PQ2tWbktvMVNONGR4S1h1ZWJPQTEzZmF0d3h2emlqbVh4aHBwYVhqMF9IM2haQTBwWk5KX3pvX0hVQVgwNkRzY2MxQVVRcUdjWVdhWVBURzcyUVhreTdEX3ZrajZPb1hVc3hiQ2MtMnRzNHUwQQ?oc=5",
@@ -1660,7 +1636,7 @@
           "publisher": "Sky Sports",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T17:46:47+00:00",
-          "title": "McLaren chief Zak Brown 'all in' on keeping Mercedes as engine supplier if F1 rules reduce power-unit customers in 2030 - Sky Sports"
+          "title": "'Strong customers a positive for Mercedes' - Sky Sports"
         }
       ]
     },
@@ -1927,8 +1903,8 @@
           "title": "岩佐歩夢の後任でトップチームMUGENに抜擢。スーパーフォーミュラ2年目、野村勇斗の覚悟「結果を出さないといけないフェーズに入ってきている」"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/super-formula/news/nomura-on-2027-season-mugen-switch/10884915"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "0f967e659b56c01084fafc23",
@@ -3204,8 +3180,8 @@
           "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/108853"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "59d1ebf7cdc7fe04476546de",
@@ -3347,7 +3323,9 @@
           "published_utc": "2026-12-29T12:39:40+00:00",
           "title": "Sepang denies talks over hosting F1’s 2027 season opener"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434"
     },
     {
       "id": "ab258230965a1b5b59290180",
@@ -3402,7 +3380,9 @@
           "published_utc": "2026-12-29T11:54:39+00:00",
           "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "fe8d0f78a75e3aaf2bd242e0",
@@ -3428,7 +3408,9 @@
           "published_utc": "2026-12-29T11:50:05+00:00",
           "title": "Zak Brown puts McLaren Speedtail production prototype up for sale"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "05057e6336e789b5af9cca48",
@@ -3493,12 +3475,12 @@
       "url": "https://www.rallit.fi/toyotan-19-vuotias-rallilupaus-vahvistaa-suunnitelmansa-edessa-mittava-mm-kausi",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Jaspar Vaher kertoo tähtäävänsä kymmenen MM-rallin kilpailuohjelmaan kaudella 2027. Artikkeli Toyotan 19-vuotias rallilupaus vahvistaa suunnitelmansa – edessä mittava MM-kausi julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Jaspar Vaher kertoo tähtäävänsä kymmenen MM-rallin kilpailuohjelmaan kaudella 2027.",
       "published_utc": "2026-12-29T14:40:00+00:00",
       "date_jst": "2026-12-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3506,11 +3488,15 @@
           "url": "https://www.rallit.fi/toyotan-19-vuotias-rallilupaus-vahvistaa-suunnitelmansa-edessa-mittava-mm-kausi",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-29T14:40:00+00:00",
           "title": "Toyotan 19-vuotias rallilupaus vahvistaa suunnitelmansa – edessä mittava MM-kausi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T14:40:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d1648d1ffab27e8cf83d5f1c",
@@ -3775,8 +3761,8 @@
           "title": "Genesis Driver Jaminet Rejoins Porsche Penske for Enduros"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/imsa/iwsc/jaminet-rejoins-porsche-penske-for-gtp-enduros"
     },
     {
       "id": "4e7d5643eb412c42ada4673d",
@@ -5151,8 +5137,8 @@
           "title": "今年は4年ぶりにF1以外から“新人王”が選出だ！ 国内トップカテゴリー＆2輪世界最高峰で若手が躍動【読者が選ぶベストルーキー2026】"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/super-formula/news/2026-best-rookie/10885364"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "d609d2135f3c848a0d4e48c0",
@@ -5235,8 +5221,8 @@
           "title": "レッドブル、チームの重要スタッフ2人と契約を延長。”第3の黄金期”実現を目指す"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://jp.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/108853"
     },
     {
       "id": "e1161337f7aba891933a14e0",
@@ -5578,9 +5564,9 @@
       "description": "Sergio Perez's return to F1 was impacted by regular problems with Cadillac's first car, yet the Mexican remained hungry throughout.",
       "published_utc": "2026-12-29T13:30:00+00:00",
       "date_jst": "2026-12-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5588,11 +5574,15 @@
           "url": "https://racingnews365.com/sergio-perez-makes-biggest-challenge-admission-after-rocky-cadillac-debut",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-29T13:30:00+00:00",
           "title": "Sergio Perez makes ‘biggest challenge’ admission after rocky Cadillac debut"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T14:30:00+01:00",
+      "article_modified_raw": "2026-12-29T18:05:36+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2f5708312d4661127c127131",
@@ -5784,9 +5774,9 @@
       "description": "Red Bull strengthened the long-term future of its F1 technical set-up by extending two major names at the squad.",
       "published_utc": "2026-12-29T07:20:00+00:00",
       "date_jst": "2026-12-29",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5794,11 +5784,15 @@
           "url": "https://racingnews365.com/red-bull-share-explanation-as-two-leading-figures-handed-contract-extensions",
           "source": "RacingNews365",
           "publisher": "RacingNews365",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-29T07:20:00+00:00",
           "title": "Red Bull share explanation as two leading figures handed contract extensions"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T08:20:00+01:00",
+      "article_modified_raw": "2026-12-29T11:15:50+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "86e78edae44990256fa704d8",
@@ -5868,7 +5862,7 @@
       "source": "Formula 1 Official",
       "publisher": "Formula 1",
       "description": "EXCLUSIVE: The F1 team bosses choose their top 10 drivers of 2026 Formula 1",
-      "published_utc": "2026-12-29T11:00:00+00:00",
+      "published_utc": "2026-12-29T13:27:24+00:00",
       "date_jst": "2026-12-29",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5881,7 +5875,7 @@
           "source": "Formula 1 Official",
           "publisher": "Formula 1",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T11:00:00+00:00",
+          "published_utc": "2026-12-29T13:27:24+00:00",
           "title": "EXCLUSIVE: The F1 team bosses choose their top 10 drivers of 2026 - Formula 1"
         }
       ]
@@ -6913,32 +6907,6 @@
       ]
     },
     {
-      "id": "878317740530a9ddff5ee5bf",
-      "topic": "F1",
-      "title": "Porsche für knapp 22.000 Euro: Macan gebraucht im Check - Auto Motor und Sport",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQekZYUlRoLVUxTUE5TlVLbTFxWFhRVkNlUFhuMXhheF9OTy0zNVgxRXpoYUxacVRfN0pXakp6a3RqMzdDLUNGSnhLb3dZdVozYlU3Wkl3SDFJUnd6Z2t3eHEtSFpaSmpIYXZuSjV0XzlmWGlHNk5Xcmg2RklpaVFFdG9KVmpDVTlaRGxJWWs2OHF4ZnJ5R0pnQmZ4MDVnWEdGR1F1OVItLUk1TnB3LWJQWA?oc=5",
-      "source": "AMuS",
-      "publisher": "Auto Motor und Sport",
-      "description": "Porsche für knapp 22.000 Euro: Macan gebraucht im Check Auto Motor und Sport",
-      "published_utc": "2026-12-29T06:02:34+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQekZYUlRoLVUxTUE5TlVLbTFxWFhRVkNlUFhuMXhheF9OTy0zNVgxRXpoYUxacVRfN0pXakp6a3RqMzdDLUNGSnhLb3dZdVozYlU3Wkl3SDFJUnd6Z2t3eHEtSFpaSmpIYXZuSjV0XzlmWGlHNk5Xcmg2RklpaVFFdG9KVmpDVTlaRGxJWWs2OHF4ZnJ5R0pnQmZ4MDVnWEdGR1F1OVItLUk1TnB3LWJQWA?oc=5",
-          "source": "AMuS",
-          "publisher": "Auto Motor und Sport",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T06:02:34+00:00",
-          "title": "Porsche für knapp 22.000 Euro: Macan gebraucht im Check - Auto Motor und Sport"
-        }
-      ]
-    },
-    {
       "id": "d943a0002f17936aa86b9ca6",
       "topic": "F1",
       "title": "Vier Fahrzeugwerke im Blick: BMW plant kurze Wege für seine Batterien - Auto Motor und Sport",
@@ -7301,15 +7269,222 @@
           "title": "Rodriguez Fernando - eWRC-results.com"
         }
       ]
+    },
+    {
+      "id": "1a2483f35fa0f384e0958c75",
+      "topic": "NASCAR",
+      "title": "Chris Buescher - NASCAR.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydk1McndqLWN2WEliZ29NVUx4WGRQUTVMcll3R0d0ZTI0QU12LU9CVFNVUWhFNUNrUUNkQmItUkJuVlhYN0VGb25QNG9pTlRGeU5KbWQtb3JPZw?oc=5",
+      "source": "NASCAR Official",
+      "publisher": "NASCAR.com",
+      "description": "Chris Buescher NASCAR.com",
+      "published_utc": "2026-12-28T18:18:05+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydk1McndqLWN2WEliZ29NVUx4WGRQUTVMcll3R0d0ZTI0QU12LU9CVFNVUWhFNUNrUUNkQmItUkJuVlhYN0VGb25QNG9pTlRGeU5KbWQtb3JPZw?oc=5",
+          "source": "NASCAR Official",
+          "publisher": "NASCAR.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T18:18:05+00:00",
+          "title": "Chris Buescher - NASCAR.com"
+        }
+      ]
+    },
+    {
+      "id": "acca6f8573c95ea2b670ca8d",
+      "topic": "Super GT",
+      "title": "Team & Driver - Super GT",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5keU4wc1FFc2NsLW95aER1RGNodFljSHpXdmpseEM5bnZxYS1MQ2tlb0FOWDczc3M0ZG1SbUxSdTNfNlNpdE1CU2NNZTh1NlFUNjdxODVHQVZxSHBrSGZ2ZnN3dHF4akw2ZW9iazc4MS0?oc=5",
+      "source": "Super GT Official",
+      "publisher": "Super GT",
+      "description": "Team & Driver Super GT",
+      "published_utc": "2026-12-29T08:15:28+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5keU4wc1FFc2NsLW95aER1RGNodFljSHpXdmpseEM5bnZxYS1MQ2tlb0FOWDczc3M0ZG1SbUxSdTNfNlNpdE1CU2NNZTh1NlFUNjdxODVHQVZxSHBrSGZ2ZnN3dHF4akw2ZW9iazc4MS0?oc=5",
+          "source": "Super GT Official",
+          "publisher": "Super GT",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T08:15:28+00:00",
+          "title": "Team & Driver - Super GT"
+        }
+      ]
+    },
+    {
+      "id": "3b37de15cac01629bc45cfea",
+      "topic": "WRC",
+      "title": "Schnelle Patrick - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sNXkyRGY3Q3JNWFZjYjVQM2lydnctdkk5UFFWSV9uMFJ1b0drSmZaaFdnSkhocG1yQV9vZmJnVGJ4QjBzenRoQklPcllSU2lkX3lUSVZiRERZY2dVUFg3OWtOeVNHUDBD?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Schnelle Patrick eWRC-results.com",
+      "published_utc": "2026-12-29T05:33:13+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sNXkyRGY3Q3JNWFZjYjVQM2lydnctdkk5UFFWSV9uMFJ1b0drSmZaaFdnSkhocG1yQV9vZmJnVGJ4QjBzenRoQklPcllSU2lkX3lUSVZiRERZY2dVUFg3OWtOeVNHUDBD?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T05:33:13+00:00",
+          "title": "Schnelle Patrick - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "86564f62eed05d59a5939995",
+      "topic": "WRC",
+      "title": "Nardelli - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yR3NNSmhyNmtNX3QyaTZzOTJ6RmZOTjBEcUdHOEhlMldZY2JBdlV1R05IRXcyREFjZ0U3T1JEaVdYaC1ZYWY1MTRqcXlIYVhTd3hJV1Y0dG00R0V5?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Nardelli eWRC-results.com",
+      "published_utc": "2026-12-29T08:02:57+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yR3NNSmhyNmtNX3QyaTZzOTJ6RmZOTjBEcUdHOEhlMldZY2JBdlV1R05IRXcyREFjZ0U3T1JEaVdYaC1ZYWY1MTRqcXlIYVhTd3hJV1Y0dG00R0V5?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T08:02:57+00:00",
+          "title": "Nardelli - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "b6c46511b8a0072e9744977f",
+      "topic": "WRC",
+      "title": "Tinacci - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03OGxpbVY1azhGVktYckRCN3lfUFVreldfQ3hvOXB6T3FqdmI3R0J3YmhhZnpVN2ppSmdETzk5cUJGa29Ob0gzMUhXd0ZDVzkwSnRaNmZsMVEzNjBGWVE?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Tinacci eWRC-results.com",
+      "published_utc": "2026-12-29T03:06:42+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03OGxpbVY1azhGVktYckRCN3lfUFVreldfQ3hvOXB6T3FqdmI3R0J3YmhhZnpVN2ppSmdETzk5cUJGa29Ob0gzMUhXd0ZDVzkwSnRaNmZsMVEzNjBGWVE?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T03:06:42+00:00",
+          "title": "Tinacci - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "0640baf56177d34bcf828969",
+      "topic": "WRC",
+      "title": "Verpoorten - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jOEEtQmFPeXA3T2dfT25VY1NHejJSMDJsV2NNMzNtTHpqTTBYYWxEb0ZrcEZ2SVVRYnNyVlRQVUJrY0YtRllrZlE4T1NaVDlVZE5RbzM3YVNOclZvTGFXMXhR?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Verpoorten eWRC-results.com",
+      "published_utc": "2026-12-29T04:31:17+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jOEEtQmFPeXA3T2dfT25VY1NHejJSMDJsV2NNMzNtTHpqTTBYYWxEb0ZrcEZ2SVVRYnNyVlRQVUJrY0YtRllrZlE4T1NaVDlVZE5RbzM3YVNOclZvTGFXMXhR?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T04:31:17+00:00",
+          "title": "Verpoorten - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "54ff5552f38b2e000c600109",
+      "topic": "WRC",
+      "title": "Dunne Liam - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44ZlFTUTRwcGxRTEl2TW81LWtuNUdiMmJOdlBKSTFab2Vla0lWZHR1Nk1FTVdaVWpJVTdXT3ZZYmlWUUJIMXhqSHA4WnE1UktZNm52WnBkUXFDNGdWb3dz?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Dunne Liam eWRC-results.com",
+      "published_utc": "2026-12-29T02:46:14+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44ZlFTUTRwcGxRTEl2TW81LWtuNUdiMmJOdlBKSTFab2Vla0lWZHR1Nk1FTVdaVWpJVTdXT3ZZYmlWUUJIMXhqSHA4WnE1UktZNm52WnBkUXFDNGdWb3dz?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T02:46:14+00:00",
+          "title": "Dunne Liam - eWRC-results.com"
+        }
+      ]
+    },
+    {
+      "id": "88dbfb0fb89b089e5cdf5df0",
+      "topic": "WRC",
+      "title": "Jenniskens Frans - eWRC-results.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5bGdYRmNzamlDTktYUV9HdzE4X3dTWnh1YlYzLWhfbGI2bmx4MGRKYzdsa0JmR0RudVFwc2R3dzh5d3NRbWRndEk3WTd5a1o4MUtMZl9vbGYyQzJFME5nc09xQWVvNXc?oc=5",
+      "source": "eWRC results",
+      "publisher": "eWRC-results.com",
+      "description": "Jenniskens Frans eWRC-results.com",
+      "published_utc": "2026-12-29T04:35:36+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5bGdYRmNzamlDTktYUV9HdzE4X3dTWnh1YlYzLWhfbGI2bmx4MGRKYzdsa0JmR0RudVFwc2R3dzh5d3NRbWRndEk3WTd5a1o4MUtMZl9vbGYyQzJFME5nc09xQWVvNXc?oc=5",
+          "source": "eWRC results",
+          "publisher": "eWRC-results.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T04:35:36+00:00",
+          "title": "Jenniskens Frans - eWRC-results.com"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "ok": 12,
-    "failed": 1,
-    "deferred": 6,
-    "partial": 5,
-    "empty": 2,
+    "ok": 15,
+    "partial": 9,
+    "deferred": 1,
+    "empty": 1,
     "skipped": 7
   }
 }

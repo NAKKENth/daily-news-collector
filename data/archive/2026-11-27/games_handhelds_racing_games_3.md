@@ -1,5 +1,0 @@
-# racing_games / 2026-11-27 / 候補 101–103
-
-- [Windscreen Dirt for RSS GTM Furiano 96 – dynamic dust, real wiper & washer (CSP Lua app) V1.2 - overtake.gg](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR3NKQWdLaUlfelNoS01RM2RDdUtiRkFrUlAxbjF1SFNtVFFMZEd0YmlTSlBoZnY1OWY0VWJsOEFZcEs0VWFWVlBZMkFiLVRCU3ZBVFE1bEdtTm1SMnNtZEJlNG0xSFBTTlpjakVLVVRuVWJnc0dKU3ZXaTdBRkdfXzJMNWltZGFOLVBaTDJRcUF1Z3M4M1Q3TmtGM2QyalBUd0dlZzF5RVRfRmk2eHJaUy1ZTUJ4VnJSZzNXRUg5eFo2UkVsLWFNREd4bmYwaEJsUFRv?oc=5) — OverTake｜要確認｜2026-11-26T20:04:42+00:00 UTC｜discovery_index
-- [\[AMS2\] F1 2020 Season 1.07 - overtake.gg](https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbnVVVUVVMWV0WGRqTkJkMVZ2NUV4Wm1lT18yUFEzZGtxS2h1bGExU3dZX21ldEo3NHFRSGRaUUdtSTEyX2x2blZuNnJTemItNUZZZWgzMjJNYzRkOVh1X1M5RGVjZFNpSDdmNg?oc=5) — OverTake｜要確認｜2026-11-27T10:55:42+00:00 UTC｜discovery_index
-- [teammate - overtake.gg](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jcktfYm5wWVdvVXQ2TTZXeVUxRl84QlBOQmo3YXV6NWFPMF9zb1B5dmFxU1ZoUkd3azJzbWpBNGtObHhLSW1kemdUTEF1c0E?oc=5) — OverTake｜要確認｜2026-11-27T10:45:41+00:00 UTC｜discovery_index

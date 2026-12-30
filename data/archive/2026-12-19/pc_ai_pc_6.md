@@ -1,3 +1,0 @@
-# pc / 2026-12-19 / 候補 251–251
-
-- [嵌入式合作伙伴名录 - AMD](https://news.google.com/rss/articles/CBMie0FVX3lxTE5fUTNtMU9hOFNvT3Q3OXZJX2pJVklmS3Z1a1FiSXlVUVY0WVRoT2t6eHlLeTllXzNOYmVINVlMRWNMMnk4bUlFeThtckh4SmhGOS04aUVNTC14akR5eW9CeFFDcWxFYXdIUHVUQmp1LVlwRDFCLUhLX0JjNA?oc=5) — AMD｜要確認｜2026-12-19T05:50:51+00:00 UTC｜discovery_index

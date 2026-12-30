@@ -2972,6 +2972,32 @@
       ]
     },
     {
+      "id": "51e36b1fc74f85779a623b46",
+      "topic": "ai",
+      "title": "Maybank Singapore restricts web banking after cyberattack - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Maybank Singapore restricts web banking after cyberattack Reuters",
+      "published_utc": "2026-12-28T02:41:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T02:41:00+00:00",
+          "title": "Maybank Singapore restricts web banking after cyberattack - Reuters"
+        }
+      ]
+    },
+    {
       "id": "fdf3caaf05a58fb6dec38b81",
       "topic": "ai",
       "title": "Rupee hits one-month low on firm dollar, waning foreign equity inflows - Reuters",
@@ -3020,6 +3046,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T02:37:31+00:00",
           "title": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "737484abbe3dcdfc508f2b0b",
+      "topic": "pc",
+      "title": "Mount Fuji's 'doctors' monitor the volcano's vital signs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUZXX0Q2cG1YbTg3eVpjWEVmS25OMEN2bk5ib0pnQ2FVVTVvTUgzTmpCNkJGNU9fS1JiblYzSUR2dklMcXd4em9yTGt4MXlvQ0tTbTVGVm9qZWhvZ3dHUW44RHMxdkhydlJqMl9seFFMdGNCSjlHOUFtNnNZV2xDSTdodi0zYmVPV0xQT25ScWViZEFYRWVjdE1XY2pjcmlDRjZ5MlE0R0k?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Mount Fuji's 'doctors' monitor the volcano's vital signs Reuters",
+      "published_utc": "2026-12-28T01:33:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUZXX0Q2cG1YbTg3eVpjWEVmS25OMEN2bk5ib0pnQ2FVVTVvTUgzTmpCNkJGNU9fS1JiblYzSUR2dklMcXd4em9yTGt4MXlvQ0tTbTVGVm9qZWhvZ3dHUW44RHMxdkhydlJqMl9seFFMdGNCSjlHOUFtNnNZV2xDSTdodi0zYmVPV0xQT25ScWViZEFYRWVjdE1XY2pjcmlDRjZ5MlE0R0k?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T01:33:00+00:00",
+          "title": "Mount Fuji's 'doctors' monitor the volcano's vital signs - Reuters"
         }
       ]
     },
@@ -4706,32 +4758,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T07:17:56+00:00",
           "title": "Swisscom CEO says cyberattacks have surged since late September - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "35036d56bc53440d2adf2e76",
-      "topic": "ai",
-      "title": "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Russia's Putin admits Finland missile incursion, blames technical fault Reuters",
-      "published_utc": "2026-12-28T10:42:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T10:42:00+00:00",
-          "title": "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters"
         }
       ]
     },
@@ -9308,6 +9334,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T06:01:19+00:00",
           "title": "Palabra TTS v1 API Provider Benchmarking and Analysis - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "614f5e60f9208fd44bb107ad",
+      "topic": "ai",
+      "title": "Blast sounds captured by phone camera in Havana as US strikes Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IemN5NXhscTVhWFp0S1JwQ1g3X2NnRzBQa0NORC1HbVo5Zmg4WldFVWlQSk5wR2x2bGw0ODlNNmVYcE5wckRRRGpHZm1KdFlBSlUzZ0hKMmVpUjI5ODdCem5pbUF5dGc?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Blast sounds captured by phone camera in Havana as US strikes Cuba Reuters",
+      "published_utc": "2026-12-28T12:16:23+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IemN5NXhscTVhWFp0S1JwQ1g3X2NnRzBQa0NORC1HbVo5Zmg4WldFVWlQSk5wR2x2bGw0ODlNNmVYcE5wckRRRGpHZm1KdFlBSlUzZ0hKMmVpUjI5ODdCem5pbUF5dGc?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:16:23+00:00",
+          "title": "Blast sounds captured by phone camera in Havana as US strikes Cuba - Reuters"
         }
       ]
     }

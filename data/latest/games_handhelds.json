@@ -189,6 +189,32 @@
       ]
     },
     {
+      "id": "17350d0af35694117277958d",
+      "topic": "racing_games",
+      "title": "2014 Formula TV HUD for Assetto Corsa 1.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbFkwYUpPcE56RkxpTnlnT0tNVG5JTG9hVmpBWjNsNkhHamtTN0I4M3NKeVE1MGcyamVLY0V0TFNpbTBlSDlEdGZ3QWVRWnhSdzg0dS1wcjBNQkJ5OVlsd3hmQVBCazJFM0dEMDFWNndMN3ctVjFZYnd4SmNpS3lUSDU2cjc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "2014 Formula TV HUD for Assetto Corsa 1.3 overtake.gg",
+      "published_utc": "2026-12-28T19:24:47+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbFkwYUpPcE56RkxpTnlnT0tNVG5JTG9hVmpBWjNsNkhHamtTN0I4M3NKeVE1MGcyamVLY0V0TFNpbTBlSDlEdGZ3QWVRWnhSdzg0dS1wcjBNQkJ5OVlsd3hmQVBCazJFM0dEMDFWNndMN3ctVjFZYnd4SmNpS3lUSDU2cjc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T19:24:47+00:00",
+          "title": "2014 Formula TV HUD for Assetto Corsa 1.3 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "67878775787babcabcebf457",
       "topic": "racing_games",
       "title": "The Story Behind Gran Turismo&#8217;s Funky Menu Music",
@@ -3476,12 +3502,38 @@
           "title": "Autodromo de Palmadera for Swofty Launcher 1.1 - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "cb53107cb93de09cca8518d4",
+      "topic": "racing_games",
+      "title": "Floripa | Circuito Continente (Florianopolis, Brazil) - COBBRA 3D 0.90 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd05RbFNUZ3FOTC1aT0VzdXo4LXVUWWduVTBjVXQ5WmU0Ry1xV1hCU2o0RDJTN0tGU29tUGVyR29JaXZGVDhZangxcWZEX3FTR3EtcGo3UUwybjRGUnphTkFRZkFCZTVUbmhESVhsRFpPYVNqMUpQUGZFaWIydEFGV3I0YnBuX0hTNGRyV2V2NkpuNVI2M3ZEeGlFRl8yYXVH?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Floripa | Circuito Continente (Florianopolis, Brazil) - COBBRA 3D 0.90 overtake.gg",
+      "published_utc": "2026-12-29T05:30:19+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd05RbFNUZ3FOTC1aT0VzdXo4LXVUWWduVTBjVXQ5WmU0Ry1xV1hCU2o0RDJTN0tGU29tUGVyR29JaXZGVDhZangxcWZEX3FTR3EtcGo3UUwybjRGUnphTkFRZkFCZTVUbmhESVhsRFpPYVNqMUpQUGZFaWIydEFGV3I0YnBuX0hTNGRyV2V2NkpuNVI2M3ZEeGlFRl8yYXVH?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T05:30:19+00:00",
+          "title": "Floripa | Circuito Continente (Florianopolis, Brazil) - COBBRA 3D 0.90 - overtake.gg"
+        }
+      ]
     }
   ],
   "date_unknown": [],
   "health": {
-    "partial": 7,
-    "ok": 13,
+    "partial": 6,
+    "ok": 14,
     "empty": 12,
     "skipped": 11,
     "manual": 4
