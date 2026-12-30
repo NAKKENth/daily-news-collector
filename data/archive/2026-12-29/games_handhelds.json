@@ -214,6 +214,32 @@
       ]
     },
     {
+      "id": "9b0bf75db8f473f7f59c5172",
+      "topic": "racing_games",
+      "title": "ASSETTO CAREER BIT 0.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5OTNsM1FKOUhIUng3S1JJeWhsb1luRzg3RGNMbklyM0xKcE5MRjhjMlptQVVHYlFYOEZhdU56ZGRybVQ5LVFXSTQ5SXVaQU0tbXlVa08tcVhaQ0hQY1dvSHV1ck9IZTBBTmNz?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ASSETTO CAREER BIT 0.3 overtake.gg",
+      "published_utc": "2026-12-29T06:29:31+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5OTNsM1FKOUhIUng3S1JJeWhsb1luRzg3RGNMbklyM0xKcE5MRjhjMlptQVVHYlFYOEZhdU56ZGRybVQ5LVFXSTQ5SXVaQU0tbXlVa08tcVhaQ0hQY1dvSHV1ck9IZTBBTmNz?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T06:29:31+00:00",
+          "title": "ASSETTO CAREER BIT 0.3 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "399f27d34c25d0d2eef94cb2",
       "topic": "racing_games",
       "title": "Igora Drive GP 2026 1.1 - overtake.gg",
@@ -2911,32 +2937,6 @@
       ]
     },
     {
-      "id": "096162f35d596cca50916dda",
-      "topic": "handhelds",
-      "title": "Entropia Universe - Steam",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrSTBRbVVhVTBicnlWdmhJVUUxZmZzdjZhekVYX2hYRXM4MXF4M1FGTlUxZk5VSmR5aTJpT2VCV3JPYjJTQllhRFRjSVVMYktNc2pkSnVNaWJWSm8?oc=5",
-      "source": "Valve Steam Deck",
-      "publisher": "Steam",
-      "description": "Entropia Universe Steam",
-      "published_utc": "2026-12-29T03:17:43+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrSTBRbVVhVTBicnlWdmhJVUUxZmZzdjZhekVYX2hYRXM4MXF4M1FGTlUxZk5VSmR5aTJpT2VCV3JPYjJTQllhRFRjSVVMYktNc2pkSnVNaWJWSm8?oc=5",
-          "source": "Valve Steam Deck",
-          "publisher": "Steam",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T03:17:43+00:00",
-          "title": "Entropia Universe - Steam"
-        }
-      ]
-    },
-    {
       "id": "e9fdd3fe457696ca33f8efed",
       "topic": "handhelds",
       "title": "Sir, We Have an Orc Problem is a satisfying incremental-style tower defense with enemies flowing like waves - Steam",
@@ -3437,6 +3437,162 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T22:46:15+00:00",
           "title": "Paddock Paint 1.10.4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d3e9d2c6fa8f660dd1073d61",
+      "topic": "handhelds",
+      "title": "OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0ZMZk5jbE92M0pDYVBPQ2oxTG12M2U2dExUcTJfd0l3cEp0ZzhnN1VxaXRUNjY5VXV5ZnNQNHBhaHBrbnBTaVpvMDd3azFhaU5mQTZuemFiNUNxaFBCSl9ZaV9aWmdDdDNEQ2JPb0UxMV9rZGZtb1RDTEF3bkVjSmVfcTRWaGF0TXZF?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic Steam",
+      "published_utc": "2026-12-29T09:54:30+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0ZMZk5jbE92M0pDYVBPQ2oxTG12M2U2dExUcTJfd0l3cEp0ZzhnN1VxaXRUNjY5VXV5ZnNQNHBhaHBrbnBTaVpvMDd3azFhaU5mQTZuemFiNUNxaFBCSl9ZaV9aWmdDdDNEQ2JPb0UxMV9rZGZtb1RDTEF3bkVjSmVfcTRWaGF0TXZF?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T09:54:30+00:00",
+          "title": "OpenMW 0.52.0 lets Morrowind modders create new skills, weather and schools of magic - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4556d2c3f6b4764eee230b73",
+      "topic": "racing_games",
+      "title": "TrackDayR: центр новин Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jdXcwMC1HM3l2OVdVcnVhX1lMLUZCTHAxTFRWSF8tYTZHWUFUenRWSGNEX2VqaHM2dVpjNjJVUnp5S1QzTmpybXBoZ2syWmpRVXY3OHBpbXhDdUJoeFpqbE5LYlhUdjI1eTFV?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "TrackDayR: центр новин Steam Steam",
+      "published_utc": "2026-12-28T23:57:46+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jdXcwMC1HM3l2OVdVcnVhX1lMLUZCTHAxTFRWSF8tYTZHWUFUenRWSGNEX2VqaHM2dVpjNjJVUnp5S1QzTmpybXBoZ2syWmpRVXY3OHBpbXhDdUJoeFpqbE5LYlhUdjI1eTFV?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T23:57:46+00:00",
+          "title": "TrackDayR: центр новин Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "1f107f895afce9c4d34f6b0f",
+      "topic": "racing_games",
+      "title": "Race Series Manager - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ZHRDUjhMQUJHVHFYNm9yXzRqTWJVZVl2QmwxX05WTzI1TmVxRElvdHhNRWh5bWFjZkQtMUxnSXJJRGt5a0JWTDM1NGxrUnFOZUF4Ty1kV0pBUEZubS13X3dSa1VheEpQYUx5eg?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Race Series Manager overtake.gg",
+      "published_utc": "2026-12-29T01:36:12+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3ZHRDUjhMQUJHVHFYNm9yXzRqTWJVZVl2QmwxX05WTzI1TmVxRElvdHhNRWh5bWFjZkQtMUxnSXJJRGt5a0JWTDM1NGxrUnFOZUF4Ty1kV0pBUEZubS13X3dSa1VheEpQYUx5eg?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T01:36:12+00:00",
+          "title": "Race Series Manager - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "af5c29605a15b662997b44a2",
+      "topic": "racing_games",
+      "title": "ACR Telemetry Overlay 1.7.9 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SbFI0eUR5LVRuUWszVGVxUzZ2S2ZwcllrNnNHZVQ2QWs3eldkNDVYeWlwMnZCVUhkZ1VZc2RsbkNyS2lybklaUlVvTFByUDhGZHR2WXcyTzQ0dE03MDhXcmFjMEtsQjZDZ2dBMWpDYw?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ACR Telemetry Overlay 1.7.9 overtake.gg",
+      "published_utc": "2026-12-29T03:34:07+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SbFI0eUR5LVRuUWszVGVxUzZ2S2ZwcllrNnNHZVQ2QWs3eldkNDVYeWlwMnZCVUhkZ1VZc2RsbkNyS2lybklaUlVvTFByUDhGZHR2WXcyTzQ0dE03MDhXcmFjMEtsQjZDZ2dBMWpDYw?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T03:34:07+00:00",
+          "title": "ACR Telemetry Overlay 1.7.9 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "bb921875710963b04641e192",
+      "topic": "racing_games",
+      "title": "F1 26 Companion App 2.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pSG84WmpTWW9iVFZLSzlMM2dKa2lXYm96LXR5b0VIbFhfcUVRaGVyX3Q0d0tXVVFzcFg5MDZCN0hhWkdDQk9laEZZdS1ZbmZyY0xuVDRBUjUxWlVLWmVIZVF4UTFGdnM4cWkySA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "F1 26 Companion App 2.3 overtake.gg",
+      "published_utc": "2026-12-29T10:02:53+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pSG84WmpTWW9iVFZLSzlMM2dKa2lXYm96LXR5b0VIbFhfcUVRaGVyX3Q0d0tXVVFzcFg5MDZCN0hhWkdDQk9laEZZdS1ZbmZyY0xuVDRBUjUxWlVLWmVIZVF4UTFGdnM4cWkySA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T10:02:53+00:00",
+          "title": "F1 26 Companion App 2.3 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "1e6ad92b40b95dc7048a123b",
+      "topic": "racing_games",
+      "title": "Semetín (Barum Czech Rally Zlín) - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk11TnhMdkdRUngyYlpCWW15ejNLMENxcUcyNGxZdUdhVzRXTG9LSUJoSXl6NXBKUHhlLUZpOFF6cWlCZHM4RjV1bkJvWnA0cV9jR3YwNGZ5R1U2c3VMM05mWkhfRWJ4YlVadG5MeGx2NEpDVmo4YkdEcEpQWkExcmpPcFNBckRadnFxanh0VW53QQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Semetín (Barum Czech Rally Zlín) - Reviews overtake.gg",
+      "published_utc": "2026-12-28T15:36:20+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk11TnhMdkdRUngyYlpCWW15ejNLMENxcUcyNGxZdUdhVzRXTG9LSUJoSXl6NXBKUHhlLUZpOFF6cWlCZHM4RjV1bkJvWnA0cV9jR3YwNGZ5R1U2c3VMM05mWkhfRWJ4YlVadG5MeGx2NEpDVmo4YkdEcEpQWkExcmpPcFNBckRadnFxanh0VW53QQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T15:36:20+00:00",
+          "title": "Semetín (Barum Czech Rally Zlín) - Reviews - overtake.gg"
         }
       ]
     },

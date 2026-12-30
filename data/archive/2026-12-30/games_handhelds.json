@@ -6,6 +6,32 @@
   "status": "candidate_collection_only",
   "items": [
     {
+      "id": "b9adcbddada8fc59e39382f9",
+      "topic": "racing_games",
+      "title": "Apex Radio - Voice Race Engineer 1.5.9 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZblZDb0RiU3d0R1FFdUoxLVdhVi1FTkhBTzIxNTZxYml0eWswMkVUZFNCQ3lEb3RqS29jMGZzUVVldEY1SU5DZDk5c0hXQWdsQnZUTzdwYk5DenpNSmpTdm1EZGc4RExWeklKR2g1cE9DbkJiV3I2R0VxQQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Apex Radio - Voice Race Engineer 1.5.9 overtake.gg",
+      "published_utc": "2026-12-29T16:07:04+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZblZDb0RiU3d0R1FFdUoxLVdhVi1FTkhBTzIxNTZxYml0eWswMkVUZFNCQ3lEb3RqS29jMGZzUVVldEY1SU5DZDk5c0hXQWdsQnZUTzdwYk5DenpNSmpTdm1EZGc4RExWeklKR2g1cE9DbkJiV3I2R0VxQQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T16:07:04+00:00",
+          "title": "Apex Radio - Voice Race Engineer 1.5.9 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "826c1d84f2918d901eb28d97",
       "topic": "racing_games",
       "title": "ACE UI App Loader - Running custom UI apps in EVO - overtake.gg",
@@ -132,32 +158,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T19:18:38+00:00",
           "title": "Amuse R35 GT-R Phantom 1.0.4 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "8af73daf6e515927fc9bdd64",
-      "topic": "racing_games",
-      "title": "Subida Ciudad de Toledo (Assetto Corsa Rally) - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVJuS3RyWENKanl1Y3NGbkNNdkNfV01mZjluTzRWVUFUYUs1NGFZekp6akRKRmd1a1ZTRnpMbkJ6OVVRLXoyaDNLczVvVW16YTlsajRZY2prTE55OGM0QWRLcjl2WmUxMWJQU0dXU19VVk9ZZ2IteHN4Y09xT3ZBZElWRURTazA1d2VWdQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Subida Ciudad de Toledo (Assetto Corsa Rally) overtake.gg",
-      "published_utc": "2026-12-30T00:27:29+00:00",
-      "date_jst": "2026-12-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVJuS3RyWENKanl1Y3NGbkNNdkNfV01mZjluTzRWVUFUYUs1NGFZekp6akRKRmd1a1ZTRnpMbkJ6OVVRLXoyaDNLczVvVW16YTlsajRZY2prTE55OGM0QWRLcjl2WmUxMWJQU0dXU19VVk9ZZ2IteHN4Y09xT3ZBZElWRURTazA1d2VWdQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T00:27:29+00:00",
-          "title": "Subida Ciudad de Toledo (Assetto Corsa Rally) - overtake.gg"
         }
       ]
     },
@@ -839,6 +839,32 @@
       ]
     },
     {
+      "id": "096162f35d596cca50916dda",
+      "topic": "handhelds",
+      "title": "Entropia Universe - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrSTBRbVVhVTBicnlWdmhJVUUxZmZzdjZhekVYX2hYRXM4MXF4M1FGTlUxZk5VSmR5aTJpT2VCV3JPYjJTQllhRFRjSVVMYktNc2pkSnVNaWJWSm8?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Entropia Universe Steam",
+      "published_utc": "2026-12-29T15:25:29+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrSTBRbVVhVTBicnlWdmhJVUUxZmZzdjZhekVYX2hYRXM4MXF4M1FGTlUxZk5VSmR5aTJpT2VCV3JPYjJTQllhRFRjSVVMYktNc2pkSnVNaWJWSm8?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T15:25:29+00:00",
+          "title": "Entropia Universe - Steam"
+        }
+      ]
+    },
+    {
       "id": "a7d76f1eb0723ba578448232",
       "topic": "handhelds",
       "title": "TankRat Demo Patch 0.0.90638 - Steam",
@@ -1405,7 +1431,7 @@
       "source": "Steam racing updates",
       "publisher": "Steam",
       "description": "CGMagazine Steam",
-      "published_utc": "2026-12-29T16:01:28+00:00",
+      "published_utc": "2026-12-29T21:03:57+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1418,7 +1444,7 @@
           "source": "Steam racing updates",
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T16:01:28+00:00",
+          "published_utc": "2026-12-29T21:03:57+00:00",
           "title": "CGMagazine - Steam"
         }
       ]
@@ -1907,6 +1933,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "21e50758d848",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xZGNidEstVXRFNnhFcUxTNnNESHAxUWJVeXJYeWFYTm56WmUxM2p2c0staEQ4bnQzSG11ZzlfSUpkd1l1MjgzdnJzYUFXNFVVYktMM0ZWOGRQQ2YxcDZuVi1mQWY4RjFTbjV1SnFlWktNc3lOOWZ2b0pmTU4?oc=5",
@@ -1915,6 +1942,294 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T12:37:57+00:00",
           "title": "segundo puerto suspiro del moro 0.5 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "46f30b568e37744980e83768",
+      "topic": "handhelds",
+      "title": "DroidDeck quietly became the easiest way to find and install Android ports of PC games - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iWDdqYnBkbF9lT083cVR5ZkRVT1k1aFJySjBLQTcyM3dEWG83UGlGd3J0TzdacGdyUUxRSEVEelQ2a093Tzc5azI1N3Q4V215cUFaOG5PX08wX2dSOVd2bUJDaHZwZ25QVWYtaDBNQmw?oc=5",
+      "source": "Android Authority Handheld",
+      "publisher": "Android Authority",
+      "description": "DroidDeck quietly became the easiest way to find and install Android ports of PC games Android Authority",
+      "published_utc": "2026-12-30T08:57:00+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iWDdqYnBkbF9lT083cVR5ZkRVT1k1aFJySjBLQTcyM3dEWG83UGlGd3J0TzdacGdyUUxRSEVEelQ2a093Tzc5azI1N3Q4V215cUFaOG5PX08wX2dSOVd2bUJDaHZwZ25QVWYtaDBNQmw?oc=5",
+          "source": "Android Authority Handheld",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T08:57:00+00:00",
+          "title": "DroidDeck quietly became the easiest way to find and install Android ports of PC games - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "6dcf3536beca5e898a0a58d3",
+      "topic": "handhelds",
+      "title": "TankRat Demo Patch 0.0.90638 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUlfdC1jVjdjYWVWb2JFZ1hhRFBuQ0pONzVibFZNVWx5Yml4aHJ4Sjc2UWtZQnBSYnFmcDBvV3pKYTlBRlRKTzF4UExtTGJUQjhzTHZfMWFzbVpCWVQ5eVR1dHd3dXVOSDhVeVRoMmE3ZmpYaVIwSWZfcHJ3Ylcya3FidEszby1LaUQxc2ZqUW02Y0kyNC1ldWhR?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "TankRat Demo Patch 0.0.90638 Steam",
+      "published_utc": "2026-12-30T14:10:10+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "be3788cdd316",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbUlfdC1jVjdjYWVWb2JFZ1hhRFBuQ0pONzVibFZNVWx5Yml4aHJ4Sjc2UWtZQnBSYnFmcDBvV3pKYTlBRlRKTzF4UExtTGJUQjhzTHZfMWFzbVpCWVQ5eVR1dHd3dXVOSDhVeVRoMmE3ZmpYaVIwSWZfcHJ3Ylcya3FidEszby1LaUQxc2ZqUW02Y0kyNC1ldWhR?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T14:10:10+00:00",
+          "title": "TankRat Demo Patch 0.0.90638 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "870cffb7bd3fc20978e7059c",
+      "topic": "handhelds",
+      "title": "Fall Up - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTm1QNjlwU2k5R0VTY3ZxWUFta21LeEVzZ0xoOV9ZUks3OGpFWTFvaHVYNVJSTFVjMWZrdWlxZHBfbHcybHBqbDdXdzd1N2pJSGdrdk1QcGt5UWRiUmN4MFJpdS1zdXdUTlY3V3JmMk15clo3MnB5UGdB?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Fall Up Steam",
+      "published_utc": "2026-12-29T21:23:08+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wTm1QNjlwU2k5R0VTY3ZxWUFta21LeEVzZ0xoOV9ZUks3OGpFWTFvaHVYNVJSTFVjMWZrdWlxZHBfbHcybHBqbDdXdzd1N2pJSGdrdk1QcGt5UWRiUmN4MFJpdS1zdXdUTlY3V3JmMk15clo3MnB5UGdB?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T21:23:08+00:00",
+          "title": "Fall Up - Steam"
+        }
+      ]
+    },
+    {
+      "id": "521de35139f1fa4b7e5fca54",
+      "topic": "handhelds",
+      "title": "TechSpot - Asus, Acer, and MSI are sitting on almost $20 billion in inventory because PCs cost too much right now - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDdhbFBJOHcxeE5MeTZFVjNmSDRGT052eTRZMGszQWs3dlQxU0s5Uk5JZFZnY3VMeUgtY1YxZUN1VDhURGFOYkVSTHFPc2FsOFVRa2x3UmI3RmI3UVFWZzRteHVqT0NneEtYU0R3aWI2X2djR0cxMU0xSkdfMDFiTFJyakxZeklL?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "TechSpot - Asus, Acer, and MSI are sitting on almost $20 billion in inventory because PCs cost too much right now Steam",
+      "published_utc": "2026-12-30T04:45:41+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZDdhbFBJOHcxeE5MeTZFVjNmSDRGT052eTRZMGszQWs3dlQxU0s5Uk5JZFZnY3VMeUgtY1YxZUN1VDhURGFOYkVSTHFPc2FsOFVRa2x3UmI3RmI3UVFWZzRteHVqT0NneEtYU0R3aWI2X2djR0cxMU0xSkdfMDFiTFJyakxZeklL?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T04:45:41+00:00",
+          "title": "TechSpot - Asus, Acer, and MSI are sitting on almost $20 billion in inventory because PCs cost too much right now - Steam"
+        }
+      ]
+    },
+    {
+      "id": "edb01008497ff2d675ca0336",
+      "topic": "racing_games",
+      "title": "RISE Motordrome (Bugesera, Rwanda) - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPaGNWVDhQQTk5YTAtX3daek9VaVEzZXhSQTFEM3RlR0lZTUF6Z2FESEtzdHlFYW1DYjlxc0puOFMxV2RPV2doNlFZRHpkMGFXMnc2UXpLcUJhbTJIZ3ZpOTBNekxDWWljUDFQWmlpUkJjdHNiOGotbGV0ZEk?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "RISE Motordrome (Bugesera, Rwanda) overtake.gg",
+      "published_utc": "2026-12-29T17:28:28+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPaGNWVDhQQTk5YTAtX3daek9VaVEzZXhSQTFEM3RlR0lZTUF6Z2FESEtzdHlFYW1DYjlxc0puOFMxV2RPV2doNlFZRHpkMGFXMnc2UXpLcUJhbTJIZ3ZpOTBNekxDWWljUDFQWmlpUkJjdHNiOGotbGV0ZEk?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T17:28:28+00:00",
+          "title": "RISE Motordrome (Bugesera, Rwanda) - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "0d2df313e7e8dee088ab08a0",
+      "topic": "racing_games",
+      "title": "segundo puerto suspiro del moro 0.5 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRTlKYV9oRVBkSTB3VHZPcWdYSDZyYXpfVTJycE9PWUxLRXlQWkVxTURJQ0dBdUVfdFhROEFWb1Vpajg3RVFiM2FaY0FuU2ZLV2FEaE0wNk1oT3V4NHlfdUlFWUx6YjV5SlIyVVdrM3JhaUgzWllmdmdTTEc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "segundo puerto suspiro del moro 0.5 overtake.gg",
+      "published_utc": "2026-12-30T11:38:49+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "21e50758d848",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDRTlKYV9oRVBkSTB3VHZPcWdYSDZyYXpfVTJycE9PWUxLRXlQWkVxTURJQ0dBdUVfdFhROEFWb1Vpajg3RVFiM2FaY0FuU2ZLV2FEaE0wNk1oT3V4NHlfdUlFWUx6YjV5SlIyVVdrM3JhaUgzWllmdmdTTEc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T11:38:49+00:00",
+          "title": "segundo puerto suspiro del moro 0.5 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "d742291778405ba9baa00fed",
+      "topic": "racing_games",
+      "title": "Singapore 2018 – Marina Bay Street Circuit for F1 25 [Swofty] 1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGhxaW9QQ25uUjNsQnhsbDFScFBWU1g0SGxYMUpmWlg4dXc4T2JXaFBFenRkYklYSVNET3VITDlqMTIyUHFPaEVLTmdsQll6OFAwZHkyVnpsNVhWT0ZnRGJyVUVRRGdTSFQyZlNHMFBwemxVNHFVYTFqZ0NvczF1NXh5cTlEY0RGd0ZPME9LUFFBMExmMmg4bGhTUktlS3pnUjBzdHBpRGIwaU1q?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Singapore 2018 – Marina Bay Street Circuit for F1 25 [Swofty] 1.0.0 overtake.gg",
+      "published_utc": "2026-12-30T12:29:00+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGhxaW9QQ25uUjNsQnhsbDFScFBWU1g0SGxYMUpmWlg4dXc4T2JXaFBFenRkYklYSVNET3VITDlqMTIyUHFPaEVLTmdsQll6OFAwZHkyVnpsNVhWT0ZnRGJyVUVRRGdTSFQyZlNHMFBwemxVNHFVYTFqZ0NvczF1NXh5cTlEY0RGd0ZPME9LUFFBMExmMmg4bGhTUktlS3pnUjBzdHBpRGIwaU1q?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T12:29:00+00:00",
+          "title": "Singapore 2018 – Marina Bay Street Circuit for F1 25 [Swofty] 1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "2561c68a103b9e9fa3d93a2a",
+      "topic": "racing_games",
+      "title": "Semetín (Barum Czech Rally Zlín) v0.9.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2VtYjdicDJXMUpSRlc1bDJiRnFQNlRaTU12bDBhMzJmZWdWRU9CbmpCaFB0WGF3MW9Qa3Zwb3pLc1ZzbVMwTG02cUpHYS1xZlp1dzV4Z0xSVnFDcUUzVTFueUFNRy1OcHpSalRVcGpHZlphUDNyejNmMll6Y0IycDEtMlQ3NGY2?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Semetín (Barum Czech Rally Zlín) v0.9.0 overtake.gg",
+      "published_utc": "2026-12-30T01:48:38+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2VtYjdicDJXMUpSRlc1bDJiRnFQNlRaTU12bDBhMzJmZWdWRU9CbmpCaFB0WGF3MW9Qa3Zwb3pLc1ZzbVMwTG02cUpHYS1xZlp1dzV4Z0xSVnFDcUUzVTFueUFNRy1OcHpSalRVcGpHZlphUDNyejNmMll6Y0IycDEtMlQ3NGY2?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T01:48:38+00:00",
+          "title": "Semetín (Barum Czech Rally Zlín) v0.9.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "498949a562a177712c55b37f",
+      "topic": "racing_games",
+      "title": "ACR Daily 0.2.25 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vQWlzS04zQlVlVk53amtySzVXWS1SS0o1SUs3OEtIUTJQVW9nSHU3MnAxbUtTOTgtUnF2M3FoNXNOcEVRcG1iV0NHdi1vZFB0cVkzZXZ4VjV3TlhsMldZ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "ACR Daily 0.2.25 overtake.gg",
+      "published_utc": "2026-12-30T13:02:35+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vQWlzS04zQlVlVk53amtySzVXWS1SS0o1SUs3OEtIUTJQVW9nSHU3MnAxbUtTOTgtUnF2M3FoNXNOcEVRcG1iV0NHdi1vZFB0cVkzZXZ4VjV3TlhsMldZ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T13:02:35+00:00",
+          "title": "ACR Daily 0.2.25 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "f636359a5f814c2ad51d2b92",
+      "topic": "racing_games",
+      "title": "Audi R26 (2026) – Hülkenberg #27 & Bortoleto #5 | RSS Formula Hybrid 2026 1.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXJUSGNmdUw5TjNWSVRtRm45eG0yY3BxZHBzVmZFRFpib25DRWpNY2VyWThmN04ybTcyUHJ3eFhkVkZQV01GTHplODJhSWZydUNlS0szQVBZb0huZjF2TnFReXJBSUUwOEQ2Z0RUREZET3YzZ1pqWFhNUXo0cWVZWnZVOWhUNnF6bHM1eVNkOVJVNnFDbG5Ha2dSc19nWlM0QWpaYWR5TTRMWjI0M0Qwd292eFJ3VTJ4WS04?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Audi R26 (2026) – Hülkenberg #27 & Bortoleto #5 | RSS Formula Hybrid 2026 1.0 overtake.gg",
+      "published_utc": "2026-12-30T13:51:39+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXJUSGNmdUw5TjNWSVRtRm45eG0yY3BxZHBzVmZFRFpib25DRWpNY2VyWThmN04ybTcyUHJ3eFhkVkZQV01GTHplODJhSWZydUNlS0szQVBZb0huZjF2TnFReXJBSUUwOEQ2Z0RUREZET3YzZ1pqWFhNUXo0cWVZWnZVOWhUNnF6bHM1eVNkOVJVNnFDbG5Ha2dSc19nWlM0QWpaYWR5TTRMWjI0M0Qwd292eFJ3VTJ4WS04?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T13:51:39+00:00",
+          "title": "Audi R26 (2026) – Hülkenberg #27 & Bortoleto #5 | RSS Formula Hybrid 2026 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "6b6e3ef09fa00da43cfc8b26",
+      "topic": "racing_games",
+      "title": "AI Line Studio – Fix and edit AI lines inside Assetto Corsa - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDNGRWhJOTdKOGdrdU4zV01IdVIybTJ6dVoxM2tfYmxUWWpkNmw1Wkh5dE5NeGhaT3M2b1VmQjlPWDJkV2NTakNRSExpRkJpSG4tb2xPbDQtMDVQUVAtLVNSOFNtMDM3cTVuQV9GRExKS01rZWxMNXZQbDN0M0N4aFBQbkJjTm1nWnNxWVB3UVZtcFU1anlscGJWYWU0OFdmZlJUejBYTll0bldZ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "AI Line Studio – Fix and edit AI lines inside Assetto Corsa overtake.gg",
+      "published_utc": "2026-12-29T15:28:02+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDNGRWhJOTdKOGdrdU4zV01IdVIybTJ6dVoxM2tfYmxUWWpkNmw1Wkh5dE5NeGhaT3M2b1VmQjlPWDJkV2NTakNRSExpRkJpSG4tb2xPbDQtMDVQUVAtLVNSOFNtMDM3cTVuQV9GRExKS01rZWxMNXZQbDN0M0N4aFBQbkJjTm1nWnNxWVB3UVZtcFU1anlscGJWYWU0OFdmZlJUejBYTll0bldZ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T15:28:02+00:00",
+          "title": "AI Line Studio – Fix and edit AI lines inside Assetto Corsa - overtake.gg"
         }
       ]
     },
@@ -2022,6 +2337,162 @@
         }
       ],
       "prerelease": false
+    },
+    {
+      "id": "f83cd381b5d42a602cbddeb4",
+      "topic": "emulators",
+      "title": "Merged PR #20281: CI: Use clang 23 in freebsd",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20281",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "- Use clang 23 in freebsd (maybe this fixes the build)",
+      "published_utc": "2026-12-30T12:53:39+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20281",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-30T12:53:39+00:00",
+          "title": "Merged PR #20281: CI: Use clang 23 in freebsd"
+        }
+      ]
+    },
+    {
+      "id": "5b3926ea1f8d2c14e5e156bb",
+      "topic": "emulators",
+      "title": "Merged PR #20273: Loader: Fix stop counter in resume in perform_kill",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20273",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "- For some reason read_counter was passed to CallFromMainThread instead of the emulation identifier. - Prevent passing anything other than stop_counter_t to CallFromMainThread.",
+      "published_utc": "2026-12-30T12:14:21+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20273",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-30T12:14:21+00:00",
+          "title": "Merged PR #20273: Loader: Fix stop counter in resume in perform_kill"
+        }
+      ]
+    },
+    {
+      "id": "d88eb7bf44f2b17ed87139ab",
+      "topic": "emulators",
+      "title": "Merged PR #20280: Update 7zip",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20280",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "- Update 7zip to [26.07](https://github.com/ip7z/7zip/releases/tag/26.07) - Fix new licenses folder sorting in gitignore - Add more info to version_check.sh",
+      "published_utc": "2026-12-30T11:21:04+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20280",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-30T11:21:04+00:00",
+          "title": "Merged PR #20280: Update 7zip"
+        }
+      ]
+    },
+    {
+      "id": "ad0593c48bd6eaba44e7e9ce",
+      "topic": "emulators",
+      "title": "Merged PR #19459: Loader: add read-only CHD disc image support",
+      "url": "https://github.com/RPCS3/rpcs3/pull/19459",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "Adds read-only loading of standalone CHDv5 images containing decrypted PS3 ISO data. Images are recognized by their contents and work through the existing disc-image boot, add-game, scanning and drag-and-drop paths. File dialogs include `.chd`. ### Implementation - Reuses ISO filesystem parsing, with one shared positional source per archive so open",
+      "published_utc": "2026-12-30T09:24:38+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/19459",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-30T09:24:38+00:00",
+          "title": "Merged PR #19459: Loader: add read-only CHD disc image support"
+        }
+      ]
+    },
+    {
+      "id": "7edf899551f16873b99141f3",
+      "topic": "emulators",
+      "title": "Merged PR #20267: [SPU LLVM] Optimize `FI`'s folds by removing needless adjustment and shortening clamping",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20267",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "The `FI` instruction sometimes needs to perform an adjustment based on a calculation between the input's mantissas. However, when paired with the `FREST` or `FRSQEST` instructions this is never needed (we know all possible mantissas from their LUTs and they are too large). Removing that saves on a few operations. Additionally, this patch avoids sep",
+      "published_utc": "2026-12-30T08:19:30+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20267",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-30T08:19:30+00:00",
+          "title": "Merged PR #20267: [SPU LLVM] Optimize `FI`'s folds by removing needless adjustment and shortening clamping"
+        }
+      ]
+    },
+    {
+      "id": "78452eea7a74b2817b77eb78",
+      "topic": "emulators",
+      "title": "Merged PR #20279: [AArch64] Fix crashes with safe SPU block size",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20279",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "Critical fix since spu_dispatcher also needs to be added to the faux_function_list (as it also gets set to GHC calling convention), big thanks to @Megamouse for pointing this out internally on Discord.",
+      "published_utc": "2026-12-30T03:59:49+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20279",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-30T03:59:49+00:00",
+          "title": "Merged PR #20279: [AArch64] Fix crashes with safe SPU block size"
+        }
+      ]
     },
     {
       "id": "a70e5b33806509b91ee58672",

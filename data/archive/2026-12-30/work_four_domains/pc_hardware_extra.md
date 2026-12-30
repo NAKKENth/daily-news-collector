@@ -1,5 +1,6 @@
 # pc_hardware | 2026-12-30 JST | 補完候補。該当項目に限り確認。
-C0004 Azure - Microsoft Q&A | Microsoft Learn | 索04:39 | support_or_catalog
+C0004 export-compliance-review - AMD | AMD | 索14:10 | unclear_review
+C0006 Azure - Microsoft Q&A | Microsoft Learn | 索04:39 | support_or_catalog
 C0009 403 Authorization Failed on NVIDIA NIM Chat Completions API | NVIDIA Developer Forums | 索07:36 | support_or_catalog
 C0010 Escalation: Inception member locked out, both admin contacts are alias addresses, no reply from Inception email since 12 Dec | NVIDIA Developer Forums | 索01:38 | support_or_catalog
 C0011 This is a disaster | NVIDIA Developer Forums | 索04:30 | support_or_catalog
@@ -48,10 +49,18 @@ C0147 cant sign in | Microsoft Learn | 索22:45 | support_or_catalog
 C0148 Many files missing after moving them to & organizing them in Personal Vault | Microsoft Learn | 索17:39 | support_or_catalog
 C0149 New Outlook attachment is not opening | Microsoft Learn | 索20:50 | support_or_catalog
 C0150 Pixenova – AI Video Upscaler - Windows官方下载 | 微软应用商店 | Microsoft Store | 索20:25 | support_or_catalog
-C0155 Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97 | TechPowerUp | RSS22:24 | https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97 | check_windows_impact
-C0170 Razer Barracuda V2 Pro review: Even more portable | Tom’s Hardware | RSS01:00 | https://www.tomshardware.com/peripherals/gaming-headsets/razer-barracuda-v2-pro-review | unclear_review
-C0174 Ciberataques em Portugal: dezembro soma 76 inquéritos e Estado usa Windows Server 2003 | VideoCardz | RSS03:06 | https://tugatech.com.pt/t96401-ciberataques-em-portugal-dezembro-soma-76-inqueritos-e-estado-usa-windows-server-2003 | check_windows_impact
-C0178 WinPOPBit 1.1 desbloqueia Windows 11 em PCs com Core 2 Duo, Athlon 64 e Pentium 4 | TugaTech | VideoCardz | RSS02:12 | https://tugatech.com.pt/t96395-winpopbit-1-1-desbloqueia-windows-11-em-pcs-com-core-2-duo-athlon-64-e-pentium-4 | check_windows_impact
-C0209 Microsoft Support Technician Allegedly Used Unofficial Hacking Group’s PowerShell Script To Crack Customer’s Genuine Windows 11 Pro Copy | Wccftech | 記事05:12 | https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro | check_windows_impact
-C0226 Cubi NUC AI+ (3MG) im Test: MSIs derzeit stärkster kubischer Mini-PC | ComputerBase | 記事20:00 | https://www.computerbase.de/artikel/pc-systeme/msi-cubi-nuc-ai-3mg-mini-pc-test.100807 | unclear_review
-C0256 ReBIOS Boots Windows 98 and XP on PCs That No Longer Have a Legacy BIOS | Hardware Busters | 記事22:08 | https://hwbusters.com/news/rebios-boots-windows-98-and-xp-on-pcs-that-no-longer-have-a-legacy-bios | check_windows_impact
+C0159 Dear NVIDIA | NVIDIA Developer Forums | 索19:01 | support_or_catalog
+C0165 AIMs Overview | AMD Enterprise AI Documentation | 索17:19 | support_or_catalog
+C0166 Onboard a Custom Model | AMD Enterprise AI Documentation | 索22:50 | support_or_catalog
+C0167 Storage Configuration | AMD Enterprise AI Documentation | 索19:39 | support_or_catalog
+C0168 Supported Accelerator Models | AMD Enterprise AI Documentation | 索18:51 | support_or_catalog
+C0169 Tag page: workspaces | AMD Enterprise AI Documentation | 索17:21 | support_or_catalog
+C0170 Deploy AMD Solution Blueprints | AMD Enterprise AI Documentation | 索17:05 | support_or_catalog
+C0171 Partner Solutions | AMD Enterprise AI Documentation | 索17:27 | support_or_catalog
+C0188 Combining two email accounts in Outlook with the same name. | Microsoft Community Hub | 索04:03 | support_or_catalog
+C0202 Razer Barracuda V2 Pro review: Even more portable | Tom’s Hardware | RSS01:00 | https://www.tomshardware.com/peripherals/gaming-headsets/razer-barracuda-v2-pro-review | unclear_review
+C0206 Ciberataques em Portugal: dezembro soma 76 inquéritos e Estado usa Windows Server 2003 | TugaTech | VideoCardz | RSS03:06 | https://tugatech.com.pt/t96401-ciberataques-em-portugal-dezembro-soma-76-inqueritos-e-estado-usa-windows-server-2003 | check_windows_impact
+C0210 WinPOPBit 1.1 desbloqueia Windows 11 em PCs com Core 2 Duo, Athlon 64 e Pentium 4 | TugaTech | VideoCardz | RSS02:12 | https://tugatech.com.pt/t96395-winpopbit-1-1-desbloqueia-windows-11-em-pcs-com-core-2-duo-athlon-64-e-pentium-4 | check_windows_impact
+C0241 Microsoft Support Technician Allegedly Used Unofficial Hacking Group’s PowerShell Script To Crack Customer’s Genuine Windows 11 Pro Copy | Wccftech | 記事05:12 | https://wccftech.com/microsoft-support-uses-massgrave-script-activate-windows-11-pro | check_windows_impact
+C0258 Cubi NUC AI+ (3MG) im Test: MSIs derzeit stärkster kubischer Mini-PC | ComputerBase | 記事20:00 | https://www.computerbase.de/artikel/pc-systeme/msi-cubi-nuc-ai-3mg-mini-pc-test.100807 | unclear_review
+C0288 ReBIOS Boots Windows 98 and XP on PCs That No Longer Have a Legacy BIOS | Hardware Busters | 記事22:08 | https://hwbusters.com/news/rebios-boots-windows-98-and-xp-on-pcs-that-no-longer-have-a-legacy-bios | check_windows_impact

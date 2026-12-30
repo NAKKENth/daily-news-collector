@@ -1,4 +1,4 @@
-# smartphones / 2026-12-30 / 候補 1–29
+# smartphones / 2026-12-30 / 候補 1–31
 
 - [E Inkなのにスクロールが速い！ペン対応スマホ型「BOOX Palma 3」を使ってみた](https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2168633.html) — PC Watch｜優先｜2026-12-29T21:06:00+00:00 UTC｜article_metadata
 - [New details arrive for iPhone 20 Pro, iPhone Air 2, and more](https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more) — 9to5Mac｜優先｜2026-12-29T15:52:03+00:00 UTC｜feed_published
@@ -7,16 +7,16 @@
 - [WhatsApp testing easier way to find recent photos, videos and links on iPhone](https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone) — 9to5Mac｜優先｜2026-12-29T21:16:50+00:00 UTC｜feed_published
 - [You can now control your self-hosted Hermes Agent from your iPhone](https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone) — 9to5Mac｜優先｜2026-12-29T23:05:08+00:00 UTC｜feed_published
 - [iOS 27 adds an all-new app to your iPhone’s Home Screen](https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen) — 9to5Mac｜優先｜2026-12-30T12:15:00+00:00 UTC｜feed_published
-- [2026年のスマホ「ベストバイ」 iPhone Duo、Pixel 11 Pro Fold、Xperia 1 VIIIが変えたモバイル体験](https://www.itmedia.co.jp/mobile/articles/2612/30/news012.html) — ITmedia Mobile｜要確認｜2026-12-30T11:00:00+00:00 UTC｜feed_published
+- [2026年のスマホ「ベストバイ」 iPhone Duo、Pixel 11 Pro Fold、Xperia 1 VIIIが変えたモバイル体験（1/2 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/30/news012.html) — ITmedia Mobile｜要確認｜2026-12-30T11:00:00+00:00 UTC｜article_metadata
 - [Another leak says the iPhone 18e could gain Camera Control](https://www.gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php) — GSMArena｜要確認｜2026-12-29T20:31:02+00:00 UTC｜article_metadata
-- [Appleがついにスマートディスプレイを出すも日本では未発売／Androidのマイナカード開始――2026年10月を振り返る](https://www.itmedia.co.jp/mobile/articles/2612/30/news019.html) — ITmedia Mobile｜要確認｜2026-12-30T11:00:00+00:00 UTC｜feed_published
-- [Galaxy Buds4 Pro and Buds3 Pro can now work as hearing aids in the US](https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php) — GSMArena｜要確認｜2026-12-30T01:31:02+00:00 UTC｜feed_published
+- [Appleがついにスマートディスプレイを出すも日本では未発売／Androidのマイナカード開始――2026年10月を振り返る：Mobile Monthly Top10](https://www.itmedia.co.jp/mobile/articles/2612/30/news019.html) — ITmedia Mobile｜要確認｜2026-12-30T11:00:00+00:00 UTC｜article_metadata
+- [Galaxy Buds4 Pro and Buds3 Pro can now work as hearing aids in the US](https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php) — GSMArena｜要確認｜2026-12-30T01:31:02+00:00 UTC｜article_metadata
 - [Google Pixel 11 シリーズでスクロールやスワイプの不具合が報告。12 月アップデート適用後も発生](https://helentech.jp/news-issue-pixel-11-scrolling-bug-persists-december-update-95345) — HelenTech｜要確認｜2026-12-30T07:59:56+00:00 UTC｜article_metadata
 - [Google desliga o Camera Coach nos Pixel 10 e Pixel 11 a 31 de janeiro de 2027](https://tugatech.com.pt/t96420-google-desliga-o-camera-coach-nos-pixel-10-e-pixel-11-a-31-de-janeiro-de-2027) — VideoCardz｜要確認｜2026-12-29T22:54:07+00:00 UTC｜feed_published
-- [HMD G55 Pro with large 7,000mAh battery launches](https://www.gsmarena.com/hmd_g55_pro_with_large_7000mah_battery_launches_in_egypt-news-76110.php) — GSMArena｜要確認｜2026-12-30T12:13:02+00:00 UTC｜feed_published
-- [Honor Win3 could pair a wide flat screen with a cooling fan](https://www.gsmarena.com/honor_win3_could_pair_a_wide_flat_screen_with_a_cooling_fan-news-76106.php) — GSMArena｜要確認｜2026-12-30T08:42:02+00:00 UTC｜feed_published
-- [Honor X90 Pro Max got a Guinness World Record](https://www.gsmarena.com/honor_x90_pro_max_got_a_guinness_world_record-news-76113.php) — GSMArena｜要確認｜2026-12-30T13:31:02+00:00 UTC｜feed_published
-- [Image of Honor's upcoming wide phone surfaces, camera details leak](https://www.gsmarena.com/image_of_honors_upcoming_wide_phone_surfaces_camera_details_leak-news-76097.php) — GSMArena｜要確認｜2026-12-30T05:02:02+00:00 UTC｜feed_published
+- [HMD G55 Pro with large 7,000mAh battery launches](https://www.gsmarena.com/hmd_g55_pro_with_large_7000mah_battery_launches_in_egypt-news-76110.php) — GSMArena｜要確認｜2026-12-30T12:13:02+00:00 UTC｜article_metadata
+- [Honor Win3 could pair a wide flat screen with a cooling fan](https://www.gsmarena.com/honor_win3_could_pair_a_wide_flat_screen_with_a_cooling_fan-news-76106.php) — GSMArena｜要確認｜2026-12-30T08:42:02+00:00 UTC｜article_metadata
+- [Honor X90 Pro Max got a Guinness World Record](https://www.gsmarena.com/honor_x90_pro_max_got_a_guinness_world_record-news-76113.php) — GSMArena｜要確認｜2026-12-30T13:31:02+00:00 UTC｜article_metadata
+- [Image of Honor&#039;s upcoming wide phone surfaces, camera details leak](https://www.gsmarena.com/image_of_honors_upcoming_wide_phone_surfaces_camera_details_leak-news-76097.php) — GSMArena｜要確認｜2026-12-30T05:02:02+00:00 UTC｜article_metadata
 - [Leak reveals vivo X500 Ultra's main and zoom camera apertures](https://www.gsmarena.com/leak_reveals_vivo_x500_ultras_main_and_zoom_camera_apertures-news-76093.php) — GSMArena｜要確認｜2026-12-29T16:59:02+00:00 UTC｜feed_published
 - [New Apple Accounts in California now come with age checks](https://www.gsmarena.com/new_apple_accounts_in_california_now_come_with_age_checks-news-76112.php) — GSMArena｜要確認｜2026-12-30T14:44:02+00:00 UTC｜feed_published
 - [One UI 9.5 to get Suggest framing and Multi-select for text in photos](https://www.gsmarena.com/one_ui_95_to_get_suggest_framing_and_multiselect_for_text_in_photos-news-76092.php) — GSMArena｜要確認｜2026-12-29T15:41:02+00:00 UTC｜article_metadata
@@ -27,5 +27,7 @@
 - [iPhoneのAIはなぜ微妙なままなのか。Muse人気が突いたスマホ標準AIの弱点](https://pc.watch.impress.co.jp/docs/topic/feature/2168735.html) — PC Watch｜要確認｜2026-12-29T21:30:00+00:00 UTC｜article_metadata
 - [iQOO 16R pre-reservations go live in China](https://www.gsmarena.com/iqoo_16r_prereservations_go_live_in_china-news-76111.php) — GSMArena｜要確認｜2026-12-30T11:01:02+00:00 UTC｜feed_published
 - [vivo T6 Lite 5G teaser reveals a familiar battery size](https://www.gsmarena.com/vivo_t6_lite_5g_teaser_reveals_a_familiar_battery_size-news-76105.php) — GSMArena｜要確認｜2026-12-30T06:41:02+00:00 UTC｜feed_published
-- [【3COINS】3080円の「ウォッチ充電＆ACアダプター」 Apple WatchとUSB Type-C機器を2台同時充電](https://www.itmedia.co.jp/mobile/articles/2612/30/news014.html) — ITmedia Mobile｜要確認｜2026-12-30T01:00:00+00:00 UTC｜feed_published
+- [【3COINS】3080円の「ウォッチ充電＆ACアダプター」　Apple WatchとUSB Type-C機器を2台同時充電](https://www.itmedia.co.jp/mobile/articles/2612/30/news014.html) — ITmedia Mobile｜要確認｜2026-12-30T01:00:00+00:00 UTC｜article_metadata
+- [Samsung Galaxy Z Flip 7 news and reviews, page 14 of 15 - Android Authority](https://news.google.com/rss/articles/CBMifkFVX3lxTFBvdVFNWmExaGU0V1VMd0h0TXNwYzVNSlFnTF9mRWh6QnczNXF2SVNNdTVHWGZ2YjU4enpmZEFwbWk0aXZIMnlOMW1XSmZ4YkdGMGF1Y3NNSjBNQlhTcTR1aWZxYUpKSUxNQk9TSDNWbHhpY0RPWk95X3RORHE5UQ?oc=5) — Android Authority TWS｜要確認｜2026-12-30T08:31:08+00:00 UTC｜discovery_index
+- [Samsung Galaxy Z Fold 7 news and reviews, page 21 of 22 - Android Authority](https://news.google.com/rss/articles/CBMifkFVX3lxTE1WZ2ZJTkdMMlNuMW9tWDc3S05aLWNGbm1Zbkd1OUVMVXNkcEdTajlKZ2dld3NPSnFDZGpSa3R3RUhQRzU2N05JOTFGUjFLQmIwM0N4WGpweDBGRHlQWXZta3FveGFwdDBxMHBhTkx4dkZ2V3ZZSHpKZ1lrdVpLUQ?oc=5) — Android Authority TWS｜要確認｜2026-12-30T13:27:17+00:00 UTC｜discovery_index
 - [\[Stable\] ColorOS 17 is rolling out for the OnePlus Pad Go 2 \[EU ADDED\] - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16R3pfWmo0bDhiOGtpRDdhd3pzdHg5WDdOdzBsVFdNMkd0b216RF80QjdCTmszNVpTd1dKOEpjazlTelBrckxiNTAwVmJWa2FNYk0wWWFyX0ROWEFZNEZCY1BjS0NRWDg?oc=5) — OnePlus Audio｜要確認｜2026-12-29T18:00:51+00:00 UTC｜discovery_index

@@ -32,6 +32,32 @@
       ]
     },
     {
+      "id": "08347a2411935b9c81b16a10",
+      "topic": "tws",
+      "title": "Writer - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "Writer Android Authority",
+      "published_utc": "2026-12-30T13:18:29+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T13:18:29+00:00",
+          "title": "Writer - Android Authority"
+        }
+      ]
+    },
+    {
       "id": "88bf00b50e283966b499c694",
       "topic": "wired",
       "title": "Audio Cable - shenzhenaudio - shenzhenaudio",
@@ -54,6 +80,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T23:20:57+00:00",
           "title": "Audio Cable - shenzhenaudio - shenzhenaudio"
+        }
+      ]
+    },
+    {
+      "id": "990990d683118874ed8ee134",
+      "topic": "wired",
+      "title": "Headphone Cable - Shenzhen Audio - shenzhenaudio",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEF2VTd4aUpCY0c5UjBEdC05ajUxNmVYUl8xaWwwMDlzR2pJRGRFcDVHYlJyY2F4Yk96Vk9sZGNOSU5qb3hwSHZUVXZ3eVpoamtKUjB4OEZYT1ZtN2JVY09VTmNyTzRPNzg4dmd4Y3YzbVFKNEJtZTVfRnVmTUMtM1dENXFXd3o4azIxazg2QXVvRmEzeGdOVE8zZy1BWU1rTHZKSFYtb3lLM3ZyRjJoa25MdXlpU1ViR01IM3BDMVRaUFdsNjl4cXEybjE2b0RsWUNDLW8zYVJZYkNQOFc0ejdB?oc=5",
+      "source": "SHENZHENAUDIO",
+      "publisher": "shenzhenaudio",
+      "description": "Headphone Cable - Shenzhen Audio shenzhenaudio",
+      "published_utc": "2026-12-30T11:29:34+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEF2VTd4aUpCY0c5UjBEdC05ajUxNmVYUl8xaWwwMDlzR2pJRGRFcDVHYlJyY2F4Yk96Vk9sZGNOSU5qb3hwSHZUVXZ3eVpoamtKUjB4OEZYT1ZtN2JVY09VTmNyTzRPNzg4dmd4Y3YzbVFKNEJtZTVfRnVmTUMtM1dENXFXd3o4azIxazg2QXVvRmEzeGdOVE8zZy1BWU1rTHZKSFYtb3lLM3ZyRjJoa25MdXlpU1ViR01IM3BDMVRaUFdsNjl4cXEybjE2b0RsWUNDLW8zYVJZYkNQOFc0ejdB?oc=5",
+          "source": "SHENZHENAUDIO",
+          "publisher": "shenzhenaudio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T11:29:34+00:00",
+          "title": "Headphone Cable - Shenzhen Audio - shenzhenaudio"
         }
       ]
     },
@@ -117,7 +169,7 @@
       "source": "Samsung Audio",
       "publisher": "Samsung",
       "description": "Galaxy Buds On samsung.com",
-      "published_utc": "2026-12-30T05:25:25+00:00",
+      "published_utc": "2026-12-30T08:45:39+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -130,7 +182,7 @@
           "source": "Samsung Audio",
           "publisher": "Samsung",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T05:25:25+00:00",
+          "published_utc": "2026-12-30T08:45:39+00:00",
           "title": "Galaxy Buds On - samsung.com"
         }
       ]
@@ -716,7 +768,7 @@
       "source": "Samsung Audio",
       "publisher": "samsung.com",
       "description": "Galaxy buds is not working samsung.com",
-      "published_utc": "2026-12-29T15:32:55+00:00",
+      "published_utc": "2026-12-29T15:32:41+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -729,7 +781,7 @@
           "source": "Samsung Audio",
           "publisher": "samsung.com",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T15:32:55+00:00",
+          "published_utc": "2026-12-29T15:32:41+00:00",
           "title": "Galaxy buds is not working - samsung.com"
         }
       ]
@@ -1177,6 +1229,32 @@
       ]
     },
     {
+      "id": "ea89f03b3ff3f336957632e8",
+      "topic": "tws",
+      "title": "New Galaxy Buds 3 Pro update brings stability, reliability improvements - SamMobile",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0pfODNEX1F0Mnk5NE5sOGI3UVFhcmtUdGp6N0hoV2xGdFJqUzhPZVpOWnNFc3JwR2tQWDVERlhhNm5fR1VFWk5qZkZCejBEMDlWblVPTmgySHFTUVZFVnN1dm1nYUlicDQwbjRVTVpiLVdZamJUcTFWREdSM3JUVzZiQUJjYjhZd0VmdC1leWl3VHhXQjZDaXJsWVA0enBDTGhLTg?oc=5",
+      "source": "SamMobile",
+      "publisher": "SamMobile",
+      "description": "New Galaxy Buds 3 Pro update brings stability, reliability improvements SamMobile",
+      "published_utc": "2026-12-30T06:15:00+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0pfODNEX1F0Mnk5NE5sOGI3UVFhcmtUdGp6N0hoV2xGdFJqUzhPZVpOWnNFc3JwR2tQWDVERlhhNm5fR1VFWk5qZkZCejBEMDlWblVPTmgySHFTUVZFVnN1dm1nYUlicDQwbjRVTVpiLVdZamJUcTFWREdSM3JUVzZiQUJjYjhZd0VmdC1leWl3VHhXQjZDaXJsWVA0enBDTGhLTg?oc=5",
+          "source": "SamMobile",
+          "publisher": "SamMobile",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T06:15:00+00:00",
+          "title": "New Galaxy Buds 3 Pro update brings stability, reliability improvements - SamMobile"
+        }
+      ]
+    },
+    {
       "id": "154c729726f90d71b362ec05",
       "topic": "tws",
       "title": "Bluetooth® HDT creates new product differentiation opportunities across connected devices | Bluetooth® Technology Website - Bluetooth® Technology Website",
@@ -1538,6 +1616,214 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T04:35:32+00:00",
           "title": "Gustard DAC-R30 - Head-Fi - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "4f9910268e2e47ff915c326d",
+      "topic": "portable_dac",
+      "title": "Questyle QCC Dongle Pro2 Review - Headfonics",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PLU45eUNCbzVOLXZCYWlSZjlGWmNwSnE5M01YNE9mRUpnNm5xaGhVTVVyWEw0WWlxbDJjZEJhMmFWRk1pNVAyekZSbV9nN2J3MEJGazdualdIMWZVU1F3enA1U1FOdw?oc=5",
+      "source": "Headfonics",
+      "publisher": "Headfonics",
+      "description": "Questyle QCC Dongle Pro2 Review Headfonics",
+      "published_utc": "2026-12-30T10:21:44+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PLU45eUNCbzVOLXZCYWlSZjlGWmNwSnE5M01YNE9mRUpnNm5xaGhVTVVyWEw0WWlxbDJjZEJhMmFWRk1pNVAyekZSbV9nN2J3MEJGazdualdIMWZVU1F3enA1U1FOdw?oc=5",
+          "source": "Headfonics",
+          "publisher": "Headfonics",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T10:21:44+00:00",
+          "title": "Questyle QCC Dongle Pro2 Review - Headfonics"
+        }
+      ]
+    },
+    {
+      "id": "81e44c92a0fbaa8b5a5c3d10",
+      "topic": "tws",
+      "title": "You can now dual boot Googlebook OS and macOS, but you’ll want a backup first - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVndlaW00Vk56WTJ1SFJSUmRBSjhVT1JBODA4WDR2VDZVOTB3NHlLbzBGRVNjSGlIdWJpWHl4SFl3MnRrZ2g4TEh5d1FCNmQ3VUJRTVFHdE1uMDdIRUhfWGVwalcwMXB6RVZCdkxreFMwWFZGaFFEX1ZkVzhwTVlISF9TY1U?oc=5",
+      "source": "Android Authority TWS",
+      "publisher": "Android Authority",
+      "description": "You can now dual boot Googlebook OS and macOS, but you’ll want a backup first Android Authority",
+      "published_utc": "2026-12-30T07:08:00+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVndlaW00Vk56WTJ1SFJSUmRBSjhVT1JBODA4WDR2VDZVOTB3NHlLbzBGRVNjSGlIdWJpWHl4SFl3MnRrZ2g4TEh5d1FCNmQ3VUJRTVFHdE1uMDdIRUhfWGVwalcwMXB6RVZCdkxreFMwWFZGaFFEX1ZkVzhwTVlISF9TY1U?oc=5",
+          "source": "Android Authority TWS",
+          "publisher": "Android Authority",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T07:08:00+00:00",
+          "title": "You can now dual boot Googlebook OS and macOS, but you’ll want a backup first - Android Authority"
+        }
+      ]
+    },
+    {
+      "id": "893d6ef197dc0c69769ac506",
+      "topic": "tws",
+      "title": "Samsung Introduces FDA-Cleared Hearing Aid, Additional Features to Galaxy Buds Users in the US - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0xtVW1YWHY0b2tMU3BaTzd1ekZXT3JVYkFjeDZmUTBLT3N0ODdPWWQ3U3VHN2YtOHptZ2xQaTVYcWtKUDBYSTBteU9MX0pjcnhzeU45UmplVjJTY3c0RzZMbnlmX2Q2a20yekRsVFlIQk52RlB6U3F0LWdvRHhTYlROci0xZjVKb0ZEcWc4YlE2SWZCSC1PRTZidDQ3R3F3WHZYZw?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Samsung Introduces FDA-Cleared Hearing Aid, Additional Features to Galaxy Buds Users in the US samsung.com",
+      "published_utc": "2026-12-29T19:35:42+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0xtVW1YWHY0b2tMU3BaTzd1ekZXT3JVYkFjeDZmUTBLT3N0ODdPWWQ3U3VHN2YtOHptZ2xQaTVYcWtKUDBYSTBteU9MX0pjcnhzeU45UmplVjJTY3c0RzZMbnlmX2Q2a20yekRsVFlIQk52RlB6U3F0LWdvRHhTYlROci0xZjVKb0ZEcWc4YlE2SWZCSC1PRTZidDQ3R3F3WHZYZw?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T19:35:42+00:00",
+          "title": "Samsung Introduces FDA-Cleared Hearing Aid, Additional Features to Galaxy Buds Users in the US - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "add69c59c734164b36b93142",
+      "topic": "tws",
+      "title": "💥Galaxy Buds ❣💥 - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaDNILWpjQ29tTm5hYWZHOGxBTGhSenRsd3RFMUxpRy05QzVGSDFTZVR5ZXczbVZOY3Z2eUsyRldYVUJlMnR0WklJc05hcW5sUno4VzFVX2NPRHZnVElyazlNRTdwMHRkQkpHSW1TRGVWQkNnYUZfNktnWFNEOFNoVVpB?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "💥Galaxy Buds ❣💥 samsung.com",
+      "published_utc": "2026-12-29T17:46:46+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaDNILWpjQ29tTm5hYWZHOGxBTGhSenRsd3RFMUxpRy05QzVGSDFTZVR5ZXczbVZOY3Z2eUsyRldYVUJlMnR0WklJc05hcW5sUno4VzFVX2NPRHZnVElyazlNRTdwMHRkQkpHSW1TRGVWQkNnYUZfNktnWFNEOFNoVVpB?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T17:46:46+00:00",
+          "title": "💥Galaxy Buds ❣💥 - samsung.com"
+        }
+      ]
+    },
+    {
+      "id": "478c4a3e9a358fe02320d259",
+      "topic": "portable_dac",
+      "title": "5. K15's signal input and output method description - FiiO",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yWm83TDNkU1AtdTVVZFpoMUtqWmVSRzdqTjBJYlZGekNKdGJISmI1bGlaa0dzNDNwZWc5NkVUNDVkSHhrSWdYN2NCSWxZN0k1MHBoQ1NOSEpHNkRNZkxHZl96d1FTMnMtTTlFdjVEMDY?oc=5",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "5. K15's signal input and output method description FiiO",
+      "published_utc": "2026-12-29T20:24:38+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yWm83TDNkU1AtdTVVZFpoMUtqWmVSRzdqTjBJYlZGekNKdGJISmI1bGlaa0dzNDNwZWc5NkVUNDVkSHhrSWdYN2NCSWxZN0k1MHBoQ1NOSEpHNkRNZkxHZl96d1FTMnMtTTlFdjVEMDY?oc=5",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T20:24:38+00:00",
+          "title": "5. K15's signal input and output method description - FiiO"
+        }
+      ]
+    },
+    {
+      "id": "48a392186912a6b4cff06056",
+      "topic": "portable_dac",
+      "title": "Portable Android HD Digital Turntable-DT11_picture - FiiO",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE03a2k0eVY0a2oyd3NKLUtsN1VWVzljYW1FbTljSElNZGxQbmlPWVJtLWlTQkUyT1VvWG02WUY1S0V1X1U?oc=5",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "Portable Android HD Digital Turntable-DT11_picture FiiO",
+      "published_utc": "2026-12-30T01:23:12+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE03a2k0eVY0a2oyd3NKLUtsN1VWVzljYW1FbTljSElNZGxQbmlPWVJtLWlTQkUyT1VvWG02WUY1S0V1X1U?oc=5",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T01:23:12+00:00",
+          "title": "Portable Android HD Digital Turntable-DT11_picture - FiiO"
+        }
+      ]
+    },
+    {
+      "id": "167f39eaba43b7fb4e00eccb",
+      "topic": "bluetooth_dac",
+      "title": "FIIO BTR19 Firmware Update: Bluetooth V1.0 & UAC V1.0 Now Available!-FIIO---BORN FOR MUSIC - FiiO",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44OFM5LURWUU1UbkE4TGw2VUtpZnpORWh0VHZJUm96YVJpRXBKbXFOV2NNdG5nWmJEM3J2Und0Qnd1QWdZZXhsTGVPVnZ2VG1jeDdBSw?oc=5",
+      "source": "FiiO",
+      "publisher": "FiiO",
+      "description": "FIIO BTR19 Firmware Update: Bluetooth V1.0 & UAC V1.0 Now Available!-FIIO---BORN FOR MUSIC FiiO",
+      "published_utc": "2026-12-30T10:13:43+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44OFM5LURWUU1UbkE4TGw2VUtpZnpORWh0VHZJUm96YVJpRXBKbXFOV2NNdG5nWmJEM3J2Und0Qnd1QWdZZXhsTGVPVnZ2VG1jeDdBSw?oc=5",
+          "source": "FiiO",
+          "publisher": "FiiO",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T10:13:43+00:00",
+          "title": "FIIO BTR19 Firmware Update: Bluetooth V1.0 & UAC V1.0 Now Available!-FIIO---BORN FOR MUSIC - FiiO"
+        }
+      ]
+    },
+    {
+      "id": "b1badefc74642aee9a3056fc",
+      "topic": "portable_dac",
+      "title": "SMSL SU-1 DSP DAC: measurements and review - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelN4SV9pWDJJQzNSbElEcktSNW1RZVVwbi1VY0NLOWZzTnVQVkJJaW9sV3VCbzRoSFdsaGNHOWswb29pZ3RXdGpUZHVjT21IUTgxRlN4ZXZPcWpKVHZVS19MSUxxMVV2eXVBUFZJXzhfYzBwaU01RTdna0U5azFSRkYtSkROODNyMzZGVGtSVW5JYjhGRVF4SE8wNFRRZUdiczJUYUk3NTNLdGs?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "SMSL SU-1 DSP DAC: measurements and review Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-30T10:49:36+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelN4SV9pWDJJQzNSbElEcktSNW1RZVVwbi1VY0NLOWZzTnVQVkJJaW9sV3VCbzRoSFdsaGNHOWswb29pZ3RXdGpUZHVjT21IUTgxRlN4ZXZPcWpKVHZVS19MSUxxMVV2eXVBUFZJXzhfYzBwaU01RTdna0U5azFSRkYtSkROODNyMzZGVGtSVW5JYjhGRVF4SE8wNFRRZUdiczJUYUk3NTNLdGs?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T10:49:36+00:00",
+          "title": "SMSL SU-1 DSP DAC: measurements and review - Audio Science Review (ASR) Forum"
         }
       ]
     },

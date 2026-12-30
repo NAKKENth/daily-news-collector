@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "efcbe4f0fc778b9a07afe8f2",
-      "topic": "pc",
-      "title": "Community Forums - AMD",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "Community Forums AMD",
-      "published_utc": "2026-12-27T14:23:16+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5N3owS202NVZVWnNvTURNeDdLcGxfWTZBR19WUF95MnlkZmtjWnJONUxlY3dTa1pJLVNlUTdUZnJvalZtQVJidXVvUUU2aDE4NEU1Ul9GeEtqZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T14:23:16+00:00",
-          "title": "Community Forums - AMD"
-        }
-      ]
-    },
-    {
       "id": "56e31b9081e64dd0f8647482",
       "topic": "pc",
       "title": "AI Playground - Free download and install on Windows - Microsoft Store",
@@ -236,6 +210,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-27T08:00:00+00:00",
           "title": "Top Eleven Be a Soccer Manager - Free download and play on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "58bce9ee7e4f295bd885d9e5",
+      "topic": "ai",
+      "title": "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year Reuters",
+      "published_utc": "2026-12-27T08:00:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T08:00:00+00:00",
+          "title": "Wall St Week Ahead: Investors eye Fed minutes to close out volatile US stocks year - Reuters"
         }
       ]
     },
@@ -769,7 +769,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
-      "published_utc": "2026-12-27T00:12:00+00:00",
+      "published_utc": "2026-12-27T00:32:35+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -782,7 +782,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T00:12:00+00:00",
+          "published_utc": "2026-12-27T00:32:35+00:00",
           "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters"
         }
       ]
@@ -2382,7 +2382,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers Reuters",
-      "published_utc": "2026-12-27T07:11:00+00:00",
+      "published_utc": "2026-12-27T07:16:26+00:00",
       "date_jst": "2026-12-27",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2395,7 +2395,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T07:11:00+00:00",
+          "published_utc": "2026-12-27T07:16:26+00:00",
           "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers - Reuters"
         }
       ]
@@ -3803,6 +3803,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-27T10:25:14+00:00",
           "title": "My secondary Microsoft account that I use for login on my primary Microsoft account was blocked for seemingly no reason. - Microsoft Learn"
+        }
+      ]
+    },
+    {
+      "id": "9397db7f8df55e8e23a55b75",
+      "topic": "pc",
+      "title": "PairPlay - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOW5Kd3RwUEUzWWZ0c2xoWVAxRS0wWWFnTGM3NWQ4dThVWm5RWkVWWXNYZk4yOHJnUTFEaHZwSlBxT2xIa1N4M0NqMDAtUEdkZG11YWtqSm9IODhVRldNeUJOcUtDb1RJZk5zTFA2Rk9ucGxyWUFtNkZqS1hqa0xtQzhJZGhQUjZqWEVuS0dn?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "PairPlay Microsoft",
+      "published_utc": "2026-12-27T08:00:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOW5Kd3RwUEUzWWZ0c2xoWVAxRS0wWWFnTGM3NWQ4dThVWm5RWkVWWXNYZk4yOHJnUTFEaHZwSlBxT2xIa1N4M0NqMDAtUEdkZG11YWtqSm9IODhVRldNeUJOcUtDb1RJZk5zTFA2Rk9ucGxyWUFtNkZqS1hqa0xtQzhJZGhQUjZqWEVuS0dn?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T08:00:00+00:00",
+          "title": "PairPlay - Microsoft"
         }
       ]
     },

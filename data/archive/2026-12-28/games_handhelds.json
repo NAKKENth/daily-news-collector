@@ -188,6 +188,32 @@
       ]
     },
     {
+      "id": "d2c880a28d4cd9b5491eba2f",
+      "topic": "racing_games",
+      "title": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSVhHZGNKWEF5Nmlnb3VUVWFJUXEtWXVINEpzZXI3cUFTa01aNHBMMU1RV1dIdTd5b09tSnp1OVNoSkhSU3F1Rms3d2ZBUXJjRFVHMkhZVjZJRHdCbFo3TDlyYnJzVG5YQnM5ZWhnSEZaQnEtUnFCOHM2VG9JUElOdE5acURiRDd0Mm53eXNEenlDeU1fVmZLdklFckYwdzhUYmFDSDMxY2hyOUNmZTFFOEF3Zm9WOXkyZFEtRUhhU3ExYmJxRU5BOG5qUEtRV05uU085SHp6ODk4VVdrZTRrd1ZZVnh1VDlqY21j?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews overtake.gg",
+      "published_utc": "2026-12-28T10:00:01+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSVhHZGNKWEF5Nmlnb3VUVWFJUXEtWXVINEpzZXI3cUFTa01aNHBMMU1RV1dIdTd5b09tSnp1OVNoSkhSU3F1Rms3d2ZBUXJjRFVHMkhZVjZJRHdCbFo3TDlyYnJzVG5YQnM5ZWhnSEZaQnEtUnFCOHM2VG9JUElOdE5acURiRDd0Mm53eXNEenlDeU1fVmZLdklFckYwdzhUYmFDSDMxY2hyOUNmZTFFOEF3Zm9WOXkyZFEtRUhhU3ExYmJxRU5BOG5qUEtRV05uU085SHp6ODk4VVdrZTRrd1ZZVnh1VDlqY21j?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:00:01+00:00",
+          "title": "Simplified Launcher for F1 25 | Used to quickly manage and launch mods - Reviews - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "06c6b57b1c72ca4168e1848d",
       "topic": "racing_games",
       "title": "Pocket Gamer - Steam",
@@ -2292,6 +2318,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "34fd18aa5d5a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSk5YY2JiNmNPM3VTUm9xS0NUbENGWnJiOUNuTGJrdWpLWHVzaGpwOTN0VXZfYnJUYnp0ejVFbUQwYVhuTmRFalVYZFBqTGtSYmk3ZzVZTHgwWkhkR3NpaVRvbzdBSDF4TUtPLURFclM3QjhxelJLM1p0REJoN2hyTTlpdGhZUlRscjlnYWhBWlpEa0Ri?oc=5",
@@ -2693,6 +2720,137 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T04:30:04+00:00",
           "title": "2014 Formula TV HUD for Assetto Corsa - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "7c6a26c9d78fca454d2a0c40",
+      "topic": "racing_games",
+      "title": "Liftoff®: FPV Drone Racing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVzhyXzI5blpUQTFfSm93aGRsUWlsX2lFZldsWm5heEV1dTZBaVFwSEthbkRNZVBYbWw3T0RtWkR4d3F2Uk8xZE5sZXk1a3ZUaDlvRG44X1VoTUhGb19KRTNqZzY1ZnJqVTJEZVNXTGVocnp1SHI4SnQxd1BieERacDdfaWsyVkdnNzdyN0JCUlc2dzJNTHJ3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Liftoff®: FPV Drone Racing Steam",
+      "published_utc": "2026-12-28T10:10:56+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVzhyXzI5blpUQTFfSm93aGRsUWlsX2lFZldsWm5heEV1dTZBaVFwSEthbkRNZVBYbWw3T0RtWkR4d3F2Uk8xZE5sZXk1a3ZUaDlvRG44X1VoTUhGb19KRTNqZzY1ZnJqVTJEZVNXTGVocnp1SHI4SnQxd1BieERacDdfaWsyVkdnNzdyN0JCUlc2dzJNTHJ3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:10:56+00:00",
+          "title": "Liftoff®: FPV Drone Racing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3c9eef79897158969328bfd0",
+      "topic": "racing_games",
+      "title": "RENNSPORT - Time Trial Challenge: Smyrlis Racing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWmlsRzAyT1VrbFhNR1Q0RmdxOFVsblhVdXg4dFVEOFJ1SllkMUZHUEgxRy0tZE5HekcteFppSWNxczJhSFdKTmpsR05rUngyNWVLaTZBVXJtRlMtbko1MTdqMktEZVhzS0k2Z0FSaklvNW94UDNVd1J0RG11dUZxTlNFVUpyN0p6enBoOFBZanNqTDlBaWNGdA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "RENNSPORT - Time Trial Challenge: Smyrlis Racing Steam",
+      "published_utc": "2026-12-28T11:59:37+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWmlsRzAyT1VrbFhNR1Q0RmdxOFVsblhVdXg4dFVEOFJ1SllkMUZHUEgxRy0tZE5HekcteFppSWNxczJhSFdKTmpsR05rUngyNWVLaTZBVXJtRlMtbko1MTdqMktEZVhzS0k2Z0FSaklvNW94UDNVd1J0RG11dUZxTlNFVUpyN0p6enBoOFBZanNqTDlBaWNGdA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:59:37+00:00",
+          "title": "RENNSPORT - Time Trial Challenge: Smyrlis Racing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "cf851b78a23ec20cc6cf6ba7",
+      "topic": "racing_games",
+      "title": "Quiet Housekeeping v0.83.3 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNkZrNWdfSjlCMHFmVTM0MzE2bHRVQVd0UHhfYUhKbTlJOTVZeEpQRnM1SkszU2RhRVNlMDdpZ3lCX0xXWWJDT0EzM1BXMlZvT0tzNzNGUDRBMWNzWWR4TmphYW8wU2U0ZUg1cW1Fd29XZ1hNT2lfaE5UWE91eUhvLVA4Mk9RR09sNFpQU2dmX2dFOTFL?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Quiet Housekeeping v0.83.3 Steam",
+      "published_utc": "2026-12-28T05:15:01+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "34fd18aa5d5a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNkZrNWdfSjlCMHFmVTM0MzE2bHRVQVd0UHhfYUhKbTlJOTVZeEpQRnM1SkszU2RhRVNlMDdpZ3lCX0xXWWJDT0EzM1BXMlZvT0tzNzNGUDRBMWNzWWR4TmphYW8wU2U0ZUg1cW1Fd29XZ1hNT2lfaE5UWE91eUhvLVA4Mk9RR09sNFpQU2dmX2dFOTFL?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T05:15:01+00:00",
+          "title": "Quiet Housekeeping v0.83.3 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "dbd45e61daf96f37fb4b91b2",
+      "topic": "racing_games",
+      "title": "swofty卡输入法修复 (intup method fix) 1.0.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOakc2bEE3WmEzVHkxYmdNS04yajk1UUlIU1dHSzBhbF9iTTVlX1JGdUlyaXBoc2JJeUNTNUVZVjQ0ZTJ0NjBRNzhkVDVoRDdvbkpKX3g0dklZSWNkaHlVck1EUjh6SEc3SWhISHBZc3hyT2ZCTmxzd05tX0JvSjJUSlhKcjN3N1NqVjZvOWdEaW44aHh4cWEycnlwdU1XZ0VFRlZMODJpR1YyNXJDSFZjZkhuQXk5T2NoSkE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "swofty卡输入法修复 (intup method fix) 1.0.0 overtake.gg",
+      "published_utc": "2026-12-28T10:49:01+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOakc2bEE3WmEzVHkxYmdNS04yajk1UUlIU1dHSzBhbF9iTTVlX1JGdUlyaXBoc2JJeUNTNUVZVjQ0ZTJ0NjBRNzhkVDVoRDdvbkpKX3g0dklZSWNkaHlVck1EUjh6SEc3SWhISHBZc3hyT2ZCTmxzd05tX0JvSjJUSlhKcjN3N1NqVjZvOWdEaW44aHh4cWEycnlwdU1XZ0VFRlZMODJpR1YyNXJDSFZjZkhuQXk5T2NoSkE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:49:01+00:00",
+          "title": "swofty卡输入法修复 (intup method fix) 1.0.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "a9e532b6d3c1f77aad5e8da4",
+      "topic": "racing_games",
+      "title": "EK Tsukuba Fruits Line Skin – Enhanced Texture, 3D Trees & More! 3.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmZLOVdCQ0NSOTVUb3lTbFVLUXlLTTNmUkZTZTNrWmZncEZUaTZPQ09TdzF4b2RPWGRkVFIyZlJ0NGtXcnhBNWNDNG9lQXpIRGFtSE5HMU14LTdCZ01GclZhdkRHNGxKV015SVpuZHltN1NncU85M2tpSThqU2stNmdtUUhTMXZHQ0JRVERqTENXTWVkT2YtLWRIV0JibkJGLTJrZkxjOWdqYzVNclE?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "EK Tsukuba Fruits Line Skin – Enhanced Texture, 3D Trees & More! 3.3 overtake.gg",
+      "published_utc": "2026-12-28T10:45:13+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmZLOVdCQ0NSOTVUb3lTbFVLUXlLTTNmUkZTZTNrWmZncEZUaTZPQ09TdzF4b2RPWGRkVFIyZlJ0NGtXcnhBNWNDNG9lQXpIRGFtSE5HMU14LTdCZ01GclZhdkRHNGxKV015SVpuZHltN1NncU85M2tpSThqU2stNmdtUUhTMXZHQ0JRVERqTENXTWVkT2YtLWRIV0JibkJGLTJrZkxjOWdqYzVNclE?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:45:13+00:00",
+          "title": "EK Tsukuba Fruits Line Skin – Enhanced Texture, 3D Trees & More! 3.3 - overtake.gg"
         }
       ]
     },

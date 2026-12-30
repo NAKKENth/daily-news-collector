@@ -9,15 +9,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "e6e723bee931510a5491936b",
-    "group": "motorsport",
-    "topic": "WRC",
-    "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOa1FKZTR0MDNweklhN1daUmhPMEJENWZtTzJGN1g2SVBoTC1QWE9XVEtPRUZKeVFyWFpyR0dqNXQ0aHQ2cm9BRzcxQ05TSXdRMDRJRmFQSVdfMW1sZURYT0xmSi1nQUwzVDdxYnhBRHhOdDlTZkZFSm1ueU5Id3Z6QmFJbGhramtBemdwWEFjMEotRVdQajNWYzQ4eEozcDd3QWkwWTg5LXBKbXM4Vk9uRUhOVVk3Z0JEem5oeEp5VTR5NTROdUFNRllieFo1aF9ZNVB5aXc2LXdZM290V25DVlhxeUE1aHQ3YUtoQXdsdU1CQVcyU2VMeEU0emJFUWdVcG5yaGIzZUFSWVBxZHBEU0pYb2pwTWc2d1BNQVVDRk1xWGpwa0xreDl4eEZjTUVsN3pEQWZYNktsb1dBZzhRWnJCZUdxRndVY28yZ0ZXdFJDOWZSNmNvTVRnYjc0dWpJbGFlVWNyaFN2czRsa0VSemFyMm80dXc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "c1ad7655e6e14a2ec1ca2553",
     "group": "pc_ai",
     "topic": "pc",
@@ -59,15 +50,6 @@
     "topic": "ai",
     "title": "- Claude Help Center",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVc1R0hTOTBtSV9fYXpXNFZHM3lfTkpza05MRjJEeUt6a2VlSGpzbkphR1d0LXBJSkIzTkYtMlBYNExtRVVqbkhSMU9mVVJST2FuVVlydzFVTVJpWVdaaGNGS2llRk9IZ0R4MGxSWGNNaU5GMlhqVW02MlE2TFg3SXVYc3JzUG1oa21tNVJhREc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "012aba24fe09d994f302fac9",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Microsoft",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HR1NTYVFxb29kT3FtVGFBYWlxRGhxR0xob1ZhNTVEX1ZnaUlib1JmM0ZoS09YeHdpbmR5bDRDVWVmTXJ5cTJVXzVtaFlzWjVZeV9kdDZVbHVVbTg?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -122,24 +104,6 @@
     "topic": "pc",
     "title": "- Microsoft",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DeVFNaW9Heloxdk9FaDVZdmhmb0ttUmVVeGdwM084VTZQaGNFZkt2S05vc1BTYUlaNURYM2ZXMDNVTnVHcXEybHBFWU5yMWhHbkRtY05iLTE3UVk?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "042c2c04122a05d1e51b4965",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Microsoft",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IcG9JUDY3b2RSbGppVjJXalYzTWRCS2Zmc2hlem9vejN5SFdPUVlUM21pVjdRUWllbU1hbjdMdHRVbFVpQl92MmJMSEtjbkwtYlRzblF4dmlmRlRl?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "fcf12ad836825e3765ec914b",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Microsoft",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFhLNWZhRi0zdXc1YWxXQ2xFRGJjUGl5d1VST0p5alhyQlpxY3BTOVItQ0lxYWtFeTY4aDA1X1czU1NLdGluWG56Z2FhckJta3ZiT1BXYklIQjkza0k0NkQyelNPSmRTTk1oak9TeUR2SGpSRjUwT29UdjdLOU9oNg?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -585,6 +549,60 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "b748f909dd130770b92e0fed",
+    "group": "audio",
+    "topic": "wired",
+    "title": "BGVP Moonbox Portable Balanced Tube USB DAC & Headphone Amplifier (Like New) - MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ0NKQUJRdG9FSDdYWFEwaWNMNzJCR2xPR3dVNU5IYjJxLWdPYlYxZlZnLWFBNnpKVkY4NkdTa2dHekNBZFI4VE8tdFZTMlNUM3RYdHE4YmRvbTZVdHN5M28wN3Zyd0RkbnN2eUJ5WURmdjJFQUpzUWZyUEVUMGZNLV95X1pvXzYyRjYtSHBwWUZmRjBSRi1GTEg4WUlYMTNweUctcGR1LUJNRl80UDdkRDJaSGh6LUR1R0FTVzhncGNLMlE?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "2d6f6d11ea8313b1f7af235c",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "- Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPUFd0OXBzWTBfNHlpMUJuLXc4RjhreExLb3FiVW1STDVKZ21FQWdUOE91Y01pTHFmVkJ2enFCVlpIN0M2TERoWTliQXhnOTB5b2cyYUxqTlozd0p3NWJsNHJFdlIyOWt2dFJIWmN6aFp5czJjbzM1VzZqWDVyWVVib2VWbUpBNkdDYzNycnF4Q2NNSFY4WXR0aXNablJxNURzMV9aSTVmY0xKalFzV1hoUVRMMFgzRHBNVXdqSDR0aUlndUxTQjdfRzcxNFB3RXhJUDUydENuZlhmSUJqTVh5ZjNGVU9CMlo5cnp1OXIyR2ZMQnc2bWl6bERoWHcxZjRkRWFHZ2dzNVdJcVJzNWlQYVp4RTRRMFg5Wl85YkwwYW5tSWMxX0hOZWVOVHhsMjFLTHc2eA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "755d1bfaba6815319cb8a4e7",
+    "group": "games_handhelds",
+    "topic": "handhelds",
+    "title": "Grab Hogwarts Legacy Switch 2 edition at a huge discount with this trick - Steam",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmw2dE9MNEhXTlVQNWNfY2VCQjF2MkxkUTA1LUZ2dzJqTGRMQ2RQSURzamNpaEdMbW0zU0c3OHBSS1dfRmxrUzhrN0lTTENhSWFmVHhUZXRLLWZBbzQzRjdHYzgtc2k0UldiZElLTnlCV2c2VlRfVXNDeElRZ2gyanMtSHdpSGJRQkRoblVTZw?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9c54cb3a2bf2b22f776210bc",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel Community",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVVuX3hZenl3end3UmhYSjJrZDFVbWcwdk9LanFKUzQ5aV9UWHpPMWw1b09acmhDSndQUExteW12ZWtLRk9QQjhHTENQcUU2bVBrUDNDeWNuaGg0WEdZekJqVXpzYnB6Tk4wM1N0eUVZSGM3NE84U3F4THNqY2R4UC0zVQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9f3324188d30d0e6d2012715",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVR2RE03bEZMdlZrOGRILXNQODZ6aGtkdGdwNGdRRFczbmFhWGhRUVFKRkE5YlhsclFjNjFkTGZrTFZHN1poVHlVSlczR2EyclZEb21XeldtZkJKTVpaN0c4NmRRTE9DZFRYX2FsNzg2M21TaV9hdUFsTnRGZmk0Rmw5T3ZQdUNYWnpqaW5md0V3Z0Q1VXQ5U0tHcm0tbEszMVBTeWFNblZhZHV3RDBoWE1qYWRlUUxtaDIyS3dBLWdhZWdNSzhF?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "792ceab5123cc2e3a48df377",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXRnUTVSNmxVU3RpUExPeXNwcVU1V214eFVUcEU0RDJPd0RURDZVbHl2Mkx6bHpCVm1GeVB2MV9rUlpYbjBUektUeEJLSExyd0xfdTdfVkEzS3ZlNlB6ekpveXpWejNxSVE4Wm1oNzVFVndXbjRINGVtT3dDVGl3TE5QWkpRSUN2bnFv?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "b36498de444ea4392d5f8f0c",
     "group": "pc_ai",
     "topic": "pc",
@@ -619,6 +637,15 @@
     "url": "https://www.formulapassion.it/motogp/motogp-news/cadute-in-motogp-nella-stagione-2026",
     "triage": "exclude",
     "reason": "対象外競技"
+  },
+  {
+    "id": "2dc448d2b7f5eca21d752e46",
+    "group": "audio",
+    "topic": "wired",
+    "title": "HiFiMAN HE1000 Unveiled Open-Back Planar Magnetic Headphones (Like New)",
+    "url": "https://shop.musicteck.com/products/hifiman-he1000-unveiled-planar-magnetic-headphone-like-new",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
   },
   {
     "id": "e88fb69d53b74f3bbbe76245",

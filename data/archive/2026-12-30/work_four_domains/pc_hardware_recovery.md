@@ -1,402 +1,411 @@
 # pc_hardware | 2026-12-30 JST | 見逃し回収
-生成 2026-12-30T16:18:05+00:00 / 候補 375件
+生成 2026-12-30T21:42:24+00:00 / 候補 384件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は pc_hardware_recovery_audit.json。取得状況と検索補完は coverage.json を確認。
 元のJST日付を保持。過去の配信と照合し、対象日の件数とは別に扱う。
 
-## priority (27)
+## priority (29)
 ### processors
-R0356 Intel® Core™ Ultra (Series 3) and Intel® Arc™ G3 Processors Specification Update | Intel | 12/23 11:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0330 Ryzen AI SW Developer Hub | AMD | 12/23 08:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0206 GeForce Forums | NVIDIA | 12/24 14:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0281 Viewable GeForce Session Timer Feature | NVIDIA | 12/24 12:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0260 Web Video Looping May Be Observed on AMD Radeon RX 7000 Series Graphics Products | AMD | 12/24 01:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0142 GeForce Special Event - NVIDIA | NVIDIA | 12/25 19:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0156 GeForce 포럼 | NVIDIA | 12/25 12:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0181 Topic: An Open Letter from a Loyal on NVIDIA #GeForce Forums | NVIDIA | 12/25 04:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0101 GeForce Forums | NVIDIA | 12/26 15:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0126 I can't play War Thunder in Sim mode on GeForce now. | NVIDIA | 12/26 23:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0094 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/27 00:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2b92d1271e93
-R0095 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/27 10:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2b92d1271e93
-R0091 Stop Lurking and Join the #GeForce Community | NVIDIA | 12/27 23:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0046 GeForce Forums | NVIDIA | 12/28 23:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0045 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/28 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0363 Intel® Core™ Ultra (Series 3) and Intel® Arc™ G3 Processors Specification Update | Intel | 12/23 11:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0337 Ryzen AI SW Developer Hub | AMD | 12/23 08:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0213 GeForce Forums | NVIDIA | 12/24 14:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0288 Viewable GeForce Session Timer Feature | NVIDIA | 12/24 12:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0267 Web Video Looping May Be Observed on AMD Radeon RX 7000 Series Graphics Products | AMD | 12/24 01:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0149 GeForce Special Event - NVIDIA | NVIDIA | 12/25 19:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0163 GeForce 포럼 | NVIDIA | 12/25 12:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0188 Topic: An Open Letter from a Loyal on NVIDIA #GeForce Forums | NVIDIA | 12/25 04:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0108 GeForce Forums | NVIDIA | 12/26 15:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0133 I can't play War Thunder in Sim mode on GeForce now. | NVIDIA | 12/26 23:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0101 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/27 00:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2b92d1271e93
+R0102 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/27 10:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27 | 調査束 v03:2b92d1271e93
+R0098 Stop Lurking and Join the #GeForce Community | NVIDIA | 12/27 23:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0053 GeForce Forums | NVIDIA | 12/28 23:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0052 Get Support NVIDIA #GeForce Forums | NVIDIA | 12/28 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 ### memory_storage
-R0355 NAND Flash Market Bulletin - Dec. 23, 2026 | TrendForce | 12/23 23:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0167 How to use HBM on the AMD A-V80-P64G-PQ-G with V80_shell? Please provide a detailed explanation. | AMD | 12/25 22:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0051 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 12/27 09:43 feed_published | https://news.skhynix.com/en/mass-production-hbm4e-2 | 元の日付 2026-12-27 | 調査束 v03:e6cede457109
-R0052 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 12/27 09:42 feed_published | https://news.skhynix.com/en/mass-production-hbm4e-1 | 元の日付 2026-12-27 | 調査束 v03:e6cede457109
-R0053 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 12/27 08:30 feed_published | https://news.skhynix.com/en/mass-production-hbm4e | 元の日付 2026-12-27 | 調査束 v03:e6cede457109
-R0048 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 12/28 15:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0362 NAND Flash Market Bulletin - Dec. 23, 2026 | TrendForce | 12/23 23:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0174 How to use HBM on the AMD A-V80-P64G-PQ-G with V80_shell? Please provide a detailed explanation. | AMD | 12/25 22:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0059 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 12/27 09:43 feed_published | https://news.skhynix.com/en/mass-production-hbm4e-2 | 元の日付 2026-12-27 | 調査束 v03:e6cede457109
+R0060 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 12/27 09:42 feed_published | https://news.skhynix.com/en/mass-production-hbm4e-1 | 元の日付 2026-12-27 | 調査束 v03:e6cede457109
+R0061 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 12/27 08:30 feed_published | https://news.skhynix.com/en/mass-production-hbm4e | 元の日付 2026-12-27 | 調査束 v03:e6cede457109
+R0055 SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ | SK hynix | 12/28 15:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 ### windows
-R0136 Windows 11 November–December Update Error 0x800f081f (KB5132057, KB5135566, KB5143579) | Microsoft Community Hub | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0143 Windows 11 November–December Update Error 0x800f081f (KB5132057, KB5135566, KB5143579) | Microsoft Community Hub | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 ### displays
-R0263 RTX 5090 – Intermittent gray screen with blue vertical lines on primary monitor in dual OLED configu | NVIDIA | 12/24 05:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0270 RTX 5090 – Intermittent gray screen with blue vertical lines on primary monitor in dual OLED configu | NVIDIA | 12/24 05:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 ### pc_technology
-R0289 Roblox Crashes on Launch possibly a graphics driver issue | Intel Community | 12/24 08:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0220 Which Windows version first introduced the explorer.exe VCD bug? | Microsoft Community Hub | 12/24 20:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0033 621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download | NVIDIA | 12/28 03:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0004 Driver update changed my touchpad sensitivity | Microsoft Community Hub | 12/29 19:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0296 Roblox Crashes on Launch possibly a graphics driver issue | Intel Community | 12/24 08:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0227 Which Windows version first introduced the explorer.exe VCD bug? | Microsoft Community Hub | 12/24 20:49 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0040 621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download | NVIDIA | 12/28 03:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0029 Improving BNG Performance with PPPoE-Aware Hardware Offloads on Intel® Ethernet 800 Series Technology Guide | Intel | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0008 Driver update changed my touchpad sensitivity | Microsoft Community Hub | 12/29 19:32 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0004 NVIDIA Inception – Authorized User Domain Migration Unresolved Since October 2026 (60 Days Without Update) | NVIDIA Developer Forums | 12/29 05:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 
 ## direct (1)
 ### pc_technology
-R0001 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/29 03:59 feed_published | https://www.nichepcgamer.com/archives/post-134081.html | 元の日付 2026-12-29
+R0005 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | 12/29 03:59 feed_published | https://www.nichepcgamer.com/archives/post-134081.html | 元の日付 2026-12-29
 
-## discovery (347)
+## discovery (354)
 ### processors
-R0375 TechSpot - Fifteen people indicted over $8.2 million in thefts targeting GPUs and other PC hardware | Steam | 12/24 13:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0298 Xeon AVX512-FP16: 0 * infinity + NaN in VFMADD*PH/SH returns the addend's NaN, but Intel SDE 10.17 returns the default NaN | Intel Community | 12/24 00:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0373 Fifteen people indicted over $8.2 million in thefts targeting GPUs and other PC hardware | Steam | 12/25 04:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0372 Intel's flagship Nova Lake desktop CPUs could pack up to 52 cores and 288 MB of cache | Steam | 12/29 17:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29 | 調査束 v03:a2fee643aff2
-R0005 Let’s Speed Up DGX Spark Inference with a GPU in Another PC! | NVIDIA Developer Forums | 12/29 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0382 TechSpot - Fifteen people indicted over $8.2 million in thefts targeting GPUs and other PC hardware | Steam | 12/24 13:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0305 Xeon AVX512-FP16: 0 * infinity + NaN in VFMADD*PH/SH returns the addend's NaN, but Intel SDE 10.17 returns the default NaN | Intel Community | 12/24 00:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0380 Fifteen people indicted over $8.2 million in thefts targeting GPUs and other PC hardware | Steam | 12/25 04:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0379 Intel's flagship Nova Lake desktop CPUs could pack up to 52 cores and 288 MB of cache | Steam | 12/29 17:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29 | 調査束 v03:a2fee643aff2
+R0009 Let’s Speed Up DGX Spark Inference with a GPU in Another PC! | NVIDIA Developer Forums | 12/29 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 ### memory_storage
-R0360 BM1773 | Enterprise SSD | Samsung Semiconductor Global | samsung.com | 12/23 13:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0124 SENIOR ENGINEER , SSD VALIDATION | Micron | 12/26 13:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0367 BM1773 | Enterprise SSD | Samsung Semiconductor Global | samsung.com | 12/23 13:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0131 SENIOR ENGINEER , SSD VALIDATION | Micron | 12/26 13:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 ### semiconductors
-R0129 Microsoft Foundry blocks my manual deployment of gpt-6.3-astra with: “Our system has detected this request as unusual activity for your account.” Please route this for an account eligibility/risk review and clear the deployment block if it was applie | Microsoft Learn | 12/26 05:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0136 Microsoft Foundry blocks my manual deployment of gpt-6.3-astra with: “Our system has detected this request as unusual activity for your account.” Please route this for an account eligibility/risk review and clear the deployment block if it was applie | Microsoft Learn | 12/26 05:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
 ### ai_hardware
-R0374 Intel could land $22 billion in AI chip sales as Nvidia retreats from China | Steam | 12/24 13:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0381 Intel could land $22 billion in AI chip sales as Nvidia retreats from China | Steam | 12/24 13:41 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
 ### windows
-R0031 Btmaux.inf 20.90.6.5 binds to A2DP Sink and prevents stereo audio on Windows 10 | Intel Community | 12/28 22:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0038 Btmaux.inf 20.90.6.5 binds to A2DP Sink and prevents stereo audio on Windows 10 | Intel Community | 12/28 22:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
 ### displays
-R0364 Verify and Monitor the Router | NVIDIA Docs | 12/23 04:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0371 Verify and Monitor the Router | NVIDIA Docs | 12/23 04:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0384 Neumann KH 350 Monitor Review | Audio Science Review (ASR) Forum | 12/29 17:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29 | 調査束 v03:c0322efe6bd1
+R0383 Neumann KH 350 Monitor Review | Page 7 | Audio Science Review (ASR) Forum | 12/29 17:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 ### pc_technology
-R0363 [BUG] Neverness to Everness native touch broken | NVIDIA | 12/23 09:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0331 AdPulse: Ads & Store Analytics | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0353 AirMesh - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0340 AMD Ross™ Agentic AI Assistant - 2026.12.1 English - XD373 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0335 ApexCapture | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0334 B7 Reader - EPUB & More - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0362 BCA KCP Kas Central Park Muliosari Telp/Whatsapp 0822.043.326. | NVIDIA | 12/23 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:64452e6a2d09
-R0301 Billing error, Microsoft 365 family transfer ownership | Microsoft Learn | 12/23 14:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0306 Bixberry - Download and install on Windows | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0350 Block Puzzle Torture | Microsoft Store | 12/23 09:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0354 Block Puzzle Torture | Microsoft Store | 12/23 15:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0310 Calling Intel® oneMKL Functions from Multi-threaded Applications | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0349 CalmDesk: Focus, Brain Dump & Bills | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0348 Convertly Desk | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0329 DftiSetValue | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0343 Digilan AG | Intel | 12/23 05:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0371 Does anyone know which image-recognition-capable models in NVIDIA NIM are suitable for roleplay? | NVIDIA Developer Forums | 12/23 17:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0317 Ethernet Data Format - Ethernet Data Format - 9.0 English - PG051 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0332 Fabric trial capacity - Microsoft Fabric | Microsoft Learn | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0316 First Stage Bootloader - First Stage Bootloader - UG821 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0318 Flow Control Basics - Flow Control Basics - 9.0 English - PG051 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0323 IC Reliability Manager | NVIDIA | 12/23 20:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0313 IEEE 802.3 Clause 108 RS-FEC Interface - IEEE 802.3 Clause 108 RS-FEC Interface - 5.1 English - PG210 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0339 Instrument Navigation Trainer | Microsoft Store | 12/23 20:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0326 Intel PTT 303.12.0.0 – Missing EK Certificate and TPM Attestation Not Working | Intel Community | 12/23 21:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0327 Intel Robotics and Physical AI Gold Deck | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0328 Intel® Distribution for GDB* User Manual | Intel | 12/23 01:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0346 KuroCat Desktop (MSIX) | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0338 Large Print Sudoku for Seniors | Microsoft Store | 12/23 03:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0333 Light Wars AR - Laser Game | Microsoft Store | 12/23 13:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0352 LoosePDF | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0351 Lumeveil: Desktop Snow & Seasonal Effects - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0325 Manual Account Verification Request — Russia (+7). Need access to NVIDIA NIM API | NVIDIA Developer Forums | 12/23 16:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0365 matcha-xs reviews | NVIDIA | 12/23 20:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0370 Mistral 5 Nano in one click on a DGX Spark: 2x faster with the original weights, 60.7 tok/s, 1M context | NVIDIA Developer Forums | 12/23 04:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0358 Muse from Meta - Free download and install on Windows | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0336 Perth | Stop Prompting, Start Shipping: Build Your Own AI Dev Factory | Microsoft Developer | 12/23 16:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0307 PixelForge Studio | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0308 Private ClipBox | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0367 Product Program Manager | NVIDIA | 12/23 23:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0347 Protect Them Demo - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 07:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0369 Real Estate Strategic Initiatives Manager | NVIDIA | 12/23 23:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0302 Request for the Certificate of Residence (COR) 2027 for Microsoft Regional Sales Pte Ltd | Microsoft Learn | 12/23 14:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0322 Senior AI CAD Tool Development Engineer | NVIDIA | 12/23 23:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:f0a714bdee5e
-R0368 Senior AI CAD Tool Development Engineer | NVIDIA | 12/23 20:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:f0a714bdee5e
-R0366 Senior Production Security Specialist, ITPE | NVIDIA | 12/23 23:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0312 Setting the Environment Variables for Threading Control | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0319 SGMII Standard - SGMII Standard - 3.1 English - PG292 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0359 ssrc | ROCm Docs | 12/23 09:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0304 Starium - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/23 14:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0357 Teamux - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0321 tensorrt.plugin | NVIDIA Docs | 12/23 20:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0344 The Workaround That Outlived the Problem | Microsoft Dev Blogs | 12/23 08:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0342 Update Rollup 85 for Azure Site Recovery | Microsoft Support | 12/23 23:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0311 Using MKL_DIRECT_CALL in Fortran Applications | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0303 Valveworks — Pipe Puzzle - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 14:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0305 Vayli - Notch for Windows - Free download and install on Windows | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:b6df4018d459
-R0337 Vayli - Notch for Windows - Free download and install on Windows | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:b6df4018d459
-R0361 Vivado 2024.1.2 Update installer rejects valid Vivado 2024.1 installation | AMD | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0314 Vivado 2026.1 on Ubuntu 24.04 – DDRMC5 PHY *_reg.vh files not generated | AMD | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0315 Vivado 2026.2: Common 17-3969 "valid license was not found" although License Manager shows valid BASIC license | AMD | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0320 vivado_start - vivado_start - 2026.12.1 English - XD373 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0341 Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution | Reuters | 12/23 19:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0324 Where can I find Vivado 2025.2 patch AR000040461? | AMD | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0345 WinAppCLI 0.9 is here: DevTools and Hot Reload for Microsoft.UI.Reactor (and more) | Microsoft Dev Blogs | 12/23 07:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0309 Ô Ăn Quan - Tuổi Thơ Việt | Microsoft Store | 12/23 19:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
-R0261 000041488 - Vivado opt_design: debug core (ILA/VIO/Debug Hub) generation fails, and the detailed log in the temporary directory is missing after Vivado exits | AMD | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0199 About api access in https://build.nvidia.com/ | NVIDIA Developer Forums | 12/24 21:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0205 Agentic Operations | Microsoft Azure | 12/24 13:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0259 AI Engine optimizations - AI Engine optimizations - 2026.2 English - XD324 | AMD Technical Information Portal | 12/24 05:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0229 Aircraft Mechanic Exam Trainer - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0207 AnySteer | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0288 Apps specials | Microsoft | 12/24 19:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0262 Attach Flow Graph to an Arbitrary Task Arena x | Intel | 12/24 11:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0192 auto_partitioner | Intel | 12/24 13:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0251 Automatic Chunking | Intel | 12/24 12:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0200 AutoPilot Clicks | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0294 Bigdata.com | Microsoft Marketplace | 12/24 17:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0266 Binary server /nvifropengl64.dll/562FE10068000 | NVIDIA | 12/24 23:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0217 Bluetooth Battery by hwalangx | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0201 Boomic - Live Voice Changer - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0296 Bricklo - Free download and install on Windows | Microsoft Store | 12/24 08:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0191 Bucket interface | Intel | 12/24 13:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0243 C Interface to Scalable Allocator | Intel | 12/24 12:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0300 Catching Exceptions Inside the Node that Throws the Exception | Intel | 12/24 09:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0246 collaborative_call_once x | Intel | 12/24 07:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0277 collaborative_once_flag | Intel | 12/24 07:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0282 composite_node | Intel | 12/24 12:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0274 Concurrently safe modifiers | Intel | 12/24 10:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24 | 調査束 v03:45e9dbc805db
-R0275 Concurrently unsafe operations | Intel | 12/24 07:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0252 ContainerRange | Intel | 12/24 12:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0193 Containers x | Intel | 12/24 13:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0292 Cronos: The New Dawn Game Key Sweepstakes | Intel Gaming Access | 12/24 15:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0290 Developer Software Tools Intel® oneAPI DPC++/C++ Compiler | Intel Community | 12/24 12:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0237 DiO Taron - Windows官方下载 | 微软应用商店 | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0214 DocGen Desktop | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0293 Download NVIDIA App | NVIDIA | 12/24 13:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0299 Download songs on Spotify for offline listening on my MP3 player | Microsoft Community Hub | 12/24 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0209 Duplicate Cleaner Premium - Remove Duplicates | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0238 Epoch Studio AI | Microsoft Store | 12/24 04:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0233 Fast Drive - Unlimited Cloud Storage - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0249 For ZC702 [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Digilent/210203B7052FA. Check cable connectivity and that the target board is powered up then use the disconnect_hw_server and connect_hw_server to re-register | AMD | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0225 Fortuan - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0254 Fourth unrolling, showing clock cycle 24-31: - Fourth unrolling, showing clock cycle 24-31: - 2026.2 English - XD324 | AMD Technical Information Portal | 12/24 02:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0268 Gallery - UFS | Micron | 12/24 21:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0264 Governing Autonomous Agents | NVIDIA | 12/24 20:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0223 HazeRun - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0216 HDHomeRun - Free download and install on Windows | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0188 How Task Scheduler Works | Intel | 12/24 09:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0285 Identifiers | Intel | 12/24 09:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0287 Ideogram Doubles AI Image Generation Throughput with AMD | AMD | 12/24 15:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0226 iFix Studio - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0253 Iterators | Intel | 12/24 08:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0270 Jaehyun Jung | NVIDIA | 12/24 18:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0257 join_node x | Intel | 12/24 08:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0190 JoinNodeFunctionObject | Intel | 12/24 13:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0234 Kalamona Pro - Auto Video Captions - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0242 Language Interfaces Support, by Function Domain | Intel | 12/24 12:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0250 Lazy Initialization | Intel | 12/24 12:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0240 LingoLeap 灵格跃 | Microsoft Store | 12/24 18:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0236 Little Games - Windows官方下载 | 微软应用商店 | Microsoft | 12/24 19:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0196 Lookup | Intel | 12/24 07:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0256 Lookup | Intel | 12/24 07:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0231 ManimCpp - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0273 Manual Account Verification Request – API Access Unavailable (No response via email) | NVIDIA Developer Forums | 12/24 15:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0222 Microsoft Update Catalog | Microsoft Update Catalog | 12/24 12:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0241 Minesweeper 3.1 | Microsoft Store | 12/24 05:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0213 Multifunctional Desktop Client | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0195 Mutex Flavors | Intel | 12/24 13:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0248 Mutual Exclusion x | Intel | 12/24 09:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0280 Named Requirements x | Intel | 12/24 08:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0227 Nesta Schools | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0295 Nodian | Microsoft Store | 12/24 12:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0202 NowSpin | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0284 Observers | Intel | 12/24 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0278 Odd-Even Communication | Intel | 12/24 08:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0271 Overview | NVIDIA Docs | 12/24 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0204 PCCleaner Pro | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0258 Range | Intel | 12/24 13:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0235 Reset Timer for Antigravity - Unofficial - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0211 Rubob Ustoz | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0232 Rubob Ustoz | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0208 Security Officer & Guard Card Exam Prep | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0267 Senior Software Platform Safety Architect - Autonomous Vehicles | NVIDIA | 12/24 07:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0279 Shop the Microsoft Store | Microsoft | 12/24 15:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0247 Size and capacity | Intel | 12/24 09:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0228 streamova | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0215 Super Cleaner v20.0 Premium Edition | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0255 Third unrolling, showing clock cycle 16-23: - Third unrolling, showing clock cycle 16-23: - 2026.2 English - XD324 | AMD Technical Information Portal | 12/24 01:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0212 Tishkbase | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0198 Top jeux payants | Microsoft | 12/24 21:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0197 Top paid games | Microsoft | 12/24 15:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0210 TradePoa | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0189 Trending games | Microsoft | 12/24 23:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0265 TROLLHEIM: GNOMES | NVIDIA | 12/24 01:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0245 UltraScale+ / Versal Power Supply Design Questions | AMD | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0272 Using MKL_DIRECT_CALL in Fortran Applications | Intel | 12/24 10:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0276 Using the mkl-ilp64 Compiler Option | Intel | 12/24 12:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0239 Verriera Notes | Microsoft Store | 12/24 22:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0230 VERSE universal player - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0224 Vi PDF | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0244 vivado 2025.1在windows环境下运行versal器件大规模设计实现出现报错ERROR: [Common 17-99] Failed to open zip archive | AMD | 12/24 03:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0203 Vuoom | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0219 Waiting for Individual Tasks in task_group (preview) | Intel | 12/24 13:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0286 Wavefront | Intel | 12/24 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0269 What is Super Intelligence? | Micron | 12/24 00:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0186 What You Need to Know Before You Begin Using the Intel® oneAPI Math Kernel Library | Intel | 12/24 11:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0221 Where in Windows is the PxHlpa64.sys driver located? | Microsoft Community Hub | 12/24 20:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0187 Which Dynamic Libraries to Use | Intel | 12/24 07:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0194 Work Isolation | Intel | 12/24 07:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0291 Yet another bug in ClipChamp | Microsoft Learn | 12/24 12:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0218 Zogmate | Microsoft Store | 12/24 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0283 شقاوة خرزات - Windows官方下载 | 微软应用商店 | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0297 赛灵思中文社区论坛 | AMD | 12/24 06:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
-R0185 3D-Generation - NVIDIA Build | NVIDIA | 12/25 13:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0149 API Access Unavailable – Account Verification Request | NVIDIA Developer Forums | 12/25 09:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0150 Binary server /nvmcumd.dll/59AA2EC4a0000 | NVIDIA | 12/25 06:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0153 Block Puzzle Torture | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0175 Checking Your Installation | Intel | 12/25 21:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0162 Diskglance | Microsoft Store | 12/25 18:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0157 Diwatu Mapper | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0166 Download - http ://go.microsoft.com | Microsoft | 12/25 09:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0165 Eye Rest: 20-20-20 Reminder | Microsoft Store | 12/25 17:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0160 FreeLLMAPI - Free download and install on Windows | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0169 Grizz - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/25 14:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0147 How to fix send and receive functions in Microsoft Outlook Classic | Microsoft Learn | 12/25 05:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0178 Implement FPGA internal Pass through for program FPGA's flash by third party | AMD | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0152 Live TV Channels Player | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0148 Manual Account Verification Request - API Access Unavailable | NVIDIA Developer Forums | 12/25 21:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25 | 調査束 v03:b16252cff911
-R0161 MeetMate | Microsoft Store | 12/25 20:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0179 Member List | ROCm Docs | 12/25 22:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0151 Mining Engineers Toolbox | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0140 Most played games | Microsoft | 12/25 23:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0159 Mudik Simulator | Microsoft Store | 12/25 07:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0174 Oh, ILA in Vivado DOES HAVE radix real !!! | AMD | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0143 Playground | Perplexity Decider v1.3 Model by Perplexity-ai | NVIDIA | 12/25 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0146 Recent News - Page 722 of 3872 - Stories | Microsoft Source | 12/25 01:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0154 RedMark - Screen Markup | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0168 SAFAR: India Bus Rush - Windows官方下载 | 微软应用商店 | Microsoft | 12/25 08:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0184 SENIOR ENGINEER, FE CENTRAL QUALITY DL2 SYSTEM | Micron | 12/25 09:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0163 SMM.vc | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0144 Sms otp | NVIDIA Developer Forums | 12/25 17:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0141 Snowpane | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0158 Texte – suite libre | Microsoft Store | 12/25 20:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0155 The Last Elevator | Microsoft Store | 12/25 16:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0145 Urgent: NVIDIA Build API returns 401 despite valid API key – Support email unanswered | NVIDIA Developer Forums | 12/25 22:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0170 Videodelia - Free download and install on Windows | Microsoft Store | 12/25 20:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0180 Vivado 2024.2 synth_design: incorrect sign extension in collapsed adder | AMD | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0183 WE NEED A SILVER PALACE | NVIDIA | 12/25 06:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0171 Why are Windows system files appearing on two HDDs in my PC after repair work? | Microsoft Community Hub | 12/25 16:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0176 Widget | AMD | 12/25 13:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0177 Widget | AMD | 12/25 23:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0172 Windows system files appearing on two HDDs in my PC after repair work | Microsoft Community Hub | 12/25 16:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0182 Wuber - Uber for WoW Forever | NVIDIA | 12/25 23:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0164 ZyroBill | Microsoft Store | 12/25 23:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0173 新versal板子回来识别不到fpga，xsct显示cant open jtag port，DAP CLOSED | AMD | 12/25 10:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
-R0111 BCS Rentals - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0107 Can Microsoft.ArtifactSigning.Client 1.0.151 prevent automatic signing resubmissions? | Microsoft Learn | 12/26 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0114 ClipBucket | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0131 Configuring and Verifying DynamicMIG with the DRA Driver on OpenShift | NVIDIA Docs | 12/26 01:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0115 DiaryNest: Private Encrypted Journal | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0105 Did the latest update break Microsoft Print to PDF? | Microsoft Community Hub | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0121 Digonto Slides | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0100 EasePack | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0112 Engine Information System | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0125 Extensive testing of four engines for Glimmer 1.5 on a single DGX Spark system with 512K context size | NVIDIA Developer Forums | 12/26 23:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0127 Frost Chill Air: Everyday Convenience for Year-Round Comfort | NVIDIA | 12/26 17:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0102 GlanceFold | Microsoft | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0119 Horizon PocketShelf | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0117 Horror One Block | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0123 How to Experience the Ultimate Interactive Game | NVIDIA | 12/26 17:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0130 Hybrid Work | Microsoft | 12/26 11:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0104 Installation Guide | AMD Quark | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0132 LoRA Adapters | NVIDIA Docs | 12/26 20:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0118 MessageVault | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0106 Microsoft 365 Developer Program sandbox admin locked out by MFA after password change | Microsoft Learn | 12/26 05:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0134 Microsoft Update Catalog | Microsoft Update Catalog | 12/26 08:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0113 ND Exposure Calculator | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0137 Orynex | Microsoft Store | 12/26 20:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0116 Phantom Strike 幻影突袭 | Microsoft Store | 12/26 16:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0135 RCCL Documentation | ROCm Docs | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0128 Running a 5070 on a single daisy chained PcIE. | NVIDIA | 12/26 21:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0103 seyra | Microsoft | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0109 Shop the Microsoft Store | Microsoft | 12/26 02:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0138 Skyline Reflex | Microsoft Store | 12/26 18:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0139 Struct Process Metrics | NVIDIA Docs | 12/26 18:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0120 Talk Her In | Microsoft Store | 12/26 21:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0133 Taskvas | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0122 TICK. | Microsoft Store | 12/26 21:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0110 Tom: Transcribe Audio & Video | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0108 Vistas Cloud LLC | Microsoft Marketplace | 12/26 07:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
-R0092 [BUG] Android TV (Homatics Box 4K V2): video freezes after packet loss, audio continues | NVIDIA | 12/27 19:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0075 AI Playground - Free download and install on Windows | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0097 Binary server /nvcuvid64.dll/599B554B403000 | NVIDIA | 12/27 21:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0081 BoniGallery - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 14:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0061 CanvasStudio by Lokashaka | Microsoft | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0089 Clock Out, Ghost In | Microsoft Store | 12/27 03:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0086 Community Forums | AMD | 12/27 23:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0070 DesignWorks 360 Desktop Pro - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0067 Folivexa PDF | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0077 Fortran Compiler 2026.3 und Visual Studio 2026 | Intel Community | 12/27 18:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0085 GeckoNest: Gecko Desktop Pet | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0087 Golf: Chasing the Flag | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0073 Hermes Agent - Free download and install on Windows | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0090 how can I save each row individually with their column info? | Microsoft Community Hub | 12/27 09:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0058 IntelliSense autocomplete stuck loading member list; AI suggestions absent | Microsoft | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0056 Issues after waking up | Microsoft Community Hub | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0065 Keystamp | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0068 Masee Automotive - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0062 Microsoft Update Catalog | Microsoft Update Catalog | 12/27 15:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0054 My secondary Microsoft account that I use for login on my primary Microsoft account was blocked for seemingly no reason. | Microsoft Learn | 12/27 19:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0057 nemo_rl.utils.length_penalty | NVIDIA Docs | 12/27 21:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0055 New apps | Microsoft | 12/27 01:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0072 OrcaSlicer - Free download and install on Windows | Microsoft | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0093 Pc won't boot without cmos clear. Help! | NVIDIA | 12/27 22:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0079 Phone on the Last Train - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 06:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0074 Picsart Photo Editor - Free download and install on Windows | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0080 PROTOCOLO 12 - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 06:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0083 Questions | Microsoft Learn | 12/27 11:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0088 RedactPDF - Offline PDF Redaction & Bates Stamp | Microsoft Store | 12/27 11:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0082 Rivetwing - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 23:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0063 Schwimmen Wirtshaus - Windows官方下载 | 微软应用商店 | Microsoft | 12/27 07:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0098 Senior Circuit Methodology Engineer | NVIDIA | 12/27 11:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0099 Senior High-Speed IO Validation Engineer | NVIDIA | 12/27 07:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0064 TerraQuest - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 21:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0076 The Business Case for Local AI: Six Benefits to Consider | AMD | 12/27 17:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0096 TN-00-21 - Micron Technology | Micron | 12/27 21:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0059 Top Eleven Be a Soccer Manager - Free download and play on Windows | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0084 Torchward: Lumen Rift | Microsoft Store | 12/27 03:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0071 Tuman Hub Kassa - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0069 UnderDream - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0060 Widget | AMD | 12/27 09:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0066 WidgetLithophane - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0078 社区论坛 | AMD | 12/27 18:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
-R0032 5 hour long wait time (free plan) | NVIDIA | 12/28 23:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0043 aep QuickView | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0029 AMD Doc Search | AMD | 12/28 07:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0035 Binary server /nvcuvid64.dll/5824A19D368000 | NVIDIA | 12/28 23:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0030 Broadcast 2.3.0 false 'needs to be updated' due to incomplete OTA cache | NVIDIA | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0038 Ground Crew Trainer | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0044 HSChemistry+ | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0050 Microsoft Store company verification stuck, no support reply after three weeks | Microsoft Community Hub | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0028 Microsoft Update Catalog | Microsoft Update Catalog | 12/28 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0036 Microsoft Update Catalog | Microsoft Update Catalog | 12/28 01:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0027 Most popular apps | Microsoft | 12/28 05:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0041 Muse from Meta - Free download and install on Windows | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0026 My Microsoft Account Was Stolen Is There Any Way to Get It Back? | Microsoft Learn | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0039 nadiyno.app | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0025 Outlook for Mac not attaching pdf files to emails | Microsoft Community Hub | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0049 Pagewright Typing | Microsoft Store | 12/28 18:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0040 Seamwise | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0034 Serve Kumo Tabular in Snowflake | NVIDIA Docs | 12/28 13:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0037 Software | NVIDIA | 12/28 06:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0042 tk-clienti | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0047 WinShelf Pro | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
-R0022 [Workaround Found] Resident Evil Requiem | Intel Community | 12/29 15:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0023 Charged more than my usual subscription amount | Microsoft Learn | 12/29 22:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0003 Delta force down for a month and u do nothing!!!!!!! | NVIDIA | 12/29 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0006 How to find Microsoft Services Agreement | Microsoft Learn | 12/29 15:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0008 Louisville International Airport | NVIDIA | 12/29 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0024 Microsoft Store | Microsoft | 12/29 22:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0002 Renaming several files without the numbers in parentheses | Microsoft Community Hub | 12/29 19:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0007 RYM Dynamics | Intel | 12/29 20:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0009 Widget | AMD | 12/29 21:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0010 Widget | AMD | 12/29 17:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0011 Widget | AMD | 12/29 12:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0012 Widget | AMD | 12/29 18:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0013 Widget | AMD | 12/29 20:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0014 Widget | AMD | 12/29 16:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0015 Widget | AMD | 12/29 20:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0016 Widget | AMD | 12/29 19:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0017 Widget | AMD | 12/29 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0018 Widget | AMD | 12/29 19:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0019 Widget | AMD | 12/29 21:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0020 Widget | AMD | 12/29 16:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
-R0021 Widget | AMD | 12/29 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0370 [BUG] Neverness to Everness native touch broken | NVIDIA | 12/23 09:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0338 AdPulse: Ads & Store Analytics | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0360 AirMesh - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0347 AMD Ross™ Agentic AI Assistant - 2026.12.1 English - XD373 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0342 ApexCapture | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0341 B7 Reader - EPUB & More - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0369 BCA KCP Kas Central Park Muliosari Telp/Whatsapp 0822.043.326. | NVIDIA | 12/23 04:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:64452e6a2d09
+R0308 Billing error, Microsoft 365 family transfer ownership | Microsoft Learn | 12/23 14:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0313 Bixberry - Download and install on Windows | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0357 Block Puzzle Torture | Microsoft Store | 12/23 09:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0361 Block Puzzle Torture | Microsoft Store | 12/23 15:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0317 Calling Intel® oneMKL Functions from Multi-threaded Applications | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0356 CalmDesk: Focus, Brain Dump & Bills | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0355 Convertly Desk | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0336 DftiSetValue | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0350 Digilan AG | Intel | 12/23 05:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0378 Does anyone know which image-recognition-capable models in NVIDIA NIM are suitable for roleplay? | NVIDIA Developer Forums | 12/23 17:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0324 Ethernet Data Format - Ethernet Data Format - 9.0 English - PG051 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0339 Fabric trial capacity - Microsoft Fabric | Microsoft Learn | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0323 First Stage Bootloader - First Stage Bootloader - UG821 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0325 Flow Control Basics - Flow Control Basics - 9.0 English - PG051 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0330 IC Reliability Manager | NVIDIA | 12/23 20:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0320 IEEE 802.3 Clause 108 RS-FEC Interface - IEEE 802.3 Clause 108 RS-FEC Interface - 5.1 English - PG210 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0346 Instrument Navigation Trainer | Microsoft Store | 12/23 20:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0333 Intel PTT 303.12.0.0 – Missing EK Certificate and TPM Attestation Not Working | Intel Community | 12/23 21:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0334 Intel Robotics and Physical AI Gold Deck | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0335 Intel® Distribution for GDB* User Manual | Intel | 12/23 01:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0353 KuroCat Desktop (MSIX) | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0345 Large Print Sudoku for Seniors | Microsoft Store | 12/23 03:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0340 Light Wars AR - Laser Game | Microsoft Store | 12/23 13:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0359 LoosePDF | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0358 Lumeveil: Desktop Snow & Seasonal Effects - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0332 Manual Account Verification Request — Russia (+7). Need access to NVIDIA NIM API | NVIDIA Developer Forums | 12/23 16:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0372 matcha-xs reviews | NVIDIA | 12/23 20:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0377 Mistral 5 Nano in one click on a DGX Spark: 2x faster with the original weights, 60.7 tok/s, 1M context | NVIDIA Developer Forums | 12/23 04:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0365 Muse from Meta - Free download and install on Windows | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0343 Perth | Stop Prompting, Start Shipping: Build Your Own AI Dev Factory | Microsoft Developer | 12/23 16:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0314 PixelForge Studio | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0315 Private ClipBox | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0374 Product Program Manager | NVIDIA | 12/23 23:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0354 Protect Them Demo - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 07:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0376 Real Estate Strategic Initiatives Manager | NVIDIA | 12/23 23:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0309 Request for the Certificate of Residence (COR) 2027 for Microsoft Regional Sales Pte Ltd | Microsoft Learn | 12/23 14:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0329 Senior AI CAD Tool Development Engineer | NVIDIA | 12/23 23:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:f0a714bdee5e
+R0375 Senior AI CAD Tool Development Engineer | NVIDIA | 12/23 20:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:f0a714bdee5e
+R0373 Senior Production Security Specialist, ITPE | NVIDIA | 12/23 23:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0319 Setting the Environment Variables for Threading Control | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0326 SGMII Standard - SGMII Standard - 3.1 English - PG292 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0366 ssrc | ROCm Docs | 12/23 09:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0311 Starium - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/23 14:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0364 Teamux - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0328 tensorrt.plugin | NVIDIA Docs | 12/23 20:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0351 The Workaround That Outlived the Problem | Microsoft Dev Blogs | 12/23 08:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0349 Update Rollup 85 for Azure Site Recovery | Microsoft Support | 12/23 23:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0318 Using MKL_DIRECT_CALL in Fortran Applications | Intel | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0310 Valveworks — Pipe Puzzle - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 14:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0312 Vayli - Notch for Windows - Free download and install on Windows | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:b6df4018d459
+R0344 Vayli - Notch for Windows - Free download and install on Windows | Microsoft Store | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23 | 調査束 v03:b6df4018d459
+R0368 Vivado 2024.1.2 Update installer rejects valid Vivado 2024.1 installation | AMD | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0321 Vivado 2026.1 on Ubuntu 24.04 – DDRMC5 PHY *_reg.vh files not generated | AMD | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0322 Vivado 2026.2: Common 17-3969 "valid license was not found" although License Manager shows valid BASIC license | AMD | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0327 vivado_start - vivado_start - 2026.12.1 English - XD373 | AMD Technical Information Portal | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0348 Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution | Reuters | 12/23 19:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0331 Where can I find Vivado 2025.2 patch AR000040461? | AMD | 12/23 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0352 WinAppCLI 0.9 is here: DevTools and Hot Reload for Microsoft.UI.Reactor (and more) | Microsoft Dev Blogs | 12/23 07:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0316 Ô Ăn Quan - Tuổi Thơ Việt | Microsoft Store | 12/23 19:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-23
+R0268 000041488 - Vivado opt_design: debug core (ILA/VIO/Debug Hub) generation fails, and the detailed log in the temporary directory is missing after Vivado exits | AMD | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0206 About api access in https://build.nvidia.com/ | NVIDIA Developer Forums | 12/24 21:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0212 Agentic Operations | Microsoft Azure | 12/24 13:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0266 AI Engine optimizations - AI Engine optimizations - 2026.2 English - XD324 | AMD Technical Information Portal | 12/24 05:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0236 Aircraft Mechanic Exam Trainer - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0214 AnySteer | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0295 Apps specials | Microsoft | 12/24 19:56 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0269 Attach Flow Graph to an Arbitrary Task Arena x | Intel | 12/24 11:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0199 auto_partitioner | Intel | 12/24 13:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0258 Automatic Chunking | Intel | 12/24 12:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0207 AutoPilot Clicks | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0301 Bigdata.com | Microsoft Marketplace | 12/24 17:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0273 Binary server /nvifropengl64.dll/562FE10068000 | NVIDIA | 12/24 23:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0224 Bluetooth Battery by hwalangx | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0208 Boomic - Live Voice Changer - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0303 Bricklo - Free download and install on Windows | Microsoft Store | 12/24 08:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0198 Bucket interface | Intel | 12/24 13:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0250 C Interface to Scalable Allocator | Intel | 12/24 12:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0307 Catching Exceptions Inside the Node that Throws the Exception | Intel | 12/24 09:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0253 collaborative_call_once x | Intel | 12/24 07:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0284 collaborative_once_flag | Intel | 12/24 07:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0289 composite_node | Intel | 12/24 12:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0281 Concurrently safe modifiers | Intel | 12/24 10:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24 | 調査束 v03:45e9dbc805db
+R0282 Concurrently unsafe operations | Intel | 12/24 07:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0259 ContainerRange | Intel | 12/24 12:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0200 Containers x | Intel | 12/24 13:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0299 Cronos: The New Dawn Game Key Sweepstakes | Intel Gaming Access | 12/24 15:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0297 Developer Software Tools Intel® oneAPI DPC++/C++ Compiler | Intel Community | 12/24 12:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0244 DiO Taron - Windows官方下载 | 微软应用商店 | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0221 DocGen Desktop | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0300 Download NVIDIA App | NVIDIA | 12/24 13:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0306 Download songs on Spotify for offline listening on my MP3 player | Microsoft Community Hub | 12/24 19:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0216 Duplicate Cleaner Premium - Remove Duplicates | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0245 Epoch Studio AI | Microsoft Store | 12/24 04:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0240 Fast Drive - Unlimited Cloud Storage - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0256 For ZC702 [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Digilent/210203B7052FA. Check cable connectivity and that the target board is powered up then use the disconnect_hw_server and connect_hw_server to re-register | AMD | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0232 Fortuan - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0261 Fourth unrolling, showing clock cycle 24-31: - Fourth unrolling, showing clock cycle 24-31: - 2026.2 English - XD324 | AMD Technical Information Portal | 12/24 02:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0275 Gallery - UFS | Micron | 12/24 21:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0271 Governing Autonomous Agents | NVIDIA | 12/24 20:15 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0230 HazeRun - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0223 HDHomeRun - Free download and install on Windows | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0195 How Task Scheduler Works | Intel | 12/24 09:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0292 Identifiers | Intel | 12/24 09:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0294 Ideogram Doubles AI Image Generation Throughput with AMD | AMD | 12/24 15:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0233 iFix Studio - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0260 Iterators | Intel | 12/24 08:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0277 Jaehyun Jung | NVIDIA | 12/24 18:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0264 join_node x | Intel | 12/24 08:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0197 JoinNodeFunctionObject | Intel | 12/24 13:27 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0241 Kalamona Pro - Auto Video Captions - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0249 Language Interfaces Support, by Function Domain | Intel | 12/24 12:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0257 Lazy Initialization | Intel | 12/24 12:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0247 LingoLeap 灵格跃 | Microsoft Store | 12/24 18:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0243 Little Games - Windows官方下载 | 微软应用商店 | Microsoft | 12/24 19:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0203 Lookup | Intel | 12/24 07:59 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0263 Lookup | Intel | 12/24 07:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0238 ManimCpp - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0280 Manual Account Verification Request – API Access Unavailable (No response via email) | NVIDIA Developer Forums | 12/24 15:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0229 Microsoft Update Catalog | Microsoft Update Catalog | 12/24 12:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0248 Minesweeper 3.1 | Microsoft Store | 12/24 05:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0220 Multifunctional Desktop Client | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0202 Mutex Flavors | Intel | 12/24 13:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0255 Mutual Exclusion x | Intel | 12/24 09:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0287 Named Requirements x | Intel | 12/24 08:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0234 Nesta Schools | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0302 Nodian | Microsoft Store | 12/24 12:06 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0209 NowSpin | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0291 Observers | Intel | 12/24 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0285 Odd-Even Communication | Intel | 12/24 08:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0278 Overview | NVIDIA Docs | 12/24 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0211 PCCleaner Pro | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0265 Range | Intel | 12/24 13:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0242 Reset Timer for Antigravity - Unofficial - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0218 Rubob Ustoz | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0239 Rubob Ustoz | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0215 Security Officer & Guard Card Exam Prep | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0274 Senior Software Platform Safety Architect - Autonomous Vehicles | NVIDIA | 12/24 07:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0286 Shop the Microsoft Store | Microsoft | 12/24 15:31 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0254 Size and capacity | Intel | 12/24 09:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0235 streamova | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0222 Super Cleaner v20.0 Premium Edition | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0262 Third unrolling, showing clock cycle 16-23: - Third unrolling, showing clock cycle 16-23: - 2026.2 English - XD324 | AMD Technical Information Portal | 12/24 01:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0219 Tishkbase | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0205 Top jeux payants | Microsoft | 12/24 21:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0204 Top paid games | Microsoft | 12/24 15:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0217 TradePoa | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0196 Trending games | Microsoft | 12/24 23:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0272 TROLLHEIM: GNOMES | NVIDIA | 12/24 01:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0252 UltraScale+ / Versal Power Supply Design Questions | AMD | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0279 Using MKL_DIRECT_CALL in Fortran Applications | Intel | 12/24 10:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0283 Using the mkl-ilp64 Compiler Option | Intel | 12/24 12:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0246 Verriera Notes | Microsoft Store | 12/24 22:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0237 VERSE universal player - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0231 Vi PDF | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0251 vivado 2025.1在windows环境下运行versal器件大规模设计实现出现报错ERROR: [Common 17-99] Failed to open zip archive | AMD | 12/24 03:01 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0210 Vuoom | Microsoft Store | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0226 Waiting for Individual Tasks in task_group (preview) | Intel | 12/24 13:24 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0293 Wavefront | Intel | 12/24 12:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0276 What is Super Intelligence? | Micron | 12/24 00:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0193 What You Need to Know Before You Begin Using the Intel® oneAPI Math Kernel Library | Intel | 12/24 11:34 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0228 Where in Windows is the PxHlpa64.sys driver located? | Microsoft Community Hub | 12/24 20:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0194 Which Dynamic Libraries to Use | Intel | 12/24 07:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0201 Work Isolation | Intel | 12/24 07:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0298 Yet another bug in ClipChamp | Microsoft Learn | 12/24 12:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0225 Zogmate | Microsoft Store | 12/24 22:50 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0290 شقاوة خرزات - Windows官方下载 | 微软应用商店 | Microsoft | 12/24 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0304 赛灵思中文社区论坛 | AMD | 12/24 06:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-24
+R0192 3D-Generation - NVIDIA Build | NVIDIA | 12/25 13:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0156 API Access Unavailable – Account Verification Request | NVIDIA Developer Forums | 12/25 09:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0157 Binary server /nvmcumd.dll/59AA2EC4a0000 | NVIDIA | 12/25 06:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0160 Block Puzzle Torture | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0182 Checking Your Installation | Intel | 12/25 21:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0169 Diskglance | Microsoft Store | 12/25 18:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0164 Diwatu Mapper | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0173 Download - http ://go.microsoft.com | Microsoft | 12/25 09:26 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0172 Eye Rest: 20-20-20 Reminder | Microsoft Store | 12/25 17:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0167 FreeLLMAPI - Free download and install on Windows | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0176 Grizz - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/25 14:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0154 How to fix send and receive functions in Microsoft Outlook Classic | Microsoft Learn | 12/25 05:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0185 Implement FPGA internal Pass through for program FPGA's flash by third party | AMD | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0159 Live TV Channels Player | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0155 Manual Account Verification Request - API Access Unavailable | NVIDIA Developer Forums | 12/25 21:12 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25 | 調査束 v03:b16252cff911
+R0168 MeetMate | Microsoft Store | 12/25 20:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0186 Member List | ROCm Docs | 12/25 22:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0158 Mining Engineers Toolbox | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0147 Most played games | Microsoft | 12/25 23:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0166 Mudik Simulator | Microsoft Store | 12/25 07:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0181 Oh, ILA in Vivado DOES HAVE radix real !!! | AMD | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0150 Playground | Perplexity Decider v1.3 Model by Perplexity-ai | NVIDIA | 12/25 20:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0153 Recent News - Page 722 of 3872 - Stories | Microsoft Source | 12/25 01:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0161 RedMark - Screen Markup | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0175 SAFAR: India Bus Rush - Windows官方下载 | 微软应用商店 | Microsoft | 12/25 08:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0191 SENIOR ENGINEER, FE CENTRAL QUALITY DL2 SYSTEM | Micron | 12/25 09:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0170 SMM.vc | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0151 Sms otp | NVIDIA Developer Forums | 12/25 17:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0148 Snowpane | Microsoft Store | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0165 Texte – suite libre | Microsoft Store | 12/25 20:52 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0162 The Last Elevator | Microsoft Store | 12/25 16:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0152 Urgent: NVIDIA Build API returns 401 despite valid API key – Support email unanswered | NVIDIA Developer Forums | 12/25 22:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0177 Videodelia - Free download and install on Windows | Microsoft Store | 12/25 20:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0187 Vivado 2024.2 synth_design: incorrect sign extension in collapsed adder | AMD | 12/25 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0190 WE NEED A SILVER PALACE | NVIDIA | 12/25 06:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0178 Why are Windows system files appearing on two HDDs in my PC after repair work? | Microsoft Community Hub | 12/25 16:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0183 Widget | AMD | 12/25 13:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0184 Widget | AMD | 12/25 23:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0179 Windows system files appearing on two HDDs in my PC after repair work | Microsoft Community Hub | 12/25 16:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0189 Wuber - Uber for WoW Forever | NVIDIA | 12/25 23:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0171 ZyroBill | Microsoft Store | 12/25 23:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0180 新versal板子回来识别不到fpga，xsct显示cant open jtag port，DAP CLOSED | AMD | 12/25 10:29 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-25
+R0118 BCS Rentals - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0114 Can Microsoft.ArtifactSigning.Client 1.0.151 prevent automatic signing resubmissions? | Microsoft Learn | 12/26 01:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0121 ClipBucket | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0138 Configuring and Verifying DynamicMIG with the DRA Driver on OpenShift | NVIDIA Docs | 12/26 01:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0122 DiaryNest: Private Encrypted Journal | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0112 Did the latest update break Microsoft Print to PDF? | Microsoft Community Hub | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0128 Digonto Slides | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0107 EasePack | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0119 Engine Information System | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0132 Extensive testing of four engines for Glimmer 1.5 on a single DGX Spark system with 512K context size | NVIDIA Developer Forums | 12/26 23:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0134 Frost Chill Air: Everyday Convenience for Year-Round Comfort | NVIDIA | 12/26 17:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0109 GlanceFold | Microsoft | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0126 Horizon PocketShelf | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0124 Horror One Block | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0130 How to Experience the Ultimate Interactive Game | NVIDIA | 12/26 17:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0137 Hybrid Work | Microsoft | 12/26 11:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0111 Installation Guide | AMD Quark | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0139 LoRA Adapters | NVIDIA Docs | 12/26 20:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0125 MessageVault | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0113 Microsoft 365 Developer Program sandbox admin locked out by MFA after password change | Microsoft Learn | 12/26 05:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0141 Microsoft Update Catalog | Microsoft Update Catalog | 12/26 08:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0120 ND Exposure Calculator | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0144 Orynex | Microsoft Store | 12/26 20:21 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0123 Phantom Strike 幻影突袭 | Microsoft Store | 12/26 16:08 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0142 RCCL Documentation | ROCm Docs | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0135 Running a 5070 on a single daisy chained PcIE. | NVIDIA | 12/26 21:51 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0110 seyra | Microsoft | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0116 Shop the Microsoft Store | Microsoft | 12/26 02:28 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0145 Skyline Reflex | Microsoft Store | 12/26 18:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0146 Struct Process Metrics | NVIDIA Docs | 12/26 18:07 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0127 Talk Her In | Microsoft Store | 12/26 21:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0140 Taskvas | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0129 TICK. | Microsoft Store | 12/26 21:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0117 Tom: Transcribe Audio & Video | Microsoft Store | 12/26 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0115 Vistas Cloud LLC | Microsoft Marketplace | 12/26 07:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-26
+R0099 [BUG] Android TV (Homatics Box 4K V2): video freezes after packet loss, audio continues | NVIDIA | 12/27 19:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0083 AI Playground - Free download and install on Windows | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0104 Binary server /nvcuvid64.dll/599B554B403000 | NVIDIA | 12/27 21:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0089 BoniGallery - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 14:38 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0069 CanvasStudio by Lokashaka | Microsoft | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0096 Clock Out, Ghost In | Microsoft Store | 12/27 03:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0078 DesignWorks 360 Desktop Pro - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0075 Folivexa PDF | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0085 Fortran Compiler 2026.3 und Visual Studio 2026 | Intel Community | 12/27 18:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0093 GeckoNest: Gecko Desktop Pet | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0094 Golf: Chasing the Flag | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0081 Hermes Agent - Free download and install on Windows | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0097 how can I save each row individually with their column info? | Microsoft Community Hub | 12/27 09:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0066 IntelliSense autocomplete stuck loading member list; AI suggestions absent | Microsoft | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0064 Issues after waking up | Microsoft Community Hub | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0073 Keystamp | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0076 Masee Automotive - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0070 Microsoft Update Catalog | Microsoft Update Catalog | 12/27 15:30 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0062 My secondary Microsoft account that I use for login on my primary Microsoft account was blocked for seemingly no reason. | Microsoft Learn | 12/27 19:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0065 nemo_rl.utils.length_penalty | NVIDIA Docs | 12/27 21:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0063 New apps | Microsoft | 12/27 01:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0080 OrcaSlicer - Free download and install on Windows | Microsoft | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0058 PairPlay | Microsoft | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0100 Pc won't boot without cmos clear. Help! | NVIDIA | 12/27 22:09 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0087 Phone on the Last Train - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 06:17 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0082 Picsart Photo Editor - Free download and install on Windows | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0088 PROTOCOLO 12 - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 06:45 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0091 Questions | Microsoft Learn | 12/27 11:16 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0095 RedactPDF - Offline PDF Redaction & Bates Stamp | Microsoft Store | 12/27 11:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0090 Rivetwing - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 23:42 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0071 Schwimmen Wirtshaus - Windows官方下载 | 微软应用商店 | Microsoft | 12/27 07:46 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0105 Senior Circuit Methodology Engineer | NVIDIA | 12/27 11:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0106 Senior High-Speed IO Validation Engineer | NVIDIA | 12/27 07:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0072 TerraQuest - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 21:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0084 The Business Case for Local AI: Six Benefits to Consider | AMD | 12/27 17:20 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0103 TN-00-21 - Micron Technology | Micron | 12/27 21:57 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0067 Top Eleven Be a Soccer Manager - Free download and play on Windows | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0092 Torchward: Lumen Rift | Microsoft Store | 12/27 03:23 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0079 Tuman Hub Kassa - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0077 UnderDream - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0068 Widget | AMD | 12/27 09:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0074 WidgetLithophane - Windows官方下载 | 微软应用商店 | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0086 社区论坛 | AMD | 12/27 18:13 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27
+R0039 5 hour long wait time (free plan) | NVIDIA | 12/28 23:19 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0050 aep QuickView | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0036 AMD Doc Search | AMD | 12/28 07:02 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0042 Binary server /nvcuvid64.dll/5824A19D368000 | NVIDIA | 12/28 23:44 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0037 Broadcast 2.3.0 false 'needs to be updated' due to incomplete OTA cache | NVIDIA | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0045 Ground Crew Trainer | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0051 HSChemistry+ | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0057 Microsoft Store company verification stuck, no support reply after three weeks | Microsoft Community Hub | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0030 Microsoft Update Catalog | Microsoft Update Catalog | 12/28 13:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0035 Microsoft Update Catalog | Microsoft Update Catalog | 12/28 23:40 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0043 Microsoft Update Catalog | Microsoft Update Catalog | 12/28 01:48 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0034 Most popular apps | Microsoft | 12/28 05:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0048 Muse from Meta - Free download and install on Windows | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0033 My Microsoft Account Was Stolen Is There Any Way to Get It Back? | Microsoft Learn | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0046 nadiyno.app | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0032 Outlook for Mac not attaching pdf files to emails | Microsoft Community Hub | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0056 Pagewright Typing | Microsoft Store | 12/28 18:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0047 Seamwise | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0041 Serve Kumo Tabular in Snowflake | NVIDIA Docs | 12/28 13:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0044 Software | NVIDIA | 12/28 06:47 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0031 Tabular Language Predictor | NVIDIA Docs | 12/28 13:36 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0049 tk-clienti | Microsoft Store | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0054 WinShelf Pro | Microsoft | 12/28 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-28
+R0001 2026 Year in Review | Microsoft Community Hub | 12/29 23:10 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0026 [Workaround Found] Resident Evil Requiem | Intel Community | 12/29 15:43 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0027 Charged more than my usual subscription amount | Microsoft Learn | 12/29 22:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0007 Delta force down for a month and u do nothing!!!!!!! | NVIDIA | 12/29 13:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0010 How to find Microsoft Services Agreement | Microsoft Learn | 12/29 15:39 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0012 Louisville International Airport | NVIDIA | 12/29 22:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0028 Microsoft Store | Microsoft | 12/29 22:33 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0002 Microsoft Update Catalog | Microsoft Update Catalog | 12/29 10:55 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0006 Renaming several files without the numbers in parentheses | Microsoft Community Hub | 12/29 19:25 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0011 RYM Dynamics | Intel | 12/29 20:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0003 Tag page: workloads | AMD Enterprise AI Documentation | 12/29 12:22 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0013 Widget | AMD | 12/29 21:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0014 Widget | AMD | 12/29 17:11 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0015 Widget | AMD | 12/29 12:05 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0016 Widget | AMD | 12/29 18:54 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0017 Widget | AMD | 12/29 20:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0018 Widget | AMD | 12/29 16:53 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0019 Widget | AMD | 12/29 20:03 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0020 Widget | AMD | 12/29 19:04 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0021 Widget | AMD | 12/29 23:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0022 Widget | AMD | 12/29 19:58 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0023 Widget | AMD | 12/29 21:18 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0024 Widget | AMD | 12/29 16:35 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
+R0025 Widget | AMD | 12/29 14:37 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-29
 
 ## audit (0)

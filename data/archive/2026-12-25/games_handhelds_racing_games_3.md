@@ -1,6 +1,5 @@
-# racing_games / 2026-12-25 / 候補 101–117
+# racing_games / 2026-12-25 / 候補 101–116
 
-- [Valmet Raceabout 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zZmFXZGZtVjB2TVVONlpZanJEaTlfdFdsLWVRejRwUEJFSm9xM1o1RDZpekpFdFM0SVZmMW1SU0Y0NW9FVzhadnEzaEJVd2ZfcFFBcHBuNzBBQm11dVVfOFM4SmlpR25Q?oc=5) — OverTake｜要確認｜2026-12-25T05:10:53+00:00 UTC｜discovery_index
 - [Vybrané novinky – novinkové centrum - Steam](https://news.google.com/rss/articles/CBMinwFBVV95cUxORDlUQmpIN1pVS1hNT1FNT3lTQXRsbDRxSThJdWxZZXE4SlZQdTkwLU83NWZubzEwNHlRcFNiZFNfU3FWdnZYLUlLdm9tN2VKNWpxTy1oMnNrcXppVGJYX1BGenBDaDQ2QTR4TkN4T3FVaFQyMDZlX3l3enNfUXBGbGQ0N0NJUEdrVFBwMVNSN2NrRHM1VHU2V1VVTVo1Nms?oc=5) — Steam racing updates｜要確認｜2026-12-24T19:21:18+00:00 UTC｜discovery_index
 - [We’re launching Patreon with Tor Poznań 2025 - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxORUxWZUc5LXZfVk1QaVM5TEIzNGNUbTgxTl8tY2ZLdVh1UEV1RlpHUlpnQmhMM3BjNF8tT3Ywa0xEM2tRZXJFUDBld3BmaTAwOG9ock80QVNOV1QzcUlJdEV5WVJ5N3E1dmFMYWxXZk9NMDhiQXpBMUZKUFlWTTEwTU42RlJCbjg?oc=5) — Steam racing updates｜要確認｜2026-12-25T14:50:13+00:00 UTC｜discovery_index
 - [Your Final Guest for this Season: the Porsche Desert Flyer! - Steam](https://news.google.com/rss/articles/CBMijAFBVV95cUxQZWxWYkM4V2ZTRXZGbVlrcjhaZ1dqa1Y3VWNDOWRQcHRJQ2drZ004R3g0endvcS1kTzdDeW9GbHcyZWZJRzZYcExHd3NWQTctdXFCOFZYMzZQNFRPYzRtelUxNU0zNzdoOE5vWFpqQzZtbkpQRUpUQWp1RzQtXzdwQkstQk5OeHhiT1ljVQ?oc=5) — Steam racing updates｜要確認｜2026-12-24T15:30:38+00:00 UTC｜discovery_index｜同一話題候補 545149ab517e

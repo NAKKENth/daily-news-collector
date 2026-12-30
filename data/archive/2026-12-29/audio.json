@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "08347a2411935b9c81b16a10",
-      "topic": "tws",
-      "title": "Writer - Android Authority",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
-      "source": "Android Authority TWS",
-      "publisher": "Android Authority",
-      "description": "Writer Android Authority",
-      "published_utc": "2026-12-29T14:38:42+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3YWx5RUtCQ0ZDR0hETEgyUDB3U3VLVHNCUTFjQ3VRZThfYjJSUmZ2TUloOFBrbWpienktdnZsV19JVXhnU2ZLZWZOdnlLX2VCVDg2MGpkVE5kdnVzOHc5bA?oc=5",
-          "source": "Android Authority TWS",
-          "publisher": "Android Authority",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T14:38:42+00:00",
-          "title": "Writer - Android Authority"
-        }
-      ]
-    },
-    {
       "id": "508be4528bdce62f67787a3a",
       "topic": "wired",
       "title": "Account - Linsoul Audio - Linsoul Audio",
@@ -1596,32 +1570,6 @@
       ]
     },
     {
-      "id": "ea89f03b3ff3f336957632e8",
-      "topic": "tws",
-      "title": "New Galaxy Buds 3 Pro update brings stability, reliability improvements - SamMobile",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0pfODNEX1F0Mnk5NE5sOGI3UVFhcmtUdGp6N0hoV2xGdFJqUzhPZVpOWnNFc3JwR2tQWDVERlhhNm5fR1VFWk5qZkZCejBEMDlWblVPTmgySHFTUVZFVnN1dm1nYUlicDQwbjRVTVpiLVdZamJUcTFWREdSM3JUVzZiQUJjYjhZd0VmdC1leWl3VHhXQjZDaXJsWVA0enBDTGhLTg?oc=5",
-      "source": "SamMobile",
-      "publisher": "SamMobile",
-      "description": "New Galaxy Buds 3 Pro update brings stability, reliability improvements SamMobile",
-      "published_utc": "2026-12-29T06:16:21+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0pfODNEX1F0Mnk5NE5sOGI3UVFhcmtUdGp6N0hoV2xGdFJqUzhPZVpOWnNFc3JwR2tQWDVERlhhNm5fR1VFWk5qZkZCejBEMDlWblVPTmgySHFTUVZFVnN1dm1nYUlicDQwbjRVTVpiLVdZamJUcTFWREdSM3JUVzZiQUJjYjhZd0VmdC1leWl3VHhXQjZDaXJsWVA0enBDTGhLTg?oc=5",
-          "source": "SamMobile",
-          "publisher": "SamMobile",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T06:16:21+00:00",
-          "title": "New Galaxy Buds 3 Pro update brings stability, reliability improvements - SamMobile"
-        }
-      ]
-    },
-    {
       "id": "3e4f7846bdae21e0a13484a6",
       "topic": "tws",
       "title": "Product Detail - Bose",
@@ -1670,6 +1618,59 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T21:27:50+00:00",
           "title": "Hart Audio Cables - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "51055f24ba7d7802cbc41fa9",
+      "topic": "portable_dac",
+      "title": "Neumann KH 350 Monitor Review - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWtaUlVlMkdzd3RZNmNfNXRZT0JLOXdnQ25DVUpWdEk2d3hqM2FhZnhSY2FxbHBDTk53eElXdHlORzVCbUQxM1YxSEVtLXpMU2lDd29BUGFhMVlabUdKR0VGU2ZGelYwdUxYSUJhVVl5dHN3VFJzbHo3WlNwaks3M3ZuNGtwYVoxMHFWeExZQ0dkUkVxYWFmNUQwV0x3S2RwSk1n?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Neumann KH 350 Monitor Review Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-29T08:10:39+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "c0322efe6bd1",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWtaUlVlMkdzd3RZNmNfNXRZT0JLOXdnQ25DVUpWdEk2d3hqM2FhZnhSY2FxbHBDTk53eElXdHlORzVCbUQxM1YxSEVtLXpMU2lDd29BUGFhMVlabUdKR0VGU2ZGelYwdUxYSUJhVVl5dHN3VFJzbHo3WlNwaks3M3ZuNGtwYVoxMHFWeExZQ0dkUkVxYWFmNUQwV0x3S2RwSk1n?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T08:10:39+00:00",
+          "title": "Neumann KH 350 Monitor Review - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "ae90031def2f2693b76874de",
+      "topic": "portable_dac",
+      "title": "Neumann KH 350 Monitor Review | Page 7 - Audio Science Review (ASR) Forum",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUFIQ2ZlSWtVQkJadkxUZWF0U0R6RGxWNEh0ekFQbkx0dUtTaVdfVXQzMHNGTjJPT3dxeTBrRGpRMzEtNXhNVTZ2N1BYNzhXbjd1UnNJSGVjdVpwNmRWVkNXZUFOZmVUTFNWeUZEZ0FTWEs0dGQxUEpLVWZST1poSF9NYWNsdVlxdDl1cVYzY2t2TThqNGZYV2lzcDVsTWFfblZv?oc=5",
+      "source": "Audio Science Review",
+      "publisher": "Audio Science Review (ASR) Forum",
+      "description": "Neumann KH 350 Monitor Review | Page 7 Audio Science Review (ASR) Forum",
+      "published_utc": "2026-12-29T08:10:39+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUFIQ2ZlSWtVQkJadkxUZWF0U0R6RGxWNEh0ekFQbkx0dUtTaVdfVXQzMHNGTjJPT3dxeTBrRGpRMzEtNXhNVTZ2N1BYNzhXbjd1UnNJSGVjdVpwNmRWVkNXZUFOZmVUTFNWeUZEZ0FTWEs0dGQxUEpLVWZST1poSF9NYWNsdVlxdDl1cVYzY2t2TThqNGZYV2lzcDVsTWFfblZv?oc=5",
+          "source": "Audio Science Review",
+          "publisher": "Audio Science Review (ASR) Forum",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T08:10:39+00:00",
+          "title": "Neumann KH 350 Monitor Review | Page 7 - Audio Science Review (ASR) Forum"
         }
       ]
     },

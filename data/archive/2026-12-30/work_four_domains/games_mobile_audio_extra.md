@@ -1,42 +1,48 @@
 # games_mobile_audio | 2026-12-30 JST | 補完候補。該当項目に限り確認。
 C0001 [Stable] ColorOS 17 is rolling out for the OnePlus Pad Go 2 [EU ADDED] | OnePlus Community | 索03:00 | support_or_catalog
-C0107 Merged PR #15150: ArmCPUDetect: Detect FEAT_AFP on Apple platforms | dolphin-emu/dolphin | GH05:19 | https://github.com/dolphin-emu/dolphin/pull/15150 | check_release_scale
-C0109 Merged PR #20276: Properly shutdown emulation when terminating the software | RPCS3/rpcs3 | GH00:31 | https://github.com/RPCS3/rpcs3/pull/20276 | check_release_scale
-C0121 Closed: ZMF Top Perf Hybrid Caldera Pads | Head-Fi.org | 索05:22 | support_or_catalog
-C0122 WireWorld silver sphere 48 HDMI | Head-Fi.org | 索02:29 | support_or_catalog
-C0123 Sony MDR Z1R | Head-Fi.org | 索00:35 | support_or_catalog
-C0124 Arctic Cable Apeiron 2m (4-pin XLR to 3.5mm) | Head-Fi.org | 索02:29 | support_or_catalog
-C0125 [PD] Interest check - Noble audio Sultan prestige wooden body IEMs | Head-Fi.org | 索03:37 | support_or_catalog
-C0127 Schiit Jotunheim 3 with Mesh DAC (3 months old) | Head-Fi.org | 索06:40 | support_or_catalog
-C0128 Fostex TH910 TH-910 | Head-Fi.org | 索06:40 | support_or_catalog
-C0129 digital chains inc. headphones for use with cd transport | Head-Fi.org | 索01:05 | support_or_catalog
-C0130 Sennheiser HD480pro | Head-Fi.org | 索06:40 | support_or_catalog
-C0131 Etymotic ER4P/T's are still my favorite IEM's in my collection, and why I love them | Head-Fi.org | 索02:09 | support_or_catalog
-C0132 Questyle Sigma Portable Amp/DAC with case | Head-Fi.org | 索03:12 | support_or_catalog
-C0133 [Free / Open Source] Sonora v1.2.0 — A Free, Local-First Alternative to Roon (WASAPI Exclusive + Android 14+ USB DAC Bit-Perfect) | Head-Fi.org | 索03:40 | 束 v03:0f0e52ec1740 | support_or_catalog
-C0134 Abyss Audio Diana DZ w/extra pads | Head-Fi.org | 索06:40 | support_or_catalog
-C0135 Aune ar5000mmk2 | Head-Fi.org | 索06:40 | support_or_catalog
-C0136 Oriolus EJ01 | Head-Fi.org | 索00:50 | support_or_catalog
-C0137 Abyss Diana MR | Head-Fi.org | 索03:12 | support_or_catalog
-C0138 AME IGRIS - MA Alter Ego | Head-Fi.org | 索06:40 | support_or_catalog
-C0144 sim_muskit | Audio Science Review (ASR) Forum | 索02:50 | support_or_catalog
-C0145 Tonewinner AT-600 Measurements | Audio Science Review (ASR) Forum | 索01:55 | support_or_catalog
-C0146 Updated Available for Nord 2 C.08 | OnePlus Community | 索09:26 | support_or_catalog
-C0147 Closed: 64 Audio U12t | Head-Fi.org | 索10:19 | support_or_catalog
-C0148 Chord Qutest | Head-Fi.org | 索09:40 | support_or_catalog
-C0150 Cayin HA-2A Silver – Excellent Condition – Including 8 Extra Tubes | Head-Fi.org | 索09:40 | support_or_catalog
-C0151 DUNU Mortise | Open-Back Dynamic Headphones | Head-Fi.org | 索09:40 | support_or_catalog
-C0152 Closed: ZMF BOKEH Closed LTD Torrefied Limba | Head-Fi.org | 索09:40 | support_or_catalog
-C0156 ediescu | Audio Science Review (ASR) Forum | 索12:27 | support_or_catalog
-C0157 Opinions on my planned 2.1 desktop/small-room chain for classical & orchestral music (FiiO K11 R2R + Fosi V3 + ELAC DBR62 + RSL Speedwoofer 10E) | Audio Science Review (ASR) Forum | 索05:13 | support_or_catalog
-C0158 Should i get the K11 or K11 R2R for the HD600? | Audio Science Review (ASR) Forum | 索07:40 | support_or_catalog
-C0161 My account got hacked - Kevintj604 | Head-Fi.org | 索11:48 | support_or_catalog
-C0162 Schiit Freya+ | Head-Fi.org | 索15:43 | support_or_catalog
-C0163 Lumin U1 mini with Linear Power Supply | Head-Fi.org | 索15:43 | support_or_catalog
-C0164 Nectar Hivex | Head-Fi.org | 索15:43 | support_or_catalog
-C0165 ARTPICAL Blue Planet – Excellent/Like-New Condition – $500 Firm | Head-Fi.org | 索14:47 | support_or_catalog
-C0166 Meze Empyrean OG | Head-Fi.org | 索20:47 | support_or_catalog
-C0169 iBasso amp 16 | Head-Fi.org | 索12:42 | support_or_catalog
-C0170 Schiit Valhalla 2 | Head-Fi.org | 索21:46 | support_or_catalog
-C0171 Closed: Sennheiser HD 800S | Head-Fi.org | 索11:11 | support_or_catalog
-C0172 Gustard DAC-R30 - Head-Fi | Head-Fi.org | 索13:35 | support_or_catalog
+C0121 Merged PR #15150: ArmCPUDetect: Detect FEAT_AFP on Apple platforms | dolphin-emu/dolphin | GH05:19 | https://github.com/dolphin-emu/dolphin/pull/15150 | check_release_scale
+C0123 Merged PR #20276: Properly shutdown emulation when terminating the software | RPCS3/rpcs3 | GH00:31 | https://github.com/RPCS3/rpcs3/pull/20276 | check_release_scale
+C0125 Merged PR #20281: CI: Use clang 23 in freebsd | RPCS3/rpcs3 | GH21:53 | https://github.com/RPCS3/rpcs3/pull/20281 | check_release_scale
+C0126 Merged PR #20273: Loader: Fix stop counter in resume in perform_kill | RPCS3/rpcs3 | GH21:14 | https://github.com/RPCS3/rpcs3/pull/20273 | check_release_scale
+C0127 Merged PR #20280: Update 7zip | RPCS3/rpcs3 | GH20:21 | https://github.com/RPCS3/rpcs3/pull/20280 | check_release_scale
+C0128 Merged PR #19459: Loader: add read-only CHD disc image support | RPCS3/rpcs3 | GH18:24 | https://github.com/RPCS3/rpcs3/pull/19459 | check_release_scale
+C0129 Merged PR #20267: [SPU LLVM] Optimize `FI`'s folds by removing needless adjustment and shortening clamping | RPCS3/rpcs3 | GH17:19 | https://github.com/RPCS3/rpcs3/pull/20267 | check_release_scale
+C0130 Merged PR #20279: [AArch64] Fix crashes with safe SPU block size | RPCS3/rpcs3 | GH12:59 | https://github.com/RPCS3/rpcs3/pull/20279 | check_release_scale
+C0143 Closed: ZMF Top Perf Hybrid Caldera Pads | Head-Fi.org | 索05:22 | support_or_catalog
+C0144 WireWorld silver sphere 48 HDMI | Head-Fi.org | 索02:29 | support_or_catalog
+C0145 Sony MDR Z1R | Head-Fi.org | 索00:35 | support_or_catalog
+C0146 Arctic Cable Apeiron 2m (4-pin XLR to 3.5mm) | Head-Fi.org | 索02:29 | support_or_catalog
+C0147 [PD] Interest check - Noble audio Sultan prestige wooden body IEMs | Head-Fi.org | 索03:37 | support_or_catalog
+C0149 Schiit Jotunheim 3 with Mesh DAC (3 months old) | Head-Fi.org | 索06:40 | support_or_catalog
+C0150 Fostex TH910 TH-910 | Head-Fi.org | 索06:40 | support_or_catalog
+C0151 digital chains inc. headphones for use with cd transport | Head-Fi.org | 索01:05 | support_or_catalog
+C0152 Sennheiser HD480pro | Head-Fi.org | 索06:40 | support_or_catalog
+C0153 Etymotic ER4P/T's are still my favorite IEM's in my collection, and why I love them | Head-Fi.org | 索02:09 | support_or_catalog
+C0154 Questyle Sigma Portable Amp/DAC with case | Head-Fi.org | 索03:12 | support_or_catalog
+C0155 [Free / Open Source] Sonora v1.2.0 — A Free, Local-First Alternative to Roon (WASAPI Exclusive + Android 14+ USB DAC Bit-Perfect) | Head-Fi.org | 索03:40 | 束 v03:0f0e52ec1740 | support_or_catalog
+C0156 Abyss Audio Diana DZ w/extra pads | Head-Fi.org | 索06:40 | support_or_catalog
+C0157 Aune ar5000mmk2 | Head-Fi.org | 索06:40 | support_or_catalog
+C0158 Oriolus EJ01 | Head-Fi.org | 索00:50 | support_or_catalog
+C0159 Abyss Diana MR | Head-Fi.org | 索03:12 | support_or_catalog
+C0160 AME IGRIS - MA Alter Ego | Head-Fi.org | 索06:40 | support_or_catalog
+C0166 sim_muskit | Audio Science Review (ASR) Forum | 索02:50 | support_or_catalog
+C0167 Tonewinner AT-600 Measurements | Audio Science Review (ASR) Forum | 索01:55 | support_or_catalog
+C0168 Updated Available for Nord 2 C.08 | OnePlus Community | 索09:26 | support_or_catalog
+C0169 Closed: 64 Audio U12t | Head-Fi.org | 索10:19 | support_or_catalog
+C0170 Chord Qutest | Head-Fi.org | 索09:40 | support_or_catalog
+C0172 Cayin HA-2A Silver – Excellent Condition – Including 8 Extra Tubes | Head-Fi.org | 索09:40 | support_or_catalog
+C0173 DUNU Mortise | Open-Back Dynamic Headphones | Head-Fi.org | 索09:40 | support_or_catalog
+C0174 Closed: ZMF BOKEH Closed LTD Torrefied Limba | Head-Fi.org | 索09:40 | support_or_catalog
+C0178 ediescu | Audio Science Review (ASR) Forum | 索12:27 | support_or_catalog
+C0179 Opinions on my planned 2.1 desktop/small-room chain for classical & orchestral music (FiiO K11 R2R + Fosi V3 + ELAC DBR62 + RSL Speedwoofer 10E) | Audio Science Review (ASR) Forum | 索05:13 | support_or_catalog
+C0180 Should i get the K11 or K11 R2R for the HD600? | Audio Science Review (ASR) Forum | 索07:40 | support_or_catalog
+C0184 My account got hacked - Kevintj604 | Head-Fi.org | 索11:48 | support_or_catalog
+C0185 Schiit Freya+ | Head-Fi.org | 索15:43 | support_or_catalog
+C0186 Lumin U1 mini with Linear Power Supply | Head-Fi.org | 索15:43 | support_or_catalog
+C0187 Nectar Hivex | Head-Fi.org | 索15:43 | support_or_catalog
+C0188 ARTPICAL Blue Planet – Excellent/Like-New Condition – $500 Firm | Head-Fi.org | 索14:47 | support_or_catalog
+C0189 Meze Empyrean OG | Head-Fi.org | 索20:47 | support_or_catalog
+C0192 iBasso amp 16 | Head-Fi.org | 索12:42 | support_or_catalog
+C0193 Schiit Valhalla 2 | Head-Fi.org | 索21:46 | support_or_catalog
+C0194 Closed: Sennheiser HD 800S | Head-Fi.org | 索11:11 | support_or_catalog
+C0195 Gustard DAC-R30 - Head-Fi | Head-Fi.org | 索13:35 | support_or_catalog
