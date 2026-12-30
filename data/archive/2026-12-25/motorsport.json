@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "84c930ceb9e30305d9975b25",
-      "topic": "NASCAR",
-      "title": "Noah Gragson Archives - NASCAR.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81cnhPMWs0bFlmM2dibG1BS1FVN1RDSHdiRldvTDcwVWdUdkg5UlktYmhEVmd2R3Q5VFNYU2hLQ016T3pWZk1zV2U3dVY4bHNzQlFTYW1kazA2RnpMekkxbmMzVm5RbU9QemhSNFpFek5odw?oc=5",
-      "source": "NASCAR Official",
-      "publisher": "NASCAR.com",
-      "description": "Noah Gragson Archives NASCAR.com",
-      "published_utc": "2026-12-25T11:28:41+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81cnhPMWs0bFlmM2dibG1BS1FVN1RDSHdiRldvTDcwVWdUdkg5UlktYmhEVmd2R3Q5VFNYU2hLQ016T3pWZk1zV2U3dVY4bHNzQlFTYW1kazA2RnpMekkxbmMzVm5RbU9QemhSNFpFek5odw?oc=5",
-          "source": "NASCAR Official",
-          "publisher": "NASCAR.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T11:28:41+00:00",
-          "title": "Noah Gragson Archives - NASCAR.com"
-        }
-      ]
-    },
-    {
       "id": "136a83da35b58ef2478b63e9",
       "topic": "NASCAR",
       "title": "Joey Logano Archives - NASCAR.com",
@@ -84,32 +58,6 @@
       ]
     },
     {
-      "id": "1aa098b937169650ba239d84",
-      "topic": "F1",
-      "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-      "source": "PlanetF1",
-      "publisher": "PlanetF1",
-      "description": "Ferrari News, Results, Standings, Schedule & History PlanetF1",
-      "published_utc": "2026-12-25T04:42:51+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "priority",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLXlTZkhmR3VxLUJjUkRHZ01TRnY3cjh3c2Flc0dLREtMbnEtVWhYRnowWk43aUwyQk1Od3ozdkl3SW11ckRzdzVIOWE1UQ?oc=5",
-          "source": "PlanetF1",
-          "publisher": "PlanetF1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T04:42:51+00:00",
-          "title": "Ferrari News, Results, Standings, Schedule & History - PlanetF1"
-        }
-      ]
-    },
-    {
       "id": "b6f5ea396268e65e84e1b58c",
       "topic": "NASCAR",
       "title": "Kyle Busch Archives - NASCAR.com",
@@ -158,32 +106,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-25T14:01:49+00:00",
           "title": "What are oversteer and understeer? - RACER - Racing News"
-        }
-      ]
-    },
-    {
-      "id": "ff0d921961b7e65a84e5317d",
-      "topic": "F1",
-      "title": "Why don't F1 cars refuel during pitstops? - RACER - Racing News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbE0yZ2o0OFFhS0JxOGFkdTlKQ2NoRG4ydzJDREZPbHYxOE5zdjVkZTZJR2hZMVl4ZEpUeUF1aXVnWFcwdk10VGo0a3l3RHpfTUh5N3dGSm5RdmJtcV92RjJzNk1SUmhzc0ltSXowbjE3TU04dVVpTzBCajhOTzB1OVNqajJxeFVUaW8yblBwX2cxZ3NGNVptdg?oc=5",
-      "source": "RACER",
-      "publisher": "RACER - Racing News",
-      "description": "Why don't F1 cars refuel during pitstops? RACER - Racing News",
-      "published_utc": "2026-12-25T13:54:40+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbE0yZ2o0OFFhS0JxOGFkdTlKQ2NoRG4ydzJDREZPbHYxOE5zdjVkZTZJR2hZMVl4ZEpUeUF1aXVnWFcwdk10VGo0a3l3RHpfTUh5N3dGSm5RdmJtcV92RjJzNk1SUmhzc0ltSXowbjE3TU04dVVpTzBCajhOTzB1OVNqajJxeFVUaW8yblBwX2cxZ3NGNVptdg?oc=5",
-          "source": "RACER",
-          "publisher": "RACER - Racing News",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T13:54:40+00:00",
-          "title": "Why don't F1 cars refuel during pitstops? - RACER - Racing News"
         }
       ]
     },
@@ -474,32 +396,6 @@
       ]
     },
     {
-      "id": "fbf87573d1729b831cfd4766",
-      "topic": "F1",
-      "title": "Why the Belgian Grand Prix is special - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlh1cEtiVDZMLWd3MmFGV0dmUVJYMk42OXdnYnJiSzB3RU1LVDloSzd4TTFVX0VmZXB1M3VFMXpwQVpQRW5aLTZXR01zYXYtWjN0X2pROGZzcjZ5VlpxWTZzUm4yeU9QQzF0dWI4SXlfLVZaQXMwN0VjZXZfTlAtNm5fNjFEVGxYRlNuZlVSZFJ3bWFoZEhWclltTUxYS2FjZGYweGdHUVhRc2JaQVNNenBQN01uQXZ1SDJJQ244R0UwMlM3VzBCNzdZNXZtdw?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Why the Belgian Grand Prix is special Formula 1",
-      "published_utc": "2026-12-25T00:44:07+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQlh1cEtiVDZMLWd3MmFGV0dmUVJYMk42OXdnYnJiSzB3RU1LVDloSzd4TTFVX0VmZXB1M3VFMXpwQVpQRW5aLTZXR01zYXYtWjN0X2pROGZzcjZ5VlpxWTZzUm4yeU9QQzF0dWI4SXlfLVZaQXMwN0VjZXZfTlAtNm5fNjFEVGxYRlNuZlVSZFJ3bWFoZEhWclltTUxYS2FjZGYweGdHUVhRc2JaQVNNenBQN01uQXZ1SDJJQ244R0UwMlM3VzBCNzdZNXZtdw?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T00:44:07+00:00",
-          "title": "Why the Belgian Grand Prix is special - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "8a66b741a473213b2bbb81de",
       "topic": "F1",
       "title": "Practice Debrief - F1 - Formula 1",
@@ -522,32 +418,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T22:13:00+00:00",
           "title": "Practice Debrief - F1 - Formula 1"
-        }
-      ]
-    },
-    {
-      "id": "df5314818c41910776db0b99",
-      "topic": "F1",
-      "title": "F1 Joburg Festival postponed as COVID-19 precaution - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNS0zXzFnVWFMeWFyc1VuT1hMMDFuOGlyak4tek5QRFRxZERuS0FaaTM3U0FjQ2RyNHNvVWJFSE9XZ04zcWp1bzhiaTZvajBmbUEwYjh3dlhPcEJRa3UwVHowT1pGRzlxam15WHZNSk9HV1c2ZHptdEZScmcxckdwVG1VUllCQ1ZBMjJGeUVHcURWVnRKbmtsMnRZYVEwQ1VtdDlHNUFaNlE2eVNMbUNxazRXdXotZzhWNU9j?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "F1 Joburg Festival postponed as COVID-19 precaution Formula 1",
-      "published_utc": "2026-12-25T11:47:15+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技名一致・新規性の確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNS0zXzFnVWFMeWFyc1VuT1hMMDFuOGlyak4tek5QRFRxZERuS0FaaTM3U0FjQ2RyNHNvVWJFSE9XZ04zcWp1bzhiaTZvajBmbUEwYjh3dlhPcEJRa3UwVHowT1pGRzlxam15WHZNSk9HV1c2ZHptdEZScmcxckdwVG1VUllCQ1ZBMjJGeUVHcURWVnRKbmtsMnRZYVEwQ1VtdDlHNUFaNlE2eVNMbUNxazRXdXotZzhWNU9j?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-25T11:47:15+00:00",
-          "title": "F1 Joburg Festival postponed as COVID-19 precaution - Formula 1"
         }
       ]
     },

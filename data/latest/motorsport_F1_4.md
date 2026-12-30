@@ -1,0 +1,5 @@
+# F1 / 2026-12-29 / 候補 151–153
+
+- [Williams: News, Results, Standings, Schedule - PlanetF1](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ZeTJjeUZ3bzlobVFSMUlDYWVmTk5FRGZUREMyVkl3MXJhTTZiX2hWQmRod2NFaktsRnpzc05uV2pSMGY0LTE4bg?oc=5) — PlanetF1｜要確認｜2026-12-28T15:35:08+00:00 UTC｜discovery_index
+- [‘Less races, more teams’ – FIA president reveals vision for future of F1 - PlanetF1](https://news.google.com/rss/articles/CBMibEFVX3lxTE5FMEdWTy11cGthdFo1N3JXeUc5RzhCRExPcElJSmFkelFIeHFWSFowb0pHR3lEdm51bXN5WHNFQWVPMzdXdW5GQXY3Q1RyNlpUbDJ2NG8zUTE4TFYzSHd3bXJqMGJMbExIeHN2Xw?oc=5) — PlanetF1｜要確認｜2026-12-29T10:44:12+00:00 UTC｜discovery_index
+- [‘Stay relevant’ – Toto Wolff sets Kimi Antonelli challenge ahead of F1 2027 season - PlanetF1](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1NPRXJfZVYzRnVqWVItRVhUd0J4NmVPdXAtaUVsN2ZIOE1tb3FXYXJhTHJ2TzUtWHBpc2dHUXlsV1hrRHpzcmdPUkI3OEVnRmZnUkxZNnFxSjZPUmlhQ2MwcVV1OEEtS0tiV0xjSjZHM21senhuTEZ0N05iUmpQQUM3NzNYVGk0SjM0UDdn?oc=5) — PlanetF1｜要確認｜2026-12-28T18:24:12+00:00 UTC｜discovery_index

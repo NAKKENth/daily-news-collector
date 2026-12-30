@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "77ea168110302a36986e6971",
-      "topic": "pc",
-      "title": "export-compliance-review - AMD - AMD",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-      "source": "AMD",
-      "publisher": "AMD",
-      "description": "export-compliance-review - AMD AMD",
-      "published_utc": "2026-12-28T02:59:22+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ybTEtT0ZlWGpHa3RQdmJ5UEJJanplT29NRERGWEtEVW9GRVNEQ1FkSTlJMk1hOXlzb0piQmhfRXpoUHJ1b1BFUjRURXZMcUVZcUZPQWZ4eE53ekVjRUJJNVJyUjR4d3Utdm9fZ2tlZw?oc=5",
-          "source": "AMD",
-          "publisher": "AMD",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T02:59:22+00:00",
-          "title": "export-compliance-review - AMD - AMD"
-        }
-      ]
-    },
-    {
       "id": "6ca1d2cb5abda58bbdfcaa57",
       "topic": "pc",
       "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
@@ -60,58 +34,6 @@
       "article_published_raw": "2026/11/24",
       "article_modified_raw": "2026/11/24",
       "enrichment": "url_only"
-    },
-    {
-      "id": "56e31b9081e64dd0f8647482",
-      "topic": "pc",
-      "title": "AI Playground - Free download and install on Windows - Microsoft Store",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XYkJtTVFuTjlJU29NNXRXQWZWaDh3X0REbGRHQTdMQ3hOcnhmU2NwN04xN1Vac1gxZUprUmFSZkFrTDBrUmRxQWZlWGk5aFZMamZUcFE0QU9jdw?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Store",
-      "description": "AI Playground - Free download and install on Windows Microsoft Store",
-      "published_utc": "2026-12-28T07:43:17+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XYkJtTVFuTjlJU29NNXRXQWZWaDh3X0REbGRHQTdMQ3hOcnhmU2NwN04xN1Vac1gxZUprUmFSZkFrTDBrUmRxQWZlWGk5aFZMamZUcFE0QU9jdw?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Store",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T07:43:17+00:00",
-          "title": "AI Playground - Free download and install on Windows - Microsoft Store"
-        }
-      ]
-    },
-    {
-      "id": "00f1dba13ef8fbb6fa4d1d94",
-      "topic": "pc",
-      "title": "Azure - Microsoft Q&A - Microsoft Learn",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft Learn",
-      "description": "Azure - Microsoft Q&A Microsoft Learn",
-      "published_utc": "2026-12-28T13:17:39+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvVksxTG5wQ3ROSTNoODlwVGJ4S3FDWTZjSXNRSjRTLUdPTExTWlpOdXZNM2tpendUT3JmdkxydkZCRF90ZGdjSnB4TllzeUE3SWRwRkN6OHIxOUZPVVhiWkw4bnZvQms?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft Learn",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T13:17:39+00:00",
-          "title": "Azure - Microsoft Q&A - Microsoft Learn"
-        }
-      ]
     },
     {
       "id": "1e08f3ffdbed02c945ee8972",
@@ -166,54 +88,28 @@
       ]
     },
     {
-      "id": "4039fcc724cd14b175cffabc",
-      "topic": "ai",
-      "title": "ChatGPT for PowerPoint | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRWloR0M5X0pfbHVqVnJ5THdjSEdyTWhqb3IzZ01JS1JqWnhCNzVBUHNHd3ByWUg2WjR5c3JGSnA0S3dkU3ptRU0zSjN4RHhnRzNlUkQ0YmoyZmxfdGxoSGFqd19vVVQ2NndNRThuYm5qT0k0Znc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for PowerPoint | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-28T00:37:56+00:00",
+      "id": "6c7be346f6178ce167bccb43",
+      "topic": "pc",
+      "title": "621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVBRMGQ1ak5XeU4zZE5HamJ1M000MXNiYTFXTGhaNXFqM3k1RGR1OE5LUUk1VENtRmttWVRDek82YVBQWENQM003U3hwQVJERDMxREVvVXdhQ05GZVh0SXRFbk5IdFBVcjgxa2V5N1dfNGQzay15SUUwZW1JX1d0dnFIcGVWZnIxNFJlVg?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download NVIDIA",
+      "published_utc": "2026-12-27T18:41:31+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
+      "triage": "priority",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRWloR0M5X0pfbHVqVnJ5THdjSEdyTWhqb3IzZ01JS1JqWnhCNzVBUHNHd3ByWUg2WjR5c3JGSnA0S3dkU3ptRU0zSjN4RHhnRzNlUkQ0YmoyZmxfdGxoSGFqd19vVVQ2NndNRThuYm5qT0k0Znc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVBRMGQ1ak5XeU4zZE5HamJ1M000MXNiYTFXTGhaNXFqM3k1RGR1OE5LUUk1VENtRmttWVRDek82YVBQWENQM003U3hwQVJERDMxREVvVXdhQ05GZVh0SXRFbk5IdFBVcjgxa2V5N1dfNGQzay15SUUwZW1JX1d0dnFIcGVWZnIxNFJlVg?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T00:37:56+00:00",
-          "title": "ChatGPT for PowerPoint | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "329a4582d0606f671fa72f9a",
-      "topic": "ai",
-      "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Composer predictions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-28T03:21:48+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T03:21:48+00:00",
-          "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-27T18:41:31+00:00",
+          "title": "621.47-win11-x64-nsd-release-notes.pdf - Nvidia Download - NVIDIA"
         }
       ]
     },
@@ -322,6 +218,32 @@
       ]
     },
     {
+      "id": "5de8579ac421aae21dc99d27",
+      "topic": "pc",
+      "title": "Muse from Meta - Free download and install on Windows - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wbG95RnBCSU1sYkZDTjJfLV9YYmF4WG1IcmdkNURTVGJKSEI0SXJ6WFlBcnY2dUxlT0taNE5YV1FyLUFLVmpXbjFHSThocXh1RElkZld4cFlFeHBJN0pyQkVwTXhXQ3ZkaXFEanNB?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Muse from Meta - Free download and install on Windows Microsoft Store",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wbG95RnBCSU1sYkZDTjJfLV9YYmF4WG1IcmdkNURTVGJKSEI0SXJ6WFlBcnY2dUxlT0taNE5YV1FyLUFLVmpXbjFHSThocXh1RElkZld4cFlFeHBJN0pyQkVwTXhXQ3ZkaXFEanNB?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "Muse from Meta - Free download and install on Windows - Microsoft Store"
+        }
+      ]
+    },
+    {
       "id": "c7b7f82606fb44504a71331f",
       "topic": "ai",
       "title": "YOU ARE AN EXPERT FRONTEND WEB DEVELOPER AND UI DESIGNER. YO... - Artificial Analysis",
@@ -396,32 +318,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T07:28:20+00:00",
           "title": "Top Eleven Be a Soccer Manager - Free download and play on Windows - Microsoft Store"
-        }
-      ]
-    },
-    {
-      "id": "f70dc84245729f94b1b4c6a7",
-      "topic": "ai",
-      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "China's industrial profit growth slows to 3-month low in November as demand stays weak Reuters",
-      "published_utc": "2026-12-28T01:43:45+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T01:43:45+00:00",
-          "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters"
         }
       ]
     },
@@ -2131,32 +2027,6 @@
       ]
     },
     {
-      "id": "b359a6fb4994e2dd88317d0f",
-      "topic": "ai",
-      "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Trump will not sign China AI chip bill but will let it become law Reuters",
-      "published_utc": "2026-12-27T21:39:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T21:39:00+00:00",
-          "title": "Trump will not sign China AI chip bill but will let it become law - Reuters"
-        }
-      ]
-    },
-    {
       "id": "451eab846f50baf19f6b46d0",
       "topic": "ai",
       "title": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her - Reuters",
@@ -2979,7 +2849,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "China submits draft AI bill to top legislature for first review, Xinhua reports Reuters",
-      "published_utc": "2026-12-28T02:27:00+00:00",
+      "published_utc": "2026-12-28T02:28:57+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2992,7 +2862,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T02:27:00+00:00",
+          "published_utc": "2026-12-28T02:28:57+00:00",
           "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters"
         }
       ]
@@ -3057,7 +2927,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Trump calls Taiwan part of China in social media post Reuters",
-      "published_utc": "2026-12-28T14:38:41+00:00",
+      "published_utc": "2026-12-28T08:51:02+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3070,86 +2940,8 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T14:38:41+00:00",
+          "published_utc": "2026-12-28T08:51:02+00:00",
           "title": "Trump calls Taiwan part of China in social media post - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "871c55e0e54b116540e8cb8e",
-      "topic": "ai",
-      "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "World stocks under pressure, dollar gains after US strike on Cuba Reuters",
-      "published_utc": "2026-12-28T01:04:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T01:04:00+00:00",
-          "title": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "830e270551760c11f5ac94e7",
-      "topic": "ai",
-      "title": "Dollar climbs on chip curbs, Cuba strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Dollar climbs on chip curbs, Cuba strikes Reuters",
-      "published_utc": "2026-12-28T01:51:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T01:51:00+00:00",
-          "title": "Dollar climbs on chip curbs, Cuba strikes - Reuters"
-        }
-      ]
-    },
-    {
-      "id": "51e36b1fc74f85779a623b46",
-      "topic": "ai",
-      "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Malaysia's Maybank restricts web banking in Singapore after cyberattack Reuters",
-      "published_utc": "2026-12-28T02:41:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T02:41:00+00:00",
-          "title": "Malaysia's Maybank restricts web banking in Singapore after cyberattack - Reuters"
         }
       ]
     },
@@ -3232,6 +3024,32 @@
       ]
     },
     {
+      "id": "52d8971bec836eeba80e5751",
+      "topic": "ai",
+      "title": "Hasina says Bangladesh barred her entry as clashes kill seven - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Hasina says Bangladesh barred her entry as clashes kill seven Reuters",
+      "published_utc": "2026-12-28T09:52:46+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T09:52:46+00:00",
+          "title": "Hasina says Bangladesh barred her entry as clashes kill seven - Reuters"
+        }
+      ]
+    },
+    {
       "id": "9861906f09917859d7a7c2d2",
       "topic": "ai",
       "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says - Reuters",
@@ -3239,7 +3057,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says Reuters",
-      "published_utc": "2026-12-28T02:10:23+00:00",
+      "published_utc": "2026-12-28T02:11:49+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3252,7 +3070,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T02:10:23+00:00",
+          "published_utc": "2026-12-28T02:11:49+00:00",
           "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says - Reuters"
         }
       ]
@@ -4431,7 +4249,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "As AI raises cyber risks for financial firms, what does it mean for consumers? Reuters",
-      "published_utc": "2026-12-28T13:17:07+00:00",
+      "published_utc": "2026-12-28T11:02:00+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4444,7 +4262,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T13:17:07+00:00",
+          "published_utc": "2026-12-28T11:02:00+00:00",
           "title": "As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters"
         }
       ]
@@ -4561,7 +4379,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips Reuters",
-      "published_utc": "2026-12-28T02:12:00+00:00",
+      "published_utc": "2026-12-28T10:56:26+00:00",
       "date_jst": "2026-12-28",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4574,7 +4392,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T02:12:00+00:00",
+          "published_utc": "2026-12-28T10:56:26+00:00",
           "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters"
         }
       ]
@@ -4602,6 +4420,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T01:28:50+00:00",
           "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "6753cb4c5c1a56f491215afa",
+      "topic": "ai",
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+      "published_utc": "2026-12-28T07:17:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T07:17:00+00:00",
+          "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters"
         }
       ]
     },
@@ -4866,6 +4710,32 @@
       ]
     },
     {
+      "id": "35036d56bc53440d2adf2e76",
+      "topic": "ai",
+      "title": "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Russia's Putin admits Finland missile incursion, blames technical fault Reuters",
+      "published_utc": "2026-12-28T10:42:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc09QNjA0eG9LaGZTbVUyRkhtZ3NIMF9UZ090Ny1MS2xPTnY5ZUNJVFc1RGplM19DU0NQS2hRbjNZREZuWThxUmhBeWdxSU5IOE9JZGh1QnNyN0ZkeGhuVzRxQlpRdjhFRGM2MzViOFJ6Ny1UMzVEMnFDc01TbzBiR054UTZ1cy1xR2F0cElYY1RoYjVpRHVLMFpPWEFmWHlIVjFUVHdWelNqa3lXZFhMdkFjOEVBOXdoNlg5ZEN6LUU2MC0tS3Zfbw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:42:00+00:00",
+          "title": "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters"
+        }
+      ]
+    },
+    {
       "id": "9d412498df97c346012b0f48",
       "topic": "ai",
       "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says - Reuters",
@@ -4914,6 +4784,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T00:35:27+00:00",
           "title": "At least 21 killed in Cameroon stadium crush ahead of concert - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "5a9c8c06f25ceff6a2dbe430",
+      "topic": "ai",
+      "title": "American Air suspends Cuba flights through the New Year after US strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "American Air suspends Cuba flights through the New Year after US strikes Reuters",
+      "published_utc": "2026-12-28T12:09:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T12:09:00+00:00",
+          "title": "American Air suspends Cuba flights through the New Year after US strikes - Reuters"
         }
       ]
     },
@@ -7740,32 +7636,6 @@
       ]
     },
     {
-      "id": "b6086032631f6ba31f866ff7",
-      "topic": "pc",
-      "title": "OrcaSlicer - Free download and install on Windows - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GVTYwU0ZoWkNSWU4wYTdmZ3RON3dxalZ2eTZhRV80cWZZbC1JSlVUenIwWXRWTVhUc1puMXg0OVA5YW8xOVJfWU1iVVRfVDY4aXgzWkF3aDNMQ3EwYlVBZXNrYkhjR0h3?oc=5",
-      "source": "Microsoft Windows",
-      "publisher": "Microsoft",
-      "description": "OrcaSlicer - Free download and install on Windows Microsoft",
-      "published_utc": "2026-12-27T23:14:06+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GVTYwU0ZoWkNSWU4wYTdmZ3RON3dxalZ2eTZhRV80cWZZbC1JSlVUenIwWXRWTVhUc1puMXg0OVA5YW8xOVJfWU1iVVRfVDY4aXgzWkF3aDNMQ3EwYlVBZXNrYkhjR0h3?oc=5",
-          "source": "Microsoft Windows",
-          "publisher": "Microsoft",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T23:14:06+00:00",
-          "title": "OrcaSlicer - Free download and install on Windows - Microsoft"
-        }
-      ]
-    },
-    {
       "id": "369d4da1fd45feff1c677ed9",
       "topic": "pc",
       "title": "Welink-Lan - Microsoft Store",
@@ -8338,6 +8208,32 @@
       ]
     },
     {
+      "id": "90e873cc58ece27d25df4776",
+      "topic": "ai",
+      "title": "Standard Chartered restores online, mobile banking after month's second outage - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Standard Chartered restores online, mobile banking after month's second outage Reuters",
+      "published_utc": "2026-12-28T13:37:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T13:37:00+00:00",
+          "title": "Standard Chartered restores online, mobile banking after month's second outage - Reuters"
+        }
+      ]
+    },
+    {
       "id": "5d5314547527d3b5b280597a",
       "topic": "ai",
       "title": "Rosstat delays key economic data publication again after October cyberattack - Reuters",
@@ -8490,6 +8386,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T01:49:00+00:00",
           "title": "Malaysia's government to stay after king intervenes to quell political turmoil - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "6cdea2ccee584f004f94cd6c",
+      "topic": "ai",
+      "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Trump's Cuba strikes defy voters' midterm rebuke Reuters",
+      "published_utc": "2026-12-28T14:23:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T14:23:00+00:00",
+          "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters"
         }
       ]
     },
@@ -8736,6 +8658,656 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T08:22:21+00:00",
           "title": "Monthly Notebook Panel Supply Chain - Dec 2026 - TrendForce"
+        }
+      ]
+    },
+    {
+      "id": "b1d4b9c96190016aff1cdb7c",
+      "topic": "pc",
+      "title": "5 hour long wait time (free plan) - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLTNnQ1dyUjdBc3FHU29qcFNJdmNSZFNYZFVxa3Rja2xrRUEySnBPdzd3NkF0Zy1nOE56VXdmeVc4VUpTMGY5X2ZNU0d0bnpMcmlnMGFUY2xJMWZXQjJkX0s0cm90TWpZYzczUHloUnRidlBEZUJpbFlQRzJXaURiU0xsWU1mM1FpOGFJdGxRMUFJZlc5V1p6UkhXM2pjSjh4RTBSM0RB?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "5 hour long wait time (free plan) NVIDIA",
+      "published_utc": "2026-12-28T14:19:25+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLTNnQ1dyUjdBc3FHU29qcFNJdmNSZFNYZFVxa3Rja2xrRUEySnBPdzd3NkF0Zy1nOE56VXdmeVc4VUpTMGY5X2ZNU0d0bnpMcmlnMGFUY2xJMWZXQjJkX0s0cm90TWpZYzczUHloUnRidlBEZUJpbFlQRzJXaURiU0xsWU1mM1FpOGFJdGxRMUFJZlc5V1p6UkhXM2pjSjh4RTBSM0RB?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T14:19:25+00:00",
+          "title": "5 hour long wait time (free plan) - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "fcdad27388b88ea6b2a77a27",
+      "topic": "pc",
+      "title": "Software - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2bXZGWklIODFuVlRCV2dDYnAxMmhBMUlVaDg2MDR0NC12T1l2ajJtcXo2M2RVck5ITzhSY0NFR3dsbWE0ajYtR3NWVzRMR3p4OHd0MzlZc21YT3ItelNOaUtwLVg5SmJza1JQY1BGaFRycGFJMEZERGp1MA?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Software NVIDIA",
+      "published_utc": "2026-12-27T21:47:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2bXZGWklIODFuVlRCV2dDYnAxMmhBMUlVaDg2MDR0NC12T1l2ajJtcXo2M2RVck5ITzhSY0NFR3dsbWE0ajYtR3NWVzRMR3p4OHd0MzlZc21YT3ItelNOaUtwLVg5SmJza1JQY1BGaFRycGFJMEZERGp1MA?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T21:47:00+00:00",
+          "title": "Software - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "53dd965f1c420e1a6bad31e9",
+      "topic": "pc",
+      "title": "Binary server /nvcuvid64.dll/5824A19D368000 - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPd2NIUXFtZ1VpRUR1WG05TGVLVHZhYTFGbV8tYmVsSW1FY0s2NmpLVWI0UzJ3Wnd1SmpjQnBYcnludkJEb2NtcE1wX19ZclRieW1hYXlmWUM2RU9GeTRUaWk3OTM2TVJrR2xlckpNLUVtRGlIZlBaS1RJX2d6QQ?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Binary server /nvcuvid64.dll/5824A19D368000 NVIDIA",
+      "published_utc": "2026-12-28T14:44:31+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPd2NIUXFtZ1VpRUR1WG05TGVLVHZhYTFGbV8tYmVsSW1FY0s2NmpLVWI0UzJ3Wnd1SmpjQnBYcnludkJEb2NtcE1wX19ZclRieW1hYXlmWUM2RU9GeTRUaWk3OTM2TVJrR2xlckpNLUVtRGlIZlBaS1RJX2d6QQ?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T14:44:31+00:00",
+          "title": "Binary server /nvcuvid64.dll/5824A19D368000 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "260a760de2973145cbe9265d",
+      "topic": "pc",
+      "title": "Get Support NVIDIA #GeForce Forums - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PMjYwcFdZZUVBczVlNEpGYTNOY0R2VHdTdWEzUG1NYW11VHdnbFMyWFFDTXNMVHhiaFdvc3JYNDlzMHF2eHJwWldWckhlSzlCQTJaNHRtSDdjY2JRZU5oR3lCUWVNaGkx?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Get Support NVIDIA #GeForce Forums NVIDIA",
+      "published_utc": "2026-12-27T16:43:33+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PMjYwcFdZZUVBczVlNEpGYTNOY0R2VHdTdWEzUG1NYW11VHdnbFMyWFFDTXNMVHhiaFdvc3JYNDlzMHF2eHJwWldWckhlSzlCQTJaNHRtSDdjY2JRZU5oR3lCUWVNaGkx?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T16:43:33+00:00",
+          "title": "Get Support NVIDIA #GeForce Forums - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "818b89758dc9a42f3fad7c2c",
+      "topic": "pc",
+      "title": "Serve Kumo Tabular in Snowflake - NVIDIA Docs",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBPUjJaSTM3RkR2ZFByMXczMXNHODNORnBDbUxCakZGTGNtUENldDc4NjRZd0hQUEVONHVaMEh2RjdXUWlvbjdRNnY0YmpOQlhNX0JaaElhWVFZaDR4OU1lcklJRnpLSHl5ZU5DNlY1WVBnaXZ4eEdRamdTMkZhUFhjNUFmWWQw?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA Docs",
+      "description": "Serve Kumo Tabular in Snowflake NVIDIA Docs",
+      "published_utc": "2026-12-28T04:36:39+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWnBPUjJaSTM3RkR2ZFByMXczMXNHODNORnBDbUxCakZGTGNtUENldDc4NjRZd0hQUEVONHVaMEh2RjdXUWlvbjdRNnY0YmpOQlhNX0JaaElhWVFZaDR4OU1lcklJRnpLSHl5ZU5DNlY1WVBnaXZ4eEdRamdTMkZhUFhjNUFmWWQw?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA Docs",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T04:36:39+00:00",
+          "title": "Serve Kumo Tabular in Snowflake - NVIDIA Docs"
+        }
+      ]
+    },
+    {
+      "id": "d7ce8cce9e9f75e73872a991",
+      "topic": "pc",
+      "title": "GeForce Forums - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdlZTNlhuMVVFeW9haTBLQ2lSZGd0U3hvN3JkUEdiRlhyOU9BZ3pXV1NsYkdTMm53T2I4VUlxM3ItUGRvZzN5WE5LS1NDM3c0azB4TElJUEctaFVoaHltbU9SQzN5MDln?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "GeForce Forums NVIDIA",
+      "published_utc": "2026-12-28T14:48:35+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdlZTNlhuMVVFeW9haTBLQ2lSZGd0U3hvN3JkUEdiRlhyOU9BZ3pXV1NsYkdTMm53T2I4VUlxM3ItUGRvZzN5WE5LS1NDM3c0azB4TElJUEctaFVoaHltbU9SQzN5MDln?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T14:48:35+00:00",
+          "title": "GeForce Forums - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "fd7bc7c53e6c10730dbb5626",
+      "topic": "pc",
+      "title": "Broadcast 2.3.0 false 'needs to be updated' due to incomplete OTA cache - NVIDIA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUF9uYUt1OHo4NGdnYnFCd24tM2JvWkQzTklHTFV2SDZYRXNBYkNwRXluZUNnaW00NElEU2trT3FZNER5UTZqdGYzWnhheW1BTmsyWmpxVTlLMW9uMUc1Z19aN0lIOXFmYkM0MnZsV0cyYng5ZmgwYnpzZTRkT1VEbUh3Z1pFbi1TREgwa1JUdG1aM3d6b2Uyd01oTXhlMWxGTmxaajFMdURicEVJZWNMQ09pc1M0TEpscEE?oc=5",
+      "source": "NVIDIA",
+      "publisher": "NVIDIA",
+      "description": "Broadcast 2.3.0 false 'needs to be updated' due to incomplete OTA cache NVIDIA",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUF9uYUt1OHo4NGdnYnFCd24tM2JvWkQzTklHTFV2SDZYRXNBYkNwRXluZUNnaW00NElEU2trT3FZNER5UTZqdGYzWnhheW1BTmsyWmpxVTlLMW9uMUc1Z19aN0lIOXFmYkM0MnZsV0cyYng5ZmgwYnpzZTRkT1VEbUh3Z1pFbi1TREgwa1JUdG1aM3d6b2Uyd01oTXhlMWxGTmxaajFMdURicEVJZWNMQ09pc1M0TEpscEE?oc=5",
+          "source": "NVIDIA",
+          "publisher": "NVIDIA",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "Broadcast 2.3.0 false 'needs to be updated' due to incomplete OTA cache - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "2491a51dfefbdc2afd8e11d1",
+      "topic": "pc",
+      "title": "Btmaux.inf 20.90.6.5 binds to A2DP Sink and prevents stereo audio on Windows 10 - Intel Community",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd3VqaVFOTjhUR0Q0RGhzXzFaSlpTYVJILUhTamc2TFBMUXNnclN3aDFfeG55allkOWpMYjM3SWUxcWwtNVFucVdtdkdJM1ZoM3RqZ1BWMVhMbDlPSGQtSFdMMG80clU4LWJrRUkxSVBHUXR5VGxHdmx3VnRlTHkyS0tpd242alM4WURoNmlPeVpvUC1VaWRIWGxVOURTRDMwQmpXWllmekhrUk8zc1AzN1U3QktrNkk?oc=5",
+      "source": "Intel",
+      "publisher": "Intel Community",
+      "description": "Btmaux.inf 20.90.6.5 binds to A2DP Sink and prevents stereo audio on Windows 10 Intel Community",
+      "published_utc": "2026-12-28T13:42:16+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "PC技術候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd3VqaVFOTjhUR0Q0RGhzXzFaSlpTYVJILUhTamc2TFBMUXNnclN3aDFfeG55allkOWpMYjM3SWUxcWwtNVFucVdtdkdJM1ZoM3RqZ1BWMVhMbDlPSGQtSFdMMG80clU4LWJrRUkxSVBHUXR5VGxHdmx3VnRlTHkyS0tpd242alM4WURoNmlPeVpvUC1VaWRIWGxVOURTRDMwQmpXWllmekhrUk8zc1AzN1U3QktrNkk?oc=5",
+          "source": "Intel",
+          "publisher": "Intel Community",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T13:42:16+00:00",
+          "title": "Btmaux.inf 20.90.6.5 binds to A2DP Sink and prevents stereo audio on Windows 10 - Intel Community"
+        }
+      ]
+    },
+    {
+      "id": "e791d017ff6f2c2f21940f53",
+      "topic": "pc",
+      "title": "Microsoft Store company verification stuck, no support reply after three weeks - Microsoft Community Hub",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNV91NHBiNjFqT1FXWVBmc3NLVkpmU1I4aHBmVjR2ZFN2X3VndmROdGwxUDRQSFVyZW1OX1F2SWdJc0tzalZrRjEtQlBtQnVqLTR5aE5obHZUT3pfX0thWWtuV2ZiV3hEM0pjUVFfanNNdGgwaHA2b0VvcDVBY08xc3AtNG5tRkFzeFpkcE41X3E5amZybktBTXczYngwUFRPdVNJSUhPLXpPc0ZxSjgxWWpCVHhSdUpnLUotemdueVc5emdSLWJkUk0zUmpRaW11QjJ5dVotMTF1Q0hwczFCWDVhdzFRMEo4c3JibQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Community Hub",
+      "description": "Microsoft Store company verification stuck, no support reply after three weeks Microsoft Community Hub",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNV91NHBiNjFqT1FXWVBmc3NLVkpmU1I4aHBmVjR2ZFN2X3VndmROdGwxUDRQSFVyZW1OX1F2SWdJc0tzalZrRjEtQlBtQnVqLTR5aE5obHZUT3pfX0thWWtuV2ZiV3hEM0pjUVFfanNNdGgwaHA2b0VvcDVBY08xc3AtNG5tRkFzeFpkcE41X3E5amZybktBTXczYngwUFRPdVNJSUhPLXpPc0ZxSjgxWWpCVHhSdUpnLUotemdueVc5emdSLWJkUk0zUmpRaW11QjJ5dVotMTF1Q0hwczFCWDVhdzFRMEo4c3JibQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Community Hub",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "Microsoft Store company verification stuck, no support reply after three weeks - Microsoft Community Hub"
+        }
+      ]
+    },
+    {
+      "id": "547eda60ba28f6c200ca266e",
+      "topic": "pc",
+      "title": "aep QuickView - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rNHFRZWdPVVdNZ2IzamlZR1FkcC1hR25RZGRoTjBMai1Ua2c3SVNlb1R4bHU3QXlqbUVEdlB6ZmRxVlZnYmhOcmVKRGpmWHdOZDRRR2ZTcGFSVlcxTUJLSG5LSmdQWVliRHIxQQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "aep QuickView Microsoft",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rNHFRZWdPVVdNZ2IzamlZR1FkcC1hR25RZGRoTjBMai1Ua2c3SVNlb1R4bHU3QXlqbUVEdlB6ZmRxVlZnYmhOcmVKRGpmWHdOZDRRR2ZTcGFSVlcxTUJLSG5LSmdQWVliRHIxQQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "aep QuickView - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "c47cb1df0dfbc16f87399cde",
+      "topic": "pc",
+      "title": "Seamwise - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QM3F5czY5SWx3TEM5bGNBczIzX1FGcHlEUEVkRWw3dVIwQWFId3BoT2t4UnhVdmZsVUdGWmtNMVNIcXI5cnVZLU1BbHJmNF9UR1VqVmpnSXUyYm0tdHdWQUdJN1liSktRWjhRWVFR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Seamwise Microsoft Store",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QM3F5czY5SWx3TEM5bGNBczIzX1FGcHlEUEVkRWw3dVIwQWFId3BoT2t4UnhVdmZsVUdGWmtNMVNIcXI5cnVZLU1BbHJmNF9UR1VqVmpnSXUyYm0tdHdWQUdJN1liSktRWjhRWVFR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "Seamwise - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "5fa9afe8d12d4a2d6f3dc04d",
+      "topic": "pc",
+      "title": "tk-clienti - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uMml6ZUt5anFLcWNUSFMxZkx6V2NTVUtTRVdKdG1PQ01Oc1FTcXE1amZrQTRLd1gxQ19HSl8xempsbUd0di1CMmFJeGN0Y0RXUlh6ZGxKR1R2Y3J1U3c2ZWZSYWVNS201U3R2OXRR?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "tk-clienti Microsoft Store",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uMml6ZUt5anFLcWNUSFMxZkx6V2NTVUtTRVdKdG1PQ01Oc1FTcXE1amZrQTRLd1gxQ19HSl8xempsbUd0di1CMmFJeGN0Y0RXUlh6ZGxKR1R2Y3J1U3c2ZWZSYWVNS201U3R2OXRR?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "tk-clienti - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "e2a9768ed4f83c0b218d2e14",
+      "topic": "pc",
+      "title": "Ground Crew Trainer - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SSWtjbjNycU5BV3RVUk5sYXljYm1zdVI3TEQyT3N4VnRxbWUwNjRIMmQ2NjR4OGNwdWR6YWhrb2M2M2wtenJ6ckFwa0lhTnF1T2EtdXBzaXQyZFZ5QXlUa01BSVlpWjlGdjA4eHA1MG0yYzlh?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "Ground Crew Trainer Microsoft",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SSWtjbjNycU5BV3RVUk5sYXljYm1zdVI3TEQyT3N4VnRxbWUwNjRIMmQ2NjR4OGNwdWR6YWhrb2M2M2wtenJ6ckFwa0lhTnF1T2EtdXBzaXQyZFZ5QXlUa01BSVlpWjlGdjA4eHA1MG0yYzlh?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "Ground Crew Trainer - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "05e0c588970f1f9a57492d69",
+      "topic": "pc",
+      "title": "Pagewright Typing - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UMXRyRmlqbWFQMFd4RkRLTnpDcVM5X1duNXJzLVlNdVphWGpsMUJ6Y1JnTmhzcnhFM01kYVo0YjJNdnROcE1fSUFxSXJJUzg2aHR5dzBQcFFsdw?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "Pagewright Typing Microsoft Store",
+      "published_utc": "2026-12-28T09:10:32+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UMXRyRmlqbWFQMFd4RkRLTnpDcVM5X1duNXJzLVlNdVphWGpsMUJ6Y1JnTmhzcnhFM01kYVo0YjJNdnROcE1fSUFxSXJJUzg2aHR5dzBQcFFsdw?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T09:10:32+00:00",
+          "title": "Pagewright Typing - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "03e602f5e028f7776a11be46",
+      "topic": "pc",
+      "title": "Microsoft Update Catalog - Microsoft Update Catalog",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiNXluYVUwamZCWTJwX2tyMlVuMERoRGZVNDQxRDNtVWkwTzI4bmE2Z1dSZ1pYR2M5WE9CTVcxWUJhUWZtSTV2THRnTElUQmhySDlpR0ZjS3hJbGxsOEUxeXFqUnl0eUsycUF0SkVDQ0ZVUzhFQmx4TnJ0VQ?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Update Catalog",
+      "description": "Microsoft Update Catalog Microsoft Update Catalog",
+      "published_utc": "2026-12-27T16:48:13+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiNXluYVUwamZCWTJwX2tyMlVuMERoRGZVNDQxRDNtVWkwTzI4bmE2Z1dSZ1pYR2M5WE9CTVcxWUJhUWZtSTV2THRnTElUQmhySDlpR0ZjS3hJbGxsOEUxeXFqUnl0eUsycUF0SkVDQ0ZVUzhFQmx4TnJ0VQ?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Update Catalog",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T16:48:13+00:00",
+          "title": "Microsoft Update Catalog - Microsoft Update Catalog"
+        }
+      ]
+    },
+    {
+      "id": "0288c2e3d3fd39a212496f4e",
+      "topic": "pc",
+      "title": "HSChemistry+ - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MWmIwSkJmdXUtMjU4NWNwRERDR0E4dE5WVjlUVGxMSnpkQkFCa0otOGw1QW1Eczc3c19mbk5tanJFSUxMb09Db2ZjM2VwenlkQnA5aWx0UVc3LUI3MkpaOE9TNkVCM0JnWnc?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "HSChemistry+ Microsoft",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MWmIwSkJmdXUtMjU4NWNwRERDR0E4dE5WVjlUVGxMSnpkQkFCa0otOGw1QW1Eczc3c19mbk5tanJFSUxMb09Db2ZjM2VwenlkQnA5aWx0UVc3LUI3MkpaOE9TNkVCM0JnWnc?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "HSChemistry+ - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "d0fcc5b656865d3ca6979e7b",
+      "topic": "pc",
+      "title": "nadiyno.app - Microsoft Store",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGR3FabDJkYkxWR1Yxa2NON2ZTSEJvUjJsM09tRlFJVC15SlVwbU4wak41dVFrUEZhSkltMWxsN2tSNW9nejlkNTl3N1gwZUxsa3RJWUp3UjRzUkxqVG1UOGdrR3pkMTVIVnhSYXV3?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft Store",
+      "description": "nadiyno.app Microsoft Store",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGR3FabDJkYkxWR1Yxa2NON2ZTSEJvUjJsM09tRlFJVC15SlVwbU4wak41dVFrUEZhSkltMWxsN2tSNW9nejlkNTl3N1gwZUxsa3RJWUp3UjRzUkxqVG1UOGdrR3pkMTVIVnhSYXV3?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft Store",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "nadiyno.app - Microsoft Store"
+        }
+      ]
+    },
+    {
+      "id": "8a02ee1dac1914561229bb8b",
+      "topic": "pc",
+      "title": "WinShelf Pro - Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZTEc2LUdqTFRKNFdYTzNndlNXTFc2SWRhb255QTV4UEEzeTZRMVEyeTdQVFFibnZYalBHWkQyXzdoZTZtbjhsMmlTTmI3VzRiaG1OUm5PdW9mNFZ3RThHSXlBRjAzZDJzMjg4?oc=5",
+      "source": "Microsoft Windows",
+      "publisher": "Microsoft",
+      "description": "WinShelf Pro Microsoft",
+      "published_utc": "2026-12-28T08:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZTEc2LUdqTFRKNFdYTzNndlNXTFc2SWRhb255QTV4UEEzeTZRMVEyeTdQVFFibnZYalBHWkQyXzdoZTZtbjhsMmlTTmI3VzRiaG1OUm5PdW9mNFZ3RThHSXlBRjAzZDJzMjg4?oc=5",
+          "source": "Microsoft Windows",
+          "publisher": "Microsoft",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:00:00+00:00",
+          "title": "WinShelf Pro - Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "ae5c81e7398e79432ca8c09c",
+      "topic": "pc",
+      "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ - SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JVEFLWVhOS0xuMlUxU01Hc1NhVzZFZnNZMThmMmJwb2NtazBRQkJzVXRVVk53eVV5NnJKcmV1dFN0Z3NrQnR5clRIeGJuSmRiT3NHbVRja05FQTZZS1BoQ3d3?oc=5",
+      "source": "SK hynix",
+      "publisher": "SK hynix",
+      "description": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ SK hynix",
+      "published_utc": "2026-12-28T06:16:19+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JVEFLWVhOS0xuMlUxU01Hc1NhVzZFZnNZMThmMmJwb2NtazBRQkJzVXRVVk53eVV5NnJKcmV1dFN0Z3NrQnR5clRIeGJuSmRiT3NHbVRja05FQTZZS1BoQ3d3?oc=5",
+          "source": "SK hynix",
+          "publisher": "SK hynix",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T06:16:19+00:00",
+          "title": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ - SK hynix"
+        }
+      ]
+    },
+    {
+      "id": "46ede55e32aa724ef1b17277",
+      "topic": "ai",
+      "title": "Petrovietnam Gas starts building $1.1 billion LNG terminal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTlIYUg3R3dpWlhzZmJ4d0JlaHBIX1Zkb2pGOUJSM3VUYktPUXlmZmJQaGRkVldTOEt2YzBHTEJTWVhWc1pJTmJEUGRKd0FhQWZvc3lsT2hLemFrbHhqbGJsVVFxcjdQSDN0WGRuTlVxaFhYU01JczFTbXVhRUxYQlViemRpVGNKZU9GdDhOZi1mMzlQMlBlTHZLb2kxVzRoWFdrb2xJeTE2MHpy?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Petrovietnam Gas starts building $1.1 billion LNG terminal Reuters",
+      "published_utc": "2026-12-28T02:53:33+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTlIYUg3R3dpWlhzZmJ4d0JlaHBIX1Zkb2pGOUJSM3VUYktPUXlmZmJQaGRkVldTOEt2YzBHTEJTWVhWc1pJTmJEUGRKd0FhQWZvc3lsT2hLemFrbHhqbGJsVVFxcjdQSDN0WGRuTlVxaFhYU01JczFTbXVhRUxYQlViemRpVGNKZU9GdDhOZi1mMzlQMlBlTHZLb2kxVzRoWFdrb2xJeTE2MHpy?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T02:53:33+00:00",
+          "title": "Petrovietnam Gas starts building $1.1 billion LNG terminal - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "3aa0f7f5e0742e9843b12e02",
+      "topic": "ai",
+      "title": "Bangladesh's ousted PM Hasina heads home despite death sentence - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzhYdDRQT0liT2s0TlRmR0xBQlF1RVVNVjBWQXhvdWV0VzdxbDRfTmpyVlJtUFNGc3hqOUdNV2RPc3lhcWQzU3hZdXV4Z3gtWE4zMjluUE1xV2lwcGtGSlI2bndBNTNBazNmMXZuQ1U2cl80NnFoVC1KdHlfQkRSai0zbjc3WEJWOE1GT1FTVTVGZjBQTnRKb0hMNlVuMXZpd1dDelF3N2ZfX2RsclQtWWFlRnNkclpk?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Bangladesh's ousted PM Hasina heads home despite death sentence Reuters",
+      "published_utc": "2026-12-28T08:54:55+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVzhYdDRQT0liT2s0TlRmR0xBQlF1RVVNVjBWQXhvdWV0VzdxbDRfTmpyVlJtUFNGc3hqOUdNV2RPc3lhcWQzU3hZdXV4Z3gtWE4zMjluUE1xV2lwcGtGSlI2bndBNTNBazNmMXZuQ1U2cl80NnFoVC1KdHlfQkRSai0zbjc3WEJWOE1GT1FTVTVGZjBQTnRKb0hMNlVuMXZpd1dDelF3N2ZfX2RsclQtWWFlRnNkclpk?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T08:54:55+00:00",
+          "title": "Bangladesh's ousted PM Hasina heads home despite death sentence - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "344fe0eb5bd881022dcdae11",
+      "topic": "ai",
+      "title": "India's November industrial output growth slows to 2.8% y/y - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUm9ucmVXOTFsUmxSV3VrSTR5b2Rub2F0bEF3TjBiM1RBVDZrVTlKRmEyTW5ULUdremZZdEdSZEJjSEtxNU13YW9tUnJYOXZhWXFBVE5QVkZ4T3FwODRhSVRDY3FDYkpRVUYyNkZXT0NrZno3X1htQS13MEVVWE1namR2NFJnRkxicVpVM3gxbGQ1RkFOS1lZTg?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "India's November industrial output growth slows to 2.8% y/y Reuters",
+      "published_utc": "2026-12-28T11:08:32+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUm9ucmVXOTFsUmxSV3VrSTR5b2Rub2F0bEF3TjBiM1RBVDZrVTlKRmEyTW5ULUdremZZdEdSZEJjSEtxNU13YW9tUnJYOXZhWXFBVE5QVkZ4T3FwODRhSVRDY3FDYkpRVUYyNkZXT0NrZno3X1htQS13MEVVWE1namR2NFJnRkxicVpVM3gxbGQ1RkFOS1lZTg?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:08:32+00:00",
+          "title": "India's November industrial output growth slows to 2.8% y/y - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "9b9ccae85fc541b0c806140d",
+      "topic": "ai",
+      "title": "Lufthansa Group suspends Havana overflights after US strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEVJU2g1XzZwSVZYNk5BVnRkWml0Umx6WEVxT1FSSWhiSFJlQXdna3RTSnNZdjNhU0tCeDlIV3QwMlkzZU1SdUpwRkxfTnBuXzBWVWhodUJuV0JpRUpXaVpRM0VtMGNrTVk2WUhaNFc3MFpLVndsQjRjNEE2REtYMENONV9MeVgyUjA1UXdTVnJoY0RTYmVxTUdDR1hiemlqd3E1QQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Lufthansa Group suspends Havana overflights after US strikes Reuters",
+      "published_utc": "2026-12-28T10:53:19+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUEVJU2g1XzZwSVZYNk5BVnRkWml0Umx6WEVxT1FSSWhiSFJlQXdna3RTSnNZdjNhU0tCeDlIV3QwMlkzZU1SdUpwRkxfTnBuXzBWVWhodUJuV0JpRUpXaVpRM0VtMGNrTVk2WUhaNFc3MFpLVndsQjRjNEE2REtYMENONV9MeVgyUjA1UXdTVnJoY0RTYmVxTUdDR1hiemlqd3E1QQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:53:19+00:00",
+          "title": "Lufthansa Group suspends Havana overflights after US strikes - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "195e20e1e809a37bc1cc760e",
+      "topic": "ai",
+      "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike Reuters",
+      "published_utc": "2026-12-27T22:13:28+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T22:13:28+00:00",
+          "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "872c0e0aa9f54109c78256bc",
+      "topic": "ai",
+      "title": "Palabra TTS v1 API Provider Benchmarking and Analysis - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mc0UzTHBBdHQ3bjRQTWRWNkJFUnE2N2x1c3E0Z2plSzU2ZjF5RHp2UlQzd0JnMGFlTHNjYzVJNUdGUXRVQWl5U3hKVE8tS3ltTmlrWDJnSXFTWXFvNmRxWm9ySTRHcGg4aFQxcUhmRUR5emYxcTA2cA?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Palabra TTS v1 API Provider Benchmarking and Analysis Artificial Analysis",
+      "published_utc": "2026-12-28T06:01:19+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mc0UzTHBBdHQ3bjRQTWRWNkJFUnE2N2x1c3E0Z2plSzU2ZjF5RHp2UlQzd0JnMGFlTHNjYzVJNUdGUXRVQWl5U3hKVE8tS3ltTmlrWDJnSXFTWXFvNmRxWm9ySTRHcGg4aFQxcUhmRUR5emYxcTA2cA?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T06:01:19+00:00",
+          "title": "Palabra TTS v1 API Provider Benchmarking and Analysis - Artificial Analysis"
         }
       ]
     }

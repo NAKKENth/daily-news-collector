@@ -1,156 +1,76 @@
-# pc_ai | 2026-12-23 JST | 2026-12-24T13:16:40+00:00 | 候補のみ
-## discovery (153)
-### pc
-C0304 [News] STMicroelectronics Partners with Almae Technologies to Expand InP Laser Technology Capabilities | TrendForce | 12/23 10:31 discovery_index | 見出し検索
-C0460 Agentic AI at scale: Accelerating new science and discovery | Intel | 12/23 10:28 discovery_index | 見出し検索
-C0117 AIMs Overview | AMD Enterprise AI Documentation | 12/23 01:50 discovery_index | 見出し検索
-C0116 ARE YOU GUYS EVER GOING TO FIX THE KIMI 3.1 ENDPOINT? | NVIDIA Developer Forums | 12/23 02:57 discovery_index | 見出し検索
-C0454 Asset Generation | NVIDIA Docs | 12/23 14:26 discovery_index | 見出し検索
-C0468 Asterisk Dot Asterisk Technologies | Intel | 12/23 20:01 discovery_index | 見出し検索
-C0462 At NeurIPS 2026, Intel Demonstrates Scalable Physical AI with Autonomous Robot Recovery | Intel | 12/23 23:03 discovery_index | 見出し検索
-C0500 Automation Intern/Engineer | Micron | 12/23 20:00 discovery_index | 見出し検索
-C0481 Batch Find and Replace for DOCX and XLSX - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 10:10 discovery_index | 見出し検索
-C0479 BB Legendary Run | Microsoft Store | 12/23 08:18 discovery_index | 見出し検索
-C0456 BCA KCP Golden Point Center Wa/Telepon 0822043326. | NVIDIA | 12/23 03:33 discovery_index | 見出し検索
-C0450 BCA KCP Kas Central Park Muliosari Telp/Whatsapp 0822.043.326. | NVIDIA | 12/23 04:00 discovery_index | 見出し検索
-C0451 Benchmarks — nvCOMP | NVIDIA Docs | 12/23 14:04 discovery_index | 見出し検索
-C0498 Block Puzzle Torture – brezplačno prenesite in predvajajte v sistemu Windows | Microsoft Store | 12/23 08:36 discovery_index | 見出し検索
-C0121 Budget laptop buyer’s guide: Choosing the right Intel-powered laptop | Intel | 12/23 04:03 discovery_index | 見出し検索
-C0130 Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase | Reuters | 12/23 02:35 discovery_index | 見出し検索
-C0473 Class Index | Intel | 12/23 03:56 discovery_index | 見出し検索
-C0042 Classification - NVIDIA Build | NVIDIA | 12/23 17:54 discovery_index | 見出し検索
-C0444 Configure KVCR Linker Mode for SGLang | NVIDIA Docs | 12/23 04:47 discovery_index | 見出し検索
-C0459 CONTENTS OF THE PACKAGE: | Intel | 12/23 04:33 discovery_index | 見出し検索
-C0461 Cronos: The New Dawn Game Key Sweepstakes | Intel Gaming Access | 12/23 04:33 discovery_index | 見出し検索
-C0430 Data Structure Index | ROCm Docs | 12/23 08:56 discovery_index | 見出し検索
-C0476 Defending against a critical JSON.parse vulnerability in Node.js | Microsoft | 12/23 11:43 discovery_index | 見出し検索
-C0469 Developer Software Tools Intel® Integrated Performance Primitives | Intel Community | 12/23 09:29 discovery_index | 見出し検索
-C0009 Developer technologies - Microsoft Q&A | Microsoft | 12/23 23:23 discovery_index | 見出し検索
-C0123 Docx Markets: Tidy and Sort | Microsoft Store | 12/23 02:52 discovery_index | 見出し検索
-C0067 EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters | Reuters | 12/23 13:34 discovery_index | 見出し検索
-C0496 Explore events at Microsoft | Microsoft | 12/23 12:52 discovery_index | 見出し検索
-C0446 Financial Services | NVIDIA Docs | 12/23 14:26 discovery_index | 見出し検索
-C0120 From Prompt to Provenance: Building Our SFT Data Pipeline | ROCm™ Blogs | 12/23 01:04 discovery_index | 見出し検索
-C0492 Frontier Transformation Week | Microsoft events | Microsoft | 12/23 20:29 discovery_index | 見出し検索
-C0442 Future of DX12 Support On Linux+Nvidia? | NVIDIA Developer Forums | 12/23 04:36 discovery_index | 見出し検索
-C0440 GPU Memory Service | NVIDIA Docs | 12/23 07:12 discovery_index | 見出し検索
-C0057 GTC - NVIDIA | NVIDIA | 12/23 21:24 discovery_index | 見出し検索
-C0040 Hela: of Mice & Magic | AMD | 12/23 03:53 discovery_index | 見出し検索
-C0467 How come new titles still launch without XeSS support in 2026? (Aion 2 and some issues with it) | Intel Community | 12/23 18:39 discovery_index | 見出し検索
-C0472 IMG: Image Object | Intel | 12/23 03:46 discovery_index | 見出し検索
-C0122 Inkshade: Lunar Horde | Microsoft Store | 12/23 02:52 discovery_index | 見出し検索
-C0471 INS: Instruction Object | Intel | 12/23 03:45 discovery_index | 見出し検索
-C0463 Intel® Ethernet 800 Series Dynamic Device Personalization (DDP) for LAG Package | Intel | 12/23 23:14 discovery_index | 見出し検索
-C0452 Intro: 2nd-year B.Tech CSE (Data Science) student exploring 6G & NVIDIA Sionna | NVIDIA Developer Forums | 12/23 12:10 discovery_index | 見出し検索
-C0002 LOGIN to Viking Portal - My Apps - Microsoft - Microsoft MyApps | Microsoft | 12/23 23:45 discovery_index | 見出し検索
-C0483 Look for the best Spotify song downloader app 2027 | Microsoft Community Hub | 12/23 00:09 discovery_index | 見出し検索
-C0448 Manual Account Verification Request - Belarus (+375) | NVIDIA Developer Forums | 12/23 23:20 discovery_index | 見出し検索
-C0470 MEDHA SERVO DRIVES PRIVATE LIMITED | Intel | 12/23 05:42 discovery_index | 見出し検索
-C0480 media player cant find it to reload, have download .exe file from shop | Microsoft Community Hub | 12/23 06:58 discovery_index | 見出し検索
-C0059 Micron to invest $25 billion in Marcy, New York | Micron | 12/23 05:11 discovery_index | 見出し検索
-C0019 Microsoft Store | Microsoft | 12/23 03:35 discovery_index | 見出し検索
-C0484 Microsoft Update Catalog | Microsoft Update Catalog | 12/23 16:05 discovery_index | 5候補・直接URL 0本 | 見出し検索 | 別候補はaudit参照 | 日時根拠差あり
-C0434 Mistral 5 Nano on a single DGX Spark — 51.8 tok/s, 109 tok/s concurrent, 1M context with custom CUDA speculative decoding | NVIDIA Developer Forums | 12/23 08:12 discovery_index | 見出し検索
-C0494 My Friend Robot - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 20:38 discovery_index | 見出し検索
-C0464 Nanoheal Haya Partner Brief | Intel | 12/23 15:12 discovery_index | 見出し検索
-C0457 Nervexa Kapseln - 2026 Erfahrungen | NVIDIA | 12/23 16:02 discovery_index | 見出し検索
-C0060 NVFP4 4-Bit Quantization | NVIDIA Developer | 12/23 14:56 discovery_index | 見出し検索
-C0441 NVIDIA build API account verification required | NVIDIA Developer Forums | 12/23 10:49 discovery_index | 見出し検索
-C0015 NVIDIA Build | NVIDIA Build | 12/23 21:42 discovery_index | 見出し検索
-C0129 Nvidia forms interim team to keep firm running in a crisis, CEO Huang says | Reuters | 12/23 04:35 discovery_index | 見出し検索
-C0051 NVIDIA Reflex 2 Frame Warp | NVIDIA | 12/23 16:13 discovery_index | 見出し検索
-C0487 NVS Classes | Microsoft Store | 12/23 20:19 discovery_index | 見出し検索
-C0427 Open Robotics Hackathon 2.0 Contest | AMD | 12/23 03:27 discovery_index | 見出し検索
-C0474 PIN callbacks manipulation API | Intel | 12/23 03:21 discovery_index | 見出し検索
-C0495 Prism Clip - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 20:38 discovery_index | 見出し検索
-C0491 Project Viewer & Organizer - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 20:38 discovery_index | 見出し検索
-C0124 Reflex Training | Microsoft Store | 12/23 02:52 discovery_index | 見出し検索
-C0489 Released: Exchange Subscription Edition (SE) Cumulative Update 1 | Microsoft Community Hub | 12/23 23:20 discovery_index | 見出し検索
-C0439 Request for Manual Account Verification: SMS Verification blocked | NVIDIA Developer Forums | 12/23 23:35 discovery_index | 見出し検索
-C0431 ROCm Optiq command-line support | ROCm Docs | 12/23 06:41 discovery_index | 見出し検索
-C0453 RTX 5090: all monitors lose signal in Path of Exile 2 (DX12), GpuRcReset TDR, on 621.14 and 621.47 | NVIDIA | 12/23 07:33 discovery_index | 見出し検索
-C0128 S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny | Reuters | 12/23 06:15 discovery_index | 見出し検索
-C0458 Samsung and Intel bring AI-powered vRAN to commercial networks | Intel | 12/23 09:53 discovery_index | 見出し検索
-C0445 Search | NVIDIA Docs | 12/23 14:03 discovery_index | 見出し検索
-C0437 Search | NVIDIA Docs | 12/23 14:04 discovery_index | 見出し検索
-C0482 SecureDoc Translator - Windows官方下载 | 微软应用商店 | Microsoft | 12/23 20:38 discovery_index | 見出し検索
-C0438 Senior Engineer, Local AI - Agents and Systems | NVIDIA | 12/23 11:45 discovery_index | 見出し検索
-C0455 Software Engineer, Full Stack - New College Grad 2027 | NVIDIA | 12/23 08:40 discovery_index | 見出し検索
-C0475 Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access | Microsoft | 12/23 12:35 discovery_index | 見出し検索
-C0435 Supprt For Directx 12 (DX12) Ultimate API on LINUX+NVIDIA? | NVIDIA Developer Forums | 12/23 10:23 discovery_index | 見出し検索
-C0433 System Software Engineer - New College Grad 2027 | NVIDIA | 12/23 08:41 discovery_index | 見出し検索
-C0001 Technical support contact - Micron | Micron | 12/23 17:47 discovery_index | 見出し検索
-C0432 Text-based User Interface (TUI) analysis | ROCm Docs | 12/23 08:03 discovery_index | 見出し検索
-C0119 TLX on AMD Instinct MI350 GPUs: Production-Driven Compiler and Kernels | AMD | 12/23 03:06 discovery_index | 見出し検索
-C0003 TSMC Online | TSMC | 12/23 19:16 discovery_index | 見出し検索
-C0449 Unable to define measured boot PCR policy on dTPM | NVIDIA Developer Forums | 12/23 05:02 discovery_index | 見出し検索
-C0426 vdata | ROCm™ Docs | 12/23 06:03 discovery_index | 見出し検索
-C0425 vdst | ROCm Docs | 12/23 09:58 discovery_index | 見出し検索
-C0486 VisioMint | Microsoft Store | 12/23 08:18 discovery_index | 見出し検索
-C0488 Wee Bothy | Microsoft Store | 12/23 18:52 discovery_index | 見出し検索
-C0478 When agents write the code: Lessons from rebuilding Microsoft Photos | Microsoft | 12/23 11:44 discovery_index | 見出し検索
-C0045 Workforce | Micron | 12/23 03:24 discovery_index | 見出し検索
-C0443 You guys complain a lot for freeloaders | NVIDIA Developer Forums | 12/23 10:04 discovery_index | 見出し検索
+# pc_ai | 2026-12-29 JST | 2026-12-30T01:25:09+00:00 | 候補のみ
+## discovery (226)
 ### ai
-C0503 AI copyright battles head into 2027 with key court rulings looming | Reuters | 12/23 20:35 discovery_index | 見出し検索
-C0068 AI firms seek to shape US rules before Democrats take control of Congress | Reuters | 12/23 03:10 discovery_index | 見出し検索
-C0261 Andrew Garfield says the film 'Artificial' almost didn't have a studio home | Reuters | 12/23 06:17 discovery_index | 見出し検索
-C0259 Apple says security flaw exploited in 'extremely sophisticated attack' | Reuters | 12/23 05:37 discovery_index | 見出し検索
-C0316 ATLAS-Finance-AA Benchmark | Artificial Analysis | 12/23 19:38 discovery_index | 見出し検索
-C0312 Bitcoin rises 6% to $47,580 | Reuters | 12/23 07:11 discovery_index | 見出し検索
-C0310 China's Pony.ai plans to offer autonomous rides in Berlin with Verne, Uber | Reuters | 12/23 17:57 discovery_index | 見出し検索
-C0258 China's securities regulator vows to step up efforts against AI risks, state media says | Reuters | 12/23 00:49 discovery_index | 見出し検索
-C0311 COMMENTARY: AI's power grab is rewiring the US grid | Reuters | 12/23 20:02 discovery_index | 見出し検索
-C0518 Compare cloud providers | Claude Help Center | 12/23 08:51 discovery_index | 見出し検索
-C0235 Configure session security settings | Claude Help Center | 12/23 08:59 discovery_index | 見出し検索
-C0264 Dollar may wrong-foot bears again in 2027, investors say | Reuters | 12/23 15:48 discovery_index | 見出し検索
-C0194 European shares extend winning streak to four sessions as autos offset tech drag | Reuters | 12/23 02:56 discovery_index | 見出し検索
-C0186 FAA to convene meeting to cut flights at San Diego airport, citing congestion | Reuters | 12/23 00:38 discovery_index | 見出し検索
-C0263 FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China | Reuters | 12/23 08:06 discovery_index | 見出し検索
-C0266 Five facts about the American Red Cross headquarters building in Washington | Reuters | 12/23 10:09 discovery_index | 見出し検索
-C0221 GPT-6.3 Astra: API Provider Performance Benchmarking & Price Analysis | Artificial Analysis | 12/23 08:00 discovery_index | 見出し検索
-C0301 How we’re partnering with Japan’s creative community to build AI responsibly | blog.google | 12/23 11:50 discovery_index | 見出し検索
-C0185 In Russia's frozen far east, it's business as usual for couriers and locals | Reuters | 12/23 03:52 discovery_index | 見出し検索
-C0506 Indian shares inch higher as oil retreat spurs reversal of intraday losses | Reuters | 12/23 19:29 discovery_index | 見出し検索
-C0069 Italy cybersecurity agency warns of heightened risk of attacks over holidays | Reuters | 12/23 02:00 discovery_index | 見出し検索
-C0126 Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say | Reuters | 12/23 02:41 discovery_index | 見出し検索
-C0505 Kenya declares end of Ebola outbreak after 42-day countdown | Reuters | 12/23 21:23 discovery_index | 見出し検索
-C0508 Kimi K3.2 Flash vs DeepSeek V4.1 Flash 1214 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 01:38 discovery_index | 見出し検索
-C0321 Kimi K3.2 Flash vs Gemma 4 E2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 02:55 discovery_index | 見出し検索
-C0141 Kimi K3.2 Flash vs GPT-6.2 Sol - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索
-C0159 Kimi K3.2 Flash vs GPT-6.3 Astra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 02:55 discovery_index | 見出し検索
-C0137 Kimi K3.2 Flash vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索
-C0132 Kimi K3.2 Flash vs Hermes 4 - Llama-3.1 70B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索
-C0227 Kimi K3.2 Flash vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索
-C0170 Kimi K3.2 Flash vs Mistral 5 Nano - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索
-C0193 Kimi K3.2 Flash vs Nemotron 3.5 Super VL - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 02:51 discovery_index | 見出し検索
-C0225 Kimi K3.2 Flash vs Qwen3.5 0.8B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 02:55 discovery_index | 見出し検索
-C0151 Kimi K3.2 Flash vs Qwen3.5 2B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索
-C0145 Kimi K3.2 Flash vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:15 discovery_index | 見出し検索
-C0222 Kimi K3.2 Flash vs Solar Mini 4.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 02:55 discovery_index | 見出し検索
-C0164 Kimi K3.2 Flash vs Step 5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 03:13 discovery_index | 見出し検索
-C0228 Kimi K3.2 Flash vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/23 02:51 discovery_index | 見出し検索
-C0507 Maersk says container ship hit by debris off UAE | Reuters | 12/23 02:33 discovery_index | 見出し検索
-C0066 Megadeals to drive global M&A surge into 2027, bankers say | Reuters | 12/23 05:54 discovery_index | 見出し検索
-C0504 Meta smart glasses could face Dutch ban over privacy backlash | Reuters | 12/23 23:01 discovery_index | 見出し検索
-C0309 Morning Bid: The good, the bad and the AI | Reuters | 12/23 14:39 discovery_index | 見出し検索
-C0260 New US chip bill threatens to widen tech war pain to suppliers, allies | Reuters | 12/23 08:04 discovery_index | 見出し検索
-C0262 PODCAST: Iran vows revenge, Ukraine ballistic missile, Maradona verdict (updated) | Reuters | 12/23 16:46 discovery_index | 見出し検索
-C0308 Portugal puts cyber crisis office on alert as AI-driven attacks surge | Reuters | 12/23 18:16 discovery_index | 見出し検索
-C0182 Santander reduces proposed job cuts at tech unit to 1,730, union says | Reuters | 12/23 01:14 discovery_index | 見出し検索
-C0184 Shell to sell Silicon Ranch stake to Apollo Global for $1.46 billion | Reuters | 12/23 02:10 discovery_index | 見出し検索
-C0313 Singapore places financial sector on heightened alert as cyberattacks rise | Reuters | 12/23 17:38 discovery_index | 見出し検索
-C0195 SpaceX launches Starship in bid for first full spacecraft recovery | Reuters | 12/23 00:11 discovery_index | 見出し検索
-C0127 SpaceX's Starship lands in Texas, completing first full recovery of orbital rocket | Reuters | 12/23 05:32 discovery_index | 見出し検索
-C0256 Trump says, 'We'll see' when asked if he will sign AI chips export control bill | Reuters | 12/23 08:33 discovery_index | 見出し検索
-C0183 Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call | Reuters | 12/23 00:38 discovery_index | 見出し検索
-C0265 US consumer confidence falls in December as midterm elections euphoria fizzles | Reuters | 12/23 03:03 discovery_index | 見出し検索
-C0220 VIALS-AA v2 adds 50 private tasks for a 211-task life sciences evaluation | Artificial Analysis | 12/23 07:39 discovery_index | 見出し検索
-C0065 Wall Street lower on AI worries, Middle East attacks push up oil prices | Reuters | 12/23 07:26 discovery_index | 見出し検索
-C0125 White House AI task force says US already has laws to protect Americans | Reuters | 12/23 07:27 discovery_index | 見出し検索
+C0256 Australia does not support US strikes on Cuba, PM Albanese says | Reuters | 12/29 09:05 discovery_index | 見出し検索
+C0287 Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control | Reuters | 12/29 10:40 discovery_index | 見出し検索
+C0479 Bangladesh's ex-PM Hasina wants to return voluntarily, India says | Reuters | 12/29 22:38 discovery_index | 見出し検索
+C0482 Banks lead losses in Indian shares; elevated oil prices dent sentiment | Reuters | 12/29 19:18 discovery_index | 見出し検索
+C0150 Banks’ new No. 1 priority: Keeping hackers out, whatever it costs | Reuters | 12/29 02:06 discovery_index | 見出し検索
+C0480 Burnham says UK has not seen the evidence to back US strike on Cuba | Reuters | 12/29 22:54 discovery_index | 見出し検索
+C0156 China's JD in talks to buy minority stake in Brazil's Magazine Luiza, Valor reports | Reuters | 12/29 05:07 discovery_index | 見出し検索
+C0260 Cuba calls for emergency meeting of UN Security Council after US strikes | Reuters | 12/29 02:05 discovery_index | 見出し検索
+C0099 Dollar climbs on chip curbs, Cuba strikes | Reuters | 12/29 05:18 discovery_index | 見出し検索
+C0282 European stocks starts final week of year higher as energy, defensives gain | Reuters | 12/29 02:44 discovery_index | 見出し検索
+C0476 EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target | Reuters | 12/29 17:28 discovery_index | 見出し検索
+C0262 Explainer: Is the US attack on Cuba legal? | Reuters | 12/29 07:48 discovery_index | 見出し検索
+C0290 Gold slides over 1% as strong dollar, Fed hike bets weigh | Reuters | 12/29 04:45 discovery_index | 見出し検索
+C0283 How Trump has increased pressure on Cuba since ousting Maduro in Venezuela | Reuters | 12/29 02:59 discovery_index | 見出し検索
+C0284 India asks state-run banks to review cybersecurity preparedness after recent breaches | Reuters | 12/29 02:27 discovery_index | 見出し検索
+C0264 Key mineral exports from Cuba | Reuters | 12/29 01:09 discovery_index | 見出し検索
+C0509 Ling 3.3 Flash vs Amazon Ergo - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索
+C0513 Ling 3.3 Flash vs Beam 1.0 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索
+C0484 Ling 3.3 Flash vs GPT-6.3 Astra - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:00 discovery_index | 見出し検索
+C0493 Ling 3.3 Flash vs gpt-oss-120b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:01 discovery_index | 見出し検索
+C0486 Ling 3.3 Flash vs gpt-oss-20b - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:01 discovery_index | 見出し検索
+C0506 Ling 3.3 Flash vs Inkling 2 Small - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:01 discovery_index | 見出し検索
+C0510 Ling 3.3 Flash vs K2 Horizon 375B A23B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:01 discovery_index | 見出し検索
+C0516 Ling 3.3 Flash vs Mistral 5 Flash - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 18:58 discovery_index | 見出し検索
+C0508 Ling 3.3 Flash vs Mistral 5 Nano - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索
+C0517 Ling 3.3 Flash vs Muse Glimmer 1.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索
+C0524 Ling 3.3 Flash vs Qwen3.5 9B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 18:58 discovery_index | 見出し検索
+C0514 Ling 3.3 Flash vs Qwen4 35B A3B - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索
+C0521 Ling 3.3 Flash vs Qwen4 Max - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 18:58 discovery_index | 見出し検索
+C0525 Ling 3.3 Flash vs Solar Mini 4.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:00 discovery_index | 見出し検索
+C0518 Ling 3.3 Flash vs Step 5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索
+C0520 Ling 3.3 Flash vs SubQ Savant 1.5 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索
+C0512 Ling 3.3 Flash vs Tencent Hy4 - Release Intelligence, Performance & Price Comparison | Artificial Analysis | 12/29 19:02 discovery_index | 見出し検索
+C0529 Ling 3.3 Flash vs. GPT-6.2 Sol: comparação de inteligência, desempenho e preço dos lançamentos | Artificial Analysis | 12/29 22:39 discovery_index | 見出し検索
+C0527 Ling 3.3 Flash vs. GPT-6.3 Astra – Vergleich von Intelligenz, Leistung und Preis der Veröffentlichungen | Artificial Analysis | 12/29 17:58 discovery_index | 見出し検索
+C0257 Macron calls US strikes on Cuba a violation of international law | Reuters | 12/29 04:23 discovery_index | 見出し検索
+C0100 Maybank Singapore restricts web banking after cyberattack | Reuters | 12/29 16:29 discovery_index | 見出し検索
+C0447 Microsoft Copilot Studio in Practice | Microsoft Developer | 12/29 20:26 discovery_index | 見出し検索
+C0289 New Bill Gates nonprofit received $10 billion in donations in 2025 | Reuters | 12/29 08:47 discovery_index | 見出し検索
+C0158 Oil prices settle lower, shaking off US strike on Cuba | Reuters | 12/29 05:40 discovery_index | 見出し検索
+C0157 Oil stocks in US strategic petroleum reserve fall to lowest level on record | Reuters | 12/29 01:14 discovery_index | 見出し検索
+C0159 President Kiir launches campaign in South Sudan's first national election | Reuters | 12/29 01:03 discovery_index | 見出し検索
+C0153 Prysmian to acquire TKH Group's optical fibre business for $240 million | Reuters | 12/29 01:43 discovery_index | 見出し検索
+C0266 Rescuers race to find survivors after German building collapse kills at least two | Reuters | 12/29 04:51 discovery_index | 見出し検索
+C0477 South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll | Reuters | 12/29 14:48 discovery_index | 見出し検索
+C0478 South Korea says 398,000 foreigners' personal information leaked in website hacks | Reuters | 12/29 20:26 discovery_index | 見出し検索
+C0503 Spero v1 API Provider Benchmarking and Analysis | Artificial Analysis | 12/29 16:00 discovery_index | 見出し検索
+C0270 Thousands of Cubans march in Havana to oppose US attack | Reuters | 12/29 08:47 discovery_index | 見出し検索
+C0151 TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say | Reuters | 12/29 02:17 discovery_index | 見出し検索
+C0097 Trump will not sign China AI chip bill but will let it become law | Reuters | 12/29 01:35 discovery_index | 見出し検索
+C0281 Trump's remarks raise concerns in Taiwan over US policy shift | Reuters | 12/29 22:54 discovery_index | 見出し検索
+C0286 Turkey stands against US attacks on Cuba, ruling party spokesman says | Reuters | 12/29 03:34 discovery_index | 見出し検索
+C0288 Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says | Reuters | 12/29 06:51 discovery_index | 見出し検索
+C0255 UK watchdog tells consumers not to share bank details with AI agents | Reuters | 12/29 09:04 discovery_index | 見出し検索
+C0267 Ukrainian military says it struck anti-aircraft facility in southern Russia | Reuters | 12/29 05:01 discovery_index | 見出し検索
+C0259 UN chief Guterres condemns US strikes on Cuba, calls for de-escalation | Reuters | 12/29 00:46 discovery_index | 見出し検索
+C0263 UN human rights chief condemns increasing attacks on LGBTIQ+ people globally | Reuters | 12/29 01:49 discovery_index | 見出し検索
+C0265 US attack on Cuba divides Washington's allies | Reuters | 12/29 02:15 discovery_index | 見出し検索
+C0149 US goods trade deficit hits a record on AI-led imports surge | Reuters | 12/29 00:13 discovery_index | 見出し検索
+C0160 US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats | Reuters | 12/29 03:41 discovery_index | 見出し検索
+C0261 US prepared for Cuba retaliation that never came | Reuters | 12/29 08:49 discovery_index | 見出し検索
+C0155 US removes CXMT from Pentagon's list of Chinese military companies, notice shows | Reuters | 12/29 00:24 discovery_index | 見出し検索
+C0154 US stock bull market under pressure as 2027 kicks off | Reuters | 12/29 07:43 discovery_index | 見出し検索
+C0096 Vodafone says it was hit by cyberattack before Christmas | Reuters | 12/29 01:47 discovery_index | 見出し検索
+C0152 Wall Street ends lower as Cuba attack dampens risk appetite | Reuters | 12/29 10:46 discovery_index | 見出し検索
+C0098 World stocks under pressure, dollar gains after US strike on Cuba | Reuters | 12/29 06:58 discovery_index | 見出し検索
+C0258 Zelenskiy says Russia gearing up for new mass attacks on infrastructure | Reuters | 12/29 04:21 discovery_index | 見出し検索
 ### smartphones
-C0511 Galaxy S27 cases provide the latest piece to Samsung’s flagship puzzle | Android Authority | 12/23 06:42 discovery_index | 見出し検索
-C0131 Samsung Galaxy S27 could expand underwater shooting from still photos to 4K video | Android Authority | 12/23 03:58 discovery_index | 見出し検索
-C0521 vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra | Android Authority | 12/23 19:32 discovery_index | 見出し検索
+C0271 Moto Razr Flex 27 teaser takes a jab at the iPhone Duo with a giant apple | Android Authority | 12/29 07:33 discovery_index | 見出し検索
+C0163 One UI 9.5 could let you trace your photos’ history from the moment they’re taken | Android Authority | 12/29 05:54 discovery_index | 見出し検索
+C0397 Orisuji turns folding your iPhone Duo into a paper maze-solving trick | Steam | 12/29 15:37 discovery_index | 見出し検索
 
 ## audit (0)

@@ -9,20 +9,11 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c1ad7655e6e14a2ec1ca2553",
+    "id": "cebea5b013b3dba927d512cc",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "- AMD",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "10ad9e4d58319a96f5c3d23b",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- TSMC",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXhSSVByZXpJSVBJNXd5M3FINmtqemdubjltaE0wUWRnM3NTNkVoajMwb2lEcnJPTjdITVpuZWJOQU9yOXNabjBFUjRXeHRIcVI1eUlZZGpDLWdlWEt6RGk2NTNFTk5hUGFMenNVX3pPZXM5M1FZdDNRR3V1bHFjN3laQmxtOFNPRUU1bkpUWF9zVzNmZDdtamFiNC1Vd3pKd25BZQ?oc=5",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAzY2Z6UUdIdHhzaU5ScnR2VERLUlgtZFMwRUU1LW9Ob2s3a01HYXNsa0dDVm1rd1JtZDVKVzFTcGhRQQ?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -45,6 +36,33 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "8a044f4de6a6baee9bec8c28",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5ZRFNvT2J2ZTBETjF6VFdrUU41OE9va3pRNDdxaWtaRWF1TThZaUo0aXlpV3lER0RBZ0lCTTBB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7b171bee6d57bba4aca526e6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaDNKLVpNamlYekR3WE1CRl91cndRcTdNamlfeWQ3cDV4YTZoZmY1SzJld0pRRkhiUlJxM2RVNHROWVRTbnB0RVowd0YxV0lI?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "1481301ea9e603ca9307e9ae",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "- RaceFans",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ud0dyYjQtb1BrVjU1LU1RRUhzdEVKSTBabWpndm9rZUl5THZ4SXk4V1dUbmF2WVAyU1hETEh5TWlxWENlTlZCdzlqYw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "99a3c66f9e98e1a80edc71c0",
     "group": "motorsport",
     "topic": "F1",
@@ -54,11 +72,47 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "fcf12ad836825e3765ec914b",
+    "id": "2094c6a76ea8663293c8e928",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQjNCcGpoY1RiNmNGalpqcm9YaWdXMEcwOUc2UjBNZlQ0clh6SFFDMVRTUTRJT2EtM1YteUcxTXRFZ09qeVdnZmxoUTBMRFJGZjZwdTBYYkpTU0IzMjVOWnhSam5Md1IwMy1kMHFNTHpuRzdGampCZ0xVNF9ZQ0VOYzJoNnpjYmtBRzZRRGxCdmFWMWFxUDBCZVpmNGdIMzJ0ZjBRckpZNlpQZFNZY0xXX1psWEstVk9kRDZ4TEV0bWo4eGM2b25HanZJQnQzQjI0S251Q1h4c3p3UQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ac435faa391ffb490cee58aa",
     "group": "pc_ai",
     "topic": "pc",
-    "title": "- Microsoft",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFhLNWZhRi0zdXc1YWxXQ2xFRGJjUGl5d1VST0p5alhyQlpxY3BTOVItQ0lxYWtFeTY4aDA1X1czU1NLdGluWG56Z2FhckJta3ZiT1BXYklIQjkza0k0NkQyelNPSmRTTk1oak9TeUR2SGpSRjUwT29UdjdLOU9oNg?oc=5",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnUmpxZEpYTTFCME5MS0cwTnhzeFF3M2V1UkIyeVNqb0Z3RUFCZEVWQ0k1NDhuSTFQaUJvdDBoWlhOUUY1al9pTWZWOFZRZw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "2a47f973e323149b37b27b6f",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUGtvUUhyMDhETjhYZnJiOXJiZm1heW9KaVJmUzltQVpjTmdIN0pnWE1xWldTMVFmSTlQT1ZNRUlsZWxpVkRjTk5tMk5FSm1CRzE5bkN1a2g3OUJQNE5yMGQwNDVJNkJfQUlKc2gxOFJsVXp5bzg3TmRWWTJLUEZsVnNyaEpsaFpfcU4xdFAtXzlQRGJjb0dpMkkxSlFiWnctakN0Q3VfUkhGakM5MS1HcEtXZG41WnVDMkVVVkI4TTU5VXlYM2E0d1ljcnh5UWtGNmtYdVl4NFRXdl8wa19HS3Z3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "06097f34dbd74cac837df156",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN244RmpOQ3BRX2lCSGRwdUViNnR3eTFaUzYxay1tN2d4TzRDaGlYVnY4SWxOU0t6eW5YaGlTUTMzUGRzb3I3R21jcHZaT253WUhmTlpvSTBJMnlGc0pBRUI1SXREejlDTkxUd0g3QlRGajZtd1FzRW04WS10RnQ1NlVhbWJtb1I5ZVJlb0d0MVNQbVQ0UVlnb1lWTGRtN0FMWWZGeF8tYlBhY3pDTC02azBlb3Ryc0o2azl3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a8b071ed25c38993e10995d7",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03T3Jqbk1halhmT1ZsYkYwMnJtSms5YXQ2YjdBLWh0TFZ2QTF4R1FjQXo1cWdnUDRMdFd1eF9UenhBVGJiTVMwcVNiYmt2cVM0ZlBNZmstMDBGZG50eEtyQnpfOGdTNVU?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -90,11 +144,11 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "a8516fc2df010097648a83da",
+    "id": "9b5cfc12a652a6b3b2d474d8",
     "group": "audio",
     "topic": "wired",
     "title": "- Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KazYtOThhaEpCa0F5VXBBandnakdKby1EdzR6NjJMSEcwU21GWl80dGxzOVpFTS0zdk9CTHM2QnUyRE4zckI2TnBwcC1OODlD?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJMEUxZURWNzVZZmlGR3VZczQ0M2tMcVRPOTZram9nZ3YwQXRmUzBPd01UR1YyaFc5ODVYMzhLVVc1a09HajF0OW5rR04xLW5l?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -365,6 +419,51 @@
     "topic": "WEC",
     "title": "Jaminet Returns To Porsche On IMSA Loan Deal",
     "url": "https://www.dailysportscar.com/2026/12/29/jaminet-returns-to-porsche-on-imsa-loan-deal.html",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "19faf343cbe8a076c233e44e",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "- Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNU2ZDbmlLWHZLQk1WNmVGVkQtQjVzTW5yMDJfZDBjc2hRSFBldl96bmZtN2tmWTZhWmNMeUQxUVZ3M1QybWhEOFdvVERmV1ozUFJlUDA1WGFjRW01V0Yzcm0zVHpOcGRwcHBoX0UwSF9VcGRNT0N4N3pGTnZJVXpIWXI5SWQwa2RadTNjSzg4dkc2WlVFWTI4X3ltdE00bnZ1N0hOOWlwM05aaUNNR2lKc0huQ01veGNJaVJvRVJnZkJ1OFVOdndEOXVuTzI4a1RUMTNtWkFuNGNBS3A5blFxX0NjbktuVVJ5OUJNTXNrcmwzbTBCWXh6WDhOQ3Q3TnBXeW1OOThoaHVkNDJBNFk1QmZ6SHFqVUpzaksweW1VdF8ySmx2MmkxeUhHQXNZbjRzU1hKV3BqdjRHSTluaS1zTm80NHNqYlROUFhKcEx2Q1pxUU1IQmpoRk9jMlhPdHE0T0E?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "4aeccb542540936a443ac443",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "- Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNN1hZWjZGVDEySm5qZV9UUkNUU2tOTHJKd2ZyZEhxQzk1dVphSHlQWjNkSi1hbWhqdlNGeVBaNWNSS251dWpIODBOaVZVSUMybGVUaUg3WThPWTNzODlYQnRFU0phcEhqRVJKV0tSX3V2Q2lDT3J3NVlqT2ZYR0oyT3psck12YUhBM0VyRFZ6c3RabkNvZFItY0steGtSZ2puZ2IxNG9DRWI4eXdrQlBONlQ2WDJvTG9TNjdKVFFUdUVrMFBhT1BnRHNQR1Vqa08zdFlGME9ySVdKYWd3SzIzbEc4SlBPQTVqM2k4c2g1SUpCbXcteGctYVk5QThTR3ZhWGprdEwwRHhOYUxDcVNRR0VfOUViYkUwS1BlQmZvSC1vODVVSTNJOVF1a2d2VlJPLVBXOXdmQ0VCZUR6cDNXUU1pV21SZy00eXo2NjJ4YzJQQ3U4?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b59d8fdf0cc83a8603645ba5",
+    "group": "games_handhelds",
+    "topic": "racing_games",
+    "title": "- Steam",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVzFoV0gwQ0M3WmhuMFFGS0JSNXRJWmQxWmRUS21ycE1NX0FFTEQtdWc4QmFYR281cFpCX0xGT3AwUXVib2hvS2x6TGo1TzFybzMwZFhZUUxqcmhQUmR5Rmxfa29qX25mQTJ1RzdvZHJ2OElLZUFUQ25DRkh5d1l4TDQwT2dKRzhUT1Fza1pSNXlXSE9QUDk5OWstY1Y?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b264d1f46357e551f72dd124",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTEdqZnlYNHRXeEdVMXY3UnA5V2gzb09kMEVCM2tlYWh5VjNmWW5Md0NCckhIX201Snp0YWNvNTEyRS11a055M2RQUXNTSEdLbGZRTERZWWRYT000LTFXbFZqRE80OFRfQm1XRXhpaldlVTY0VVFHb3JPWjRyeGhQNi0xNG8ySUxNQUl1WkFvb2IzOEFyenF6cHFpTXN4aWxmTXZxTzAxZmdwSW4teEk5VlJiMGg3c2xkX04yUWo3R056UGJqOUxiTHF2cjRUamkxVWc?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "5b8f26c67d3c808eb27a964f",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Spotlight: New deals for key Red Bull technical staff Wache and Hodgkinson - RaceFans",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlR0MkRGMDVRVXh6TGJFaEtqcHN1WlVPY1BXNl9jZUtkNzhhSjAzc0NqdUtIS2U0ZHNCSDY3czFEdkM2ZTRRWThBckNEUU9NSDUtUy0tSzNjRHhuYzg3aXZZWnNXOXhBQzZIeUppNFJaeGJpMll5ZlhtSWVSVmJmdHRWck1mbTJaWThPMFdDT3J6eThicWhEeXlzRnlLSWk4ajEweDV1bzRJSVFoUnBn?oc=5",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   }

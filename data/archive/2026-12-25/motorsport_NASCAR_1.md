@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-25 / 候補 1–12
+# NASCAR / 2026-12-25 / 候補 1–11
 
 - [Nascar retirement - RACER - Racing News](https://news.google.com/rss/articles/CBMiU0FVX3lxTE90QVhMTG96TDJULVdLYS03b2dLbDczQ2Vud0cwalRPcFVoWW9BOXI5dEhnaE9PaXFESUt0b29JRWpTWE05NkYya3NNR3V0d3lEU2dR?oc=5) — RACER｜優先｜2026-12-24T23:05:55+00:00 UTC｜discovery_index
 - [Austin Cindric - NASCAR.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFaU1rek1lWlFERmNabDBvYTkwcktjbkI2cTNuODZIcWNWRUFVOW9MeVRPUWllbVNmNk9pQkVsN0w5SjViYzVwdWt5TFhLdjNpbS1hVWNmdXJBdw?oc=5) — NASCAR Official｜要確認｜2026-12-24T17:03:54+00:00 UTC｜discovery_index
@@ -8,7 +8,6 @@
 - [Denny Hamlin - NASCAR.com](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Oa092eTJ6WFhWeGVxVmo5RDNfR3VwOG9sVUQ3WGVQVVdGa3dFT2Q4cmwxb3J5OHc0X0Etam84eHkzeDl4TjRWZnpxenMwdlNfeWEzeEhobw?oc=5) — NASCAR Official｜要確認｜2026-12-24T15:52:58+00:00 UTC｜discovery_index
 - [Joey Logano Archives - NASCAR.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE80S1VOd3NsdjYyS0V5dmluRDJ2ZGRXZTVHeFZKYmtaQkZ4ZmkyTnRVSUFXM0E5OGVoeDBxOVYxazlYazhZaGF2eG5DZWJjM1BISUktbkU3bTQyQ1VFclNZaUpubzVuUndOZ1k1NEIxcEs?oc=5) — NASCAR Official｜要確認｜2026-12-24T23:44:56+00:00 UTC｜discovery_index
 - [Kyle Busch Archives - NASCAR.com](https://news.google.com/rss/articles/CBMib0FVX3lxTE5uQ043S0cxZlhtQjZSdUhNSkhaVWFxdHNlQVd2eTdzaVFfT05QMU1oeTZsMmFsRi1UVlRkQWpUV1NXaDUzMXMyRXF2NkQtUzZFN0xQWEJPQ19JQkRObXhUNldDTDlJeUIxcldTellzTQ?oc=5) — NASCAR Official｜要確認｜2026-12-24T17:24:24+00:00 UTC｜discovery_index
-- [Noah Gragson Archives - NASCAR.com](https://news.google.com/rss/articles/CBMickFVX3lxTE81cnhPMWs0bFlmM2dibG1BS1FVN1RDSHdiRldvTDcwVWdUdkg5UlktYmhEVmd2R3Q5VFNYU2hLQ016T3pWZk1zV2U3dVY4bHNzQlFTYW1kazA2RnpMekkxbmMzVm5RbU9QemhSNFpFek5odw?oc=5) — NASCAR Official｜要確認｜2026-12-25T11:28:41+00:00 UTC｜discovery_index
 - [Ross Chastain Archives - NASCAR.com](https://news.google.com/rss/articles/CBMic0FVX3lxTE5BM1RSQzd1Q0p1Z0Q1Xy12UFhmLXhDVjFXek82Z3lQbExKZkJBcHNfVlZoNFhGTGh3T0JSemxMcFFVZ1FFZTFDTEhzOS0zRGp6US0yb1puZ2cxSHRGVWszS1doUndNOUt4ZXA2ZGk5T04wUWs?oc=5) — NASCAR Official｜要確認｜2026-12-24T17:19:29+00:00 UTC｜discovery_index
 - [Ty Gibbs - NASCAR.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ORHA1Y2RiVTdjUVJiMV9Dc1NPMzBpb00zSzdOeWNtQWVmeUhIbXE0dm5fdG5RZ1JRSXpFSzFYMm5la2JrLWZtdUQ2dFJFLU1uVHBXdQ?oc=5) — NASCAR Official｜要確認｜2026-12-24T17:07:35+00:00 UTC｜discovery_index
 - [Zane Smith - NASCAR.com](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aUDkyS25qNktMUEdyV21jc2g2VlI2WlVIcFZqOUhMT011ay0wU2JxbEVEWUlpT0dMOHJGdDNZT3YyLVZtRGFQMXFsb3Q3cVM5UWp4WA?oc=5) — NASCAR Official｜要確認｜2026-12-24T18:16:13+00:00 UTC｜discovery_index
