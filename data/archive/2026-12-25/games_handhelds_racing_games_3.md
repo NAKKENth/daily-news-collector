@@ -1,7 +1,5 @@
-# racing_games / 2026-12-25 / 候補 101–119
+# racing_games / 2026-12-25 / 候補 101–117
 
-- [Tyrell livery (1974) for my team 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMie0FVX3lxTE8wbTBOVDFGR2R2TjdPMFZZQTJsMjRGYkVPX2U1UlJWM005MGZKUElsWExJeTBMbDhDSktmU3AtUkZPbkpSR3V2bEtYcWZ0YVFqUC1XN1NYSU5Qdnc4RXNzRldEUkhfcFNwT3JtVlNIU1AxaTg2amlGcmxBQQ?oc=5) — OverTake｜要確認｜2026-12-24T16:00:08+00:00 UTC｜discovery_index
-- [Ultimate Sound by CEVITEE​ - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTFBjbzBpSm1XSmR2YVJBdWNFRVVCNVJrbEtYcWFDeXFfVWltam43VGdySmRwN1Rob2F4VTA3VEFDYWtSN1dpYzVvSjBaUHVucjJ3Z18xLWtIVktwNTd2cHpPUjNRcmwxVWhrSXZ0UWFfWDBCd0Fs?oc=5) — OverTake｜要確認｜2026-12-24T22:25:06+00:00 UTC｜discovery_index
 - [Valmet Raceabout 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zZmFXZGZtVjB2TVVONlpZanJEaTlfdFdsLWVRejRwUEJFSm9xM1o1RDZpekpFdFM0SVZmMW1SU0Y0NW9FVzhadnEzaEJVd2ZfcFFBcHBuNzBBQm11dVVfOFM4SmlpR25Q?oc=5) — OverTake｜要確認｜2026-12-25T05:10:53+00:00 UTC｜discovery_index
 - [Vybrané novinky – novinkové centrum - Steam](https://news.google.com/rss/articles/CBMinwFBVV95cUxORDlUQmpIN1pVS1hNT1FNT3lTQXRsbDRxSThJdWxZZXE4SlZQdTkwLU83NWZubzEwNHlRcFNiZFNfU3FWdnZYLUlLdm9tN2VKNWpxTy1oMnNrcXppVGJYX1BGenBDaDQ2QTR4TkN4T3FVaFQyMDZlX3l3enNfUXBGbGQ0N0NJUEdrVFBwMVNSN2NrRHM1VHU2V1VVTVo1Nms?oc=5) — Steam racing updates｜要確認｜2026-12-24T19:21:18+00:00 UTC｜discovery_index
 - [We’re launching Patreon with Tor Poznań 2025 - Steam](https://news.google.com/rss/articles/CBMihwFBVV95cUxORUxWZUc5LXZfVk1QaVM5TEIzNGNUbTgxTl8tY2ZLdVh1UEV1RlpHUlpnQmhMM3BjNF8tT3Ywa0xEM2tRZXJFUDBld3BmaTAwOG9ock80QVNOV1QzcUlJdEV5WVJ5N3E1dmFMYWxXZk9NMDhiQXpBMUZKUFlWTTEwTU42RlJCbjg?oc=5) — Steam racing updates｜要確認｜2026-12-25T14:50:13+00:00 UTC｜discovery_index

@@ -110,6 +110,32 @@
       ]
     },
     {
+      "id": "5f0dd1725ca31180dc1d25dc",
+      "topic": "racing_games",
+      "title": "Softbody crashes 1.6 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KY1VuS2RMb2ZTVUJEREZvT1pnXzV5VmlELXhabW1qM1Y1TW81RVBFd3V1ajB5NU9pZjYxRFZmbFFZeTZLajkzZzNPR2VRTjB6WGJPQnNFTWZZVS04LVd3bEJ2VzdWcVFP?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Softbody crashes 1.6 overtake.gg",
+      "published_utc": "2026-12-27T20:11:18+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KY1VuS2RMb2ZTVUJEREZvT1pnXzV5VmlELXhabW1qM1Y1TW81RVBFd3V1ajB5NU9pZjYxRFZmbFFZeTZLajkzZzNPR2VRTjB6WGJPQnNFTWZZVS04LVd3bEJ2VzdWcVFP?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T20:11:18+00:00",
+          "title": "Softbody crashes 1.6 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "13f9f9e895ddfaf3e6639cfc",
       "topic": "racing_games",
       "title": "PC Gamer - Steam",
@@ -158,208 +184,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-27T21:32:29+00:00",
           "title": "Brands Hatch | 2027 Google Cloud British E-Prix Concept - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "ce8c7b3e377658a69f392c1a",
-      "topic": "handhelds",
-      "title": "バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」",
-      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html",
-      "source": "PC Watch",
-      "publisher": "PC Watch",
-      "description": "UMPCでお馴染みの中国GPDから、Intel Arc G3 Extremeを搭載した8型ポータブルゲーミングPC「GPD WIN Mini Ultra」(以下、WIN Mini Ultra)が登場する。GPD WINシリーズにとって久しぶりのIntel搭載ということもあり、PC Watch随一UMPC好きだと自称する筆者も注目している1台である。",
-      "published_utc": "2026-12-27T21:03:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "ハンドヘルド候補",
-      "sources": [
-        {
-          "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html",
-          "source": "PC Watch",
-          "publisher": "PC Watch",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T21:03:00+00:00",
-          "title": "バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T06:03:00+09:00",
-      "article_modified_raw": "",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "a134308f2af22b9d30d37f0a",
-      "topic": "handhelds",
-      "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
-      "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
-      "source": "Tom’s Hardware",
-      "publisher": "Tom’s Hardware",
-      "description": "Play your favorite Xbox titles on the go.",
-      "published_utc": "2026-12-27T15:00:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "ハンドヘルド候補",
-      "sources": [
-        {
-          "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
-          "source": "Tom’s Hardware",
-          "publisher": "Tom’s Hardware",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T15:00:00+00:00",
-          "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T15:00:00+00:00",
-      "article_modified_raw": "2026-12-27T15:00:00+00:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "4618bc5285dde22c54ea9be8",
-      "topic": "handhelds",
-      "title": "muOS Goes Supernova With Over 350 Changes",
-      "url": "https://retrohandhelds.gg/muos-goes-supernova-with-over-350-changes",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "muOS Supernova makes retro handhelds even more customizable with Theme Lab, redesigned menus, new emulators, and over 350 changes.",
-      "published_utc": "2026-12-27T18:28:48+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://retrohandhelds.gg/muos-goes-supernova-with-over-350-changes",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T18:28:48+00:00",
-          "title": "muOS Goes Supernova With Over 350 Changes"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T13:28:48-05:00",
-      "article_modified_raw": "2026-12-27T13:28:50-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "95079b0e24206d2c6333f557",
-      "topic": "handhelds",
-      "title": "ARMSX2 3.1 Brings Custom HUDs to Dual-Screen Android Handhelds",
-      "url": "https://retrohandhelds.gg/armsx2-3-1-brings-custom-huds-to-dual-screen-android-handhelds",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "ARMSX2 3.1 makes PS2 games feel like they were designed for two screens, featuring custom maps, dashboards, inventories, and other game-specific panels.",
-      "published_utc": "2026-12-27T17:59:52+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://retrohandhelds.gg/armsx2-3-1-brings-custom-huds-to-dual-screen-android-handhelds",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T17:59:52+00:00",
-          "title": "ARMSX2 3.1 Brings Custom HUDs to Dual-Screen Android Handhelds"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T12:59:52-05:00",
-      "article_modified_raw": "2026-12-27T12:59:56-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "039b4ff949a1dce522d5e078",
-      "topic": "racing_games",
-      "title": "Why a race car manufacturer turned to a licensed Assetto Corsa mod",
-      "url": "https://traxion.gg/why-a-race-car-manufacturer-turned-to-a-licensed-assetto-corsa-mod",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "British racing and track car manufacturer Revolution commissioned an Assetto Corsa mod to train customers, and deliver an interesting vehicle for sim racers.",
-      "published_utc": "2026-12-27T15:00:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://traxion.gg/why-a-race-car-manufacturer-turned-to-a-licensed-assetto-corsa-mod",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T15:00:00+00:00",
-          "title": "Why a race car manufacturer turned to a licensed Assetto Corsa mod"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T15:00:00+00:00",
-      "article_modified_raw": "",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "39fd137ec1bbc635227faa81",
-      "topic": "emulators",
-      "title": "Merged PR #15077: HW/DSPLLE: Optimize interthread communication with atomics.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15077",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "This seems to make DSP LLE on thread around ~2-5x faster for me. e.g. Melee's menus went from ~400% to ~800% max speed 007: Everything or Nothing: ~400% to ~800% Harry Potter: Chamber Of Secrets: ~380% to ~1500% Battalion Wars: ~390% to ~2200% The existing code had multiple `Common::Event` that were set and waited-on from multiple paths which was h",
-      "published_utc": "2026-12-27T21:58:24+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15077",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-27T21:58:24+00:00",
-          "title": "Merged PR #15077: HW/DSPLLE: Optimize interthread communication with atomics."
-        }
-      ]
-    },
-    {
-      "id": "864d7240596fb925b90016b0",
-      "topic": "emulators",
-      "title": "Merged PR #13943: Core/HW: Make BBA HLE detect the subnet mask.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/13943",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "This makes BBA HLE detect the network prefix length instead of assuming 24. Tested on my `/16` network. Android apparently does not provide `getifaddrs` so it will fallback to the existing behavior of assuming `/24`. A user was trying to use BBA HLE over a VPN (with a `/8` network). This PR makes that work. It often gets stuck at \"Looking for Ninte",
-      "published_utc": "2026-12-27T20:02:34+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/13943",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-27T20:02:34+00:00",
-          "title": "Merged PR #13943: Core/HW: Make BBA HLE detect the subnet mask."
         }
       ]
     },
@@ -702,124 +526,6 @@
       ]
     },
     {
-      "id": "a6e4b6d3aae3a1553f3da49f",
-      "topic": "handhelds",
-      "title": "Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display",
-      "url": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy . In a similarly impressive effort, u/wewillmakeitnow on Reddit has just published their Xbox Series S handheld b",
-      "published_utc": "2026-12-27T23:31:32+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "ハンドヘルド候補",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-27T23:31:32+00:00",
-          "title": "Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display"
-    },
-    {
-      "id": "f8ad92df7ed9721aefff3f01",
-      "topic": "handhelds",
-      "title": "Xbox Series „XS“: Bastler zersägt Microsofts Konsole für einen Handheld",
-      "url": "https://www.computerbase.de/news/gaming/xbox-series-xs-bastler-zersaegt-microsofts-konsole-fuer-einen-handheld.100995",
-      "source": "ComputerBase",
-      "publisher": "ComputerBase",
-      "description": "Ein Bastler hat das Mainboard einer Xbox Series S zersägt, um Microsofts Spielkonsole in einen akkubetriebenen Handheld zu verwandeln.",
-      "published_utc": "2026-12-28T05:00:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "ハンドヘルド候補",
-      "sources": [
-        {
-          "url": "https://www.computerbase.de/news/gaming/xbox-series-xs-bastler-zersaegt-microsofts-konsole-fuer-einen-handheld.100995",
-          "source": "ComputerBase",
-          "publisher": "ComputerBase",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T05:00:00+00:00",
-          "title": "Xbox Series „XS“: Bastler zersägt Microsofts Konsole für einen Handheld"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T06:00:00+01:00",
-      "article_modified_raw": "2026-12-28T06:00:00+01:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "8e254200ca123909683cf344",
-      "topic": "racing_games",
-      "title": "Ranked: Top 10 Ridge Racer games of all time",
-      "url": "https://traxion.gg/ranked-top-10-ridge-racer-games-of-all-time",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "What’s the best game in Ridge Racer’s 16-strong list of racing classics?",
-      "published_utc": "2026-12-28T06:00:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://traxion.gg/ranked-top-10-ridge-racer-games-of-all-time",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T06:00:00+00:00",
-          "title": "Ranked: Top 10 Ridge Racer games of all time"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T06:00:00+00:00",
-      "article_modified_raw": "",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "311a4c2edeb595e8173468b0",
-      "topic": "emulators",
-      "title": "xbased 1.4.10",
-      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.10",
-      "source": "xbased",
-      "publisher": "crazyriddler/xbased",
-      "description": "## 1.4.10 (2026-12) ### Which file | System | File | |---|---| | Windows 10/11 (x64) | `xbased-1.4.10-windows-x64.zip` | | Windows 11 (ARM64), experimental | `xbased-1.4.10-windows-arm64.zip` | | Linux (x86-64) | `xbased-1.4.10-x86_64.AppImage` | | Linux (ARM64), experimental | `xbased-1.4.10-aarch64.AppImage` | | Mac (Apple Silicon), experimental ",
-      "published_utc": "2026-12-28T02:04:43+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.10",
-          "source": "xbased",
-          "publisher": "crazyriddler/xbased",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-28T02:04:43+00:00",
-          "title": "xbased 1.4.10"
-        }
-      ],
-      "prerelease": false
-    },
-    {
       "id": "b70bfc2bdc7ec7e1989b5ea3",
       "topic": "racing_games",
       "title": "Red Bull Ford #33 | Contour Launch & Race | RSS Formula E GEN4 2027 2026-12-27 - overtake.gg",
@@ -950,82 +656,6 @@
       ]
     },
     {
-      "id": "2faa49b33322339315d46f84",
-      "topic": "handhelds",
-      "title": "Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II",
-      "url": "https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html",
-      "source": "Notebookcheck Handheld",
-      "publisher": "Notebookcheck Handheld",
-      "description": "For years, I’ve used Vivo’s excellent Zeiss camera flagships in mostly warmer climates or closer to home. A trip to Antarctica in November 2026 was the perfect chance to test the latest Vivo X500 Pro Max in cold, wet conditions and see whether it could truly replace a professional camera when predominantly used with gloves, thanks to the official g",
-      "published_utc": "2026-12-28T13:17:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T13:17:00+00:00",
-          "title": "Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T13:17:00+00:00",
-          "title": "Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T14:17:00+01:00",
-      "article_modified_raw": "2026-12-28T14:23:35+01:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "4cfa8d5f7bee94632c3c8a6f",
-      "topic": "handhelds",
-      "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?",
-      "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
-      "source": "Notebookcheck Handheld",
-      "publisher": "Notebookcheck Handheld",
-      "description": "We benchmark War Thunder on 12 GPUs from AMD, Intel, Nvidia and Qualcomm. How smoothly does Tank Battle run at 1080p, 1440p and 4K?",
-      "published_utc": "2026-12-28T11:22:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T11:22:00+00:00",
-          "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?"
-        },
-        {
-          "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T11:22:00+00:00",
-          "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T12:22:00+01:00",
-      "article_modified_raw": "2026-12-28T12:22:16+01:00",
-      "enrichment": "article_metadata"
-    },
-    {
       "id": "cd749d2c08816ebee182b652",
       "topic": "racing_games",
       "title": "CART Vancouver 1999 V 1.0 - overtake.gg",
@@ -1074,6 +704,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T13:36:19+00:00",
           "title": "VRC Formula Alpha 2026 PRO | Gold-Redbull 1.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "635c81df0d56d2ca285051a6",
+      "topic": "peripherals",
+      "title": "Advanced Gamepad Assist - Reviews - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrS3RlQW9EX210VlBIUHd3MTRVVXJwRU5fdVZaaER5NDFoUUNyemxPWnNKR2pIMFVLekFBS3dmRnBZWUtVWXhfMWZUMGl4akVJQ3dGZHc4YmFTZlI4VW9GYjExOXZDMGdIZVdIV3dDLUw1aEc3U1o2MFdITQ?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Advanced Gamepad Assist - Reviews overtake.gg",
+      "published_utc": "2026-12-27T17:49:11+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "周辺機器候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrS3RlQW9EX210VlBIUHd3MTRVVXJwRU5fdVZaaER5NDFoUUNyemxPWnNKR2pIMFVLekFBS3dmRnBZWUtVWXhfMWZUMGl4akVJQ3dGZHc4YmFTZlI4VW9GYjExOXZDMGdIZVdIV3dDLUw1aEc3U1o2MFdITQ?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T17:49:11+00:00",
+          "title": "Advanced Gamepad Assist - Reviews - overtake.gg"
         }
       ]
     },
@@ -1412,58 +1068,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T11:18:00+00:00",
           "title": "ANBERNIC and MANGMI might be using recycled storage chips in brand-new handhelds - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "b15c6d3a39b7f8b2f4bf76d9",
-      "topic": "emulators",
-      "title": "Merged PR #15164: Externals/libusb: Fix include path so SDL can see it",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15164",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "libusb's include path is not in libusb/libusb but indeed in libusb/libusb/libusb... libusb",
-      "published_utc": "2026-12-28T06:09:12+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15164",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-28T06:09:12+00:00",
-          "title": "Merged PR #15164: Externals/libusb: Fix include path so SDL can see it"
-        }
-      ]
-    },
-    {
-      "id": "0387e403c1a01cb72ad5dc90",
-      "topic": "handhelds",
-      "title": "Merged PR #3810: kwin: default to the preferred display mode",
-      "url": "https://github.com/ROCKNIX/distribution/pull/3810",
-      "source": "ROCKNIX merged PR",
-      "publisher": "ROCKNIX/distribution",
-      "description": "## Summary ### What does this PR do? Uses display preferred mode by default. --- ## Testing & Verification * **Device(s) Tested:** * **Build Artifacts / Commit:** ### Test Steps 1. 2. ### Test Results & Evidence --- ## Additional Context & Reviewer Notes --- ## AI Assistance Disclosure While ROCKNIX has no restrictions on using AI tools, transparen",
-      "published_utc": "2026-12-28T11:57:26+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution/pull/3810",
-          "source": "ROCKNIX merged PR",
-          "publisher": "ROCKNIX/distribution",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-28T11:57:26+00:00",
-          "title": "Merged PR #3810: kwin: default to the preferred display mode"
         }
       ]
     },
@@ -2333,36 +1937,6 @@
       ]
     },
     {
-      "id": "36fd13c562cf0adbb98c4c57",
-      "topic": "handhelds",
-      "title": "Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink",
-      "url": "https://retrohandhelds.gg/flydigi-apex-6-pro-review",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "Flydigi is back again with their latest high end controller on the market; the Apex 6 Pro. With improved haptics, and plenty of features. Is it worth $159?",
-      "published_utc": "2026-12-28T14:00:00+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://retrohandhelds.gg/flydigi-apex-6-pro-review",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T14:00:00+00:00",
-          "title": "Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T09:00:00-05:00",
-      "article_modified_raw": "2026-12-28T09:00:57-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
       "id": "b2a000b663106fcf5d539857",
       "topic": "handhelds",
       "title": "Train Keeper - Patch 0.1.21: Steam Deck black screen - Steam",
@@ -2936,6 +2510,669 @@
           "title": "LISBON STREET CIRCUIT 1.0 - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "f7f5c4cb1a9a0b67d0f131f6",
+      "topic": "handhelds",
+      "title": "Run and Fun - RUN AND FUN Successfully Tested on Steam Deck! - Steam News - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDJ3c29uNXd3WWhaZUxRbnlMaVFTRzJ3Sm8wTGgtb0poNDgwR2RKSG1aS2N4S0xMUEl3RnpwT21zaHUwaWJrN0NrX3lidThuSVZHc0hVdFBkMTk0TUZDNHN5U1hnNTJOajNndFQzYzUyU09ab0ZpX3lld1lFcUNjeVQ3aE1rN2ZGQkE?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Run and Fun - RUN AND FUN Successfully Tested on Steam Deck! - Steam News Steam",
+      "published_utc": "2026-12-27T23:22:26+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDJ3c29uNXd3WWhaZUxRbnlMaVFTRzJ3Sm8wTGgtb0poNDgwR2RKSG1aS2N4S0xMUEl3RnpwT21zaHUwaWJrN0NrX3lidThuSVZHc0hVdFBkMTk0TUZDNHN5U1hnNTJOajNndFQzYzUyU09ab0ZpX3lld1lFcUNjeVQ3aE1rN2ZGQkE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T23:22:26+00:00",
+          "title": "Run and Fun - RUN AND FUN Successfully Tested on Steam Deck! - Steam News - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fd2f4814035824c2656d8123",
+      "topic": "racing_games",
+      "title": "Liftoff®: FPV Drone Racing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkdHVUo3dE5Qb2ZZWE03M0tvZEowc09jVHRielpEdWJHZDJGNkRhS1JmYUpZdjVWeGJUbHJINXZUejR6WFkwY3pRcHI3N1l3Z1lDbTRaVWU2YzhyczBCWkMzUU55RlJVa3RnVUMwNkxGT25KLURqUExYdk4zeGdBMFU3TXhpTjVn?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Liftoff®: FPV Drone Racing Steam",
+      "published_utc": "2026-12-28T11:10:29+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQkdHVUo3dE5Qb2ZZWE03M0tvZEowc09jVHRielpEdWJHZDJGNkRhS1JmYUpZdjVWeGJUbHJINXZUejR6WFkwY3pRcHI3N1l3Z1lDbTRaVWU2YzhyczBCWkMzUU55RlJVa3RnVUMwNkxGT25KLURqUExYdk4zeGdBMFU3TXhpTjVn?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:10:29+00:00",
+          "title": "Liftoff®: FPV Drone Racing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f9cc41a50cc2360b6df9e782",
+      "topic": "racing_games",
+      "title": "Time Trial Challenge: Smyrlis Racing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjREYTIyOW1XSWprVC1nTWZoVkdOblJJRjFrVVQyRTZ2RWxzV2ZEa0ozdWowaHNuVThERHpLenVCZm9JcXY3Ql9BS0oydjZmSDIxSGk5RWtYTkRWbm1zZ1lXdEszRzJkcm1QdGs5NHd5djVuRl9jYWVfR2dNYUFXYlZUTWFOTUJ4NXNLRjRaeWQxbElXSElJb2RR?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Time Trial Challenge: Smyrlis Racing Steam",
+      "published_utc": "2026-12-28T11:59:37+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1c7636bdc47e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjREYTIyOW1XSWprVC1nTWZoVkdOblJJRjFrVVQyRTZ2RWxzV2ZEa0ozdWowaHNuVThERHpLenVCZm9JcXY3Ql9BS0oydjZmSDIxSGk5RWtYTkRWbm1zZ1lXdEszRzJkcm1QdGs5NHd5djVuRl9jYWVfR2dNYUFXYlZUTWFOTUJ4NXNLRjRaeWQxbElXSElJb2RR?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:59:37+00:00",
+          "title": "Time Trial Challenge: Smyrlis Racing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7d6b552d7afaaebe3079ec98",
+      "topic": "racing_games",
+      "title": "Time Trial Challenge: Smyrlis Racing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVFZb1JKVEdNam1STUw1dkNUTHBlUEhYcnVocUIyWkRMdk1ocUt4SXJDYW1JZl9ocGlVOVJEUkNmWGFhRXNsNHQyTVFRNUtLdV96SkhXUVNWRFdTZXpvYVc2ZEVIbGQ0YVJQU0NzcmhlUlZtdU8xZ2p2YzhENzkxZlpqNHJDN0Vaa3M3dzJiT0V3RHlkN3RZ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Time Trial Challenge: Smyrlis Racing Steam",
+      "published_utc": "2026-12-28T11:59:37+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1c7636bdc47e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVFZb1JKVEdNam1STUw1dkNUTHBlUEhYcnVocUIyWkRMdk1ocUt4SXJDYW1JZl9ocGlVOVJEUkNmWGFhRXNsNHQyTVFRNUtLdV96SkhXUVNWRFdTZXpvYVc2ZEVIbGQ0YVJQU0NzcmhlUlZtdU8xZ2p2YzhENzkxZlpqNHJDN0Vaa3M3dzJiT0V3RHlkN3RZ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:59:37+00:00",
+          "title": "Time Trial Challenge: Smyrlis Racing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "b1db10340da158973ef9d080",
+      "topic": "racing_games",
+      "title": "Time Trial Challenge: Smyrlis Racing - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZTdKNl83Uzcwa0xteWNERUJKa3R2UGhxUGo5Rmg2eGhIbmE3Z3RGeUtodmFZNUxrTldsQTduZ3lUeTVMWHBRZHZkT3pnc0FyVUpCVGJ6Ylc3QnVwdEttM3QzeVlGSjdUYkZRRDU0dFBxRjZYNllxRm5keDlRSEpHNWRkbzdYMVh2bk1zLWYtU1JQZnJFaGc?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Time Trial Challenge: Smyrlis Racing Steam",
+      "published_utc": "2026-12-28T11:59:37+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "1c7636bdc47e",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZTdKNl83Uzcwa0xteWNERUJKa3R2UGhxUGo5Rmg2eGhIbmE3Z3RGeUtodmFZNUxrTldsQTduZ3lUeTVMWHBRZHZkT3pnc0FyVUpCVGJ6Ylc3QnVwdEttM3QzeVlGSjdUYkZRRDU0dFBxRjZYNllxRm5keDlRSEpHNWRkbzdYMVh2bk1zLWYtU1JQZnJFaGc?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T11:59:37+00:00",
+          "title": "Time Trial Challenge: Smyrlis Racing - Steam"
+        }
+      ]
+    },
+    {
+      "id": "a136bf25cb821a0ee02729d7",
+      "topic": "racing_games",
+      "title": "Race Pace: A Living Career App v25.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JQlVDYTVZX0ZhYngxOHFaZjYyRXhJRGplbktYOEdGcHJIQ19Kdld1d3dQOFdSNHBhb3hUeXBQd2ZVNl9iRnpsRTA1bFM0SXJ0cWxXaFFTUGZ1WW9pYmRPV0gtUEFia2hWOFFGYlBGSjliQXdmU3hNLUFB?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Race Pace: A Living Career App v25.0 overtake.gg",
+      "published_utc": "2026-12-28T13:23:02+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JQlVDYTVZX0ZhYngxOHFaZjYyRXhJRGplbktYOEdGcHJIQ19Kdld1d3dQOFdSNHBhb3hUeXBQd2ZVNl9iRnpsRTA1bFM0SXJ0cWxXaFFTUGZ1WW9pYmRPV0gtUEFia2hWOFFGYlBGSjliQXdmU3hNLUFB?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T13:23:02+00:00",
+          "title": "Race Pace: A Living Career App v25.0 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "06e0a343dd7c264323ea73b3",
+      "topic": "racing_games",
+      "title": "2014 Formula TV HUD for Assetto Corsa - Updates - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUpXUm1FTHNWdlhkUm5COEszdXBDVHlXQ3ZOUUNPY0hLMXlwRWZfc1ZYZjdzc0xDWVdORzZzcGppaThYR0l5LXUzdHo0NlUtVUdCaVNGeW1ManZ5S2RLTUtMRm5IZXd1amlEazBFelZtY0NZYUlCTnowRkJ1Z3hVS0VpQkE0WTVhdDhOYUl3?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "2014 Formula TV HUD for Assetto Corsa - Updates overtake.gg",
+      "published_utc": "2026-12-28T04:30:04+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRUpXUm1FTHNWdlhkUm5COEszdXBDVHlXQ3ZOUUNPY0hLMXlwRWZfc1ZYZjdzc0xDWVdORzZzcGppaThYR0l5LXUzdHo0NlUtVUdCaVNGeW1ManZ5S2RLTUtMRm5IZXd1amlEazBFelZtY0NZYUlCTnowRkJ1Z3hVS0VpQkE0WTVhdDhOYUl3?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T04:30:04+00:00",
+          "title": "2014 Formula TV HUD for Assetto Corsa - Updates - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "39fd137ec1bbc635227faa81",
+      "topic": "emulators",
+      "title": "Merged PR #15077: HW/DSPLLE: Optimize interthread communication with atomics.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15077",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This seems to make DSP LLE on thread around ~2-5x faster for me. e.g. Melee's menus went from ~400% to ~800% max speed 007: Everything or Nothing: ~400% to ~800% Harry Potter: Chamber Of Secrets: ~380% to ~1500% Battalion Wars: ~390% to ~2200% The existing code had multiple `Common::Event` that were set and waited-on from multiple paths which was h",
+      "published_utc": "2026-12-27T21:58:24+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15077",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-27T21:58:24+00:00",
+          "title": "Merged PR #15077: HW/DSPLLE: Optimize interthread communication with atomics."
+        }
+      ]
+    },
+    {
+      "id": "864d7240596fb925b90016b0",
+      "topic": "emulators",
+      "title": "Merged PR #13943: Core/HW: Make BBA HLE detect the subnet mask.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/13943",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This makes BBA HLE detect the network prefix length instead of assuming 24. Tested on my `/16` network. Android apparently does not provide `getifaddrs` so it will fallback to the existing behavior of assuming `/24`. A user was trying to use BBA HLE over a VPN (with a `/8` network). This PR makes that work. It often gets stuck at \"Looking for Ninte",
+      "published_utc": "2026-12-27T20:02:34+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/13943",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-27T20:02:34+00:00",
+          "title": "Merged PR #13943: Core/HW: Make BBA HLE detect the subnet mask."
+        }
+      ]
+    },
+    {
+      "id": "311a4c2edeb595e8173468b0",
+      "topic": "emulators",
+      "title": "xbased 1.4.10",
+      "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.10",
+      "source": "xbased",
+      "publisher": "crazyriddler/xbased",
+      "description": "## 1.4.10 (2026-12) ### Which file | System | File | |---|---| | Windows 10/11 (x64) | `xbased-1.4.10-windows-x64.zip` | | Windows 11 (ARM64), experimental | `xbased-1.4.10-windows-arm64.zip` | | Linux (x86-64) | `xbased-1.4.10-x86_64.AppImage` | | Linux (ARM64), experimental | `xbased-1.4.10-aarch64.AppImage` | | Mac (Apple Silicon), experimental ",
+      "published_utc": "2026-12-28T02:04:43+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/crazyriddler/xbased/releases/tag/v1.4.10",
+          "source": "xbased",
+          "publisher": "crazyriddler/xbased",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-28T02:04:43+00:00",
+          "title": "xbased 1.4.10"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "b15c6d3a39b7f8b2f4bf76d9",
+      "topic": "emulators",
+      "title": "Merged PR #15164: Externals/libusb: Fix include path so SDL can see it",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15164",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "libusb's include path is not in libusb/libusb but indeed in libusb/libusb/libusb... libusb",
+      "published_utc": "2026-12-28T06:09:12+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15164",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-28T06:09:12+00:00",
+          "title": "Merged PR #15164: Externals/libusb: Fix include path so SDL can see it"
+        }
+      ]
+    },
+    {
+      "id": "0387e403c1a01cb72ad5dc90",
+      "topic": "handhelds",
+      "title": "Merged PR #3810: kwin: default to the preferred display mode",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3810",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? Uses display preferred mode by default. --- ## Testing & Verification * **Device(s) Tested:** * **Build Artifacts / Commit:** ### Test Steps 1. 2. ### Test Results & Evidence --- ## Additional Context & Reviewer Notes --- ## AI Assistance Disclosure While ROCKNIX has no restrictions on using AI tools, transparen",
+      "published_utc": "2026-12-28T11:57:26+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3810",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-28T11:57:26+00:00",
+          "title": "Merged PR #3810: kwin: default to the preferred display mode"
+        }
+      ]
+    },
+    {
+      "id": "ce8c7b3e377658a69f392c1a",
+      "topic": "handhelds",
+      "title": "バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」",
+      "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html",
+      "source": "PC Watch",
+      "publisher": "PC Watch",
+      "description": "UMPCでお馴染みの中国GPDから、Intel Arc G3 Extremeを搭載した8型ポータブルゲーミングPC「GPD WIN Mini Ultra」(以下、WIN Mini Ultra)が登場する。GPD WINシリーズにとって久しぶりのIntel搭載ということもあり、PC Watch随一UMPC好きだと自称する筆者も注目している1台である。",
+      "published_utc": "2026-12-27T21:03:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://pc.watch.impress.co.jp/docs/column/hothot/2167884.html",
+          "source": "PC Watch",
+          "publisher": "PC Watch",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T21:03:00+00:00",
+          "title": "バイオUと同じサイズ感で最新3Dゲームがゴリゴリ動く「GPD WIN Mini Ultra」"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T06:03:00+09:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "a134308f2af22b9d30d37f0a",
+      "topic": "handhelds",
+      "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
+      "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+      "source": "Tom’s Hardware",
+      "publisher": "Tom’s Hardware",
+      "description": "Play your favorite Xbox titles on the go.",
+      "published_utc": "2026-12-27T15:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+          "source": "Tom’s Hardware",
+          "publisher": "Tom’s Hardware",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T15:00:00+00:00",
+          "title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T15:00:00+00:00",
+      "article_modified_raw": "2026-12-27T15:00:00+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "4618bc5285dde22c54ea9be8",
+      "topic": "handhelds",
+      "title": "muOS Goes Supernova With Over 350 Changes",
+      "url": "https://retrohandhelds.gg/muos-goes-supernova-with-over-350-changes",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "muOS Supernova makes retro handhelds even more customizable with Theme Lab, redesigned menus, new emulators, and over 350 changes.",
+      "published_utc": "2026-12-27T18:28:48+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/muos-goes-supernova-with-over-350-changes",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T18:28:48+00:00",
+          "title": "muOS Goes Supernova With Over 350 Changes"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T13:28:48-05:00",
+      "article_modified_raw": "2026-12-27T13:28:50-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "95079b0e24206d2c6333f557",
+      "topic": "handhelds",
+      "title": "ARMSX2 3.1 Brings Custom HUDs to Dual-Screen Android Handhelds",
+      "url": "https://retrohandhelds.gg/armsx2-3-1-brings-custom-huds-to-dual-screen-android-handhelds",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "ARMSX2 3.1 makes PS2 games feel like they were designed for two screens, featuring custom maps, dashboards, inventories, and other game-specific panels.",
+      "published_utc": "2026-12-27T17:59:52+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/armsx2-3-1-brings-custom-huds-to-dual-screen-android-handhelds",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T17:59:52+00:00",
+          "title": "ARMSX2 3.1 Brings Custom HUDs to Dual-Screen Android Handhelds"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T12:59:52-05:00",
+      "article_modified_raw": "2026-12-27T12:59:56-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "039b4ff949a1dce522d5e078",
+      "topic": "racing_games",
+      "title": "Why a race car manufacturer turned to a licensed Assetto Corsa mod",
+      "url": "https://traxion.gg/why-a-race-car-manufacturer-turned-to-a-licensed-assetto-corsa-mod",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "British racing and track car manufacturer Revolution commissioned an Assetto Corsa mod to train customers, and deliver an interesting vehicle for sim racers.",
+      "published_utc": "2026-12-27T15:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://traxion.gg/why-a-race-car-manufacturer-turned-to-a-licensed-assetto-corsa-mod",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T15:00:00+00:00",
+          "title": "Why a race car manufacturer turned to a licensed Assetto Corsa mod"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T15:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "a6e4b6d3aae3a1553f3da49f",
+      "topic": "handhelds",
+      "title": "Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display",
+      "url": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
+      "source": "TechPowerUp",
+      "publisher": "TechPowerUp",
+      "description": "The hardware modding scene has caught onto what is possible in smaller form factors, like the handheld Wii projects and the more recent SteamBoy, which packaged the Valve Steam Deck into a vertical form factor akin to a classic Game Boy . In a similarly impressive effort, u/wewillmakeitnow on Reddit has just published their Xbox Series S handheld b",
+      "published_utc": "2026-12-27T23:31:32+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display",
+          "source": "TechPowerUp",
+          "publisher": "TechPowerUp",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-27T23:31:32+00:00",
+          "title": "Modder Turns Xbox Series S Into Gaming Handheld with 1080p AMOLED Display"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356173/modder-turns-xbox-series-s-into-gaming-handheld-with-1080p-amoled-display"
+    },
+    {
+      "id": "f8ad92df7ed9721aefff3f01",
+      "topic": "handhelds",
+      "title": "Xbox Series „XS“: Bastler zersägt Microsofts Konsole für einen Handheld",
+      "url": "https://www.computerbase.de/news/gaming/xbox-series-xs-bastler-zersaegt-microsofts-konsole-fuer-einen-handheld.100995",
+      "source": "ComputerBase",
+      "publisher": "ComputerBase",
+      "description": "Ein Bastler hat das Mainboard einer Xbox Series S zersägt, um Microsofts Spielkonsole in einen akkubetriebenen Handheld zu verwandeln.",
+      "published_utc": "2026-12-28T05:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://www.computerbase.de/news/gaming/xbox-series-xs-bastler-zersaegt-microsofts-konsole-fuer-einen-handheld.100995",
+          "source": "ComputerBase",
+          "publisher": "ComputerBase",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T05:00:00+00:00",
+          "title": "Xbox Series „XS“: Bastler zersägt Microsofts Konsole für einen Handheld"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T06:00:00+01:00",
+      "article_modified_raw": "2026-12-28T06:00:00+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "8e254200ca123909683cf344",
+      "topic": "racing_games",
+      "title": "Ranked: Top 10 Ridge Racer games of all time",
+      "url": "https://traxion.gg/ranked-top-10-ridge-racer-games-of-all-time",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "What’s the best game in Ridge Racer’s 16-strong list of racing classics?",
+      "published_utc": "2026-12-28T06:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/ranked-top-10-ridge-racer-games-of-all-time",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T06:00:00+00:00",
+          "title": "Ranked: Top 10 Ridge Racer games of all time"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T06:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "2faa49b33322339315d46f84",
+      "topic": "handhelds",
+      "title": "Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II",
+      "url": "https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "For years, I’ve used Vivo’s excellent Zeiss camera flagships in mostly warmer climates or closer to home. A trip to Antarctica in November 2026 was the perfect chance to test the latest Vivo X500 Pro Max in cold, wet conditions and see whether it could truly replace a professional camera when predominantly used with gloves, thanks to the official g",
+      "published_utc": "2026-12-28T13:17:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T13:17:00+00:00",
+          "title": "Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Camera-stress-test-in-Antarctica-featuring-the-Vivo-X500-Pro-Max-and-support-from-the-DJI-Osmo-360-II.1489480.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T13:17:00+00:00",
+          "title": "Camera stress test in Antarctica featuring the Vivo X500 Pro Max and support from the DJI Osmo 360 II"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T14:17:00+01:00",
+      "article_modified_raw": "2026-12-28T14:23:35+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "4cfa8d5f7bee94632c3c8a6f",
+      "topic": "handhelds",
+      "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?",
+      "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "We benchmark War Thunder on 12 GPUs from AMD, Intel, Nvidia and Qualcomm. How smoothly does Tank Battle run at 1080p, 1440p and 4K?",
+      "published_utc": "2026-12-28T11:22:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T11:22:00+00:00",
+          "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?"
+        },
+        {
+          "url": "https://www.notebookcheck.net/War-Thunder-benchmarks-Do-you-really-need-a-gaming-laptop-for-tank-battles.1489962.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T11:22:00+00:00",
+          "title": "War Thunder benchmarks – Do you really need a gaming laptop for tank battles?"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T12:22:00+01:00",
+      "article_modified_raw": "2026-12-28T12:22:16+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "36fd13c562cf0adbb98c4c57",
+      "topic": "handhelds",
+      "title": "Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink",
+      "url": "https://retrohandhelds.gg/flydigi-apex-6-pro-review",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "Flydigi is back again with their latest high end controller on the market; the Apex 6 Pro. With improved haptics, and plenty of features. Is it worth $159?",
+      "published_utc": "2026-12-28T14:00:00+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/flydigi-apex-6-pro-review",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T14:00:00+00:00",
+          "title": "Flydigi Apex 6 Pro Review: Everything Including the Kitchen Sink"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T09:00:00-05:00",
+      "article_modified_raw": "2026-12-28T09:00:57-05:00",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],

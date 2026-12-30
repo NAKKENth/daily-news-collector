@@ -32,32 +32,6 @@
       ]
     },
     {
-      "id": "ac47a00e2f06d4c72fb320dd",
-      "topic": "tws",
-      "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
-      "source": "Sennheiser",
-      "publisher": "uk.sennheiser-hearing.com",
-      "description": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds uk.sennheiser-hearing.com",
-      "published_utc": "2026-12-27T09:53:20+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "対象オーディオ候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ckJnTTV0N3FCT1VNUVRaWFo4SGZvLWQtMlBqdmJFZEo0OVc3U01yWXdTQzkyazVrQmFnRlUycF9oNlpsMDhWeTJNZTlkcjZSTXRCS180RGFwekIxNFBhdGF6VmZidWV1a0lIZndYMnlmc2l0U1E?oc=5",
-          "source": "Sennheiser",
-          "publisher": "uk.sennheiser-hearing.com",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T09:53:20+00:00",
-          "title": "Sennheiser MOMENTUM True Wireless 5 – Adaptive ANC Earbuds - uk.sennheiser-hearing.com"
-        }
-      ]
-    },
-    {
       "id": "434da8331c0bbaa67c62de6a",
       "topic": "tws",
       "title": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds - eu.sennheiser-hearing.com",
@@ -72,6 +46,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "6750b4d2b03d",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UZWxiQ0xzcTNCUTlKM1ZINUx0TVgxakljdXlpcmluTk5abXJJM2RHZ0pJQUNmcF82bG9LOWh1NGxKWDFiV1Y1RkRJZkU2Q2dMQUE2dkxBbllSQS1fVzhnNXdTV1hmVHB2cmFFb3ZzM0dDakpxVmcxT082UHNtQQ?oc=5",
@@ -134,44 +109,6 @@
           "title": "ooopusX Op.20 10mm+8mm Dual Dynamic In-ear Headphone - shenzhenaudio"
         }
       ]
-    },
-    {
-      "id": "d9accf4af30b2011b4be48b6",
-      "topic": "wired",
-      "title": "【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞",
-      "url": "https://www.phileweb.com/review/column/202612/27/3304.html",
-      "source": "PHILE WEB",
-      "publisher": "PHILE WEB",
-      "description": "ファイルウェブのライター陣が、その年に購入した「お気に入りアイテム」を披露する年末企画「今年の素敵なお買い物」。今回は、クラシック音楽ファシリテーターとしてクラシック音楽の楽しみ方を発信している飯田有抄さんから、長野県のオーディオブランド MHaudio（エムエイチオーディオ）のデスクトップオーディオシステムをご紹介いただきます。",
-      "published_utc": "2026-12-26T22:30:00+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "http://www.phileweb.com/review/column/202612/27/3304.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-26T15:06:08+00:00",
-          "title": "【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞"
-        },
-        {
-          "url": "https://www.phileweb.com/review/column/202612/27/3304.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-26T22:30:00+00:00",
-          "title": "【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T07:30:00+09:00",
-      "article_modified_raw": "2026-12-27T07:30:00+09:00",
-      "enrichment": "article_metadata"
     },
     {
       "id": "ceb903f38bf2cb41c987b54c",
@@ -513,161 +450,6 @@
       ]
     },
     {
-      "id": "11220cdbbb255d8236a6a326",
-      "topic": "wired",
-      "title": "【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！",
-      "url": "https://e-earphone.blog/?p=1565296",
-      "source": "e earphone",
-      "publisher": "e earphone",
-      "description": "今週の買取強化アイテムをご紹介します！人気製品売るならまさに今！ イヤホン売るなら買うならe☆イヤホン！ 使わなくなったオーディオ機器、眠らせたままになっていませんか？ 週替わりでラインナップが変わる“鬼買取”今週の高価 […] 【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
-      "published_utc": "2026-12-27T09:00:00+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://e-earphone.blog/?p=1565296",
-          "source": "e earphone",
-          "publisher": "e earphone",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-27T09:00:00+00:00",
-          "title": "【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！"
-        }
-      ],
-      "enrichment": "not_article"
-    },
-    {
-      "id": "109bc0b0be9325d0e36fb481",
-      "topic": "portable_dac",
-      "title": "iBasso DC04Ultra Firmware&UAC APP - iBasso Audio",
-      "url": "https://ibasso.com/dc04uapp",
-      "source": "iBasso",
-      "publisher": "iBasso",
-      "description": "iBasso DC04Ultra FW V3.76, Dec 27th, 2026. （6.24M） iBasso DC04Ultra FW V2.59,Sep 10th, 2026,(5.64M) iBasso UAC APP for DC-series, V2.1.9,Aug 12th, 2026,(10.8M) iBasso UAC APP for DC-series, V2.1.5,Jun 17th, 2026,(10.8M) iBasso DC04Ultra FW V1.92.30,Jun 17th, 2026,(5.76M) iBasso UAC APP for DC-series, V2.1.0,Jun 3rd, 2026,(10.8M) iBasso DC04Ultra FW",
-      "published_utc": "2026-12-27T11:51:03+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://ibasso.com/dc04uapp",
-          "source": "iBasso",
-          "publisher": "iBasso",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T11:51:03+00:00",
-          "title": "iBasso DC04Ultra Firmware&UAC APP - iBasso Audio"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T19:51:03+08:00",
-      "article_modified_raw": "2026-12-27T20:26:05+08:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "da3134753b1517144652a81f",
-      "topic": "portable_dac",
-      "title": "Macchiato Driver & APP - iBasso Audio",
-      "url": "https://ibasso.com/macchiatoapp",
-      "source": "iBasso",
-      "publisher": "iBasso",
-      "description": "iBasso Jr.Macchiato FW V1.97, Dec 27th, 2026. （6.1M） iBasso UAC APP for DC-series, V2.1.9,Aug 12th, 2026,(10.8M) iBasso Jr. Macchiato FW V1.5.8,Jul 27th, 2026,(5.76M) iBasso UAC APP for DC-series, V2.1.5,Jun 17th, 2026,(10.8M) iBasso UAC APP for DC-series, V2.1.0,Jun 3rd, 2026,(10.8M) iBasso Jr. Macchiato FW V0.65,Oct 20th, 2025,(5.76M)",
-      "published_utc": "2026-12-27T11:30:23+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://ibasso.com/macchiatoapp",
-          "source": "iBasso",
-          "publisher": "iBasso",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T11:30:23+00:00",
-          "title": "Macchiato Driver & APP - iBasso Audio"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T19:30:23+08:00",
-      "article_modified_raw": "2026-12-27T20:29:50+08:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "9a04c6211e0bbb32b16e60b3",
-      "topic": "wired",
-      "title": "【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！",
-      "url": "https://www.phileweb.com/news/audio/202612/27/28582.html",
-      "source": "PHILE WEB",
-      "publisher": "PHILE WEB",
-      "description": "突発生放送企画第二弾、明日12月28日（月）の20時より、PHILEWEBのYouTubeチャンネルにて生放送を行います。今回のテーマは「2026年のオーディオ振り返り」。",
-      "published_utc": "2026-12-27T07:07:59+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "http://www.phileweb.com/news/audio/202612/27/28582.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-27T07:07:59+00:00",
-          "title": "【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！"
-        },
-        {
-          "url": "https://www.phileweb.com/news/audio/202612/27/28582.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T07:07:59+00:00",
-          "title": "【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T16:07:59+09:00",
-      "article_modified_raw": "2026-12-27T16:07:59+09:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "0201a9c08a0aae47f5d0174b",
-      "topic": "portable_dac",
-      "title": "Blog: CIHE Guangzhou 2026 Report",
-      "url": "https://www.headfonia.com/cihe-guangzhou-2026-report",
-      "source": "Headfonia",
-      "publisher": "Headfonia",
-      "description": "In this article, we check out the 2026 China International Headphone Expo in Guangzhou. What's new this time? Now on Headfonia!",
-      "published_utc": "2026-12-27T12:00:34+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.headfonia.com/cihe-guangzhou-2026-report",
-          "source": "Headfonia",
-          "publisher": "Headfonia",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-27T12:00:34+00:00",
-          "title": "Blog: CIHE Guangzhou 2026 Report"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-27T12:00:34+00:00",
-      "article_modified_raw": "2026-12-27T16:01:43+00:00",
-      "enrichment": "article_metadata"
-    },
-    {
       "id": "c877e40530ddd790e23175c2",
       "topic": "portable_dac",
       "title": "Need more volume on Xbox Series X: FiiO A3 vs GameDAC Gen 2 vs Astro MixAmp? - Audio Science Review (ASR) Forum",
@@ -981,32 +763,6 @@
       ]
     },
     {
-      "id": "5ead6d398da2aabe8aef34ed",
-      "topic": "wired",
-      "title": "【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞",
-      "url": "http://www.phileweb.com/review/column/202612/28/3279.html",
-      "source": "PHILE WEB",
-      "publisher": "PHILE WEB",
-      "description": "ファイルウェブのライター陣が、その年に購入した「お気に入りアイテム」を披露する年末企画「今年の素敵なお買い物」。今回は、連載「オーディオを、遊ぼう！ ザ・良音計画」の前田賢紀さんから、ティアックのオープンリールデッキをご紹介いただきます。",
-      "published_utc": "2026-12-27T03:24:05+00:00",
-      "date_jst": "2026-12-27",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "http://www.phileweb.com/review/column/202612/28/3279.html",
-          "source": "PHILE WEB",
-          "publisher": "PHILE WEB",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-27T03:24:05+00:00",
-          "title": "【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞"
-        }
-      ]
-    },
-    {
       "id": "d7b946d14d56205df5842f05",
       "topic": "portable_dac",
       "title": "pffb - Audio Science Review (ASR) Forum",
@@ -1237,6 +993,252 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-27T04:02:38+00:00",
           "title": "Stunning Developments in AI | Page 10 - Audio Science Review (ASR) Forum"
+        }
+      ]
+    },
+    {
+      "id": "2643481df933025412ed3257",
+      "topic": "tws",
+      "title": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds - eu.sennheiser-hearing.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yMjVHRkhSSm9fbl8zTTFhUTRYdXhMdmVmWW1TRlh4ZTVCb2lWMHZCVEdoSkl6SHhxblhFYkxDMk9ZdGZuYUxFQWxMaUV2NFNXQ25YT3JyVGJBMmQ2ZWxzeTgxNklUaXM3em9PX1FfakROcG15SXFFMnV4Y3hFQQ?oc=5",
+      "source": "Sennheiser",
+      "publisher": "eu.sennheiser-hearing.com",
+      "description": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds eu.sennheiser-hearing.com",
+      "published_utc": "2026-12-27T13:39:22+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "possible_event_id": "6750b4d2b03d",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yMjVHRkhSSm9fbl8zTTFhUTRYdXhMdmVmWW1TRlh4ZTVCb2lWMHZCVEdoSkl6SHhxblhFYkxDMk9ZdGZuYUxFQWxMaUV2NFNXQ25YT3JyVGJBMmQ2ZWxzeTgxNklUaXM3em9PX1FfakROcG15SXFFMnV4Y3hFQQ?oc=5",
+          "source": "Sennheiser",
+          "publisher": "eu.sennheiser-hearing.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T13:39:22+00:00",
+          "title": "Sennheiser MOMENTUM True Wireless 5 – ANC Earbuds - eu.sennheiser-hearing.com"
+        }
+      ]
+    },
+    {
+      "id": "d9accf4af30b2011b4be48b6",
+      "topic": "wired",
+      "title": "【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞",
+      "url": "https://www.phileweb.com/review/column/202612/27/3304.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ファイルウェブのライター陣が、その年に購入した「お気に入りアイテム」を披露する年末企画「今年の素敵なお買い物」。今回は、クラシック音楽ファシリテーターとしてクラシック音楽の楽しみ方を発信している飯田有抄さんから、長野県のオーディオブランド MHaudio（エムエイチオーディオ）のデスクトップオーディオシステムをご紹介いただきます。",
+      "published_utc": "2026-12-26T22:30:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/27/3304.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-26T15:06:08+00:00",
+          "title": "【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞"
+        },
+        {
+          "url": "https://www.phileweb.com/review/column/202612/27/3304.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-26T22:30:00+00:00",
+          "title": "【2026年の素敵なお買い物】仕事にもプライベートにも使える、見通しのよい音。MHaudioのデスクトップオーディオ＜飯田有抄さん＞"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T07:30:00+09:00",
+      "article_modified_raw": "2026-12-27T07:30:00+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "11220cdbbb255d8236a6a326",
+      "topic": "wired",
+      "title": "【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！",
+      "url": "https://e-earphone.blog/?p=1565296",
+      "source": "e earphone",
+      "publisher": "e earphone",
+      "description": "今週の買取強化アイテムをご紹介します！人気製品売るならまさに今！ イヤホン売るなら買うならe☆イヤホン！ 使わなくなったオーディオ機器、眠らせたままになっていませんか？ 週替わりでラインナップが変わる“鬼買取”今週の高価 […] 【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！ は イヤホン・ヘッドホン専門店eイヤホンのブログ で公開された投稿です。",
+      "published_utc": "2026-12-27T09:00:00+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://e-earphone.blog/?p=1565296",
+          "source": "e earphone",
+          "publisher": "e earphone",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-27T09:00:00+00:00",
+          "title": "【鬼買取】12月28日(月)～1月3日(日) 対象機種を高額買取いたします！"
+        }
+      ],
+      "enrichment": "not_article"
+    },
+    {
+      "id": "109bc0b0be9325d0e36fb481",
+      "topic": "portable_dac",
+      "title": "iBasso DC04Ultra Firmware&UAC APP - iBasso Audio",
+      "url": "https://ibasso.com/dc04uapp",
+      "source": "iBasso",
+      "publisher": "iBasso",
+      "description": "iBasso DC04Ultra FW V3.76, Dec 27th, 2026. （6.24M） iBasso DC04Ultra FW V2.59,Sep 10th, 2026,(5.64M) iBasso UAC APP for DC-series, V2.1.9,Aug 12th, 2026,(10.8M) iBasso UAC APP for DC-series, V2.1.5,Jun 17th, 2026,(10.8M) iBasso DC04Ultra FW V1.92.30,Jun 17th, 2026,(5.76M) iBasso UAC APP for DC-series, V2.1.0,Jun 3rd, 2026,(10.8M) iBasso DC04Ultra FW",
+      "published_utc": "2026-12-27T11:51:03+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://ibasso.com/dc04uapp",
+          "source": "iBasso",
+          "publisher": "iBasso",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T11:51:03+00:00",
+          "title": "iBasso DC04Ultra Firmware&UAC APP - iBasso Audio"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T19:51:03+08:00",
+      "article_modified_raw": "2026-12-27T20:26:05+08:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "da3134753b1517144652a81f",
+      "topic": "portable_dac",
+      "title": "Macchiato Driver & APP - iBasso Audio",
+      "url": "https://ibasso.com/macchiatoapp",
+      "source": "iBasso",
+      "publisher": "iBasso",
+      "description": "iBasso Jr.Macchiato FW V1.97, Dec 27th, 2026. （6.1M） iBasso UAC APP for DC-series, V2.1.9,Aug 12th, 2026,(10.8M) iBasso Jr. Macchiato FW V1.5.8,Jul 27th, 2026,(5.76M) iBasso UAC APP for DC-series, V2.1.5,Jun 17th, 2026,(10.8M) iBasso UAC APP for DC-series, V2.1.0,Jun 3rd, 2026,(10.8M) iBasso Jr. Macchiato FW V0.65,Oct 20th, 2025,(5.76M)",
+      "published_utc": "2026-12-27T11:30:23+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://ibasso.com/macchiatoapp",
+          "source": "iBasso",
+          "publisher": "iBasso",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T11:30:23+00:00",
+          "title": "Macchiato Driver & APP - iBasso Audio"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T19:30:23+08:00",
+      "article_modified_raw": "2026-12-27T20:29:50+08:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "9a04c6211e0bbb32b16e60b3",
+      "topic": "wired",
+      "title": "【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！",
+      "url": "https://www.phileweb.com/news/audio/202612/27/28582.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "突発生放送企画第二弾、明日12月28日（月）の20時より、PHILEWEBのYouTubeチャンネルにて生放送を行います。今回のテーマは「2026年のオーディオ振り返り」。",
+      "published_utc": "2026-12-27T07:07:59+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/news/audio/202612/27/28582.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-27T07:07:59+00:00",
+          "title": "【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！"
+        },
+        {
+          "url": "https://www.phileweb.com/news/audio/202612/27/28582.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T07:07:59+00:00",
+          "title": "【突発生放送 第二弾】12/28 20時より、2026年の“オーディオ振り返り”企画をYouTubeにて配信します！"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T16:07:59+09:00",
+      "article_modified_raw": "2026-12-27T16:07:59+09:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "0201a9c08a0aae47f5d0174b",
+      "topic": "portable_dac",
+      "title": "Blog: CIHE Guangzhou 2026 Report",
+      "url": "https://www.headfonia.com/cihe-guangzhou-2026-report",
+      "source": "Headfonia",
+      "publisher": "Headfonia",
+      "description": "In this article, we check out the 2026 China International Headphone Expo in Guangzhou. What's new this time? Now on Headfonia!",
+      "published_utc": "2026-12-27T12:00:34+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.headfonia.com/cihe-guangzhou-2026-report",
+          "source": "Headfonia",
+          "publisher": "Headfonia",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-27T12:00:34+00:00",
+          "title": "Blog: CIHE Guangzhou 2026 Report"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-27T12:00:34+00:00",
+      "article_modified_raw": "2026-12-27T16:01:43+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "5ead6d398da2aabe8aef34ed",
+      "topic": "wired",
+      "title": "【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞",
+      "url": "http://www.phileweb.com/review/column/202612/28/3279.html",
+      "source": "PHILE WEB",
+      "publisher": "PHILE WEB",
+      "description": "ファイルウェブのライター陣が、その年に購入した「お気に入りアイテム」を披露する年末企画「今年の素敵なお買い物」。今回は、連載「オーディオを、遊ぼう！ ザ・良音計画」の前田賢紀さんから、ティアックのオープンリールデッキをご紹介いただきます。",
+      "published_utc": "2026-12-27T03:24:05+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "http://www.phileweb.com/review/column/202612/28/3279.html",
+          "source": "PHILE WEB",
+          "publisher": "PHILE WEB",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-27T03:24:05+00:00",
+          "title": "【2026年の素敵なお買い物】オープンリールデッキで“音のタイムカプセル”を開こう＜前田賢紀さん＞"
         }
       ]
     }

@@ -6,32 +6,6 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "5ce7a1a0ff2c7dc29806c3de",
-      "topic": "racing_games",
-      "title": "MMCM SimConnect – AC EVO: One Career, Two Worlds – Single Player Meets Multiplayer Ver.2.1.2 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXk3Qk43SnBmQVZsV0lTczRKN05JeXBUdTFqU2pQTHJQb193NTFIY2lxRnJHdXpQdktCMmZvbVQ0N3FOcWc3QzlZbVBtX0tnaFhqWE9tYUFKd0tMNWFCbkVVYUp4OHdPaC1IVFladXhEQUFTNmZHZWJLSjV4TEliSXM1bWIwajF3d2FSUFltb3Q0OVZYZlFQS2pJbmRkbWFNNW1NMDhDXzZGT2pOQldoS0owZkxmSWk0WmwwUnZvMlBmUXBvVFM2X2NRX0xKdW9HTERv?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "MMCM SimConnect – AC EVO: One Career, Two Worlds – Single Player Meets Multiplayer Ver.2.1.2 overtake.gg",
-      "published_utc": "2026-12-24T18:25:15+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXk3Qk43SnBmQVZsV0lTczRKN05JeXBUdTFqU2pQTHJQb193NTFIY2lxRnJHdXpQdktCMmZvbVQ0N3FOcWc3QzlZbVBtX0tnaFhqWE9tYUFKd0tMNWFCbkVVYUp4OHdPaC1IVFladXhEQUFTNmZHZWJLSjV4TEliSXM1bWIwajF3d2FSUFltb3Q0OVZYZlFQS2pJbmRkbWFNNW1NMDhDXzZGT2pOQldoS0owZkxmSWk0WmwwUnZvMlBmUXBvVFM2X2NRX0xKdW9HTERv?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T18:25:15+00:00",
-          "title": "MMCM SimConnect – AC EVO: One Career, Two Worlds – Single Player Meets Multiplayer Ver.2.1.2 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "0725c2455c1d7fd9cef1946d",
       "topic": "racing_games",
       "title": "Affinity SimHub Plugin 1.0.0 - overtake.gg",
@@ -422,233 +396,6 @@
           "title": "Estrada dos Romeiros v1.1.0 - overtake.gg"
         }
       ]
-    },
-    {
-      "id": "3b6cdd153166caceba5fb9b4",
-      "topic": "handhelds",
-      "title": "WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost",
-      "url": "https://retrohandhelds.gg/watermelonu-gives-wii-u-emulation-on-android-a-much-needed-boost",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "WatermelonU brings new life to Wii U emulation on Android, with a handheld-focused interface and numerous game compatibility improvements.",
-      "published_utc": "2026-12-24T16:10:53+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://retrohandhelds.gg/watermelonu-gives-wii-u-emulation-on-android-a-much-needed-boost",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-24T16:10:53+00:00",
-          "title": "WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-24T11:10:53-05:00",
-      "article_modified_raw": "2026-12-24T11:10:56-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "5bd43471bcc23cce45ef8664",
-      "topic": "handhelds",
-      "title": "GammaOS Comes to Four New Handhelds, Including the Retroid Pocket Duo and Anbernic RG DDS",
-      "url": "https://retrohandhelds.gg/gammaos-comes-to-four-new-handhelds-including-the-retroid-pocket-duo-and-anbernic-rg-dds",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "GammaOS is closing out 2026 with a massive update featuring expanded device support, better emulation, new display options, and redesigned menus.",
-      "published_utc": "2026-12-24T15:16:02+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "ハンドヘルド候補",
-      "sources": [
-        {
-          "url": "https://retrohandhelds.gg/gammaos-comes-to-four-new-handhelds-including-the-retroid-pocket-duo-and-anbernic-rg-dds",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-24T15:16:02+00:00",
-          "title": "GammaOS Comes to Four New Handhelds, Including the Retroid Pocket Duo and Anbernic RG DDS"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-24T10:16:02-05:00",
-      "article_modified_raw": "2026-12-24T10:16:04-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "30e3a851141f6e2cfc465538",
-      "topic": "handhelds",
-      "title": "Merged PR #3799: inputplumber: don't treat ADC joysticks as motion sensors",
-      "url": "https://github.com/ROCKNIX/distribution/pull/3799",
-      "source": "ROCKNIX merged PR",
-      "publisher": "ROCKNIX/distribution",
-      "description": "## Summary ### What does this PR do? udev tags any device with X/Y/Z axes and no buttons as an accelerometer apparently, so the InputPlumber patch needed to be reigned in to restrict to INPUT_PROP_ACCELEROMETER before using the motion driver. Possibly fixes an issue that may have caused an Odin device to stop compositing their analog sticks, and de",
-      "published_utc": "2026-12-24T17:11:59+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution/pull/3799",
-          "source": "ROCKNIX merged PR",
-          "publisher": "ROCKNIX/distribution",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-24T17:11:59+00:00",
-          "title": "Merged PR #3799: inputplumber: don't treat ADC joysticks as motion sensors"
-        }
-      ]
-    },
-    {
-      "id": "5b7625d55f4f85c0249214ca",
-      "topic": "racing_games",
-      "title": "Gran Turismo 7 Online Time Trial: The 12Cs of Christmas",
-      "url": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-the-12cs-of-christmas-20261224",
-      "source": "GTPlanet",
-      "publisher": "GTPlanet",
-      "description": "The McLaren MP4-12C '10 heads to Circuit Gilles-Villeneuve in this week's GT7 Online Time Trial, one of five time trials running in the game over Christmas...",
-      "published_utc": "2026-12-24T19:30:02+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-the-12cs-of-christmas-20261224",
-          "source": "GTPlanet",
-          "publisher": "GTPlanet",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-24T19:30:02+00:00",
-          "title": "Gran Turismo 7 Online Time Trial: The 12Cs of Christmas"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-24T14:30:02-05:00",
-      "article_modified_raw": "2026-12-24T14:30:06-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "9afd9ef4db9748c72866bcf8",
-      "topic": "racing_games",
-      "title": "Gran Turismo 7 Weekly Challenges: All I Want Ford Christmas Is You",
-      "url": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-all-i-want-ford-christmas-is-you-20261224",
-      "source": "GTPlanet",
-      "publisher": "GTPlanet",
-      "description": "This week's Gran Turismo 7 Weekly Challenges go live on Christmas Day with a Ford Mustang Gr...",
-      "published_utc": "2026-12-24T19:10:55+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-all-i-want-ford-christmas-is-you-20261224",
-          "source": "GTPlanet",
-          "publisher": "GTPlanet",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-24T19:10:55+00:00",
-          "title": "Gran Turismo 7 Weekly Challenges: All I Want Ford Christmas Is You"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-24T14:10:55-05:00",
-      "article_modified_raw": "2026-12-24T14:31:56-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "87f042511034bf1795af6238",
-      "topic": "emulators",
-      "title": "5398089_canary_experimental",
-      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/5398089",
-      "source": "Xenia Canary",
-      "publisher": "xenia-canary/xenia-canary",
-      "description": "### Changes - [Config] Keep game config values out of the saved config (`5398089`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/d89a6d0...5398089",
-      "published_utc": "2026-12-24T20:18:55+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "開発ビルド・軽微変更の内容確認",
-      "sources": [
-        {
-          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/5398089",
-          "source": "Xenia Canary",
-          "publisher": "xenia-canary/xenia-canary",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-24T20:18:55+00:00",
-          "title": "5398089_canary_experimental"
-        }
-      ],
-      "prerelease": false
-    },
-    {
-      "id": "d184eeb3ff5d849fc2dd5139",
-      "topic": "emulators",
-      "title": "d89a6d0_canary_experimental",
-      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/d89a6d0",
-      "source": "Xenia Canary",
-      "publisher": "xenia-canary/xenia-canary",
-      "description": "### Changes - [XAM] Fix crash in games without an SPA (`d89a6d0`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/c8a920e...d89a6d0",
-      "published_utc": "2026-12-24T19:44:12+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "開発ビルド・軽微変更の内容確認",
-      "sources": [
-        {
-          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/d89a6d0",
-          "source": "Xenia Canary",
-          "publisher": "xenia-canary/xenia-canary",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-24T19:44:12+00:00",
-          "title": "d89a6d0_canary_experimental"
-        }
-      ],
-      "prerelease": false
-    },
-    {
-      "id": "67346417d696eff09ebbe53b",
-      "topic": "emulators",
-      "title": "9f27f98_canary_experimental",
-      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/9f27f98",
-      "source": "Xenia Canary",
-      "publisher": "xenia-canary/xenia-canary",
-      "description": "### Changes - [Testing] Give the heap release test a Memory object (`9f27f98`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/5398089...9f27f98",
-      "published_utc": "2026-12-24T20:49:32+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "開発ビルド・軽微変更の内容確認",
-      "sources": [
-        {
-          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/9f27f98",
-          "source": "Xenia Canary",
-          "publisher": "xenia-canary/xenia-canary",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-24T20:49:32+00:00",
-          "title": "9f27f98_canary_experimental"
-        }
-      ],
-      "prerelease": false
     },
     {
       "id": "5b02e9e63748a6d2422d4d5f",
@@ -1067,33 +814,6 @@
       ]
     },
     {
-      "id": "cac91446b75c907f0ab4ad19",
-      "topic": "handhelds",
-      "title": "nightly-20261224",
-      "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261224",
-      "source": "ROCKNIX nightly",
-      "publisher": "ROCKNIX/distribution-nightly",
-      "description": "Changelog since last nightly: ### 🐧 Kernel & Boot - linux: add ath10k pmf patch to 7.3 (@beebono) ([f06e1d9](https://github.com/ROCKNIX/distribution/commit/f06e1d95cef2b64fb58e380bdb474e579e0cd9e4)) - openabl: bump version to v1.4 (@spycat88) ([382a0b8](https://github.com/ROCKNIX/distribution/commit/382a0b8d03576198c5e5a7bd84e1086c9dd5eb26)) - linu",
-      "published_utc": "2026-12-24T22:31:11+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261224",
-          "source": "ROCKNIX nightly",
-          "publisher": "ROCKNIX/distribution-nightly",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-24T22:31:11+00:00",
-          "title": "nightly-20261224"
-        }
-      ],
-      "prerelease": true
-    },
-    {
       "id": "a8d858df39625af719ecabe9",
       "topic": "racing_games",
       "title": "Rivington Road – Winter Edition, Lancashire 18.0 - overtake.gg",
@@ -1198,36 +918,6 @@
       ]
     },
     {
-      "id": "43b4a7097859ba2585adac05",
-      "topic": "racing_games",
-      "title": "A closer look at the modified van coming to a Gran Turismo game",
-      "url": "https://traxion.gg/a-closer-look-at-the-modified-van-coming-to-a-gran-turismo-game",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "The modified Toyota Corolla Van (KE74) won the GT Awards, so it will be in the game. It also has rear suspension from a motorbike. No, really.",
-      "published_utc": "2026-12-25T06:00:00+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://traxion.gg/a-closer-look-at-the-modified-van-coming-to-a-gran-turismo-game",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-25T06:00:00+00:00",
-          "title": "A closer look at the modified van coming to a Gran Turismo game"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-25T06:00:00+00:00",
-      "article_modified_raw": "",
-      "enrichment": "article_metadata"
-    },
-    {
       "id": "333c55fdca3e7a8dd4b8ac0a",
       "topic": "racing_games",
       "title": "Ford GT GT3 RR - 2011 International GT Open - RPM Motorsport 1.0 - overtake.gg",
@@ -1302,526 +992,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-24T22:49:01+00:00",
           "title": "#27 Project Rally One Rally1 test livery FOR i20 v1.01 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "8a7d96f738b026d8039945a2",
-      "topic": "emulators",
-      "title": "Merged PR #14727: Android: Wait for directory initialization in RiivolutionBootActivity",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/14727",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "If the app's process has just been recreated, directory initialization might not have finished yet. We need to wait for it to finish before getting the user directory path or calling into native code.",
-      "published_utc": "2026-12-25T14:52:25+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/14727",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T14:52:25+00:00",
-          "title": "Merged PR #14727: Android: Wait for directory initialization in RiivolutionBootActivity"
-        }
-      ]
-    },
-    {
-      "id": "a61b4dcf3960f8368d0ac7b7",
-      "topic": "emulators",
-      "title": "Merged PR #14819: DriverDetails: Set fixed versions for old Adreno bugs",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/14819",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "I tested if the following bugs were still present on different Android devices running Adreno drivers 494.0, 676.0, and 800.70, and all of them seem to have been fixed at some point: * BUG_BROKEN_BUFFER_STREAM * BUG_BROKEN_NEGATED_BOOLEAN * BUG_BROKEN_D32F_CLEAR * BUG_BROKEN_REVERSED_DEPTH_RANGE * BUG_SLOW_CACHED_READBACK_MEMORY I set the fixed ver",
-      "published_utc": "2026-12-25T14:51:40+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/14819",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T14:51:40+00:00",
-          "title": "Merged PR #14819: DriverDetails: Set fixed versions for old Adreno bugs"
-        }
-      ]
-    },
-    {
-      "id": "8b28d2b065ef92c7c788812f",
-      "topic": "emulators",
-      "title": "Merged PR #14949: UnitTests: Use `gtest_discover_tests` in CMakeLists to make CTest aware of individual tests.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/14949",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "This makes CTest show output for individual tests and also gives me little buttons in vscode to run and show results for individual tests.",
-      "published_utc": "2026-12-25T14:22:17+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/14949",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T14:22:17+00:00",
-          "title": "Merged PR #14949: UnitTests: Use `gtest_discover_tests` in CMakeLists to make CTest aware of individual tests."
-        }
-      ]
-    },
-    {
-      "id": "92f4a5469f078b3bbd9589ec",
-      "topic": "emulators",
-      "title": "Merged PR #14951: Core/TimePlayed: Decouple the TimePlayed tracker thread from CPUManager.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/14951",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "I think the play time tracking functionality was too tightly integrated with CPUManager. It's now very separate and uses state change callbacks to start and stop tracking.",
-      "published_utc": "2026-12-25T14:02:19+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/14951",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T14:02:19+00:00",
-          "title": "Merged PR #14951: Core/TimePlayed: Decouple the TimePlayed tracker thread from CPUManager."
-        }
-      ]
-    },
-    {
-      "id": "739213e1e4ef414ff1d01650",
-      "topic": "emulators",
-      "title": "Merged PR #14984: Common/DirectIOFile: Properly handle EINTR and partial read/write.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/14984",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "My understanding is that partial read/write generally doesn't happen for normal files. And I believe `EINTR` wouldn't happen because the `SA_RESTART` flag is set on signal handlers, but documentation isn't very clear if `pread`/`pwrite` have the \"automatic restart\" behavior like `read`/`write`. `signal` documentation doesn't explicitly mention prea",
-      "published_utc": "2026-12-25T13:45:25+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/14984",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T13:45:25+00:00",
-          "title": "Merged PR #14984: Common/DirectIOFile: Properly handle EINTR and partial read/write."
-        }
-      ]
-    },
-    {
-      "id": "00b1aca9675724f0ae997fd4",
-      "topic": "emulators",
-      "title": "Merged PR #15024: DiscIO/VolumeVerifier: Use WorkQueueThreadSP instead of std::async to reduce spawning of new threads.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15024",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "Existing code used `std::async` for each hash type for each read. A typical `std::async` implementation might just spawn a new thread for each call which is maybe a bit excessive here. Using `WorkQueueThreadSP` reduced verification time by a measurable amount for me. Checking all three hashes of a GameCube ISO on my local SSD went from taking ~2.30",
-      "published_utc": "2026-12-25T13:32:00+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15024",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T13:32:00+00:00",
-          "title": "Merged PR #15024: DiscIO/VolumeVerifier: Use WorkQueueThreadSP instead of std::async to reduce spawning of new threads."
-        }
-      ]
-    },
-    {
-      "id": "1a5f9a574dfcd9f9d252608a",
-      "topic": "emulators",
-      "title": "Merged PR #14533: AutoUpdateChecker: Use separate thread for manual checks",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/14533",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "Run manual update checks on a separate thread to avoid blocking the UI, like the automatic check already does.",
-      "published_utc": "2026-12-25T13:27:23+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/14533",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T13:27:23+00:00",
-          "title": "Merged PR #14533: AutoUpdateChecker: Use separate thread for manual checks"
-        }
-      ]
-    },
-    {
-      "id": "61d8ce042e1720e75db560ae",
-      "topic": "emulators",
-      "title": "Merged PR #15029: x64CPUDetect: Disable PEXT/PDEP on AMD Excavator",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15029",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "It is widely known that AMD CPUs prior to Zen 3 had terrible performance for the PDEP/PEXT BMI2 instructions. As a result, we've disabled their use for older AMD Zen generations (aka family 17h) in #8586. However, according to LLVM (see https://github.com/llvm/llvm-project/pull/219246), AMD Excavator (family 15h) also suffers from this problem. Thi",
-      "published_utc": "2026-12-25T13:24:24+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15029",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T13:24:24+00:00",
-          "title": "Merged PR #15029: x64CPUDetect: Disable PEXT/PDEP on AMD Excavator"
-        }
-      ]
-    },
-    {
-      "id": "8c34fd8ac2c3a0ea8df1d049",
-      "topic": "emulators",
-      "title": "Merged PR #14979: Externals/gettext: Update to 1.0, vendor-in from source on non-Windows host platforms",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/14979",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "This change also makes gettext no longer optional unless `ENABLE_LOCALIZATION` is set to `OFF`, and should make people compiling from Windows on Arm (all zero of them) be able to have localization if they install make. The previous behavior was to not have translations if gettext was not present on the host system (and probably to fail on WoA since",
-      "published_utc": "2026-12-25T13:23:07+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/14979",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T13:23:07+00:00",
-          "title": "Merged PR #14979: Externals/gettext: Update to 1.0, vendor-in from source on non-Windows host platforms"
-        }
-      ]
-    },
-    {
-      "id": "d89f2dc84e16787ec17e9cf4",
-      "topic": "emulators",
-      "title": "Merged PR #15075: Titan2 portrait fullscreen",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15075",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "## Issue: - Using the Unihertz Titan 2 games rendered with the bottom 50% of the screen remaining black even with the on screen controls set to off. With the 1:1 screen on this phone it made the view of the game extremely small and landscape is unusable when intending to utilize the built in keyboard as a controller. This patch maintains the spacer",
-      "published_utc": "2026-12-25T13:21:52+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15075",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T13:21:52+00:00",
-          "title": "Merged PR #15075: Titan2 portrait fullscreen"
-        }
-      ]
-    },
-    {
-      "id": "8767c01f3132205ef30957f3",
-      "topic": "emulators",
-      "title": "Merged PR #15089: AudioCommon: Remove OpenSLESStream in favor of just using Cubeb on Android.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15089",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "This removes our `OpenSLESStream` class leaving Android to just use Cubeb (which itself can use OpenSLES). Apparently we were already building and including Cubeb in our Android builds but it was never used unless a user explicitly changed the audio backend in their Dolphin.ini. It's possibly worth mentioning that an equivalent of our `getFramesPer",
-      "published_utc": "2026-12-25T13:21:09+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15089",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T13:21:09+00:00",
-          "title": "Merged PR #15089: AudioCommon: Remove OpenSLESStream in favor of just using Cubeb on Android."
-        }
-      ]
-    },
-    {
-      "id": "c084e4f09b7fd2b414580630",
-      "topic": "emulators",
-      "title": "Merged PR #15096: DSP/Jit/x64: Loop, stack handling, and shift arithmetic optimizations",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15096",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "Some random silly things I've spotted taking a brief look at our DSP Jit code. This part of our codebase doesn't get a ton of attention, so I'm sure there's plenty more we could do. dsp_reg_stack_push Before: ``` 41 8A 47 5B mov al,byte ptr [r15+5Bh] 04 01 add al,1 24 1F and al,1Fh 41 88 47 5B mov byte ptr [r15+5Bh],al 66 45 8B 77 1E mov r14w,word ",
-      "published_utc": "2026-12-25T12:42:16+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15096",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T12:42:16+00:00",
-          "title": "Merged PR #15096: DSP/Jit/x64: Loop, stack handling, and shift arithmetic optimizations"
-        }
-      ]
-    },
-    {
-      "id": "86e6cd2ef294e076b420609a",
-      "topic": "emulators",
-      "title": "Merged PR #14561: Android: Improve NAND import progress dialog",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/14561",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "Adds a cancel button and progress bar. Like PR #14550 but for Android.",
-      "published_utc": "2026-12-25T12:38:34+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/14561",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T12:38:34+00:00",
-          "title": "Merged PR #14561: Android: Improve NAND import progress dialog"
-        }
-      ]
-    },
-    {
-      "id": "0489d9cba8ef5d58b775e176",
-      "topic": "emulators",
-      "title": "Merged PR #15105: Externals: Update glslang to 16.7.0 and make it use FetchContent",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15105",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "The changes include https://github.com/KhronosGroup/glslang/pull/4558 which is needed for https://github.com/dolphin-emu/dolphin/pull/15065. `dolphin_find_optional_system_library` doesn't need a version bump because the fix is only relevant when building glslang ourselves. Tested on Linux.",
-      "published_utc": "2026-12-25T11:21:22+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15105",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T11:21:22+00:00",
-          "title": "Merged PR #15105: Externals: Update glslang to 16.7.0 and make it use FetchContent"
-        }
-      ]
-    },
-    {
-      "id": "09240609f1dcd658ca6c6006",
-      "topic": "emulators",
-      "title": "Merged PR #15110: Jit64: Implement mfsr and mfsrin",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15110",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "These instructions used to fall back to the interpreter in Jit64. They are now compiled the same way as in JitArm64. Note: Jit64 and JitArm64 don't check MSR[PR] for the privileged instructions they compile (rfi, mfmsr, mtmsr, mfspr, mtspr, and mfsr/mfsrin). Only the interpreter raises the privileged instruction program exception, which matches the",
-      "published_utc": "2026-12-25T11:21:02+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15110",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T11:21:02+00:00",
-          "title": "Merged PR #15110: Jit64: Implement mfsr and mfsrin"
-        }
-      ]
-    },
-    {
-      "id": "168932ca5113c81b05fe0af3",
-      "topic": "emulators",
-      "title": "Merged PR #15107: Android: Adjust custom RTC date picker end year to 2099 to match GameCube and Qt UI.",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15107",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "Fixes: https://bugs.dolphin-emu.org/issues/14066",
-      "published_utc": "2026-12-25T11:19:48+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15107",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T11:19:48+00:00",
-          "title": "Merged PR #15107: Android: Adjust custom RTC date picker end year to 2099 to match GameCube and Qt UI."
-        }
-      ]
-    },
-    {
-      "id": "502218da58040ec474a5ca1d",
-      "topic": "emulators",
-      "title": "Merged PR #15147: Jit64: Sign-extend CR0 for rlwinmx with a wrapping mask",
-      "url": "https://github.com/dolphin-emu/dolphin/pull/15147",
-      "source": "Dolphin merged PR",
-      "publisher": "dolphin-emu/dolphin",
-      "description": "A mask with MB > ME always includes the most significant bit, but needs_sext was only set for MB = 0 in the generic path of rlwinmx, so that the result was stored zero-extended in CR0.",
-      "published_utc": "2026-12-25T11:10:53+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/dolphin-emu/dolphin/pull/15147",
-          "source": "Dolphin merged PR",
-          "publisher": "dolphin-emu/dolphin",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T11:10:53+00:00",
-          "title": "Merged PR #15147: Jit64: Sign-extend CR0 for rlwinmx with a wrapping mask"
-        }
-      ]
-    },
-    {
-      "id": "ed45a3ea7ffff1ded0cfe340",
-      "topic": "handhelds",
-      "title": "Merged PR #3801: Update kernel configs/device documentation",
-      "url": "https://github.com/ROCKNIX/distribution/pull/3801",
-      "source": "ROCKNIX merged PR",
-      "publisher": "ROCKNIX/distribution",
-      "description": "Automated changes by [create-pull-request]",
-      "published_utc": "2026-12-25T07:14:42+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "開発ビルド・軽微変更の内容確認",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution/pull/3801",
-          "source": "ROCKNIX merged PR",
-          "publisher": "ROCKNIX/distribution",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T07:14:42+00:00",
-          "title": "Merged PR #3801: Update kernel configs/device documentation"
-        }
-      ]
-    },
-    {
-      "id": "22000fa79a35f0646054da52",
-      "topic": "handhelds",
-      "title": "Merged PR #3800: Update kernel configs/device documentation",
-      "url": "https://github.com/ROCKNIX/distribution/pull/3800",
-      "source": "ROCKNIX merged PR",
-      "publisher": "ROCKNIX/distribution",
-      "description": "Automated changes by [create-pull-request]",
-      "published_utc": "2026-12-25T00:03:20+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "開発ビルド・軽微変更の内容確認",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution/pull/3800",
-          "source": "ROCKNIX merged PR",
-          "publisher": "ROCKNIX/distribution",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-25T00:03:20+00:00",
-          "title": "Merged PR #3800: Update kernel configs/device documentation"
-        }
-      ]
-    },
-    {
-      "id": "7a2bd69e4002c1c8aa40f8d1",
-      "topic": "handhelds",
-      "title": "Merged PR #3733: RK3588 mainline",
-      "url": "https://github.com/ROCKNIX/distribution/pull/3733",
-      "source": "ROCKNIX merged PR",
-      "publisher": "ROCKNIX/distribution",
-      "description": "## Summary Move rk3588 to mainline linux, u-boot, atf and inputplumber. One dts patch and one inputplumber patch. Known issues: * No rumble * popping speakers when powering off * slow at waking up from sleep, needs a couple of seconds, also produces from dmesg horrors",
-      "published_utc": "2026-12-24T23:49:47+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution/pull/3733",
-          "source": "ROCKNIX merged PR",
-          "publisher": "ROCKNIX/distribution",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-24T23:49:47+00:00",
-          "title": "Merged PR #3733: RK3588 mainline"
         }
       ]
     },
@@ -4513,32 +3683,6 @@
       ]
     },
     {
-      "id": "36cd60b1421b830996e84982",
-      "topic": "racing_games",
-      "title": "Track Building AI Skill v1.0.2 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50SDktME81MkdjbGRva05MQ2pCeHFra0hBNC1aMGtDVV9SNC1Qc2l1Y3Q1Qm5vdVdlY2ZpTDRUQ291aDVjX3YzTUgtLXV2VlRfLWd5UzhkVU5FdEJpWDNpTlRkVVBCVVNWbjNmWHUzcFBPUQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Track Building AI Skill v1.0.2 overtake.gg",
-      "published_utc": "2026-12-24T23:55:34+00:00",
-      "date_jst": "2026-12-25",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50SDktME81MkdjbGRva05MQ2pCeHFra0hBNC1aMGtDVV9SNC1Qc2l1Y3Q1Qm5vdVdlY2ZpTDRUQ291aDVjX3YzTUgtLXV2VlRfLWd5UzhkVU5FdEJpWDNpTlRkVVBCVVNWbjNmWHUzcFBPUQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-24T23:55:34+00:00",
-          "title": "Track Building AI Skill v1.0.2 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "ddf6e16b2f8522f7548ea14e",
       "topic": "racing_games",
       "title": "Semetín (Barum Czech Rally Zlín) · First Beta - Updates - overtake.gg",
@@ -4695,6 +3839,810 @@
           "title": "GamesRadar News - Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers - Steam"
         }
       ]
+    },
+    {
+      "id": "30e3a851141f6e2cfc465538",
+      "topic": "handhelds",
+      "title": "Merged PR #3799: inputplumber: don't treat ADC joysticks as motion sensors",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3799",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? udev tags any device with X/Y/Z axes and no buttons as an accelerometer apparently, so the InputPlumber patch needed to be reigned in to restrict to INPUT_PROP_ACCELEROMETER before using the motion driver. Possibly fixes an issue that may have caused an Odin device to stop compositing their analog sticks, and de",
+      "published_utc": "2026-12-24T17:11:59+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3799",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-24T17:11:59+00:00",
+          "title": "Merged PR #3799: inputplumber: don't treat ADC joysticks as motion sensors"
+        }
+      ]
+    },
+    {
+      "id": "87f042511034bf1795af6238",
+      "topic": "emulators",
+      "title": "5398089_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/5398089",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [Config] Keep game config values out of the saved config (`5398089`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/d89a6d0...5398089",
+      "published_utc": "2026-12-24T20:18:55+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/5398089",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-24T20:18:55+00:00",
+          "title": "5398089_canary_experimental"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "d184eeb3ff5d849fc2dd5139",
+      "topic": "emulators",
+      "title": "d89a6d0_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/d89a6d0",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [XAM] Fix crash in games without an SPA (`d89a6d0`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/c8a920e...d89a6d0",
+      "published_utc": "2026-12-24T19:44:12+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/d89a6d0",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-24T19:44:12+00:00",
+          "title": "d89a6d0_canary_experimental"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "67346417d696eff09ebbe53b",
+      "topic": "emulators",
+      "title": "9f27f98_canary_experimental",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/9f27f98",
+      "source": "Xenia Canary",
+      "publisher": "xenia-canary/xenia-canary",
+      "description": "### Changes - [Testing] Give the heap release test a Memory object (`9f27f98`) **Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/5398089...9f27f98",
+      "published_utc": "2026-12-24T20:49:32+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/9f27f98",
+          "source": "Xenia Canary",
+          "publisher": "xenia-canary/xenia-canary",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-24T20:49:32+00:00",
+          "title": "9f27f98_canary_experimental"
+        }
+      ],
+      "prerelease": false
+    },
+    {
+      "id": "cac91446b75c907f0ab4ad19",
+      "topic": "handhelds",
+      "title": "nightly-20261224",
+      "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261224",
+      "source": "ROCKNIX nightly",
+      "publisher": "ROCKNIX/distribution-nightly",
+      "description": "Changelog since last nightly: ### 🐧 Kernel & Boot - linux: add ath10k pmf patch to 7.3 (@beebono) ([f06e1d9](https://github.com/ROCKNIX/distribution/commit/f06e1d95cef2b64fb58e380bdb474e579e0cd9e4)) - openabl: bump version to v1.4 (@spycat88) ([382a0b8](https://github.com/ROCKNIX/distribution/commit/382a0b8d03576198c5e5a7bd84e1086c9dd5eb26)) - linu",
+      "published_utc": "2026-12-24T22:31:11+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261224",
+          "source": "ROCKNIX nightly",
+          "publisher": "ROCKNIX/distribution-nightly",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-24T22:31:11+00:00",
+          "title": "nightly-20261224"
+        }
+      ],
+      "prerelease": true
+    },
+    {
+      "id": "8a7d96f738b026d8039945a2",
+      "topic": "emulators",
+      "title": "Merged PR #14727: Android: Wait for directory initialization in RiivolutionBootActivity",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14727",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "If the app's process has just been recreated, directory initialization might not have finished yet. We need to wait for it to finish before getting the user directory path or calling into native code.",
+      "published_utc": "2026-12-25T14:52:25+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14727",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T14:52:25+00:00",
+          "title": "Merged PR #14727: Android: Wait for directory initialization in RiivolutionBootActivity"
+        }
+      ]
+    },
+    {
+      "id": "a61b4dcf3960f8368d0ac7b7",
+      "topic": "emulators",
+      "title": "Merged PR #14819: DriverDetails: Set fixed versions for old Adreno bugs",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14819",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "I tested if the following bugs were still present on different Android devices running Adreno drivers 494.0, 676.0, and 800.70, and all of them seem to have been fixed at some point: * BUG_BROKEN_BUFFER_STREAM * BUG_BROKEN_NEGATED_BOOLEAN * BUG_BROKEN_D32F_CLEAR * BUG_BROKEN_REVERSED_DEPTH_RANGE * BUG_SLOW_CACHED_READBACK_MEMORY I set the fixed ver",
+      "published_utc": "2026-12-25T14:51:40+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14819",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T14:51:40+00:00",
+          "title": "Merged PR #14819: DriverDetails: Set fixed versions for old Adreno bugs"
+        }
+      ]
+    },
+    {
+      "id": "8b28d2b065ef92c7c788812f",
+      "topic": "emulators",
+      "title": "Merged PR #14949: UnitTests: Use `gtest_discover_tests` in CMakeLists to make CTest aware of individual tests.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14949",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This makes CTest show output for individual tests and also gives me little buttons in vscode to run and show results for individual tests.",
+      "published_utc": "2026-12-25T14:22:17+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14949",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T14:22:17+00:00",
+          "title": "Merged PR #14949: UnitTests: Use `gtest_discover_tests` in CMakeLists to make CTest aware of individual tests."
+        }
+      ]
+    },
+    {
+      "id": "92f4a5469f078b3bbd9589ec",
+      "topic": "emulators",
+      "title": "Merged PR #14951: Core/TimePlayed: Decouple the TimePlayed tracker thread from CPUManager.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14951",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "I think the play time tracking functionality was too tightly integrated with CPUManager. It's now very separate and uses state change callbacks to start and stop tracking.",
+      "published_utc": "2026-12-25T14:02:19+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14951",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T14:02:19+00:00",
+          "title": "Merged PR #14951: Core/TimePlayed: Decouple the TimePlayed tracker thread from CPUManager."
+        }
+      ]
+    },
+    {
+      "id": "739213e1e4ef414ff1d01650",
+      "topic": "emulators",
+      "title": "Merged PR #14984: Common/DirectIOFile: Properly handle EINTR and partial read/write.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14984",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "My understanding is that partial read/write generally doesn't happen for normal files. And I believe `EINTR` wouldn't happen because the `SA_RESTART` flag is set on signal handlers, but documentation isn't very clear if `pread`/`pwrite` have the \"automatic restart\" behavior like `read`/`write`. `signal` documentation doesn't explicitly mention prea",
+      "published_utc": "2026-12-25T13:45:25+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14984",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T13:45:25+00:00",
+          "title": "Merged PR #14984: Common/DirectIOFile: Properly handle EINTR and partial read/write."
+        }
+      ]
+    },
+    {
+      "id": "00b1aca9675724f0ae997fd4",
+      "topic": "emulators",
+      "title": "Merged PR #15024: DiscIO/VolumeVerifier: Use WorkQueueThreadSP instead of std::async to reduce spawning of new threads.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15024",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Existing code used `std::async` for each hash type for each read. A typical `std::async` implementation might just spawn a new thread for each call which is maybe a bit excessive here. Using `WorkQueueThreadSP` reduced verification time by a measurable amount for me. Checking all three hashes of a GameCube ISO on my local SSD went from taking ~2.30",
+      "published_utc": "2026-12-25T13:32:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15024",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T13:32:00+00:00",
+          "title": "Merged PR #15024: DiscIO/VolumeVerifier: Use WorkQueueThreadSP instead of std::async to reduce spawning of new threads."
+        }
+      ]
+    },
+    {
+      "id": "1a5f9a574dfcd9f9d252608a",
+      "topic": "emulators",
+      "title": "Merged PR #14533: AutoUpdateChecker: Use separate thread for manual checks",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14533",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Run manual update checks on a separate thread to avoid blocking the UI, like the automatic check already does.",
+      "published_utc": "2026-12-25T13:27:23+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14533",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T13:27:23+00:00",
+          "title": "Merged PR #14533: AutoUpdateChecker: Use separate thread for manual checks"
+        }
+      ]
+    },
+    {
+      "id": "61d8ce042e1720e75db560ae",
+      "topic": "emulators",
+      "title": "Merged PR #15029: x64CPUDetect: Disable PEXT/PDEP on AMD Excavator",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15029",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "It is widely known that AMD CPUs prior to Zen 3 had terrible performance for the PDEP/PEXT BMI2 instructions. As a result, we've disabled their use for older AMD Zen generations (aka family 17h) in #8586. However, according to LLVM (see https://github.com/llvm/llvm-project/pull/219246), AMD Excavator (family 15h) also suffers from this problem. Thi",
+      "published_utc": "2026-12-25T13:24:24+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15029",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T13:24:24+00:00",
+          "title": "Merged PR #15029: x64CPUDetect: Disable PEXT/PDEP on AMD Excavator"
+        }
+      ]
+    },
+    {
+      "id": "8c34fd8ac2c3a0ea8df1d049",
+      "topic": "emulators",
+      "title": "Merged PR #14979: Externals/gettext: Update to 1.0, vendor-in from source on non-Windows host platforms",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14979",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This change also makes gettext no longer optional unless `ENABLE_LOCALIZATION` is set to `OFF`, and should make people compiling from Windows on Arm (all zero of them) be able to have localization if they install make. The previous behavior was to not have translations if gettext was not present on the host system (and probably to fail on WoA since",
+      "published_utc": "2026-12-25T13:23:07+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14979",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T13:23:07+00:00",
+          "title": "Merged PR #14979: Externals/gettext: Update to 1.0, vendor-in from source on non-Windows host platforms"
+        }
+      ]
+    },
+    {
+      "id": "d89f2dc84e16787ec17e9cf4",
+      "topic": "emulators",
+      "title": "Merged PR #15075: Titan2 portrait fullscreen",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15075",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "## Issue: - Using the Unihertz Titan 2 games rendered with the bottom 50% of the screen remaining black even with the on screen controls set to off. With the 1:1 screen on this phone it made the view of the game extremely small and landscape is unusable when intending to utilize the built in keyboard as a controller. This patch maintains the spacer",
+      "published_utc": "2026-12-25T13:21:52+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15075",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T13:21:52+00:00",
+          "title": "Merged PR #15075: Titan2 portrait fullscreen"
+        }
+      ]
+    },
+    {
+      "id": "8767c01f3132205ef30957f3",
+      "topic": "emulators",
+      "title": "Merged PR #15089: AudioCommon: Remove OpenSLESStream in favor of just using Cubeb on Android.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15089",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "This removes our `OpenSLESStream` class leaving Android to just use Cubeb (which itself can use OpenSLES). Apparently we were already building and including Cubeb in our Android builds but it was never used unless a user explicitly changed the audio backend in their Dolphin.ini. It's possibly worth mentioning that an equivalent of our `getFramesPer",
+      "published_utc": "2026-12-25T13:21:09+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15089",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T13:21:09+00:00",
+          "title": "Merged PR #15089: AudioCommon: Remove OpenSLESStream in favor of just using Cubeb on Android."
+        }
+      ]
+    },
+    {
+      "id": "c084e4f09b7fd2b414580630",
+      "topic": "emulators",
+      "title": "Merged PR #15096: DSP/Jit/x64: Loop, stack handling, and shift arithmetic optimizations",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15096",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Some random silly things I've spotted taking a brief look at our DSP Jit code. This part of our codebase doesn't get a ton of attention, so I'm sure there's plenty more we could do. dsp_reg_stack_push Before: ``` 41 8A 47 5B mov al,byte ptr [r15+5Bh] 04 01 add al,1 24 1F and al,1Fh 41 88 47 5B mov byte ptr [r15+5Bh],al 66 45 8B 77 1E mov r14w,word ",
+      "published_utc": "2026-12-25T12:42:16+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15096",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T12:42:16+00:00",
+          "title": "Merged PR #15096: DSP/Jit/x64: Loop, stack handling, and shift arithmetic optimizations"
+        }
+      ]
+    },
+    {
+      "id": "86e6cd2ef294e076b420609a",
+      "topic": "emulators",
+      "title": "Merged PR #14561: Android: Improve NAND import progress dialog",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/14561",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Adds a cancel button and progress bar. Like PR #14550 but for Android.",
+      "published_utc": "2026-12-25T12:38:34+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/14561",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T12:38:34+00:00",
+          "title": "Merged PR #14561: Android: Improve NAND import progress dialog"
+        }
+      ]
+    },
+    {
+      "id": "0489d9cba8ef5d58b775e176",
+      "topic": "emulators",
+      "title": "Merged PR #15105: Externals: Update glslang to 16.7.0 and make it use FetchContent",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15105",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "The changes include https://github.com/KhronosGroup/glslang/pull/4558 which is needed for https://github.com/dolphin-emu/dolphin/pull/15065. `dolphin_find_optional_system_library` doesn't need a version bump because the fix is only relevant when building glslang ourselves. Tested on Linux.",
+      "published_utc": "2026-12-25T11:21:22+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15105",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T11:21:22+00:00",
+          "title": "Merged PR #15105: Externals: Update glslang to 16.7.0 and make it use FetchContent"
+        }
+      ]
+    },
+    {
+      "id": "09240609f1dcd658ca6c6006",
+      "topic": "emulators",
+      "title": "Merged PR #15110: Jit64: Implement mfsr and mfsrin",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15110",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "These instructions used to fall back to the interpreter in Jit64. They are now compiled the same way as in JitArm64. Note: Jit64 and JitArm64 don't check MSR[PR] for the privileged instructions they compile (rfi, mfmsr, mtmsr, mfspr, mtspr, and mfsr/mfsrin). Only the interpreter raises the privileged instruction program exception, which matches the",
+      "published_utc": "2026-12-25T11:21:02+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15110",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T11:21:02+00:00",
+          "title": "Merged PR #15110: Jit64: Implement mfsr and mfsrin"
+        }
+      ]
+    },
+    {
+      "id": "168932ca5113c81b05fe0af3",
+      "topic": "emulators",
+      "title": "Merged PR #15107: Android: Adjust custom RTC date picker end year to 2099 to match GameCube and Qt UI.",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15107",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "Fixes: https://bugs.dolphin-emu.org/issues/14066",
+      "published_utc": "2026-12-25T11:19:48+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15107",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T11:19:48+00:00",
+          "title": "Merged PR #15107: Android: Adjust custom RTC date picker end year to 2099 to match GameCube and Qt UI."
+        }
+      ]
+    },
+    {
+      "id": "502218da58040ec474a5ca1d",
+      "topic": "emulators",
+      "title": "Merged PR #15147: Jit64: Sign-extend CR0 for rlwinmx with a wrapping mask",
+      "url": "https://github.com/dolphin-emu/dolphin/pull/15147",
+      "source": "Dolphin merged PR",
+      "publisher": "dolphin-emu/dolphin",
+      "description": "A mask with MB > ME always includes the most significant bit, but needs_sext was only set for MB = 0 in the generic path of rlwinmx, so that the result was stored zero-extended in CR0.",
+      "published_utc": "2026-12-25T11:10:53+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/dolphin-emu/dolphin/pull/15147",
+          "source": "Dolphin merged PR",
+          "publisher": "dolphin-emu/dolphin",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T11:10:53+00:00",
+          "title": "Merged PR #15147: Jit64: Sign-extend CR0 for rlwinmx with a wrapping mask"
+        }
+      ]
+    },
+    {
+      "id": "ed45a3ea7ffff1ded0cfe340",
+      "topic": "handhelds",
+      "title": "Merged PR #3801: Update kernel configs/device documentation",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3801",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "Automated changes by [create-pull-request]",
+      "published_utc": "2026-12-25T07:14:42+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3801",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T07:14:42+00:00",
+          "title": "Merged PR #3801: Update kernel configs/device documentation"
+        }
+      ]
+    },
+    {
+      "id": "22000fa79a35f0646054da52",
+      "topic": "handhelds",
+      "title": "Merged PR #3800: Update kernel configs/device documentation",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3800",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "Automated changes by [create-pull-request]",
+      "published_utc": "2026-12-25T00:03:20+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "開発ビルド・軽微変更の内容確認",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3800",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-25T00:03:20+00:00",
+          "title": "Merged PR #3800: Update kernel configs/device documentation"
+        }
+      ]
+    },
+    {
+      "id": "7a2bd69e4002c1c8aa40f8d1",
+      "topic": "handhelds",
+      "title": "Merged PR #3733: RK3588 mainline",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3733",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary Move rk3588 to mainline linux, u-boot, atf and inputplumber. One dts patch and one inputplumber patch. Known issues: * No rumble * popping speakers when powering off * slow at waking up from sleep, needs a couple of seconds, also produces from dmesg horrors",
+      "published_utc": "2026-12-24T23:49:47+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3733",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-24T23:49:47+00:00",
+          "title": "Merged PR #3733: RK3588 mainline"
+        }
+      ]
+    },
+    {
+      "id": "3b6cdd153166caceba5fb9b4",
+      "topic": "handhelds",
+      "title": "WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost",
+      "url": "https://retrohandhelds.gg/watermelonu-gives-wii-u-emulation-on-android-a-much-needed-boost",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "WatermelonU brings new life to Wii U emulation on Android, with a handheld-focused interface and numerous game compatibility improvements.",
+      "published_utc": "2026-12-24T16:10:53+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/watermelonu-gives-wii-u-emulation-on-android-a-much-needed-boost",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-24T16:10:53+00:00",
+          "title": "WatermelonU Gives Wii U Emulation on Android a Much-Needed Boost"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T11:10:53-05:00",
+      "article_modified_raw": "2026-12-24T11:10:56-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "5bd43471bcc23cce45ef8664",
+      "topic": "handhelds",
+      "title": "GammaOS Comes to Four New Handhelds, Including the Retroid Pocket Duo and Anbernic RG DDS",
+      "url": "https://retrohandhelds.gg/gammaos-comes-to-four-new-handhelds-including-the-retroid-pocket-duo-and-anbernic-rg-dds",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "GammaOS is closing out 2026 with a massive update featuring expanded device support, better emulation, new display options, and redesigned menus.",
+      "published_utc": "2026-12-24T15:16:02+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/gammaos-comes-to-four-new-handhelds-including-the-retroid-pocket-duo-and-anbernic-rg-dds",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-24T15:16:02+00:00",
+          "title": "GammaOS Comes to Four New Handhelds, Including the Retroid Pocket Duo and Anbernic RG DDS"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T10:16:02-05:00",
+      "article_modified_raw": "2026-12-24T10:16:04-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "5b7625d55f4f85c0249214ca",
+      "topic": "racing_games",
+      "title": "Gran Turismo 7 Online Time Trial: The 12Cs of Christmas",
+      "url": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-the-12cs-of-christmas-20261224",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "The McLaren MP4-12C '10 heads to Circuit Gilles-Villeneuve in this week's GT7 Online Time Trial, one of five time trials running in the game over Christmas...",
+      "published_utc": "2026-12-24T19:30:02+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-the-12cs-of-christmas-20261224",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-24T19:30:02+00:00",
+          "title": "Gran Turismo 7 Online Time Trial: The 12Cs of Christmas"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T14:30:02-05:00",
+      "article_modified_raw": "2026-12-24T14:30:06-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "9afd9ef4db9748c72866bcf8",
+      "topic": "racing_games",
+      "title": "Gran Turismo 7 Weekly Challenges: All I Want Ford Christmas Is You",
+      "url": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-all-i-want-ford-christmas-is-you-20261224",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "This week's Gran Turismo 7 Weekly Challenges go live on Christmas Day with a Ford Mustang Gr...",
+      "published_utc": "2026-12-24T19:10:55+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-all-i-want-ford-christmas-is-you-20261224",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-24T19:10:55+00:00",
+          "title": "Gran Turismo 7 Weekly Challenges: All I Want Ford Christmas Is You"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-24T14:10:55-05:00",
+      "article_modified_raw": "2026-12-24T14:31:56-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "43b4a7097859ba2585adac05",
+      "topic": "racing_games",
+      "title": "A closer look at the modified van coming to a Gran Turismo game",
+      "url": "https://traxion.gg/a-closer-look-at-the-modified-van-coming-to-a-gran-turismo-game",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "The modified Toyota Corolla Van (KE74) won the GT Awards, so it will be in the game. It also has rear suspension from a motorbike. No, really.",
+      "published_utc": "2026-12-25T06:00:00+00:00",
+      "date_jst": "2026-12-25",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://traxion.gg/a-closer-look-at-the-modified-van-coming-to-a-gran-turismo-game",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-25T06:00:00+00:00",
+          "title": "A closer look at the modified van coming to a Gran Turismo game"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-25T06:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],

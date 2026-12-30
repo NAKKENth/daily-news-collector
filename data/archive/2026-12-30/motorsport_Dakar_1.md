@@ -1,0 +1,4 @@
+# Dakar / 2026-12-30 / 候補 1–2
+
+- [Dakar Classic : Dreams in the rear-view mirror - Dakar official website](https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmdITDNSOVY4ZWVCOVJFcEJ4UTVUalVJVHBwdndOaWdhTFR6ZC1td29pLVJVa2szVVU4TmE4QnpLT3VQVG5obWpqQVo4eW9nUDJSV21kUEtvejF6eXZrY1FDMERSVXpkZmY3YkxxS1J2Skw3YVRndUkweTY5dVZGZWdNeVI3UVZPcnU4SGVtQQ?oc=5) — Dakar Official｜要確認｜2026-12-30T11:19:34+00:00 UTC｜discovery_index
+- [Dakar Future Mission 1000 - Manufacturers and Ambassadors - Dakar official website](https://news.google.com/rss/articles/CBMingFBVV95cUxNcE40bW13N3NUaDM0SUlHRWpsenlqSGpINVJaSnhhMWdJSkxXWlBQc1Rtc25HN2otaGVCYkVGdG5PXzExRlIzSHNtX2k4MjZrUDVzNU5vdG5idWRnNTBYZjh5QlVwbzlvdTRWM2JwaTVIQUk0dVhkbmtCR0dxdVBoM0xRclhGeVRTN0JTS2RJVFZUZHdoV1FkUE95UnRjZw?oc=5) — Dakar Official｜要確認｜2026-12-30T13:09:41+00:00 UTC｜discovery_index

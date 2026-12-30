@@ -6,31 +6,30 @@
   "status": "candidate_collection_only",
   "items": [
     {
-      "id": "c86793dedf0a6eda9f2515e9",
-      "topic": "emulators",
-      "title": "Latest Development Build",
-      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-      "source": "xemu",
-      "publisher": "xemu-project/xemu",
-      "description": "## Pull Requests * #3266 - meson: Bump tomlplusplus to v3.5.2 (@xemu-robot) * #3268 - ui/snapshots: Free disc path when refreshing snapshot list (@zlixas) * #3267 - ci: Update to latest xemu-test (@abaire) * #3259 - meson: Bump SPIRV-Reflect to vulkan-sdk-1.4.370.0 (@xemu-robot) * #2537 - nv2a: Update Conexant field counter on vblank (@abaire) * #3",
-      "published_utc": "2026-12-28T20:20:19+00:00",
+      "id": "5ce7a1a0ff2c7dc29806c3de",
+      "topic": "racing_games",
+      "title": "MMCM SimConnect – AC EVO: One Career, Two Worlds – Single Player Meets Multiplayer Ver.2.1.3 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXk3Qk43SnBmQVZsV0lTczRKN05JeXBUdTFqU2pQTHJQb193NTFIY2lxRnJHdXpQdktCMmZvbVQ0N3FOcWc3QzlZbVBtX0tnaFhqWE9tYUFKd0tMNWFCbkVVYUp4OHdPaC1IVFladXhEQUFTNmZHZWJLSjV4TEliSXM1bWIwajF3d2FSUFltb3Q0OVZYZlFQS2pJbmRkbWFNNW1NMDhDXzZGT2pOQldoS0owZkxmSWk0WmwwUnZvMlBmUXBvVFM2X2NRX0xKdW9HTERv?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "MMCM SimConnect – AC EVO: One Career, Two Worlds – Single Player Meets Multiplayer Ver.2.1.3 overtake.gg",
+      "published_utc": "2026-12-28T19:34:25+00:00",
       "date_jst": "2026-12-29",
-      "timestamp_basis": "github_release_published",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
-          "source": "xemu",
-          "publisher": "xemu-project/xemu",
-          "timestamp_basis": "github_release_published",
-          "published_utc": "2026-12-28T20:20:19+00:00",
-          "title": "Latest Development Build"
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXk3Qk43SnBmQVZsV0lTczRKN05JeXBUdTFqU2pQTHJQb193NTFIY2lxRnJHdXpQdktCMmZvbVQ0N3FOcWc3QzlZbVBtX0tnaFhqWE9tYUFKd0tMNWFCbkVVYUp4OHdPaC1IVFladXhEQUFTNmZHZWJLSjV4TEliSXM1bWIwajF3d2FSUFltb3Q0OVZYZlFQS2pJbmRkbWFNNW1NMDhDXzZGT2pOQldoS0owZkxmSWk0WmwwUnZvMlBmUXBvVFM2X2NRX0xKdW9HTERv?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T19:34:25+00:00",
+          "title": "MMCM SimConnect – AC EVO: One Career, Two Worlds – Single Player Meets Multiplayer Ver.2.1.3 - overtake.gg"
         }
-      ],
-      "prerelease": true
+      ]
     },
     {
       "id": "8bdb260a5cf7bc6397e6df10",
@@ -111,6 +110,32 @@
       ]
     },
     {
+      "id": "bb81dca4ed25d64c0ab8b568",
+      "topic": "racing_games",
+      "title": "Track Line Editor 1.1.1 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42cHFIUk9USEx0NHBUVWdzcnVZMzZKX2t4NEQwQmVPMGE2amhDbk9mbjBqdmNFdk9uQVhCX1BLRE91YmIwQXdwbUFZWDZ2Vm9xXzhNYy1nb2JEU2dEXzlmNmxLbUtoSXBjQWc?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Track Line Editor 1.1.1 overtake.gg",
+      "published_utc": "2026-12-29T08:45:20+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42cHFIUk9USEx0NHBUVWdzcnVZMzZKX2t4NEQwQmVPMGE2amhDbk9mbjBqdmNFdk9uQVhCX1BLRE91YmIwQXdwbUFZWDZ2Vm9xXzhNYy1nb2JEU2dEXzlmNmxLbUtoSXBjQWc?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T08:45:20+00:00",
+          "title": "Track Line Editor 1.1.1 - overtake.gg"
+        }
+      ]
+    },
+    {
       "id": "5369cf1669f01ba4a94a4102",
       "topic": "handhelds",
       "title": "Leaf it Alone - Steam",
@@ -159,6 +184,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T18:33:56+00:00",
           "title": "Video Games Chronicle - Steam"
+        }
+      ]
+    },
+    {
+      "id": "95a8b59b1be92b74ebbd273b",
+      "topic": "racing_games",
+      "title": "SetupLab – Setup generator that learns from your laps beta.2.0.7.2 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWZYdDlaYmJwSXl2bFp4cTl3bEEwbGR2Tks0SW14M2NFU0hBeHR4OVJnTVA2djFCa1JSRXl3Vzd5c1dSSmtVSW9Db2RHYW5YNFA3WEFsMnRPWEpPc09qcmVSbkJUbWRkOWFtX2t3UlVZWVR1Tk1ndldvZGoxWnNnejVOR1dnZTFqUGpLTWtFUFJ5RmlsVVd6TkFQNGhVQUFVanMzWA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "SetupLab – Setup generator that learns from your laps beta.2.0.7.2 overtake.gg",
+      "published_utc": "2026-12-28T16:13:13+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWZYdDlaYmJwSXl2bFp4cTl3bEEwbGR2Tks0SW14M2NFU0hBeHR4OVJnTVA2djFCa1JSRXl3Vzd5c1dSSmtVSW9Db2RHYW5YNFA3WEFsMnRPWEpPc09qcmVSbkJUbWRkOWFtX2t3UlVZWVR1Tk1ndldvZGoxWnNnejVOR1dnZTFqUGpLTWtFUFJ5RmlsVVd6TkFQNGhVQUFVanMzWA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T16:13:13+00:00",
+          "title": "SetupLab – Setup generator that learns from your laps beta.2.0.7.2 - overtake.gg"
         }
       ]
     },
@@ -213,134 +264,6 @@
           "title": "2014 Formula TV HUD for Assetto Corsa 1.3 - overtake.gg"
         }
       ]
-    },
-    {
-      "id": "67878775787babcabcebf457",
-      "topic": "racing_games",
-      "title": "The Story Behind Gran Turismo&#8217;s Funky Menu Music",
-      "url": "https://www.gtplanet.net/the-story-behind-gran-turismos-funky-menu-music-20261228",
-      "source": "GTPlanet",
-      "publisher": "GTPlanet",
-      "description": "Isamu Ohira, the composer behind Gran Turismo's classic menu and dealership music, has been sharing the stories behind his work on X...",
-      "published_utc": "2026-12-28T19:22:59+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://www.gtplanet.net/the-story-behind-gran-turismos-funky-menu-music-20261228",
-          "source": "GTPlanet",
-          "publisher": "GTPlanet",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T19:22:59+00:00",
-          "title": "The Story Behind Gran Turismo&#8217;s Funky Menu Music"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T14:22:59-05:00",
-      "article_modified_raw": "2026-12-28T14:30:09-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "c45d4b0eb231f768e47e7954",
-      "topic": "handhelds",
-      "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference",
-      "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
-      "source": "Notebookcheck Handheld",
-      "publisher": "Notebookcheck Handheld",
-      "description": "We benchmark Final Fantasy XIV: Evercold on 14 GPU configurations, compare both High presets and test Maximum with and without DLSS from 1080p to 4K.",
-      "published_utc": "2026-12-28T16:26:00+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T16:26:00+00:00",
-          "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T16:26:00+00:00",
-          "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T17:26:00+01:00",
-      "article_modified_raw": "2026-12-28T17:26:07+01:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "f5ac01678cb5e1af276ad99b",
-      "topic": "handhelds",
-      "title": "A New Pokémon TCG Advance Fan Game Is Here For Your GBA",
-      "url": "https://retrododo.com/a-new-pokemon-tcg-advance-fan-game-is-here-for-your-gba",
-      "source": "Retro Dodo",
-      "publisher": "Retro Dodo",
-      "description": "If you spent far too many hours glued to the Pokémon Trading Card Game on your Game Boy Color, you've probably wondered what a Game Boy Advance sequel would have looked like, because I damn well have. Well, a developer known as Adoomie wondered the same thing and decided to build it with some AI-assistance. Pokémon TCG Advanced is a fan-made game b",
-      "published_utc": "2026-12-28T16:56:10+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://retrododo.com/a-new-pokemon-tcg-advance-fan-game-is-here-for-your-gba",
-          "source": "Retro Dodo",
-          "publisher": "Retro Dodo",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T16:56:10+00:00",
-          "title": "A New Pokémon TCG Advance Fan Game Is Here For Your GBA"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T16:56:10.000Z",
-      "article_modified_raw": "2026-12-29T12:29:09.000Z",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "df864eee11a701d295b3465d",
-      "topic": "racing_games",
-      "title": "CarX Rally jumps into PC early access February ‘27",
-      "url": "https://traxion.gg/carx-rally-jumps-into-pc-early-access-february-27",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "The purported rally simulation arrives with an extensive damage system on 15th February 2027.",
-      "published_utc": "2026-12-28T16:54:48+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://traxion.gg/carx-rally-jumps-into-pc-early-access-february-27",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T16:54:48+00:00",
-          "title": "CarX Rally jumps into PC early access February ‘27"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T16:54:48+00:00",
-      "article_modified_raw": "2026-12-28T16:54:53+00:00",
-      "enrichment": "article_metadata"
     },
     {
       "id": "2051d1ed6e99b62652374361",
@@ -418,32 +341,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T17:28:02+00:00",
           "title": "Dash GT Universal 1.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "a0ccd6bd68fa78de05cadffa",
-      "topic": "racing_games",
-      "title": "RISE Motordrome Karting (Bugesera, Rwanda) - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUxFcElpUXR2X2x5TlJ4TmgzWjVrYTNMa2VtVkVJb3JxZlc4RWtKQ29yZUQ3anpnREZBSTFWdXA5aUY5ek5oWHJWOFFBSExSYnpRTHhNT0xIaWxtWEtoaUtzMms2YTI2T2JUNmFZTTVKWVJsSjlleVhqTGNKQkNPZTB6NXBRUjQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "RISE Motordrome Karting (Bugesera, Rwanda) overtake.gg",
-      "published_utc": "2026-12-28T18:38:07+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUxFcElpUXR2X2x5TlJ4TmgzWjVrYTNMa2VtVkVJb3JxZlc4RWtKQ29yZUQ3anpnREZBSTFWdXA5aUY5ek5oWHJWOFFBSExSYnpRTHhNT0xIaWxtWEtoaUtzMms2YTI2T2JUNmFZTTVKWVJsSjlleVhqTGNKQkNPZTB6NXBRUjQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-28T18:38:07+00:00",
-          "title": "RISE Motordrome Karting (Bugesera, Rwanda) - overtake.gg"
         }
       ]
     },
@@ -782,84 +679,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T20:19:00+00:00",
           "title": "AYANEO’s spiritual Xperia Play successor opens Kickstarter pledges next month - Android Authority"
-        }
-      ]
-    },
-    {
-      "id": "8031662077ef19ba149507f5",
-      "topic": "emulators",
-      "title": "Merged PR #20263: Qt: Fix swapped hardware blending and color space remapping settings",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20263",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "fix some minor bugs discovered while working on some not yet published PRs: - `DisableHWBlending` and `DisableHWTexelRemapping` in `emu_settings_type.cpp` are swapped. As a result, in the `Debug` tab, \"Disable Hardware Blending\" toggles \"Disable Hardware ColorSpace Remapping\" and vice versa. The swap was introduced in 7dde39543bee92c83ea339af62c87d",
-      "published_utc": "2026-12-29T01:09:05+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20263",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T01:09:05+00:00",
-          "title": "Merged PR #20263: Qt: Fix swapped hardware blending and color space remapping settings"
-        }
-      ]
-    },
-    {
-      "id": "fd042fe6ee9b06ae8eaec5eb",
-      "topic": "emulators",
-      "title": "Merged PR #20259: rsx: Improve handling of MRT setups with aliasing memory",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20259",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "Really only matters for TBDRs such as the Apple chips and some ARM-based handhelds. For performance reasons I'm just gating the check per-driver for now. Also fixes a bug where the helpful messages shown to users would direct them to always grab the x64 links instead of checking which build is running. Closes #19615 Closes #20240",
-      "published_utc": "2026-12-28T20:02:37+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20259",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-28T20:02:37+00:00",
-          "title": "Merged PR #20259: rsx: Improve handling of MRT setups with aliasing memory"
-        }
-      ]
-    },
-    {
-      "id": "f132fa0f951a5708acaf8923",
-      "topic": "handhelds",
-      "title": "Merged PR #3812: RK3588: restore zram, LRU_GEN, compaction, THP and KSM",
-      "url": "https://github.com/ROCKNIX/distribution/pull/3812",
-      "source": "ROCKNIX merged PR",
-      "publisher": "ROCKNIX/distribution",
-      "description": "## Summary ### What does this PR do? zram, LRU_GEN, compaction, transparent huge pages (madvise) and KSM were on for RK3588 with the 6.1 kernel and got lost in the move to mainline (fd6f97c44). Without zram the memory manager logs \"ZRAM device node /dev/zram0 did not appear\" and there is no swap. This turns them back on, same as RK3576 and the othe",
-      "published_utc": "2026-12-28T20:04:03+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/ROCKNIX/distribution/pull/3812",
-          "source": "ROCKNIX merged PR",
-          "publisher": "ROCKNIX/distribution",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-28T20:04:03+00:00",
-          "title": "Merged PR #3812: RK3588: restore zram, LRU_GEN, compaction, THP and KSM"
         }
       ]
     },
@@ -1307,448 +1126,6 @@
       ]
     },
     {
-      "id": "656e9921b93a92e11b71e40d",
-      "topic": "racing_games",
-      "title": "How Porsche Carrera Cup GB driver Jonathan Moore uses sim racing to support his sportscar career ",
-      "url": "https://traxion.gg/how-porsche-carrera-cup-gb-driver-jonathan-moore-uses-sim-racing-to-support-his-sportscar-career",
-      "source": "Traxion",
-      "publisher": "Traxion",
-      "description": "Traxion spoke with Porsche Carrera Cup GB driver Jonathan Moore about how he uses sim racing to support his real-world motorsport career.",
-      "published_utc": "2026-12-29T06:00:00+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://traxion.gg/how-porsche-carrera-cup-gb-driver-jonathan-moore-uses-sim-racing-to-support-his-sportscar-career",
-          "source": "Traxion",
-          "publisher": "Traxion",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-29T06:00:00+00:00",
-          "title": "How Porsche Carrera Cup GB driver Jonathan Moore uses sim racing to support his sportscar career "
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-29T06:00:00+00:00",
-      "article_modified_raw": "",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "3a8c60766c68e3f3c473c033",
-      "topic": "handhelds",
-      "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?",
-      "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
-      "source": "Notebookcheck Handheld",
-      "publisher": "Notebookcheck Handheld",
-      "description": "We benchmark Strange Brigade on laptops and desktop PCs from 720p to 4K and compare the Medium, High and Ultra presets at 1080p across 1,490 configurations.",
-      "published_utc": "2026-12-29T11:51:00+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-29T11:51:00+00:00",
-          "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-29T11:51:00+00:00",
-          "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-29T12:51:00+01:00",
-      "article_modified_raw": "2026-12-29T12:51:40+01:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "e801a32738a8d26d14f3400a",
-      "topic": "handhelds",
-      "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming",
-      "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
-      "source": "Notebookcheck Handheld",
-      "publisher": "Notebookcheck Handheld",
-      "description": "It’s a good time to be an Android gamer. More gaming tablets are coming to market, making high-performance gaming on Android easier to find. Vivo aims to set a new standard with the iQOO Pad Ultra: an especially slim tablet that still packs a cooling fan and plenty of power. We take a closer look.",
-      "published_utc": "2026-12-29T11:01:00+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-29T11:01:00+00:00",
-          "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-29T11:01:00+00:00",
-          "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-29T12:01:00+01:00",
-      "article_modified_raw": "2026-12-29T16:45:00+01:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "8b3985a417af59e082ed0a0a",
-      "topic": "handhelds",
-      "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review",
-      "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
-      "source": "Notebookcheck Handheld",
-      "publisher": "Notebookcheck Handheld",
-      "description": "We test the MSI Crosshair 16 Max HX with a Core Ultra 9 275HX and a GeForce RTX 5070. How does this 16-inch gaming laptop stack up against the competition?",
-      "published_utc": "2026-12-29T07:27:00+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
-          "source": "Notebookcheck Handheld",
-          "publisher": "Notebookcheck Handheld",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-29T07:27:00+00:00",
-          "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review"
-        },
-        {
-          "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
-          "source": "Notebookcheck mobile",
-          "publisher": "Notebookcheck mobile",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-29T07:27:00+00:00",
-          "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-29T08:27:00+01:00",
-      "article_modified_raw": "2026-12-29T08:27:00+01:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "054570fbc4e4ae9ccbfc5c23",
-      "topic": "handhelds",
-      "title": "Odin 3 Portal: An Ergonomics Review",
-      "url": "https://retrohandhelds.gg/odin-3-portal-an-ergonomics-review",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "Ayn didn't exactly shake up the market with the AYN Odin 3 Portal, but this might be some of AYNs best engineering and ergonomics yet!",
-      "published_utc": "2026-12-29T14:00:00+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://retrohandhelds.gg/odin-3-portal-an-ergonomics-review",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-29T14:00:00+00:00",
-          "title": "Odin 3 Portal: An Ergonomics Review"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-29T09:00:00-05:00",
-      "article_modified_raw": "2026-12-29T09:00:12-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "98991ab84a7a3d7d2b7da7ec",
-      "topic": "handhelds",
-      "title": "AYASpace 2 v0.4.2 Brings New Display Settings, High Res Text and More",
-      "url": "https://retrohandhelds.gg/ayaspace-2-v0-4-2-brings-new-display-settings-high-res-text-and-more",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "Ayaneo is back with an update to their AYASpace 2 software. With usability upgrades, smoother performance, and nice quality of life changes. Is it worth trying?",
-      "published_utc": "2026-12-28T18:18:05+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://retrohandhelds.gg/ayaspace-2-v0-4-2-brings-new-display-settings-high-res-text-and-more",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T18:18:05+00:00",
-          "title": "AYASpace 2 v0.4.2 Brings New Display Settings, High Res Text and More"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T13:18:05-05:00",
-      "article_modified_raw": "2026-12-28T13:18:13-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "f404170aaf377bec0ca60d3e",
-      "topic": "handhelds",
-      "title": "AYANEO Pocket PLAY Rises From the Ashes, Coming to Kickstarter Next Month",
-      "url": "https://retrohandhelds.gg/ayaneo-pocket-play-rises-from-the-ashes-coming-to-kickstarter-next-month",
-      "source": "Retro Handhelds",
-      "publisher": "Retro Handhelds",
-      "description": "AYANEO's modern take on the Xperia Play is finally approaching launch, with a new processor and an ambitious software experience built around AYANEO OS.",
-      "published_utc": "2026-12-28T16:35:31+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "article_published",
-      "link_role": "source_article",
-      "date_quality": "article_metadata",
-      "triage": "priority",
-      "triage_reason": "ハンドヘルド候補",
-      "sources": [
-        {
-          "url": "https://retrohandhelds.gg/ayaneo-pocket-play-rises-from-the-ashes-coming-to-kickstarter-next-month",
-          "source": "Retro Handhelds",
-          "publisher": "Retro Handhelds",
-          "timestamp_basis": "article_published",
-          "published_utc": "2026-12-28T16:35:31+00:00",
-          "title": "AYANEO Pocket PLAY Rises From the Ashes, Coming to Kickstarter Next Month"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "2026-12-28T11:35:31-05:00",
-      "article_modified_raw": "2026-12-28T11:35:34-05:00",
-      "enrichment": "article_metadata"
-    },
-    {
-      "id": "8a17b7bb4ca09e2b9c2068bc",
-      "topic": "emulators",
-      "title": "Merged PR #20277: Emu.Restart fixes",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20277",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "- Persist cli args during Restart - Fix chosen config during Restart. It was possible that the Restart was using the wrong config. I reproduced this with \"Boot with default config\" and \"Boot with manually selected config\". The Restart was then using the global or custom config. - Remove save_args. They restored values after the game was already res",
-      "published_utc": "2026-12-29T13:01:45+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20277",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T13:01:45+00:00",
-          "title": "Merged PR #20277: Emu.Restart fixes"
-        }
-      ]
-    },
-    {
-      "id": "2d4cebcf63aef9b4801cf8e1",
-      "topic": "emulators",
-      "title": "Merged PR #20264: [Mac OS X] [CI] Fix Apple Silicon CI builds (by downloading KK prebuilts)",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20264",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "Fix is pretty simple, we can now just download KK prebuilts directly from https://github.com/LunarG/KosmicKrisp/releases/tag/vulkan-sdk-1.4.370.0 as an example, so I've removed the source build step that was causing Mac Apple Silicon CI to fail. However, this PR can't be merged until regressions stemming from #20231 are resolves, as that PR's chang",
-      "published_utc": "2026-12-29T11:01:34+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20264",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T11:01:34+00:00",
-          "title": "Merged PR #20264: [Mac OS X] [CI] Fix Apple Silicon CI builds (by downloading KK prebuilts)"
-        }
-      ]
-    },
-    {
-      "id": "1b0b667a629262f87adbcae6",
-      "topic": "emulators",
-      "title": "Merged PR #20272: savestates: fix cleanup code",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20272",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "- Fixes deletion of \"old-\" and \"used-\" savestate files",
-      "published_utc": "2026-12-29T10:20:20+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20272",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T10:20:20+00:00",
-          "title": "Merged PR #20272: savestates: fix cleanup code"
-        }
-      ]
-    },
-    {
-      "id": "b1b41b6b54835c1be82789b3",
-      "topic": "emulators",
-      "title": "Merged PR #20268: SPU LLVM: Handle dispatch returns on ARM64",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20268",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "Should fix crashes on ARM. Regression from https://github.com/RPCS3/rpcs3/pull/20231",
-      "published_utc": "2026-12-29T09:33:38+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20268",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T09:33:38+00:00",
-          "title": "Merged PR #20268: SPU LLVM: Handle dispatch returns on ARM64"
-        }
-      ]
-    },
-    {
-      "id": "aca5417bf7b7529880762fe1",
-      "topic": "emulators",
-      "title": "Merged PR #20253: Windows: Spatial Sound audio backend",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20253",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "This PR implements a new audio backend using [Spatial Sound API](https://learn.microsoft.com/en-us/windows/win32/coreaudio/spatial-sound) that is mainly targeted at headphone users. The core implementation was ~~stolen~~ borrowed from a [similar PRs for mpv](https://github.com/mpv-player/mpv/pull/18782) that I've been toying for a few months. There",
-      "published_utc": "2026-12-29T09:04:38+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20253",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T09:04:38+00:00",
-          "title": "Merged PR #20253: Windows: Spatial Sound audio backend"
-        }
-      ]
-    },
-    {
-      "id": "26dfb9d50f5b33600f7dff50",
-      "topic": "emulators",
-      "title": "Merged PR #20269: Fix headless exit on install fw/pkg",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20269",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "fixes https://github.com/RPCS3/rpcs3/issues/20257",
-      "published_utc": "2026-12-29T08:37:36+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20269",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T08:37:36+00:00",
-          "title": "Merged PR #20269: Fix headless exit on install fw/pkg"
-        }
-      ]
-    },
-    {
-      "id": "3d9ea13d6155dd71a1d1b67c",
-      "topic": "emulators",
-      "title": "Merged PR #20260: cellAudio: Handle audio format mismatch with audio handlers",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20260",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "- cellAudio/sys_rsxaudio: Adds a missing audio format fixup. This is not really an issue at the moment, but it will be with https://github.com/RPCS3/rpcs3/pull/20253 - Adds nullptr handling to fmt_class_string",
-      "published_utc": "2026-12-29T08:17:52+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "priority",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20260",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T08:17:52+00:00",
-          "title": "Merged PR #20260: cellAudio: Handle audio format mismatch with audio handlers"
-        }
-      ]
-    },
-    {
-      "id": "244c748d9edd60186fcf4646",
-      "topic": "emulators",
-      "title": "Merged PR #20266: build: update LLVM version required by CMake",
-      "url": "https://github.com/RPCS3/rpcs3/pull/20266",
-      "source": "RPCS3 merged PR",
-      "publisher": "RPCS3/rpcs3",
-      "description": "This is required to build the vendored LLVM version on Gentoo ~amd64, using CMake 4.5.2 .",
-      "published_utc": "2026-12-29T07:49:36+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "github_pr_merged",
-      "link_role": "original",
-      "date_quality": "github_event",
-      "triage": "review",
-      "triage_reason": "GitHub開発情報",
-      "sources": [
-        {
-          "url": "https://github.com/RPCS3/rpcs3/pull/20266",
-          "source": "RPCS3 merged PR",
-          "publisher": "RPCS3/rpcs3",
-          "timestamp_basis": "github_pr_merged",
-          "published_utc": "2026-12-29T07:49:36+00:00",
-          "title": "Merged PR #20266: build: update LLVM version required by CMake"
-        }
-      ]
-    },
-    {
       "id": "92f1a9f7f134f6503d291ae1",
       "topic": "handhelds",
       "title": "Heroes of Might and Magic III Remake - Sign up and Join our PvP Playtest! - Steam",
@@ -2077,6 +1454,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "47e23c7e7d3a",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmRJcHF0RUpzdm03eC1sRVh2VnhpSDlmdTdjeGEzNUs4UjMydkhodG9vNDBZUXhkSmFIMjRnYnE0NmRkNEM1bDdXb1p2VVhaWjU0S0UybmNrY0g4emRfNlRxaW8tbTJNblpLc29OVlJFNUhzQUF1d2xzSHlKanQ4UGlrbjJzX2ZU?oc=5",
@@ -2129,6 +1507,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "a2fee643aff2",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcl9oV29XVzl3M21HLXRyOWZJUzhiYmhqU1N4T0dJVjA0ZVloSzBRN19yMXExNzBZSXVqVmVaU1QzQ1FFWm9tVktiWGxMUkhkN3RlMlFHSFc0RDBjYjVHM1hzRVFrUzNhdFk0Mjg0VG1IVFUwZzluejZoNkRGbVpybzBkRHNzQQ?oc=5",
@@ -2208,6 +1587,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "109ba1e9a300",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM1Yxa29ob0V6eG1SdVdXREowMDdXRUdma3VxMEFJLTc0Qkk2WERXZDI4OFdKMS02VHNzMnRfQnV2OC1lR3NxRm1xaFI0TmMtOTV3R1RSQ2NScEQ5ZEhDVmJ0MmY5aEE3UmVqQWJYRHE4RHVGUnBXdzVKYlV4NUw1VUZpNFkzYnAx?oc=5",
@@ -2301,11 +1681,11 @@
     {
       "id": "80a2d18f44c3160a7e95313f",
       "topic": "handhelds",
-      "title": "Patch Notes-v1.2.4263658 - Steam",
+      "title": "Aniimo - Patch Notes-v1.2.4263658 - Steam",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1haWxWb1BNRDZ2bFMwUE1pY1RSVkw2UmIxdzBHVjhya0ZGQU5mZkVVYmhSMERKMnZETC1QX0RZSEg1UXpwU1JXLXdmbERQNHFnWW83LUs4VlkxV1FFXzBxS3ZXR05KZ2l2TEFqOUJDRl9iM1Z3b1FVTkdIOA?oc=5",
       "source": "Valve Steam Deck",
       "publisher": "Steam",
-      "description": "Patch Notes-v1.2.4263658 Steam",
+      "description": "Aniimo - Patch Notes-v1.2.4263658 Steam",
       "published_utc": "2026-12-29T13:04:21+00:00",
       "date_jst": "2026-12-29",
       "timestamp_basis": "google_news_index",
@@ -2320,7 +1700,7 @@
           "publisher": "Steam",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T13:04:21+00:00",
-          "title": "Patch Notes-v1.2.4263658 - Steam"
+          "title": "Aniimo - Patch Notes-v1.2.4263658 - Steam"
         }
       ]
     },
@@ -3154,6 +2534,7 @@
       "date_quality": "discovery_index",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "a5f798d45925",
       "sources": [
         {
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMXNmcTVOMEpKQjJKTzVwVUZLd3NIYUF4RFNEbVVfbVB4bEJ4bFJjUmlCWlZXdTB2akdvZWFZcGxUWkM3LWxpLU85NnhVWDVUZFVCZFFPekwzNU5mNVlMUWExWVVrR1ZMeGhWVGZoV0pRRy1aTU9NcWxfVzZkTjdYWkx1dVZodGE0NnFjallR?oc=5",
@@ -3214,32 +2595,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T12:08:17+00:00",
           "title": "Leganés Street Circuit v1.0 - overtake.gg"
-        }
-      ]
-    },
-    {
-      "id": "8af73daf6e515927fc9bdd64",
-      "topic": "racing_games",
-      "title": "Subida Ciudad de Toledo (Assetto Corsa Rally) - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVJuS3RyWENKanl1Y3NGbkNNdkNfV01mZjluTzRWVUFUYUs1NGFZekp6akRKRmd1a1ZTRnpMbkJ6OVVRLXoyaDNLczVvVW16YTlsajRZY2prTE55OGM0QWRLcjl2WmUxMWJQU0dXU19VVk9ZZ2IteHN4Y09xT3ZBZElWRURTazA1d2VWdQ?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "Subida Ciudad de Toledo (Assetto Corsa Rally) overtake.gg",
-      "published_utc": "2026-12-29T14:19:37+00:00",
-      "date_jst": "2026-12-29",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVJuS3RyWENKanl1Y3NGbkNNdkNfV01mZjluTzRWVUFUYUs1NGFZekp6akRKRmd1a1ZTRnpMbkJ6OVVRLXoyaDNLczVvVW16YTlsajRZY2prTE55OGM0QWRLcjl2WmUxMWJQU0dXU19VVk9ZZ2IteHN4Y09xT3ZBZElWRURTazA1d2VWdQ?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T14:19:37+00:00",
-          "title": "Subida Ciudad de Toledo (Assetto Corsa Rally) - overtake.gg"
         }
       ]
     },
@@ -3554,6 +2909,1211 @@
           "title": "Floripa | Circuito Continente (Florianopolis, Brazil) - COBBRA 3D 0.90 - overtake.gg"
         }
       ]
+    },
+    {
+      "id": "096162f35d596cca50916dda",
+      "topic": "handhelds",
+      "title": "Entropia Universe - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrSTBRbVVhVTBicnlWdmhJVUUxZmZzdjZhekVYX2hYRXM4MXF4M1FGTlUxZk5VSmR5aTJpT2VCV3JPYjJTQllhRFRjSVVMYktNc2pkSnVNaWJWSm8?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Entropia Universe Steam",
+      "published_utc": "2026-12-29T03:17:43+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrSTBRbVVhVTBicnlWdmhJVUUxZmZzdjZhekVYX2hYRXM4MXF4M1FGTlUxZk5VSmR5aTJpT2VCV3JPYjJTQllhRFRjSVVMYktNc2pkSnVNaWJWSm8?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T03:17:43+00:00",
+          "title": "Entropia Universe - Steam"
+        }
+      ]
+    },
+    {
+      "id": "e9fdd3fe457696ca33f8efed",
+      "topic": "handhelds",
+      "title": "Sir, We Have an Orc Problem is a satisfying incremental-style tower defense with enemies flowing like waves - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhsNUJuUTFFMEhDNjA0WDRYYWV6S3g4X0xLYVg1Nl8xR3VxUzJ1Q0xZQWk5YkYtQTh6c1U5SndVa25KaV9uSXRGckpEZUtNWmxHSVh3dU5TZzhUMGRDYkNMMHAwOFJ2VUxZRnY1d19NYmxidE9Xa0FYRFU5STUyT1N5SWZsWURncVE?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Sir, We Have an Orc Problem is a satisfying incremental-style tower defense with enemies flowing like waves Steam",
+      "published_utc": "2026-12-29T12:34:24+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "47e23c7e7d3a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWhsNUJuUTFFMEhDNjA0WDRYYWV6S3g4X0xLYVg1Nl8xR3VxUzJ1Q0xZQWk5YkYtQTh6c1U5SndVa25KaV9uSXRGckpEZUtNWmxHSVh3dU5TZzhUMGRDYkNMMHAwOFJ2VUxZRnY1d19NYmxidE9Xa0FYRFU5STUyT1N5SWZsWURncVE?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T12:34:24+00:00",
+          "title": "Sir, We Have an Orc Problem is a satisfying incremental-style tower defense with enemies flowing like waves - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d08a1be6920959f9cbc09159",
+      "topic": "handhelds",
+      "title": "Intel's flagship Nova Lake desktop CPUs could pack up to 52 cores and 288 MB of cache - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3NUcFl0aDMwbXBWRE5aS3dRZl81NEsxcmZ4RG9rZVBINkpnZ29BYnYtNGhBdzF4aHRORFV2N3RoSUVLVXN1ZzRfM2hrZGx0SVFYa0pNUmNoemU0Ukw0X21STC1fMElyLVpjeDRFOE1mczY0MWhrR0JCdDh2YWhCYkZXdGhVaXpRVFlZ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Intel's flagship Nova Lake desktop CPUs could pack up to 52 cores and 288 MB of cache Steam",
+      "published_utc": "2026-12-29T08:35:19+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "a2fee643aff2",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3NUcFl0aDMwbXBWRE5aS3dRZl81NEsxcmZ4RG9rZVBINkpnZ29BYnYtNGhBdzF4aHRORFV2N3RoSUVLVXN1ZzRfM2hrZGx0SVFYa0pNUmNoemU0Ukw0X21STC1fMElyLVpjeDRFOE1mczY0MWhrR0JCdDh2YWhCYkZXdGhVaXpRVFlZ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T08:35:19+00:00",
+          "title": "Intel's flagship Nova Lake desktop CPUs could pack up to 52 cores and 288 MB of cache - Steam"
+        }
+      ]
+    },
+    {
+      "id": "152193febb3bc3908dad7ffd",
+      "topic": "handhelds",
+      "title": "Notizie di Steam - SteamDB - Steam Global Top Sellers for week of 15 Dec — 22 December 2026 - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0JlTV9MUURSaUFvSHVYbEJJaG1Nd29IaUQ1U1JFVndyTXphSDhOcDA2eEM4OXZ3RFUwckl6SUxHTElwbVNxNTV6UHd0VkxpTXVxeHQ1bXUwQzNHWTJFY0hpbzFUSnZmWXpaWVB3akkySVR1QlZKR1NhT1FIRGk1NVlmb0pHQU93WUFJ?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Notizie di Steam - SteamDB - Steam Global Top Sellers for week of 15 Dec — 22 December 2026 Steam",
+      "published_utc": "2026-12-29T14:48:48+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS0JlTV9MUURSaUFvSHVYbEJJaG1Nd29IaUQ1U1JFVndyTXphSDhOcDA2eEM4OXZ3RFUwckl6SUxHTElwbVNxNTV6UHd0VkxpTXVxeHQ1bXUwQzNHWTJFY0hpbzFUSnZmWXpaWVB3akkySVR1QlZKR1NhT1FIRGk1NVlmb0pHQU93WUFJ?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T14:48:48+00:00",
+          "title": "Notizie di Steam - SteamDB - Steam Global Top Sellers for week of 15 Dec — 22 December 2026 - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fd20465d3a7e96ef8d4c232a",
+      "topic": "handhelds",
+      "title": "DLSS Updater 4.3.0 for Linux has \"grown into a full Proton Upscalers panel\" - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMFlLNlM4RlRGcTRnTVQ4dG43b2EySjNoNWNPYjR3XzYtTGx5bl9KR2JVS0Q5OWFJTnZaeThtVWoySnJlbTJpaXdSQTlWek93WTF5bVJRcUxvTnN0bWltQnlJUDE0LXNSUG5BMVNsMFdwN0lmRUZ2WDZmdEExTEE0Y294M3hpTEZQM0E?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "DLSS Updater 4.3.0 for Linux has \"grown into a full Proton Upscalers panel\" Steam",
+      "published_utc": "2026-12-29T06:33:35+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "109ba1e9a300",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMFlLNlM4RlRGcTRnTVQ4dG43b2EySjNoNWNPYjR3XzYtTGx5bl9KR2JVS0Q5OWFJTnZaeThtVWoySnJlbTJpaXdSQTlWek93WTF5bVJRcUxvTnN0bWltQnlJUDE0LXNSUG5BMVNsMFdwN0lmRUZ2WDZmdEExTEE0Y294M3hpTEZQM0E?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T06:33:35+00:00",
+          "title": "DLSS Updater 4.3.0 for Linux has \"grown into a full Proton Upscalers panel\" - Steam"
+        }
+      ]
+    },
+    {
+      "id": "f2d6cd87c0598c338e7dce21",
+      "topic": "handhelds",
+      "title": "A Place for Every Potion - Update 1.7.1: The Last Potions and Report a Bug - Steam",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRY01qNG52a2wtUzJHZEFCbklUdmg2OG55S3lIYWNXWC01RUpJVDRjU25Jak16d1VoalZOdXRBVXQ5X2ZkN0Z2WFFnU3BZUjVsOXJSRmZRY1Qta1V2WjVjMlJFcVJsLWFVRFZKTFNIUXJZNzdmRzNucUQ0dw?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "A Place for Every Potion - Update 1.7.1: The Last Potions and Report a Bug Steam",
+      "published_utc": "2026-12-29T06:59:12+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRY01qNG52a2wtUzJHZEFCbklUdmg2OG55S3lIYWNXWC01RUpJVDRjU25Jak16d1VoalZOdXRBVXQ5X2ZkN0Z2WFFnU3BZUjVsOXJSRmZRY1Qta1V2WjVjMlJFcVJsLWFVRFZKTFNIUXJZNzdmRzNucUQ0dw?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T06:59:12+00:00",
+          "title": "A Place for Every Potion - Update 1.7.1: The Last Potions and Report a Bug - Steam"
+        }
+      ]
+    },
+    {
+      "id": "3bb889969bb45bee3d46090f",
+      "topic": "handhelds",
+      "title": "The Boss Hunt Update - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVnhVRTUzY3RONDF0VEZZa1lVSTkzODlyME0tb1c0WjFyaV85cWliTlVQWWhXMmQzZVp5OGVNdjdtOFZxY2toQzk1VThCLU1xd2NHSmN5RXRIOFhTOGc1aGIxY3cySVVwTXl4Smo4NUhITzk4WmhyblA1Qk95dWRaMjdJZllXUmNBdXc?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "The Boss Hunt Update Steam",
+      "published_utc": "2026-12-28T16:07:59+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVnhVRTUzY3RONDF0VEZZa1lVSTkzODlyME0tb1c0WjFyaV85cWliTlVQWWhXMmQzZVp5OGVNdjdtOFZxY2toQzk1VThCLU1xd2NHSmN5RXRIOFhTOGc1aGIxY3cySVVwTXl4Smo4NUhITzk4WmhyblA1Qk95dWRaMjdJZllXUmNBdXc?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T16:07:59+00:00",
+          "title": "The Boss Hunt Update - Steam"
+        }
+      ]
+    },
+    {
+      "id": "194f0d5492f7e3b228f26333",
+      "topic": "handhelds",
+      "title": "DLSS Updater 4.3.0 for Linux has \"grown into a full Proton Upscalers panel\" - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0JHV0piSlhxOEwxWmlpdWdndk1JYmZsTHFtcTVKNG1lTnNTSFl2UzZEc1ZGUTVXOGowc2o1Ml9NMzRvdl9BMVU2NTdPUXBHcFpzNG1tVEZfT2p6TjRNbVh2S0JDMEFHVWRkQ05zdWpTYlNuMnVKTEF3RFdfT0lsbms2VWZELXpqNmgzZA?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "DLSS Updater 4.3.0 for Linux has \"grown into a full Proton Upscalers panel\" Steam",
+      "published_utc": "2026-12-29T14:04:18+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "109ba1e9a300",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0JHV0piSlhxOEwxWmlpdWdndk1JYmZsTHFtcTVKNG1lTnNTSFl2UzZEc1ZGUTVXOGowc2o1Ml9NMzRvdl9BMVU2NTdPUXBHcFpzNG1tVEZfT2p6TjRNbVh2S0JDMEFHVWRkQ05zdWpTYlNuMnVKTEF3RFdfT0lsbms2VWZELXpqNmgzZA?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T14:04:18+00:00",
+          "title": "DLSS Updater 4.3.0 for Linux has \"grown into a full Proton Upscalers panel\" - Steam"
+        }
+      ]
+    },
+    {
+      "id": "76d86d0c620c3f987522c145",
+      "topic": "handhelds",
+      "title": "Schnipselschlacht - The Boss Hunt Update - Steam",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXpIbmd4RjVRMDVDLThhR1FBdV9pQXU5NEdSV1E5LU1Rcm1scTJJYkxYUXJFSWhzcHNmbU04RlBqV2xVam15QWlGNzFKdUphTVZLT2Jzc1ItVTBaNnlqSEtYSnRrdWhqMUN2OTJ3TXBuTDUzYmhxYmhMU2ItcXVPTkU0UmFRWm1GWjcwajFTb2g0ODFrRXV3?oc=5",
+      "source": "Valve Steam Deck",
+      "publisher": "Steam",
+      "description": "Schnipselschlacht - The Boss Hunt Update Steam",
+      "published_utc": "2026-12-28T16:07:59+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXpIbmd4RjVRMDVDLThhR1FBdV9pQXU5NEdSV1E5LU1Rcm1scTJJYkxYUXJFSWhzcHNmbU04RlBqV2xVam15QWlGNzFKdUphTVZLT2Jzc1ItVTBaNnlqSEtYSnRrdWhqMUN2OTJ3TXBuTDUzYmhxYmhMU2ItcXVPTkU0UmFRWm1GWjcwajFTb2g0ODFrRXV3?oc=5",
+          "source": "Valve Steam Deck",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T16:07:59+00:00",
+          "title": "Schnipselschlacht - The Boss Hunt Update - Steam"
+        }
+      ]
+    },
+    {
+      "id": "19855867eb657487ab4b6409",
+      "topic": "racing_games",
+      "title": "Stories From Featured Curators - Steam",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcFJNaGNCSFlUdi05NHBZc3hVaDdIWmQyRXFVdEgwNjhGcEhRVXk2RW5QV0g1LTNxTDlSbm5EcTZvYUpPdEUzbDVhcEhUbGRFb0xYTUxzeV8wQVdadTllRzhXZ3Z2QmQ2ZjEyMTE5Nk91MlRheTluZEFEb2lLQ0lGMjB3Um8wcXkxd2NudzUyaS14b3JyMk8xX2V4SDRtUFEw?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Stories From Featured Curators Steam",
+      "published_utc": "2026-12-29T01:15:07+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcFJNaGNCSFlUdi05NHBZc3hVaDdIWmQyRXFVdEgwNjhGcEhRVXk2RW5QV0g1LTNxTDlSbm5EcTZvYUpPdEUzbDVhcEhUbGRFb0xYTUxzeV8wQVdadTllRzhXZ3Z2QmQ2ZjEyMTE5Nk91MlRheTluZEFEb2lLQ0lGMjB3Um8wcXkxd2NudzUyaS14b3JyMk8xX2V4SDRtUFEw?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T01:15:07+00:00",
+          "title": "Stories From Featured Curators - Steam"
+        }
+      ]
+    },
+    {
+      "id": "4f8b042a52fe8ea9f473e9e9",
+      "topic": "racing_games",
+      "title": "Best Subnautica 2 graphics settings for no lag and max FPS - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUFPRVNkelNiS2ZXZWRwM3JhczUyOGNRNXVXNnVJUkM5QXFYRUxPV3UwdjluWGJYTThUVnJXNEdEeVlFcldtd045N29yWlozOWlZTm90LTNZc1o3aHJtTnFBSy01M1lGS2kxcWZyTFJsQVVhZENJS0JlZHNhYkZ0Qzd5X2JXc1A5UXpMNQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Best Subnautica 2 graphics settings for no lag and max FPS Steam",
+      "published_utc": "2026-12-29T03:02:59+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6f22f88dee76",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUFPRVNkelNiS2ZXZWRwM3JhczUyOGNRNXVXNnVJUkM5QXFYRUxPV3UwdjluWGJYTThUVnJXNEdEeVlFcldtd045N29yWlozOWlZTm90LTNZc1o3aHJtTnFBSy01M1lGS2kxcWZyTFJsQVVhZENJS0JlZHNhYkZ0Qzd5X2JXc1A5UXpMNQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T03:02:59+00:00",
+          "title": "Best Subnautica 2 graphics settings for no lag and max FPS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "9dde13504609180de5ed1a15",
+      "topic": "racing_games",
+      "title": "How does the Cradle system function in Marathon - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS1pySjN4RlVvZFhPZnZKLXI4ekVsTXQwTk9LR1RYdU5aVGZFcWFhZjJWWFdVNTJLSkpJclJsNURsS2k5ekdDQlMzZEE2VV9pUkgtWGEzOGx5UUhoaXctcVc3aHhHNEJ5UHZLbW1BRUJaRG1WNmpPOElKbjRTZzlmYU5kWElObnpBYlY5MA?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "How does the Cradle system function in Marathon Steam",
+      "published_utc": "2026-12-29T09:04:54+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0db5fdde19fc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS1pySjN4RlVvZFhPZnZKLXI4ekVsTXQwTk9LR1RYdU5aVGZFcWFhZjJWWFdVNTJLSkpJclJsNURsS2k5ekdDQlMzZEE2VV9pUkgtWGEzOGx5UUhoaXctcVc3aHhHNEJ5UHZLbW1BRUJaRG1WNmpPOElKbjRTZzlmYU5kWElObnpBYlY5MA?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T09:04:54+00:00",
+          "title": "How does the Cradle system function in Marathon - Steam"
+        }
+      ]
+    },
+    {
+      "id": "abb9bb14d18e9dcecc362752",
+      "topic": "racing_games",
+      "title": "How does the Cradle system function in Marathon - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGttUnR4RGFDeGotUW5aNGQwdUdTY0tRQ0kwSWR6azJydDFRcncwMkp5YXV3Z2N4ZTR4NGRmZHZuSXREU2VkakViaTZEWE92ak9tR21PU3RrbkZGcVhvSHV2Qmh0VEd5SWo5Y2pIbGlCN2VjdUJFb0E2NTNoVEtsSW9EcERzQUVUOXJfYTV3SQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "How does the Cradle system function in Marathon Steam",
+      "published_utc": "2026-12-29T09:05:17+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0db5fdde19fc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSGttUnR4RGFDeGotUW5aNGQwdUdTY0tRQ0kwSWR6azJydDFRcncwMkp5YXV3Z2N4ZTR4NGRmZHZuSXREU2VkakViaTZEWE92ak9tR21PU3RrbkZGcVhvSHV2Qmh0VEd5SWo5Y2pIbGlCN2VjdUJFb0E2NTNoVEtsSW9EcERzQUVUOXJfYTV3SQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T09:05:17+00:00",
+          "title": "How does the Cradle system function in Marathon - Steam"
+        }
+      ]
+    },
+    {
+      "id": "66d05c8e74cb01e3d3d5832b",
+      "topic": "racing_games",
+      "title": "How does the Cradle system function in Marathon - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUl9BelJjNUdpUU0yQTJndEcyS2RLSEhWNGVwZHVwaWZMdHRDLVVzTGtfYWxoQzFjT0tIR2U4TXoyZGUxeFdHT2RqNFcwblpHa1N0UEUwQnJ0SGJfMUJnOXdsZ3liMlZJREtEeEVob094dFU3RFE1Q2ctS2l6X3JPUWRzY2JuR2NmOXo0QTRKRQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "How does the Cradle system function in Marathon Steam",
+      "published_utc": "2026-12-29T09:36:02+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "0db5fdde19fc",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUl9BelJjNUdpUU0yQTJndEcyS2RLSEhWNGVwZHVwaWZMdHRDLVVzTGtfYWxoQzFjT0tIR2U4TXoyZGUxeFdHT2RqNFcwblpHa1N0UEUwQnJ0SGJfMUJnOXdsZ3liMlZJREtEeEVob094dFU3RFE1Q2ctS2l6X3JPUWRzY2JuR2NmOXo0QTRKRQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T09:36:02+00:00",
+          "title": "How does the Cradle system function in Marathon - Steam"
+        }
+      ]
+    },
+    {
+      "id": "af6677a011de5308b1608a41",
+      "topic": "racing_games",
+      "title": "Best Subnautica 2 graphics settings for no lag and max FPS - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPamRJX3JtcVl4VUJ1VC1hVlpQQ2htQktxaENKTEF3d1dyUmltclNlSXp0aHhCdTZnVy11Nkl1eDVlQ2pDV1hDckVaTzZJc2ptZXF5SzEzbC1wOEpCSENaNmdsMnAwX1R0Q1FINzBCQXQyaEpyaG9uWHdCMUNjNTRrWjFVejZfSmw1djRBWQ?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Best Subnautica 2 graphics settings for no lag and max FPS Steam",
+      "published_utc": "2026-12-29T03:00:54+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "6f22f88dee76",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPamRJX3JtcVl4VUJ1VC1hVlpQQ2htQktxaENKTEF3d1dyUmltclNlSXp0aHhCdTZnVy11Nkl1eDVlQ2pDV1hDckVaTzZJc2ptZXF5SzEzbC1wOEpCSENaNmdsMnAwX1R0Q1FINzBCQXQyaEpyaG9uWHdCMUNjNTRrWjFVejZfSmw1djRBWQ?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T03:00:54+00:00",
+          "title": "Best Subnautica 2 graphics settings for no lag and max FPS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "90cca387332ca8423a61e6f1",
+      "topic": "racing_games",
+      "title": "DestructoidOfficial - How does the Cradle system function in Marathon - Steam",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlNOYXBuQ2NhVnp5TmxnbGJWMTc1VDN1UDllQVBHQ0h3NE52MnpiV0RRaUN3ZklpS2JXbTN6NFo5QU9CcEdOeC1nSU13ejZUSXIxMVd1VlJIMEVLeDY1SmVod09nNWd1aFI5bVhOVFgyYUMyWE40d05aRkhRUTFsa2tGaEZyT3hOaHdRNEN3?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "DestructoidOfficial - How does the Cradle system function in Marathon Steam",
+      "published_utc": "2026-12-29T09:15:13+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlNOYXBuQ2NhVnp5TmxnbGJWMTc1VDN1UDllQVBHQ0h3NE52MnpiV0RRaUN3ZklpS2JXbTN6NFo5QU9CcEdOeC1nSU13ejZUSXIxMVd1VlJIMEVLeDY1SmVod09nNWd1aFI5bVhOVFgyYUMyWE40d05aRkhRUTFsa2tGaEZyT3hOaHdRNEN3?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T09:15:13+00:00",
+          "title": "DestructoidOfficial - How does the Cradle system function in Marathon - Steam"
+        }
+      ]
+    },
+    {
+      "id": "cd31c3a4653872e6d735fd76",
+      "topic": "racing_games",
+      "title": "Car Dealer Simulator - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iUmVXR2s3eUNBTlhXbTN0NEVSeDR5eFlCRmhuUGtnUXp5YWlFMEt4SEY5dVZPWDZMRzVlUTBDY2Y3MkF1RE5XZ0JGM1NGNDk4MGM4WUU1TWxDTjNxZVB6MFpublJUVmFTWkJyMjJmUnNQaVd6SGphZkln?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Car Dealer Simulator Steam",
+      "published_utc": "2026-12-29T00:51:43+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iUmVXR2s3eUNBTlhXbTN0NEVSeDR5eFlCRmhuUGtnUXp5YWlFMEt4SEY5dVZPWDZMRzVlUTBDY2Y3MkF1RE5XZ0JGM1NGNDk4MGM4WUU1TWxDTjNxZVB6MFpublJUVmFTWkJyMjJmUnNQaVd6SGphZkln?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T00:51:43+00:00",
+          "title": "Car Dealer Simulator - Steam"
+        }
+      ]
+    },
+    {
+      "id": "fb3711b1295a1355e99e038c",
+      "topic": "racing_games",
+      "title": "Избранные новости — Новостной центр Steam - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGg5UFVxbzUxZ0hOcXV0YjcwWEd0XzUxQmctamlDUTFxeVBrVjZ3MDk4MHlZQ0c4dEY2WHlXUTZ1R2FaVndVS2xEejJiNkVVQUF2bHZqMHNXcE1iVzhzYTBJdUpZU1d6VlpLaGthcWtobzJnX0J5M2szVm5Wbkt5dndydmZEbmprS2ktSmVUN09FcFlQTk9kN1YyY3BfV3ptdE1V?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Избранные новости — Новостной центр Steam Steam",
+      "published_utc": "2026-12-28T22:33:03+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGg5UFVxbzUxZ0hOcXV0YjcwWEd0XzUxQmctamlDUTFxeVBrVjZ3MDk4MHlZQ0c4dEY2WHlXUTZ1R2FaVndVS2xEejJiNkVVQUF2bHZqMHNXcE1iVzhzYTBJdUpZU1d6VlpLaGthcWtobzJnX0J5M2szVm5Wbkt5dndydmZEbmprS2ktSmVUN09FcFlQTk9kN1YyY3BfV3ptdE1V?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T22:33:03+00:00",
+          "title": "Избранные новости — Новостной центр Steam - Steam"
+        }
+      ]
+    },
+    {
+      "id": "31ca3da0a6dc836aac96f3d4",
+      "topic": "racing_games",
+      "title": "Best Solarpunk graphics settings for no lag and max FPS - Steam",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGdyMERMZTlxc2g1WDQwOElJRENQOEFJNXgtWDdPcXdqM0ZHQjVBcUt3TGNVRWlnSC00YzlQQUlCQVppRzdScDRpaEkyRVd2TjBJclNsMkhoTDlHdDBnbmRNQjBibFhQcHpseWttNl9SSm0xS3FQLUZBRG9WWm55RnpLLVVjZ3dtWUE?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Best Solarpunk graphics settings for no lag and max FPS Steam",
+      "published_utc": "2026-12-29T09:38:59+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "possible_event_id": "a5f798d45925",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUGdyMERMZTlxc2g1WDQwOElJRENQOEFJNXgtWDdPcXdqM0ZHQjVBcUt3TGNVRWlnSC00YzlQQUlCQVppRzdScDRpaEkyRVd2TjBJclNsMkhoTDlHdDBnbmRNQjBibFhQcHpseWttNl9SSm0xS3FQLUZBRG9WWm55RnpLLVVjZ3dtWUE?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T09:38:59+00:00",
+          "title": "Best Solarpunk graphics settings for no lag and max FPS - Steam"
+        }
+      ]
+    },
+    {
+      "id": "7639905617b931781ff46df1",
+      "topic": "racing_games",
+      "title": "Paddock Paint 1.10.4 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DV3BCRDZjQ2V3dmRwUFlhTkRacTZkanRRQ0JFaXlrUUUtT29rM1Y5YkU4bGZ3NjJ1SXlieGNyd1BWZTM1ZXVGVnF0U0ZjNUFXV0FxWTc2S2swRG5WeEVKQjQxSlY?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Paddock Paint 1.10.4 overtake.gg",
+      "published_utc": "2026-12-28T22:46:15+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DV3BCRDZjQ2V3dmRwUFlhTkRacTZkanRRQ0JFaXlrUUUtT29rM1Y5YkU4bGZ3NjJ1SXlieGNyd1BWZTM1ZXVGVnF0U0ZjNUFXV0FxWTc2S2swRG5WeEVKQjQxSlY?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T22:46:15+00:00",
+          "title": "Paddock Paint 1.10.4 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "c86793dedf0a6eda9f2515e9",
+      "topic": "emulators",
+      "title": "Latest Development Build",
+      "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
+      "source": "xemu",
+      "publisher": "xemu-project/xemu",
+      "description": "## Pull Requests * #3266 - meson: Bump tomlplusplus to v3.5.2 (@xemu-robot) * #3268 - ui/snapshots: Free disc path when refreshing snapshot list (@zlixas) * #3267 - ci: Update to latest xemu-test (@abaire) * #3259 - meson: Bump SPIRV-Reflect to vulkan-sdk-1.4.370.0 (@xemu-robot) * #2537 - nv2a: Update Conexant field counter on vblank (@abaire) * #3",
+      "published_utc": "2026-12-28T20:20:19+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_release_published",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/xemu-project/xemu/releases/tag/pre-release",
+          "source": "xemu",
+          "publisher": "xemu-project/xemu",
+          "timestamp_basis": "github_release_published",
+          "published_utc": "2026-12-28T20:20:19+00:00",
+          "title": "Latest Development Build"
+        }
+      ],
+      "prerelease": true
+    },
+    {
+      "id": "8031662077ef19ba149507f5",
+      "topic": "emulators",
+      "title": "Merged PR #20263: Qt: Fix swapped hardware blending and color space remapping settings",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20263",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "fix some minor bugs discovered while working on some not yet published PRs: - `DisableHWBlending` and `DisableHWTexelRemapping` in `emu_settings_type.cpp` are swapped. As a result, in the `Debug` tab, \"Disable Hardware Blending\" toggles \"Disable Hardware ColorSpace Remapping\" and vice versa. The swap was introduced in 7dde39543bee92c83ea339af62c87d",
+      "published_utc": "2026-12-29T01:09:05+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20263",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T01:09:05+00:00",
+          "title": "Merged PR #20263: Qt: Fix swapped hardware blending and color space remapping settings"
+        }
+      ]
+    },
+    {
+      "id": "fd042fe6ee9b06ae8eaec5eb",
+      "topic": "emulators",
+      "title": "Merged PR #20259: rsx: Improve handling of MRT setups with aliasing memory",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20259",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "Really only matters for TBDRs such as the Apple chips and some ARM-based handhelds. For performance reasons I'm just gating the check per-driver for now. Also fixes a bug where the helpful messages shown to users would direct them to always grab the x64 links instead of checking which build is running. Closes #19615 Closes #20240",
+      "published_utc": "2026-12-28T20:02:37+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20259",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-28T20:02:37+00:00",
+          "title": "Merged PR #20259: rsx: Improve handling of MRT setups with aliasing memory"
+        }
+      ]
+    },
+    {
+      "id": "f132fa0f951a5708acaf8923",
+      "topic": "handhelds",
+      "title": "Merged PR #3812: RK3588: restore zram, LRU_GEN, compaction, THP and KSM",
+      "url": "https://github.com/ROCKNIX/distribution/pull/3812",
+      "source": "ROCKNIX merged PR",
+      "publisher": "ROCKNIX/distribution",
+      "description": "## Summary ### What does this PR do? zram, LRU_GEN, compaction, transparent huge pages (madvise) and KSM were on for RK3588 with the 6.1 kernel and got lost in the move to mainline (fd6f97c44). Without zram the memory manager logs \"ZRAM device node /dev/zram0 did not appear\" and there is no swap. This turns them back on, same as RK3576 and the othe",
+      "published_utc": "2026-12-28T20:04:03+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/ROCKNIX/distribution/pull/3812",
+          "source": "ROCKNIX merged PR",
+          "publisher": "ROCKNIX/distribution",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-28T20:04:03+00:00",
+          "title": "Merged PR #3812: RK3588: restore zram, LRU_GEN, compaction, THP and KSM"
+        }
+      ]
+    },
+    {
+      "id": "8a17b7bb4ca09e2b9c2068bc",
+      "topic": "emulators",
+      "title": "Merged PR #20277: Emu.Restart fixes",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20277",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "- Persist cli args during Restart - Fix chosen config during Restart. It was possible that the Restart was using the wrong config. I reproduced this with \"Boot with default config\" and \"Boot with manually selected config\". The Restart was then using the global or custom config. - Remove save_args. They restored values after the game was already res",
+      "published_utc": "2026-12-29T13:01:45+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20277",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T13:01:45+00:00",
+          "title": "Merged PR #20277: Emu.Restart fixes"
+        }
+      ]
+    },
+    {
+      "id": "2d4cebcf63aef9b4801cf8e1",
+      "topic": "emulators",
+      "title": "Merged PR #20264: [Mac OS X] [CI] Fix Apple Silicon CI builds (by downloading KK prebuilts)",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20264",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "Fix is pretty simple, we can now just download KK prebuilts directly from https://github.com/LunarG/KosmicKrisp/releases/tag/vulkan-sdk-1.4.370.0 as an example, so I've removed the source build step that was causing Mac Apple Silicon CI to fail. However, this PR can't be merged until regressions stemming from #20231 are resolves, as that PR's chang",
+      "published_utc": "2026-12-29T11:01:34+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20264",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T11:01:34+00:00",
+          "title": "Merged PR #20264: [Mac OS X] [CI] Fix Apple Silicon CI builds (by downloading KK prebuilts)"
+        }
+      ]
+    },
+    {
+      "id": "1b0b667a629262f87adbcae6",
+      "topic": "emulators",
+      "title": "Merged PR #20272: savestates: fix cleanup code",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20272",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "- Fixes deletion of \"old-\" and \"used-\" savestate files",
+      "published_utc": "2026-12-29T10:20:20+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20272",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T10:20:20+00:00",
+          "title": "Merged PR #20272: savestates: fix cleanup code"
+        }
+      ]
+    },
+    {
+      "id": "b1b41b6b54835c1be82789b3",
+      "topic": "emulators",
+      "title": "Merged PR #20268: SPU LLVM: Handle dispatch returns on ARM64",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20268",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "Should fix crashes on ARM. Regression from https://github.com/RPCS3/rpcs3/pull/20231",
+      "published_utc": "2026-12-29T09:33:38+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20268",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T09:33:38+00:00",
+          "title": "Merged PR #20268: SPU LLVM: Handle dispatch returns on ARM64"
+        }
+      ]
+    },
+    {
+      "id": "aca5417bf7b7529880762fe1",
+      "topic": "emulators",
+      "title": "Merged PR #20253: Windows: Spatial Sound audio backend",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20253",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "This PR implements a new audio backend using [Spatial Sound API](https://learn.microsoft.com/en-us/windows/win32/coreaudio/spatial-sound) that is mainly targeted at headphone users. The core implementation was ~~stolen~~ borrowed from a [similar PRs for mpv](https://github.com/mpv-player/mpv/pull/18782) that I've been toying for a few months. There",
+      "published_utc": "2026-12-29T09:04:38+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20253",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T09:04:38+00:00",
+          "title": "Merged PR #20253: Windows: Spatial Sound audio backend"
+        }
+      ]
+    },
+    {
+      "id": "26dfb9d50f5b33600f7dff50",
+      "topic": "emulators",
+      "title": "Merged PR #20269: Fix headless exit on install fw/pkg",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20269",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "fixes https://github.com/RPCS3/rpcs3/issues/20257",
+      "published_utc": "2026-12-29T08:37:36+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20269",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T08:37:36+00:00",
+          "title": "Merged PR #20269: Fix headless exit on install fw/pkg"
+        }
+      ]
+    },
+    {
+      "id": "3d9ea13d6155dd71a1d1b67c",
+      "topic": "emulators",
+      "title": "Merged PR #20260: cellAudio: Handle audio format mismatch with audio handlers",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20260",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "- cellAudio/sys_rsxaudio: Adds a missing audio format fixup. This is not really an issue at the moment, but it will be with https://github.com/RPCS3/rpcs3/pull/20253 - Adds nullptr handling to fmt_class_string",
+      "published_utc": "2026-12-29T08:17:52+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "priority",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20260",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T08:17:52+00:00",
+          "title": "Merged PR #20260: cellAudio: Handle audio format mismatch with audio handlers"
+        }
+      ]
+    },
+    {
+      "id": "244c748d9edd60186fcf4646",
+      "topic": "emulators",
+      "title": "Merged PR #20266: build: update LLVM version required by CMake",
+      "url": "https://github.com/RPCS3/rpcs3/pull/20266",
+      "source": "RPCS3 merged PR",
+      "publisher": "RPCS3/rpcs3",
+      "description": "This is required to build the vendored LLVM version on Gentoo ~amd64, using CMake 4.5.2 .",
+      "published_utc": "2026-12-29T07:49:36+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "github_pr_merged",
+      "link_role": "original",
+      "date_quality": "github_event",
+      "triage": "review",
+      "triage_reason": "GitHub開発情報",
+      "sources": [
+        {
+          "url": "https://github.com/RPCS3/rpcs3/pull/20266",
+          "source": "RPCS3 merged PR",
+          "publisher": "RPCS3/rpcs3",
+          "timestamp_basis": "github_pr_merged",
+          "published_utc": "2026-12-29T07:49:36+00:00",
+          "title": "Merged PR #20266: build: update LLVM version required by CMake"
+        }
+      ]
+    },
+    {
+      "id": "67878775787babcabcebf457",
+      "topic": "racing_games",
+      "title": "The Story Behind Gran Turismo&#8217;s Funky Menu Music",
+      "url": "https://www.gtplanet.net/the-story-behind-gran-turismos-funky-menu-music-20261228",
+      "source": "GTPlanet",
+      "publisher": "GTPlanet",
+      "description": "Isamu Ohira, the composer behind Gran Turismo's classic menu and dealership music, has been sharing the stories behind his work on X...",
+      "published_utc": "2026-12-28T19:22:59+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://www.gtplanet.net/the-story-behind-gran-turismos-funky-menu-music-20261228",
+          "source": "GTPlanet",
+          "publisher": "GTPlanet",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T19:22:59+00:00",
+          "title": "The Story Behind Gran Turismo&#8217;s Funky Menu Music"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T14:22:59-05:00",
+      "article_modified_raw": "2026-12-28T14:30:09-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "c45d4b0eb231f768e47e7954",
+      "topic": "handhelds",
+      "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference",
+      "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "We benchmark Final Fantasy XIV: Evercold on 14 GPU configurations, compare both High presets and test Maximum with and without DLSS from 1080p to 4K.",
+      "published_utc": "2026-12-28T16:26:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T16:26:00+00:00",
+          "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Final-Fantasy-XIV-Evercold-benchmarks-Picking-the-right-High-preset-can-make-an-18-fps-difference.1490273.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T16:26:00+00:00",
+          "title": "Final Fantasy XIV: Evercold benchmarks – Picking the right High preset can make an 18 fps difference"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T17:26:00+01:00",
+      "article_modified_raw": "2026-12-28T17:26:07+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "f5ac01678cb5e1af276ad99b",
+      "topic": "handhelds",
+      "title": "A New Pokémon TCG Advance Fan Game Is Here For Your GBA",
+      "url": "https://retrododo.com/a-new-pokemon-tcg-advance-fan-game-is-here-for-your-gba",
+      "source": "Retro Dodo",
+      "publisher": "Retro Dodo",
+      "description": "If you spent far too many hours glued to the Pokémon Trading Card Game on your Game Boy Color, you've probably wondered what a Game Boy Advance sequel would have looked like, because I damn well have. Well, a developer known as Adoomie wondered the same thing and decided to build it with some AI-assistance. Pokémon TCG Advanced is a fan-made game b",
+      "published_utc": "2026-12-28T16:56:10+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrododo.com/a-new-pokemon-tcg-advance-fan-game-is-here-for-your-gba",
+          "source": "Retro Dodo",
+          "publisher": "Retro Dodo",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T16:56:10+00:00",
+          "title": "A New Pokémon TCG Advance Fan Game Is Here For Your GBA"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T16:56:10.000Z",
+      "article_modified_raw": "2026-12-29T12:29:09.000Z",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "df864eee11a701d295b3465d",
+      "topic": "racing_games",
+      "title": "CarX Rally jumps into PC early access February ‘27",
+      "url": "https://traxion.gg/carx-rally-jumps-into-pc-early-access-february-27",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "The purported rally simulation arrives with an extensive damage system on 15th February 2027.",
+      "published_utc": "2026-12-28T16:54:48+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://traxion.gg/carx-rally-jumps-into-pc-early-access-february-27",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T16:54:48+00:00",
+          "title": "CarX Rally jumps into PC early access February ‘27"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T16:54:48+00:00",
+      "article_modified_raw": "2026-12-28T16:54:53+00:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "656e9921b93a92e11b71e40d",
+      "topic": "racing_games",
+      "title": "How Porsche Carrera Cup GB driver Jonathan Moore uses sim racing to support his sportscar career ",
+      "url": "https://traxion.gg/how-porsche-carrera-cup-gb-driver-jonathan-moore-uses-sim-racing-to-support-his-sportscar-career",
+      "source": "Traxion",
+      "publisher": "Traxion",
+      "description": "Traxion spoke with Porsche Carrera Cup GB driver Jonathan Moore about how he uses sim racing to support his real-world motorsport career.",
+      "published_utc": "2026-12-29T06:00:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "レースゲーム候補",
+      "sources": [
+        {
+          "url": "https://traxion.gg/how-porsche-carrera-cup-gb-driver-jonathan-moore-uses-sim-racing-to-support-his-sportscar-career",
+          "source": "Traxion",
+          "publisher": "Traxion",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T06:00:00+00:00",
+          "title": "How Porsche Carrera Cup GB driver Jonathan Moore uses sim racing to support his sportscar career "
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T06:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "3a8c60766c68e3f3c473c033",
+      "topic": "handhelds",
+      "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?",
+      "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "We benchmark Strange Brigade on laptops and desktop PCs from 720p to 4K and compare the Medium, High and Ultra presets at 1080p across 1,490 configurations.",
+      "published_utc": "2026-12-29T11:51:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T11:51:00+00:00",
+          "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Strange-Brigade-benchmarks-Which-GPUs-can-hit-60-fps-at-1080p-1440p-and-4K.1490938.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T11:51:00+00:00",
+          "title": "Strange Brigade benchmarks – Which GPUs can hit 60 fps at 1080p, 1440p and 4K?"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T12:51:00+01:00",
+      "article_modified_raw": "2026-12-29T12:51:40+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "e801a32738a8d26d14f3400a",
+      "topic": "handhelds",
+      "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming",
+      "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "It’s a good time to be an Android gamer. More gaming tablets are coming to market, making high-performance gaming on Android easier to find. Vivo aims to set a new standard with the iQOO Pad Ultra: an especially slim tablet that still packs a cooling fan and plenty of power. We take a closer look.",
+      "published_utc": "2026-12-29T11:01:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T11:01:00+00:00",
+          "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming"
+        },
+        {
+          "url": "https://www.notebookcheck.net/Vivo-iQOO-Pad-Ultra-tablet-review-A-slim-powerhouse-for-Android-gaming.1489968.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T11:01:00+00:00",
+          "title": "Vivo iQOO Pad Ultra tablet review – A slim powerhouse for Android gaming"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T12:01:00+01:00",
+      "article_modified_raw": "2026-12-29T16:45:00+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "8b3985a417af59e082ed0a0a",
+      "topic": "handhelds",
+      "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review",
+      "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
+      "source": "Notebookcheck Handheld",
+      "publisher": "Notebookcheck Handheld",
+      "description": "We test the MSI Crosshair 16 Max HX with a Core Ultra 9 275HX and a GeForce RTX 5070. How does this 16-inch gaming laptop stack up against the competition?",
+      "published_utc": "2026-12-29T07:27:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
+          "source": "Notebookcheck Handheld",
+          "publisher": "Notebookcheck Handheld",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T07:27:00+00:00",
+          "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review"
+        },
+        {
+          "url": "https://www.notebookcheck.net/What-does-12-GB-of-VRAM-do-for-the-RTX-5070-MSI-Crosshair-16-Max-HX-gaming-laptop-review.1488334.0.html",
+          "source": "Notebookcheck mobile",
+          "publisher": "Notebookcheck mobile",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T07:27:00+00:00",
+          "title": "What does 12 GB of VRAM do for the RTX 5070? MSI Crosshair 16 Max HX gaming laptop review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T08:27:00+01:00",
+      "article_modified_raw": "2026-12-29T08:27:00+01:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "054570fbc4e4ae9ccbfc5c23",
+      "topic": "handhelds",
+      "title": "Odin 3 Portal: An Ergonomics Review",
+      "url": "https://retrohandhelds.gg/odin-3-portal-an-ergonomics-review",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "Ayn didn't exactly shake up the market with the AYN Odin 3 Portal, but this might be some of AYNs best engineering and ergonomics yet!",
+      "published_utc": "2026-12-29T14:00:00+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/odin-3-portal-an-ergonomics-review",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-29T14:00:00+00:00",
+          "title": "Odin 3 Portal: An Ergonomics Review"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T09:00:00-05:00",
+      "article_modified_raw": "2026-12-29T09:00:12-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "98991ab84a7a3d7d2b7da7ec",
+      "topic": "handhelds",
+      "title": "AYASpace 2 v0.4.2 Brings New Display Settings, High Res Text and More",
+      "url": "https://retrohandhelds.gg/ayaspace-2-v0-4-2-brings-new-display-settings-high-res-text-and-more",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "Ayaneo is back with an update to their AYASpace 2 software. With usability upgrades, smoother performance, and nice quality of life changes. Is it worth trying?",
+      "published_utc": "2026-12-28T18:18:05+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/ayaspace-2-v0-4-2-brings-new-display-settings-high-res-text-and-more",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T18:18:05+00:00",
+          "title": "AYASpace 2 v0.4.2 Brings New Display Settings, High Res Text and More"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T13:18:05-05:00",
+      "article_modified_raw": "2026-12-28T13:18:13-05:00",
+      "enrichment": "article_metadata"
+    },
+    {
+      "id": "f404170aaf377bec0ca60d3e",
+      "topic": "handhelds",
+      "title": "AYANEO Pocket PLAY Rises From the Ashes, Coming to Kickstarter Next Month",
+      "url": "https://retrohandhelds.gg/ayaneo-pocket-play-rises-from-the-ashes-coming-to-kickstarter-next-month",
+      "source": "Retro Handhelds",
+      "publisher": "Retro Handhelds",
+      "description": "AYANEO's modern take on the Xperia Play is finally approaching launch, with a new processor and an ambitious software experience built around AYANEO OS.",
+      "published_utc": "2026-12-28T16:35:31+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "article_published",
+      "link_role": "source_article",
+      "date_quality": "article_metadata",
+      "triage": "priority",
+      "triage_reason": "ハンドヘルド候補",
+      "sources": [
+        {
+          "url": "https://retrohandhelds.gg/ayaneo-pocket-play-rises-from-the-ashes-coming-to-kickstarter-next-month",
+          "source": "Retro Handhelds",
+          "publisher": "Retro Handhelds",
+          "timestamp_basis": "article_published",
+          "published_utc": "2026-12-28T16:35:31+00:00",
+          "title": "AYANEO Pocket PLAY Rises From the Ashes, Coming to Kickstarter Next Month"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-28T11:35:31-05:00",
+      "article_modified_raw": "2026-12-28T11:35:34-05:00",
+      "enrichment": "article_metadata"
     }
   ],
   "date_unknown": [],

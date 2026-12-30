@@ -1,12 +1,12 @@
-# WEC / 2026-12-29 / 候補 1–10
+# WEC / 2026-12-30 / 候補 1–10
 
-- [Rockenfeller: ELMS Program “Elevated” Ford Hypercar Effort](https://sportscar365.com/lemans/elms/rockenfeller-elms-program-elevated-ford-hypercar-effort-to-new-level) — Sportscar365｜優先｜2026-12-28T15:00:32+00:00 UTC｜feed_published
-- [2026 DSC Awards: Livery of the Year](https://www.dailysportscar.com/2026/12/28/2026-dsc-awards-livery-of-the-year.html) — DailySportscar｜要確認｜2026-12-28T16:07:46+00:00 UTC｜article_metadata
-- [2026 Goodbyes… The Alpine Endurance Team](https://www.dailysportscar.com/2026/12/29/2026-goodbyes-the-alpine-endurance-team.html) — DailySportscar｜要確認｜2026-12-29T10:52:48+00:00 UTC｜article_metadata
-- [2026 Pictures of The Year: Keith Rizzo](https://www.dailysportscar.com/2026/12/29/2026-pictures-of-the-year-keith-rizzo.html) — DailySportscar｜要確認｜2026-12-29T10:10:52+00:00 UTC｜article_metadata
-- [DSC&#8217;s 2026 Christmas Quiz: Day 2, IMSA Racing](https://www.dailysportscar.com/2026/12/29/dsc-2026-christmas-quiz-day-2-imsa-racing.html) — DailySportscar｜要確認｜2026-12-29T12:58:57+00:00 UTC｜article_metadata
-- [Genesis Driver Jaminet Rejoins Porsche Penske for Enduros](https://sportscar365.com/imsa/iwsc/jaminet-rejoins-porsche-penske-for-gtp-enduros) — Sportscar365｜要確認｜2026-12-29T12:00:46+00:00 UTC｜feed_published
-- [JTR Confirms Three-Car Porsche Carrera Cup Lineup](https://sportscar365.com/imsa/porsche-carrera-cup-na/jtr-confirms-three-car-porsche-carrera-cup-lineup) — Sportscar365｜要確認｜2026-12-28T17:27:46+00:00 UTC｜feed_published
-- [Power Lands Last-Minute Rolex 24 Drive With 13 Autosport](https://sportscar365.com/imsa/iwsc/power-lands-last-minute-rolex-24-drive-with-13-autosport) — Sportscar365｜要確認｜2026-12-29T13:00:58+00:00 UTC｜feed_published
-- [Watch ‘The Measure, What it Takes to Compete at Le Mans’](https://sportscar365.com/lemans/wec/watch-the-measure-what-it-takes-to-compete-at-le-mans) — Sportscar365｜要確認｜2026-12-29T05:01:11+00:00 UTC｜feed_published
-- [Will Power Lands Daytona Drive With 13 Autosport](https://www.dailysportscar.com/2026/12/29/will-power-lands-daytona-drive-with-13-autosport.html) — DailySportscar｜要確認｜2026-12-29T13:03:31+00:00 UTC｜article_metadata
+- [2026 Pictures Of The Year: Pedro](https://www.dailysportscar.com/2026/12/30/2026-pictures-of-the-year-peter-pedro-may.html) — DailySportscar｜要確認｜2026-12-30T08:22:39+00:00 UTC｜article_metadata
+- [DSC Awards 2026: Prototype Driver Of The Year](https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year-2.html) — DailySportscar｜要確認｜2026-12-29T15:20:44+00:00 UTC｜feed_published｜同一話題候補 cf50e486faeb
+- [DSC Awards 2026: Prototype Driver Of The Year](https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year.html) — DailySportscar｜要確認｜2026-12-29T15:20:44+00:00 UTC｜article_metadata｜同一話題候補 cf50e486faeb
+- [Hypercar Was Always Saucy’s “Goal” After Open-Wheel Switch](https://sportscar365.com/lemans/wec/saucys-goal-was-to-make-it-to-hypercar-following-sports-car-switch) — Sportscar365｜要確認｜2026-12-30T13:20:29+00:00 UTC｜feed_published
+- [Manthey At 30: Building A Future Beyond The Racetrack](https://www.dailysportscar.com/2026/12/30/manthey-at-30-building-a-future-beyond-the-racetrack.html) — DailySportscar｜要確認｜2026-12-30T12:53:13+00:00 UTC｜article_metadata
+- [Max Verstappen manager shares clear position on Le Mans entry](https://racingnews365.com/max-verstappen-manager-shares-clear-position-on-le-mans-entry) — RacingNews365｜要確認｜2026-12-30T10:00:00+00:00 UTC｜feed_published
+- [Sportscar365’s Manufacturer of the Year](https://sportscar365.com/review/sportscar365s-manufacturer-of-the-year-7) — Sportscar365｜要確認｜2026-12-30T13:25:27+00:00 UTC｜feed_published
+- [Stewart &#038; Samantha Cox To Retain Control Of APR In IMSA After Ownership Change](https://www.dailysportscar.com/2026/12/30/stewart-samantha-cox-to-stay-on-with-apr-after-ownership-change.html) — DailySportscar｜要確認｜2026-12-30T12:40:17+00:00 UTC｜article_metadata
+- [Wheelhouse Confirms Singler, McKeever, Farley for 2027 Lineup](https://sportscar365.com/imsa/mustang-challenge-na/wheelhouse-confirms-singler-mckeever-farley-for-2027-lineup) — Sportscar365｜要確認｜2026-12-29T18:41:57+00:00 UTC｜feed_published
+- [Inside MX-5 Cup: Wallis builds on Mazda Shootout success with Le Mans ambitions - RACER - Racing News](https://news.google.com/rss/articles/CBMitgFBVV95cUxQZWcxM2lVb0pSdzE5dXd2VERjUjY3Mk1kWVpzSUZYZ0VUUnJNZ1JGN0xBb0dYdFp5c3J2SGFTaEFQOEZFSmk5Rk9TeHdhS2dKVVBibkJwRFdueGRaSE10UUdMWmN1OS00eFVhTjVub3BwTWJNUkg2bU9wYjlzeHhaaWs3QWo2ZWFTT2dhcWNPaFdzaUFQeVNxMlFRTlBzNHU3Y0VQcmxjdzFkbFp1Z2diRnBHNTlhdw?oc=5) — RACER｜要確認｜2026-12-29T20:24:00+00:00 UTC｜discovery_index

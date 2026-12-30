@@ -1,6 +1,4 @@
-# Super GT / 2026-12-29 / 候補 1–4
+# Super GT / 2026-12-30 / 候補 1–2
 
-- [Team & Driver - Super GT](https://news.google.com/rss/articles/CBMicEFVX3lxTE5keU4wc1FFc2NsLW95aER1RGNodFljSHpXdmpseEM5bnZxYS1MQ2tlb0FOWDczc3M0ZG1SbUxSdTNfNlNpdE1CU2NNZTh1NlFUNjdxODVHQVZxSHBrSGZ2ZnN3dHF4akw2ZW9iazc4MS0?oc=5) — Super GT Official｜要確認｜2026-12-29T08:15:28+00:00 UTC｜discovery_index
-- [チーム&ドライバー紹介 - Super GT](https://news.google.com/rss/articles/CBMibEFVX3lxTE5jejViX1dJSGdmbHg3YUd6QXVGOHY4SzU5NGRCSjJVRjFmTTYxem43TDJ4eGZSa2VtQWVpMGZ1T2E5VWowblRIUk9ROU5FNDhtYVltRi1Bcms4V2VrY2x1dnpfUVpHRzRFenNhWg?oc=5) — Super GT Official｜要確認｜2026-12-29T07:46:50+00:00 UTC｜discovery_index
-- [富士の大クラッシュに最多アクセス。新体制やカレンダーなど“変化”にも高い関心／2026年スーパーGT記事ランキング - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xdGJETjJRaktFQkVIY1hlQWo2bEVCVlVENWVpQks1Umxxenp3RzlmR2NZejZrZGk4T1Q0VS1IUU9sWTdmc1RyTGQxN3g5Zw?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T06:00:00+00:00 UTC｜discovery_index｜同一話題候補 5c2bb7e770dc
-- [富士の大クラッシュに最多アクセス。新体制やカレンダーなど“変化”にも高い関心／2026年スーパーGT記事ランキング - autosport web](https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzMzNvMlBJb05BcEhiQjVVWVBwVUpPaG5mcHc5NXpKUW5JbWdNSDRmWGdjbV9OV1k4b09fX1NpUXMyQXUzRFhFMXhkLXpQcVRx?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T06:00:00+00:00 UTC｜discovery_index｜同一話題候補 5c2bb7e770dc
+- [2026 Goodbyes&#8230; SUPER GT&#8217;s Tyre Competition](https://www.dailysportscar.com/2026/12/30/2026-goodbyes-super-gts-tyre-competition.html) — DailySportscar｜要確認｜2026-12-30T10:21:51+00:00 UTC｜article_metadata
+- [新エンジンや新車、注目カラーに関心集まる。可夢偉の初心者マークもランクイン／2026年スーパーGTフォトランキング - autosport web](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydGJzbFp2MDJscWhmSmV3SHNyUlRHWVdRdzFLWi1TeDJoNXE3X3MxVEFPZ1c2ZDVuN1h4RjF5NTdQMGpGYUhlLUZuemdSUQ?oc=5) — AUTOSPORT web｜要確認｜2026-12-30T06:00:00+00:00 UTC｜discovery_index
