@@ -3,11 +3,15 @@ on:
   workflow_dispatch:
     inputs:
       scope:
-        description: 'all / core / retry (previous failed, partial or deferred sources)'
+        description: 'all / core / retry / rescue (external morning check)'
         required: true
         default: all
         type: choice
-        options: [all, core, retry]
+        options: [all, core, retry, rescue]
+      target_jst:
+        description: 'rescue only: previous JST date YYYY-MM-DD'
+        type: string
+        required: false
   schedule:
     # UTC; JST 00:11 prefetch, 00:47 all, 03:17/05:27 rescue or core, 06:18 core-plus-retry.
     - cron: '17 0,6,12 * * *'
@@ -32,19 +36,31 @@ jobs:
         with:
           ref: main
           persist-credentials: true
+          fetch-depth: ${{ inputs.scope == 'rescue' && 12 || 1 }}
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python -m pip install --disable-pip-version-check -r requirements.txt
       - name: Verify collector tests before collection
         run: python -m unittest discover -s tests -v
-      - name: Fetch and compile
+      - name: Check external wake-up
+        id: wake
+        if: github.event_name == 'workflow_dispatch' && inputs.scope == 'rescue'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_JST: ${{ inputs.target_jst }}
+        run: python external_start.py "$TARGET_JST"
+      - name: Fetch and compile
+        if: inputs.scope != 'rescue' || steps.wake.outputs.action == 'collect'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_JST: ${{ inputs.target_jst }}
           REQUESTED_SCOPE: ${{ inputs.scope }}
           SCHEDULE: ${{ github.event.schedule }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "$REQUESTED_SCOPE" = 'rescue' ]; then
+            python collector.py --date "$TARGET_JST" --scope all --search-budget 64 --enrich-limit 140
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python collector.py --scope "${REQUESTED_SCOPE:-all}" --search-budget 48
           else
             # Use the scheduled day unless the runner is rescuing a missing morning pack.
@@ -60,6 +76,7 @@ jobs:
           fi
       - name: Commit updated public candidate index
         id: collection
+        if: inputs.scope != 'rescue' || steps.wake.outputs.action == 'collect'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -83,12 +100,13 @@ jobs:
             echo 'No changes'
           fi
       - name: Publish Work reference
-        if: steps.collection.outputs.scope == 'all'
-        continue-on-error: true
+        if: steps.collection.outputs.scope == 'all' || steps.wake.outputs.action == 'publish'
+        continue-on-error: ${{ inputs.scope != 'rescue' }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          COLLECTION_SHA: ${{ steps.collection.outputs.sha }}
-          COLLECTION_PUBLISHED_AT: ${{ steps.collection.outputs.published_at }}
+          MODE: ${{ inputs.scope == 'rescue' && 'repair' || 'early' }}
+          COLLECTION_SHA: ${{ steps.collection.outputs.sha || steps.wake.outputs.sha }}
+          COLLECTION_PUBLISHED_AT: ${{ steps.collection.outputs.published_at || steps.wake.outputs.published_at }}
         run: |
-          bash scripts/publish_work_reference.sh early \
+          bash scripts/publish_work_reference.sh "$MODE" \
             --sha "$COLLECTION_SHA" --published-at "$COLLECTION_PUBLISHED_AT"

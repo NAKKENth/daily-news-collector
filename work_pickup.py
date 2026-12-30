@@ -537,14 +537,16 @@ def freeze_one_day_input(root, day, selected, now):
 
 def publish(root, day, by_day, mode, now, run=None, clock=None, *, snapshots=None):
     pin_path = root / 'data/work/pickup' / f'{day}.json'
-    if mode in ('pin', 'early'):
+    if mode in ('pin', 'early', 'repair'):
         if pin_path.exists():
-            print(f'Pickup already fixed for {day}')
-            return
+            from external_start import protected
+            if mode != 'repair' or protected(pin_path.read_bytes(), day):
+                print(f'Pickup already fixed for {day}')
+                return
         cutoff = utc_clock(day, 5, 45)
         if snapshots is None:
             snapshots = list(history(by_day[day], latest=cutoff)) if now < utc_clock(day, 6, 0) else []
-        picked = pickup_record(day, snapshots, clock() if clock else now, run, early=mode == 'early')
+        picked = pickup_record(day, snapshots, clock() if clock else now, run, early=mode in ('early', 'repair'))
         if picked is None:
             return
         selected = next((x for x in snapshots if x['sha'] == picked['sha']), None)
@@ -604,7 +606,7 @@ def publish_completed_collection(root, day, grouped, now, receipt, clock=None):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode', choices=['early', 'pin', 'delta'])
+    parser.add_argument('mode', choices=['early', 'pin', 'delta', 'repair'])
     parser.add_argument('--ref', default='origin/main')
     parser.add_argument('--state', type=Path, required=True)
     parser.add_argument('--run', type=int, required=True)
@@ -618,7 +620,7 @@ def main():
         return datetime.now(UTC)
 
     receipt = {'id': args.run, 'attempt': args.attempt}
-    if args.mode == 'early':
+    if args.mode in ('early','repair'):
         if not args.sha or not args.published_at:
             parser.error('early requires --sha and --published-at')
         day = day_from_commit(args.sha)
@@ -630,7 +632,7 @@ def main():
         # belongs to the fetched public main and validate its complete pack.
         git('merge-base', '--is-ancestor', args.sha, args.ref)
         package = verify_snapshot(lambda path: commit_file(args.sha, path), day, args.published_at)
-        publish(args.state, day, {}, 'early', now, receipt, clock,
+        publish(args.state, day, {}, args.mode, now, receipt, clock,
                 snapshots=[dict(package, sha=args.sha, published=args.published_at)])
         return
     dispatched = dispatch_time(args.run)
