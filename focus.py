@@ -6,7 +6,20 @@ from unicodedata import normalize
 from work_prepare import headline
 from work_v04 import direct, clean
 
-POLICY = "focus1"
+POLICY = "focus2"
+SUPPORTED = ("focus1", POLICY)
+# Keep support sunset notices and material product changes above generic help pages.
+SUNSET = (r'\bend(?:s|ing|ed)? (?:of )?(?:[\w.+-]+ ){0,6}support\b|'
+          r'\bsupport (?:for .{1,80}? )?(?:will end|ends|ending|has ended|is ending)\b|'
+          r'\b(?:no longer support(?:ed|s)?|drops? support|sunsets?|end of life)\b|'
+          r'サポート.{0,20}終了|(?:提供|サービス|対応)終了')
+AI_CHANGE = (r'\b(?:usage|rate|message|credit|token) limits?\b|'
+             r'\b(?:changes? to|updates? to|updated|new|revised|increased?|reduced?) (?:[\w.+-]+ ){0,4}'
+             r'(?:pricing|prices?|limits?|plans?|features?|requirements?|availability)\b|'
+             r'\b(?:pricing|prices?|limits?|plans?|requirements?|availability) (?:changes?|updates?|increases?|decreases?|cuts?)\b|'
+             r'\b(?:introduces?|adds?|removes?|retires?|discontinues?|rolls? out|now supports?|deprecat\w+)\b|'
+             r'利用上限|利用制限|(?:料金|価格|プラン|動作環境|対応機種|対応OS|システム要件).{0,10}(?:改定|変更|追加|拡大|縮小)|'
+             r'新機能|機能.{0,12}(?:追加|廃止|終了)|提供開始')
 HARDWARE = r'価格|値下げ|発売|予約|新機種|新型|搭載|スペック|筐体|SoC|RAM|OLED|寸法|リコール|\b(?:prices?|pricing|costs?|pre.?orders?|hardware|specs|powered by|ships with|handheld PC|recall|chipset|snapdragon|prototype|teardown|battery capacity)\b|[$€£¥]\d'
 IMPORTANT = r'脆弱性|緊急|重大|起動不能|障害|データ消失|サポート終了|不具合|修正|回収|リコール|CVE-\d|critical|emergency|outage|regression|data loss|won.t boot|end of support|zero.day|security|blue screen|BSOD|breaks|recall'
 EVENT = r'発表|発売|公開|価格|新型|予約|撤退|参戦|移籍|契約|終了|新機能|大型|改定|提供開始|新規|復刻|コラボ|major|launch|unveil|introduc|release|announc|delist|discontinu|shutdown|new model|adds support|price|leak|rumou?r|contract|regulation|signs|result|line.up|penalty|Sakana AI'
@@ -16,7 +29,7 @@ CPU = r'CPU|GPU|プロセッサ|グラフィック(?:ス|カード|ボード)|pr
 OTHER = r'キーボード|マウス|電源|モニター|メモリ|マザーボード|コントローラー|イヤホン|ヘッドホン|\b(?:mouse|keyboard|monitor|display|power supply|PSU|motherboard|cooler|fan|chassis|case|SSD|HDD|DDR[45]|controller|headphones?|earbuds?|IEMs?|DAC)\b'
 FORUM = r'head-fi|audio science review|developer forums|microsoft (?:q&a|learn)|community|support forum'
 
-def classify(group, entry, recovery=False):
+def classify(group, entry, recovery=False, *, policy=POLICY):
     r = entry['candidate']
     t = normalize('NFKC', headline(r)).casefold()
     desc = clean(r.get('description')).casefold()
@@ -72,6 +85,9 @@ def classify(group, entry, recovery=False):
         if re.search(r'メンテナンス|イベント|復刻|コラボ|maintenance|event|collab|rerun',t+' '+desc,re.I):
             return 'main',''
         return 'extra','check_game_schedule'
+    if policy == POLICY and group in ('ai','pc_hardware'):
+        if has(SUNSET) or (group=='ai' and has(AI_CHANGE)):
+            return 'main',''
     if has(IMPORTANT) or entry.get('change') or r.get('timestamp_basis')=='page_change_observed':
         return 'main',''
     if group=='pc_hardware' and (has(r'ノート|laptop|notebook') and has(r'review|レビュー') and not has(r'CPU性能|GPU性能|processor test|GPU review|CPU review|GPUレビュー|CPUレビュー|GPU test|VRAM|CPU test|performance|ベンチマーク')):
@@ -98,10 +114,11 @@ def event_key(name):
         return ('model',re.sub(r'[- ]','',models[0]),stages[0],tuple(sorted(re.findall(r'\d+|米国|国内|海外|\b(?:us|jp|eu|japan|china)\b',name))))
     return ('headline',tuple(sorted(re.findall(r'[\w+%$¥€.-]+',name.replace('–',' ').replace('—',' ')))))
 
-def split(group, rows, stats, recovery):
+def split(group, rows, stats, recovery, *, policy=POLICY):
+    monitors = {}
     main, extra, bundles = [], [], defaultdict(list)
     for e in rows:
-        route, reason = classify(group,e,recovery)
+        route, reason = classify(group,e,recovery,policy=policy)
         cid, r = e['candidate_id'],e['candidate']
         if route=='park':
             stats['parked'][cid]=reason
@@ -109,6 +126,17 @@ def split(group, rows, stats, recovery):
         if route=='extra':
             extra.append((e,reason))
             continue
+        # Share the lookup, never conflate dated reports or confirmed changes.
+        # Every original ID and observation stays available in the audit.
+        if (policy == POLICY and r.get('timestamp_basis') == 'page_change_observed'
+                and direct(r) and not r.get('date_jst') and not r.get('published_utc')
+                and not recovery and not e.get('change')):
+            key = (e['topic'], r['url'])
+            first = monitors.setdefault(key, cid)
+            if first != cid:
+                stats['aliases'].setdefault(first, []).append(cid)
+                stats['alias_types'][first] = 'monitor_observations'
+                continue
         main.append(e)
         # Share research for matching reports. Keep each source and fact addressable.
         name = normalize('NFKC',headline(r)).casefold()

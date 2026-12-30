@@ -1,9 +1,14 @@
 """Read-only delivery check using the dated record and immutable collection."""
+from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 import json, os, re, tempfile
 from work_pickup import (JST, UTC, DOMAINS, api, completed_step, commit_file, git,
                          utc, utc_clock, usable_record, verify_snapshot, carry_routes)
+
+def usable_source(h):
+    return (h['status'] in ('ok','empty') or bool(h.get('direct_methods'))
+            or h.get('search_status') in ('ok','empty'))
 
 def summary(index, manifest):
     health={h['source_id']:h for h in manifest['source_health']}
@@ -18,10 +23,16 @@ def summary(index, manifest):
         n=d['confirmation_units']
         routes=[health[s['id']] for s in catalog if s['id'] in health and owner(s)==k
                 and health[s['id']]['status'] not in ('manual','skipped')]
-        good=sum(h['status'] in ('ok','empty') or bool(h.get('direct_methods'))
-                 or h.get('search_status') in ('ok','empty') for h in routes)
+        good=sum(map(usable_source,routes))
         item=dict(raw=d['candidate_count'],primary=n,extra=d.get('supplement_count',0),
                   aliases=sum(map(len,d.get('aliases',{}).values())),parked=len(d.get('parked',{})),
+                  monitor_merged=sum(len(ids) for cid,ids in d.get('aliases',{}).items()
+                                     if d.get('alias_types',{}).get(cid)=='monitor_observations'),
+                  parked_reasons=dict(Counter(d.get('parked',{}).values())),
+                  extra_reasons=dict(Counter(d.get('supplement_ids',{}).values())),
+                  working_percent=round(100*good/len(routes),1) if routes else None,
+                  source_status=dict(Counter(h['status'] for h in routes)),
+                  unavailable_ids=sorted(h['source_id'] for h in routes if not usable_source(h)),
                   chars=d['markdown']['chars'],attempted=len(routes),working=good,
                   direct_percent=round(100*d['direct_count']/n,1) if n and 'direct_count' in d else None)
         if n+item['extra']+item['aliases']+item['parked']!=item['raw']:
@@ -99,6 +110,18 @@ def check(day,out):
             if pin['carryover_index']['path']!=folder+'/index.json' or carry_routes(Path(tmp),pin,day)!=pin['delivery']['carry']:
                 raise ValueError('carryover mismatch')
 
+def audit_state(audits,day):
+    # workflow_dispatch is evidence of a request, not proof of its origin.
+    matching=[r for r in audits if r.get('display_title')=='delivery / workflow_dispatch / '+str(day)
+              and r.get('head_branch','main')=='main']
+    if any(r.get('conclusion')=='success' for r in matching):
+        return 'success'
+    if not matching:
+        return 'missing'
+    if any(not r.get('conclusion') and r.get('status')!='completed' for r in matching):
+        return 'pending'
+    return 'failed'
+
 def main():
     now=datetime.now(UTC)
     day=now.astimezone(JST).date()-timedelta(days=1)
@@ -109,14 +132,24 @@ def main():
     if os.getenv('AUTH_WARNING')=='expiring':out['alerts'].append('renew watchdog token within 7 days')
     try:
         if not os.getenv('TARGET_DAY'):
-            audits=api('actions/workflows/news-health.yml/runs?event=workflow_dispatch&per_page=10')['workflow_runs']
-            if any(r['display_title']=='delivery / workflow_dispatch / '+str(day)
-                   and r['conclusion']=='success' for r in audits):
+            try:
+                audits=api('actions/workflows/news-health.yml/runs?event=workflow_dispatch&branch=main&per_page=30')['workflow_runs']
+                state=audit_state(audits,day)
+            except Exception:
+                # A failed history lookup must not suppress the data check.
+                state='unknown'
+            out['external_audit']=state
+            if state=='success':
                 print('Already verified by external check')
                 return
-            # Activate heartbeat monitoring only after the first deployed external audit.
-            if audits and not any(r['display_title']=='delivery / workflow_dispatch / '+str(day) for r in audits):
-                out['alerts'].append('external audit missing: check Cron, token and dispatch availability')
+            out['alerts'].append({
+                'missing':'06:05 audit request not found at backup check; check Cron, token or dispatch delay',
+                'pending':'06:05 audit queued or running at backup check',
+                'failed':'06:05 audit did not succeed; inspect its run',
+                'unknown':'06:05 audit history unavailable',
+            }[state])
+        else:
+            out['external_audit']='dispatched'
         runs=api('actions/workflows/collect.yml/runs?branch=main&per_page=100')['workflow_runs']
         out['runs']=timing(runs,day,now)
         out['rescue_requests']=sum(r['rescue'] for r in out['runs'])

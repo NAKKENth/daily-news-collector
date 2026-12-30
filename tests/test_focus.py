@@ -99,6 +99,12 @@ class FocusTests(unittest.TestCase):
         with self.assertRaises(ValueError):w.verify_snapshot(files.__getitem__,day,now)
 
     def test_full_final_audit(self):
+        self._verify_final_audit('focus1')
+
+    def test_current_final_audit(self):
+        self._verify_final_audit(focus.POLICY)
+
+    def _verify_final_audit(self,policy):
         f=fixture.PublicationTests('test_index_hashes_rows_and_legacy_compatibility')
         f.setUp()
         self.addCleanup(f.doCleanups)
@@ -106,7 +112,7 @@ class FocusTests(unittest.TestCase):
         now=w.utc_clock(day,4,5)
         f.state.update(generated_at_utc=w.utc_clock(day,4,0).isoformat(),scope='all',
                        catalog_sources=len(f.sources),overall_status='partial',
-                       collector_version='0.7.1',selection_policy='focus1')
+                       collector_version='0.7.1',selection_policy=policy)
         f.write(f.report/'coverage.json',{'generated_at_utc':f.state['generated_at_utc'],'sources':[]})
         files={'data/latest/manifest.json':json_text(dict(f.state,work_four_domains=f.publish())).encode()}
         folder=w.archive_path(str(day))
@@ -137,3 +143,95 @@ class FocusTests(unittest.TestCase):
             self.assertIn(source,acq.supplemental_sources(db,3600))
             self.assertNotIn(source,acq.supplemental_sources(db,86500))
             self.assertTrue(acq.with_feed(dict(id=source,kind='news'))['search_supplement'])
+
+class FirstDeliveryTests(unittest.TestCase):
+    def test_backup_states(self):
+        day=date(2026,12,30)
+        record=dict(display_title='delivery / workflow_dispatch / 2026-12-30',
+                    head_branch='main',status='completed',conclusion='success')
+        for runs,expected in [
+                ([], 'missing'),
+                ([dict(record,head_branch='other')], 'missing'),
+                ([dict(record,display_title='delivery / workflow_dispatch / 2026-12-29')], 'missing'),
+                ([dict(record,status='queued',conclusion=None)], 'pending'),
+                ([dict(record,status='in_progress',conclusion=None)], 'pending'),
+                ([dict(record,conclusion='failure')], 'failed'),
+                ([dict(record,conclusion='cancelled')], 'failed'),
+                ([record], 'success')]:
+            self.assertEqual(health.audit_state(runs,day),expected)
+
+    def test_first_morning_backup_checks_delivery_even_without_history(self):
+        import contextlib, io, os
+        empty={'workflow_runs':[]}
+        for history,expected in [(empty,'missing'),(TimeoutError(),'unknown')]:
+            with tempfile.TemporaryDirectory() as folder, contextlib.chdir(folder), \
+                    patch.dict(os.environ,dict(TARGET_DAY='',AUTH_WARNING='',GITHUB_STEP_SUMMARY='step')), \
+                    patch.object(health,'datetime') as clock, patch.object(health,'check') as verify, \
+                    patch.object(health,'api',side_effect=[history,empty]),contextlib.redirect_stdout(io.StringIO()):
+                day=date(2026,12,30)
+                clock.now.return_value=w.utc_clock(day,6,23)
+                with self.assertRaises(SystemExit) as err:
+                    health.main()
+                self.assertEqual(err.exception.code,1)
+                verify.assert_called_once()
+                out=json.loads(Path('news-health.json').read_text())
+                self.assertEqual(out['external_audit'],expected)
+                self.assertEqual(out['day'],str(day))
+                self.assertIn('06:05',out['alerts'][0])
+
+    def test_help_changes_and_scope(self):
+        for title in ['End of Intel Mac support for ChatGPT and Codex',
+                      'Support for Intel Macs will end in January','ChatGPT usage limits',
+                      'Changes to ChatGPT pricing','Updated system requirements',
+                      'Codex removes an experimental feature','ChatGPTの料金プラン改定']:
+            e=entry('C1',title,publisher='OpenAI Help Center',topic='agents')
+            self.assertEqual(focus.classify('ai',e)[0],'main',title)
+        for title,route in [('Account settings','extra'),('New video generation features','park')]:
+            e=entry('C2',title,publisher='OpenAI Help Center',topic='agents')
+            self.assertEqual(focus.classify('ai',e)[0],route)
+        e=entry('C3','End of Intel Mac support for ChatGPT and Codex',publisher='OpenAI Help Center')
+        self.assertEqual(focus.classify('ai',e,policy='focus1')[0],'extra')
+
+    def test_monitor_aliases_preserve_originals_and_failures(self):
+        url='https://help.example/limits'
+        def monitor(i,**changes):
+            return entry('C%04d'%i,'Limits',publisher='Help',topic='plans_limits',
+                         **dict(dict(timestamp_basis='page_change_observed',url=url,
+                                     link_role='monitor_page',date_jst=None,published_utc=None,
+                                     date_quality='observed_change',description=str(i)),**changes))
+        rows=[monitor(i) for i in range(10)]
+        ctx=dict(catalog={'help':dict(topic='ai')},selection_policy='focus2',
+                 monitor_health=[dict(source_id='help',status=s,url=url) for s in ('changed','failed')])
+        def render(p):
+            return prepared_rows('ai',rows,'now','2026-12-30',dict(ctx,selection_policy=p),compact=True)
+        original=json.dumps(rows)
+        md,stats=render('focus2')
+        self.assertEqual(json.dumps(rows),original)
+        self.assertEqual(stats['confirmation_units'],1)
+        self.assertEqual(stats['aliases']['C0000'],[r['candidate_id'] for r in rows[1:]])
+        self.assertIn('観測計10件',md)
+        self.assertNotIn('補完候補 changed',md)
+        self.assertIn('補完候補 failed',md)
+        self.assertEqual(render('focus1')[1]['confirmation_units'],10)
+        rows.extend([monitor(11,url=url+'?region=jp'),monitor(12,date_jst='2026-12-30'),
+                     dict(monitor(13),topic='agents'),dict(monitor(14),change={'id':14})])
+        self.assertEqual(render('focus2')[1]['confirmation_units'],5)
+
+    def test_quality_counts(self):
+        d=dict(candidate_count=6,confirmation_units=1,supplement_count=1,
+               supplement_ids={'C6':'help'},aliases={'C1':['C2','C3']},
+               alias_types={'C1':'monitor_observations'},parked={'C4':'linux','C5':'linux'},
+               markdown={'chars':42})
+        index=dict(groups={g:dict(daily=d) for g in w.DOMAINS})
+        sources=[dict(id=str(i),topic='ai',group='pc_ai') for i in range(4)]
+        routes=[dict(source_id=str(i),status=status)
+                for i,status in enumerate(['empty','failed','skipped','manual'])]
+        with patch.object(Path,'read_text',return_value=json.dumps(dict(sources=sources))):
+            result=health.summary(index,dict(source_health=routes))
+        ai=result['ai']
+        self.assertEqual(ai['monitor_merged'],2)
+        self.assertEqual(ai['parked_reasons'],{'linux':2})
+        self.assertEqual(ai['extra_reasons'],{'help':1})
+        self.assertEqual(ai['working_percent'],50)
+        self.assertEqual(ai['unavailable_ids'],['1'])
+        self.assertIsNone(result['motorsport']['working_percent'])

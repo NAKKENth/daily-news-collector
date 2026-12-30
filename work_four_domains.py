@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 
 from work_domains import AI, DOMAINS, GAMES, PC, classify, investigation_lane
-from focus import POLICY, split
+from focus import POLICY, SUPPORTED, split
 from work_prepare import VERSION as PREP_VERSION, prepare, coverage_notes
 from work_v04 import (
     GROUP_TOPICS, canonical, clean, digest, direct, research_hint, stamp, title, write_parts,
@@ -307,9 +307,10 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False, co
     buckets = defaultdict(list)
     if compact:
         target = date.fromisoformat(day) - timedelta(days=int(recovery))
-    focused = compact and context.get('selection_policy') == POLICY
+    policy = context.get('selection_policy')
+    focused = compact and policy in SUPPORTED
     if focused:
-        selected, extra = split(group, selected, stats, recovery)
+        selected, extra = split(group, selected, stats, recovery, policy=policy)
         extra_name = group + ('_recovery' if recovery else '') + '_extra.md'
         appendix = [f'# {group} | {target} JST | 補完候補。該当項目に限り確認。']
         for member, reason in extra:
@@ -328,6 +329,8 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False, co
         alias_ids = stats['aliases'].get(cid, [])
         if alias_ids:
             label = '同見出し検索束（別事実は監査確認）' if stats['alias_types'][cid] == 'same_headline_search' else '同一原典候補'
+            if stats['alias_types'][cid] == 'monitor_observations':
+                label = f'同一ページの観測計{1+len(alias_ids)}件。原典確認は共有し、別の変更は区別'
             line += ' | ' + label + ' ' + ','.join(alias_ids)
         buckets[member['lane'], member['topic']].append((title(member['candidate']).casefold(), line))
     stem = group + ('_recovery' if recovery else '')
@@ -368,9 +371,13 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False, co
         if empty:
             lines.append('GitHub取得成功・対象期間の取得イベントなし（当該エンドポイントのみ）：' + ', '.join(empty))
         if group == AI:
+            represented = {m['candidate'].get('url') for m in selected
+                           if focused and policy == POLICY and m['candidate'].get('timestamp_basis') == 'page_change_observed'
+                           and direct(m['candidate'])}
             lines.extend('ページ監視の補完候補 ' + m['status'] + ' ' + clean(m.get('url'))
                          for m in context.get('monitor_health', [])
                          if m['status'] in ('changed','failed')
+                         and (m['status'] != 'changed' or m.get('url') not in represented)
                          and context['catalog'].get(m['source_id'], {}).get('topic') == 'ai')
     topics = GROUP_TOPICS['motorsport'] if group == 'motorsport' else DOMAINS[group]
     all_topics = tuple(dict.fromkeys(topics + tuple(sorted({m['topic'] for m in selected}))))
@@ -386,8 +393,8 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False, co
 def build_prepared(out, group, entries, state, context, *, recovery=False):
     day, generated = state['target_date_jst'], state['generated_at_utc']
     sidecar = {}
-    if recovery and state.get('selection_policy') == POLICY:
-        context = dict(context,selection_policy=POLICY)
+    if recovery and state.get('selection_policy') in SUPPORTED:
+        context = dict(context,selection_policy=state['selection_policy'])
     markdown, stats = prepared_rows(group, entries, generated, day, context, recovery=recovery,sidecar=sidecar,
                                     compact=state.get("collector_version") == COMPACT)
     for name,text in sidecar.items():
