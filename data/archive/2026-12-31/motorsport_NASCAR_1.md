@@ -1,0 +1,4 @@
+# NASCAR / 2026-12-31 / 候補 1–2
+
+- [2026 NASCAR superlatives: One final look at season standouts - NASCAR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNE9DVU8yX1VVYjAtc0UwZVZhRGlWUDNCbl85b0ZsZG1tZlhicXBaOHFkR1podDFDMTQxaGdNcnQ2VUlTWlFEdWxmampqa0kyUUZtOTd5a1NabmswOVlQZTV6ZWc5ZktoWGhtUENfMUxvVFFWMThxNXJJRlFlcld6Vjl1WmczWllVUUpJOFBHcDJRQmhLWWc?oc=5) — NASCAR Official｜要確認｜2026-12-30T20:28:15+00:00 UTC｜discovery_index
+- [Unseen photos: The best of 2026 from NASCAR’s digital darkroom - NASCAR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGVKVi1FTWZRR3JiSS1vMXJzTElyLWF2c2Z1MmFPTHRsNlR2ZGJLUGJaU1E1NmhIekpfLTJsVVVjVVAwXzdwWE01VHUwNzZXTm1RdVdzaXlXSnc2c25YR3JVOWxFYkhrZnRPYzVuby0wSDRTZDhzbWg4RFFCX3A3QjJyOG1CMDdZT1ZWYnpMUjdnTU0xVWY4?oc=5) — NASCAR Official｜要確認｜2026-12-30T15:09:30+00:00 UTC｜discovery_index

@@ -1,12 +1,12 @@
-# WEC / 2026-12-30 / 候補 1–10
+# WEC / 2026-12-31 / 候補 1–10
 
-- [2026 Pictures Of The Year: Pedro](https://www.dailysportscar.com/2026/12/30/2026-pictures-of-the-year-peter-pedro-may.html) — DailySportscar｜要確認｜2026-12-30T08:22:39+00:00 UTC｜article_metadata
-- [DSC Awards 2026: Prototype Driver Of The Year](https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year-2.html) — DailySportscar｜要確認｜2026-12-29T15:20:44+00:00 UTC｜feed_published｜同一話題候補 cf50e486faeb
-- [DSC Awards 2026: Prototype Driver Of The Year](https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year.html) — DailySportscar｜要確認｜2026-12-29T15:20:44+00:00 UTC｜article_metadata｜同一話題候補 cf50e486faeb
-- [Hypercar Was Always Saucy’s “Goal” After Open-Wheel Switch](https://sportscar365.com/lemans/wec/saucys-goal-was-to-make-it-to-hypercar-following-sports-car-switch) — Sportscar365｜要確認｜2026-12-30T13:20:29+00:00 UTC｜feed_published
-- [Inside MX-5 Cup: Wallis builds on Mazda Shootout success with Le Mans ambitions](https://racer.com/2026/12/28/inside-mx-5-cup-william-wallis-builds-on-mazda-shootout-success-with-le-mans-ambitions) — RACER｜要確認｜2026-12-29T20:24:45+00:00 UTC｜feed_published
-- [Manthey At 30: Building A Future Beyond The Racetrack](https://www.dailysportscar.com/2026/12/30/manthey-at-30-building-a-future-beyond-the-racetrack.html) — DailySportscar｜要確認｜2026-12-30T12:53:13+00:00 UTC｜article_metadata
-- [Max Verstappen manager shares clear position on Le Mans entry](https://racingnews365.com/max-verstappen-manager-shares-clear-position-on-le-mans-entry) — RacingNews365｜要確認｜2026-12-30T10:00:00+00:00 UTC｜article_metadata
-- [Sportscar365’s Manufacturer of the Year](https://sportscar365.com/review/sportscar365s-manufacturer-of-the-year-7) — Sportscar365｜要確認｜2026-12-30T13:25:27+00:00 UTC｜feed_published
-- [Stewart &#038; Samantha Cox To Retain Control Of APR In IMSA After Ownership Change](https://www.dailysportscar.com/2026/12/30/stewart-samantha-cox-to-stay-on-with-apr-after-ownership-change.html) — DailySportscar｜要確認｜2026-12-30T12:40:17+00:00 UTC｜article_metadata
-- [Wheelhouse Confirms Singler, McKeever, Farley for 2027 Lineup](https://sportscar365.com/imsa/mustang-challenge-na/wheelhouse-confirms-singler-mckeever-farley-for-2027-lineup) — Sportscar365｜要確認｜2026-12-29T18:41:57+00:00 UTC｜feed_published
+- [#TWISC The Week In Sportscars Podcast: End Of Year Specials](https://www.dailysportscar.com/2026/12/31/twisc-the-week-in-sportscars-podcast-28-november-2026-2.html) — DailySportscar｜要確認｜2026-12-31T11:20:34+00:00 UTC｜article_metadata
+- [2026 DSC Awards: News Story Of The Year](https://www.dailysportscar.com/2026/12/31/2026-dsc-awards-news-story-of-the-year.html) — DailySportscar｜要確認｜2026-12-31T10:16:56+00:00 UTC｜article_metadata
+- [DSC Awards 2026: Moment Of The Year](https://www.dailysportscar.com/2026/12/30/dsc-awards-2026-moment-of-the-year.html) — DailySportscar｜要確認｜2026-12-30T16:20:13+00:00 UTC｜article_metadata
+- [DSC&#8217;s 2026 Christmas Quiz: Day 3, Mixed Bag](https://www.dailysportscar.com/2026/12/30/dsc-2026-christmas-quiz-day-3-mixed-bag.html) — DailySportscar｜要確認｜2026-12-30T15:53:29+00:00 UTC｜article_metadata
+- [IMSA Endurance Hour Podcast: Ep. 48: Laurin Heinrich](https://sportscar365.com/videos/imsa-endurance-hour-podcast-ep-48-laurin-heinrich) — Sportscar365｜要確認｜2026-12-31T05:01:28+00:00 UTC｜feed_published
+- [Rolex 24 At Daytona Infield Tickets Sell Out](https://www.dailysportscar.com/2026/12/30/rolex-24-at-daytona-infield-tickets-sell-out.html) — DailySportscar｜要確認｜2026-12-30T20:01:26+00:00 UTC｜article_metadata
+- [Rolex 24 Infield Tickets Sell Out for First Time](https://sportscar365.com/imsa/iwsc/rolex-24-infield-tickets-sells-out-for-first-time) — Sportscar365｜要確認｜2026-12-30T20:27:16+00:00 UTC｜feed_published
+- [Sportscar365’s Drivers of the Year](https://sportscar365.com/review/sportscar365s-drivers-of-the-year-3) — Sportscar365｜要確認｜2026-12-31T13:00:04+00:00 UTC｜feed_published
+- [WATCH/LISTEN: IMSA Endurance Hour Podcast Wraps Up 2026](https://www.dailysportscar.com/2026/12/31/watch-listen-imsa-endurance-hour-podcast-wraps-up-2026.html) — DailySportscar｜要確認｜2026-12-31T09:51:17+00:00 UTC｜feed_published
+- [WATCH: 2026 IMSA SportsCar Championship Full Race Replays](https://www.dailysportscar.com/2026/12/31/watch-2026-imsa-sportscar-championship-full-race-replays.html) — DailySportscar｜要確認｜2026-12-31T04:21:57+00:00 UTC｜article_metadata

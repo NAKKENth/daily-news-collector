@@ -1,6 +1,8 @@
-# WRC / 2026-12-30 / 候補 1–33
+# WRC / 2026-12-30 / 候補 1–36
 
 - [New WRC team announces another driver](https://rallyjournal.com/new-wrc-team-announces-another-driver) — RallyJournal｜優先｜2026-12-30T09:20:00+00:00 UTC｜article_metadata
+- [終幕した“初代ラリー1”時代の記録と記憶。5年間／66戦の最多優勝＆ステージウイン、名勝負を振り返る - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oLUZDd1VENWE5V2ZjUWwtQWxGUlVmTGlHYW04eUNrTzFOVUU2NXZiUDNQQnRHLXloX1J6WW9xX29idTF6aFhLdDAzaEN6dFlGTk1uNk5JTQ?oc=5) — AUTOSPORT web｜優先｜2026-12-30T10:44:00+00:00 UTC｜discovery_index｜同一話題候補 5aef8bd53252
+- [終幕した“初代ラリー1”時代の記録と記憶。5年間／66戦の最多優勝＆ステージウイン、名勝負を振り返る - autosport web](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0amtJNG16eTVGVmViajY2OTgzMlVPbFVrQXJiR1JYamNpS0VFVmNYSUpaUEVPclhJZENseU5IbDVkX2hfUTJ5Z0c4WUI0aGhYRFVqREY0TQ?oc=5) — AUTOSPORT web｜優先｜2026-12-30T10:44:00+00:00 UTC｜discovery_index｜同一話題候補 5aef8bd53252
 - [Josh McErlean reveals the brutal reality of life in the WRC](https://rallyjournal.com/josh-mcerlean-reveals-the-brutal-reality-of-life-in-the-wrc) — RallyJournal｜要確認｜2026-12-30T11:15:00+00:00 UTC｜article_metadata
 - [Lando Norrisille karu tilastomerkintä – vastaavaa ei ole nähty yli vuosikymmeneen](https://www.rallit.fi/lando-norrisille-karu-tilastomerkinta-vastaavaa-ei-ole-nahty-yli-vuosikymmeneen) — Rallit｜要確認｜2026-12-30T14:30:00+00:00 UTC｜article_metadata
 - [Police search for missing Estonian rally driver](https://rallyjournal.com/police-search-for-missing-estonian-rally-driver) — RallyJournal｜要確認｜2026-12-30T10:50:41+00:00 UTC｜article_metadata
@@ -14,6 +16,7 @@
 - [Video: Uusi WRC-talli valmistautuu MM-debyyttiinsä haastavissa olosuhteissa](https://www.rallit.fi/video-uusi-wrc-talli-valmistautuu-mm-debyyttiinsa-haastavissa-olosuhteissa) — Rallit｜要確認｜2026-12-29T16:40:00+00:00 UTC｜article_metadata
 - [WRC gentleman driver isn’t done yet – three top-class rallies in 2027](https://rallyjournal.com/wrc-gentleman-driver-isnt-done-yet-three-top-class-rallies-in-2027) — RallyJournal｜要確認｜2026-12-30T13:45:00+00:00 UTC｜article_metadata
 - [Alonso Daniel - eWRC-results.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50NV83SHJhNlFuNzFQOWlTaTNtNGpqM2l1RG92NnNacUp2NDFQblY1dlZXZzFUZ3pscHlzaXVIZjg1ZTFYeElwV0NEdWE3UmhPYzhfT0syQ212NVR3SGFOX1Nqdw?oc=5) — eWRC results｜要確認｜2026-12-30T01:47:18+00:00 UTC｜discovery_index
+- [Asenjo Rodolfo - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MeXlSSE4tM2RMdkRyMERlRGFFMDNEclV1R1ZLbDN6OWl1Q3YtSGFSUG9FeHdLanpjWE9GU3lvejdKTGg4V2tRdlVUZTV4UnZPMVRKODRzQlpvSGhmY2dSa0JTZjM?oc=5) — eWRC results｜要確認｜2026-12-30T02:35:32+00:00 UTC｜discovery_index
 - [Bouvet - eWRC-results.com](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PZ3ZlVkhpZzMxQVg0am14NmMxcGhyTUs2Um9XS0dEaEJqQ2F3LVNtNG1faFVjMGl6MTFubGZwOTB6QTF3em5WemdSZlkyUmdBbTBMa1M1dU9DZw?oc=5) — eWRC results｜要確認｜2026-12-30T02:24:13+00:00 UTC｜discovery_index
 - [Brennan Jack / Harrington Dylan | 6 O’Leary Building & ICF Boggeragh Rallysprint 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMingFBVV95cUxQVVdlRjVOYlczNHdKU2pfdnUxSVYtNDdNUWlpdXNsWjZpVDJYdHZ6b2J5aUh5emtiQVhlYzhScEotR1luS2xQanVVRnR2YUVXeGZNaFNvMTZfekotMnVUQ0pWRzZkOFBWZ01kXzJjckxodVh2amFZS2lhUW5GVnhyNXFwYk5fT29IWXFZNXdpVkdTLXBwZXJpUzRGanIzdw?oc=5) — eWRC results｜要確認｜2026-12-29T21:24:05+00:00 UTC｜discovery_index
 - [Cogno - eWRC-results.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jcVdqeGFiVm5CUkg0WE1wNVpXTDRFSW5CeVpaQTkwT2V0LVFKOG1jemV6NURtLUtraWVLWmwtMkdGd09WVU53ME85WTBjMFNuMFFJQURXbmc?oc=5) — eWRC results｜要確認｜2026-12-30T02:24:11+00:00 UTC｜discovery_index

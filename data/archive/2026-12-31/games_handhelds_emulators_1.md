@@ -1,0 +1,21 @@
+# emulators / 2026-12-31 / 候補 1–19
+
+- [Merged PR #15163: OpenGL: Avoid pinned texture buffers on AMD's Windows driver](https://github.com/dolphin-emu/dolphin/pull/15163) — Dolphin merged PR｜優先｜2026-12-30T23:37:09+00:00 UTC｜github_event
+- [Merged PR #15176: Cancel pending updateOverlaySurfacePostion update in onDestroyView](https://github.com/dolphin-emu/dolphin/pull/15176) — Dolphin merged PR｜優先｜2026-12-30T19:40:14+00:00 UTC｜github_event
+- [Merged PR #20271: Refactor/Deduplicate some code in Boot functions](https://github.com/RPCS3/rpcs3/pull/20271) — RPCS3 merged PR｜優先｜2026-12-31T06:56:05+00:00 UTC｜github_event
+- [Merged PR #20285: Fix sys_mmapper_allocate_fixed_address](https://github.com/RPCS3/rpcs3/pull/20285) — RPCS3 merged PR｜優先｜2026-12-31T03:20:56+00:00 UTC｜github_event
+- [xbased 1.4.12](https://github.com/crazyriddler/xbased/releases/tag/v1.4.12) — xbased｜優先｜2026-12-31T00:59:04+00:00 UTC｜github_event
+- [xbased 1.4.13](https://github.com/crazyriddler/xbased/releases/tag/v1.4.13) — xbased｜優先｜2026-12-31T03:13:06+00:00 UTC｜github_event
+- [22f9008_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/22f9008) — Xenia Canary｜要確認｜2026-12-31T00:06:46+00:00 UTC｜github_event
+- [2d07736_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/2d07736) — Xenia Canary｜要確認｜2026-12-30T18:35:21+00:00 UTC｜github_event
+- [38b6ea4_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/38b6ea4) — Xenia Canary｜要確認｜2026-12-30T21:51:23+00:00 UTC｜github_event
+- [5ee8f68_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/5ee8f68) — Xenia Canary｜要確認｜2026-12-30T18:21:21+00:00 UTC｜github_event
+- [871949b_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/871949b) — Xenia Canary｜要確認｜2026-12-30T19:56:36+00:00 UTC｜github_event
+- [Merged PR #15175: Externals: Update watcher to 0.14.5 and make it use FetchContent.](https://github.com/dolphin-emu/dolphin/pull/15175) — Dolphin merged PR｜要確認｜2026-12-30T19:12:28+00:00 UTC｜github_event
+- [Merged PR #20282: iso: minor cleanup](https://github.com/RPCS3/rpcs3/pull/20282) — RPCS3 merged PR｜要確認｜2026-12-31T06:10:34+00:00 UTC｜github_event
+- [a04db56_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/a04db56) — Xenia Canary｜要確認｜2026-12-30T22:20:02+00:00 UTC｜github_event
+- [a7db1c1_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/a7db1c1) — Xenia Canary｜要確認｜2026-12-30T19:33:24+00:00 UTC｜github_event
+- [ac78e1c_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/ac78e1c) — Xenia Canary｜要確認｜2026-12-30T22:08:22+00:00 UTC｜github_event
+- [c9b5fbd_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/c9b5fbd) — Xenia Canary｜要確認｜2026-12-30T20:17:56+00:00 UTC｜github_event
+- [e058257_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/e058257) — Xenia Canary｜要確認｜2026-12-30T21:27:25+00:00 UTC｜github_event
+- [e589269_canary_experimental](https://github.com/xenia-canary/xenia-canary/releases/tag/e589269) — Xenia Canary｜要確認｜2026-12-30T22:46:44+00:00 UTC｜github_event

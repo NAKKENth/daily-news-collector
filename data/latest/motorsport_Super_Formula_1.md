@@ -1,3 +1,3 @@
-# Super Formula / 2026-12-30 / 候補 1–1
+# Super Formula / 2026-12-31 / 候補 1–1
 
-- [コラム【武士が斬る！】vol.34 最終回 2025最終戦からスタートした物語 - スーパーフォーミュラ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YYUtRdUhfa2NpN0FveFI3V29SZmFkRjUzYVVNZU5nMzU0bEFBZ2RWZFBiR1gtaS0zY2w5Y2NjUVIybVBicnJBOVpPdG1iNFdTaEVfcw?oc=5) — Super Formula Official｜要確認｜2026-12-30T08:21:34+00:00 UTC｜discovery_index
+- [2026スーパーフォーミュラ鈴鹿合同・ルーキーテスト | 2ページ目 (2ページ中) - autosport web](https://news.google.com/rss/articles/CBMiygJBVV95cUxNcDV6Mm1mVWhvMGYyS1NrM1hOMlgyN1ZZc21wN3FuQ3dkVlR4X19IaXg2Zi10WDZyMnVrM2UyTmRzQm9xaDlwN1U4R2pQLVJ6T0lRWVlsYVJUNVJDVUlUYktaOVpMdHlybVM0VDBjX2FlY0JuREtsd3pZWnN0bEk0ZGluOC00NU03X0tPa2hzMnVDUV9VM0ZSd09jQTAtOUtWa19GUTNDaFkyWnhXek1KYVJiQUtYZ041bkEtcHNLRHZ5cUNYVW1LRl8xSFg4eG4tZWJEeHVUSGpkUk5xZjBGaWhSYTFLWTF3WnhWYXBMYlNLbXdMRVNoVFQySURnMzU3N2czblNwZERtLWNraDJoM2p6emt0OFI2TU84SDk5VG9feXB2R01oa0NJbGY0dW9lQ3owdWdoenNubXo5VWF5Qk04Nk9ZYUw1ZWc?oc=5) — AUTOSPORT web｜要確認｜2026-12-31T07:42:34+00:00 UTC｜discovery_index

@@ -1,0 +1,4 @@
+# peripherals / 2026-12-31 / 候補 1–2
+
+- [BNG ATS LITE – FREE Stream Deck Profiles | American Truck Simulator FR/EN 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMivAFBVV95cUxOX25DYnY1aU53TUYzcXRzMll3OTJRNl82OGRLa3hKQlRudG5nWjZLNW9uak82UnV2Q1oxUng5bHE1QmR2b0U1dXBlbDRRN1BsZUJsaFBRXzFsWFlEcjNJSENEU1VpZ3BSRVFHQlpzZVQ0ZEl1MzNKLVlWNmU0MTVaUmJUUHBHTkdQX3otd05hN1E3QTBROXBxWm9ES2llbDF5aHRkZUNOWHhONmItbmtTQ3FTU0szUW5RR3M2aA?oc=5) — OverTake｜要確認｜2026-12-31T00:34:33+00:00 UTC｜discovery_index
+- [BNG EVO LITE – FREE Stream Deck Profiles | Assetto Corsa EVO FR/EN 1.0 - overtake.gg](https://news.google.com/rss/articles/CBMiswFBVV95cUxPRXljS0J1Z2JzaHA1Q0VIVTFBOEgyNDk1Q2NZbXZadThsbldvbENNVWQ5X1czWHNHZHRBS0hvcGxhOU0tbVo5eHZpcXlLM2J2aUdWYVV3V05qUkMzX09qUUdzM3dYN1lwMjV3cjk3UEtSY3YzX1ZWZmtzaHh3TzUweVN3d1pNZTBnV2RYSnMzcHVFMjJiMXdwTk1Ga3hiVWJfdkxXOXl5TU1MVk04b0FoUUltYw?oc=5) — OverTake｜要確認｜2026-12-30T18:39:39+00:00 UTC｜discovery_index

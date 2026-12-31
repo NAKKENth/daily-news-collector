@@ -1,6 +1,4 @@
-# NASCAR / 2026-12-30 / 候補 1–4
+# NASCAR / 2026-12-31 / 候補 1–2
 
-- [NASCAR’s 2026 yearbook](https://racer.com/2026/12/29/nascar-s-2026-yearbook) — RACER｜要確認｜2026-12-29T20:40:38+00:00 UTC｜feed_published
-- [Best paint schemes from the 2026 NASCAR season - NASCAR.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVJVeTJPcEk1U3p6UDFWck9XLW5XZ28tUDFRYi03RnlDMVg3c3EwYUg5djlBSEp2cmNvcmRTanItUFZxU1RtVDYxM182dG9SNzFFN0hFVkdnaFdQY0QxbW0tVTZPX3JtcWR5bFdPN1lVVXgzbGFhZVZHcFZFZWM0aHJrejg?oc=5) — NASCAR Official｜要確認｜2026-12-29T15:33:40+00:00 UTC｜discovery_index
-- [Chase Briscoe - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTE15VVZXYk04X0ZsWThIY1Zjc3I5Q3ROMndWajVIQXY4ZjNxMER0aFhXeEpYRlVlWUlhdTBYZ0t5X2NqY0FnX2pFUFVFZjRBRUdNaV9EUjJvNWs?oc=5) — NASCAR Official｜要確認｜2026-12-30T11:27:56+00:00 UTC｜discovery_index
-- [Chase Elliott - NASCAR.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6RnZKS3VOZWIxMExLY0VXT1JPTDd3blJkY3BsWGJRRWFuZlNZRmpPWFRsZWpkYmptRF9pS0w1ck9DMWVsMlZBbXdMT2ZKYUJVbTBXVU55OTE?oc=5) — NASCAR Official｜要確認｜2026-12-29T17:29:32+00:00 UTC｜discovery_index
+- [2026 NASCAR superlatives: One final look at season standouts - NASCAR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNE9DVU8yX1VVYjAtc0UwZVZhRGlWUDNCbl85b0ZsZG1tZlhicXBaOHFkR1podDFDMTQxaGdNcnQ2VUlTWlFEdWxmampqa0kyUUZtOTd5a1NabmswOVlQZTV6ZWc5ZktoWGhtUENfMUxvVFFWMThxNXJJRlFlcld6Vjl1WmczWllVUUpJOFBHcDJRQmhLWWc?oc=5) — NASCAR Official｜要確認｜2026-12-30T20:28:15+00:00 UTC｜discovery_index
+- [Unseen photos: The best of 2026 from NASCAR’s digital darkroom - NASCAR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGVKVi1FTWZRR3JiSS1vMXJzTElyLWF2c2Z1MmFPTHRsNlR2ZGJLUGJaU1E1NmhIekpfLTJsVVVjVVAwXzdwWE01VHUwNzZXTm1RdVdzaXlXSnc2c25YR3JVOWxFYkhrZnRPYzVuby0wSDRTZDhzbWg4RFFCX3A3QjJyOG1CMDdZT1ZWYnpMUjdnTU0xVWY4?oc=5) — NASCAR Official｜要確認｜2026-12-30T15:09:30+00:00 UTC｜discovery_index
