@@ -1,6 +1,5 @@
 """Correlate a dispatch with the exact run attempt, never infer Worker origin."""
 from collections import Counter
-from datetime import datetime
 from io import BytesIO
 import json
 import os
@@ -42,7 +41,9 @@ def finalize(stats,env):
         action='unknown'
     measures=stats.get('measurements')
     gained={g:v['new_priority'] for g,v in measures.items()} if measures else None
-    stats['receipt']=dict(run=int(env['GITHUB_RUN_ID']),attempt=int(env['GITHUB_RUN_ATTEMPT']),
+    validation=env.get('PUBLICATION_VALIDATION_MS','')
+    stats['receipt']=dict(publication_validation_ms=float(validation) if validation else None,
+        run=int(env['GITHUB_RUN_ID']),attempt=int(env['GITHUB_RUN_ATTEMPT']),
         day=day,requested=env.get('REQUESTED_SCOPE') or 'schedule',action=action,
         reason=decision or wake or None,fetch=fetch,commit=env.get('COMMIT_RESULT'),
         publication=publication,publication_step=publish,sha=env.get('COLLECTION_SHA') or None,

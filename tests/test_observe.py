@@ -66,6 +66,17 @@ class Discovery(unittest.TestCase):
         self.assertEqual(h['status'],'failed')
         self.assertEqual(obs.coverage([h])['working'],0)
 
+    def test_old_backup_does_not_demote_search(self):
+        src=SOURCES['audio-headfonics']
+        raw=MOCK_RSS.replace(b'example.org',b'www.headphonesty.com').replace(b'New product',b'New IEM')
+        with patch('collector.request_data',side_effect=RuntimeError('403')),patch(
+                'collector.fetch',return_value=(raw,dr.BACKUPS[src['id']][2])):
+            rows,h=c.collect_one(src,'2026-12-31T00:00:00Z','',True)
+        self.assertEqual(rows,[])
+        self.assertEqual(h['alternate_items'],0)
+        self.assertEqual(obs.rank(src,h,(0,0,1),{}),0)
+        self.assertEqual(obs.rank(src,dict(h,alternate_items=2,alternate_target_items=0),(0,0,1),{}),0)
+
     def test_actual_direct_feed_reduces_search(self):
         sid='motorsport-planetf1'
         raw=MOCK_RSS.replace(b'example.org',b'www.planetf1.com')
@@ -105,6 +116,15 @@ class Measurement(unittest.TestCase):
         self.assertEqual((w['a']['unique'],w['b']['unique'],w['a']['priority']),(1,0,1))
         self.assertEqual(db.execute('SELECT count(*) FROM source_metrics').fetchone()[0],1)
 
+    def test_malformed_metrics_do_not_block_discovery(self):
+        db=sqlite3.connect(':memory:')
+        self.addCleanup(db.close)
+        db.execute('CREATE TABLE source_metrics(stamp TEXT PRIMARY KEY, day TEXT, counts TEXT)')
+        db.execute("INSERT INTO source_metrics VALUES ('x','2026-12-30','{')")
+        with patch('builtins.print') as warning:
+            self.assertEqual(obs.history(db,DAY),[])
+            warning.assert_called_once()
+
     def test_timing(self):
         t=obs.Timing()
         _,h=obs.timed_collect(lambda s:([],{}),dict(kind='github_releases'))
@@ -117,13 +137,14 @@ class Dispatch(unittest.TestCase):
     def setUp(self):
         self.env=dict(GITHUB_RUN_ID='11',GITHUB_RUN_ATTEMPT='2',REQUESTED_SCOPE='supplement',
                       TARGET_JST=str(DAY),FETCH_RESULT='success',PUBLISH_RESULT='success',
-                      PUBLICATION_DECISION='promoted')
+                      PUBLICATION_DECISION='promoted',PUBLICATION_VALIDATION_MS='220.50')
         self.stats=dict(pass_kind='incremental',target_date_jst=str(DAY),measurements={'ai':{'new_priority':2}})
         self.run=dict(id=11,attempt=2,trigger='workflow_dispatch',supplement=True,rescue=False,
                       created_jst='2026-12-31T05:10:00+09:00',state='success')
 
     def test_attempt_bound_receipt(self):
         data=audit.finalize(self.stats,self.env)
+        self.assertEqual(data['receipt']['publication_validation_ms'],220.5)
         buf=BytesIO()
         with ZipFile(buf,'w') as z:
             z.writestr(audit.QUALITY,json.dumps(data))

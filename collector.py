@@ -448,7 +448,7 @@ def collect_one(s,retrieved_at, token, defer_search=False):
             alt=routes.feed(s,retrieved_at,fetch,backup=True)
             items.extend(alt)
             base['alternate_source']=routes.BACKUPS[s['id']][0]
-            base['alternate_items']=len(alt)
+
         except Exception as exc:
             base['alternate_error']=type(exc).__name__
         base['alternate_ms']=round((time.perf_counter()-alternate_start)*1000,2)
@@ -460,6 +460,8 @@ def collect_one(s,retrieved_at, token, defer_search=False):
         key=(x['url'],x.get('listing_endpoint',''))
         if key not in dedup or dedup[key]['link_role']=='discovery_link':dedup[key]=x
     items=list(dedup.values())
+    if 'alternate_source' in base:
+        base['alternate_items']=sum(x['source_id']==base['alternate_source'] for x in items)
     status=('failed' if not methods else ('partial' if errors else ('ok' if items else 'empty')))
     return items,dict(base,status=status,items=len(items),fallback_atom=fallback_atom,method='+'.join(dict.fromkeys(methods)) or s['kind'],errors=errors,error='; '.join(errors)[:500],hit_cap=len(items)>=MAX_PER_SOURCE,search_needed=bool(not s['kind'].startswith('github_') and needs_search),direct_methods=methods)
 
@@ -759,6 +761,11 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     if not refresh and scoped=='all' and search_budget==64:
         from prefetch import reuse
         early,reused=reuse(db,target_date,datetime.fromisoformat(retrieved_at),selected,health,results)
+    # A reachable backup with no dated match does not cover the requested day.
+    today_hits=Counter(x['source_id'] for x in results if x.get('date_jst')==target_date)
+    for h in health:
+        if 'alternate_source' in h:
+            h['alternate_target_items']=today_hits[h['alternate_source']]
     search_sources=[s for s in selected if not s.get('_monitor_only')]
     clock.mark('prefetch_reuse')
     searched=search_pass(db,search_sources,health,results,retrieved_at,search_budget-early,rotation)
@@ -902,7 +909,13 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         index=json.loads((folder/'index.json').read_text())
         current={k:json.loads((folder/(k+'_audit.json')).read_text())['candidates'] for k in rp.DOMAINS}
         state['measurements']=rp.measure(current,previous_snap.get('current',{}),index,cached,observed)
-        perf=obs.record(db,retrieved_at,attempted,results,current,index,cached,fresh_monitors)
+        try:
+            perf=obs.record(db,retrieved_at,attempted,results,current,index,cached,fresh_monitors)
+        except (sqlite3.Error,ValueError,KeyError,TypeError) as error:
+            # Quality telemetry must not invalidate an otherwise usable package.
+            state['metrics_error']=type(error).__name__
+            print('::warning::Source metrics unavailable',type(error).__name__)
+            perf={'7d':{},'30d':{}}
         state['repeated_failures']={k:v['consecutive_errors'] for k,v in perf['30d'].items()
                                     if v['consecutive_errors']>=3}
         state['route_change']=dict(before=obs.coverage(previous_pack.get('source_health',[])),
@@ -910,7 +923,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         clock.mark('quality')
         state['timing']=clock.report(attempted)
         if os.getenv('GITHUB_ACTIONS')=='true' and root==PATH_ROOT:
-            (root/'source-performance.json').write_text(json.dumps(dict(asof=retrieved_at,windows=perf)))
+            (root/'source-performance.json').write_text(json.dumps(dict(asof=retrieved_at,windows=perf,error=state.get('metrics_error'))))
             stats={k:state[k] for k in ('target_date_jst','generated_at_utc','pass_kind','measurements','recheck','github_failures','attempted_sources','search_attempted','status_counts')}
             stats.update(timing=state['timing'],route_change=state['route_change'],
                          repeated_failures=state['repeated_failures'])
@@ -999,7 +1012,7 @@ def main():
         validated=time.perf_counter()
         maintain(PATH_ROOT/'data',state['target_date_jst'])
         end=time.perf_counter()
-        obs.update_file(wall_ms=round((end-start)*1000,2),output_ms=round((built-start)*1000,2),
+        obs.update_file(wall_ms=round((end-start)*1000,2),build_ms=round((built-start)*1000,2),
                         validation_ms=round((validated-built)*1000,2) if refresh else None,
                         maintenance_ms=round((end-validated)*1000,2))
 

@@ -3,6 +3,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 import json
 import os
+import sqlite3
 from pathlib import Path
 import time
 from zoneinfo import ZoneInfo
@@ -42,11 +43,25 @@ def local_day(stamp):
 
 
 def history(db,day,days=30):
-    if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='source_metrics'").fetchone():
-        return []
-    return [(d,json.loads(raw)) for d,raw in db.execute(
-        'SELECT day,counts FROM source_metrics WHERE day BETWEEN ? AND ? ORDER BY stamp',
-        (str(day-timedelta(days=days-1)),str(day)))]
+    records=[]
+    try:
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='source_metrics'").fetchone():
+            return records
+        for d,raw in db.execute('SELECT day,counts FROM source_metrics WHERE day BETWEEN ? AND ? ORDER BY stamp',
+                                (str(day-timedelta(days=days-1)),str(day))):
+            try:
+                data=json.loads(raw)
+                if not isinstance(data,dict) or not all(
+                        isinstance(row,dict) and {'attempts','working'}<=row.keys()
+                        and all(isinstance(n,(int,float)) and n>=0 for n in row.values())
+                        for row in data.values()):
+                    raise ValueError('Invalid measurements')
+                records.append((d,data))
+            except (ValueError,TypeError):
+                print('::warning::Ignoring invalid source measurement')
+    except sqlite3.Error:
+        print('::warning::Search priority history unavailable')
+    return records
 
 
 def aggregate(records,day,days):
@@ -127,7 +142,7 @@ def record(db,stamp,attempts,results,current,index,cached,monitors):
 
 def rank(s,h,state,metrics):
     from recovery_plan import IMPORTANT
-    if h.get('direct_methods') or h.get('search_only') or h.get('alternate_items'):
+    if h.get('direct_methods') or h.get('search_only') or h.get('alternate_target_items',h.get('alternate_items')):
         return 4
     important=s['id'] in IMPORTANT or (s.get('tier')=='core' and s.get('role') in ('official','developer'))
     if important:

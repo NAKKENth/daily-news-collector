@@ -714,7 +714,12 @@ def main():
         # The immediately preceding collection step pushed this SHA. Verify it
         # belongs to the fetched public main and validate its complete pack.
         git('merge-base', '--is-ancestor', args.sha, args.ref)
+        from time import perf_counter
+        started=perf_counter()
         package = verify_snapshot(lambda path: commit_file(args.sha, path), day, args.published_at)
+        if output:=os.getenv('GITHUB_OUTPUT'):
+            with open(output,'a') as stream:
+                print(f'validation_ms={(perf_counter()-started)*1000:.2f}',file=stream)
         record=dict(package, sha=args.sha, published=args.published_at)
         if promote(args.state,day,record,now,receipt,clock):
             decision('promoted')

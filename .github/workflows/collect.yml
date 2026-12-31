@@ -139,6 +139,7 @@ jobs:
           COMMIT_RESULT: ${{ steps.collection.outcome }}
           COLLECTION_SHA: ${{ steps.collection.outputs.sha || steps.wake.outputs.sha }}
           WITHIN_WINDOW: ${{ steps.collection.outputs.within_window }}
+          PUBLICATION_VALIDATION_MS: ${{ steps.reference.outputs.validation_ms }}
           PUBLICATION_DECISION: ${{ steps.reference.outputs.decision }}
           PUBLISH_RESULT: ${{ steps.reference.outcome }}
         run: python recovery_audit.py
