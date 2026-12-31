@@ -1,6 +1,9 @@
-# pc_hardware | 2026-12-31 JST | 2026-12-31T19:17:45+00:00 | 候補のみ
+# pc_hardware | 2026-12-31 JST | 2026-12-31T21:35:34+00:00 | 候補のみ
 ## discovery (174)
 ### pc_technology
+C0067 Grafana | Microsoft Marketplace | 12/31 10:22 discovery_index | 見出し検索・詳細JSON参照
+C0068 Grafana | Microsoft Marketplace | 12/31 00:24 discovery_index | 見出し検索・詳細JSON参照
+C0105 Grid Revenue Studio - Electricity sales and demand forecasting | Microsoft Marketplace | 12/31 07:24 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:7896dea65194
 C0106 Grid Revenue Studio - Electricity sales and demand forecasting | Microsoft Marketplace | 12/31 16:24 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:7896dea65194
 C0044 GTC pricing - NVIDIA | NVIDIA | 12/31 22:43 discovery_index | 見出し検索・詳細JSON参照
 C0158 HCLTech_Digital_Accessibility Services | Microsoft Marketplace | 12/31 00:24 discovery_index | 見出し検索・詳細JSON参照

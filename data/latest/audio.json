@@ -2338,9 +2338,9 @@
     }
   ],
   "health": {
-    "ok": 13,
+    "ok": 14,
     "partial": 25,
-    "empty": 4,
-    "manual": 2
+    "manual": 2,
+    "empty": 3
   }
 }

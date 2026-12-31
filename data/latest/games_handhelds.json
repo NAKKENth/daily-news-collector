@@ -2579,7 +2579,7 @@
       "url": "https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "The Steam Deck has always had a bit of a reputation for being a backlog killer and an indie and retro game console, and this year's official Steam Deck Top Played games list reinforces that notion, with eight of the top-10 most played games on the Steam Deck for 2026 being indie games. The only...",
+      "description": "The Steam Deck has always had a bit of a reputation for being a backlog killer and an indie and retro game console, and this year's official Steam Deck Top Played games list reinforces that notion, with eight of the top-10 most played games on the Steam Deck for 2026 being indie games. The only outliers to that trend were Baldur's Gate 3, which cam",
       "published_utc": "2026-12-30T18:13:34+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -2609,7 +2609,7 @@
       "url": "https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Andy Nguyen may have walked away from the PS5 scene in September this year, but he clearly isn't done with Sony's hardware. The developer, who goes by TheFloW, has now released Q-HEN, which is an open-source tool that puts a full version of Android 15 on the PlayStation Portal. We saw Steam...",
+      "description": "Andy Nguyen may have walked away from the PS5 scene in September this year, but he clearly isn't done with Sony's hardware. The developer, who goes by TheFloW, has now released Q-HEN , which is an open-source tool that puts a full version of Android 15 on the PlayStation Portal. We saw Steam running on the Portal just a few days ago, but the tool t",
       "published_utc": "2026-12-31T01:06:44+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -2665,9 +2665,9 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 22,
+    "ok": 23,
     "partial": 5,
-    "empty": 16,
+    "empty": 15,
     "manual": 4
   }
 }

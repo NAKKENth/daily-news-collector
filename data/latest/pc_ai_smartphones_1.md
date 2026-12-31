@@ -19,6 +19,6 @@
 - [The Galaxy S28 Ultra may finally offer an upgraded telephoto camera](https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php) — GSMArena｜要確認｜2026-12-30T19:09:02+00:00 UTC｜article_metadata
 - [The best USB-C to 3.5mm adapters in 2026: Top picks for iPhone and Android](https://www.soundguys.com/best-usb-c-headphone-adapter-101302) — SoundGuys｜要確認｜2026-12-30T17:24:14+00:00 UTC｜feed_published
 - [vivo T6 Lite’s launch date and key specs revealed](https://www.gsmarena.com/vivo_t6_lites_launch_date_and_key_specs_revealed-news-76128.php) — GSMArena｜要確認｜2026-12-31T10:21:02+00:00 UTC｜feed_published
-- [「SwitchBot スマートロック Ultra 顔認証パッドProセット」があれば、鍵を取り出さずに顔や手のひらで玄関を解錠できる](https://www.itmedia.co.jp/mobile/articles/2612/31/news023.html) — ITmedia Mobile｜要確認｜2026-12-31T14:49:00+00:00 UTC｜feed_published
-- [令和の世の中に「INFOBAR」が復活 ただしその姿は――2026年11月を振り返る](https://www.itmedia.co.jp/mobile/articles/2612/31/news014.html) — ITmedia Mobile｜要確認｜2026-12-31T10:00:00+00:00 UTC｜feed_published
+- [「SwitchBot スマートロック Ultra 顔認証パッドProセット」があれば、鍵を取り出さずに顔や手のひらで玄関を解錠できる](https://www.itmedia.co.jp/mobile/articles/2612/31/news023.html) — ITmedia Mobile｜要確認｜2026-12-31T14:49:00+00:00 UTC｜article_metadata
+- [令和の世の中に「INFOBAR」が復活　ただしその姿は――2026年11月を振り返る：Mobile Monthly Top10](https://www.itmedia.co.jp/mobile/articles/2612/31/news014.html) — ITmedia Mobile｜要確認｜2026-12-31T10:00:00+00:00 UTC｜article_metadata
 - [OxygenOS 16 vs ColorOS 17: Something feels missing - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YZ1R3ZG5tZ1lVUUhyS01EUVdkVkZCTmwtNnVTT2x4bVhmMWQ0TnVMRFo4VXhkOWM0RHhVVXNlZklHYTVkSkdETXJtcXFjVVlabjR3Yld5RFlnekxzVmZ5Sl9Ma1lXYVE?oc=5) — OnePlus Audio｜要確認｜2026-12-31T14:31:01+00:00 UTC｜discovery_index
