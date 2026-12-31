@@ -1,122 +1,5 @@
 [
   {
-    "id": "b62b4188835ae8fcf5b48a04",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "- Federation Internationale de l'Automobile",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE55azk4bWw5QkZ4c3ljUGljYUdZamNfNjZmcGhfQm0zZUJwZkhYazNaSzQtUHRTQW9qSDlLRFpuVEdYdw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "4d4ad8c8ea344f0829615f89",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- NVIDIA",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjQU5vbHZzN040VDdTX2NIcXJra2VNcE5FZ1RrSy1rV21MRGFUN2NCalowSU95TlRKbDZlMmtsMm1QWEFSbjJF?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "9d366470a21467b31c3d92fb",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- TSMC",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTmljZmhTN2N2SWx5SEROVTU5V2hMS2RGbmNUY2N1NGhlR1dSTG5hQUhqeWRjbnhXc0liSzVQOFFXLVh0ZE94Z0I4aVZHLUYzOTVTei1LYm1Ob29qel8xbw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "aef61b7428f46ca5e0345d46",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- AMD",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Oa0hoLW5Cb1NzYXJjMWlZLVNoZmx4OGRFZy1qSlFKZDR1X3VrWmJDUzh4OGR2di1jYm1NaC1xa0o2ZzdvVjhpMHZKQi1QVlE0Y0pVUXBjeElxWkp0M0YwNUwtaDRWb2M?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "9bc6e0c57e1ad9ddbed4dc8c",
-    "group": "pc_ai",
-    "topic": "ai",
-    "title": "- Claude Help Center",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVc1R0hTOTBtSV9fYXpXNFZHM3lfTkpza05MRjJEeUt6a2VlSGpzbkphR1d0LXBJSkIzTkYtMlBYNExtRVVqbkhSMU9mVVJST2FuVVlydzFVTVJpWVdaaGNGS2llRk9IZ0R4MGxSWGNNaU5GMlhqVW02MlE2TFg3SXVYc3JzUG1oa21tNVJhREc?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "99a3c66f9e98e1a80edc71c0",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "News - PlanetF1",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxLUx1cS1XR2dpNGFMZ0cxQ0k3OUFhYmhScHNMM1JjV21zUHpSTUhPUXdRajZHWDlHcTMyVHJ4Qm9zS3pNeFNTMDV6cGs?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "4a80740bde332def87ef8f09",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- shenzhenaudio",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11WUR2OHFwV0M1UWxpbEdsbFVYMFdyNHpyenFnc2w3THZEYUFHbXdlNEJqbGdRTEE4MXdrSHQ5NFZwOWtVTGpFU25R?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "82d30f799a76ddd796c2e05d",
-    "group": "motorsport",
-    "topic": "WRC",
-    "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONUJENENETkcwZEE3VXY2RGZ2MGRwQUsyR05QOFlhbG5uaV9Lb0hBR2VrVVdwZWNVTENHSWhkTUIyUzFlTG80MmtuSzIzYWYxdEUxcFZWc0tBdVBTUEMzNTdseFVOUl83OVRJZmQ0a1BYV01kakplUHl1TlpUQWpzWktpTlVEX2tDX2pzYkVzZUJzd3Z0UW1TQWZranFjeWkyWl8xVUNBdEtjWkY3WW1nZ2ZneDZkV0ZuOHBJR3IybU5tWVgyYnJoSWVESWxqTDZrY0NNT2ZhcWJzTkJ6QnpsQUk1bUlfNTQ2WXhZazNfY0ZGZkFQMUJwNFlQUmVfX1dtcFZmeG5FaHNFM2dpam1JRmF2OA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "ac435faa391ffb490cee58aa",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Intel",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnUmpxZEpYTTFCME5MS0cwTnhzeFF3M2V1UkIyeVNqb0Z3RUFCZEVWQ0k1NDhuSTFQaUJvdDBoWlhOUUY1al9pTWZWOFZRZw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "d6ae5b97b9d250481ac6b7e2",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- Linsoul Audio",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oRFY4cTk2RmtXTk11RHJRS1JsWGZ3Y2hDY3hIb2RoTUJBVlA1d2F3dDdoaTNkSWNYeHhPenVDZXRGd0tvU3JXd21yYw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "3bcb136728d2e95ee48cf587",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Microsoft",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DeVFNaW9Heloxdk9FaDVZdmhmb0ttUmVVeGdwM084VTZQaGNFZkt2S05vc1BTYUlaNURYM2ZXMDNVTnVHcXEybHBFWU5yMWhHbkRtY05iLTE3UVk?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "66d9a00664a571bd9a4477c7",
-    "group": "motorsport",
-    "topic": "WRC",
-    "title": "- WRC.com",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbEFPdUJzS3VUd3hpYThKSW5oTkFFaDRXckFsZmNtZXhEWlMxR1FNQzY1NDkxRktIV2VkNHdVaG9mcFZ6dFl6ejZ6ZnBZOG94dFR2U1BHVFI0cWJTeWlORG1TX1daWk90UUdSTTBiREd0NDluVDVaUVFZQ25vUzNtTWdGckF3TnJiZE1fSDRCTmtFbnhGV3F6N3FB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "a7c91349a490e2529427c9b6",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Microsoft",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydVQ4TjQ4WW5hM2puR2hheEkwUXVHY0lET0ZfSF9EODRMQzJ2SkJ1eUdUc0xtT0lOWFBMTy03cUF1dGVaTHVZUUtDTGluWlBuaVpNZXVneUp4UTg?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "a670f819a672252ef2106f6a",
     "group": "pc_ai",
     "topic": "pc",
@@ -126,110 +9,83 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "a8516fc2df010097648a83da",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KazYtOThhaEpCa0F5VXBBandnakdKby1EdzR6NjJMSEcwU21GWl80dGxzOVpFTS0zdk9CTHM2QnUyRE4zckI2TnBwcC1OODlD?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "f7f60cb2938be6d86860b8af",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "- Formula 1",
-    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQQ29sOExXcDNrMHlKdGVwSGhwSWxJaV9ZQ0dSZm40N250a0V6NGNxdXQ0YUJiRlV1YjY1VGJCemltYXltNU94MU1IZnI1YlpjRmk3YW5MY25MZUFSX1BZeXp0RTNGYm00RHU5Rm1IVlhPYWs2R1YxbkxsMXhYTmhISGdiM1lFSjZfeGkyb1UyRkZYeVJDNVlib3NNTk8wZXI4YjZFaEs4RXl2YTJtVmtLX0hzc3BjemR2ZzBMRkR6TGZZcV9hWGVoVy1ySmc3UUh3OXdHYUJGNmFNbXQtYUYxaU93UkVwMHUwdVl3SEJMb1hBelRBSnRhWUFyWTlNNFlxMnhNRTdtMmJUMWlSUDdRYkN4YWJPU2Q0ek56Z1JaWWFFd3huNUdlXzNJcmJ2NFdVa0JxclczcnJJNEdwYWRab3MzOGF0cU11TE85TDJidw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "e4db3bfef918b63e2d139156",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "Careers at NVIDIA Corporation - NVIDIA",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TWMtV0dLY012N1VtbEMzZVl0U1F0YTdJZmpRanVZNDNVNzZuRExXTGp4NGRER2hiZlZIZHM2VzAxZFpMTWxrQjhqeXYyMmdTRzNtZHpFNkpWQQ?oc=5",
-    "triage": "exclude",
-    "reason": "求人・採用ページ"
-  },
-  {
-    "id": "42d909cc6d868379b70a05bf",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Intel",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VZmhvRGxIZ1FmSWlKRWRVZG1kMUVwbWN6QmlXdGRVM3AwUkdpdGx2RzVrUUd5eEtha0kzYVVyZjg1cUtaM0d0elp0SW1PUm9aeThUM1pwdEZ6Yi1OdG9fOEhnM3pWS21jaWhaMkZFbFpTWS1VVEhQUg?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "856fccc1b6382cca8de0400f",
-    "group": "audio",
-    "topic": "wired",
-    "title": "🔥Price Drop - Gustard X26 III DAC🔥 - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdU5rYy1mNzBGbFgxRlAyTmI4Nnd6MDZrN0NwYk9WUURuOExNNk5YR0ZMM1RLbmdxS3YtREgxbndIbll0Y0xoRFZYdF92T1JLTHRDeXQzN0dYN295bTFOYXJTSUFwdUtzWS1SSmlPRXdvYWx4UWh2OThNWEFUSkJhQXhSV3paazJacnVnSlY3RlIzSjZjejA1TVFadVF1RVk?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "07085d02b5b66bf237c134a2",
-    "group": "audio",
-    "topic": "wired",
-    "title": "Sold: [SOLD] ZMF Atrium Closed Olivewood - B-stock - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNTZCbTA2QWs5RTV1OG01eF9nMGczeWdrM3ZHYThKMldWbUc4Q3dZMVZ3ZUk0V1A1SDZBdEktSWFwNFlMZGhMQzhhMHpCVFpJZV91OWt4eDc3UXZtbDh5bzA0MkhPTGVVak1xVHNvVldWV2hrMEU5YllFY1hwYmkyUGpuWVJaMHNyZlZuVg?oc=5",
-    "triage": "exclude",
-    "reason": "中古・施設一覧・一般資料"
-  },
-  {
-    "id": "1066c331503cd7235282f636",
-    "group": "audio",
-    "topic": "wired",
-    "title": "FiiO M33 R2R DAP, Dark Blue, Open Box, Pristine, with Leather Case - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaG51UXlHWlhySkdUeEJHOFl0cGNVdnNGUjU4UkRuSmg3SXdGV04tdEVQSTNTNFQ2cHZabUx1TDN4UjZzVU1iWU9PY2ZhYjBTbjlZWG9oYV9XRGZXUTBjaVRYMXpyNUh0LXlobHkwRTJuN2RQbmJaX3I4dnBreGdJbGVZd3IzTzhyWEZ6bGNGRVdpZGpDbTFsWTI5TjNBdHN1d0NJNG5ldUN6QQ?oc=5",
-    "triage": "exclude",
-    "reason": "据え置き/DAP/DDC候補"
-  },
-  {
-    "id": "74fd6c2874d52de0fef6f2c7",
-    "group": "audio",
-    "topic": "wired",
-    "title": "DAP vs DAC Differences - Too Close to Call? - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObFRqUEdyd2trWHlXOXFJcFB0dEJqOFJNTDRTZGg0MmhnOWhYTEFISFNxZHNGTDRrc0R5WnFHdFNrZUF1cHJWYzVTWlh4eVhsalVRTE9NLTdzbjN0dkdBTHBRcGsyVkJlb1NqVFhfOC0xWDlFNlZwQ21YbUJXb2daVUJMMFNjXzA?oc=5",
-    "triage": "exclude",
-    "reason": "据え置き/DAP/DDC候補"
-  },
-  {
-    "id": "858755ebe55982153bcb1b07",
-    "group": "audio",
-    "topic": "wired",
-    "title": "Sold: Schiit Mimir w/FB module - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rWEI4ejNOX055dlBXcVBMdGhMQ1F0X3JqVDYzZlJvMFlid0QzcjA1Rk1ra0pEWVFtWENEMGRjNllYMkpSQVVuVXR4eGFzQ0pkWTRqOXhOOXRjTjVRanFxNUhBekdlaHRhamYtVEJRd2ctbS1IeFZr?oc=5",
-    "triage": "exclude",
-    "reason": "中古・施設一覧・一般資料"
-  },
-  {
-    "id": "bcf81253ff2a6c215700d13b",
-    "group": "audio",
-    "topic": "wired",
-    "title": "Closed: Sony Nwwm1z like new - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eVB6Tmp3alc4UHhKWjltWmpLd2hzZEJ1Yk5IWFRiNjRjeXkyaVNOWFc4elhBT2ZfZGxFcHhzX3k5Yzg5N2NTbjlrSkJkVFdMNllCcG50QUExV0lPa1ZwMEFKeE5fdFdOV3NxRDFpYjU4dw?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "1d270399af8c1f7bfcd37924",
+    "id": "efb83e765eeaa03f81880e6b",
     "group": "audio",
     "topic": "wired",
     "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTnZnbGFLWlhNYWxoRlhOS1JWZXZkTEstLXFIZHBSTEg2bzgxbUhQTmVkbjBZaDkyR1hSOTRzdWZDdFRCN2xwSjFJWnE0UnE0VTRhT1JVbEtMX0dfNDg5dVdsYWdscjlnMDRJaTUwXzhrUFJlalQ3RHZMR1JjbGc1SVd1aVZ1MkFHOTVUWGlySkQzdmxINEJLeFlPeXZqc01SOW5uSFQ4TlpXY3ZzWmYtY19kZnZXU1FUSGlyLThYRWwya0dIOFl5TldUMU9qajJTOVlNM0VtVThob3FiM0YzYXhZWGNvNVppN2k5b3NaY2J6b1dwSEF2VGx5bDU3eEJGdUpNbkc5aTJqNnp1V1Z6TnBFRXVjQzBhTVZtY3BBRG5qS2FXbm9QRi0yWG1IUHpQYjVHeEphT1lvbGNmbnRQSWtVREZ3VkpWc3l4STVkbERjT0swWXNyVW9zVFRPU0tZbld2endn?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNc0FsZF9OOUxDOWNDa2hLYWFtX2tzVFFxSG9CMmRzb0pjNkduVFlIQjZ1dzdCcXQ4N3VZa3BNUTVZYXpZSjA3SGNvYVVJTThiMEdtTU5KUU1HdWRfY1ZTSDIxbmNZWEFSWTVPYWNKWEhaWlIwYVdlU2pDOWtDSC15UUY2bENuWlNlWncxd2l1NWpKbGVYa2lfYlJQWF9DcENweDNFOGxFenVQTm5fZURXc0NVWGRTN2tyMlVoV1ZQNXVjM24tTkFjTXN6S2w5c3lKOHl1MTJLcXZLMlI0TnZUYlY3RkV5VDg0c3VNSE9RWHdudndVY2t0MWFsRGZodWVWUEFING9GSllYbzlGVHJZLVJkSF95SVl5MEYwQlF6MWo3MnRTZnZFeXF2akRwS1dEM0I0VG9sN19Db3BKT0FhM19vN0VWUFJZTkoyb3NnaUprNWJZZUprdWY1Q2JlV3J4U0hOaA?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "32aaadbe288c0524009fdc29",
+    "id": "d244e07ccbad4411980b2428",
     "group": "audio",
     "topic": "wired",
     "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOWUtqU0V1YnR6Z3Y3OFVLN2hZWEoxRkRJTV9DalU3NU9CbVdqblVUV2w5XzVDNTRJQmZnYW5vcDNRSTE2RFUtRzkzSU9LTGJBTmU0cWQyYmxrQ0ZjVTFLZDlhV1JzTlZ6OWVybENyczY2dFVPb0pKQ211aUhWbXBlaElZbzNfOFdLZ2lNWlE0eGo5V1JLYUhTNllGWXY3VFdURVVLbDAxd3lDVXhFaXljOFA5ZVBzWU1Qd0NlbWV2Q2h2RldaZGk5SDRvZHJNRjFSRTdpVW4teXRUYXJ2amNBU3FQdDkzRXNuOUJkcnVUbFppa0lWdjZSRGQ5WVFkYjJDTDJGaGJfNkxWcC16SWVtTjlFN1Q2NTE4MDgyTFB0SFJ1ZE45Qmk0SkliLXVLaWhxalhBUW90V0F4aS04WVZ4aVdLUjctMXpzN2U3dmViNXVTenVIWVdJemp6cEIxcURiY1ZYSFJB?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxONGlwTE4xbklpNEowT1MyUE1XXzBzNWlhZC1DSUtiYnphYzNWY3ltMFpOLWtzN1kxbUl6cVRiT2l2MXI2TFNYek80U1ZiWWlETDlJZ1hoRUNqTHZLdlQ2bXZiV0txc3pnVm1oRkhGWmhrT05kMm9tVFZZNnFxd2FsX1ZUWDVDRU5kNzZ1WDdkdG9lQmcwY0RSNS1uZ2FfWDVZaVpBWlp6RWdPcHpZTmNnY21hMnJNRUdtRE82YkFaVnYySlMySkpBcW9RV0lYdzBJLTlRQ2luNWY3VXVUdzhSVnFmT3RCcTVVbm91Q29WV3E2M21XOGdRYWFHYW1aVHVDRm9tR0xYMmJRZWRweXM4NDd1X0JlTkdJTUNyQndndHVOVENNSWpJQTRUTEgxTzdxYnFhUFRQaDU5YkVsZG9wdWdZeF9Ed2pqU28xaHpWbEs1Sk1vNWw2cmp1aWdpRE13V2F0Ng?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "8fa418d6d73dfce5a68614de",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOQ2JzaFZQMjJtbkx5M1RIT19KOWJpdWZteFZINUNfNTNGeWJUekRzOTJFNWdHSThoOGF6and4SThFT1NTVmhoV0dxdEpIMUVCT0tfQjJwVm5wa1IwRF80eXhTUmtwLXFnaU5NczdIaHhjMFNfamJsa012dGNsMnktNlpRZTVFakRwSXFaczJmZGhaM0pDTnVvUUJNS1d0SjhOWTVTRlJwbW1yaTVWSm0wTkUtamVRQ3IzN3g5bGZzbWJfNGFhb25xSDQwRVNMdzJWUlQxYnZqdGRTLWJCS0o4alNRczA1OVNXNjdYVE9GS3ZhLU03UGhTMXZUUjVESFJNR1BEd3FXWDlQWGQtV3RsY1Y2dXdnSktTRGhBdzNDTmNiTVBULXJzWGVGWkNjdlZneHJ1Y1JyWnNURS1ILVd4cDhkQUhuanpONVFsU2pyWHRRVm9aaTdhZ1A5WXgwbzdyRTdUMA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "71058078ce2a7e58f7dd1eee",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOd3lscU9lQmpPdmxjSFFDejR6S2hkS0g1ZHhwekRtVWpzY1pPOURvbFNFaEdjUTRCcjBzSHV1UXNLZHZpcVdMc3lJMTZYaHlIcWdhUlgxRlRtNUc3WllOSWRMSmVIMnE0UGFxeGRBekd6TW1HdnBURUxRYmVLMXFIUU1wT1VKMGRxOEl6ZWdHT1EzTndkVDdJbThFckVGcjQtRXBoeGlJeUtINVlRRFcxWmdTVzZhMWNQbDJtdmZVQjNtM0lTczFvMm1zcVhheFh4UE5zTWZSSUI1TFRzMXBHT051V1c5N2Q0WC1hcGFzY1dvc04wZkhwTy1oRHdMMnJjZlk2VGZFU0k0Yk9HeHlvdUxxM3F2SXVuTnY5b0FMMUVmSjhBcHUza3E4YmphQXRXRnVvZlBNZEpnVEZwci1tTXcySTRqVTJPYWVCQ0Q0SmNrY1pRSDVMVnY1QkRTdWE2YXdtag?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "67b8a4947b3b5223ee8dd52a",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPQTZKRlVwSUY1alp3ZEp4dzdhZEZILWNaZ1NkTHFsR3ZFSTluNWk2OU5Wbk9GMXUzWmc5bDNwTGlod1Q2OWpsZHdIRTc4OFBWakZmY0Z3YjZPcy00YkNmMEY5YlR2WGdXYUZrZHBCYUpGNF96dXlpWC0xY1NmWWlCR296dmsxcHlLU2poS2I3Y1JGbWpRb2xCbHQwWHkycnI0cDhpTGVSTnltSW5rTDBqVDN6NUllU0VTc0kyNkxIYS1jZ05QajlKanBnSDVNZVRFZVNjaXpSd1lOSVJXdWZCVmM4bkRGVm1GTDA2Q3hSZ3VQZzZDQjNRMmhSNHNZX3VrQjRlcFQ5N3lQMTVkbWc2eHJTWjVPQVF6RmNnUzFOQU9sMVJUUXQxalJPdVFTNXh0bjcyVXFRanpQeU9qOFYyQkZtRFd2cDFjWXpEeGRBVTVEdVRCeEJSMHNKUk9uZTFXSzRLMA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "5e9cae0263fde533d860c538",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPekJjOFNKeWxOMEp2SVh0ZkJrQUoxWDFoQ2sxZmFpVG9GeUt1bDJ3elNHQW1Rck9OcG10TmZReXZZTXZpVF94WG9qVVA0YmhZem5VY2RpY2ZKZDNOdVJFbUh2OGxfWHZtLWF5cWltUy1uc3IzdkRjd1RpQ0c5Vy1iekFsRG5tZ0xoa0pNMWhoZXlLbWFFQ2I1Z2U2blY3NkJkeHhNa3RadlMwZ2ptbUZOc3pFNlZnRFBxUWpFOC1xLUV0N3l5cEhnRzVUY0lDVUp3cWM0dUdDaUdkT3puaXpReVlWelZ5N1NSVF8wcURBdnhNZVIweVh5UzBtZC1mWEVJX2xzUWZYby14R2lEdkplcEpzUmtiaVc3X1hwNFItOXl2SGNjdi1HSUtTR0d1b3huR3o4TWJCcDZBeG9UTEZJbW5rREJCbWlHa21qdWc0UXk3ZTI1cjYzQ1U4LUJxeVpFUVFkNQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ec87dc93048c0e83a1e07322",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSjhwdGdPYkpqdjR5X2lQRWhrWlJtN1dJZzBSOWwwSkQ2THV4TWVaVHBMNjlBc1JMVm5TN2l5VVpPeXFxcHNGbWxxYl9LUDhkeVQzQlFlcEhsVGRrQWVVbnc5bk9Vam1ScTV0N3lRYm1HdnpqSEFsckY0ZWN5ZHphejY0VkJPd0dIU1VlSHdwbzFhNGJWTlVsdkJjSkR3akNGc09GbmFIbmhuQW83ZEdxWno3dTE5QjZ1cTYzUVZtLURpWW1aY0N6Y1E2bW5hWmRWMXRCM1VJOEtReVA1VmQxZG1na2c4NnJRSDZnUXliYkI2TXVIYi1EcjlEQ294R1NKak1feF9OTzVlOS1BdU9NcDQzeTdidk5XRW41THh1eHB5TDBBY1pzb05ZdFVfTlFDbjJBM3hqUGNuV0pQS0ZYekJGQVMtSnh3TkJOTlZNc1NZTk1XQng2UTdoOVV5bkJKS1Z3bA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b5e88265c24fe001d936df4e",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQZWJsUWR4UEk2SGpwWDBDcGF0TlA1dVhMaWtXUnhsSGZEeE82Qnk0YTY2alp1NWlMTEdYM1QzRWNlU0dmenV6S3BrcEZGMUlnM0tDcjdPdS1CM2lkZ004VGVwWm9XRktWcVdsMHdRUm5ZS09ibXNnQk5pVVBEZ3ZoeWltVVBBV25UZHFGSTRGaWZXZDVpcmNXajloY3MtMG05Z2tXYXBIaVdZN3hwQ250X29leDhwRlB4Q21fa3VOWXJxZHo2UkJZaWwwZlhiUmJBa0JQVzNPWEhWV1lWcGVtSUNGQURvY3ZFRnlaVUZCQkR5VFd6dFd0bXFTNld3YXYtNE9aaGoweTBuTUl2YnVxSGZlbzNkYkNkTldWaTJzdW42YlBGRE1XT3Faci1QeDlTbHU3OEM0ZXFvMFhLbkhON3VsbVpSRzM2bDdHaFB3S20wUFFGTkVRd1gzR2F2cWdybTNucg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "951472889d204eee1f763ef5",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQaG8ybkRjRkZjOUduYnRrNllDdlNwUDl6d2ZGYjNRRmgtZDVjR2VLU0dvMUF4SVUySmZwTWdIak1kdFZpVTBlWUxTcm9kLU1BZXN3RDFJMzk3R2ZwRG9hQ3FESmpzODd6a1pZdHpvMzJOR2pLZkxpeTN0RG0zUThkem5kNWo3Sk5IVzliOV9NcFhxLXVyREhwcC1Pa2pBUlIzUWdVT0lrcDBTNE1lZUxrTW1SN0xEaU4xRERNSi1udzZhSUlIRXlZdDlKYXd6ZjZ3Y1V4NnZRem05UC1sbk9UREhHX1hQUk5nU25Tc1hfX3Q5dXRqZW84TnZPVHR1OHAwX3lBdENuQVNkTl9GVnFwRkxSU2VlaDk3YW43UzJaNksxZ3lNRXhOWEJRU0dsdkotZFNKS25ERzJZVVg4SnRiNVExRnBvcWxvVzNzTUlxOE9wM3paT3RuWWRVYWhhUkZoTXNjMg?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -252,146 +108,11 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "b5e88265c24fe001d936df4e",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQZWJsUWR4UEk2SGpwWDBDcGF0TlA1dVhMaWtXUnhsSGZEeE82Qnk0YTY2alp1NWlMTEdYM1QzRWNlU0dmenV6S3BrcEZGMUlnM0tDcjdPdS1CM2lkZ004VGVwWm9XRktWcVdsMHdRUm5ZS09ibXNnQk5pVVBEZ3ZoeWltVVBBV25UZHFGSTRGaWZXZDVpcmNXajloY3MtMG05Z2tXYXBIaVdZN3hwQ250X29leDhwRlB4Q21fa3VOWXJxZHo2UkJZaWwwZlhiUmJBa0JQVzNPWEhWV1lWcGVtSUNGQURvY3ZFRnlaVUZCQkR5VFd6dFd0bXFTNld3YXYtNE9aaGoweTBuTUl2YnVxSGZlbzNkYkNkTldWaTJzdW42YlBGRE1XT3Faci1QeDlTbHU3OEM0ZXFvMFhLbkhON3VsbVpSRzM2bDdHaFB3S20wUFFGTkVRd1gzR2F2cWdybTNucg?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "67b8a4947b3b5223ee8dd52a",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPQTZKRlVwSUY1alp3ZEp4dzdhZEZILWNaZ1NkTHFsR3ZFSTluNWk2OU5Wbk9GMXUzWmc5bDNwTGlod1Q2OWpsZHdIRTc4OFBWakZmY0Z3YjZPcy00YkNmMEY5YlR2WGdXYUZrZHBCYUpGNF96dXlpWC0xY1NmWWlCR296dmsxcHlLU2poS2I3Y1JGbWpRb2xCbHQwWHkycnI0cDhpTGVSTnltSW5rTDBqVDN6NUllU0VTc0kyNkxIYS1jZ05QajlKanBnSDVNZVRFZVNjaXpSd1lOSVJXdWZCVmM4bkRGVm1GTDA2Q3hSZ3VQZzZDQjNRMmhSNHNZX3VrQjRlcFQ5N3lQMTVkbWc2eHJTWjVPQVF6RmNnUzFOQU9sMVJUUXQxalJPdVFTNXh0bjcyVXFRanpQeU9qOFYyQkZtRFd2cDFjWXpEeGRBVTVEdVRCeEJSMHNKUk9uZTFXSzRLMA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "08097e147e20715b3ac72da1",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMjBpd0dxbmxpOFdQNTRXV25tUUkwOGhrNUlwenFVRmJGWURkb1BwSU9rYnFTVld2cmFXaTdGMVF1VHgwRlJ1WHAyQnlORXNGdzhHTktGcTFzX0gyTURya0tWZTFYWV9EZlVNWmlteVc1WEJlTGMtc29FVWYwQUxUMXZMZnU1SF9yUXNEYWllS3NQckF2cFVoWU0yMmFoR1lWTzdQVlFjaU8wRjc2TGh5UzdFTlRSTWRSVmdFVUxuaDlnMHRXODZURlRmNXF2T2JlcXo3LXFoR0hMbDNfS3pFelczVnNfUzdxdEpLejJiN2RlNEVyalVIREtYVUpzUWp4QzhrVWFtSWxmcGIxa0pjMUNUS1VYcW1ybjYxNWtyTmNNS2RPc1VSTEpidkFWOXlycU9pbkJ1Tlg4emlNWHB1TUdOZmhLNnZnVXJ0SDBWWnUwOGYwbEl2ZFduVm1iTXQxdU1wWk93?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "6d1cddb3822ee8eca7fe9b54",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOQ1l3XzFMZFdjamRYSWo5dTJIckFxMkFrUDgzaDI0eTFLZGlDU2xhZ0NGd0hsZzZSa2hpZml0UDlpS1hpd2lDMnhFUzM1d094NkhXTjRiMTgtT1RBdFFMY1ljNWItQ2V1UHhtWDhZcUs5cjM1bW1iaVE3ZXJRbjNlUVBOcW81US1vU01XNnZBMEdWTkM1VUlfTGFORy1YekgtTFFfSHZTRk9aMEtTNGxqc0lQOWxJbEpRcXE0ZU5CcXkzQ0JONGhjWWlzYU85ZE5hRDExUHQ0eE5xaXhiQnhnSjlUNnJYUEF2dEdHSXJMMHczSnJXRF9oczA5Zk15WEJLR1pxalBiZ1N0QlFxdW9SRmdyYXFlMW5OUUxYT0p2VndnYXJmaVZDTDdTaUFBUGVOZ3U0N2FaeDM4R1piNUNFSHQ5Wk1Gd3MxazM4djhzWVhVaVhpZm1ROE0yZU90djgyeXNDLVVB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "efb83e765eeaa03f81880e6b",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNc0FsZF9OOUxDOWNDa2hLYWFtX2tzVFFxSG9CMmRzb0pjNkduVFlIQjZ1dzdCcXQ4N3VZa3BNUTVZYXpZSjA3SGNvYVVJTThiMEdtTU5KUU1HdWRfY1ZTSDIxbmNZWEFSWTVPYWNKWEhaWlIwYVdlU2pDOWtDSC15UUY2bENuWlNlWncxd2l1NWpKbGVYa2lfYlJQWF9DcENweDNFOGxFenVQTm5fZURXc0NVWGRTN2tyMlVoV1ZQNXVjM24tTkFjTXN6S2w5c3lKOHl1MTJLcXZLMlI0TnZUYlY3RkV5VDg0c3VNSE9RWHdudndVY2t0MWFsRGZodWVWUEFING9GSllYbzlGVHJZLVJkSF95SVl5MEYwQlF6MWo3MnRTZnZFeXF2akRwS1dEM0I0VG9sN19Db3BKT0FhM19vN0VWUFJZTkoyb3NnaUprNWJZZUprdWY1Q2JlV3J4U0hOaA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "f07a199c5056d3d3be82f91c",
     "group": "audio",
     "topic": "wired",
     "title": "- MusicTeck",
     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNUlVLUVZYYnlQV0YtVGdLZDB1ZkRfMHl6dWo0Y3UyZ0N0YVQzSDVZWGh4V3VGNG92STlqc3VMNFNJaW9zdC1NTE54cVFaZ1EwQ1gtd0JyQjJ4R3p5QnhoWjhFaEJiYmVkX0t1cVNWb19LaUN5NGRZSmxrOUlQZ1hDLXR5RC1FY3IxWko4UDR1a1lfbmVDSUFXMlBxeEhWQVE0MkJiYjVSekM2VFlXcGVXQjJPZjV6bTNmWjY1Tk82Rm5BdDIxQ1NWQm1SUms2UHI4ZHY3N0o2Q19hM25rZTZ1Y3hhT0M3VVhoRkhUa0R2UC1jZ0doNWJlenBRUTdoWENQZ2VXZDVUeWliRHZMUHNRMXh4SGMzcnNxNkNpWUZrV056X2c1S205ZW94TmVvOThQQW1hN0RHcm94ZzlXbVFRbGJQNWRSa3lNNXg4ay1RMHlxMFBVLTNVY29tRGx1RjEtZklxOTd3?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "71058078ce2a7e58f7dd1eee",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOd3lscU9lQmpPdmxjSFFDejR6S2hkS0g1ZHhwekRtVWpzY1pPOURvbFNFaEdjUTRCcjBzSHV1UXNLZHZpcVdMc3lJMTZYaHlIcWdhUlgxRlRtNUc3WllOSWRMSmVIMnE0UGFxeGRBekd6TW1HdnBURUxRYmVLMXFIUU1wT1VKMGRxOEl6ZWdHT1EzTndkVDdJbThFckVGcjQtRXBoeGlJeUtINVlRRFcxWmdTVzZhMWNQbDJtdmZVQjNtM0lTczFvMm1zcVhheFh4UE5zTWZSSUI1TFRzMXBHT051V1c5N2Q0WC1hcGFzY1dvc04wZkhwTy1oRHdMMnJjZlk2VGZFU0k0Yk9HeHlvdUxxM3F2SXVuTnY5b0FMMUVmSjhBcHUza3E4YmphQXRXRnVvZlBNZEpnVEZwci1tTXcySTRqVTJPYWVCQ0Q0SmNrY1pRSDVMVnY1QkRTdWE2YXdtag?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "27d873b24ef655eec2c4d3e0",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQcHh3eF9VbzZ3UXhBUjdXZHNBWXRSQVBUQnNQSlNUb1ZQUFVtTWQwUVpEcnhYR3JrYmNhbFl3NFA1TVlPUnllOV9jV011NEZ3emNyM3VpVFUtTnJvSldQRzFaSkhHTmwwaURZZW5BR1JoOWprN0NRZXpDb0h4Ry0tSE9zY3NER3hQV3p2d29rQ04tNHJTOW1YZXE0SzE1ZUZvRTNPdk5PTTQ1RVhLY0RybkhQekhIOFZSazk4N0lweURzaVdFTmRlcGNQdlFETlllZk1wS0xKVDZ2VTkza3FMdTM3aFN5Vy02cjNXQTVfY2hnek83eVROUHZ0YUctOVJjU19CWm5BUUl0cWtyUWx6eGJibURJWlp1MTNzSE9fS1VpZkVxcy0tajhOY3lXcG01WWZPeE5VZ253dXA3THBabDJ0XzQ1UzI3bFNXTVUxNlBwZWZiUFBqcDVCVjdrOXFHMnRacHZB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "5b5b7e2a03258a5ce451a0ef",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPNVJnSVVtTXhaamk0MnVWYjBkdWhLV2FWYW00d2V0S09EeGhMWHd5RklSTEZvMjhqWmpYVjRZcjJZem9ja1dvMXpNby1pWDJKUkpyVDZhMG9FMWdhU1hvZ2J4d2pGdWdQTzJtYlo3ak1GRnlQdDJfMTlrSkh1enUzNEZCdlNONlZZVWI0MFdyWHVvLWVSMXROSUQ4X2hZZGRmZWlUQ0U1bjJEWGJ4SWo0bW41emhIQXI3ZXppVm1Pa0JpVmR6aXNXZllYTGdjZHVQWGMxQ1VWaW5NM2hnZERZUVd4MzY0VDROOWM5eHBEMlhKbnctcUdVVWpqOHA1ZVBKU21FRGhGUXFJOWFnQTRSU0NaUzFzdnhlN2JEM0U3djVUOVRpZUZyY2Q0QzMtaGFOYnlkN0J0c3E3eEJOY0tVOEU0dzZfWWlVbGEyQ2puM2NiLTlqTlRzc01rUm9yUnJud1NGaVF3?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "d244e07ccbad4411980b2428",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxONGlwTE4xbklpNEowT1MyUE1XXzBzNWlhZC1DSUtiYnphYzNWY3ltMFpOLWtzN1kxbUl6cVRiT2l2MXI2TFNYek80U1ZiWWlETDlJZ1hoRUNqTHZLdlQ2bXZiV0txc3pnVm1oRkhGWmhrT05kMm9tVFZZNnFxd2FsX1ZUWDVDRU5kNzZ1WDdkdG9lQmcwY0RSNS1uZ2FfWDVZaVpBWlp6RWdPcHpZTmNnY21hMnJNRUdtRE82YkFaVnYySlMySkpBcW9RV0lYdzBJLTlRQ2luNWY3VXVUdzhSVnFmT3RCcTVVbm91Q29WV3E2M21XOGdRYWFHYW1aVHVDRm9tR0xYMmJRZWRweXM4NDd1X0JlTkdJTUNyQndndHVOVENNSWpJQTRUTEgxTzdxYnFhUFRQaDU5YkVsZG9wdWdZeF9Ed2pqU28xaHpWbEs1Sk1vNWw2cmp1aWdpRE13V2F0Ng?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "5e9cae0263fde533d860c538",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPekJjOFNKeWxOMEp2SVh0ZkJrQUoxWDFoQ2sxZmFpVG9GeUt1bDJ3elNHQW1Rck9OcG10TmZReXZZTXZpVF94WG9qVVA0YmhZem5VY2RpY2ZKZDNOdVJFbUh2OGxfWHZtLWF5cWltUy1uc3IzdkRjd1RpQ0c5Vy1iekFsRG5tZ0xoa0pNMWhoZXlLbWFFQ2I1Z2U2blY3NkJkeHhNa3RadlMwZ2ptbUZOc3pFNlZnRFBxUWpFOC1xLUV0N3l5cEhnRzVUY0lDVUp3cWM0dUdDaUdkT3puaXpReVlWelZ5N1NSVF8wcURBdnhNZVIweVh5UzBtZC1mWEVJX2xzUWZYby14R2lEdkplcEpzUmtiaVc3X1hwNFItOXl2SGNjdi1HSUtTR0d1b3huR3o4TWJCcDZBeG9UTEZJbW5rREJCbWlHa21qdWc0UXk3ZTI1cjYzQ1U4LUJxeVpFUVFkNQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "951472889d204eee1f763ef5",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQaG8ybkRjRkZjOUduYnRrNllDdlNwUDl6d2ZGYjNRRmgtZDVjR2VLU0dvMUF4SVUySmZwTWdIak1kdFZpVTBlWUxTcm9kLU1BZXN3RDFJMzk3R2ZwRG9hQ3FESmpzODd6a1pZdHpvMzJOR2pLZkxpeTN0RG0zUThkem5kNWo3Sk5IVzliOV9NcFhxLXVyREhwcC1Pa2pBUlIzUWdVT0lrcDBTNE1lZUxrTW1SN0xEaU4xRERNSi1udzZhSUlIRXlZdDlKYXd6ZjZ3Y1V4NnZRem05UC1sbk9UREhHX1hQUk5nU25Tc1hfX3Q5dXRqZW84TnZPVHR1OHAwX3lBdENuQVNkTl9GVnFwRkxSU2VlaDk3YW43UzJaNksxZ3lNRXhOWEJRU0dsdkotZFNKS25ERzJZVVg4SnRiNVExRnBvcWxvVzNzTUlxOE9wM3paT3RuWWRVYWhhUkZoTXNjMg?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "3faafdc00fe2aab5ffc76280",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQZC0zYWlSLTZlWFY0aGFFRzNrc1lTclFYTVFLTHptazJxR2NjbFFXV0w3YnlEanZuQUZhVGM3N2oyQk5QR3R2YjU4NWs2VVRYSmZCVnQzQVZEVmRhcEtTeV9KOGlTMkNweU1ORlhxQjNPcjhsUzYySDZ2VG1Bc0RyZzVYR3NqLVEtUXhMTllSVV9BdExLazQ2aW1DeGhHQjJUTU1XN3NESFh4eGpyejdaOENCdVQwU3pKaE1GUG1zQjR2SW5TT3NGbTJNSFJSV1VOeTM3SlZRWHJqYngydEhmUkdhZ1JyZ2NJXzhlU01XelFUbS1HcEpVRHptZ1d1bHFhdGdITlVtemFPSll2N00xQy1PemI1aWQ5aG5TeDJwMmFKOUkyOTY4WUNpOHFJVEZyd1lFc2hFSE9nMEJfVGVBU3B6VzhtVHlXZ0N5b0Z4TXprNGRTTEdUMGF6MVA0VzJObWZJQjNR?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "2975d6e1b2a79e9ac37c4b1c",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOUVloYnJhdTN6QjZZRnhrZzN0OTVOTFpHbE1EdWZ1YzNyemJON050eW1BRl9xaXYwTHIzcjRVQ2lub0tFenA2bEFoUWtiQ2xmWW1SOVlfTENTZ0hwLVZQcWxYTHVnMHFaN1FBVWJFZUJtOGEwN0pjZl8tSnJzbjZlR3dQQ3RFeE41SXhmaHQzaU9LVjAtblFseHR5MmpZWmwxSHpFbFFNYUVNeUlxdWFJRC1yWFFiUV9GcGpBb2xJXzBGTmVZN0FGUzEwdmtOUkJlRkJkX1RaNzN6Y2hKXzVCTXlLUGx0M1cyQ3otU0J3SHJTd3BzTncxelBBUUZySUlnNEFiVFBYZ013d255eERIUFo4aDQ5Q2xlOGRtU1owUXEwQmlzLWpYS2hEWUR6bnp0YjBGdUNGUURETC1sY3JaM2NMRTVQaWVMZHd1SWNuQlk5MFZuRTBWSU9SVjhRTzc0ZHl0c0VB?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "8fa418d6d73dfce5a68614de",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOQ2JzaFZQMjJtbkx5M1RIT19KOWJpdWZteFZINUNfNTNGeWJUekRzOTJFNWdHSThoOGF6and4SThFT1NTVmhoV0dxdEpIMUVCT0tfQjJwVm5wa1IwRF80eXhTUmtwLXFnaU5NczdIaHhjMFNfamJsa012dGNsMnktNlpRZTVFakRwSXFaczJmZGhaM0pDTnVvUUJNS1d0SjhOWTVTRlJwbW1yaTVWSm0wTkUtamVRQ3IzN3g5bGZzbWJfNGFhb25xSDQwRVNMdzJWUlQxYnZqdGRTLWJCS0o4alNRczA1OVNXNjdYVE9GS3ZhLU03UGhTMXZUUjVESFJNR1BEd3FXWDlQWGQtV3RsY1Y2dXdnSktTRGhBdzNDTmNiTVBULXJzWGVGWkNjdlZneHJ1Y1JyWnNURS1ILVd4cDhkQUhuanpONVFsU2pyWHRRVm9aaTdhZ1A5WXgwbzdyRTdUMA?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "06434f73f6358a3abaa24863",
-    "group": "audio",
-    "topic": "wired",
-    "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZTBxUXVOZDBhWEFIc2hxbDNZMkE2N2tKRUpkN1RoQlhZbFZBUi1zcHZWU1ZrQ3hXaElPZGp4LTZWU29yYjM1Q1V3anFFcDhaaUxnYU0tMS1vVlFMU2doUXU5ck1ub2lfX1RlQ1h0X1Q1UThhUTlNQm9lVW9hRWJLcmdWZHJqN1ZNQnprcDBIaG4yZDhteWdQek5KS2YzTDBSeUZuMHdITlpKTkhZU2hLcGRhaDlqQVk3NUh5ajdKMTAwYXo0QXdRRUpGQXV3X2NLS0xDaW1EMll3U3hYdVVpdF9fMlRQc1hmLUc0cEtZZThiQXhQeFJpOTlJVDBCYWRyTjVvcDhYQmhNUXRKWk5HdERZbDdrMTdJcDZKaUV3WWt1NXg3UVNpRzhBTVRTcmtQNmNTbVkwUkdIM25lZE5CdzF5WE0wTDlvanBlVDcxNURRVUxYeDNNVG93cXI2UmozTzlycFpn?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -405,6 +126,42 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
+    "id": "06434f73f6358a3abaa24863",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNZTBxUXVOZDBhWEFIc2hxbDNZMkE2N2tKRUpkN1RoQlhZbFZBUi1zcHZWU1ZrQ3hXaElPZGp4LTZWU29yYjM1Q1V3anFFcDhaaUxnYU0tMS1vVlFMU2doUXU5ck1ub2lfX1RlQ1h0X1Q1UThhUTlNQm9lVW9hRWJLcmdWZHJqN1ZNQnprcDBIaG4yZDhteWdQek5KS2YzTDBSeUZuMHdITlpKTkhZU2hLcGRhaDlqQVk3NUh5ajdKMTAwYXo0QXdRRUpGQXV3X2NLS0xDaW1EMll3U3hYdVVpdF9fMlRQc1hmLUc0cEtZZThiQXhQeFJpOTlJVDBCYWRyTjVvcDhYQmhNUXRKWk5HdERZbDdrMTdJcDZKaUV3WWt1NXg3UVNpRzhBTVRTcmtQNmNTbVkwUkdIM25lZE5CdzF5WE0wTDlvanBlVDcxNURRVUxYeDNNVG93cXI2UmozTzlycFpn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "6d1cddb3822ee8eca7fe9b54",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOQ1l3XzFMZFdjamRYSWo5dTJIckFxMkFrUDgzaDI0eTFLZGlDU2xhZ0NGd0hsZzZSa2hpZml0UDlpS1hpd2lDMnhFUzM1d094NkhXTjRiMTgtT1RBdFFMY1ljNWItQ2V1UHhtWDhZcUs5cjM1bW1iaVE3ZXJRbjNlUVBOcW81US1vU01XNnZBMEdWTkM1VUlfTGFORy1YekgtTFFfSHZTRk9aMEtTNGxqc0lQOWxJbEpRcXE0ZU5CcXkzQ0JONGhjWWlzYU85ZE5hRDExUHQ0eE5xaXhiQnhnSjlUNnJYUEF2dEdHSXJMMHczSnJXRF9oczA5Zk15WEJLR1pxalBiZ1N0QlFxdW9SRmdyYXFlMW5OUUxYT0p2VndnYXJmaVZDTDdTaUFBUGVOZ3U0N2FaeDM4R1piNUNFSHQ5Wk1Gd3MxazM4djhzWVhVaVhpZm1ROE0yZU90djgyeXNDLVVB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "2975d6e1b2a79e9ac37c4b1c",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOUVloYnJhdTN6QjZZRnhrZzN0OTVOTFpHbE1EdWZ1YzNyemJON050eW1BRl9xaXYwTHIzcjRVQ2lub0tFenA2bEFoUWtiQ2xmWW1SOVlfTENTZ0hwLVZQcWxYTHVnMHFaN1FBVWJFZUJtOGEwN0pjZl8tSnJzbjZlR3dQQ3RFeE41SXhmaHQzaU9LVjAtblFseHR5MmpZWmwxSHpFbFFNYUVNeUlxdWFJRC1yWFFiUV9GcGpBb2xJXzBGTmVZN0FGUzEwdmtOUkJlRkJkX1RaNzN6Y2hKXzVCTXlLUGx0M1cyQ3otU0J3SHJTd3BzTncxelBBUUZySUlnNEFiVFBYZ013d255eERIUFo4aDQ5Q2xlOGRtU1owUXEwQmlzLWpYS2hEWUR6bnp0YjBGdUNGUURETC1sY3JaM2NMRTVQaWVMZHd1SWNuQlk5MFZuRTBWSU9SVjhRTzc0ZHl0c0VB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "32aaadbe288c0524009fdc29",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOWUtqU0V1YnR6Z3Y3OFVLN2hZWEoxRkRJTV9DalU3NU9CbVdqblVUV2w5XzVDNTRJQmZnYW5vcDNRSTE2RFUtRzkzSU9LTGJBTmU0cWQyYmxrQ0ZjVTFLZDlhV1JzTlZ6OWVybENyczY2dFVPb0pKQ211aUhWbXBlaElZbzNfOFdLZ2lNWlE0eGo5V1JLYUhTNllGWXY3VFdURVVLbDAxd3lDVXhFaXljOFA5ZVBzWU1Qd0NlbWV2Q2h2RldaZGk5SDRvZHJNRjFSRTdpVW4teXRUYXJ2amNBU3FQdDkzRXNuOUJkcnVUbFppa0lWdjZSRGQ5WVFkYjJDTDJGaGJfNkxWcC16SWVtTjlFN1Q2NTE4MDgyTFB0SFJ1ZE45Qmk0SkliLXVLaWhxalhBUW90V0F4aS04WVZ4aVdLUjctMXpzN2U3dmViNXVTenVIWVdJemp6cEIxcURiY1ZYSFJB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
     "id": "347585808cbcae0ebd372516",
     "group": "audio",
     "topic": "wired",
@@ -414,29 +171,38 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c0417701e2cc0aaa21f17fee",
-    "group": "audio",
-    "topic": "portable_dac",
-    "title": "Project 3Body - another modular 3D printed Satori-based loudspeaker - Audio Science Review (ASR) Forum",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ1dIS1lyV2FWalA0MU9LTF9nQk1tcTBZeGRKdzI3Z0JJQTVrUWZUOEhEb1BCU3N4eU03aHZIdm5KU1JVUjRUQU5lZlEzdENUbkxITEFud1hmVC0yZUZ0bF9OQ0I5WUlGTEdQdW1JVnRSTXdlZkFfMmtlZXFnTmlPUUpZWnRjUnBrUktnQUhFUU0xREtITGRBTFNSMU4yOXdoNWVzVURQb1Rzby1xNVhlVUFQaFVpZ2p2YUQzVmYwQk01Z3Y3bVFDUUstZw?oc=5",
-    "triage": "exclude",
-    "reason": "対象外機器・サービス"
-  },
-  {
-    "id": "b1c8aba028e1137c0b376863",
-    "group": "motorsport",
-    "topic": "other_motorsport",
-    "title": "元MotoGPライダーの青木宣篤氏が開発協力。アールエスタイチがライディング専用の機能性ソックス発売 - autosport web",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zMV9xamNpMll1THhkeHc0TWhXTFIxVXZZdjJpSDR2ZUdxelAwLVFRRHdwRDI0RkhKTGtCRlExMVl0OWd2aDM3Q0tB?oc=5",
-    "triage": "exclude",
-    "reason": "対象外競技"
-  },
-  {
-    "id": "ec87dc93048c0e83a1e07322",
+    "id": "5b5b7e2a03258a5ce451a0ef",
     "group": "audio",
     "topic": "wired",
     "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSjhwdGdPYkpqdjR5X2lQRWhrWlJtN1dJZzBSOWwwSkQ2THV4TWVaVHBMNjlBc1JMVm5TN2l5VVpPeXFxcHNGbWxxYl9LUDhkeVQzQlFlcEhsVGRrQWVVbnc5bk9Vam1ScTV0N3lRYm1HdnpqSEFsckY0ZWN5ZHphejY0VkJPd0dIU1VlSHdwbzFhNGJWTlVsdkJjSkR3akNGc09GbmFIbmhuQW83ZEdxWno3dTE5QjZ1cTYzUVZtLURpWW1aY0N6Y1E2bW5hWmRWMXRCM1VJOEtReVA1VmQxZG1na2c4NnJRSDZnUXliYkI2TXVIYi1EcjlEQ294R1NKak1feF9OTzVlOS1BdU9NcDQzeTdidk5XRW41THh1eHB5TDBBY1pzb05ZdFVfTlFDbjJBM3hqUGNuV0pQS0ZYekJGQVMtSnh3TkJOTlZNc1NZTk1XQng2UTdoOVV5bkJKS1Z3bA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPNVJnSVVtTXhaamk0MnVWYjBkdWhLV2FWYW00d2V0S09EeGhMWHd5RklSTEZvMjhqWmpYVjRZcjJZem9ja1dvMXpNby1pWDJKUkpyVDZhMG9FMWdhU1hvZ2J4d2pGdWdQTzJtYlo3ak1GRnlQdDJfMTlrSkh1enUzNEZCdlNONlZZVWI0MFdyWHVvLWVSMXROSUQ4X2hZZGRmZWlUQ0U1bjJEWGJ4SWo0bW41emhIQXI3ZXppVm1Pa0JpVmR6aXNXZllYTGdjZHVQWGMxQ1VWaW5NM2hnZERZUVd4MzY0VDROOWM5eHBEMlhKbnctcUdVVWpqOHA1ZVBKU21FRGhGUXFJOWFnQTRSU0NaUzFzdnhlN2JEM0U3djVUOVRpZUZyY2Q0QzMtaGFOYnlkN0J0c3E3eEJOY0tVOEU0dzZfWWlVbGEyQ2puM2NiLTlqTlRzc01rUm9yUnJud1NGaVF3?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "1d270399af8c1f7bfcd37924",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPTnZnbGFLWlhNYWxoRlhOS1JWZXZkTEstLXFIZHBSTEg2bzgxbUhQTmVkbjBZaDkyR1hSOTRzdWZDdFRCN2xwSjFJWnE0UnE0VTRhT1JVbEtMX0dfNDg5dVdsYWdscjlnMDRJaTUwXzhrUFJlalQ3RHZMR1JjbGc1SVd1aVZ1MkFHOTVUWGlySkQzdmxINEJLeFlPeXZqc01SOW5uSFQ4TlpXY3ZzWmYtY19kZnZXU1FUSGlyLThYRWwya0dIOFl5TldUMU9qajJTOVlNM0VtVThob3FiM0YzYXhZWGNvNVppN2k5b3NaY2J6b1dwSEF2VGx5bDU3eEJGdUpNbkc5aTJqNnp1V1Z6TnBFRXVjQzBhTVZtY3BBRG5qS2FXbm9QRi0yWG1IUHpQYjVHeEphT1lvbGNmbnRQSWtVREZ3VkpWc3l4STVkbERjT0swWXNyVW9zVFRPU0tZbld2endn?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e36a5bd2aa9aa0215f5f114e",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPY0M1UWkzOHlEdElBaWVuckxMaTByNkRtLWtFX1kxSFY5VGRKNzBhLXFFTE9oMHVPNFdjQlFLY3BLT3VNYUYwNmRVbFE3Wnp2WmxDa3NlUUFWU25vcDBQVjUxMGJESC1kS2FNdnh3VEpvd0gwbEZYMC1PYnphZTF2X3M0X0JlQ0JzblV4QV8wY1B2d01IYlR4czNIWTZyLTFrREF3RUEtSVNPVThxTHliRGVLZjd2TGlFc1M4TGcxdUp6bHo1VElsSzZrMHplTFZDN3Vyb1p1TERwMzA1eXpBdmRLNlIxb0Q1WWlBVHc4eWJubE1zMXZndkh3Z0hFX0tsNVYxMmhtcGhsdjkzdmYxRnBrbXBYdXR2NUJHb25QTnVmbERGT1UxRW1QaVZwVHlEWnFhZ1RVZVpJdWJlMHo3VmRkV01VNFJHbW5oWHZoMVMxT09MSGR4cEN5NXk2cUQ4SERJTm5B?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "08097e147e20715b3ac72da1",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQMjBpd0dxbmxpOFdQNTRXV25tUUkwOGhrNUlwenFVRmJGWURkb1BwSU9rYnFTVld2cmFXaTdGMVF1VHgwRlJ1WHAyQnlORXNGdzhHTktGcTFzX0gyTURya0tWZTFYWV9EZlVNWmlteVc1WEJlTGMtc29FVWYwQUxUMXZMZnU1SF9yUXNEYWllS3NQckF2cFVoWU0yMmFoR1lWTzdQVlFjaU8wRjc2TGh5UzdFTlRSTWRSVmdFVUxuaDlnMHRXODZURlRmNXF2T2JlcXo3LXFoR0hMbDNfS3pFelczVnNfUzdxdEpLejJiN2RlNEVyalVIREtYVUpzUWp4QzhrVWFtSWxmcGIxa0pjMUNUS1VYcW1ybjYxNWtyTmNNS2RPc1VSTEpidkFWOXlycU9pbkJ1Tlg4emlNWHB1TUdOZmhLNnZnVXJ0SDBWWnUwOGYwbEl2ZFduVm1iTXQxdU1wWk93?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -450,11 +216,218 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "e36a5bd2aa9aa0215f5f114e",
+    "id": "3faafdc00fe2aab5ffc76280",
     "group": "audio",
     "topic": "wired",
     "title": "- MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPY0M1UWkzOHlEdElBaWVuckxMaTByNkRtLWtFX1kxSFY5VGRKNzBhLXFFTE9oMHVPNFdjQlFLY3BLT3VNYUYwNmRVbFE3Wnp2WmxDa3NlUUFWU25vcDBQVjUxMGJESC1kS2FNdnh3VEpvd0gwbEZYMC1PYnphZTF2X3M0X0JlQ0JzblV4QV8wY1B2d01IYlR4czNIWTZyLTFrREF3RUEtSVNPVThxTHliRGVLZjd2TGlFc1M4TGcxdUp6bHo1VElsSzZrMHplTFZDN3Vyb1p1TERwMzA1eXpBdmRLNlIxb0Q1WWlBVHc4eWJubE1zMXZndkh3Z0hFX0tsNVYxMmhtcGhsdjkzdmYxRnBrbXBYdXR2NUJHb25QTnVmbERGT1UxRW1QaVZwVHlEWnFhZ1RVZVpJdWJlMHo3VmRkV01VNFJHbW5oWHZoMVMxT09MSGR4cEN5NXk2cUQ4SERJTm5B?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQZC0zYWlSLTZlWFY0aGFFRzNrc1lTclFYTVFLTHptazJxR2NjbFFXV0w3YnlEanZuQUZhVGM3N2oyQk5QR3R2YjU4NWs2VVRYSmZCVnQzQVZEVmRhcEtTeV9KOGlTMkNweU1ORlhxQjNPcjhsUzYySDZ2VG1Bc0RyZzVYR3NqLVEtUXhMTllSVV9BdExLazQ2aW1DeGhHQjJUTU1XN3NESFh4eGpyejdaOENCdVQwU3pKaE1GUG1zQjR2SW5TT3NGbTJNSFJSV1VOeTM3SlZRWHJqYngydEhmUkdhZ1JyZ2NJXzhlU01XelFUbS1HcEpVRHptZ1d1bHFhdGdITlVtemFPSll2N00xQy1PemI1aWQ5aG5TeDJwMmFKOUkyOTY4WUNpOHFJVEZyd1lFc2hFSE9nMEJfVGVBU3B6VzhtVHlXZ0N5b0Z4TXprNGRTTEdUMGF6MVA0VzJObWZJQjNR?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "27d873b24ef655eec2c4d3e0",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQcHh3eF9VbzZ3UXhBUjdXZHNBWXRSQVBUQnNQSlNUb1ZQUFVtTWQwUVpEcnhYR3JrYmNhbFl3NFA1TVlPUnllOV9jV011NEZ3emNyM3VpVFUtTnJvSldQRzFaSkhHTmwwaURZZW5BR1JoOWprN0NRZXpDb0h4Ry0tSE9zY3NER3hQV3p2d29rQ04tNHJTOW1YZXE0SzE1ZUZvRTNPdk5PTTQ1RVhLY0RybkhQekhIOFZSazk4N0lweURzaVdFTmRlcGNQdlFETlllZk1wS0xKVDZ2VTkza3FMdTM3aFN5Vy02cjNXQTVfY2hnek83eVROUHZ0YUctOVJjU19CWm5BUUl0cWtyUWx6eGJibURJWlp1MTNzSE9fS1VpZkVxcy0tajhOY3lXcG01WWZPeE5VZ253dXA3THBabDJ0XzQ1UzI3bFNXTVUxNlBwZWZiUFBqcDVCVjdrOXFHMnRacHZB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "7ae9d915df8d750052795adb",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Audio-Technica AT33xMLB Is Here: Boron Cantilever, MicroLinear Stylus and the First Real AT33 Overhaul in Years - Thread Gallery - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY3BnZ1AwT1RaUzk2WDFWbEt6MkdMcmZCcjFrX2Q1ZkVPVXBVWm1BU3ZlcnF3ZDNnWHN2QzJTMnlBSndVMnJnQlQ0YnBOUVpzSzNjbGlpd0hmbDFpLTNNQkp4ZTc3MW1uaVBuLW1XSnowNEpnd01UZEdlSldfTV9sOUl4eFF4NnlwcDVtUVlwMi1kR2drd3hMQ0RTcTVxa1ptYVVyTm1sLXg2ZVg3WkJVYzNkU3YzUi1fRWhrQW9wZWRaOS0yN3NSRnE4VXR1RjdCaHhhVnBMRVlCSERxalV1eUZqV0taT0dOQUJv?oc=5",
+    "triage": "exclude",
+    "reason": "対象外機器・サービス"
+  },
+  {
+    "id": "b62b4188835ae8fcf5b48a04",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "- Federation Internationale de l'Automobile",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE55azk4bWw5QkZ4c3ljUGljYUdZamNfNjZmcGhfQm0zZUJwZkhYazNaSzQtUHRTQW9qSDlLRFpuVEdYdw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "4d4ad8c8ea344f0829615f89",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- NVIDIA",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBjQU5vbHZzN040VDdTX2NIcXJra2VNcE5FZ1RrSy1rV21MRGFUN2NCalowSU95TlRKbDZlMmtsMm1QWEFSbjJF?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "d6ae5b97b9d250481ac6b7e2",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Linsoul Audio",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oRFY4cTk2RmtXTk11RHJRS1JsWGZ3Y2hDY3hIb2RoTUJBVlA1d2F3dDdoaTNkSWNYeHhPenVDZXRGd0tvU3JXd21yYw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "4a80740bde332def87ef8f09",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- shenzhenaudio",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11WUR2OHFwV0M1UWxpbEdsbFVYMFdyNHpyenFnc2w3THZEYUFHbXdlNEJqbGdRTEE4MXdrSHQ5NFZwOWtVTGpFU25R?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b1c8aba028e1137c0b376863",
+    "group": "motorsport",
+    "topic": "other_motorsport",
+    "title": "元MotoGPライダーの青木宣篤氏が開発協力。アールエスタイチがライディング専用の機能性ソックス発売 - autosport web",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4zMV9xamNpMll1THhkeHc0TWhXTFIxVXZZdjJpSDR2ZUdxelAwLVFRRHdwRDI0RkhKTGtCRlExMVl0OWd2aDM3Q0tB?oc=5",
+    "triage": "exclude",
+    "reason": "対象外競技"
+  },
+  {
+    "id": "99a3c66f9e98e1a80edc71c0",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "News - PlanetF1",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxLUx1cS1XR2dpNGFMZ0cxQ0k3OUFhYmhScHNMM1JjV21zUHpSTUhPUXdRajZHWDlHcTMyVHJ4Qm9zS3pNeFNTMDV6cGs?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "ac435faa391ffb490cee58aa",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnUmpxZEpYTTFCME5MS0cwTnhzeFF3M2V1UkIyeVNqb0Z3RUFCZEVWQ0k1NDhuSTFQaUJvdDBoWlhOUUY1al9pTWZWOFZRZw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a8516fc2df010097648a83da",
+    "group": "audio",
+    "topic": "wired",
+    "title": "- Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KazYtOThhaEpCa0F5VXBBandnakdKby1EdzR6NjJMSEcwU21GWl80dGxzOVpFTS0zdk9CTHM2QnUyRE4zckI2TnBwcC1OODlD?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "a7c91349a490e2529427c9b6",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydVQ4TjQ4WW5hM2puR2hheEkwUXVHY0lET0ZfSF9EODRMQzJ2SkJ1eUdUc0xtT0lOWFBMTy03cUF1dGVaTHVZUUtDTGluWlBuaVpNZXVneUp4UTg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "3bcb136728d2e95ee48cf587",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DeVFNaW9Heloxdk9FaDVZdmhmb0ttUmVVeGdwM084VTZQaGNFZkt2S05vc1BTYUlaNURYM2ZXMDNVTnVHcXEybHBFWU5yMWhHbkRtY05iLTE3UVk?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "e4db3bfef918b63e2d139156",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "Careers at NVIDIA Corporation - NVIDIA",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03TWMtV0dLY012N1VtbEMzZVl0U1F0YTdJZmpRanVZNDNVNzZuRExXTGp4NGRER2hiZlZIZHM2VzAxZFpMTWxrQjhqeXYyMmdTRzNtZHpFNkpWQQ?oc=5",
+    "triage": "exclude",
+    "reason": "求人・採用ページ"
+  },
+  {
+    "id": "9d366470a21467b31c3d92fb",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- TSMC",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTmljZmhTN2N2SWx5SEROVTU5V2hMS2RGbmNUY2N1NGhlR1dSTG5hQUhqeWRjbnhXc0liSzVQOFFXLVh0ZE94Z0I4aVZHLUYzOTVTei1LYm1Ob29qel8xbw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "aef61b7428f46ca5e0345d46",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- AMD",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Oa0hoLW5Cb1NzYXJjMWlZLVNoZmx4OGRFZy1qSlFKZDR1X3VrWmJDUzh4OGR2di1jYm1NaC1xa0o2ZzdvVjhpMHZKQi1QVlE0Y0pVUXBjeElxWkp0M0YwNUwtaDRWb2M?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "bcf81253ff2a6c215700d13b",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Closed: Sony Nwwm1z like new - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eVB6Tmp3alc4UHhKWjltWmpLd2hzZEJ1Yk5IWFRiNjRjeXkyaVNOWFc4elhBT2ZfZGxFcHhzX3k5Yzg5N2NTbjlrSkJkVFdMNllCcG50QUExV0lPa1ZwMEFKeE5fdFdOV3NxRDFpYjU4dw?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "858755ebe55982153bcb1b07",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: Schiit Mimir w/FB module - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rWEI4ejNOX055dlBXcVBMdGhMQ1F0X3JqVDYzZlJvMFlid0QzcjA1Rk1ra0pEWVFtWENEMGRjNllYMkpSQVVuVXR4eGFzQ0pkWTRqOXhOOXRjTjVRanFxNUhBekdlaHRhamYtVEJRd2ctbS1IeFZr?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "42d909cc6d868379b70a05bf",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VZmhvRGxIZ1FmSWlKRWRVZG1kMUVwbWN6QmlXdGRVM3AwUkdpdGx2RzVrUUd5eEtha0kzYVVyZjg1cUtaM0d0elp0SW1PUm9aeThUM1pwdEZ6Yi1OdG9fOEhnM3pWS21jaWhaMkZFbFpTWS1VVEhQUg?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "67f7cc0d42e050e56b80ec80",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel Community",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2QyVW1PWnk4WU1zbGpad2Yza1p1bjAxQ0N0emdqNENmRVBaREZHUWdjNkpqMDBsdlRfWDBGWkNzQm9fN2hFeFlvaVRMc25faHdxWTN1UVZwRm9TWS1fNDRMbk1abnJpOWJiVXNMZlRqbXVReGJITkR1ZnpMM2NNX0NxQQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9c54cb3a2bf2b22f776210bc",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel Community",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVVuX3hZenl3end3UmhYSjJrZDFVbWcwdk9LanFKUzQ5aV9UWHpPMWw1b09acmhDSndQUExteW12ZWtLRk9QQjhHTENQcUU2bVBrUDNDeWNuaGg0WEdZekJqVXpzYnB6Tk4wM1N0eUVZSGM3NE84U3F4THNqY2R4UC0zVQ?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "9024a2c8f1b5d6f39bc35d8a",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel Community",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRThkMXRaT3dkdDh3QUJjYVBrN0FLWnRKSGZ5NDQxQi05UVRvbGZDV3lfSk1YanBvd0lGNW1WTnJNX1Y0YVIxN2NHYVk3TXd4T2wwV2N6X0xydUZxY2tiRDBtUDJhRkE3cFpuSnp3czNGMFJuWXNucEtnb1paMklsQWdobw?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "74fd6c2874d52de0fef6f2c7",
+    "group": "audio",
+    "topic": "wired",
+    "title": "DAP vs DAC Differences - Too Close to Call? - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObFRqUEdyd2trWHlXOXFJcFB0dEJqOFJNTDRTZGg0MmhnOWhYTEFISFNxZHNGTDRrc0R5WnFHdFNrZUF1cHJWYzVTWlh4eVhsalVRTE9NLTdzbjN0dkdBTHBRcGsyVkJlb1NqVFhfOC0xWDlFNlZwQ21YbUJXb2daVUJMMFNjXzA?oc=5",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "792ceab5123cc2e3a48df377",
+    "group": "motorsport",
+    "topic": "Dakar",
+    "title": "- Dakar official website",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXRnUTVSNmxVU3RpUExPeXNwcVU1V214eFVUcEU0RDJPd0RURDZVbHl2Mkx6bHpCVm1GeVB2MV9rUlpYbjBUektUeEJLSExyd0xfdTdfVkEzS3ZlNlB6ekpveXpWejNxSVE4Wm1oNzVFVndXbjRINGVtT3dDVGl3TE5QWkpRSUN2bnFv?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -477,29 +450,38 @@
     "reason": "通常セール・販促・中古"
   },
   {
-    "id": "67f7cc0d42e050e56b80ec80",
+    "id": "07085d02b5b66bf237c134a2",
+    "group": "audio",
+    "topic": "wired",
+    "title": "Sold: [SOLD] ZMF Atrium Closed Olivewood - B-stock - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNTZCbTA2QWs5RTV1OG01eF9nMGczeWdrM3ZHYThKMldWbUc4Q3dZMVZ3ZUk0V1A1SDZBdEktSWFwNFlMZGhMQzhhMHpCVFpJZV91OWt4eDc3UXZtbDh5bzA0MkhPTGVVak1xVHNvVldWV2hrMEU5YllFY1hwYmkyUGpuWVJaMHNyZlZuVg?oc=5",
+    "triage": "exclude",
+    "reason": "中古・施設一覧・一般資料"
+  },
+  {
+    "id": "755d1bfaba6815319cb8a4e7",
+    "group": "games_handhelds",
+    "topic": "handhelds",
+    "title": "Grab Hogwarts Legacy Switch 2 edition at a huge discount with this trick - Steam",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmw2dE9MNEhXTlVQNWNfY2VCQjF2MkxkUTA1LUZ2dzJqTGRMQ2RQSURzamNpaEdMbW0zU0c3OHBSS1dfRmxrUzhrN0lTTENhSWFmVHhUZXRLLWZBbzQzRjdHYzgtc2k0UldiZElLTnlCV2c2VlRfVXNDeElRZ2gyanMtSHdpSGJRQkRoblVTZw?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9bc6e0c57e1ad9ddbed4dc8c",
     "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Intel Community",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2QyVW1PWnk4WU1zbGpad2Yza1p1bjAxQ0N0emdqNENmRVBaREZHUWdjNkpqMDBsdlRfWDBGWkNzQm9fN2hFeFlvaVRMc25faHdxWTN1UVZwRm9TWS1fNDRMbk1abnJpOWJiVXNMZlRqbXVReGJITkR1ZnpMM2NNX0NxQQ?oc=5",
+    "topic": "ai",
+    "title": "- Claude Help Center",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUVc1R0hTOTBtSV9fYXpXNFZHM3lfTkpza05MRjJEeUt6a2VlSGpzbkphR1d0LXBJSkIzTkYtMlBYNExtRVVqbkhSMU9mVVJST2FuVVlydzFVTVJpWVdaaGNGS2llRk9IZ0R4MGxSWGNNaU5GMlhqVW02MlE2TFg3SXVYc3JzUG1oa21tNVJhREc?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "9024a2c8f1b5d6f39bc35d8a",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Intel Community",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRThkMXRaT3dkdDh3QUJjYVBrN0FLWnRKSGZ5NDQxQi05UVRvbGZDV3lfSk1YanBvd0lGNW1WTnJNX1Y0YVIxN2NHYVk3TXd4T2wwV2N6X0xydUZxY2tiRDBtUDJhRkE3cFpuSnp3czNGMFJuWXNucEtnb1paMklsQWdobw?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "0b1be8fd3e5903977be32614",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Intel",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX3ZBZDRXU053NFlXSHRjSE5lR0NROWhSV2w0bHQxNzVyRDRfeFZMdmExaXdLR3FMa1o2MEJPT1ZPcTBVQ0wtQktFN1lJb1JmaUM4eDMwVlhkRVFldkR3VEFLVWtzaUN3WlZfbk5rRk1lUWt0a2w3QjBObkxmaWNhUVdxdEJ0ZFIza1ZGVmlLbVY2OVdnS0lyc21tSWM?oc=5",
+    "id": "82d30f799a76ddd796c2e05d",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxONUJENENETkcwZEE3VXY2RGZ2MGRwQUsyR05QOFlhbG5uaV9Lb0hBR2VrVVdwZWNVTENHSWhkTUIyUzFlTG80MmtuSzIzYWYxdEUxcFZWc0tBdVBTUEMzNTdseFVOUl83OVRJZmQ0a1BYV01kakplUHl1TlpUQWpzWktpTlVEX2tDX2pzYkVzZUJzd3Z0UW1TQWZranFjeWkyWl8xVUNBdEtjWkY3WW1nZ2ZneDZkV0ZuOHBJR3IybU5tWVgyYnJoSWVESWxqTDZrY0NNT2ZhcWJzTkJ6QnpsQUk1bUlfNTQ2WXhZazNfY0ZGZkFQMUJwNFlQUmVfX1dtcFZmeG5FaHNFM2dpam1JRmF2OA?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
   },
@@ -513,13 +495,76 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "7ae9d915df8d750052795adb",
+    "id": "66d9a00664a571bd9a4477c7",
+    "group": "motorsport",
+    "topic": "WRC",
+    "title": "- WRC.com",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbEFPdUJzS3VUd3hpYThKSW5oTkFFaDRXckFsZmNtZXhEWlMxR1FNQzY1NDkxRktIV2VkNHdVaG9mcFZ6dFl6ejZ6ZnBZOG94dFR2U1BHVFI0cWJTeWlORG1TX1daWk90UUdSTTBiREd0NDluVDVaUVFZQ25vUzNtTWdGckF3TnJiZE1fSDRCTmtFbnhGV3F6N3FB?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "0b1be8fd3e5903977be32614",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX3ZBZDRXU053NFlXSHRjSE5lR0NROWhSV2w0bHQxNzVyRDRfeFZMdmExaXdLR3FMa1o2MEJPT1ZPcTBVQ0wtQktFN1lJb1JmaUM4eDMwVlhkRVFldkR3VEFLVWtzaUN3WlZfbk5rRk1lUWt0a2w3QjBObkxmaWNhUVdxdEJ0ZFIza1ZGVmlLbVY2OVdnS0lyc21tSWM?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "856fccc1b6382cca8de0400f",
     "group": "audio",
     "topic": "wired",
-    "title": "Audio-Technica AT33xMLB Is Here: Boron Cantilever, MicroLinear Stylus and the First Real AT33 Overhaul in Years - Thread Gallery - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY3BnZ1AwT1RaUzk2WDFWbEt6MkdMcmZCcjFrX2Q1ZkVPVXBVWm1BU3ZlcnF3ZDNnWHN2QzJTMnlBSndVMnJnQlQ0YnBOUVpzSzNjbGlpd0hmbDFpLTNNQkp4ZTc3MW1uaVBuLW1XSnowNEpnd01UZEdlSldfTV9sOUl4eFF4NnlwcDVtUVlwMi1kR2drd3hMQ0RTcTVxa1ptYVVyTm1sLXg2ZVg3WkJVYzNkU3YzUi1fRWhrQW9wZWRaOS0yN3NSRnE4VXR1RjdCaHhhVnBMRVlCSERxalV1eUZqV0taT0dOQUJv?oc=5",
+    "title": "🔥Price Drop - Gustard X26 III DAC🔥 - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdU5rYy1mNzBGbFgxRlAyTmI4Nnd6MDZrN0NwYk9WUURuOExNNk5YR0ZMM1RLbmdxS3YtREgxbndIbll0Y0xoRFZYdF92T1JLTHRDeXQzN0dYN295bTFOYXJTSUFwdUtzWS1SSmlPRXdvYWx4UWh2OThNWEFUSkJhQXhSV3paazJacnVnSlY3RlIzSjZjejA1TVFadVF1RVk?oc=5",
     "triage": "exclude",
-    "reason": "対象外機器・サービス"
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "1066c331503cd7235282f636",
+    "group": "audio",
+    "topic": "wired",
+    "title": "FiiO M33 R2R DAP, Dark Blue, Open Box, Pristine, with Leather Case - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaG51UXlHWlhySkdUeEJHOFl0cGNVdnNGUjU4UkRuSmg3SXdGV04tdEVQSTNTNFQ2cHZabUx1TDN4UjZzVU1iWU9PY2ZhYjBTbjlZWG9oYV9XRGZXUTBjaVRYMXpyNUh0LXlobHkwRTJuN2RQbmJaX3I4dnBreGdJbGVZd3IzTzhyWEZ6bGNGRVdpZGpDbTFsWTI5TjNBdHN1d0NJNG5ldUN6QQ?oc=5",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "b70bf0bb89018a56b1e47153",
+    "group": "audio",
+    "topic": "wired",
+    "title": "iBasso DX 90 Digital Audio Player Dual ESS Sabre32 ES9018K2M DACs - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTkdIcDd2bDd5b2NqdkYyaVlXR2g5YmZ1ZUItbkpwM1RYeERxaDdHTEpYRERaMGNGTnVQYXJ2NURkc1Jtd3V4bUJOTWc5eHJPQmV0OUVpU3FRZDhyTnNpTWx6NFM5cFBKRUczUVhUNnc2cmtBMW1KQVdPYUI3RXZ3dEVJTUZnaS1pTHAyTjRnY2dqclFkZExrejdjX1dCQ2JOdV8tX3hFNk1sWjB6YXc?oc=5",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
+  },
+  {
+    "id": "2d6f6d11ea8313b1f7af235c",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "- Formula 1",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPUFd0OXBzWTBfNHlpMUJuLXc4RjhreExLb3FiVW1STDVKZ21FQWdUOE91Y01pTHFmVkJ2enFCVlpIN0M2TERoWTliQXhnOTB5b2cyYUxqTlozd0p3NWJsNHJFdlIyOWt2dFJIWmN6aFp5czJjbzM1VzZqWDVyWVVib2VWbUpBNkdDYzNycnF4Q2NNSFY4WXR0aXNablJxNURzMV9aSTVmY0xKalFzV1hoUVRMMFgzRHBNVXdqSDR0aUlndUxTQjdfRzcxNFB3RXhJUDUydENuZlhmSUJqTVh5ZjNGVU9CMlo5cnp1OXIyR2ZMQnc2bWl6bERoWHcxZjRkRWFHZ2dzNVdJcVJzNWlQYVp4RTRRMFg5Wl85YkwwYW5tSWMxX0hOZWVOVHhsMjFLTHc2eA?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b748f909dd130770b92e0fed",
+    "group": "audio",
+    "topic": "wired",
+    "title": "BGVP Moonbox Portable Balanced Tube USB DAC & Headphone Amplifier (Like New) - MusicTeck",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ0NKQUJRdG9FSDdYWFEwaWNMNzJCR2xPR3dVNU5IYjJxLWdPYlYxZlZnLWFBNnpKVkY4NkdTa2dHekNBZFI4VE8tdFZTMlNUM3RYdHE4YmRvbTZVdHN5M28wN3Zyd0RkbnN2eUJ5WURmdjJFQUpzUWZyUEVUMGZNLV95X1pvXzYyRjYtSHBwWUZmRjBSRi1GTEg4WUlYMTNweUctcGR1LUJNRl80UDdkRDJaSGh6LUR1R0FTVzhncGNLMlE?oc=5",
+    "triage": "exclude",
+    "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "9f3324188d30d0e6d2012715",
+    "group": "pc_ai",
+    "topic": "pc",
+    "title": "- Intel",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVR2RE03bEZMdlZrOGRILXNQODZ6aGtkdGdwNGdRRFczbmFhWGhRUVFKRkE5YlhsclFjNjFkTGZrTFZHN1poVHlVSlczR2EyclZEb21XeldtZkJKTVpaN0c4NmRRTE9DZFRYX2FsNzg2M21TaV9hdUFsTnRGZmk0Rmw5T3ZQdUNYWnpqaW5md0V3Z0Q1VXQ5U0tHcm0tbEszMVBTeWFNblZhZHV3RDBoWE1qYWRlUUxtaDIyS3dBLWdhZWdNSzhF?oc=5",
+    "triage": "exclude",
+    "reason": "一覧・ナビゲーション候補"
   },
   {
     "id": "c1d870c021e56053c0aeb4e7",
@@ -540,67 +585,22 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "b748f909dd130770b92e0fed",
+    "id": "c0417701e2cc0aaa21f17fee",
     "group": "audio",
-    "topic": "wired",
-    "title": "BGVP Moonbox Portable Balanced Tube USB DAC & Headphone Amplifier (Like New) - MusicTeck",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ0NKQUJRdG9FSDdYWFEwaWNMNzJCR2xPR3dVNU5IYjJxLWdPYlYxZlZnLWFBNnpKVkY4NkdTa2dHekNBZFI4VE8tdFZTMlNUM3RYdHE4YmRvbTZVdHN5M28wN3Zyd0RkbnN2eUJ5WURmdjJFQUpzUWZyUEVUMGZNLV95X1pvXzYyRjYtSHBwWUZmRjBSRi1GTEg4WUlYMTNweUctcGR1LUJNRl80UDdkRDJaSGh6LUR1R0FTVzhncGNLMlE?oc=5",
+    "topic": "portable_dac",
+    "title": "Project 3Body - another modular 3D printed Satori-based loudspeaker - Audio Science Review (ASR) Forum",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ1dIS1lyV2FWalA0MU9LTF9nQk1tcTBZeGRKdzI3Z0JJQTVrUWZUOEhEb1BCU3N4eU03aHZIdm5KU1JVUjRUQU5lZlEzdENUbkxITEFud1hmVC0yZUZ0bF9OQ0I5WUlGTEdQdW1JVnRSTXdlZkFfMmtlZXFnTmlPUUpZWnRjUnBrUktnQUhFUU0xREtITGRBTFNSMU4yOXdoNWVzVURQb1Rzby1xNVhlVUFQaFVpZ2p2YUQzVmYwQk01Z3Y3bVFDUUstZw?oc=5",
     "triage": "exclude",
-    "reason": "通常セール・販促・中古"
+    "reason": "対象外機器・サービス"
   },
   {
-    "id": "2d6f6d11ea8313b1f7af235c",
+    "id": "f7f60cb2938be6d86860b8af",
     "group": "motorsport",
     "topic": "F1",
     "title": "- Formula 1",
-    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPUFd0OXBzWTBfNHlpMUJuLXc4RjhreExLb3FiVW1STDVKZ21FQWdUOE91Y01pTHFmVkJ2enFCVlpIN0M2TERoWTliQXhnOTB5b2cyYUxqTlozd0p3NWJsNHJFdlIyOWt2dFJIWmN6aFp5czJjbzM1VzZqWDVyWVVib2VWbUpBNkdDYzNycnF4Q2NNSFY4WXR0aXNablJxNURzMV9aSTVmY0xKalFzV1hoUVRMMFgzRHBNVXdqSDR0aUlndUxTQjdfRzcxNFB3RXhJUDUydENuZlhmSUJqTVh5ZjNGVU9CMlo5cnp1OXIyR2ZMQnc2bWl6bERoWHcxZjRkRWFHZ2dzNVdJcVJzNWlQYVp4RTRRMFg5Wl85YkwwYW5tSWMxX0hOZWVOVHhsMjFLTHc2eA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQQ29sOExXcDNrMHlKdGVwSGhwSWxJaV9ZQ0dSZm40N250a0V6NGNxdXQ0YUJiRlV1YjY1VGJCemltYXltNU94MU1IZnI1YlpjRmk3YW5MY25MZUFSX1BZeXp0RTNGYm00RHU5Rm1IVlhPYWs2R1YxbkxsMXhYTmhISGdiM1lFSjZfeGkyb1UyRkZYeVJDNVlib3NNTk8wZXI4YjZFaEs4RXl2YTJtVmtLX0hzc3BjemR2ZzBMRkR6TGZZcV9hWGVoVy1ySmc3UUh3OXdHYUJGNmFNbXQtYUYxaU93UkVwMHUwdVl3SEJMb1hBelRBSnRhWUFyWTlNNFlxMnhNRTdtMmJUMWlSUDdRYkN4YWJPU2Q0ek56Z1JaWWFFd3huNUdlXzNJcmJ2NFdVa0JxclczcnJJNEdwYWRab3MzOGF0cU11TE85TDJidw?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "755d1bfaba6815319cb8a4e7",
-    "group": "games_handhelds",
-    "topic": "handhelds",
-    "title": "Grab Hogwarts Legacy Switch 2 edition at a huge discount with this trick - Steam",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMmw2dE9MNEhXTlVQNWNfY2VCQjF2MkxkUTA1LUZ2dzJqTGRMQ2RQSURzamNpaEdMbW0zU0c3OHBSS1dfRmxrUzhrN0lTTENhSWFmVHhUZXRLLWZBbzQzRjdHYzgtc2k0UldiZElLTnlCV2c2VlRfVXNDeElRZ2gyanMtSHdpSGJRQkRoblVTZw?oc=5",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "9c54cb3a2bf2b22f776210bc",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Intel Community",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVVuX3hZenl3end3UmhYSjJrZDFVbWcwdk9LanFKUzQ5aV9UWHpPMWw1b09acmhDSndQUExteW12ZWtLRk9QQjhHTENQcUU2bVBrUDNDeWNuaGg0WEdZekJqVXpzYnB6Tk4wM1N0eUVZSGM3NE84U3F4THNqY2R4UC0zVQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "9f3324188d30d0e6d2012715",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- Intel",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVR2RE03bEZMdlZrOGRILXNQODZ6aGtkdGdwNGdRRFczbmFhWGhRUVFKRkE5YlhsclFjNjFkTGZrTFZHN1poVHlVSlczR2EyclZEb21XeldtZkJKTVpaN0c4NmRRTE9DZFRYX2FsNzg2M21TaV9hdUFsTnRGZmk0Rmw5T3ZQdUNYWnpqaW5md0V3Z0Q1VXQ5U0tHcm0tbEszMVBTeWFNblZhZHV3RDBoWE1qYWRlUUxtaDIyS3dBLWdhZWdNSzhF?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "792ceab5123cc2e3a48df377",
-    "group": "motorsport",
-    "topic": "Dakar",
-    "title": "- Dakar official website",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXRnUTVSNmxVU3RpUExPeXNwcVU1V214eFVUcEU0RDJPd0RURDZVbHl2Mkx6bHpCVm1GeVB2MV9rUlpYbjBUektUeEJLSExyd0xfdTdfVkEzS3ZlNlB6ekpveXpWejNxSVE4Wm1oNzVFVndXbjRINGVtT3dDVGl3TE5QWkpRSUN2bnFv?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
-    "id": "b70bf0bb89018a56b1e47153",
-    "group": "audio",
-    "topic": "wired",
-    "title": "iBasso DX 90 Digital Audio Player Dual ESS Sabre32 ES9018K2M DACs - Head-Fi.org",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTkdIcDd2bDd5b2NqdkYyaVlXR2g5YmZ1ZUItbkpwM1RYeERxaDdHTEpYRERaMGNGTnVQYXJ2NURkc1Jtd3V4bUJOTWc5eHJPQmV0OUVpU3FRZDhyTnNpTWx6NFM5cFBKRUczUVhUNnc2cmtBMW1KQVdPYUI3RXZ3dEVJTUZnaS1pTHAyTjRnY2dqclFkZExrejdjX1dCQ2JOdV8tX3hFNk1sWjB6YXc?oc=5",
-    "triage": "exclude",
-    "reason": "据え置き/DAP/DDC候補"
   },
   {
     "id": "b36498de444ea4392d5f8f0c",
@@ -610,6 +610,15 @@
     "url": "https://pc.watch.impress.co.jp/docs/topic/special/2167938.html",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
+  },
+  {
+    "id": "576f03a6a4bfb64344459e1d",
+    "group": "motorsport",
+    "topic": "F1",
+    "title": "Cadute in MotoGP nella stagione 2026",
+    "url": "https://www.formulapassion.it/motogp/motogp-news/cadute-in-motogp-nella-stagione-2026",
+    "triage": "exclude",
+    "reason": "対象外競技"
   },
   {
     "id": "c52705e683b58a5fef3341d9",
@@ -630,13 +639,13 @@
     "reason": "対象外競技"
   },
   {
-    "id": "576f03a6a4bfb64344459e1d",
-    "group": "motorsport",
-    "topic": "F1",
-    "title": "Cadute in MotoGP nella stagione 2026",
-    "url": "https://www.formulapassion.it/motogp/motogp-news/cadute-in-motogp-nella-stagione-2026",
+    "id": "e88fb69d53b74f3bbbe76245",
+    "group": "audio",
+    "topic": "wired",
+    "title": "BGVP Moonbox Portable Balanced Tube USB DAC & Headphone Amplifier (Like New)",
+    "url": "https://shop.musicteck.com/products/bgvp-moonbox-portable-balanced-tube-usb-dac-headphone-amplifier-like-new",
     "triage": "exclude",
-    "reason": "対象外競技"
+    "reason": "通常セール・販促・中古"
   },
   {
     "id": "2dc448d2b7f5eca21d752e46",
@@ -644,15 +653,6 @@
     "topic": "wired",
     "title": "HiFiMAN HE1000 Unveiled Open-Back Planar Magnetic Headphones (Like New)",
     "url": "https://shop.musicteck.com/products/hifiman-he1000-unveiled-planar-magnetic-headphone-like-new",
-    "triage": "exclude",
-    "reason": "通常セール・販促・中古"
-  },
-  {
-    "id": "e88fb69d53b74f3bbbe76245",
-    "group": "audio",
-    "topic": "wired",
-    "title": "BGVP Moonbox Portable Balanced Tube USB DAC & Headphone Amplifier (Like New)",
-    "url": "https://shop.musicteck.com/products/bgvp-moonbox-portable-balanced-tube-usb-dac-headphone-amplifier-like-new",
     "triage": "exclude",
     "reason": "通常セール・販促・中古"
   },

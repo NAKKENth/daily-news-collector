@@ -1,7 +1,7 @@
 # other_motorsport / 2026-12-30 / 候補 1–18
 
+- [2026年規定に厳しい声多数。一方、バトルと追い抜き増加には高評価【F1アンケート結果】 | ニュース | autosport web](https://www.as-web.jp/f1/1387443) — AUTOSPORT web｜要確認｜2026-12-30T09:20:00+00:00 UTC｜article_metadata
 - [2026年モータースポーツ関係者のお悔やみ - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vdG1vTmxEN1FfbnMxZmZBdUY5S2M1MkdueVRvZEc5S29wa2JlR0I5Q2NaaDRtUF9mU1hqcG4tRmo2Rjc0RGdV?oc=5) — AUTOSPORT web｜要確認｜2026-12-30T09:00:00+00:00 UTC｜discovery_index
-- [2026年規定に厳しい声多数。一方、バトルと追い抜き増加には高評価【F1アンケート結果】 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9sN0tjR0Z0WTJjcUMzSTFQYVZNQWxzX2FHQzBvYXdxZ2pRazhDTzZtMzBMZXJ6dldZN1JNZnpialZLVFJnTjFz?oc=5) — AUTOSPORT web｜要確認｜2026-12-30T09:20:00+00:00 UTC｜discovery_index
 - [「いいチームになってきた」選手権7位を喜ぶ姿に見えた組織の成長と、“これ以上ない”最終戦【F1チームの戦い方：小松礼雄コラム】 - autosport web](https://news.google.com/rss/articles/CBMiR0FVX3lxTE83c1lJc3dybmpXb3VCNUxtek9PY3RZWnpockxXTjI0OExka0h0eTRBdE1sRHdkYmhYaExWdjQ5MG50dXhseXB3?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T22:00:00+00:00 UTC｜discovery_index
 - [『サードスープラGT（JGTC）』アメリカの好漢クロスノフが最後に操ったスープラ【忘れがたき銘車たち】 - autosport web](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uQWIyRU1TS3liVm52dlBMMmpDd003Y2RuVW9LUExoMGQtcmozX3ItWjQ3SEczWERROEZGZmQ4T0VmNFB1ZlRva3h1T2hiOUpi?oc=5) — AUTOSPORT web｜要確認｜2026-12-29T23:00:00+00:00 UTC｜discovery_index
 - [【写真1】2026年規定に厳しい声多数。一方、バトルと追い抜き増加には高評価【F1アンケート結果】 - autosport web](https://news.google.com/rss/articles/CBMibEFVX3lxTFBTZE1qbUhzdUtJSWV4MmtybHA4cGVWNmZVVE1FTXFxUnZWYUZrMXJiRXF6MEl1UnVURDRlS211YmlyTVRxNTZwM29qejE1czVrSTNuOWZWNWVkOWhwN3V0em0zTUlTYVVVcnNwMw?oc=5) — AUTOSPORT web｜要確認｜2026-12-30T04:20:00+00:00 UTC｜discovery_index
