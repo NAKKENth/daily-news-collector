@@ -103,3 +103,18 @@ test('only unresolved routes reopen before cutoff, never read-only slots',async(
   assert.equal(await check({slot:'19:17',ref,busy:true}),'busy');
   assert.equal(await check({slot:'19:17',ref,dry:true}),'would-supplement');
 });
+
+test('a missing expiry header does not create a false expiry alert',async()=>{
+  const time=Date.parse('2026-12-31T21:05:00Z');
+  mock.method(Date,'now',()=>time);
+  const warnings=[];
+  mock.method(globalThis,'fetch', async(url,options)=>{
+    if (options.method==='GET') return Response.json({workflow_runs:[]});
+    warnings.push(JSON.parse(options.body).inputs.auth_warning);
+    return new Response(null,{status:204});
+  });
+  try {
+    assert.equal(await worker.scheduled({scheduledTime:time},{GH_ACTIONS_TOKEN:token}),'audit-dispatched');
+    assert.deepEqual(warnings,['none']);
+  } finally { mock.restoreAll(); }
+});

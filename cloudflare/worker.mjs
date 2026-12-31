@@ -50,7 +50,7 @@ async function monitor(scheduled, now, env, request) {
     if (recent.workflow_runs.some(r=>r.display_title==='delivery / workflow_dispatch / '+target))
       return 'audit-requested';
     if (env.DRY_RUN==='1') return 'would-audit';
-    const warning=expiry !== null && expiry-now <= 7*86400000 ? 'expiring' : 'none';
+    const warning=expiry !== null && Number(expiry)-now <= 7*86400000 ? 'expiring' : 'none';
     await github(path+'/dispatches','POST',{ref:'main',inputs:{target_jst:target,auth_warning:warning}});
     return 'audit-dispatched';
   }
