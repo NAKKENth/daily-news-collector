@@ -54,6 +54,10 @@ jobs:
           snapshot=work.verify_snapshot(load,day,datetime.now(work.UTC))
           print('Verified sparse archive',day,sha,'domains',len(snapshot['current']))
           PYTHON
+      - name: Check direct routes without writing candidates
+        timeout-minutes: 2
+        continue-on-error: true
+        run: python direct_routes.py
       - name: Check optional public sources without collecting news
         timeout-minutes: 2
         continue-on-error: true
