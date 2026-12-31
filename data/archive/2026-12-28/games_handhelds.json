@@ -2881,6 +2881,32 @@
       ]
     },
     {
+      "id": "0bf192ec97aaedad44337ef9",
+      "topic": "racing_games",
+      "title": "Early Access Launch Announcement - Steam",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3M0V19DQ2ZUMlpjSFpidnRlclJGcHl4bU9MR29tZS1TUWxwYVNYR0NNeEVrdk92TUdpVEk5c2JxV05DNzdsVjhXN05LUzFMYU9vZ1VVcmVkQlZCLWZfVm0zdUJJeHRud3hUNFBrdXljTlZoaGdYQm45TEFOX2I5RWlWMGt6cENUZ1RGbHlkbUtvMW5QZmdsX2JR?oc=5",
+      "source": "Steam racing updates",
+      "publisher": "Steam",
+      "description": "Early Access Launch Announcement Steam",
+      "published_utc": "2026-12-28T13:22:20+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3M0V19DQ2ZUMlpjSFpidnRlclJGcHl4bU9MR29tZS1TUWxwYVNYR0NNeEVrdk92TUdpVEk5c2JxV05DNzdsVjhXN05LUzFMYU9vZ1VVcmVkQlZCLWZfVm0zdUJJeHRud3hUNFBrdXljTlZoaGdYQm45TEFOX2I5RWlWMGt6cENUZ1RGbHlkbUtvMW5QZmdsX2JR?oc=5",
+          "source": "Steam racing updates",
+          "publisher": "Steam",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T13:22:20+00:00",
+          "title": "Early Access Launch Announcement - Steam"
+        }
+      ]
+    },
+    {
       "id": "39fd137ec1bbc635227faa81",
       "topic": "emulators",
       "title": "Merged PR #15077: HW/DSPLLE: Optimize interthread communication with atomics.",

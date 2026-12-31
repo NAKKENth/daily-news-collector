@@ -1,12 +1,14 @@
 # ai | 2026-12-30 JST | 対象日と日時不明
-生成 2026-12-30T23:43:08+00:00 / 候補 186件
+生成 2026-12-31T01:10:07+00:00 / 候補 189件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-amd:deferred, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-intel:deferred, pc_ai-jedec:empty, pc_ai-microsoft-windows:partial, pc_ai-nvidia:ok cap, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:empty, pc_ai-samsung-semiconductor:failed, pc_ai-sk-hynix:partial, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:deferred
-ページ監視の補完候補 changed https://help.openai.com/en/articles/9624314-model-release-notes
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:ok cap, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:failed, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:partial, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:deferred, pc_ai-sk-hynix:partial, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:deferred, pc_ai-wccftech:skipped
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
+ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
-## priority (106)
+## priority (109)
 ### services
 C0029 Astra for Law | OpenAI Help Center | OpenAI Help Center | 12/30 07:25 discovery_index | 見出し検索・詳細JSON参照
 C0013 Buying and redeeming OpenAI gift cards | OpenAI Help Center | 12/30 05:50 discovery_index | 見出し検索・詳細JSON参照
@@ -16,6 +18,7 @@ C0012 ChatGPT for Word | OpenAI Help Center | OpenAI Help Center | 12/30 09:19 d
 C0170 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0175 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0183 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
+C0187 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 調査束 v03:3fc81877591f
 C0054 Claude - Free download and install on Windows | Microsoft Store | 12/30 18:14 discovery_index | 見出し検索・詳細JSON参照
 C0036 Composer predictions | OpenAI Help Center | OpenAI Help Center | 12/30 06:19 discovery_index | 見出し検索・詳細JSON参照
 C0004 Connecting and managing app accounts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/30 06:26 discovery_index | 見出し検索・詳細JSON参照
@@ -93,6 +96,7 @@ C0003 API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Cente
 C0039 Billing and payments for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/30 03:50 discovery_index | 見出し検索・詳細JSON参照
 C0005 ChatGPT Desktop Referral Promotions | OpenAI Help Center | 12/30 05:40 discovery_index | 見出し検索・詳細JSON参照
 C0127 ChatGPT Free referral campaign | OpenAI Help Center | OpenAI Help Center | 12/30 17:46 discovery_index | 見出し検索・詳細JSON参照
+C0189 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 C0172 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0173 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0174 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
@@ -104,6 +108,7 @@ C0181 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）
 C0182 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0184 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0185 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0188 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0082 Ling 3.3 Flash vs. Claude Fable 5.2：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
 C0083 Ling 3.3 Flash vs. Claude Haiku 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
 C0101 Ling 3.3 Flash vs. Claude Opus 5.6：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:42 discovery_index | 見出し検索・詳細JSON参照

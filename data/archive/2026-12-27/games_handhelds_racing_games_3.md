@@ -1,4 +1,5 @@
-# racing_games / 2026-12-27 / 候補 101–102
+# racing_games / 2026-12-27 / 候補 101–103
 
+- [登录以获取个性化新闻 - Steam](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUNzX3dGU2dOakNYX2lBbl93UElFeERtRkFBWEtKeG9GUzlSbllzcE0teHkxZWFSSXVwUjRJZExsT0VuNkQ4NmFkdkd0SnRKelBuSnh0bVRUYUpGdWFWRzlwVG9NYWoyQVVBZWpMT09VMmg5LWZNV2NueHR4VXpSNzBMeWpyOF9fSThRLV9CM2VkalBJdG93a1Zma3VsUEs1UjNR?oc=5) — Steam racing updates｜要確認｜2026-12-26T15:41:24+00:00 UTC｜discovery_index
 - [추천 뉴스 - Steam 뉴스 허브 - Steam](https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnZCMGhxMjFIeEwtaDZrT1AtRlR6ZWdWV1NkZW82OTRkRllHbFNxU3FOMnlSWFJlaWlLYUNFdUhIQ1pRTzdMdk1sT0Q2akNjel91MTFjQ1h5dWZLT1RYV3lUS3EzYTFrLTRFQl9iVmdKb1VpRmJoSEhEYmlfSldFWmpYb3I2emdSRlE3MGJtc1ZMYVF4VGN2LVZnM1RwLWpOM2FJ?oc=5) — Steam racing updates｜要確認｜2026-12-27T12:26:59+00:00 UTC｜discovery_index
 - [🏁 HRC World – Fallen City + F2004 Skins | + Solo KI 0.2 - overtake.gg](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa051MGczRDR2MFpLdE44VVhaVGdFdEVsMGNXRmg3LWVWWHc3aTF0VmNPSG5TSVF4R0hUcHl2WmM5NkdIVEU2QlBpUHVRdTliQ0dtYnFVTEhxT3N2cmJWM3ppYkdRdkdRZUtuREY2clJNdHM5LXFqc1l1TTBHSjJ3VDR3blNuRm1hOWtnUm9hbktWRnpBcEcxYnFON2RJMDhFUVJrTFN1Z2s?oc=5) — OverTake｜要確認｜2026-12-27T00:58:31+00:00 UTC｜discovery_index

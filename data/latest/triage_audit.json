@@ -9,15 +9,6 @@
     "reason": "一覧・ナビゲーション候補"
   },
   {
-    "id": "c1ad7655e6e14a2ec1ca2553",
-    "group": "pc_ai",
-    "topic": "pc",
-    "title": "- AMD",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GaUt6X3R6N3ZZbWhmaUVUcExxbHVhR0VwbXp5ZVF6RGJZbDk4Y3Z3M0lGMjA2c0xRZjlDVGZNWUtWUQ?oc=5",
-    "triage": "exclude",
-    "reason": "一覧・ナビゲーション候補"
-  },
-  {
     "id": "4d4ad8c8ea344f0829615f89",
     "group": "pc_ai",
     "topic": "pc",
@@ -601,6 +592,15 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXRnUTVSNmxVU3RpUExPeXNwcVU1V214eFVUcEU0RDJPd0RURDZVbHl2Mkx6bHpCVm1GeVB2MV9rUlpYbjBUektUeEJLSExyd0xfdTdfVkEzS3ZlNlB6ekpveXpWejNxSVE4Wm1oNzVFVndXbjRINGVtT3dDVGl3TE5QWkpRSUN2bnFv?oc=5",
     "triage": "exclude",
     "reason": "一覧・ナビゲーション候補"
+  },
+  {
+    "id": "b70bf0bb89018a56b1e47153",
+    "group": "audio",
+    "topic": "wired",
+    "title": "iBasso DX 90 Digital Audio Player Dual ESS Sabre32 ES9018K2M DACs - Head-Fi.org",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTkdIcDd2bDd5b2NqdkYyaVlXR2g5YmZ1ZUItbkpwM1RYeERxaDdHTEpYRERaMGNGTnVQYXJ2NURkc1Jtd3V4bUJOTWc5eHJPQmV0OUVpU3FRZDhyTnNpTWx6NFM5cFBKRUczUVhUNnc2cmtBMW1KQVdPYUI3RXZ3dEVJTUZnaS1pTHAyTjRnY2dqclFkZExrejdjX1dCQ2JOdV8tX3hFNk1sWjB6YXc?oc=5",
+    "triage": "exclude",
+    "reason": "据え置き/DAP/DDC候補"
   },
   {
     "id": "b36498de444ea4392d5f8f0c",

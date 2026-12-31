@@ -1,12 +1,14 @@
-# wired / 2026-12-26 / 候補 1–41
+# wired / 2026-12-26 / 候補 1–43
 
 - [「かけるだけで大画面」が叶うXR / ARグラス2026年まとめ。予算別のポイントをチェック](http://www.phileweb.com/review/column/202612/30/3310.html) — PHILE WEB｜要確認｜2026-12-26T02:41:19+00:00 UTC｜feed_published
+- [「昭和100年」閉幕。「創業100年超え」オーディオビジュアル関連ブランドはどれくらいある？](http://www.phileweb.com/review/column/202612/31/3307.html) — PHILE WEB｜要確認｜2026-12-26T02:15:24+00:00 UTC｜feed_published
 - [【2027年注目】令和に蘇る「懐かし名作アニメ」4選。オリジナル版の配信状況は？](http://www.phileweb.com/review/column/202612/28/3308.html) — PHILE WEB｜要確認｜2026-12-26T02:25:59+00:00 UTC｜feed_published
 - [【3COINS】2750円の「ANCワイヤレスイヤホンカナルタイプ」　騒音低減や遅延抑制モードを搭載](https://www.itmedia.co.jp/mobile/articles/2612/26/news006.html) — ITmedia Mobile｜要確認｜2026-12-26T01:00:00+00:00 UTC｜article_metadata
 - [【年末特別企画】ニュース記事アクセスランキングで振り返る2026年＜上半期編＞](http://www.phileweb.com/review/column/202612/29/3297.html) — PHILE WEB｜要確認｜2026-12-25T15:28:19+00:00 UTC｜feed_published
 - [【年末特別企画】ニュース記事アクセスランキングで振り返る2026年＜下半期編＞](http://www.phileweb.com/review/column/202612/30/3298.html) — PHILE WEB｜要確認｜2026-12-26T01:33:55+00:00 UTC｜feed_published
 - [まさに「典雅」の響き。サウンドクリエイトにて、オーディオ・ノートの真空管アンプを期間限定展示中！](https://www.phileweb.com/news/audio/202612/26/28546.html) — PHILE WEB｜要確認｜2026-12-25T22:30:00+00:00 UTC｜article_metadata
 - [福袋、まだ買えるショップはどこ？ 量販店・Amazon・楽天・メーカー直販サイトの状況まとめ](http://www.phileweb.com/news/hobby/202612/30/8855.html) — PHILE WEB｜要確認｜2026-12-26T14:38:49+00:00 UTC｜feed_published
+- [誰が残ってる？ 2026年、サブスク解禁「されていない」アーティストは？](http://www.phileweb.com/review/column/202612/31/3302.html) — PHILE WEB｜要確認｜2026-12-26T01:49:39+00:00 UTC｜feed_published
 - [駅伝、高校サッカー、ボクシング。年末年始のスポーツ中継、放送・配信情報まとめ](http://www.phileweb.com/review/column/202612/30/3306.html) — PHILE WEB｜要確認｜2026-12-26T02:02:26+00:00 UTC｜feed_published
 - [-- Eletech Cassiel - Silver-Plated Copper Upgrade Cable for IEMs -- 2pin 4.4 - Head-Fi.org](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSS1oanU4Yi13ZWhYWFNDYlNfT1JPbXZoQ3M1VHhoazRWTEd3QmlJVGhOb0pqTUhSc2lZTF8xNGd5eG5UY2dpemdiMlBwcWw4OExRbFllTlZQVk5CdFhZekVONmhjbjV6a1BUQkdlNmJYX1A2T09icElfMGI5a2RsUnFLY2RGYVBsOVZyRkRJbTZPZDNQNnljT1dXWjFTVXdnaktJa2hyQWxLdWY0WW5XOUJ3?oc=5) — Head-Fi｜要確認｜2026-12-26T10:18:44+00:00 UTC｜discovery_index
 - [-- Ksearphone Temeprament DM7Ti Dual Magnet Flat HiFi Earbud Monitor Audiophiles - Head-Fi.org](https://news.google.com/rss/articles/CBMivgFBVV95cUxPc2djY1VZZ3Z0SkdIZ25CZS1Xbm92MVlwTk96V1ExQVh3aXBKcU9vUEItYW43RmZiY0ZTTW4xQWc4ZWZxUy1PeWpxczdJVmttOHlJbkJFMlpiY0tqQlV3RFM0NW5TUFdGUk9aZ2h2bXMxN0R4aW5wOHYtZnRKZnk3NW9DWnBqZjhPUXczVllnSGR1Qzg1TmZlUGk1OER6NFQ0TTV2UWt1ZUFaZ3IwSEhXdDhMME1sN2VXM2pEdXh3?oc=5) — Head-Fi｜要確認｜2026-12-26T10:18:44+00:00 UTC｜discovery_index

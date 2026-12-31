@@ -1,12 +1,12 @@
 # motorsport | 2026-12-30 JST | v0.6.0 事前整理済み候補
 対象 2026-12-30 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-30T23:43:08+00:00 / 元候補 260件 / 確認単位 239件 / 監査退避 0件
+生成 2026-12-31T01:10:07+00:00 / 元候補 260件 / 確認単位 239件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は motorsport_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 重要・通常候補を優先。該当なしでも可。既に確認済みの0件を再検索しない。
 補完 20件（重要な欠落の確認時のみ） motorsport_extra.md SHA-256 17a327a34ac63400c4a7d8d465e6dd8581977249d77f09d30b462bed236f17c9
-収集補完対象（関連経路のみ） motorsport-amus:deferred/search=deferred_rate_limit, motorsport-autosport-web:partial:cap/search=ok, motorsport-dakar-official:deferred/search=deferred_rate_limit, motorsport-ewrc-results:partial:cap/search=ok, motorsport-f1technical:deferred/search=deferred_rate_limit, motorsport-fia:deferred/search=deferred_rate_limit, motorsport-fia-wec:deferred/search=deferred_rate_limit, motorsport-formula-1-official:ok:cap/search=ok, motorsport-indycar-official:deferred/search=deferred_rate_limit, motorsport-nascar-official:deferred/search=deferred_rate_limit, motorsport-planetf1:partial/search=ok, motorsport-racefans:deferred/search=deferred_rate_limit, motorsport-racer:partial/search=ok, motorsport-sky-sports-f1:deferred/search=deferred_rate_limit, motorsport-wrc-official:deferred/search=deferred_rate_limit
+収集補完対象（関連経路のみ） motorsport-amus:deferred/search=deferred_rate_limit, motorsport-autoracer:deferred/search=deferred_rate_limit, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred/search=deferred_rate_limit, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred/search=deferred_rate_limit, motorsport-ewrc-results:deferred/search=deferred_rate_limit, motorsport-f1technical:deferred/search=deferred_rate_limit, motorsport-fia:deferred/search=deferred_rate_limit, motorsport-fia-wec:deferred/search=deferred_rate_limit, motorsport-formula-1-official:deferred/search=deferred_rate_limit, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred/search=deferred_rate_limit, motorsport-planetf1:deferred/search=deferred_rate_limit, motorsport-racefans:deferred/search=deferred_rate_limit, motorsport-racer:deferred/search=deferred_rate_limit, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred/search=deferred_rate_limit, motorsport-super-formula-official:deferred/search=deferred_rate_limit, motorsport-super-gt-official:deferred/search=deferred_rate_limit, motorsport-wrc-official:deferred/search=deferred_rate_limit, motorsport-wrcwings:deferred/search=deferred_rate_limit
 
 ## priority (25)
 ### F1

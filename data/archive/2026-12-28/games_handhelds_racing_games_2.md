@@ -1,5 +1,6 @@
-# racing_games / 2026-12-28 / 候補 51–85
+# racing_games / 2026-12-28 / 候補 51–86
 
+- [MyHud 1.3.0 - overtake.gg](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEYUdDa0JPSGxrdmI4d29HcWdBNFZxSEtZUjQyUWpidEtmVVFPSVJmNEswc0J2RDVOMWs2VFQtdHZYMnFrRm9IUzc3OFgyRFBnQ2VBX3R5WHpUdw?oc=5) — OverTake｜要確認｜2026-12-28T11:58:17+00:00 UTC｜discovery_index
 - [OpenDarkLivery V1.0.2​ - overtake.gg](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYU2RlQkx6MnAzcmlTUmkzZUlkakUwdHRqdnhTRU9kdHZKcnYzQV9NMm5acktyU2F1RnZSSk9HUUV5Q0hmVzExUzVXaUROcUNoS18tcFhVRVNCUHBJWDllQk9vZkk1QQ?oc=5) — OverTake｜要確認｜2026-12-28T10:54:27+00:00 UTC｜discovery_index
 - [PC Gamer - Steam](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RQXpjUFNEa0RhRElGNjRyYnBueEVZLTU4bGs1S21CYkI5VGxIaC1jTkthdk5PNGt6aXVxdVNnMnA5M3hhOEVTLUNLbVY2b1Q5dm9vV3ZRalBVQQ?oc=5) — Steam racing updates｜要確認｜2026-12-28T00:02:39+00:00 UTC｜discovery_index
 - [PitSetup for AC Rally 0.7 - a full setup for every car on all 60 stages V0.7.7 - overtake.gg](https://news.google.com/rss/articles/CBMirwFBVV95cUxOOUdqdm9fc0dDOFJxdnJpRC1PS0M4VzVNLU5MUjlKQkJIbk44c25iR0NpbTNNd2N2RTlya1dVOGpKZ3puREc0d2YybFZsV0dJbnl1RVV2enVpSnZ2MXJxbkNQcW1tMGlCOElocnF0UEcybll4djlIQVVmdzRUR0VLM09HY1FCWXpxSHo4elhoTDctWmZvcjJYalptd1pYWXlfVlZac0l2YTNtbmVTNFBJ?oc=5) — OverTake｜要確認｜2026-12-27T18:09:03+00:00 UTC｜discovery_index

@@ -8670,6 +8670,58 @@
       ]
     },
     {
+      "id": "83bab3067749525fd7f5a885",
+      "topic": "pc",
+      "title": "AIMs Overview - AMD Enterprise AI Documentation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSHdzcVhaSEVpRTJGWVc2c2xCaC0wbzE2MDd0MjRUcXBtUVQ2RDFsWXZsaHcwS1ZsRldjSFpyVWwyRkFHYVhFLXFWUXRUd3NtVnZoRVU2NWVBclpkLURQaEp4MjZucEF6S29sekc5OHZ0WmJLNUttT1NDVGltdDdHRkRMTWNmSExwVThVX0ljbk93eUVzTnJ0TEJoa1ZZNUd1NzZKd0UxYjYyWmM0cnZwblRCdWFBZmpIUVJRWg?oc=5",
+      "source": "AMD",
+      "publisher": "AMD Enterprise AI Documentation",
+      "description": "AIMs Overview AMD Enterprise AI Documentation",
+      "published_utc": "2026-12-30T09:45:59+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSHdzcVhaSEVpRTJGWVc2c2xCaC0wbzE2MDd0MjRUcXBtUVQ2RDFsWXZsaHcwS1ZsRldjSFpyVWwyRkFHYVhFLXFWUXRUd3NtVnZoRVU2NWVBclpkLURQaEp4MjZucEF6S29sekc5OHZ0WmJLNUttT1NDVGltdDdHRkRMTWNmSExwVThVX0ljbk93eUVzTnJ0TEJoa1ZZNUd1NzZKd0UxYjYyWmM0cnZwblRCdWFBZmpIUVJRWg?oc=5",
+          "source": "AMD",
+          "publisher": "AMD Enterprise AI Documentation",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T09:45:59+00:00",
+          "title": "AIMs Overview - AMD Enterprise AI Documentation"
+        }
+      ]
+    },
+    {
+      "id": "f9cb9b23a8e7d45b848d90cc",
+      "topic": "pc",
+      "title": "Widget - AMD",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNaE4wQWUwbE0yX1UwS1RaVlA4czZlMTlNNFRRNmFpVWJrQ21PR20tcUN1NHBnTE5mUk1iRDcyM1YwMmhEdHJIckJlRmExSVhIa0oxLS1teGZwWmhndmhza2dmWUg2emVLanpXVTBNOFg5TS16ZW93SzFYYkQ?oc=5",
+      "source": "AMD",
+      "publisher": "AMD",
+      "description": "Widget AMD",
+      "published_utc": "2026-12-30T11:40:01+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNaE4wQWUwbE0yX1UwS1RaVlA4czZlMTlNNFRRNmFpVWJrQ21PR20tcUN1NHBnTE5mUk1iRDcyM1YwMmhEdHJIckJlRmExSVhIa0oxLS1teGZwWmhndmhza2dmWUg2emVLanpXVTBNOFg5TS16ZW93SzFYYkQ?oc=5",
+          "source": "AMD",
+          "publisher": "AMD",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T11:40:01+00:00",
+          "title": "Widget - AMD"
+        }
+      ]
+    },
+    {
       "id": "6ca1d2cb5abda58bbdfcaa57",
       "topic": "pc",
       "title": "Amazon Music Unlimited、3か月分3540円が無料キャンペーン中",
@@ -9200,16 +9252,16 @@
     {
       "id": "6896ae50c8506b5af660570f",
       "topic": "pc",
-      "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles",
+      "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys",
       "url": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Widespread reports of PS3 error 80010514 may be related to a latent manufacturing flaw in early game pressings. Some games released before 2010 fail to run even when in seemingly perfect condition. Affected discs still work on jailbroken consoles, indicating that damaged encryption key data on discs may be responsible.",
+      "description": "Old PS3 discs might be a ticking time bomb, even if they've never been taken out of their box.",
       "published_utc": "2026-12-29T16:45:00+00:00",
       "date_jst": "2026-12-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -9217,11 +9269,15 @@
           "url": "https://www.tomshardware.com/video-games/retro-gaming/mysterious-ps3-disc-error-prevents-pre-2010-games-from-running-on-original-consoles-collectors-blame-a-latent-flaw-in-black-label-pressings-that-damages-discs-encryption-keys",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-29T16:45:00+00:00",
-          "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles"
+          "title": "Mysterious PS3 disc error prevents pre-2010 games from running on original consoles — collectors blame a latent flaw in ‘Black Label’ pressings that damages discs’ encryption keys"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T16:45:00+00:00",
+      "article_modified_raw": "2026-12-29T16:45:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d89b7203cdf031e8e2c52beb",
@@ -11398,12 +11454,12 @@
       "url": "https://wccftech.com/warhammer-40000-dark-heresy-delayed-february-25-2027",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Today, Owlcat Games announced that its upcoming cRPG Warhammer: 40,000: Dark Heresy has been delayed by nearly one month from its previous release date of January 28 to February 25, placing it squarely in the middle of an already busy month. The reason is the most common one from video game delays: polishing. Here's what they explained in the press",
+      "description": "Owlcat Games has announced a one-month delay of the cRPG Warhammer 40,000: Dark Heresy, which is now out on February 25, 2027.",
       "published_utc": "2026-12-29T17:30:00+00:00",
       "date_jst": "2026-12-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -11411,11 +11467,15 @@
           "url": "https://wccftech.com/warhammer-40000-dark-heresy-delayed-february-25-2027",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-29T17:30:00+00:00",
           "title": "Warhammer 40,000: Dark Heresy Slips From January 28 to February 25, Giving Owlcat More Time to Polish the cRPG But Placing It in a Busy Month"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-29T17:30:00+00:00",
+      "article_modified_raw": "2026-12-29T17:43:27+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b2dcb4365e683fc77ae31306",
@@ -12696,16 +12756,16 @@
     {
       "id": "740841c6722214666f81bf4d",
       "topic": "pc",
-      "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines",
+      "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling them of the plan after the board granted approval.",
+      "description": "The complainants alleged that Vantage would have to delay its VA2 site for years if it did not bring its own power.",
       "published_utc": "2026-12-30T11:30:00+00:00",
       "date_jst": "2026-12-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12713,11 +12773,15 @@
           "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T11:30:00+00:00",
-          "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines"
+          "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T11:30:00+00:00",
+      "article_modified_raw": "2026-12-30T11:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2187249151a7335a1c24b0c3",
@@ -12752,11 +12816,11 @@
     {
       "id": "8a7aaa1fb26fa45072a9c46e",
       "topic": "pc",
-      "title": "Ciberataque à seguradora Crédito y Caución afeta sistemas em Portugal e Espanha",
+      "title": "Ciberataque à seguradora Crédito y Caución afeta sistemas em Portugal e Espanha | TugaTech",
       "url": "https://tugatech.com.pt/t96437-ciberataque-a-seguradora-credito-y-caucion-afeta-sistemas-em-portugal-e-espanha",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A seguradora Crédito y Caución sofreu um ciberataque a 28 de dezembro que afetou sistemas informáticos em Portugal e em Espanha, com o site português indisponível na manhã de 30 de dezembro. Em comunicado divulgado esta quarta-feira, a empresa garante não existirem, até agora, indícios de acesso ou extração de dados de clientes.",
+      "description": "A seguradora Crédito y Caución sofreu um ciberataque a 28 de dezembro que afetou sistemas informáticos em Portugal e em Espanha, com o site português indisponív",
       "published_utc": "2026-12-30T14:20:24+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "source_feed_published",
@@ -12771,18 +12835,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T14:20:24+00:00",
-          "title": "Ciberataque à seguradora Crédito y Caución afeta sistemas em Portugal e Espanha"
+          "title": "Ciberataque à seguradora Crédito y Caución afeta sistemas em Portugal e Espanha | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "a3d1b35b6df14054d5733938",
       "topic": "pc",
-      "title": "OpenSSH 10.7 chega com recorde de correções e prioriza criptografia pós-quântica",
+      "title": "OpenSSH 10.7 chega com recorde de correções e prioriza criptografia pós-quântica | TugaTech",
       "url": "https://tugatech.com.pt/t96438-openssh-10-7-chega-com-recorde-de-correcoes-e-prioriza-criptografia-pos-quantica",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O OpenSSH 10.7 chegou a 28 de dezembro de 2026 com um volume recorde de correções e as primeiras predefinições de criptografia pós-quântica do projeto. Segundo as notas divulgadas pelo OpenSSH, os últimos dois meses e meio somaram mais alterações de código do que todo o ano de 2025.",
+      "description": "O OpenSSH 10.7 chegou a 28 de dezembro de 2026 com um volume recorde de correções e as primeiras predefinições de criptografia pós-quântica do projeto. Segundo",
       "published_utc": "2026-12-30T14:20:06+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "source_feed_published",
@@ -12797,18 +12865,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T14:20:06+00:00",
-          "title": "OpenSSH 10.7 chega com recorde de correções e prioriza criptografia pós-quântica"
+          "title": "OpenSSH 10.7 chega com recorde de correções e prioriza criptografia pós-quântica | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "66192158a60a07cd847b19b9",
       "topic": "pc",
-      "title": "PJ suspende contas em Portugal em ação da INTERPOL que apreendeu 142 milhões de dólares",
+      "title": "PJ suspende contas em Portugal em ação da INTERPOL que apreendeu 142 milhões de dólares | TugaTech",
       "url": "https://tugatech.com.pt/t96436-pj-suspende-contas-em-portugal-em-acao-da-interpol-que-apreendeu-142-milhoes-de-dolares",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Operação HAECHI VII, coordenada pela INTERPOL em 48 países, apreendeu aproximadamente 142 milhões de dólares em ativos e bloqueou cerca de 163.000 contas bancárias. Em comunicado, a Polícia Judiciária confirmou a suspensão de cinco contas suspeitas em Portugal com mais de meio milhão de euros.",
+      "description": "A Operação HAECHI VII, coordenada pela INTERPOL em 48 países, apreendeu aproximadamente 142 milhões de dólares em ativos e bloqueou cerca de 163.000 contas banc",
       "published_utc": "2026-12-30T14:19:12+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "source_feed_published",
@@ -12823,18 +12895,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T14:19:12+00:00",
-          "title": "PJ suspende contas em Portugal em ação da INTERPOL que apreendeu 142 milhões de dólares"
+          "title": "PJ suspende contas em Portugal em ação da INTERPOL que apreendeu 142 milhões de dólares | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "869cfbf8553ba2dd6fe58f11",
       "topic": "pc",
-      "title": "Guardia Civil detém suspeito de ciberataque com IA à Direção-Geral de Trânsito espanhola",
+      "title": "Guardia Civil detém suspeito de ciberataque com IA à Direção-Geral de Trânsito espanhola | TugaTech",
       "url": "https://tugatech.com.pt/t96435-guardia-civil-detem-suspeito-de-ciberataque-com-ia-a-direcao-geral-de-transito-espanhola",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Guardia Civil espanhola deteve em Barcelona o presumível responsável pelo ciberataque contra a Direção-Geral de Trânsito (DGT), incidente que levou o organismo a suspender serviços online a 18 de dezembro, conforme avançou no X. A operação Gridlock decorreu esta terça-feira, com buscas domiciliárias onde os agentes recolheram provas da alegada au",
+      "description": "A Guardia Civil espanhola deteve em Barcelona o presumível responsável pelo ciberataque contra a Direção-Geral de Trânsito (DGT), incidente que levou o organism",
       "published_utc": "2026-12-30T11:01:16+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "source_feed_published",
@@ -12849,18 +12925,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T11:01:16+00:00",
-          "title": "Guardia Civil detém suspeito de ciberataque com IA à Direção-Geral de Trânsito espanhola"
+          "title": "Guardia Civil detém suspeito de ciberataque com IA à Direção-Geral de Trânsito espanhola | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "529dcb7f01b9991821a00c8b",
       "topic": "pc",
-      "title": "Trivalor confirma acesso indevido ao sistema SAP em Portugal com IBAN e NIF em risco",
+      "title": "Trivalor confirma acesso indevido ao sistema SAP em Portugal com IBAN e NIF em risco | TugaTech",
       "url": "https://tugatech.com.pt/t96434-trivalor-confirma-acesso-indevido-ao-sistema-sap-em-portugal-com-iban-e-nif-em-risco",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Trivalor confirmou, num email enviado a 29 de dezembro de 2026 aos clientes afetados, um acesso não autorizado à sua plataforma SAP. O incidente de segurança foi detetado a 23 de dezembro, violou a confidencialidade de dados pessoais e colocou potencialmente em risco informação bancária, identificadores fiscais e dados de autenticação.",
+      "description": "A Trivalor confirmou, num email enviado a 29 de dezembro de 2026 aos clientes afetados, um acesso não autorizado à sua plataforma SAP. O incidente de segurança",
       "published_utc": "2026-12-30T10:50:13+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "source_feed_published",
@@ -12875,18 +12955,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T10:50:13+00:00",
-          "title": "Trivalor confirma acesso indevido ao sistema SAP em Portugal com IBAN e NIF em risco"
+          "title": "Trivalor confirma acesso indevido ao sistema SAP em Portugal com IBAN e NIF em risco | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "a455573cb5c957e15e6a5125",
       "topic": "pc",
-      "title": "ASUS recomenda deixar de usar 239 portáteis por falha grave no driver do touchpad",
+      "title": "ASUS recomenda deixar de usar 239 portáteis por falha grave no driver do touchpad | TugaTech",
       "url": "https://tugatech.com.pt/t96433-asus-recomenda-deixar-de-usar-239-portateis-por-falha-grave-no-driver-do-touchpad",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A ASUS recomenda aos utilizadores que deixem de usar 239 modelos de portáteis antigos devido a uma falha grave no controlador do touchpad que não vai receber correção. Segundo o aviso oficial da ASUS, o driver afetado atingiu o fim de vida útil e deixou de receber atualizações de manutenção.",
+      "description": "A ASUS recomenda aos utilizadores que deixem de usar 239 modelos de portáteis antigos devido a uma falha grave no controlador do touchpad que não vai receber co",
       "published_utc": "2026-12-30T10:46:06+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "source_feed_published",
@@ -12901,9 +12985,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T10:46:06+00:00",
-          "title": "ASUS recomenda deixar de usar 239 portáteis por falha grave no driver do touchpad"
+          "title": "ASUS recomenda deixar de usar 239 portáteis por falha grave no driver do touchpad | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "cde982a23d84c2603794801a",
@@ -13898,12 +13986,12 @@
       "url": "https://wccftech.com/tsmc-captures-90-percent-q4-2026-foundry-growth",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "TSMC’s ability to keep up with demand while also introducing advanced architectures and packaging technologies to fulfill the requirements of a myriad of customers has propelled the company into a dominant position as the industry closes out the final quarter of the year. According to the latest projections, nearly 90 percent of the foundry market’",
+      "description": "TSMC is projected to capture nearly 90% of global foundry revenue growth in Q4 2026, with guidance reaching $53.3 billion",
       "published_utc": "2026-12-30T11:14:16+00:00",
       "date_jst": "2026-12-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -13911,11 +13999,15 @@
           "url": "https://wccftech.com/tsmc-captures-90-percent-q4-2026-foundry-growth",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T11:14:16+00:00",
           "title": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T11:14:16+00:00",
+      "article_modified_raw": "2026-12-30T11:14:16+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "e5ced16c54fbb48fa478afa5",
@@ -14040,16 +14132,16 @@
     {
       "id": "b48f37cca18b4731f3a4e436",
       "topic": "pc",
-      "title": "Star Citizen Will Get CIG’s Full Focus After Squadron 42’s Release, with RTGI, Star Hair, Maelstrom Physics and Much More on the Way",
+      "title": "Star Citizen Will Get CIG&#8217;s Full Focus After Squadron 42&#8217;s Release, with RTGI, Star Hair, Maelstrom Physics and Much More on the Way",
       "url": "https://wccftech.com/star-citizen-full-focus-after-squadron-42-rtgi-maelstrom",
       "source": "Wccftech",
       "publisher": "Wccftech",
-      "description": "Just a few days after the release of Star Citizen Alpha 5.0, Cloud Imperium Games founder Chris Roberts published his annual 'Letter from the Chairman' blog post, in which he recounts the progress on the game (and Squadron 42) made during the year and looks ahead to what's next. Starting off, Roberts shared his joy at being able to finally allow se",
+      "description": "In the 'Letter from the Chairman' blog post, Chris Roberts said Squadron 42's launch will allow CIG to focus entirely on Star Citizen.",
       "published_utc": "2026-12-30T09:00:00+00:00",
       "date_jst": "2026-12-30",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -14057,11 +14149,15 @@
           "url": "https://wccftech.com/star-citizen-full-focus-after-squadron-42-rtgi-maelstrom",
           "source": "Wccftech",
           "publisher": "Wccftech",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T09:00:00+00:00",
-          "title": "Star Citizen Will Get CIG’s Full Focus After Squadron 42’s Release, with RTGI, Star Hair, Maelstrom Physics and Much More on the Way"
+          "title": "Star Citizen Will Get CIG&#8217;s Full Focus After Squadron 42&#8217;s Release, with RTGI, Star Hair, Maelstrom Physics and Much More on the Way"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T09:00:00+00:00",
+      "article_modified_raw": "2026-12-30T09:20:54+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "64c9e8d5ed53a6c298852bea",

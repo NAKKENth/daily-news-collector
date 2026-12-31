@@ -1,5 +1,7 @@
-# wired / 2026-12-28 / 候補 51–56
+# wired / 2026-12-28 / 候補 51–58
 
+- [WTB - ZMF Pads for Arya - Head-Fi.org](https://news.google.com/rss/articles/CBMic0FVX3lxTE1JdkN3TTV3MHpfTUNNbVZ2X21sQjM0eWp5eUdPSmtiak5GQWRLcWlGMmlBWjVNYS1KYkNFRER4N2FlNlZsUlkwMnNId3oyOEdkRjlsZ1p1Wi1CLWhDYVE0OWVUaG1lR3FnaFNJRHdfb3h4ZjA?oc=5) — Head-Fi｜要確認｜2026-12-28T00:21:55+00:00 UTC｜discovery_index
+- [WTB : Asgard X (Black) - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE8zVlc5bVQ2OU45cUQ0U1FRVVcyWFZhS0xYWUZKX2JLUmtaQ2diUTZuZzktVXc0SlMxTTViTVp3YnVRVnNzNDNFSGkzMXE1NHA4Q3R1QUk4dVpfV05mVlJxT09yUkRGbG9lSEh6WU8tZw?oc=5) — Head-Fi｜要確認｜2026-12-27T21:21:39+00:00 UTC｜discovery_index
 - [Xduoo MT-604 - Head-Fi.org](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rZUlQTV9JenA0cXZYRjhxNG0wU0pqN2NvSXFYU1N0VF8tYjhOMzBfelRTVlc5LUxJMzBhZUZSTWsxcHVKbjIxbWFXQlM1QVdkZXFTN0FDZ1cwN25xWHJna0E2RUFhWGs?oc=5) — Head-Fi｜要確認｜2026-12-27T18:15:36+00:00 UTC｜discovery_index
 - [ZMF Bokeh Closed Headphones - Ltd Indian Rosewood - Head-Fi.org](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkR1bWozblYtX1E1SVA2d0ZWcmlPeFRGT2lCUkhaTlVQNGlQQXVSR2Y4eHJUSWdIbGhtSFZGNVFpMGhtZS1yNWg0ZFJCeHgzeVV1Mk1CdmszMG5DNjJMZWFCOVNmLXVhM20ySlJYeWVvWVNiNGN4V3hVTV9PMG9rdkY5cEZBQ3ZDOEtEdGtvMG9WTXU0OUE?oc=5) — Head-Fi｜要確認｜2026-12-27T21:21:39+00:00 UTC｜discovery_index
 - [ZiiGaat x 0DiBi: SAMSAM - Head-Fi.org](https://news.google.com/rss/articles/CBMib0FVX3lxTE44c1JpcThxU2lxZ3Fhbl80OVB4dDgxQWplM2x5OEZ4OTlnT1NhMC1mTG9BNEY1Y3d6dTJjTXdRTVIzcVhfR3EwVHNsM1VEWF9lMl9kLWRXQUg0R1pEMzNYLW1jb3RwZEVEZGZQWmcxQQ?oc=5) — Head-Fi｜要確認｜2026-12-27T21:57:36+00:00 UTC｜discovery_index

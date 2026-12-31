@@ -1,5 +1,33 @@
-# pc_ai | 2026-12-30 JST | 2026-12-30T23:43:08+00:00 | 候補のみ
-## discovery (237)
+# pc_ai | 2026-12-30 JST | 2026-12-31T01:10:07+00:00 | 候補のみ
+## discovery (239)
+### pc
+C0218 Widget | AMD | 12/30 08:08 discovery_index | 見出し検索
+C0200 Widget | AMD | 12/30 08:16 discovery_index | 見出し検索
+C0203 Widget | AMD | 12/30 08:17 discovery_index | 見出し検索
+C0220 Widget | AMD | 12/30 08:20 discovery_index | 見出し検索
+C0316 Widget | AMD | 12/30 08:21 discovery_index | 見出し検索
+C0214 Widget | AMD | 12/30 08:42 discovery_index | 見出し検索
+C0221 Widget | AMD | 12/30 08:44 discovery_index | 見出し検索
+C0219 Widget | AMD | 12/30 09:21 discovery_index | 見出し検索
+C0209 Widget | AMD | 12/30 09:23 discovery_index | 見出し検索
+C0216 Widget | AMD | 12/30 09:41 discovery_index | 見出し検索
+C0313 Widget | AMD | 12/30 09:44 discovery_index | 見出し検索
+C0309 Widget | AMD | 12/30 10:21 discovery_index | 見出し検索
+C0222 Widget | AMD | 12/30 10:42 discovery_index | 見出し検索
+C0223 Widget | AMD | 12/30 10:48 discovery_index | 見出し検索
+C0213 Widget | AMD | 12/30 11:21 discovery_index | 見出し検索
+C0306 Widget | AMD | 12/30 11:39 discovery_index | 見出し検索
+C0201 Widget | AMD | 12/30 12:32 discovery_index | 見出し検索
+C0308 Widget | AMD | 12/30 12:42 discovery_index | 見出し検索
+C0211 Widget | AMD | 12/30 13:08 discovery_index | 見出し検索
+C0217 Widget | AMD | 12/30 13:25 discovery_index | 見出し検索
+C0215 Widget | AMD | 12/30 18:43 discovery_index | 見出し検索
+C0318 Widget | AMD | 12/30 19:45 discovery_index | 見出し検索
+C0335 Widget | AMD | 12/30 20:40 discovery_index | 見出し検索
+C0241 Windows 10 print management console tutorial | Microsoft Community Hub | 12/30 16:59 discovery_index | 見出し検索
+C0244 WooCommerce | Microsoft Marketplace | 12/30 21:17 discovery_index | 見出し検索
+C0229 ZEUXION | Intel | 12/30 04:38 discovery_index | 見出し検索
+C0192 通知我 | AMD | 12/30 22:20 discovery_index | 見出し検索
 ### ai
 C0096 AI raced ahead in 2026 despite doomsday warnings and opposition to data centers | Reuters | 12/30 01:31 discovery_index | 見出し検索
 C0097 AI trade faces tougher test as investors seek winners beyond tech in 2027 | Reuters | 12/30 01:03 discovery_index | 見出し検索

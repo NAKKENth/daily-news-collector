@@ -4990,7 +4990,9 @@
           "published_utc": "2026-12-29T15:20:44+00:00",
           "title": "DSC Awards 2026: Prototype Driver Of The Year"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "401 Client Error: Unauthorized for url: https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year-2.html"
     },
     {
       "id": "da9885de3beb49ce9bd79fa3",

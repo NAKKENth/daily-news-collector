@@ -1,4 +1,4 @@
-# pc_hardware_recovery | 2026-12-30 JST | 2026-12-30T23:43:08+00:00 | 候補のみ
+# pc_hardware_recovery | 2026-12-30 JST | 2026-12-31T01:10:07+00:00 | 候補のみ
 ## discovery (355)
 ### pc_technology
 R0073 Keystamp | Microsoft Store | 12/27 17:00 discovery_index | 見出し検索・詳細JSON参照 | 元の日付 2026-12-27

@@ -1,6 +1,13 @@
-# pc_hardware | 2026-12-30 JST | 2026-12-30T23:43:08+00:00 | 候補のみ
-## discovery (183)
+# pc_hardware | 2026-12-30 JST | 2026-12-31T01:10:07+00:00 | 候補のみ
+## discovery (185)
 ### pc_technology
+C0147 cant sign in | Microsoft Learn | 12/30 22:45 discovery_index | 見出し検索・詳細JSON参照
+C0085 CLI and Daemon Diagnostics | NVIDIA Docs | 12/30 09:56 discovery_index | 見出し検索・詳細JSON参照
+C0189 Combining two email accounts in Outlook with the same name. | Microsoft Community Hub | 12/30 04:03 discovery_index | 見出し検索・詳細JSON参照
+C0003 Community Forums | AMD | 12/30 14:57 discovery_index | 見出し検索・詳細JSON参照
+C0151 CrumbGone – Auto Delete Cookies on Tab Close | Microsoft Edge Add-ons | 12/30 22:46 discovery_index | 見出し検索・詳細JSON参照
+C0137 Databricks to Microsoft Fabric Migration-2 Weeks Assessment | Microsoft Marketplace | 12/30 13:57 discovery_index | 見出し検索・詳細JSON参照
+C0160 Dear NVIDIA | NVIDIA Developer Forums | 12/30 19:01 discovery_index | 見出し検索・詳細JSON参照
 C0171 Deploy AMD Solution Blueprints | AMD Enterprise AI Documentation | 12/30 17:05 discovery_index | 見出し検索・詳細JSON参照
 C0065 Developer Relations Manager Intern, CSP Team – Summer 2027 | NVIDIA | 12/30 11:39 discovery_index | 見出し検索・詳細JSON参照
 C0008 Developer technologies - Microsoft Q&A | Microsoft | 12/30 17:32 discovery_index | 見出し検索・詳細JSON参照
@@ -137,6 +144,7 @@ C0182 Widget | AMD | 12/30 07:59 discovery_index | 見出し検索・詳細JSON�
 C0183 Widget | AMD | 12/30 08:21 discovery_index | 見出し検索・詳細JSON参照
 C0184 Widget | AMD | 12/30 08:06 discovery_index | 見出し検索・詳細JSON参照
 C0185 Widget | AMD | 12/30 19:45 discovery_index | 見出し検索・詳細JSON参照
+C0198 Widget | AMD | 12/30 20:40 discovery_index | 見出し検索・詳細JSON参照
 C0138 WooCommerce | Microsoft Marketplace | 12/30 21:17 discovery_index | 見出し検索・詳細JSON参照
 C0124 ZEUXION | Intel | 12/30 04:38 discovery_index | 見出し検索・詳細JSON参照
 C0087 通知我 | AMD | 12/30 22:20 discovery_index | 見出し検索・詳細JSON参照

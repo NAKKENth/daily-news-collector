@@ -1,6 +1,12 @@
-# motorsport | 2026-12-30 JST | 2026-12-30T23:43:08+00:00 | 候補のみ
+# motorsport | 2026-12-30 JST | 2026-12-31T01:10:07+00:00 | 候補のみ
+## discovery (137)
+### other_motorsport
+C0132 鈴鹿1000kmにル・マン、ニュル……読者が選んだ注目トピックス／2026年耐久レース記事ランキング | autosport web | 12/30 19:30 discovery_index | 見出し検索・詳細JSON参照
+
 ## audit (21)
 ### WRC
+C0137 Alonso Daniel | eWRC-results.com | 12/30 10:47 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
+C0159 Bouvet | eWRC-results.com | 12/30 11:24 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0059 Brennan Jack / Harrington Dylan | 6 O’Leary Building & ICF Boggeragh Rallysprint 2026 | eWRC-results.com | 12/30 06:24 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0136 Cogno | eWRC-results.com | 12/30 11:24 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index
 C0139 Doherty Daniel / Moore Eoghan | JWA Promotional Products Turkey Run Rally 2026 | eWRC-results.com | 12/30 06:24 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

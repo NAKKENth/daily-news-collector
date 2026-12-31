@@ -1,6 +1,6 @@
 # ai | 2026-12-30 JST | v0.6.0 事前整理済み候補
 対象 2026-12-30 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-30T23:43:08+00:00 / 元候補 186件 / 確認単位 114件 / 監査退避 0件
+生成 2026-12-31T01:10:07+00:00 / 元候補 189件 / 確認単位 115件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は ai_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
@@ -8,11 +8,11 @@
 補完 57件（重要な欠落の確認時のみ） ai_extra.md SHA-256 6995c96a25d0403699ac169394916cd8d79505fe6544fe19ecdb0ef90578d8bb
 円換算目安（1通貨あたり、送料・関税別） 2026-12-30 ECB https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml AUD=105.2108 CAD=112.5466 CHF=187.0033 CNY=24.3959 EUR=172.2300 GBP=206.3920 HKD=20.7264 KRW=0.1219 SGD=124.8043 USD=162.5271
 画像・動画・音楽生成、単体音声合成は対象外。重大な利用制限や新サービスの情報は区別する。
-収集補完対象（関連経路のみ） pc_ai-amd:deferred/search=deferred_rate_limit, pc_ai-artificial-analysis:partial:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:deferred/search=deferred_rate_limit, pc_ai-google-deepmind:partial, pc_ai-microsoft-windows:partial/search=deferred_rate_limit, pc_ai-nvidia:ok:cap/search=ok, pc_ai-openai:partial, pc_ai-openai-help:ok:cap/search=ok, pc_ai-reuters-ai:partial:cap/search=ok, pc_ai-tibor-blaho:manual
+収集補完対象（関連経路のみ） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:ok:cap/search=ok, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred/search=deferred_rate_limit, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-claude-help:deferred/search=deferred_rate_limit, pc_ai-google-ai:deferred/search=deferred_rate_limit, pc_ai-google-deepmind:partial, pc_ai-helentech:skipped, pc_ai-itmedia-mobile:skipped, pc_ai-microsoft-windows:partial/search=deferred_rate_limit, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred/search=deferred_rate_limit, pc_ai-reuters-ai:deferred/search=deferred_rate_limit, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-wccftech:skipped
 
-## priority (36)
+## priority (37)
 ### services
-C0170 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f | 同一ページの観測計3件。原典確認は共有し、別の変更は区別 C0175,C0183
+C0170 ChatGPT Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 束 v03:3fc81877591f | 同一ページの観測計4件。原典確認は共有し、別の変更は区別 C0175,C0183,C0187
 C0156 Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist | ComputerBase | 記事18:42 | https://www.computerbase.de/news/apps/googel-gehackt-angreifer-kopieren-code-von-gemini-4-modellen.101030
 C0017 Dots privacy, security, and safety FAQs | OpenAI Help Center | OpenAI Help Center | 索03:36
 C0136 Google confirma roubo de código dos modelos Gemini 4 Hydrogen e Carbon em ciberataque | TugaTech | VideoCardz | RSS02:33 | https://tugatech.com.pt/t96397-google-confirma-roubo-de-codigo-dos-modelos-gemini-4-hydrogen-e-carbon-em-ciberataque
@@ -39,7 +39,8 @@ C0056 Google says hacker stole code of two Gemini AI models in data breach | Reu
 C0157 Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident' | Tom’s Hardware | 記事20:00 | https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen
 C0169 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/9624314-model-release-notes | 束 v03:d4e216700c35 | 同一ページの観測計4件。原典確認は共有し、別の変更は区別 C0171,C0177,C0186
 ### plans_limits
-C0172 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b | 同一ページの観測計11件。原典確認は共有し、別の変更は区別 C0173,C0174,C0176,C0178,C0179,C0180,C0181,C0182,C0184,C0185
+C0189 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
+C0172 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 観測日時不明 | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 束 v03:b1569d09984b | 同一ページの観測計12件。原典確認は共有し、別の変更は区別 C0173,C0174,C0176,C0178,C0179,C0180,C0181,C0182,C0184,C0185,C0188
 C0082 Ling 3.3 Flash vs. Claude Fable 5.2：リリースの知能・性能・料金の比較 | Artificial Analysis | 索07:40
 C0083 Ling 3.3 Flash vs. Claude Haiku 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 索07:40
 C0101 Ling 3.3 Flash vs. Claude Opus 5.6：リリースの知能・性能・料金の比較 | Artificial Analysis | 索07:42
