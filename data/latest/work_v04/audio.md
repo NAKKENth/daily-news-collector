@@ -1,10 +1,10 @@
 # audio preflight v0.4 | 2026-12-30 JST
-生成: 2026-12-31T01:10:07+00:00
+生成: 2026-12-31T01:43:59+00:00
 候補 95行 / 見出しグループ 94 / 同一見出し整理 1行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはaudio_audit.jsonに保存。
-収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:deferred, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonia:skipped, audio-headfonics:deferred, audio-hifigo:partial, audio-ibasso:deferred, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:partial cap, audio-manufacturer-weibo:manual, audio-moondrop:deferred, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:deferred, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:deferred, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
+収集補完対象（最新回）: audio-9to5mac-airpods:skipped, audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:deferred, audio-aviot:partial, audio-bluetooth-sig:deferred, audio-bose:deferred, audio-canjam:deferred, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:deferred, audio-headfonia:skipped, audio-headfonics:partial, audio-ibasso:deferred, audio-jbl:deferred, audio-l7audiolab:deferred, audio-linsoul:ok cap, audio-manufacturer-weibo:manual, audio-moondrop:partial, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:deferred, audio-qualcomm-audio:partial, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:empty, audio-samsung-audio:partial, audio-scarbir:skipped, audio-sennheiser:deferred, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:deferred, audio-technics:deferred, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, audio-xmems:skipped
 
 ## priority (25)
 ### wired
@@ -110,7 +110,7 @@ C0050 Product Detail | Bose | 12/30 19:04 discovery_index | 見出し検索
 C0009 Samsung’s Galaxy Buds 3 Pro and Buds 4 Pro can now work as hearing aids in the US | SamMobile | 12/30 02:55 discovery_index | 見出し検索
 C0043 Stephen Schenck | Android Authority | 12/30 06:38 discovery_index | 見出し検索
 C0035 Updated Available for Nord 2 C.08 | OnePlus Community | 12/30 09:26 discovery_index | 見出し検索
-C0002 Writer | Android Authority | 12/30 22:18 discovery_index | 見出し検索
+C0002 Writer | Android Authority | 12/30 23:11 discovery_index | 見出し検索
 C0064 You can now dual boot Googlebook OS and macOS, but you’ll want a backup first | Android Authority | 12/30 16:08 discovery_index | 見出し検索
 C0029 Your Samsung Galaxy Buds 3 Pro and 4 Pro can now double as FDA-cleared hearing aids | Android Authority | 12/30 04:49 discovery_index | 見出し検索
 C0066 💥Galaxy Buds ❣💥 | samsung.com | 12/30 02:46 discovery_index | 見出し検索

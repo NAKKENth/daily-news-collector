@@ -4672,6 +4672,33 @@
       ]
     },
     {
+      "id": "807c58bbb6ba56f00df3763d",
+      "topic": "F1",
+      "title": "F1 2026, il bilancio di Wolff: “Mercedes non è cambiata molto dagli scorsi anni. Credo in Kimi dal 2018. Anno prosssimo sarà più semplice per Russell” - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGpHY1hiZE8zX3hRRVd6MHQ0TUx0eEFIbW0zS1JHbnhEb0RlZTYwVFIzTmZjZ1NEdjNWUWF5dzUtVWU3cDV3WnNRTFpmLXpKTFAtOS13YkJuTzhJZ1RtZzR6Sl9ZQnBOYVhocmdvalJaYW9XeTBNSTVlVW5KSk4tMGxaZkpOZF9D?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "F1 2026, il bilancio di Wolff: “Mercedes non è cambiata molto dagli scorsi anni. Credo in Kimi dal 2018. Anno prosssimo sarà più semplice per Russell” AutoRacer.it",
+      "published_utc": "2026-12-27T11:47:08+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "a3a25dc3ba6a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGpHY1hiZE8zX3hRRVd6MHQ0TUx0eEFIbW0zS1JHbnhEb0RlZTYwVFIzTmZjZ1NEdjNWUWF5dzUtVWU3cDV3WnNRTFpmLXpKTFAtOS13YkJuTzhJZ1RtZzR6Sl9ZQnBOYVhocmdvalJaYW9XeTBNSTVlVW5KSk4tMGxaZkpOZF9D?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T11:47:08+00:00",
+          "title": "F1 2026, il bilancio di Wolff: “Mercedes non è cambiata molto dagli scorsi anni. Credo in Kimi dal 2018. Anno prosssimo sarà più semplice per Russell” - AutoRacer.it"
+        }
+      ]
+    },
+    {
       "id": "c676d6d24b9acaf24d1704a7",
       "topic": "F1",
       "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
@@ -5184,6 +5211,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "a3a25dc3ba6a",
       "sources": [
         {
           "url": "https://autoracer.it/bilancio-mercedes-f1-2026-toto-wolff-antonelli-russell-2027",

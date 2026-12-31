@@ -2745,7 +2745,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Mercedes A-Klasse 1997: Wofür der Elchtest gut war Auto Motor und Sport",
-      "published_utc": "2026-12-30T00:01:33+00:00",
+      "published_utc": "2026-12-30T06:03:14+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2758,7 +2758,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T00:01:33+00:00",
+          "published_utc": "2026-12-30T06:03:14+00:00",
           "title": "Mercedes A-Klasse 1997: Wofür der Elchtest gut war - Auto Motor und Sport"
         }
       ]
@@ -2927,7 +2927,7 @@
       "source": "AMuS",
       "publisher": "Auto Motor und Sport",
       "description": "Supercar vom Ex-Ferrari-Designer: Okuyama Kode28 kommt 2027 Auto Motor und Sport",
-      "published_utc": "2026-12-30T08:07:43+00:00",
+      "published_utc": "2026-12-30T12:08:03+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2940,7 +2940,7 @@
           "source": "AMuS",
           "publisher": "Auto Motor und Sport",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T08:07:43+00:00",
+          "published_utc": "2026-12-30T12:08:03+00:00",
           "title": "Supercar vom Ex-Ferrari-Designer: Okuyama Kode28 kommt 2027 - Auto Motor und Sport"
         }
       ]
@@ -6193,7 +6193,8 @@
       "discovery_url": null,
       "article_published_raw": "2026-12-29T16:20:44+01:00",
       "article_modified_raw": "2026-12-30T08:38:59+01:00",
-      "enrichment": "article_metadata"
+      "enrichment": "article_metadata",
+      "enrichment_error": "401 Client Error: Unauthorized for url: https://www.dailysportscar.com/2026/12/29/dsc-awards-2026-prototype-driver-of-the-year-2.html"
     },
     {
       "id": "ba9188440c74817c5bdffe4b",

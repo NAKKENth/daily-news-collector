@@ -1,5 +1,6 @@
 # pc / 2026-12-30 / 候補 251–300
 
+- [TSMC Online - TSMC](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzVE0yOE1QOU15amNxWU5oaWZVSDVxbFR4VmFrdVJZelR5dmNQbjhlU2FIaHltbjQ2SXh6SjBheEYxSlk0dzk3QmJVNmhLQQ?oc=5) — TSMC｜要確認｜2026-12-30T03:49:16+00:00 UTC｜discovery_index
 - [Tag page: aws - AMD Enterprise AI Documentation](https://news.google.com/rss/articles/CBMia0FVX3lxTE1vZXByZkcyanRlbjdHX3VIUWxFcWVpNjNjSS1pQ2tvY1UwZUNmamtTRTZ6bjBZM0tCVENuMzBQemFyYmF2VW9kWVdYU3lNZWhYMjJvTjliY3RqcjBSQVpFMDd3ZUJQWFFZcUFJ?oc=5) — AMD｜要確認｜2026-12-30T12:21:21+00:00 UTC｜discovery_index
 - [Tag page: project - AMD Enterprise AI Documentation](https://news.google.com/rss/articles/CBMicEFVX3lxTE5LMkMwU01kZ1piS2hGWmx0Z0QzZEZFZkZNQTgybXdhakVsd29LSVRGb0MwNjFnellLeTZVdlFvWlVKcGIzTTZ2SGV5cm4wT09lWnBSSXdLNVpOTE9FN0JJSi1ObmVuVDdfZTJDdWJ6a18?oc=5) — AMD｜要確認｜2026-12-30T09:52:05+00:00 UTC｜discovery_index
 - [Tag page: workspaces - AMD Enterprise AI Documentation](https://news.google.com/rss/articles/CBMidEFVX3lxTE9FdG1CcnBySldGWHVsQmtmY21PUHZ4aFhVVld3NFF0YktYUXBEQVdCbkw3c1BfRWpEMDNXNVZCSmNXUHZxbm10ZGQ2YlJucHdBc2xZRkNjY2VFOXkxeGNsWjFnS2wxblJOd0c5TWNLRFRrUFE4?oc=5) — AMD｜要確認｜2026-12-30T08:21:19+00:00 UTC｜discovery_index
@@ -49,4 +50,3 @@
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE9lcEJZM1hqeVJUOHVacEFoSWpleGNGTzR6cmFnNTFsa1RYUTg0Tnpqc281S0gtODV6eUgyYTM5M2E3aFpPUWtoZVk0UTFKV3h1SVYycS12czZPaVI5eDNUc2hYNFA5c2FSMHRfcmc1QXJwVVhsN2pGYjhfQlU?oc=5) — AMD｜要確認｜2026-12-29T22:59:21+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE1VRUFXZW44eWlQOExxQjE1OFQ1NDRPSnItbXJPZmp5R3FXQjFtenJNdEhLUXpjUE9HYUVBcUlWdlBpQjN2VXRtck5OaG9YaXFuelJuT0FMbU5iTGZZYlFkY1NjS0wybV90bTQ5MnBqQnQzNmpxUGcteGZqV0M?oc=5) — AMD｜要確認｜2026-12-29T23:21:55+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE1wTXBmcUptXzNSUnZBQmFVc2xzS3Q4UVYzcU9LUW5acjkyOU5mM0NoTUNBS3RFVzRMSEJqRVZJamdOdElfajBNUWUtcFBYWW9kV05XSjVRWFpSaW13dzhPUjQ3LW9wMjNjSlZNNWw4SmN0ZXJjYkdmajJqdlA?oc=5) — AMD｜要確認｜2026-12-29T23:06:46+00:00 UTC｜discovery_index
-- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE13dVRXZnk3OUJudGVGUkxJRURVTUY1bUlfMUtDOW1kMHVOUzctMEFNd2RSOFJrc3FzVm53UVp5d0FoZ3NxSVYyQXlZSnBDYTAybFFKUjdTYjlFREdqcHJRdGFCUDNSOXlJZEVfVnlyMWJsRmhjMjNTa2FCYjE?oc=5) — AMD｜要確認｜2026-12-30T10:45:24+00:00 UTC｜discovery_index

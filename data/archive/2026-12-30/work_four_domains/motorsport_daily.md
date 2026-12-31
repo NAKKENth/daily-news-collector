@@ -1,12 +1,12 @@
 # motorsport | 2026-12-30 JST | v0.6.0 事前整理済み候補
 対象 2026-12-30 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2026-12-31T01:10:07+00:00 / 元候補 260件 / 確認単位 239件 / 監査退避 0件
+生成 2026-12-31T01:43:59+00:00 / 元候補 260件 / 確認単位 239件 / 監査退避 0件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は motorsport_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
 重要・通常候補を優先。該当なしでも可。既に確認済みの0件を再検索しない。
 補完 20件（重要な欠落の確認時のみ） motorsport_extra.md SHA-256 17a327a34ac63400c4a7d8d465e6dd8581977249d77f09d30b462bed236f17c9
-収集補完対象（関連経路のみ） motorsport-amus:deferred/search=deferred_rate_limit, motorsport-autoracer:deferred/search=deferred_rate_limit, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred/search=deferred_rate_limit, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred/search=deferred_rate_limit, motorsport-ewrc-results:deferred/search=deferred_rate_limit, motorsport-f1technical:deferred/search=deferred_rate_limit, motorsport-fia:deferred/search=deferred_rate_limit, motorsport-fia-wec:deferred/search=deferred_rate_limit, motorsport-formula-1-official:deferred/search=deferred_rate_limit, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred/search=deferred_rate_limit, motorsport-planetf1:deferred/search=deferred_rate_limit, motorsport-racefans:deferred/search=deferred_rate_limit, motorsport-racer:deferred/search=deferred_rate_limit, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred/search=deferred_rate_limit, motorsport-super-formula-official:deferred/search=deferred_rate_limit, motorsport-super-gt-official:deferred/search=deferred_rate_limit, motorsport-wrc-official:deferred/search=deferred_rate_limit, motorsport-wrcwings:deferred/search=deferred_rate_limit
+収集補完対象（関連経路のみ） motorsport-amus:partial:cap/search=ok, motorsport-autoracer:partial/search=ok, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred/search=deferred_rate_limit, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred/search=deferred_rate_limit, motorsport-ewrc-results:deferred/search=deferred_rate_limit, motorsport-f1technical:deferred/search=deferred_rate_limit, motorsport-fia-wec:partial/search=ok, motorsport-formula-1-official:deferred/search=deferred_rate_limit, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred/search=deferred_rate_limit, motorsport-motorsport-jp:skipped, motorsport-planetf1:deferred/search=deferred_rate_limit, motorsport-racefans:partial/search=ok, motorsport-racer:deferred/search=deferred_rate_limit, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred/search=deferred_rate_limit, motorsport-super-formula-official:deferred/search=deferred_rate_limit, motorsport-super-gt-official:deferred/search=deferred_rate_limit, motorsport-wrc-official:deferred/search=deferred_rate_limit, motorsport-wrcwings:partial/search=ok
 
 ## priority (25)
 ### F1
@@ -27,7 +27,7 @@ C0020 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | �
 C0239 Rafael Camara leaves Ferrari ahead of debut F1 season with Haas | RacingNews365 | 記事21:40 | https://racingnews365.com/rafael-camara-leaves-ferrari-ahead-of-debut-f1-season-with-haas
 C0197 Red Bull details what caused Verstappen's mysterious issue in 2026 | Autosport F1 | RSS18:13 | https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547
 C0204 Red Bull explains what was behind Max Verstappen's mysterious issue in 2026 | Motorsport EN F1 | RSS18:09 | https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524
-C0113 Supercar vom Ex-Ferrari-Designer: Okuyama Kode28 kommt 2027 | Auto Motor und Sport | 索17:07
+C0113 Supercar vom Ex-Ferrari-Designer: Okuyama Kode28 kommt 2027 | Auto Motor und Sport | 索21:08
 C0187 Verstappen one short of matching Hamilton's streak after team bosses' vote | GPblog | 記事00:45 | https://www.gpblog.com/en/news/verstappen-one-short-of-matching-hamiltons-streak-after-team-bosses-vote
 C0188 Why Red Bull is making a smart move for Verstappen right now | GPblog | 記事00:00 | https://www.gpblog.com/en/analysis/why-red-bull-is-making-a-smart-move-for-verstappen-right-now
 C0125 角田裕毅の復帰戦とRB7炎上に注目。F1史の“事件”写真もランクイン／2026年F1フォトランキング | autosport web | 索17:00 | 束 v03:2ea33ae36d4e | 同見出し検索束（別事実は監査確認） C0131
@@ -164,7 +164,7 @@ C0117 Lando Norris, Mohammed Ben Sulayem | RaceFans | 索18:06
 C0030 Lewis Hamilton News & Rumours | PlanetF1 | 索05:02
 C0008 Max Verstappen News & Rumours | PlanetF1 | 索09:09
 C0019 Mclaren News, Results, Standings, Schedule & History | PlanetF1 | 索01:34
-C0106 Mercedes A-Klasse 1997: Wofür der Elchtest gut war | Auto Motor und Sport | 索09:01
+C0106 Mercedes A-Klasse 1997: Wofür der Elchtest gut war | Auto Motor und Sport | 索15:03
 C0145 Mercedes AMG Petronas adidas F1 Team Mechanics Vest - Black | F1 Store | 索14:05
 C0147 Mercedes test new tail lights for FIA at Barcelona | Formula 1 | 索01:00
 C0005 Mercedes: News, Results, Standings, Schedule | PlanetF1 | 索01:39

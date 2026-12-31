@@ -1,5 +1,6 @@
-# WRC / 2026-12-29 / 候補 51–77
+# WRC / 2026-12-29 / 候補 51–78
 
+- [Lawro Bogusław - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwYm1RZUxjbHZoLUVhZlI1UFlmakNjUTNRYU1iTlhwaWpITllHa1Q4NFlqbWxKdXhQa05XT1JQSEJTQlhmUlVma0c4bDFHT0tzUzNiQnhTTXlWSTctVnh5enZIWUE?oc=5) — eWRC results｜要確認｜2026-12-29T03:03:54+00:00 UTC｜discovery_index
 - [Longoni Sofia - eWRC-results.com](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTZ093cTA4VTlkNU4tTUkzZTUzUEU3OVN6UGlNaVVGZVktZ0M0azExM204cW1QRTlwSlhSckpKaHFOUDZkeVFEclR2VmRsdjhNc0JkVlB0YzAzZGJIUVVHSmFDdVlxdw?oc=5) — eWRC results｜要確認｜2026-12-28T22:05:35+00:00 UTC｜discovery_index
 - [László Martin / Zsiros Gábor | 24 Szilveszter Rallye 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0tvVDlHdldpVVVHVGJRb2NfQS0tTEdtT2Y5T2FQMVVreGFlazJFSElWMWRhaDViQnRMT0ZhbnFGT1ZDMXZpTVV6OUtzSFlHSEtlcC1TZTcyQTBwUU81Z1pmbTN1MWcwQldiZmVfZzlGWnZOa3lPdTA4MG1VM0NiSQ?oc=5) — eWRC results｜要確認｜2026-12-29T13:23:50+00:00 UTC｜discovery_index
 - [Mano | 7 Rallye Automobile Monte-Carlo 1928 - eWRC-results.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk05bEkzTXlZWjRmWFBZSkpKaUlhSDJZUnZnQVVIX2gtWG92ekl6QzRuZmRZemUtYWJsRzdmYzVfYlVKQnJDZUhvWjJjaTNWcVJfOVFucExDZzVkWEw1eHBwX1JBUURkcHBkLTE1ckpsZGJpdGFfQmhiREhBMl9IWDVib0o1clU1dGtVQlZB?oc=5) — eWRC results｜要確認｜2026-12-28T20:10:31+00:00 UTC｜discovery_index

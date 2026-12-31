@@ -1,14 +1,14 @@
 # ai | 2026-12-30 JST | 対象日と日時不明
-生成 2026-12-31T01:10:07+00:00 / 候補 189件
+生成 2026-12-31T01:43:59+00:00 / 候補 191件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は ai_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:ok cap, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-claude-help:deferred, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:deferred, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:failed, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:partial, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:deferred, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:deferred, pc_ai-sk-hynix:partial, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:deferred, pc_ai-tsmc:deferred, pc_ai-wccftech:skipped
+収集補完対象（最新回） pc_ai-9to5mac:skipped, pc_ai-akiba-pc-hotline:skipped, pc_ai-amd:skipped, pc_ai-ars-technica:skipped, pc_ai-artificial-analysis:deferred, pc_ai-assembledebug:manual, pc_ai-benchlife:skipped, pc_ai-board-channels:manual, pc_ai-gamers-nexus:skipped, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-hardware-busters:skipped, pc_ai-helentech:skipped, pc_ai-intel:deferred, pc_ai-itmedia-mobile:skipped, pc_ai-jedec:skipped, pc_ai-micron:skipped, pc_ai-microsoft-windows:ok cap, pc_ai-nichepcgamer:skipped, pc_ai-notebookcheck-mobile:skipped, pc_ai-nvidia:skipped, pc_ai-openai:partial, pc_ai-openai-help:deferred, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:skipped, pc_ai-samsung-semiconductor:deferred, pc_ai-storagereview:skipped, pc_ai-techcrunch:skipped, pc_ai-the-verge:skipped, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial, pc_ai-wccftech:skipped
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 ページ監視の補完候補 changed https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits
 ページ監視の補完候補 changed https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
 
-## priority (109)
+## priority (111)
 ### services
 C0029 Astra for Law | OpenAI Help Center | OpenAI Help Center | 12/30 07:25 discovery_index | 見出し検索・詳細JSON参照
 C0013 Buying and redeeming OpenAI gift cards | OpenAI Help Center | 12/30 05:50 discovery_index | 見出し検索・詳細JSON参照
@@ -22,8 +22,8 @@ C0187 ChatGPT Release Notes：ページ変更を観測（要差分確認） | Op
 C0054 Claude - Free download and install on Windows | Microsoft Store | 12/30 18:14 discovery_index | 見出し検索・詳細JSON参照
 C0036 Composer predictions | OpenAI Help Center | OpenAI Help Center | 12/30 06:19 discovery_index | 見出し検索・詳細JSON参照
 C0004 Connecting and managing app accounts in ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/30 06:26 discovery_index | 見出し検索・詳細JSON参照
-C0104 Corporate network controls in ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/30 08:39 discovery_index | 見出し検索・詳細JSON参照
-C0128 Creating ads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 12/30 17:57 discovery_index | 見出し検索・詳細JSON参照
+C0103 Corporate network controls in ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/30 08:39 discovery_index | 見出し検索・詳細JSON参照
+C0127 Creating ads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 12/30 17:57 discovery_index | 見出し検索・詳細JSON参照
 C0044 Creating and editing documents, spreadsheets, and presentations with ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/30 21:43 discovery_index | 見出し検索・詳細JSON参照
 C0006 Custom GPT retirement and migration FAQ | OpenAI Help Center | OpenAI Help Center | 12/30 03:07 discovery_index | 見出し検索・詳細JSON参照
 C0156 Diebstahl von Gemini-4-Code: Unklar, wie gravierend der Hacker-Angriff auf Google ist | ComputerBase | 12/30 18:42 article_metadata | https://www.computerbase.de/news/apps/googel-gehackt-angreifer-kopieren-code-von-gemini-4-modellen.101030
@@ -36,28 +36,28 @@ C0136 Google confirma roubo de código dos modelos Gemini 4 Hydrogen e Carbon em
 C0135 Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen | 9to5Google | 12/30 00:57 article_metadata | https://9to5google.com/2026/12/29/google-intrusion-gemini-copied
 C0145 Google のテスト環境に不正アクセス。Gemini 4 Hydrogen と Carbon のコードが持ち出される | HelenTech | 12/30 00:22 article_metadata | https://helentech.jp/news-google-confirms-gemini-4-code-copied-testing-environment-breach-95324
 C0165 Google’s Gemini AI code breach is being investigated by the FBI | The Verge | 12/30 23:28 article_metadata | https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
-C0124 I built 5 websites with Gemini Notebook, and I didn't expect it to be this good | Android Authority | 12/30 19:30 discovery_index | 見出し検索・詳細JSON参照
-C0075 Ling 3.3 Flash vs. Claude Fable 5.2: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
-C0071 Ling 3.3 Flash vs. Claude Fable 5.2：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:55 discovery_index | 見出し検索・詳細JSON参照
-C0076 Ling 3.3 Flash vs. Claude Haiku 5.5：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:57 discovery_index | 見出し検索・詳細JSON参照
-C0079 Ling 3.3 Flash vs. Claude Opus 5.6: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
-C0074 Ling 3.3 Flash vs. Claude Opus 5.6：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
-C0077 Ling 3.3 Flash vs. Claude Sonnet 5.6: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
-C0072 Ling 3.3 Flash vs. Claude Sonnet 5.6：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
-C0070 Ling 3.3 Flash vs. Gemini 4 Argon: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
-C0073 Ling 3.3 Flash vs. Gemini 4 Argon：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
-C0078 Ling 3.3 Flash vs. Gemini 4 Carbon: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
-C0069 Ling 3.3 Flash vs. Gemini 4 Carbon：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:56 discovery_index | 見出し検索・詳細JSON参照
-C0123 Ling 3.3 Flash vs. Gemini 4 Hydrogen: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
-C0068 Ling 3.3 Flash vs. Gemini Helium: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
+C0123 I built 5 websites with Gemini Notebook, and I didn't expect it to be this good | Android Authority | 12/30 19:30 discovery_index | 見出し検索・詳細JSON参照
+C0074 Ling 3.3 Flash vs. Claude Fable 5.2: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
+C0070 Ling 3.3 Flash vs. Claude Fable 5.2：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:55 discovery_index | 見出し検索・詳細JSON参照
+C0075 Ling 3.3 Flash vs. Claude Haiku 5.5：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:57 discovery_index | 見出し検索・詳細JSON参照
+C0078 Ling 3.3 Flash vs. Claude Opus 5.6: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
+C0073 Ling 3.3 Flash vs. Claude Opus 5.6：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
+C0076 Ling 3.3 Flash vs. Claude Sonnet 5.6: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
+C0071 Ling 3.3 Flash vs. Claude Sonnet 5.6：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
+C0069 Ling 3.3 Flash vs. Gemini 4 Argon: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
+C0072 Ling 3.3 Flash vs. Gemini 4 Argon：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
+C0077 Ling 3.3 Flash vs. Gemini 4 Carbon: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
+C0068 Ling 3.3 Flash vs. Gemini 4 Carbon：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:56 discovery_index | 見出し検索・詳細JSON参照
+C0122 Ling 3.3 Flash vs. Gemini 4 Hydrogen: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
+C0067 Ling 3.3 Flash vs. Gemini Helium: comparación de inteligencia, rendimiento y precio de los lanzamientos | Artificial Analysis | 12/30 04:47 discovery_index | 見出し検索・詳細JSON参照
 C0031 Manage browser and computer use in your Enterprise workspace | OpenAI Help Center | OpenAI Help Center | 12/30 20:07 discovery_index | 見出し検索・詳細JSON参照
-C0126 Managing ChatGPT Sites for your workspace | OpenAI Help Center | OpenAI Help Center | 12/30 21:11 discovery_index | 見出し検索・詳細JSON参照
-C0130 Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center | OpenAI Help Center | 12/30 06:34 discovery_index | 見出し検索・詳細JSON参照
+C0125 Managing ChatGPT Sites for your workspace | OpenAI Help Center | OpenAI Help Center | 12/30 21:11 discovery_index | 見出し検索・詳細JSON参照
+C0129 Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center | OpenAI Help Center | 12/30 06:34 discovery_index | 見出し検索・詳細JSON参照
 C0011 OpenAI Daybreak - Trusted Access | OpenAI Help Center | OpenAI Help Center | 12/30 08:23 discovery_index | 見出し検索・詳細JSON参照
 C0007 OpenAI Daybreak: Set up access for your team | OpenAI Help Center | 12/30 23:52 discovery_index | 見出し検索・詳細JSON参照
-C0092 Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports | Reuters | 12/30 22:31 discovery_index | 見出し検索・詳細JSON参照
+C0091 Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports | Reuters | 12/30 22:31 discovery_index | 見出し検索・詳細JSON参照
 C0028 Rosalind Academic Plan | OpenAI Help Center | OpenAI Help Center | 12/30 10:27 discovery_index | 見出し検索・詳細JSON参照
-C0129 Schema checklist for bulk campaign uploads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 12/30 06:05 discovery_index | 見出し検索・詳細JSON参照
+C0128 Schema checklist for bulk campaign uploads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 12/30 06:05 discovery_index | 見出し検索・詳細JSON参照
 C0038 Set up and use your dot’s email | OpenAI Help Center | OpenAI Help Center | 12/30 08:08 discovery_index | 見出し検索・詳細JSON参照
 C0042 Setting up a Business Agent in Ads Manager | OpenAI Help Center | OpenAI Help Center | 12/30 13:54 discovery_index | 見出し検索・詳細JSON参照
 C0032 Sign in with ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/30 04:21 discovery_index | 見出し検索・詳細JSON参照
@@ -75,7 +75,7 @@ C0026 Writing context hints for ChatGPT Ads | OpenAI Help Center | OpenAI Help C
 ### models
 C0056 Google says hacker stole code of two Gemini AI models in data breach | Reuters | 12/30 07:13 discovery_index | 見出し検索・詳細JSON参照
 C0157 Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident' | Tom’s Hardware | 12/30 20:00 article_metadata | https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen
-C0134 Migrating from GPT-4.x to GPT-6 Luna | OpenAI Help Center | OpenAI Help Center | 12/30 04:43 discovery_index | 見出し検索・詳細JSON参照
+C0132 Migrating from GPT-4.x to GPT-6 Luna | OpenAI Help Center | OpenAI Help Center | 12/30 04:43 discovery_index | 見出し検索・詳細JSON参照
 C0169 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0171 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
 C0177 Model Release Notes：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/9624314-model-release-notes | 調査束 v03:d4e216700c35
@@ -83,7 +83,7 @@ C0186 Model Release Notes：ページ変更を観測（要差分確認） | Open
 C0023 Using OpenAI models in Cursor | OpenAI Help Center | OpenAI Help Center | 12/30 13:24 discovery_index | 見出し検索・詳細JSON参照
 ### agents
 C0046 Luna Reserve in Codex and ChatGPT | OpenAI Help Center | OpenAI Help Center | 12/30 17:20 discovery_index | 見出し検索・詳細JSON参照
-C0125 Managing legacy Codex seats in ChatGPT Business | OpenAI Help Center | 12/30 01:04 discovery_index | 見出し検索・詳細JSON参照
+C0124 Managing legacy Codex seats in ChatGPT Business | OpenAI Help Center | 12/30 01:04 discovery_index | 見出し検索・詳細JSON参照
 C0045 Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center | OpenAI Help Center | 12/30 08:20 discovery_index | 見出し検索・詳細JSON参照
 C0030 Response speed and usage resets in Work and Codex | OpenAI Help Center | OpenAI Help Center | 12/30 17:32 discovery_index | 見出し検索・詳細JSON参照
 C0009 Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center | OpenAI Help Center | 12/30 18:23 discovery_index | 見出し検索・詳細JSON参照
@@ -95,8 +95,9 @@ C0033 Using the Data plugin in ChatGPT Work and Codex | OpenAI Help Center | Ope
 C0003 API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center | OpenAI Help Center | 12/30 08:28 discovery_index | 見出し検索・詳細JSON参照
 C0039 Billing and payments for ChatGPT Ads | OpenAI Help Center | OpenAI Help Center | 12/30 03:50 discovery_index | 見出し検索・詳細JSON参照
 C0005 ChatGPT Desktop Referral Promotions | OpenAI Help Center | 12/30 05:40 discovery_index | 見出し検索・詳細JSON参照
-C0127 ChatGPT Free referral campaign | OpenAI Help Center | OpenAI Help Center | 12/30 17:46 discovery_index | 見出し検索・詳細JSON参照
-C0189 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
+C0126 ChatGPT Free referral campaign | OpenAI Help Center | OpenAI Help Center | 12/30 17:46 discovery_index | 見出し検索・詳細JSON参照
+C0189 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
+C0191 ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus | 調査束 v03:b0982c6aa970
 C0172 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0173 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0174 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
@@ -109,15 +110,16 @@ C0182 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）
 C0184 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0185 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
 C0188 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
-C0082 Ling 3.3 Flash vs. Claude Fable 5.2：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
-C0083 Ling 3.3 Flash vs. Claude Haiku 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
-C0101 Ling 3.3 Flash vs. Claude Opus 5.6：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:42 discovery_index | 見出し検索・詳細JSON参照
-C0085 Ling 3.3 Flash vs. Claude Sonnet 5.6：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
-C0089 Ling 3.3 Flash vs. Gemini 4 Argon：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:42 discovery_index | 見出し検索・詳細JSON参照
-C0090 Ling 3.3 Flash vs. Gemini 4 Carbon：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:42 discovery_index | 見出し検索・詳細JSON参照
-C0091 Ling 3.3 Flash vs. Gemini 4 Hydrogen：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
-C0087 Ling 3.3 Flash vs. Gemini 4 Neon：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
-C0100 Ling 3.3 Flash vs. Gemini Helium：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
+C0190 ChatGPT/Codex usage limits：ページ変更を観測（要差分確認） | OpenAI Help | 日時不明 observed_change | https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits | 調査束 v03:b1569d09984b
+C0081 Ling 3.3 Flash vs. Claude Fable 5.2：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
+C0082 Ling 3.3 Flash vs. Claude Haiku 5.5：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
+C0100 Ling 3.3 Flash vs. Claude Opus 5.6：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:42 discovery_index | 見出し検索・詳細JSON参照
+C0084 Ling 3.3 Flash vs. Claude Sonnet 5.6：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
+C0088 Ling 3.3 Flash vs. Gemini 4 Argon：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:42 discovery_index | 見出し検索・詳細JSON参照
+C0089 Ling 3.3 Flash vs. Gemini 4 Carbon：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:42 discovery_index | 見出し検索・詳細JSON参照
+C0090 Ling 3.3 Flash vs. Gemini 4 Hydrogen：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
+C0086 Ling 3.3 Flash vs. Gemini 4 Neon：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
+C0099 Ling 3.3 Flash vs. Gemini Helium：リリースの知能・性能・料金の比較 | Artificial Analysis | 12/30 07:40 discovery_index | 見出し検索・詳細JSON参照
 C0020 Pricing and billing for dots in ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/30 21:55 discovery_index | 見出し検索・詳細JSON参照
 C0018 Token-based billing for ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 12/30 11:08 discovery_index | 見出し検索・詳細JSON参照
 C0043 Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center | OpenAI Help Center | 12/30 07:58 discovery_index | 見出し検索・詳細JSON参照
@@ -157,58 +159,58 @@ C0161 Google Antigravity、Web 版でリモート会話の分岐が可能に。�
 
 ## discovery (52)
 ### services
-C0058 AI raced ahead in 2026 despite doomsday warnings and opposition to data centers | Reuters | 12/30 01:31 discovery_index | 見出し検索・詳細JSON参照
-C0059 AI trade faces tougher test as investors seek winners beyond tech in 2027 | Reuters | 12/30 01:03 discovery_index | 見出し検索・詳細JSON参照
-C0118 Aldi's British arm reports record Christmas transactions, price cuts keep sales flat | Reuters | 12/30 18:23 discovery_index | 見出し検索・詳細JSON参照
-C0109 Belgian and Dutch banks continue to limit services due to cyber threats | Reuters | 12/30 21:35 discovery_index | 見出し検索・詳細JSON参照
-C0064 Bomb threat prompts evacuation of Frontier Airlines plane at New York airport | Reuters | 12/30 08:20 discovery_index | 見出し検索・詳細JSON参照
-C0106 Can you escalate this to the Microsoft 365 technical support team responsible for Copilot in OneNote? | Microsoft Learn | 12/30 15:37 discovery_index | 見出し検索・詳細JSON参照
-C0096 Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts | Reuters | 12/30 05:01 discovery_index | 見出し検索・詳細JSON参照
-C0095 China blames Taiwan for betraying its own interests over US chip bill | Reuters | 12/30 13:48 discovery_index | 見出し検索・詳細JSON参照
-C0114 China's diesel exports to surge in January, gasoline to dip, sources say | Reuters | 12/30 20:51 discovery_index | 見出し検索・詳細JSON参照
-C0108 Chinese banks tighten payment controls after AI-powered cyberattacks, sources say | Reuters | 12/30 17:38 discovery_index | 見出し検索・詳細JSON参照
-C0111 COMMENTARY: A year of thrills and spills leaves LME metals floored | Reuters | 12/30 08:18 discovery_index | 見出し検索・詳細JSON参照
-C0067 Cuba arrests dissident hours after US attack, activist group says | Reuters | 12/30 07:37 discovery_index | 見出し検索・詳細JSON参照
-C0063 Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held | Reuters | 12/30 00:17 discovery_index | 見出し検索・詳細JSON参照
+C0057 AI raced ahead in 2026 despite doomsday warnings and opposition to data centers | Reuters | 12/30 01:31 discovery_index | 見出し検索・詳細JSON参照
+C0058 AI trade faces tougher test as investors seek winners beyond tech in 2027 | Reuters | 12/30 01:03 discovery_index | 見出し検索・詳細JSON参照
+C0117 Aldi's British arm reports record Christmas transactions, price cuts keep sales flat | Reuters | 12/30 18:23 discovery_index | 見出し検索・詳細JSON参照
+C0108 Belgian and Dutch banks continue to limit services due to cyber threats | Reuters | 12/30 21:35 discovery_index | 見出し検索・詳細JSON参照
+C0063 Bomb threat prompts evacuation of Frontier Airlines plane at New York airport | Reuters | 12/30 08:20 discovery_index | 見出し検索・詳細JSON参照
+C0105 Can you escalate this to the Microsoft 365 technical support team responsible for Copilot in OneNote? | Microsoft Learn | 12/30 15:37 discovery_index | 見出し検索・詳細JSON参照
+C0095 Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts | Reuters | 12/30 05:01 discovery_index | 見出し検索・詳細JSON参照
+C0094 China blames Taiwan for betraying its own interests over US chip bill | Reuters | 12/30 13:48 discovery_index | 見出し検索・詳細JSON参照
+C0113 China's diesel exports to surge in January, gasoline to dip, sources say | Reuters | 12/30 20:51 discovery_index | 見出し検索・詳細JSON参照
+C0134 China's factory sector expected to extend declines in December: Reuters poll | Reuters | 12/30 13:59 discovery_index | 見出し検索・詳細JSON参照
+C0107 Chinese banks tighten payment controls after AI-powered cyberattacks, sources say | Reuters | 12/30 17:38 discovery_index | 見出し検索・詳細JSON参照
+C0110 COMMENTARY: A year of thrills and spills leaves LME metals floored | Reuters | 12/30 08:18 discovery_index | 見出し検索・詳細JSON参照
+C0066 Cuba arrests dissident hours after US attack, activist group says | Reuters | 12/30 07:37 discovery_index | 見出し検索・詳細JSON参照
+C0062 Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held | Reuters | 12/30 00:17 discovery_index | 見出し検索・詳細JSON参照
 C0050 Dollar reaches 22-month high as Fed minutes loom | Reuters | 12/30 04:31 discovery_index | 見出し検索・詳細JSON参照
-C0057 Equities end lower as AI worries, rising yields stir caution | Reuters | 12/30 09:36 discovery_index | 見出し検索・詳細JSON参照
-C0107 EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say | Reuters | 12/30 19:33 discovery_index | 見出し検索・詳細JSON参照
-C0119 Ford names new China president to accelerate transformation | Reuters | 12/30 20:10 discovery_index | 見出し検索・詳細JSON参照
-C0110 France facing wave of cyberattacks of "unprecedented" intensity, PM Lecornu says | Reuters | 12/30 20:52 discovery_index | 見出し検索・詳細JSON参照
-C0098 German police suspect deliberate blast after deadly building collapse | Reuters | 12/30 00:40 discovery_index | 見出し検索・詳細JSON参照
-C0120 German prosecutors intensify probe into suspected Russia-led arson plot | Reuters | 12/30 19:52 discovery_index | 見出し検索・詳細JSON参照
-C0099 Insight: Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place. | Reuters | 12/30 07:18 discovery_index | 見出し検索・詳細JSON参照
-C0093 Kering CEO likens top customers to cows for milking, Women's Wear Daily reports | Reuters | 12/30 06:28 discovery_index | 見出し検索・詳細JSON参照
-C0121 Kyrgyzstan backs ban on surrogacy for foreigners after babies found in raids | Reuters | 12/30 20:55 discovery_index | 見出し検索・詳細JSON参照
-C0103 Ling 3.3 Flash vs. Exaone 4.0 1.2B：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:56 discovery_index | 見出し検索・詳細JSON参照
-C0102 Ling 3.3 Flash vs. EXAONE 4.5 33B：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:56 discovery_index | 見出し検索・詳細JSON参照
-C0084 Ling 3.3 Flash vs. GLM-5.4：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
-C0116 Lula brings back Maranhao to lead lender Banco do Brasil amid earnings crisis | Reuters | 12/30 04:54 discovery_index | 見出し検索・詳細JSON参照
-C0065 More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' | Reuters | 12/30 07:21 discovery_index | 見出し検索・詳細JSON参照
-C0131 Musk's Tesla set to end delivery slump as Europe gains offset China, US declines | Reuters | 12/30 20:00 discovery_index | 見出し検索・詳細JSON参照
-C0055 Musk, Altman among AI bosses to face US Congress as Democrats seek regulation | Reuters | 12/30 13:00 discovery_index | 見出し検索・詳細JSON参照
-C0066 North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says | Reuters | 12/30 04:27 discovery_index | 見出し検索・詳細JSON参照
-C0133 Oil prices dip despite Gulf tanker attacks | Reuters | 12/30 07:33 discovery_index | 見出し検索・詳細JSON参照
-C0105 Power Platform and Copilot Studio: 2-Week Assessment | Microsoft Marketplace | 12/30 22:17 discovery_index | 見出し検索・詳細JSON参照
-C0080 Qwen-Audio-4-TTS API Provider Benchmarking and Analysis | Artificial Analysis | 12/30 06:39 discovery_index | 見出し検索・詳細JSON参照
-C0062 Red Cross delivers medical supplies to Yemen's besieged Taiz | Reuters | 12/30 09:22 discovery_index | 見出し検索・詳細JSON参照
+C0106 EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say | Reuters | 12/30 19:33 discovery_index | 見出し検索・詳細JSON参照
+C0118 Ford names new China president to accelerate transformation | Reuters | 12/30 20:10 discovery_index | 見出し検索・詳細JSON参照
+C0109 France facing wave of cyberattacks of "unprecedented" intensity, PM Lecornu says | Reuters | 12/30 20:52 discovery_index | 見出し検索・詳細JSON参照
+C0097 German police suspect deliberate blast after deadly building collapse | Reuters | 12/30 00:40 discovery_index | 見出し検索・詳細JSON参照
+C0119 German prosecutors intensify probe into suspected Russia-led arson plot | Reuters | 12/30 19:52 discovery_index | 見出し検索・詳細JSON参照
+C0133 India cenbank report sees banks' bad loans stable, flags stress in consumer, gold loans | Reuters | 12/30 20:56 discovery_index | 見出し検索・詳細JSON参照
+C0098 Insight: Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place. | Reuters | 12/30 07:18 discovery_index | 見出し検索・詳細JSON参照
+C0092 Kering CEO likens top customers to cows for milking, Women's Wear Daily reports | Reuters | 12/30 06:28 discovery_index | 見出し検索・詳細JSON参照
+C0120 Kyrgyzstan backs ban on surrogacy for foreigners after babies found in raids | Reuters | 12/30 20:55 discovery_index | 見出し検索・詳細JSON参照
+C0102 Ling 3.3 Flash vs. Exaone 4.0 1.2B：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:56 discovery_index | 見出し検索・詳細JSON参照
+C0101 Ling 3.3 Flash vs. EXAONE 4.5 33B：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:56 discovery_index | 見出し検索・詳細JSON参照
+C0083 Ling 3.3 Flash vs. GLM-5.4：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
+C0115 Lula brings back Maranhao to lead lender Banco do Brasil amid earnings crisis | Reuters | 12/30 04:54 discovery_index | 見出し検索・詳細JSON参照
+C0064 More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' | Reuters | 12/30 07:21 discovery_index | 見出し検索・詳細JSON参照
+C0130 Musk's Tesla set to end delivery slump as Europe gains offset China, US declines | Reuters | 12/30 20:00 discovery_index | 見出し検索・詳細JSON参照
+C0055 Musk, Altman among AI bosses to face US Congress as Democrats seek regulation | Reuters | 12/30 01:13 discovery_index | 見出し検索・詳細JSON参照
+C0065 North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says | Reuters | 12/30 04:27 discovery_index | 見出し検索・詳細JSON参照
+C0104 Power Platform and Copilot Studio: 2-Week Assessment | Microsoft Marketplace | 12/30 22:17 discovery_index | 見出し検索・詳細JSON参照
+C0079 Qwen-Audio-4-TTS API Provider Benchmarking and Analysis | Artificial Analysis | 12/30 06:39 discovery_index | 見出し検索・詳細JSON参照
+C0061 Red Cross delivers medical supplies to Yemen's besieged Taiz | Reuters | 12/30 09:22 discovery_index | 見出し検索・詳細JSON参照
 C0037 Responses API support on Amazon Bedrock | OpenAI Help Center | 12/30 06:20 discovery_index | 見出し検索・詳細JSON参照
-C0132 Russia's January oil exports from western ports seen down 10%, sources say | Reuters | 12/30 18:43 discovery_index | 見出し検索・詳細JSON参照
-C0115 Russians trim fir-tree spending ahead of New Year as inflation bites | Reuters | 12/30 23:30 discovery_index | 見出し検索・詳細JSON参照
-C0112 Singapore banks pledge compensation for losses from cyberattacks | Reuters | 12/30 17:17 discovery_index | 見出し検索・詳細JSON参照
-C0097 Slovak government office hit by cyberattack, basic services unaffected | Reuters | 12/30 04:45 discovery_index | 見出し検索・詳細JSON参照
-C0117 SpaceX seeks US approval for Lunarlink satellite network around moon | Reuters | 12/30 01:24 discovery_index | 見出し検索・詳細JSON参照
-C0051 Stocks little changed in US, Europe a day after Cuba strike | Reuters | 12/30 03:55 discovery_index | 見出し検索・詳細JSON参照
+C0131 Russia's January oil exports from western ports seen down 10%, sources say | Reuters | 12/30 18:43 discovery_index | 見出し検索・詳細JSON参照
+C0114 Russians trim fir-tree spending ahead of New Year as inflation bites | Reuters | 12/30 23:30 discovery_index | 見出し検索・詳細JSON参照
+C0111 Singapore banks pledge compensation for losses from cyberattacks | Reuters | 12/30 17:17 discovery_index | 見出し検索・詳細JSON参照
+C0096 Slovak government office hit by cyberattack, basic services unaffected | Reuters | 12/30 04:45 discovery_index | 見出し検索・詳細JSON参照
+C0116 SpaceX seeks US approval for Lunarlink satellite network around moon | Reuters | 12/30 16:18 discovery_index | 見出し検索・詳細JSON参照
+C0051 Stocks little changed in US, Europe a day after Cuba strike | Reuters | 12/30 01:49 discovery_index | 見出し検索・詳細JSON参照
 C0053 The latest AI news we announced in December 2026 | blog.google | 12/30 02:59 discovery_index | 見出し検索・詳細JSON参照
-C0061 Three Dutch banks limit service due to cybersecurity threats | Reuters | 12/30 01:02 discovery_index | 見出し検索・詳細JSON参照
+C0060 Three Dutch banks limit service due to cybersecurity threats | Reuters | 12/30 01:02 discovery_index | 見出し検索・詳細JSON参照
 C0052 Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups | Reuters | 12/30 01:33 discovery_index | 見出し検索・詳細JSON参照
-C0122 UK industrial supplier RS Group expects profit, sales hit after cyber security incident | Reuters | 12/30 16:56 discovery_index | 見出し検索・詳細JSON参照
-C0060 US regulator expands Tesla door handle probe to 3.7 million vehicles | Reuters | 12/30 02:05 discovery_index | 見出し検索・詳細JSON参照
-C0113 Vietnam police find 13 caged tigers in wildlife raids | Reuters | 12/30 22:33 discovery_index | 見出し検索・詳細JSON参照
-C0094 Who's who among Cuba's most powerful figures | Reuters | 12/30 10:10 discovery_index | 見出し検索・詳細JSON参照
+C0121 UK industrial supplier RS Group expects profit, sales hit after cyber security incident | Reuters | 12/30 16:56 discovery_index | 見出し検索・詳細JSON参照
+C0059 US regulator expands Tesla door handle probe to 3.7 million vehicles | Reuters | 12/30 02:05 discovery_index | 見出し検索・詳細JSON参照
+C0112 Vietnam police find 13 caged tigers in wildlife raids | Reuters | 12/30 22:33 discovery_index | 見出し検索・詳細JSON参照
+C0093 Who's who among Cuba's most powerful figures | Reuters | 12/30 10:10 discovery_index | 見出し検索・詳細JSON参照
 ### models
-C0086 Ling 3.3 Flash vs. GPT-6.1 Terra：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:55 discovery_index | 見出し検索・詳細JSON参照
-C0081 Ling 3.3 Flash vs. GPT-6.2 Sol：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:57 discovery_index | 見出し検索・詳細JSON参照
-C0088 Ling 3.3 Flash vs. GPT-6.3 Astra：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
+C0085 Ling 3.3 Flash vs. GPT-6.1 Terra：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:55 discovery_index | 見出し検索・詳細JSON参照
+C0080 Ling 3.3 Flash vs. GPT-6.2 Sol：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:57 discovery_index | 見出し検索・詳細JSON参照
+C0087 Ling 3.3 Flash vs. GPT-6.3 Astra：发布智能、性能与价格对比 | Artificial Analysis | 12/30 05:58 discovery_index | 見出し検索・詳細JSON参照
 
 ## audit (0)

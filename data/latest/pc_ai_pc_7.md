@@ -1,5 +1,6 @@
-# pc / 2026-12-30 / 候補 301–319
+# pc / 2026-12-30 / 候補 301–320
 
+- [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE13dVRXZnk3OUJudGVGUkxJRURVTUY1bUlfMUtDOW1kMHVOUzctMEFNd2RSOFJrc3FzVm53UVp5d0FoZ3NxSVYyQXlZSnBDYTAybFFKUjdTYjlFREdqcHJRdGFCUDNSOXlJZEVfVnlyMWJsRmhjMjNTa2FCYjE?oc=5) — AMD｜要確認｜2026-12-30T10:45:24+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTFBNaE4wQWUwbE0yX1UwS1RaVlA4czZlMTlNNFRRNmFpVWJrQ21PR20tcUN1NHBnTE5mUk1iRDcyM1YwMmhEdHJIckJlRmExSVhIa0oxLS1teGZwWmhndmhza2dmWUg2emVLanpXVTBNOFg5TS16ZW93SzFYYkQ?oc=5) — AMD｜要確認｜2026-12-30T11:40:01+00:00 UTC｜discovery_index
 - [Windows 10 print management console tutorial - Microsoft Community Hub](https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ29rV1BPVnpJelRydjg2dTVDY096S2RkTWs0OWxHYWxyX2dxNllHNDd2amx1TWJoQkV0X3kxcHRXOVpZTmdFZVhKY0VRRk84c2pkZWg4WTl0SDhJQ3k5TG9iQ1FKWm9FQm12SzNucjVkXzdKT01WRHUtMnpaeHJKc3cydmtaVGVXQjk3a0lCVnpaZzMtczlTekN6QnR3SkF3LXFTTXFqdC0tbzZWSnlV?oc=5) — Microsoft Windows｜要確認｜2026-12-30T07:59:57+00:00 UTC｜discovery_index
 - [WooCommerce - Microsoft Marketplace](https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXZWNEliTHBZZXhvR0hKY2dUR2pPR3d3SmlMQXBlOEt1aDlkSDRveVg1Qkx5cXRSZTloanR3SmljU09fRG5IR3hkWU5EYUZ1d19tRFhRM1lUVWdsUWRXRk1IUTk1Qm1RYWRrdmFSUFk0TmlFaWZpS1NuR2hiRnI2bXJodi1EUzN3Z0R3QUNzVQ?oc=5) — Microsoft Windows｜要確認｜2026-12-30T12:17:31+00:00 UTC｜discovery_index

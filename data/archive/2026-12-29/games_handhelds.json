@@ -841,11 +841,11 @@
     {
       "id": "7b794e840998f99706ce2051",
       "topic": "racing_games",
-      "title": "Glass HUD Lite 1.1 - overtake.gg",
+      "title": "Glass HUD Lite 1.6.1 - overtake.gg",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pRFlSMXh4aDZpcXVBbmFuYkJwRk5ZWTR2amtGYl9MU3pGNERqallTOTl0QUM0UVZiRGFneElqQlFkNWcybFVJQ0xxU3FsZ2RLWEh0d1VpWENFYUxKZDJwd25aUERQUQ?oc=5",
       "source": "OverTake",
       "publisher": "overtake.gg",
-      "description": "Glass HUD Lite 1.1 overtake.gg",
+      "description": "Glass HUD Lite 1.6.1 overtake.gg",
       "published_utc": "2026-12-28T21:24:19+00:00",
       "date_jst": "2026-12-29",
       "timestamp_basis": "google_news_index",
@@ -860,7 +860,7 @@
           "publisher": "overtake.gg",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T21:24:19+00:00",
-          "title": "Glass HUD Lite 1.1 - overtake.gg"
+          "title": "Glass HUD Lite 1.6.1 - overtake.gg"
         }
       ]
     },
@@ -3541,6 +3541,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T03:34:07+00:00",
           "title": "ACR Telemetry Overlay 1.7.9 - overtake.gg"
+        }
+      ]
+    },
+    {
+      "id": "2561c68a103b9e9fa3d93a2a",
+      "topic": "racing_games",
+      "title": "Semetín (Barum Czech Rally Zlín) v0.9.0 - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2VtYjdicDJXMUpSRlc1bDJiRnFQNlRaTU12bDBhMzJmZWdWRU9CbmpCaFB0WGF3MW9Qa3Zwb3pLc1ZzbVMwTG02cUpHYS1xZlp1dzV4Z0xSVnFDcUUzVTFueUFNRy1OcHpSalRVcGpHZlphUDNyejNmMll6Y0IycDEtMlQ3NGY2?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "Semetín (Barum Czech Rally Zlín) v0.9.0 overtake.gg",
+      "published_utc": "2026-12-28T15:36:20+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2VtYjdicDJXMUpSRlc1bDJiRnFQNlRaTU12bDBhMzJmZWdWRU9CbmpCaFB0WGF3MW9Qa3Zwb3pLc1ZzbVMwTG02cUpHYS1xZlp1dzV4Z0xSVnFDcUUzVTFueUFNRy1OcHpSalRVcGpHZlphUDNyejNmMll6Y0IycDEtMlQ3NGY2?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T15:36:20+00:00",
+          "title": "Semetín (Barum Czech Rally Zlín) v0.9.0 - overtake.gg"
         }
       ]
     },

@@ -1,9 +1,9 @@
 # motorsport | 2026-12-30 JST | 対象日と日時不明
-生成 2026-12-31T01:10:07+00:00 / 候補 260件
+生成 2026-12-31T01:43:59+00:00 / 候補 260件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は motorsport_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） motorsport-amus:deferred, motorsport-autoracer:deferred, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia:deferred, motorsport-fia-wec:deferred, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-motorsport-jp:skipped, motorsport-nascar-official:deferred, motorsport-planetf1:deferred, motorsport-racefans:deferred, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:deferred
+収集補完対象（最新回） motorsport-amus:partial cap, motorsport-autoracer:partial, motorsport-autosport-all:skipped, motorsport-autosport-web:deferred, motorsport-dailysportscar:skipped, motorsport-dakar-official:deferred, motorsport-ewrc-results:deferred, motorsport-f1technical:deferred, motorsport-fia-wec:partial, motorsport-formula-1-official:deferred, motorsport-formulapassion:skipped, motorsport-gpblog:skipped, motorsport-indycar-official:deferred, motorsport-motorsport-jp:skipped, motorsport-planetf1:deferred, motorsport-racefans:partial, motorsport-racer:deferred, motorsport-racingnews365:skipped, motorsport-rally-plus:skipped, motorsport-sky-sports-f1:deferred, motorsport-super-formula-official:deferred, motorsport-super-gt-official:deferred, motorsport-wrc-official:deferred, motorsport-wrcwings:partial
 
 ## priority (26)
 ### F1
@@ -24,7 +24,7 @@ C0020 Max Verstappen News, Results, Career, Biography & Standings | PlanetF1 | 1
 C0239 Rafael Camara leaves Ferrari ahead of debut F1 season with Haas | RacingNews365 | 12/30 21:40 article_metadata | https://racingnews365.com/rafael-camara-leaves-ferrari-ahead-of-debut-f1-season-with-haas
 C0197 Red Bull details what caused Verstappen's mysterious issue in 2026 | Autosport F1 | 12/30 18:13 feed_published | https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547
 C0204 Red Bull explains what was behind Max Verstappen's mysterious issue in 2026 | Motorsport EN F1 | 12/30 18:09 feed_published | https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524
-C0113 Supercar vom Ex-Ferrari-Designer: Okuyama Kode28 kommt 2027 | Auto Motor und Sport | 12/30 17:07 discovery_index | 見出し検索・詳細JSON参照
+C0113 Supercar vom Ex-Ferrari-Designer: Okuyama Kode28 kommt 2027 | Auto Motor und Sport | 12/30 21:08 discovery_index | 見出し検索・詳細JSON参照
 C0187 Verstappen one short of matching Hamilton's streak after team bosses' vote | GPblog | 12/30 00:45 article_metadata | https://www.gpblog.com/en/news/verstappen-one-short-of-matching-hamiltons-streak-after-team-bosses-vote
 C0188 Why Red Bull is making a smart move for Verstappen right now | GPblog | 12/30 00:00 article_metadata | https://www.gpblog.com/en/analysis/why-red-bull-is-making-a-smart-move-for-verstappen-right-now
 C0125 角田裕毅の復帰戦とRB7炎上に注目。F1史の“事件”写真もランクイン／2026年F1フォトランキング | autosport web | 12/30 17:00 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:2ea33ae36d4e
@@ -162,7 +162,7 @@ C0117 Lando Norris, Mohammed Ben Sulayem | RaceFans | 12/30 18:06 discovery_inde
 C0030 Lewis Hamilton News & Rumours | PlanetF1 | 12/30 05:02 discovery_index | 見出し検索・詳細JSON参照
 C0008 Max Verstappen News & Rumours | PlanetF1 | 12/30 09:09 discovery_index | 見出し検索・詳細JSON参照
 C0019 Mclaren News, Results, Standings, Schedule & History | PlanetF1 | 12/30 01:34 discovery_index | 見出し検索・詳細JSON参照
-C0106 Mercedes A-Klasse 1997: Wofür der Elchtest gut war | Auto Motor und Sport | 12/30 09:01 discovery_index | 見出し検索・詳細JSON参照
+C0106 Mercedes A-Klasse 1997: Wofür der Elchtest gut war | Auto Motor und Sport | 12/30 15:03 discovery_index | 見出し検索・詳細JSON参照
 C0145 Mercedes AMG Petronas adidas F1 Team Mechanics Vest - Black | F1 Store | 12/30 14:05 discovery_index | 見出し検索・詳細JSON参照
 C0147 Mercedes test new tail lights for FIA at Barcelona | Formula 1 | 12/30 01:00 discovery_index | 見出し検索・詳細JSON参照
 C0005 Mercedes: News, Results, Standings, Schedule | PlanetF1 | 12/30 01:39 discovery_index | 見出し検索・詳細JSON参照

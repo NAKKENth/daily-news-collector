@@ -1,5 +1,6 @@
-# pc / 2026-12-29 / 候補 251–296
+# pc / 2026-12-29 / 候補 251–297
 
+- [WAV.VISION - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTE1nY0kzMXdrYnJTWl9uVjN3M3MtdUdGSTVaTGs2c0hzY2lfZmd5anNtTlJQeU1nTnFNcXE1M0pNdG9vQzFNaEo0T1JMc3kzWTZUOEtrZmUtcGlEQXhUY3dpWUZhQ290cGVlaFp6TG1B?oc=5) — Microsoft Windows｜要確認｜2026-12-29T11:54:27+00:00 UTC｜discovery_index
 - [When coding agents agree - Microsoft](https://news.google.com/rss/articles/CBMingFBVV95cUxPc1JoSUVFdDg4ZmxCSDVlOFFLR1VtT3prRmJsaC1CNnd2WXI2cHRLU3pqczQ1eDYzUWREM1JBNTJidHE3OUtocG90SlJ2bUNhQjJEbVdTdEg4YkFOWlJHYlNiWnhYQ3R6NkltcWRMdlVUbU02WW5DYXdyQUI3TDZUZTFhWVphSkpDUFIxMHcyaGltaXBNcWVQODNsUXFzQQ?oc=5) — Microsoft Windows｜要確認｜2026-12-28T17:45:32+00:00 UTC｜discovery_index
 - [WiFE File Explorer - Windows官方下载 | 微软应用商店 - Microsoft Store](https://news.google.com/rss/articles/CBMibkFVX3lxTE9VcllSalZCQzFkNE12bkdsZG00R1pScGVxeUo5X01LTkdQbjFQOHFBdnlLQno0bGQ1ekdJT3VzSVpySkNxU1lvZ3ZqQnhzZDVVelpxWHJLbmF2MlV5M2JsU2ZoTjlYYXpiRTRla21B?oc=5) — Microsoft Windows｜要確認｜2026-12-29T11:45:48+00:00 UTC｜discovery_index
 - [Widget - AMD](https://news.google.com/rss/articles/CBMifEFVX3lxTE9Vbk5QWDNWV0tnSDVMVHRJQkxBSm5UaUtNNEw4NGtfaHUwMTNhZkhCUkkzamd5OWZ3OGFvenQzSHNMZUUtM0hxcVZxMExCdTRhY3ZmUzBnZDRtd0hfUzA0N2tlUE8tRDFsOWc0LTROTXJHazNJMkhLc1BValY?oc=5) — AMD｜要確認｜2026-12-29T08:02:53+00:00 UTC｜discovery_index

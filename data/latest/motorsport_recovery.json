@@ -4,6 +4,108 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "25139d33161202bd493c8d28",
+      "group_name": "motorsport",
+      "topic": "F1",
+      "source_id": "motorsport-autoracer",
+      "source": "AutoRacer",
+      "source_role": "specialist",
+      "title": "Mercedes W17, oltre la Power Unit: un progetto vincente ma non senza problemi - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORkpwU1psT3d4OUo3TlBmeTFXM3JITVZvbGtsZHRxUXVwajJyTTVKaC1NN052Z3VGQkxqRHJvdWh2UGFBbTFMS1Z3aVJBb241YXEtQ19TSjE0Xy0wOG9mbmhvckhBYktuR3Q4SUZQVnJNamZrUEU1Q3d5LUJNSGwwNTZENzdOTUxZMTdlM1dENHR1dw?oc=5",
+      "publisher": "AutoRacer.it",
+      "description": "Mercedes W17, oltre la Power Unit: un progetto vincente ma non senza problemi AutoRacer.it",
+      "published_utc": "2026-12-29T09:51:08+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-31T01:43:59+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORkpwU1psT3d4OUo3TlBmeTFXM3JITVZvbGtsZHRxUXVwajJyTTVKaC1NN052Z3VGQkxqRHJvdWh2UGFBbTFMS1Z3aVJBb241YXEtQ19TSjE0Xy0wOG9mbmhvckhBYktuR3Q4SUZQVnJNamZrUEU1Q3d5LUJNSGwwNTZENzdOTUxZMTdlM1dENHR1dw?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T09:51:08+00:00",
+          "title": "Mercedes W17, oltre la Power Unit: un progetto vincente ma non senza problemi - AutoRacer.it"
+        }
+      ],
+      "possible_event_id": "f3ac5885ea7d",
+      "recovered_at_utc": "2026-12-31T01:43:59+00:00"
+    },
+    {
+      "id": "2a59b9d5e07cf6397510a8d9",
+      "group_name": "motorsport",
+      "topic": "WRC",
+      "source_id": "motorsport-wrcwings",
+      "source": "WRCWings",
+      "source_role": "specialist",
+      "title": "Wind tunnel development of the VW Polo WRC 2017 - WRCWings",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXZvRVBuQXFyQTZ5T3NBM0tmbUp6dGFwQl9CMTY1V2djekViWWhHcEVTNEJVUldLRld3WW95MVU2ZFVUM1RuUDBRUnJka2MtOXQtOENjTzdvZHJoWHNKZDAtUjV3YmlkX3lGTi1Ndlk1bjdtVlE5NDF3QjZTNV9wRU9JWVctQThRNGk4TjVn?oc=5",
+      "publisher": "WRCWings",
+      "description": "Wind tunnel development of the VW Polo WRC 2017 WRCWings",
+      "published_utc": "2026-12-29T14:26:31+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-31T01:43:59+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXZvRVBuQXFyQTZ5T3NBM0tmbUp6dGFwQl9CMTY1V2djekViWWhHcEVTNEJVUldLRld3WW95MVU2ZFVUM1RuUDBRUnJka2MtOXQtOENjTzdvZHJoWHNKZDAtUjV3YmlkX3lGTi1Ndlk1bjdtVlE5NDF3QjZTNV9wRU9JWVctQThRNGk4TjVn?oc=5",
+          "source": "WRCWings",
+          "publisher": "WRCWings",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T14:26:31+00:00",
+          "title": "Wind tunnel development of the VW Polo WRC 2017 - WRCWings"
+        }
+      ],
+      "possible_event_id": "7295afa784d2",
+      "recovered_at_utc": "2026-12-31T01:43:59+00:00"
+    },
+    {
+      "id": "9315a0fe65d9177119dbd859",
+      "group_name": "motorsport",
+      "topic": "F1",
+      "source_id": "motorsport-autoracer",
+      "source": "AutoRacer",
+      "source_role": "specialist",
+      "title": "Red Bull, rinnovi a lungo termine per Waché e Hodgkinson - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzJkYUpIbnJRNkZNVW5KZ0FKYm1OVDZFTDNxb05RUHMzbk5zS0NTUlRYY1QxZnJtbXZPYmJrVzl2emNmNnlhREozOHlCR2RxNllrQld6ODhOODVVdVZVVjdaOVcxcWsweURORk1KZjB5TllXTW8ydmdMeXJUVXBXX25QRQ?oc=5",
+      "publisher": "AutoRacer.it",
+      "description": "Red Bull, rinnovi a lungo termine per Waché e Hodgkinson AutoRacer.it",
+      "published_utc": "2026-12-28T19:43:01+00:00",
+      "date_jst": "2026-12-29",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-31T01:43:59+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技・記事内容の確認待ち",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObzJkYUpIbnJRNkZNVW5KZ0FKYm1OVDZFTDNxb05RUHMzbk5zS0NTUlRYY1QxZnJtbXZPYmJrVzl2emNmNnlhREozOHlCR2RxNllrQld6ODhOODVVdVZVVjdaOVcxcWsweURORk1KZjB5TllXTW8ydmdMeXJUVXBXX25QRQ?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T19:43:01+00:00",
+          "title": "Red Bull, rinnovi a lungo termine per Waché e Hodgkinson - AutoRacer.it"
+        }
+      ],
+      "possible_event_id": "103d17e457c0",
+      "recovered_at_utc": "2026-12-31T01:43:59+00:00"
+    },
+    {
       "id": "5b586e18e84dc40d9f20002f",
       "group_name": "motorsport",
       "topic": "WRC",
@@ -647,7 +749,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-30T01:25:09+00:00",
-      "last_seen_utc": "2026-12-30T21:42:24+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -713,7 +815,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-30T16:18:05+00:00",
-      "last_seen_utc": "2026-12-30T21:42:24+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -729,6 +831,40 @@
         }
       ],
       "recovered_at_utc": "2026-12-30T16:18:05+00:00"
+    },
+    {
+      "id": "721a4aed680946ef1325fe8f",
+      "group_name": "motorsport",
+      "topic": "F1",
+      "source_id": "motorsport-autoracer",
+      "source": "AutoRacer",
+      "source_role": "specialist",
+      "title": "F1, il calendario 2027 può cambiare: Jeddah verso fine stagione? - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpGdlZ2TTh4TzV5TkFqT1Z0OTRYMi1FcmViakR4ZjdBQ1VYcFBMeFdBV296ZG9FMVY0dTYwSlE3bnlYekcyUzd2RlFuVEFOdFUxYzF0cGoxX1VDdnpKQ0EzOWZEOUtnR29mb09RMXF1WjZLOWwwaUZYTDNYQjNjbVRLYmpDSnhPRzc4?oc=5",
+      "publisher": "AutoRacer.it",
+      "description": "F1, il calendario 2027 può cambiare: Jeddah verso fine stagione? AutoRacer.it",
+      "published_utc": "2026-12-28T13:01:48+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-31T01:43:59+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpGdlZ2TTh4TzV5TkFqT1Z0OTRYMi1FcmViakR4ZjdBQ1VYcFBMeFdBV296ZG9FMVY0dTYwSlE3bnlYekcyUzd2RlFuVEFOdFUxYzF0cGoxX1VDdnpKQ0EzOWZEOUtnR29mb09RMXF1WjZLOWwwaUZYTDNYQjNjbVRLYmpDSnhPRzc4?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T13:01:48+00:00",
+          "title": "F1, il calendario 2027 può cambiare: Jeddah verso fine stagione? - AutoRacer.it"
+        }
+      ],
+      "possible_event_id": "66e7855ec76a",
+      "recovered_at_utc": "2026-12-31T01:43:59+00:00"
     },
     {
       "id": "2ee07f35f57320ac7d3fc671",
@@ -1406,7 +1542,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-12-30T16:18:05+00:00",
-      "last_seen_utc": "2026-12-30T21:42:24+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1804,7 +1940,7 @@
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
       "first_seen_utc": "2026-11-25T12:01:27+00:00",
-      "last_seen_utc": "2026-12-30T21:42:24+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
       "group": "motorsport",
       "date_quality": "discovery_index",
       "triage": "review",
@@ -1953,6 +2089,40 @@
         }
       ],
       "recovered_at_utc": "2026-12-30T01:25:09+00:00"
+    },
+    {
+      "id": "807c58bbb6ba56f00df3763d",
+      "group_name": "motorsport",
+      "topic": "F1",
+      "source_id": "motorsport-autoracer",
+      "source": "AutoRacer",
+      "source_role": "specialist",
+      "title": "F1 2026, il bilancio di Wolff: “Mercedes non è cambiata molto dagli scorsi anni. Credo in Kimi dal 2018. Anno prosssimo sarà più semplice per Russell” - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGpHY1hiZE8zX3hRRVd6MHQ0TUx0eEFIbW0zS1JHbnhEb0RlZTYwVFIzTmZjZ1NEdjNWUWF5dzUtVWU3cDV3WnNRTFpmLXpKTFAtOS13YkJuTzhJZ1RtZzR6Sl9ZQnBOYVhocmdvalJaYW9XeTBNSTVlVW5KSk4tMGxaZkpOZF9D?oc=5",
+      "publisher": "AutoRacer.it",
+      "description": "F1 2026, il bilancio di Wolff: “Mercedes non è cambiata molto dagli scorsi anni. Credo in Kimi dal 2018. Anno prosssimo sarà più semplice per Russell” AutoRacer.it",
+      "published_utc": "2026-12-27T11:47:08+00:00",
+      "date_jst": "2026-12-27",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-31T01:43:59+00:00",
+      "last_seen_utc": "2026-12-31T01:43:59+00:00",
+      "group": "motorsport",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNGpHY1hiZE8zX3hRRVd6MHQ0TUx0eEFIbW0zS1JHbnhEb0RlZTYwVFIzTmZjZ1NEdjNWUWF5dzUtVWU3cDV3WnNRTFpmLXpKTFAtOS13YkJuTzhJZ1RtZzR6Sl9ZQnBOYVhocmdvalJaYW9XeTBNSTVlVW5KSk4tMGxaZkpOZF9D?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-27T11:47:08+00:00",
+          "title": "F1 2026, il bilancio di Wolff: “Mercedes non è cambiata molto dagli scorsi anni. Credo in Kimi dal 2018. Anno prosssimo sarà più semplice per Russell” - AutoRacer.it"
+        }
+      ],
+      "possible_event_id": "a3a25dc3ba6a",
+      "recovered_at_utc": "2026-12-31T01:43:59+00:00"
     },
     {
       "id": "fd76bb70f143d2a9d5897aed",

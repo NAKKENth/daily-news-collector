@@ -1,6 +1,7 @@
 # WRC / 2026-12-29 / 候補 1–50
 
-- [Wind tunnel development of the VW Polo WRC 2017](https://www.wrcwings.tech/2026/12/29/wind-tunnel-development-of-the-vw-polo-wrc-2017) — WRCWings｜優先｜2026-12-29T14:26:31+00:00 UTC｜article_metadata
+- [Wind tunnel development of the VW Polo WRC 2017](https://www.wrcwings.tech/2026/12/29/wind-tunnel-development-of-the-vw-polo-wrc-2017) — WRCWings｜優先｜2026-12-29T14:26:31+00:00 UTC｜article_metadata｜同一話題候補 7295afa784d2
+- [Wind tunnel development of the VW Polo WRC 2017 - WRCWings](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXZvRVBuQXFyQTZ5T3NBM0tmbUp6dGFwQl9CMTY1V2djekViWWhHcEVTNEJVUldLRld3WW95MVU2ZFVUM1RuUDBRUnJka2MtOXQtOENjTzdvZHJoWHNKZDAtUjV3YmlkX3lGTi1Ndlk1bjdtVlE5NDF3QjZTNV9wRU9JWVctQThRNGk4TjVn?oc=5) — WRCWings｜優先｜2026-12-29T14:26:31+00:00 UTC｜discovery_index｜同一話題候補 7295afa784d2
 - [Ex-kuskilta tyly arvio Mercedes-tähdestä – ”Suurin osa pärjäisi yhtä hyvin tai paremmin”](https://www.rallit.fi/ex-kuskilta-tyly-arvio-mercedes-tahdesta-suurin-osa-parjaisi-yhta-hyvin-tai-paremmin) — Rallit｜要確認｜2026-12-29T07:45:00+00:00 UTC｜article_metadata
 - [Finnish Rally Championship opener in doubt](https://rallyjournal.com/finnish-rally-championship-opener-in-doubt) — RallyJournal｜要確認｜2026-12-29T06:26:00+00:00 UTC｜article_metadata
 - [Ford chief bullish about WRC’s future: “We need to be here”](https://rallyjournal.com/ford-chief-bullish-about-wrcs-future-we-need-to-be-here) — RallyJournal｜要確認｜2026-12-29T09:10:00+00:00 UTC｜article_metadata
@@ -49,4 +50,3 @@
 - [Kurz Hans-Werner - eWRC-results.com](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvYnh4ZXJmcmFfM003N3dkR0FqRWNOd2JJMVFsRzc5dTJlaHJtek9OZXZMdGZuZEZVRW1LUVF1RTl2NlRCbXUzT0JvX1hpYjJHeUtoVzR3VTVJRVFkb1liem85Njg3eTg?oc=5) — eWRC results｜要確認｜2026-12-29T09:29:41+00:00 UTC｜discovery_index
 - [Lanzetti - eWRC-results.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxZTNHNllrSGJLZHFvOUwzQzZMVXZLTEdsYmt4NTVmdFNma3Z5bmdBem40MzQ3U3JBTFhrYzhEZkxyRDFmU2tJQklXYWNQUXZRMkJxcFplOHY1QkkzOENr?oc=5) — eWRC results｜要確認｜2026-12-29T02:54:30+00:00 UTC｜discovery_index
 - [Larsen Frank Tore / Rudi Sunniva | Lygnasætersprinten 2026 - eWRC-results.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxNcFBhTkFQRnQ5LUNjNXpVeTFKeWszUzRldkFjZDMxLTdlcmYyXzJwc2RJR0lLT0NMel9BYkV6Sk04NXlRSGo5QmxHcHdtS2FjQlktRm9mdmp3S2VuRFpYVmI4N3lPeDR1SlVSYjJQWmFpNEFUY1B0WTItR3BhT1NWS3dB?oc=5) — eWRC results｜要確認｜2026-12-28T21:25:04+00:00 UTC｜discovery_index
-- [Lawro Bogusław - eWRC-results.com](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwYm1RZUxjbHZoLUVhZlI1UFlmakNjUTNRYU1iTlhwaWpITllHa1Q4NFlqbWxKdXhQa05XT1JQSEJTQlhmUlVma0c4bDFHT0tzUzNiQnhTTXlWSTctVnh5enZIWUE?oc=5) — eWRC results｜要確認｜2026-12-29T03:03:54+00:00 UTC｜discovery_index

@@ -1,8 +1,4 @@
-# motorsport | 2026-12-30 JST | 2026-12-31T01:10:07+00:00 | 候補のみ
-## discovery (137)
-### other_motorsport
-C0132 鈴鹿1000kmにル・マン、ニュル……読者が選んだ注目トピックス／2026年耐久レース記事ランキング | autosport web | 12/30 19:30 discovery_index | 見出し検索・詳細JSON参照
-
+# motorsport | 2026-12-30 JST | 2026-12-31T01:43:59+00:00 | 候補のみ
 ## audit (21)
 ### WRC
 C0137 Alonso Daniel | eWRC-results.com | 12/30 10:47 discovery_index | 見出し検索・詳細JSON参照 | legacy_motorsport_index

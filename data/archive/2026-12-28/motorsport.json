@@ -6474,6 +6474,33 @@
       ]
     },
     {
+      "id": "721a4aed680946ef1325fe8f",
+      "topic": "F1",
+      "title": "F1, il calendario 2027 può cambiare: Jeddah verso fine stagione? - AutoRacer.it",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpGdlZ2TTh4TzV5TkFqT1Z0OTRYMi1FcmViakR4ZjdBQ1VYcFBMeFdBV296ZG9FMVY0dTYwSlE3bnlYekcyUzd2RlFuVEFOdFUxYzF0cGoxX1VDdnpKQ0EzOWZEOUtnR29mb09RMXF1WjZLOWwwaUZYTDNYQjNjbVRLYmpDSnhPRzc4?oc=5",
+      "source": "AutoRacer",
+      "publisher": "AutoRacer.it",
+      "description": "F1, il calendario 2027 può cambiare: Jeddah verso fine stagione? AutoRacer.it",
+      "published_utc": "2026-12-28T13:01:48+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "66e7855ec76a",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbGpGdlZ2TTh4TzV5TkFqT1Z0OTRYMi1FcmViakR4ZjdBQ1VYcFBMeFdBV296ZG9FMVY0dTYwSlE3bnlYekcyUzd2RlFuVEFOdFUxYzF0cGoxX1VDdnpKQ0EzOWZEOUtnR29mb09RMXF1WjZLOWwwaUZYTDNYQjNjbVRLYmpDSnhPRzc4?oc=5",
+          "source": "AutoRacer",
+          "publisher": "AutoRacer.it",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T13:01:48+00:00",
+          "title": "F1, il calendario 2027 può cambiare: Jeddah verso fine stagione? - AutoRacer.it"
+        }
+      ]
+    },
+    {
       "id": "cfffe3c384e33ff5f0467eab",
       "topic": "F1",
       "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
@@ -7079,6 +7106,7 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
+      "possible_event_id": "66e7855ec76a",
       "sources": [
         {
           "url": "https://autoracer.it/f1-il-calendario-2027-puo-cambiare-jeddah-verso-fine-stagione",

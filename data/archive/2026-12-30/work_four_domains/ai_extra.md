@@ -47,12 +47,12 @@ C0047 Support for ChatGPT and Codex usage on personal plans | OpenAI Help Center
 C0048 Using your dot on Apple Watch | OpenAI Help Center | OpenAI Help Center | 索09:11 | support_or_catalog
 C0049 Using Skydive on Mac and Windows | OpenAI Help Center | OpenAI Help Center | 索07:06 | support_or_catalog
 C0054 Claude - Free download and install on Windows | Microsoft Store | 索18:14 | support_or_catalog
-C0104 Corporate network controls in ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 索08:39 | support_or_catalog
-C0106 Can you escalate this to the Microsoft 365 technical support team responsible for Copilot in OneNote? | Microsoft Learn | 索15:37 | support_or_catalog
-C0125 Managing legacy Codex seats in ChatGPT Business | OpenAI Help Center | 索01:04 | support_or_catalog
-C0126 Managing ChatGPT Sites for your workspace | OpenAI Help Center | OpenAI Help Center | 索21:11 | support_or_catalog
-C0127 ChatGPT Free referral campaign | OpenAI Help Center | OpenAI Help Center | 索17:46 | support_or_catalog
-C0128 Creating ads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 索17:57 | support_or_catalog
-C0129 Schema checklist for bulk campaign uploads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 索06:05 | support_or_catalog
-C0130 Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center | OpenAI Help Center | 索06:34 | support_or_catalog
-C0134 Migrating from GPT-4.x to GPT-6 Luna | OpenAI Help Center | OpenAI Help Center | 索04:43 | support_or_catalog
+C0103 Corporate network controls in ChatGPT Enterprise | OpenAI Help Center | OpenAI Help Center | 索08:39 | support_or_catalog
+C0105 Can you escalate this to the Microsoft 365 technical support team responsible for Copilot in OneNote? | Microsoft Learn | 索15:37 | support_or_catalog
+C0124 Managing legacy Codex seats in ChatGPT Business | OpenAI Help Center | 索01:04 | support_or_catalog
+C0125 Managing ChatGPT Sites for your workspace | OpenAI Help Center | OpenAI Help Center | 索21:11 | support_or_catalog
+C0126 ChatGPT Free referral campaign | OpenAI Help Center | OpenAI Help Center | 索17:46 | support_or_catalog
+C0127 Creating ads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 索17:57 | support_or_catalog
+C0128 Schema checklist for bulk campaign uploads in Ads Manager | OpenAI Help Center | OpenAI Help Center | 索06:05 | support_or_catalog
+C0129 Managing SharePoint site access and sensitivity-label exclusions | OpenAI Help Center | OpenAI Help Center | 索06:34 | support_or_catalog
+C0132 Migrating from GPT-4.x to GPT-6 Luna | OpenAI Help Center | OpenAI Help Center | 索04:43 | support_or_catalog

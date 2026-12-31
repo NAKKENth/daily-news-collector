@@ -240,32 +240,6 @@
       ]
     },
     {
-      "id": "f2395d6077e3d647293f650d",
-      "topic": "racing_games",
-      "title": "F1 2012 HUD 1.0 - overtake.gg",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbmZxbmRkWmpTbDRZbGNiY0ZlRFd6NjZiMU5QUWF2TzlDUDBITFYxdHdrb2VDMmtxWHNTb05YcXdhbXMyMUc0MVBNUng2SEFoQjVlUkloUkVZWjB1U2ZxY2JR?oc=5",
-      "source": "OverTake",
-      "publisher": "overtake.gg",
-      "description": "F1 2012 HUD 1.0 overtake.gg",
-      "published_utc": "2026-12-27T17:31:55+00:00",
-      "date_jst": "2026-12-28",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "レースゲーム候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfbmZxbmRkWmpTbDRZbGNiY0ZlRFd6NjZiMU5QUWF2TzlDUDBITFYxdHdrb2VDMmtxWHNTb05YcXdhbXMyMUc0MVBNUng2SEFoQjVlUkloUkVZWjB1U2ZxY2JR?oc=5",
-          "source": "OverTake",
-          "publisher": "overtake.gg",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-27T17:31:55+00:00",
-          "title": "F1 2012 HUD 1.0 - overtake.gg"
-        }
-      ]
-    },
-    {
       "id": "6e58ab62af9acbfd62648e78",
       "topic": "racing_games",
       "title": "F1M24 Multiplayer Mod Features in Single Player 1.4 - overtake.gg",
@@ -2903,6 +2877,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-28T13:22:20+00:00",
           "title": "Early Access Launch Announcement - Steam"
+        }
+      ]
+    },
+    {
+      "id": "d0205d6e5d478de34d6cc532",
+      "topic": "racing_games",
+      "title": "2009 Road American Grand Prix - overtake.gg",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uTXNMYnE5S0Y5bDVZbmtHVmd1TFoxMFl3Qi1UN0hqdE1kYjhoSmkxSHdXdTJtQ2ZsaGFFMFdQZFp6a2Rna0h1XzNoNjlDb1ZfWTRibVlkcnl2OVZKb3RFQldlTl80RUpIWk5YX2JwOEI3cHlzaFRKUA?oc=5",
+      "source": "OverTake",
+      "publisher": "overtake.gg",
+      "description": "2009 Road American Grand Prix overtake.gg",
+      "published_utc": "2026-12-28T10:00:01+00:00",
+      "date_jst": "2026-12-28",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uTXNMYnE5S0Y5bDVZbmtHVmd1TFoxMFl3Qi1UN0hqdE1kYjhoSmkxSHdXdTJtQ2ZsaGFFMFdQZFp6a2Rna0h1XzNoNjlDb1ZfWTRibVlkcnl2OVZKb3RFQldlTl80RUpIWk5YX2JwOEI3cHlzaFRKUA?oc=5",
+          "source": "OverTake",
+          "publisher": "overtake.gg",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-28T10:00:01+00:00",
+          "title": "2009 Road American Grand Prix - overtake.gg"
         }
       ]
     },
