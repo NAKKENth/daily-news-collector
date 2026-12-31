@@ -3,6 +3,7 @@ from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 import json, os, re, tempfile
+import recovery_audit
 from work_pickup import (JST, UTC, DOMAINS, api, completed_step, commit_file, git,
                          utc, utc_clock, usable_record, verify_snapshot, carry_routes)
 
@@ -53,8 +54,9 @@ def timing(runs,day,now):
         start=utc(r['run_started_at']) if r.get('run_started_at') else None
         end=utc(r['updated_at']) if r['status']=='completed' else None
         local=lambda t:t.astimezone(JST).isoformat() if t else None
-        items.append(dict(id=r['id'],rescue=title=='news / rescue / '+str(day),
-            supplement=title=='news / supplement / '+str(day),trigger=r['event'],state=r.get('conclusion') or r['status'],
+        dispatch=r['event']=='workflow_dispatch'
+        items.append(dict(id=r['id'],attempt=r.get('run_attempt',1),rescue=dispatch and title=='news / rescue / '+str(day),
+            supplement=dispatch and title=='news / supplement / '+str(day),trigger=r['event'],state=r.get('conclusion') or r['status'],
             scheduled_jst=local(slot),created_jst=local(created),started_jst=local(start),
             schedule_delay_seconds=int((created-slot).total_seconds()) if slot else None,
             queue_seconds=int(((start or now)-created).total_seconds()),
@@ -73,6 +75,11 @@ def check(day,out):
         raise ValueError('no verified reference (web fallback)')
     receipt=pin['publication_run']
     done=completed_step(receipt['id'],receipt['attempt'],'Publish Work reference')
+    if done:
+        out['publication_margin_minutes']={f'{h:02}:{m:02}':round((utc_clock(day,h,m)-done).total_seconds()/60,1)
+            for h,m in ((6,0),(6,30),(7,0),(7,30))}
+        for item in out.get('dispatch_details',[]):
+            item['selected_pickup']=(str(item['run']),str(item['attempt']))==(str(receipt['id']),str(receipt['attempt']))
     stamp=utc(pin['published_at_utc'])
     if not usable_record(pin,day,done) or stamp>utc_clock(day,5,45) or done<stamp:
         raise ValueError('publication missing, late or wrong day')
@@ -97,6 +104,11 @@ def check(day,out):
     out['github_failures']=gh
     out['measurements']=manifest.get('measurements',{})
     out['remaining']=manifest.get('recheck')
+    out['timing']=manifest.get('timing')
+    out['repeated_failures']=manifest.get('repeated_failures',{})
+    if out['repeated_failures']:
+        out['quality'].append(dict(metric='sources_with_repeated_failures',level='warning',
+                                   value=len(out['repeated_failures'])))
     out['initial_sha']=pin.get('initial_sha',sha)
     out.update(groups=groups,scope=pin['scope'],rates_asof=manifest.get('fx',{}).get('day'),
                host_deferred=sum(manifest.get('detail_deferred',{}).values()))
@@ -160,6 +172,8 @@ def main():
         out['supplement_requests']=sum(r['supplement'] for r in out['runs'])
         out['rescue_requests']=sum(r['rescue'] for r in out['runs'])
         if any(r['stalled'] for r in out['runs']):out['alerts'].append('long-running or queued collector')
+        out['dispatch_details']=recovery_audit.audit(out['runs'],day)
+        out['dispatch_outcomes']=recovery_audit.summarize(out['dispatch_details'],out['quality'])
         check(day,out)
     except Exception as error:
         out['alerts'].append(str(error)[:150] if type(error) is ValueError else type(error).__name__)

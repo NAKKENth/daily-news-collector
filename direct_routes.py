@@ -1,6 +1,6 @@
 """Bounded public discovery routes. Third-party backups never impersonate a failed publisher."""
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date
+from datetime import datetime,timezone
 import json
 import re
 from urllib.parse import urljoin, urlsplit
@@ -14,12 +14,12 @@ PRODUCT=re.compile(r'/pages/trimui-(?:brick|smart|model|flip|pro)[a-z0-9-]*/?$',
 HOME='https://trimui.com/'
 SONY_JP='https://www.sony.jp/headphone/whatsnew/'
 SITEMAP=HOME+'sitemap.xml'
-API=HOME+'products.json?limit=100'
+STEAM='games_handhelds-steam-racing-updates'
+STEAM_API='https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=2399420&count=12&maxlength=500&feeds=steam_community_announcements'
 FEEDS={
     TRIM:'https://trimui.com/blogs/news.atom',
     'pc_ai-google-ai':'https://blog.google/innovation-and-ai/technology/ai/rss/',
     'pc_ai-samsung-semiconductor':'https://news.samsung.com/global/feed',
-    'pc_ai-intel':'https://newsroom.intel.com/feed/',
     'motorsport-planetf1':'https://www.planetf1.com/feed',
 }
 # ID, publisher, URL and topic filter for coverage by an independent newsroom.
@@ -74,15 +74,28 @@ def page(src,stamp,url,fetch):
     return listing(src,stamp,url,links)
 
 
-def products(src,stamp,fetch):
-    raw,final=fetch(API,accept='application/json')
-    if host(final)!='trimui.com':
-        raise ValueError('unexpected product host')
-    rows=json.loads(raw)['products']
-    links=[(HOME+'products/'+p['handle'],p['title']) for p in rows[:100]
-           if re.fullmatch('[a-z0-9-]+',p.get('handle','')) and
-           re.search(FILTERS[TRIM],p.get('title',''),re.I)]
-    return listing(src,stamp,API,links)
+def steam(src,stamp,fetch):
+    from collector import stable_id,simplify_html,local_day
+    data,final=fetch(STEAM_API,accept='application/json')
+    if host(final)!='api.steampowered.com':
+        raise ValueError('unexpected API host')
+    news=json.loads(data)['appnews']
+    if str(news['appid'])!='2399420':
+        raise ValueError('unexpected game')
+    rows=[]
+    for item in news['newsitems'][:12]:
+        gid=str(item['gid'])
+        if not gid.isdigit() or item.get('feedname')!='steam_community_announcements':
+            continue
+        url='https://store.steampowered.com/news/app/2399420/view/'+gid
+        published=datetime.fromtimestamp(int(item['date']),timezone.utc).isoformat()
+        rows.append(dict(id=stable_id(url,src['group']),group=src['group'],topic=src['topic'],
+            source_id=src['id'],source=src['label'],source_role='official',
+            title='Le Mans Ultimate | '+simplify_html(item['title'],220),url=url,
+            publisher='Le Mans Ultimate (Steam)',description=simplify_html(item.get('contents','')),
+            published_utc=published,date_jst=local_day(published),timestamp_basis='source_feed_published',
+            link_role='source_article',first_seen_utc=stamp))
+    return rows
 
 
 def sitemap(src,stamp,fetch):
@@ -98,7 +111,7 @@ def sitemap(src,stamp,fetch):
     if child:
         urls=locations(child)
     # lastmod is not a publication date. All listing paths use baseline suppression.
-    return listing(src,stamp,HOME,[(x,urlsplit(x).path.rstrip('/').split('/')[-1].replace('-',' ').upper())
+    return listing(src,stamp,SITEMAP,[(x,urlsplit(x).path.rstrip('/').split('/')[-1].replace('-',' ').upper())
                                   for x in urls if PRODUCT.fullmatch(urlsplit(x).path)])
 
 
@@ -119,6 +132,39 @@ def feed(src,stamp,fetch,backup=False):
             and re.search(pattern,r['title']+' '+r['description'],re.I)]
 
 
+def collect(src,stamp,fetch):
+    """First-party routes only. A secondary outlet cannot satisfy the original route."""
+    sid=src['id']
+    jobs=[]
+    if sid==TRIM:
+        jobs.append(('trimui_products',lambda:page(src,stamp,HOME,fetch)))
+    if sid==SONY:
+        jobs.append(('sony_jp',lambda:page(src,stamp,SONY_JP,fetch)))
+    if sid==STEAM:
+        jobs.append(('steam_community',lambda:steam(src,stamp,fetch)))
+    if sid in FEEDS:
+        jobs.append(('official_feed',lambda:feed(src,stamp,fetch)))
+    items,methods,errors=[],[],[]
+    for name,fn in jobs:
+        try:
+            rows=fn()
+        except Exception as exc:
+            if name=='trimui_products':
+                try:
+                    rows=sitemap(src,stamp,fetch)
+                    name='trimui_sitemap'
+                except Exception:
+                    errors.append('TRIMUI product routes unavailable')
+                    continue
+            else:
+                errors.append(name+': '+type(exc).__name__)
+                continue
+        if rows:
+            methods.append(name)
+            items.extend(rows)
+    return items,methods,errors
+
+
 def smoke():
     from collector import fetch,now_utc
     catalog={s['id']:s for s in json.load(open('sources.json'))['sources']}
@@ -126,7 +172,7 @@ def smoke():
     checks=[(sid,'rss',feed,(fetch,)) for sid in FEEDS]
     checks.extend((sid,'independent',feed,(fetch,True)) for sid in BACKUPS)
     checks.extend([(TRIM,'nav',page,(HOME,fetch)),(TRIM,'sitemap',sitemap,(fetch,)),
-                   (TRIM,'catalog',products,(fetch,)),(SONY,'jp',page,(SONY_JP,fetch))])
+                   (STEAM,'api',steam,(fetch,)),(SONY,'jp',page,(SONY_JP,fetch))])
     def probe(item):
         sid,method,fn,args=item
         try:

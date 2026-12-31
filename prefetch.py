@@ -31,16 +31,20 @@ def eligible(day, now):
 def plan(db, catalog, rotation):
     # Earlier releases marked incremental exports 'all'. Ignore their skipped rows.
     wanted=set()
+    previous={}
     for (raw,) in db.execute("SELECT status_json FROM runs WHERE scope='all' ORDER BY run_time_utc DESC"):
         statuses=json.loads(raw)
         if not statuses or any(h.get('status')=='skipped' for h in statuses):
             continue
+        previous={h['source_id']:h for h in statuses}
         wanted={h['source_id'] for h in statuses if h.get('search_needed') or h.get('prefetched_at_utc')}
         break
     states = {r[0]:r[1:] for r in db.execute('SELECT source_id,last_attempt,last_success,pending FROM search_state')}
     sources = [s for s in catalog if s['kind'] in ('rss','news') and
                (s['id'] in wanted or s.get('search_supplement') or states.get(s['id'],(0,0,0))[2])]
-    return c.fair_order(sources, states, rotation)[:LIMIT]
+    day=c.now_utc().astimezone(c.JST).date()
+    metrics=c.obs.aggregate(c.obs.history(db,day,7),day,7)
+    return c.search_order(sources,states,rotation,previous,metrics)[:LIMIT]
 
 
 def run(day, root=c.PATH_ROOT):
@@ -70,11 +74,11 @@ def run(day, root=c.PATH_ROOT):
                        status='failed',items=0,errors=[],error='',hit_cap=False) for s in batch]
         items = []
         stamp = now.isoformat(timespec='seconds')
-        attempted = c.search_pass(db,batch,health,items,stamp,LIMIT,rotation)
+        attempted = c.search_pass(db,batch,health,items,stamp,LIMIT,rotation,ordered=True)
         routes = {}
         for s,h in zip(batch,health):
             if h.get('search_status') in ('ok','empty'):
-                routes[s['id']] = dict(source=s, cap=h['hit_cap'], count=h['items'])
+                routes[s['id']] = dict(source=s, cap=h['hit_cap'], count=h['items'],ms=h.get('search_ms',0))
         # Store the successful rows and receipt together. A missing batch is harmless.
         payload = dict(day=day,stamp=stamp,attempted=attempted,routes=routes,items=items)
         db.execute('INSERT OR REPLACE INTO collector_state VALUES (?,?)',(KEY,encode(payload)))
@@ -107,10 +111,11 @@ def reuse(db,day,now,selected,health,results):
             rows = [x for x in batch['items'] if x['source_id']==sid]
             if len(rows) != record['count'] or not all(x.get('id') and x.get('url') for x in rows):
                 continue
-            ready.append((hm[sid],rows,record['cap']))
+            ready.append((hm[sid],rows,record['cap'],record.get('ms',0)))
     except (ValueError,TypeError,KeyError,AttributeError):
         return 0,0
-    for h,rows,cap in ready:
+    for h,rows,cap,ms in ready:
+        h['prefetch_ms']=ms
         results.extend(rows)
         h.update(search_needed=False,search_status='ok' if rows else 'empty',
                  prefetched_at_utc=batch['stamp'],items=h['items']+len(rows),

@@ -153,13 +153,14 @@ def maintain(data: Path, target: str, *, today=None):
             rules = {
                 'articles': "coalesce(date(date_jst),date(first_seen_utc,'+9 hours'))",
                 'runs': "date(run_time_utc,'+9 hours')",
+                'source_metrics': 'date(day)',
                 'late_candidates': 'date(day)',
                 'archive_seen': 'date(day)',
                 'archive_baselines': 'date(day)',
             }
             for table, expr in rules.items():
                 if db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone():
-                    bound = log_start if table == 'runs' else cutoff
+                    bound = log_start if table in ('runs','source_metrics') else cutoff
                     deleted[table] = db.execute(f'DELETE FROM {table} WHERE {expr} < ?',
                                                 (bound.isoformat(),)).rowcount
                     if db.execute(f'SELECT 1 FROM {table} WHERE {expr} < ? LIMIT 1',

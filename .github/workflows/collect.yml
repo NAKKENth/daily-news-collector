@@ -53,6 +53,7 @@ jobs:
           TARGET_JST: ${{ inputs.target_jst }}
         run: python external_start.py "$TARGET_JST"
       - name: Fetch and compile
+        id: fetch
         if: inputs.scope != 'rescue' || steps.wake.outputs.action == 'collect'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -114,6 +115,7 @@ jobs:
             echo 'No changes'
           fi
       - name: Publish Work reference
+        id: reference
         if: (steps.collection.outputs.scope == 'all' && steps.collection.outputs.within_window == 'true') || steps.wake.outputs.action == 'publish'
         continue-on-error: ${{ inputs.scope != 'rescue' }}
         env:
@@ -125,11 +127,29 @@ jobs:
           bash scripts/publish_work_reference.sh "$MODE" \
             --sha "$COLLECTION_SHA" --published-at "$COLLECTION_PUBLISHED_AT"
 
+      - name: Finalize collection receipt
+        if: always()
+        continue-on-error: true
+        env:
+          REQUESTED_SCOPE: ${{ inputs.scope }}
+          TARGET_JST: ${{ inputs.target_jst }}
+          WAKE_ACTION: ${{ steps.wake.outputs.action }}
+          FETCH_RESULT: ${{ steps.fetch.outcome }}
+          COLLECTION_DECISION: ${{ steps.fetch.outputs.decision }}
+          COMMIT_RESULT: ${{ steps.collection.outcome }}
+          COLLECTION_SHA: ${{ steps.collection.outputs.sha || steps.wake.outputs.sha }}
+          WITHIN_WINDOW: ${{ steps.collection.outputs.within_window }}
+          PUBLICATION_DECISION: ${{ steps.reference.outputs.decision }}
+          PUBLISH_RESULT: ${{ steps.reference.outcome }}
+        run: python recovery_audit.py
+
       - name: Record source recovery metrics
         continue-on-error: true
         if: always() && hashFiles('collection-quality.json') != ''
         uses: actions/upload-artifact@v4
         with:
           name: recovery-${{ github.run_id }}-${{ github.run_attempt }}
-          path: collection-quality.json
+          path: |
+            collection-quality.json
+            source-performance.json
           retention-days: 30

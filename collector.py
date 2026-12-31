@@ -6,6 +6,8 @@ The ChatGPT editor must verify individual source links before summarizing.
 from __future__ import annotations
 
 import argparse
+import direct_routes as routes
+import news_observe as obs
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
@@ -407,16 +409,20 @@ def collect_one(s,retrieved_at, token, defer_search=False):
                 except Exception as err:
                     errors.append('release feed: '+str(err)[:100])
     else:
+        extra,fast,issues=routes.collect(s,retrieved_at,fetch)
+        items.extend(extra)
+        methods.extend(fast)
+        errors.extend(issues)
         if s['kind']=='rss':
             try:
                 payload=request_data(url);validate_feed(payload);add(parse_rss(payload,s,retrieved_at),'rss')
             except Exception as e:errors.append('RSS: '+str(e)[:150])
-        elif s.get('direct_discovery'):
+        elif s.get('direct_discovery') and not fast:
             try:
                 raw,endpoint=discover_feed(s)
                 add(parse_rss(raw,dict(s,kind='rss'),retrieved_at),'rss_discovered')
             except Exception as e:errors.append('direct RSS: '+str(e)[:140])
-        if s.get('listing_urls'):
+        if s.get('listing_urls') and not (s['id']==routes.TRIM and fast):
             try:
                 listed,listing_errors=direct_listing(s,retrieved_at);add(listed,'listing');errors.extend('listing: '+e for e in listing_errors)
             except Exception as e:errors.append('listing: '+str(e)[:140])
@@ -429,10 +435,23 @@ def collect_one(s,retrieved_at, token, defer_search=False):
                 errors.append('alternate index: '+str(e)[:130])
         # Search is a fallback, or an explicitly requested supplement for product sources.
         needs_search='alternate_index' in methods or not methods or (not items and not any(m in ('rss','rss_discovered') for m in methods)) or s.get('search_supplement')
+        if s['id'] in (routes.SONY,routes.STEAM,routes.TRIM):
+            needs_search=True
         if needs_search and not defer_search:
             try:
                 fallback=dict(s,kind='news'); add(parse_rss(request_data(source_endpoint(fallback)),fallback,retrieved_at),'news')
             except Exception as e:errors.append('search: '+str(e)[:160])
+    if s['id'] in routes.BACKUPS and not methods:
+        base['alternate_id']=routes.BACKUPS[s['id']][0]
+        alternate_start=time.perf_counter()
+        try:
+            alt=routes.feed(s,retrieved_at,fetch,backup=True)
+            items.extend(alt)
+            base['alternate_source']=routes.BACKUPS[s['id']][0]
+            base['alternate_items']=len(alt)
+        except Exception as exc:
+            base['alternate_error']=type(exc).__name__
+        base['alternate_ms']=round((time.perf_counter()-alternate_start)*1000,2)
     cutoff=datetime.fromisoformat(retrieved_at)-timedelta(days=MAX_AGE_DAYS)
     items=[x for x in items if not x['published_utc'] or datetime.fromisoformat(x['published_utc'])>=cutoff]
     # Preserve richer direct observations over duplicate URLs.
@@ -606,6 +625,7 @@ def snapshot_pages(db, selected, retrieved_at):
     out=[]; health=[]
     for source in selected:
         for m in source.get('monitor_pages',[]):
+            started=time.perf_counter()
             status={'source_id':source['id'],'url':m['url']}
             try:
                 raw,final=fetch(m['url'],accept='text/html');soup=BeautifulSoup(raw,'html.parser');node=None
@@ -623,6 +643,7 @@ def snapshot_pages(db, selected, retrieved_at):
                     link=canonical_url(m['url']);out.append(dict(id=hashlib.sha256((link+digest).encode()).hexdigest()[:24],group=source['group'],topic=source['topic'],source_id=source['id'],source=source['label'],source_role=source['role'],title=m['label']+'：ページ変更を観測（要差分確認）',url=link,publisher=source['label'],description='前回観測 '+prev[1]+' → 今回観測 '+retrieved_at+'。変更内容・発生日は未確定。',published_utc=None,date_jst=None,timestamp_basis='page_change_observed',link_role='monitor_page',first_seen_utc=retrieved_at))
                 db.execute('INSERT OR REPLACE INTO page_snapshots VALUES(?,?,?)',(m['url'],digest,retrieved_at));status['status']='baseline' if not prev else 'changed' if prev[0]!=digest else 'unchanged'
             except Exception as e:status.update(status='failed',error=str(e)[:160])
+            status['ms']=round((time.perf_counter()-started)*1000,2)
             health.append(status)
     db.commit();return out,health
 
@@ -639,7 +660,16 @@ def fair_order(sources, search_states=None, rotation=0):
     return out
 
 
-def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
+def search_order(sources,states,rotation,health,metrics):
+    buckets=defaultdict(list)
+    for src in sources:
+        sid=src['id']
+        tier=obs.rank(src,health.get(sid,{}),states.get(sid,(0,0,1)),metrics.get(sid,{}))
+        buckets[tier].append(src)
+    return [src for tier in sorted(buckets) for src in fair_order(buckets[tier],states,rotation)]
+
+
+def search_pass(db,selected,health,results,retrieved_at,budget,rotation,*,ordered=False):
     global NEWS_BLOCKED, NEWS_RETRY_EPOCH
     states={r[0]:r[1:] for r in db.execute('SELECT source_id,last_attempt,last_success,pending FROM search_state')}
     hm={h['source_id']:h for h in health};pending=[s for s in selected if hm[s['id']].get('search_needed')]
@@ -647,13 +677,18 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
         if not hm[s['id']].get('search_needed'):
             db.execute('UPDATE search_state SET pending=0 WHERE source_id=?',(s['id'],))
     attempted=0
-    for s in fair_order(pending,states,rotation):
+    if not ordered:
+        day=obs.local_day(retrieved_at)
+        metrics=obs.aggregate(obs.history(db,day,7),day,7)
+        pending=search_order(pending,states,rotation,hm,metrics)
+    for s in pending:
         sid=s['id'];h=hm[sid];last,success,_=states.get(sid,(0,0,1));t=time.time()
         if NEWS_BLOCKED or attempted>=budget:
             h['search_status']='deferred_rate_limit' if NEWS_BLOCKED else 'deferred_budget'
             h['status']='partial' if h['direct_methods'] else 'deferred'
             db.execute('INSERT OR REPLACE INTO search_state VALUES (?,?,?,?)',(sid,last,success,1));continue
         attempted+=1;last=t
+        started=time.perf_counter()
         try:
             fallback=dict(s,kind='news');payload=request_data(source_endpoint(fallback));validate_feed(payload);xs=parse_rss(payload,fallback,retrieved_at)
             raw_search_count=len(xs)
@@ -664,6 +699,8 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
         except Exception as e:
             h['search_status']='failed';h['errors'].append('search: '+str(e)[:160]);h['error']='; '.join(h['errors'])[:500];h['status']='partial' if h['direct_methods'] else 'failed'
             db.execute('INSERT OR REPLACE INTO search_state VALUES (?,?,?,1)',(sid,last,success))
+        finally:
+            h['search_ms']=round((time.perf_counter()-started)*1000,2)
     db.execute('INSERT OR REPLACE INTO collector_state VALUES (?,?)',('news_retry_epoch',str(NEWS_RETRY_EPOCH)))
     db.commit();return attempted
 
@@ -675,6 +712,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     import acquisition as acq
     VERSION='0.7.1'
     import recovery_plan as rp
+    clock=obs.Timing()
     ENRICH_BLOCKED_HOSTS.clear()
     HOST_WAIT.clear()
     HOST_FAILURES.clear()
@@ -704,10 +742,12 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     db.commit()
     results=[];health=[]
     held=acq.supplemental_sources(db,time.time())
+    clock.mark('sqlite_prepare')
     with ThreadPoolExecutor(max_workers=max(1,min(workers,8))) as pool:
         fx_task=pool.submit(acq.exchange,requests.get,target_date) if os.getenv('GITHUB_ACTIONS')=='true' else None
-        for f in as_completed([pool.submit(collect_one,acq.routes(s,held),retrieved_at,token,True) for s in fair_order(selected,rotation=rotation)]):
+        for f in as_completed([pool.submit(obs.timed_collect,collect_one,acq.routes(s,held),retrieved_at,token,True) for s in fair_order(selected,rotation=rotation)]):
             items,h=f.result();results.extend(items);health.append(h)
+    clock.mark('direct_parallel')
     acq.supplemental_sources(db,time.time(),health)
     for s in all_sources:
         if s['id'] not in {x['id'] for x in selected}:health.append({'source_id':s['id'],'group':s['group'],'status':'manual' if s['kind']=='manual' else 'skipped','items':0})
@@ -720,9 +760,14 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         from prefetch import reuse
         early,reused=reuse(db,target_date,datetime.fromisoformat(retrieved_at),selected,health,results)
     search_sources=[s for s in selected if not s.get('_monitor_only')]
+    clock.mark('prefetch_reuse')
     searched=search_pass(db,search_sources,health,results,retrieved_at,search_budget-early,rotation)
+    clock.mark('google_news')
     results=process_listings(db,results,health,retrieved_at)
+    clock.mark('listing_baselines')
     monitored,monitor_health=snapshot_pages(db,selected,retrieved_at)
+    clock.mark('monitor_pages')
+    fresh_monitors=monitor_health
     results.extend(monitored)
     observed={x['id'] for x in results}
     attempted=[x for x in health if x['status'] not in ('manual','skipped')]
@@ -733,6 +778,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     added=insert_items(db,results,retrieved_at)
     # Enrich target-day and unknown candidates with fair per-group round-robin. Persist raw observations first.
     db.row_factory=sqlite3.Row
+    clock.mark('sqlite_insert')
     candidates=[row_dict(x) for x in db.execute('SELECT * FROM articles WHERE date_jst=? OR (date_jst IS NULL AND first_seen_utc>=?)',(target_date,(datetime.fromisoformat(target_date)-timedelta(days=2)).date().isoformat()))]
     # Match exact title to a direct observation on the configured publisher domain. Look
     # across adjacent days to correct index timestamps. Never fabricate an article URL.
@@ -756,6 +802,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
             db.execute('INSERT OR REPLACE INTO discovery_aliases VALUES (?,?,?)',(x['url'],y['url'],retrieved_at));alias_urls.add(x['url'])
             z=dict(y,discovery_url=x['url'],enrichment='feed_title_match');mapped.append(z)
     db.commit()
+    clock.mark('identity_match')
     # Preserve original discovery URLs; exact matches are suppressed only in curated view.
     enriched=[];queues=defaultdict(list);already=alias_urls
     detail_sources={s['id'] for s in selected if not s.get('_monitor_only') and not s.get('_search_only')}
@@ -778,8 +825,10 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     # A serial batch per hostname stops repeated 403 requests while other hosts run concurrently.
     per_host=defaultdict(list)
     for x in chosen:per_host[urlparse(x['url']).hostname].append(x)
+    clock.mark('enrichment_selection')
     with ThreadPoolExecutor(max_workers=4) as pool:
         for batch in pool.map(lambda xs:[enrich_item(x) for x in xs],per_host.values()):enriched.extend(batch)
+    clock.mark('metadata_enrichment')
     host_limits(db,save=True)
     acq.cooldowns(db,time.time(),ENRICH_BLOCKED_HOSTS)
     for x in enriched:x['enrichment_attempted_at']=retrieved_at
@@ -787,11 +836,13 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     # The combined export stays 'all', but prefetch must only learn from a full pass.
     run_scope='incremental' if refresh else scoped
     db.execute('INSERT OR REPLACE INTO runs VALUES (?,?,?,?,?,?,?,?)',(retrieved_at,run_scope,sum(h['status']=='ok' for h in attempt_health),sum(h['status']=='empty' for h in attempt_health),sum(h['status'] in ('failed','partial') for h in attempt_health),sum(h['status'] in ('skipped','manual') for h in attempt_health),added,json.dumps(attempt_health,ensure_ascii=False)));db.commit()
+    clock.mark('sqlite_update')
     rows=[row_dict(x) for x in db.execute('SELECT * FROM articles WHERE date_jst=? OR (date_jst IS NULL AND first_seen_utc>=?)',(target_date,(datetime.fromisoformat(target_date)-timedelta(days=2)).date().isoformat()))]
     # If verified metadata moved a candidate to another day, suppress its stale discovery copy too.
     resolved={row_dict(x).get('discovery_url') for x in db.execute("SELECT * FROM articles WHERE last_seen_utc>=?",((datetime.fromisoformat(target_date)-timedelta(days=5)).date().isoformat(),)) if row_dict(x).get('enrichment') in ('article_metadata','url_only','feed_title_match')}
     resolved.update(r[0] for r in db.execute('SELECT discovery_url FROM discovery_aliases'))
     active,raw=organize([x for x in rows if x['url'] not in resolved])
+    clock.mark('dedup_classify')
     report=root/'data'/'latest';report.mkdir(parents=True,exist_ok=True)
     for stale in report.glob('*.md'):
         if any(stale.name.startswith(g+'_') for g in GROUP_ORDER):stale.unlink()
@@ -820,7 +871,9 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     cov=coverage(db,attempt_health,retrieved_at)
     dump(report/'coverage.json',cov)
     state['successful_route_24h']=cov['successful_route_24h']
+    clock.mark('reports')
     state['recovery_counts']=publish(db,root/'data',target_date,retrieved_at,resolved,row_dict,organize,write_report,health)
+    clock.mark('recovery')
     # v0.4 optional Work candidate pack; existing collection remains usable on failure.
     try:
         from work_v04 import publish_pack
@@ -834,6 +887,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         except OSError:
             pass
         print('Work preflight failed:', type(exc).__name__, file=sys.stderr)
+    clock.mark('legacy_pack')
     # The new Work consumer has its own dated snapshot and manifest entry.
     try:
         from work_four_domains import archive_path, publish_pack as publish_four_domains
@@ -842,13 +896,24 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         state['work_four_domains'] = {'status': 'failed', 'date_jst': target_date,
                                       'generated_at_utc': retrieved_at, 'error': type(exc).__name__}
         print('Work four-domain pack failed:', type(exc).__name__, str(exc), file=sys.stderr)
+    clock.mark('four_domain_pack')
     if state['work_four_domains']['status']=='candidate_routing_only':
         folder=root/archive_path(target_date)
         index=json.loads((folder/'index.json').read_text())
         current={k:json.loads((folder/(k+'_audit.json')).read_text())['candidates'] for k in rp.DOMAINS}
         state['measurements']=rp.measure(current,previous_snap.get('current',{}),index,cached,observed)
+        perf=obs.record(db,retrieved_at,attempted,results,current,index,cached,fresh_monitors)
+        state['repeated_failures']={k:v['consecutive_errors'] for k,v in perf['30d'].items()
+                                    if v['consecutive_errors']>=3}
+        state['route_change']=dict(before=obs.coverage(previous_pack.get('source_health',[])),
+                                   after=obs.coverage(health))
+        clock.mark('quality')
+        state['timing']=clock.report(attempted)
         if os.getenv('GITHUB_ACTIONS')=='true' and root==PATH_ROOT:
+            (root/'source-performance.json').write_text(json.dumps(dict(asof=retrieved_at,windows=perf)))
             stats={k:state[k] for k in ('target_date_jst','generated_at_utc','pass_kind','measurements','recheck','github_failures','attempted_sources','search_attempted','status_counts')}
+            stats.update(timing=state['timing'],route_change=state['route_change'],
+                         repeated_failures=state['repeated_failures'])
             stats['triage_counts']=audit
             stats['attempt_github_failures']=rp.github_failures(attempted)
             stats['attempt_status']={h['source_id']:h['status'] for h in attempted}
@@ -877,24 +942,29 @@ def main():
             mode = discovery_slot(now)
             if mode == 'prefetch':
                 from prefetch import run
+                obs.decision('prefetch')
                 print(run(args.date))
                 return
             if mode == 'skip':
+                obs.decision('late_discovery')
                 print('Discovery slot missed the morning window')
                 return
         expected=now.astimezone(JST).date()-timedelta(days=1)
         if rp.utc_clock(expected,5,35)<=now<rp.utc_clock(expected,6,0):
+            obs.decision('closed')
             print('Morning collection closed')
             return
         base=rp.baseline(PATH_ROOT,expected,now)
         if args.scope=='supplement':
             from external_start import inside_window
             if not base or not inside_window(expected,now) or args.date!=str(expected):
+                obs.decision('ineligible')
                 print('Supplement no longer eligible')
                 return
         if base and args.date==str(expected):
             wanted=rp.plan(base[0],json.loads((PATH_ROOT/'sources.json').read_text())['sources'],now)
             if not wanted:
+                obs.decision('no_work_or_cooldown')
                 print('No outstanding work, cooldown or duplicate slot')
                 return
             refresh=(*base,wanted)
@@ -904,23 +974,33 @@ def main():
             args.enrich_limit=40
             print('Incremental sources:',len(wanted))
         elif base or (args.date!=str(expected) and now>=rp.utc_clock(expected,5,35)):
+            obs.decision('obsolete')
             print('Obsolete date, keeping the current published snapshot')
             return
         else:
             plan = choose(PATH_ROOT,now,args.date,args.scope,args.search_budget,args.enrich_limit)
             if plan is None:
+                obs.decision('redundant')
                 print('Skipped obsolete or redundant slot after successful morning collection')
                 return
             args.date,args.scope,args.search_budget,args.enrich_limit = plan
     elif args.scope=='supplement':
         p.error('supplement requires a target date')
+    obs.decision('incremental' if refresh else args.scope)
+    start=time.perf_counter()
     state=build(args.scope,args.date,PATH_ROOT,args.workers,args.enrich_limit,max(0,min(80,args.search_budget)),refresh=refresh)
+    built=time.perf_counter()
     if refresh:
         # A corrupt rebuild must never become the next baseline.
         if not rp.baseline(PATH_ROOT,datetime.fromisoformat(args.date).date(),now_utc()):
             raise ValueError('Incomplete incremental package')
     if os.environ.get('GITHUB_ACTIONS') == 'true':
         from state_maintenance import maintain
+        validated=time.perf_counter()
         maintain(PATH_ROOT/'data',state['target_date_jst'])
+        end=time.perf_counter()
+        obs.update_file(wall_ms=round((end-start)*1000,2),output_ms=round((built-start)*1000,2),
+                        validation_ms=round((validated-built)*1000,2) if refresh else None,
+                        maintenance_ms=round((end-validated)*1000,2))
 
 if __name__=='__main__':main()

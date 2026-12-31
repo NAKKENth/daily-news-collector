@@ -69,7 +69,7 @@ class FocusTests(unittest.TestCase):
         day=date(2026,12,31)
         run=dict(id=1,created_at='2026-12-31T16:07:00Z',event='schedule',status='queued',
                  display_title='news / schedule / 47 15 * * *')
-        result=health.timing([run,dict(run,display_title='news / rescue / 2026-12-31')],day,w.utc_clock(day,2,0))
+        result=health.timing([run,dict(run,event='workflow_dispatch',display_title='news / rescue / 2026-12-31')],day,w.utc_clock(day,2,0))
         self.assertEqual(result[0]['schedule_delay_seconds'],1200)
         self.assertTrue(result[0]['stalled'] and result[1]['rescue'])
 

@@ -702,11 +702,13 @@ def main():
 
     receipt = {'id': args.run, 'attempt': args.attempt}
     if args.mode in ('early','repair'):
+        from news_observe import decision
         if not args.sha or not args.published_at:
             parser.error('early requires --sha and --published-at')
         day = day_from_commit(args.sha)
         now = clock()
         if not collection_window(day,args.published_at,now):
+            decision('outside_window')
             print(f'Outside the all publication window for {day}')
             return
         # The immediately preceding collection step pushed this SHA. Verify it
@@ -715,9 +717,21 @@ def main():
         package = verify_snapshot(lambda path: commit_file(args.sha, path), day, args.published_at)
         record=dict(package, sha=args.sha, published=args.published_at)
         if promote(args.state,day,record,now,receipt,clock):
+            decision('promoted')
             print('Verified incremental update before cutoff',day)
             return
+        path=args.state/'data/work/pickup'/f'{day}.json'
+        before=path.read_bytes() if path.exists() else None
         publish(args.state, day, {}, args.mode, now, receipt, clock,snapshots=[record])
+        if not path.exists():
+            decision('no_eligible_snapshot')
+        elif path.read_bytes()==before:
+            decision('kept_cutoff' if now>=utc_clock(day,5,45) else
+                     'kept_no_safe_gain' if record.get('pass_kind')=='incremental' else 'kept_existing')
+        elif read_json(path).get('sha')==args.sha:
+            decision('repaired' if before else 'published')
+        else:
+            decision('unverified')
         return
     dispatched = dispatch_time(args.run)
     day = args.date or (

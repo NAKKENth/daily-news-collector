@@ -14,6 +14,7 @@ on:
       - '.github/workflows/watchdog-check.yml'
 permissions:
   contents: read
+  actions: read
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -53,6 +54,38 @@ jobs:
           load=lambda path: ref.git('--no-lazy-fetch','show',sha+':'+path)
           snapshot=work.verify_snapshot(load,day,datetime.now(work.UTC))
           print('Verified sparse archive',day,sha,'domains',len(snapshot['current']))
+          PYTHON
+      - name: Prepare an isolated sample receipt
+        env:
+          REQUESTED_SCOPE: supplement
+          TARGET_JST: '2000-01-01'
+          FETCH_RESULT: success
+          COLLECTION_DECISION: no_work_or_cooldown
+          PUBLISH_RESULT: skipped
+        run: python recovery_audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: collection-quality.json
+          retention-days: 1
+      - name: Verify read-only receipt round trip
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PYTHON'
+          import os, time
+          from recovery_audit import read_receipt
+          for i in range(3):
+              try:
+                  d=read_receipt(int(os.environ['GITHUB_RUN_ID']),int(os.environ['GITHUB_RUN_ATTEMPT']),'2000-01-01','supplement')
+                  assert d['action']=='skip' and d['publication']=='skipped'
+                  print('Verified audit receipt')
+                  break
+              except Exception as e:
+                  print('Receipt check',type(e).__name__)
+                  if i==2:
+                      raise SystemExit(1)
+                  time.sleep(4)
           PYTHON
       - name: Check direct routes without writing candidates
         timeout-minutes: 2
