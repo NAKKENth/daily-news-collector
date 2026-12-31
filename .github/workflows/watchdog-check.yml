@@ -9,6 +9,8 @@ on:
       - 'tests/**'
       - '.github/workflows/news-health.yml'
       - '.github/workflows/collect.yml'
+      - '.github/workflows/work-reference.yml'
+      - 'scripts/publish_work_reference.sh'
       - '.github/workflows/watchdog-check.yml'
 permissions:
   contents: read
@@ -34,6 +36,24 @@ jobs:
       - run: python -m pip install --disable-pip-version-check -r requirements.txt
       - run: python -m unittest discover -s tests -v
       - run: node --test cloudflare/test.mjs
+      - name: Verify sparse fetch against the public four-domain archive
+        if: github.event_name == 'push' && !github.event.repository.private
+        env:
+          REFERENCE_SPARSE: '1'
+        run: |
+          git fetch --no-tags --depth=32 --filter=blob:none origin '+refs/heads/main:refs/remotes/origin/main'
+          python - <<'PYTHON'
+          from datetime import datetime
+          import reference_plan as ref
+          import work_pickup as work
+          groups=work.generations(ref.MAIN)
+          day=max(groups)
+          sha=groups[day][0][0]
+          ref.load_pack(sha,day)
+          load=lambda path: ref.git('--no-lazy-fetch','show',sha+':'+path)
+          snapshot=work.verify_snapshot(load,day,datetime.now(work.UTC))
+          print('Verified sparse archive',day,sha,'domains',len(snapshot['current']))
+          PYTHON
       - name: Check optional public sources without collecting news
         timeout-minutes: 2
         continue-on-error: true

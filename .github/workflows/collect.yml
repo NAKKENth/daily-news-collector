@@ -97,14 +97,24 @@ jobs:
             git commit -m "Collect news candidates $(date -u +'%Y-%m-%dT%H:%MZ')" \
               -m "Collection-Run: ${GITHUB_RUN_ID}/${GITHUB_RUN_ATTEMPT}"
             git push
-            echo "published_at=$(date -u +'%Y-%m-%dT%H:%M:%S.%6NZ')" >> "$GITHUB_OUTPUT"
+            python - <<'PYTHON' >> "$GITHUB_OUTPUT"
+          from datetime import date, datetime, timezone
+          import json
+          from work_pickup import collection_window
+          now=datetime.now(timezone.utc)
+          with open('data/latest/manifest.json') as file:
+              manifest=json.load(file)
+          target=date.fromisoformat(manifest['target_date_jst'])
+          print('published_at='+now.isoformat())
+          print('scope='+manifest['scope'])
+          print('within_window='+str(collection_window(target,now,now)).lower())
+          PYTHON
             echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
-            echo "scope=$(python -c 'import json; print(json.load(open("data/latest/manifest.json"))["scope"])')" >> "$GITHUB_OUTPUT"
           else
             echo 'No changes'
           fi
       - name: Publish Work reference
-        if: steps.collection.outputs.scope == 'all' || steps.wake.outputs.action == 'publish'
+        if: (steps.collection.outputs.scope == 'all' && steps.collection.outputs.within_window == 'true') || steps.wake.outputs.action == 'publish'
         continue-on-error: ${{ inputs.scope != 'rescue' }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

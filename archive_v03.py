@@ -1,5 +1,5 @@
-"""Rolling candidate archives, late discovery journal, and source coverage ledger.
-No delivery acknowledgement: recovered candidates can recur in the rolling window.
+"""One-day recovery exports, late discovery journal, and source coverage ledger.
+No delivery acknowledgement: a recovered candidate may recur within the same news day.
 """
 from collections import Counter
 from datetime import date, datetime, timedelta
@@ -40,14 +40,20 @@ def _update(db,health,stamp):
         search=stamp if h.get('search_status') in ('ok','empty') or ('search_status' not in h and h['status'] in ('ok','empty') and 'news' in h.get('method','').split('+')) else None
         db.execute('''INSERT INTO source_coverage VALUES(?,?,?,?,?,?) ON CONFLICT(source_id) DO UPDATE SET group_name=excluded.group_name,last_attempt=excluded.last_attempt,last_direct_ok=COALESCE(excluded.last_direct_ok,last_direct_ok),last_search_ok=COALESCE(excluded.last_search_ok,last_search_ok),last_status=excluded.last_status''',(h['source_id'],h['group'],stamp,direct,search,h['status']))
 
+RECOVERY_QUERY = '''SELECT l.identity,l.detected_at,l.payload FROM late_candidates AS l
+    WHERE l.day=? AND EXISTS (
+        SELECT 1 FROM articles AS a WHERE a.date_jst=l.day AND a.url=l.identity
+    ) ORDER BY l.detected_at DESC,l.identity'''
+
+
 def publish(db, data, target, stamp, resolved, row_dict, organize, write_report, health):
-    """Archive target and 5 prior days. Keep late discoveries distinct from target-day count."""
+    """Rebuild the target and previous JST date only. Keep late discoveries distinct from target-day count."""
     db.execute('CREATE TABLE IF NOT EXISTS archive_seen(day TEXT, identity TEXT, PRIMARY KEY(day,identity))')
     db.execute('CREATE TABLE IF NOT EXISTS archive_baselines(day TEXT PRIMARY KEY)')
     db.execute('CREATE TABLE IF NOT EXISTS late_candidates(day TEXT, identity TEXT, detected_at TEXT, payload TEXT, PRIMARY KEY(day,identity))')
     target_d=date.fromisoformat(target)
     # Seed older records on first migration: not a claim of new discoveries.
-    for n in range(6):
+    for n in (0, 1):
         day=(target_d-timedelta(days=n)).isoformat()
         raw=[row_dict(x) for x in db.execute('SELECT * FROM articles WHERE date_jst=?',(day,))]
         active,_=organize([x for x in raw if x['url'] not in resolved])
@@ -62,26 +68,28 @@ def publish(db, data, target, stamp, resolved, row_dict, organize, write_report,
         dump(folder/'index.json',{'date_jst':day,'generated_at_utc':stamp,'counts':{g:counts[g] for g in GROUPS},'status':'candidate_collection_only'})
         for x in active:
             identity=x['url']
-            new=not db.execute('SELECT 1 FROM archive_seen WHERE day=? AND identity=?',(day,identity)).fetchone()
-            db.execute('INSERT OR IGNORE INTO archive_seen VALUES(?,?)',(day,identity))
-            # Existing historical snapshot + newly appearing URL, not simply a new classification.
-            # An initial migration can also identify a genuinely late first observation.
+            inserted=db.execute('INSERT OR IGNORE INTO archive_seen VALUES(?,?)',(day,identity)).rowcount
+            if not n:
+                continue
             first=x.get('first_seen_utc')
-            observed_late=bool(first and datetime.fromisoformat(first).astimezone(JST).date()>date.fromisoformat(day)+timedelta(days=1))
-            if n and new and (baseline or observed_late):
-                db.execute('INSERT OR IGNORE INTO late_candidates VALUES(?,?,?,?)',(day,identity,stamp,json.dumps(x,ensure_ascii=False)))
-            # Refresh payload to reflect enrichment; retain first discovery time.
-            db.execute('UPDATE late_candidates SET payload=? WHERE day=? AND identity=?',(json.dumps(x,ensure_ascii=False),day,identity))
+            observed_late=bool(first and datetime.fromisoformat(first).astimezone(JST).date()>target_d)
+            if inserted and (baseline or observed_late):
+                db.execute('INSERT OR IGNORE INTO late_candidates VALUES(?,?,?,?)',
+                           (day,identity,stamp,json.dumps(x,ensure_ascii=False)))
+            elif not inserted:
+                # Refresh existing late entries without changing their first discovery.
+                db.execute('UPDATE late_candidates SET payload=? WHERE day=? AND identity=?',
+                           (json.dumps(x,ensure_ascii=False),day,identity))
         db.execute('INSERT OR IGNORE INTO archive_baselines VALUES(?)',(day,))
-    # Keep a rolling 7-day journal; suppress stale aliases and rows now removed from the dated DB.
-    start=(target_d-timedelta(days=7)).isoformat();recovered={g:[] for g in GROUPS}
-    for day,identity,detected,payload in db.execute('SELECT * FROM late_candidates WHERE day>=? AND day<? ORDER BY day DESC, detected_at DESC',(start,target)):
+    # Preserve older journal rows until retention expires. EXISTS avoids duplicates
+    # and rejects URLs whose current publication date has been corrected.
+    previous=(target_d-timedelta(days=1)).isoformat()
+    recovered={g:[] for g in GROUPS}
+    for identity,detected,payload in db.execute(RECOVERY_QUERY,(previous,)):
         if identity in resolved:continue
-        # Read current date rather than resurrect an item corrected to another date.
-        if not db.execute('SELECT 1 FROM articles WHERE url=? AND date_jst=?',(identity,day)).fetchone():continue
         x=json.loads(payload);x['recovered_at_utc']=detected
         if x['triage']!='exclude':recovered[x['group']].append(x)
     for g,items in recovered.items():
-        dump(data/'latest'/f'{g}_recovery.json',{'group':g,'target_date_jst':target,'status':'late_candidates_not_delivery_log','items':items,'note':'Original dates retained. May recur in successive runs; compare with prior digest if accessible.'})
+        dump(data/'latest'/f'{g}_recovery.json',{'group':g,'target_date_jst':target,'status':'late_candidates_not_delivery_log','items':items,'note':'Previous JST date only. Check prior delivery before use.'})
     db.commit()
     return {g:len(v) for g,v in recovered.items()}

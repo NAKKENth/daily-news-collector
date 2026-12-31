@@ -1,5 +1,6 @@
 """Select a verified daily Work generation and retain subsequent candidate changes."""
 import argparse
+import reference_plan
 from collections import defaultdict
 from datetime import date, datetime, time, timedelta, timezone
 from functools import lru_cache
@@ -82,6 +83,10 @@ def scheduled_target(dispatched, cron):
     ]
     slot = max(slot for slot in slots if slot <= dispatched)
     return slot.astimezone(JST).date() - timedelta(days=1)
+
+
+def collection_window(day, published, now):
+    return now<utc_clock(day,6,0) and published<=min(now,utc_clock(day,5,45))
 
 
 def verified_text(load, path, metadata):
@@ -328,11 +333,12 @@ def generations(ref):
     rows = git('log', '--first-parent', '-100', '--format=%H%x09%(trailers:key=Collection-Run,valueonly,separator=%x2C)',
                ref, '--', 'data/latest/manifest.json').decode().splitlines()
     by_day = defaultdict(list)
+    reference_plan.prefetch([row.split('\t')[0] for row in rows if '\t' in row],reference_plan.MANIFEST)
     for line in rows:
         sha, _, receipt = line.partition('\t')
         if not re.fullmatch(r'\d+/\d+', receipt.strip()):
             continue
-        day = date.fromisoformat(json.loads(commit_file(sha, 'data/latest/manifest.json'))['target_date_jst'])
+        day = day_from_commit(sha)
         by_day[day].append((sha, receipt.strip().split('/')))
     return by_day
 
@@ -345,6 +351,7 @@ def history(lines, earliest=None, latest=None, excluded=()):
             published = completed_step(*run, 'Commit updated public candidate index')
             if not published or (earliest and published <= earliest) or (latest and published > latest):
                 continue
+            reference_plan.load_pack(sha,day_from_commit(sha))
             package = verify_snapshot(lambda path: commit_file(sha, path), day_from_commit(sha), published)
         except (KeyError, ValueError, TypeError, URLError, TimeoutError, subprocess.CalledProcessError) as error:
             print(f'Ignoring invalid generation {sha}: {error}', flush=True)
@@ -422,14 +429,19 @@ def make_deltas(baseline, later, known_events, previous_events=()):
 def refresh_deltas(root, day, lines, pin):
     path = root / 'data/work/late' / f'{day}.json'
     ledger = read_json(path) if path.exists() else {'date_jst': day.isoformat(), 'processed': [], 'events': []}
-    if pin['sha']:
-        baseline = verify_snapshot(lambda f: commit_file(pin['sha'], f), day, utc(pin['published_at_utc']))['current']
-        earliest = utc(pin['published_at_utc'])
-    else:
-        baseline, earliest = {}, utc(pin['cutoff_at_utc'])
-    latest = sorted(history(lines, earliest=earliest, excluded=set(ledger['processed'])), key=lambda x: x['published'])
+    earliest=utc(pin['published_at_utc'] if pin['sha'] else pin['cutoff_at_utc'])
+    processed=set(ledger['processed'])
+    if not reference_plan.pending(lines,pin['sha'],processed) and lines:
+        return
+    if pin['sha'] and any(sha==pin['sha'] for sha,_ in lines):
+        lines=lines[:next(i for i,(sha,_) in enumerate(lines) if sha==pin['sha'])]
+    latest=sorted(history(lines,earliest=earliest,excluded=processed),key=lambda x:x['published'])
     if not latest:
         return
+    baseline={}
+    if pin['sha']:
+        reference_plan.load_pack(pin['sha'],day)
+        baseline=verify_snapshot(lambda f:commit_file(pin['sha'],f),day,earliest)['current']
     known = {(key, digest(json_text(facts(event['candidate']))))
              for event in ledger['events'] for key in article_keys(event['candidate'])}
     known.update((key, digest(json_text(facts(entry['candidate']))))
@@ -614,11 +626,11 @@ def publish_completed_collection(root, day, grouped, now, receipt, clock=None):
     if now < utc_clock(day, 6, 0) and not today_pin.exists():
         publish(root, day, grouped, 'early', now, receipt, clock)
         created = today_pin.exists()
-    for target, lines in grouped.items():
+    for target, lines in list(grouped.items()):
         if created and target == day:
             # This step's publication receipt is still pending.
             continue
-        if day - timedelta(days=HISTORY_DAYS) <= target <= day and lines:
+        if day - timedelta(days=1) <= target <= day and lines:
             publish(root, target, grouped, 'delta', now, receipt)
 
 
@@ -694,7 +706,7 @@ def main():
             parser.error('early requires --sha and --published-at')
         day = day_from_commit(args.sha)
         now = clock()
-        if now >= utc_clock(day, 6, 0) or args.published_at > min(now, utc_clock(day, 5, 45)):
+        if not collection_window(day,args.published_at,now):
             print(f'Outside the all publication window for {day}')
             return
         # The immediately preceding collection step pushed this SHA. Verify it
@@ -712,7 +724,10 @@ def main():
         scheduled_target(dispatched, '45 20 * * *') if args.mode == 'pin'
         else dispatched.astimezone(JST).date() - timedelta(days=1)
     )
-    grouped = generations(args.ref)
+    if args.mode=='pin' and (args.state/'data/work/pickup'/f'{day}.json').exists():
+        print('Pickup already fixed for',day)
+        return
+    grouped = reference_plan.recent(args.ref,day)
     now = clock()
     if args.mode == 'pin':
         publish(args.state, day, grouped, 'pin', now, receipt, clock)

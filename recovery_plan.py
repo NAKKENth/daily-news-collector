@@ -43,21 +43,56 @@ def plan(m, sources, now):
         gaps=urgent
     if utc_clock(day,5,35)<=now<utc_clock(day,6,0):
         return set()
-    if now>=utc_clock(day,15,0) and not m.get('final_scan'):
-        gaps.update(s['id'] for s in sources if s.get('tier')=='core')
-        gaps.update(IMPORTANT)
-    elif now>=utc_clock(day,6,0):
-        # Check changed feeds at most once per 3 hours after the cutoff.
-        stamp=m.get('last_incremental_utc') or m['generated_at_utc']
-        if now-utc(stamp)>=timedelta(hours=3):
-            gaps.update(s['id'] for s in sources if s['kind'] in ('github_releases','rss')
-                        or s.get('monitor_pages'))
+    periodic=periodic_ids(m,sources,now)
+    gaps.update(periodic)
     retry=m.get('google_retry_after_utc')
     if retry and utc(retry)>now:
-        blocked={h['source_id'] for h in m['source_health'] if h.get('search_status')=='deferred_rate_limit'}
-        gaps-=blocked-{s['id'] for s in sources if s.get('monitor_pages') or s.get('listing_urls')
-                       or s.get('direct_discovery') or s['kind']!='news' or s['id'] in IMPORTANT}
+        blocked={h['source_id'] for h in m['source_health']
+                 if h.get('search_status') in ('deferred_rate_limit','failed','deferred_budget')}
+        independent={s['id'] for s in sources if s.get('monitor_pages') or s.get('listing_urls')
+                     or s.get('direct_discovery') or s['kind']!='news' or s['id'] in IMPORTANT}
+        monitor_failures={h['source_id'] for h in m.get('monitor_health',[]) if h['status']=='failed'}
+        done={h['source_id'] for h in m['source_health'] if h.get('direct_methods')}
+        gaps-=(blocked-independent) | ((blocked & done)-periodic-monitor_failures)
     return gaps & active
+
+def periodic_ids(m,sources,now):
+    """Scheduled rediscovery still checks previously healthy feeds."""
+    day=date.fromisoformat(m['target_date_jst'])
+    if now>=utc_clock(day,15,0) and not m.get('final_scan'):
+        return IMPORTANT | {s['id'] for s in sources if s.get('tier')=='core'}
+    stamp=m.get('last_incremental_utc') or m['generated_at_utc']
+    if now>=utc_clock(day,6,0) and now-utc(stamp)>=timedelta(hours=3):
+        return {s['id'] for s in sources if s['kind'] in ('github_releases','rss')
+                or s.get('monitor_pages')}
+    return set()
+
+
+def retry_routes(m,sources,now):
+    """Narrow retries to unresolved methods. Do not mutate the source catalog."""
+    old={h['source_id']:h for h in m['source_health']}
+    done={h['url'] for h in m.get('monitor_health',[]) if h['status']!='failed'}
+    periodic=periodic_ids(m,sources,now)
+    routes=[]
+    for src in sources:
+        sid=src['id']
+        h=old.get(sid)
+        if not h or sid in periodic:
+            routes.append(src)
+            continue
+        s=dict(src)
+        if s.get('monitor_pages'):
+            s['monitor_pages']=[p for p in s['monitor_pages'] if p['url'] not in done]
+        if h.get('fallback_atom') and s['kind']=='github_releases':
+            s['_reuse_atom']=True
+        elif h.get('direct_methods') and h.get('search_status','').startswith(('failed','deferred')):
+            s['_search_only']=True
+        elif s.get('monitor_pages') and usable(h) and not h.get('last_retry_status') and not (
+                s['kind'].startswith('github_') and h['status']=='partial'):
+            s['_monitor_only']=True
+        routes.append(s)
+    return routes
+
 
 def baseline(root, day, now):
     path=root/'data/latest/manifest.json'
@@ -79,7 +114,20 @@ def merge_health(old, fresh, key):
         prev=merged.get(h[key])
         if h['status']=='skipped' and prev:
             continue
-        if prev and key=='source_id' and usable(prev) and not usable(h):
+        if prev and key=='source_id' and h.get('search_only'):
+            combined=dict(prev,search_status=h['search_status'],search_needed=True)
+            if h['search_status'] in ('ok','empty'):
+                errors=[e for e in prev.get('errors',[]) if not e.startswith('search:')]
+                combined.update(status='partial' if errors else 'ok',errors=errors,error='; '.join(errors)[:500],
+                                items=prev.get('items',0)+h['items'],
+                                method='+'.join(prev['direct_methods']+['news']),
+                                hit_cap=bool(prev.get('hit_cap') or h.get('hit_cap')))
+                combined.pop('last_retry_status',None)
+                combined.pop('last_retry_error',None)
+            else:
+                combined.update(status='partial',last_retry_error=h.get('error','')[:150])
+            merged[h[key]]=combined
+        elif prev and key=='source_id' and usable(prev) and not usable(h):
             merged[h[key]]=dict(prev,last_retry_status=h['status'],last_retry_error=h.get('error','')[:150])
         elif prev and key=='url' and h['status']=='unchanged' and prev['status']=='changed':
             continue

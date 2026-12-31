@@ -20,11 +20,18 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    env:
+      REFERENCE_SPARSE: "1"
     steps:
       - uses: actions/checkout@v5
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 32
+          sparse-checkout: |
+            scripts
+            tests
+            cloudflare
+            .github
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -34,8 +41,14 @@ jobs:
         run: |
           git ls-remote --exit-code origin refs/heads/work-reference
           python -m unittest discover -s tests -v
+      - name: Check publication, missing deltas and retention
+        id: gate
+        if: github.event_name == 'workflow_run'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python reference_plan.py
       - name: Publish Work reference
-        if: github.event_name != 'workflow_dispatch'
+        if: github.event_name != 'workflow_dispatch' && steps.gate.outputs.needed != 'false'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

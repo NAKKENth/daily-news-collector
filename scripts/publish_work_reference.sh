@@ -10,13 +10,16 @@ branch=refs/heads/work-reference
 tracking=refs/remotes/origin/work-reference
 
 for attempt in 1 2 3; do
-    git fetch --no-tags origin "refs/heads/main:refs/remotes/origin/main" "$branch:$tracking"
+    git fetch --no-tags origin "refs/heads/main:refs/remotes/origin/main"
+    git fetch --no-tags --depth=1 origin "+$branch:$tracking"
     base=$(git rev-parse "$tracking")
-    git worktree add --detach "$state" "$base"
+    git worktree add --detach --no-checkout "$state" "$base"
+    # The disposable reference tree needs every retained pickup and carry file.
+    git -C "$state" -c core.sparseCheckout=false -c index.sparse=false checkout --detach "$base"
     python work_pickup.py "$mode" --state "$state" \
       --run "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" "$@"
     if [[ -d "$state/data" ]]; then
-        git -C "$state" add -A -- data
+        git -C "$state" -c core.sparseCheckout=false -c index.sparse=false add -A -- data
     fi
     if git -C "$state" diff --cached --quiet; then
         exit 0

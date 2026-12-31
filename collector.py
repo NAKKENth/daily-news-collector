@@ -371,8 +371,14 @@ def source_endpoint(s):
 
 
 def collect_one(s,retrieved_at, token, defer_search=False):
-    url=source_endpoint(s)
     base={'source_id':s['id'],'group':s['group']}
+    if s.get('_monitor_only'):
+        return [],dict(base,status='skipped',items=0,monitor_only=True)
+    if s.get('_search_only'):
+        # search_pass executes the request under its normal budget and host limit.
+        return [],dict(base,status='deferred',items=0,method='news',direct_methods=[],
+                       errors=[],error='',hit_cap=False,search_needed=True,search_only=True)
+    url=source_endpoint(s)
     if not url:return [],dict(base,status='manual',items=0)
     items=[];errors=[];methods=[];fallback_atom=False
     def add(xs,method):
@@ -389,7 +395,7 @@ def collect_one(s,retrieved_at, token, defer_search=False):
             else:errors.append('GitHub page cap reached; older rows may be missing')
         except Exception as e:
             errors.append(str(e)[:200])
-            if not methods and s['kind']=='github_releases':
+            if not methods and s['kind']=='github_releases' and not s.get('_reuse_atom'):
                 # Public release feed only. Never send the API token here.
                 try:
                     home='https://github.com/'+s['repository']
@@ -484,6 +490,7 @@ def connect_db(path):
         description TEXT, published_utc TEXT, date_jst TEXT, timestamp_basis TEXT,
         link_role TEXT, first_seen_utc TEXT, last_seen_utc TEXT, metadata TEXT)''')
     con.execute('CREATE INDEX IF NOT EXISTS articles_day_role ON articles(date_jst,link_role)')
+    con.execute('CREATE INDEX IF NOT EXISTS articles_day_url ON articles(date_jst,url)')
     con.execute('CREATE INDEX IF NOT EXISTS articles_group_date ON articles(group_name,date_jst)')
     con.execute('''CREATE TABLE IF NOT EXISTS runs(run_time_utc TEXT PRIMARY KEY, scope TEXT,
         successes INTEGER, empties INTEGER, failures INTEGER, skipped INTEGER, new_items INTEGER, status_json TEXT)''')
@@ -691,6 +698,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         selected=[s for s in selected if s['id'] in wanted]
         if not selected:
             raise ValueError('No eligible sources in requested subset')
+        selected=rp.retry_routes(previous_pack,selected,datetime.fromisoformat(retrieved_at))
     # Bootstrap v0.2 failures as pending before the first new run.
     for sid in retry_ids:db.execute('INSERT OR IGNORE INTO search_state VALUES (?,?,?,?)',(sid,0,0,1))
     db.commit()
@@ -711,7 +719,8 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     if not refresh and scoped=='all' and search_budget==64:
         from prefetch import reuse
         early,reused=reuse(db,target_date,datetime.fromisoformat(retrieved_at),selected,health,results)
-    searched=search_pass(db,selected,health,results,retrieved_at,search_budget-early,rotation)
+    search_sources=[s for s in selected if not s.get('_monitor_only')]
+    searched=search_pass(db,search_sources,health,results,retrieved_at,search_budget-early,rotation)
     results=process_listings(db,results,health,retrieved_at)
     monitored,monitor_health=snapshot_pages(db,selected,retrieved_at)
     results.extend(monitored)
@@ -749,8 +758,9 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     db.commit()
     # Preserve original discovery URLs; exact matches are suppressed only in curated view.
     enriched=[];queues=defaultdict(list);already=alias_urls
+    detail_sources={s['id'] for s in selected if not s.get('_monitor_only') and not s.get('_search_only')}
     for x in candidates:
-        if refresh and x.get('source_id') not in wanted:continue
+        if refresh and x.get('source_id') not in detail_sources:continue
         t=triage(x)
         if t['triage']=='exclude' or noise_reason(x) or (x['timestamp_basis'].startswith('github_') or x['timestamp_basis']=='page_change_observed') or x['url'] in already or x.get('enrichment') in ('article_metadata','url_only','feed_title_match','unresolved_discovery'):continue
         if x['link_role']=='discovery_link':continue  # do not spend discovery quota trying opaque Google links
@@ -774,7 +784,9 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     acq.cooldowns(db,time.time(),ENRICH_BLOCKED_HOSTS)
     for x in enriched:x['enrichment_attempted_at']=retrieved_at
     insert_items(db,enriched,retrieved_at)
-    db.execute('INSERT OR REPLACE INTO runs VALUES (?,?,?,?,?,?,?,?)',(retrieved_at,scoped,sum(h['status']=='ok' for h in attempt_health),sum(h['status']=='empty' for h in attempt_health),sum(h['status'] in ('failed','partial') for h in attempt_health),sum(h['status'] in ('skipped','manual') for h in attempt_health),added,json.dumps(attempt_health,ensure_ascii=False)));db.commit()
+    # The combined export stays 'all', but prefetch must only learn from a full pass.
+    run_scope='incremental' if refresh else scoped
+    db.execute('INSERT OR REPLACE INTO runs VALUES (?,?,?,?,?,?,?,?)',(retrieved_at,run_scope,sum(h['status']=='ok' for h in attempt_health),sum(h['status']=='empty' for h in attempt_health),sum(h['status'] in ('failed','partial') for h in attempt_health),sum(h['status'] in ('skipped','manual') for h in attempt_health),added,json.dumps(attempt_health,ensure_ascii=False)));db.commit()
     rows=[row_dict(x) for x in db.execute('SELECT * FROM articles WHERE date_jst=? OR (date_jst IS NULL AND first_seen_utc>=?)',(target_date,(datetime.fromisoformat(target_date)-timedelta(days=2)).date().isoformat()))]
     # If verified metadata moved a candidate to another day, suppress its stale discovery copy too.
     resolved={row_dict(x).get('discovery_url') for x in db.execute("SELECT * FROM articles WHERE last_seen_utc>=?",((datetime.fromisoformat(target_date)-timedelta(days=5)).date().isoformat(),)) if row_dict(x).get('enrichment') in ('article_metadata','url_only','feed_title_match')}
@@ -794,7 +806,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     state={'schema_version':2,'collector_version':VERSION,'search_attempted':searched,'early_attempted':early,'early_reused':reused,'total_search_attempted':early+searched,'search_budget':search_budget,'search_deferred':sum(h.get('search_status','').startswith('deferred') for h in health),'pending_search_total':db.execute('SELECT count(*) FROM search_state WHERE pending=1').fetchone()[0],'google_retry_after_utc':datetime.fromtimestamp(NEWS_RETRY_EPOCH,UTC).isoformat() if NEWS_BLOCKED else None,'enrichment_errors':[{'url':x['url'],'error':x.get('enrichment_error','')} for x in enriched if x.get('enrichment')=='failed'],'generated_at_utc':retrieved_at,'target_date_jst':target_date,'scope':scoped,'catalog_sources':len(all_sources),'attempted_sources':len(selected),'status_counts':dict(Counter(x['status'] for x in health)),'new_unique_articles':added,'candidates_per_group':counts,'triage_counts':audit,'raw_target_rows':len(rows),'curated_rows':len(active),'enrichment_attempted':len(chosen),'enrichment_counts':dict(Counter(x.get('enrichment','unknown') for x in enriched+mapped)),'overall_status':'partial' if any(x['status'] in ('failed','partial','skipped','deferred') for x in health) or any(x['status']=='failed' for x in monitor_health) else 'sources_fetched_not_fact_checked','monitor_health':monitor_health,'source_health':sorted(health,key=lambda x:x['source_id'])}
     state.update(selection_policy=POLICY,detail_deferred=dict(deferred))
     now=datetime.fromisoformat(retrieved_at)
-    state['pass_kind']='incremental' if refresh else scoped
+    state['pass_kind']=run_scope
     state['refresh_ids']=sorted(wanted)
     state['final_scan']=bool(previous_pack.get('final_scan') or (refresh and now.astimezone(JST).hour>=15))
     last=previous_pack.get('last_incremental_utc') or previous_pack.get('generated_at_utc')

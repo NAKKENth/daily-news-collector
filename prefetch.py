@@ -29,8 +29,14 @@ def eligible(day, now):
 
 
 def plan(db, catalog, rotation):
-    previous = db.execute("SELECT status_json FROM runs WHERE scope='all' ORDER BY run_time_utc DESC LIMIT 1").fetchone()
-    wanted = {h['source_id'] for h in json.loads(previous[0]) if h.get('search_needed') or h.get('prefetched_at_utc')} if previous else set()
+    # Earlier releases marked incremental exports 'all'. Ignore their skipped rows.
+    wanted=set()
+    for (raw,) in db.execute("SELECT status_json FROM runs WHERE scope='all' ORDER BY run_time_utc DESC"):
+        statuses=json.loads(raw)
+        if not statuses or any(h.get('status')=='skipped' for h in statuses):
+            continue
+        wanted={h['source_id'] for h in statuses if h.get('search_needed') or h.get('prefetched_at_utc')}
+        break
     states = {r[0]:r[1:] for r in db.execute('SELECT source_id,last_attempt,last_success,pending FROM search_state')}
     sources = [s for s in catalog if s['kind'] in ('rss','news') and
                (s['id'] in wanted or s.get('search_supplement') or states.get(s['id'],(0,0,0))[2])]
