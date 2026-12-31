@@ -1,11 +1,11 @@
 # games_mobile_audio | 2026-12-31 JST | 対象日と日時不明
-生成 2026-12-31T17:18:07+00:00 / 候補 202件
+生成 2026-12-31T19:17:45+00:00 / 候補 207件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_audit.json。取得状況と検索補完は coverage.json を確認。
-収集補完対象（最新回） audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial cap, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonics:partial, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-macrumors:empty, audio-manufacturer-weibo:manual, audio-moondrop:partial cap, audio-musicteck:partial, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:partial, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:partial, audio-shanling:partial, audio-shenzhenaudio:partial, audio-sony-audio:partial, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-teknoparrot:manual, games_handhelds-valve-steam-deck:ok cap, games_handhelds-xbased-merged-pr:empty, pc_ai-amd:ok cap, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-intel:ok cap, pc_ai-jedec:empty, pc_ai-microsoft-windows:ok cap, pc_ai-nvidia:ok cap, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:empty, pc_ai-samsung-semiconductor:empty, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial
+収集補完対象（最新回） audio-android-authority-tws:partial, audio-apple-airpods:partial, audio-audio-science-review:partial, audio-aviot:partial, audio-bluetooth-sig:partial, audio-bose:partial cap, audio-canjam:partial, audio-dunu:partial, audio-earfun:partial, audio-fiio:partial cap, audio-head-fi:partial cap, audio-headfonics:partial, audio-jbl:partial cap, audio-l7audiolab:partial, audio-linsoul:ok cap, audio-macrumors:empty, audio-manufacturer-weibo:manual, audio-moondrop:partial cap, audio-musicteck:partial cap, audio-nothing:partial, audio-oneplus-audio:partial, audio-qualcomm-audio:partial, audio-questyle:partial, audio-rtings-headphones:empty, audio-sammobile:partial, audio-samsung-audio:partial, audio-scarbir:empty, audio-sennheiser:partial, audio-shanling:partial, audio-technics:partial, audio-the-walkman-blog:empty, audio-tws-fcc-records:manual, games_handhelds-android-authority-handheld:partial, games_handhelds-azahar:empty, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-teknoparrot:manual, games_handhelds-valve-steam-deck:ok cap, games_handhelds-xbased-merged-pr:empty, pc_ai-amd:ok cap, pc_ai-artificial-analysis:partial cap, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-google-ai:partial, pc_ai-google-deepmind:partial, pc_ai-intel:ok cap, pc_ai-jedec:empty, pc_ai-microsoft-windows:ok cap, pc_ai-nvidia:ok cap, pc_ai-openai:partial, pc_ai-openai-help:ok cap, pc_ai-reuters-ai:partial cap, pc_ai-rtings-monitor:empty, pc_ai-samsung-semiconductor:empty, pc_ai-tibor-blaho:manual, pc_ai-trendforce:partial
 
-## priority (36)
+## priority (40)
 ### racing_games
 C0109 Assetto Corsa Rally - NEW UPDATE: Snow is here! SS1 Cladells + Rally La Selva v0.9.3 | overtake.gg | 12/31 21:40 discovery_index | 見出し検索・詳細JSON参照
 C0116 Automobilista 2’s 1971 Le Mans and third historic endurance car DLC released | Traxion | 12/31 05:32 article_metadata | https://traxion.gg/automobilista-2s-1971-le-mans-and-third-historic-endurance-car-pack-released
@@ -32,23 +32,27 @@ C0002 iPhone users now getting new payout from $95 million Siri settlement | 9to
 C0015 Report: Samsung will unveil the Galaxy S27 series on February 17 | GSMArena | 12/31 01:01 article_metadata | https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php
 C0003 スマートフォンを手首に固定できるリストバンド、磁石で簡単着脱 | AKIBA PC Hotline | 12/31 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/topic/popular/2163653.html
 ### wired
-C0190 Astral Acoustics x Alpha & Omega Project TTG 6-Driver Tribrid IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/astral-acoustics-x-alpha-omega-project-ttg
-C0200 Celest Luna | 1DD + 1BC + 2MP Hybrid Driver IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/celest-luna
-C0188 GAMING MAESTRO 01 Headphones | Moondrop | 日時不明 unknown | https://moondroplab.com/en/products/gaming-maestro-01
-C0192 HiFiMAN HE1000 Unveiled Open-Back Planar Magnetic Headphones | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/hifiman-he1000-unveiled
-C0174 iFi iTraveller Portable Audio Cases – $25 Each / $45 for Both | Head-Fi.org | 12/31 12:58 discovery_index | 見出し検索・詳細JSON参照
-C0169 Need help finding a good IEM under €300 | Head-Fi.org | 12/31 21:41 discovery_index | 見出し検索・詳細JSON参照
-C0168 NOS Pair of Siemens (Rebranded Amperex) 6GM8 / ECC86 Tubes | Head-Fi.org | 12/31 12:58 discovery_index | 見出し検索・詳細JSON参照
-C0193 OASEAR ALIOTH 9-Driver Dynamic, BA and Micro-Planar Tribrid IEMs (4.4mm) | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/oasear-alioth
-C0170 Rare - Lithium Isotopes Headphones with ambrosia maple wood | Head-Fi.org | 12/31 03:09 discovery_index | 見出し検索・詳細JSON参照
-C0173 Schiit Jotunheim 2 Balanced Headphone Amplifier w/MM Phono Module | Head-Fi.org | 12/31 15:57 discovery_index | 見出し検索・詳細JSON参照
-C0202 XENNS Mangird Tea Pro SE | 2DD + 6BA Hybrid IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/xenns-mangird-tea-pro-se
-C0182 飛行機の騒音やオフィスの話し声を抑えたい場面に適した「Bose QuietComfort Ultra Headphones（第2世代）」 | ITmedia Mobile | 12/31 23:40 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/31/news022.html
+C0195 Astral Acoustics x Alpha & Omega Project TTG 6-Driver Tribrid IEMs | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/astral-acoustics-x-alpha-omega-project-ttg
+C0205 Celest Luna | 1DD + 1BC + 2MP Hybrid Driver IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/celest-luna
+C0126 Galaxy A35 5G wired headphones not working after August update | samsung.com | 12/31 08:41 discovery_index | 見出し検索・詳細JSON参照
+C0193 GAMING MAESTRO 01 Headphones | Moondrop | 日時不明 unknown | https://moondroplab.com/en/products/gaming-maestro-01
+C0197 HiFiMAN HE1000 Unveiled Open-Back Planar Magnetic Headphones | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/hifiman-he1000-unveiled
+C0178 iFi iTraveller Portable Audio Cases – $25 Each / $45 for Both | Head-Fi.org | 12/31 12:58 discovery_index | 見出し検索・詳細JSON参照
+C0128 In-ear Headphone - Shenzhen Audio | shenzhenaudio | 12/31 17:44 discovery_index | 見出し検索・詳細JSON参照
+C0173 Need help finding a good IEM under €300 | Head-Fi.org | 12/31 21:41 discovery_index | 見出し検索・詳細JSON参照
+C0172 NOS Pair of Siemens (Rebranded Amperex) 6GM8 / ECC86 Tubes | Head-Fi.org | 12/31 12:58 discovery_index | 見出し検索・詳細JSON参照
+C0198 OASEAR ALIOTH 9-Driver Dynamic, BA and Micro-Planar Tribrid IEMs (4.4mm) | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/oasear-alioth
+C0174 Rare - Lithium Isotopes Headphones with ambrosia maple wood | Head-Fi.org | 12/31 03:09 discovery_index | 見出し検索・詳細JSON参照
+C0177 Schiit Jotunheim 2 Balanced Headphone Amplifier w/MM Phono Module | Head-Fi.org | 12/31 15:57 discovery_index | 見出し検索・詳細JSON参照
+C0207 XENNS Mangird Tea Pro SE | 2DD + 6BA Hybrid IEM | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/xenns-mangird-tea-pro-se
+C0187 飛行機の騒音やオフィスの話し声を抑えたい場面に適した「Bose QuietComfort Ultra Headphones（第2世代）」 | ITmedia Mobile | 12/31 23:40 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/31/news022.html
 ### bluetooth_dac
-C0196 FIIO BTR19 Firmware Update: Bluetooth V1.0 & UAC V1.0 Now Available! 2026-12-30 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157275.html
-C0195 FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157193.html
+C0201 FIIO BTR19 Firmware Update: Bluetooth V1.0 & UAC V1.0 Now Available! 2026-12-30 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157275.html
+C0200 FIIO BTR25 V1.0 Firmware Update: New PEQ Presets, Customizable Controls and Improved Playback Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157193.html
 ### tws
+C0181 Galaxy Buds 3 and Buds 3 Pro get a new software update | samsung.com | 12/31 05:43 discovery_index | 見出し検索・詳細JSON参照
 C0123 Momentum True Wireless 4 Earbud Set | Sennheiser Canada | 12/31 15:19 discovery_index | 見出し検索・詳細JSON参照
+C0125 Wireless Headphone - Shenzhen Audio | shenzhenaudio | 12/31 17:44 discovery_index | 見出し検索・詳細JSON参照
 
 ## direct (51)
 ### racing_games
@@ -89,29 +93,29 @@ C0018 vivo T6 Lite’s launch date and key specs revealed | GSMArena | 12/31 19:
 C0021 「SwitchBot スマートロック Ultra 顔認証パッドProセット」があれば、鍵を取り出さずに顔や手のひらで玄関を解錠できる | ITmedia Mobile | 12/31 23:49 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/31/news023.html
 C0020 令和の世の中に「INFOBAR」が復活 ただしその姿は――2026年11月を振り返る | ITmedia Mobile | 12/31 19:00 feed_published | https://www.itmedia.co.jp/mobile/articles/2612/31/news014.html
 ### game_peripherals
-C0180 HATOR Phoenix 3 Wireless Gaming Headset Review – The Curious Behavior of the Ear Cushions and the Surprising Capabilities of a 100-Euro Device | Igor’sLAB | 12/31 13:30 feed_published | https://www.igorslab.de/en/hator-phoenix-3-wireless-gaming-headset-review
+C0185 HATOR Phoenix 3 Wireless Gaming Headset Review – The Curious Behavior of the Ear Cushions and the Surprising Capabilities of a 100-Euro Device | Igor’sLAB | 12/31 13:30 feed_published | https://www.igorslab.de/en/hator-phoenix-3-wireless-gaming-headset-review
 ### wired
-C0179 20 Best Class A Amplifiers That Prove Class D Still Hasn’t Caught Up, as Ranked by Audiophiles | Headphonesty | 12/31 11:39 article_metadata | https://www.headphonesty.com/2026/12/best-class-a-amplifiers-beat-class-d
-C0189 BGVP Moonbox top close-up showing purple panels, wood sides, silver cloud ornaments, and gold perforated grille. | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/bgvp-moonbox-portable-balanced-tube-usb-dac-headphone-amplifier-like-new
-C0191 EvoAria Evo Era CD Player | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/evoaria-evo-era
-C0177 Exciting Engineering Milestones to Look for in 2027 | xMEMS | 12/31 00:00 article_metadata | https://spectrum.ieee.org/engineering-milestones-in-2027
-C0198 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
-C0199 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
+C0184 20 Best Class A Amplifiers That Prove Class D Still Hasn’t Caught Up, as Ranked by Audiophiles | Headphonesty | 12/31 11:39 article_metadata | https://www.headphonesty.com/2026/12/best-class-a-amplifiers-beat-class-d
+C0194 BGVP Moonbox top close-up showing purple panels, wood sides, silver cloud ornaments, and gold perforated grille. | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/collections/new-arrivals/products/bgvp-moonbox-portable-balanced-tube-usb-dac-headphone-amplifier-like-new
+C0196 EvoAria Evo Era CD Player | MusicTeck | 日時不明 unknown | https://shop.musicteck.com/products/evoaria-evo-era
+C0182 Exciting Engineering Milestones to Look for in 2027 | xMEMS | 12/31 00:00 article_metadata | https://spectrum.ieee.org/engineering-milestones-in-2027
+C0203 Rankings | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?q=xenns+mangird+tea+pro+se+%28limited+edition%29
+C0204 See ranking | Linsoul | 日時不明 unknown | https://www.linsoul.com/pages/rankings?rank=experts&q=XENNS+Mangird+Tea+Pro+SE+%28Limited+Edition%29
 C0122 【1月限定】人気アイテムを買取強化いたします！【買取WANTED】 | e earphone | 12/31 18:00 feed_published | https://e-earphone.blog/?p=1565448
-C0184 【2026年の素敵なお買い物】30年経っても色褪せない “楽器性”。Sonus faber「Guarneri Homage」を導入＜園田洋世さん＞ | PHILE WEB | 12/31 07:00 article_metadata | https://www.phileweb.com/review/column/202612/31/3280.html
-C0185 アクティブスピーカーは新時代へ。1年間の連載を通じて見えたオーディオの新たな可能性 | PHILE WEB | 12/31 07:15 article_metadata | https://www.phileweb.com/review/column/202612/31/3309.html
-C0181 オーディオテクニカのワイヤレスイヤフォンが9％オフで3万8000円に 最大45時間再生＆ノイキャン対応 | ITmedia Mobile | 12/31 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/31/news009.html
-C0183 初音ミクからクラシックまで。マランツのオールインワンシステムが呼び覚ます、特別な音楽の記憶 | PHILE WEB | 12/31 07:30 article_metadata | https://www.phileweb.com/review/article/202612/31/6812.html
+C0189 【2026年の素敵なお買い物】30年経っても色褪せない “楽器性”。Sonus faber「Guarneri Homage」を導入＜園田洋世さん＞ | PHILE WEB | 12/31 07:00 article_metadata | https://www.phileweb.com/review/column/202612/31/3280.html
+C0190 アクティブスピーカーは新時代へ。1年間の連載を通じて見えたオーディオの新たな可能性 | PHILE WEB | 12/31 07:15 article_metadata | https://www.phileweb.com/review/column/202612/31/3309.html
+C0186 オーディオテクニカのワイヤレスイヤフォンが9％オフで3万8000円に 最大45時間再生＆ノイキャン対応 | ITmedia Mobile | 12/31 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/31/news009.html
+C0188 初音ミクからクラシックまで。マランツのオールインワンシステムが呼び覚ます、特別な音楽の記憶 | PHILE WEB | 12/31 07:30 article_metadata | https://www.phileweb.com/review/article/202612/31/6812.html
 ### portable_dac
-C0197 FIIO Holiday Arrangement for 2027 New Year's Day 2026-12-31 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157311.html
-C0194 FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157192.html
-C0178 Muse HiFi M7 Review | Headfonia | 12/31 17:00 article_metadata | https://www.headfonia.com/muse-hifi-m7-player-review
-C0201 ShanLing M10 | Flagship Eight-Chip DAC & Discrete Amplification | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/shanling-m10
+C0202 FIIO Holiday Arrangement for 2027 New Year's Day 2026-12-31 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157311.html
+C0199 FIIO KA15 V2.1.0 Firmware Update: Improved System Stability 2026-12-29 | FiiO | 日時不明 unknown | https://www.fiio.com/newsinfo/1157192.html
+C0183 Muse HiFi M7 Review | Headfonia | 12/31 17:00 article_metadata | https://www.headfonia.com/muse-hifi-m7-player-review
+C0206 ShanLing M10 | Flagship Eight-Chip DAC & Discrete Amplification | Linsoul | 日時不明 unknown | https://www.linsoul.com/products/shanling-m10
 ### tws
-C0186 The best soundbars I’d recommend buying in 2027 | SoundGuys | 12/31 05:32 article_metadata | https://www.soundguys.com/best-soundbars-6617
-C0187 Your Galaxy Buds 4 Pro can now work as hearing aids. Here’s how to set them up | SoundGuys | 12/31 04:00 article_metadata | https://www.soundguys.com/galaxy-buds-4-pro-hearing-aid-setup-167957
+C0191 The best soundbars I’d recommend buying in 2027 | SoundGuys | 12/31 05:32 article_metadata | https://www.soundguys.com/best-soundbars-6617
+C0192 Your Galaxy Buds 4 Pro can now work as hearing aids. Here’s how to set them up | SoundGuys | 12/31 04:00 article_metadata | https://www.soundguys.com/galaxy-buds-4-pro-hearing-aid-setup-167957
 
-## discovery (115)
+## discovery (116)
 ### racing_games
 C0083 1995 CART ITT Automotive Detroit Grand Prix 1.0 | overtake.gg | 12/31 01:02 discovery_index | 見出し検索・詳細JSON参照
 C0114 2026 Stock Car Pro Series Pack3 , Crown Racing #95, Eurofarma RC #1, 11, Full Time Sports #111 | overtake.gg | 12/31 13:29 discovery_index | 見出し検索・詳細JSON参照
@@ -185,55 +189,56 @@ C0043 【C109】Yostarブースをレポート！痛車2台の展示や描き下
 ### game_peripherals
 C0113 BNG ATS LITE – FREE Stream Deck Profiles | American Truck Simulator FR/EN 1.0 | overtake.gg | 12/31 09:34 discovery_index | 見出し検索・詳細JSON参照
 ### wired
-C0158 3d printed faux wood Grado RS-1 | Head-Fi.org | 12/31 13:28 discovery_index | 見出し検索・詳細JSON参照
-C0131 64 Audio U4s | Head-Fi.org | 12/31 03:09 discovery_index | 見出し検索・詳細JSON参照
-C0166 Astell&Kern AK RM01 Bluetooth Remote (Silver) with box | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0143 Audio-Technica R50x | Head-Fi.org | 12/31 06:51 discovery_index | 見出し検索・詳細JSON参照
-C0152 Cayin N6 Pro First Impressions | MusicTeck | 12/31 00:45 discovery_index | 見出し検索・詳細JSON参照
-C0128 Cayin RU6 | Head-Fi.org | 12/31 21:59 discovery_index | 見出し検索・詳細JSON参照
-C0129 Cayin RU7 | Head-Fi.org | 12/31 21:59 discovery_index | 見出し検索・詳細JSON参照
-C0140 DCA Aeon Closed X | Head-Fi.org | 12/31 12:58 discovery_index | 見出し検索・詳細JSON参照
-C0167 DENON AH-D7000 Overhead Dynamic Brown TESTED & WORKING | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0172 EDITED accessories sale (cables, cases, adapters, dongles, other) | Head-Fi.org | 12/31 05:39 discovery_index | 見出し検索・詳細JSON参照
-C0171 Focal Azurys + Leather Earpads, Extra Cable & Lightning Adapter | Head-Fi.org | 12/31 08:42 discovery_index | 見出し検索・詳細JSON参照
-C0136 Geekwold GK220 | Head-Fi.org | 12/31 03:09 discovery_index | 見出し検索・詳細JSON参照
-C0133 HiFiGo Listening Stories – New Year 2027 | HiFiGo | 12/31 18:05 discovery_index | 見出し検索・詳細JSON参照
-C0147 Hifiman Arya Unveiled (Mint) | Head-Fi.org | 12/31 10:00 discovery_index | 見出し検索・詳細JSON参照
-C0157 Hifiman He600, Planar Magnetic, Open Back | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0159 IBasso DX320 Max Ti - #722 - Pristine Condition | Head-Fi.org | 12/31 18:58 discovery_index | 見出し検索・詳細JSON参照
-C0151 iBasso DX340 with AMP15 + AMP17 | Head-Fi.org | 12/31 19:07 discovery_index | 見出し検索・詳細JSON参照
-C0150 Looking to buy Ibasso Amp8MK2 | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0156 Mini XLR to XLR Male Cable for Audeze | Head-Fi.org | 12/31 15:57 discovery_index | 見出し検索・詳細JSON参照
-C0130 NC L222 | Head-Fi.org | 12/31 14:45 discovery_index | 見出し検索・詳細JSON参照
-C0127 NC1112 | Head-Fi.org | 12/31 15:57 discovery_index | 見出し検索・詳細JSON参照
-C0161 New year sales - Beat audio Valhalla 4.4mm / 2pin | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
-C0142 Night Oblivion Hermes | Head-Fi.org | 12/31 03:09 discovery_index | 見出し検索・詳細JSON参照
-C0153 Nightcraft Spectre 6W Shielding | Head-Fi.org | 12/31 05:39 discovery_index | 見出し検索・詳細JSON参照
-C0165 NOS Pair of GE (Rebranded Amperex) 6GM8 / ECC86 Tubes | Head-Fi.org | 12/31 12:58 discovery_index | 見出し検索・詳細JSON参照
-C0141 RE2000 Pro Silver | Head-Fi.org | 12/31 12:52 discovery_index | 見出し検索・詳細JSON参照
-C0139 Sennheiser HD560S | Head-Fi.org | 12/31 06:51 discovery_index | 見出し検索・詳細JSON参照
-C0135 Softears Enigma | Head-Fi.org | 12/31 18:58 discovery_index | 見出し検索・詳細JSON参照
-C0154 STAX SR-007 Mk1 (Omega II) + SRM-727A | Head-Fi.org | 12/31 03:53 discovery_index | 見出し検索・詳細JSON参照
-C0164 Stax SRS-X1000 (SR-X1 + SRM-270S) & ifi power adapter | Head-Fi.org | 12/31 06:51 discovery_index | 見出し検索・詳細JSON参照
-C0137 Symphonium Giant | Head-Fi.org | 12/31 10:00 discovery_index | 見出し検索・詳細JSON参照
-C0134 Tangzu Fudu Verse 3 | Head-Fi.org | 12/31 02:05 discovery_index | 見出し検索・詳細JSON参照
-C0148 ZMF Verite Open (Camphor Burl) | Head-Fi.org | 12/31 05:39 discovery_index | 見出し検索・詳細JSON参照
+C0162 3d printed faux wood Grado RS-1 | Head-Fi.org | 12/31 13:28 discovery_index | 見出し検索・詳細JSON参照
+C0135 64 Audio U4s | Head-Fi.org | 12/31 03:09 discovery_index | 見出し検索・詳細JSON参照
+C0129 Account - Shenzhen Audio | shenzhenaudio | 12/31 17:44 discovery_index | 見出し検索・詳細JSON参照
+C0170 Astell&Kern AK RM01 Bluetooth Remote (Silver) with box | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0147 Audio-Technica R50x | Head-Fi.org | 12/31 06:51 discovery_index | 見出し検索・詳細JSON参照
+C0156 Cayin N6 Pro First Impressions | MusicTeck | 12/31 00:45 discovery_index | 見出し検索・詳細JSON参照
+C0132 Cayin RU6 | Head-Fi.org | 12/31 21:59 discovery_index | 見出し検索・詳細JSON参照
+C0133 Cayin RU7 | Head-Fi.org | 12/31 21:59 discovery_index | 見出し検索・詳細JSON参照
+C0144 DCA Aeon Closed X | Head-Fi.org | 12/31 12:58 discovery_index | 見出し検索・詳細JSON参照
+C0171 DENON AH-D7000 Overhead Dynamic Brown TESTED & WORKING | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0176 EDITED accessories sale (cables, cases, adapters, dongles, other) | Head-Fi.org | 12/31 05:39 discovery_index | 見出し検索・詳細JSON参照
+C0175 Focal Azurys + Leather Earpads, Extra Cable & Lightning Adapter | Head-Fi.org | 12/31 08:42 discovery_index | 見出し検索・詳細JSON参照
+C0140 Geekwold GK220 | Head-Fi.org | 12/31 03:09 discovery_index | 見出し検索・詳細JSON参照
+C0137 HiFiGo Listening Stories – New Year 2027 | HiFiGo | 12/31 18:05 discovery_index | 見出し検索・詳細JSON参照
+C0151 Hifiman Arya Unveiled (Mint) | Head-Fi.org | 12/31 10:00 discovery_index | 見出し検索・詳細JSON参照
+C0161 Hifiman He600, Planar Magnetic, Open Back | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0163 IBasso DX320 Max Ti - #722 - Pristine Condition | Head-Fi.org | 12/31 18:58 discovery_index | 見出し検索・詳細JSON参照
+C0155 iBasso DX340 with AMP15 + AMP17 | Head-Fi.org | 12/31 19:07 discovery_index | 見出し検索・詳細JSON参照
+C0154 Looking to buy Ibasso Amp8MK2 | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0160 Mini XLR to XLR Male Cable for Audeze | Head-Fi.org | 12/31 15:57 discovery_index | 見出し検索・詳細JSON参照
+C0134 NC L222 | Head-Fi.org | 12/31 14:45 discovery_index | 見出し検索・詳細JSON参照
+C0131 NC1112 | Head-Fi.org | 12/31 15:57 discovery_index | 見出し検索・詳細JSON参照
+C0165 New year sales - Beat audio Valhalla 4.4mm / 2pin | Head-Fi.org | 12/31 03:51 discovery_index | 見出し検索・詳細JSON参照
+C0146 Night Oblivion Hermes | Head-Fi.org | 12/31 03:09 discovery_index | 見出し検索・詳細JSON参照
+C0157 Nightcraft Spectre 6W Shielding | Head-Fi.org | 12/31 05:39 discovery_index | 見出し検索・詳細JSON参照
+C0169 NOS Pair of GE (Rebranded Amperex) 6GM8 / ECC86 Tubes | Head-Fi.org | 12/31 12:58 discovery_index | 見出し検索・詳細JSON参照
+C0145 RE2000 Pro Silver | Head-Fi.org | 12/31 12:52 discovery_index | 見出し検索・詳細JSON参照
+C0143 Sennheiser HD560S | Head-Fi.org | 12/31 06:51 discovery_index | 見出し検索・詳細JSON参照
+C0139 Softears Enigma | Head-Fi.org | 12/31 18:58 discovery_index | 見出し検索・詳細JSON参照
+C0158 STAX SR-007 Mk1 (Omega II) + SRM-727A | Head-Fi.org | 12/31 03:53 discovery_index | 見出し検索・詳細JSON参照
+C0168 Stax SRS-X1000 (SR-X1 + SRM-270S) & ifi power adapter | Head-Fi.org | 12/31 06:51 discovery_index | 見出し検索・詳細JSON参照
+C0141 Symphonium Giant | Head-Fi.org | 12/31 10:00 discovery_index | 見出し検索・詳細JSON参照
+C0138 Tangzu Fudu Verse 3 | Head-Fi.org | 12/31 02:05 discovery_index | 見出し検索・詳細JSON参照
+C0152 ZMF Verite Open (Camphor Burl) | Head-Fi.org | 12/31 05:39 discovery_index | 見出し検索・詳細JSON参照
 ### portable_dac
-C0126 15. DT11 System Settings – Audio | FiiO | 12/31 00:45 discovery_index | 見出し検索・詳細JSON参照
-C0125 AI has helped me more with audio, guitar and computer setup than any forum, group, etc ever did | Audio Science Review (ASR) Forum | 12/31 10:21 discovery_index | 見出し検索・詳細JSON参照
+C0130 15. DT11 System Settings – Audio | FiiO | 12/31 00:45 discovery_index | 見出し検索・詳細JSON参照
+C0127 AI has helped me more with audio, guitar and computer setup than any forum, group, etc ever did | Audio Science Review (ASR) Forum | 12/31 10:21 discovery_index | 見出し検索・詳細JSON参照
 C0124 Assessing the reliability of very low-level environmental recordings in Audacity | Audio Science Review (ASR) Forum | 12/31 12:44 discovery_index | 見出し検索・詳細JSON参照
-C0138 CHORD Qutest DAC | Head-Fi.org | 12/31 11:02 discovery_index | 見出し検索・詳細JSON参照
-C0144 EPZ TS01 Gaming DAC | Head-Fi.org | 12/31 09:44 discovery_index | 見出し検索・詳細JSON参照
-C0145 EPZ TS01 Gaming DAC | Head-Fi.org | 12/31 09:44 discovery_index | 見出し検索・詳細JSON参照
-C0175 How do you stream Apple Music to your Hi-Fi system? | Audio Science Review (ASR) Forum | 12/31 02:01 discovery_index | 見出し検索・詳細JSON参照
-C0160 Metrum Acoustics NOS Mini Dac 'Octave' + OG LPS | Head-Fi.org | 12/31 21:59 discovery_index | 見出し検索・詳細JSON参照
-C0155 PD: Schiit Byggy Singular DAC card | Head-Fi.org | 12/31 03:53 discovery_index | 見出し検索・詳細JSON参照
-C0163 Tons of banned user (posts)? | Audio Science Review (ASR) Forum | 12/31 13:12 discovery_index | 見出し検索・詳細JSON参照
-C0149 Volumio Preciso Dual Mono DAC | Head-Fi.org | 12/31 00:48 discovery_index | 見出し検索・詳細JSON参照
+C0142 CHORD Qutest DAC | Head-Fi.org | 12/31 11:02 discovery_index | 見出し検索・詳細JSON参照
+C0148 EPZ TS01 Gaming DAC | Head-Fi.org | 12/31 09:44 discovery_index | 見出し検索・詳細JSON参照
+C0149 EPZ TS01 Gaming DAC | Head-Fi.org | 12/31 09:44 discovery_index | 見出し検索・詳細JSON参照
+C0179 How do you stream Apple Music to your Hi-Fi system? | Audio Science Review (ASR) Forum | 12/31 02:01 discovery_index | 見出し検索・詳細JSON参照
+C0164 Metrum Acoustics NOS Mini Dac 'Octave' + OG LPS | Head-Fi.org | 12/31 21:59 discovery_index | 見出し検索・詳細JSON参照
+C0159 PD: Schiit Byggy Singular DAC card | Head-Fi.org | 12/31 03:53 discovery_index | 見出し検索・詳細JSON参照
+C0167 Tons of banned user (posts)? | Audio Science Review (ASR) Forum | 12/31 13:12 discovery_index | 見出し検索・詳細JSON参照
+C0153 Volumio Preciso Dual Mono DAC | Head-Fi.org | 12/31 00:48 discovery_index | 見出し検索・詳細JSON参照
 ### tws
-C0162 Galaxy Buds Active, Buds Studio, and Watch Ultra 2 Golf Edition leak again | SamMobile | 12/31 20:11 discovery_index | 見出し検索・詳細JSON参照
-C0132 Please bring back Active Apps option in Split Notification P | OnePlus Community | 12/31 18:54 discovery_index | 見出し検索・詳細JSON参照
-C0146 Replacement Batteries | ch.sennheiser-hearing.com | 12/31 00:16 discovery_index | 見出し検索・詳細JSON参照
-C0176 SNAPDRAGON® 7+ GEN 2 MOBILE PLATFORM | Qualcomm Docs | 12/31 12:51 discovery_index | 見出し検索・詳細JSON参照
+C0166 Galaxy Buds Active, Buds Studio, and Watch Ultra 2 Golf Edition leak again | SamMobile | 12/31 20:11 discovery_index | 見出し検索・詳細JSON参照
+C0136 Please bring back Active Apps option in Split Notification P | OnePlus Community | 12/31 18:54 discovery_index | 見出し検索・詳細JSON参照
+C0150 Replacement Batteries | ch.sennheiser-hearing.com | 12/31 00:16 discovery_index | 見出し検索・詳細JSON参照
+C0180 SNAPDRAGON® 7+ GEN 2 MOBILE PLATFORM | Qualcomm Docs | 12/31 12:51 discovery_index | 見出し検索・詳細JSON参照
 
 ## audit (0)

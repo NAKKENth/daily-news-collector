@@ -4,6 +4,39 @@
   "status": "late_candidates_not_delivery_log",
   "items": [
     {
+      "id": "f0ea4a179089ba4142a9b63d",
+      "group_name": "audio",
+      "topic": "wired",
+      "source_id": "audio-samsung-audio",
+      "source": "Samsung Audio",
+      "source_role": "official",
+      "title": "Speaker Booster - Boost Volume, Loud Speaker, Volume Booster for Music, Movies & Games, Sound Amplifier, Headphone Booster, Extra Volume, Louder Calls - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2prbzhRMzk0bW5LRW9aSG12aWViXzNSdjd0Y3p5XzAwOElzZmo4Y0hYS3RldG5oV0RWbHYzRzMyWk5LU0U0UGFFbWsyZUVXNmVWVHBVQUVtYzlNMk1oY2NpTzJsbnlUMFNyTEdhTmZLRHA5dHotSEVKYjhQMFB2MzFwNlJRN1k?oc=5",
+      "publisher": "samsung.com",
+      "description": "Speaker Booster - Boost Volume, Loud Speaker, Volume Booster for Music, Movies & Games, Sound Amplifier, Headphone Booster, Extra Volume, Louder Calls samsung.com",
+      "published_utc": "2026-12-30T09:12:09+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "first_seen_utc": "2026-12-31T19:17:45+00:00",
+      "last_seen_utc": "2026-12-31T19:17:45+00:00",
+      "group": "audio",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2prbzhRMzk0bW5LRW9aSG12aWViXzNSdjd0Y3p5XzAwOElzZmo4Y0hYS3RldG5oV0RWbHYzRzMyWk5LU0U0UGFFbWsyZUVXNmVWVHBVQUVtYzlNMk1oY2NpTzJsbnlUMFNyTEdhTmZLRHA5dHotSEVKYjhQMFB2MzFwNlJRN1k?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T09:12:09+00:00",
+          "title": "Speaker Booster - Boost Volume, Loud Speaker, Volume Booster for Music, Movies & Games, Sound Amplifier, Headphone Booster, Extra Volume, Louder Calls - samsung.com"
+        }
+      ],
+      "recovered_at_utc": "2026-12-31T19:17:45+00:00"
+    },
+    {
       "id": "ebb015af78fef5df071d534d",
       "group_name": "audio",
       "topic": "wired",

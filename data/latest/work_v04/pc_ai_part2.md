@@ -1,4 +1,4 @@
-# pc_ai | 2026-12-31 JST | 2026-12-31T17:18:07+00:00 | 候補のみ
+# pc_ai | 2026-12-31 JST | 2026-12-31T19:17:45+00:00 | 候補のみ
 ## direct (135)
 ### pc
 C0026 Samsung’s HW-Q1000J Soundbar System Adds Bottom Channels and a Second Sub | Hardware Busters | 12/31 05:30 feed_published | https://hwbusters.com/news/samsung-hw-q1000j-soundbar-13-2-4-channel-ces-2027
