@@ -390,33 +390,6 @@
       ]
     },
     {
-      "id": "a0176c53f1ac44eaae56cabd",
-      "topic": "F1",
-      "title": "Lando Norris appointed MBE in New Year Honours list for services to motorsport and charity - Formula 1",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd2V5ejY3ZHhSaDVtVWVOZjN1OTJ5cDV0dUtFWlhWZTdHS29xeFc2cG1NVDVGdFhzck1uM20xeUVxU2dCVTBLMzB3LXhGMDVhd0JBMkk2eTVraTFPYTZMTlVCdU04d0lvQ2NQRElhUW03ZkdlUnNTV2VRclBNQWdRVUtEeU5RTHE0dzJKRVU2Z0h4YWUyZVhHdFNNLU82TFdZTVdqLVk4dW00VkJDQjFzZTVrbVJqRDkwWWpRUUhvVUVGbmN5MExfMnRBaktIS2xYaUV2YVhEbENDbzkzZVJYMkFXODU?oc=5",
-      "source": "Formula 1 Official",
-      "publisher": "Formula 1",
-      "description": "Lando Norris appointed MBE in New Year Honours list for services to motorsport and charity Formula 1",
-      "published_utc": "2026-12-31T10:20:00+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "競技・記事内容の確認待ち",
-      "possible_event_id": "a321113d4156",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd2V5ejY3ZHhSaDVtVWVOZjN1OTJ5cDV0dUtFWlhWZTdHS29xeFc2cG1NVDVGdFhzck1uM20xeUVxU2dCVTBLMzB3LXhGMDVhd0JBMkk2eTVraTFPYTZMTlVCdU04d0lvQ2NQRElhUW03ZkdlUnNTV2VRclBNQWdRVUtEeU5RTHE0dzJKRVU2Z0h4YWUyZVhHdFNNLU82TFdZTVdqLVk4dW00VkJDQjFzZTVrbVJqRDkwWWpRUUhvVUVGbmN5MExfMnRBaktIS2xYaUV2YVhEbENDbzkzZVJYMkFXODU?oc=5",
-          "source": "Formula 1 Official",
-          "publisher": "Formula 1",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T10:20:00+00:00",
-          "title": "Lando Norris appointed MBE in New Year Honours list for services to motorsport and charity - Formula 1"
-        }
-      ]
-    },
-    {
       "id": "95d0514f36e8531190f8252e",
       "topic": "F1",
       "title": "Russell ‘beyond frustration’ after Monaco rollercoaster - Formula 1",
@@ -4253,7 +4226,6 @@
       "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
-      "possible_event_id": "a321113d4156",
       "sources": [
         {
           "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
@@ -5992,7 +5964,7 @@
   ],
   "date_unknown": [],
   "health": {
-    "ok": 27,
-    "partial": 6
+    "partial": 6,
+    "ok": 27
   }
 }

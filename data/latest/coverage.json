@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T16:17:50+00:00",
+  "generated_at_utc": "2026-12-31T17:18:07+00:00",
   "sources": [
     {
       "source_id": "audio-9to5mac-airpods",
@@ -154,11 +154,11 @@
     {
       "source_id": "audio-headfonics",
       "group": "audio",
-      "last_attempt": "2026-12-31T16:17:50+00:00",
+      "last_attempt": "2026-12-31T17:18:07+00:00",
       "last_direct_ok": "2026-12-04T07:43:51+00:00",
-      "last_search_ok": "2026-12-31T01:43:59+00:00",
-      "last_status": "deferred",
-      "search_pending": true,
+      "last_search_ok": "2026-12-31T17:18:07+00:00",
+      "last_status": "partial",
+      "search_pending": false,
       "successful_route_24h": true
     },
     {
@@ -1613,6 +1613,6 @@
     }
   ],
   "successful_route_24h": 161,
-  "pending_search": 6,
+  "pending_search": 5,
   "note": "A successful route is not proof that all articles or routes were covered. Partial sources may have a successful route."
 }

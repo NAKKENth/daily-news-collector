@@ -1,6 +1,5 @@
-# F1 / 2026-12-31 / 候補 101–143
+# F1 / 2026-12-31 / 候補 101–142
 
-- [Latest F1 News - PlanetF1](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE93Q0FnOVY4TS1MeEZ1MlpnTWtSQmw0OWt6eWc1eE5INThQTWZXZHZadE9MbFRKOEh5dUd6cXdaWDBwRG8?oc=5) — PlanetF1｜要確認｜2026-12-30T19:54:41+00:00 UTC｜discovery_index
 - [Lewis Hamilton makes Ferrari SF-27 request; FIA president floats major F1 salary change - PlanetF1](https://news.google.com/rss/articles/CBMiekFVX3lxTE03cXUwSDd2b3laMzJRTjkwY2RzR0ZMZDdSdjlBZzZlM3Q3MTlkRVZnYnROc09zMVFFRnlwcmVERmltbmJhd3pfSnJmZzE4ZFkxeUhPcTEtM3pDcEVHcTJ4TlZWcDR4UTZENUo2Mm92bEZtMUdHMWsxTEVn?oc=5) — PlanetF1｜要確認｜2026-12-30T17:12:38+00:00 UTC｜discovery_index
 - [Lewis Hamilton submits Ferrari SF-27 request ahead of F1 2027 season - PlanetF1](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVdFQnVyTjRmZHJwSnkzT3JsVjVIa1M3Tm9jZXNpdVBXU0FpbV9nWVAxTnUxQl9HWUJuZE1EczE4b0RyelJqVG1FLXpULUJVbUhfWDdjdFpWeGI0UFR6WHVXUjFSWU82eW16WGxNeC03N3N5ZDl1cERMSFEwWVhGTmtsNU54OHZwYS13?oc=5) — PlanetF1｜要確認｜2026-12-30T19:44:37+00:00 UTC｜discovery_index
 - [Listen to F1 Nation's Singapore GP review - Formula 1](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPekpxdjVoUWE1WnBDSFFuTWlmbzFpV3lONm81S01Td2dnMlZDeHdGYkozT2JiOGZDclM5RHMzOWlXa2ktV3dORnNxdFpNUDZHc3ViNFQ1QjF3MXp2WGsyaFVwQ0V5NjR0WUYyS2o4a2o5YTdBTHFCekJvR2RhMW9EVHhZOHhfNmNjZENxek5MY3FVdER6cVEtN0NSY0k2SHhhYy1UY1R4NzA5QndjMGNaMHZDRzN6azV4T3RVWGdPN3BZMXV2d2ZCd0hOYTNiQmRaaWZPNkhTUXM?oc=5) — Formula 1 Official｜要確認｜2026-12-31T00:56:02+00:00 UTC｜discovery_index

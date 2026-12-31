@@ -1,4 +1,4 @@
-# pc_hardware | 2026-12-31 JST | 2026-12-31T16:17:50+00:00 | 候補のみ
+# pc_hardware | 2026-12-31 JST | 2026-12-31T17:18:07+00:00 | 候補のみ
 ## discovery (174)
 ### pc_technology
 C0106 Grid Revenue Studio - Electricity sales and demand forecasting | Microsoft Marketplace | 12/31 16:24 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:7896dea65194
