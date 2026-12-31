@@ -4,13 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       scope:
-        description: 'all / core / retry / rescue (external morning check)'
+        description: 'all / core / retry / rescue / supplement (external morning check)'
         required: true
         default: all
         type: choice
-        options: [all, core, retry, rescue]
+        options: [all, core, retry, rescue, supplement]
       target_jst:
-        description: 'rescue only: previous JST date YYYY-MM-DD'
+        description: 'rescue or supplement: previous JST date YYYY-MM-DD'
         type: string
         required: false
   schedule:
@@ -60,7 +60,9 @@ jobs:
           REQUESTED_SCOPE: ${{ inputs.scope }}
           SCHEDULE: ${{ github.event.schedule }}
         run: |
-          if [ "$REQUESTED_SCOPE" = 'rescue' ]; then
+          if [ "$REQUESTED_SCOPE" = 'supplement' ]; then
+            python collector.py --date "$TARGET_JST" --scope supplement
+          elif [ "$REQUESTED_SCOPE" = 'rescue' ]; then
             python collector.py --date "$TARGET_JST" --scope all --search-budget 64 --enrich-limit 140
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python collector.py --scope "${REQUESTED_SCOPE:-all}" --search-budget 48
@@ -112,3 +114,12 @@ jobs:
         run: |
           bash scripts/publish_work_reference.sh "$MODE" \
             --sha "$COLLECTION_SHA" --published-at "$COLLECTION_PUBLISHED_AT"
+
+      - name: Record source recovery metrics
+        continue-on-error: true
+        if: always() && hashFiles('collection-quality.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: collection-quality.json
+          retention-days: 30

@@ -9,7 +9,7 @@ const pin = {target_date_jst:'2026-12-31', validation_status:'verified', scope:'
   sha:'b'.repeat(40), published_at_utc:'2026-12-31T15:50:00Z',publication_run:{id:42,attempt:1}};
 
 async function check({slot='16:17', ref, busy=false, status='completed', success=true,
-                      dry=false, error=404, late=false, denied=false}={}) {
+                      expectedScope='rescue', dry=false, error=404, late=false, denied=false}={}) {
   const time = Date.parse('2026-12-31T'+slot+':00Z');
   const calls = [];
   mock.method(Date,'now',()=>late ? Date.parse('2026-12-31T20:35:00Z') : time);
@@ -27,13 +27,13 @@ async function check({slot='16:17', ref, busy=false, status='completed', success
       name:'Publish Work reference',conclusion:success?'success':'failure',completed_at:'2026-12-31T16:00:00Z'}]}]});
     if (url.includes('/runs?')) return Response.json({workflow_runs:busy?[{status:'queued'}]:[]});
     assert.equal(options.method,'POST');
-    assert.deepEqual(JSON.parse(options.body),{ref:'main',inputs:{scope:'rescue',target_jst:'2026-12-31'}});
+    assert.deepEqual(JSON.parse(options.body),{ref:'main',inputs:{scope:expectedScope,target_jst:'2026-12-31'}});
     assert.ok(url.endsWith('/collect.yml/dispatches'));
     return new Response(null,{status:denied?403:204});
   });
   try {
     const outcome = await worker.scheduled({scheduledTime:time},{GH_ACTIONS_TOKEN:token,DRY_RUN:dry?'1':'0'});
-    assert.equal(calls.filter(u=>u.endsWith('/dispatches')).length,outcome==='dispatched'?1:0);
+    assert.equal(calls.filter(u=>u.endsWith('/dispatches')).length,['dispatched','supplement-dispatched'].includes(outcome)?1:0);
     return outcome;
   } finally {mock.restoreAll();}
 }
@@ -90,4 +90,16 @@ test('06:05 submits only a delivery check and passes expiry warning without cred
     assert.equal(await worker.scheduled({scheduledTime:time},{GH_ACTIONS_TOKEN:token}),'audit-dispatched');
     assert.deepEqual(sent,[{ref:'main',inputs:{target_jst:'2026-12-31',auth_warning:'expiring'}}]);
   } finally { mock.restoreAll(); }
+});
+
+test('only unresolved routes reopen before cutoff, never read-only slots',async()=>{
+  const ref={...pin,generated_at_utc:'2026-12-31T16:18:00Z',recheck:{urgent:1,pending:2}};
+  for(const slot of ['17:17','19:17','20:10'])
+    assert.equal(await check({slot,ref,expectedScope:'supplement'}),'supplement-dispatched');
+  for(const slot of ['16:17','20:40','20:55'])
+    assert.equal(await check({slot,ref}),'published');
+  assert.equal(await check({slot:'17:17',ref:{...ref,recheck:{urgent:0,pending:1}}}),'published');
+  assert.equal(await check({slot:'17:17',ref:{...ref,generated_at_utc:'2026-12-31T17:09:00Z'}}),'published');
+  assert.equal(await check({slot:'19:17',ref,busy:true}),'busy');
+  assert.equal(await check({slot:'19:17',ref,dry:true}),'would-supplement');
 });

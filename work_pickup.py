@@ -224,6 +224,8 @@ def verify_snapshot(load, day, published):
                 raise ValueError('Daily candidate package mismatch')
     return {
         'scope': manifest['scope'], 'collection_status': manifest['overall_status'],
+        'recheck':manifest.get('recheck'), 'pass_kind':manifest.get('pass_kind'),
+        'source_health':manifest['source_health'],
         'generated_at_utc': entry['generated_at_utc'],
         'manifest_sha256': digest(manifest_text), 'index': index_meta,
         'current': current, 'recovery': recovery,
@@ -302,6 +304,8 @@ def pickup_record(day, snapshots, now, run=None, *, early=False):
             index_url=f'{RAW}/{sha}/{index["path"]}', index_sha256=index['sha256'],
             validation_status='verified', fallback='core' if selected['scope'] == 'core' else None,
         )
+        if selected.get('recheck'):
+            result['recheck']=selected['recheck']
         if selected.get('delivery_parts'):
             result['delivery'] = dict(version=COMPACT, status=READY, policy='current_only',
                                       groups=selected['delivery_parts'])
@@ -618,6 +622,57 @@ def publish_completed_collection(root, day, grouped, now, receipt, clock=None):
             publish(root, target, grouped, 'delta', now, receipt)
 
 
+def promote(root,day,new,now,receipt,clock):
+    """One commit updates the validated pickup and matching carry files or neither."""
+    path=root/'data/work/pickup'/f'{day}.json'
+    cutoff=utc_clock(day,5,45)
+    if new.get('pass_kind')!='incremental' or not path.exists() or now>=cutoff:
+        return False
+    old=read_json(path)
+    sha=old.get('sha') or ''
+    if (not re.fullmatch('[0-9a-f]{40}',sha) or old.get('target_date_jst')!=str(day)
+            or old.get('validation_status')!='verified' or new['scope']!='all' or not new.get('delivery_parts')
+            or not utc(old['published_at_utc'])<new['published']<=now):
+        return False
+    run=old['publication_run']
+    if not usable_record(old,day,completed_step(run['id'],run['attempt'],'Publish Work reference')):
+        return False
+    git('fetch','--no-tags','--depth=1','origin',sha)
+    prev=verify_snapshot(lambda p:commit_file(sha,p),day,utc(old['published_at_utc']))
+    if prev['manifest_sha256']!=old['manifest_sha256'] or not improves(prev,new):
+        return False
+    # publish() regenerates carry files in the disposable worktree; a failed
+    # validation exits before the script can stage anything.
+    path.unlink()
+    publish(root,day,{},'early',now,receipt,clock,snapshots=[new])
+    picked=read_json(path)
+    if (picked['sha']!=new['sha'] or picked.get('carryover_status')!='ready'
+            or picked['delivery']['carry']!=carry_routes(root,picked,day)
+            or clock()>=cutoff):
+        raise ValueError('Keeping previous reference: incomplete or late supplement')
+    picked['previous_sha']=sha
+    picked['initial_sha']=old.get('initial_sha',sha)
+    write_atomic(path,json_text(picked))
+    return True
+
+def improves(old,new):
+    from recovery_plan import usable
+    def good(pack):
+        return {h['source_id'] for h in pack['source_health'] if usable(h)}
+    if not good(old)<=good(new):return False
+    gained=good(old)!=good(new)
+    for group in DOMAINS:
+        # Keep each previously dated candidate or its resolved original.
+        def keys(pack):
+            return {key for e in pack['current'][group] if e['candidate'].get('date_jst')
+                    for key in article_keys(e['candidate'])}
+        a,b=keys(old),keys(new)
+        if any(not article_keys(e['candidate']) & b for e in old['current'][group]
+               if e['candidate'].get('date_jst')):
+            return False
+        gained |= bool(b-a)
+    return gained or (new.get('recheck') or {}).get('pending',0)<(old.get('recheck') or {}).get('pending',0)
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('mode', choices=['early', 'pin', 'delta', 'repair'])
@@ -646,8 +701,11 @@ def main():
         # belongs to the fetched public main and validate its complete pack.
         git('merge-base', '--is-ancestor', args.sha, args.ref)
         package = verify_snapshot(lambda path: commit_file(args.sha, path), day, args.published_at)
-        publish(args.state, day, {}, args.mode, now, receipt, clock,
-                snapshots=[dict(package, sha=args.sha, published=args.published_at)])
+        record=dict(package, sha=args.sha, published=args.published_at)
+        if promote(args.state,day,record,now,receipt,clock):
+            print('Verified incremental update before cutoff',day)
+            return
+        publish(args.state, day, {}, args.mode, now, receipt, clock,snapshots=[record])
         return
     dispatched = dispatch_time(args.run)
     day = args.date or (

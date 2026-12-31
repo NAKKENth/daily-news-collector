@@ -55,6 +55,7 @@ async function monitor(scheduled, now, env, request) {
     return 'audit-dispatched';
   }
   // Public repository. Never forward the Actions token to raw content hosts.
+  let supplement = false;
   const raw = await request('https://raw.githubusercontent.com/NAKKENth/daily-news-collector/work-reference/data/work/pickup/' + target + '.json',
     {redirect:'error', cache:'no-store', signal:AbortSignal.timeout(12000)});
   if (raw.ok) {
@@ -67,8 +68,12 @@ async function monitor(scheduled, now, env, request) {
       const jobs = await github('/actions/runs/'+receipt.id+'/attempts/'+receipt.attempt+'/jobs');
       if (jobs.jobs.some(job => job.steps?.some(step => step.name === 'Publish Work reference'
           && step.conclusion === 'success' && Date.parse(step.completed_at) < Date.parse(target+'T21:00:00Z'))))
-        return 'published';
-      if (jobs.jobs.some(job => job.status !== 'completed')) return 'publishing';
+      {
+        const gaps = slot === '17:17' ? pin.recheck?.urgent : pin.recheck?.pending;
+        if (audit || slot === '16:17' || !(gaps > 0)
+            || now - Date.parse(pin.generated_at_utc) < 30*60000) return 'published';
+        supplement = true;
+      } else if (jobs.jobs.some(job => job.status !== 'completed')) return 'publishing';
     }
   } else if (raw.status !== 404) {
     throw Error('Reference check failed: '+raw.status);
@@ -79,6 +84,12 @@ async function monitor(scheduled, now, env, request) {
   if (audit) return 'not-published:'+state;
   if (state!=='clear' && state!=='stalled') return state;
   if (state==='stalled') console.warn('Queue delayed >=15 minutes. Serialized recheck requested');
+  if (supplement) {
+    if (state !== 'clear') return 'supplement-busy';
+    if (env.DRY_RUN === '1') return 'would-supplement';
+    await github(workflow+'/dispatches','POST',{ref:'main',inputs:{scope:'supplement',target_jst:target}});
+    return 'supplement-dispatched';
+  }
   if (env.DRY_RUN === '1') return 'would-dispatch';
   await github(workflow+'/dispatches', 'POST', {ref:'main', inputs:{scope:'rescue',target_jst:target}});
   return 'dispatched';

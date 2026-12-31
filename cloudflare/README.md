@@ -1,12 +1,14 @@
 # ニュース収集の予備起動
 
-通常の定期実行は GitHub Actions で継続する。Cloudflare の scheduled ハンドラーは朝の未実行・公開不備を検出し、必要な場合だけ同じ collect.yml に scope=rescue と対象日を渡す。HTTP からの起動機能はない。
+通常の定期実行は GitHub Actions で継続する。Cloudflare の scheduled ハンドラーは朝の未実行・公開不備を検出し、必要な場合だけ同じ collect.yml に scope=rescue（未公開）または scope=supplement（公開済みの不足分）と対象日を渡す。HTTP からの起動機能はない。
 
 | 日本時間 | Cron 設定（UTC） |
 |---|---|
 | 01:17、02:17、04:17 | `17 16,17,19 * * *` |
 | 05:10 救済、05:40・05:55 公開状態確認 | `10,40,55 20 * * *` |
 | 06:05 読み取り専用監査 | `5 21 * * *` |
+
+公開後の補完は02:17（recheck.urgent）と04:17・05:10（recheck.pending）。対象があり、前回生成から30分以上経過し、実行待ち・処理中の収集がない場合のみ supplement-dispatched を記録する。旧版の参照に recheck がない場合は従来通り。05:40、05:55 は確認のみ、06:05 は監査のみ。GitHub 側の collect.yml で supplement が利用可能になった後に Worker を更新する。Cron とシークレットの変更は不要。
 
 ## 設定と保守
 

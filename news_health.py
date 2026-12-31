@@ -6,9 +6,7 @@ import json, os, re, tempfile
 from work_pickup import (JST, UTC, DOMAINS, api, completed_step, commit_file, git,
                          utc, utc_clock, usable_record, verify_snapshot, carry_routes)
 
-def usable_source(h):
-    return (h['status'] in ('ok','empty') or bool(h.get('direct_methods'))
-            or h.get('search_status') in ('ok','empty'))
+from recovery_plan import usable as usable_source, findings, unobserved_slots, github_failures
 
 def summary(index, manifest):
     health={h['source_id']:h for h in manifest['source_health']}
@@ -56,7 +54,7 @@ def timing(runs,day,now):
         end=utc(r['updated_at']) if r['status']=='completed' else None
         local=lambda t:t.astimezone(JST).isoformat() if t else None
         items.append(dict(id=r['id'],rescue=title=='news / rescue / '+str(day),
-            trigger=r['event'],state=r.get('conclusion') or r['status'],
+            supplement=title=='news / supplement / '+str(day),trigger=r['event'],state=r.get('conclusion') or r['status'],
             scheduled_jst=local(slot),created_jst=local(created),started_jst=local(start),
             schedule_delay_seconds=int((created-slot).total_seconds()) if slot else None,
             queue_seconds=int(((start or now)-created).total_seconds()),
@@ -94,6 +92,12 @@ def check(day,out):
         raise ValueError('pinned package differs from verified snapshot')
     manifest=json.loads(load('data/latest/manifest.json'))
     groups=summary(json.loads(load(snapshot['index']['path'])),manifest)
+    gh=github_failures(manifest['source_health'])
+    out.setdefault('quality',[]).extend(findings(groups,gh,out.get('runs',[])))
+    out['github_failures']=gh
+    out['measurements']=manifest.get('measurements',{})
+    out['remaining']=manifest.get('recheck')
+    out['initial_sha']=pin.get('initial_sha',sha)
     out.update(groups=groups,scope=pin['scope'],rates_asof=manifest.get('fx',{}).get('day'),
                host_deferred=sum(manifest.get('detail_deferred',{}).values()))
     out['alerts'].extend('no working route: '+k for k,v in groups.items() if not v['working'])
@@ -152,11 +156,15 @@ def main():
             out['external_audit']='dispatched'
         runs=api('actions/workflows/collect.yml/runs?branch=main&per_page=100')['workflow_runs']
         out['runs']=timing(runs,day,now)
+        out['quality']=unobserved_slots(out['runs'],day,now)
+        out['supplement_requests']=sum(r['supplement'] for r in out['runs'])
         out['rescue_requests']=sum(r['rescue'] for r in out['runs'])
         if any(r['stalled'] for r in out['runs']):out['alerts'].append('long-running or queued collector')
         check(day,out)
     except Exception as error:
         out['alerts'].append(str(error)[:150] if type(error) is ValueError else type(error).__name__)
+    for item in out.get('quality',[]):
+        print(f"::warning::Collection quality {item['level']} {item['metric']} = {item['value']}")
     data=json.dumps(out,ensure_ascii=False,indent=2)
     Path('news-health.json').write_text(data+'\n')
     print(data)

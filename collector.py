@@ -201,6 +201,31 @@ def parse_gh_pulls(raw,source,retrieved_at):
     return out
 
 
+# One shared cooldown per failing host per run. A new DNS lookup must pass
+# the complete public-address check before any connection is attempted.
+HOST_LOCK=threading.Lock()
+HOST_FAILURES=Counter()
+HOST_WAIT={}
+
+def host_pause(host, delay=0):
+    with HOST_LOCK:
+        HOST_FAILURES[host]+=1
+        if delay or HOST_FAILURES[host]>=3:
+            HOST_WAIT[host]=max(HOST_WAIT.get(host,0),time.monotonic()+max(delay,10))
+
+def host_limits(db, *, save=False):
+    # Keep long server-requested backoffs across scheduled and rescue runs.
+    key='http_retry_after'
+    now,mono=time.time(),time.monotonic()
+    if save:
+        future={h:now+end-mono for h,end in HOST_WAIT.items() if h and end>mono}
+        db.execute('INSERT OR REPLACE INTO collector_state VALUES (?,?)',(key,json.dumps(future)))
+    else:
+        row=db.execute('SELECT value FROM collector_state WHERE key=?',(key,)).fetchone()
+        for h,end in json.loads(row[0] if row else '{}').items():
+            if end>now:
+                HOST_WAIT[h]=mono+end-now
+
 def safe_public_url(url):
     p=urlparse(url)
     if p.scheme not in ('http','https') or not p.hostname or p.username or p.password or p.port not in (None,80,443):raise ValueError('unsafe URL')
@@ -216,7 +241,14 @@ def fetch(url, *, token=None, accept='*/*', is_news=False):
     for i in range(3):
         try:
             u=url
+            host=None
             for _ in range(6):
+                host=urlparse(u).hostname
+                wait=HOST_WAIT.get(host,0)-time.monotonic()
+                if wait>0:
+                    if wait>10 or not i:
+                        raise RuntimeError('host cooldown: '+str(host))
+                    time.sleep(wait)
                 safe_public_url(u)
                 headers={'User-Agent':USER_AGENT,'Accept':accept}
                 if token and urlparse(u).hostname=='api.github.com':
@@ -241,18 +273,28 @@ def fetch(url, *, token=None, accept='*/*', is_news=False):
                 with resp:
                     if resp.is_redirect and resp.headers.get('Location'):
                         u=urljoin(u,resp.headers['Location']);continue
+                    if resp.status_code==429 and host!='news.google.com':
+                        retry=resp.headers.get('Retry-After','')
+                        try: delay=int(retry)
+                        except ValueError:
+                            try: delay=parsedate_to_datetime(retry).timestamp()-time.time()
+                            except (ValueError,TypeError,OverflowError): delay=1800
+                        host_pause(host,max(60,delay))
                     resp.raise_for_status()
                     chunks=[];n=0
                     for chunk in resp.iter_content(65536):
                         n+=len(chunk)
                         if n>5_000_000:raise ValueError('response over 5 MB')
                         chunks.append(chunk)
+                    with HOST_LOCK:
+                        HOST_FAILURES.pop(host,None)
                     return b''.join(chunks),u
             raise ValueError('too many redirects')
         except (requests.RequestException,ValueError,OSError) as e:
             last=str(e)[:250]
             status=getattr(getattr(e,'response',None),'status_code',None)
-            if status in (401,403,404,410,429) or isinstance(e,ValueError):break
+            if status in (401,403,404,410,429) or (isinstance(e,ValueError) and last!='non-public address'):break
+            host_pause(host)
             if i<2:time.sleep(2**i*2)
     raise RuntimeError(last or 'request failed')
 
@@ -293,7 +335,8 @@ def direct_listing(s,retrieved_at):
                 if a.find_parent(['nav','footer','header']):continue
                 u=canonical_url(urljoin(final,a.get('href','')));path=urlparse(u).path
                 if not u or host(u)!=host(final) or u==canonical_url(final):continue
-                if not (re.search(r'/(?:products?|product-page|blogs/[^/]+|news|article|post|press|press-release|detail|pages|archives)/[^/]+',path,re.I) or re.search(r'/newsinfo/\d+\.html|/\d{4}/\d{2}/|/news/[^/]+|/newsinfo/[^/]+',path,re.I) or a.find_parent('article')):continue
+                if not (re.search(r'/(?:products?|product-page|blogs/[^/]+|news|article|post|press|press-release|detail|pages|archives)/[^/]+',path,re.I) or re.search(r'/newsinfo/\d+\.html|/\d{4}/\d{2}/|/news/[^/]+|/newsinfo/[^/]+',path,re.I) or a.find_parent('article')
+                        or (s.get('alternate_index') and re.search(r'/(?:latest/article|blog|articles|collections/[^/]+/products|product|competition|results)/[^/]+|/\d{4}-\d{2}-\d{2}/?$|/\d{4}/[^/]+\.html',path,re.I))):continue
                 title=simplify_html(a.get_text(' ',strip=True) or a.get('title') or a.get('aria-label') or (a.find('img') or {}).get('alt',''),250)
                 if s.get('include_any') and not any(w.casefold() in (title+' '+path).casefold() for w in s['include_any']):continue
                 if len(title)<5 or re.fullmatch(r'learn more|read more|view details|shop now|more|详情',title,re.I):continue
@@ -331,7 +374,7 @@ def collect_one(s,retrieved_at, token, defer_search=False):
     url=source_endpoint(s)
     base={'source_id':s['id'],'group':s['group']}
     if not url:return [],dict(base,status='manual',items=0)
-    items=[];errors=[];methods=[]
+    items=[];errors=[];methods=[];fallback_atom=False
     def add(xs,method):
         items.extend(xs);methods.append(method)
     if s['kind'].startswith('github_'):
@@ -344,7 +387,19 @@ def collect_one(s,retrieved_at, token, defer_search=False):
                 dates=[iso_utc(x.get('updated_at') or x.get('published_at')) for x in raw]
                 if all(d and datetime.fromisoformat(d)<datetime.fromisoformat(retrieved_at)-timedelta(days=MAX_AGE_DAYS) for d in dates):break
             else:errors.append('GitHub page cap reached; older rows may be missing')
-        except Exception as e:errors.append(str(e)[:200])
+        except Exception as e:
+            errors.append(str(e)[:200])
+            if not methods and s['kind']=='github_releases':
+                # Public release feed only. Never send the API token here.
+                try:
+                    home='https://github.com/'+s['repository']
+                    rows=parse_rss(request_data(home+'/releases.atom'),dict(s,kind='rss'),retrieved_at)
+                    rows=[x for x in rows if x['url'].startswith(home+'/releases/tag/')]
+                    if rows:
+                        add(rows,'release_atom')
+                        fallback_atom=True
+                except Exception as err:
+                    errors.append('release feed: '+str(err)[:100])
     else:
         if s['kind']=='rss':
             try:
@@ -359,8 +414,15 @@ def collect_one(s,retrieved_at, token, defer_search=False):
             try:
                 listed,listing_errors=direct_listing(s,retrieved_at);add(listed,'listing');errors.extend('listing: '+e for e in listing_errors)
             except Exception as e:errors.append('listing: '+str(e)[:140])
+        if not items and s.get('alternate_index') and s['alternate_index'] not in s.get('listing_urls',[]):
+            try:
+                listed,issues=direct_listing(dict(s,listing_urls=[s['alternate_index']]),retrieved_at)
+                add(listed,'alternate_index')
+                errors.extend(issues)
+            except Exception as e:
+                errors.append('alternate index: '+str(e)[:130])
         # Search is a fallback, or an explicitly requested supplement for product sources.
-        needs_search=not methods or (not items and not any(m in ('rss','rss_discovered') for m in methods)) or s.get('search_supplement')
+        needs_search='alternate_index' in methods or not methods or (not items and not any(m in ('rss','rss_discovered') for m in methods)) or s.get('search_supplement')
         if needs_search and not defer_search:
             try:
                 fallback=dict(s,kind='news'); add(parse_rss(request_data(source_endpoint(fallback)),fallback,retrieved_at),'news')
@@ -374,7 +436,7 @@ def collect_one(s,retrieved_at, token, defer_search=False):
         if key not in dedup or dedup[key]['link_role']=='discovery_link':dedup[key]=x
     items=list(dedup.values())
     status=('failed' if not methods else ('partial' if errors else ('ok' if items else 'empty')))
-    return items,dict(base,status=status,items=len(items),method='+'.join(dict.fromkeys(methods)) or s['kind'],errors=errors,error='; '.join(errors)[:500],hit_cap=len(items)>=MAX_PER_SOURCE,search_needed=bool(not s['kind'].startswith('github_') and needs_search),direct_methods=methods)
+    return items,dict(base,status=status,items=len(items),fallback_atom=fallback_atom,method='+'.join(dict.fromkeys(methods)) or s['kind'],errors=errors,error='; '.join(errors)[:500],hit_cap=len(items)>=MAX_PER_SOURCE,search_needed=bool(not s['kind'].startswith('github_') and needs_search),direct_methods=methods)
 
 
 def enrich_item(x):
@@ -599,17 +661,23 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation):
     db.commit();return attempted
 
 
-def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=100,search_budget=48):
+def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=100,search_budget=48,*,refresh=None):
     global NEWS_BLOCKED, NEWS_RETRY_EPOCH, NEWS_LAST, NEWS_429_COUNT
     from work_prepare import noise_reason
     from focus import POLICY
     import acquisition as acq
     VERSION='0.7.1'
+    import recovery_plan as rp
     ENRICH_BLOCKED_HOSTS.clear()
+    HOST_WAIT.clear()
+    HOST_FAILURES.clear()
     cfg=json.loads((root/'sources.json').read_text(encoding='utf-8'));all_sources=cfg['sources']
     if target_date is None:target_date=(datetime.now(JST).date()-timedelta(days=1)).isoformat()
     datetime.fromisoformat(target_date);retrieved_at=now_utc().isoformat(timespec='seconds');token=os.environ.get('GITHUB_TOKEN','')
     db=connect_db(root/'data'/'news.sqlite')
+    previous_pack,previous_snap,wanted=refresh or ({},{},set())
+    host_limits(db)
+    cached={x[0] for x in db.execute('SELECT id FROM articles WHERE date_jst=? OR date_jst IS NULL',(target_date,))}
     saved=db.execute("SELECT value FROM collector_state WHERE key='news_retry_epoch'").fetchone()
     NEWS_RETRY_EPOCH=float(saved[0]) if saved else 0;NEWS_BLOCKED=time.time()<NEWS_RETRY_EPOCH;NEWS_LAST=0;NEWS_429_COUNT=0
     rotation=db.execute("""SELECT (count(*) + coalesce(
@@ -619,6 +687,10 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     retry_ids={x['source_id'] for x in prior if x['status'] in ('failed','partial','deferred') or x.get('previous_status') in ('failed','partial','deferred')}
     retry_ids.update(r[0] for r in db.execute('SELECT source_id FROM search_state WHERE pending=1'))
     selected=[s for s in all_sources if s['kind']!='manual' and (scoped=='all' or (scoped=='core' and s['tier']=='core') or s['id'] in retry_ids)]
+    if refresh:
+        selected=[s for s in selected if s['id'] in wanted]
+        if not selected:
+            raise ValueError('No eligible sources in requested subset')
     # Bootstrap v0.2 failures as pending before the first new run.
     for sid in retry_ids:db.execute('INSERT OR IGNORE INTO search_state VALUES (?,?,?,?)',(sid,0,0,1))
     db.commit()
@@ -626,7 +698,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     held=acq.supplemental_sources(db,time.time())
     with ThreadPoolExecutor(max_workers=max(1,min(workers,8))) as pool:
         fx_task=pool.submit(acq.exchange,requests.get,target_date) if os.getenv('GITHUB_ACTIONS')=='true' else None
-        for f in as_completed([pool.submit(collect_one,s if s['id'] in held else acq.with_feed(s),retrieved_at,token,True) for s in fair_order(selected,rotation=rotation)]):
+        for f in as_completed([pool.submit(collect_one,acq.routes(s,held),retrieved_at,token,True) for s in fair_order(selected,rotation=rotation)]):
             items,h=f.result();results.extend(items);health.append(h)
     acq.supplemental_sources(db,time.time(),health)
     for s in all_sources:
@@ -636,13 +708,19 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     for h in health:
         if h['status']=='skipped' and h['source_id'] in prior_map:h['previous_status']=prior_map[h['source_id']].get('previous_status',prior_map[h['source_id']]['status'])
     early=reused=0
-    if scoped=='all' and search_budget==64:
+    if not refresh and scoped=='all' and search_budget==64:
         from prefetch import reuse
         early,reused=reuse(db,target_date,datetime.fromisoformat(retrieved_at),selected,health,results)
     searched=search_pass(db,selected,health,results,retrieved_at,search_budget-early,rotation)
     results=process_listings(db,results,health,retrieved_at)
     monitored,monitor_health=snapshot_pages(db,selected,retrieved_at)
     results.extend(monitored)
+    observed={x['id'] for x in results}
+    attempted=[x for x in health if x['status'] not in ('manual','skipped')]
+    attempt_health=health
+    if refresh:
+        health=rp.merge_health(previous_pack['source_health'],health,'source_id')
+        monitor_health=rp.merge_health(previous_pack.get('monitor_health',[]),monitor_health,'url')
     added=insert_items(db,results,retrieved_at)
     # Enrich target-day and unknown candidates with fair per-group round-robin. Persist raw observations first.
     db.row_factory=sqlite3.Row
@@ -672,6 +750,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     # Preserve original discovery URLs; exact matches are suppressed only in curated view.
     enriched=[];queues=defaultdict(list);already=alias_urls
     for x in candidates:
+        if refresh and x.get('source_id') not in wanted:continue
         t=triage(x)
         if t['triage']=='exclude' or noise_reason(x) or (x['timestamp_basis'].startswith('github_') or x['timestamp_basis']=='page_change_observed') or x['url'] in already or x.get('enrichment') in ('article_metadata','url_only','feed_title_match','unresolved_discovery'):continue
         if x['link_role']=='discovery_link':continue  # do not spend discovery quota trying opaque Google links
@@ -691,10 +770,11 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     for x in chosen:per_host[urlparse(x['url']).hostname].append(x)
     with ThreadPoolExecutor(max_workers=4) as pool:
         for batch in pool.map(lambda xs:[enrich_item(x) for x in xs],per_host.values()):enriched.extend(batch)
+    host_limits(db,save=True)
     acq.cooldowns(db,time.time(),ENRICH_BLOCKED_HOSTS)
     for x in enriched:x['enrichment_attempted_at']=retrieved_at
     insert_items(db,enriched,retrieved_at)
-    db.execute('INSERT OR REPLACE INTO runs VALUES (?,?,?,?,?,?,?,?)',(retrieved_at,scoped,sum(h['status']=='ok' for h in health),sum(h['status']=='empty' for h in health),sum(h['status'] in ('failed','partial') for h in health),sum(h['status'] in ('skipped','manual') for h in health),added,json.dumps(health,ensure_ascii=False)));db.commit()
+    db.execute('INSERT OR REPLACE INTO runs VALUES (?,?,?,?,?,?,?,?)',(retrieved_at,scoped,sum(h['status']=='ok' for h in attempt_health),sum(h['status']=='empty' for h in attempt_health),sum(h['status'] in ('failed','partial') for h in attempt_health),sum(h['status'] in ('skipped','manual') for h in attempt_health),added,json.dumps(attempt_health,ensure_ascii=False)));db.commit()
     rows=[row_dict(x) for x in db.execute('SELECT * FROM articles WHERE date_jst=? OR (date_jst IS NULL AND first_seen_utc>=?)',(target_date,(datetime.fromisoformat(target_date)-timedelta(days=2)).date().isoformat()))]
     # If verified metadata moved a candidate to another day, suppress its stale discovery copy too.
     resolved={row_dict(x).get('discovery_url') for x in db.execute("SELECT * FROM articles WHERE last_seen_utc>=?",((datetime.fromisoformat(target_date)-timedelta(days=5)).date().isoformat(),)) if row_dict(x).get('enrichment') in ('article_metadata','url_only','feed_title_match')}
@@ -713,9 +793,19 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     # Keep raw candidate database, publish short audit instead of full page content.
     state={'schema_version':2,'collector_version':VERSION,'search_attempted':searched,'early_attempted':early,'early_reused':reused,'total_search_attempted':early+searched,'search_budget':search_budget,'search_deferred':sum(h.get('search_status','').startswith('deferred') for h in health),'pending_search_total':db.execute('SELECT count(*) FROM search_state WHERE pending=1').fetchone()[0],'google_retry_after_utc':datetime.fromtimestamp(NEWS_RETRY_EPOCH,UTC).isoformat() if NEWS_BLOCKED else None,'enrichment_errors':[{'url':x['url'],'error':x.get('enrichment_error','')} for x in enriched if x.get('enrichment')=='failed'],'generated_at_utc':retrieved_at,'target_date_jst':target_date,'scope':scoped,'catalog_sources':len(all_sources),'attempted_sources':len(selected),'status_counts':dict(Counter(x['status'] for x in health)),'new_unique_articles':added,'candidates_per_group':counts,'triage_counts':audit,'raw_target_rows':len(rows),'curated_rows':len(active),'enrichment_attempted':len(chosen),'enrichment_counts':dict(Counter(x.get('enrichment','unknown') for x in enriched+mapped)),'overall_status':'partial' if any(x['status'] in ('failed','partial','skipped','deferred') for x in health) or any(x['status']=='failed' for x in monitor_health) else 'sources_fetched_not_fact_checked','monitor_health':monitor_health,'source_health':sorted(health,key=lambda x:x['source_id'])}
     state.update(selection_policy=POLICY,detail_deferred=dict(deferred))
+    now=datetime.fromisoformat(retrieved_at)
+    state['pass_kind']='incremental' if refresh else scoped
+    state['refresh_ids']=sorted(wanted)
+    state['final_scan']=bool(previous_pack.get('final_scan') or (refresh and now.astimezone(JST).hour>=15))
+    last=previous_pack.get('last_incremental_utc') or previous_pack.get('generated_at_utc')
+    state['last_incremental_utc']=retrieved_at if not last or now-rp.utc(last)>=timedelta(hours=3) else last
+    state['github_failures']=rp.github_failures(health)
+    urgent,gaps=rp.outstanding(state,all_sources)
+    state['recheck']={'urgent':len(urgent),'pending':len(gaps)}
+    if previous_pack.get('fx'): state['fx']=previous_pack['fx']
     if fx_task and (fx := fx_task.result()):
         state['fx']=fx
-    cov=coverage(db,health,retrieved_at)
+    cov=coverage(db,attempt_health,retrieved_at)
     dump(report/'coverage.json',cov)
     state['successful_route_24h']=cov['successful_route_24h']
     state['recovery_counts']=publish(db,root/'data',target_date,retrieved_at,resolved,row_dict,organize,write_report,health)
@@ -740,6 +830,18 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         state['work_four_domains'] = {'status': 'failed', 'date_jst': target_date,
                                       'generated_at_utc': retrieved_at, 'error': type(exc).__name__}
         print('Work four-domain pack failed:', type(exc).__name__, str(exc), file=sys.stderr)
+    if state['work_four_domains']['status']=='candidate_routing_only':
+        folder=root/archive_path(target_date)
+        index=json.loads((folder/'index.json').read_text())
+        current={k:json.loads((folder/(k+'_audit.json')).read_text())['candidates'] for k in rp.DOMAINS}
+        state['measurements']=rp.measure(current,previous_snap.get('current',{}),index,cached,observed)
+        if os.getenv('GITHUB_ACTIONS')=='true' and root==PATH_ROOT:
+            stats={k:state[k] for k in ('target_date_jst','generated_at_utc','pass_kind','measurements','recheck','github_failures','attempted_sources','search_attempted','status_counts')}
+            stats['triage_counts']=audit
+            stats['attempt_github_failures']=rp.github_failures(attempted)
+            stats['attempt_status']={h['source_id']:h['status'] for h in attempted}
+            stats['error_counts']=dict(Counter('non-public address' if 'non-public address' in h.get('error','') else h.get('search_status') or 'other' for h in attempted if h.get('errors') or h['status']=='deferred'))
+            (root/'collection-quality.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2))
     (report/'manifest.json').write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (report/'README.md').write_text('# 前日ニュース候補 '+target_date+' JST｜v'+VERSION+'\n\n'+'\n'.join(f'- [{GROUP_TITLES[g]}]({g}.md)：{c}件' for g,c in counts.items())+'\n\n候補であり確認済みニュースではありません。manifest.jsonで収集状態を確認。\n',encoding='utf-8')
     db.close();print(json.dumps({k:v for k,v in state.items() if k!='source_health'},ensure_ascii=False,indent=2));return state
@@ -747,16 +849,19 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('--scope',choices=['core','all','retry'],default='all')
+    p.add_argument('--scope',choices=['core','all','retry','supplement'],default='all')
     p.add_argument('--date',help='Target JST day YYYY-MM-DD (default: yesterday JST)')
     p.add_argument('--workers',type=int,default=7)
     p.add_argument('--enrich-limit',type=int,default=80,help='Max candidate article fetches per run')
     p.add_argument('--search-budget',type=int,default=48,help='Max Google News requests per run; deferred sources retained')
     args=p.parse_args()
-    if os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and os.environ.get('SCHEDULE') and args.date:
+    import recovery_plan as rp
+    refresh=None
+    scheduled=os.environ.get('GITHUB_EVENT_NAME')=='schedule' and os.environ.get('SCHEDULE')
+    if (scheduled or args.scope=='supplement') and args.date:
         from morning_schedule import choose, discovery_slot
         now = now_utc()
-        if os.environ['SCHEDULE'] == '11 15 * * *':
+        if scheduled == '11 15 * * *':
             mode = discovery_slot(now)
             if mode == 'prefetch':
                 from prefetch import run
@@ -765,13 +870,43 @@ def main():
             if mode == 'skip':
                 print('Discovery slot missed the morning window')
                 return
-        plan = choose(PATH_ROOT,now,args.date,args.scope,args.search_budget,args.enrich_limit)
-        if plan is None:
-            print('Skipped obsolete or redundant slot after successful morning collection')
+        expected=now.astimezone(JST).date()-timedelta(days=1)
+        if rp.utc_clock(expected,5,35)<=now<rp.utc_clock(expected,6,0):
+            print('Morning collection closed')
             return
-        print('Morning plan (date, scope, searches, details):', plan, flush=True)
-        args.date,args.scope,args.search_budget,args.enrich_limit = plan
-    state=build(args.scope,args.date,PATH_ROOT,args.workers,args.enrich_limit,max(0,min(80,args.search_budget)))
+        base=rp.baseline(PATH_ROOT,expected,now)
+        if args.scope=='supplement':
+            from external_start import inside_window
+            if not base or not inside_window(expected,now) or args.date!=str(expected):
+                print('Supplement no longer eligible')
+                return
+        if base and args.date==str(expected):
+            wanted=rp.plan(base[0],json.loads((PATH_ROOT/'sources.json').read_text())['sources'],now)
+            if not wanted:
+                print('No outstanding work, cooldown or duplicate slot')
+                return
+            refresh=(*base,wanted)
+            # The export covers all routes from the verified base plus this pass.
+            args.scope='all'
+            args.search_budget=min(32,len(wanted))
+            args.enrich_limit=40
+            print('Incremental sources:',len(wanted))
+        elif base or (args.date!=str(expected) and now>=rp.utc_clock(expected,5,35)):
+            print('Obsolete date, keeping the current published snapshot')
+            return
+        else:
+            plan = choose(PATH_ROOT,now,args.date,args.scope,args.search_budget,args.enrich_limit)
+            if plan is None:
+                print('Skipped obsolete or redundant slot after successful morning collection')
+                return
+            args.date,args.scope,args.search_budget,args.enrich_limit = plan
+    elif args.scope=='supplement':
+        p.error('supplement requires a target date')
+    state=build(args.scope,args.date,PATH_ROOT,args.workers,args.enrich_limit,max(0,min(80,args.search_budget)),refresh=refresh)
+    if refresh:
+        # A corrupt rebuild must never become the next baseline.
+        if not rp.baseline(PATH_ROOT,datetime.fromisoformat(args.date).date(),now_utc()):
+            raise ValueError('Incomplete incremental package')
     if os.environ.get('GITHUB_ACTIONS') == 'true':
         from state_maintenance import maintain
         maintain(PATH_ROOT/'data',state['target_date_jst'])

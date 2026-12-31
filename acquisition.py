@@ -94,3 +94,32 @@ def supplemental_sources(db, when, health=()):
     db.execute('INSERT OR REPLACE INTO collector_state VALUES (?,?)',(key,json.dumps(cooldown)))
     db.commit()
     return set(cooldown)
+
+# Reuse the catalog's vetted sites. An undated listing only becomes a discovery
+# hint after a baseline exists. Never reinterpret it as a publication.
+INDEXES = {
+    'motorsport-formula-1-official':'https://www.formula1.com/en/latest',
+    'motorsport-super-gt-official':'https://supergt.net/news',
+    'motorsport-racer':'https://racer.com/',
+    'motorsport-autosport-web':'https://www.as-web.jp/',
+    'motorsport-ewrc-results':'https://www.ewrc-results.com/',
+    'pc_ai-artificial-analysis':'https://artificialanalysis.ai/blog',
+    'pc_ai-openai-help':'https://help.openai.com/en/collections/3742473-chatgpt',
+    'pc_ai-reuters-ai':'https://www.reuters.com/technology/artificial-intelligence/',
+    'audio-headfonics':'https://headfonics.com/',
+    'audio-sony-audio':'https://www.sony.com/en/SonyInfo/News/Press/',
+    'audio-technics':'https://www.technics.com/global/news.html',
+    'audio-moondrop':'https://moondroplab.com/en/products',
+    'games_handhelds-trimui':'https://www.trimui.com/collections/all',
+}
+FEEDS.update({
+    'motorsport-formula-1-official':'https://www.formula1.com/en/latest/all.xml',
+    'motorsport-racer':'https://racer.com/feed/',
+    'motorsport-autosport-web':'https://www.as-web.jp/feed',
+})
+
+def routes(s, held):
+    result=s if s['id'] in held else with_feed(s)
+    if s['id'] in INDEXES:
+        result=dict(result,alternate_index=INDEXES[s['id']])
+    return result
