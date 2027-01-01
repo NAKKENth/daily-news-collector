@@ -18,7 +18,8 @@ from work_prepare import VERSION as PREP_VERSION
 from work_four_domains import (
     COMPACT, DOMAINS, READY, archive_path, build_section, build_prepared, daily_rows, prepared_rows, file_info, json_text, read_json, write_atomic, write_file,
 )
-from work_v04 import canonical, clean, digest, direct
+from work_v04 import canonical, clean, digest, direct, title
+from urllib.parse import urlsplit
 
 JST = ZoneInfo('Asia/Tokyo')
 UTC = timezone.utc
@@ -634,24 +635,31 @@ def publish_completed_collection(root, day, grouped, now, receipt, clock=None):
             publish(root, target, grouped, 'delta', now, receipt)
 
 
-def promote(root,day,new,now,receipt,clock):
+def promote(root,day,new,now,receipt,clock,report=None):
     """One commit updates the validated pickup and matching carry files or neither."""
     path=root/'data/work/pickup'/f'{day}.json'
     cutoff=utc_clock(day,5,45)
+    report = {} if report is None else report
     if new.get('pass_kind')!='incremental' or not path.exists() or now>=cutoff:
+        report['reason']='cutoff' if now>=cutoff else 'not_incremental_or_no_pin'
         return False
     old=read_json(path)
     sha=old.get('sha') or ''
     if (not re.fullmatch('[0-9a-f]{40}',sha) or old.get('target_date_jst')!=str(day)
             or old.get('validation_status')!='verified' or new['scope']!='all' or not new.get('delivery_parts')
             or not utc(old['published_at_utc'])<new['published']<=now):
+        report['reason']='ineligible_snapshot'
         return False
     run=old['publication_run']
     if not usable_record(old,day,completed_step(run['id'],run['attempt'],'Publish Work reference')):
+        report['reason']='previous_publication_unverified'
         return False
     git('fetch','--no-tags','--depth=1','origin',sha)
     prev=verify_snapshot(lambda p:commit_file(sha,p),day,utc(old['published_at_utc']))
-    if prev['manifest_sha256']!=old['manifest_sha256'] or not improves(prev,new):
+    if prev['manifest_sha256']!=old['manifest_sha256']:
+        report['reason']='previous_manifest_mismatch'
+        return False
+    if not improves(prev,new,report):
         return False
     # publish() regenerates carry files in the disposable worktree; a failed
     # validation exits before the script can stage anything.
@@ -667,23 +675,61 @@ def promote(root,day,new,now,receipt,clock):
     write_atomic(path,json_text(picked))
     return True
 
-def improves(old,new):
+def duplicate_identity(row):
+    # A long, exact publisher headline, including numbers and punctuation.
+    name=title(row).casefold()
+    source=clean(row.get('source')).casefold()
+    publisher=clean(row.get('publisher') or source).casefold().removesuffix(' official')
+    if source and len(name)>=24 and row.get('date_jst'):
+        return row['date_jst'],source,publisher,name
+
+
+def originals(rows):
+    index=defaultdict(set)
+    for row in rows:
+        key=duplicate_identity(row)
+        if (key and row.get('link_role')=='source_article' and direct(row)
+                and row.get('timestamp_basis') in ('article_published','source_feed_published')):
+            index[key].add(canonical(row['url']))
+    return index
+
+
+def improves(old,new,report=None):
+    """Keep dated evidence in every domain. A redundant search hit may disappear."""
     from recovery_plan import usable
     def good(pack):
         return {h['source_id'] for h in pack['source_health'] if usable(h)}
-    if not good(old)<=good(new):return False
-    gained=good(old)!=good(new)
+    before,after=good(old),good(new)
+    report={} if report is None else report
+    report.update(lost_routes=sorted(before-after),reconciled=0,missing_count=0,missing=[])
+    gained=bool(after-before)
     for group in DOMAINS:
-        # Keep each previously dated candidate or its resolved original.
-        def keys(pack):
-            return {key for e in pack['current'][group] if e['candidate'].get('date_jst')
-                    for key in article_keys(e['candidate'])}
-        a,b=keys(old),keys(new)
-        if any(not article_keys(e['candidate']) & b for e in old['current'][group]
-               if e['candidate'].get('date_jst')):
-            return False
-        gained |= bool(b-a)
-    return gained or (new.get('recheck') or {}).get('pending',0)<(old.get('recheck') or {}).get('pending',0)
+        a,b=([e['candidate'] for e in pack['current'][group] if e['candidate'].get('date_jst')]
+             for pack in (old,new))
+        def keys(rows):
+            return {(r['date_jst'],k) for r in rows for k in article_keys(r)}
+        retained=keys(b)
+        gained |= bool(retained-keys(a))
+        prior,remaining=originals(a),originals(b)
+        for row in a:
+            if any((row['date_jst'],k) in retained for k in article_keys(row)):
+                continue
+            key=duplicate_identity(row)
+            if (key and row.get('timestamp_basis')=='google_news_index'
+                    and row.get('link_role')=='discovery_link' and not facts(row)[1]
+                    and urlsplit(row.get('url') or '').hostname=='news.google.com'
+                    and len(prior.get(key,()))==1 and prior[key]==remaining.get(key)):
+                report['reconciled']+=1
+                continue
+            report['missing_count']+=1
+            if len(report['missing'])<12:
+                report['missing'].append(dict(group=group,id=row['id'],day=row['date_jst']))
+    gained |= (new.get('recheck') or {}).get('pending',0)<(old.get('recheck') or {}).get('pending',0)
+    report['reason']=('route_loss' if report['lost_routes'] else
+                      'dated_article_loss' if report['missing_count'] else
+                      'improved' if gained else 'no_gain')
+    return report['reason']=='improved'
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -721,7 +767,16 @@ def main():
             with open(output,'a') as stream:
                 print(f'validation_ms={(perf_counter()-started)*1000:.2f}',file=stream)
         record=dict(package, sha=args.sha, published=args.published_at)
-        if promote(args.state,day,record,now,receipt,clock):
+        report={}
+        promoted=promote(args.state,day,record,now,receipt,clock,report)
+        if record.get('pass_kind')=='incremental':
+            from news_observe import update_file
+            print('Promotion check:',json.dumps(report))
+            try:
+                update_file(promotion_check=report)
+            except (ValueError,TypeError,OSError,AttributeError):
+                print('::warning::Could not record promotion details')
+        if promoted:
             decision('promoted')
             print('Verified incremental update before cutoff',day)
             return

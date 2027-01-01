@@ -142,9 +142,12 @@ def record(db,stamp,attempts,results,current,index,cached,monitors):
 
 def rank(s,h,state,metrics):
     from recovery_plan import IMPORTANT
-    if h.get('direct_methods') or h.get('search_only') or h.get('alternate_target_items',h.get('alternate_items')):
+    if h.get('direct_methods') or h.get('search_only'):
         return 4
     important=s['id'] in IMPORTANT or (s.get('tier')=='core' and s.get('role') in ('official','developer'))
+    # A third-party fallback may cover the topic, but never replaces this publisher.
+    if h.get('alternate_target_items',h.get('alternate_items')):
+        return 2 if important else 3
     if important:
         return 1 if state[2] and state[0]>state[1] else 0
     if s.get('role')=='specialist' and metrics.get('unique',0)>=2 and (

@@ -7,6 +7,7 @@ import recovery_audit
 from work_pickup import (JST, UTC, DOMAINS, api, completed_step, commit_file, git,
                          utc, utc_clock, usable_record, verify_snapshot, carry_routes)
 
+from news_observe import coverage
 from recovery_plan import usable as usable_source, findings, unobserved_slots, github_failures
 
 def summary(index, manifest):
@@ -64,6 +65,27 @@ def timing(runs,day,now):
             stalled=not end and (now-created).total_seconds()>=900))
     return items
 
+def collection_state(manifest):
+    return dict(generated_jst=utc(manifest['generated_at_utc']).astimezone(JST).isoformat(),
+                coverage=coverage(manifest['source_health']),remaining=manifest.get('recheck'))
+
+
+def compare_latest(day, published, now):
+    """Check the immutable checkout, including scheduled runs without dispatch receipts."""
+    head=git('rev-parse','HEAD').decode().strip()
+    load=lambda name:commit_file(head,name)
+    raw=load('data/latest/manifest.json')
+    latest=json.loads(raw)
+    if latest['target_date_jst']!=str(day) or latest['scope']!='all':
+        return dict(status='different_day_or_scope')
+    if utc(latest['generated_at_utc'])<utc(published['generated_at_utc']):
+        return dict(status='older_checkout')
+    if latest!=published:
+        verify_snapshot(load,day,now)
+    return dict(status='same' if latest==published else 'verified',checkout=head,
+                **collection_state(latest))
+
+
 def check(day,out):
     ref='refs/remotes/origin/work-reference'
     git('fetch','--no-tags','--depth=1','origin','refs/heads/work-reference:'+ref)
@@ -104,6 +126,14 @@ def check(day,out):
     out['github_failures']=gh
     out['measurements']=manifest.get('measurements',{})
     out['remaining']=manifest.get('recheck')
+    out['published_collection']=collection_state(manifest)
+    try:
+        out['latest_collection']=compare_latest(day,manifest,datetime.now(UTC))
+    except Exception as error:
+        # Optional diagnostics must never suppress the checks on the actual pickup.
+        out['latest_collection']=dict(status='unknown',error=type(error).__name__)
+    if out['latest_collection']['status'] not in ('same','verified'):
+        out['quality'].append(dict(metric='latest_collection_unverified',level='warning',value=1))
     out['timing']=manifest.get('timing')
     out['repeated_failures']=manifest.get('repeated_failures',{})
     if out['repeated_failures']:

@@ -101,6 +101,9 @@ class FocusTests(unittest.TestCase):
     def test_full_final_audit(self):
         self._verify_final_audit('focus1')
 
+    def test_previous_final_audit(self):
+        self._verify_final_audit('focus2')
+
     def test_current_final_audit(self):
         self._verify_final_audit(focus.POLICY)
 
@@ -123,12 +126,14 @@ class FocusTests(unittest.TestCase):
             return files[name] if ref==snap['sha'] else (f.root/name).read_bytes()
         def tree(*args):
             if args[0]=='fetch':return b''
+            if args[0]=='rev-parse':return snap['sha'].encode()
             if '-r' not in args:return b'pin'
             return '\n'.join(str(p.relative_to(f.root)) for p in (f.root/args[-1]).iterdir()).encode()
         report={'alerts':[]}
         with patch('news_health.git',tree),patch('news_health.commit_file',read),patch('news_health.completed_step',return_value=now):
             health.check(day,report)
             self.assertEqual(len(report['groups']),4)
+            self.assertEqual(report['latest_collection']['status'],'same')
             self.assertEqual(len(report['alerts']),4) # synthetic fixture has no live feeds
             with patch('news_health.completed_step',return_value=w.utc_clock(day,6,0)):
                 with self.assertRaises(ValueError):health.check(day,report)

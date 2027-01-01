@@ -6,8 +6,8 @@ from unicodedata import normalize
 from work_prepare import headline
 from work_v04 import direct, clean
 
-POLICY = "focus2"
-SUPPORTED = ("focus1", POLICY)
+POLICY = "focus3"
+SUPPORTED = ("focus1", "focus2", POLICY)
 # Keep support sunset notices and material product changes above generic help pages.
 SUNSET = (r'\bend(?:s|ing|ed)? (?:of )?(?:[\w.+-]+ ){0,6}support\b|'
           r'\bsupport (?:for .{1,80}? )?(?:will end|ends|ending|has ended|is ending)\b|'
@@ -45,6 +45,18 @@ def classify(group, entry, recovery=False, *, policy=POLICY):
         if entry['lane']=='audit' or (recovery and not direct(r)):
             return 'extra','secondary_motorsport'
         return 'main',''
+    if policy == POLICY and group=='games_mobile_audio' and not entry.get('change'):
+        # Only demote weak search evidence. Product announcements and safety alerts win.
+        if r.get('timestamp_basis')=='google_news_index' and not re.search(
+                IMPORTANT+'|'+SUNSET+'|'+EVENT+r'|widespread|confirmed|official fix|adds? (?:new |support)|codec|LDAC|LE Audio',
+                t+' '+desc,re.I):
+            if re.fullmatch(r'(?:account|(?:wireless|in[- ]ear|wired|bluetooth) (?:headphones?|earphones?|earbuds?))'
+                            r'(?: [-–|] (?:shenzhen audio|shenzhenaudio|linsoul|musicteck))?', t):
+                return 'park','store_navigation'
+            if has(r'not working (?:after|since)|stopped working after|動かない|使えなくなった'):
+                return 'extra','individual_issue'
+            if has(r'\b(?:gets?|receives?) (?:a )?(?:new )?(?:software|firmware) update\b'):
+                return 'extra','check_device_update'
     handheld = topic == 'handhelds' or has(HAND)
     if has(r'linux kernel|linux driver|linux distro|GE-Proton|Proton Upscalers|SteamOS [\d.]+|Linux向け|Linuxカーネル') and not has(r'price|価格|新機種|新製品|hardware launch|搭載モデル'):
         return 'park','linux_software'
@@ -85,7 +97,7 @@ def classify(group, entry, recovery=False, *, policy=POLICY):
         if re.search(r'メンテナンス|イベント|復刻|コラボ|maintenance|event|collab|rerun',t+' '+desc,re.I):
             return 'main',''
         return 'extra','check_game_schedule'
-    if policy == POLICY and group in ('ai','pc_hardware'):
+    if policy in ("focus2", POLICY) and group in ('ai','pc_hardware'):
         if has(SUNSET) or (group=='ai' and has(AI_CHANGE)):
             return 'main',''
     if has(IMPORTANT) or entry.get('change') or r.get('timestamp_basis')=='page_change_observed':
@@ -128,7 +140,7 @@ def split(group, rows, stats, recovery, *, policy=POLICY):
             continue
         # Share the lookup, never conflate dated reports or confirmed changes.
         # Every original ID and observation stays available in the audit.
-        if (policy == POLICY and r.get('timestamp_basis') == 'page_change_observed'
+        if (policy in ("focus2", POLICY) and r.get('timestamp_basis') == 'page_change_observed'
                 and direct(r) and not r.get('date_jst') and not r.get('published_utc')
                 and not recovery and not e.get('change')):
             key = (e['topic'], r['url'])

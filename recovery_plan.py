@@ -29,7 +29,12 @@ def outstanding(m, sources):
               if h.get('search_status','').startswith(('failed','deferred'))}
     return failed & (IMPORTANT|gh), failed|deferred
 
-def plan(m, sources, now):
+def late_morning_slot(schedule, day, now):
+    # Keep the separate daytime rediscovery cron and the final core pass intact.
+    return schedule in ('47 15 * * *','17 18 * * *','27 20 * * *','18 21 * * *') and now>=utc_clock(day,6,0)
+
+
+def plan(m, sources, now, *, gaps_only=False):
     """Return a subset of source IDs. The last scan of the day includes core feeds."""
     day=date.fromisoformat(m['target_date_jst'])
     if now.astimezone(JST).date()!=day+timedelta(days=1):
@@ -43,7 +48,7 @@ def plan(m, sources, now):
         gaps=urgent
     if utc_clock(day,5,35)<=now<utc_clock(day,6,0):
         return set()
-    periodic=periodic_ids(m,sources,now)
+    periodic=set() if gaps_only else periodic_ids(m,sources,now)
     gaps.update(periodic)
     retry=m.get('google_retry_after_utc')
     if retry and utc(retry)>now:
@@ -68,11 +73,11 @@ def periodic_ids(m,sources,now):
     return set()
 
 
-def retry_routes(m,sources,now):
+def retry_routes(m,sources,now,*,gaps_only=False):
     """Narrow retries to unresolved methods. Do not mutate the source catalog."""
     old={h['source_id']:h for h in m['source_health']}
     done={h['url'] for h in m.get('monitor_health',[]) if h['status']!='failed'}
-    periodic=periodic_ids(m,sources,now)
+    periodic=set() if gaps_only else periodic_ids(m,sources,now)
     routes=[]
     for src in sources:
         sid=src['id']

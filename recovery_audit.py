@@ -48,6 +48,7 @@ def finalize(stats,env):
         reason=decision or wake or None,fetch=fetch,commit=env.get('COMMIT_RESULT'),
         publication=publication,publication_step=publish,sha=env.get('COLLECTION_SHA') or None,
         coverage=stats.get('route_change'),new_priority=gained,
+        promotion_check=stats.get('promotion_check'),remaining=stats.get('recheck'),
         new_priority_total=sum(gained.values()) if gained is not None else None)
     return stats
 

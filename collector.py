@@ -623,6 +623,26 @@ def process_listings(db, results, health, retrieved_at):
     db.commit();return out
 
 
+# Ignore standalone relative-age labels only, never dates, prices or limit text.
+HELP_AGE=re.compile(
+    r'^(?:(?:last )?updated:?\s+(?:today|yesterday|just now|(?:about |over |less than )?'
+    r'(?:an?|\d+) (?:minute|hour|day|week|month|year)s? ago)|'
+    r'(?:最終更新[:：]?\s*)?\d+\s*(?:分|時間|日|週間|か月)前に更新)$',re.I)
+
+
+def page_fingerprint(node,raw_text,source,previous):
+    """Migrate old plain hashes in place, storing no page bodies or excerpts."""
+    raw=hashlib.sha256(raw_text.encode()).hexdigest()
+    if source.get('topic')!='ai':
+        return raw,previous!=raw
+    parts=[part for part in node.stripped_strings if not HELP_AGE.fullmatch(part)]
+    body=re.sub(r'\s+',' ',' '.join(parts)).strip()
+    if len(body)<100:
+        body=raw_text
+    content='body1:'+hashlib.sha256(body.encode()).hexdigest()
+    return content,previous not in (raw,content)
+
+
 def snapshot_pages(db, selected, retrieved_at):
     out=[]; health=[]
     for source in selected:
@@ -639,11 +659,12 @@ def snapshot_pages(db, selected, retrieved_at):
                 for n in node.select('script,style,nav,footer,header,button'):n.decompose()
                 text=re.sub(r'\s+',' ',node.get_text(' ',strip=True)).strip()
                 if len(text)<100:raise ValueError('monitor text too short')
-                digest=hashlib.sha256(text.encode()).hexdigest();prev=db.execute('SELECT digest,observed_utc FROM page_snapshots WHERE url=?',(m['url'],)).fetchone()
-                if prev and prev[0]!=digest:
+                prev=db.execute('SELECT digest,observed_utc FROM page_snapshots WHERE url=?',(m['url'],)).fetchone()
+                digest,changed=page_fingerprint(node,text,source,prev[0] if prev else None)
+                if prev and changed:
                     # Change observed between scans; not a confirmed feature change or publication date.
                     link=canonical_url(m['url']);out.append(dict(id=hashlib.sha256((link+digest).encode()).hexdigest()[:24],group=source['group'],topic=source['topic'],source_id=source['id'],source=source['label'],source_role=source['role'],title=m['label']+'：ページ変更を観測（要差分確認）',url=link,publisher=source['label'],description='前回観測 '+prev[1]+' → 今回観測 '+retrieved_at+'。変更内容・発生日は未確定。',published_utc=None,date_jst=None,timestamp_basis='page_change_observed',link_role='monitor_page',first_seen_utc=retrieved_at))
-                db.execute('INSERT OR REPLACE INTO page_snapshots VALUES(?,?,?)',(m['url'],digest,retrieved_at));status['status']='baseline' if not prev else 'changed' if prev[0]!=digest else 'unchanged'
+                db.execute('INSERT OR REPLACE INTO page_snapshots VALUES(?,?,?)',(m['url'],digest,retrieved_at));status['status']='baseline' if not prev else 'changed' if changed else 'unchanged'
             except Exception as e:status.update(status='failed',error=str(e)[:160])
             status['ms']=round((time.perf_counter()-started)*1000,2)
             health.append(status)
@@ -707,7 +728,7 @@ def search_pass(db,selected,health,results,retrieved_at,budget,rotation,*,ordere
     db.commit();return attempted
 
 
-def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=100,search_budget=48,*,refresh=None):
+def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=100,search_budget=48,*,refresh=None,gaps_only=False):
     global NEWS_BLOCKED, NEWS_RETRY_EPOCH, NEWS_LAST, NEWS_429_COUNT
     from work_prepare import noise_reason
     from focus import POLICY
@@ -738,7 +759,7 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
         selected=[s for s in selected if s['id'] in wanted]
         if not selected:
             raise ValueError('No eligible sources in requested subset')
-        selected=rp.retry_routes(previous_pack,selected,datetime.fromisoformat(retrieved_at))
+        selected=rp.retry_routes(previous_pack,selected,datetime.fromisoformat(retrieved_at),gaps_only=gaps_only)
     # Bootstrap v0.2 failures as pending before the first new run.
     for sid in retry_ids:db.execute('INSERT OR IGNORE INTO search_state VALUES (?,?,?,?)',(sid,0,0,1))
     db.commit()
@@ -866,9 +887,9 @@ def build(scoped='all',target_date=None,root=PATH_ROOT,workers=7,enrich_limit=10
     now=datetime.fromisoformat(retrieved_at)
     state['pass_kind']=run_scope
     state['refresh_ids']=sorted(wanted)
-    state['final_scan']=bool(previous_pack.get('final_scan') or (refresh and now.astimezone(JST).hour>=15))
+    state['final_scan']=bool(previous_pack.get('final_scan') or (refresh and not gaps_only and now.astimezone(JST).hour>=15))
     last=previous_pack.get('last_incremental_utc') or previous_pack.get('generated_at_utc')
-    state['last_incremental_utc']=retrieved_at if not last or now-rp.utc(last)>=timedelta(hours=3) else last
+    state['last_incremental_utc']=retrieved_at if not last or (not gaps_only and now-rp.utc(last)>=timedelta(hours=3)) else last
     state['github_failures']=rp.github_failures(health)
     urgent,gaps=rp.outstanding(state,all_sources)
     state['recheck']={'urgent':len(urgent),'pending':len(gaps)}
@@ -947,6 +968,7 @@ def main():
     args=p.parse_args()
     import recovery_plan as rp
     refresh=None
+    gaps_only=False
     scheduled=os.environ.get('GITHUB_EVENT_NAME')=='schedule' and os.environ.get('SCHEDULE')
     if (scheduled or args.scope=='supplement') and args.date:
         from morning_schedule import choose, discovery_slot
@@ -975,9 +997,13 @@ def main():
                 print('Supplement no longer eligible')
                 return
         if base and args.date==str(expected):
-            wanted=rp.plan(base[0],json.loads((PATH_ROOT/'sources.json').read_text())['sources'],now)
+            gaps_only=rp.late_morning_slot(scheduled,expected,now)
+            if gaps_only:
+                print('Delayed morning slot: only unresolved routes are eligible')
+            wanted=rp.plan(base[0],json.loads((PATH_ROOT/'sources.json').read_text())['sources'],
+                           now,gaps_only=gaps_only)
             if not wanted:
-                obs.decision('no_work_or_cooldown')
+                obs.decision('late_no_gaps_or_cooldown' if gaps_only else 'no_work_or_cooldown')
                 print('No outstanding work, cooldown or duplicate slot')
                 return
             refresh=(*base,wanted)
@@ -1001,7 +1027,7 @@ def main():
         p.error('supplement requires a target date')
     obs.decision('incremental' if refresh else args.scope)
     start=time.perf_counter()
-    state=build(args.scope,args.date,PATH_ROOT,args.workers,args.enrich_limit,max(0,min(80,args.search_budget)),refresh=refresh)
+    state=build(args.scope,args.date,PATH_ROOT,args.workers,args.enrich_limit,max(0,min(80,args.search_budget)),refresh=refresh,gaps_only=gaps_only)
     built=time.perf_counter()
     if refresh:
         # A corrupt rebuild must never become the next baseline.

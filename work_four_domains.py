@@ -372,7 +372,7 @@ def prepared_rows(group, entries, generated, day, context, *, recovery=False, co
             lines.append('GitHub取得成功・対象期間の取得イベントなし（当該エンドポイントのみ）：' + ', '.join(empty))
         if group == AI:
             represented = {m['candidate'].get('url') for m in selected
-                           if focused and policy == POLICY and m['candidate'].get('timestamp_basis') == 'page_change_observed'
+                           if focused and policy in ("focus2", POLICY) and m['candidate'].get('timestamp_basis') == 'page_change_observed'
                            and direct(m['candidate'])}
             lines.extend('ページ監視の補完候補 ' + m['status'] + ' ' + clean(m.get('url'))
                          for m in context.get('monitor_health', [])
