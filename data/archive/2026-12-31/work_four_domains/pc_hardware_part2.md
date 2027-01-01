@@ -1,6 +1,12 @@
-# pc_hardware | 2026-12-31 JST | 2026-12-31T21:35:34+00:00 | 候補のみ
+# pc_hardware | 2026-12-31 JST | 2027-01-01T01:28:25+00:00 | 候補のみ
 ## discovery (174)
 ### pc_technology
+C0184 Frontier Accelerate for Marketplace: How partners grow | partner.microsoft.com | 12/31 06:42 discovery_index | 見出し検索・詳細JSON参照
+C0196 Frost Chill Air: A Practical Addition to Your Living Space | NVIDIA | 12/31 01:13 discovery_index | 見出し検索・詳細JSON参照
+C0156 Functional API | NVIDIA Docs | 12/31 01:27 discovery_index | 見出し検索・詳細JSON参照
+C0129 Funding Calendar - Distributor cash flow | Microsoft Marketplace | 12/31 10:22 discovery_index | 見出し検索・詳細JSON参照
+C0134 FusionSignal | Microsoft Marketplace | 12/31 03:35 discovery_index | 見出し検索・詳細JSON参照
+C0035 Future Visions - Microsoft | Microsoft | 12/31 08:28 discovery_index | 見出し検索・詳細JSON参照
 C0067 Grafana | Microsoft Marketplace | 12/31 10:22 discovery_index | 見出し検索・詳細JSON参照
 C0068 Grafana | Microsoft Marketplace | 12/31 00:24 discovery_index | 見出し検索・詳細JSON参照
 C0105 Grid Revenue Studio - Electricity sales and demand forecasting | Microsoft Marketplace | 12/31 07:24 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:7896dea65194

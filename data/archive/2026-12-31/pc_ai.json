@@ -154,12 +154,12 @@
       "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models",
       "source": "9to5Mac",
       "publisher": "9to5Mac",
-      "description": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button change coming to future iPhone models. more…",
+      "description": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button change coming to future iPhone models.",
       "published_utc": "2026-12-30T15:20:41+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "priority",
       "triage_reason": "スマートフォンへ分類",
       "sources": [
@@ -167,12 +167,15 @@
           "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models",
           "source": "9to5Mac",
           "publisher": "9to5Mac",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T15:20:41+00:00",
           "title": "iOS 27.4 hints at button change on future iPhone models"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T15:20:41+00:00",
+      "article_modified_raw": "2026-12-30T15:20:43+00:00",
+      "enrichment": "article_metadata",
       "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models"
     },
     {
@@ -228,8 +231,8 @@
           "title": "iPhone users now getting new payout from $95 million Siri settlement"
         }
       ],
-      "enrichment": "deferred_host",
-      "enrichment_error": "previous 403 for this host in this run"
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement"
     },
     {
       "id": "6f0b8417974a41e6c8265e51",
@@ -2237,7 +2240,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using Codex Cloud | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T23:27:40+00:00",
+      "published_utc": "2026-12-31T01:22:54+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2250,7 +2253,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T23:27:40+00:00",
+          "published_utc": "2026-12-31T01:22:54+00:00",
           "title": "Using Codex Cloud | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -2412,6 +2415,32 @@
       ]
     },
     {
+      "id": "394451f198a5a601d6474f8e",
+      "topic": "ai",
+      "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uWFdBM1hqMnAwZXRjbjNHQWE1OVlTblJNeDFwV1NMSE1aUVQtTVRnSFVhVVFLY0VEY1NkTGZKazd5anpyekNablpKdjdqbGpZY3JndkY1NUtQRHY1TFlxNS0wb1NOUkNXdUw4dXJJUEc?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Plugins in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T03:44:41+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uWFdBM1hqMnAwZXRjbjNHQWE1OVlTblJNeDFwV1NMSE1aUVQtTVRnSFVhVVFLY0VEY1NkTGZKazd5anpyekNablpKdjdqbGpZY3JndkY1NUtQRHY1TFlxNS0wb1NOUkNXdUw4dXJJUEc?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T03:44:41+00:00",
+          "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "5d9b1a2eb847029fb3782013",
       "topic": "pc",
       "title": "Widespread Optical Communication Component Shortages Drive Up 1.6T Optical Transceiver Costs, Setting Stage for Price Hikes on Next-Generation Products, Says TrendForce - TrendForce",
@@ -2490,32 +2519,6 @@
       ]
     },
     {
-      "id": "8f37cc3c1d62fc300e380ea2",
-      "topic": "ai",
-      "title": "Finances in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YeDlKNVRweTU4WVVHUlBNM0JNQTJ3TEs0Zi1QcWNUSTBzSXlKSnlEd1dsUTI2bUNqc1ZFV2ZTYzV3bVY4SmdOMnZqRTQxR1hUVGp4d3Z3TkpNSWhRQ0FUUlM0WVVsY1lkenFoNkpHczFZUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Finances in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:55:14+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YeDlKNVRweTU4WVVHUlBNM0JNQTJ3TEs0Zi1QcWNUSTBzSXlKSnlEd1dsUTI2bUNqc1ZFV2ZTYzV3bVY4SmdOMnZqRTQxR1hUVGp4d3Z3TkpNSWhRQ0FUUlM0WVVsY1lkenFoNkpHczFZUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:55:14+00:00",
-          "title": "Finances in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "a9c27f13681567df7031c2d7",
       "topic": "pc",
       "title": "Grafana - Microsoft Marketplace",
@@ -2575,7 +2578,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:19:20+00:00",
+      "published_utc": "2026-12-31T00:20:12+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2588,7 +2591,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:19:20+00:00",
+          "published_utc": "2026-12-31T00:20:12+00:00",
           "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -2828,14 +2831,14 @@
       ]
     },
     {
-      "id": "448685747aae3757426adc99",
+      "id": "85ebfc0e74ed4fb58533450c",
       "topic": "ai",
-      "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
+      "title": "Using ChatGPT in Viber - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRURBMTk0YkRwYzJ5VldPTGZXTGlFMEFDX244bFd4M3hIV1Z0YXFEN3ZWdWdXX29WX0lpVUxKQktBOVlRMFNEdEVMZkVRN194R2ZsQWdaMlRmVGstTVY2V2xwY0JzMk9rTnFnM3hTajFITmtmbmc?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Rosalind Academic Plan | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T11:21:58+00:00",
+      "description": "Using ChatGPT in Viber OpenAI Help Center",
+      "published_utc": "2026-12-31T01:29:19+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2844,12 +2847,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRURBMTk0YkRwYzJ5VldPTGZXTGlFMEFDX244bFd4M3hIV1Z0YXFEN3ZWdWdXX29WX0lpVUxKQktBOVlRMFNEdEVMZkVRN194R2ZsQWdaMlRmVGstTVY2V2xwY0JzMk9rTnFnM3hTajFITmtmbmc?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T11:21:58+00:00",
-          "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-31T01:29:19+00:00",
+          "title": "Using ChatGPT in Viber - OpenAI Help Center"
         }
       ]
     },
@@ -2991,7 +2994,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Advanced Account Security | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T19:51:59+00:00",
+      "published_utc": "2026-12-31T00:54:36+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3004,7 +3007,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T19:51:59+00:00",
+          "published_utc": "2026-12-31T00:54:36+00:00",
           "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3069,7 +3072,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T01:03:33+00:00",
+      "published_utc": "2026-12-31T01:05:17+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3082,7 +3085,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T01:03:33+00:00",
+          "published_utc": "2026-12-31T01:05:17+00:00",
           "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3136,32 +3139,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T03:21:58+00:00",
           "title": "NVIDIA’s Financing Loop Is under Pressure from Both Ends - TrendForce"
-        }
-      ]
-    },
-    {
-      "id": "6d7a0d7fc55fac911b8fdcb4",
-      "topic": "ai",
-      "title": "Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using OpenAI models in Cursor | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T13:57:46+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T13:57:46+00:00",
-          "title": "Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -3296,6 +3273,32 @@
       ]
     },
     {
+      "id": "8c92c2e90fd79609846d9b7e",
+      "topic": "ai",
+      "title": "Getting started with ChatGPT - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iVThRTldUWG83WkRXQkhPS3YxY3BieXkwUVhpaGdJNDRHWkE5Y1Z1b0d5ZjdUNUo1dWRWWTNrb3NqUDhTVXoteDg0dUdOMVhFQ3hoZHVyNGtfSlVZS0dyR18yWDQxVmVpd0xyclBkMU9wMUc4WTBra2VFSXRSQQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Getting started with ChatGPT OpenAI Help Center",
+      "published_utc": "2026-12-30T23:37:23+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iVThRTldUWG83WkRXQkhPS3YxY3BieXkwUVhpaGdJNDRHWkE5Y1Z1b0d5ZjdUNUo1dWRWWTNrb3NqUDhTVXoteDg0dUdOMVhFQ3hoZHVyNGtfSlVZS0dyR18yWDQxVmVpd0xyclBkMU9wMUc4WTBra2VFSXRSQQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T23:37:23+00:00",
+          "title": "Getting started with ChatGPT - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "5df473880cecfc384c00be0c",
       "topic": "pc",
       "title": "Developer technologies - Microsoft Q&A - Microsoft",
@@ -3329,7 +3332,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Free referral campaign | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T15:13:01+00:00",
+      "published_utc": "2026-12-30T21:16:52+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3342,7 +3345,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T15:13:01+00:00",
+          "published_utc": "2026-12-30T21:16:52+00:00",
           "title": "ChatGPT Free referral campaign | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3407,7 +3410,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:11:11+00:00",
+      "published_utc": "2026-12-31T01:14:54+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3420,7 +3423,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:11:11+00:00",
+          "published_utc": "2026-12-31T01:14:54+00:00",
           "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3589,7 +3592,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:35:34+00:00",
+      "published_utc": "2026-12-31T01:12:59+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3602,7 +3605,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:35:34+00:00",
+          "published_utc": "2026-12-31T01:12:59+00:00",
           "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3615,7 +3618,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T23:09:02+00:00",
+      "published_utc": "2026-12-31T01:10:56+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3628,7 +3631,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T23:09:02+00:00",
+          "published_utc": "2026-12-31T01:10:56+00:00",
           "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3641,7 +3644,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:05:14+00:00",
+      "published_utc": "2026-12-31T01:10:56+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3654,7 +3657,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:05:14+00:00",
+          "published_utc": "2026-12-31T01:10:56+00:00",
           "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3864,58 +3867,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T00:41:56+00:00",
           "title": "Codex workload identity federation - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "a64e3e16707afaaf6da9c503",
-      "topic": "ai",
-      "title": "Using OneNote in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUVMbm9LNVZBd3ZWZEpGU2l6c1FTRFJwZDNPNTZ6b2dNU1JmdlA3NDBpWEdPWHhVSHJlNlJiYS1tWXpFajdNSTRfY2l5Yl95b2lpbW5hSjVEajBwNzdORndVeC1ybzhWdnpMMnJ4czhUa1ZoVmdCb0E5Ynh0SnhKRkQzeElGZw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using OneNote in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T13:16:34+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUVMbm9LNVZBd3ZWZEpGU2l6c1FTRFJwZDNPNTZ6b2dNU1JmdlA3NDBpWEdPWHhVSHJlNlJiYS1tWXpFajdNSTRfY2l5Yl95b2lpbW5hSjVEajBwNzdORndVeC1ybzhWdnpMMnJ4czhUa1ZoVmdCb0E5Ynh0SnhKRkQzeElGZw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T13:16:34+00:00",
-          "title": "Using OneNote in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "1b5e0407568a1686dcbf0050",
-      "topic": "ai",
-      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T03:38:24+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T03:38:24+00:00",
-          "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -4572,32 +4523,6 @@
       ]
     },
     {
-      "id": "f2aae80c0f1cb0bf764c688a",
-      "topic": "ai",
-      "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1hHNjVQSVlGN3FMWmI2bXRNX2Vvc3B0cGwyRUFwRExxemV5VUxWTFJQMlo3T0xRZTRNaTBLRXF4dHNLVUYtUTYxWmd2QTNrcjZicWt3a0lPRDQ2YW1uRGxJbWE5OGJtNEFWUFNKVEtyaEtRMEJSa2ZQejJqNnZDdkZMSGZsOWpDWEpCQQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:56:14+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd1hHNjVQSVlGN3FMWmI2bXRNX2Vvc3B0cGwyRUFwRExxemV5VUxWTFJQMlo3T0xRZTRNaTBLRXF4dHNLVUYtUTYxWmd2QTNrcjZicWt3a0lPRDQ2YW1uRGxJbWE5OGJtNEFWUFNKVEtyaEtRMEJSa2ZQejJqNnZDdkZMSGZsOWpDWEpCQQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:56:14+00:00",
-          "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "b1d3405625709c7706302800",
       "topic": "ai",
       "title": "Kimi K3.2 Flash vs Qwen3.5 122B A10B - Release Intelligence, Performance & Price Comparison - Artificial Analysis",
@@ -4813,7 +4738,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Back to School offer for students | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:53:01+00:00",
+      "published_utc": "2026-12-31T00:55:35+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4826,7 +4751,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:53:01+00:00",
+          "published_utc": "2026-12-31T00:55:35+00:00",
           "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -4962,6 +4887,32 @@
       ]
     },
     {
+      "id": "57ec77d9806bab4a1d9f3c86",
+      "topic": "ai",
+      "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Managing ChatGPT Sites for your workspace | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-30T22:42:48+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T22:42:48+00:00",
+          "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "635d8b79d3055feaf5937fa9",
       "topic": "pc",
       "title": "Setting up third-party tools — ROCgdb 16.3 Documentation - ROCm Docs",
@@ -5036,32 +4987,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T17:23:09+00:00",
           "title": "Compute Window Planner - Fabric capacity - Microsoft Marketplace"
-        }
-      ]
-    },
-    {
-      "id": "dafc70bb0829afcea6e915eb",
-      "topic": "ai",
-      "title": "Token-based billing for ChatGPT Enterprise | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzJQcUlBZzdmb3UwQWkzX1NWb0trUjlCbFlhQk53R3dmNWJJX0lCRlltc3NqMHVYNGtDbERQeXZURHdaelFzN25yS1VtNWtPdUhfVEZaejBlUmRvOENqdUZkblZad3FLeHlGN0NPMjk5RHFEOVVranViOUk2ck9pSEJpMEZ6SEl5aXo3MHlHcU4?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Token-based billing for ChatGPT Enterprise | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T01:33:43+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzJQcUlBZzdmb3UwQWkzX1NWb0trUjlCbFlhQk53R3dmNWJJX0lCRlltc3NqMHVYNGtDbERQeXZURHdaelFzN25yS1VtNWtPdUhfVEZaejBlUmRvOENqdUZkblZad3FLeHlGN0NPMjk5RHFEOVVranViOUk2ck9pSEJpMEZ6SEl5aXo3MHlHcU4?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T01:33:43+00:00",
-          "title": "Token-based billing for ChatGPT Enterprise | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5323,6 +5248,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T01:22:02+00:00",
           "title": "Funding Calendar - Distributor cash flow - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "a3bf63ac8b9552e515f7dd2d",
+      "topic": "ai",
+      "title": "OpenAI Daybreak: Set up access for your team - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVpjVTlxSWp4Z1BzZnpHMzhGT3BRWEdYTTlCVTBlc0NqeXBobzd1d2RFREZxZ3FnQ0RHRlRSZmZWc3FaUFg0Ulp4RV9aWHJqWUlUenRKMmN4VGphM20wZGpReWxUcWdwRE13dGQtcFVEV1RJSVRzRjBYYzVwLVhUSExFcW4wUl9QbFpmSHc1aUIxUQ?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "OpenAI Daybreak: Set up access for your team OpenAI Help Center",
+      "published_utc": "2026-12-31T01:05:55+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVpjVTlxSWp4Z1BzZnpHMzhGT3BRWEdYTTlCVTBlc0NqeXBobzd1d2RFREZxZ3FnQ0RHRlRSZmZWc3FaUFg0Ulp4RV9aWHJqWUlUenRKMmN4VGphM20wZGpReWxUcWdwRE13dGQtcFVEV1RJSVRzRjBYYzVwLVhUSExFcW4wUl9QbFpmSHc1aUIxUQ?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T01:05:55+00:00",
+          "title": "OpenAI Daybreak: Set up access for your team - OpenAI Help Center"
         }
       ]
     },
@@ -5729,7 +5680,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "End of Intel Mac support for ChatGPT and Codex OpenAI Help Center",
-      "published_utc": "2026-12-31T00:18:55+00:00",
+      "published_utc": "2026-12-31T01:14:54+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5742,7 +5693,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:18:55+00:00",
+          "published_utc": "2026-12-31T01:14:54+00:00",
           "title": "End of Intel Mac support for ChatGPT and Codex - OpenAI Help Center"
         }
       ]
@@ -5823,6 +5774,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T17:12:03+00:00",
           "title": "Call Quality Triage for Teams meeting quality - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "b36e0d1cc67c6f8ff7e024a3",
+      "topic": "ai",
+      "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T05:02:46+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T05:02:46+00:00",
+          "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -6031,6 +6008,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T08:01:04+00:00",
           "title": "Plainid - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "f1762d4218fb1abf882c4f2d",
+      "topic": "ai",
+      "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
+      "source": "OpenAI",
+      "publisher": "OpenAI Help Center",
+      "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T00:44:39+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
+          "source": "OpenAI",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T00:44:39+00:00",
+          "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -6534,6 +6537,32 @@
       ]
     },
     {
+      "id": "118e6065a7eee9c16cb5c32b",
+      "topic": "ai",
+      "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T00:06:14+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSHdwbU1oc3pOYzR6ZGFfTEg3R2FUNW1ENnBVa1M4bGxiS2dUNk1RRTZyenUydlRnU2laRktXT0N3am5BalkxeVh6OWdTSlh0VFdlMURZRm1LbkhaT01TUFByMUk5MUdxUkFNU2ZxS25teFdwMVB0TUFtTXB0S3Y4akFuV3RqRFoyREdMcHlBT3hONzVQb000eVVCdGU?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T00:06:14+00:00",
+          "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "7e045946f362eb0fe0e95879",
       "topic": "ai",
       "title": "Antigravity CLI vs Perplexity CLI: Coding Agent Comparison - Artificial Analysis",
@@ -6660,6 +6689,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T13:10:52+00:00",
           "title": "Claude Opus 5.6 vs. NVIDIA Nemotron Nano 9B V2：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "d0c0ec234826a1932c81a8ab",
+      "topic": "ai",
+      "title": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnllalluSm9ZaDQwX0QzcTh6WGMzM18xbkFOUUZHVUtHNFp0aHZ4MVpFUkdfNFRGeVVwb2JNQTJWS1htTVJnZHVtOUgycVhSQmtKSE5PTFZIMmRrakxOeXhiaWpLQ1Q5RlVqdlNtWW9aNVpkTExsWDU3eWdTNnZubzlHejh4T1hVZWluUjRDczNRN2FuUE0waFFid0Qxdw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T00:32:13+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdnllalluSm9ZaDQwX0QzcTh6WGMzM18xbkFOUUZHVUtHNFp0aHZ4MVpFUkdfNFRGeVVwb2JNQTJWS1htTVJnZHVtOUgycVhSQmtKSE5PTFZIMmRrakxOeXhiaWpLQ1Q5RlVqdlNtWW9aNVpkTExsWDU3eWdTNnZubzlHejh4T1hVZWluUjRDczNRN2FuUE0waFFid0Qxdw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T00:32:13+00:00",
+          "title": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -6879,7 +6934,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:38:24+00:00",
+      "published_utc": "2026-12-31T00:38:14+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6892,7 +6947,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:38:24+00:00",
+          "published_utc": "2026-12-31T00:38:14+00:00",
           "title": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -7165,7 +7220,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T13:34:16+00:00",
+      "published_utc": "2026-12-31T02:10:38+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7178,7 +7233,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T13:34:16+00:00",
+          "published_utc": "2026-12-31T02:10:38+00:00",
           "title": "How to apply to OpenWorks and follow up on your application | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -9248,11 +9303,11 @@
     {
       "id": "4522d77c5a42214be7caefa1",
       "topic": "pc",
-      "title": "O que é um ciberataque? Tipos mais comuns, casos reais e como defender sistemas",
+      "title": "O que é um ciberataque? Tipos mais comuns, casos reais e como defender sistemas | TugaTech",
       "url": "https://tugatech.com.pt/t96455-o-que-e-um-ciberataque-tipos-mais-comuns-casos-reais-e-como-defender-sistemas",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Um ciberataque é uma tentativa deliberada de violar, danificar ou interromper sistemas informáticos, redes e dispositivos digitais para roubar dados, praticar fraude financeira, realizar espionagem ou sabotar operações. Com a expansão da cloud, da Internet das Coisas (IoT) e da inteligência artificial, a superfície de ataque cresceu para cidadãos, ",
+      "description": "Um ciberataque é uma tentativa deliberada de violar, danificar ou interromper sistemas informáticos, redes e dispositivos digitais para roubar dados, praticar f",
       "published_utc": "2026-12-30T18:18:10+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -9267,18 +9322,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T18:18:10+00:00",
-          "title": "O que é um ciberataque? Tipos mais comuns, casos reais e como defender sistemas"
+          "title": "O que é um ciberataque? Tipos mais comuns, casos reais e como defender sistemas | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "6ede18b057d66eb3f3be3017",
       "topic": "pc",
-      "title": "Área de clientes da Endesa volta a estar acessível em Portugal após ataque informático",
+      "title": "Área de clientes da Endesa volta a estar acessível em Portugal após ataque informático | TugaTech",
       "url": "https://tugatech.com.pt/t96456-area-de-clientes-da-endesa-volta-a-estar-acessivel-em-portugal-apos-ataque-informatico",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A área de clientes da Endesa já se encontra novamente acessível em Portugal, depois de o serviço ter ficado fora de operação nos últimos dias na sequência de um ataque informático. Os clientes podem agora regressar ao portal digital da Endesa e à respetiva aplicação móvel para gerir os seus contratos de energia.",
+      "description": "A área de clientes da Endesa já se encontra novamente acessível em Portugal, depois de o serviço ter ficado fora de operação nos últimos dias na sequência de um",
       "published_utc": "2026-12-30T18:28:08+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -9293,18 +9352,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T18:28:08+00:00",
-          "title": "Área de clientes da Endesa volta a estar acessível em Portugal após ataque informático"
+          "title": "Área de clientes da Endesa volta a estar acessível em Portugal após ataque informático | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "2bf3be9eebb30cc0743ef71c",
       "topic": "pc",
-      "title": "EasySMX X05 Pro: comando sem fios silencioso é uma oportunidade para PC e Switch",
+      "title": "EasySMX X05 Pro: comando sem fios silencioso é uma oportunidade para PC e Switch | TugaTech",
       "url": "https://tugatech.com.pt/t96457-easysmx-x05-pro-comando-sem-fios-silencioso-e-uma-oportunidade-para-pc-e-switch",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Quem costuma jogar à noite sabe bem como o ruído constante dos cliques num comando convencional pode incomodar a família, os colegas de casa ou até os vizinhos. O EasySMX X05 Pro, na sua versão em branco, surge precisamente para responder a este desafio, uma vez que combina uma construção focada no silêncio com componentes pensados para precisão e ",
+      "description": "Quem costuma jogar à noite sabe bem como o ruído constante dos cliques num comando convencional pode incomodar a família, os colegas de casa ou até os vizinhos.",
       "published_utc": "2026-12-30T18:26:08+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -9319,18 +9382,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T18:26:08+00:00",
-          "title": "EasySMX X05 Pro: comando sem fios silencioso é uma oportunidade para PC e Switch"
+          "title": "EasySMX X05 Pro: comando sem fios silencioso é uma oportunidade para PC e Switch | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "af445177eee614a5f18c1bb4",
       "topic": "pc",
-      "title": "Painéis solares batem turbinas eólicas em casa nos custos por kW e no espaço exigido",
+      "title": "Painéis solares batem turbinas eólicas em casa nos custos por kW e no espaço exigido | TugaTech",
       "url": "https://tugatech.com.pt/t96458-paineis-solares-batem-turbinas-eolicas-em-casa-nos-custos-por-kw-e-no-espaco-exigido",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Os painéis solares fotovoltaicos são a opção mais prática face às turbinas eólicas domésticas para a maioria das habitações urbanas e suburbanas. Segundo o guia do Departamento de Energia dos EUA, a energia solar exige muito menos espaço, enfrenta menos entraves de licenciamento e custa menos por kW instalado.",
+      "description": "Os painéis solares fotovoltaicos são a opção mais prática face às turbinas eólicas domésticas para a maioria das habitações urbanas e suburbanas. Segundo o guia",
       "published_utc": "2026-12-30T22:17:15+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -9345,18 +9412,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T22:17:15+00:00",
-          "title": "Painéis solares batem turbinas eólicas em casa nos custos por kW e no espaço exigido"
+          "title": "Painéis solares batem turbinas eólicas em casa nos custos por kW e no espaço exigido | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "939036522e8ae6fd3db7faa7",
       "topic": "pc",
-      "title": "Apple Maps já permite explorar em 3D os cenários da série de Harry Potter da HBO",
+      "title": "Apple Maps já permite explorar em 3D os cenários da série de Harry Potter da HBO | TugaTech",
       "url": "https://tugatech.com.pt/t96459-apple-maps-ja-permite-explorar-em-3d-os-cenarios-da-serie-de-harry-potter-da-hbo",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Os cenários físicos construídos para a série de Harry Potter da HBO já podem ser vistos nas imagens de satélite do Apple Maps. A dimensão das estruturas erguidas nos estúdios da Warner Bros. em Leavesden, no Reino Unido, deixa visível o que aparenta ser a entrada da escola de magia de Hogwarts.",
+      "description": "Os cenários físicos construídos para a série de Harry Potter da HBO já podem ser vistos nas imagens de satélite do Apple Maps. A dimensão das estruturas erguida",
       "published_utc": "2026-12-30T22:18:16+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -9371,18 +9442,22 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T22:18:16+00:00",
-          "title": "Apple Maps já permite explorar em 3D os cenários da série de Harry Potter da HBO"
+          "title": "Apple Maps já permite explorar em 3D os cenários da série de Harry Potter da HBO | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "e493fab52ed8295ea8703968",
       "topic": "pc",
-      "title": "Samsung Notes 4.4.51.10 esconde 14 ações de IA para gerir pastas e editar notas",
+      "title": "Samsung Notes 4.4.51.10 esconde 14 ações de IA para gerir pastas e editar notas | TugaTech",
       "url": "https://tugatech.com.pt/t96460-samsung-notes-4-4-51-10-esconde-14-acoes-de-ia-para-gerir-pastas-e-editar-notas",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O código da versão 4.4.51.10 do Samsung Notes esconde 14 ações estruturadas que podem permitir a assistentes de IA gerir pastas e editar notas. Segundo a análise avançada pelo SammyGuru, a compilação ainda inédita abre caminho a comandos de automação hoje ausentes, embora sem confirmação oficial de chegada ao público.",
+      "description": "O código da versão 4.4.51.10 do Samsung Notes esconde 14 ações estruturadas que podem permitir a assistentes de IA gerir pastas e editar notas. Segundo a anális",
       "published_utc": "2026-12-30T22:26:06+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -9397,9 +9472,13 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-30T22:26:06+00:00",
-          "title": "Samsung Notes 4.4.51.10 esconde 14 ações de IA para gerir pastas e editar notas"
+          "title": "Samsung Notes 4.4.51.10 esconde 14 ações de IA para gerir pastas e editar notas | TugaTech"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "5bb8dbeb12ff65127ef095d2",
@@ -10552,16 +10631,16 @@
     {
       "id": "4cd8a55655ff8597867d0b3e",
       "topic": "pc",
-      "title": "Hogwarts Legacy: Fan-Mod ArcaneMP bietet Multiplayer für bis zu 1.024 Spieler",
+      "title": "Hogwarts Legacy: Fan-Mod ArcaneMP bietet Multiplayer für bis zu 1.024 Spieler",
       "url": "https://www.computerbase.de/news/gaming/hogwarts-legacy-fan-mod-arcanemp-bietet-multiplayer-fuer-bis-zu-1-024-spieler.101041",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Gemeinsam die Ländereien rund um Hogwarts erkunden, auf Besen durch die schottischen Highlands fliegen oder sich ein Zauberduell liefern: Was Avalanche Software in Hogwarts Legacy nicht vorgesehen hat, haben Fans dem Rollenspiel nachträglich beigebracht.",
+      "description": "Die kostenlose Mod ArcaneMP erweitert Hogwarts Legacy um einen Multiplayer-Modus für bis zu 1.024 Spieler pro Server.",
       "published_utc": "2026-12-30T19:58:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10569,11 +10648,15 @@
           "url": "https://www.computerbase.de/news/gaming/hogwarts-legacy-fan-mod-arcanemp-bietet-multiplayer-fuer-bis-zu-1-024-spieler.101041",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T19:58:00+00:00",
-          "title": "Hogwarts Legacy: Fan-Mod ArcaneMP bietet Multiplayer für bis zu 1.024 Spieler"
+          "title": "Hogwarts Legacy: Fan-Mod ArcaneMP bietet Multiplayer für bis zu 1.024 Spieler"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T20:58:00+01:00",
+      "article_modified_raw": "2026-12-30T20:58:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "0214d5ac62db89897a30d3c5",
@@ -10582,12 +10665,12 @@
       "url": "https://www.computerbase.de/news/gaming/mod-des-jahres-2026-half-life-mods-belegen-alle-drei-podiumsplaetze.101044",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Aus rund 5.700 nominierten Projekten haben die Nutzer von ModDB mit knapp 57.500 Stimmen die beliebtesten Modifikationen des Jahres 2026 gewählt. Bei der mittlerweile 25. Auflage des Wettbewerbs geht das gesamte Siegerpodest an Mods für die 1998 und 2004 erschienenen Shooter Half-Life und Half-Life 2.",
+      "description": "Sechs der zehn beliebtesten Mods des Jahres auf ModDB basieren auf Half-Life oder Half-Life 2. Den ersten Platz belegt Reprocessing.",
       "published_utc": "2026-12-30T19:41:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10595,11 +10678,15 @@
           "url": "https://www.computerbase.de/news/gaming/mod-des-jahres-2026-half-life-mods-belegen-alle-drei-podiumsplaetze.101044",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T19:41:00+00:00",
           "title": "Mod des Jahres 2026: Half-Life-Mods belegen alle drei Podiumsplätze"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T20:41:00+01:00",
+      "article_modified_raw": "2026-12-30T20:41:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7481df8c1d5d4cc3f5076dd9",
@@ -10608,12 +10695,12 @@
       "url": "https://www.computerbase.de/news/gaming/spiele-im-januar-titan-quest-ii-wird-fertig-und-el-presidente-versetzt-berge.100973",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Nach den Weihnachtsferien nimmt die Spielebranche im Januar wieder Fahrt auf. Mehr als 30 relevante Veröffentlichungen stehen im ersten Monat des neuen Jahres an. Neben Fortsetzungen von Titan Quest und Tropico finden sich auch einige Spieleklassiker aus den Neunzigern im Release-Kalender wieder.",
+      "description": "Titan Quest II verlässt den Early Access, El Presidente kehrt zurück und rund 128.000 Steam-Nutzer fiebern Witchbrook entgegen.",
       "published_utc": "2026-12-31T07:30:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10621,11 +10708,15 @@
           "url": "https://www.computerbase.de/news/gaming/spiele-im-januar-titan-quest-ii-wird-fertig-und-el-presidente-versetzt-berge.100973",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T07:30:00+00:00",
           "title": "Spiele im Januar: Witchbrook hängt Tropico und Warhammer auf Steam ab"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T08:30:00+01:00",
+      "article_modified_raw": "2026-12-31T08:30:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "35142d48b249ea6b716f4816",
@@ -10634,12 +10725,12 @@
       "url": "https://www.computerbase.de/news/gaming/warhammer-40k-dark-heresy-ketzerei-muss-ein-paar-wochen-laenger-warten.101048",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "Ketzerei muss noch ein wenig länger auf eine gerechte Strafe warten. Owlcat Games schiebt Warhammer 40K: Dark Heresy ein paar Wochen weiter in die Zukunft. Dass die Entwickler Feinschliff priorisieren, wird mit ihrem letzten DLC zu tun haben.",
+      "description": "Ketzerei muss noch ein wenig länger auf eine gerechte Strafe warten. Owlcat Games verschiebt Warhammer 40K: Dark Heresy um ein paar Wochen.",
       "published_utc": "2026-12-31T12:28:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10647,11 +10738,15 @@
           "url": "https://www.computerbase.de/news/gaming/warhammer-40k-dark-heresy-ketzerei-muss-ein-paar-wochen-laenger-warten.101048",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T12:28:00+00:00",
           "title": "Warhammer 40K: Dark Heresy: Ketzerei muss ein paar Wochen länger warten"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T13:28:00+01:00",
+      "article_modified_raw": "2026-12-31T13:28:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f4a3a12255103c267efa16ee",
@@ -10660,12 +10755,12 @@
       "url": "https://www.computerbase.de/news/prozessoren/medusa-point-amds-44-thread-monster-kommt-zur-ces.101042",
       "source": "ComputerBase",
       "publisher": "ComputerBase",
-      "description": "AMD wird auf der CES neue Prozessoren für Notebooks enthüllen, so viel steht schon fest. Erwartet werden die ersten Zen-6-APUs namens Medusa Point, die aller Voraussicht nach als Ryzen AI 500 vermarktet werden. Ein Partner deutet nun an, dass darunter auch das Flaggschiff mit 22 Kernen und 44 Threads sein wird.",
+      "description": "Ein Partner deutet mit einem Teaser an, dass AMD zur CES 2027 auch die größte Ausführung der APU-Serie Medusa Point vorstellen wird.",
       "published_utc": "2026-12-30T16:26:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -10673,11 +10768,15 @@
           "url": "https://www.computerbase.de/news/prozessoren/medusa-point-amds-44-thread-monster-kommt-zur-ces.101042",
           "source": "ComputerBase",
           "publisher": "ComputerBase",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T16:26:00+00:00",
           "title": "Medusa Point: AMDs 44-Thread-Monster kommt zur CES"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T17:26:00+01:00",
+      "article_modified_raw": "2026-12-30T17:26:00+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "f97bd5ab05956d9b65e65d3b",
@@ -11363,7 +11462,7 @@
       "url": "https://www.techpowerup.com/354975/chosfox-teases-geonix-plus-50-wireless-mechanical-keyboard-with-unorthodox-ortholinear-and-row-staggered-layouts",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Chosfox, the maker of the Geonix keyboard, which was arguably one of the keyboards that helped kickstart interest in modern 40% and ortholinear keyboards, has just confirmed that it will launch the Geonix Plus, a new, larger version of the original Geonix. Much like it has done with the Geonix...",
+      "description": "Chosfox, the maker of the Geonix keyboard, which was arguably one of the keyboards that helped kickstart interest in modern 40% and ortholinear keyboards, has just confirmed that it will launch the Geonix Plus, a new, larger version of the original Geonix. Much like it has done with the Geonix Rev 2.5 and its Init40 counterpart, Chosfox has confirm",
       "published_utc": "2026-12-30T18:24:30+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -11393,7 +11492,7 @@
       "url": "https://www.techpowerup.com/356264/steam-winter-sale-saw-baldurs-gate-3-top-usd-3-6-million-in-revenue",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Steam's seasonal sale events have been a mainstay for gamers from all walks of life, but especially those looking to catch up on yesteryear's hottest games without paying full price. According to recent data by Alinea Analytics, the popularity of the Steam Winter Sale 2026 meant that Baldur's...",
+      "description": "Steam's seasonal sale events have been a mainstay for gamers from all walks of life, but especially those looking to catch up on yesteryear's hottest games without paying full price. According to recent data by Alinea Analytics , the popularity of the Steam Winter Sale 2026 meant that Baldur's Gate 3, a game that released out of early access on Ste",
       "published_utc": "2026-12-30T15:51:03+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -11423,7 +11522,7 @@
       "url": "https://www.techpowerup.com/356265/crimson-desert-was-steams-top-grossing-new-game-for-2026",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "2026 has been a busy year for game releases, with hits like Pragmata, Forza Horizon 6, 007 First Light, and Subnautica 2, to name but a few. However, it seems as though Crimson Desert has come out on top, according to data from GameSensor. It is estimated that Crimson Desert sold an estimated 5.7...",
+      "description": "2026 has been a busy year for game releases, with hits like Pragmata, Forza Horizon 6, 007 First Light, and Subnautica 2, to name but a few. However, it seems as though Crimson Desert has come out on top, according to data from GameSensor . It is estimated that Crimson Desert sold an estimated 5.7 million copies and earned $330 million in Steam rev",
       "published_utc": "2026-12-30T17:35:18+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -11483,7 +11582,7 @@
       "url": "https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "While recent reports out of Sony suggest that the console maker is in no rush to release the PS6, it appears as though hardware testing for the upcoming gaming console generation is proceeding at an expected rate anyway. According to users on the AnandTech forum, new AMD driver versions make...",
+      "description": "While recent reports out of Sony suggest that the console maker is in no rush to release the PS6 , it appears as though hardware testing for the upcoming gaming console generation is proceeding at an expected rate anyway. According to users on the AnandTech forum, new AMD driver versions make mention of several new AMD APUs, some of which are thoug",
       "published_utc": "2026-12-30T18:59:17+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -11513,7 +11612,7 @@
       "url": "https://www.techpowerup.com/356272/open-source-nvidia-nouveau-drivers-on-linux-reach-60-performance-parity-with-proprietary-counterparts",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "One of the pain-points for NVIDIA users on Linux is the lack of open-source drivers, which prevents drivers from being packaged directly in the Linux kernel like AMD and Intel's Mesa drivers are. This situation has prompted the creation of NVIDIA Nouveau and NVK open-source drivers, which seek to...",
+      "description": "One of the pain-points for NVIDIA users on Linux is the lack of open-source drivers, which prevents drivers from being packaged directly in the Linux kernel like AMD and Intel's Mesa drivers are. This situation has prompted the creation of NVIDIA Nouveau and NVK open-source drivers, which seek to act as an alternative to the source NVIDIA driver st",
       "published_utc": "2026-12-30T20:25:17+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "source_feed_published",
@@ -12149,16 +12248,16 @@
     {
       "id": "cee96987360ec49ceec5506b",
       "topic": "pc",
-      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
+      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
+      "description": "A South Korean government data center incidentally caught fire around the same time.",
       "published_utc": "2026-12-31T12:44:28+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12166,25 +12265,29 @@
           "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T12:44:28+00:00",
-          "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China"
+          "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T12:44:28+00:00",
+      "article_modified_raw": "2026-12-31T12:44:28+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "ef4381783a0e3f6e83ede41b",
       "topic": "pc",
-      "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter",
+      "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design",
       "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "3D printer maker Bambu Lab is crowing about its successful Let’s Make It Fund drone race. Aerospace engineer Ben Biggs won the event with his Blackbird drone achieving a top speed of 727.4 km/h (451 mph) in a two-way average race.",
+      "description": "There’s fierce rivalry between the top drone speed record breakers, with the Blackbird design triumphing over the Peregreen model this time.",
       "published_utc": "2026-12-30T17:09:48+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12192,25 +12295,29 @@
           "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T17:09:48+00:00",
-          "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter"
+          "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T17:09:48+00:00",
+      "article_modified_raw": "2026-12-30T17:09:48+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3124c9dcf82754ce331de139",
       "topic": "pc",
-      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+      "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips — increasingly common scheme gives front companies financing and political backing to buy substantial quantity of AI chips",
       "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
+      "description": "Chinese authorities view U.S. export controls as ‘extraterritorial overreach.’",
       "published_utc": "2026-12-30T17:45:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -12218,51 +12325,59 @@
           "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T17:45:00+00:00",
-          "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips"
+          "title": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips — increasingly common scheme gives front companies financing and political backing to buy substantial quantity of AI chips"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T17:45:00+00:00",
+      "article_modified_raw": "2026-12-30T18:30:31+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "20bfdf4ec54821ca39b3e425",
       "topic": "pc",
-      "title": "Silver smuggling seizures surge 7X in Hong Kong",
+      "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Hong Kong customers seize more smuggled silver than ever, but final customers for this metail are unclear.",
+      "description": "Demand from electronics or power industries, or attempt to smuggle precious metal?",
       "published_utc": "2026-12-31T12:40:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T12:40:00+00:00",
-          "title": "Silver smuggling seizures surge 7X in Hong Kong"
+          "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T12:40:00+00:00",
+      "article_modified_raw": "2026-12-31T12:40:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "c4fa52ede3dc82d071dba23c",
       "topic": "pc",
-      "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon",
+      "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon — lunar satellite constellation would connect to Starlink using optical links",
       "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
+      "description": "The satellites will use optical links to communicate with the Starlink constellation.",
       "published_utc": "2026-12-31T11:00:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12270,11 +12385,15 @@
           "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T11:00:00+00:00",
-          "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon"
+          "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon — lunar satellite constellation would connect to Starlink using optical links"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T11:00:00+00:00",
+      "article_modified_raw": "2026-12-31T11:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b44549e7f5256e1214f4b0c1",
@@ -12309,16 +12428,16 @@
     {
       "id": "c55bd8ea8c4cac759313f866",
       "topic": "pc",
-      "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge",
+      "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds audio and visuals through controller ports at 15,700 checks per second",
       "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A streamer used a glitch in Super Mario Bros. to stage all of Shakespeare’s Hamlet, voices included, with only controller inputs.",
+      "description": "Toad is Polonius in a fully voiced, five-act play that runs 2 hours and 41 minutes.",
       "published_utc": "2026-12-31T11:30:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -12326,11 +12445,15 @@
           "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T11:30:00+00:00",
-          "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge"
+          "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge — ACE glitch feeds audio and visuals through controller ports at 15,700 checks per second"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T11:30:00+00:00",
+      "article_modified_raw": "2026-12-31T11:30:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "43c6b487192536f56a1f7447",

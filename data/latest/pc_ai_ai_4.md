@@ -1,10 +1,14 @@
-# ai / 2026-12-31 / 候補 151–176
+# ai / 2026-12-31 / 候補 151–181
 
+- [Xing4.1-flash：智能、性能与价格分析 - Artificial Analysis](https://news.google.com/rss/articles/CBMiY0FVX3lxTE82T0N2YTZ6RjlBN0VYWlpVMElfTGI0cFhXU3NvYmprTWdNMGg3ZUJYOXFuaURoNndnRXNvenFtNU9xUFhNYUlTNzVLb1MxaER4OGZhODU2RlU2cXlRVHprWHU0QQ?oc=5) — Artificial Analysis｜要確認｜2026-12-30T17:37:31+00:00 UTC｜discovery_index
+- [stl file creation - Artificial Analysis](https://news.google.com/rss/articles/CBMifEFVX3lxTFBVbE9LSTFyckdIb2hwVEtfRzRyRGZNZVU3MmdxVFdQM1FPa29JaHF6Y2lMaFhZZXdvdUdMSVEwUDZpQ195T1FrSnNSSFFQLWxHU01VMUtYTXlnVGVrVWJVTlBZVTFwN1ZZb1F1eWwtRGlPbmxRMmNpSzNtT0Q?oc=5) — Artificial Analysis｜要確認｜2026-12-31T04:58:37+00:00 UTC｜discovery_index
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
 - [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT Plus plan (代替監視)：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b0982c6aa970
+- [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
@@ -22,6 +26,7 @@
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [ChatGPT/Codex usage limits：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 b1569d09984b
 - [Getting started with ChatGPT | OpenAI Help Center](https://help.openai.com/en/articles/12677804-getting-started-with-chatgpt) — OpenAI Help｜要確認｜日時不明 UTC｜unknown
+- [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35
 - [Model Release Notes：ページ変更を観測（要差分確認）](https://help.openai.com/en/articles/9624314-model-release-notes) — OpenAI Help｜要確認｜日時不明 UTC｜observed_change｜同一話題候補 d4e216700c35

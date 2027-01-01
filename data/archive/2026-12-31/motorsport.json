@@ -5081,7 +5081,9 @@
           "published_utc": "2026-12-30T18:00:02+00:00",
           "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "dd582a66f1d789c1bf7efb09",
@@ -5107,7 +5109,9 @@
           "published_utc": "2026-12-30T20:00:04+00:00",
           "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "321cb652156b24b841fcb16f",
@@ -5134,8 +5138,8 @@
           "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs"
         }
       ],
-      "enrichment": "failed",
-      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722"
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "96d6ede8fffb7118118bf2fd",
@@ -5273,7 +5277,9 @@
           "published_utc": "2026-12-31T13:00:03+00:00",
           "title": "Isack Hadjar reveals the lucky charm that never leaves his pre-race routine"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "00d15701b95b3a0904e272f0",
@@ -5327,7 +5333,9 @@
           "published_utc": "2026-12-31T12:24:35+00:00",
           "title": "LEGO’s new F1 collector’s pack puts the whole 2026 grid in one box"
         }
-      ]
+      ],
+      "enrichment": "failed",
+      "enrichment_error": "403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734"
     },
     {
       "id": "602152636f948625c035ab7a",
@@ -5353,7 +5361,9 @@
           "published_utc": "2026-12-31T14:00:04+00:00",
           "title": "Max Verstappen reveals what stopped him from F1 exit in 2026"
         }
-      ]
+      ],
+      "enrichment": "deferred_host",
+      "enrichment_error": "previous 403 for this host in this run"
     },
     {
       "id": "6698969a132e612317626854",

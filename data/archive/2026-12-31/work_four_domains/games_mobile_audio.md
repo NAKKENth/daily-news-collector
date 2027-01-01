@@ -1,5 +1,5 @@
 # games_mobile_audio | 2026-12-31 JST | 対象日と日時不明
-生成 2026-12-31T21:35:34+00:00 / 候補 207件
+生成 2027-01-01T01:28:25+00:00 / 候補 207件
 priority / direct / discovery は調査順。auditは理由付きの再確認枠。最終の重要度と採否はWorkで判断。
 検索索引時刻・ページ変更観測時刻は発表日時ではない。リンクがない行は見出しと媒体で原典を検索。
 原候補・出典・監査理由は games_mobile_audio_audit.json。取得状況と検索補完は coverage.json を確認。
@@ -27,7 +27,7 @@ C0115 KT-R3 Crowdfunding Opens, But It’s Not Just Another Gaming Handheld | Re
 C0120 New Mod Turns the PlayStation Portal Into an Android Handheld | TechPowerUp | 12/31 10:06 feed_published | https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld
 ### smartphones
 C0019 Galaxy Z Fold8が2連覇、価格据え置きのarrows Alpha2が快挙 「スマホ・オブ・ザ・イヤー2026」全配点と講評（1/4 ページ） | ITmedia Mobile | 12/31 10:00 article_metadata | https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html
-C0001 iOS 27.4 hints at button change on future iPhone models | 9to5Mac | 12/31 00:20 feed_published | https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models
+C0001 iOS 27.4 hints at button change on future iPhone models | 9to5Mac | 12/31 00:20 article_metadata | https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models
 C0002 iPhone users now getting new payout from $95 million Siri settlement | 9to5Mac | 12/31 23:25 feed_published | https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement
 C0015 Report: Samsung will unveil the Galaxy S27 series on February 17 | GSMArena | 12/31 01:01 article_metadata | https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php
 C0003 スマートフォンを手首に固定できるリストバンド、磁石で簡単着脱 | AKIBA PC Hotline | 12/31 08:05 article_metadata | https://akiba-pc.watch.impress.co.jp/docs/topic/popular/2163653.html

@@ -2,7 +2,7 @@
 
 - [Galaxy Z Fold8が2連覇、価格据え置きのarrows Alpha2が快挙　「スマホ・オブ・ザ・イヤー2026」全配点と講評（1/4 ページ）](https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html) — ITmedia Mobile｜優先｜2026-12-31T01:00:00+00:00 UTC｜article_metadata
 - [Report: Samsung will unveil the Galaxy S27 series on February 17 ](https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php) — GSMArena｜優先｜2026-12-30T16:01:01+00:00 UTC｜article_metadata
-- [iOS 27.4 hints at button change on future iPhone models](https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models) — 9to5Mac｜優先｜2026-12-30T15:20:41+00:00 UTC｜feed_published
+- [iOS 27.4 hints at button change on future iPhone models](https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models) — 9to5Mac｜優先｜2026-12-30T15:20:41+00:00 UTC｜article_metadata
 - [iPhone users now getting new payout from $95 million Siri settlement](https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement) — 9to5Mac｜優先｜2026-12-31T14:25:16+00:00 UTC｜feed_published
 - [スマートフォンを手首に固定できるリストバンド、磁石で簡単着脱](https://akiba-pc.watch.impress.co.jp/docs/topic/popular/2163653.html) — AKIBA PC Hotline｜優先｜2026-12-30T23:05:00+00:00 UTC｜article_metadata
 - [Apple&#039;s titanium iPhone 20 Pro special edition could shrink a bit](https://www.gsmarena.com/apples_titanium_iphone_20_pro_special_edition_could_shrink_a_bit-news-76121.php) — GSMArena｜要確認｜2026-12-30T17:31:02+00:00 UTC｜article_metadata

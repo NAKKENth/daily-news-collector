@@ -1250,7 +1250,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Additional safety checks for biological and cybersecurity requests in ChatGPT, Codex, and the API | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-29T20:35:42+00:00",
+      "published_utc": "2026-12-29T23:36:16+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1263,7 +1263,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T20:35:42+00:00",
+          "published_utc": "2026-12-29T23:36:16+00:00",
           "title": "Additional safety checks for biological and cybersecurity requests in ChatGPT, Codex, and the API | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -2441,32 +2441,6 @@
       ]
     },
     {
-      "id": "0989aa0ee91c4af1b9e0902c",
-      "topic": "ai",
-      "title": "ChatGPT for Word | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91dlRRUEozVWpYOXRSamdoSXZkZWF2am10VkZUemN0Y0lLYUQ0VGhFZVB1QXJ3VE9XT3kwVG1rSHZfSDN4YkdxMUZZc0JqMzlKSDRuN29lV0ZfS2pUWlFwUEY3RE9UUFByU1NEbnp3?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for Word | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T00:54:30+00:00",
-      "date_jst": "2026-12-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91dlRRUEozVWpYOXRSamdoSXZkZWF2am10VkZUemN0Y0lLYUQ0VGhFZVB1QXJ3VE9XT3kwVG1rSHZfSDN4YkdxMUZZc0JqMzlKSDRuN29lV0ZfS2pUWlFwUEY3RE9UUFByU1NEbnp3?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T00:54:30+00:00",
-          "title": "ChatGPT for Word | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "5732f1796251afc5dbaf49ef",
       "topic": "pc",
       "title": "Beacon Bay Rescue - Co-op - Microsoft Store",
@@ -3280,7 +3254,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "How resets work in Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-29T16:50:24+00:00",
+      "published_utc": "2026-12-29T22:56:07+00:00",
       "date_jst": "2026-12-30",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3293,8 +3267,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-29T16:50:24+00:00",
+          "published_utc": "2026-12-29T22:56:07+00:00",
           "title": "How resets work in Codex | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "4517880f789206cfddab50fe",
+      "topic": "ai",
+      "title": "Intelligent UI in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53aklLZklzRkdkSjlnMTFpNHBGWjlja245U2M2NTRLQUlTaDltS3N5a1dnSVMxZnJ0RENCdTZsRmpVM1lyd19XekRIWHdRVm5aOEhINE43VEZsSU5LTlk5UC1WMFlRMzlaWFd3LTBxeUdzMmo4NVNvSzJR?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Intelligent UI in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-29T20:38:12+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53aklLZklzRkdkSjlnMTFpNHBGWjlja245U2M2NTRLQUlTaDltS3N5a1dnSVMxZnJ0RENCdTZsRmpVM1lyd19XekRIWHdRVm5aOEhINE43VEZsSU5LTlk5UC1WMFlRMzlaWFd3LTBxeUdzMmo4NVNvSzJR?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T20:38:12+00:00",
+          "title": "Intelligent UI in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5380,6 +5380,32 @@
       ]
     },
     {
+      "id": "ff46c726b1ef80f2eac467bb",
+      "topic": "ai",
+      "title": "Writing context hints for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkZ6SC14aU5GM0s2R0dNejJSRzktTEVLOHJaRkFRRENKWk0zVG5xWGtBWVBtZVpGYklzQ0QxZHZqc2w3SjVHa0QzWmhZdWRkQ2lCbVRxV25KbjFJNktTMXBZcTN6QzZlaTRSXzNhUUhiOHpaaDhtWWtVRnFVbjcwQVptRWxQT2tWUkE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Writing context hints for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-29T20:47:57+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYkZ6SC14aU5GM0s2R0dNejJSRzktTEVLOHJaRkFRRENKWk0zVG5xWGtBWVBtZVpGYklzQ0QxZHZqc2w3SjVHa0QzWmhZdWRkQ2lCbVRxV25KbjFJNktTMXBZcTN6QzZlaTRSXzNhUUhiOHpaaDhtWWtVRnFVbjcwQVptRWxQT2tWUkE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T20:47:57+00:00",
+          "title": "Writing context hints for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "bb732a8f8da6faf440f7b05c",
       "topic": "ai",
       "title": "Ling 3.3 Flash vs. GPT-6.1 Terra：发布智能、性能与价格对比 - Artificial Analysis",
@@ -6083,32 +6109,6 @@
       ]
     },
     {
-      "id": "57ec77d9806bab4a1d9f3c86",
-      "topic": "ai",
-      "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Managing ChatGPT Sites for your workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T12:11:48+00:00",
-      "date_jst": "2026-12-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T12:11:48+00:00",
-          "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "2795d8005f27bb6594a9cdab",
       "topic": "ai",
       "title": "Ling 3.3 Flash vs. Claude Fable 5.2：リリースの知能・性能・料金の比較 - Artificial Analysis",
@@ -6421,32 +6421,6 @@
       ]
     },
     {
-      "id": "a3bf63ac8b9552e515f7dd2d",
-      "topic": "ai",
-      "title": "OpenAI Daybreak: Set up access for your team - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVpjVTlxSWp4Z1BzZnpHMzhGT3BRWEdYTTlCVTBlc0NqeXBobzd1d2RFREZxZ3FnQ0RHRlRSZmZWc3FaUFg0Ulp4RV9aWHJqWUlUenRKMmN4VGphM20wZGpReWxUcWdwRE13dGQtcFVEV1RJSVRzRjBYYzVwLVhUSExFcW4wUl9QbFpmSHc1aUIxUQ?oc=5",
-      "source": "OpenAI",
-      "publisher": "OpenAI Help Center",
-      "description": "OpenAI Daybreak: Set up access for your team OpenAI Help Center",
-      "published_utc": "2026-12-30T14:52:36+00:00",
-      "date_jst": "2026-12-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVpjVTlxSWp4Z1BzZnpHMzhGT3BRWEdYTTlCVTBlc0NqeXBobzd1d2RFREZxZ3FnQ0RHRlRSZmZWc3FaUFg0Ulp4RV9aWHJqWUlUenRKMmN4VGphM20wZGpReWxUcWdwRE13dGQtcFVEV1RJSVRzRjBYYzVwLVhUSExFcW4wUl9QbFpmSHc1aUIxUQ?oc=5",
-          "source": "OpenAI",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T14:52:36+00:00",
-          "title": "OpenAI Daybreak: Set up access for your team - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "c54a54c6e742bcf55f336c59",
       "topic": "pc",
       "title": "Manual account verification request (Russia, +7) - NVIDIA Developer Forums",
@@ -6677,32 +6651,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T16:15:34+00:00",
           "title": "Falcon Informatics - Intel"
-        }
-      ]
-    },
-    {
-      "id": "b36e0d1cc67c6f8ff7e024a3",
-      "topic": "ai",
-      "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T10:52:21+00:00",
-      "date_jst": "2026-12-30",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzlHY25SaDZfd255djY5MFhVaFd5VzAwZUc3ZlZHcFVaYkFFcnFQSmtQMWZEVmVJbWw5X2cyZkpCSVVkZlhuZmR5UXhXaENjRzhDMU42ZWtBSzhwXzNSWDlwbndTM1U2cTd0Wml3UFdXRFkzMDBjMDFrQnNpZTBZenJlUlk4Vl9KWXFqTEFBTTdCQTAzZ093?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T10:52:21+00:00",
-          "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -7276,6 +7224,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-29T19:38:51+00:00",
           "title": "ZEUXION - Intel"
+        }
+      ]
+    },
+    {
+      "id": "144560531c54b31fc2c0e39f",
+      "topic": "ai",
+      "title": "Claiming ad credits for your ChatGPT Business workspace | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWlRyd01wSnpDVFN4TWpWTF9tODdyNDItczRVS2JIY0hZLUU1SndpakFPdTRqODhSanJ4QXdGQWZZdWU3eFZXbW9TRG1aaTRJdE5HeEhTdTZNZy0xbFJZUDc2WVR1SmN6QXRWZEVfU0xtTVZJSXhnNW43b2hMcGF4d05BdngyY1kwVGxGRTZTLXFNQW9QSXhfSzdIMG5KQzYyU0E?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Claiming ad credits for your ChatGPT Business workspace | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-29T23:05:47+00:00",
+      "date_jst": "2026-12-30",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWlRyd01wSnpDVFN4TWpWTF9tODdyNDItczRVS2JIY0hZLUU1SndpakFPdTRqODhSanJ4QXdGQWZZdWU3eFZXbW9TRG1aaTRJdE5HeEhTdTZNZy0xbFJZUDc2WVR1SmN6QXRWZEVfU0xtTVZJSXhnNW43b2hMcGF4d05BdngyY1kwVGxGRTZTLXFNQW9QSXhfSzdIMG5KQzYyU0E?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-29T23:05:47+00:00",
+          "title": "Claiming ad credits for your ChatGPT Business workspace | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
