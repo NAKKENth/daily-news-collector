@@ -1,4 +1,4 @@
-# NASCAR / 2026-12-31 / 候補 1–2
+# NASCAR / 2027-01-01 / 候補 1–2
 
-- [2026 NASCAR superlatives: One final look at season standouts - NASCAR.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxNNE9DVU8yX1VVYjAtc0UwZVZhRGlWUDNCbl85b0ZsZG1tZlhicXBaOHFkR1podDFDMTQxaGdNcnQ2VUlTWlFEdWxmampqa0kyUUZtOTd5a1NabmswOVlQZTV6ZWc5ZktoWGhtUENfMUxvVFFWMThxNXJJRlFlcld6Vjl1WmczWllVUUpJOFBHcDJRQmhLWWc?oc=5) — NASCAR Official｜要確認｜2026-12-30T20:28:15+00:00 UTC｜discovery_index
-- [Unseen photos: The best of 2026 from NASCAR’s digital darkroom - NASCAR.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGVKVi1FTWZRR3JiSS1vMXJzTElyLWF2c2Z1MmFPTHRsNlR2ZGJLUGJaU1E1NmhIekpfLTJsVVVjVVAwXzdwWE01VHUwNzZXTm1RdVdzaXlXSnc2c25YR3JVOWxFYkhrZnRPYzVuby0wSDRTZDhzbWg4RFFCX3A3QjJyOG1CMDdZT1ZWYnpMUjdnTU0xVWY4?oc=5) — NASCAR Official｜要確認｜2026-12-30T15:09:30+00:00 UTC｜discovery_index
+- [At-track photos: Sunday, Dover - NASCAR.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5JTW5oTjh3c0Y2TlptTk91d01wNkxSOGRtbzNiSGpGSnhnbVQ1MHZTbGQ3TDY2ZDVmbTZZanBKMnBVMkY2X0dybzhSdjdlZ0U4bTMxcVJUdGlYb1Q2MFR4RDdIbDVWMm83eVVJNkVjeFpBOHJsd2FnMQ?oc=5) — NASCAR Official｜要確認｜2026-12-31T23:30:28+00:00 UTC｜discovery_index
+- [Tyler Reddick - NASCAR Shop - NASCAR Shop](https://news.google.com/rss/articles/CBMihwFBVV95cUxPd1VpTXJ3R2tSZTBlN1J1NFRXcTJRMW1NUGlQUDZuVU5uQW1hbEFNYVM1RDYzM2FqTkJ0MGxaV0hzbUlpdlhZVnVoN2VZbGpSQllVTURvU0NHd3R4eVg1QXc4WEZIdjBJQjMtUzZFd2duMXlSWWdLMHpFVDhkZHlFVlFFSGhncVE?oc=5) — NASCAR Official｜要確認｜2026-12-31T22:55:49+00:00 UTC｜discovery_index

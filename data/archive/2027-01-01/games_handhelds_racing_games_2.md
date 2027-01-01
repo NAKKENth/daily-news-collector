@@ -1,0 +1,5 @@
+# racing_games / 2027-01-01 / 候補 51–53
+
+- [Watkins Glen Track \[SWOFTY LAUNCHER\] 1.0.0v - overtake.gg](https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDM0QTJuRVVCTVprYXBPQ2FXaGJ3UmJGdVIteTl3WThOZlktcTNWRnE2SkVmRGlvNTZjd0FGTzBfM2ZudGVUTXRpQ0Z1Y0lGZlkyNDUtenNWT0dJVEYxYlBqUk1YMkdObmFBU3BWT1h6ekJRMVoycEVMWmw3dEtaMw?oc=5) — OverTake｜要確認｜2027-01-01T12:44:29+00:00 UTC｜discovery_index
+- [Yas Marina F1 2026 AI Line - overtake.gg](https://news.google.com/rss/articles/CBMidkFVX3lxTFBYQXVFbUJ0LU9rYmhkbzBjMElpVktuemdLaXJVVTJMbkN5QUMwMjZXVDhaZXJzdnFWWGJldjkxNlJrWFVNZ2RRdEdvWlE1YmF2RzRULUZ1cEtTVlgyLWxLZl9icG5DWThSS1B3VnhBUU81by1RQWc?oc=5) — OverTake｜要確認｜2026-12-31T21:55:11+00:00 UTC｜discovery_index
+- [Zandvoort F1 2026 AI Line - overtake.gg](https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZGRmZnRlbnh6TUFod0Jta1otdkhnZHRDcXc3MHYtY01iWW1wZzJNa3pNMGN4YnkzRVI4bklzT0xvUF9mZjRHMGw5anFBdVVHMkw4TV9yZ3BlY2VuRV9XZk9KOEZVdnAxSmFHZFRMZVVzX280?oc=5) — OverTake｜要確認｜2026-12-31T20:50:27+00:00 UTC｜discovery_index

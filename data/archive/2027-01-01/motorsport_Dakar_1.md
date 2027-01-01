@@ -1,0 +1,7 @@
+# Dakar / 2027-01-01 / 候補 1–5
+
+- [Itinerary · Itinerário – Dakar - Bikes 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMickFVX3lxTFBQQWMxNnI1T3lsVHkzWTBjdHJrRDNQRnFORkwxeEJJWUh1WGlBS0ZEekxjSFdacHlad2M4cVFfTlNDMWZ1UmtheU9EdVpGRTdPdzgtem9OSEdGdTYtSUFoMHNGUTlLTGJ1TzRhV3BkTVZ6UQ?oc=5) — eWRC results｜優先｜2026-12-31T16:53:31+00:00 UTC｜discovery_index
+- [Sugawara Teruhito / Somemiya Hirokazu / Mochizuki Yuji | 49 Dakar - Trucks 2027 - eWRC-results.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5sQ016dWZ4WldnR3otNXpES01qUExZcDVlUW5sZEVpc2tqNzlEX2hydGQ1Mmd4X2ZKR2c4WExNU3hfTmd5V21DNXIyVHlPbXBubUNJM253X2tnNEgwNmpURXNxTTlxX2dZbjBQd2VIWFNNNnlBQ2tLZQ?oc=5) — eWRC results｜優先｜2026-12-31T17:50:19+00:00 UTC｜discovery_index
+- [Dakar 2027: la guida alla 49ª edizione, Alonso ci riprova](https://www.formulapassion.it/dakar/dakar-2027-guida-completa-49esima-edizione-alonso-ford-aston-martin-al-attiyah-loeb) — FormulaPassion｜要確認｜2027-01-01T07:00:00+00:00 UTC｜article_metadata
+- [Toyota taking two paths to victory at Dakar](https://racer.com/2026/12/31/toyota-taking-two-paths-to-victory-at-dakar) — RACER｜要確認｜2027-01-01T14:00:19+00:00 UTC｜feed_published
+- [Dakar 3-Pack High-Top Cotton Socks - Dakar official website](https://news.google.com/rss/articles/CBMib0FVX3lxTE5nR0FvbktheDYydXlzYmRqeTRKTVhYLUlXZERSODdoaU95Q2o3VDU3RFZHYlRjRXhqcl85TnJmbzh0RWxZWG1KQi1BZDBlNWY0U2N6a3hKemwwWXp0WEFaYkYyendiUlVPS0lwSUZ5cw?oc=5) — Dakar Official｜要確認｜2026-12-31T21:41:33+00:00 UTC｜discovery_index
