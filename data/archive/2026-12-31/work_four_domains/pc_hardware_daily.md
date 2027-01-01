@@ -1,6 +1,6 @@
 # pc_hardware | 2026-12-31 JST | v0.6.0 事前整理済み候補
 対象 2026-12-31 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2027-01-01T01:28:25+00:00 / 元候補 295件 / 確認単位 253件 / 監査退避 11件
+生成 2027-01-01T07:00:13+00:00 / 元候補 295件 / 確認単位 253件 / 監査退避 11件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
@@ -28,7 +28,7 @@ C0280 Used DDR4 Memory Prices Plummet in China, Some Modules Down Over 70% | Tec
 C0203 Gigabyte Announce Their New Monitor Line-up for CES 2027 | TFTCentral | 記事16:03 | https://tftcentral.co.uk/news/gigabyte-announce-their-new-monitor-line-up-for-ces-2027
 C0247 Samsung Brings Upgraded 2027 Odyssey Lineup With 57-inch Dual-Mode Neo G9 Monitor, 45-inch OLEDs, And Up To 720 Hz On 49-Inch OLED Monitor | Wccftech | 記事00:53 | https://wccftech.com/samsung-brings-upgraded-2027-odyssey-lineup-with-57-inch-dual-mode-neo-g9-monitor
 C0013 Samsung Odyssey Gaming Monitors for CES 2027 Add a 57-Inch Neo G9 and 720Hz OLED | Hardware Busters | RSS17:30 | https://hwbusters.com/news/samsung-odyssey-2027-gaming-monitors-ces-2027
-C0222 Samsung revela gama Odyssey 2027 com ecrãs OLED até 720 Hz e modelo de 57 polegadas | VideoCardz | RSS07:27 | https://tugatech.com.pt/t96462-samsung-revela-gama-odyssey-2027-com-ecras-oled-ate-720-hz-e-modelo-de-57-polegadas
+C0222 Samsung revela gama Odyssey 2027 com ecrãs OLED até 720 Hz e modelo de 57 polegadas | TugaTech | VideoCardz | RSS07:27 | https://tugatech.com.pt/t96462-samsung-revela-gama-odyssey-2027-com-ecras-oled-ate-720-hz-e-modelo-de-57-polegadas
 C0016 VESA Will Show a Certified 1000Hz Monitor and True Black 1400 OLEDs at CES 2027 | Hardware Busters | 記事02:30 | https://hwbusters.com/news/vesa-1000hz-monitor-displayhdr-true-black-1400-ces-2027
 ### pc_technology
 C0127 621.47 release notes - Nvidia Download | NVIDIA | 索09:15
@@ -62,7 +62,7 @@ C0268 Chosfox Teases Geonix Plus: 50% Wireless Mechanical Keyboard With Unorthod
 C0008 A 3D-Printed Drone Averaged 727.4 km/h in Cape Town, but a German Rival Is Listed 0.4 km/h Faster | Hardware Busters | 記事19:08 | https://hwbusters.com/news/a-3d-printed-drone-averaged-727-4-km-h-in-cape-town-but-a-german-rival-is-listed-0-4-km-h-faster
 C0287 AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted | Tom’s Hardware | 記事03:59 | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted
 C0288 AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings — LastKV’s memory cut is conditionally valid, but the post follows a trend of hype | Tom’s Hardware | 記事00:08 | https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype
-C0226 Alibaba lança Qwen-Image-3.5 para suportar mais de 100 edições sem degradar a imagem | VideoCardz | RSS07:46 | https://tugatech.com.pt/t96467-alibaba-lanca-qwen-image-3-5-para-suportar-mais-de-100-edicoes-sem-degradar-a-imagem
+C0226 Alibaba lança Qwen-Image-3.5 para suportar mais de 100 edições sem degradar a imagem | TugaTech | VideoCardz | RSS07:46 | https://tugatech.com.pt/t96467-alibaba-lanca-qwen-image-3-5-para-suportar-mais-de-100-edicoes-sem-degradar-a-imagem
 C0262 Amazon Music Unlimited、3か月分3540円が無料キャンペーン中 | NichePCGamer | RSS01:13 | https://www.nichepcgamer.com/archives/post-134081.html
 C0278 AMD's 22-Core "Medusa Point" APU Could Show Up in a Mechrevo Laptop at CES | TechPowerUp | RSS08:58 | https://www.techpowerup.com/356278/amds-22-core-medusa-point-apu-could-show-up-in-a-mechrevo-laptop-at-ces
 C0206 Apache Software Foundation sofre intrusão que expôs backups e credenciais internas | TugaTech | VideoCardz | RSS00:09 | https://tugatech.com.pt/t96441-apache-software-foundation-sofre-intrusao-que-expos-backups-e-credenciais-internas
@@ -101,20 +101,20 @@ C0241 NieR: Automata Gets Full Path Tracing Mod with Strand Hair, Volumetric Clo
 C0011 Niron Magnetics Brings Rare-Earth-Free Motors and Speaker Drivers to CES 2027 | Hardware Busters | 記事23:30 | https://hwbusters.com/news/niron-magnetics-rare-earth-free-motors-speakers-ces-2027
 C0228 NSA e NIST pedem troca urgente da criptografia P-256 e Ed25519 após descobertas de IA | VideoCardz | RSS19:17 | https://tugatech.com.pt/t96473-nsa-e-nist-pedem-troca-urgente-da-criptografia-p-256-e-ed25519-apos-descobertas-de-ia
 C0276 NVIDIA GTX 1650 Gets Its Disabled RT and Tensor Cores Back Through a Free Tool | TechPowerUp | RSS08:09 | https://www.techpowerup.com/356276/nvidia-gtx-1650-gets-its-disabled-rt-and-tensor-cores-back-through-a-free-tool
-C0225 Nvidia RTX 20 e GTX 16 ganham Resizable BAR sem alterar a BIOS via Scorpion’s Rebar | VideoCardz | RSS07:44 | https://tugatech.com.pt/t96466-nvidia-rtx-20-e-gtx-16-ganham-resizable-bar-sem-alterar-a-bios-via-scorpion-s-rebar
+C0225 Nvidia RTX 20 e GTX 16 ganham Resizable BAR sem alterar a BIOS via Scorpion's Rebar | TugaTech | VideoCardz | RSS07:44 | https://tugatech.com.pt/t96466-nvidia-rtx-20-e-gtx-16-ganham-resizable-bar-sem-alterar-a-bios-via-scorpion-s-rebar
 C0215 O que é um ciberataque? Tipos mais comuns, casos reais e como defender sistemas | TugaTech | VideoCardz | RSS03:18 | https://tugatech.com.pt/t96455-o-que-e-um-ciberataque-tipos-mais-comuns-casos-reais-e-como-defender-sistemas
 C0218 Painéis solares batem turbinas eólicas em casa nos custos por kW e no espaço exigido | TugaTech | VideoCardz | RSS07:17 | https://tugatech.com.pt/t96458-paineis-solares-batem-turbinas-eolicas-em-casa-nos-custos-por-kw-e-no-espaco-exigido
 C0245 PlayStation 6 Chip Reportedly Hits B0 Revision in AMD’s RDNA 5 Drivers, the Major Step That Usually Follows the First Physical Version | Wccftech | RSS00:45 | https://wccftech.com/playstation-6-chip-b0-revision-major-step
-C0223 PlayStation 6: drivers da AMD revelam chip AT Lite1 B0 e pistas de versão portátil | VideoCardz | RSS07:28 | https://tugatech.com.pt/t96463-playstation-6-drivers-da-amd-revelam-chip-at-lite1-b0-e-pistas-de-versao-portatil
+C0223 PlayStation 6: drivers da AMD revelam chip AT Lite1 B0 e pistas de versão portátil | TugaTech | VideoCardz | RSS07:28 | https://tugatech.com.pt/t96463-playstation-6-drivers-da-amd-revelam-chip-at-lite1-b0-e-pistas-de-versao-portatil
 C0207 Portugal avança a solo na corrida à gigafábrica de IA do EuroHPC sem Espanha | TugaTech | VideoCardz | RSS00:28 | https://tugatech.com.pt/t96442-portugal-avanca-a-solo-na-corrida-a-gigafabrica-de-ia-do-eurohpc-sem-espanha
-C0221 Qualcomm arrisca quebra de 24% nos chips Android e de 21% na Apple em 2026 | VideoCardz | RSS07:25 | https://tugatech.com.pt/t96461-qualcomm-arrisca-quebra-de-24-nos-chips-android-e-de-21-na-apple-em-2026
+C0221 Qualcomm arrisca quebra de 24% nos chips Android e de 21% na Apple em 2026 | TugaTech | VideoCardz | RSS07:25 | https://tugatech.com.pt/t96461-qualcomm-arrisca-quebra-de-24-nos-chips-android-e-de-21-na-apple-em-2026
 C0220 Samsung Notes 4.4.51.10 esconde 14 ações de IA para gerir pastas e editar notas | TugaTech | VideoCardz | RSS07:26 | https://tugatech.com.pt/t96460-samsung-notes-4-4-51-10-esconde-14-acoes-de-ia-para-gerir-pastas-e-editar-notas
 C0233 Samsung pode lançar Galaxy Z TriFold 2 mais leve e limitado a 40.000 unidades em 2027 | VideoCardz | RSS23:48 | https://tugatech.com.pt/t96479-samsung-pode-lancar-galaxy-z-trifold-2-mais-leve-e-limitado-a-40-000-unidades-em-2027
 C0012 Samsung’s HW-Q1000J Soundbar System Adds Bottom Channels and a Second Sub | Hardware Busters | RSS05:30 | https://hwbusters.com/news/samsung-hw-q1000j-soundbar-13-2-4-channel-ces-2027
 C0014 Scorpion’s Rebar Gives RTX 20 and GTX 16 Cards Resizable BAR From a USB Stick, No BIOS Flash Needed | Hardware Busters | RSS16:09 | https://hwbusters.com/news/scorpions-rebar-gives-rtx-20-and-gtx-16-cards-resizable-bar-from-a-usb-stick-no-bios-flash-needed
 C0240 Shadow Of The Colossus PS4 Runs At 275 FPS At 1440p On An RTX 4090 Through A Community-Made Native PC Port | Wccftech | 記事20:26 | https://wccftech.com/modder-brings-shadow-of-the-colossus-ps4-to-pc-with-sulphurs16-sotc-port
 C0230 Site da Assembleia Nacional de França e portal das legislativas caem após ciberataque | VideoCardz | RSS23:38 | https://tugatech.com.pt/t96475-site-da-assembleia-nacional-de-franca-e-portal-das-legislativas-caem-apos-ciberataque
-C0224 Snapchat impõe limite de 90 minutos a adolescentes nos EUA e ativa alertas para pais | VideoCardz | RSS07:38 | https://tugatech.com.pt/t96465-snapchat-impoe-limite-de-90-minutos-a-adolescentes-nos-eua-e-ativa-alertas-para-pais
+C0224 Snapchat impõe limite de 90 minutos a adolescentes nos EUA e ativa alertas para pais | TugaTech | VideoCardz | RSS07:38 | https://tugatech.com.pt/t96465-snapchat-impoe-limite-de-90-minutos-a-adolescentes-nos-eua-e-ativa-alertas-para-pais
 C0272 Sony PS6 APUs Spotted in Recent RDNA 5 Drivers Suggest Hardware Testing Well Underway | TechPowerUp | RSS03:59 | https://www.techpowerup.com/356270/sony-ps6-apus-spotted-in-recent-rdna-5-drivers-suggest-hardware-testing-well-underway
 C0015 SpaceX Wants 605 Lunarlink Satellites Around the Moon, Right Over Radio Astronomy’s Quietest Spot | Hardware Busters | RSS22:08 | https://hwbusters.com/news/spacex-wants-605-lunarlink-satellites-around-the-moon-right-over-radio-astronomys-quietest-spot
 C0259 Spiele im Januar: Witchbrook hängt Tropico und Warhammer auf Steam ab | ComputerBase | 記事16:30 | https://www.computerbase.de/news/gaming/spiele-im-januar-titan-quest-ii-wird-fertig-und-el-presidente-versetzt-berge.100973

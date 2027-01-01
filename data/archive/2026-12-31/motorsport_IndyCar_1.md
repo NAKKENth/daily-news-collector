@@ -4,7 +4,7 @@
 - [Best/Worst: Jeff Gordon](https://racer.com/2026/12/30/best-worst-jeff-gordon) — RACER｜要確認｜2026-12-31T11:00:00+00:00 UTC｜feed_published
 - [Cars for stars: Race of Champions’ chariots of the gods](https://racer.com/2026/12/31/cars-for-stars-race-of-champions-chariots-of-the-gods) — RACER｜要確認｜2026-12-31T14:05:07+00:00 UTC｜feed_published
 - [Daytona confirms infield sellout for Rolex 24](https://racer.com/2026/12/30/daytona-confirms-infield-sellout-for-rolex-24) — RACER｜要確認｜2026-12-30T19:42:38+00:00 UTC｜feed_published
-- [Detroit GP prepping for the post-RenCen era](https://racer.com/2026/12/31/detroit-gp-prepping-for-the-post-rencen-era) — RACER｜要確認｜2026-12-31T13:15:23+00:00 UTC｜feed_published
+- [Detroit GP prepping for RenCen changes](https://racer.com/2026/12/31/detroit-gp-prepping-for-the-post-rencen-era) — RACER｜要確認｜2026-12-31T13:15:23+00:00 UTC｜feed_published
 - [Racers we lost in 2026](https://racer.com/2026/12/28/racers-we-lost-in-2026) — RACER｜要確認｜2026-12-31T13:00:00+00:00 UTC｜feed_published
 - [110th INDIANAPOLIS 500 - INDYCAR.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxPOTNBNC1WanYtZDUybDdROUZwQ0ZHY0J4dEJNQ1ZCR0dKNGNIOEpZWmlQUkpvTW5rakJuaFA0YW9SdGtCY253TTJLZ3RmYlVoRmFCaDVXT3F5d3BaV2MyWVdsYkVHLWY4S2ZxdmRUU25JNXZ5ZkVFZ2RfY3Y2WlNOeGJwekpjZTR2ak15cTdoWHhIbG91QlNwT0FZSVduUjRhbEkxd1NSbjVuWnZZMGJzM1hTamN3MURHQWF1MjNTU21qUG40RjBjdGhUNA?oc=5) — IndyCar Official｜要確認｜2026-12-31T10:06:05+00:00 UTC｜discovery_index
 - [Arctic leopard galicia - RACER - Racing News](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PZHh3M1RzM296eWlPbGVIRWJ0V1J1WVg5MlV3ZVJYUW1PazF0TDZ1endMdlNsY2ViYUgtTnhMSjZ6NUNlQ3VnYUFrbGNHZGhpTFRhRE11WGdteVB3?oc=5) — RACER｜要確認｜2026-12-30T16:01:18+00:00 UTC｜discovery_index

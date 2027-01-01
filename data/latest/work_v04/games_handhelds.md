@@ -1,19 +1,19 @@
 # games_handhelds preflight v0.4 | 2026-12-31 JST
-生成: 2027-01-01T01:28:25+00:00
-候補 100行 / 見出しグループ 98 / 同一見出し整理 2行。候補のみ。
+生成: 2027-01-01T07:00:13+00:00
+候補 101行 / 見出しグループ 99 / 同一見出し整理 2行。候補のみ。
 priority/direct/discovery は調査順のヒント。S/A/Bではない。全レーンを走査し、auditは索引・競技違い等の再確認用。
 同一見出し・調査束でも別事実の可能性あり。日時は根拠ラベル付きの候補、検索索引は公開日時ではない。
 直接URLのない行は見出しと媒体名で検索。別原典・全候補のURLはgames_handhelds_audit.jsonに保存。
-収集補完対象（最新回）: games_handhelds-android-authority-handheld:partial, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-teknoparrot:manual, games_handhelds-valve-steam-deck:ok cap, games_handhelds-xbased-merged-pr:empty
+収集補完対象（最新回）: games_handhelds-anbernic:partial, games_handhelds-android-authority-handheld:partial, games_handhelds-ayaneo:partial, games_handhelds-ayn:partial, games_handhelds-azur-lane-jp:partial, games_handhelds-batocera:empty, games_handhelds-cemu:empty, games_handhelds-dolphin:empty, games_handhelds-eden-mirror:empty, games_handhelds-fex:empty, games_handhelds-gammaos-merged-pr:empty, games_handhelds-gammaos-next:empty, games_handhelds-gpd:empty, games_handhelds-joey-retro-handhelds:empty, games_handhelds-knulli:empty, games_handhelds-overtake:partial cap, games_handhelds-pcgamingwiki:partial, games_handhelds-powkiddy:partial, games_handhelds-proton:empty, games_handhelds-r-sbcgaming:manual, games_handhelds-racedepartment-archives:partial, games_handhelds-retro-game-corps:empty, games_handhelds-retrodeadfred:manual, games_handhelds-retrohandhelds-discord:manual, games_handhelds-retroid:partial, games_handhelds-rocknix:empty, games_handhelds-rpcs3:empty, games_handhelds-teknoparrot:manual, games_handhelds-trimui:partial, games_handhelds-valve-steam-deck:ok cap, games_handhelds-xbased-merged-pr:empty
 
-## priority (16)
+## priority (17)
 ### racing_games
 C0088 Assetto Corsa Rally - NEW UPDATE: Snow is here! SS1 Cladells + Rally La Selva v0.9.3 | overtake.gg | 12/31 21:40 discovery_index | 見出し検索
-C0095 Automobilista 2’s 1971 Le Mans and third historic endurance car DLC released | Traxion | 12/31 05:32 article_metadata | https://traxion.gg/automobilista-2s-1971-le-mans-and-third-historic-endurance-car-pack-released
+C0096 Automobilista 2’s 1971 Le Mans and third historic endurance car DLC released | Traxion | 12/31 05:32 article_metadata | https://traxion.gg/automobilista-2s-1971-le-mans-and-third-historic-endurance-car-pack-released
 C0081 playstation racing games retro corner ridge racer type 4 | overtake.gg | 12/31 20:00 discovery_index | 見出し検索
 C0063 Subida Ciudad de Toledo (Assetto Corsa Rally) | overtake.gg | 12/31 01:01 discovery_index | 見出し検索
 C0054 WTB: Forza Noir Hybrid HPC, XLR, for HD800 | Head-Fi.org | 12/31 15:57 discovery_index | 見出し検索
-C0097 Year in Review: Gran Turismo Went Back to the Future in 2026 | GTPlanet | 12/31 01:42 article_metadata | https://www.gtplanet.net/year-in-review-gran-turismo-went-back-to-the-future-in-2026-20261230
+C0098 Year in Review: Gran Turismo Went Back to the Future in 2026 | GTPlanet | 12/31 01:42 article_metadata | https://www.gtplanet.net/year-in-review-gran-turismo-went-back-to-the-future-in-2026-20261230
 C0079 Águeda Rali Travocar 2026 – Assetto Corsa Rally | overtake.gg | 12/31 22:47 discovery_index | 見出し検索
 ### emulators
 C0007 Merged PR #15163: OpenGL: Avoid pinned texture buffers on AMD's Windows driver | dolphin-emu/dolphin | 12/31 08:37 github_event | https://github.com/dolphin-emu/dolphin/pull/15163
@@ -23,14 +23,15 @@ C0004 Merged PR #20285: Fix sys_mmapper_allocate_fixed_address | RPCS3/rpcs3 | 1
 C0005 xbased 1.4.12 | crazyriddler/xbased | 12/31 09:59 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.12
 C0006 xbased 1.4.13 | crazyriddler/xbased | 12/31 12:13 github_event | https://github.com/crazyriddler/xbased/releases/tag/v1.4.13
 ### handhelds
-C0094 KT-R3 Crowdfunding Opens, But It’s Not Just Another Gaming Handheld | Retro Handhelds | 12/31 04:39 article_metadata | https://retrohandhelds.gg/kt-r3-crowdfunding-opens-but-its-not-just-another-gaming-handheld
-C0099 New Mod Turns the PlayStation Portal Into an Android Handheld | TechPowerUp | 12/31 10:06 feed_published | https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld
+C0095 KT-R3 Crowdfunding Opens, But It’s Not Just Another Gaming Handheld | Retro Handhelds | 12/31 04:39 article_metadata | https://retrohandhelds.gg/kt-r3-crowdfunding-opens-but-its-not-just-another-gaming-handheld
+C0100 New Mod Turns the PlayStation Portal Into an Android Handheld | TechPowerUp | 12/31 10:06 feed_published | https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld
 ### peripherals
 C0090 BNG EVO LITE – FREE Stream Deck Profiles | Assetto Corsa EVO FR/EN 1.0 | overtake.gg | 12/31 03:39 discovery_index | 見出し検索
+C0094 IINE Kairos and Chronos Controller Review: Pocketable Perfection? | Retro Handhelds | 12/31 23:00 article_metadata | https://retrohandhelds.gg/iine-kairos-iine-chronos-review
 
 ## direct (17)
 ### racing_games
-C0096 Opinion: Why sim racing was better in the old days… kind of | Traxion | 12/31 15:00 article_metadata | https://traxion.gg/why-sim-racing-was-better-in-the-old-days
+C0097 Opinion: Why sim racing was better in the old days… kind of | Traxion | 12/31 15:00 article_metadata | https://traxion.gg/why-sim-racing-was-better-in-the-old-days
 ### emulators
 C0010 22f9008_canary_experimental | xenia-canary/xenia-canary | 12/31 09:06 github_event | https://github.com/xenia-canary/xenia-canary/releases/tag/22f9008
 C0011 2d07736_canary_experimental | xenia-canary/xenia-canary | 12/31 03:35 github_event | https://github.com/xenia-canary/xenia-canary/releases/tag/2d07736
@@ -46,8 +47,8 @@ C0020 e589269_canary_experimental | xenia-canary/xenia-canary | 12/31 07:46 gith
 C0008 Merged PR #15175: Externals: Update watcher to 0.14.5 and make it use FetchContent. | dolphin-emu/dolphin | 12/31 04:12 github_event | https://github.com/dolphin-emu/dolphin/pull/15175
 C0003 Merged PR #20282: iso: minor cleanup | RPCS3/rpcs3 | 12/31 15:10 github_event | https://github.com/RPCS3/rpcs3/pull/20282
 ### handhelds
-C0100 Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme | Tom’s Hardware | 12/31 00:45 article_metadata | https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme
-C0098 Indies and Old Games Continued To Be the Steam Deck's Most Popular Games in 2026 | TechPowerUp | 12/31 03:13 feed_published | https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026
+C0101 Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme | Tom’s Hardware | 12/31 00:45 article_metadata | https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme
+C0099 Indies and Old Games Continued To Be the Steam Deck's Most Popular Games in 2026 | TechPowerUp | 12/31 03:13 feed_published | https://www.techpowerup.com/356268/indies-and-old-games-continued-to-be-the-steam-decks-most-popular-games-in-2026
 C0001 nightly-20261230 | ROCKNIX/distribution-nightly | 12/31 03:24 github_event | https://github.com/ROCKNIX/distribution-nightly/releases/tag/nightly-20261230
 
 ## discovery (65)

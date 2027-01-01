@@ -3026,7 +3026,7 @@
     {
       "id": "d413154bb428ce25b8855561",
       "topic": "IndyCar",
-      "title": "Detroit GP prepping for the post-RenCen era",
+      "title": "Detroit GP prepping for RenCen changes",
       "url": "https://racer.com/2026/12/31/detroit-gp-prepping-for-the-post-rencen-era",
       "source": "RACER",
       "publisher": "RACER",
@@ -3045,7 +3045,7 @@
           "publisher": "RACER",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-31T13:15:23+00:00",
-          "title": "Detroit GP prepping for the post-RenCen era"
+          "title": "Detroit GP prepping for RenCen changes"
         }
       ],
       "enrichment": "failed",
@@ -3718,6 +3718,36 @@
       "enrichment_error": "403 Client Error: Forbidden for url: https://sportscar365.com/review/sportscar365s-drivers-of-the-year-3"
     },
     {
+      "id": "76f28a2518a82cca52344bad",
+      "topic": "F1",
+      "title": "Watch Verstappen’s Best GT3 Moments of Year",
+      "url": "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026",
+      "source": "Sportscar365",
+      "publisher": "Sportscar365",
+      "description": "Take a look back at Max Verstappen's two major GT3 race outings of year at Nürburgring 24, GTWC Europe Portimao...",
+      "published_utc": "2026-12-31T12:01:54+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "source_feed_published",
+      "link_role": "source_article",
+      "date_quality": "feed_published",
+      "triage": "review",
+      "triage_reason": "競技名一致・新規性の確認",
+      "sources": [
+        {
+          "url": "https://sportscar365.com/sro/world-challenge-europe/watch-verstappens-best-gt3-moments-of-2026",
+          "source": "Sportscar365",
+          "publisher": "Sportscar365",
+          "timestamp_basis": "source_feed_published",
+          "published_utc": "2026-12-31T12:01:54+00:00",
+          "title": "Watch Verstappen’s Best GT3 Moments of Year"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "2026-12-31",
+      "enrichment": "url_only"
+    },
+    {
       "id": "e5d4a773596ba605fb885fac",
       "topic": "WEC",
       "title": "IMSA Endurance Hour Podcast: Ep. 48: Laurin Heinrich",
@@ -3868,16 +3898,16 @@
     {
       "id": "354fd043e8d3818b884f3d1b",
       "topic": "other_motorsport",
-      "title": "「新世代PUは恐れていたほど悪くない」素性のいいVF-26で目標を上回った新規則1年目【F1チームの戦い方：小松礼雄コラム】",
+      "title": "「新世代PUは恐れていたほど悪くない」素性のいいVF-26で目標を上回った新規則1年目【F1チームの戦い方：小松礼雄コラム】 | ニュース | autosport web",
       "url": "https://www.as-web.jp/f1/1387513",
       "source": "AUTOSPORT web",
       "publisher": "AUTOSPORT web",
-      "description": "今年で11年目を迎えたハースF1チームと小松礼雄代表。史上最大規模の技術規則の変更が行われた2026年、小松代表はプレシーズンテストでVF-26からいい手応えを得た。シーズン半ばには開発の方向性を修正することに時間を要 […]",
+      "description": "今年で11年目を迎えたハースF1チームと小松礼雄代表。史上最大規模の技術規則の変更が行われた2026年、小松代表はプレシーズンテストでVF-26からいい手応え",
       "published_utc": "2026-12-30T22:00:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3885,11 +3915,15 @@
           "url": "https://www.as-web.jp/f1/1387513",
           "source": "AUTOSPORT web",
           "publisher": "AUTOSPORT web",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T22:00:00+00:00",
-          "title": "「新世代PUは恐れていたほど悪くない」素性のいいVF-26で目標を上回った新規則1年目【F1チームの戦い方：小松礼雄コラム】"
+          "title": "「新世代PUは恐れていたほど悪くない」素性のいいVF-26で目標を上回った新規則1年目【F1チームの戦い方：小松礼雄コラム】 | ニュース | autosport web"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T22:00:00+00:00",
+      "article_modified_raw": "2026-12-31T07:14:01+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "811e6081fbb7e73adfaec3e5",
@@ -3924,16 +3958,16 @@
     {
       "id": "9973426ac512bf641d40d387",
       "topic": "other_motorsport",
-      "title": "代官山にスーパーカーが集結。BRUTUS特別編集『RUF 木村武史の仕事術。』発売記念イベントは盛況に終わる",
+      "title": "代官山にスーパーカーが集結。BRUTUS特別編集『RUF 木村武史の仕事術。』発売記念イベントは盛況に終わる | ニュース | autosport web",
       "url": "https://www.as-web.jp/sports-car/1386833",
       "source": "AUTOSPORT web",
       "publisher": "AUTOSPORT web",
-      "description": "12月26日、東京都渋谷区の代官山 蔦屋書店で、BRUTUS特別編集『RUF 木村武史の仕事術。』（マガジンハウス刊）の発売記念イベントが行われ、収益不動産を手がける株式会社ルーフの代表取締役社長を務めるかたわら、CA […]",
+      "description": "12月26日、東京都渋谷区の代官山 蔦屋書店で、BRUTUS特別編集『RUF",
       "published_utc": "2026-12-31T07:41:25+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -3941,11 +3975,15 @@
           "url": "https://www.as-web.jp/sports-car/1386833",
           "source": "AUTOSPORT web",
           "publisher": "AUTOSPORT web",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T07:41:25+00:00",
-          "title": "代官山にスーパーカーが集結。BRUTUS特別編集『RUF 木村武史の仕事術。』発売記念イベントは盛況に終わる"
+          "title": "代官山にスーパーカーが集結。BRUTUS特別編集『RUF 木村武史の仕事術。』発売記念イベントは盛況に終わる | ニュース | autosport web"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T07:41:25+00:00",
+      "article_modified_raw": "2026-12-31T07:44:46+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "8eddc56a5cc01ff5cbe18676",
@@ -5610,12 +5648,12 @@
       "url": "https://www.rallit.fi/f1-asiantuntijalta-murska-arvio-entisesta-mestaritallista-ennakoi-jopa-potkuja",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Sarjassa neljällä vuosikymmenellä työskennellyt Gary Anderson kritisoi Williamsin suorittamista kaudella 2026. Artikkeli F1-asiantuntijalta murska-arvio entisestä mestaritallista – ennakoi jopa potkuja julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Sarjassa neljällä vuosikymmenellä työskennellyt Gary Anderson kritisoi Williamsin suorittamista kaudella 2026.",
       "published_utc": "2026-12-30T16:25:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5623,11 +5661,15 @@
           "url": "https://www.rallit.fi/f1-asiantuntijalta-murska-arvio-entisesta-mestaritallista-ennakoi-jopa-potkuja",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T16:25:00+00:00",
           "title": "F1-asiantuntijalta murska-arvio entisestä mestaritallista – ennakoi jopa potkuja"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T16:25:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "d514019e49a780ad3d16b19f",
@@ -5636,12 +5678,12 @@
       "url": "https://www.rallit.fi/f1-tallipaallikoilta-selva-nakemys-maailmanmestari-ei-ollut-kauden-paras",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Max Verstappen voitti jälleen tallipäälliköiden äänestyksen kauden parhaasta kuljettajasta. Artikkeli F1-tallipäälliköiltä selvä näkemys – maailmanmestari ei ollut kauden paras julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Max Verstappen voitti jälleen tallipäälliköiden äänestyksen kauden parhaasta kuljettajasta.",
       "published_utc": "2026-12-31T07:45:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5649,11 +5691,15 @@
           "url": "https://www.rallit.fi/f1-tallipaallikoilta-selva-nakemys-maailmanmestari-ei-ollut-kauden-paras",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T07:45:00+00:00",
           "title": "F1-tallipäälliköiltä selvä näkemys – maailmanmestari ei ollut kauden paras"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T07:45:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "6a288b49ddaea8863fb95e1e",
@@ -5662,12 +5708,12 @@
       "url": "https://www.rallit.fi/ferrari-hyvasteli-f1-lupauksensa-kyse-ei-kuitenkaan-ole-yhteistyon-paattymisesta",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Haasille noussut Rafael Câmara ei kuulu enää Ferrarin kuljettaja-akatemiaan. Artikkeli Ferrari hyvästeli F1-lupauksensa – kyse ei kuitenkaan ole yhteistyön päättymisestä julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Haasille noussut Rafael Câmara ei kuulu enää Ferrarin kuljettaja-akatemiaan.",
       "published_utc": "2026-12-31T11:50:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5675,11 +5721,15 @@
           "url": "https://www.rallit.fi/ferrari-hyvasteli-f1-lupauksensa-kyse-ei-kuitenkaan-ole-yhteistyon-paattymisesta",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T11:50:00+00:00",
           "title": "Ferrari hyvästeli F1-lupauksensa – kyse ei kuitenkaan ole yhteistyön päättymisestä"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T11:50:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b163c135a5b9450ae85b6ed2",
@@ -5688,12 +5738,12 @@
       "url": "https://www.rallit.fi/harvinainen-ratkaisu-f1-talli-kaytti-eri-valmistajien-jarruja-eri-radoilla",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Haas käytti kauden aikana sekä Brembon että Carbone Industrien jarruosia. Artikkeli Harvinainen ratkaisu – F1-talli käytti eri valmistajien jarruja eri radoilla julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Haas käytti kauden aikana sekä Brembon että Carbone Industrien jarruosia.",
       "published_utc": "2026-12-31T10:10:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技名一致・新規性の確認",
       "sources": [
@@ -5701,11 +5751,15 @@
           "url": "https://www.rallit.fi/harvinainen-ratkaisu-f1-talli-kaytti-eri-valmistajien-jarruja-eri-radoilla",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T10:10:00+00:00",
           "title": "Harvinainen ratkaisu – F1-talli käytti eri valmistajien jarruja eri radoilla"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T10:10:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dbd3129a75bd7ce96ea3f5dc",
@@ -5714,12 +5768,12 @@
       "url": "https://www.rallit.fi/herrasmieskuski-ei-malta-lopettaa-jalleen-kolme-mm-rallia-paaluokassa",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Jourdan Serderidis jatkaa rallin MM-sarjassa yhä kaudella 2027. Artikkeli Herrasmieskuski ei malta lopettaa – jälleen kolme MM-rallia pääluokassa julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Jourdan Serderidis jatkaa rallin MM-sarjassa yhä kaudella 2027.",
       "published_utc": "2026-12-30T15:45:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5727,11 +5781,15 @@
           "url": "https://www.rallit.fi/herrasmieskuski-ei-malta-lopettaa-jalleen-kolme-mm-rallia-paaluokassa",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-30T15:45:00+00:00",
           "title": "Herrasmieskuski ei malta lopettaa – jälleen kolme MM-rallia pääluokassa"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-30T15:45:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "a11db338ccf3db9ba6d19912",
@@ -5740,12 +5798,12 @@
       "url": "https://www.rallit.fi/kadonneeksi-ilmoitettu-virolainen-rallikuski-loytyi",
       "source": "Rallit",
       "publisher": "Rallit",
-      "description": "Sander Pärn ilmoitti itse olinpaikkansa. Artikkeli Kadonneeksi ilmoitettu virolainen rallikuski löytyi julkaistiin ensimmäisen kerran Rallit.fi .",
+      "description": "Sander Pärn ilmoitti itse olinpaikkansa.",
       "published_utc": "2026-12-31T06:00:00+00:00",
       "date_jst": "2026-12-31",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "競技・記事内容の確認待ち",
       "sources": [
@@ -5753,11 +5811,15 @@
           "url": "https://www.rallit.fi/kadonneeksi-ilmoitettu-virolainen-rallikuski-loytyi",
           "source": "Rallit",
           "publisher": "Rallit",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2026-12-31T06:00:00+00:00",
           "title": "Kadonneeksi ilmoitettu virolainen rallikuski löytyi"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2026-12-31T06:00:00+00:00",
+      "article_modified_raw": "",
+      "enrichment": "article_metadata"
     },
     {
       "id": "797fcec4f9242af503d6c28b",

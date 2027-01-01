@@ -1,6 +1,7 @@
-# pc_hardware | 2026-12-31 JST | 2027-01-01T01:28:25+00:00 | 候補のみ
+# pc_hardware | 2026-12-31 JST | 2027-01-01T07:00:13+00:00 | 候補のみ
 ## discovery (174)
 ### pc_technology
+C0130 Freight Capacity - Freight forecasting and fleet sizing | Microsoft Marketplace | 12/31 00:22 discovery_index | 見出し検索・詳細JSON参照 | 調査束 v03:5e9d9cc6dc96
 C0184 Frontier Accelerate for Marketplace: How partners grow | partner.microsoft.com | 12/31 06:42 discovery_index | 見出し検索・詳細JSON参照
 C0196 Frost Chill Air: A Practical Addition to Your Living Space | NVIDIA | 12/31 01:13 discovery_index | 見出し検索・詳細JSON参照
 C0156 Functional API | NVIDIA Docs | 12/31 01:27 discovery_index | 見出し検索・詳細JSON参照

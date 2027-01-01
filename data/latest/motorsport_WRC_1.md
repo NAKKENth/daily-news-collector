@@ -3,8 +3,8 @@
 - [WRC promoter sent Estonian government a &#8220;begging letter&#8221; – here is the response](https://rallyjournal.com/wrc-promoter-sent-estonian-government-a-begging-letter-here-is-the-response) — RallyJournal｜優先｜2026-12-31T13:25:00+00:00 UTC｜article_metadata
 - [終幕した“初代ラリー1”時代の記録と記憶。5年間／66戦の最多優勝＆ステージウイン、名勝負を振り返る | ニュース | autosport web](https://www.as-web.jp/rally/1387867) — AUTOSPORT web｜優先｜2026-12-30T22:30:00+00:00 UTC｜article_metadata
 - [2026年WRC王者のエルフィン・エバンス「サルディニアでの祝賀会は控えめだった」](https://www.rallyplus.net/130402) — RALLY PLUS｜要確認｜2026-12-31T10:00:57+00:00 UTC｜feed_published
-- [Herrasmieskuski ei malta lopettaa – jälleen kolme MM-rallia pääluokassa](https://www.rallit.fi/herrasmieskuski-ei-malta-lopettaa-jalleen-kolme-mm-rallia-paaluokassa) — Rallit｜要確認｜2026-12-30T15:45:00+00:00 UTC｜feed_published
-- [Kadonneeksi ilmoitettu virolainen rallikuski löytyi](https://www.rallit.fi/kadonneeksi-ilmoitettu-virolainen-rallikuski-loytyi) — Rallit｜要確認｜2026-12-31T06:00:00+00:00 UTC｜feed_published
+- [Herrasmieskuski ei malta lopettaa – jälleen kolme MM-rallia pääluokassa](https://www.rallit.fi/herrasmieskuski-ei-malta-lopettaa-jalleen-kolme-mm-rallia-paaluokassa) — Rallit｜要確認｜2026-12-30T15:45:00+00:00 UTC｜article_metadata
+- [Kadonneeksi ilmoitettu virolainen rallikuski löytyi](https://www.rallit.fi/kadonneeksi-ilmoitettu-virolainen-rallikuski-loytyi) — Rallit｜要確認｜2026-12-31T06:00:00+00:00 UTC｜article_metadata
 - [Kimi Räikkösen 11-vuotias poika ralliauton ratissa – Škodalla innostuttiin](https://www.rallit.fi/kimi-raikkosen-11-vuotias-poika-ralliauton-ratissa-skodalla-innostuttiin) — Rallit｜要確認｜2026-12-30T17:15:00+00:00 UTC｜feed_published
 - [Missing Estonian rally driver found safe](https://rallyjournal.com/missing-estonian-rally-driver-found-safe) — RallyJournal｜要確認｜2026-12-31T06:00:00+00:00 UTC｜article_metadata
 - [Toyota’s rising rally star hails Finnish mentor – “The most important person in this team”](https://rallyjournal.com/toyotas-rising-rally-star-hails-finnish-mentor-the-most-important-person-in-this-team) — RallyJournal｜要確認｜2026-12-31T08:55:00+00:00 UTC｜article_metadata
