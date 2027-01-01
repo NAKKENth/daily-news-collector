@@ -1,4 +1,4 @@
-# pc_ai | 2027-01-01 JST | 2027-01-01T16:17:45+00:00 | 候補のみ
+# pc_ai | 2027-01-01 JST | 2027-01-01T19:17:46+00:00 | 候補のみ
 ## direct (81)
 ### ai
 C0011 Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy | 9to5Mac | 01/01 05:03 feed_published | https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy

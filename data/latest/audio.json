@@ -32,6 +32,58 @@
       ]
     },
     {
+      "id": "17e78c0947802d5f3e311b38",
+      "topic": "wired",
+      "title": "Account - HiFiGo - HiFiGo",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9NcXZoTWVsX2RQQWJDazhGXzlLX1MtOUVFeWhNTk91blJYTnNYSW50RXBKTWdISXRRdFhMZG5pRQ?oc=5",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "Account - HiFiGo HiFiGo",
+      "published_utc": "2026-12-31T15:07:26+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9NcXZoTWVsX2RQQWJDazhGXzlLX1MtOUVFeWhNTk91blJYTnNYSW50RXBKTWdISXRRdFhMZG5pRQ?oc=5",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T15:07:26+00:00",
+          "title": "Account - HiFiGo - HiFiGo"
+        }
+      ]
+    },
+    {
+      "id": "0d0215217cc3c630f72af3f3",
+      "topic": "portable_dac",
+      "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5",
+      "source": "HiFiGo",
+      "publisher": "HiFiGo",
+      "description": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP HiFiGo",
+      "published_utc": "2027-01-01T12:36:41+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03THRMQVU2UVRkMWx0THp6OTFCRjVXU2NWOWM0U05uRlc4RkNObVpRZEZGSkpfQ0h5TjZ5dUc3bzN6ZXllcHpueDJpVkRPdFV6aUFB?oc=5",
+          "source": "HiFiGo",
+          "publisher": "HiFiGo",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T12:36:41+00:00",
+          "title": "DUNU DTC 500X Dual CS43198 Portable DAC & AMP - HiFiGo"
+        }
+      ]
+    },
+    {
       "id": "d5d6796b51d305981107f823",
       "topic": "wired",
       "title": "AFUL MiracleOne Review - Headfonics",
@@ -132,6 +184,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T00:46:35+00:00",
           "title": "5G is not working after the update to Color OS 17 - OnePlus Community"
+        }
+      ]
+    },
+    {
+      "id": "7454d4d724174776e4b8e417",
+      "topic": "wired",
+      "title": "Open Audio - Linsoul Audio - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hUUZRYmFwbXFWbGw2TkxMZjl5YndLTWNhdzZiZnNIbm1SMjBBekl3cWhoQjVBdEtZYW1oZFpRTW5YdklBQ1p0ODFsRVFJMTRPMU1PRlR2Vy1OV1hEM3QzdjVueFo2V1U?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Open Audio - Linsoul Audio Linsoul Audio",
+      "published_utc": "2027-01-01T06:09:59+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hUUZRYmFwbXFWbGw2TkxMZjl5YndLTWNhdzZiZnNIbm1SMjBBekl3cWhoQjVBdEtZYW1oZFpRTW5YdklBQ1p0ODFsRVFJMTRPMU1PRlR2Vy1OV1hEM3QzdjVueFo2V1U?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T06:09:59+00:00",
+          "title": "Open Audio - Linsoul Audio - Linsoul Audio"
         }
       ]
     },
@@ -288,6 +366,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T13:07:09+00:00",
           "title": "64 Audio U18S - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "30c25b8b0b2c402c65dbbf2e",
+      "topic": "wired",
+      "title": "Eminent Ears - Linsoul Audio - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWTdxeVUyVzFPbFJadnhIQktEcXZoV04zVmFVNGRtLW9pVG1wVFdxZUxWZnFaNzJyNlZoNkJjbUtrNGlPOGs4TmI4UXJQeUJKMUVuV3ZWanB3cTkyS2dtRGRITEhCd2R1WlE?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Eminent Ears - Linsoul Audio Linsoul Audio",
+      "published_utc": "2027-01-01T06:09:59+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pWTdxeVUyVzFPbFJadnhIQktEcXZoV04zVmFVNGRtLW9pVG1wVFdxZUxWZnFaNzJyNlZoNkJjbUtrNGlPOGs4TmI4UXJQeUJKMUVuV3ZWanB3cTkyS2dtRGRITEhCd2R1WlE?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T06:09:59+00:00",
+          "title": "Eminent Ears - Linsoul Audio - Linsoul Audio"
         }
       ]
     },
@@ -526,6 +630,32 @@
       ]
     },
     {
+      "id": "2bce45f67a35ac0b48432102",
+      "topic": "wired",
+      "title": "DACs & amps - Linsoul Audio - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHJsY1lEYTEweHNiOUdhUTAtS2dlN3ZUNzRldVBPWmRTS3U2UWFrdWZnMXBrY0pYallvYU11a29lUWpYV0FGNDRDUVYxSzdLeEJ3dWpnQlp4SEg3cnlJNGE2TTI4eXdDSFFUMm5kZHBYbTRJZnFCcWdPbTQ1T0tVWm9R?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "DACs & amps - Linsoul Audio Linsoul Audio",
+      "published_utc": "2027-01-01T12:15:07+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHJsY1lEYTEweHNiOUdhUTAtS2dlN3ZUNzRldVBPWmRTS3U2UWFrdWZnMXBrY0pYallvYU11a29lUWpYV0FGNDRDUVYxSzdLeEJ3dWpnQlp4SEg3cnlJNGE2TTI4eXdDSFFUMm5kZHBYbTRJZnFCcWdPbTQ1T0tVWm9R?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T12:15:07+00:00",
+          "title": "DACs & amps - Linsoul Audio - Linsoul Audio"
+        }
+      ]
+    },
+    {
       "id": "11ba4fbf48d1c301796a5956",
       "topic": "wired",
       "title": "ZMF Bokeh Closed Back Headphones - Head-Fi.org",
@@ -734,6 +864,32 @@
       ]
     },
     {
+      "id": "47a8c94ee57cb97eee86410d",
+      "topic": "wired",
+      "title": "Digital audio players - Linsoul Audio",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcU5oSjV0QWdNeGFRVFliTHp0T1dkQ2RIUC00VnpLU1pJMlV6RXMxbDYySFJsREw4dTZXVkZtc2dRMzl0cGhXYTJINEY4QjA4SENiYmZrc3BBeDM3ZFBORmxyclNIck5Zbmw5dHd3SVVEb1Q2dUJtVkZra1VES3dfOXFndzRDcG91N3ZucQ?oc=5",
+      "source": "Linsoul",
+      "publisher": "Linsoul Audio",
+      "description": "Digital audio players Linsoul Audio",
+      "published_utc": "2027-01-01T06:09:59+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcU5oSjV0QWdNeGFRVFliTHp0T1dkQ2RIUC00VnpLU1pJMlV6RXMxbDYySFJsREw4dTZXVkZtc2dRMzl0cGhXYTJINEY4QjA4SENiYmZrc3BBeDM3ZFBORmxyclNIck5Zbmw5dHd3SVVEb1Q2dUJtVkZra1VES3dfOXFndzRDcG91N3ZucQ?oc=5",
+          "source": "Linsoul",
+          "publisher": "Linsoul Audio",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T06:09:59+00:00",
+          "title": "Digital audio players - Linsoul Audio"
+        }
+      ]
+    },
+    {
       "id": "b89951a8a22d5c9a0e9b5cca",
       "topic": "wired",
       "title": "Questyle Sigma Pro Black with leather case - Head-Fi.org",
@@ -782,6 +938,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T13:07:09+00:00",
           "title": "Holo Audio Spring 3 Level 2 mint condition - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "9ba37106fbc6407f9747ec5c",
+      "topic": "tws",
+      "title": "Galaxy Buds On - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JadnpVWUVRSWtOTEdNbFFlN3Z2WWYyS0x2bW9aaWNIamFwcmlqWU9GaWxkcXk3SkhJbnNyaXRWTEJHS3Y1Um1nNXdGbTZjR1JXYlR0VTNxUXdoWnc5cjJVSEJzZFlOZWFRN2pZMUxuNFBIVXkzNl9yOEk3OHcxRUhkcU5LNmJudmxEVXpTU1o?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "Samsung",
+      "description": "Galaxy Buds On samsung.com",
+      "published_utc": "2027-01-01T11:34:22+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JadnpVWUVRSWtOTEdNbFFlN3Z2WWYyS0x2bW9aaWNIamFwcmlqWU9GaWxkcXk3SkhJbnNyaXRWTEJHS3Y1Um1nNXdGbTZjR1JXYlR0VTNxUXdoWnc5cjJVSEJzZFlOZWFRN2pZMUxuNFBIVXkzNl9yOEk3OHcxRUhkcU5LNmJudmxEVXpTU1o?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "Samsung",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T11:34:22+00:00",
+          "title": "Galaxy Buds On - samsung.com"
         }
       ]
     },
@@ -990,6 +1172,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T16:00:18+00:00",
           "title": "Perfect Condition JDS Labs Element IV DAC/Amp, Black, 110-120V US - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "6b0c3059d5899e8eccb0b559",
+      "topic": "wired",
+      "title": "Wired headphone not working - samsung.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUtlT1BlTHZ3b3pFRkxwZ3ozQkhremVaOXhJcXVNUVhhMWxPU3dNeVJvRmFrN0taRHZjTy0wMlgwZndwMlZ1VmV1NFBqdWs3NzVDRF8zcmpkX0ZDT1VhT2o1Ul80NlJiR0lfRGdQa1FQOU5HRnM1NjAyRzNlaU5FRk1lWnJ3c3lNV2EtbGxhYndxcFo2Zjh1N0VINXp2R2J4MXF2bkNhajlyVWlN?oc=5",
+      "source": "Samsung Audio",
+      "publisher": "samsung.com",
+      "description": "Wired headphone not working samsung.com",
+      "published_utc": "2027-01-01T06:41:00+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYUtlT1BlTHZ3b3pFRkxwZ3ozQkhremVaOXhJcXVNUVhhMWxPU3dNeVJvRmFrN0taRHZjTy0wMlgwZndwMlZ1VmV1NFBqdWs3NzVDRF8zcmpkX0ZDT1VhT2o1Ul80NlJiR0lfRGdQa1FQOU5HRnM1NjAyRzNlaU5FRk1lWnJ3c3lNV2EtbGxhYndxcFo2Zjh1N0VINXp2R2J4MXF2bkNhajlyVWlN?oc=5",
+          "source": "Samsung Audio",
+          "publisher": "samsung.com",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T06:41:00+00:00",
+          "title": "Wired headphone not working - samsung.com"
         }
       ]
     },
@@ -1425,9 +1633,9 @@
     }
   ],
   "health": {
-    "partial": 29,
-    "ok": 10,
-    "empty": 3,
-    "manual": 2
+    "ok": 14,
+    "partial": 25,
+    "manual": 2,
+    "empty": 3
   }
 }

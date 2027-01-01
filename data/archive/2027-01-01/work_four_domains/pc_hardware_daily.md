@@ -1,6 +1,6 @@
 # pc_hardware | 2027-01-01 JST | v0.6.0 事前整理済み候補
 対象 2027-01-01 JST。索=検索索引、記事=記事メタデータ、RSS=フィード公開、GH=GitHubイベント、更新・観測・不明は公開根拠外。URLなしは見出し＋媒体で原典確認。
-生成 2027-01-01T16:17:45+00:00 / 元候補 141件 / 確認単位 114件 / 監査退避 4件
+生成 2027-01-01T19:17:46+00:00 / 元候補 141件 / 確認単位 114件 / 監査退避 4件
 候補の採否・確度・公開日は原典で判断。索引時刻は発表日時ではない。
 同一見出しの検索は共有可能だが、別事実・市場・地域・日時の根拠は保持。
 全元候補と退避行は pc_hardware_audit.json。必要な箇所のみ参照。明らかな一覧・FAQ等を通常確認から退避。
@@ -8,7 +8,7 @@
 補完 23件（重要な欠落の確認時のみ） pc_hardware_extra.md SHA-256 d3d049a6dcbffb15664d99f524960cbc9639503276fcf0a0c07e19a013fed720
 Windowsは重大事項だけ1～3文。レビュー・比較実測はノートを含むCPU/GPUだけ。
 円換算目安（1通貨あたり、送料・関税別） 2026-12-31 ECB https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml AUD=105.3950 CAD=112.6522 CHF=186.8933 CNY=24.3903 EUR=172.1100 GBP=206.6146 HKD=20.7311 KRW=0.1224 SGD=124.7716 USD=162.5980
-収集補完対象（関連経路のみ） pc_ai-amd:ok:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-jedec:empty/search=empty, pc_ai-microsoft-windows:ok:cap/search=ok, pc_ai-nvidia:ok:cap/search=ok, pc_ai-rtings-monitor:empty, pc_ai-samsung-semiconductor:empty, pc_ai-sk-hynix:partial/search=deferred_rate_limit, pc_ai-trendforce:partial/search=ok
+収集補完対象（関連経路のみ） pc_ai-amd:ok:cap/search=ok, pc_ai-assembledebug:manual, pc_ai-board-channels:manual, pc_ai-jedec:empty/search=empty, pc_ai-microsoft-windows:ok:cap/search=ok, pc_ai-nvidia:ok:cap/search=ok, pc_ai-rtings-monitor:empty, pc_ai-samsung-semiconductor:empty, pc_ai-trendforce:partial/search=ok
 
 ## priority (16)
 ### processors

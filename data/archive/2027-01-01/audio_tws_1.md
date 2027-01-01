@@ -1,7 +1,8 @@
-# tws / 2027-01-01 / 候補 1–5
+# tws / 2027-01-01 / 候補 1–6
 
 - [Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles](https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php) — GSMArena｜要確認｜2026-12-31T16:01:02+00:00 UTC｜article_metadata
 - [Merged PR #3813: H700: enable RFCOMM for Bluetooth headset microphones](https://github.com/ROCKNIX/distribution/pull/3813) — ROCKNIX merged PR｜要確認｜2027-01-01T06:40:03+00:00 UTC｜github_event
 - [5G is not working after the update to Color OS 17 - OnePlus Community](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pMUhDdkpxREZxT1dQT29KREZUcmxZczVNLXlEYlZ4c3p6cG9yWmFhUXhabFVFcXhGVDNCUV9xYUdteVlrV1BzZlh3cGp1TEdQczUzMlVNNkd2c3JRdzc5RjV3bjlkS3M?oc=5) — OnePlus Audio｜要確認｜2027-01-01T00:46:35+00:00 UTC｜discovery_index
+- [Galaxy Buds On - samsung.com](https://news.google.com/rss/articles/CBMikAFBVV95cUxOT0JadnpVWUVRSWtOTEdNbFFlN3Z2WWYyS0x2bW9aaWNIamFwcmlqWU9GaWxkcXk3SkhJbnNyaXRWTEJHS3Y1Um1nNXdGbTZjR1JXYlR0VTNxUXdoWnc5cjJVSEJzZFlOZWFRN2pZMUxuNFBIVXkzNl9yOEk3OHcxRUhkcU5LNmJudmxEVXpTU1o?oc=5) — Samsung Audio｜要確認｜2027-01-01T11:34:22+00:00 UTC｜discovery_index
 - [Product Detail - Bose](https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2xEbnFDMEFTdmoxdTdYMzRNaTZGNXBLenFUOEsxdkxlT3ZDc1B3aXl4UmRvYWVldW5GdERMbzAwT2l0V1RNZks3aVh6enBmX1NnUG4tMkh0TVB0dmtGSmdFaEZ0cFE4YzhOUzdRaXFydDJ3Y2pYV21DUWU0NVVRTmd4OFZZZjRnMEpIYnVUVFJCdmYzdGN6MjVnRUpOdERwS00tNA?oc=5) — Bose｜要確認｜2027-01-01T07:57:00+00:00 UTC｜discovery_index
 - [Product Detail - Bose](https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGxCaFV3X2FoZi13TmFkWkhGUmdnV05TcWtPNHZCejJLa1ZHajg5UVpTenFGTi1ETnhTckhPbkJfUjIyMlFpbE5wUTlWRENNRWhjd3VodmFibzY0S20yaG5UZ0RqRkxqYWJTUEcwZ0dyMFVCY3VTSmFKenNmN2p5QUNNOEItTlQ2S3hFNzBjakdYMXB2c0V4TlFza2k5b0hic2Z6Z0c1WVhreHZpdXRmOQ?oc=5) — Bose｜要確認｜2027-01-01T07:26:51+00:00 UTC｜discovery_index
