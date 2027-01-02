@@ -502,11 +502,11 @@
     {
       "id": "6657512bc186eac9e4d54bf4",
       "topic": "wired",
-      "title": "Matrix X-Sabre Pro MQA - Head-Fi.org",
+      "title": "Closed: Matrix X-Sabre Pro MQA - Head-Fi.org",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GYmFRbHpCRXBTQ1htd2JrQ0VTeVJGbmZpRmxIRFg4a05ROVJYaDJ6RlROZVlueDlYWW1ndTY1cUR4U2FieXJsRFVHbE5OVklzUTZBUmNDWms5Q3pWbXZIWmhwdnM5YzQ4Y2dkLUdRMHNyVWlo?oc=5",
       "source": "Head-Fi",
       "publisher": "Head-Fi.org",
-      "description": "Matrix X-Sabre Pro MQA Head-Fi.org",
+      "description": "Closed: Matrix X-Sabre Pro MQA Head-Fi.org",
       "published_utc": "2027-01-01T04:04:05+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
@@ -521,7 +521,7 @@
           "publisher": "Head-Fi.org",
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T04:04:05+00:00",
-          "title": "Matrix X-Sabre Pro MQA - Head-Fi.org"
+          "title": "Closed: Matrix X-Sabre Pro MQA - Head-Fi.org"
         }
       ]
     },
@@ -574,6 +574,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T21:42:30+00:00",
           "title": "HiSenior Mega5est Bass+ - Head-Fi.org"
+        }
+      ]
+    },
+    {
+      "id": "e2892d4b80d6249d1a8a3513",
+      "topic": "wired",
+      "title": "Cayin N6iii + C201 and R202 - Head-Fi.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Eb3BhdUV5bUJZVTdQcFF1WTRTaHZ5c01MNGR0Y3JNM1dWZUNtTVhaTEpJbUI5TlRfa2ZNSHVmZ25oVzJwYk5tcFI1dHkzRmhsekxncUlqTm9rT25XTlNVaXRwS0c1VEJ1VFE2OUdZaFEzYm85dUtUTw?oc=5",
+      "source": "Head-Fi",
+      "publisher": "Head-Fi.org",
+      "description": "Cayin N6iii + C201 and R202 Head-Fi.org",
+      "published_utc": "2027-01-01T05:15:00+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Eb3BhdUV5bUJZVTdQcFF1WTRTaHZ5c01MNGR0Y3JNM1dWZUNtTVhaTEpJbUI5TlRfa2ZNSHVmZ25oVzJwYk5tcFI1dHkzRmhsekxncUlqTm9rT25XTlNVaXRwS0c1VEJ1VFE2OUdZaFEzYm85dUtUTw?oc=5",
+          "source": "Head-Fi",
+          "publisher": "Head-Fi.org",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T05:15:00+00:00",
+          "title": "Cayin N6iii + C201 and R202 - Head-Fi.org"
         }
       ]
     },
@@ -1392,6 +1418,36 @@
       ]
     },
     {
+      "id": "11137e5e4851976f2079bea8",
+      "topic": "wired",
+      "title": "Alpha & Omega Omega 9-Driver Tribrid IEMs",
+      "url": "https://shop.musicteck.com/products/alpha-omega-omega",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Shop Alpha & Omega Omega in-ear monitors, combining a dynamic driver, four balanced armatures and four electrostatic drivers with adjustable sound tuning.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://shop.musicteck.com/products/alpha-omega-omega",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "Alpha & Omega Omega 9-Driver Tribrid IEMs"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
       "id": "5fb5ea24c156622ebc0c026b",
       "topic": "wired",
       "title": "Astral Acoustics x Alpha & Omega Project TTG 6-Driver Tribrid IEMs",
@@ -1452,6 +1508,36 @@
       "enrichment": "url_only"
     },
     {
+      "id": "c139631bff41db2a49c4839a",
+      "topic": "wired",
+      "title": "HEDDphone DX Flagship Open-Back Dynamic Headphones",
+      "url": "https://shop.musicteck.com/products/heddphone-dx",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Discover HEDDphone DX, flagship open-back dynamic headphones with a 50mm Thin-Ply Carbon Diaphragm driver, deep bass and precise studio-inspired sound.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://shop.musicteck.com/products/heddphone-dx",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "HEDDphone DX Flagship Open-Back Dynamic Headphones"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
       "id": "7beab768796ff775455d63a0",
       "topic": "wired",
       "title": "HiFiMAN HE1000 Unveiled Open-Back Planar Magnetic Headphones",
@@ -1504,6 +1590,36 @@
           "timestamp_basis": "listing_seen",
           "published_utc": null,
           "title": "OASEAR ALIOTH 9-Driver Dynamic, BA and Micro-Planar Tribrid IEMs (4.4mm)"
+        }
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
+    },
+    {
+      "id": "c5301ae89636db9aef4b844d",
+      "topic": "wired",
+      "title": "One Dot Audio aeos H400 4-Driver Hybrid IEMs",
+      "url": "https://shop.musicteck.com/products/one-dot-audio-aeos-h400",
+      "source": "MusicTeck",
+      "publisher": "MusicTeck",
+      "description": "Discover One Dot Audio aeos H400, a four-driver in-ear monitor pairing a dynamic driver with three balanced armatures and a 4.4mm balanced plug.",
+      "published_utc": null,
+      "date_jst": null,
+      "timestamp_basis": "listing_seen",
+      "link_role": "source_article",
+      "date_quality": "unknown",
+      "triage": "review",
+      "triage_reason": "対象オーディオ候補",
+      "sources": [
+        {
+          "url": "https://shop.musicteck.com/products/one-dot-audio-aeos-h400",
+          "source": "MusicTeck",
+          "publisher": "MusicTeck",
+          "timestamp_basis": "listing_seen",
+          "published_utc": null,
+          "title": "One Dot Audio aeos H400 4-Driver Hybrid IEMs"
         }
       ],
       "discovery_url": null,
@@ -1633,9 +1749,9 @@
     }
   ],
   "health": {
-    "ok": 14,
-    "partial": 25,
-    "manual": 2,
-    "empty": 3
+    "ok": 8,
+    "partial": 30,
+    "empty": 4,
+    "manual": 2
   }
 }

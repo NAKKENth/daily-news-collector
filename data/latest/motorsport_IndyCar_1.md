@@ -1,6 +1,7 @@
-# IndyCar / 2027-01-01 / 候補 1–4
+# IndyCar / 2027-01-01 / 候補 1–5
 
 - [Detroit city council - RACER - Racing News](https://news.google.com/rss/articles/CBMiWkFVX3lxTE52V2hIM3RLdnUwa28zdDE0VE05N3VkVDREUW5yTGVnZ3F1YjVCal94WTk4YllfMHdNN0VkMTEwTmdJN2tPTHhwTUtMZDZlQ2lyWC1JdmRLWkhTZw?oc=5) — RACER｜要確認｜2026-12-31T15:40:11+00:00 UTC｜discovery_index
 - [IndyCar star Colton Herta set for two-day McLaren test in Portimao - Formula 1](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPckxTTTI4VjF2MlQ5bzY2NnRsaklSd2s4V2dHN2otaU1jRlVMNXI0YVJ2XzkxcDRGMUFVM183eXdvQkd4NWRXSGtoVVBobnF6YUo4TGtuWUdCTV8zOWdGb2hPY2RTZU5XZXRTRHRJcDhFdEszcGE3OVVmeHA2SUFsOW1BLUhCMDFpdlIzM1JVT3luTmxBcE9DRUNRX0pGck5CZFVrcFA0anZnX3o3VDY4b1RWSWRxU1U1TGEtVjRoYy1kenNCN0czUWVpdzBEdTBP?oc=5) — Formula 1 Official｜要確認｜2027-01-01T04:52:31+00:00 UTC｜discovery_index
 - [Renaissance center - RACER - Racing News](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zNTA5Q2M3ZlFzWHN2QXZ6M3lsdjhMX1RHNHBJUkx3bnBlUXNpdVBiU0t5ZlRxemVleGstelNZQ3VZLXA1MTcyMGdYdEY3NTBQWGg3LQ?oc=5) — RACER｜要確認｜2026-12-31T15:41:20+00:00 UTC｜discovery_index
 - [Rotax dd2 evo - RACER - Racing News](https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xZ1Rkd3dfSExPVWtGS2N6TzhoUENSU0t3bXlsdUZhRkhkSnFtOGxuZ1V1OXRwUEhpMUcyV2N4ci04alF5UnRtR3BId2FBSkV2?oc=5) — RACER｜要確認｜2026-12-31T15:41:19+00:00 UTC｜discovery_index
+- [SPOTTER GUIDE HONDA INDY 200 AT MID-OHIO - INDYCAR.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQcERoaVRMTFhSY3FUY3lVM1JNek1qX0YzWEc3NmozSVBjXzBibHpreXY5cnZaaUV2bVgwTHpka0otR2g3MC1HVEdkQ2kxSEwtMVBwV0llOFZNT2pDS2JPY2JHaVhsN0x6UnZURjVkZVdvYVlPWTBKZnN6aGhyX0NweWQtYjRKT2VSZlVseHh6THVLcnhhbHlVNGZqYkhRZllsV1VXRFZzamlUdm03MmItUmNOVG5GVi13Yi1QRU9ucw?oc=5) — IndyCar Official｜要確認｜2027-01-01T06:28:00+00:00 UTC｜discovery_index

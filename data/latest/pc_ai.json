@@ -1668,6 +1668,32 @@
       ]
     },
     {
+      "id": "662da95a8140ee9e81006a06",
+      "topic": "ai",
+      "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Astra for Law | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2027-01-01T03:30:43+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qTFVhZUhwQWNndEJfMTZSSXNMMFdlaVM3eWg2RGpKYU1DODE1dUVXWlNrU05hVXVMa0swRzYwWjBiNWJrek9kZTRxOVhXSm10bVBXbXJ2M2todFRjOFViYlNiWnV3V3BRUUE?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T03:30:43+00:00",
+          "title": "Astra for Law | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "77ea168110302a36986e6971",
       "topic": "pc",
       "title": "export-compliance-review - AMD - AMD",
@@ -1772,6 +1798,58 @@
       ]
     },
     {
+      "id": "a5474fff47df4c25df6479e3",
+      "topic": "ai",
+      "title": "USA Ai - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05NFhudjBqTVdqUlFpSXp4bEtaUEQ4c0NCSXd0MGZUajF6bHlYZlI5dURDdU9wcUY4UnVQRDNqTE1ldnN6cDByNWVabDBCNzZTT21wTENsUWtBdFY2RjY4WWNjZzFuZmw0MWVxMnJn?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "USA Ai Artificial Analysis",
+      "published_utc": "2027-01-01T14:24:56+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05NFhudjBqTVdqUlFpSXp4bEtaUEQ4c0NCSXd0MGZUajF6bHlYZlI5dURDdU9wcUY4UnVQRDNqTE1ldnN6cDByNWVabDBCNzZTT21wTENsUWtBdFY2RjY4WWNjZzFuZmw0MWVxMnJn?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T14:24:56+00:00",
+          "title": "USA Ai - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "2dc0f297be4669a4dd71a67d",
+      "topic": "ai",
+      "title": "Kikiri - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdEh3Q2RydGc5MnZKMHVBV2FzUHZPRjJGSjZ1dGc2OVo1aGNvZ2k5amZ4Mk9Jd1FoVEhQTnRJTjExT3RzcktPTGtGSFdQS01vSkZRc2JNSm1OejN2QUFjTlBBa0hJVzUyT0NKaHd3?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Kikiri Artificial Analysis",
+      "published_utc": "2027-01-01T05:01:26+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdEh3Q2RydGc5MnZKMHVBV2FzUHZPRjJGSjZ1dGc2OVo1aGNvZ2k5amZ4Mk9Jd1FoVEhQTnRJTjExT3RzcktPTGtGSFdQS01vSkZRc2JNSm1OejN2QUFjTlBBa0hJVzUyT0NKaHd3?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T05:01:26+00:00",
+          "title": "Kikiri - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "22169a58429756fe4a576490",
       "topic": "pc",
       "title": "FreeLLMAPI - Microsoft Store",
@@ -1798,14 +1876,14 @@
       ]
     },
     {
-      "id": "394451f198a5a601d6474f8e",
+      "id": "b1b7ca349c817869c80cc8c8",
       "topic": "ai",
-      "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uWFdBM1hqMnAwZXRjbjNHQWE1OVlTblJNeDFwV1NMSE1aUVQtTVRnSFVhVVFLY0VEY1NkTGZKazd5anpyekNablpKdjdqbGpZY3JndkY1NUtQRHY1TFlxNS0wb1NOUkNXdUw4dXJJUEc?oc=5",
+      "title": "Sign in with ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iV0Q5SENnMElsX3BvbjJIbVVCVzhyM0owcy02YmdYNWlDQkVCMU5DOFZndkN6WDVCcEU2NVA0N0RRc0k4U0c4NEVYTjI2UEh6V2trNUF3WWNVOXJ6cG9fTlByWDBGU0V1WDh5VG9GeHlDNFk?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Plugins in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T20:55:29+00:00",
+      "description": "Sign in with ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2027-01-01T00:39:59+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1814,12 +1892,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9uWFdBM1hqMnAwZXRjbjNHQWE1OVlTblJNeDFwV1NMSE1aUVQtTVRnSFVhVVFLY0VEY1NkTGZKazd5anpyekNablpKdjdqbGpZY3JndkY1NUtQRHY1TFlxNS0wb1NOUkNXdUw4dXJJUEc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iV0Q5SENnMElsX3BvbjJIbVVCVzhyM0owcy02YmdYNWlDQkVCMU5DOFZndkN6WDVCcEU2NVA0N0RRc0k4U0c4NEVYTjI2UEh6V2trNUF3WWNVOXJ6cG9fTlByWDBGU0V1WDh5VG9GeHlDNFk?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T20:55:29+00:00",
-          "title": "Plugins in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2027-01-01T00:39:59+00:00",
+          "title": "Sign in with ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -1954,14 +2032,14 @@
       ]
     },
     {
-      "id": "448685747aae3757426adc99",
+      "id": "85ebfc0e74ed4fb58533450c",
       "topic": "ai",
-      "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
+      "title": "Using ChatGPT in Viber - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRURBMTk0YkRwYzJ5VldPTGZXTGlFMEFDX244bFd4M3hIV1Z0YXFEN3ZWdWdXX29WX0lpVUxKQktBOVlRMFNEdEVMZkVRN194R2ZsQWdaMlRmVGstTVY2V2xwY0JzMk9rTnFnM3hTajFITmtmbmc?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Rosalind Academic Plan | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T00:53:28+00:00",
+      "description": "Using ChatGPT in Viber OpenAI Help Center",
+      "published_utc": "2027-01-01T02:33:13+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -1970,12 +2048,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sUWdXSzhaZkhFUEx4aFNFMFRVMHhpQ09SM01XYkhxUXFFWU5adVc2ZUtiVUh4T1dZSktGMTVib2lvSlBIU0ZsLXdXejA2bzFLTGI4bkYyNlo1ZnJmVFMtRkpSNWx4M01mY21yOVl4Y09oQXJEVEE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRURBMTk0YkRwYzJ5VldPTGZXTGlFMEFDX244bFd4M3hIV1Z0YXFEN3ZWdWdXX29WX0lpVUxKQktBOVlRMFNEdEVMZkVRN194R2ZsQWdaMlRmVGstTVY2V2xwY0JzMk9rTnFnM3hTajFITmtmbmc?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T00:53:28+00:00",
-          "title": "Rosalind Academic Plan | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2027-01-01T02:33:13+00:00",
+          "title": "Using ChatGPT in Viber - OpenAI Help Center"
         }
       ]
     },
@@ -2032,6 +2110,32 @@
       ]
     },
     {
+      "id": "c4ef03281bd509f0ca0e1f88",
+      "topic": "ai",
+      "title": "Gifting credits in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ibzFkRTBrOFVxRGRyLW9JRHI2UHlCUHFKVmlTLVVaMlA3a1I1SWpGV2lUVzB3TjdETHRjOWxESGxKWVZFVGdzZjZvLUhrNTdSQVpSSW8zQXl6bUZLd3FuNDhJakRheHpKTlFKNzdvZWViMkdGUWZOd3JRcw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Gifting credits in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T22:31:50+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ibzFkRTBrOFVxRGRyLW9JRHI2UHlCUHFKVmlTLVVaMlA3a1I1SWpGV2lUVzB3TjdETHRjOWxESGxKWVZFVGdzZjZvLUhrNTdSQVpSSW8zQXl6bUZLd3FuNDhJakRheHpKTlFKNzdvZWViMkdGUWZOd3JRcw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T22:31:50+00:00",
+          "title": "Gifting credits in ChatGPT | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "eeb7314d766efa6158d46157",
       "topic": "pc",
       "title": "Binary server /nvd3dum.dll/56AB251Bdce000 - NVIDIA",
@@ -2080,6 +2184,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T12:45:33+00:00",
           "title": "Provedores de Nano Banana 2 (Gemini 3.1 Flash Image) - Análise de preço, tempo de geração e taxa de falhas - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "6fc44056044139077a16787d",
+      "topic": "ai",
+      "title": "Dollar posts best year in a decade - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Dollar posts best year in a decade Reuters",
+      "published_utc": "2026-12-31T19:52:41+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T19:52:41+00:00",
+          "title": "Dollar posts best year in a decade - Reuters"
         }
       ]
     },
@@ -2158,32 +2288,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T12:43:38+00:00",
           "title": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) - Artificial Analysis"
-        }
-      ]
-    },
-    {
-      "id": "6d7a0d7fc55fac911b8fdcb4",
-      "topic": "ai",
-      "title": "Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using OpenAI models in Cursor | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T22:31:59+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kdnlHcV9ycy1GcWthX2F0M3NQUGhKOVgtc2ZWbnhibkhqamljd3NSa2c3NjFJSWFobE4xSnlZdnhHaDZqN2lIRzZTODVkVDk2Yl9ZdlJaSGp5WC1RODZVaXBZZWVHV0tqQk15ZVJrRTE2OU9NeV9Dc1dfSXE5Qzg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T22:31:59+00:00",
-          "title": "Using OpenAI models in Cursor | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -2455,7 +2559,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "OpenAI Daybreak - Trusted Access | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T11:46:18+00:00",
+      "published_utc": "2027-01-01T11:57:20+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2468,34 +2572,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T11:46:18+00:00",
+          "published_utc": "2027-01-01T11:57:20+00:00",
           "title": "OpenAI Daybreak - Trusted Access | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "db2fe5c118c241f9cfb6a7cf",
-      "topic": "ai",
-      "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Set up and use your dot’s email | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T18:29:29+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2tta2ZfVm0yQkNxS2JDUEdLMFQ3dDhsNG9jbWwtdnFBUllCNnl2WXowcWpBM3R2MWZuN0NwYlBjSnNqemNzUlR0cmZnTGh4TkRsclFpdXZ1Ry13YThCZGtGdkZ2TjF2N1llT0NuNnUtZVNrLUVIOVNzcWJORXVhTQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T18:29:29+00:00",
-          "title": "Set up and use your dot’s email | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -2552,6 +2630,32 @@
       ]
     },
     {
+      "id": "a6f6093591f6c8defeff528f",
+      "topic": "ai",
+      "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT for Financial Services | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T21:55:02+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T21:55:02+00:00",
+          "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "bba2a2d31579c2d898670a70",
       "topic": "ai",
       "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center",
@@ -2559,7 +2663,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using cloud browser in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T01:25:50+00:00",
+      "published_utc": "2027-01-01T12:32:57+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2572,7 +2676,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T01:25:50+00:00",
+          "published_utc": "2027-01-01T12:32:57+00:00",
           "title": "Using cloud browser in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -2715,7 +2819,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Primeros pasos con ChatGPT OpenAI Help Center",
-      "published_utc": "2026-12-31T20:00:26+00:00",
+      "published_utc": "2027-01-01T12:43:03+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -2728,7 +2832,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T20:00:26+00:00",
+          "published_utc": "2027-01-01T12:43:03+00:00",
           "title": "Primeros pasos con ChatGPT - OpenAI Help Center"
         }
       ]
@@ -2968,32 +3072,6 @@
       ]
     },
     {
-      "id": "d91b2418ae600e9cf902811b",
-      "topic": "ai",
-      "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Creating and using ChatGPT Sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T12:23:46+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVURFNzZ4MWdZZVNNYU9DeG1fMkZyVlVGMDdtWW80WlRzMUhnRDlMaWJXZU1FTjJCSEIzd1VpOXdwSlRzbzFxZWZfUTdqM01yNmJQcFI0dEZ4TEpxR0tkaWlkWmFHdjRfNXBTdkVnVUNEaGR0Y3U0emlzbTZYU0FNWG12aw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T12:23:46+00:00",
-          "title": "Creating and using ChatGPT Sites | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "2c5d1af8b705d7762f9be4b3",
       "topic": "ai",
       "title": "Grok 5 vs. Claude Opus 5.6: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
@@ -3053,7 +3131,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Oil and copper jump as Trump imposes tariffs, US stocks pull back Reuters",
-      "published_utc": "2026-12-31T17:38:19+00:00",
+      "published_utc": "2026-12-31T16:52:59+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3066,7 +3144,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T17:38:19+00:00",
+          "published_utc": "2026-12-31T16:52:59+00:00",
           "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters"
         }
       ]
@@ -3120,32 +3198,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T18:24:52+00:00",
           "title": "Claude Opus 5.6 vs GPT-6 Luna - Release Intelligence, Performance & Price Comparison - Artificial Analysis"
-        }
-      ]
-    },
-    {
-      "id": "55e7738804c09b3877b9781a",
-      "topic": "ai",
-      "title": "Using ChatGPT for accounting work | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNDJHOUctRjdrVlh1a3VZSmZCT0t5ZTRvLWdWOXR4N2FXTHVTaUIxVnE3RTNNRkJyRkozWVoyaXZvWnU1SzcwNFdYNkR6NlRaSDNhM1hhdnJPOUxzbUltMW1jVXFKQ0hlY0hVR0tRalllUWx3MkMxSHZaZlZlY0lJZEhIbHk?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using ChatGPT for accounting work | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T02:09:38+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNDJHOUctRjdrVlh1a3VZSmZCT0t5ZTRvLWdWOXR4N2FXTHVTaUIxVnE3RTNNRkJyRkozWVoyaXZvWnU1SzcwNFdYNkR6NlRaSDNhM1hhdnJPOUxzbUltMW1jVXFKQ0hlY0hVR0tRalllUWx3MkMxSHZaZlZlY0lJZEhIbHk?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T02:09:38+00:00",
-          "title": "Using ChatGPT for accounting work | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -3384,14 +3436,14 @@
       ]
     },
     {
-      "id": "1b5e0407568a1686dcbf0050",
+      "id": "01b43d722cf3a3a402bf4c42",
       "topic": "ai",
-      "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
+      "title": "Managing dots in ChatGPT workspaces | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXp6S1hPcjV1V2xfUl9lUmE1SzE5OUF5QVVOZjBaZTVEcDh2RHNPRlpXTWpjRDBWeG5YWlI2SThoYV8tSlNoN2lFeFpCbjAwZWIwZTVCQWxxdVZZUEZGQnVyMktUdHA1R1lSeDd6R25mVGxmdy1UTC1WV0ZIak9WdHVTS09xZ2s?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Setting up your business on ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T00:47:48+00:00",
+      "description": "Managing dots in ChatGPT workspaces | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T23:45:16+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3400,12 +3452,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORGs2WGtjd2laRGxleFNUREVpOXZkR0V5NDd0QkFSeDZhRmlSX2c1SkxfVlRpbC1CdC1CbDJTV0dyV1Q3cXFoZXREblJjOXgwZS1iY0dzN0pxUnRCNHQwbTdpODZUYk5INnV2Sy1xRGVXb1ZKOXFjMEE5LXJFMXZfWGh3V2s4Ymc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXp6S1hPcjV1V2xfUl9lUmE1SzE5OUF5QVVOZjBaZTVEcDh2RHNPRlpXTWpjRDBWeG5YWlI2SThoYV8tSlNoN2lFeFpCbjAwZWIwZTVCQWxxdVZZUEZGQnVyMktUdHA1R1lSeDd6R25mVGxmdy1UTC1WV0ZIak9WdHVTS09xZ2s?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T00:47:48+00:00",
-          "title": "Setting up your business on ChatGPT | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-31T23:45:16+00:00",
+          "title": "Managing dots in ChatGPT workspaces | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -3469,7 +3521,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Desktop Referral Promotions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T10:15:40+00:00",
+      "published_utc": "2027-01-01T10:29:28+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3482,7 +3534,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T10:15:40+00:00",
+          "published_utc": "2027-01-01T10:29:28+00:00",
           "title": "ChatGPT Desktop Referral Promotions | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3521,7 +3573,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT 入门指南| OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T20:00:26+00:00",
+      "published_utc": "2027-01-01T01:33:05+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3534,7 +3586,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T20:00:26+00:00",
+          "published_utc": "2027-01-01T01:33:05+00:00",
           "title": "ChatGPT 入门指南| OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3573,7 +3625,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Making purchases with ChatGPT Wallet | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T19:35:48+00:00",
+      "published_utc": "2027-01-01T09:45:11+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3586,7 +3638,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T19:35:48+00:00",
+          "published_utc": "2027-01-01T09:45:11+00:00",
           "title": "Making purchases with ChatGPT Wallet | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3651,7 +3703,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Getting started with Space in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T03:29:18+00:00",
+      "published_utc": "2027-01-01T11:14:40+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3664,7 +3716,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T03:29:18+00:00",
+          "published_utc": "2027-01-01T11:14:40+00:00",
           "title": "Getting started with Space in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3677,7 +3729,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Moving to the new ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T20:02:22+00:00",
+      "published_utc": "2027-01-01T05:57:19+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3690,7 +3742,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T20:02:22+00:00",
+          "published_utc": "2027-01-01T05:57:19+00:00",
           "title": "Moving to the new ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3698,12 +3750,12 @@
     {
       "id": "db5f01a34d3192d1ed2e308a",
       "topic": "ai",
-      "title": "Buying and redeeming OpenAI gift cards - OpenAI Help Center",
+      "title": "Buying and redeeming OpenAI gift cards | OpenAI Help Center - OpenAI Help Center",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR1ZGbUJBYWh2aHNYRmM5R1FtMTBRR0ZQUDNzTktucVJsNGJFWDRreFFlVEJmcGRQMEhpdnc5Q3B1dHpWYi1RdERkVzRLZkVnNjlyYlByd1ZzN3JEdlZzNEJUVm5VMTV4endDOF9mZ2w3RkVOZWhyVHZ0cTc3VmZ4TnFLM25mUHV6VXJB?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Buying and redeeming OpenAI gift cards OpenAI Help Center",
-      "published_utc": "2027-01-01T11:12:23+00:00",
+      "description": "Buying and redeeming OpenAI gift cards | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2027-01-01T11:21:25+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3716,8 +3768,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T11:12:23+00:00",
-          "title": "Buying and redeeming OpenAI gift cards - OpenAI Help Center"
+          "published_utc": "2027-01-01T11:21:25+00:00",
+          "title": "Buying and redeeming OpenAI gift cards | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -3781,7 +3833,7 @@
       "source": "OpenAI",
       "publisher": "OpenAI Help Center",
       "description": "Custom GPT retirement and migration FAQ | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T00:02:15+00:00",
+      "published_utc": "2027-01-01T02:41:34+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3794,7 +3846,7 @@
           "source": "OpenAI",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T00:02:15+00:00",
+          "published_utc": "2027-01-01T02:41:34+00:00",
           "title": "Custom GPT retirement and migration FAQ | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3859,7 +3911,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T05:08:34+00:00",
+      "published_utc": "2027-01-01T11:16:58+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3872,7 +3924,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T05:08:34+00:00",
+          "published_utc": "2027-01-01T11:16:58+00:00",
           "title": "Daybreak Trusted Access - troubleshooting | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3904,6 +3956,32 @@
       ]
     },
     {
+      "id": "7c40128e79577095af82ae59",
+      "topic": "ai",
+      "title": "SubQ Savant 1.5 vs. Gemini 4 Argon：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTBfRkNoZTVVUG5mcTNCRk9IcEJFRzBmWl90N3I2NWN6VWI1QTViOTBhRDVjVnBLYmtxdndlU0g5VXd4Y2xiMDRvTWlsRTIyMW03Qi1EbzhNVFV5R01vNWo2eVU1S2gtd1BQcVpQeXM3aXlnRFRCZ0U5UEhOZ3RtM25yV1E0TEVxZUZneHln?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "SubQ Savant 1.5 vs. Gemini 4 Argon：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2027-01-01T07:06:33+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTBfRkNoZTVVUG5mcTNCRk9IcEJFRzBmWl90N3I2NWN6VWI1QTViOTBhRDVjVnBLYmtxdndlU0g5VXd4Y2xiMDRvTWlsRTIyMW03Qi1EbzhNVFV5R01vNWo2eVU1S2gtd1BQcVpQeXM3aXlnRFRCZ0U5UEhOZ3RtM25yV1E0TEVxZUZneHln?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T07:06:33+00:00",
+          "title": "SubQ Savant 1.5 vs. Gemini 4 Argon：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "95815dcfb2a6e52465dd8551",
       "topic": "pc",
       "title": "AI Clinical Notes from Doctor and Patient Conversations: 8-Week Implementation - Microsoft Marketplace",
@@ -3926,6 +4004,58 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T12:20:58+00:00",
           "title": "AI Clinical Notes from Doctor and Patient Conversations: 8-Week Implementation - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "092a9b46a080a786f034c90f",
+      "topic": "ai",
+      "title": "Claude Sonnet 5.6 vs. Qwen3.5 0.8B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkRsSlFNb3hXV0h0YmRHQWNIR0JHeXB0cG1LbjdLaE0yakdjWlRaSnh2OHZ5RzFxcXI4S2xDc281WjRYaE1VMkJRVmY2WDBvYks3eVZ3Z2VobGpOOGZEZE1HM0dqYWI0bjFFUmR4YVlzM3VzNWtXUGlEYnZrcTdhQnB6cDRqaFRnNmJTd29B?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Sonnet 5.6 vs. Qwen3.5 0.8B: comparação de inteligência, desempenho e preço dos lançamentos Artificial Analysis",
+      "published_utc": "2027-01-01T10:56:10+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVkRsSlFNb3hXV0h0YmRHQWNIR0JHeXB0cG1LbjdLaE0yakdjWlRaSnh2OHZ5RzFxcXI4S2xDc281WjRYaE1VMkJRVmY2WDBvYks3eVZ3Z2VobGpOOGZEZE1HM0dqYWI0bjFFUmR4YVlzM3VzNWtXUGlEYnZrcTdhQnB6cDRqaFRnNmJTd29B?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T10:56:10+00:00",
+          "title": "Claude Sonnet 5.6 vs. Qwen3.5 0.8B: comparação de inteligência, desempenho e preço dos lançamentos - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "340ec6dc8d3477bf2cd2a185",
+      "topic": "ai",
+      "title": "Mistral 5 Flash vs. Gemini 4 Neon：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVViSzFhbGxmN2pGQ2wzNWRWV1ZnYURTOTEwZmtuNnNHV2ZhaXJfcGx6OXVXa1ROd2VaSy0teVRtTlNOSlRyRElkOExaLTBETlhGdHBZR2UyLU1HN0xsSmZ1aEhSdjVQbHVFeXFmNXhVQkdKOUhPeW1ndFFDQUk2ZWgzejI1WmtLV1ltbnlmZw?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Mistral 5 Flash vs. Gemini 4 Neon：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2027-01-01T10:09:40+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVViSzFhbGxmN2pGQ2wzNWRWV1ZnYURTOTEwZmtuNnNHV2ZhaXJfcGx6OXVXa1ROd2VaSy0teVRtTlNOSlRyRElkOExaLTBETlhGdHBZR2UyLU1HN0xsSmZ1aEhSdjVQbHVFeXFmNXhVQkdKOUhPeW1ndFFDQUk2ZWgzejI1WmtLV1ltbnlmZw?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T10:09:40+00:00",
+          "title": "Mistral 5 Flash vs. Gemini 4 Neon：发布智能、性能与价格对比 - Artificial Analysis"
         }
       ]
     },
@@ -4008,6 +4138,58 @@
       ]
     },
     {
+      "id": "57ec77d9806bab4a1d9f3c86",
+      "topic": "ai",
+      "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Managing ChatGPT Sites for your workspace | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2027-01-01T00:25:08+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T00:25:08+00:00",
+          "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "66018c97e1e70ce6bc0cbc67",
+      "topic": "ai",
+      "title": "Claude Opus 5.6 vs. Inkling 2 Small: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNkNmUTFiRUstcnVhMVhRZXZwcmlrRWYzRkpWLUY3cVFsU2trbnZsUGV3d1pObHZtZlJ4bFdJV1VLMi0zNm5kNEdPNUxiU3pDMEZ6ZHpYNEJVQ3paazZqUmxBWHN3SVJCTUp1VkJQclN3R0k5b1ZwZG9kT1J5bzNKdUdiRkt0WDd3VGpLeXpzTQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Opus 5.6 vs. Inkling 2 Small: comparación de inteligencia, rendimiento y precio de los lanzamientos Artificial Analysis",
+      "published_utc": "2027-01-01T06:33:27+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNkNmUTFiRUstcnVhMVhRZXZwcmlrRWYzRkpWLUY3cVFsU2trbnZsUGV3d1pObHZtZlJ4bFdJV1VLMi0zNm5kNEdPNUxiU3pDMEZ6ZHpYNEJVQ3paazZqUmxBWHN3SVJCTUp1VkJQclN3R0k5b1ZwZG9kT1J5bzNKdUdiRkt0WDd3VGpLeXpzTQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T06:33:27+00:00",
+          "title": "Claude Opus 5.6 vs. Inkling 2 Small: comparación de inteligencia, rendimiento y precio de los lanzamientos - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "c68614a71ddf83363f885c0c",
       "topic": "ai",
       "title": "Claude Sonnet 5.6 vs. Gemini 4 Argon：发布智能、性能与价格对比 - Artificial Analysis",
@@ -4041,7 +4223,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Token-based billing for ChatGPT Enterprise | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T03:29:36+00:00",
+      "published_utc": "2027-01-01T02:53:38+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4054,34 +4236,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T03:29:36+00:00",
+          "published_utc": "2027-01-01T02:53:38+00:00",
           "title": "Token-based billing for ChatGPT Enterprise | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "75502e44332851ce3f6726ae",
-      "topic": "ai",
-      "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T18:50:29+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzBXNXM5OXgycHIwQ3oxeTZJckZmOWRkYjlrb1ZZbDZ3QXJHUkdBbnNyZnVMZXB1WWQwSmdBZEZoMi1IR2lVaHI2TG1oQVFuOV9JTFpJZFlZN2dTcTlFbDJjcnFhU1RBQ3g3LVJIMTM4cjlCRHI1Z1BmX1BnckFiSGV4T0tFNElFaU96T0xLZkE?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T18:50:29+00:00",
-          "title": "Bringing Chat and Work together in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -4108,6 +4264,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T18:30:39+00:00",
           "title": "Claude Sonnet 5.6 vs. EXAONE 4.5 33B：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "47805e932fedba83a9560d6a",
+      "topic": "ai",
+      "title": "ChatGPT Business - single seat configuration | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzJBV1phLUljY1pLTU9zVkxPajg0b200R29IUkxtb2ExS1dXcjRSVEJ5M0hRMUVxb25HcndxRGRXX05pWVZ4ai1DdmZ3bWdMdkJaUDRNX25TblhIRTVIRDZ3ZmFSTDM0SXZnQ21SS084dVdVQ3lkQUJVWWg2NGxSR0dqSVkzejVhT1RXZW5BeFI?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT Business - single seat configuration | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T17:21:56+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzJBV1phLUljY1pLTU9zVkxPajg0b200R29IUkxtb2ExS1dXcjRSVEJ5M0hRMUVxb25HcndxRGRXX05pWVZ4ai1DdmZ3bWdMdkJaUDRNX25TblhIRTVIRDZ3ZmFSTDM0SXZnQ21SS084dVdVQ3lkQUJVWWg2NGxSR0dqSVkzejVhT1RXZW5BeFI?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T17:21:56+00:00",
+          "title": "ChatGPT Business - single seat configuration | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -4216,6 +4398,32 @@
       ]
     },
     {
+      "id": "765f8a100c08ca148642679f",
+      "topic": "ai",
+      "title": "Claude Opus 5.6 vs. Qwen3.5 122B A10B：发布智能、性能与价格对比 - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUpmTFNxSXhHakhFck9VbXVaV2lkcTg0R2pfNi1mUzhhZi1OX3FyZWwtY3BWOTc5RDIyZWtmZmY3eHZoR2l5SjBLQjd2dVBYeUZXWDk3UjlsM2RPQ2tCeEIyRFFjMlo4SXJXRGtSeUJRZHdMZVhQZWpSQ2NaR3JqUzltVkFqbm9lSEhxYVd3RGF0QQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Claude Opus 5.6 vs. Qwen3.5 122B A10B：发布智能、性能与价格对比 Artificial Analysis",
+      "published_utc": "2027-01-01T14:20:00+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "priority",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUpmTFNxSXhHakhFck9VbXVaV2lkcTg0R2pfNi1mUzhhZi1OX3FyZWwtY3BWOTc5RDIyZWtmZmY3eHZoR2l5SjBLQjd2dVBYeUZXWDk3UjlsM2RPQ2tCeEIyRFFjMlo4SXJXRGtSeUJRZHdMZVhQZWpSQ2NaR3JqUzltVkFqbm9lSEhxYVd3RGF0QQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T14:20:00+00:00",
+          "title": "Claude Opus 5.6 vs. Qwen3.5 122B A10B：发布智能、性能与价格对比 - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "a3bf63ac8b9552e515f7dd2d",
       "topic": "ai",
       "title": "OpenAI Daybreak: Set up access for your team - OpenAI Help Center",
@@ -4264,6 +4472,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T23:58:54+00:00",
           "title": "401 Unauthorized – Nemotron 3 Ultra 550B-A55B - NVIDIA Developer Forums"
+        }
+      ]
+    },
+    {
+      "id": "812a6846222f5c1cc7b405be",
+      "topic": "ai",
+      "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWpCZDVYZkx6aTg5RUx5VVplYjhueFlOaEtqR1BfQVZjQVA2T0RkQmFfM0dPRVhfR1NHb0twZ2xjUW9vdTFLWlNuRUx2ZnNDWlJFQndldVFlRmJmNW44V0dHdGhUZ1JuTVNhUl9MN3FXb3Bvd1BWdGFoNmlYY0QteDlOeGRhTTdFZFNmdmJyOFd5QQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Creating and managing team tasks in ChatGPT | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T22:25:07+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWpCZDVYZkx6aTg5RUx5VVplYjhueFlOaEtqR1BfQVZjQVA2T0RkQmFfM0dPRVhfR1NHb0twZ2xjUW9vdTFLWlNuRUx2ZnNDWlJFQndldVFlRmJmNW44V0dHdGhUZ1JuTVNhUl9MN3FXb3Bvd1BWdGFoNmlYY0QteDlOeGRhTTdFZFNmdmJyOFd5QQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T22:25:07+00:00",
+          "title": "Creating and managing team tasks in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -4342,6 +4576,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T12:30:19+00:00",
           "title": "AI Chat with Ollama on Enterprise Linux 9 - Microsoft Marketplace"
+        }
+      ]
+    },
+    {
+      "id": "f19224e213a0d3425204f329",
+      "topic": "ai",
+      "title": "ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnNHc002eFRYVExaUDNpb1VXc0lEaEE3Ry1yMHFXT3dzdXE3S01CTWFLYmotSVlVYllxbzJjVlU4YmtvcHQ2Wk9uQmpZbk1zbS1jWUtrbmlpd1hsUkg0N1EwbVpnalUxMG55OUVIU3RSZXlfU3Y0SkVCakdXU3dDMEppUDd1TW5leTIwamRYa2xCcDg?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T15:50:53+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnNHc002eFRYVExaUDNpb1VXc0lEaEE3Ry1yMHFXT3dzdXE3S01CTWFLYmotSVlVYllxbzJjVlU4YmtvcHQ2Wk9uQmpZbk1zbS1jWUtrbmlpd1hsUkg0N1EwbVpnalUxMG55OUVIU3RSZXlfU3Y0SkVCakdXU3dDMEppUDd1TW5leTIwamRYa2xCcDg?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T15:50:53+00:00",
+          "title": "ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -4431,7 +4691,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T21:30:51+00:00",
+      "published_utc": "2027-01-01T08:28:59+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4444,7 +4704,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T21:30:51+00:00",
+          "published_utc": "2027-01-01T08:28:59+00:00",
           "title": "Using your ChatGPT plan in other apps and sites | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -4476,6 +4736,32 @@
       ]
     },
     {
+      "id": "27f51e958ca4d893220ba93b",
+      "topic": "ai",
+      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2027-01-01T03:59:33+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T03:59:33+00:00",
+          "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "bc8498c0af29c1a96fb571c1",
       "topic": "ai",
       "title": "Using Healthcare Public Data in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
@@ -4483,7 +4769,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using Healthcare Public Data in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T15:15:39+00:00",
+      "published_utc": "2027-01-01T10:30:55+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4496,7 +4782,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T15:15:39+00:00",
+          "published_utc": "2027-01-01T10:30:55+00:00",
           "title": "Using Healthcare Public Data in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -4509,7 +4795,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T19:04:17+00:00",
+      "published_utc": "2027-01-01T11:59:48+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4522,7 +4808,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T19:04:17+00:00",
+          "published_utc": "2027-01-01T11:59:48+00:00",
           "title": "Using the new experience in the ChatGPT mobile app | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -4535,7 +4821,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T11:07:02+00:00",
+      "published_utc": "2027-01-01T11:13:00+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4548,7 +4834,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T11:07:02+00:00",
+          "published_utc": "2027-01-01T11:13:00+00:00",
           "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -4632,6 +4918,32 @@
       ]
     },
     {
+      "id": "a453ce9e1fa28baf8588c134",
+      "topic": "ai",
+      "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0I3LUk4SE5nVlZ0SmdUQjExQjh6LTZpdnl0c0tldzIyRkFMNE5fQnR2SGg0bXN3LXdaeTFFSG5WZWl4SzhPZ0lGOF9GU1B5UHYta3NPRHRiRjZNeU1oblJNeTEwRGcwdzV0UDJXbHNjUjVOMU94VHZuZ290bXNVMzhkMHNFRVhmY1FzdTRvU1BoTnFhWUZZN0NIb21UZw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Dollar may wrong-foot bears again in 2027, investors say Reuters",
+      "published_utc": "2026-12-31T16:51:35+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0I3LUk4SE5nVlZ0SmdUQjExQjh6LTZpdnl0c0tldzIyRkFMNE5fQnR2SGg0bXN3LXdaeTFFSG5WZWl4SzhPZ0lGOF9GU1B5UHYta3NPRHRiRjZNeU1oblJNeTEwRGcwdzV0UDJXbHNjUjVOMU94VHZuZ290bXNVMzhkMHNFRVhmY1FzdTRvU1BoTnFhWUZZN0NIb21UZw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T16:51:35+00:00",
+          "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters"
+        }
+      ]
+    },
+    {
       "id": "d0c0ec234826a1932c81a8ab",
       "topic": "ai",
       "title": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center",
@@ -4639,7 +4951,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T10:45:25+00:00",
+      "published_utc": "2027-01-01T10:53:23+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4652,7 +4964,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T10:45:25+00:00",
+          "published_utc": "2027-01-01T10:53:23+00:00",
           "title": "Managing usage with GPT-6 Astra in ChatGPT and Codex | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -4710,14 +5022,14 @@
       ]
     },
     {
-      "id": "e83382ca55d834a205dbab3f",
+      "id": "8573ad059eaa0b13e1d4dedf",
       "topic": "ai",
-      "title": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSi1uRW9kMTdsUWlHZlZzRS15b3VMYXVtSDRSVi0wSFFSLWp6aUlXRUNqNkU2NldTOHkxRlFmTWlZRVlRcUIzNEZOU1I3WXhrQmVVV1dxbDIxWFJhZERXSGNTSjFXdDhXcm1jbTBzY0JsNEw3Zkd4MzhLOVhFVUZXMjA2VGRrNGFnXzlPQjlEYmNZZHYwOGpFQThUVXpQQkE?oc=5",
+      "title": "什么是 ChatGPT？ - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk5mRHhzb213NDNzTHcwaEU4NVpRdHNNOVhnTVBRWnlmYUtDdmUxWHhEWTBBNGIwTXZ3TVpjNVlLcUpkN2RidDJKR2lwRGdfQU9PeFF5TmVlTmxBXzUxY3FXVWJJaTV6VWxlMlJYczIwOXpjWnhoVkViNHduTnNhRmZxTEZ5bEE0c2h6bGRCSXQ3MGFJM2lLMWRnei1YTTA?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T16:25:32+00:00",
+      "description": "什么是 ChatGPT？ OpenAI Help Center",
+      "published_utc": "2027-01-01T00:31:21+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -4726,38 +5038,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSi1uRW9kMTdsUWlHZlZzRS15b3VMYXVtSDRSVi0wSFFSLWp6aUlXRUNqNkU2NldTOHkxRlFmTWlZRVlRcUIzNEZOU1I3WXhrQmVVV1dxbDIxWFJhZERXSGNTSjFXdDhXcm1jbTBzY0JsNEw3Zkd4MzhLOVhFVUZXMjA2VGRrNGFnXzlPQjlEYmNZZHYwOGpFQThUVXpQQkE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORk5mRHhzb213NDNzTHcwaEU4NVpRdHNNOVhnTVBRWnlmYUtDdmUxWHhEWTBBNGIwTXZ3TVpjNVlLcUpkN2RidDJKR2lwRGdfQU9PeFF5TmVlTmxBXzUxY3FXVWJJaTV6VWxlMlJYczIwOXpjWnhoVkViNHduTnNhRmZxTEZ5bEE0c2h6bGRCSXQ3MGFJM2lLMWRnei1YTTA?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T16:25:32+00:00",
-          "title": "Using the built-in browser in the ChatGPT desktop app | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "35be23e3be545a970f18a701",
-      "topic": "ai",
-      "title": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWVvSWd3Zkx2eUUxdTFBdHFOSTF2U2x6U3pqNXYyelVLUHVxSF9EY0Vlbkoxc2xkSjFYR0Nla1RlWDdhNWFTS29jcTl5RFFUc3hOdkFFaVpFbGE2bi00Tzh2VUVJcDRNd0lHTlhBUEdaNlBNUTVXU005bVBVaUs2TXBxX0pfQVdyd2duYy1fR0NWZkpHUnI3Q3dLNmt6YXN3?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T12:47:48+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWVvSWd3Zkx2eUUxdTFBdHFOSTF2U2x6U3pqNXYyelVLUHVxSF9EY0Vlbkoxc2xkSjFYR0Nla1RlWDdhNWFTS29jcTl5RFFUc3hOdkFFaVpFbGE2bi00Tzh2VUVJcDRNd0lHTlhBUEdaNlBNUTVXU005bVBVaUs2TXBxX0pfQVdyd2duYy1fR0NWZkpHUnI3Q3dLNmt6YXN3?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T12:47:48+00:00",
-          "title": "API credits benefit for eligible ChatGPT subscriptions | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2027-01-01T00:31:21+00:00",
+          "title": "什么是 ChatGPT？ - OpenAI Help Center"
         }
       ]
     },
@@ -4840,32 +5126,6 @@
       ]
     },
     {
-      "id": "6635f7fd041f665ba7c7e420",
-      "topic": "ai",
-      "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T18:44:23+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXU5YTZQWG1iVmN2UlZkUDd2RkJWZUpjV1hLVlM2SVlGTy1tbDcwMmdkbE9GQndfRjl2YlcyY2VqTnh1RnpjeDNIQXh2akJIaS1ZMXJLU3FCTXBxUlRXbXBOU2ExVmxwLTVjM1NwQ1djVlNUZ1hKS18xZFJtbnFyMFpyekhHenhFLXI2eXkyZElSZkdJTWR4V2V1NkVmRkRYS2F1UA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T18:44:23+00:00",
-          "title": "ChatGPT search recommendation, ranking, and personalization | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "a1851861f684f4c3d95e7380",
       "topic": "pc",
       "title": "The Business Case for Local AI: Six Benefits to Consider - AMD",
@@ -4944,32 +5204,6 @@
       ]
     },
     {
-      "id": "4c4d770645fe2b8c67e89cfb",
-      "topic": "ai",
-      "title": "Manage browser and computer use in your Enterprise workspace | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW9CMkxFOFlFMmRibVpnY1BuOEJkbDk3N0dpallOcm0wTk1LSmkxTVdPVFg5MEoyclZlRnZGWkpPM0JjSHdLb2REdFFHMVNqWUZka1FIM2J0UDBidkFmaU8zTW1pUERmSjNpSjZta2NqSDNyeUIwVUdBWi01T2NxMUdGU0JoV3NGdTZyOVVGNGNFblBQTzd4ckcyY2ticGxVLWFtQk9pd2k?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Manage browser and computer use in your Enterprise workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2027-01-01T04:07:38+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW9CMkxFOFlFMmRibVpnY1BuOEJkbDk3N0dpallOcm0wTk1LSmkxTVdPVFg5MEoyclZlRnZGWkpPM0JjSHdLb2REdFFHMVNqWUZka1FIM2J0UDBidkFmaU8zTW1pUERmSjNpSjZta2NqSDNyeUIwVUdBWi01T2NxMUdGU0JoV3NGdTZyOVVGNGNFblBQTzd4ckcyY2ticGxVLWFtQk9pd2k?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T04:07:38+00:00",
-          "title": "Manage browser and computer use in your Enterprise workspace | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "ea843bd5d67452b5ad66bccc",
       "topic": "pc",
       "title": "vdst - ROCm Docs",
@@ -5022,6 +5256,58 @@
       ]
     },
     {
+      "id": "e4fa2400179eedbaf8e1f8f7",
+      "topic": "ai",
+      "title": "Make a stunning, 3d, easy to play in-browser karrom game. - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjhhWnVmOURoVTRtQ2VoblY0anB5dkdoZ0oxOE9RcVZBVW9aV1ZLRXdKX2tjY2Q3enF0S2RyODZGbEZ1ZHJ5R3dfNHlhc19WRnJLb3hHQ1h6QWRGWjMycFl0WDFUSFA1QlBaZ0tGYjhpeU1uYXBZZHlMODdDQUZGaFVQVVN1WHJ3d2NYcGcyUlZFY0p6c1ZHQ0tJYTN5dVd5ejc4NnptUzlBako4MUE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Make a stunning, 3d, easy to play in-browser karrom game. Artificial Analysis",
+      "published_utc": "2026-12-31T21:46:07+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjhhWnVmOURoVTRtQ2VoblY0anB5dkdoZ0oxOE9RcVZBVW9aV1ZLRXdKX2tjY2Q3enF0S2RyODZGbEZ1ZHJ5R3dfNHlhc19WRnJLb3hHQ1h6QWRGWjMycFl0WDFUSFA1QlBaZ0tGYjhpeU1uYXBZZHlMODdDQUZGaFVQVVN1WHJ3d2NYcGcyUlZFY0p6c1ZHQ0tJYTN5dVd5ejc4NnptUzlBako4MUE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T21:46:07+00:00",
+          "title": "Make a stunning, 3d, easy to play in-browser karrom game. - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "a7b479c1b989b10201d8b436",
+      "topic": "ai",
+      "title": "What is the cheapest place that i can use your service? - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTJvWXNfbTZ6cnBxRDM0QmNoY3BfMkN6aXRGYVhGb0pwbEh6QllEc3FLWjc2bVQxYWRtaFFDQXR4amUxcGdlcFZUZEduQVFrQkhOdzdsMFNvWFYxV2NSUEk5OHBfZWxzUTRMcDN0XzVZWEVSWFhvdE16Rmt2SVZHa3BFWml2VUlDN2NUeUNMdldoMUtLNGhXSWJKY3Jyd1JJdDE4OEdTcm9mTEpISVE?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "What is the cheapest place that i can use your service? Artificial Analysis",
+      "published_utc": "2026-12-31T23:51:36+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTJvWXNfbTZ6cnBxRDM0QmNoY3BfMkN6aXRGYVhGb0pwbEh6QllEc3FLWjc2bVQxYWRtaFFDQXR4amUxcGdlcFZUZEduQVFrQkhOdzdsMFNvWFYxV2NSUEk5OHBfZWxzUTRMcDN0XzVZWEVSWFhvdE16Rmt2SVZHa3BFWml2VUlDN2NUeUNMdldoMUtLNGhXSWJKY3Jyd1JJdDE4OEdTcm9mTEpISVE?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T23:51:36+00:00",
+          "title": "What is the cheapest place that i can use your service? - Artificial Analysis"
+        }
+      ]
+    },
+    {
       "id": "bd24169f62146466eb781d7e",
       "topic": "pc",
       "title": "I need to re-install highlight feature for Microsoft Windows. - Microsoft Learn",
@@ -5055,7 +5341,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Sovereign funds cut US investments as Asia and AI attract more capital Reuters",
-      "published_utc": "2027-01-01T00:05:03+00:00",
+      "published_utc": "2027-01-01T00:02:00+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5068,7 +5354,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T00:05:03+00:00",
+          "published_utc": "2027-01-01T00:02:00+00:00",
           "title": "Sovereign funds cut US investments as Asia and AI attract more capital - Reuters"
         }
       ]
@@ -5100,14 +5386,14 @@
       ]
     },
     {
-      "id": "e4ae97b0f0ae966ea948463f",
+      "id": "a271e47ec9b96aa0940e41c9",
       "topic": "ai",
-      "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+      "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
       "source": "Reuters AI",
       "publisher": "Reuters",
-      "description": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show Reuters",
-      "published_utc": "2026-12-31T20:10:27+00:00",
+      "description": "Oil surges 7% as Trump weighs resuming Iran strikes Reuters",
+      "published_utc": "2026-12-31T19:58:36+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5116,24 +5402,24 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T20:10:27+00:00",
-          "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters"
+          "published_utc": "2026-12-31T19:58:36+00:00",
+          "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters"
         }
       ]
     },
     {
-      "id": "3363a186a3c1155cf67290d5",
+      "id": "d7e8f5640b8812e6ce1d32e4",
       "topic": "ai",
-      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist Reuters",
-      "published_utc": "2026-12-31T17:40:49+00:00",
+      "title": "Sword Fighting 3D ‎> Make a 3D sword fighting game in one HT... - Artificial Analysis",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEtWWVFucUhiSWFyR2tnSmtrVGZvcnpjWUFDTlQ1RWhzRHVvbnZZNDNnSjJyR0h6VFhTU0MzOTlMcC1lLWVfZTU3Mk43Xzd0YVJrSi1zaFctcThTcGZWSXkwZWo5RkltT0d0MWdGa3lYdmtFM3d2UVZTNm02LVNfZWcwRDdQQWVjYTNldHEtQzBvQkl5SHpGTFExNDhHNmhfUlNZWVNyenozWGw3RXVzRTVqVQ?oc=5",
+      "source": "Artificial Analysis",
+      "publisher": "Artificial Analysis",
+      "description": "Sword Fighting 3D ‎> Make a 3D sword fighting game in one HT... Artificial Analysis",
+      "published_utc": "2027-01-01T10:25:50+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5142,12 +5428,38 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEtWWVFucUhiSWFyR2tnSmtrVGZvcnpjWUFDTlQ1RWhzRHVvbnZZNDNnSjJyR0h6VFhTU0MzOTlMcC1lLWVfZTU3Mk43Xzd0YVJrSi1zaFctcThTcGZWSXkwZWo5RkltT0d0MWdGa3lYdmtFM3d2UVZTNm02LVNfZWcwRDdQQWVjYTNldHEtQzBvQkl5SHpGTFExNDhHNmhfUlNZWVNyenozWGw3RXVzRTVqVQ?oc=5",
+          "source": "Artificial Analysis",
+          "publisher": "Artificial Analysis",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T10:25:50+00:00",
+          "title": "Sword Fighting 3D ‎> Make a 3D sword fighting game in one HT... - Artificial Analysis"
+        }
+      ]
+    },
+    {
+      "id": "a786bc5de86c904121957d6c",
+      "topic": "ai",
+      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern Reuters",
+      "published_utc": "2026-12-31T23:04:27+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T17:40:49+00:00",
-          "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters"
+          "published_utc": "2026-12-31T23:04:27+00:00",
+          "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters"
         }
       ]
     },
@@ -5200,32 +5512,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T00:27:13+00:00",
           "title": "AMD Inference Microservice deployment guide - AMD Enterprise AI Documentation"
-        }
-      ]
-    },
-    {
-      "id": "85e6a1656e55b4c3a4061436",
-      "topic": "ai",
-      "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-      "source": "Reuters AI",
-      "publisher": "Reuters",
-      "description": "US stocks stumble to end 2026, down for fourth straight day Reuters",
-      "published_utc": "2027-01-01T00:46:57+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-          "source": "Reuters AI",
-          "publisher": "Reuters",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2027-01-01T00:46:57+00:00",
-          "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters"
         }
       ]
     },
@@ -5360,6 +5646,32 @@
       ]
     },
     {
+      "id": "e7b8fe680eb0117907467e0c",
+      "topic": "ai",
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Italian utility A2A says customer data stolen in AI-assisted cyberattack Reuters",
+      "published_utc": "2027-01-01T14:56:15+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T14:56:15+00:00",
+          "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack - Reuters"
+        }
+      ]
+    },
+    {
       "id": "b5a87d8088cb9d4805357ce2",
       "topic": "ai",
       "title": "Getty Images to exit bankruptcy in January as court approves take-private plan - Reuters",
@@ -5434,6 +5746,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2027-01-01T01:02:03+00:00",
           "title": "Reviewing Work and Codex usage and using Personal Analytics in ChatGPT Desktop | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "3a4430ff37b4ff198249a331",
+      "topic": "ai",
+      "title": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier Reuters",
+      "published_utc": "2027-01-01T11:37:33+00:00",
+      "date_jst": "2027-01-01",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2027-01-01T11:37:33+00:00",
+          "title": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters"
         }
       ]
     },
@@ -5828,11 +6166,11 @@
     {
       "id": "759e0fa6c5e0700f55a0edc5",
       "topic": "pc",
-      "title": "Drone Blackbird impresso em 3D bate recorde mundial com média de 727,4 km/h | TugaTech",
+      "title": "Drone Blackbird impresso em 3D bate recorde mundial com média de 727,4 km/h",
       "url": "https://tugatech.com.pt/t96481-drone-blackbird-impresso-em-3d-bate-recorde-mundial-com-media-de-7274-km-h",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O quadricóptero Blackbird, criado pelo engenheiro aeroespacial australiano Ben Biggs com recurso a impressão 3D, estabeleceu um novo recorde mundial de velocida",
+      "description": "O quadricóptero Blackbird, criado pelo engenheiro aeroespacial australiano Ben Biggs com recurso a impressão 3D, estabeleceu um novo recorde mundial de velocidade com uma média de 727,4 km/h e picos de 743 km/h. A marca foi anunciada pela Bambu Lab a 30 de dezembro de 2026 e documentada pelo piloto no YouTube.",
       "published_utc": "2026-12-31T16:41:14+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -5847,7 +6185,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-31T16:41:14+00:00",
-          "title": "Drone Blackbird impresso em 3D bate recorde mundial com média de 727,4 km/h | TugaTech"
+          "title": "Drone Blackbird impresso em 3D bate recorde mundial com média de 727,4 km/h"
         }
       ],
       "discovery_url": null,
@@ -5858,11 +6196,11 @@
     {
       "id": "1f39673250c49e8d6008fe01",
       "topic": "pc",
-      "title": "BPI bloqueia credenciais do BPI Net Empresas após tentativa de ataque informático | TugaTech",
+      "title": "BPI bloqueia credenciais do BPI Net Empresas após tentativa de ataque informático",
       "url": "https://tugatech.com.pt/t96482-bpi-bloqueia-credenciais-do-bpi-net-empresas-apos-tentativa-de-ataque-informatico",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "O BPI bloqueou as credenciais existentes no BPI Net Empresas após identificar tentativas de acesso não autorizado ao seu serviço de homebanking para clientes em",
+      "description": "O BPI bloqueou as credenciais existentes no BPI Net Empresas após identificar tentativas de acesso não autorizado ao seu serviço de homebanking para clientes empresariais. Em comunicado, o banco assegura que as investidas \"não tiveram sucesso e não foram detetados acessos não autorizados\" às contas.",
       "published_utc": "2026-12-31T18:40:07+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -5877,7 +6215,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2026-12-31T18:40:07+00:00",
-          "title": "BPI bloqueia credenciais do BPI Net Empresas após tentativa de ataque informático | TugaTech"
+          "title": "BPI bloqueia credenciais do BPI Net Empresas após tentativa de ataque informático"
         }
       ],
       "discovery_url": null,
@@ -5888,11 +6226,11 @@
     {
       "id": "9bbdaadd5a53217772495c12",
       "topic": "pc",
-      "title": "Xiaomi compila HyperOS 4.1 Stable Beta com Android 17 para 18 modelos | TugaTech",
+      "title": "Xiaomi compila HyperOS 4.1 Stable Beta com Android 17 para 18 modelos",
       "url": "https://tugatech.com.pt/t96483-xiaomi-compila-hyperos-4-1-stable-beta-com-android-17-para-18-modelos",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Xiaomi compilou as primeiras versões Stable Beta do HyperOS 4.1 baseadas no Android 17 para 18 plataformas de smartphones e tablets na China. O XimiTimes dete",
+      "description": "A Xiaomi compilou as primeiras versões Stable Beta do HyperOS 4.1 baseadas no Android 17 para 18 plataformas de smartphones e tablets na China. O XimiTimes detetou as compilações OS4.0.101.0 a 31 de dezembro, num avanço que aproxima o sistema da distribuição pública.",
       "published_utc": "2027-01-01T11:20:23+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -5907,7 +6245,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2027-01-01T11:20:23+00:00",
-          "title": "Xiaomi compila HyperOS 4.1 Stable Beta com Android 17 para 18 modelos | TugaTech"
+          "title": "Xiaomi compila HyperOS 4.1 Stable Beta com Android 17 para 18 modelos"
         }
       ],
       "discovery_url": null,
@@ -5918,11 +6256,11 @@
     {
       "id": "e2cf954531480ded3b8870ca",
       "topic": "smartphones",
-      "title": "iPhone 20 Pro: fuga mostra alegado MagSafe de duplo anel para fixação reforçada | TugaTech",
+      "title": "iPhone 20 Pro: fuga mostra alegado MagSafe de duplo anel para fixação reforçada",
       "url": "https://tugatech.com.pt/t96484-iphone-20-pro-fuga-mostra-alegado-magsafe-de-duplo-anel-para-fixacao-reforcada",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "Um alegado sistema MagSafe redesenhado com dois anéis magnéticos concêntricos para o iPhone 20 Pro surgiu numa fuga de informação a 31 de dezembro de 2026. O in",
+      "description": "Um alegado sistema MagSafe redesenhado com dois anéis magnéticos concêntricos para o iPhone 20 Pro surgiu numa fuga de informação a 31 de dezembro de 2026. O informador Fixed Focus Digital publicou a fotografia na rede chinesa Weibo e associa a peça a smartphones mais finos e leves sem sacrificar funcionalidades.",
       "published_utc": "2027-01-01T11:40:23+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -5937,7 +6275,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2027-01-01T11:40:23+00:00",
-          "title": "iPhone 20 Pro: fuga mostra alegado MagSafe de duplo anel para fixação reforçada | TugaTech"
+          "title": "iPhone 20 Pro: fuga mostra alegado MagSafe de duplo anel para fixação reforçada"
         }
       ],
       "discovery_url": null,
@@ -5948,11 +6286,11 @@
     {
       "id": "e2ba9658d1ad7bf53814f3fd",
       "topic": "pc",
-      "title": "Hisense lança o UX 32, primeiro monitor RGB Mini LED com 4K a 160 Hz e 2.000 nits | TugaTech",
+      "title": "Hisense lança o UX 32, primeiro monitor RGB Mini LED com 4K a 160 Hz e 2.000 nits",
       "url": "https://tugatech.com.pt/t96485-hisense-lanca-o-ux-32-primeiro-monitor-rgb-mini-led-com-4k-a-160-hz-e-2-000-nits",
       "source": "VideoCardz",
       "publisher": "VideoCardz",
-      "description": "A Hisense abriu as reservas na China para o Hisense UX 32, o primeiro monitor gaming do mundo com tecnologia RGB Mini LED, à venda a 5 de janeiro de 2027. Este",
+      "description": "A Hisense abriu as reservas na China para o Hisense UX 32, o primeiro monitor gaming do mundo com tecnologia RGB Mini LED, à venda a 5 de janeiro de 2027. Este ecrã de 32 polegadas atinge 2.000 nits, oferece Dual Mode até 320 Hz e evita o risco de burn-in dos painéis OLED.",
       "published_utc": "2027-01-01T12:11:27+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -5967,7 +6305,7 @@
           "publisher": "VideoCardz",
           "timestamp_basis": "source_feed_published",
           "published_utc": "2027-01-01T12:11:27+00:00",
-          "title": "Hisense lança o UX 32, primeiro monitor RGB Mini LED com 4K a 160 Hz e 2.000 nits | TugaTech"
+          "title": "Hisense lança o UX 32, primeiro monitor RGB Mini LED com 4K a 160 Hz e 2.000 nits"
         }
       ],
       "discovery_url": null,
@@ -6580,12 +6918,12 @@
       "url": "https://www.gsmarena.com/happy_new_year-news-76078.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Another year has come and gone, and it's time to welcome 2027! We hope the new year brings plenty of reasons to smile, exciting opportunities and, of course, lots of interesting new tech to look forward to. 2026 was another eventful year for the industry. Smartphones continued to evolve, AI found its way into even more corners of our everyday lives",
+      "description": "Another year of exciting tech is behind us, and we're eager to see what 2027 has in store. Another year has come and gone, and it's time to welcome 2027!...",
       "published_utc": "2027-01-01T01:02:02+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6593,11 +6931,15 @@
           "url": "https://www.gsmarena.com/happy_new_year-news-76078.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T01:02:02+00:00",
           "title": "Happy New Year!"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T02:02:02+01:00",
+      "article_modified_raw": "2027-01-01T02:02:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "30ff060678dc509efcd03e26",
@@ -6606,12 +6948,12 @@
       "url": "https://www.gsmarena.com/huawei_nova_17_and_nova_17_view_full_specs_leak-news-76136.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Huawei is launching the nova 17 series in China on January 5, and Digital Chat Station has now shared the full specifications of the standard nova 17 and the wide nova 17 View on Weibo. The vanilla model is said to feature a 6.68-inch \"1.5K\" LTPS flat display and the Kirin 9010S chipset. Its cameras reportedly include a 50MP selfie shooter, a 200MP",
+      "description": "Both get 200MP main cameras, but that's where the similarities end. Huawei is launching the nova 17 series in China on January 5, and Digital Chat Station...",
       "published_utc": "2027-01-01T08:35:02+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6619,11 +6961,15 @@
           "url": "https://www.gsmarena.com/huawei_nova_17_and_nova_17_view_full_specs_leak-news-76136.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T08:35:02+00:00",
           "title": "Huawei nova 17 and nova 17 View full specs leak"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T09:35:02+01:00",
+      "article_modified_raw": "2027-01-01T09:35:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "3148022bb88d63ff449ce595",
@@ -6632,12 +6978,12 @@
       "url": "https://www.gsmarena.com/motorola_one_spotted_on_tenaa_and_cmiit_battery_capacity_leaked-news-76137.php",
       "source": "GSMArena",
       "publisher": "GSMArena",
-      "description": "Back in November last year, a new Motorola One smartphone appeared on the Wireless Power Consortium (WPC) website, revealing support for 15W Qi wireless charging. The phone has now received TENAA and CMIIT certifications, which have revealed its battery capacity. According to the TENAA and CMIIT database, spotted by 91Mobiles, the Motorola One will",
+      "description": "It is rumored to come equipped with the Snapdragon 8 Gen 5 chipset. Back in November last year, a new Motorola One smartphone appeared on the Wireless...",
       "published_utc": "2027-01-01T11:35:02+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -6645,11 +6991,15 @@
           "url": "https://www.gsmarena.com/motorola_one_spotted_on_tenaa_and_cmiit_battery_capacity_leaked-news-76137.php",
           "source": "GSMArena",
           "publisher": "GSMArena",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T11:35:02+00:00",
           "title": "Motorola One spotted on TENAA CMIIT, battery capacity leaked"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T12:35:02+01:00",
+      "article_modified_raw": "2027-01-01T12:35:02+01:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2ec7d98e335698379897479a",
@@ -6924,36 +7274,6 @@
       ]
     },
     {
-      "id": "c6a9009771b08c4c3a157dc0",
-      "topic": "pc",
-      "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97",
-      "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-      "source": "TechPowerUp",
-      "publisher": "TechPowerUp",
-      "description": "A gaming PC isn't ready to play until it has an operating system, and that license comes after the budget has already gone to the GPU, CPU, and case. To get the build running for less, consider a Microsoft Windows 11 Pro lifetime license . One payment of $9.97 (reg. $199) puts the full Pro edition on your new machine. Windows 11 Pro goes on the new",
-      "published_utc": "2026-12-31T23:46:03+00:00",
-      "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
-      "link_role": "source_article",
-      "date_quality": "feed_published",
-      "triage": "priority",
-      "triage_reason": "PC技術候補",
-      "sources": [
-        {
-          "url": "https://www.techpowerup.com/355998/your-new-gaming-pc-needs-an-os-and-windows-11-pro-is-only-usd-9-97",
-          "source": "TechPowerUp",
-          "publisher": "TechPowerUp",
-          "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-31T23:46:03+00:00",
-          "title": "Your New Gaming PC Needs an OS, and Windows 11 Pro Is Only $9.97"
-        }
-      ],
-      "discovery_url": null,
-      "article_published_raw": "",
-      "article_modified_raw": "",
-      "enrichment": "url_only"
-    },
-    {
       "id": "defc757ede69604ea26c4978",
       "topic": "pc",
       "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99",
@@ -6961,7 +7281,7 @@
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
       "description": "AI models differ in what they do well, so committing to one monthly plan means giving up what the others are good at. An alternative is AskAnyModel AI Pro, a browser workspace with more than 50 AI models , including GPT, Claude, Gemini, and Grok. You can get the Pro Plan as a lifetime subscription for $39.99 (reg. $499). You type a prompt once in A",
-      "published_utc": "2026-12-31T17:43:17+00:00",
+      "published_utc": "2027-01-01T12:06:10+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
@@ -6974,7 +7294,7 @@
           "source": "TechPowerUp",
           "publisher": "TechPowerUp",
           "timestamp_basis": "source_feed_published",
-          "published_utc": "2026-12-31T17:43:17+00:00",
+          "published_utc": "2027-01-01T12:06:10+00:00",
           "title": "Compare Up to Six AI Answers Side by Side for a One-Time $39.99"
         }
       ],
@@ -6990,7 +7310,7 @@
       "url": "https://www.techpowerup.com/356289/intel-core-ultra-9-4950h-nova-lake-h-falls-behind-panther-lake-in-early-geekbench-run",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We have seen a few Geekbench runs from Nova Lake-S desktop chips already, but now we also have a sighting of Intel's upcoming laptop CPUs. A new Geekbench 6 entry, uploaded on December 30, shows a Dell Pro Precision 5 14S running the unreleased Intel Core Ultra 9 4950H. This is a 16-core \"Nova...",
+      "description": "We have seen a few Geekbench runs from Nova Lake-S desktop chips already, but now we also have a sighting of Intel's upcoming laptop CPUs. A new Geekbench 6 entry , uploaded on December 30, shows a Dell Pro Precision 5 14S running the unreleased Intel Core Ultra 9 4950H. This is a 16-core \"Nova Lake-H\" chip, and it managed 2,676 points in single-co",
       "published_utc": "2026-12-31T22:33:28+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -7020,7 +7340,7 @@
       "url": "https://www.techpowerup.com/356293/next-gen-halo-game-details-revealed-in-activision-job-listings",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Following the announcement that Activision would be taking over the Halo game franchise from Halo Studios, it was announced that the Call of Duty studio was spinning up an entirely new game studio, Methodical Games , to handle the Halo franchise. It was then revealed that CJ Cowan, an ex-Bungie writer on the Halo franchise, would be serving as the ",
+      "description": "Following the announcement that Activision would be taking over the Halo game franchise from Halo Studios, it was announced that the Call of Duty studio was spinning up an entirely new game studio, Methodical Games, to handle the Halo franchise. It was then revealed that CJ Cowan, an ex-Bungie...",
       "published_utc": "2026-12-31T15:24:59+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -7037,7 +7357,11 @@
           "published_utc": "2026-12-31T15:24:59+00:00",
           "title": "Next-Gen Halo Game Details Revealed in Activision Job Listings"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "ed34da7a198d6bc0da97ee11",
@@ -7046,7 +7370,7 @@
       "url": "https://www.techpowerup.com/356294/co-op-stealth-game-thick-as-thieves-goes-open-source-just-7-months-after-launch",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Thick As Thieves, a stealth heist game from OtherSide Entertainment —lead by Warren Spector, of Deus Ex fame—that launched in May 2026, just launched as an open-source project, after the studio behind the game announced in August that it would be transitioning to a peer-to-peer system following layoffs at the studio. In the open-source release anno",
+      "description": "Thick As Thieves, a stealth heist game from OtherSide Entertainment—lead by Warren Spector, of Deus Ex fame—that launched in May 2026, just launched as an open-source project, after the studio behind the game announced in August that it would be transitioning to a peer-to-peer system following...",
       "published_utc": "2026-12-31T15:46:01+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -7063,7 +7387,11 @@
           "published_utc": "2026-12-31T15:46:01+00:00",
           "title": "Co-Op Stealth Game \"Thick As Thieves\" Goes Open-Source Just 7 Months After Launch"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "9752d93c2fd113d25ff2cc00",
@@ -7072,7 +7400,7 @@
       "url": "https://www.techpowerup.com/356295/intel-arc-b580-linux-driver-improvements-boosted-performance-by-55-in-2026",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "We've previously reported on Intel's Arc B580 Linux drivers gradually improving performance since the GPU's initial launch, and it seems as though that trend has continued in the ensuing months. Most recently, Phoronix conducted end-of-year testing to evaluate the performance of Intel's drivers...",
+      "description": "We've previously reported on Intel's Arc B580 Linux drivers gradually improving performance since the GPU's initial launch , and it seems as though that trend has continued in the ensuing months. Most recently, Phoronix conducted end-of-year testing to evaluate the performance of Intel's drivers at the end of 2026 compared to at the end of 2025, an",
       "published_utc": "2026-12-31T16:45:16+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -7102,7 +7430,7 @@
       "url": "https://www.techpowerup.com/356296/atk-gear-teases-aimlabs-collaboration-following-corsair-purevector-launch-in-2026",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "In October 2026, Aimlabs partnered with Corsair to release the Sabre V3 PureVector mouse series , which claimed to personalize players' gaming mouse DPI according to their Aimlabs scores and data—although this feature's actual usability and value was hotly debated in subsequent reviews. Despite this, it seems as though Aimlabs is planning a similar",
+      "description": "In October 2026, Aimlabs partnered with Corsair to release the Sabre V3 PureVector mouse series, which claimed to personalize players' gaming mouse DPI according to their Aimlabs scores and data—although this feature's actual usability and value was hotly debated in subsequent reviews. Despite...",
       "published_utc": "2026-12-31T17:10:12+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -7119,7 +7447,11 @@
           "published_utc": "2026-12-31T17:10:12+00:00",
           "title": "ATK Gear Teases Aimlabs Collaboration Following Corsair PureVector Launch in 2026"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "75ec0134f7add5d0705c34a3",
@@ -7128,7 +7460,7 @@
       "url": "https://www.techpowerup.com/356297/warframe-design-director-hints-at-weird-and-challenging-plans-in-2027",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Warframe has been around for over a decade, and, as you'd expect from a game that's been around that long, it has been through a number of different eras. The latest iteration of Warframe has seen damage numbers skyrocket, with new warframes being added to the game featuring room-clearing abilities that older warframes simply can't keep up with. Th",
+      "description": "Warframe has been around for over a decade, and, as you'd expect from a game that's been around that long, it has been through a number of different eras. The latest iteration of Warframe has seen damage numbers skyrocket, with new warframes being added to the game featuring room-clearing...",
       "published_utc": "2026-12-31T18:16:21+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -7145,7 +7477,11 @@
           "published_utc": "2026-12-31T18:16:21+00:00",
           "title": "Warframe Design Director Hints at \"Weird and Challenging Plans\" in 2027"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only"
     },
     {
       "id": "1a38b1f3148551b95dac30aa",
@@ -7154,7 +7490,7 @@
       "url": "https://www.techpowerup.com/356300/sapphire-warranty-may-not-cover-third-party-12v-2x6-cables",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "Warranty coverage around 12V-2x6 cables has been a topic of much conversation over the past few years, especially given the fragile nature of those connectors. In a new development, it looks like Sapphire may not honor a graphics card's warranty if the owner doesn't use the company's own power...",
+      "description": "Warranty coverage around 12V-2x6 cables has been a topic of much conversation over the past few years, especially given the fragile nature of those connectors. In a new development, it looks like Sapphire may not honor a graphics card's warranty if the owner doesn't use the company's own power cable. That comes from a Sapphire support reply shared ",
       "published_utc": "2026-12-31T23:34:27+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -7184,13 +7520,13 @@
       "url": "https://www.techpowerup.com/356302/colorful-preps-dual-fan-geforce-rtx-5080-mini",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "It's not often you see a truly high-end GPU get a compact version, but apparently, that's what's coming for the GeForce RTX 5080. Videocardz reports that Colorful is working on a GeForce RTX 5080 Mini, which would sit above the company's RTX 5070 and RTX 5060 Ti Mini OC cards. Those use a single...",
+      "description": "It's not often you see a truly high-end GPU get a compact version, but apparently, that's what's coming for the GeForce RTX 5080. Videocardz reports that Colorful is working on a GeForce RTX 5080 Mini, which would sit above the company's RTX 5070 and RTX 5060 Ti Mini OC cards. Those use a single fan and are only 18 cm long, but this new one is appa",
       "published_utc": "2026-12-31T23:57:39+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
       "link_role": "source_article",
       "date_quality": "feed_published",
-      "triage": "review",
+      "triage": "priority",
       "triage_reason": "PC技術候補",
       "sources": [
         {
@@ -7214,7 +7550,7 @@
       "url": "https://www.techpowerup.com/356304/microsoft-support-reportedly-used-third-party-tool-to-activate-windows-11",
       "source": "TechPowerUp",
       "publisher": "TechPowerUp",
-      "description": "A Windows 11 Pro customer says Microsoft's own support team used an unofficial tool to activate their genuine Windows copy. Reddit user u/Chrysis_Manspider posted about it on December 28 after their Windows wouldn't reactivate following a BIOS update. The chat support couldn't fix it, so a technician connected remotely and ran a PowerShell command.",
+      "description": "A Windows 11 Pro customer says Microsoft's own support team used an unofficial tool to activate their genuine Windows copy. Reddit user u/Chrysis_Manspider posted about it on December 28 after their Windows wouldn't reactivate following a BIOS update. The chat support couldn't fix it, so a...",
       "published_utc": "2027-01-01T01:26:34+00:00",
       "date_jst": "2027-01-01",
       "timestamp_basis": "source_feed_published",
@@ -7232,7 +7568,10 @@
           "title": "Microsoft Support Reportedly Used Third-Party Tool to Activate Windows 11"
         }
       ],
-      "enrichment": "failed",
+      "discovery_url": null,
+      "article_published_raw": "",
+      "article_modified_raw": "",
+      "enrichment": "url_only",
       "enrichment_error": "403 Client Error: Forbidden for url: https://www.techpowerup.com/356304/microsoft-support-reportedly-used-third-party-tool-to-activate-windows-11"
     },
     {
@@ -7242,12 +7581,12 @@
       "url": "https://www.testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "ByteDance's SeedWorld creates virtual worlds with synchronized sound and lets users control cameras, object movement and events.",
+      "description": "SeedWorld 1.0 Preview is now available to invited enterprise partners, with a waitlist for others who want to build and control ByteDance's virtual worlds.",
       "published_utc": "2027-01-01T12:25:04+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7255,11 +7594,15 @@
           "url": "https://www.testingcatalog.com/bytedance-introduces-seedworld-programmable-world-model",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T12:25:04+00:00",
           "title": "ByteDance introduces SeedWorld programmable world model"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T12:25:04.000+00:00",
+      "article_modified_raw": "2027-01-01T12:25:04.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "dfb7a8de4112ab95d43846aa",
@@ -7268,12 +7611,12 @@
       "url": "https://www.testingcatalog.com/icymi-alibaba-launched-qwen-image-3-5-image-editing-model",
       "source": "TestingCatalog",
       "publisher": "TestingCatalog",
-      "description": "Alibaba's new Qwen-Image-3.5 preserves details through repeated edits, combines up to 10 reference images and creates transparent images.",
+      "description": "Qwen-Image-3.5 is available now on QwenCloud and Alibaba Cloud Model Studio, with support for generating and repeatedly editing images.",
       "published_utc": "2027-01-01T12:22:01+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "関連性・新規性要確認",
       "sources": [
@@ -7281,11 +7624,15 @@
           "url": "https://www.testingcatalog.com/icymi-alibaba-launched-qwen-image-3-5-image-editing-model",
           "source": "TestingCatalog",
           "publisher": "TestingCatalog",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T12:22:01+00:00",
           "title": "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T12:22:01.000+00:00",
+      "article_modified_raw": "2027-01-01T12:22:01.000+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "62acc69ede0af3910d1f57ce",
@@ -7424,16 +7771,16 @@
     {
       "id": "5f94467d3caa40a3131c1dd1",
       "topic": "pc",
-      "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+      "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads",
       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+      "description": "LLM text generation went from 47 to 221 tok/s, and a Blender render time was cut from 60 to 7 seconds using the Nvidia GPU.",
       "published_utc": "2027-01-01T14:40:00+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -7441,51 +7788,59 @@
           "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T14:40:00+00:00",
-          "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4"
+          "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T14:40:00+00:00",
+      "article_modified_raw": "2027-01-01T14:40:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "1feb7b1cee521b4d2ca796f3",
       "topic": "pc",
-      "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti",
+      "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models",
       "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.",
+      "description": "One seller’s auction junk became another owner’s treasure",
       "published_utc": "2027-01-01T13:00:00+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
-      "triage_reason": "関連性・新規性要確認",
+      "triage_reason": "PC技術候補",
       "sources": [
         {
           "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T13:00:00+00:00",
-          "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti"
+          "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T13:00:00+00:00",
+      "article_modified_raw": "2027-01-01T13:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "4d6320b3073098c884f8a1f2",
       "topic": "pc",
-      "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+      "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K",
       "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
+      "description": "The beta’s support list reaches back to GTX 16 and RX 5000 cards, plus the Steam Deck.",
       "published_utc": "2027-01-01T14:00:00+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -7493,25 +7848,29 @@
           "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T14:00:00+00:00",
-          "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs"
+          "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T14:00:00+00:00",
+      "article_modified_raw": "2027-01-01T14:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7d989d1f9e5613617e77968b",
       "topic": "pc",
-      "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+      "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan is added",
       "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
+      "description": "About $40 per pound of PC case",
       "published_utc": "2027-01-01T12:00:00+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -7519,25 +7878,29 @@
           "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T12:00:00+00:00",
-          "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans"
+          "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans — $420 aluminum version is superior once a fan is added"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T12:00:00+00:00",
+      "article_modified_raw": "2027-01-01T12:00:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "7fac8323a830d1e21ff641fb",
       "topic": "pc",
-      "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply",
+      "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag",
       "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "TrendForce believes that client SSDs may get cheaper in the coming months amid limited demand from PC makers and price cuts by NAND producers.",
+      "description": "Let us hope the prediction is right.",
       "published_utc": "2027-01-01T13:40:00+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -7545,11 +7908,15 @@
           "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T13:40:00+00:00",
-          "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply"
+          "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply — independent SSD makers slash prices to clear inventory as PC shipments lag"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T13:40:00+00:00",
+      "article_modified_raw": "2027-01-01T13:40:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "2062a1088afa7f39da5bf464",
@@ -7584,16 +7951,16 @@
     {
       "id": "57ecfb94af77ba532e1a4bb9",
       "topic": "pc",
-      "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats",
+      "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
       "url": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
       "source": "Tom’s Hardware",
       "publisher": "Tom’s Hardware",
-      "description": "LibreCodec adds native Windows support for HEVC/HEIC along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
+      "description": "Finally getting rid of that stupid prompt",
       "published_utc": "2027-01-01T14:20:00+00:00",
       "date_jst": "2027-01-01",
-      "timestamp_basis": "source_feed_published",
+      "timestamp_basis": "article_published",
       "link_role": "source_article",
-      "date_quality": "feed_published",
+      "date_quality": "article_metadata",
       "triage": "review",
       "triage_reason": "PC技術候補",
       "sources": [
@@ -7601,11 +7968,15 @@
           "url": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
           "source": "Tom’s Hardware",
           "publisher": "Tom’s Hardware",
-          "timestamp_basis": "source_feed_published",
+          "timestamp_basis": "article_published",
           "published_utc": "2027-01-01T14:20:00+00:00",
-          "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats"
+          "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs"
         }
-      ]
+      ],
+      "discovery_url": null,
+      "article_published_raw": "2027-01-01T14:20:00+00:00",
+      "article_modified_raw": "2027-01-01T14:20:00+00:00",
+      "enrichment": "article_metadata"
     },
     {
       "id": "b93fc1c89e15bb72d9aad752",

@@ -1,8 +1,9 @@
-# handhelds / 2027-01-01 / 候補 1–21
+# handhelds / 2027-01-01 / 候補 1–22
 
 - [AYN&#8217;s Linux 7.4 Release Brings More Features, Portal 3 Support, and More](https://retrohandhelds.gg/ayns-linux-7-4-release-brings-more-features-portal-3-support-and-more) — Retro Handhelds｜優先｜2026-12-31T18:36:39+00:00 UTC｜article_metadata
 - [Merged PR #3820: libmali: H700: give 64-bit programs a 4 GB JIT address zone](https://github.com/ROCKNIX/distribution/pull/3820) — ROCKNIX merged PR｜優先｜2027-01-01T06:41:51+00:00 UTC｜github_event
 - [Merged PR #3822: SM8550: fix snowy display after dual-screen games](https://github.com/ROCKNIX/distribution/pull/3822) — ROCKNIX merged PR｜優先｜2026-12-31T23:50:44+00:00 UTC｜github_event
+- [8 Games to Grow Your Backlog &#8211; January 2027](https://retrohandhelds.gg/8-games-to-grow-your-backlog-january-2027) — Retro Handhelds｜要確認｜2027-01-01T14:00:00+00:00 UTC｜article_metadata
 - [GameNative v1.4.3 Fixes Rockstar Games, Adds Epic Anti-Cheat Support, and Much More](https://retrohandhelds.gg/gamenative-v1-4-3-fixes-rockstar-games-adds-epic-anti-cheat-support-and-much-more) — Retro Handhelds｜要確認｜2026-12-31T19:23:32+00:00 UTC｜article_metadata
 - [Linux Gaming 2026: Meistgespielt auf dem Steam Deck](https://www.computerbase.de/news/gaming/linux-gaming-2026-meistgespielt-auf-dem-steam-deck.101052) — ComputerBase｜要確認｜2026-12-31T17:55:00+00:00 UTC｜article_metadata
 - [Merged PR #3821: SM8250: park fan trips during suspend to stop thermal wakeups](https://github.com/ROCKNIX/distribution/pull/3821) — ROCKNIX merged PR｜要確認｜2026-12-31T23:38:41+00:00 UTC｜github_event

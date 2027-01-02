@@ -1,6 +1,5 @@
-# pc / 2027-01-01 / 候補 101–144
+# pc / 2027-01-01 / 候補 101–143
 
-- [Future Visions - Microsoft - Microsoft](https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eG1sbEVJUjJBLUkwMzV3OWdCVDRRSGwzdHgwWDhxUGRUaHdTZC1UdzA2aHBLdjVXR1BKa1IwWkxhZ0E4Nm5IMUVmbw?oc=5) — Microsoft Windows｜要確認｜2027-01-01T02:40:56+00:00 UTC｜discovery_index
 - [GTC pricing - NVIDIA - NVIDIA](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSaDNDZmJnem5wQk5hdHFJMWFYWVJxMkx6UVIwMGFab3V2STZMeXdLUU9HdGhoa0dUMnZFVzJVRVpyOFk3dXFHQVRVLWNQeWZoVnBzV3o5eHRNVE01dzFUQmNFbzRyZw?oc=5) — NVIDIA｜要確認｜2027-01-01T13:51:40+00:00 UTC｜discovery_index
 - [Glossary of rocPRIM terms - ROCm Docs](https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHpULWhjTWhTNmYwdUlfcEdMbU1fYlRvdWxqT21ZWk5PWUxJWDhGSWh0aFR4SGpNeDRUWUV5U1JtUC10TVV3Y29aYlBYN3g3akVwT3g5RDdSX0lNQ3hQSGZwN0NVMWhtNS00VTNtZUR5SGt1azlfN2dqakVVYUtNbG1BS21OSnd2U2ZDb25zdVg2V1k?oc=5) — AMD｜要確認｜2026-12-31T16:10:15+00:00 UTC｜discovery_index
 - [Grace period for 365 bill - Microsoft Learn](https://news.google.com/rss/articles/CBMijgFBVV95cUxOaG5tSk5ITXhzMUxBZWhIYUZIY2tPWGxyUXV5cjlvNXlxNlR6ZE0tcFJHRXZCcG1zbWY1LTJxaGtIcHhILXgxVmRiWi15dzFIb2NES2Y0T040OFBscGU2U3ZKZ3d4OW9sMUpsVTV1MW1XRzZGdDhhUjg2NUhUbGtOeW5oOHNJNzV6OV9lSGdB?oc=5) — Microsoft Windows｜要確認｜2026-12-31T20:37:22+00:00 UTC｜discovery_index

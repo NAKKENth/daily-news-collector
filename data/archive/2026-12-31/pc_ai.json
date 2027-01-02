@@ -879,6 +879,32 @@
       "enrichment": "article_metadata"
     },
     {
+      "id": "e8ef44474d1929d21bd19524",
+      "topic": "ai",
+      "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies' Reuters",
+      "published_utc": "2026-12-31T11:57:25+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T11:57:25+00:00",
+          "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies' - Reuters"
+        }
+      ]
+    },
+    {
       "id": "26758e605f37492c7bd6524b",
       "topic": "ai",
       "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks - Reuters",
@@ -1715,11 +1741,11 @@
     {
       "id": "3bb997df3ddb05ffa9edd51c",
       "topic": "ai",
-      "title": "Xing4.1-flash：智能、性能与价格分析 - Artificial Analysis",
+      "title": "Xing4.1-Flash：智能、性能与价格分析 - Artificial Analysis",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82T0N2YTZ6RjlBN0VYWlpVMElfTGI0cFhXU3NvYmprTWdNMGg3ZUJYOXFuaURoNndnRXNvenFtNU9xUFhNYUlTNzVLb1MxaER4OGZhODU2RlU2cXlRVHprWHU0QQ?oc=5",
       "source": "Artificial Analysis",
       "publisher": "Artificial Analysis",
-      "description": "Xing4.1-flash：智能、性能与价格分析 Artificial Analysis",
+      "description": "Xing4.1-Flash：智能、性能与价格分析 Artificial Analysis",
       "published_utc": "2026-12-30T17:37:31+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
@@ -1734,7 +1760,7 @@
           "publisher": "Artificial Analysis",
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T17:37:31+00:00",
-          "title": "Xing4.1-flash：智能、性能与价格分析 - Artificial Analysis"
+          "title": "Xing4.1-Flash：智能、性能与价格分析 - Artificial Analysis"
         }
       ]
     },
@@ -2285,6 +2311,32 @@
       ]
     },
     {
+      "id": "cbeefd2b925c836b9ab432cf",
+      "topic": "ai",
+      "title": "Using Codex Cloud | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zeEpUTTZPTXhINEdDMS1JOExTV3VNdXFCSDJyaTBEYnlwbmRZMzRiWWI4U2hfVXFCaDdlNk9aN0dBZUNXTlZnaTJvWW1RT1ZLN1VndWVJOEZySnFlWms2V1MwVHFHOHJEZUFPeVYydw?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Using Codex Cloud | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T05:41:26+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zeEpUTTZPTXhINEdDMS1JOExTV3VNdXFCSDJyaTBEYnlwbmRZMzRiWWI4U2hfVXFCaDdlNk9aN0dBZUNXTlZnaTJvWW1RT1ZLN1VndWVJOEZySnFlWms2V1MwVHFHOHJEZUFPeVYydw?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T05:41:26+00:00",
+          "title": "Using Codex Cloud | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "ef4113ae688818018731c901",
       "topic": "pc",
       "title": "AI Research Scientist - New College Grad 2027 - NVIDIA",
@@ -2437,32 +2489,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T02:24:06+00:00",
           "title": "AI vWS Toolkit - Video Search and Summarization - NVIDIA Docs"
-        }
-      ]
-    },
-    {
-      "id": "329a4582d0606f671fa72f9a",
-      "topic": "ai",
-      "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Composer predictions | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T03:17:57+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNVFrdzlwaElNLWc3WUFyNjU2cy1VemNtY2FDVkV6ekMtRUVQYUdqcVFuRUdZS0JIaTJmak90MEtuZUxIVWRZRkNld3RzVmJBdDIzMnNOd0g0OFFacXFPaFFJZjBqTDdYaloxWmJ5RkswU2s?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T03:17:57+00:00",
-          "title": "Composer predictions | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -2649,32 +2675,6 @@
       ]
     },
     {
-      "id": "8f37cc3c1d62fc300e380ea2",
-      "topic": "ai",
-      "title": "Finances in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YeDlKNVRweTU4WVVHUlBNM0JNQTJ3TEs0Zi1QcWNUSTBzSXlKSnlEd1dsUTI2bUNqc1ZFV2ZTYzV3bVY4SmdOMnZqRTQxR1hUVGp4d3Z3TkpNSWhRQ0FUUlM0WVVsY1lkenFoNkpHczFZUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Finances in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T05:05:26+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YeDlKNVRweTU4WVVHUlBNM0JNQTJ3TEs0Zi1QcWNUSTBzSXlKSnlEd1dsUTI2bUNqc1ZFV2ZTYzV3bVY4SmdOMnZqRTQxR1hUVGp4d3Z3TkpNSWhRQ0FUUlM0WVVsY1lkenFoNkpHczFZUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T05:05:26+00:00",
-          "title": "Finances in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "a9c27f13681567df7031c2d7",
       "topic": "pc",
       "title": "Grafana - Microsoft Marketplace",
@@ -2749,6 +2749,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T09:20:56+00:00",
           "title": "Binary server /nvifr.dll/55E089B3f6000 - NVIDIA"
+        }
+      ]
+    },
+    {
+      "id": "1e4f2facfedd19ebf8741d5d",
+      "topic": "ai",
+      "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Skydive holiday promo | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-31T05:31:14+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05d25JTHNjbUtoLXllQ0ZON0lJQjMwdGsxbE1CeXJ6TnpKTVRKWlc5aE54QW5ybXlzWGpKcnFzWUdUeVhGakl3ZzY2bGFwTlYwTVpQVkVJT2dReFlXSFR3YlFXTHRkVzdTQ1VGQTNxM2kwei03?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T05:31:14+00:00",
+          "title": "Skydive holiday promo | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -2961,58 +2987,6 @@
       ]
     },
     {
-      "id": "4039fcc724cd14b175cffabc",
-      "topic": "ai",
-      "title": "ChatGPT for PowerPoint | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRWloR0M5X0pfbHVqVnJ5THdjSEdyTWhqb3IzZ01JS1JqWnhCNzVBUHNHd3ByWUg2WjR5c3JGSnA0S3dkU3ptRU0zSjN4RHhnRzNlUkQ0YmoyZmxfdGxoSGFqd19vVVQ2NndNRThuYm5qT0k0Znc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for PowerPoint | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T01:49:29+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRWloR0M5X0pfbHVqVnJ5THdjSEdyTWhqb3IzZ01JS1JqWnhCNzVBUHNHd3ByWUg2WjR5c3JGSnA0S3dkU3ptRU0zSjN4RHhnRzNlUkQ0YmoyZmxfdGxoSGFqd19vVVQ2NndNRThuYm5qT0k0Znc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T01:49:29+00:00",
-          "title": "ChatGPT for PowerPoint | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "85ebfc0e74ed4fb58533450c",
-      "topic": "ai",
-      "title": "Using ChatGPT in Viber - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRURBMTk0YkRwYzJ5VldPTGZXTGlFMEFDX244bFd4M3hIV1Z0YXFEN3ZWdWdXX29WX0lpVUxKQktBOVlRMFNEdEVMZkVRN194R2ZsQWdaMlRmVGstTVY2V2xwY0JzMk9rTnFnM3hTajFITmtmbmc?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using ChatGPT in Viber OpenAI Help Center",
-      "published_utc": "2026-12-31T01:29:19+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyRURBMTk0YkRwYzJ5VldPTGZXTGlFMEFDX244bFd4M3hIV1Z0YXFEN3ZWdWdXX29WX0lpVUxKQktBOVlRMFNEdEVMZkVRN194R2ZsQWdaMlRmVGstTVY2V2xwY0JzMk9rTnFnM3hTajFITmtmbmc?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T01:29:19+00:00",
-          "title": "Using ChatGPT in Viber - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "015c3bb9482ddec29a7fcc59",
       "topic": "pc",
       "title": "PARAGON ERP - Microsoft Marketplace",
@@ -3035,32 +3009,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T17:49:49+00:00",
           "title": "PARAGON ERP - Microsoft Marketplace"
-        }
-      ]
-    },
-    {
-      "id": "c4ef03281bd509f0ca0e1f88",
-      "topic": "ai",
-      "title": "Gifting credits in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ibzFkRTBrOFVxRGRyLW9JRHI2UHlCUHFKVmlTLVVaMlA3a1I1SWpGV2lUVzB3TjdETHRjOWxESGxKWVZFVGdzZjZvLUhrNTdSQVpSSW8zQXl6bUZLd3FuNDhJakRheHpKTlFKNzdvZWViMkdGUWZOd3JRcw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Gifting credits in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T07:24:55+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ibzFkRTBrOFVxRGRyLW9JRHI2UHlCUHFKVmlTLVVaMlA3a1I1SWpGV2lUVzB3TjdETHRjOWxESGxKWVZFVGdzZjZvLUhrNTdSQVpSSW8zQXl6bUZLd3FuNDhJakRheHpKTlFKNzdvZWViMkdGUWZOd3JRcw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T07:24:55+00:00",
-          "title": "Gifting credits in ChatGPT | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -3150,7 +3098,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Advanced Account Security | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T16:00:33+00:00",
+      "published_utc": "2026-12-31T04:09:02+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3163,7 +3111,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T16:00:33+00:00",
+          "published_utc": "2026-12-31T04:09:02+00:00",
           "title": "Advanced Account Security | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -3228,7 +3176,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Getting started with your dot | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T16:06:30+00:00",
+      "published_utc": "2026-12-31T04:15:00+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3241,8 +3189,34 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T16:06:30+00:00",
+          "published_utc": "2026-12-31T04:15:00+00:00",
           "title": "Getting started with your dot | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
+      "id": "3c2b01ba9c2a8531db7cc5a6",
+      "topic": "ai",
+      "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Using your dot on Apple Watch | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-30T15:16:47+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UR21NMlVfZ2VLQl9DM2FnRDNHWFlRT1FsSVg0QklfSEFOVWhGczBfVWhDLVF2YjNkTDd2SVFLWVdrMUNzRWc2WnYwNTRXeVpuaUUwdi1oMjdycUZSYmdJQ1JMU2VDLVNlNE5kVUNvWHNpWFA2TXlLRjZ0NTJuSEU?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T15:16:47+00:00",
+          "title": "Using your dot on Apple Watch | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -3533,32 +3507,6 @@
       ]
     },
     {
-      "id": "1f592a6b0ff281c7e0863906",
-      "topic": "ai",
-      "title": "ChatGPT Free referral campaign | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON1pFQXBtdG1INzh0ZmRESENucU5NQzdMZjVDV1hzQmthTFdsV3p3bXJONWIxdVBDRTg0VUpacXpPU0RYaldnWVR4LXVHSERkNmItaWEtaGFaZGNNU1JXejByTVRqQXdWMTZzTmZrU193VjdjRWpmV212MVczQk5MTA?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Free referral campaign | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T21:16:52+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON1pFQXBtdG1INzh0ZmRESENucU5NQzdMZjVDV1hzQmthTFdsV3p3bXJONWIxdVBDRTg0VUpacXpPU0RYaldnWVR4LXVHSERkNmItaWEtaGFaZGNNU1JXejByTVRqQXdWMTZzTmZrU193VjdjRWpmV212MVczQk5MTA?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T21:16:52+00:00",
-          "title": "ChatGPT Free referral campaign | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "4feaf7bfedb3fd83ef389f97",
       "topic": "pc",
       "title": "AI Natives Senior Account Manager - NVIDIA",
@@ -3581,32 +3529,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T18:20:32+00:00",
           "title": "AI Natives Senior Account Manager - NVIDIA"
-        }
-      ]
-    },
-    {
-      "id": "a6f6093591f6c8defeff528f",
-      "topic": "ai",
-      "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT for Financial Services | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T04:00:48+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1ZoMEtEWmpUZloybjViSHZ5OHB3QTNfTFJIQTVqMElzZVBKN2RQVkMtMUlNQTZOWV9fZ3VHX1c3VnNfWGRRenE4ZE5nYnJCMW85bzFLeE4wZlAxcThVU21lM2ludDNVaHNvaF8yb05JVXhiN2xNX1M0eUxrX2RVWQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T04:00:48+00:00",
-          "title": "ChatGPT for Financial Services | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -3774,7 +3696,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT for Academic Researchers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T15:25:31+00:00",
+      "published_utc": "2026-12-31T06:17:31+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -3787,34 +3709,8 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T15:25:31+00:00",
+          "published_utc": "2026-12-31T06:17:31+00:00",
           "title": "ChatGPT for Academic Researchers | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "0d67800cca823adc61121fbd",
-      "topic": "ai",
-      "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Using Skydive on Mac and Windows | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T16:15:27+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUUVQMGZXQWFfbnRvalV3NFdudG5wcnd5S0xqcUFRcmZ4OWd6Z2ZSUHVoV3RuZnlHOTJNOXFjYW9BN3dabHJsRldQQzRXd1JKS3dzeGhhLXB4Tm5LZjZRaUI2bnl3bk9qR0U0Y1FaY1hfMlN3dTJkdVQ0LUdPc0ZjbzlaZw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T16:15:27+00:00",
-          "title": "Using Skydive on Mac and Windows | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -4287,6 +4183,32 @@
       ]
     },
     {
+      "id": "8faa1290fa9093b947f79dec",
+      "topic": "ai",
+      "title": "Billing and payments for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1FlMDF6NUNac1dNbl9CaV9NdERhNERkbUNxeVk5eW9rOTBFcWlaZUtfV3FVZ0o4X3ZJRFJOdFVTdkpxUXRUZWxkNXp6dE1hRVJqcnV3c0ZJRklNeVVZeFVWSnl1TFh2enVodVdFeE85Q0JwT1A2c25Na2QydHJYMzJHV3QzN3g4?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Billing and payments for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-30T17:15:27+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1FlMDF6NUNac1dNbl9CaV9NdERhNERkbUNxeVk5eW9rOTBFcWlaZUtfV3FVZ0o4X3ZJRFJOdFVTdkpxUXRUZWxkNXp6dE1hRVJqcnV3c0ZJRklNeVVZeFVWSnl1TFh2enVodVdFeE85Q0JwT1A2c25Na2QydHJYMzJHV3QzN3g4?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T17:15:27+00:00",
+          "title": "Billing and payments for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "aa4cbeb89e0f2b5b43a7612a",
       "topic": "pc",
       "title": "PyMySql on Ubuntu 26.04 - Microsoft Marketplace",
@@ -4361,32 +4283,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T11:10:28+00:00",
           "title": "Claude Opus 5.6 vs. Qwen3.5 4B：发布智能、性能与价格对比 - Artificial Analysis"
-        }
-      ]
-    },
-    {
-      "id": "910d6aaf0f394c16a8ea8e63",
-      "topic": "ai",
-      "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmdyUUlKdlc4TXNpenpFLUpEMEJ5cGdRcWU2NnhWTTNIM2RYOGVNNnQ5cDl0bXhvQ0t0cDVhQ3hSWWN1VVNsMEY1WGxNYjNjeW5tQnh4Y2NYYnZDZUdvYncwMHRRSDkxeld0Q19ySExxU1pTTl9RRzhGVENaVHlnUjRybGIxTm52?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Ads overview for advertisers | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T19:37:23+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmdyUUlKdlc4TXNpenpFLUpEMEJ5cGdRcWU2NnhWTTNIM2RYOGVNNnQ5cDl0bXhvQ0t0cDVhQ3hSWWN1VVNsMEY1WGxNYjNjeW5tQnh4Y2NYYnZDZUdvYncwMHRRSDkxeld0Q19ySExxU1pTTl9RRzhGVENaVHlnUjRybGIxTm52?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T19:37:23+00:00",
-          "title": "ChatGPT Ads overview for advertisers | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5024,7 +4920,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Back to School offer for students | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T15:03:34+00:00",
+      "published_utc": "2026-12-31T06:17:32+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5037,7 +4933,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T15:03:34+00:00",
+          "published_utc": "2026-12-31T06:17:32+00:00",
           "title": "ChatGPT Back to School offer for students | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -5065,32 +4961,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T09:51:05+00:00",
           "title": "Muse Ember 1.1 vs. Claude Haiku 5.5: 릴리스 지능, 성능 및 가격 비교 - Artificial Analysis"
-        }
-      ]
-    },
-    {
-      "id": "604b1b09a7f11739e0913355",
-      "topic": "ai",
-      "title": "What changes when a ChatGPT user turns 18 | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVENkeXB5WUFMaEw1YjR6MTZ1TFROZXFENnNzM1dKd29DYW5US040UGlkRnJlRVVyY0hFOU5JR3RlM0N0dWtPSjM2Ulk5XzNOUFkwdXYyN0FkR25YMFBGNjRoQVRsYUdFT3VaclIzVnptd0hUdmk2WE9JU0FpbXREQzNCa0xRWmJtZGRJdnVRUQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "What changes when a ChatGPT user turns 18 | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T00:33:12+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVENkeXB5WUFMaEw1YjR6MTZ1TFROZXFENnNzM1dKd29DYW5US040UGlkRnJlRVVyY0hFOU5JR3RlM0N0dWtPSjM2Ulk5XzNOUFkwdXYyN0FkR25YMFBGNjRoQVRsYUdFT3VaclIzVnptd0hUdmk2WE9JU0FpbXREQzNCa0xRWmJtZGRJdnVRUQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T00:33:12+00:00",
-          "title": "What changes when a ChatGPT user turns 18 | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5169,32 +5039,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-31T03:57:36+00:00",
           "title": "Auto-join for ChatGPT Business workspaces - OpenAI Help Center"
-        }
-      ]
-    },
-    {
-      "id": "57ec77d9806bab4a1d9f3c86",
-      "topic": "ai",
-      "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Managing ChatGPT Sites for your workspace | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T22:42:48+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGdlcUdGZjBPN2JvZTYxMlY0U0pHZlNRS1hQWURiMW9MRlFsX25QQVVoMTNYelJSaGJ5VEt4N1N0bVBnWmIzS2lYalI2UldoMTZvN05nOGhNdlZCVU92d1NQNTBjbndrajNXSHhkWnZXR2JUWkM0dGNXM1U3b2dhMTJUZ0wtTXFxbE5Hd3ptcw?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T22:42:48+00:00",
-          "title": "Managing ChatGPT Sites for your workspace | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5459,14 +5303,14 @@
       ]
     },
     {
-      "id": "47805e932fedba83a9560d6a",
+      "id": "922b5fb581ed92f9e51d1767",
       "topic": "ai",
-      "title": "ChatGPT Business - single seat configuration | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzJBV1phLUljY1pLTU9zVkxPajg0b200R29IUkxtb2ExS1dXcjRSVEJ5M0hRMUVxb25HcndxRGRXX05pWVZ4ai1DdmZ3bWdMdkJaUDRNX25TblhIRTVIRDZ3ZmFSTDM0SXZnQ21SS084dVdVQ3lkQUJVWWg2NGxSR0dqSVkzejVhT1RXZW5BeFI?oc=5",
+      "title": "Setting up a Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2c1OG11cVl5elN5V3g3eDJLTUFOSnRQcWZzOElBMHFFWHVHNU0xd3JudHRwc2dkSFhNbDIzckw0OWk4N1lkemlMaGpId1RhTXFKUFVTSVdDcFVCMWFKaFkxSlVnVzM0X25nWjJWbWtMZG5VSjBNTGJ3cXhLVFJrd3FUdHg5cENSU19aVVp5LS0?oc=5",
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
-      "description": "ChatGPT Business - single seat configuration | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T13:41:54+00:00",
+      "description": "Setting up a Business Agent in Ads Manager | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-30T18:55:29+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -5475,12 +5319,12 @@
       "triage_reason": "AI候補",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzJBV1phLUljY1pLTU9zVkxPajg0b200R29IUkxtb2ExS1dXcjRSVEJ5M0hRMUVxb25HcndxRGRXX05pWVZ4ai1DdmZ3bWdMdkJaUDRNX25TblhIRTVIRDZ3ZmFSTDM0SXZnQ21SS084dVdVQ3lkQUJVWWg2NGxSR0dqSVkzejVhT1RXZW5BeFI?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2c1OG11cVl5elN5V3g3eDJLTUFOSnRQcWZzOElBMHFFWHVHNU0xd3JudHRwc2dkSFhNbDIzckw0OWk4N1lkemlMaGpId1RhTXFKUFVTSVdDcFVCMWFKaFkxSlVnVzM0X25nWjJWbWtMZG5VSjBNTGJ3cXhLVFJrd3FUdHg5cENSU19aVVp5LS0?oc=5",
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T13:41:54+00:00",
-          "title": "ChatGPT Business - single seat configuration | OpenAI Help Center - OpenAI Help Center"
+          "published_utc": "2026-12-30T18:55:29+00:00",
+          "title": "Setting up a Business Agent in Ads Manager | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -5773,32 +5617,6 @@
       ]
     },
     {
-      "id": "f19224e213a0d3425204f329",
-      "topic": "ai",
-      "title": "ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnNHc002eFRYVExaUDNpb1VXc0lEaEE3Ry1yMHFXT3dzdXE3S01CTWFLYmotSVlVYllxbzJjVlU4YmtvcHQ2Wk9uQmpZbk1zbS1jWUtrbmlpd1hsUkg0N1EwbVpnalUxMG55OUVIU3RSZXlfU3Y0SkVCakdXU3dDMEppUDd1TW5leTIwamRYa2xCcDg?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T02:11:28+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZnNHc002eFRYVExaUDNpb1VXc0lEaEE3Ry1yMHFXT3dzdXE3S01CTWFLYmotSVlVYllxbzJjVlU4YmtvcHQ2Wk9uQmpZbk1zbS1jWUtrbmlpd1hsUkg0N1EwbVpnalUxMG55OUVIU3RSZXlfU3Y0SkVCakdXU3dDMEppUDd1TW5leTIwamRYa2xCcDg?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T02:11:28+00:00",
-          "title": "ChatGPT rate card for Enterprise (USD pricing) | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "d75e0eb361dc3ba62e98e01c",
       "topic": "ai",
       "title": "Claude Sonnet 5.6 vs. Mistral 5 Nano: 릴리스 지능, 성능 및 가격 비교 - Artificial Analysis",
@@ -5988,7 +5806,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "ChatGPT Plus and Pro plugin credit promotions OpenAI Help Center",
-      "published_utc": "2026-12-31T07:37:04+00:00",
+      "published_utc": "2026-12-30T16:44:29+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6001,7 +5819,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T07:37:04+00:00",
+          "published_utc": "2026-12-30T16:44:29+00:00",
           "title": "ChatGPT Plus and Pro plugin credit promotions - OpenAI Help Center"
         }
       ]
@@ -6174,7 +5992,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "End of Intel Mac support for ChatGPT and Codex OpenAI Help Center",
-      "published_utc": "2026-12-30T16:02:23+00:00",
+      "published_utc": "2026-12-31T05:57:20+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6187,7 +6005,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T16:02:23+00:00",
+          "published_utc": "2026-12-31T05:57:20+00:00",
           "title": "End of Intel Mac support for ChatGPT and Codex - OpenAI Help Center"
         }
       ]
@@ -6305,7 +6123,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Launching your first ChatGPT Ads campaign (video) | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T22:55:35+00:00",
+      "published_utc": "2026-12-30T21:54:53+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -6318,7 +6136,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T22:55:35+00:00",
+          "published_utc": "2026-12-30T21:54:53+00:00",
           "title": "Launching your first ChatGPT Ads campaign (video) | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -6558,32 +6376,6 @@
       ]
     },
     {
-      "id": "f1762d4218fb1abf882c4f2d",
-      "topic": "ai",
-      "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
-      "source": "OpenAI",
-      "publisher": "OpenAI Help Center",
-      "description": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-30T15:48:16+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHlQODlTejFuYXktdElnTW5ORVA2M2ZmblRYQjBINjA1VFZIWERKam9nUTB6OXZVZEx3NFlSdm5kVHBGVkhrSjhoY25Cb0toanRiaXJQYmFiTVRVT1RnSEh0eUg2TGxCZVFqSW9talU4UUU2M0cwaGJNdm1KeC10am1Idk9ZbDB2SVBSR0FLUzdfSnUyQWZF?oc=5",
-          "source": "OpenAI",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T15:48:16+00:00",
-          "title": "Connecting and managing app accounts in ChatGPT | OpenAI Help Center - OpenAI Help Center"
-        }
-      ]
-    },
-    {
       "id": "6e1e9322cb067fc6fadbb8c7",
       "topic": "ai",
       "title": "Managing legacy Codex seats in ChatGPT Business - OpenAI Help Center",
@@ -6738,32 +6530,6 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T15:36:05+00:00",
           "title": "Banking Analytics on Microsoft Fabric with Loan Risk, Live Fraud and AI Agent: 6-Week Implementation - Microsoft Marketplace"
-        }
-      ]
-    },
-    {
-      "id": "27f51e958ca4d893220ba93b",
-      "topic": "ai",
-      "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
-      "source": "OpenAI Help",
-      "publisher": "OpenAI Help Center",
-      "description": "Analyze uploaded videos with Video Understanding | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T11:49:19+00:00",
-      "date_jst": "2026-12-31",
-      "timestamp_basis": "google_news_index",
-      "link_role": "discovery_link",
-      "date_quality": "discovery_index",
-      "triage": "review",
-      "triage_reason": "AI候補",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2otU3JaVDc4SFNUNTNCbEdab2tWMXFuMXh0aF9EZDdCX01QZGViSWJYczM0ekg1dldpQ1RHREN6Z3FrSGZOUHJFRXNrWWpyTHRfMnZaTW1fZHpnU3VZcDQ3TVRnOWlIQWx0SFhEMjRtS0tQWTBJSVYxQ3dtSy0wdE1DeW5xWFgwcktSUlBkUUxwUHhfLVc0RQ?oc=5",
-          "source": "OpenAI Help",
-          "publisher": "OpenAI Help Center",
-          "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T11:49:19+00:00",
-          "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center - OpenAI Help Center"
         }
       ]
     },
@@ -6924,6 +6690,32 @@
       ]
     },
     {
+      "id": "655522fe52860498f682f9f9",
+      "topic": "ai",
+      "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE82OWZTSGZNS0ltMUR3ZXRtUjVxZkt2RGlab1V4QnhkM2laODdtVW10OWxST250ZWx2RUM1aGY0dUs4b0s1Q2dBUlVqUWk5Zmc1Y0VPOU5OQU1UZzB5TkxfSzFhYUVrR2JWZjVSZldCMWI1ZUFyU0JQX05SUmozUnZuQnFiNFFJbWo0Mk9Jd0twNjRjZU5NSGhR?oc=5",
+      "source": "OpenAI Help",
+      "publisher": "OpenAI Help Center",
+      "description": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center OpenAI Help Center",
+      "published_utc": "2026-12-30T20:26:13+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "AI候補",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE82OWZTSGZNS0ltMUR3ZXRtUjVxZkt2RGlab1V4QnhkM2laODdtVW10OWxST250ZWx2RUM1aGY0dUs4b0s1Q2dBUlVqUWk5Zmc1Y0VPOU5OQU1UZzB5TkxfSzFhYUVrR2JWZjVSZldCMWI1ZUFyU0JQX05SUmozUnZuQnFiNFFJbWo0Mk9Jd0twNjRjZU5NSGhR?oc=5",
+          "source": "OpenAI Help",
+          "publisher": "OpenAI Help Center",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-30T20:26:13+00:00",
+          "title": "Daily budgets and spending limits for ChatGPT Ads | OpenAI Help Center - OpenAI Help Center"
+        }
+      ]
+    },
+    {
       "id": "490e8adff54fd1e202370720",
       "topic": "ai",
       "title": "What we know about the hack that hit Google's AI models - Reuters",
@@ -7037,7 +6829,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Requesting access to Voyager for your organization | OpenAI Help Center OpenAI Help Center",
-      "published_utc": "2026-12-31T10:53:45+00:00",
+      "published_utc": "2026-12-31T04:46:46+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7050,7 +6842,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T10:53:45+00:00",
+          "published_utc": "2026-12-31T04:46:46+00:00",
           "title": "Requesting access to Voyager for your organization | OpenAI Help Center - OpenAI Help Center"
         }
       ]
@@ -7272,7 +7064,7 @@
       "source": "OpenAI Help",
       "publisher": "OpenAI Help Center",
       "description": "Deploy ChatGPT workspace agents to Slack - Admin Setup OpenAI Help Center",
-      "published_utc": "2026-12-30T16:14:38+00:00",
+      "published_utc": "2026-12-30T21:33:14+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7285,7 +7077,7 @@
           "source": "OpenAI Help",
           "publisher": "OpenAI Help Center",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T16:14:38+00:00",
+          "published_utc": "2026-12-30T21:33:14+00:00",
           "title": "Deploy ChatGPT workspace agents to Slack - Admin Setup - OpenAI Help Center"
         }
       ]
@@ -7785,6 +7577,32 @@
       ]
     },
     {
+      "id": "c32576c32dcddd3dd8b0cdc7",
+      "topic": "ai",
+      "title": "China's factory slump persists in December as demand sags - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "China's factory slump persists in December as demand sags Reuters",
+      "published_utc": "2026-12-31T03:24:05+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T03:24:05+00:00",
+          "title": "China's factory slump persists in December as demand sags - Reuters"
+        }
+      ]
+    },
+    {
       "id": "bfa1328d0728deec5a4546c9",
       "topic": "pc",
       "title": "Senior Software Test Development Engineer - Deep Learning - NVIDIA",
@@ -7948,7 +7766,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Indian shares rise in year's last session; register first annual loss since 2015 Reuters",
-      "published_utc": "2026-12-31T10:27:35+00:00",
+      "published_utc": "2026-12-31T08:52:26+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -7961,7 +7779,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T10:27:35+00:00",
+          "published_utc": "2026-12-31T08:52:26+00:00",
           "title": "Indian shares rise in year's last session; register first annual loss since 2015 - Reuters"
         }
       ]
@@ -8409,6 +8227,32 @@
       ]
     },
     {
+      "id": "e4ae97b0f0ae966ea948463f",
+      "topic": "ai",
+      "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show Reuters",
+      "published_utc": "2026-12-31T02:22:30+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T02:22:30+00:00",
+          "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show - Reuters"
+        }
+      ]
+    },
+    {
       "id": "acb0f990c232f0f8aee50bcd",
       "topic": "pc",
       "title": "Error Queries - Instinct™ Docs",
@@ -8513,14 +8357,14 @@
       ]
     },
     {
-      "id": "a786bc5de86c904121957d6c",
+      "id": "3363a186a3c1155cf67290d5",
       "topic": "ai",
-      "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
       "source": "Reuters AI",
       "publisher": "Reuters",
-      "description": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern Reuters",
-      "published_utc": "2026-12-31T05:35:00+00:00",
+      "description": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist Reuters",
+      "published_utc": "2026-12-31T06:08:20+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -8529,12 +8373,12 @@
       "triage_reason": "関連性・新規性要確認",
       "sources": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T05:35:00+00:00",
-          "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters"
+          "published_utc": "2026-12-31T06:08:20+00:00",
+          "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters"
         }
       ]
     },
@@ -8743,6 +8587,32 @@
           "timestamp_basis": "google_news_index",
           "published_utc": "2026-12-30T18:17:38+00:00",
           "title": "Hughes Satellite sends out competing bankruptcy plans to creditors - Reuters"
+        }
+      ]
+    },
+    {
+      "id": "85e6a1656e55b4c3a4061436",
+      "topic": "ai",
+      "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "US stocks stumble to end 2026, down for fourth straight day Reuters",
+      "published_utc": "2026-12-31T11:46:00+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T11:46:00+00:00",
+          "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters"
         }
       ]
     },
@@ -9170,7 +9040,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Asian financial firms sacrifice speed, efficiency as cyber threats mount Reuters",
-      "published_utc": "2026-12-31T06:12:00+00:00",
+      "published_utc": "2026-12-31T06:23:24+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9183,7 +9053,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T06:12:00+00:00",
+          "published_utc": "2026-12-31T06:23:24+00:00",
           "title": "Asian financial firms sacrifice speed, efficiency as cyber threats mount - Reuters"
         }
       ]
@@ -9476,6 +9346,32 @@
       ]
     },
     {
+      "id": "05b54e1c839d6da48f20982b",
+      "topic": "ai",
+      "title": "Singapore PM says economy grew faster than expected despite challenges - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0t2UWhrWkdCRmNUSEZPdkdnMk9HRFo1RHFZU3B3YXpCdW9fTUdSQmEyOHpqX0dNbWUxMk9EcHBCYUwyM05nVWxkM1VNUHBESHZLdEVhTDdaZXhyN0JjWFhZcEh0VnRMY1U4QkJ6dkd0ZjRyY2syM1hieGJQUGZjRm9tdmpEN3YwRkNXZFFrZF9GLU00eWhmeXFoM0NPczNrbjZGaVFqU2haTkJkNU9YMGhqTW1PT2NqekdIUkpxbUhQajg?oc=5",
+      "source": "Reuters AI",
+      "publisher": "Reuters",
+      "description": "Singapore PM says economy grew faster than expected despite challenges Reuters",
+      "published_utc": "2026-12-31T10:04:01+00:00",
+      "date_jst": "2026-12-31",
+      "timestamp_basis": "google_news_index",
+      "link_role": "discovery_link",
+      "date_quality": "discovery_index",
+      "triage": "review",
+      "triage_reason": "関連性・新規性要確認",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0t2UWhrWkdCRmNUSEZPdkdnMk9HRFo1RHFZU3B3YXpCdW9fTUdSQmEyOHpqX0dNbWUxMk9EcHBCYUwyM05nVWxkM1VNUHBESHZLdEVhTDdaZXhyN0JjWFhZcEh0VnRMY1U4QkJ6dkd0ZjRyY2syM1hieGJQUGZjRm9tdmpEN3YwRkNXZFFrZF9GLU00eWhmeXFoM0NPczNrbjZGaVFqU2haTkJkNU9YMGhqTW1PT2NqekdIUkpxbUhQajg?oc=5",
+          "source": "Reuters AI",
+          "publisher": "Reuters",
+          "timestamp_basis": "google_news_index",
+          "published_utc": "2026-12-31T10:04:01+00:00",
+          "title": "Singapore PM says economy grew faster than expected despite challenges - Reuters"
+        }
+      ]
+    },
+    {
       "id": "6cddeb7957bdac5b4b5ffdc6",
       "topic": "pc",
       "title": "Qualia Purchase Quotes and Prices Agent - Microsoft Marketplace",
@@ -9640,7 +9536,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms Reuters",
-      "published_utc": "2026-12-30T22:02:00+00:00",
+      "published_utc": "2026-12-30T22:41:14+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9653,7 +9549,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-30T22:02:00+00:00",
+          "published_utc": "2026-12-30T22:41:14+00:00",
           "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms - Reuters"
         }
       ]
@@ -9744,7 +9640,7 @@
       "source": "Reuters AI",
       "publisher": "Reuters",
       "description": "Asian financial firms tighten online controls amid cyber threats over holidays Reuters",
-      "published_utc": "2026-12-31T06:16:38+00:00",
+      "published_utc": "2026-12-31T06:12:00+00:00",
       "date_jst": "2026-12-31",
       "timestamp_basis": "google_news_index",
       "link_role": "discovery_link",
@@ -9757,7 +9653,7 @@
           "source": "Reuters AI",
           "publisher": "Reuters",
           "timestamp_basis": "google_news_index",
-          "published_utc": "2026-12-31T06:16:38+00:00",
+          "published_utc": "2026-12-31T06:12:00+00:00",
           "title": "Asian financial firms tighten online controls amid cyber threats over holidays - Reuters"
         }
       ]
